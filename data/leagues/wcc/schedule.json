@@ -3316,21 +3316,21 @@
     "key": "san-diego",
     "name": "San Diego Toreros",
     "abbr": "USD",
-    "score": 68,
-    "winner": null
+    "score": 78,
+    "winner": true
    },
    "away": {
     "espn_id": "2458",
     "key": null,
     "name": "Northern Colorado Bears",
     "abbr": "UNCO",
-    "score": 54,
-    "winner": null
+    "score": 66,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "7:21 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917548",
@@ -3361,7 +3361,7 @@
     "key": "seattle",
     "name": "Seattle U Redhawks",
     "abbr": "SEA",
-    "score": 14,
+    "score": 31,
     "winner": null
    },
    "away": {
@@ -3369,13 +3369,13 @@
     "key": null,
     "name": "UC Irvine Anteaters",
     "abbr": "UCI",
-    "score": 16,
+    "score": 35,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "10:04 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401921065",
@@ -9722,5 +9722,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-28T22:23:45+00:00"
+ "live_at": "2026-11-28T22:52:15+00:00"
 }

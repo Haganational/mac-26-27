@@ -2938,21 +2938,21 @@
     "key": null,
     "name": "Utah Valley Wolverines",
     "abbr": "UVU",
-    "score": 46,
-    "winner": null
+    "score": 66,
+    "winner": false
    },
    "away": {
     "espn_id": "23",
     "key": "san-jose-state",
     "name": "San Jos\u00e9 State Spartans",
     "abbr": "SJSU",
-    "score": 63,
-    "winner": null
+    "score": 81,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "11:50 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911459",
@@ -2983,7 +2983,7 @@
     "key": "nevada",
     "name": "Nevada Wolf Pack",
     "abbr": "NEV",
-    "score": 7,
+    "score": 32,
     "winner": null
    },
    "away": {
@@ -2991,13 +2991,13 @@
     "key": null,
     "name": "Cal Poly Humboldt Lumberjacks",
     "abbr": "CAPH",
-    "score": 7,
+    "score": 14,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "15:19 - 1st"
+   "detail": "2:47 - 1st"
   },
   {
    "game_id": "401924898",
@@ -9180,5 +9180,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-28T22:17:30+00:00"
+ "live_at": "2026-11-28T22:46:52+00:00"
 }

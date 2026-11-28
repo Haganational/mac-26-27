@@ -3917,20 +3917,20 @@
     "name": "Towson Tigers",
     "abbr": "TOW",
     "score": 73,
-    "winner": null
+    "winner": true
    },
    "away": {
     "espn_id": "2084",
     "key": null,
     "name": "Buffalo Bulls",
     "abbr": "BUF",
-    "score": 66,
-    "winner": null
+    "score": 69,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:16 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920924",
@@ -3961,7 +3961,7 @@
     "key": null,
     "name": "Mount St. Mary's Mountaineers",
     "abbr": "MSM",
-    "score": 41,
+    "score": 49,
     "winner": null
    },
    "away": {
@@ -3969,13 +3969,13 @@
     "key": "drexel",
     "name": "Drexel Dragons",
     "abbr": "DREX",
-    "score": 45,
+    "score": 58,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "14:04 - 2nd"
+   "detail": "5:23 - 2nd"
   },
   {
    "game_id": "401920906",
@@ -4011,21 +4011,21 @@
     "key": "stony-brook",
     "name": "Stony Brook Seawolves",
     "abbr": "STBK",
-    "score": 66,
-    "winner": null
+    "score": 74,
+    "winner": true
    },
    "away": {
     "espn_id": "48",
     "key": null,
     "name": "Delaware Blue Hens",
     "abbr": "DEL",
-    "score": 60,
-    "winner": null
+    "score": 69,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "6:00 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920197",
@@ -12096,5 +12096,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-28T22:28:04+00:00"
+ "live_at": "2026-11-28T22:55:56+00:00"
 }
