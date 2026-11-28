@@ -38,12 +38,12 @@ def build(W, H):
     brett = portrait(ART / "art/tops/brett.webp", (pw, ph), (0.5, 0.35))
     if wide:
         py = 300
-        framed(base, me, (120, py), "THE BOSS", "Real person. Really said all of it.", d)
+        framed(base, me, (120, py), "MATTHEW HAGAN", "The boss. Real person. Really said all of it.", d)
         framed(base, brett, (W - 120 - pw, py), "BRETT BUSBERGER", "AI character. Very hydrated.", d)
         cx, ty = W / 2, 96
     else:
         py = 410
-        framed(base, me, (90, py), "THE BOSS", "Real person.", d)
+        framed(base, me, (90, py), "MATTHEW HAGAN", "The boss. Real person.", d)
         framed(base, brett, (W - 90 - pw, py), "BRETT BUSBERGER", "AI character.", d)
         cx, ty = W / 2, 60
     d.text((cx, ty), "A LOCK CALL BONUS  ·  EPISODE ONE", font=_font("BarlowCondensed-SemiBold.ttf", 44), fill=GOLD, anchor="ma")
