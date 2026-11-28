@@ -75,7 +75,7 @@ def plate(ep: dict) -> Image.Image:
 
 def description(ep: dict) -> str:
     return (f"{ep['blurb']}\n\n{SHOW['title']}: the daily show from The Window at Hardwood Bricks. "
-            f"Picks, the board and the Big Mid: https://{PAGE}\n\n{DISCLOSURE} {GAMBLING}\n\n#Midmaxxing #CollegeBasketball #Podcast")
+            f"Picks, the board and the Big Mid: https://{PAGE}\n\n{ep.get('disclosure', DISCLOSURE)} {GAMBLING}\n\n#Midmaxxing #CollegeBasketball #Podcast")
 
 
 def _ball(size: int) -> Image.Image:
@@ -164,6 +164,12 @@ def render(ep: dict, out: Path) -> Path:
     frames = int(ep["seconds"] * FPS)
     tfile = TIMINGS / f"{ep['id']}.json"
     timings = json.loads(tfile.read_text()) if tfile.exists() else []
+    if ep.get("plate"):  # a bonus with its own placard: that still for the whole run, and as the thumbnail
+        Image.open(ROOT / "templates" / ep["plate"]).convert("RGB").resize((W, H), Image.LANCZOS).save(still)
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-framerate", "2", "-i", str(still), "-i", str(audio),
+                        "-t", str(ep["seconds"]), "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-tune", "stillimage",
+                        "-r", str(FPS), "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(mp4)], check=True)
+        return mp4
     base = plate(ep)
     base.save(out / f"{stem}-plate.png")
     ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-framerate", str(FPS), "-i", str(out / f"{stem}-plate.png"),

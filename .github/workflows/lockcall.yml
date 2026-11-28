@@ -21,6 +21,7 @@ env:
 
 jobs:
   bluesky:
+    if: ${{ !inputs.youtube }}  # a by-hand YouTube upload is only that; it does not post the clip again
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
