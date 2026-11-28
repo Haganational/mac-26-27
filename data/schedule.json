@@ -3213,21 +3213,21 @@
     "key": null,
     "name": "Valparaiso Beacons",
     "abbr": "VAL",
-    "score": 62,
-    "winner": null
+    "score": 74,
+    "winner": true
    },
    "away": {
     "espn_id": "2649",
     "key": "toledo",
     "name": "Toledo Rockets",
     "abbr": "TOL",
-    "score": 47,
-    "winner": null
+    "score": 64,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "5:52 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911032",
@@ -3254,7 +3254,7 @@
     "key": null,
     "name": "Towson Tigers",
     "abbr": "TOW",
-    "score": 39,
+    "score": 64,
     "winner": null
    },
    "away": {
@@ -3262,13 +3262,13 @@
     "key": "buffalo",
     "name": "Buffalo Bulls",
     "abbr": "BUF",
-    "score": 35,
+    "score": 54,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "15:10 - 2nd"
+   "detail": "3:41 - 2nd"
   },
   {
    "game_id": "401927392",
@@ -9692,5 +9692,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-28T21:43:52+00:00"
+ "live_at": "2026-11-28T22:14:16+00:00"
 }

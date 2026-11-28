@@ -3272,20 +3272,20 @@
     "name": "New Mexico State Aggies",
     "abbr": "NMSU",
     "score": 65,
-    "winner": null
+    "winner": true
    },
    "away": {
     "espn_id": "2172",
     "key": "denver",
     "name": "Denver Pioneers",
     "abbr": "DEN",
-    "score": 45,
-    "winner": null
+    "score": 54,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "2:33 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917549",
@@ -3316,7 +3316,7 @@
     "key": "san-diego",
     "name": "San Diego Toreros",
     "abbr": "USD",
-    "score": 42,
+    "score": 68,
     "winner": null
    },
    "away": {
@@ -3324,13 +3324,13 @@
     "key": null,
     "name": "Northern Colorado Bears",
     "abbr": "UNCO",
-    "score": 32,
+    "score": 54,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "7:21 - 2nd"
   },
   {
    "game_id": "401917548",
@@ -3361,7 +3361,7 @@
     "key": "seattle",
     "name": "Seattle U Redhawks",
     "abbr": "SEA",
-    "score": null,
+    "score": 14,
     "winner": null
    },
    "away": {
@@ -3369,13 +3369,13 @@
     "key": null,
     "name": "UC Irvine Anteaters",
     "abbr": "UCI",
-    "score": null,
+    "score": 16,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "10:04 - 1st"
   },
   {
    "game_id": "401921065",
@@ -9722,5 +9722,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-28T21:53:33+00:00"
+ "live_at": "2026-11-28T22:23:45+00:00"
 }

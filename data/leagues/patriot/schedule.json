@@ -3399,7 +3399,7 @@
     "key": "american-u",
     "name": "American University Eagles",
     "abbr": "AMER",
-    "score": 22,
+    "score": 38,
     "winner": null
    },
    "away": {
@@ -3407,13 +3407,13 @@
     "key": null,
     "name": "UMass Lowell River Hawks",
     "abbr": "UML",
-    "score": 33,
+    "score": 44,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "17:31 - 2nd"
+   "detail": "7:58 - 2nd"
   },
   {
    "game_id": "401923305",
@@ -3440,7 +3440,7 @@
     "key": "lafayette",
     "name": "Lafayette Leopards",
     "abbr": "LAF",
-    "score": 13,
+    "score": 30,
     "winner": null
    },
    "away": {
@@ -3448,13 +3448,13 @@
     "key": null,
     "name": "Maine Black Bears",
     "abbr": "ME",
-    "score": 17,
+    "score": 41,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "9:48 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401921186",
@@ -9404,5 +9404,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-28T22:07:14+00:00"
+ "live_at": "2026-11-28T22:37:08+00:00"
 }

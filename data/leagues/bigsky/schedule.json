@@ -3256,7 +3256,7 @@
     "key": "idaho-state",
     "name": "Idaho State Bengals",
     "abbr": "IDST",
-    "score": 42,
+    "score": 73,
     "winner": null
    },
    "away": {
@@ -3264,13 +3264,13 @@
     "key": null,
     "name": "Azusa Pacific Cougars",
     "abbr": "APU",
-    "score": 36,
+    "score": 45,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "9:18 - 2nd"
   },
   {
    "game_id": "401917549",
@@ -3301,7 +3301,7 @@
     "key": null,
     "name": "San Diego Toreros",
     "abbr": "USD",
-    "score": 50,
+    "score": 72,
     "winner": null
    },
    "away": {
@@ -3309,13 +3309,13 @@
     "key": "northern-colorado",
     "name": "Northern Colorado Bears",
     "abbr": "UNCO",
-    "score": 37,
+    "score": 59,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "17:28 - 2nd"
+   "detail": "3:44 - 2nd"
   },
   {
    "game_id": "401920139",
@@ -3346,7 +3346,7 @@
     "key": null,
     "name": "Cal State Bakersfield Roadrunners",
     "abbr": "CSUB",
-    "score": null,
+    "score": 21,
     "winner": null
    },
    "away": {
@@ -3354,13 +3354,13 @@
     "key": "northern-arizona",
     "name": "Northern Arizona Lumberjacks",
     "abbr": "NAU",
-    "score": null,
+    "score": 23,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:05 - 1st"
   },
   {
    "game_id": "401920160",
@@ -3391,7 +3391,7 @@
     "key": null,
     "name": "Cal State Fullerton Titans",
     "abbr": "CSUF",
-    "score": null,
+    "score": 33,
     "winner": null
    },
    "away": {
@@ -3399,13 +3399,13 @@
     "key": "weber-state",
     "name": "Weber State Wildcats",
     "abbr": "WEB",
-    "score": null,
+    "score": 35,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "4:30 - 1st"
   },
   {
    "game_id": "401920954",
@@ -9776,5 +9776,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-28T22:01:12+00:00"
+ "live_at": "2026-11-28T22:31:12+00:00"
 }

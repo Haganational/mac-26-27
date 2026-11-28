@@ -68,7 +68,7 @@ Jess Rademacher edits The Macomb Examiner and will tell you, correctly, that Mac
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -92,3 +92,4 @@ Jess Rademacher edits The Macomb Examiner and will tell you, correctly, that Mac
 - 2026-11-22: Social recap posted (W 66-46 vs Canisius Golden Griffins): https://hardwoodbricks.com/metro/games/401929023.html <!-- post:401929023:recap -->
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401929048.html <!-- post:401929048:preview -->
 - 2026-11-28: L 57-60 at Coastal Carolina Chanticleers. Barometer 39 (testy). <!-- g:401929048 -->
+- 2026-11-28: Social recap posted (L 57-60 vs Coastal Carolina Chanticleers): https://hardwoodbricks.com/sunbelt/games/401929048.html <!-- post:401929048:recap -->

@@ -3037,7 +3037,7 @@
     "key": "utah-valley",
     "name": "Utah Valley Wolverines",
     "abbr": "UVU",
-    "score": 33,
+    "score": 46,
     "winner": null
    },
    "away": {
@@ -3045,13 +3045,13 @@
     "key": null,
     "name": "San Jos\u00e9 State Spartans",
     "abbr": "SJSU",
-    "score": 49,
+    "score": 65,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "10:49 - 2nd"
   },
   {
    "game_id": "401920139",
@@ -3082,7 +3082,7 @@
     "key": "csu-bakersfield",
     "name": "Cal State Bakersfield Roadrunners",
     "abbr": "CSUB",
-    "score": null,
+    "score": 15,
     "winner": null
    },
    "away": {
@@ -3090,13 +3090,13 @@
     "key": null,
     "name": "Northern Arizona Lumberjacks",
     "abbr": "NAU",
-    "score": null,
+    "score": 19,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:36 - 1st"
   },
   {
    "game_id": "401920160",
@@ -3127,7 +3127,7 @@
     "key": "cal-state-fullerton",
     "name": "Cal State Fullerton Titans",
     "abbr": "CSUF",
-    "score": null,
+    "score": 15,
     "winner": null
    },
    "away": {
@@ -3135,13 +3135,13 @@
     "key": null,
     "name": "Weber State Wildcats",
     "abbr": "WEB",
-    "score": null,
+    "score": 28,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:06 - 1st"
   },
   {
    "game_id": "401917548",
@@ -3172,7 +3172,7 @@
     "key": null,
     "name": "Seattle U Redhawks",
     "abbr": "SEA",
-    "score": null,
+    "score": 11,
     "winner": null
    },
    "away": {
@@ -3180,13 +3180,13 @@
     "key": "uc-irvine",
     "name": "UC Irvine Anteaters",
     "abbr": "UCI",
-    "score": null,
+    "score": 12,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:42 - 1st"
   },
   {
    "game_id": "401926778",
@@ -3217,7 +3217,7 @@
     "key": "uc-riverside",
     "name": "UC Riverside Highlanders",
     "abbr": "UCR",
-    "score": null,
+    "score": 21,
     "winner": null
    },
    "away": {
@@ -3225,13 +3225,13 @@
     "key": null,
     "name": "Lincoln (CA) Oaklanders",
     "abbr": "LNCA",
-    "score": null,
+    "score": 8,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:13 - 1st"
   },
   {
    "game_id": "401917551",
@@ -10263,5 +10263,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-28T21:49:13+00:00"
+ "live_at": "2026-11-28T22:19:33+00:00"
 }
