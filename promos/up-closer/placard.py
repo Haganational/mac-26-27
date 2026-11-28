@@ -1,0 +1,73 @@
+"""Promo placard for Up Closer with Brett Busberger, episode one. python promos/up-closer/placard.py OUTDIR"""
+import sys
+from pathlib import Path
+from PIL import Image, ImageDraw, ImageFilter, ImageOps
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from mac.lockclip import CREAM, GOLD, MUTED, _font
+
+ROOT = Path(__file__).resolve().parents[2]
+ART = ROOT / "templates/static"
+INK = (18, 14, 12)
+
+
+def portrait(path, size, focus, gray=False):
+    im = Image.open(path).convert("RGB")
+    im = ImageOps.fit(im, size, Image.LANCZOS, centering=focus)
+    if gray:
+        im = ImageOps.grayscale(im).convert("RGB")
+    return im
+
+
+def framed(base, im, xy, label, sub, d):
+    x, y = xy
+    w, h = im.size
+    d.rectangle((x - 8, y - 8, x + w + 7, y + h + 7), fill=GOLD)
+    base.paste(im, (x, y))
+    f1, f2 = _font("BarlowCondensed-SemiBold.ttf", 46), _font("Barlow-Regular.ttf", 28)
+    d.text((x + w / 2, y + h + 26), label, font=f1, fill=CREAM, anchor="ma")
+    d.text((x + w / 2, y + h + 80), sub, font=f2, fill=MUTED, anchor="ma")
+
+
+def build(W, H):
+    bg = ImageOps.fit(Image.open(ART / "art/tops/set.webp").convert("RGB"), (W, H)).filter(ImageFilter.GaussianBlur(26))
+    base = Image.blend(bg, Image.new("RGB", (W, H), INK), 0.78)
+    d = ImageDraw.Draw(base)
+    wide = W > H
+    pw, ph = (430, 540) if wide else (400, 400)
+    me = portrait(ART / "staff/matthew-hagan.jpg", (pw, ph), (0.35, 0.3), gray=True)
+    brett = portrait(ART / "art/tops/brett.webp", (pw, ph), (0.5, 0.35))
+    if wide:
+        py = 300
+        framed(base, me, (120, py), "THE BOSS", "Real person. Really said all of it.", d)
+        framed(base, brett, (W - 120 - pw, py), "BRETT BUSBERGER", "AI character. Very hydrated.", d)
+        cx, ty = W / 2, 96
+    else:
+        py = 410
+        framed(base, me, (90, py), "THE BOSS", "Real person.", d)
+        framed(base, brett, (W - 90 - pw, py), "BRETT BUSBERGER", "AI character.", d)
+        cx, ty = W / 2, 60
+    d.text((cx, ty), "A LOCK CALL BONUS  ·  EPISODE ONE", font=_font("BarlowCondensed-SemiBold.ttf", 44), fill=GOLD, anchor="ma")
+    d.text((cx, ty + 56), "Up Closer", font=_font("Newsreader-SemiBold.ttf", 150 if wide else 150), fill=CREAM, anchor="ma")
+    if wide:
+        d.text((cx, 300), "WITH", font=_font("BarlowCondensed-SemiBold.ttf", 40), fill=GOLD, anchor="ma")
+        d.text((cx, 346), "Brett", font=_font("Newsreader-SemiBold.ttf", 110), fill=CREAM, anchor="ma")
+        d.text((cx, 462), "Busberger", font=_font("Newsreader-SemiBold.ttf", 110), fill=CREAM, anchor="ma")
+        d.line((cx - 150, 620, cx + 150, 620), fill=GOLD, width=4)
+        q = _font("Newsreader-SemiBold.ttf", 46)
+        for i, ln in enumerate(["“Most would say delusion.", "I would say drive.”"]):
+            d.text((cx, 650 + i * 58), ln, font=q, fill=CREAM, anchor="ma")
+        d.text((cx, 800), "He built the newsroom. Brett asks why.", font=_font("Barlow-Regular.ttf", 32), fill=MUTED, anchor="ma")
+        d.text((cx, H - 96), "HARDWOODBRICKS.COM/PODCAST", font=_font("BarlowCondensed-SemiBold.ttf", 44), fill=GOLD, anchor="ma")
+    else:
+        d.text((cx, ty + 236), "WITH BRETT BUSBERGER", font=_font("BarlowCondensed-SemiBold.ttf", 60), fill=GOLD, anchor="ma")
+        d.text((cx, H - 100), "HARDWOODBRICKS.COM/PODCAST", font=_font("BarlowCondensed-SemiBold.ttf", 40), fill=GOLD, anchor="ma")
+        d.text((cx, H - 48), "Brett is a fictional AI persona. The guest is real.", font=_font("Barlow-Regular.ttf", 24), fill=MUTED, anchor="ma")
+    if wide:
+        d.text((cx, H - 44), "Brett is a fictional AI persona. The guest is real.", font=_font("Barlow-Regular.ttf", 24), fill=MUTED, anchor="ma")
+    return base
+
+
+if __name__ == "__main__":
+    out = Path(sys.argv[1]); out.mkdir(parents=True, exist_ok=True)
+    build(1920, 1080).save(out / "up-closer-ep1-placard-16x9.jpg", quality=92)
+    build(1080, 1080).save(out / "up-closer-ep1-placard-1x1.jpg", quality=92)
