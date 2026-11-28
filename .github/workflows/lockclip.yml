@@ -4,7 +4,7 @@ name: Lock Call clip
 # episode lands on main, cut its opening into a Short (mac/lockclip.py) and post it to YouTube Shorts,
 # Facebook Reels, Instagram Reels, Threads (its one automated post a day) and Bluesky.
 #
-# LIVE is "false" until Matthew approves the look: runs then only render the clip as a workflow artifact
+# LIVE is "true" since Matthew approved the cut (Nov 28 2026). Set "false" to only render the clip as an artifact
 # (no release, so Stories doesn't pick it up either). A by-hand run with post=true posts regardless.
 on:
   push:
@@ -28,7 +28,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  LIVE: "false"
+  LIVE: "true"
 
 jobs:
   clip:
