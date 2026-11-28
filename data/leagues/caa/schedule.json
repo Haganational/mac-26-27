@@ -3711,7 +3711,7 @@
     "key": null,
     "name": "NC State Wolfpack",
     "abbr": "NCSU",
-    "score": 69,
+    "score": 95,
     "winner": null
    },
    "away": {
@@ -3719,13 +3719,13 @@
     "key": "elon",
     "name": "Elon Phoenix",
     "abbr": "ELON",
-    "score": 53,
+    "score": 69,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "12:45 - 2nd"
+   "detail": "3:40 - 2nd"
   },
   {
    "game_id": "401921414",
@@ -3746,7 +3746,7 @@
     "key": null,
     "name": "Radford Highlanders",
     "abbr": "RAD",
-    "score": 22,
+    "score": 38,
     "winner": null
    },
    "away": {
@@ -3754,13 +3754,13 @@
     "key": "hampton",
     "name": "Hampton Pirates",
     "abbr": "HAMP",
-    "score": 29,
+    "score": 36,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "7:03 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401921158",
@@ -12096,5 +12096,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-28T18:28:25+00:00"
+ "live_at": "2026-11-28T18:54:03+00:00"
 }

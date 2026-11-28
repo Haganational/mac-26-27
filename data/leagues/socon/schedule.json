@@ -3410,7 +3410,7 @@
     "key": null,
     "name": "Purdue Fort Wayne Mastodons",
     "abbr": "PFW",
-    "score": 18,
+    "score": 31,
     "winner": null
    },
    "away": {
@@ -3418,13 +3418,13 @@
     "key": "wofford",
     "name": "Wofford Terriers",
     "abbr": "WOF",
-    "score": 17,
+    "score": 34,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "8:05 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401920977",
@@ -9896,5 +9896,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-28T18:30:17+00:00"
+ "live_at": "2026-11-28T18:55:47+00:00"
 }
