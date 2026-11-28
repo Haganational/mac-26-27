@@ -3273,7 +3273,7 @@
     "key": "colgate",
     "name": "Colgate Raiders",
     "abbr": "COLG",
-    "score": null,
+    "score": 11,
     "winner": null
    },
    "away": {
@@ -3281,13 +3281,13 @@
     "key": null,
     "name": "Vermont Catamounts",
     "abbr": "UVM",
-    "score": null,
+    "score": 6,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:34 - 1st"
   },
   {
    "game_id": "401926757",
@@ -9403,5 +9403,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-11-28T18:11:24+00:00"
 }

@@ -2766,7 +2766,7 @@
     "key": "gardner-webb",
     "name": "Gardner-Webb Runnin' Bulldogs",
     "abbr": "GWEB",
-    "score": null,
+    "score": 0,
     "winner": null
    },
    "away": {
@@ -2774,13 +2774,13 @@
     "key": null,
     "name": "North Carolina Central Eagles",
     "abbr": "NCCU",
-    "score": null,
+    "score": 2,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "18:39 - 1st"
   },
   {
    "game_id": "401921414",
@@ -2801,7 +2801,7 @@
     "key": "radford",
     "name": "Radford Highlanders",
     "abbr": "RAD",
-    "score": null,
+    "score": 2,
     "winner": null
    },
    "away": {
@@ -2809,13 +2809,13 @@
     "key": null,
     "name": "Hampton Pirates",
     "abbr": "HAMP",
-    "score": null,
+    "score": 10,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "17:07 - 1st"
   },
   {
    "game_id": "401920415",
@@ -8825,5 +8825,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-11-28T18:09:41+00:00"
 }
