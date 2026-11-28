@@ -69,7 +69,7 @@ Royce Bynum edits The Rock Hill Courant and treats every Winthrop game like Sund
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -88,3 +88,4 @@ Royce Bynum edits The Rock Hill Courant and treats every Winthrop game like Sund
 - 2026-11-24: Social recap posted (L 83-133 vs Illinois Fighting Illini): https://hardwoodbricks.com/bigsouth/games/401913530.html <!-- post:401913530:recap -->
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401925710.html <!-- post:401925710:preview -->
 - 2026-11-28: W 107-68 vs Clinton Golden Bears. Barometer 38 (testy). <!-- g:401925710 -->
+- 2026-11-28: Social recap posted (W 107-68 vs Clinton Golden Bears): https://hardwoodbricks.com/bigsouth/games/401925710.html <!-- post:401925710:recap -->

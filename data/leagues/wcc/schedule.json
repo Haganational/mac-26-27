@@ -3271,7 +3271,7 @@
     "key": null,
     "name": "New Mexico State Aggies",
     "abbr": "NMSU",
-    "score": 35,
+    "score": 65,
     "winner": null
    },
    "away": {
@@ -3279,13 +3279,13 @@
     "key": "denver",
     "name": "Denver Pioneers",
     "abbr": "DEN",
-    "score": 19,
+    "score": 45,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "15:18 - 2nd"
+   "detail": "2:33 - 2nd"
   },
   {
    "game_id": "401917549",
@@ -3316,7 +3316,7 @@
     "key": "san-diego",
     "name": "San Diego Toreros",
     "abbr": "USD",
-    "score": 18,
+    "score": 42,
     "winner": null
    },
    "away": {
@@ -3324,13 +3324,13 @@
     "key": null,
     "name": "Northern Colorado Bears",
     "abbr": "UNCO",
-    "score": 14,
+    "score": 32,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "11:00 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401917548",
@@ -9722,5 +9722,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-28T21:19:29+00:00"
+ "live_at": "2026-11-28T21:53:33+00:00"
 }

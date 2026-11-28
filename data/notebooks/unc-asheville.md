@@ -70,7 +70,7 @@ Fern Whitaker edits The Asheville Dispatch and reviews Bulldogs basketball like 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -90,3 +90,4 @@ Fern Whitaker edits The Asheville Dispatch and reviews Bulldogs basketball like 
 - 2026-11-25: Social recap posted (L 61-97 vs Florida State Seminoles): https://hardwoodbricks.com/bigsouth/games/401909699.html <!-- post:401909699:recap -->
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401921031.html <!-- post:401921031:preview -->
 - 2026-11-28: W 91-84 vs Georgia Southern Eagles. Barometer 41 (testy). <!-- g:401921031 -->
+- 2026-11-28: Social recap posted (W 91-84 vs Georgia Southern Eagles): https://hardwoodbricks.com/sunbelt/games/401921031.html <!-- post:401921031:recap -->

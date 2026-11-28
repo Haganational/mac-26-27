@@ -27,7 +27,7 @@ Hannah Lindqvist grew up in a Muncie apartment over a tire shop, keeping a color
 
 ## Barometer
 
-**47 of 100, steady.** Record 2-4 (0-0 in conference), streak W1, last five LWLLW.
+**53 of 100, steady.** Record 3-4 (0-0 in conference), streak W2, last five WLLWW.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Hannah editorializes: 62% of stories right now.
 
@@ -71,7 +71,7 @@ Hannah Lindqvist grew up in a Muncie apartment over a tire shop, keeping a color
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -88,3 +88,5 @@ Hannah Lindqvist grew up in a Muncie apartment over a tire shop, keeping a color
 - 2026-11-24: W 94-36 vs Spalding Pelicans. Barometer 47 (steady). <!-- g:401928838 -->
 - 2026-11-24: Social recap posted (W 94-36 vs Spalding Pelicans): https://hardwoodbricks.com/games/401928838.html <!-- post:401928838:recap -->
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/games/401911031.html <!-- post:401911031:preview -->
+- 2026-11-28: W 62-60 at Southern Indiana Screaming Eagles. Barometer 53 (steady). <!-- g:401911031 -->
+- 2026-11-28: Social recap posted (W 62-60 vs Southern Indiana Screaming Eagles): https://hardwoodbricks.com/games/401911031.html <!-- post:401911031:recap -->

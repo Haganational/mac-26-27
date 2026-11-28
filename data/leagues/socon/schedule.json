@@ -3539,7 +3539,7 @@
     "key": "furman",
     "name": "Furman Paladins",
     "abbr": "FUR",
-    "score": 11,
+    "score": 30,
     "winner": null
    },
    "away": {
@@ -3547,13 +3547,13 @@
     "key": null,
     "name": "Austin Peay Governors",
     "abbr": "APSU",
-    "score": 19,
+    "score": 37,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "10:02 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401926218",
@@ -3584,7 +3584,7 @@
     "key": null,
     "name": "Eastern Kentucky Colonels",
     "abbr": "EKU",
-    "score": 8,
+    "score": 27,
     "winner": null
    },
    "away": {
@@ -3592,13 +3592,13 @@
     "key": "tennessee-tech",
     "name": "Tennessee Tech Golden Eagles",
     "abbr": "TNTC",
-    "score": 25,
+    "score": 54,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "12:19 - 1st"
+   "detail": "1:59 - 1st"
   },
   {
    "game_id": "401911242",
@@ -9896,5 +9896,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-28T21:27:39+00:00"
+ "live_at": "2026-11-28T22:00:06+00:00"
 }

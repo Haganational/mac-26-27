@@ -67,7 +67,7 @@ Col. Avery Lang spent twenty-six years in the Army as a logistics officer and re
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -88,3 +88,4 @@ Col. Avery Lang spent twenty-six years in the Army as a logistics officer and re
 - 2026-11-26: Social recap posted (W 72-54 vs South Carolina Upstate Spartans): https://hardwoodbricks.com/socon/games/401922285.html <!-- post:401922285:recap -->
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/socon/games/401920415.html <!-- post:401920415:preview -->
 - 2026-11-28: L 89-95 at High Point Panthers. Barometer 56 (steady). <!-- g:401920415 -->
+- 2026-11-28: Social recap posted (L 89-95 vs High Point Panthers): https://hardwoodbricks.com/socon/games/401920415.html <!-- post:401920415:recap -->

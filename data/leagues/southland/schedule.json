@@ -3236,21 +3236,21 @@
     "key": null,
     "name": "UNLV Rebels",
     "abbr": "UNLV",
-    "score": 74,
-    "winner": null
+    "score": 99,
+    "winner": true
    },
    "away": {
     "espn_id": "292",
     "key": "utrgv",
     "name": "UT Rio Grande Valley Vaqueros",
     "abbr": "RGV",
-    "score": 54,
-    "winner": null
+    "score": 76,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "9:50 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401925033",
@@ -3281,7 +3281,7 @@
     "key": null,
     "name": "Louisiana Ragin' Cajuns",
     "abbr": "UL",
-    "score": 8,
+    "score": 17,
     "winner": null
    },
    "away": {
@@ -3289,13 +3289,13 @@
     "key": "mcneese",
     "name": "McNeese Cowboys",
     "abbr": "MCN",
-    "score": 7,
+    "score": 24,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "10:56 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401922213",
@@ -10251,5 +10251,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-28T21:30:13+00:00"
+ "live_at": "2026-11-28T22:02:10+00:00"
 }
