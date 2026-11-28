@@ -3230,7 +3230,7 @@
     "key": "pepperdine",
     "name": "Pepperdine Waves",
     "abbr": "PEPP",
-    "score": 57,
+    "score": 75,
     "winner": null
    },
    "away": {
@@ -3238,13 +3238,13 @@
     "key": null,
     "name": "Lehigh Mountain Hawks",
     "abbr": "LEH",
-    "score": 48,
+    "score": 66,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "13:40 - 2nd"
+   "detail": "4:03 - 2nd"
   },
   {
    "game_id": "401926229",
@@ -3271,7 +3271,7 @@
     "key": null,
     "name": "New Mexico State Aggies",
     "abbr": "NMSU",
-    "score": null,
+    "score": 1,
     "winner": null
    },
    "away": {
@@ -3279,13 +3279,13 @@
     "key": "denver",
     "name": "Denver Pioneers",
     "abbr": "DEN",
-    "score": null,
+    "score": 2,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "16:25 - 1st"
   },
   {
    "game_id": "401917549",
@@ -9722,5 +9722,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-28T19:43:41+00:00"
+ "live_at": "2026-11-28T20:09:24+00:00"
 }

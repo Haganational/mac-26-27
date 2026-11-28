@@ -2801,7 +2801,7 @@
     "key": null,
     "name": "Bradley Braves",
     "abbr": "BRAD",
-    "score": 22,
+    "score": 27,
     "winner": null
    },
    "away": {
@@ -2809,13 +2809,13 @@
     "key": "chicago-state",
     "name": "Chicago State Cougars",
     "abbr": "CHST",
-    "score": 24,
+    "score": 29,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "0:00 - 1st"
+   "detail": "13:59 - 2nd"
   },
   {
    "game_id": "401921245",
@@ -2847,7 +2847,7 @@
     "key": null,
     "name": "Navy Midshipmen",
     "abbr": "NAVY",
-    "score": 18,
+    "score": 31,
     "winner": null
    },
    "away": {
@@ -2855,13 +2855,13 @@
     "key": "central-connecticut",
     "name": "Central Connecticut Blue Devils",
     "abbr": "CCSU",
-    "score": 25,
+    "score": 38,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "9:57 - 2nd"
   },
   {
    "game_id": "401919787",
@@ -2888,7 +2888,7 @@
     "key": null,
     "name": "Niagara Purple Eagles",
     "abbr": "NIA",
-    "score": 34,
+    "score": 42,
     "winner": null
    },
    "away": {
@@ -2896,13 +2896,13 @@
     "key": "le-moyne",
     "name": "Le Moyne Dolphins",
     "abbr": "LEM",
-    "score": 40,
+    "score": 54,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "0:04 - 1st"
+   "detail": "15:26 - 2nd"
   },
   {
    "game_id": "401919851",
@@ -8415,5 +8415,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-28T19:54:43+00:00"
+ "live_at": "2026-11-28T20:21:42+00:00"
 }

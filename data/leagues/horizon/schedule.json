@@ -3832,7 +3832,7 @@
     "key": "purdue-fort-wayne",
     "name": "Purdue Fort Wayne Mastodons",
     "abbr": "PFW",
-    "score": 69,
+    "score": 88,
     "winner": null
    },
    "away": {
@@ -3840,13 +3840,13 @@
     "key": null,
     "name": "Wofford Terriers",
     "abbr": "WOF",
-    "score": 65,
+    "score": 82,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "6:25 - 2nd"
+   "detail": "0:15 - 2nd"
   },
   {
    "game_id": "401927389",
@@ -3877,7 +3877,7 @@
     "key": null,
     "name": "Northern Iowa Panthers",
     "abbr": "UNI",
-    "score": 64,
+    "score": 71,
     "winner": null
    },
    "away": {
@@ -3885,13 +3885,13 @@
     "key": "robert-morris",
     "name": "Robert Morris Colonials",
     "abbr": "RMU",
-    "score": 50,
+    "score": 60,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_END_PERIOD",
    "completed": false,
    "live": true,
-   "detail": "4:04 - 2nd"
+   "detail": "End of 2nd"
   },
   {
    "game_id": "401920917",
@@ -10637,5 +10637,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-28T19:37:46+00:00"
+ "live_at": "2026-11-28T20:03:06+00:00"
 }

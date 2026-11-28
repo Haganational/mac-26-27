@@ -4522,7 +4522,7 @@
     "key": null,
     "name": "UNC Asheville Bulldogs",
     "abbr": "UNCA",
-    "score": 32,
+    "score": 46,
     "winner": null
    },
    "away": {
@@ -4530,13 +4530,13 @@
     "key": "georgia-southern",
     "name": "Georgia Southern Eagles",
     "abbr": "GASO",
-    "score": 25,
+    "score": 37,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "5:09 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401920859",
@@ -4567,7 +4567,7 @@
     "key": "marshall",
     "name": "Marshall Thundering Herd",
     "abbr": "MRSH",
-    "score": 49,
+    "score": 52,
     "winner": null
    },
    "away": {
@@ -4575,13 +4575,13 @@
     "key": null,
     "name": "East Texas A&M Lions",
     "abbr": "ETAM",
-    "score": 30,
+    "score": 34,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "0:25 - 1st"
+   "detail": "18:10 - 2nd"
   },
   {
    "game_id": "401920977",
@@ -4606,7 +4606,7 @@
     "key": null,
     "name": "Chattanooga Mocs",
     "abbr": "UTC",
-    "score": 35,
+    "score": 47,
     "winner": null
    },
    "away": {
@@ -4614,13 +4614,13 @@
     "key": "troy",
     "name": "Troy Trojans",
     "abbr": "TROY",
-    "score": 23,
+    "score": 32,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "15:05 - 2nd"
   },
   {
    "game_id": "401929048",
@@ -4651,7 +4651,7 @@
     "key": "coastal-carolina",
     "name": "Coastal Carolina Chanticleers",
     "abbr": "CCU",
-    "score": null,
+    "score": 6,
     "winner": null
    },
    "away": {
@@ -4659,13 +4659,13 @@
     "key": null,
     "name": "Western Illinois Leathernecks",
     "abbr": "WIU",
-    "score": null,
+    "score": 9,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "14:57 - 1st"
   },
   {
    "game_id": "401925033",
@@ -12599,5 +12599,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-28T19:45:21+00:00"
+ "live_at": "2026-11-28T20:11:12+00:00"
 }

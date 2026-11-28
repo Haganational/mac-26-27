@@ -3317,21 +3317,21 @@
     "key": "northern-iowa",
     "name": "Northern Iowa Panthers",
     "abbr": "UNI",
-    "score": 64,
-    "winner": null
+    "score": 71,
+    "winner": true
    },
    "away": {
     "espn_id": "2523",
     "key": null,
     "name": "Robert Morris Colonials",
     "abbr": "RMU",
-    "score": 50,
-    "winner": null
+    "score": 60,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "3:47 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401919736",
@@ -3362,7 +3362,7 @@
     "key": "bradley",
     "name": "Bradley Braves",
     "abbr": "BRAD",
-    "score": 14,
+    "score": 22,
     "winner": null
    },
    "away": {
@@ -3370,13 +3370,13 @@
     "key": null,
     "name": "Chicago State Cougars",
     "abbr": "CHST",
-    "score": 22,
+    "score": 24,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "3:47 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401928848",
@@ -3407,7 +3407,7 @@
     "key": "valparaiso",
     "name": "Valparaiso Beacons",
     "abbr": "VAL",
-    "score": null,
+    "score": 2,
     "winner": null
    },
    "away": {
@@ -3415,13 +3415,13 @@
     "key": null,
     "name": "Toledo Rockets",
     "abbr": "TOL",
-    "score": null,
+    "score": 0,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "18:06 - 1st"
   },
   {
    "game_id": "401927367",
@@ -9828,5 +9828,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-28T19:41:03+00:00"
+ "live_at": "2026-11-28T20:06:38+00:00"
 }

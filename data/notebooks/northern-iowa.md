@@ -27,9 +27,9 @@ Magnus Lindstrom is a Cedar Falls hog farmer's son who learned the old Norse sag
 
 ## Barometer
 
-**36 of 100, testy.** Record 3-5 (0-0 in conference), streak L2, last five LLWLL.
+**46 of 100, steady.** Record 4-5 (0-0 in conference), streak W1, last five LWLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Magnus editorializes: 69% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Magnus editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -89,3 +89,4 @@ Magnus Lindstrom is a Cedar Falls hog farmer's son who learned the old Norse sag
 - 2026-11-25: L 72-85 vs (neutral) Charlotte 49ers. Barometer 36 (testy). <!-- g:401921702 -->
 - 2026-11-25: Social recap posted (L 72-85 vs Charlotte 49ers): https://hardwoodbricks.com/mvc/games/401921702.html <!-- post:401921702:recap -->
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/horizon/games/401927389.html <!-- post:401927389:preview -->
+- 2026-11-28: W 71-60 vs Robert Morris Colonials. Barometer 46 (steady). <!-- g:401927389 -->

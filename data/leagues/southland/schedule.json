@@ -3191,7 +3191,7 @@
     "key": null,
     "name": "Marshall Thundering Herd",
     "abbr": "MRSH",
-    "score": 51,
+    "score": 54,
     "winner": null
    },
    "away": {
@@ -3199,13 +3199,13 @@
     "key": "east-texas-am",
     "name": "East Texas A&M Lions",
     "abbr": "ETAM",
-    "score": 30,
+    "score": 34,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "15:52 - 2nd"
   },
   {
    "game_id": "401924913",
@@ -3236,7 +3236,7 @@
     "key": null,
     "name": "UNLV Rebels",
     "abbr": "UNLV",
-    "score": null,
+    "score": 15,
     "winner": null
    },
    "away": {
@@ -3244,13 +3244,13 @@
     "key": "utrgv",
     "name": "UT Rio Grande Valley Vaqueros",
     "abbr": "RGV",
-    "score": null,
+    "score": 16,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "13:11 - 1st"
   },
   {
    "game_id": "401925033",
@@ -10251,5 +10251,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-28T19:50:08+00:00"
+ "live_at": "2026-11-28T20:16:27+00:00"
 }

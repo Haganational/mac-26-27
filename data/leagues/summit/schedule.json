@@ -3038,7 +3038,7 @@
     "key": "kansas-city",
     "name": "Kansas City Roos",
     "abbr": "KC",
-    "score": null,
+    "score": 6,
     "winner": null
    },
    "away": {
@@ -3046,13 +3046,13 @@
     "key": null,
     "name": "Southeast Missouri State Redhawks",
     "abbr": "SEMO",
-    "score": null,
+    "score": 10,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:55 - 1st"
   },
   {
    "game_id": "401927367",
@@ -8041,5 +8041,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-28T19:25:27+00:00"
+ "live_at": "2026-11-28T20:17:17+00:00"
 }

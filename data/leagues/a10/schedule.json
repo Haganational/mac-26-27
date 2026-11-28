@@ -4318,7 +4318,7 @@
     "key": null,
     "name": "Harvard Crimson",
     "abbr": "HARV",
-    "score": 36,
+    "score": 45,
     "winner": null
    },
    "away": {
@@ -4326,13 +4326,13 @@
     "key": "fordham",
     "name": "Fordham Rams",
     "abbr": "FOR",
-    "score": 30,
+    "score": 32,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "15:54 - 2nd"
   },
   {
    "game_id": "401920077",
@@ -4363,7 +4363,7 @@
     "key": "george-mason",
     "name": "George Mason Patriots",
     "abbr": "GMU",
-    "score": 24,
+    "score": 32,
     "winner": null
    },
    "away": {
@@ -4371,13 +4371,13 @@
     "key": null,
     "name": "Marist Red Foxes",
     "abbr": "MRST",
-    "score": 12,
+    "score": 21,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "3:18 - 1st"
+   "detail": "18:15 - 2nd"
   },
   {
    "game_id": "401911242",
@@ -13014,5 +13014,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-28T19:41:52+00:00"
+ "live_at": "2026-11-28T20:07:29+00:00"
 }

@@ -2660,7 +2660,7 @@
     "key": null,
     "name": "Columbia Lions",
     "abbr": "COLU",
-    "score": 29,
+    "score": 36,
     "winner": null
    },
    "away": {
@@ -2668,13 +2668,13 @@
     "key": "north-florida",
     "name": "North Florida Ospreys",
     "abbr": "UNF",
-    "score": 35,
+    "score": 40,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "3:59 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401922241",
@@ -2705,7 +2705,7 @@
     "key": "stetson",
     "name": "Stetson Hatters",
     "abbr": "STET",
-    "score": 37,
+    "score": 43,
     "winner": null
    },
    "away": {
@@ -2713,13 +2713,13 @@
     "key": null,
     "name": "New College Mighty Banyans",
     "abbr": "NCF",
-    "score": 31,
+    "score": 35,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "2:54 - 1st"
+   "detail": "18:39 - 2nd"
   },
   {
    "game_id": "401920879",
@@ -8231,5 +8231,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-28T19:37:10+00:00"
+ "live_at": "2026-11-28T20:02:26+00:00"
 }
