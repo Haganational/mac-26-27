@@ -3410,7 +3410,7 @@
     "key": null,
     "name": "Purdue Fort Wayne Mastodons",
     "abbr": "PFW",
-    "score": 31,
+    "score": 55,
     "winner": null
    },
    "away": {
@@ -3418,13 +3418,13 @@
     "key": "wofford",
     "name": "Wofford Terriers",
     "abbr": "WOF",
-    "score": 34,
+    "score": 54,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "11:59 - 2nd"
   },
   {
    "game_id": "401920977",
@@ -3449,7 +3449,7 @@
     "key": "chattanooga",
     "name": "Chattanooga Mocs",
     "abbr": "UTC",
-    "score": null,
+    "score": 23,
     "winner": null
    },
    "away": {
@@ -3457,13 +3457,13 @@
     "key": null,
     "name": "Troy Trojans",
     "abbr": "TROY",
-    "score": null,
+    "score": 11,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "10:19 - 1st"
   },
   {
    "game_id": "401920415",
@@ -3494,7 +3494,7 @@
     "key": null,
     "name": "High Point Panthers",
     "abbr": "HPU",
-    "score": null,
+    "score": 19,
     "winner": null
    },
    "away": {
@@ -3502,13 +3502,13 @@
     "key": "the-citadel",
     "name": "The Citadel Bulldogs",
     "abbr": "CIT",
-    "score": null,
+    "score": 15,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "9:05 - 1st"
   },
   {
    "game_id": "401917954",
@@ -9896,5 +9896,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-28T18:55:47+00:00"
+ "live_at": "2026-11-28T19:22:31+00:00"
 }

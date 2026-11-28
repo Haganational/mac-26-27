@@ -2606,21 +2606,21 @@
     "key": null,
     "name": "St. Thomas Tommies",
     "abbr": "STMN",
-    "score": 72,
-    "winner": null
+    "score": 77,
+    "winner": true
    },
    "away": {
     "espn_id": "163",
     "key": "princeton",
     "name": "Princeton Tigers",
     "abbr": "PRIN",
-    "score": 71,
-    "winner": null
+    "score": 76,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "1:38 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401922224",
@@ -2651,7 +2651,7 @@
     "key": "columbia",
     "name": "Columbia Lions",
     "abbr": "COLU",
-    "score": null,
+    "score": 9,
     "winner": null
    },
    "away": {
@@ -2659,13 +2659,13 @@
     "key": null,
     "name": "North Florida Ospreys",
     "abbr": "UNF",
-    "score": null,
+    "score": 20,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:29 - 1st"
   },
   {
    "game_id": "401911202",
@@ -2696,7 +2696,7 @@
     "key": "harvard",
     "name": "Harvard Crimson",
     "abbr": "HARV",
-    "score": null,
+    "score": 17,
     "winner": null
    },
    "away": {
@@ -2704,13 +2704,13 @@
     "key": null,
     "name": "Fordham Rams",
     "abbr": "FOR",
-    "score": null,
+    "score": 6,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:17 - 1st"
   },
   {
    "game_id": "401911312",
@@ -7230,5 +7230,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-28T18:53:25+00:00"
+ "live_at": "2026-11-28T19:19:42+00:00"
 }

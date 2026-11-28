@@ -3711,21 +3711,21 @@
     "key": null,
     "name": "NC State Wolfpack",
     "abbr": "NCSU",
-    "score": 95,
-    "winner": null
+    "score": 96,
+    "winner": true
    },
    "away": {
     "espn_id": "2210",
     "key": "elon",
     "name": "Elon Phoenix",
     "abbr": "ELON",
-    "score": 69,
-    "winner": null
+    "score": 72,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "3:40 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401921414",
@@ -3746,7 +3746,7 @@
     "key": null,
     "name": "Radford Highlanders",
     "abbr": "RAD",
-    "score": 38,
+    "score": 50,
     "winner": null
    },
    "away": {
@@ -3754,13 +3754,13 @@
     "key": "hampton",
     "name": "Hampton Pirates",
     "abbr": "HAMP",
-    "score": 36,
+    "score": 47,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "11:37 - 2nd"
   },
   {
    "game_id": "401921158",
@@ -3785,7 +3785,7 @@
     "key": "nc-at",
     "name": "North Carolina A&T Aggies",
     "abbr": "NCAT",
-    "score": null,
+    "score": 10,
     "winner": null
    },
    "away": {
@@ -3793,13 +3793,13 @@
     "key": null,
     "name": "Delaware State Hornets",
     "abbr": "DSU",
-    "score": null,
+    "score": 4,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "12:23 - 1st"
   },
   {
    "game_id": "401926796",
@@ -12096,5 +12096,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-28T18:54:03+00:00"
+ "live_at": "2026-11-28T19:20:28+00:00"
 }

@@ -3705,7 +3705,7 @@
     "key": null,
     "name": "Seton Hall Pirates",
     "abbr": "HALL",
-    "score": 78,
+    "score": 91,
     "winner": null
    },
    "away": {
@@ -3713,13 +3713,13 @@
     "key": "siena",
     "name": "Siena Saints",
     "abbr": "SIE",
-    "score": 80,
+    "score": 89,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_END_PERIOD",
    "completed": false,
    "live": true,
-   "detail": "4:45 - 2nd"
+   "detail": "End of 2nd"
   },
   {
    "game_id": "401924779",
@@ -3740,7 +3740,7 @@
     "key": null,
     "name": "Morgan State Bears",
     "abbr": "MORG",
-    "score": null,
+    "score": 7,
     "winner": null
    },
    "away": {
@@ -3748,13 +3748,13 @@
     "key": "manhattan",
     "name": "Manhattan Jaspers",
     "abbr": "MAN",
-    "score": null,
+    "score": 8,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:06 - 1st"
   },
   {
    "game_id": "401920077",
@@ -3785,7 +3785,7 @@
     "key": null,
     "name": "George Mason Patriots",
     "abbr": "GMU",
-    "score": null,
+    "score": 7,
     "winner": null
    },
    "away": {
@@ -3793,13 +3793,13 @@
     "key": "marist",
     "name": "Marist Red Foxes",
     "abbr": "MRST",
-    "score": null,
+    "score": 3,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "14:50 - 1st"
   },
   {
    "game_id": "401919787",
@@ -3826,7 +3826,7 @@
     "key": "niagara",
     "name": "Niagara Purple Eagles",
     "abbr": "NIA",
-    "score": null,
+    "score": 7,
     "winner": null
    },
    "away": {
@@ -3834,13 +3834,13 @@
     "key": null,
     "name": "Le Moyne Dolphins",
     "abbr": "LEM",
-    "score": null,
+    "score": 6,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "16:16 - 1st"
   },
   {
    "game_id": "401924811",
@@ -11356,5 +11356,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-28T18:46:05+00:00"
+ "live_at": "2026-11-28T19:11:04+00:00"
 }

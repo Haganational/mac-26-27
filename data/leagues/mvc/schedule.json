@@ -3272,7 +3272,7 @@
     "key": "indiana-state",
     "name": "Indiana State Sycamores",
     "abbr": "INST",
-    "score": 47,
+    "score": 71,
     "winner": null
    },
    "away": {
@@ -3280,13 +3280,13 @@
     "key": null,
     "name": "IU Columbus Crimson Pride",
     "abbr": "IUC",
-    "score": 21,
+    "score": 33,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "10:38 - 2nd"
   },
   {
    "game_id": "401927389",
@@ -3317,7 +3317,7 @@
     "key": "northern-iowa",
     "name": "Northern Iowa Panthers",
     "abbr": "UNI",
-    "score": 40,
+    "score": 51,
     "winner": null
    },
    "away": {
@@ -3325,13 +3325,13 @@
     "key": null,
     "name": "Robert Morris Colonials",
     "abbr": "RMU",
-    "score": 25,
+    "score": 31,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "15:56 - 2nd"
   },
   {
    "game_id": "401919736",
@@ -3362,7 +3362,7 @@
     "key": "bradley",
     "name": "Bradley Braves",
     "abbr": "BRAD",
-    "score": null,
+    "score": 2,
     "winner": null
    },
    "away": {
@@ -3370,13 +3370,13 @@
     "key": null,
     "name": "Chicago State Cougars",
     "abbr": "CHST",
-    "score": null,
+    "score": 4,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:50 - 1st"
   },
   {
    "game_id": "401928848",
@@ -9828,5 +9828,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-28T18:47:50+00:00"
+ "live_at": "2026-11-28T19:13:09+00:00"
 }

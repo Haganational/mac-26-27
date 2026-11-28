@@ -2803,7 +2803,7 @@
     "key": "southern-indiana",
     "name": "Southern Indiana Screaming Eagles",
     "abbr": "USI",
-    "score": null,
+    "score": 12,
     "winner": null
    },
    "away": {
@@ -2811,13 +2811,13 @@
     "key": null,
     "name": "Ball State Cardinals",
     "abbr": "BALL",
-    "score": null,
+    "score": 14,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:39 - 1st"
   },
   {
    "game_id": "401920917",
@@ -8393,5 +8393,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-11-28T19:27:46+00:00"
 }

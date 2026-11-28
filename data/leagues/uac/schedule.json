@@ -2689,7 +2689,7 @@
     "key": "central-arkansas",
     "name": "Central Arkansas Bears",
     "abbr": "CARK",
-    "score": null,
+    "score": 41,
     "winner": null
    },
    "away": {
@@ -2697,13 +2697,13 @@
     "key": null,
     "name": "Southwestern Christian U Eagles",
     "abbr": "SWCU",
-    "score": null,
+    "score": 29,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:06 - 1st"
   },
   {
    "game_id": "401917954",
@@ -8944,5 +8944,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-11-28T19:26:17+00:00"
 }

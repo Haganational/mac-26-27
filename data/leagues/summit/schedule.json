@@ -2992,8 +2992,8 @@
     "key": "st-thomas",
     "name": "St. Thomas Tommies",
     "abbr": "STMN",
-    "score": 75,
-    "winner": null
+    "score": 77,
+    "winner": true
    },
    "away": {
     "espn_id": "163",
@@ -3001,12 +3001,12 @@
     "name": "Princeton Tigers",
     "abbr": "PRIN",
     "score": 76,
-    "winner": null
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:26 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401921009",
@@ -8041,5 +8041,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-28T18:58:17+00:00"
+ "live_at": "2026-11-28T19:25:27+00:00"
 }
