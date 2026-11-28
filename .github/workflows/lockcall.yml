@@ -11,6 +11,13 @@ on:
       episode:
         description: "Episode id from data/podcast/episodes.json (blank = newest)"
         required: false
+      youtube:
+        description: "Upload the full episode to YouTube even while YT_LIVE is false"
+        type: boolean
+        default: false
+
+env:
+  YT_LIVE: "false"  # the full episode on YouTube, in the podcast; off until Matthew OKs the hold plate
 
 jobs:
   bluesky:
@@ -29,3 +36,35 @@ jobs:
           BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
           EPISODE: ${{ inputs.episode }}
         run: python -m mac.lockcall bluesky "$EPISODE"
+
+  # The whole episode as a 16:9 video in the channel's podcast (mac/lockpod.py). While YT_LIVE is "false"
+  # a run only renders the video as an artifact; a by-hand run with youtube=true uploads regardless.
+  youtube:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - name: Render, and upload when live
+        env:
+          EPISODE: ${{ inputs.episode }}
+          UPLOAD: ${{ inputs.youtube }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_PRIVACY: ${{ vars.YT_PRIVACY }}
+          ALERT_SMTP_USER: ${{ secrets.ALERT_SMTP_USER }}
+          ALERT_SMTP_PASSWORD: ${{ secrets.ALERT_SMTP_PASSWORD }}
+          ALERT_TO: ${{ vars.ALERT_TO }}
+        run: |
+          if [ "$YT_LIVE" = "true" ] || [ "$UPLOAD" = "true" ]; then flag="--upload"; else flag=""; fi
+          python -m mac.lockpod --out out --episode "$EPISODE" $flag
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lockpod
+          path: out/lockpod-*

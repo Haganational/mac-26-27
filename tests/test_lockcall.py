@@ -92,3 +92,13 @@ def test_publish_adds_a_row_and_replaces_the_same_day(tmp_path, monkeypatch):
     script.write_text(json.dumps({"date": "2026-11-23", "title": "T", "blurb": "x" * 300}))
     with pytest.raises(ValueError):
         lockcall.publish(script, mp3)
+
+
+def test_lockpod_plate_and_body():
+    from mac import lockpod
+    ep = lockpod.episode()
+    img = lockpod.plate(ep)
+    assert img.size == (1920, 1080)
+    meta = lockpod.body(ep, "public")
+    assert meta["snippet"]["title"] == ep["title"] and meta["status"]["containsSyntheticMedia"] is True
+    assert "1-800-GAMBLER" in meta["snippet"]["description"] and "fictional AI personas" in meta["snippet"]["description"]
