@@ -4522,7 +4522,7 @@
     "key": null,
     "name": "UNC Asheville Bulldogs",
     "abbr": "UNCA",
-    "score": 9,
+    "score": 32,
     "winner": null
    },
    "away": {
@@ -4530,13 +4530,13 @@
     "key": "georgia-southern",
     "name": "Georgia Southern Eagles",
     "abbr": "GASO",
-    "score": 14,
+    "score": 25,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "14:21 - 1st"
+   "detail": "5:09 - 1st"
   },
   {
    "game_id": "401920859",
@@ -4567,7 +4567,7 @@
     "key": "marshall",
     "name": "Marshall Thundering Herd",
     "abbr": "MRSH",
-    "score": 16,
+    "score": 49,
     "winner": null
    },
    "away": {
@@ -4575,13 +4575,13 @@
     "key": null,
     "name": "East Texas A&M Lions",
     "abbr": "ETAM",
-    "score": 13,
+    "score": 30,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "13:06 - 1st"
+   "detail": "0:25 - 1st"
   },
   {
    "game_id": "401920977",
@@ -4606,7 +4606,7 @@
     "key": null,
     "name": "Chattanooga Mocs",
     "abbr": "UTC",
-    "score": 17,
+    "score": 35,
     "winner": null
    },
    "away": {
@@ -4614,13 +4614,13 @@
     "key": "troy",
     "name": "Troy Trojans",
     "abbr": "TROY",
-    "score": 10,
+    "score": 23,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "11:55 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401929048",
@@ -12599,5 +12599,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-28T19:18:21+00:00"
+ "live_at": "2026-11-28T19:45:21+00:00"
 }

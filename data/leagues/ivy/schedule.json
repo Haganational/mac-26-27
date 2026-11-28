@@ -2651,7 +2651,7 @@
     "key": "columbia",
     "name": "Columbia Lions",
     "abbr": "COLU",
-    "score": 9,
+    "score": 32,
     "winner": null
    },
    "away": {
@@ -2659,13 +2659,13 @@
     "key": null,
     "name": "North Florida Ospreys",
     "abbr": "UNF",
-    "score": 20,
+    "score": 37,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "11:29 - 1st"
+   "detail": "1:52 - 1st"
   },
   {
    "game_id": "401911202",
@@ -2696,7 +2696,7 @@
     "key": "harvard",
     "name": "Harvard Crimson",
     "abbr": "HARV",
-    "score": 17,
+    "score": 36,
     "winner": null
    },
    "away": {
@@ -2704,13 +2704,13 @@
     "key": null,
     "name": "Fordham Rams",
     "abbr": "FOR",
-    "score": 6,
+    "score": 30,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "11:17 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401911312",
@@ -7230,5 +7230,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-28T19:19:42+00:00"
+ "live_at": "2026-11-28T19:46:26+00:00"
 }

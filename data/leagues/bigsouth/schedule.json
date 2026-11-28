@@ -2766,7 +2766,7 @@
     "key": "gardner-webb",
     "name": "Gardner-Webb Runnin' Bulldogs",
     "abbr": "GWEB",
-    "score": 46,
+    "score": 62,
     "winner": null
    },
    "away": {
@@ -2774,13 +2774,13 @@
     "key": null,
     "name": "North Carolina Central Eagles",
     "abbr": "NCCU",
-    "score": 34,
+    "score": 42,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "18:39 - 2nd"
+   "detail": "10:23 - 2nd"
   },
   {
    "game_id": "401921414",
@@ -2801,7 +2801,7 @@
     "key": "radford",
     "name": "Radford Highlanders",
     "abbr": "RAD",
-    "score": 56,
+    "score": 68,
     "winner": null
    },
    "away": {
@@ -2809,13 +2809,13 @@
     "key": null,
     "name": "Hampton Pirates",
     "abbr": "HAMP",
-    "score": 47,
+    "score": 54,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "9:53 - 2nd"
+   "detail": "3:17 - 2nd"
   },
   {
    "game_id": "401920415",
@@ -2846,7 +2846,7 @@
     "key": "high-point",
     "name": "High Point Panthers",
     "abbr": "HPU",
-    "score": 23,
+    "score": 38,
     "winner": null
    },
    "away": {
@@ -2854,13 +2854,13 @@
     "key": null,
     "name": "The Citadel Bulldogs",
     "abbr": "CIT",
-    "score": 17,
+    "score": 40,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "7:53 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401920350",
@@ -2891,7 +2891,7 @@
     "key": "presbyterian",
     "name": "Presbyterian Blue Hose",
     "abbr": "PRES",
-    "score": 12,
+    "score": 33,
     "winner": null
    },
    "away": {
@@ -2899,13 +2899,13 @@
     "key": null,
     "name": "Sacramento State Hornets",
     "abbr": "SAC",
-    "score": 22,
+    "score": 35,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "8:38 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401921031",
@@ -2936,7 +2936,7 @@
     "key": "unc-asheville",
     "name": "UNC Asheville Bulldogs",
     "abbr": "UNCA",
-    "score": 17,
+    "score": 39,
     "winner": null
    },
    "away": {
@@ -2944,13 +2944,13 @@
     "key": null,
     "name": "Georgia Southern Eagles",
     "abbr": "GASO",
-    "score": 21,
+    "score": 30,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "11:46 - 1st"
+   "detail": "2:13 - 1st"
   },
   {
    "game_id": "401925710",
@@ -2981,7 +2981,7 @@
     "key": "winthrop",
     "name": "Winthrop Eagles",
     "abbr": "WIN",
-    "score": 19,
+    "score": 45,
     "winner": null
    },
    "away": {
@@ -2989,13 +2989,13 @@
     "key": null,
     "name": "Clinton Golden Bears",
     "abbr": "CTON",
-    "score": 24,
+    "score": 36,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "7:34 - 1st"
+   "detail": "0:03 - 1st"
   },
   {
    "game_id": "401911381",
@@ -8826,5 +8826,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-28T19:27:03+00:00"
+ "live_at": "2026-11-28T19:52:07+00:00"
 }

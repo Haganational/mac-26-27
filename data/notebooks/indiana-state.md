@@ -27,9 +27,9 @@ Boone Callahan sang lounge standards at a supper club on Wabash Avenue for ten y
 
 ## Barometer
 
-**47 of 100, steady.** Record 3-4 (0-0 in conference), streak W1, last five LWLLW.
+**56 of 100, steady.** Record 4-4 (0-0 in conference), streak W2, last five WLLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Boone editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Boone editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Boone Callahan sang lounge standards at a supper club on Wabash Avenue for ten y
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -89,3 +89,5 @@ Boone Callahan sang lounge standards at a supper club on Wabash Avenue for ten y
 - 2026-11-23: W 77-76 vs (neutral) East Carolina Pirates. Barometer 47 (steady). <!-- g:401921209 -->
 - 2026-11-23: Social recap posted (W 77-76 vs East Carolina Pirates): https://hardwoodbricks.com/mvc/games/401921209.html <!-- post:401921209:recap -->
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/mvc/games/401927379.html <!-- post:401927379:preview -->
+- 2026-11-28: W 91-41 vs IU Columbus Crimson Pride. Barometer 56 (steady). <!-- g:401927379 -->
+- 2026-11-28: Social recap posted (W 91-41 vs IU Columbus Crimson Pride): https://hardwoodbricks.com/mvc/games/401927379.html <!-- post:401927379:recap -->

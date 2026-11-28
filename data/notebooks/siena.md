@@ -27,9 +27,9 @@ Sean McDonough Jr. hosted pub trivia in Albany so long-windedly that a regular w
 
 ## Barometer
 
-**63 of 100, steady.** Record 5-2 (0-0 in conference), streak W2, last five WWLWW.
+**55 of 100, steady.** Record 5-3 (0-0 in conference), streak L1, last five WLWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Sean editorializes: 68% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Sean editorializes: 63% of stories right now.
 
 ## School and town
 
@@ -64,7 +64,7 @@ Sean McDonough Jr. hosted pub trivia in Albany so long-windedly that a regular w
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -84,3 +84,5 @@ Sean McDonough Jr. hosted pub trivia in Albany so long-windedly that a regular w
 - 2026-11-25: W 98-88 vs Vermont Catamounts. Barometer 63 (steady). <!-- g:401920695 -->
 - 2026-11-25: Social recap posted (W 98-88 vs Vermont Catamounts): https://hardwoodbricks.com/metro/games/401920695.html <!-- post:401920695:recap -->
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/metro/games/401920890.html <!-- post:401920890:preview -->
+- 2026-11-28: L 89-92 at Seton Hall Pirates. Barometer 55 (steady). <!-- g:401920890 -->
+- 2026-11-28: Social recap posted (L 89-92 vs Seton Hall Pirates): https://hardwoodbricks.com/metro/games/401920890.html <!-- post:401920890:recap -->

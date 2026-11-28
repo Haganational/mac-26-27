@@ -27,9 +27,9 @@ Asa Whitcomb grew up on a hill farm outside Burlington and ran a sugarhouse for 
 
 ## Barometer
 
-**41 of 100, testy.** Record 3-5 (0-0 in conference), streak L2, last five WLWLL.
+**34 of 100, testy.** Record 3-6 (0-0 in conference), streak L3, last five LWLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Asa editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Asa editorializes: 70% of stories right now.
 
 ## School and town
 
@@ -71,7 +71,7 @@ Asa Whitcomb grew up on a hill farm outside Burlington and ran a sugarhouse for 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 10
+- Social posts on their games: 11
 
 ## Log
 
@@ -93,3 +93,5 @@ Asa Whitcomb grew up on a hill farm outside Burlington and ran a sugarhouse for 
 - 2026-11-27: L 57-75 vs (neutral) Merrimack Warriors. Barometer 41 (testy). <!-- g:401924810 -->
 - 2026-11-27: Social recap posted (L 57-75 vs Merrimack Warriors): https://hardwoodbricks.com/metro/games/401924810.html <!-- post:401924810:recap -->
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/caa/games/401924823.html <!-- post:401924823:preview -->
+- 2026-11-28: L 58-63 vs (neutral) Colgate Raiders. Barometer 34 (testy). <!-- g:401920775 -->
+- 2026-11-28: Social recap posted (L 58-63 vs Colgate Raiders): https://hardwoodbricks.com/americaeast/games/401920775.html <!-- post:401920775:recap -->

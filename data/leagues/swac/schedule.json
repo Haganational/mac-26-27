@@ -3478,7 +3478,7 @@
     "key": null,
     "name": "Georgia Tech Yellow Jackets",
     "abbr": "GT",
-    "score": 67,
+    "score": 85,
     "winner": null
    },
    "away": {
@@ -3486,13 +3486,13 @@
     "key": "alcorn",
     "name": "Alcorn State Braves",
     "abbr": "ALCN",
-    "score": 46,
+    "score": 64,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "12:44 - 2nd"
+   "detail": "6:51 - 2nd"
   },
   {
    "game_id": "401920728",
@@ -3523,7 +3523,7 @@
     "key": null,
     "name": "Iowa Hawkeyes",
     "abbr": "IOWA",
-    "score": 30,
+    "score": 40,
     "winner": null
    },
    "away": {
@@ -3531,13 +3531,13 @@
     "key": "prairie-view",
     "name": "Prairie View A&M Panthers",
     "abbr": "PV",
-    "score": 16,
+    "score": 22,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "5:49 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401921065",
@@ -10917,5 +10917,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-28T19:31:50+00:00"
+ "live_at": "2026-11-28T19:55:53+00:00"
 }
