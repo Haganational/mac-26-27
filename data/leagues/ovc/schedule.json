@@ -2803,7 +2803,7 @@
     "key": "southern-indiana",
     "name": "Southern Indiana Screaming Eagles",
     "abbr": "USI",
-    "score": 41,
+    "score": 54,
     "winner": null
    },
    "away": {
@@ -2811,13 +2811,13 @@
     "key": null,
     "name": "Ball State Cardinals",
     "abbr": "BALL",
-    "score": 38,
+    "score": 57,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "15:38 - 2nd"
+   "detail": "2:44 - 2nd"
   },
   {
    "game_id": "401920917",
@@ -2844,7 +2844,7 @@
     "key": "eastern-illinois",
     "name": "Eastern Illinois Panthers",
     "abbr": "EIU",
-    "score": 18,
+    "score": 28,
     "winner": null
    },
    "away": {
@@ -2852,13 +2852,13 @@
     "key": null,
     "name": "Northern Illinois Huskies",
     "abbr": "NIU",
-    "score": 14,
+    "score": 38,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "10:34 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401921009",
@@ -2890,7 +2890,7 @@
     "key": null,
     "name": "Kansas City Roos",
     "abbr": "KC",
-    "score": 9,
+    "score": 40,
     "winner": null
    },
    "away": {
@@ -2898,13 +2898,13 @@
     "key": "southeast-missouri",
     "name": "Southeast Missouri State Redhawks",
     "abbr": "SEMO",
-    "score": 10,
+    "score": 37,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "15:37 - 1st"
+   "detail": "0:24 - 1st"
   },
   {
    "game_id": "401926734",
@@ -2931,7 +2931,7 @@
     "key": "ut-martin",
     "name": "UT Martin Skyhawks",
     "abbr": "UTM",
-    "score": 35,
+    "score": 58,
     "winner": null
    },
    "away": {
@@ -2939,13 +2939,13 @@
     "key": null,
     "name": "Kentucky Christian Knights",
     "abbr": "KCU",
-    "score": 21,
+    "score": 36,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "9:37 - 1st"
+   "detail": "18:33 - 2nd"
   },
   {
    "game_id": "401929048",
@@ -2976,7 +2976,7 @@
     "key": null,
     "name": "Coastal Carolina Chanticleers",
     "abbr": "CCU",
-    "score": 18,
+    "score": 34,
     "winner": null
    },
    "away": {
@@ -2984,13 +2984,13 @@
     "key": "western-illinois",
     "name": "Western Illinois Leathernecks",
     "abbr": "WIU",
-    "score": 12,
+    "score": 24,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "10:19 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401911381",
@@ -8394,5 +8394,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-28T20:19:26+00:00"
+ "live_at": "2026-11-28T20:57:31+00:00"
 }

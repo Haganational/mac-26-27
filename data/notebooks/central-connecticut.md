@@ -27,9 +27,9 @@ Joe Pawlowski edits The New Britain Gazette and believes Central Connecticut is 
 
 ## Barometer
 
-**70 of 100, buoyant.** Record 4-2 (0-0 in conference), streak W4, last five LWWWW.
+**56 of 100, steady.** Record 4-3 (0-0 in conference), streak L1, last five WWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Joe editorializes: 72% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Joe editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -67,7 +67,7 @@ Joe Pawlowski edits The New Britain Gazette and believes Central Connecticut is 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -85,3 +85,5 @@ Joe Pawlowski edits The New Britain Gazette and believes Central Connecticut is 
 - 2026-11-18: Social recap posted (W 98-55 vs Vermont State Lyndon Hornets): https://hardwoodbricks.com/nec/games/401925751.html <!-- post:401925751:recap -->
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/patriot/games/401921245.html <!-- post:401921245:preview -->
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/metro/games/401924764.html <!-- post:401924764:preview -->
+- 2026-11-28: L 49-50 vs (neutral) Navy Midshipmen. Barometer 56 (steady). <!-- g:401921245 -->
+- 2026-11-28: Social recap posted (L 49-50 vs Navy Midshipmen): https://hardwoodbricks.com/patriot/games/401921245.html <!-- post:401921245:recap -->

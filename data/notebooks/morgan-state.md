@@ -27,9 +27,9 @@ Cedric Ward edits The Northwood Clarion and believes in defense, fundamentals an
 
 ## Barometer
 
-**37 of 100, testy.** Record 4-4 (0-0 in conference), streak L3, last five LWLLL.
+**28 of 100, despondent.** Record 4-5 (0-0 in conference), streak L4, last five WLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Cedric editorializes: 68% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Cedric editorializes: 74% of stories right now.
 
 ## School and town
 
@@ -85,3 +85,4 @@ Cedric Ward edits The Northwood Clarion and believes in defense, fundamentals an
 - 2026-11-25: L 74-75 vs Mount St. Mary's Mountaineers. Barometer 37 (testy). <!-- g:401920923 -->
 - 2026-11-25: Social recap posted (L 74-75 vs Mount St. Mary's Mountaineers): https://hardwoodbricks.com/metro/games/401920923.html <!-- post:401920923:recap -->
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/metro/games/401924779.html <!-- post:401924779:preview -->
+- 2026-11-28: L 60-86 vs Manhattan Jaspers. Barometer 28 (despondent). <!-- g:401924779 -->

@@ -27,9 +27,9 @@ Marcus Delane is a civil engineer who spent twenty years designing highway inter
 
 ## Barometer
 
-**21 of 100, despondent.** Record 2-5 (0-0 in conference), streak L5, last five LLLLL.
+**17 of 100, despondent.** Record 2-6 (0-0 in conference), streak L6, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Marcus editorializes: 78% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Marcus editorializes: 81% of stories right now.
 
 ## School and town
 
@@ -65,7 +65,7 @@ Marcus Delane is a civil engineer who spent twenty years designing highway inter
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -81,3 +81,5 @@ Marcus Delane is a civil engineer who spent twenty years designing highway inter
 - 2026-11-25: L 58-64 at Marshall Thundering Herd. Barometer 21 (despondent). <!-- g:401920858 -->
 - 2026-11-25: Social recap posted (L 58-64 vs Marshall Thundering Herd): https://hardwoodbricks.com/sunbelt/games/401920858.html <!-- post:401920858:recap -->
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/swac/games/401920728.html <!-- post:401920728:preview -->
+- 2026-11-28: L 47-88 at Iowa Hawkeyes. Barometer 17 (despondent). <!-- g:401920728 -->
+- 2026-11-28: Social recap posted (L 47-88 vs Iowa Hawkeyes): https://hardwoodbricks.com/swac/games/401920728.html <!-- post:401920728:recap -->

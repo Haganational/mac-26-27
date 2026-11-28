@@ -27,9 +27,9 @@ Dwayne Hollis spent twenty years as a claims adjuster in Conway and trusts rebou
 
 ## Barometer
 
-**57 of 100, steady.** Record 4-3 (0-0 in conference), streak W2, last five WLLWW.
+**67 of 100, buoyant.** Record 5-3 (0-0 in conference), streak W3, last five LLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Dwayne editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Dwayne editorializes: 71% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Dwayne Hollis spent twenty years as a claims adjuster in Conway and trusts rebou
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -88,3 +88,5 @@ Dwayne Hollis spent twenty years as a claims adjuster in Conway and trusts rebou
 - 2026-11-24: W 80-66 at North Florida Ospreys. Barometer 57 (steady). <!-- g:401917919 -->
 - 2026-11-24: Social recap posted (W 80-66 vs North Florida Ospreys): https://hardwoodbricks.com/asun/games/401917919.html <!-- post:401917919:recap -->
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/uac/games/401917920.html <!-- post:401917920:preview -->
+- 2026-11-28: W 120-68 vs Southwestern Christian U Eagles. Barometer 67 (buoyant). <!-- g:401917920 -->
+- 2026-11-28: Social recap posted (W 120-68 vs Southwestern Christian U Eagles): https://hardwoodbricks.com/uac/games/401917920.html <!-- post:401917920:recap -->

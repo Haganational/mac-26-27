@@ -27,9 +27,9 @@ Carl Brenner edits The Bethlehem Mercury and compares every Mountain Hawks team 
 
 ## Barometer
 
-**47 of 100, steady.** Record 4-4 (0-0 in conference), streak L2, last five WWWLL.
+**39 of 100, testy.** Record 4-5 (0-0 in conference), streak L3, last five WWLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Carl editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Carl editorializes: 67% of stories right now.
 
 ## School and town
 
@@ -65,7 +65,7 @@ Carl Brenner edits The Bethlehem Mercury and compares every Mountain Hawks team 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -88,3 +88,5 @@ Carl Brenner edits The Bethlehem Mercury and compares every Mountain Hawks team 
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/wcc/games/401926757.html <!-- post:401926757:preview -->
 - 2026-11-28: L 43-75 vs (neutral) UC Santa Barbara Gauchos. Barometer 47 (steady). <!-- g:401926756 -->
 - 2026-11-28: Social recap posted (L 43-75 vs UC Santa Barbara Gauchos): https://hardwoodbricks.com/bigwest/games/401926756.html <!-- post:401926756:recap -->
+- 2026-11-28: L 82-88 vs (neutral) Pepperdine Waves. Barometer 39 (testy). <!-- g:401926757 -->
+- 2026-11-28: Social recap posted (L 82-88 vs Pepperdine Waves): https://hardwoodbricks.com/wcc/games/401926757.html <!-- post:401926757:recap -->

@@ -3081,7 +3081,7 @@
     "key": null,
     "name": "UNC Wilmington Seahawks",
     "abbr": "UNCW",
-    "score": 9,
+    "score": 35,
     "winner": null
    },
    "away": {
@@ -3089,13 +3089,13 @@
     "key": "liberty",
     "name": "Liberty Flames",
     "abbr": "LIB",
-    "score": 10,
+    "score": 39,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "16:08 - 1st"
+   "detail": "2:51 - 1st"
   },
   {
    "game_id": "401926229",
@@ -3122,7 +3122,7 @@
     "key": "new-mexico-state",
     "name": "New Mexico State Aggies",
     "abbr": "NMSU",
-    "score": 3,
+    "score": 25,
     "winner": null
    },
    "away": {
@@ -3130,13 +3130,13 @@
     "key": null,
     "name": "Denver Pioneers",
     "abbr": "DEN",
-    "score": 5,
+    "score": 15,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "15:07 - 1st"
+   "detail": "0:00 - 1st"
   },
   {
    "game_id": "401928797",
@@ -3163,7 +3163,7 @@
     "key": "sam-houston",
     "name": "Sam Houston Bearkats",
     "abbr": "SHSU",
-    "score": null,
+    "score": 8,
     "winner": null
    },
    "away": {
@@ -3171,13 +3171,13 @@
     "key": null,
     "name": "Paul Quinn Tigers",
     "abbr": "PQC",
-    "score": null,
+    "score": 16,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "13:19 - 1st"
   },
   {
    "game_id": "401920906",
@@ -9120,5 +9120,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-28T20:13:59+00:00"
+ "live_at": "2026-11-28T20:49:44+00:00"
 }

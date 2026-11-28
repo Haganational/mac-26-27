@@ -3362,7 +3362,7 @@
     "key": "bradley",
     "name": "Bradley Braves",
     "abbr": "BRAD",
-    "score": 22,
+    "score": 38,
     "winner": null
    },
    "away": {
@@ -3370,13 +3370,13 @@
     "key": null,
     "name": "Chicago State Cougars",
     "abbr": "CHST",
-    "score": 24,
+    "score": 33,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "6:57 - 2nd"
   },
   {
    "game_id": "401928848",
@@ -3407,7 +3407,7 @@
     "key": "valparaiso",
     "name": "Valparaiso Beacons",
     "abbr": "VAL",
-    "score": 2,
+    "score": 25,
     "winner": null
    },
    "away": {
@@ -3415,13 +3415,13 @@
     "key": null,
     "name": "Toledo Rockets",
     "abbr": "TOL",
-    "score": 0,
+    "score": 18,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "18:06 - 1st"
+   "detail": "4:07 - 1st"
   },
   {
    "game_id": "401927367",
@@ -9828,5 +9828,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-28T20:06:38+00:00"
+ "live_at": "2026-11-28T20:38:54+00:00"
 }

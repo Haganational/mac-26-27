@@ -3168,7 +3168,7 @@
     "key": null,
     "name": "Southern Indiana Screaming Eagles",
     "abbr": "USI",
-    "score": 33,
+    "score": 41,
     "winner": null
    },
    "away": {
@@ -3176,13 +3176,13 @@
     "key": "ball-state",
     "name": "Ball State Cardinals",
     "abbr": "BALL",
-    "score": 30,
+    "score": 47,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "11:47 - 2nd"
   },
   {
    "game_id": "401928848",
@@ -3213,7 +3213,7 @@
     "key": null,
     "name": "Valparaiso Beacons",
     "abbr": "VAL",
-    "score": null,
+    "score": 16,
     "winner": null
    },
    "away": {
@@ -3221,13 +3221,13 @@
     "key": "toledo",
     "name": "Toledo Rockets",
     "abbr": "TOL",
-    "score": null,
+    "score": 12,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:56 - 1st"
   },
   {
    "game_id": "401911032",
@@ -9692,5 +9692,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-28T20:01:17+00:00"
+ "live_at": "2026-11-28T20:31:10+00:00"
 }

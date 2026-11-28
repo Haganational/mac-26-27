@@ -2808,7 +2808,7 @@
     "key": "boise-state",
     "name": "Boise State Broncos",
     "abbr": "BOIS",
-    "score": null,
+    "score": 0,
     "winner": null
    },
    "away": {
@@ -2816,13 +2816,13 @@
     "key": null,
     "name": "North Texas Mean Green",
     "abbr": "UNT",
-    "score": null,
+    "score": 2,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "19:04 - 1st"
   },
   {
    "game_id": "401924898",
@@ -8449,5 +8449,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-11-28T20:41:51+00:00"
 }

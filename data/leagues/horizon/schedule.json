@@ -3832,21 +3832,21 @@
     "key": "purdue-fort-wayne",
     "name": "Purdue Fort Wayne Mastodons",
     "abbr": "PFW",
-    "score": 88,
-    "winner": null
+    "score": 92,
+    "winner": true
    },
    "away": {
     "espn_id": "2747",
     "key": null,
     "name": "Wofford Terriers",
     "abbr": "WOF",
-    "score": 82,
-    "winner": null
+    "score": 87,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:15 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401927389",
@@ -3878,7 +3878,7 @@
     "name": "Northern Iowa Panthers",
     "abbr": "UNI",
     "score": 71,
-    "winner": null
+    "winner": true
    },
    "away": {
     "espn_id": "2523",
@@ -3886,12 +3886,12 @@
     "name": "Robert Morris Colonials",
     "abbr": "RMU",
     "score": 60,
-    "winner": null
+    "winner": false
    },
-   "status": "STATUS_END_PERIOD",
-   "completed": false,
-   "live": true,
-   "detail": "End of 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920917",
@@ -3918,7 +3918,7 @@
     "key": null,
     "name": "Eastern Illinois Panthers",
     "abbr": "EIU",
-    "score": null,
+    "score": 22,
     "winner": null
    },
    "away": {
@@ -3926,13 +3926,13 @@
     "key": "northern-illinois",
     "name": "Northern Illinois Huskies",
     "abbr": "NIU",
-    "score": null,
+    "score": 28,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "4:36 - 1st"
   },
   {
    "game_id": "401928808",
@@ -10637,5 +10637,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-28T20:03:06+00:00"
+ "live_at": "2026-11-28T20:33:44+00:00"
 }
