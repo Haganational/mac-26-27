@@ -3081,7 +3081,7 @@
     "key": null,
     "name": "UNC Wilmington Seahawks",
     "abbr": "UNCW",
-    "score": 35,
+    "score": 50,
     "winner": null
    },
    "away": {
@@ -3089,13 +3089,13 @@
     "key": "liberty",
     "name": "Liberty Flames",
     "abbr": "LIB",
-    "score": 39,
+    "score": 47,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "2:51 - 1st"
+   "detail": "15:19 - 2nd"
   },
   {
    "game_id": "401926229",
@@ -3122,7 +3122,7 @@
     "key": "new-mexico-state",
     "name": "New Mexico State Aggies",
     "abbr": "NMSU",
-    "score": 25,
+    "score": 40,
     "winner": null
    },
    "away": {
@@ -3130,13 +3130,13 @@
     "key": null,
     "name": "Denver Pioneers",
     "abbr": "DEN",
-    "score": 15,
+    "score": 22,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "0:00 - 1st"
+   "detail": "12:44 - 2nd"
   },
   {
    "game_id": "401928797",
@@ -3163,7 +3163,7 @@
     "key": "sam-houston",
     "name": "Sam Houston Bearkats",
     "abbr": "SHSU",
-    "score": 8,
+    "score": 34,
     "winner": null
    },
    "away": {
@@ -3171,13 +3171,13 @@
     "key": null,
     "name": "Paul Quinn Tigers",
     "abbr": "PQC",
-    "score": 16,
+    "score": 38,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "13:19 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401920906",
@@ -3213,7 +3213,7 @@
     "key": null,
     "name": "Stony Brook Seawolves",
     "abbr": "STBK",
-    "score": null,
+    "score": 20,
     "winner": null
    },
    "away": {
@@ -3221,13 +3221,13 @@
     "key": "delaware",
     "name": "Delaware Blue Hens",
     "abbr": "DEL",
-    "score": null,
+    "score": 12,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "8:11 - 1st"
   },
   {
    "game_id": "401928620",
@@ -9120,5 +9120,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-28T20:49:44+00:00"
+ "live_at": "2026-11-28T21:26:32+00:00"
 }

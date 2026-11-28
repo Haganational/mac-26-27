@@ -2848,7 +2848,7 @@
     "key": "air-force",
     "name": "Air Force Falcons",
     "abbr": "AF",
-    "score": 24,
+    "score": 42,
     "winner": null
    },
    "away": {
@@ -2856,13 +2856,13 @@
     "key": null,
     "name": "Brown Bears",
     "abbr": "BRWN",
-    "score": 23,
+    "score": 39,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "7:55 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401924913",
@@ -2893,7 +2893,7 @@
     "key": "unlv",
     "name": "UNLV Rebels",
     "abbr": "UNLV",
-    "score": 36,
+    "score": 55,
     "winner": null
    },
    "away": {
@@ -2901,13 +2901,13 @@
     "key": null,
     "name": "UT Rio Grande Valley Vaqueros",
     "abbr": "RGV",
-    "score": 23,
+    "score": 38,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "5:25 - 1st"
+   "detail": "16:02 - 2nd"
   },
   {
    "game_id": "401920436",
@@ -2938,7 +2938,7 @@
     "key": null,
     "name": "Utah Valley Wolverines",
     "abbr": "UVU",
-    "score": null,
+    "score": 18,
     "winner": null
    },
    "away": {
@@ -2946,13 +2946,13 @@
     "key": "san-jose-state",
     "name": "San Jos\u00e9 State Spartans",
     "abbr": "SJSU",
-    "score": null,
+    "score": 19,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "12:19 - 1st"
   },
   {
    "game_id": "401911459",
@@ -9180,5 +9180,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-28T20:35:08+00:00"
+ "live_at": "2026-11-28T21:11:31+00:00"
 }

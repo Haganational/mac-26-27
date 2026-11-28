@@ -27,9 +27,9 @@ Royce Bynum edits The Rock Hill Courant and treats every Winthrop game like Sund
 
 ## Barometer
 
-**15 of 100, despondent.** Record 0-7 (0-0 in conference), streak L7, last five LLLLL.
+**38 of 100, testy.** Record 1-7 (0-0 in conference), streak W1, last five LLLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Royce editorializes: 82% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Royce editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -87,3 +87,4 @@ Royce Bynum edits The Rock Hill Courant and treats every Winthrop game like Sund
 - 2026-11-24: L 83-133 at Illinois Fighting Illini. Barometer 15 (despondent). <!-- g:401913530 -->
 - 2026-11-24: Social recap posted (L 83-133 vs Illinois Fighting Illini): https://hardwoodbricks.com/bigsouth/games/401913530.html <!-- post:401913530:recap -->
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401925710.html <!-- post:401925710:preview -->
+- 2026-11-28: W 107-68 vs Clinton Golden Bears. Barometer 38 (testy). <!-- g:401925710 -->

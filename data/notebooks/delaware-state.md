@@ -27,9 +27,9 @@ Alicia Grant edits The Dover Register and brings small-state pride and a big per
 
 ## Barometer
 
-**38 of 100, testy.** Record 2-5 (0-0 in conference), streak L2, last five LLWLL.
+**31 of 100, testy.** Record 2-6 (0-0 in conference), streak L3, last five LWLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Alicia editorializes: 68% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Alicia editorializes: 72% of stories right now.
 
 ## School and town
 
@@ -88,3 +88,4 @@ Alicia Grant edits The Dover Register and brings small-state pride and a big per
 - 2026-11-25: L 66-79 at Chattanooga Mocs. Barometer 38 (testy). <!-- g:401920976 -->
 - 2026-11-25: Social recap posted (L 66-79 vs Chattanooga Mocs): https://hardwoodbricks.com/socon/games/401920976.html <!-- post:401920976:recap -->
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/caa/games/401921158.html <!-- post:401921158:preview -->
+- 2026-11-28: L 61-72 at North Carolina A&T Aggies. Barometer 31 (testy). <!-- g:401921158 -->

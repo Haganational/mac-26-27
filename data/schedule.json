@@ -3168,7 +3168,7 @@
     "key": null,
     "name": "Southern Indiana Screaming Eagles",
     "abbr": "USI",
-    "score": 41,
+    "score": 56,
     "winner": null
    },
    "away": {
@@ -3176,13 +3176,13 @@
     "key": "ball-state",
     "name": "Ball State Cardinals",
     "abbr": "BALL",
-    "score": 47,
+    "score": 59,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "11:47 - 2nd"
+   "detail": "0:23 - 2nd"
   },
   {
    "game_id": "401928848",
@@ -3213,7 +3213,7 @@
     "key": null,
     "name": "Valparaiso Beacons",
     "abbr": "VAL",
-    "score": 16,
+    "score": 40,
     "winner": null
    },
    "away": {
@@ -3221,13 +3221,13 @@
     "key": "toledo",
     "name": "Toledo Rockets",
     "abbr": "TOL",
-    "score": 12,
+    "score": 28,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "7:56 - 1st"
+   "detail": "18:04 - 2nd"
   },
   {
    "game_id": "401911032",
@@ -3254,7 +3254,7 @@
     "key": null,
     "name": "Towson Tigers",
     "abbr": "TOW",
-    "score": null,
+    "score": 24,
     "winner": null
    },
    "away": {
@@ -3262,13 +3262,13 @@
     "key": "buffalo",
     "name": "Buffalo Bulls",
     "abbr": "BUF",
-    "score": null,
+    "score": 20,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:52 - 1st"
   },
   {
    "game_id": "401927392",
@@ -9692,5 +9692,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-28T20:31:10+00:00"
+ "live_at": "2026-11-28T21:07:27+00:00"
 }

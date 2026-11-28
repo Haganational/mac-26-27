@@ -2801,21 +2801,21 @@
     "key": null,
     "name": "Bradley Braves",
     "abbr": "BRAD",
-    "score": 43,
-    "winner": null
+    "score": 49,
+    "winner": false
    },
    "away": {
     "espn_id": "2130",
     "key": "chicago-state",
     "name": "Chicago State Cougars",
     "abbr": "CHST",
-    "score": 48,
-    "winner": null
+    "score": 57,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "1:07 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401921245",
@@ -2888,21 +2888,21 @@
     "key": null,
     "name": "Niagara Purple Eagles",
     "abbr": "NIA",
-    "score": 67,
-    "winner": null
+    "score": 75,
+    "winner": false
    },
    "away": {
     "espn_id": "2330",
     "key": "le-moyne",
     "name": "Le Moyne Dolphins",
     "abbr": "LEM",
-    "score": 72,
-    "winner": null
+    "score": 83,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "2:15 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401919851",
@@ -8415,5 +8415,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-28T21:00:42+00:00"
+ "live_at": "2026-11-28T21:37:42+00:00"
 }

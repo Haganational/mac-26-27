@@ -27,9 +27,9 @@ Henrietta Morningside grew up backstage, the daughter of a stagehand and a piano
 
 ## Barometer
 
-**86 of 100, giddy.** Record 6-1 (0-0 in conference), streak W6, last five WWWWW.
+**66 of 100, buoyant.** Record 6-2 (0-0 in conference), streak L1, last five WWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Henrietta editorializes: 82% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Henrietta editorializes: 70% of stories right now.
 
 ## School and town
 
@@ -67,7 +67,7 @@ Henrietta Morningside grew up backstage, the daughter of a stagehand and a piano
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -85,3 +85,5 @@ Henrietta Morningside grew up backstage, the daughter of a stagehand and a piano
 - 2026-11-25: W 65-44 vs Saint Peter's Peacocks. Barometer 86 (giddy). <!-- g:401924705 -->
 - 2026-11-25: Social recap posted (W 65-44 vs Saint Peter's Peacocks): https://hardwoodbricks.com/metro/games/401924705.html <!-- post:401924705:recap -->
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/asun/games/401922224.html <!-- post:401922224:preview -->
+- 2026-11-28: L 89-93 vs North Florida Ospreys. Barometer 66 (buoyant). <!-- g:401922224 -->
+- 2026-11-28: Social recap posted (L 89-93 vs North Florida Ospreys): https://hardwoodbricks.com/asun/games/401922224.html <!-- post:401922224:recap -->

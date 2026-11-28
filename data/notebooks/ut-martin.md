@@ -27,9 +27,9 @@ Buck Tolley edits The Martin Argus and believes every Skyhawks win belongs on a 
 
 ## Barometer
 
-**63 of 100, steady.** Record 5-3 (0-0 in conference), streak W1, last five WWWLW.
+**68 of 100, buoyant.** Record 6-3 (0-0 in conference), streak W2, last five WWLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Buck editorializes: 68% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Buck editorializes: 71% of stories right now.
 
 ## School and town
 
@@ -91,3 +91,4 @@ Buck Tolley edits The Martin Argus and believes every Skyhawks win belongs on a 
 - 2026-11-23: W 90-81 vs (neutral) Temple Owls. Barometer 63 (steady). <!-- g:401921210 -->
 - 2026-11-24: Social recap posted (W 90-81 vs Temple Owls): https://hardwoodbricks.com/american/games/401921210.html <!-- post:401921210:recap -->
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/ovc/games/401926734.html <!-- post:401926734:preview -->
+- 2026-11-28: W 108-65 vs Kentucky Christian Knights. Barometer 68 (buoyant). <!-- g:401926734 -->

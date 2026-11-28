@@ -27,9 +27,9 @@ Earl Whitlock has lived in Commerce all his life and ran the feed store on the s
 
 ## Barometer
 
-**50 of 100, steady.** Record 4-3 (0-0 in conference), streak W1, last five LWLLW.
+**42 of 100, testy.** Record 4-4 (0-0 in conference), streak L1, last five WLLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Earl editorializes: 60% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Earl editorializes: 65% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Earl Whitlock has lived in Commerce all his life and ran the feed store on the s
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -88,3 +88,5 @@ Earl Whitlock has lived in Commerce all his life and ran the feed store on the s
 - 2026-11-25: W 79-51 vs Arlington Baptist Patriots. Barometer 50 (steady). <!-- g:401929351 -->
 - 2026-11-25: Social recap posted (W 79-51 vs Arlington Baptist Patriots): https://hardwoodbricks.com/southland/games/401929351.html <!-- post:401929351:recap -->
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401920859.html <!-- post:401920859:preview -->
+- 2026-11-28: L 59-88 at Marshall Thundering Herd. Barometer 42 (testy). <!-- g:401920859 -->
+- 2026-11-28: Social recap posted (L 59-88 vs Marshall Thundering Herd): https://hardwoodbricks.com/sunbelt/games/401920859.html <!-- post:401920859:recap -->

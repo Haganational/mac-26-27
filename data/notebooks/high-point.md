@@ -27,7 +27,7 @@ Jalen Pierce edits The High Point Examiner and reviews Panthers basketball like 
 
 ## Barometer
 
-**86 of 100, giddy.** Record 7-0 (0-0 in conference), streak W7, last five WWWWW.
+**86 of 100, giddy.** Record 8-0 (0-0 in conference), streak W8, last five WWWWW.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Jalen editorializes: 82% of stories right now.
 
@@ -87,3 +87,4 @@ Jalen Pierce edits The High Point Examiner and reviews Panthers basketball like 
 - 2026-11-25: W 75-70 vs (neutral) Duquesne Dukes. Barometer 86 (giddy). <!-- g:401920414 -->
 - 2026-11-25: Social recap posted (W 75-70 vs Duquesne Dukes): https://hardwoodbricks.com/a10/games/401920414.html <!-- post:401920414:recap -->
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/socon/games/401920415.html <!-- post:401920415:preview -->
+- 2026-11-28: W 95-89 vs The Citadel Bulldogs. Barometer 86 (giddy). <!-- g:401920415 -->

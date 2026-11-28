@@ -3145,7 +3145,7 @@
     "key": null,
     "name": "American University Eagles",
     "abbr": "AMER",
-    "score": null,
+    "score": 22,
     "winner": null
    },
    "away": {
@@ -3153,13 +3153,13 @@
     "key": "umass-lowell",
     "name": "UMass Lowell River Hawks",
     "abbr": "UML",
-    "score": null,
+    "score": 27,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "2:38 - 1st"
   },
   {
    "game_id": "401923305",
@@ -8802,5 +8802,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-28T19:53:20+00:00"
+ "live_at": "2026-11-28T21:35:28+00:00"
 }

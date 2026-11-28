@@ -3785,21 +3785,21 @@
     "key": "nc-at",
     "name": "North Carolina A&T Aggies",
     "abbr": "NCAT",
-    "score": 57,
-    "winner": null
+    "score": 72,
+    "winner": true
    },
    "away": {
     "espn_id": "2169",
     "key": null,
     "name": "Delaware State Hornets",
     "abbr": "DSU",
-    "score": 50,
-    "winner": null
+    "score": 61,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "4:15 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401926796",
@@ -3830,7 +3830,7 @@
     "key": "uncw",
     "name": "UNC Wilmington Seahawks",
     "abbr": "UNCW",
-    "score": 35,
+    "score": 50,
     "winner": null
    },
    "away": {
@@ -3838,13 +3838,13 @@
     "key": null,
     "name": "Liberty Flames",
     "abbr": "LIB",
-    "score": 39,
+    "score": 47,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "3:06 - 1st"
+   "detail": "15:19 - 2nd"
   },
   {
    "game_id": "401924811",
@@ -3875,7 +3875,7 @@
     "key": "hofstra",
     "name": "Hofstra Pride",
     "abbr": "HOF",
-    "score": 10,
+    "score": 29,
     "winner": null
    },
    "away": {
@@ -3883,13 +3883,13 @@
     "key": null,
     "name": "Merrimack Warriors",
     "abbr": "MRMK",
-    "score": 9,
+    "score": 36,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "13:22 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401911032",
@@ -3916,7 +3916,7 @@
     "key": "towson",
     "name": "Towson Tigers",
     "abbr": "TOW",
-    "score": 8,
+    "score": 27,
     "winner": null
    },
    "away": {
@@ -3924,13 +3924,13 @@
     "key": null,
     "name": "Buffalo Bulls",
     "abbr": "BUF",
-    "score": 9,
+    "score": 26,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "11:55 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401920924",
@@ -3961,7 +3961,7 @@
     "key": null,
     "name": "Mount St. Mary's Mountaineers",
     "abbr": "MSM",
-    "score": null,
+    "score": 11,
     "winner": null
    },
    "away": {
@@ -3969,13 +3969,13 @@
     "key": "drexel",
     "name": "Drexel Dragons",
     "abbr": "DREX",
-    "score": null,
+    "score": 17,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "12:05 - 1st"
   },
   {
    "game_id": "401920906",
@@ -4011,7 +4011,7 @@
     "key": "stony-brook",
     "name": "Stony Brook Seawolves",
     "abbr": "STBK",
-    "score": null,
+    "score": 20,
     "winner": null
    },
    "away": {
@@ -4019,13 +4019,13 @@
     "key": null,
     "name": "Delaware Blue Hens",
     "abbr": "DEL",
-    "score": null,
+    "score": 12,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "8:11 - 1st"
   },
   {
    "game_id": "401920197",
@@ -12096,5 +12096,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-28T20:48:15+00:00"
+ "live_at": "2026-11-28T21:25:01+00:00"
 }

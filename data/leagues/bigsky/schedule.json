@@ -3256,7 +3256,7 @@
     "key": "idaho-state",
     "name": "Idaho State Bengals",
     "abbr": "IDST",
-    "score": null,
+    "score": 24,
     "winner": null
    },
    "away": {
@@ -3264,13 +3264,13 @@
     "key": null,
     "name": "Azusa Pacific Cougars",
     "abbr": "APU",
-    "score": null,
+    "score": 19,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "8:04 - 1st"
   },
   {
    "game_id": "401917549",
@@ -3301,7 +3301,7 @@
     "key": null,
     "name": "San Diego Toreros",
     "abbr": "USD",
-    "score": null,
+    "score": 35,
     "winner": null
    },
    "away": {
@@ -3309,13 +3309,13 @@
     "key": "northern-colorado",
     "name": "Northern Colorado Bears",
     "abbr": "UNCO",
-    "score": null,
+    "score": 21,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "6:11 - 1st"
   },
   {
    "game_id": "401920139",
@@ -9775,5 +9775,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-11-28T21:29:00+00:00"
 }
