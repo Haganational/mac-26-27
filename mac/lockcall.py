@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -280,6 +281,37 @@ def bluesky(ep_id: str | None = None) -> str:
         return "posted " + reels.bsky_video(sess, mp4, text, video(ep, mp4))
 
 
+TIMINGS = POD_DIR / "timings"  # who speaks when in each published episode, for the YouTube video's speaker panel
+ALIGN_API = "https://api.elevenlabs.io/v1/forced-alignment"
+
+
+def spoken(text: str) -> str:
+    """A line as it is heard: the [audio tags] taken out."""
+    return re.sub(r"\[[^\]]*\]\s*", "", text).strip()
+
+
+def align(script: dict[str, Any], mp3: Path) -> list[dict[str, Any]]:
+    """When each line of the script is spoken in the mixed episode: [{who, start, end}], by forced alignment."""
+    said = [spoken(ln["text"]) for ln in script["lines"]]
+    text = " ".join(said)
+    mark = "----lockcall" + os.urandom(8).hex()
+    body = b"".join([
+        f'--{mark}\r\nContent-Disposition: form-data; name="text"\r\n\r\n'.encode(), text.encode(), b"\r\n",
+        f'--{mark}\r\nContent-Disposition: form-data; name="file"; filename="episode.mp3"\r\nContent-Type: audio/mpeg\r\n\r\n'.encode(),
+        mp3.read_bytes(), f"\r\n--{mark}--\r\n".encode()])
+    req = urllib.request.Request(ALIGN_API, data=body, headers={
+        "Content-Type": f"multipart/form-data; boundary={mark}", "xi-api-key": os.environ.get("ELEVENLABS_API_KEY", "from-proxy")})
+    with urllib.request.urlopen(req, timeout=300) as r:
+        chars = json.loads(r.read())["characters"]
+    if len(chars) != len(text):
+        raise ValueError(f"alignment returned {len(chars)} characters for {len(text)}")
+    out, at = [], 0
+    for ln, line in zip(script["lines"], said):
+        out.append({"who": ln["who"], "start": round(chars[at]["start"], 2), "end": round(chars[at + len(line) - 1]["end"], 2)})
+        at += len(line) + 1
+    return out
+
+
 def publish(script_path: Path, mp3: Path, now: datetime | None = None) -> dict[str, Any]:
     """Put a recorded episode on the site and in the feed: copy the audio in and add its row to episodes.json.
 
@@ -302,6 +334,11 @@ def publish(script_path: Path, mp3: Path, now: datetime | None = None) -> dict[s
         raise ValueError(f"blurb too long: the Bluesky caption is {len(bluesky_text(row))} characters; it takes 300")
     rows = [r for r in (json.loads(EPISODES.read_text()) if EPISODES.exists() else []) if r["id"] != ep_id]
     EPISODES.write_text(json.dumps([*rows, row], indent=1) + "\n")
+    try:  # the YouTube video lights each anchor's face as they talk; without timings it still renders, faces unlit
+        TIMINGS.mkdir(exist_ok=True)
+        (TIMINGS / f"{ep_id}.json").write_text(json.dumps(align(script, dest)) + "\n")
+    except Exception as e:  # noqa: BLE001
+        print(f"timings not written ({e})", file=sys.stderr)
     return row
 
 
@@ -312,6 +349,14 @@ def main(argv: list[str]) -> int:
         return 0
     if cmd == "bluesky":
         print("bluesky:", bluesky(argv[1] if len(argv) > 1 else None))
+        return 0
+    if cmd == "timings":  # python -m mac.lockcall timings data/podcast/DAY.json : (re)write who-speaks-when for a published episode
+        script = json.loads(Path(argv[1]).read_text())
+        ep_id = script.get("id", script["date"])
+        TIMINGS.mkdir(exist_ok=True)
+        rows = align(script, POD_DIR.parent.parent / "templates" / f"static/podcast/lock-call-{ep_id}.mp3")
+        (TIMINGS / f"{ep_id}.json").write_text(json.dumps(rows) + "\n")
+        print(f"{ep_id}: {len(rows)} lines, ends {rows[-1]['end']}")
         return 0
     if cmd == "publish":
         print(json.dumps(publish(Path(argv[1]), Path(argv[2])), indent=1))
