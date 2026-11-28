@@ -3273,7 +3273,7 @@
     "key": "colgate",
     "name": "Colgate Raiders",
     "abbr": "COLG",
-    "score": 11,
+    "score": 30,
     "winner": null
    },
    "away": {
@@ -3281,13 +3281,13 @@
     "key": null,
     "name": "Vermont Catamounts",
     "abbr": "UVM",
-    "score": 6,
+    "score": 25,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "15:34 - 1st"
+   "detail": "3:03 - 1st"
   },
   {
    "game_id": "401926757",
@@ -3308,7 +3308,7 @@
     "key": null,
     "name": "Pepperdine Waves",
     "abbr": "PEPP",
-    "score": null,
+    "score": 7,
     "winner": null
    },
    "away": {
@@ -3316,13 +3316,13 @@
     "key": "lehigh",
     "name": "Lehigh Mountain Hawks",
     "abbr": "LEH",
-    "score": null,
+    "score": 3,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "16:52 - 1st"
   },
   {
    "game_id": "401921245",
@@ -9404,5 +9404,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-28T18:11:24+00:00"
+ "live_at": "2026-11-28T18:36:39+00:00"
 }
