@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T12:16:46+00:00",
+ "fetched_at": "2026-11-28T23:29:28+00:00",
  "season": 2027,
  "games": [
   {
@@ -2590,8 +2590,8 @@
   {
    "game_id": "401920849",
    "date": "2026-11-28T17:00Z",
-   "name": "Princeton Tigers at St. Thomas Tommies",
-   "short_name": "PRIN VS STMN",
+   "name": "St. Thomas Tommies at Princeton Tigers",
+   "short_name": "STMN VS PRIN",
    "season_type": "reg",
    "neutral_site": true,
    "conference_game": false,
@@ -2602,18 +2602,18 @@
    "venue_city": "Wilmington",
    "venue_state": "NC",
    "home": {
-    "espn_id": "2900",
-    "key": null,
-    "name": "St. Thomas Tommies",
-    "abbr": "STMN",
-    "score": 77,
-    "winner": true
-   },
-   "away": {
     "espn_id": "163",
     "key": "princeton",
     "name": "Princeton Tigers",
     "abbr": "PRIN",
+    "score": 77,
+    "winner": true
+   },
+   "away": {
+    "espn_id": "2900",
+    "key": null,
+    "name": "St. Thomas Tommies",
+    "abbr": "STMN",
     "score": 76,
     "winner": false
    },
@@ -2638,11 +2638,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/columbia-lions-mens-basketball-tickets-levien-gymnasium-11-28-2026--sports-ncaa-basketball/production/7490016?wsUser=717",
-    "low": 25.0,
-    "since": "2026-11-18T23:12:20Z"
-   },
+   "tickets": null,
    "venue": "Levien Gymnasium",
    "venue_city": "New York",
    "venue_state": "NY",
@@ -2683,11 +2679,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/harvard-crimson-mens-basketball-tickets-lavietes-pavilion-11-24-2026--sports-ncaa-basketball/production/7467535?wsUser=717",
-    "low": 39.0,
-    "since": "2026-11-18T23:12:20Z"
-   },
+   "tickets": null,
    "venue": "Lavietes Pavilion",
    "venue_city": "Cambridge",
    "venue_state": "MA",
@@ -2728,11 +2720,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/air-force-academy-falcons-mens-basketball-tickets-clune-arena-11-28-2026--sports-ncaa-basketball/production/7383942?wsUser=717",
-    "low": 18.0,
-    "since": "2026-11-18T23:12:20Z"
-   },
+   "tickets": null,
    "venue": "Clune Arena",
    "venue_city": "Colorado Springs",
    "venue_state": "CO",
@@ -2775,7 +2763,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/penn-quakers-mens-basketball-tickets-palestra-11-28-2026--sports-ncaa-basketball/production/7546513?wsUser=717",
-    "low": 33.0,
+    "low": 34.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "The Palestra",
@@ -2797,10 +2785,10 @@
     "score": null,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "9:28 - 1st"
   },
   {
    "game_id": "401924724",
@@ -2955,7 +2943,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/st-johns-red-storm-mens-basketball-tickets-carnesecca-arena-12-1-2026--sports-ncaa-basketball/production/7555656?wsUser=717",
-    "low": 6.0,
+    "low": 5.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Carnesecca Arena",
@@ -3045,7 +3033,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/penn-quakers-mens-basketball-tickets-palestra-12-1-2026--sports-ncaa-basketball/production/7546515?wsUser=717",
-    "low": 15.0,
+    "low": 14.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "The Palestra",
@@ -3176,7 +3164,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/davidson-college-wildcats-mens-basketball-tickets-belk-arena-12-2-2026--sports-ncaa-basketball/production/7627850?wsUser=717",
-    "low": 13.0,
+    "low": 12.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "John M. Belk Arena",
@@ -3526,7 +3514,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/dartmouth-big-green-mens-basketball-tickets-leede-arena-at-berry-sports-center-12-6-2026--sports-ncaa-basketball/production/7766037?wsUser=717",
-    "low": 35.0,
+    "low": 33.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Leede Arena",
@@ -3841,7 +3829,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/yale-bulldogs-mens-basketball-tickets-payne-whitney-gymnasium-12-9-2026--sports-ncaa-basketball/production/7641073?wsUser=717",
-    "low": 25.0,
+    "low": 23.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "John J. Lee Amphitheater",
@@ -5055,7 +5043,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/princeton-tigers-mens-basketball-tickets-jadwin-gymnasium-1-4-2027--sports-ncaa-basketball/production/7597832?wsUser=717",
-    "low": 14.0,
+    "low": 21.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Jadwin Gymnasium",
@@ -7229,6 +7217,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-11-28T22:27:16+00:00"
+ ]
 }

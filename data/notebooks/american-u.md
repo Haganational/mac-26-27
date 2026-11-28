@@ -27,9 +27,9 @@ Monica Ruiz edits The Tenleytown Mercury and covers the Eagles as the hardest-wo
 
 ## Barometer
 
-**76 of 100, buoyant.** Record 5-2 (0-0 in conference), streak W5, last five WWWWW.
+**58 of 100, steady.** Record 5-3 (0-0 in conference), streak L1, last five WWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Monica editorializes: 76% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Monica editorializes: 65% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Monica Ruiz edits The Tenleytown Mercury and covers the Eagles as the hardest-wo
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 10
+- Social posts on their games: 11
 
 ## Log
 
@@ -89,3 +89,5 @@ Monica Ruiz edits The Tenleytown Mercury and covers the Eagles as the hardest-wo
 - 2026-11-27: W 64-62 vs Radford Highlanders. Barometer 76 (buoyant). <!-- g:401912213 -->
 - 2026-11-28: Social recap posted (W 64-62 vs Radford Highlanders): https://hardwoodbricks.com/bigsouth/games/401912213.html <!-- post:401912213:recap -->
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/caa/games/401912215.html <!-- post:401912215:preview -->
+- 2026-11-28: L 60-63 vs UMass Lowell River Hawks. Barometer 58 (steady). <!-- g:401912214 -->
+- 2026-11-28: Social recap posted (L 60-63 vs UMass Lowell River Hawks): https://hardwoodbricks.com/americaeast/games/401912214.html <!-- post:401912214:recap -->

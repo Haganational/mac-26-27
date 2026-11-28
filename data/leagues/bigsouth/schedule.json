@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T12:25:18+00:00",
+ "fetched_at": "2026-11-28T23:40:15+00:00",
  "season": 2027,
  "games": [
   {
@@ -2753,11 +2753,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/gardner-webb-bulldogs-mens-basketball-tickets-paul-porter-arena-11-28-2026--sports-ncaa-basketball/production/7341834?wsUser=717",
-    "low": 48.0,
-    "since": "2026-11-18T23:18:36Z"
-   },
+   "tickets": null,
    "venue": "Paul Porter Arena",
    "venue_city": "Boiling Springs",
    "venue_state": "NC",
@@ -2791,7 +2787,13 @@
    "neutral_site": true,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "YouTube",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Bender Arena",
    "venue_city": "Washington",
@@ -2833,11 +2835,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/high-point-panthers-mens-basketball-tickets-qubein-center-11-28-2026--sports-ncaa-basketball/production/7606420?wsUser=717",
-    "low": 18.0,
-    "since": "2026-11-18T23:18:36Z"
-   },
+   "tickets": null,
    "venue": "Qubein Center",
    "venue_city": "High Point",
    "venue_state": "NC",
@@ -2878,11 +2876,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/presbyterian-blue-hose-mens-basketball-tickets-templeton-physical-education-center-at-presbyterian-college-11-28-2026--sports-ncaa-basketball/production/7766093?wsUser=717",
-    "low": 25.0,
-    "since": "2026-11-18T23:18:36Z"
-   },
+   "tickets": null,
    "venue": "Templeton Center",
    "venue_city": "Clinton",
    "venue_state": "SC",
@@ -2923,11 +2917,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/unc-asheville-bulldogs-mens-basketball-tickets-kimmel-arena-11-28-2026--sports-ncaa-basketball/production/7597856?wsUser=717",
-    "low": 41.0,
-    "since": "2026-11-18T23:18:36Z"
-   },
+   "tickets": null,
    "venue": "Kimmel Arena",
    "venue_city": "Asheville",
    "venue_state": "NC",
@@ -2968,11 +2958,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/winthrop-eagles-mens-basketball-tickets-winthrop-coliseum-11-28-2026--sports-ncaa-basketball/production/7629881?wsUser=717",
-    "low": 33.0,
-    "since": "2026-11-18T23:18:36Z"
-   },
+   "tickets": null,
    "venue": "Winthrop Coliseum",
    "venue_city": "Rock Hill",
    "venue_state": "SC",
@@ -3041,7 +3027,13 @@
    "neutral_site": true,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "YouTube",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Bender Arena",
    "venue_city": "Washington",
@@ -5056,7 +5048,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/lsu-tigers-mens-basketball-tickets-lsu-pete-maravich-assembly-center-12-18-2026--sports-ncaa-basketball/production/7349945?wsUser=717",
-    "low": 8.0,
+    "low": 6.0,
     "since": "2026-11-18T23:18:36Z"
    },
    "venue": "Pete Maravich Assembly Center",
@@ -5850,7 +5842,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/kentucky-wildcats-mens-basketball-tickets-rupp-arena-12-28-2026--sports-ncaa-basketball/production/7166241?wsUser=717",
-    "low": 17.0,
+    "low": 18.0,
     "since": "2026-11-18T23:18:36Z"
    },
    "venue": "Rupp Arena",
@@ -7870,7 +7862,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/high-point-panthers-mens-basketball-tickets-qubein-center-2-6-2027--sports-ncaa-basketball/production/7606500?wsUser=717",
-    "low": 90.0,
+    "low": 52.0,
     "since": "2026-11-18T23:18:36Z"
    },
    "venue": "Qubein Center",
@@ -8825,6 +8817,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-11-28T21:33:28+00:00"
+ ]
 }

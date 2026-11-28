@@ -27,9 +27,9 @@ Nora Lindgren taught Latin at a St. Paul parochial school for twenty-six years a
 
 ## Barometer
 
-**54 of 100, steady.** Record 6-5 (0-0 in conference), streak W1, last five WWLLW.
+**41 of 100, testy.** Record 5-6 (0-0 in conference), streak L3, last five WWLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Nora editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Nora editorializes: 66% of stories right now.
 
 ## School and town
 

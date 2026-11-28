@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T12:28:09+00:00",
+ "fetched_at": "2026-11-28T23:43:39+00:00",
  "season": 2027,
  "games": [
   {
@@ -3298,7 +3298,13 @@
    "neutral_site": true,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "YouTube",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Gilbert Arena",
    "venue_city": "Thousand Oaks",
@@ -3386,11 +3392,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/american-university-eagles-mens-basketball-tickets-bender-arena-11-28-2026--sports-basketball/production/7444603?wsUser=717",
-    "low": 30.0,
-    "since": "2026-11-18T23:20:39Z"
-   },
+   "tickets": null,
    "venue": "Bender Arena",
    "venue_city": "Washington",
    "venue_state": "DC",
@@ -3399,21 +3401,21 @@
     "key": "american-u",
     "name": "American University Eagles",
     "abbr": "AMER",
-    "score": 51,
-    "winner": null
+    "score": 60,
+    "winner": false
    },
    "away": {
     "espn_id": "2349",
     "key": null,
     "name": "UMass Lowell River Hawks",
     "abbr": "UML",
-    "score": 58,
-    "winner": null
+    "score": 63,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:46 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401923305",
@@ -3440,7 +3442,7 @@
     "key": "lafayette",
     "name": "Lafayette Leopards",
     "abbr": "LAF",
-    "score": 49,
+    "score": null,
     "winner": null
    },
    "away": {
@@ -3448,13 +3450,13 @@
     "key": null,
     "name": "Maine Black Bears",
     "abbr": "ME",
-    "score": 56,
+    "score": null,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "11:28 - 2nd"
+   "detail": "0:31 - 2nd"
   },
   {
    "game_id": "401921186",
@@ -3474,7 +3476,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/penn-quakers-mens-basketball-tickets-palestra-11-28-2026--sports-ncaa-basketball/production/7546513?wsUser=717",
-    "low": 33.0,
+    "low": 34.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "The Palestra",
@@ -3496,10 +3498,10 @@
     "score": null,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:33 - 1st"
   },
   {
    "game_id": "401912232",
@@ -3787,7 +3789,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/fordham-rams-mens-basketball-tickets-rose-hill-gym-12-1-2026--sports-ncaa-basketball/production/7609089?wsUser=717",
-    "low": 30.0,
+    "low": 19.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Rose Hill Gym",
@@ -4745,7 +4747,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/syracuse-orange-mens-basketball-tickets-jma-wireless-dome-12-8-2026--sports-ncaa-basketball/production/7517631?wsUser=717",
-    "low": 4.0,
+    "low": 5.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "JMA Wireless Dome",
@@ -9403,6 +9405,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-11-28T23:03:43+00:00"
+ ]
 }

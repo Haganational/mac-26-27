@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T12:29:14+00:00",
+ "fetched_at": "2026-11-28T23:45:00+00:00",
  "season": 2027,
  "games": [
   {
@@ -2788,11 +2788,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/bradley-braves-mens-basketball-tickets-peoria-civic-center---carver-arena-11-28-2026--sports-ncaa-basketball/production/7588378?wsUser=717",
-    "low": 19.0,
-    "since": "2026-11-18T23:21:25Z"
-   },
+   "tickets": null,
    "venue": "Carver Arena",
    "venue_city": "Peoria",
    "venue_state": "IL",
@@ -2922,7 +2918,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/notre-dame-fighting-irish-mens-basketball-tickets-purcell-pavilion-at-the-joyce-center-11-28-2026--sports-ncaa-basketball/production/7583704?wsUser=717",
-    "low": 9.0,
+    "low": 8.0,
     "since": "2026-11-18T23:21:25Z"
    },
    "venue": "Purcell Pavilion",
@@ -5639,7 +5635,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/nebraska-cornhuskers-mens-basketball-tickets-pinnacle-bank-arena-12-30-2026--sports-ncaa-basketball/production/7359042?wsUser=717",
-    "low": 12.0,
+    "low": 15.0,
     "since": "2026-11-18T23:21:25Z"
    },
    "venue": "Pinnacle Bank Arena",
@@ -8414,6 +8410,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-11-28T21:37:42+00:00"
+ ]
 }

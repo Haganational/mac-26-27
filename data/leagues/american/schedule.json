@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T12:13:48+00:00",
+ "fetched_at": "2026-11-28T23:25:48+00:00",
  "season": 2027,
  "games": [
   {
@@ -3834,21 +3834,21 @@
     "key": null,
     "name": "Boise State Broncos",
     "abbr": "BOIS",
-    "score": 79,
-    "winner": null
+    "score": 84,
+    "winner": true
    },
    "away": {
     "espn_id": "249",
     "key": "north-texas",
     "name": "North Texas Mean Green",
     "abbr": "UNT",
-    "score": 67,
-    "winner": null
+    "score": 71,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "1:55 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911189",
@@ -4269,7 +4269,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/wichita-state-shockers-mens-basketball-tickets-charles-koch-arena-11-30-2026--sports-ncaa-basketball/production/7519343?wsUser=717",
-    "low": 31.0,
+    "low": 28.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Charles Koch Arena",
@@ -4969,7 +4969,7 @@
   },
   {
    "game_id": "401919023",
-   "date": "2026-12-05T23:00Z",
+   "date": "2026-12-05T22:15Z",
    "name": "UAB Blazers at Troy Trojans",
    "short_name": "UAB @ TROY",
    "season_type": "reg",
@@ -5030,7 +5030,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/wichita-state-shockers-mens-basketball-tickets-charles-koch-arena-12-5-2026--sports-ncaa-basketball/production/7065864?wsUser=717",
-    "low": 49.0,
+    "low": 46.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Charles Koch Arena",
@@ -6136,7 +6136,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/wichita-state-shockers-mens-basketball-tickets-charles-koch-arena-12-14-2026--sports-ncaa-basketball/production/7519351?wsUser=717",
-    "low": 32.0,
+    "low": 30.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Charles Koch Arena",
@@ -8547,7 +8547,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/unc-charlotte-49ers-mens-basketball-tickets-halton-arena-1-10-2027--sports-ncaa-basketball/production/7630793?wsUser=717",
-    "low": 33.0,
+    "low": 32.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Halton Arena",
@@ -12279,6 +12279,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-11-28T22:53:05+00:00"
+ ]
 }

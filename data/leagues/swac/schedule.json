@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T12:31:06+00:00",
+ "fetched_at": "2026-11-28T23:47:14+00:00",
  "season": 2027,
  "games": [
   {
@@ -3465,11 +3465,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/georgia-tech-yellow-jackets-mens-basketball-tickets-mccamish-pavilion-11-28-2026--sports-ncaa-basketball/production/7453311?wsUser=717",
-    "low": 6.0,
-    "since": "2026-11-18T23:22:50Z"
-   },
+   "tickets": null,
    "venue": "McCamish Pavilion",
    "venue_city": "Atlanta",
    "venue_state": "GA",
@@ -3510,11 +3506,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/iowa-hawkeyes-mens-basketball-tickets-carver-hawkeye-arena-11-28-2026--sports-ncaa-basketball/production/7462992?wsUser=717",
-    "low": 7.0,
-    "since": "2026-11-18T23:22:50Z"
-   },
+   "tickets": null,
    "venue": "Carver-Hawkeye Arena",
    "venue_city": "Iowa City",
    "venue_state": "IA",
@@ -3557,7 +3549,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/san-francisco-dons-mens-basketball-tickets-war-memorial-gymnasium-11-28-2026--sports-ncaa-basketball/production/7570904?wsUser=717",
-    "low": 41.0,
+    "low": 26.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "The Sobrato Center",
@@ -4106,8 +4098,49 @@
    "detail": ""
   },
   {
+   "game_id": "401926079",
+   "date": "2026-12-04T21:00Z",
+   "name": "Jarvis Christian Bulldogs at Prairie View A&M Panthers",
+   "short_name": "JVCU @ PV",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": false,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "SWAC TV",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
+   "tickets": null,
+   "venue": "William J. Nicks Building",
+   "venue_city": "Prairie View",
+   "venue_state": "TX",
+   "home": {
+    "espn_id": "2504",
+    "key": "prairie-view",
+    "name": "Prairie View A&M Panthers",
+    "abbr": "PV",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2299",
+    "key": null,
+    "name": "Jarvis Christian Bulldogs",
+    "abbr": "JVCU",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
    "game_id": "401911708",
-   "date": "2026-12-04T23:00Z",
+   "date": "2026-12-04T22:00Z",
    "name": "Grambling Tigers at Tennessee State Tigers",
    "short_name": "GRAM VS TNST",
    "season_type": "reg",
@@ -4224,47 +4257,6 @@
     "key": "southern-u",
     "name": "Southern Jaguars",
     "abbr": "SOU",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
-   "game_id": "401926079",
-   "date": "2026-12-05T20:00Z",
-   "name": "Jarvis Christian Bulldogs at Prairie View A&M Panthers",
-   "short_name": "JVCU @ PV",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": false,
-   "time_tba": false,
-   "broadcasts": [
-    {
-     "name": "SWAC TV",
-     "kind": "Streaming",
-     "market": "Home"
-    }
-   ],
-   "tickets": null,
-   "venue": "William J. Nicks Building",
-   "venue_city": "Prairie View",
-   "venue_state": "TX",
-   "home": {
-    "espn_id": "2504",
-    "key": "prairie-view",
-    "name": "Prairie View A&M Panthers",
-    "abbr": "PV",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2299",
-    "key": null,
-    "name": "Jarvis Christian Bulldogs",
-    "abbr": "JVCU",
     "score": null,
     "winner": null
    },
@@ -10916,6 +10908,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-11-28T21:02:39+00:00"
+ ]
 }

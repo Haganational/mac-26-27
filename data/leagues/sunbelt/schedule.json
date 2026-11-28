@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T12:15:13+00:00",
+ "fetched_at": "2026-11-28T23:27:30+00:00",
  "season": 2027,
  "games": [
   {
@@ -4509,11 +4509,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/unc-asheville-bulldogs-mens-basketball-tickets-kimmel-arena-11-28-2026--sports-ncaa-basketball/production/7597856?wsUser=717",
-    "low": 41.0,
-    "since": "2026-11-18T23:11:12Z"
-   },
+   "tickets": null,
    "venue": "Kimmel Arena",
    "venue_city": "Asheville",
    "venue_state": "NC",
@@ -4554,11 +4550,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/marshall-thundering-herd-mens-basketball-tickets-cam-henderson-center-11-28-2026--sports-ncaa-basketball/production/7420233?wsUser=717",
-    "low": 16.0,
-    "since": "2026-11-18T23:11:12Z"
-   },
+   "tickets": null,
    "venue": "Cam Henderson Center",
    "venue_city": "Huntington",
    "venue_state": "WV",
@@ -4593,11 +4585,7 @@
    "conference_game": false,
    "time_tba": false,
    "broadcasts": [],
-   "tickets": {
-    "url": "https://www.vividseats.com/chattanooga-mocs-mens-basketball-tickets-utc-mckenzie-arena-11-28-2026--sports-ncaa-basketball/production/7745858?wsUser=717",
-    "low": 22.0,
-    "since": "2026-11-18T23:11:12Z"
-   },
+   "tickets": null,
    "venue": "McKenzie Arena",
    "venue_city": "Chattanooga",
    "venue_state": "TN",
@@ -4638,11 +4626,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/coastal-carolina-chanticleers-mens-basketball-tickets-htc-center-11-28-2026--sports-ncaa-basketball/production/7728805?wsUser=717",
-    "low": 16.0,
-    "since": "2026-11-18T23:11:12Z"
-   },
+   "tickets": null,
    "venue": "The HTC Center",
    "venue_city": "Conway",
    "venue_state": "SC",
@@ -4683,11 +4667,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/louisiana-ragin-cajuns-mens-basketball-tickets-cajundome-11-28-2026--sports-ncaa-basketball/production/7289378?wsUser=717",
-    "low": 41.0,
-    "since": "2026-11-18T23:11:12Z"
-   },
+   "tickets": null,
    "venue": "Cajundome",
    "venue_city": "Lafayette",
    "venue_state": "LA",
@@ -4696,21 +4676,21 @@
     "key": "louisiana",
     "name": "Louisiana Ragin' Cajuns",
     "abbr": "UL",
-    "score": 33,
-    "winner": null
+    "score": 49,
+    "winner": false
    },
    "away": {
     "espn_id": "2377",
     "key": null,
     "name": "McNeese Cowboys",
     "abbr": "MCN",
-    "score": 37,
-    "winner": null
+    "score": 54,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "7:46 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401929413",
@@ -4748,10 +4728,10 @@
     "score": null,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "8:01 - 1st"
   },
   {
    "game_id": "401920238",
@@ -5086,7 +5066,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/old-dominion-monarchs-mens-basketball-tickets-chartway-arena-12-1-2026--sports-ncaa-basketball/production/7399882?wsUser=717",
-    "low": 36.0,
+    "low": 30.0,
     "since": "2026-11-18T23:11:12Z"
    },
    "venue": "Chartway Arena",
@@ -5401,7 +5381,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/texas-state-san-marcos-bobcats-mens-basketball-tickets-strahan-arena-at-the-university-events-center-12-2-2026--sports-ncaa-basketball/production/7633886?wsUser=717",
-    "low": 35.0,
+    "low": 40.0,
     "since": "2026-11-18T23:11:12Z"
    },
    "venue": "Strahan Arena at the University Events Center",
@@ -5581,7 +5561,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/kentucky-wildcats-mens-basketball-tickets-rupp-arena-12-5-2026--sports-ncaa-basketball/production/7349662?wsUser=717",
-    "low": 16.0,
+    "low": 10.0,
     "since": "2026-11-18T23:11:12Z"
    },
    "venue": "Rupp Arena",
@@ -5831,7 +5811,7 @@
   },
   {
    "game_id": "401919023",
-   "date": "2026-12-05T23:00Z",
+   "date": "2026-12-05T22:15Z",
    "name": "UAB Blazers at Troy Trojans",
    "short_name": "UAB @ TROY",
    "season_type": "reg",
@@ -12598,6 +12578,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-11-28T22:54:04+00:00"
+ ]
 }

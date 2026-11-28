@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T12:07:45+00:00",
+ "fetched_at": "2026-11-28T23:18:14+00:00",
  "season": 2027,
  "games": [
   {
@@ -2979,11 +2979,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/presbyterian-blue-hose-mens-basketball-tickets-templeton-physical-education-center-at-presbyterian-college-11-28-2026--sports-ncaa-basketball/production/7766093?wsUser=717",
-    "low": 25.0,
-    "since": "2026-11-18T23:05:53Z"
-   },
+   "tickets": null,
    "venue": "Templeton Center",
    "venue_city": "Clinton",
    "venue_state": "SC",
@@ -3024,11 +3020,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/utah-valley-wolverines-mens-basketball-tickets-uccu-center-11-28-2026--sports-ncaa-basketball/production/7895674?wsUser=717",
-    "low": 20.0,
-    "since": "2026-11-19T18:05:07Z"
-   },
+   "tickets": null,
    "venue": "UCCU Center",
    "venue_city": "Orem",
    "venue_state": "UT",
@@ -3082,7 +3074,7 @@
     "key": "csu-bakersfield",
     "name": "Cal State Bakersfield Roadrunners",
     "abbr": "CSUB",
-    "score": 28,
+    "score": null,
     "winner": null
    },
    "away": {
@@ -3090,13 +3082,13 @@
     "key": null,
     "name": "Northern Arizona Lumberjacks",
     "abbr": "NAU",
-    "score": 29,
+    "score": null,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "0:10 - 1st"
+   "detail": "15:17 - 2nd"
   },
   {
    "game_id": "401920160",
@@ -3127,7 +3119,7 @@
     "key": "cal-state-fullerton",
     "name": "Cal State Fullerton Titans",
     "abbr": "CSUF",
-    "score": 45,
+    "score": null,
     "winner": null
    },
    "away": {
@@ -3135,13 +3127,13 @@
     "key": null,
     "name": "Weber State Wildcats",
     "abbr": "WEB",
-    "score": 45,
+    "score": null,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "11:43 - 2nd"
   },
   {
    "game_id": "401917548",
@@ -3172,7 +3164,7 @@
     "key": null,
     "name": "Seattle U Redhawks",
     "abbr": "SEA",
-    "score": 31,
+    "score": null,
     "winner": null
    },
    "away": {
@@ -3180,13 +3172,13 @@
     "key": "uc-irvine",
     "name": "UC Irvine Anteaters",
     "abbr": "UCI",
-    "score": 35,
+    "score": null,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "14:46 - 2nd"
   },
   {
    "game_id": "401926778",
@@ -3217,7 +3209,7 @@
     "key": "uc-riverside",
     "name": "UC Riverside Highlanders",
     "abbr": "UCR",
-    "score": 42,
+    "score": null,
     "winner": null
    },
    "away": {
@@ -3225,13 +3217,13 @@
     "key": null,
     "name": "Lincoln (CA) Oaklanders",
     "abbr": "LNCA",
-    "score": 19,
+    "score": null,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "12:21 - 2nd"
   },
   {
    "game_id": "401917551",
@@ -3431,7 +3423,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/long-beach-state-beach-mens-basketball-tickets-lbs-financial-credit-union-pyramid-12-3-2026--sports-ncaa-basketball/production/7608576?wsUser=717",
-    "low": 19.0,
+    "low": 16.0,
     "since": "2026-11-18T23:05:53Z"
    },
    "venue": "LBS Financial Credit Union Pyramid",
@@ -5046,7 +5038,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/purdue-boilermakers-mens-basketball-tickets-mackey-arena-12-21-2026--sports-ncaa-basketball/production/7037659?wsUser=717",
-    "low": 23.0,
+    "low": 24.0,
     "since": "2026-11-18T23:05:53Z"
    },
    "venue": "Mackey Arena",
@@ -5388,7 +5380,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/unlv-rebels-mens-basketball-tickets-thomas-and-mack-center-12-22-2026--sports-ncaa-basketball/production/7419567?wsUser=717",
-    "low": 10.0,
+    "low": 9.0,
     "since": "2026-11-18T23:05:53Z"
    },
    "venue": "Thomas & Mack Center",
@@ -10262,6 +10254,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-11-28T22:48:38+00:00"
+ ]
 }

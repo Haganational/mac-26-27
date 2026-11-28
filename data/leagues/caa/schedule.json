@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T12:17:38+00:00",
+ "fetched_at": "2026-11-28T23:30:34+00:00",
  "season": 2027,
  "games": [
   {
@@ -3698,11 +3698,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/north-carolina-state-wolfpack-mens-basketball-tickets-lenovo-center-11-28-2026--sports-ncaa-basketball/production/7538351?wsUser=717",
-    "low": 8.0,
-    "since": "2026-11-18T23:13:01Z"
-   },
+   "tickets": null,
    "venue": "Lenovo Center",
    "venue_city": "Raleigh",
    "venue_state": "NC",
@@ -3736,7 +3732,13 @@
    "neutral_site": true,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "YouTube",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Bender Arena",
    "venue_city": "Washington",
@@ -3772,11 +3774,7 @@
    "conference_game": false,
    "time_tba": false,
    "broadcasts": [],
-   "tickets": {
-    "url": "https://www.vividseats.com/north-carolina-at-aggies-mens-basketball-tickets-corbett-sports-center-11-28-2026/production/7909373?wsUser=717",
-    "low": 28.0,
-    "since": "2026-11-25T12:19:46Z"
-   },
+   "tickets": null,
    "venue": "Ellis Corbett Sports Center",
    "venue_city": "Greensboro",
    "venue_state": "NC",
@@ -3817,11 +3815,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/unc-wilmington-seahawks-mens-basketball-tickets-trask-coliseum-11-28-2026--sports-ncaa-basketball/production/7309048?wsUser=717",
-    "low": 15.0,
-    "since": "2026-11-18T23:13:01Z"
-   },
+   "tickets": null,
    "venue": "Trask Coliseum",
    "venue_city": "Wilmington",
    "venue_state": "NC",
@@ -3862,11 +3856,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/hofstra-pride-mens-basketball-tickets-mack-sports-complex-at-hofstra-university-11-28-2026/production/7763336?wsUser=717",
-    "low": 38.0,
-    "since": "2026-11-18T23:13:01Z"
-   },
+   "tickets": null,
    "venue": "David S. Mack Sports and Exhibition Complex",
    "venue_city": "Hempstead",
    "venue_state": "NY",
@@ -3948,11 +3938,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/mount-st-marys-mountaineers-mens-basketball-tickets-knott-arena-11-28-2026--sports-ncaa-basketball/production/7711313?wsUser=717",
-    "low": 51.0,
-    "since": "2026-11-18T23:13:01Z"
-   },
+   "tickets": null,
    "venue": "Knott Arena",
    "venue_city": "Emmitsburg",
    "venue_state": "MD",
@@ -3961,21 +3947,21 @@
     "key": null,
     "name": "Mount St. Mary's Mountaineers",
     "abbr": "MSM",
-    "score": 49,
-    "winner": null
+    "score": 60,
+    "winner": false
    },
    "away": {
     "espn_id": "2182",
     "key": "drexel",
     "name": "Drexel Dragons",
     "abbr": "DREX",
-    "score": 58,
-    "winner": null
+    "score": 70,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "5:23 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920906",
@@ -3998,11 +3984,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/stony-brook-seawolves-mens-basketball-tickets-stony-brook-arena-11-28-2026--sports-ncaa-basketball/production/7661797?wsUser=717",
-    "low": 23.0,
-    "since": "2026-11-18T23:13:01Z"
-   },
+   "tickets": null,
    "venue": "Stony Brook Arena",
    "venue_city": "Stony Brook",
    "venue_state": "NY",
@@ -4095,7 +4077,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/charleston-cougars-mens-basketball-tickets-td-arena-11-29-2026--sports-ncaa-basketball/production/7746323?wsUser=717",
-    "low": 19.0,
+    "low": 13.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "TD Arena",
@@ -4316,7 +4298,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/old-dominion-monarchs-mens-basketball-tickets-chartway-arena-12-1-2026--sports-ncaa-basketball/production/7399882?wsUser=717",
-    "low": 36.0,
+    "low": 30.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Chartway Arena",
@@ -4894,7 +4876,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/lsu-tigers-mens-basketball-tickets-lsu-pete-maravich-assembly-center-12-5-2026--sports-ncaa-basketball/production/7349943?wsUser=717",
-    "low": 8.0,
+    "low": 7.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Pete Maravich Assembly Center",
@@ -5029,7 +5011,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/unc-wilmington-seahawks-mens-basketball-tickets-trask-coliseum-12-5-2026--sports-ncaa-basketball/production/7309050?wsUser=717",
-    "low": 11.0,
+    "low": 9.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Trask Coliseum",
@@ -6290,7 +6272,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/duke-blue-devils-mens-basketball-tickets-cameron-indoor-stadium-12-15-2026--sports-ncaa-basketball/production/7401253?wsUser=717",
-    "low": 88.0,
+    "low": 92.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Cameron Indoor Stadium",
@@ -8403,7 +8385,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/stony-brook-seawolves-mens-basketball-tickets-stony-brook-arena-1-9-2027--sports-ncaa-basketball/production/7330121?wsUser=717",
-    "low": 26.0,
+    "low": 30.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Stony Brook Arena",
@@ -9179,7 +9161,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/stony-brook-seawolves-mens-basketball-tickets-stony-brook-arena-1-21-2027--sports-ncaa-basketball/production/7330123?wsUser=717",
-    "low": 26.0,
+    "low": 30.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Stony Brook Arena",
@@ -9643,7 +9625,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/stony-brook-seawolves-mens-basketball-tickets-stony-brook-arena-1-28-2027--sports-ncaa-basketball/production/7330125?wsUser=717",
-    "low": 26.0,
+    "low": 30.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Stony Brook Arena",
@@ -10033,7 +10015,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/stony-brook-seawolves-mens-basketball-tickets-stony-brook-arena-1-30-2027--sports-ncaa-basketball/production/7330136?wsUser=717",
-    "low": 26.0,
+    "low": 30.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Stony Brook Arena",
@@ -10111,7 +10093,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/stony-brook-seawolves-mens-basketball-tickets-stony-brook-arena-2-4-2027--sports-ncaa-basketball/production/7330138?wsUser=717",
-    "low": 26.0,
+    "low": 30.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Stony Brook Arena",
@@ -11374,7 +11356,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/stony-brook-seawolves-mens-basketball-tickets-stony-brook-arena-2-20-2027--sports-ncaa-basketball/production/7330131?wsUser=717",
-    "low": 26.0,
+    "low": 30.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Stony Brook Arena",
@@ -11877,7 +11859,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/stony-brook-seawolves-mens-basketball-tickets-stony-brook-arena-3-2-2027--sports-ncaa-basketball/production/7330133?wsUser=717",
-    "low": 26.0,
+    "low": 30.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Stony Brook Arena",
@@ -12095,6 +12077,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-11-28T22:55:56+00:00"
+ ]
 }

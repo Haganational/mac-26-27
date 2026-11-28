@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T12:24:25+00:00",
+ "fetched_at": "2026-11-28T23:39:09+00:00",
  "season": 2027,
  "games": [
   {
@@ -2676,11 +2676,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/central-arkansas-bears-mens-basketball-tickets-farris-center-11-28-2026--sports-ncaa-basketball/production/7890494?wsUser=717",
-    "low": 24.0,
-    "since": "2026-11-20T12:15:57Z"
-   },
+   "tickets": null,
    "venue": "Farris Center",
    "venue_city": "Conway",
    "venue_state": "AR",
@@ -2721,11 +2717,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/furman-paladins-mens-basketball-tickets-timmons-arena-11-28-2026--sports-ncaa-basketball/production/7513291?wsUser=717",
-    "low": 22.0,
-    "since": "2026-11-18T23:17:56Z"
-   },
+   "tickets": null,
    "venue": "Timmons Arena",
    "venue_city": "Greenville",
    "venue_state": "SC",
@@ -2734,21 +2726,21 @@
     "key": null,
     "name": "Furman Paladins",
     "abbr": "FUR",
-    "score": 67,
-    "winner": null
+    "score": 90,
+    "winner": true
    },
    "away": {
     "espn_id": "2046",
     "key": "austin-peay",
     "name": "Austin Peay Governors",
     "abbr": "APSU",
-    "score": 68,
-    "winner": null
+    "score": 86,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "3:03 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final/OT"
   },
   {
    "game_id": "401926218",
@@ -2766,11 +2758,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/eastern-kentucky-colonels-mens-basketball-tickets-alumni-coliseum-baptist-health-arena-11-28-2026--sports-ncaa-basketball/production/7662707?wsUser=717",
-    "low": 10.0,
-    "since": "2026-11-18T23:17:56Z"
-   },
+   "tickets": null,
    "venue": "Baptist Health Arena",
    "venue_city": "Richmond",
    "venue_state": "KY",
@@ -2779,21 +2767,21 @@
     "key": "eastern-kentucky",
     "name": "Eastern Kentucky Colonels",
     "abbr": "EKU",
-    "score": 56,
-    "winner": null
+    "score": 70,
+    "winner": false
    },
    "away": {
     "espn_id": "2635",
     "key": null,
     "name": "Tennessee Tech Golden Eagles",
     "abbr": "TNTC",
-    "score": 80,
-    "winner": null
+    "score": 95,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "8:50 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917968",
@@ -8944,6 +8932,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-11-28T23:01:00+00:00"
+ ]
 }

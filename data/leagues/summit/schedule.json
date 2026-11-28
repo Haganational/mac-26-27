@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T12:23:29+00:00",
+ "fetched_at": "2026-11-28T23:38:00+00:00",
  "season": 2027,
  "games": [
   {
@@ -2976,8 +2976,8 @@
   {
    "game_id": "401920849",
    "date": "2026-11-28T17:00Z",
-   "name": "Princeton Tigers at St. Thomas Tommies",
-   "short_name": "PRIN VS STMN",
+   "name": "St. Thomas Tommies at Princeton Tigers",
+   "short_name": "STMN VS PRIN",
    "season_type": "reg",
    "neutral_site": true,
    "conference_game": false,
@@ -2988,18 +2988,18 @@
    "venue_city": "Wilmington",
    "venue_state": "NC",
    "home": {
-    "espn_id": "2900",
-    "key": "st-thomas",
-    "name": "St. Thomas Tommies",
-    "abbr": "STMN",
-    "score": 77,
-    "winner": true
-   },
-   "away": {
     "espn_id": "163",
     "key": null,
     "name": "Princeton Tigers",
     "abbr": "PRIN",
+    "score": 77,
+    "winner": true
+   },
+   "away": {
+    "espn_id": "2900",
+    "key": "st-thomas",
+    "name": "St. Thomas Tommies",
+    "abbr": "STMN",
     "score": 76,
     "winner": false
    },
@@ -3090,10 +3090,10 @@
     "score": null,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:47 - 1st"
   },
   {
    "game_id": "401929413",
@@ -3131,10 +3131,10 @@
     "score": null,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:11 - 1st"
   },
   {
    "game_id": "401928808",
@@ -3428,7 +3428,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/nebraska-omaha-mavericks-mens-basketball-tickets-baxter-arena-12-1-2026--sports-ncaa-basketball/production/7649870?wsUser=717",
-    "low": 18.0,
+    "low": 17.0,
     "since": "2026-11-18T23:17:16Z"
    },
    "venue": "Baxter Arena",
@@ -3464,18 +3464,8 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [
-    {
-     "name": "ESPN+",
-     "kind": "Streaming",
-     "market": "National"
-    }
-   ],
-   "tickets": {
-    "url": "https://www.vividseats.com/creighton-bluejays-mens-basketball-tickets-chi-health-center-omaha-12-1-2026--sports-ncaa-basketball/production/7258045?wsUser=717",
-    "low": 6.0,
-    "since": "2026-11-18T23:17:16Z"
-   },
+   "broadcasts": [],
+   "tickets": null,
    "venue": "CHI Health Center Omaha",
    "venue_city": "Omaha",
    "venue_state": "NE",
@@ -3484,7 +3474,7 @@
     "key": null,
     "name": "Creighton Bluejays",
     "abbr": "CREI",
-    "score": null,
+    "score": 0,
     "winner": null
    },
    "away": {
@@ -3492,13 +3482,13 @@
     "key": "oral-roberts",
     "name": "Oral Roberts Golden Eagles",
     "abbr": "ORU",
-    "score": null,
+    "score": 0,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_CANCELED",
    "completed": false,
    "live": false,
-   "detail": ""
+   "detail": "Canceled"
   },
   {
    "game_id": "401922225",
@@ -3642,47 +3632,6 @@
     "key": null,
     "name": "North Central (MN) Rams",
     "abbr": "NCU",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
-   "game_id": "401921011",
-   "date": "2026-12-05T05:00Z",
-   "name": "Kansas City Roos at Duquesne Dukes",
-   "short_name": "KC VS DUQ",
-   "season_type": "reg",
-   "neutral_site": true,
-   "conference_game": false,
-   "time_tba": true,
-   "broadcasts": [
-    {
-     "name": "ESPN+",
-     "kind": "Streaming",
-     "market": "National"
-    }
-   ],
-   "tickets": null,
-   "venue": "LeBron James Arena",
-   "venue_city": "Akron",
-   "venue_state": "OH",
-   "home": {
-    "espn_id": "2184",
-    "key": null,
-    "name": "Duquesne Dukes",
-    "abbr": "DUQ",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "140",
-    "key": "kansas-city",
-    "name": "Kansas City Roos",
-    "abbr": "KC",
     "score": null,
     "winner": null
    },
@@ -3868,6 +3817,47 @@
     "key": "oral-roberts",
     "name": "Oral Roberts Golden Eagles",
     "abbr": "ORU",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401921011",
+   "date": "2026-12-06T00:00Z",
+   "name": "Kansas City Roos at Duquesne Dukes",
+   "short_name": "KC VS DUQ",
+   "season_type": "reg",
+   "neutral_site": true,
+   "conference_game": false,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
+   "tickets": null,
+   "venue": "LeBron James Arena",
+   "venue_city": "Akron",
+   "venue_state": "OH",
+   "home": {
+    "espn_id": "2184",
+    "key": null,
+    "name": "Duquesne Dukes",
+    "abbr": "DUQ",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "140",
+    "key": "kansas-city",
+    "name": "Kansas City Roos",
+    "abbr": "KC",
     "score": null,
     "winner": null
    },
@@ -5468,7 +5458,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/iowa-hawkeyes-mens-basketball-tickets-carver-hawkeye-arena-12-29-2026--sports-ncaa-basketball/production/7463015?wsUser=717",
-    "low": 11.0,
+    "low": 10.0,
     "since": "2026-11-18T23:17:16Z"
    },
    "venue": "Carver-Hawkeye Arena",
@@ -8040,6 +8030,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-11-28T22:33:06+00:00"
+ ]
 }

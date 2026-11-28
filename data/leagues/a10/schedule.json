@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T12:10:04+00:00",
+ "fetched_at": "2026-11-28T23:21:08+00:00",
  "season": 2027,
  "games": [
   {
@@ -4305,11 +4305,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/harvard-crimson-mens-basketball-tickets-lavietes-pavilion-11-24-2026--sports-ncaa-basketball/production/7467535?wsUser=717",
-    "low": 39.0,
-    "since": "2026-11-18T23:07:36Z"
-   },
+   "tickets": null,
    "venue": "Lavietes Pavilion",
    "venue_city": "Cambridge",
    "venue_state": "MA",
@@ -4350,11 +4346,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/george-mason-patriots-mens-basketball-tickets-eaglebank-arena-11-28-2026--sports-ncaa-basketball/production/7627373?wsUser=717",
-    "low": 27.0,
-    "since": "2026-11-18T23:07:36Z"
-   },
+   "tickets": null,
    "venue": "EagleBank Arena",
    "venue_city": "Fairfax",
    "venue_state": "VA",
@@ -4397,7 +4389,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/richmond-spiders-mens-basketball-tickets-robins-center-11-28-2026--sports-ncaa-basketball/production/7290631?wsUser=717",
-    "low": 11.0,
+    "low": 10.0,
     "since": "2026-11-18T23:07:36Z"
    },
    "venue": "Robins Center",
@@ -4419,10 +4411,10 @@
     "score": null,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "13:10 - 1st"
   },
   {
    "game_id": "401920197",
@@ -4492,7 +4484,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/duquesne-dukes-mens-basketball-tickets-upmc-cooper-fieldhouse-11-28-2026--sports-ncaa-basketball/production/7627773?wsUser=717",
-    "low": 25.0,
+    "low": 55.0,
     "since": "2026-11-18T23:07:36Z"
    },
    "venue": "UPMC Cooper Fieldhouse",
@@ -4722,7 +4714,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/fordham-rams-mens-basketball-tickets-rose-hill-gym-12-1-2026--sports-ncaa-basketball/production/7609089?wsUser=717",
-    "low": 30.0,
+    "low": 19.0,
     "since": "2026-11-18T23:07:36Z"
    },
    "venue": "Rose Hill Gym",
@@ -4947,7 +4939,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/davidson-college-wildcats-mens-basketball-tickets-belk-arena-12-2-2026--sports-ncaa-basketball/production/7627850?wsUser=717",
-    "low": 13.0,
+    "low": 12.0,
     "since": "2026-11-18T23:07:36Z"
    },
    "venue": "John M. Belk Arena",
@@ -5255,47 +5247,6 @@
    "detail": ""
   },
   {
-   "game_id": "401921011",
-   "date": "2026-12-05T05:00Z",
-   "name": "Kansas City Roos at Duquesne Dukes",
-   "short_name": "KC VS DUQ",
-   "season_type": "reg",
-   "neutral_site": true,
-   "conference_game": false,
-   "time_tba": true,
-   "broadcasts": [
-    {
-     "name": "ESPN+",
-     "kind": "Streaming",
-     "market": "National"
-    }
-   ],
-   "tickets": null,
-   "venue": "LeBron James Arena",
-   "venue_city": "Akron",
-   "venue_state": "OH",
-   "home": {
-    "espn_id": "2184",
-    "key": "duquesne",
-    "name": "Duquesne Dukes",
-    "abbr": "DUQ",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "140",
-    "key": null,
-    "name": "Kansas City Roos",
-    "abbr": "KC",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401909700",
    "date": "2026-12-05T17:00Z",
    "name": "Dayton Flyers at Florida State Seminoles",
@@ -5358,7 +5309,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/rhode-island-rams-mens-basketball-tickets-ryan-center-12-5-2026--sports-ncaa-basketball/production/7462743?wsUser=717",
-    "low": 41.0,
+    "low": 38.0,
     "since": "2026-11-18T23:07:36Z"
    },
    "venue": "Thomas M. Ryan Center",
@@ -5508,6 +5459,47 @@
     "key": "richmond",
     "name": "Richmond Spiders",
     "abbr": "RICH",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401921011",
+   "date": "2026-12-06T00:00Z",
+   "name": "Kansas City Roos at Duquesne Dukes",
+   "short_name": "KC VS DUQ",
+   "season_type": "reg",
+   "neutral_site": true,
+   "conference_game": false,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
+   "tickets": null,
+   "venue": "LeBron James Arena",
+   "venue_city": "Akron",
+   "venue_state": "OH",
+   "home": {
+    "espn_id": "2184",
+    "key": "duquesne",
+    "name": "Duquesne Dukes",
+    "abbr": "DUQ",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "140",
+    "key": null,
+    "name": "Kansas City Roos",
+    "abbr": "KC",
     "score": null,
     "winner": null
    },
@@ -13013,6 +13005,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-11-28T21:16:37+00:00"
+ ]
 }

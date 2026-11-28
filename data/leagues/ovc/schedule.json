@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T12:26:09+00:00",
+ "fetched_at": "2026-11-28T23:41:20+00:00",
  "season": 2027,
  "games": [
   {
@@ -2790,11 +2790,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/southern-indiana-screaming-eagles-mens-basketball-tickets-liberty-arena---in-11-28-2026/production/7710386?wsUser=717",
-    "low": 25.0,
-    "since": "2026-11-18T23:19:12Z"
-   },
+   "tickets": null,
    "venue": "Liberty Arena (IN)",
    "venue_city": "Evansville",
    "venue_state": "IN",
@@ -2963,11 +2959,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/coastal-carolina-chanticleers-mens-basketball-tickets-htc-center-11-28-2026--sports-ncaa-basketball/production/7728805?wsUser=717",
-    "low": 16.0,
-    "since": "2026-11-18T23:19:12Z"
-   },
+   "tickets": null,
    "venue": "The HTC Center",
    "venue_city": "Conway",
    "venue_state": "SC",
@@ -3045,7 +3037,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/oklahoma-state-cowboys-mens-basketball-tickets-gallagher-iba-arena-11-29-2026--sports-ncaa-basketball/production/7457308?wsUser=717",
-    "low": 11.0,
+    "low": 10.0,
     "since": "2026-11-18T23:19:12Z"
    },
    "venue": "Gallagher-Iba Arena",
@@ -3180,7 +3172,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/wichita-state-shockers-mens-basketball-tickets-charles-koch-arena-11-30-2026--sports-ncaa-basketball/production/7519343?wsUser=717",
-    "low": 31.0,
+    "low": 28.0,
     "since": "2026-11-18T23:19:12Z"
    },
    "venue": "Charles Koch Arena",
@@ -3532,7 +3524,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/indiana-hoosiers-mens-basketball-tickets-simon-skjodt-assembly-hall-12-3-2026--sports-ncaa-basketball/production/7478283?wsUser=717",
-    "low": 5.0,
+    "low": 4.0,
     "since": "2026-11-18T23:19:12Z"
    },
    "venue": "Simon Skjodt Assembly Hall",
@@ -3602,7 +3594,7 @@
   },
   {
    "game_id": "401911708",
-   "date": "2026-12-04T23:00Z",
+   "date": "2026-12-04T22:00Z",
    "name": "Grambling Tigers at Tennessee State Tigers",
    "short_name": "GRAM VS TNST",
    "season_type": "reg",
@@ -8393,6 +8385,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-11-28T22:35:29+00:00"
+ ]
 }

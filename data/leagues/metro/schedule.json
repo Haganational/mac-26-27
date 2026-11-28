@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T12:06:23+00:00",
+ "fetched_at": "2026-11-28T23:16:31+00:00",
  "season": 2027,
  "games": [
   {
@@ -3692,11 +3692,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/seton-hall-pirates-mens-basketball-tickets-prudential-center-11-28-2026--sports-ncaa-basketball/production/7465787?wsUser=717",
-    "low": 12.0,
-    "since": "2026-11-18T23:04:51Z"
-   },
+   "tickets": null,
    "venue": "Prudential Center",
    "venue_city": "Newark",
    "venue_state": "NJ",
@@ -3772,11 +3768,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/george-mason-patriots-mens-basketball-tickets-eaglebank-arena-11-28-2026--sports-ncaa-basketball/production/7627373?wsUser=717",
-    "low": 27.0,
-    "since": "2026-11-18T23:04:51Z"
-   },
+   "tickets": null,
    "venue": "EagleBank Arena",
    "venue_city": "Fairfax",
    "venue_state": "VA",
@@ -3858,11 +3850,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/hofstra-pride-mens-basketball-tickets-mack-sports-complex-at-hofstra-university-11-28-2026/production/7763336?wsUser=717",
-    "low": 38.0,
-    "since": "2026-11-18T23:04:51Z"
-   },
+   "tickets": null,
    "venue": "David S. Mack Sports and Exhibition Complex",
    "venue_city": "Hempstead",
    "venue_state": "NY",
@@ -3916,7 +3904,7 @@
     "key": "mount-st-marys",
     "name": "Mount St. Mary's Mountaineers",
     "abbr": "MSM",
-    "score": 47,
+    "score": null,
     "winner": null
    },
    "away": {
@@ -3924,13 +3912,13 @@
     "key": null,
     "name": "Drexel Dragons",
     "abbr": "DREX",
-    "score": 56,
+    "score": null,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "7:16 - 2nd"
+   "detail": "0:00 - 2nd"
   },
   {
    "game_id": "401912232",
@@ -4208,7 +4196,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/sacred-heart-pioneers-mens-basketball-tickets-william-pitt-center-sacred-heart-11-29-2026--sports-ncaa-basketball/production/7685644?wsUser=717",
-    "low": 21.0,
+    "low": 22.0,
     "since": "2026-11-18T23:04:51Z"
    },
    "venue": "William H. Pitt Center",
@@ -5288,7 +5276,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/michigan-state-spartans-mens-basketball-tickets-jack-breslin-student-events-center-12-12-2026--sports-ncaa-basketball/production/7603592?wsUser=717",
-    "low": 27.0,
+    "low": 25.0,
     "since": "2026-11-18T23:04:51Z"
    },
    "venue": "Breslin Center",
@@ -5908,7 +5896,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/syracuse-orange-mens-basketball-tickets-jma-wireless-dome-12-16-2026--sports-ncaa-basketball/production/7350058?wsUser=717",
-    "low": 5.0,
+    "low": 6.0,
     "since": "2026-11-18T23:04:51Z"
    },
    "venue": "JMA Wireless Dome",
@@ -11355,6 +11343,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-11-28T22:47:37+00:00"
+ ]
 }

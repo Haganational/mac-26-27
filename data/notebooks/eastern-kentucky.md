@@ -16,9 +16,9 @@ _Eastern Kentucky (UAC). Anchors are fictional AI personas, not affiliated with 
 
 ## Barometer
 
-**55 of 100, steady.** Record 5-3 (0-0 in conference), streak L1, last five WWLWL.
+**46 of 100, steady.** Record 5-4 (0-0 in conference), streak L2, last five WLWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often the editorializes: 63% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often the editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -79,3 +79,4 @@ _Eastern Kentucky (UAC). Anchors are fictional AI personas, not affiliated with 
 - 2026-11-25: L 72-85 at Miami (OH) RedHawks. Barometer 55 (steady). <!-- g:401911029 -->
 - 2026-11-25: Social recap posted (L 72-85 vs Miami (OH) RedHawks): https://hardwoodbricks.com/games/401911029.html <!-- post:401911029:recap -->
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/socon/games/401926218.html <!-- post:401926218:preview -->
+- 2026-11-28: L 70-95 vs Tennessee Tech Golden Eagles. Barometer 46 (steady). <!-- g:401926218 -->

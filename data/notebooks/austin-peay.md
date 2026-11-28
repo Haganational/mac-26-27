@@ -27,9 +27,9 @@ Shelby Ray grew up in Clarksville, worked as a county election clerk for ten yea
 
 ## Barometer
 
-**50 of 100, steady.** Record 3-3 (0-0 in conference), streak L1, last five LWLWL.
+**44 of 100, testy.** Record 3-4 (0-0 in conference), streak L2, last five WLWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Shelby editorializes: 60% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Shelby editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -71,3 +71,4 @@ Shelby Ray grew up in Clarksville, worked as a county election clerk for ten yea
 - 2026-11-21: L 73-79 vs UT Rio Grande Valley Vaqueros. Barometer 50 (steady). <!-- g:401917953 -->
 - 2026-11-21: Social recap posted (L 73-79 vs UT Rio Grande Valley Vaqueros): https://hardwoodbricks.com/southland/games/401917953.html <!-- post:401917953:recap -->
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/socon/games/401917954.html <!-- post:401917954:preview -->
+- 2026-11-28: L 86-90 at Furman Paladins. Barometer 44 (testy). <!-- g:401917954 -->

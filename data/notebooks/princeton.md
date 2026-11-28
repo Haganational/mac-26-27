@@ -27,9 +27,9 @@ Chip Van Doren ran banquets at a hotel near Princeton for years and still treats
 
 ## Barometer
 
-**48 of 100, steady.** Record 5-4 (0-0 in conference), streak L2, last five LWWLL.
+**58 of 100, steady.** Record 6-3 (0-0 in conference), streak W1, last five LWWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Chip editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Chip editorializes: 65% of stories right now.
 
 ## School and town
 

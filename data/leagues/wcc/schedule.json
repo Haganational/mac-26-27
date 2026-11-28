@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T12:12:41+00:00",
+ "fetched_at": "2026-11-28T23:24:25+00:00",
  "season": 2027,
  "games": [
   {
@@ -3220,7 +3220,13 @@
    "neutral_site": true,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "YouTube",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Gilbert Arena",
    "venue_city": "Thousand Oaks",
@@ -3303,11 +3309,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/san-diego-toreros-mens-basketball-tickets-jenny-craig-pavilion-11-28-2026--sports-ncaa-basketball/production/7647883?wsUser=717",
-    "low": 81.0,
-    "since": "2026-11-18T23:09:25Z"
-   },
+   "tickets": null,
    "venue": "Jenny Craig Pavilion",
    "venue_city": "San Diego",
    "venue_state": "CA",
@@ -3361,7 +3363,7 @@
     "key": "seattle",
     "name": "Seattle U Redhawks",
     "abbr": "SEA",
-    "score": 31,
+    "score": null,
     "winner": null
    },
    "away": {
@@ -3369,13 +3371,13 @@
     "key": null,
     "name": "UC Irvine Anteaters",
     "abbr": "UCI",
-    "score": 35,
+    "score": null,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "12:50 - 2nd"
   },
   {
    "game_id": "401921065",
@@ -3395,7 +3397,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/san-francisco-dons-mens-basketball-tickets-war-memorial-gymnasium-11-28-2026--sports-ncaa-basketball/production/7570904?wsUser=717",
-    "low": 41.0,
+    "low": 26.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "The Sobrato Center",
@@ -3530,7 +3532,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/stanford-cardinal-mens-basketball-tickets-maples-pavilion-11-29-2026--sports-ncaa-basketball/production/7457242?wsUser=717",
-    "low": 9.0,
+    "low": 7.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Maples Pavilion",
@@ -4375,7 +4377,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/loyola-marymount-lions-mens-basketball-tickets-gersten-pavilion-12-7-2026--sports-ncaa-basketball/production/7519437?wsUser=717",
-    "low": 10.0,
+    "low": 9.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Gersten Pavilion",
@@ -4894,7 +4896,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/fresno-state-bulldogs-mens-basketball-tickets-save-mart-center-12-12-2026--sports-ncaa-basketball/production/7631490?wsUser=717",
-    "low": 12.0,
+    "low": 11.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Save Mart Center",
@@ -4933,7 +4935,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/new-mexico-lobos-mens-basketball-tickets-the-pit---university-arena-12-12-2026--sports-ncaa-basketball/production/7117728?wsUser=717",
-    "low": 23.0,
+    "low": 22.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "The Pit",
@@ -6326,7 +6328,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/illinois-fighting-illini-mens-basketball-tickets-state-farm-center-12-29-2026--sports-ncaa-basketball/production/7466254?wsUser=717",
-    "low": 20.0,
+    "low": 35.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "State Farm Center",
@@ -6455,7 +6457,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/utah-state-aggies-mens-basketball-tickets-dee-glen-smith-spectrum-12-29-2026--sports-ncaa-basketball/production/7382798?wsUser=717",
-    "low": 29.0,
+    "low": 35.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Dee Glen Smith Spectrum",
@@ -9721,6 +9723,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-11-28T22:52:15+00:00"
+ ]
 }

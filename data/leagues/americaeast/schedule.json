@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T12:27:12+00:00",
+ "fetched_at": "2026-11-28T23:42:28+00:00",
  "season": 2027,
  "games": [
   {
@@ -3132,11 +3132,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/american-university-eagles-mens-basketball-tickets-bender-arena-11-28-2026--sports-basketball/production/7444603?wsUser=717",
-    "low": 30.0,
-    "since": "2026-11-18T23:19:56Z"
-   },
+   "tickets": null,
    "venue": "Bender Arena",
    "venue_city": "Washington",
    "venue_state": "DC",
@@ -3145,21 +3141,21 @@
     "key": null,
     "name": "American University Eagles",
     "abbr": "AMER",
-    "score": 51,
-    "winner": null
+    "score": 60,
+    "winner": false
    },
    "away": {
     "espn_id": "2349",
     "key": "umass-lowell",
     "name": "UMass Lowell River Hawks",
     "abbr": "UML",
-    "score": 58,
-    "winner": null
+    "score": 63,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "1:00 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401923305",
@@ -3186,7 +3182,7 @@
     "key": null,
     "name": "Lafayette Leopards",
     "abbr": "LAF",
-    "score": 49,
+    "score": null,
     "winner": null
    },
    "away": {
@@ -3194,13 +3190,13 @@
     "key": "maine",
     "name": "Maine Black Bears",
     "abbr": "ME",
-    "score": 56,
+    "score": null,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "11:28 - 2nd"
+   "detail": "0:42 - 2nd"
   },
   {
    "game_id": "401923306",
@@ -3252,7 +3248,13 @@
    "neutral_site": true,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "YouTube",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Bender Arena",
    "venue_city": "Washington",
@@ -3296,7 +3298,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/sacred-heart-pioneers-mens-basketball-tickets-william-pitt-center-sacred-heart-11-29-2026--sports-ncaa-basketball/production/7685644?wsUser=717",
-    "low": 21.0,
+    "low": 22.0,
     "since": "2026-11-18T23:19:56Z"
    },
    "venue": "William H. Pitt Center",
@@ -4464,7 +4466,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/kentucky-wildcats-mens-basketball-tickets-rupp-arena-12-8-2026--sports-ncaa-basketball/production/7166220?wsUser=717",
-    "low": 9.0,
+    "low": 10.0,
     "since": "2026-11-18T23:19:56Z"
    },
    "venue": "Rupp Arena",
@@ -8801,6 +8803,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-11-28T23:03:00+00:00"
+ ]
 }

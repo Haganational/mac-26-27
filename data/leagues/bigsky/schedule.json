@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T12:21:10+00:00",
+ "fetched_at": "2026-11-28T23:35:09+00:00",
  "season": 2027,
  "games": [
   {
@@ -3243,11 +3243,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/idaho-state-bengals-mens-basketball-tickets-reed-gym-11-28-2026--sports-ncaa-basketball/production/7290352?wsUser=717",
-    "low": 50.0,
-    "since": "2026-11-18T23:15:35Z"
-   },
+   "tickets": null,
    "venue": "Reed Gym",
    "venue_city": "Pocatello",
    "venue_state": "ID",
@@ -3256,21 +3252,21 @@
     "key": "idaho-state",
     "name": "Idaho State Bengals",
     "abbr": "IDST",
-    "score": 98,
-    "winner": null
+    "score": 102,
+    "winner": true
    },
    "away": {
     "espn_id": "5305",
     "key": null,
     "name": "Azusa Pacific Cougars",
     "abbr": "APU",
-    "score": 58,
-    "winner": null
+    "score": 59,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "1:45 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917549",
@@ -3288,11 +3284,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/san-diego-toreros-mens-basketball-tickets-jenny-craig-pavilion-11-28-2026--sports-ncaa-basketball/production/7647883?wsUser=717",
-    "low": 81.0,
-    "since": "2026-11-18T23:15:35Z"
-   },
+   "tickets": null,
    "venue": "Jenny Craig Pavilion",
    "venue_city": "San Diego",
    "venue_state": "CA",
@@ -3346,7 +3338,7 @@
     "key": null,
     "name": "Cal State Bakersfield Roadrunners",
     "abbr": "CSUB",
-    "score": 30,
+    "score": null,
     "winner": null
    },
    "away": {
@@ -3354,13 +3346,13 @@
     "key": "northern-arizona",
     "name": "Northern Arizona Lumberjacks",
     "abbr": "NAU",
-    "score": 29,
+    "score": null,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "11:05 - 2nd"
   },
   {
    "game_id": "401920160",
@@ -3391,7 +3383,7 @@
     "key": null,
     "name": "Cal State Fullerton Titans",
     "abbr": "CSUF",
-    "score": 48,
+    "score": null,
     "winner": null
    },
    "away": {
@@ -3399,13 +3391,13 @@
     "key": "weber-state",
     "name": "Weber State Wildcats",
     "abbr": "WEB",
-    "score": 45,
+    "score": null,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "18:46 - 2nd"
+   "detail": "4:38 - 2nd"
   },
   {
    "game_id": "401920954",
@@ -3425,7 +3417,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/southern-illinois-salukis-mens-basketball-tickets-banterra-center-11-28-2026--sports-ncaa-basketball/production/7919024?wsUser=717",
-    "low": 26.0,
+    "low": 41.0,
     "since": "2026-11-25T12:22:44Z"
    },
    "venue": "Banterra Center",
@@ -4433,7 +4425,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Rolle Activity Center",
    "venue_city": "Flagstaff",
@@ -9775,6 +9773,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-11-28T22:58:38+00:00"
+ ]
 }

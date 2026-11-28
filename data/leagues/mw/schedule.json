@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T12:05:21+00:00",
+ "fetched_at": "2026-11-28T23:15:15+00:00",
  "season": 2027,
  "games": [
   {
@@ -2835,11 +2835,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/air-force-academy-falcons-mens-basketball-tickets-clune-arena-11-28-2026--sports-ncaa-basketball/production/7383942?wsUser=717",
-    "low": 18.0,
-    "since": "2026-11-18T23:04:04Z"
-   },
+   "tickets": null,
    "venue": "Clune Arena",
    "venue_city": "Colorado Springs",
    "venue_state": "CO",
@@ -2880,11 +2876,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/unlv-rebels-mens-basketball-tickets-thomas-and-mack-center-11-28-2026--sports-ncaa-basketball/production/7419563?wsUser=717",
-    "low": 6.0,
-    "since": "2026-11-18T23:04:04Z"
-   },
+   "tickets": null,
    "venue": "Thomas & Mack Center",
    "venue_city": "Las Vegas",
    "venue_state": "NV",
@@ -2925,11 +2917,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/utah-valley-wolverines-mens-basketball-tickets-uccu-center-11-28-2026--sports-ncaa-basketball/production/7895674?wsUser=717",
-    "low": 20.0,
-    "since": "2026-11-19T18:03:35Z"
-   },
+   "tickets": null,
    "venue": "UCCU Center",
    "venue_city": "Orem",
    "venue_state": "UT",
@@ -2972,7 +2960,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/nevada-wolf-pack-mens-basketball-tickets-lawlor-events-center-11-28-2026--sports-ncaa-basketball/production/7459081?wsUser=717",
-    "low": 21.0,
+    "low": 12.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Lawlor Events Center",
@@ -2983,7 +2971,7 @@
     "key": "nevada",
     "name": "Nevada Wolf Pack",
     "abbr": "NEV",
-    "score": 32,
+    "score": null,
     "winner": null
    },
    "away": {
@@ -2991,13 +2979,13 @@
     "key": null,
     "name": "Cal Poly Humboldt Lumberjacks",
     "abbr": "CAPH",
-    "score": 14,
+    "score": null,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "2:47 - 1st"
+   "detail": "19:44 - 2nd"
   },
   {
    "game_id": "401924898",
@@ -3017,7 +3005,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/new-mexico-lobos-mens-basketball-tickets-the-pit---university-arena-11-29-2026--sports-ncaa-basketball/production/7001636?wsUser=717",
-    "low": 22.0,
+    "low": 19.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "The Pit",
@@ -3107,7 +3095,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/grand-canyon-university-lopes-mens-basketball-tickets-global-credit-union-arena-11-29-2026--sports-ncaa-basketball/production/7436731?wsUser=717",
-    "low": 7.0,
+    "low": 6.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Global Credit Union Arena",
@@ -3332,7 +3320,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/oklahoma-state-cowboys-mens-basketball-tickets-gallagher-iba-arena-12-2-2026--sports-ncaa-basketball/production/7457326?wsUser=717",
-    "low": 12.0,
+    "low": 14.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Gallagher-Iba Arena",
@@ -4300,7 +4288,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/new-mexico-lobos-mens-basketball-tickets-the-pit---university-arena-12-12-2026--sports-ncaa-basketball/production/7117728?wsUser=717",
-    "low": 23.0,
+    "low": 22.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "The Pit",
@@ -5213,7 +5201,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/unlv-rebels-mens-basketball-tickets-thomas-and-mack-center-12-22-2026--sports-ncaa-basketball/production/7419567?wsUser=717",
-    "low": 10.0,
+    "low": 9.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Thomas & Mack Center",
@@ -9179,6 +9167,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-11-28T22:46:52+00:00"
+ ]
 }
