@@ -3,7 +3,7 @@ import sys
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFilter, ImageOps
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
-from mac.lockclip import CREAM, GOLD, MUTED, _font
+from mac.lockclip import CREAM, GOLD, MUTED, PAGE, _font
 
 ROOT = Path(__file__).resolve().parents[2]
 ART = ROOT / "templates/static"
@@ -57,10 +57,10 @@ def build(W, H):
         for i, ln in enumerate(["“Most would say delusion.", "I would say drive.”"]):
             d.text((cx, 650 + i * 58), ln, font=q, fill=CREAM, anchor="ma")
         d.text((cx, 800), "He built the newsroom. Brett asks why.", font=_font("Barlow-Regular.ttf", 32), fill=MUTED, anchor="ma")
-        d.text((cx, H - 96), "HARDWOODBRICKS.COM/PODCAST", font=_font("BarlowCondensed-SemiBold.ttf", 44), fill=GOLD, anchor="ma")
+        d.text((cx, H - 96), PAGE.upper(), font=_font("BarlowCondensed-SemiBold.ttf", 44), fill=GOLD, anchor="ma")
     else:
         d.text((cx, ty + 236), "WITH BRETT BUSBERGER", font=_font("BarlowCondensed-SemiBold.ttf", 60), fill=GOLD, anchor="ma")
-        d.text((cx, H - 100), "HARDWOODBRICKS.COM/PODCAST", font=_font("BarlowCondensed-SemiBold.ttf", 40), fill=GOLD, anchor="ma")
+        d.text((cx, H - 100), PAGE.upper(), font=_font("BarlowCondensed-SemiBold.ttf", 40), fill=GOLD, anchor="ma")
         d.text((cx, H - 48), "Brett is a fictional AI persona. The guest is real.", font=_font("Barlow-Regular.ttf", 24), fill=MUTED, anchor="ma")
     if wide:
         d.text((cx, H - 44), "Brett is a fictional AI persona. The guest is real.", font=_font("Barlow-Regular.ttf", 24), fill=MUTED, anchor="ma")

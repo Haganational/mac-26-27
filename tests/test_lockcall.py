@@ -101,4 +101,4 @@ def test_lockpod_plate_and_body():
     assert img.size == (1920, 1080)
     meta = lockpod.body(ep, "public")
     assert meta["snippet"]["title"] == ep["title"] and meta["status"]["containsSyntheticMedia"] is True
-    assert "1-800-GAMBLER" in meta["snippet"]["description"] and "fictional AI personas" in meta["snippet"]["description"]
+    assert "1-800-GAMBLER" in meta["snippet"]["description"] and "fictional AI persona" in meta["snippet"]["description"]
