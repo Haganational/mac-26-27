@@ -1,0 +1,211 @@
+{
+ "date": "2026-11-29",
+ "picked_at": "2026-11-29T08:07-05:00",
+ "ratings_as_of": "2026-11-29T12:21:10+00:00",
+ "base": {
+  "median_em": -2.26,
+  "sd_em": 13.25965696022888,
+  "avg_total": 149.83986928104576,
+  "teams": 365
+ },
+ "bigmid": {
+  "game_id": "401929182",
+  "tip": "2026-11-29T23:00Z",
+  "neutral": true,
+  "matchup": "S Dakota St vs Fresno St",
+  "home": {
+   "name": "Fresno St",
+   "rank": 196,
+   "adj_em": -3.35,
+   "conf": "21"
+  },
+  "away": {
+   "name": "S Dakota St",
+   "rank": 195,
+   "adj_em": -3.22,
+   "conf": "49"
+  },
+  "home_spread": -2.5,
+  "total": 149.5,
+  "from": "line",
+  "model": {
+   "home_margin": -0.1,
+   "total": 154.3
+  },
+  "mid": 0.51,
+  "parts": {
+   "home": -0.08,
+   "away": -0.07,
+   "spread": 0.5,
+   "total": -0.03
+  },
+  "mid_rank": 1
+ },
+ "board": [
+  {
+   "game_id": "401929182",
+   "tip": "2026-11-29T23:00Z",
+   "neutral": true,
+   "matchup": "S Dakota St vs Fresno St",
+   "home": {
+    "name": "Fresno St",
+    "rank": 196,
+    "adj_em": -3.35,
+    "conf": "21"
+   },
+   "away": {
+    "name": "S Dakota St",
+    "rank": 195,
+    "adj_em": -3.22,
+    "conf": "49"
+   },
+   "home_spread": -2.5,
+   "total": 149.5,
+   "from": "line",
+   "model": {
+    "home_margin": -0.1,
+    "total": 154.3
+   },
+   "mid": 0.51,
+   "parts": {
+    "home": -0.08,
+    "away": -0.07,
+    "spread": 0.5,
+    "total": -0.03
+   },
+   "mid_rank": 1
+  },
+  {
+   "game_id": "401927392",
+   "tip": "2026-11-29T18:00Z",
+   "neutral": false,
+   "matchup": "Loyola Chicago at UMass",
+   "home": {
+    "name": "UMass",
+    "rank": 148,
+    "adj_em": 1.0,
+    "conf": "14"
+   },
+   "away": {
+    "name": "Loyola Chicago",
+    "rank": 133,
+    "adj_em": 3.16,
+    "conf": "3"
+   },
+   "home_spread": 1.5,
+   "total": 144.5,
+   "from": "line",
+   "model": {
+    "home_margin": 2.2,
+    "total": 137.8
+   },
+   "mid": 0.78,
+   "parts": {
+    "home": 0.25,
+    "away": 0.41,
+    "spread": 0.3,
+    "total": -0.53
+   },
+   "mid_rank": 2
+  },
+  {
+   "game_id": "401921415",
+   "tip": "2026-11-29T18:00Z",
+   "neutral": true,
+   "matchup": "Radford vs UMass Lowell",
+   "home": {
+    "name": "UMass Lowell",
+    "rank": 149,
+    "adj_em": 0.96,
+    "conf": "1"
+   },
+   "away": {
+    "name": "Radford",
+    "rank": 166,
+    "adj_em": -0.68,
+    "conf": "6"
+   },
+   "home_spread": -1.5,
+   "total": 141.5,
+   "from": "line",
+   "model": {
+    "home_margin": 1.1,
+    "total": 141.8
+   },
+   "mid": 0.93,
+   "parts": {
+    "home": 0.24,
+    "away": 0.12,
+    "spread": 0.3,
+    "total": -0.83
+   },
+   "mid_rank": 3
+  },
+  {
+   "game_id": "401925830",
+   "tip": "2026-11-29T23:30Z",
+   "neutral": true,
+   "matchup": "Drake vs North Texas",
+   "home": {
+    "name": "North Texas",
+    "rank": 155,
+    "adj_em": 0.25,
+    "conf": "62"
+   },
+   "away": {
+    "name": "Drake",
+    "rank": 208,
+    "adj_em": -3.93,
+    "conf": "18"
+   },
+   "home_spread": -1.5,
+   "total": 140.5,
+   "from": "line",
+   "model": {
+    "home_margin": 2.8,
+    "total": 144.2
+   },
+   "mid": 1.01,
+   "parts": {
+    "home": 0.19,
+    "away": -0.13,
+    "spread": 0.3,
+    "total": -0.93
+   },
+   "mid_rank": 4
+  },
+  {
+   "game_id": "401922213",
+   "tip": "2026-11-29T22:00Z",
+   "neutral": false,
+   "matchup": "FGCU at LSU N Orleans",
+   "home": {
+    "name": "LSU N Orleans",
+    "rank": 324,
+    "adj_em": -14.76,
+    "conf": "25"
+   },
+   "away": {
+    "name": "FGCU",
+    "rank": 191,
+    "adj_em": -3.01,
+    "conf": "46"
+   },
+   "home_spread": 1.5,
+   "total": 147.5,
+   "from": "line",
+   "model": {
+    "home_margin": -4.4,
+    "total": 148.2
+   },
+   "mid": 1.02,
+   "parts": {
+    "home": -0.94,
+    "away": -0.06,
+    "spread": 0.3,
+    "total": -0.23
+   },
+   "mid_rank": 5
+  }
+ ]
+}
