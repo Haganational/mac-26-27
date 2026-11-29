@@ -18,7 +18,7 @@
       <h1>{{ team.name }}</h1>
       <div class="sub">
         {{ rec.w }}-{{ rec.l }} overall, {{ rec.cw }}-{{ rec.cl }} {{ LG }}, margin {{ "%+.1f"|format(rec.margin) }}
-        {% if ctx.coach.name %} · Coach {{ ctx.coach.name }}{% if ctx.coach.since %} (since {{ ctx.coach.since }}){% endif %}{% endif %}
+        {% if ctx.coach.name %} · Coach {{ ctx.coach.name }}{% if ctx.coach.interim %} (interim){% endif %}{% if ctx.coach.since %} (since {{ ctx.coach.since }}){% endif %}{% endif %}
         {% if poll_rank %} · Picked {{ poll_rank }}{{ 'st' if poll_rank == 1 else ('nd' if poll_rank == 2 else ('rd' if poll_rank == 3 else 'th')) }} in the {{ LG }} preseason poll{% endif %}
       </div>
       <div class="hero-actions">

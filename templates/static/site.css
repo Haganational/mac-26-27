@@ -66,6 +66,7 @@ select { max-width: 100%; font: inherit; background: var(--surface); color: var(
 .teamgrid a:hover { border-color: var(--s1); text-decoration: none; }
 .teamgrid img { width: 28px; height: 28px; }
 .teamgrid small { color: var(--muted); display: block; font-size: 12px; }
+.teamgrid small.tg-coach { font-size: 11px; letter-spacing: .01em; font-style: italic; }
 
 /* team page */
 .crumbs { font-size: 13px; color: var(--ink-2); margin-bottom: 14px; display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; }
