@@ -72,7 +72,7 @@ Wes Ozark runs a tackle shop on the edge of Springfield and guides bass anglers 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -88,3 +88,4 @@ Wes Ozark runs a tackle shop on the edge of Springfield and guides bass anglers 
 - 2026-11-26: Social preview posted: https://hardwoodbricks.com/cusa/games/401928624.html <!-- post:401928624:preview -->
 - 2026-11-28: L 66-72 at Oral Roberts Golden Eagles. Barometer 63 (steady). <!-- g:401928624 -->
 - 2026-11-28: Social recap posted (L 66-72 vs Oral Roberts Golden Eagles): https://hardwoodbricks.com/cusa/games/401928624.html <!-- post:401928624:recap -->
+- 2026-11-29: Social preview posted: https://hardwoodbricks.com/cusa/games/401928625.html <!-- post:401928625:preview -->

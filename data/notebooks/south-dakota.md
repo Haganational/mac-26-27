@@ -69,7 +69,7 @@ Kayla Two Bulls drove a school bus in Vermillion for twelve years and covers the
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 10
+- Social posts on their games: 11
 
 ## Log
 
@@ -93,3 +93,4 @@ Kayla Two Bulls drove a school bus in Vermillion for twelve years and covers the
 - 2026-11-26: Social preview posted: https://hardwoodbricks.com/summit/games/401929407.html <!-- post:401929407:preview -->
 - 2026-11-27: W 99-47 vs Clarke Pride. Barometer 65 (buoyant). <!-- g:401929407 -->
 - 2026-11-27: Social recap posted (W 99-47 vs Clarke Pride): https://hardwoodbricks.com/summit/games/401929407.html <!-- post:401929407:recap -->
+- 2026-11-29: Social preview posted: https://hardwoodbricks.com/bigsky/games/401925881.html <!-- post:401925881:preview -->

@@ -73,7 +73,7 @@ Brody Kessler moved to Bozeman for one ski season eight years ago and never left
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -92,3 +92,4 @@ Brody Kessler moved to Bozeman for one ski season eight years ago and never left
 - 2026-11-24: Social preview posted: https://hardwoodbricks.com/bigsky/games/401925880.html <!-- post:401925880:preview -->
 - 2026-11-26: W 110-43 vs Northwest Indian RedHawks. Barometer 50 (steady). <!-- g:401925880 -->
 - 2026-11-26: Social recap posted (W 110-43 vs Northwest Indian RedHawks): https://hardwoodbricks.com/bigsky/games/401925880.html <!-- post:401925880:recap -->
+- 2026-11-29: Social preview posted: https://hardwoodbricks.com/bigsky/games/401925881.html <!-- post:401925881:preview -->
