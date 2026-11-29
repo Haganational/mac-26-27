@@ -3432,7 +3432,7 @@
     "key": null,
     "name": "North Dakota State Bison",
     "abbr": "NDSU",
-    "score": 46,
+    "score": 61,
     "winner": null
    },
    "away": {
@@ -3440,13 +3440,13 @@
     "key": "drake",
     "name": "Drake Bulldogs",
     "abbr": "DRKE",
-    "score": 59,
+    "score": 75,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "13:33 - 2nd"
+   "detail": "3:20 - 2nd"
   },
   {
    "game_id": "401920954",
@@ -3477,7 +3477,7 @@
     "key": "southern-illinois",
     "name": "Southern Illinois Salukis",
     "abbr": "SIU",
-    "score": 24,
+    "score": 32,
     "winner": null
    },
    "away": {
@@ -3485,13 +3485,13 @@
     "key": null,
     "name": "Portland State Vikings",
     "abbr": "PRST",
-    "score": 22,
+    "score": 32,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "4:02 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401920280",
@@ -9812,5 +9812,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T00:34:38+00:00"
+ "live_at": "2026-11-29T00:58:10+00:00"
 }

@@ -3408,7 +3408,7 @@
     "key": "san-francisco",
     "name": "San Francisco Dons",
     "abbr": "SF",
-    "score": 32,
+    "score": 38,
     "winner": null
    },
    "away": {
@@ -3416,13 +3416,13 @@
     "key": null,
     "name": "Bethune-Cookman Wildcats",
     "abbr": "BCU",
-    "score": 23,
+    "score": 32,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "4:33 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401917550",
@@ -3453,7 +3453,7 @@
     "key": "santa-clara",
     "name": "Santa Clara Broncos",
     "abbr": "SCU",
-    "score": 19,
+    "score": 28,
     "winner": null
    },
    "away": {
@@ -3461,13 +3461,13 @@
     "key": null,
     "name": "Utah Tech Trailblazers",
     "abbr": "UTU",
-    "score": 23,
+    "score": 27,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "4:11 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401917551",
@@ -9724,5 +9724,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T00:37:12+00:00"
+ "live_at": "2026-11-29T01:00:39+00:00"
 }

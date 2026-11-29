@@ -2929,7 +2929,7 @@
     "key": null,
     "name": "Notre Dame Fighting Irish",
     "abbr": "ND",
-    "score": null,
+    "score": 9,
     "winner": null
    },
    "away": {
@@ -2937,13 +2937,13 @@
     "key": "stonehill",
     "name": "Stonehill Skyhawks",
     "abbr": "STO",
-    "score": null,
+    "score": 3,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "14:59 - 1st"
   },
   {
    "game_id": "401929036",
@@ -8410,5 +8410,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-11-29T01:11:31+00:00"
 }

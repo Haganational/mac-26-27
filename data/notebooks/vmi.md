@@ -27,9 +27,9 @@ Sam Prentice graduated from VMI, became a land surveyor in the Shenandoah, and n
 
 ## Barometer
 
-**61 of 100, steady.** Record 5-3 (0-0 in conference), streak W2, last five WWLWW.
+**53 of 100, steady.** Record 5-4 (0-0 in conference), streak L1, last five WLWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Cadet editorializes: 67% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Cadet editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -87,3 +87,4 @@ Sam Prentice graduated from VMI, became a land surveyor in the Shenandoah, and n
 - 2026-11-24: W 87-83 vs Southern Indiana Screaming Eagles. Barometer 61 (steady). <!-- g:401923395 -->
 - 2026-11-25: Social recap posted (W 87-83 vs Southern Indiana Screaming Eagles): https://hardwoodbricks.com/socon/games/401923395.html <!-- post:401923395:recap -->
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/a10/games/401911242.html <!-- post:401911242:preview -->
+- 2026-11-28: L 87-89 at Richmond Spiders. Barometer 53 (steady). <!-- g:401911242 -->

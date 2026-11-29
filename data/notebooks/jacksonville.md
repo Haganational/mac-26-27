@@ -27,9 +27,9 @@ Darius Boone grew up on Jacksonville's Northside, where his dad drove a city bus
 
 ## Barometer
 
-**25 of 100, despondent.** Record 2-5 (0-0 in conference), streak L4, last five WLLLL.
+**43 of 100, testy.** Record 3-5 (0-0 in conference), streak W1, last five LLLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Darius editorializes: 76% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Darius editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Darius Boone grew up on Jacksonville's Northside, where his dad drove a city bus
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -88,3 +88,5 @@ Darius Boone grew up on Jacksonville's Northside, where his dad drove a city bus
 - 2026-11-25: L 64-82 at Indiana Hoosiers. Barometer 25 (despondent). <!-- g:401916291 -->
 - 2026-11-25: Social recap posted (L 64-82 vs Indiana Hoosiers): https://hardwoodbricks.com/asun/games/401916291.html <!-- post:401916291:recap -->
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/asun/games/401920879.html <!-- post:401920879:preview -->
+- 2026-11-28: W 96-60 vs Trinity College of Jacksonville Eagles. Barometer 43 (testy). <!-- g:401920879 -->
+- 2026-11-29: Social recap posted (W 96-60 vs Trinity College of Jacksonville Eagles): https://hardwoodbricks.com/asun/games/401920879.html <!-- post:401920879:recap -->
