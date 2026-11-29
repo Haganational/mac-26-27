@@ -3428,21 +3428,21 @@
     "key": null,
     "name": "Southern Illinois Salukis",
     "abbr": "SIU",
-    "score": 60,
-    "winner": null
+    "score": 80,
+    "winner": false
    },
    "away": {
     "espn_id": "2502",
     "key": "portland-state",
     "name": "Portland State Vikings",
     "abbr": "PRST",
-    "score": 60,
-    "winner": null
+    "score": 85,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "8:02 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917550",
@@ -3473,21 +3473,21 @@
     "key": null,
     "name": "Santa Clara Broncos",
     "abbr": "SCU",
-    "score": 55,
-    "winner": null
+    "score": 79,
+    "winner": true
    },
    "away": {
     "espn_id": "3101",
     "key": "utah-tech",
     "name": "Utah Tech Trailblazers",
     "abbr": "UTU",
-    "score": 42,
-    "winner": null
+    "score": 52,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "7:44 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920722",
@@ -9774,5 +9774,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T01:34:15+00:00"
+ "live_at": "2026-11-29T02:08:59+00:00"
 }

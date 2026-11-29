@@ -27,9 +27,9 @@ Grant Holloway edits The West Point Dispatch and grades every Black Knights game
 
 ## Barometer
 
-**45 of 100, steady.** Record 3-5 (0-0 in conference), streak W1, last five WLLLW.
+**51 of 100, steady.** Record 4-5 (0-0 in conference), streak W2, last five LLLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Grant editorializes: 63% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Grant editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -86,3 +86,4 @@ Grant Holloway edits The West Point Dispatch and grades every Black Knights game
 - 2026-11-26: W 79-61 at UTSA Roadrunners. Barometer 45 (steady). <!-- g:401912231 -->
 - 2026-11-26: Social recap posted (W 79-61 vs UTSA Roadrunners): https://hardwoodbricks.com/american/games/401912231.html <!-- post:401912231:recap -->
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/metro/games/401912232.html <!-- post:401912232:preview -->
+- 2026-11-29: W 65-64 vs Rider Broncs. Barometer 51 (steady). <!-- g:401912232 -->

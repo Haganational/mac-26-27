@@ -27,9 +27,9 @@ Isaiah Grant spent fifteen years changing tires on a regional stock-car pit crew
 
 ## Barometer
 
-**31 of 100, testy.** Record 1-6 (0-0 in conference), streak L2, last five LLWLL.
+**27 of 100, despondent.** Record 1-7 (0-0 in conference), streak L3, last five LWLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Isaiah editorializes: 72% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Isaiah editorializes: 74% of stories right now.
 
 ## School and town
 
@@ -87,3 +87,4 @@ Isaiah Grant spent fifteen years changing tires on a regional stock-car pit crew
 - 2026-11-25: L 79-86 at Richmond Spiders. Barometer 31 (testy). <!-- g:401911241 -->
 - 2026-11-26: Social recap posted (L 79-86 vs Richmond Spiders): https://hardwoodbricks.com/a10/games/401911241.html <!-- post:401911241:recap -->
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/wcc/games/401921065.html <!-- post:401921065:preview -->
+- 2026-11-29: L 74-75 at San Francisco Dons. Barometer 27 (despondent). <!-- g:401921065 -->

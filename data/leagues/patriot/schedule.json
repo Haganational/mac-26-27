@@ -3532,21 +3532,21 @@
     "key": "army",
     "name": "Army Black Knights",
     "abbr": "ARMY",
-    "score": 52,
-    "winner": null
+    "score": 65,
+    "winner": true
    },
    "away": {
     "espn_id": "2520",
     "key": null,
     "name": "Rider Broncs",
     "abbr": "RID",
-    "score": 48,
-    "winner": null
+    "score": 64,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "7:03 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920776",
@@ -9406,5 +9406,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T01:40:27+00:00"
+ "live_at": "2026-11-29T02:16:34+00:00"
 }

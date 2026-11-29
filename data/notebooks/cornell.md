@@ -27,9 +27,9 @@ Libby Hartwell grew up on a dairy farm outside Ithaca and spent years planning s
 
 ## Barometer
 
-**59 of 100, steady.** Record 4-3 (0-0 in conference), streak W2, last five WLLWW.
+**68 of 100, buoyant.** Record 5-3 (0-0 in conference), streak W3, last five LLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Libby editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Libby editorializes: 71% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Libby Hartwell grew up on a dairy farm outside Ithaca and spent years planning s
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -87,3 +87,5 @@ Libby Hartwell grew up on a dairy farm outside Ithaca and spent years planning s
 - 2026-11-25: W 92-71 vs Bucknell Bison. Barometer 59 (steady). <!-- g:401924723 -->
 - 2026-11-25: Social recap posted (W 92-71 vs Bucknell Bison): https://hardwoodbricks.com/ivy/games/401924723.html <!-- post:401924723:recap -->
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/ivy/games/401924724.html <!-- post:401924724:preview -->
+- 2026-11-29: W 82-49 vs St. Lawrence Saints. Barometer 68 (buoyant). <!-- g:401924724 -->
+- 2026-11-29: Social recap posted (W 82-49 vs St. Lawrence Saints): https://hardwoodbricks.com/ivy/games/401924724.html <!-- post:401924724:recap -->
