@@ -3254,21 +3254,21 @@
     "key": "uc-san-diego",
     "name": "UC San Diego Tritons",
     "abbr": "UCSD",
-    "score": 81,
-    "winner": null
+    "score": 84,
+    "winner": true
    },
    "away": {
     "espn_id": "2351",
     "key": null,
     "name": "Loyola Marymount Lions",
     "abbr": "LMU",
-    "score": 73,
-    "winner": null
+    "score": 77,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:25 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917378",
@@ -10255,5 +10255,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T05:01:56+00:00"
+ "live_at": "2026-11-29T05:40:16+00:00"
 }
