@@ -3573,7 +3573,7 @@
     "key": "colgate",
     "name": "Colgate Raiders",
     "abbr": "COLG",
-    "score": 13,
+    "score": 26,
     "winner": null
    },
    "away": {
@@ -3581,13 +3581,13 @@
     "key": null,
     "name": "Merrimack Warriors",
     "abbr": "MRMK",
-    "score": 24,
+    "score": 30,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "6:51 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401921288",
@@ -9406,5 +9406,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T17:30:37+00:00"
+ "live_at": "2026-11-29T18:00:00+00:00"
 }
