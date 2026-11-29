@@ -3048,21 +3048,21 @@
     "key": null,
     "name": "Oklahoma State Cowboys",
     "abbr": "OKST",
-    "score": 63,
-    "winner": null
+    "score": 85,
+    "winner": true
    },
    "away": {
     "espn_id": "2634",
     "key": "tennessee-state",
     "name": "Tennessee State Tigers",
     "abbr": "TNST",
-    "score": 49,
-    "winner": null
+    "score": 71,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "7:50 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920965",
@@ -3093,7 +3093,7 @@
     "key": null,
     "name": "East Tennessee State Buccaneers",
     "abbr": "ETSU",
-    "score": 29,
+    "score": 39,
     "winner": null
    },
    "away": {
@@ -3101,13 +3101,13 @@
     "key": "morehead-state",
     "name": "Morehead State Eagles",
     "abbr": "MORE",
-    "score": 37,
+    "score": 47,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "4:27 - 1st"
+   "detail": "19:32 - 2nd"
   },
   {
    "game_id": "401926145",
@@ -3138,7 +3138,7 @@
     "key": "siue",
     "name": "SIU Edwardsville Cougars",
     "abbr": "SIUE",
-    "score": 28,
+    "score": 38,
     "winner": null
    },
    "away": {
@@ -3146,13 +3146,13 @@
     "key": null,
     "name": "UTSA Roadrunners",
     "abbr": "UTSA",
-    "score": 32,
+    "score": 39,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "3:27 - 1st"
+   "detail": "19:11 - 2nd"
   },
   {
    "game_id": "401919034",
@@ -8386,5 +8386,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T21:42:07+00:00"
+ "live_at": "2026-11-29T22:09:26+00:00"
 }

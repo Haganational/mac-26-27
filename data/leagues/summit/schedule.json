@@ -3206,7 +3206,7 @@
     "key": null,
     "name": "Boise State Broncos",
     "abbr": "BOIS",
-    "score": 29,
+    "score": 47,
     "winner": null
    },
    "away": {
@@ -3214,13 +3214,13 @@
     "key": "north-dakota-state",
     "name": "North Dakota State Bison",
     "abbr": "NDSU",
-    "score": 22,
+    "score": 36,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "7:19 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401929182",
@@ -8031,5 +8031,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T21:40:07+00:00"
+ "live_at": "2026-11-29T22:07:17+00:00"
 }

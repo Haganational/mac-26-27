@@ -3310,7 +3310,7 @@
     "key": "new-orleans",
     "name": "LSU New Orleans Privateers",
     "abbr": "NOLA",
-    "score": null,
+    "score": 2,
     "winner": null
    },
    "away": {
@@ -3318,13 +3318,13 @@
     "key": null,
     "name": "Florida Gulf Coast Eagles",
     "abbr": "FGCU",
-    "score": null,
+    "score": 14,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "16:37 - 1st"
   },
   {
    "game_id": "401925067",
@@ -3355,7 +3355,7 @@
     "key": null,
     "name": "Texas State Bobcats",
     "abbr": "TXST",
-    "score": null,
+    "score": 4,
     "winner": null
    },
    "away": {
@@ -3363,13 +3363,13 @@
     "key": "nicholls",
     "name": "Nicholls Colonels",
     "abbr": "NICH",
-    "score": null,
+    "score": 5,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "18:02 - 1st"
   },
   {
    "game_id": "401911348",
@@ -10238,5 +10238,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-11-29T22:06:26+00:00"
 }

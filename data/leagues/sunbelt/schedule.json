@@ -4807,7 +4807,7 @@
     "key": "arkansas-state",
     "name": "Arkansas State Red Wolves",
     "abbr": "ARST",
-    "score": 94,
+    "score": 110,
     "winner": null
    },
    "away": {
@@ -4815,13 +4815,13 @@
     "key": null,
     "name": "Rice Owls",
     "abbr": "RICE",
-    "score": 90,
+    "score": 105,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "3:09 - 2OT"
+   "detail": "1:28 - 3OT"
   },
   {
    "game_id": "401917984",
@@ -4897,7 +4897,7 @@
     "key": "james-madison",
     "name": "James Madison Dukes",
     "abbr": "JMU",
-    "score": 34,
+    "score": 46,
     "winner": null
    },
    "away": {
@@ -4905,13 +4905,13 @@
     "key": null,
     "name": "William & Mary Tribe",
     "abbr": "W&M",
-    "score": 29,
+    "score": 44,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "6:21 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401928390",
@@ -4942,7 +4942,7 @@
     "key": "southern-miss",
     "name": "Southern Miss Golden Eagles",
     "abbr": "USM",
-    "score": 16,
+    "score": 26,
     "winner": null
    },
    "away": {
@@ -4950,13 +4950,13 @@
     "key": null,
     "name": "Grambling Tigers",
     "abbr": "GRAM",
-    "score": 17,
+    "score": 26,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "5:15 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401929440",
@@ -12579,5 +12579,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T21:33:59+00:00"
+ "live_at": "2026-11-29T22:00:44+00:00"
 }

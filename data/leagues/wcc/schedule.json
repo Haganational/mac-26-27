@@ -3527,7 +3527,7 @@
     "key": null,
     "name": "Stanford Cardinal",
     "abbr": "STAN",
-    "score": 24,
+    "score": 47,
     "winner": null
    },
    "away": {
@@ -3535,13 +3535,13 @@
     "key": "portland",
     "name": "Portland Pilots",
     "abbr": "PORT",
-    "score": 23,
+    "score": 30,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "7:40 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401917969",
@@ -9708,5 +9708,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T21:32:12+00:00"
+ "live_at": "2026-11-29T21:58:48+00:00"
 }

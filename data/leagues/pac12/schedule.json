@@ -2898,21 +2898,21 @@
     "key": "oregon-state",
     "name": "Oregon State Beavers",
     "abbr": "ORST",
-    "score": 69,
-    "winner": null
+    "score": 85,
+    "winner": true
    },
    "away": {
     "espn_id": "270",
     "key": null,
     "name": "Milwaukee Panthers",
     "abbr": "MILW",
-    "score": 69,
-    "winner": null
+    "score": 76,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:26 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final/OT"
   },
   {
    "game_id": "401925831",
@@ -2939,7 +2939,7 @@
     "key": "boise-state",
     "name": "Boise State Broncos",
     "abbr": "BOIS",
-    "score": 16,
+    "score": 45,
     "winner": null
    },
    "away": {
@@ -2947,13 +2947,13 @@
     "key": null,
     "name": "North Dakota State Bison",
     "abbr": "NDSU",
-    "score": 10,
+    "score": 32,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "11:59 - 1st"
+   "detail": "1:09 - 1st"
   },
   {
    "game_id": "401925067",
@@ -8456,5 +8456,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T21:31:29+00:00"
+ "live_at": "2026-11-29T21:58:03+00:00"
 }

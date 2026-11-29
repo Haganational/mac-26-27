@@ -27,9 +27,9 @@ Shanice Hall edits The Princess Anne Chronicle and is shamelessly loyal to the S
 
 ## Barometer
 
-**32 of 100, testy.** Record 2-7 (0-0 in conference), streak L2, last five LLWLL.
+**25 of 100, despondent.** Record 2-8 (0-0 in conference), streak L3, last five LWLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Shanice editorializes: 71% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Shanice editorializes: 76% of stories right now.
 
 ## School and town
 
@@ -66,7 +66,7 @@ Shanice Hall edits The Princess Anne Chronicle and is shamelessly loyal to the S
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -88,3 +88,5 @@ Shanice Hall edits The Princess Anne Chronicle and is shamelessly loyal to the S
 - 2026-11-23: L 65-69 at Youngstown State Penguins. Barometer 32 (testy). <!-- g:401920752 -->
 - 2026-11-24: Social recap posted (L 65-69 vs Youngstown State Penguins): https://hardwoodbricks.com/horizon/games/401920752.html <!-- post:401920752:recap -->
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401922049.html <!-- post:401922049:preview -->
+- 2026-11-29: L 68-86 at Longwood Lancers. Barometer 25 (despondent). <!-- g:401922049 -->
+- 2026-11-29: Social recap posted (L 68-86 vs Longwood Lancers): https://hardwoodbricks.com/bigsouth/games/401922049.html <!-- post:401922049:recap -->

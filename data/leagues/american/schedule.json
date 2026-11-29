@@ -3969,7 +3969,7 @@
     "key": null,
     "name": "Arkansas State Red Wolves",
     "abbr": "ARST",
-    "score": 94,
+    "score": 110,
     "winner": null
    },
    "away": {
@@ -3977,13 +3977,13 @@
     "key": "rice",
     "name": "Rice Owls",
     "abbr": "RICE",
-    "score": 90,
+    "score": 105,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "3:32 - 2OT"
+   "detail": "1:38 - 3OT"
   },
   {
    "game_id": "401917984",
@@ -4104,21 +4104,21 @@
     "key": "charlotte",
     "name": "Charlotte 49ers",
     "abbr": "CLT",
-    "score": 69,
-    "winner": null
+    "score": 84,
+    "winner": true
    },
    "away": {
     "espn_id": "2717",
     "key": null,
     "name": "Western Carolina Catamounts",
     "abbr": "WCU",
-    "score": 56,
-    "winner": null
+    "score": 77,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "9:02 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911255",
@@ -4149,7 +4149,7 @@
     "key": null,
     "name": "Saint Louis Billikens",
     "abbr": "SLU",
-    "score": 29,
+    "score": 48,
     "winner": null
    },
    "away": {
@@ -4157,13 +4157,13 @@
     "key": "south-florida",
     "name": "South Florida Bulls",
     "abbr": "USF",
-    "score": 26,
+    "score": 41,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "6:34 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401926145",
@@ -4194,7 +4194,7 @@
     "key": null,
     "name": "SIU Edwardsville Cougars",
     "abbr": "SIUE",
-    "score": 21,
+    "score": 38,
     "winner": null
    },
    "away": {
@@ -4202,13 +4202,13 @@
     "key": "utsa",
     "name": "UTSA Roadrunners",
     "abbr": "UTSA",
-    "score": 29,
+    "score": 39,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "6:38 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401925830",
@@ -12280,5 +12280,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T21:33:00+00:00"
+ "live_at": "2026-11-29T21:59:40+00:00"
 }
