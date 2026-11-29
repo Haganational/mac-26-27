@@ -3165,7 +3165,7 @@
     "key": null,
     "name": "Green Bay Phoenix",
     "abbr": "GB",
-    "score": null,
+    "score": 3,
     "winner": null
    },
    "away": {
@@ -3173,13 +3173,13 @@
     "key": "north-dakota",
     "name": "North Dakota Fighting Hawks",
     "abbr": "UND",
-    "score": null,
+    "score": 2,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "17:49 - 1st"
   },
   {
    "game_id": "401925831",
@@ -8030,5 +8030,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-11-29T19:04:57+00:00"
 }

@@ -3879,7 +3879,7 @@
     "key": null,
     "name": "Dayton Flyers",
     "abbr": "DAY",
-    "score": null,
+    "score": 30,
     "winner": null
    },
    "away": {
@@ -3887,13 +3887,13 @@
     "key": "memphis",
     "name": "Memphis Tigers",
     "abbr": "MEM",
-    "score": null,
+    "score": 34,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "11:51 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401923263",
@@ -12279,5 +12279,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-11-29T18:57:25+00:00"
 }

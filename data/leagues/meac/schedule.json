@@ -2593,7 +2593,7 @@
     "key": null,
     "name": "Charleston Cougars",
     "abbr": "COFC",
-    "score": null,
+    "score": 7,
     "winner": null
    },
    "away": {
@@ -2601,13 +2601,13 @@
     "key": "howard",
     "name": "Howard Bison",
     "abbr": "HOW",
-    "score": null,
+    "score": 0,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:50 - 1st"
   },
   {
    "game_id": "401922049",
@@ -7601,5 +7601,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-11-29T19:10:06+00:00"
 }

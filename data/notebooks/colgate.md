@@ -27,9 +27,9 @@ Lauren Cho edits The Hamilton Courant and reports Raiders basketball with the ca
 
 ## Barometer
 
-**69 of 100, buoyant.** Record 4-4 (0-0 in conference), streak W4, last five LWWWW.
+**75 of 100, buoyant.** Record 5-4 (0-0 in conference), streak W5, last five WWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Lauren editorializes: 72% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Lauren editorializes: 76% of stories right now.
 
 ## School and town
 
@@ -87,3 +87,4 @@ Lauren Cho edits The Hamilton Courant and reports Raiders basketball with the ca
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/metro/games/401920776.html <!-- post:401920776:preview -->
 - 2026-11-28: W 63-58 vs (neutral) Vermont Catamounts. Barometer 69 (buoyant). <!-- g:401920775 -->
 - 2026-11-28: Social recap posted (W 63-58 vs Vermont Catamounts): https://hardwoodbricks.com/americaeast/games/401920775.html <!-- post:401920775:recap -->
+- 2026-11-29: W 61-54 vs (neutral) Merrimack Warriors. Barometer 75 (buoyant). <!-- g:401920776 -->

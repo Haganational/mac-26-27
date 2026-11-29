@@ -3043,7 +3043,7 @@
     "key": null,
     "name": "UMass Lowell River Hawks",
     "abbr": "UML",
-    "score": null,
+    "score": 28,
     "winner": null
    },
    "away": {
@@ -3051,13 +3051,13 @@
     "key": "radford",
     "name": "Radford Highlanders",
     "abbr": "RAD",
-    "score": null,
+    "score": 42,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "6:14 - 1st"
+   "detail": "17:42 - 2nd"
   },
   {
    "game_id": "401917905",
@@ -3084,7 +3084,7 @@
     "key": "usc-upstate",
     "name": "South Carolina Upstate Spartans",
     "abbr": "UPST",
-    "score": null,
+    "score": 5,
     "winner": null
    },
    "away": {
@@ -3092,13 +3092,13 @@
     "key": null,
     "name": "West Georgia Wolves",
     "abbr": "WGA",
-    "score": null,
+    "score": 5,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "17:51 - 1st"
   },
   {
    "game_id": "401922049",
@@ -8817,5 +8817,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-11-29T19:06:24+00:00"
 }

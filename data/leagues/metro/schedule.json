@@ -3982,7 +3982,7 @@
     "key": null,
     "name": "Colgate Raiders",
     "abbr": "COLG",
-    "score": null,
+    "score": 56,
     "winner": null
    },
    "away": {
@@ -3990,13 +3990,13 @@
     "key": "merrimack",
     "name": "Merrimack Warriors",
     "abbr": "MRMK",
-    "score": null,
+    "score": 50,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "15:46 - 2nd"
+   "detail": "1:25 - 2nd"
   },
   {
    "game_id": "401923306",
@@ -4023,7 +4023,7 @@
     "key": null,
     "name": "Maine Black Bears",
     "abbr": "ME",
-    "score": null,
+    "score": 61,
     "winner": null
    },
    "away": {
@@ -4031,13 +4031,13 @@
     "key": "niagara",
     "name": "Niagara Purple Eagles",
     "abbr": "NIA",
-    "score": null,
+    "score": 76,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "16:40 - 2nd"
+   "detail": "2:51 - 2nd"
   },
   {
    "game_id": "401920280",
@@ -4064,7 +4064,7 @@
     "key": null,
     "name": "UIC Flames",
     "abbr": "UIC",
-    "score": null,
+    "score": 23,
     "winner": null
    },
    "away": {
@@ -4072,13 +4072,13 @@
     "key": "canisius",
     "name": "Canisius Golden Griffins",
     "abbr": "CAN",
-    "score": null,
+    "score": 6,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "10:42 - 1st"
   },
   {
    "game_id": "401924764",
@@ -11335,5 +11335,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-11-29T18:51:46+00:00"
 }

@@ -2856,7 +2856,7 @@
     "key": null,
     "name": "App State Mountaineers",
     "abbr": "APP",
-    "score": null,
+    "score": 41,
     "winner": null
    },
    "away": {
@@ -2864,13 +2864,13 @@
     "key": "dartmouth",
     "name": "Dartmouth Big Green",
     "abbr": "DART",
-    "score": null,
+    "score": 30,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "9:38 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401924745",
@@ -7209,5 +7209,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-11-29T18:59:40+00:00"
 }

@@ -3291,7 +3291,7 @@
     "key": "umass",
     "name": "Massachusetts Minutemen",
     "abbr": "MASS",
-    "score": null,
+    "score": 19,
     "winner": null
    },
    "away": {
@@ -3299,13 +3299,13 @@
     "key": null,
     "name": "Loyola Chicago Ramblers",
     "abbr": "LUC",
-    "score": null,
+    "score": 24,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "18:40 - 1st"
+   "detail": "2:02 - 1st"
   },
   {
    "game_id": "401928842",
@@ -9683,5 +9683,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-11-29T18:48:03+00:00"
 }
