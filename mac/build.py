@@ -391,6 +391,7 @@ def render_site() -> str:
     data["book_names"] = {b: oddsboard.book_name(b) for h in data["history"] for b in h["latest_by_book"]}
     env = Environment(loader=FileSystemLoader(TEMPLATES_DIR), autoescape=select_autoescape(["html"]))
     env.globals["search"] = SEARCH
+    env.globals["coaches"] = {t.key: players.team_context(t.key).get("coach") or {} for t in TEAMS}  # head coach line on team cards
     env.filters["book"] = oddsboard.book_name
     env.filters["school"] = school
     env.filters["nobreak"] = hub.nobreak  # "73-71" never splits at the hyphen in a headline

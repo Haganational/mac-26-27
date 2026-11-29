@@ -6,12 +6,14 @@ import json
 import re
 import unicodedata
 from collections import defaultdict
+from pathlib import Path
 from typing import Any
 
 from .config import BY_ESPN_ID, DATA_DIR, TEAMS
 from .rosters import load_boxscores, load_rosters
 
 RESEARCH_DIR = DATA_DIR / "research"
+COACHES_FILE = Path(__file__).resolve().parent.parent / "data" / "coaches.json"  # all 286 schools, every edition
 
 COUNTING = ["min", "pts", "fgm", "fga", "tpm", "tpa", "ftm", "fta", "reb", "oreb", "dreb", "ast", "to", "stl", "blk", "pf"]
 
@@ -181,12 +183,20 @@ def coverage_not_on_roster(team_key: str, profiles: list[dict[str, Any]]) -> lis
     return out
 
 
+def load_coaches() -> dict[str, dict[str, Any]]:
+    """Head coach per team key from data/coaches.json (tools/coaches.py refreshes it)."""
+    try:
+        return json.loads(COACHES_FILE.read_text()).get("coaches", {})
+    except (OSError, json.JSONDecodeError):
+        return {}
+
+
 def team_context(team_key: str) -> dict[str, Any]:
     """Coach, sources, previews, storylines and recent news for a team page."""
     r = load_research(team_key)
     return {
         "researched_at": r.get("researched_at"),
-        "coach": r.get("coach") or {},
+        "coach": r.get("coach") or load_coaches().get(team_key) or {},
         "sources": r.get("sources", []),
         "previews": r.get("previews", []),
         "storylines": r.get("storylines", []),

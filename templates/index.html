@@ -133,7 +133,7 @@
     <h2>Teams</h2>
     <div class="teamgrid">
       {% for t in d.standings %}
-      <a href="teams/{{ t.key }}.html" class="t-{{ t.key }}"><img src="https://a.espncdn.com/i/teamlogos/ncaa/500/{{ d.espn_ids[t.key] }}.png" alt="" loading="lazy"><span>{{ t.team|replace('Michigan', 'Mich.') }}<small>{{ t.w }}-{{ t.l }}{% if d.poll_rank.get(t.key) %} · picked {{ d.poll_rank[t.key] }}{% endif %}</small></span></a>
+      <a href="teams/{{ t.key }}.html" class="t-{{ t.key }}"><img src="https://a.espncdn.com/i/teamlogos/ncaa/500/{{ d.espn_ids[t.key] }}.png" alt="" loading="lazy"><span>{{ t.team|replace('Michigan', 'Mich.') }}<small>{{ t.w }}-{{ t.l }}{% if d.poll_rank.get(t.key) %} · picked {{ d.poll_rank[t.key] }}{% endif %}</small>{% if coaches.get(t.key, {}).name %}<small class="tg-coach">Coach {{ coaches[t.key].name }}{% if coaches[t.key].interim %} (interim){% endif %}</small>{% endif %}</span></a>
       {% endfor %}
     </div>
   </section>
