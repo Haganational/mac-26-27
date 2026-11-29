@@ -446,6 +446,67 @@
   .bw:has(.pp-bigsky) .bw-notes article::before { content: ""; display: block; height: 11px; width: 64px; margin-bottom: 7px; background: var(--c);
     clip-path: polygon(0 100%, 20% 30%, 33% 62%, 52% 0, 74% 70%, 86% 42%, 100% 100%); }
   @media (min-width: 861px) { .bw.side-left:has(.pp-bigsky) .bw-col { border-right: 1px solid var(--rule2); padding-right: 22px; } }
+
+  /* River Walk Review (Southland): San Antonio. Papel picado for the rule, an Alamo parapet over the photo, tile-lattice column, wavy river underlines. */
+  .pp-riverwalk .bw-plate { grid-template-columns: minmax(120px, 1fr) auto minmax(120px, 1fr); }
+  .pp-riverwalk .bw-name { font-weight: 600; letter-spacing: .01em; font-size: clamp(34px, 5.6vw, 66px); white-space: nowrap; }
+  .pp-riverwalk .bw-name i { color: var(--c2); }
+  .pp-riverwalk .pp-orn { height: 24px; margin: 4px 0 8px; border-top: 1.5px solid var(--ink);
+    background: repeating-linear-gradient(90deg, var(--c) 0 34px, transparent 34px 42px, var(--c2) 42px 76px, transparent 76px 84px, #d9a42b 84px 118px, transparent 118px 126px, #b8487a 126px 160px, transparent 160px 168px) 0 0 / 100% 100%;
+    -webkit-mask: radial-gradient(circle at 50% 100%, transparent 3.5px, #000 4px) 0 0 / 8.4px 100%, linear-gradient(#000, #000); -webkit-mask-composite: source-in;
+    mask: radial-gradient(circle at 50% 100%, transparent 3.5px, #000 4px) 0 0 / 8.4px 100%; }
+  .pp-riverwalk .pp-motto { color: var(--c); }
+  .bw:has(.pp-riverwalk) .bw-kick { color: var(--c2); }
+  .bw:has(.pp-riverwalk) .bw-photo img { aspect-ratio: 16 / 7.6; filter: saturate(.8) sepia(.12) contrast(1.02); border: 0;
+    clip-path: polygon(0 12%, 31% 12%, 33% 8%, 37% 8%, 39% 4%, 44% 4%, 46% 0, 54% 0, 56% 4%, 61% 4%, 63% 8%, 67% 8%, 69% 12%, 100% 12%, 100% 100%, 0 100%); }
+  .bw:has(.pp-riverwalk) .bw-photo figcaption { border-top: 2px solid var(--c2); padding-top: 5px; }
+  .bw:has(.pp-riverwalk) .bw-col { border-left: 0; padding: 0 18px 14px; background: color-mix(in srgb, var(--c) 8%, var(--p)); }
+  .bw:has(.pp-riverwalk) .bw-col::before { content: ""; display: block; height: 14px; margin: 0 -18px 12px;
+    background: repeating-linear-gradient(45deg, var(--c) 0 3px, transparent 3px 9px), repeating-linear-gradient(-45deg, var(--c2) 0 3px, transparent 3px 9px); }
+  .bw:has(.pp-riverwalk) .bw-col .bw-kick { border-top: 0; padding-top: 0; color: var(--c); }
+  .bw:has(.pp-riverwalk) .bw-notes article { border-top: 0; padding-top: 0; }
+  .bw:has(.pp-riverwalk) .bw-notes h3 { text-decoration: underline wavy var(--c) 1.5px; text-underline-offset: 6px; text-decoration-skip-ink: none; margin-bottom: 10px; }
+
+  /* Prairie Press (Summit): Sioux Falls pink quartzite. The nameplate is carved into a stone slab; wheat-gold horizon rules; stone-framed falls. */
+  .pp-quartzite .bw-plate { padding: 20px 22px 18px; color: #fbf3ea; border-radius: 3px;
+    background: radial-gradient(ellipse at 18% 30%, rgba(255,255,255,.14), transparent 45%), radial-gradient(ellipse at 78% 70%, rgba(80,30,25,.22), transparent 50%),
+      radial-gradient(ellipse at 55% 20%, rgba(120,50,40,.16), transparent 40%), linear-gradient(160deg, #c58c7c, #a9675a 55%, #b87a6b); box-shadow: inset 0 0 0 1px rgba(60,20,15,.35), inset 0 -6px 14px rgba(60,20,15,.18); }
+  .pp-quartzite .bw-name { color: #fbf3ea; font-weight: 600; text-shadow: 0 1px 0 rgba(255,255,255,.25), 0 -1px 1px rgba(60,20,15,.55); letter-spacing: .005em; }
+  .pp-quartzite .bw-name i { color: #f6dfa4; }
+  .pp-quartzite .bw-ear, .pp-quartzite .bw-ear b { color: #fbf3ea; }
+  .pp-quartzite .bw-ear b { color: #f6dfa4; }
+  .pp-quartzite .pp-orn { height: 9px; margin: 8px 0 8px; background: linear-gradient(var(--c2), var(--c2)) 0 0 / 100% 3px no-repeat, linear-gradient(var(--c), var(--c)) 0 6px / 100% 1px no-repeat; }
+  .pp-quartzite .pp-motto { color: var(--c); }
+  .bw:has(.pp-quartzite) .bw-kick { color: var(--c); }
+  .bw:has(.pp-quartzite) .bw-photo { padding: 8px; background: linear-gradient(160deg, #c58c7c, #a9675a 60%, #b87a6b); border-radius: 2px; }
+  .bw:has(.pp-quartzite) .bw-photo img { filter: saturate(.9) contrast(1.03); border: 0; aspect-ratio: 16 / 7.4; box-shadow: 0 0 0 1px rgba(60,20,15,.4); }
+  .bw:has(.pp-quartzite) .bw-photo figcaption, .bw:has(.pp-quartzite) .bw-photo figcaption span { color: #fbf3ea; }
+  .bw:has(.pp-quartzite) .bw-col .bw-kick { border-top: 0; background: var(--c); color: #fbf3ea; padding: 6px 10px; display: inline-block; }
+  .bw:has(.pp-quartzite) .bw-notes article { border-top: 3px solid var(--c); padding-top: 10px; }
+  .bw:has(.pp-quartzite) .bw-notes h3::before { content: ""; display: inline-block; width: .5em; height: .5em; margin-right: .35em; background: var(--c2); vertical-align: .08em; }
+
+  /* The Silo (UAC): Little Rock. A painted sign on corrugated steel, a riveted strip, a steel-framed bridge banner, stenciled note numbers. */
+  .pp-silo .bw-plate { padding: 16px 16px 14px; background: repeating-linear-gradient(90deg, #c9ced0 0 5px, #a9b0b3 5px 8px, #8f979b 8px 10px, #c9ced0 10px 14px); box-shadow: inset 0 0 0 1px rgba(0,0,0,.25); }
+  .pp-silo .bw-name { font-family: var(--cond); text-transform: uppercase; font-weight: 700; letter-spacing: .14em; color: #f6efe2; background: var(--c);
+    padding: 4px .5em 2px .64em; font-size: clamp(44px, 8vw, 96px); line-height: 1; box-shadow: 0 2px 0 rgba(0,0,0,.25); }
+  .pp-silo .bw-name i { color: #f6efe2; font-style: normal; font-weight: 700; }
+  .pp-silo .bw-ear { background: var(--p); padding: 5px 8px; box-shadow: 0 1px 0 rgba(0,0,0,.2); align-self: center; color: var(--ink); }
+  .pp-silo .bw-ear b { color: var(--c); }
+  .pp-silo .pp-orn { height: 10px; margin: 6px 0 6px; background: radial-gradient(circle, var(--c2) 2.2px, transparent 2.8px) 0 50% / 22px 10px repeat-x, linear-gradient(var(--c2), var(--c2)) 0 50% / 100% 1px no-repeat; }
+  .pp-silo .pp-motto { font-family: var(--cond); font-style: normal; text-transform: uppercase; letter-spacing: .2em; font-size: 13.5px; font-weight: 600; color: var(--c); }
+  .bw:has(.pp-silo) .bw-banner { border: 6px solid var(--c2); padding: 0; position: relative; }
+  .bw:has(.pp-silo) .bw-banner img { border: 0; filter: saturate(.75) contrast(1.05); max-height: 280px; object-position: center 72%; }
+  .bw:has(.pp-silo) .bw-banner figcaption { background: var(--c2); color: #f6efe2; margin: 0; padding: 4px 8px 2px; }
+  .bw:has(.pp-silo) .bw-banner figcaption span, .bw:has(.pp-silo) .bw-banner a { color: #dfe3e4; }
+  .bw:has(.pp-silo) .bw-kick { color: var(--c); }
+  .bw:has(.pp-silo) .bw-lead h2 { font-family: var(--cond); text-transform: uppercase; font-weight: 700; letter-spacing: .01em; line-height: .98; }
+  .bw:has(.pp-silo) .bw-col { border-left: 0; padding: 14px 16px; border: 2px dashed var(--c2); }
+  .bw:has(.pp-silo) .bw-col .bw-kick { border-top: 0; padding-top: 0; }
+  .bw:has(.pp-silo) .bw-notes { counter-reset: bin; }
+  .bw:has(.pp-silo) .bw-notes article { counter-increment: bin; border-top: 2px solid var(--c2); }
+  .bw:has(.pp-silo) .bw-notes h3::before { content: "No. " counter(bin, decimal-leading-zero); display: block; width: max-content; margin-bottom: 5px; padding: 2px 6px 1px;
+    font: 700 12px/1.2 var(--cond); letter-spacing: .16em; color: #f6efe2; background: var(--c); }
+  @media (max-width: 860px) { .pp-silo .bw-name { grid-column: 1 / -1; letter-spacing: .1em; } .pp-quartzite .bw-plate { padding: 16px 14px; } .pp-riverwalk .bw-plate { grid-template-columns: 1fr 1fr; } .pp-riverwalk .bw-name { white-space: normal; font-size: clamp(32px, 10vw, 54px); } }
   @media (max-width: 860px) { .pp-bigsky .bw-plate { grid-template-columns: 1fr 1fr; padding: 14px 4px 22px; } .pp-bigsky .bw-name { white-space: normal; font-size: clamp(32px, 10vw, 54px); } .pp-bigsky .pp-sky img { min-height: 120px; } }
   @media (max-width: 860px) { .bw:has(.pp-fq-program) { outline: 0; box-shadow: none; } }
   @media (max-width: 860px) { .pp .bw-plate { grid-template-columns: 1fr 1fr; } .pp .bw-name { font-size: clamp(34px, 11vw, 60px); } }
