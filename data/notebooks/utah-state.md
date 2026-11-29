@@ -27,9 +27,9 @@ Wes Talbot grew up in Logan, scooped ice cream at the campus creamery through co
 
 ## Barometer
 
-**89 of 100, giddy.** Record 7-0 (0-0 in conference), streak W7, last five WWWWW.
+**68 of 100, buoyant.** Record 7-1 (0-0 in conference), streak L1, last five WWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Wes editorializes: 84% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Wes editorializes: 71% of stories right now.
 
 ## School and town
 
@@ -71,7 +71,7 @@ Wes Talbot grew up in Logan, scooped ice cream at the campus creamery through co
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -91,3 +91,5 @@ Wes Talbot grew up in Logan, scooped ice cream at the campus creamery through co
 - 2026-11-26: W 78-74 vs (neutral) USC Trojans. Barometer 89 (giddy). <!-- g:401921673 -->
 - 2026-11-27: Social recap posted (W 78-74 vs USC Trojans): https://hardwoodbricks.com/pac12/games/401921673.html <!-- post:401921673:recap -->
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/mw/games/401924898.html <!-- post:401924898:preview -->
+- 2026-11-29: L 71-77 at New Mexico Lobos. Barometer 68 (buoyant). <!-- g:401924898 -->
+- 2026-11-29: Social recap posted (L 71-77 vs New Mexico Lobos): https://hardwoodbricks.com/mw/games/401924898.html <!-- post:401924898:recap -->

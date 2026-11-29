@@ -3395,21 +3395,21 @@
     "key": null,
     "name": "Hofstra Pride",
     "abbr": "HOF",
-    "score": 70,
-    "winner": null
+    "score": 82,
+    "winner": true
    },
    "away": {
     "espn_id": "261",
     "key": "vermont",
     "name": "Vermont Catamounts",
     "abbr": "UVM",
-    "score": 55,
-    "winner": null
+    "score": 64,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "4:32 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401921192",
@@ -3440,7 +3440,7 @@
     "key": "bryant",
     "name": "Bryant Bulldogs",
     "abbr": "BRY",
-    "score": 15,
+    "score": 37,
     "winner": null
    },
    "away": {
@@ -3448,13 +3448,13 @@
     "key": null,
     "name": "Iona Gaels",
     "abbr": "IONA",
-    "score": 17,
+    "score": 41,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "12:52 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401911280",
@@ -8804,5 +8804,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T21:15:48+00:00"
+ "live_at": "2026-11-29T21:42:48+00:00"
 }

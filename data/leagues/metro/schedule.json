@@ -4199,21 +4199,21 @@
     "key": "sacred-heart",
     "name": "Sacred Heart Pioneers",
     "abbr": "SHU",
-    "score": 99,
-    "winner": null
+    "score": 108,
+    "winner": true
    },
    "away": {
     "espn_id": "2885",
     "key": null,
     "name": "NJIT Highlanders",
     "abbr": "NJIT",
-    "score": 99,
-    "winner": null
+    "score": 103,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "2:52 - OT"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final/OT"
   },
   {
    "game_id": "401921192",
@@ -4244,7 +4244,7 @@
     "key": null,
     "name": "Bryant Bulldogs",
     "abbr": "BRY",
-    "score": null,
+    "score": 26,
     "winner": null
    },
    "away": {
@@ -4252,13 +4252,13 @@
     "key": "iona",
     "name": "Iona Gaels",
     "abbr": "IONA",
-    "score": null,
+    "score": 28,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:39 - 1st"
   },
   {
    "game_id": "401920687",
@@ -11336,5 +11336,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T20:56:45+00:00"
+ "live_at": "2026-11-29T21:27:35+00:00"
 }

@@ -27,9 +27,9 @@ Kendra Brooks grew up in Indianapolis's Irvington neighborhood, the daughter of 
 
 ## Barometer
 
-**50 of 100, steady.** Record 4-3 (0-0 in conference), streak L1, last five WLLWL.
+**42 of 100, testy.** Record 4-4 (0-0 in conference), streak L2, last five LLWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Kendra editorializes: 60% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Kendra editorializes: 65% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Kendra Brooks grew up in Indianapolis's Irvington neighborhood, the daughter of 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -90,3 +90,5 @@ Kendra Brooks grew up in Indianapolis's Irvington neighborhood, the daughter of 
 - 2026-11-23: L 82-87 vs (neutral) William & Mary Tribe. Barometer 50 (steady). <!-- g:401921177 -->
 - 2026-11-23: Social recap posted (L 82-87 vs William & Mary Tribe): https://hardwoodbricks.com/horizon/games/401921177.html <!-- post:401921177:recap -->
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/horizon/games/401925866.html <!-- post:401925866:preview -->
+- 2026-11-29: L 62-93 at Tulsa Golden Hurricane. Barometer 42 (testy). <!-- g:401925866 -->
+- 2026-11-29: Social recap posted (L 62-93 vs Tulsa Golden Hurricane): https://hardwoodbricks.com/horizon/games/401925866.html <!-- post:401925866:recap -->

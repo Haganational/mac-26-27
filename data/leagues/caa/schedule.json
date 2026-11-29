@@ -4125,21 +4125,21 @@
     "key": "hofstra",
     "name": "Hofstra Pride",
     "abbr": "HOF",
-    "score": 60,
-    "winner": null
+    "score": 82,
+    "winner": true
    },
    "away": {
     "espn_id": "261",
     "key": null,
     "name": "Vermont Catamounts",
     "abbr": "UVM",
-    "score": 44,
-    "winner": null
+    "score": 64,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "8:08 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401912215",
@@ -4170,7 +4170,7 @@
     "key": null,
     "name": "American University Eagles",
     "abbr": "AMER",
-    "score": 0,
+    "score": 24,
     "winner": null
    },
    "away": {
@@ -4178,13 +4178,13 @@
     "key": "hampton",
     "name": "Hampton Pirates",
     "abbr": "HAMP",
-    "score": 5,
+    "score": 20,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "15:57 - 1st"
+   "detail": "3:42 - 1st"
   },
   {
    "game_id": "401918456",
@@ -4215,7 +4215,7 @@
     "key": null,
     "name": "James Madison Dukes",
     "abbr": "JMU",
-    "score": 4,
+    "score": 35,
     "winner": null
    },
    "away": {
@@ -4223,13 +4223,13 @@
     "key": "william-mary",
     "name": "William & Mary Tribe",
     "abbr": "W&M",
-    "score": 4,
+    "score": 31,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "17:47 - 1st"
+   "detail": "5:57 - 1st"
   },
   {
    "game_id": "401921159",
@@ -12074,5 +12074,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T21:07:03+00:00"
+ "live_at": "2026-11-29T21:35:50+00:00"
 }

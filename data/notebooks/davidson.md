@@ -27,9 +27,9 @@ Sterling Prescott grew up in Mooresville, North Carolina, the son of a racetrack
 
 ## Barometer
 
-**65 of 100, buoyant.** Record 5-2 (0-0 in conference), streak W2, last five WLLWW.
+**71 of 100, buoyant.** Record 6-2 (0-0 in conference), streak W3, last five LLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Sterling editorializes: 69% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Sterling editorializes: 73% of stories right now.
 
 ## School and town
 
@@ -66,7 +66,7 @@ Sterling Prescott grew up in Mooresville, North Carolina, the son of a racetrack
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -86,3 +86,5 @@ Sterling Prescott grew up in Mooresville, North Carolina, the son of a racetrack
 - 2026-11-25: W 74-47 vs (neutral) Tulane Green Wave. Barometer 65 (buoyant). <!-- g:401919007 -->
 - 2026-11-25: Social recap posted (W 74-47 vs Tulane Green Wave): https://hardwoodbricks.com/a10/games/401919007.html <!-- post:401919007:recap -->
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/a10/games/401923263.html <!-- post:401923263:preview -->
+- 2026-11-29: W 78-72 at Florida Atlantic Owls. Barometer 71 (buoyant). <!-- g:401923263 -->
+- 2026-11-29: Social recap posted (W 78-72 vs Florida Atlantic Owls): https://hardwoodbricks.com/a10/games/401923263.html <!-- post:401923263:recap -->

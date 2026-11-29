@@ -2853,21 +2853,21 @@
     "key": null,
     "name": "New Mexico Lobos",
     "abbr": "UNM",
-    "score": 68,
-    "winner": null
+    "score": 77,
+    "winner": true
    },
    "away": {
     "espn_id": "328",
     "key": "utah-state",
     "name": "Utah State Aggies",
     "abbr": "USU",
-    "score": 64,
-    "winner": null
+    "score": 71,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "3:41 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401926869",
@@ -2898,7 +2898,7 @@
     "key": "oregon-state",
     "name": "Oregon State Beavers",
     "abbr": "ORST",
-    "score": 46,
+    "score": 69,
     "winner": null
    },
    "away": {
@@ -2906,13 +2906,13 @@
     "key": null,
     "name": "Milwaukee Panthers",
     "abbr": "MILW",
-    "score": 49,
+    "score": 69,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "11:40 - 2nd"
+   "detail": "0:26 - 2nd"
   },
   {
    "game_id": "401925831",
@@ -2939,7 +2939,7 @@
     "key": "boise-state",
     "name": "Boise State Broncos",
     "abbr": "BOIS",
-    "score": null,
+    "score": 16,
     "winner": null
    },
    "away": {
@@ -2947,13 +2947,13 @@
     "key": null,
     "name": "North Dakota State Bison",
     "abbr": "NDSU",
-    "score": null,
+    "score": 10,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:59 - 1st"
   },
   {
    "game_id": "401925067",
@@ -8456,5 +8456,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T21:01:37+00:00"
+ "live_at": "2026-11-29T21:31:29+00:00"
 }

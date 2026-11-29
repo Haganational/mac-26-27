@@ -3651,21 +3651,21 @@
     "key": "lafayette",
     "name": "Lafayette Leopards",
     "abbr": "LAF",
-    "score": 65,
-    "winner": null
+    "score": 75,
+    "winner": true
    },
    "away": {
     "espn_id": "2330",
     "key": null,
     "name": "Le Moyne Dolphins",
     "abbr": "LEM",
-    "score": 54,
-    "winner": null
+    "score": 64,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "4:27 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401912215",
@@ -3696,7 +3696,7 @@
     "key": "american-u",
     "name": "American University Eagles",
     "abbr": "AMER",
-    "score": 6,
+    "score": 29,
     "winner": null
    },
    "away": {
@@ -3704,13 +3704,13 @@
     "key": null,
     "name": "Hampton Pirates",
     "abbr": "HAMP",
-    "score": 11,
+    "score": 22,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "12:31 - 1st"
+   "detail": "0:34 - 1st"
   },
   {
    "game_id": "401921267",
@@ -9398,5 +9398,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T21:16:42+00:00"
+ "live_at": "2026-11-29T21:43:31+00:00"
 }

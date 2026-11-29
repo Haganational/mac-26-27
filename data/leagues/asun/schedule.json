@@ -2783,7 +2783,7 @@
     "key": null,
     "name": "Florida State Seminoles",
     "abbr": "FSU",
-    "score": 48,
+    "score": 60,
     "winner": null
    },
    "away": {
@@ -2791,13 +2791,13 @@
     "key": "west-florida",
     "name": "West Florida Argonauts",
     "abbr": "UWF",
-    "score": 31,
+    "score": 40,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "13:20 - 2nd"
   },
   {
    "game_id": "401922232",
@@ -2828,7 +2828,7 @@
     "key": null,
     "name": "Houston Cougars",
     "abbr": "HOU",
-    "score": null,
+    "score": 24,
     "winner": null
    },
    "away": {
@@ -2836,13 +2836,13 @@
     "key": "queens",
     "name": "Queens University Royals",
     "abbr": "QUC",
-    "score": null,
+    "score": 21,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "10:45 - 1st"
   },
   {
    "game_id": "401922213",
@@ -8223,5 +8223,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T20:53:48+00:00"
+ "live_at": "2026-11-29T21:25:09+00:00"
 }
