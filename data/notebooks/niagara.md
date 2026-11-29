@@ -27,9 +27,9 @@ Alicia Kowalczyk grew up within earshot of the Falls and spent years narrating t
 
 ## Barometer
 
-**29 of 100, despondent.** Record 1-6 (0-0 in conference), streak L2, last five LLWLL.
+**40 of 100, testy.** Record 2-6 (0-0 in conference), streak W1, last five LWLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Alicia editorializes: 73% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Alicia editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -64,7 +64,7 @@ Alicia Kowalczyk grew up within earshot of the Falls and spent years narrating t
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -85,3 +85,5 @@ Alicia Kowalczyk grew up within earshot of the Falls and spent years narrating t
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/metro/games/401923306.html <!-- post:401923306:preview -->
 - 2026-11-28: L 75-83 vs (neutral) Le Moyne Dolphins. Barometer 29 (despondent). <!-- g:401919787 -->
 - 2026-11-28: Social recap posted (L 75-83 vs Le Moyne Dolphins): https://hardwoodbricks.com/metro/games/401919787.html <!-- post:401919787:recap -->
+- 2026-11-29: W 89-80 vs (neutral) Maine Black Bears. Barometer 40 (testy). <!-- g:401923306 -->
+- 2026-11-29: Social recap posted (W 89-80 vs Maine Black Bears): https://hardwoodbricks.com/metro/games/401923306.html <!-- post:401923306:recap -->

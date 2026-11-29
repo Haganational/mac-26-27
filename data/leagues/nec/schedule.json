@@ -2964,7 +2964,7 @@
     "key": "new-haven",
     "name": "New Haven Chargers",
     "abbr": "NHVN",
-    "score": 59,
+    "score": 84,
     "winner": null
    },
    "away": {
@@ -2972,13 +2972,13 @@
     "key": null,
     "name": "Mitchell Mariners",
     "abbr": "MITC",
-    "score": 26,
+    "score": 49,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_END_PERIOD",
    "completed": false,
    "live": true,
-   "detail": "13:11 - 2nd"
+   "detail": "End of 2nd"
   },
   {
    "game_id": "401924764",
@@ -3009,7 +3009,7 @@
     "key": null,
     "name": "Fairfield Stags",
     "abbr": "FAIR",
-    "score": 5,
+    "score": 25,
     "winner": null
    },
    "away": {
@@ -3017,13 +3017,13 @@
     "key": "central-connecticut",
     "name": "Central Connecticut Blue Devils",
     "abbr": "CCSU",
-    "score": 7,
+    "score": 25,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "16:57 - 1st"
+   "detail": "3:41 - 1st"
   },
   {
    "game_id": "401919788",
@@ -8407,5 +8407,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T19:09:22+00:00"
+ "live_at": "2026-11-29T19:40:23+00:00"
 }

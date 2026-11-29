@@ -4762,7 +4762,7 @@
     "key": "app-state",
     "name": "App State Mountaineers",
     "abbr": "APP",
-    "score": 41,
+    "score": 51,
     "winner": null
    },
    "away": {
@@ -4770,13 +4770,13 @@
     "key": null,
     "name": "Dartmouth Big Green",
     "abbr": "DART",
-    "score": 30,
+    "score": 54,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "10:18 - 2nd"
   },
   {
    "game_id": "401921098",
@@ -4807,7 +4807,7 @@
     "key": "arkansas-state",
     "name": "Arkansas State Red Wolves",
     "abbr": "ARST",
-    "score": null,
+    "score": 16,
     "winner": null
    },
    "away": {
@@ -4815,13 +4815,13 @@
     "key": null,
     "name": "Rice Owls",
     "abbr": "RICE",
-    "score": null,
+    "score": 22,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "10:19 - 1st"
   },
   {
    "game_id": "401917984",
@@ -4852,7 +4852,7 @@
     "key": null,
     "name": "Tulane Green Wave",
     "abbr": "TULN",
-    "score": null,
+    "score": 23,
     "winner": null
    },
    "away": {
@@ -4860,13 +4860,13 @@
     "key": "ul-monroe",
     "name": "UL Monroe Warhawks",
     "abbr": "ULM",
-    "score": null,
+    "score": 12,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "8:48 - 1st"
   },
   {
    "game_id": "401918456",
@@ -12579,5 +12579,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T18:58:26+00:00"
+ "live_at": "2026-11-29T19:27:34+00:00"
 }

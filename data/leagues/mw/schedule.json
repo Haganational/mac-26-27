@@ -3012,7 +3012,7 @@
     "key": "new-mexico",
     "name": "New Mexico Lobos",
     "abbr": "UNM",
-    "score": null,
+    "score": 10,
     "winner": null
    },
    "away": {
@@ -3020,13 +3020,13 @@
     "key": null,
     "name": "Utah State Aggies",
     "abbr": "USU",
-    "score": null,
+    "score": 9,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "14:21 - 1st"
   },
   {
    "game_id": "401920722",
@@ -9163,5 +9163,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-11-29T19:18:48+00:00"
 }

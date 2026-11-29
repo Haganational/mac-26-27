@@ -3264,7 +3264,7 @@
     "key": "umass-lowell",
     "name": "UMass Lowell River Hawks",
     "abbr": "UML",
-    "score": 29,
+    "score": 55,
     "winner": null
    },
    "away": {
@@ -3272,13 +3272,13 @@
     "key": null,
     "name": "Radford Highlanders",
     "abbr": "RAD",
-    "score": 42,
+    "score": 57,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "17:07 - 2nd"
+   "detail": "6:33 - 2nd"
   },
   {
    "game_id": "401920869",
@@ -3309,7 +3309,7 @@
     "key": null,
     "name": "Sacred Heart Pioneers",
     "abbr": "SHU",
-    "score": 10,
+    "score": 40,
     "winner": null
    },
    "away": {
@@ -3317,13 +3317,13 @@
     "key": "njit",
     "name": "NJIT Highlanders",
     "abbr": "NJIT",
-    "score": 13,
+    "score": 33,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "15:45 - 1st"
+   "detail": "3:48 - 1st"
   },
   {
    "game_id": "401921288",
@@ -3354,7 +3354,7 @@
     "key": null,
     "name": "Holy Cross Crusaders",
     "abbr": "HC",
-    "score": 7,
+    "score": 20,
     "winner": null
    },
    "away": {
@@ -3362,13 +3362,13 @@
     "key": "new-hampshire",
     "name": "New Hampshire Wildcats",
     "abbr": "UNH",
-    "score": 15,
+    "score": 39,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "15:57 - 1st"
+   "detail": "4:07 - 1st"
   },
   {
    "game_id": "401924823",
@@ -3395,7 +3395,7 @@
     "key": null,
     "name": "Hofstra Pride",
     "abbr": "HOF",
-    "score": null,
+    "score": 6,
     "winner": null
    },
    "away": {
@@ -3403,13 +3403,13 @@
     "key": "vermont",
     "name": "Vermont Catamounts",
     "abbr": "UVM",
-    "score": null,
+    "score": 2,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "17:51 - 1st"
   },
   {
    "game_id": "401921192",
@@ -8804,5 +8804,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T19:07:47+00:00"
+ "live_at": "2026-11-29T19:38:32+00:00"
 }
