@@ -418,6 +418,35 @@
   .bw:has(.pp-survey) .bw-notes { counter-reset: sec; }
   .bw:has(.pp-survey) .bw-notes article { counter-increment: sec; border-top: 1px solid var(--c); }
   .bw:has(.pp-survey) .bw-notes h3::before { content: "\00a7 " counter(sec) "\2003"; font: 700 15px/1 var(--cond); color: var(--c2); letter-spacing: .06em; vertical-align: 2px; }
+
+  /* Clark Fork Mercury (Big Sky): the nameplate hangs in an open sky over 1922 Missoula, the river and Mount Sentinel.
+     A thermometer scale for the rule, a mercury column down the sidebar, ridgelines over the notes. */
+  .pp-bigsky .bw-plate { background: linear-gradient(to bottom, var(--p) 0%, #d3dde4 100%); padding: 18px 0 30px; margin: 0 -2px; }
+  .pp-bigsky .bw-plate { grid-template-columns: minmax(120px, 1fr) auto minmax(120px, 1fr); }
+  .pp-bigsky .bw-name { color: var(--c); font-weight: 500; letter-spacing: 0; font-size: clamp(34px, 5.9vw, 68px); white-space: nowrap; }
+  .pp-bigsky .bw-name i { color: var(--c2); font-weight: 500; }
+  .pp-bigsky .bw-ear b { color: var(--c2); }
+  .pp-bigsky .pp-sky { margin: -1px -2px 0; background: #d3dde4; }
+  .pp-bigsky .pp-sky img { aspect-ratio: auto; max-height: 250px; object-fit: cover; object-position: center 70%; border: 0;
+    filter: grayscale(1) brightness(1.22) contrast(1.08); mix-blend-mode: multiply;
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 38%); mask-image: linear-gradient(to bottom, transparent 0, #000 38%); }
+  .pp-bigsky .pp-sky figcaption { background: var(--p); margin: 0; padding-top: 5px; }
+  .pp-bigsky .pp-orn { height: 14px; margin: 8px 0 6px; background:
+    linear-gradient(var(--c2), var(--c2)) 0 50% / 100% 2px no-repeat,
+    repeating-linear-gradient(90deg, var(--c) 0 1px, transparent 1px 10px) 0 0 / 100% 14px no-repeat,
+    repeating-linear-gradient(90deg, var(--c) 0 2px, transparent 2px 50px) 0 0 / 100% 14px no-repeat; opacity: .85; }
+  .pp-bigsky .pp-motto { color: var(--c); letter-spacing: .01em; }
+  .bw:has(.pp-bigsky) .bw-kick { color: var(--c); }
+  .bw:has(.pp-bigsky) .bw-col { position: relative; padding-left: 46px; border-left: 0; }
+  .bw:has(.pp-bigsky) .bw-col::before { content: ""; position: absolute; left: 13px; top: 6px; bottom: 34px; width: 8px; border: 1.5px solid var(--c); border-radius: 6px 6px 0 0; border-bottom: 0;
+    background: linear-gradient(to top, var(--c2) 0 64%, transparent 64%) 50% 0 / 4px 100% no-repeat; }
+  .bw:has(.pp-bigsky) .bw-col::after { content: ""; position: absolute; left: 8px; bottom: 14px; width: 21px; height: 21px; border-radius: 50%; background: var(--c2); box-shadow: 0 0 0 1.5px var(--c); }
+  .bw:has(.pp-bigsky) .bw-col .bw-kick { border-top: 0; padding-top: 0; color: var(--c2); }
+  .bw:has(.pp-bigsky) .bw-notes article { border-top: 0; padding-top: 0; }
+  .bw:has(.pp-bigsky) .bw-notes article::before { content: ""; display: block; height: 11px; width: 64px; margin-bottom: 7px; background: var(--c);
+    clip-path: polygon(0 100%, 20% 30%, 33% 62%, 52% 0, 74% 70%, 86% 42%, 100% 100%); }
+  @media (min-width: 861px) { .bw.side-left:has(.pp-bigsky) .bw-col { border-right: 1px solid var(--rule2); padding-right: 22px; } }
+  @media (max-width: 860px) { .pp-bigsky .bw-plate { grid-template-columns: 1fr 1fr; padding: 14px 4px 22px; } .pp-bigsky .bw-name { white-space: normal; font-size: clamp(32px, 10vw, 54px); } .pp-bigsky .pp-sky img { min-height: 120px; } }
   @media (max-width: 860px) { .bw:has(.pp-fq-program) { outline: 0; box-shadow: none; } }
   @media (max-width: 860px) { .pp .bw-plate { grid-template-columns: 1fr 1fr; } .pp .bw-name { font-size: clamp(34px, 11vw, 60px); } }
 </style>
@@ -433,6 +462,7 @@
       <h1 class="bw-name">{% for p in paper.parts %}{% if p.accent %}<i>{{ p.text }}</i>{% else %}{{ p.text }}{% endif %}{% endfor %}</h1>
       <div class="bw-ear r"><b>{{ paper.capital }}</b>{{ LG_name }} men's basketball</div>
     </div>
+    {% if photo and paper.sky %}{{ photo_fig(" pp-sky") }}{% endif %}
     <div class="pp-orn" aria-hidden="true"></div>
     <p class="pp-motto">{{ paper.motto }}</p>
     <div class="bw-strip"><span>{{ paper.capital }} · {{ dateline }}</span><span>A Bricks<i>It</i> Weekly paper · the week in the {{ LG }}</span><span>hardwoodbricks.com</span></div>
@@ -448,13 +478,13 @@
   </div>
   {% endif %}
 
-  {% if photo and paper.banner %}{{ photo_fig(" bw-banner") }}{% endif %}
+  {% if photo and paper.banner and not paper.sky %}{{ photo_fig(" bw-banner") }}{% endif %}
   <div class="bw-top">
     <div class="bw-lead">
       <p class="bw-kick">{{ lead.kicker }}</p>
       <h2>{{ lead.headline }}</h2>
       <p class="bw-deck">{{ lead.deck }}</p>
-      {% if photo and not paper.banner %}{{ photo_fig() }}{% endif %}
+      {% if photo and not paper.banner and not paper.sky %}{{ photo_fig() }}{% endif %}
       <p class="bw-by">By the Hardwood Bricks desk</p>
       <div class="bw-body">{% for p in lead.paras %}<p>{{ p|safe }}</p>{% endfor %}</div>
     </div>
