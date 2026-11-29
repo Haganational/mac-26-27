@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T23:43:39+00:00",
+ "fetched_at": "2026-11-29T18:39:28+00:00",
  "season": 2027,
  "games": [
   {
@@ -3474,11 +3474,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/penn-quakers-mens-basketball-tickets-palestra-11-28-2026--sports-ncaa-basketball/production/7546513?wsUser=717",
-    "low": 34.0,
-    "since": "2026-11-18T23:20:39Z"
-   },
+   "tickets": null,
    "venue": "The Palestra",
    "venue_city": "Philadelphia",
    "venue_state": "PA",
@@ -3519,11 +3515,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/army-west-point-black-knights-mens-basketball-tickets-christl-arena-11-28-2026--sports-ncaa-basketball/production/7341573?wsUser=717",
-    "low": 20.0,
-    "since": "2026-11-18T23:20:39Z"
-   },
+   "tickets": null,
    "venue": "Christl Arena",
    "venue_city": "West Point",
    "venue_state": "NY",
@@ -3573,7 +3565,7 @@
     "key": "colgate",
     "name": "Colgate Raiders",
     "abbr": "COLG",
-    "score": 26,
+    "score": null,
     "winner": null
    },
    "away": {
@@ -3581,13 +3573,13 @@
     "key": null,
     "name": "Merrimack Warriors",
     "abbr": "MRMK",
-    "score": 30,
+    "score": null,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "6:44 - 2nd"
   },
   {
    "game_id": "401921288",
@@ -3789,7 +3781,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/fordham-rams-mens-basketball-tickets-rose-hill-gym-12-1-2026--sports-ncaa-basketball/production/7609089?wsUser=717",
-    "low": 19.0,
+    "low": 12.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Rose Hill Gym",
@@ -4060,7 +4052,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/dayton-flyers-mens-basketball-tickets-university-of-dayton-arena-12-2-2026--sports-ncaa-basketball/production/7413775?wsUser=717",
-    "low": 11.0,
+    "low": 14.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "UD Arena",
@@ -4517,7 +4509,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/air-force-academy-falcons-mens-basketball-tickets-clune-arena-12-6-2026--sports-ncaa-basketball/production/7383946?wsUser=717",
-    "low": 21.0,
+    "low": 18.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Clune Arena",
@@ -4932,7 +4924,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/columbia-lions-mens-basketball-tickets-levien-gymnasium-12-11-2026--sports-ncaa-basketball/production/7490028?wsUser=717",
-    "low": 23.0,
+    "low": 19.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Levien Gymnasium",
@@ -9405,6 +9397,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-11-29T18:00:00+00:00"
+ ]
 }

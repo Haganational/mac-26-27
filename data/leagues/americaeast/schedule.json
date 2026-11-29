@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T23:42:28+00:00",
+ "fetched_at": "2026-11-29T18:38:17+00:00",
  "season": 2027,
  "games": [
   {
@@ -3223,7 +3223,7 @@
     "key": "maine",
     "name": "Maine Black Bears",
     "abbr": "ME",
-    "score": 26,
+    "score": null,
     "winner": null
    },
    "away": {
@@ -3231,13 +3231,13 @@
     "key": null,
     "name": "Niagara Purple Eagles",
     "abbr": "NIA",
-    "score": 29,
+    "score": null,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "7:46 - 2nd"
   },
   {
    "game_id": "401921415",
@@ -3275,10 +3275,10 @@
     "score": null,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "4:07 - 1st"
   },
   {
    "game_id": "401920869",
@@ -3298,7 +3298,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/sacred-heart-pioneers-mens-basketball-tickets-william-pitt-center-sacred-heart-11-29-2026--sports-ncaa-basketball/production/7685644?wsUser=717",
-    "low": 22.0,
+    "low": 21.0,
     "since": "2026-11-18T23:19:56Z"
    },
    "venue": "William H. Pitt Center",
@@ -3556,7 +3556,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/maine-black-bears-mens-basketball-tickets-memorial-gymnasium---university-of-maine-12-1-2026--sports-ncaa-basketball/production/7593885?wsUser=717",
-    "low": 20.0,
+    "low": 19.0,
     "since": "2026-11-24T18:24:27Z"
    },
    "venue": "Skip Chappelle Court in Memorial Gymnasium",
@@ -3831,7 +3831,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/vermont-catamounts-mens-basketball-tickets-roy-l-patrick-memorial-gymnasium-12-3-2026--sports-ncaa-basketball/production/7626611?wsUser=717",
-    "low": 13.0,
+    "low": 11.0,
     "since": "2026-11-18T23:19:56Z"
    },
    "venue": "Patrick Gymnasium",
@@ -4241,7 +4241,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/florida-gators-mens-basketball-tickets-stephen-c-oconnell-center---exactech-arena-12-6-2026--sports-ncaa-basketball/production/7350056?wsUser=717",
-    "low": 9.0,
+    "low": 14.0,
     "since": "2026-11-18T23:19:56Z"
    },
    "venue": "Tower Hill Arena",
@@ -4376,7 +4376,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/cornell-big-red-mens-basketball-tickets-newman-arena-12-8-2026--sports-ncaa-basketball/production/7631919?wsUser=717",
-    "low": 23.0,
+    "low": 24.0,
     "since": "2026-11-18T23:19:56Z"
    },
    "venue": "Newman Arena",
@@ -4466,7 +4466,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/kentucky-wildcats-mens-basketball-tickets-rupp-arena-12-8-2026--sports-ncaa-basketball/production/7166220?wsUser=717",
-    "low": 10.0,
+    "low": 7.0,
     "since": "2026-11-18T23:19:56Z"
    },
    "venue": "Rupp Arena",
@@ -8803,6 +8803,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-11-29T17:59:08+00:00"
+ ]
 }

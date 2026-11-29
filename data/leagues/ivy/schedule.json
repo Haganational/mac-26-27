@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T23:29:28+00:00",
+ "fetched_at": "2026-11-29T18:25:36+00:00",
  "season": 2027,
  "games": [
   {
@@ -2761,11 +2761,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/penn-quakers-mens-basketball-tickets-palestra-11-28-2026--sports-ncaa-basketball/production/7546513?wsUser=717",
-    "low": 34.0,
-    "since": "2026-11-18T23:12:20Z"
-   },
+   "tickets": null,
    "venue": "The Palestra",
    "venue_city": "Philadelphia",
    "venue_state": "PA",
@@ -2806,11 +2802,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/cornell-big-red-mens-basketball-tickets-newman-arena-11-28-2026--sports-ncaa-basketball/production/7631911?wsUser=717",
-    "low": 23.0,
-    "since": "2026-11-18T23:12:20Z"
-   },
+   "tickets": null,
    "venue": "Newman Arena",
    "venue_city": "Ithaca",
    "venue_state": "NY",
@@ -2875,10 +2867,10 @@
     "score": null,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "9:38 - 1st"
   },
   {
    "game_id": "401924745",
@@ -3033,7 +3025,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/penn-quakers-mens-basketball-tickets-palestra-12-1-2026--sports-ncaa-basketball/production/7546515?wsUser=717",
-    "low": 14.0,
+    "low": 12.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "The Palestra",
@@ -3209,7 +3201,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/vermont-catamounts-mens-basketball-tickets-roy-l-patrick-memorial-gymnasium-12-3-2026--sports-ncaa-basketball/production/7626611?wsUser=717",
-    "low": 13.0,
+    "low": 11.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Patrick Gymnasium",
@@ -3338,7 +3330,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/duke-blue-devils-mens-basketball-tickets-cameron-indoor-stadium-12-4-2026--sports-ncaa-basketball/production/7390386?wsUser=717",
-    "low": 99.0,
+    "low": 83.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Cameron Indoor Stadium",
@@ -3649,7 +3641,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/columbia-lions-mens-basketball-tickets-levien-gymnasium-12-8-2026--sports-ncaa-basketball/production/7490026?wsUser=717",
-    "low": 12.0,
+    "low": 11.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Levien Gymnasium",
@@ -3694,7 +3686,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/cornell-big-red-mens-basketball-tickets-newman-arena-12-8-2026--sports-ncaa-basketball/production/7631919?wsUser=717",
-    "low": 23.0,
+    "low": 24.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Newman Arena",
@@ -3874,7 +3866,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/columbia-lions-mens-basketball-tickets-levien-gymnasium-12-11-2026--sports-ncaa-basketball/production/7490028?wsUser=717",
-    "low": 23.0,
+    "low": 19.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Levien Gymnasium",
@@ -7217,6 +7209,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-11-29T02:03:54+00:00"
+ ]
 }

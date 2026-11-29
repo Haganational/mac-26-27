@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T23:35:09+00:00",
+ "fetched_at": "2026-11-29T18:31:04+00:00",
  "season": 2027,
  "games": [
   {
@@ -3325,11 +3325,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/csu-bakersfield-roadrunners-mens-basketball-tickets-icardo-center-11-28-2026--sports-ncaa-basketball/production/7863810?wsUser=717",
-    "low": 30.0,
-    "since": "2026-11-18T23:15:35Z"
-   },
+   "tickets": null,
    "venue": "Icardo Center",
    "venue_city": "Bakersfield",
    "venue_state": "CA",
@@ -3370,11 +3366,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/cal-state-fullerton-titans-mens-basketball-tickets-titan-gym---cal-state-university-11-28-2026--sports-ncaa-basketball/production/7890183?wsUser=717",
-    "low": 15.0,
-    "since": "2026-11-20T12:13:50Z"
-   },
+   "tickets": null,
    "venue": "Titan Gym",
    "venue_city": "Fullerton",
    "venue_state": "CA",
@@ -3415,11 +3407,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/southern-illinois-salukis-mens-basketball-tickets-banterra-center-11-28-2026--sports-ncaa-basketball/production/7919024?wsUser=717",
-    "low": 41.0,
-    "since": "2026-11-25T12:22:44Z"
-   },
+   "tickets": null,
    "venue": "Banterra Center",
    "venue_city": "Carbondale",
    "venue_state": "IL",
@@ -3460,11 +3448,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/santa-clara-broncos-mens-basketball-tickets-leavey-event-center-11-28-2026--sports-ncaa-basketball/production/7469240?wsUser=717",
-    "low": 44.0,
-    "since": "2026-11-18T23:15:35Z"
-   },
+   "tickets": null,
    "venue": "Leavey Center",
    "venue_city": "Santa Clara",
    "venue_state": "CA",
@@ -4793,7 +4777,7 @@
   },
   {
    "game_id": "401917572",
-   "date": "2026-12-13T22:00Z",
+   "date": "2026-12-13T21:00Z",
    "name": "Eastern Washington Eagles at Portland Pilots",
    "short_name": "EWU @ PORT",
    "season_type": "reg",
@@ -4934,7 +4918,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/stanford-cardinal-mens-basketball-tickets-maples-pavilion-12-14-2026--sports-ncaa-basketball/production/7457246?wsUser=717",
-    "low": 7.0,
+    "low": 12.0,
     "since": "2026-11-18T23:15:35Z"
    },
    "venue": "Maples Pavilion",
@@ -5501,7 +5485,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/cal-state-fullerton-titans-mens-basketball-tickets-titan-gym---cal-state-university-12-20-2026--sports-ncaa-basketball/production/7890197?wsUser=717",
-    "low": 19.0,
+    "low": 34.0,
     "since": "2026-11-19T18:13:25Z"
    },
    "venue": "Titan Gym",
@@ -9773,6 +9757,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-11-29T02:08:59+00:00"
+ ]
 }

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T23:23:10+00:00",
+ "fetched_at": "2026-11-29T18:19:23+00:00",
  "season": 2027,
  "games": [
   {
@@ -2973,7 +2973,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/texas-state-san-marcos-bobcats-mens-basketball-tickets-strahan-arena-at-the-university-events-center-11-29-2026--sports-ncaa-basketball/production/7633884?wsUser=717",
-    "low": 26.0,
+    "low": 25.0,
     "since": "2026-11-18T23:08:43Z"
    },
    "venue": "Strahan Arena at the University Events Center",
@@ -3104,7 +3104,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/colorado-state-rams-mens-basketball-tickets-moby-arena-12-1-2026--sports-ncaa-basketball/production/7575837?wsUser=717",
-    "low": 9.0,
+    "low": 8.0,
     "since": "2026-11-18T23:08:43Z"
    },
    "venue": "Moby Arena",
@@ -3595,7 +3595,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/colorado-buffaloes-mens-basketball-tickets-cu-events-center-12-5-2026--sports-ncaa-basketball/production/7418295?wsUser=717",
-    "low": 34.0,
+    "low": 29.0,
     "since": "2026-11-18T23:08:43Z"
    },
    "venue": "CU Events Center",
@@ -3640,7 +3640,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/west-coast-hoops-showdown-tickets-honda-center-12-5-2026--sports-ncaa-basketball/production/7333735?wsUser=717",
-    "low": 51.0,
+    "low": 50.0,
     "since": "2026-11-18T23:08:43Z"
    },
    "venue": "Honda Center",
@@ -7764,7 +7764,13 @@
    "neutral_site": true,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "Prime Video",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/duke-blue-devils-mens-basketball-tickets-little-caesars-arena-2-20-2027--sports-ncaa-basketball/production/6971447?wsUser=717",
     "low": 194.0,

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T23:16:31+00:00",
+ "fetched_at": "2026-11-29T18:12:58+00:00",
  "season": 2027,
  "games": [
   {
@@ -3891,11 +3891,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/mount-st-marys-mountaineers-mens-basketball-tickets-knott-arena-11-28-2026--sports-ncaa-basketball/production/7711313?wsUser=717",
-    "low": 51.0,
-    "since": "2026-11-18T23:04:51Z"
-   },
+   "tickets": null,
    "venue": "Knott Arena",
    "venue_city": "Emmitsburg",
    "venue_state": "MD",
@@ -3936,11 +3932,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/army-west-point-black-knights-mens-basketball-tickets-christl-arena-11-28-2026--sports-ncaa-basketball/production/7341573?wsUser=717",
-    "low": 20.0,
-    "since": "2026-11-18T23:04:51Z"
-   },
+   "tickets": null,
    "venue": "Christl Arena",
    "venue_city": "West Point",
    "venue_state": "NY",
@@ -3990,7 +3982,7 @@
     "key": null,
     "name": "Colgate Raiders",
     "abbr": "COLG",
-    "score": 18,
+    "score": null,
     "winner": null
    },
    "away": {
@@ -3998,13 +3990,13 @@
     "key": "merrimack",
     "name": "Merrimack Warriors",
     "abbr": "MRMK",
-    "score": 28,
+    "score": null,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "2:54 - 1st"
+   "detail": "15:46 - 2nd"
   },
   {
    "game_id": "401923306",
@@ -4031,7 +4023,7 @@
     "key": null,
     "name": "Maine Black Bears",
     "abbr": "ME",
-    "score": 20,
+    "score": null,
     "winner": null
    },
    "away": {
@@ -4039,13 +4031,13 @@
     "key": "niagara",
     "name": "Niagara Purple Eagles",
     "abbr": "NIA",
-    "score": 24,
+    "score": null,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "3:10 - 1st"
+   "detail": "16:40 - 2nd"
   },
   {
    "game_id": "401920280",
@@ -4196,7 +4188,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/sacred-heart-pioneers-mens-basketball-tickets-william-pitt-center-sacred-heart-11-29-2026--sports-ncaa-basketball/production/7685644?wsUser=717",
-    "low": 22.0,
+    "low": 21.0,
     "since": "2026-11-18T23:04:51Z"
    },
    "venue": "William H. Pitt Center",
@@ -5061,7 +5053,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/georgetown-hoyas-mens-basketball-tickets-capital-one-arena-12-9-2026--sports-ncaa-basketball/production/7217283?wsUser=717",
-    "low": 8.0,
+    "low": 7.0,
     "since": "2026-11-18T23:04:51Z"
    },
    "venue": "Capital One Arena",
@@ -11343,6 +11335,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-11-29T17:40:29+00:00"
+ ]
 }

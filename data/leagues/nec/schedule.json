@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T23:45:00+00:00",
+ "fetched_at": "2026-11-29T18:40:46+00:00",
  "season": 2027,
  "games": [
   {
@@ -2916,11 +2916,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/notre-dame-fighting-irish-mens-basketball-tickets-purcell-pavilion-at-the-joyce-center-11-28-2026--sports-ncaa-basketball/production/7583704?wsUser=717",
-    "low": 8.0,
-    "since": "2026-11-18T23:21:25Z"
-   },
+   "tickets": null,
    "venue": "Purcell Pavilion",
    "venue_city": "South Bend",
    "venue_state": "IN",
@@ -2979,10 +2975,10 @@
     "score": null,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "0:31 - 1st"
   },
   {
    "game_id": "401924764",
@@ -3219,7 +3215,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/west-virginia-mountaineers-mens-basketball-tickets-hope-coliseum-12-1-2026--sports-ncaa-basketball/production/7355649?wsUser=717",
-    "low": 15.0,
+    "low": 12.0,
     "since": "2026-11-18T23:21:25Z"
    },
    "venue": "Hope Coliseum",
@@ -4703,7 +4699,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/stony-brook-seawolves-mens-basketball-tickets-stony-brook-arena-12-18-2026--sports-ncaa-basketball/production/7661821?wsUser=717",
-    "low": 26.0,
+    "low": 30.0,
     "since": "2026-11-18T23:21:25Z"
    },
    "venue": "Stony Brook Arena",
@@ -8410,6 +8406,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-11-29T03:16:44+00:00"
+ ]
 }

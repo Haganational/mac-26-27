@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T23:10:10+00:00",
+ "fetched_at": "2026-11-29T18:06:51+00:00",
  "season": 2027,
  "games": [
   {
@@ -3280,7 +3280,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/umass-minutemen-mens-basketball-tickets-mullins-center-11-29-2026--sports-ncaa-basketball/production/7662344?wsUser=717",
-    "low": 31.0,
+    "low": 38.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "Mullins Center",
@@ -3302,10 +3302,10 @@
     "score": null,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "18:40 - 1st"
   },
   {
    "game_id": "401928842",
@@ -3409,7 +3409,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/akron-zips-mens-basketball-tickets-rhodes-arena-12-2-2026--sports-ncaa-basketball/production/7430535?wsUser=717",
-    "low": 15.0,
+    "low": 10.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "James A. Rhodes Arena",
@@ -5484,7 +5484,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/michigan-wolverines-mens-basketball-tickets-crisler-center-12-30-2026--sports-ncaa-basketball/production/7522607?wsUser=717",
-    "low": 19.0,
+    "low": 27.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "Crisler Center",

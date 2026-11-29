@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T23:40:15+00:00",
+ "fetched_at": "2026-11-29T18:36:07+00:00",
  "season": 2027,
  "games": [
   {
@@ -3054,10 +3054,10 @@
     "score": null,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "6:14 - 1st"
   },
   {
    "game_id": "401917905",
@@ -3182,41 +3182,6 @@
     "key": null,
     "name": "The Citadel Bulldogs",
     "abbr": "CIT",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
-   "game_id": "401925711",
-   "date": "2026-12-02T05:00Z",
-   "name": "Winthrop Eagles at South Carolina State Bulldogs",
-   "short_name": "WIN @ SCST",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": false,
-   "time_tba": true,
-   "broadcasts": [],
-   "tickets": null,
-   "venue": "Smith-Hammond-Middleton Memorial Center",
-   "venue_city": "Orangeburg",
-   "venue_state": "SC",
-   "home": {
-    "espn_id": "2569",
-    "key": null,
-    "name": "South Carolina State Bulldogs",
-    "abbr": "SCST",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2737",
-    "key": "winthrop",
-    "name": "Winthrop Eagles",
-    "abbr": "WIN",
     "score": null,
     "winner": null
    },
@@ -3451,6 +3416,41 @@
    "detail": ""
   },
   {
+   "game_id": "401925711",
+   "date": "2026-12-03T00:00Z",
+   "name": "Winthrop Eagles at South Carolina State Bulldogs",
+   "short_name": "WIN @ SCST",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": false,
+   "time_tba": false,
+   "broadcasts": [],
+   "tickets": null,
+   "venue": "Smith-Hammond-Middleton Memorial Center",
+   "venue_city": "Orangeburg",
+   "venue_state": "SC",
+   "home": {
+    "espn_id": "2569",
+    "key": null,
+    "name": "South Carolina State Bulldogs",
+    "abbr": "SCST",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2737",
+    "key": "winthrop",
+    "name": "Winthrop Eagles",
+    "abbr": "WIN",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
    "game_id": "401920710",
    "date": "2026-12-03T01:00Z",
    "name": "UNC Asheville Bulldogs at Lipscomb Bisons",
@@ -3577,41 +3577,6 @@
     "key": null,
     "name": "Wagner Seahawks",
     "abbr": "WAG",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
-   "game_id": "401911383",
-   "date": "2026-12-05T05:00Z",
-   "name": "Charleston Southern Buccaneers at South Carolina State Bulldogs",
-   "short_name": "CHSO @ SCST",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": false,
-   "time_tba": true,
-   "broadcasts": [],
-   "tickets": null,
-   "venue": "Smith-Hammond-Middleton Memorial Center",
-   "venue_city": "Orangeburg",
-   "venue_state": "SC",
-   "home": {
-    "espn_id": "2569",
-    "key": null,
-    "name": "South Carolina State Bulldogs",
-    "abbr": "SCST",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2127",
-    "key": "charleston-southern",
-    "name": "Charleston Southern Buccaneers",
-    "abbr": "CHSO",
     "score": null,
     "winner": null
    },
@@ -3837,6 +3802,41 @@
     "key": "winthrop",
     "name": "Winthrop Eagles",
     "abbr": "WIN",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401911383",
+   "date": "2026-12-06T00:00Z",
+   "name": "Charleston Southern Buccaneers at South Carolina State Bulldogs",
+   "short_name": "CHSO @ SCST",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": false,
+   "time_tba": false,
+   "broadcasts": [],
+   "tickets": null,
+   "venue": "Smith-Hammond-Middleton Memorial Center",
+   "venue_city": "Orangeburg",
+   "venue_state": "SC",
+   "home": {
+    "espn_id": "2569",
+    "key": null,
+    "name": "South Carolina State Bulldogs",
+    "abbr": "SCST",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2127",
+    "key": "charleston-southern",
+    "name": "Charleston Southern Buccaneers",
+    "abbr": "CHSO",
     "score": null,
     "winner": null
    },
@@ -5261,7 +5261,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/georgia-bulldogs-mens-basketball-tickets-stegeman-coliseum-12-20-2026--sports-ncaa-basketball/production/7402695?wsUser=717",
-    "low": 9.0,
+    "low": 13.0,
     "since": "2026-11-18T23:18:36Z"
    },
    "venue": "Stegeman Coliseum",
@@ -5842,7 +5842,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/kentucky-wildcats-mens-basketball-tickets-rupp-arena-12-28-2026--sports-ncaa-basketball/production/7166241?wsUser=717",
-    "low": 18.0,
+    "low": 17.0,
     "since": "2026-11-18T23:18:36Z"
    },
    "venue": "Rupp Arena",
@@ -6022,7 +6022,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/maryland-terrapins-mens-basketball-tickets-xfinity-center---md-12-29-2026--sports-ncaa-basketball/production/7382619?wsUser=717",
-    "low": 7.0,
+    "low": 6.0,
     "since": "2026-11-18T23:18:36Z"
    },
    "venue": "XFINITY Center",
@@ -6525,7 +6525,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/gardner-webb-bulldogs-mens-basketball-tickets-paul-porter-arena-1-9-2027--sports-ncaa-basketball/production/7629182?wsUser=717",
-    "low": 49.0,
+    "low": 32.0,
     "since": "2026-11-18T23:18:36Z"
    },
    "venue": "Paul Porter Arena",
@@ -6829,7 +6829,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/gardner-webb-bulldogs-mens-basketball-tickets-paul-porter-arena-1-16-2027--sports-ncaa-basketball/production/7629184?wsUser=717",
-    "low": 75.0,
+    "low": 49.0,
     "since": "2026-11-18T23:18:36Z"
    },
    "venue": "Paul Porter Arena",
@@ -7328,7 +7328,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/gardner-webb-bulldogs-mens-basketball-tickets-paul-porter-arena-1-28-2027--sports-ncaa-basketball/production/7629186?wsUser=717",
-    "low": 49.0,
+    "low": 32.0,
     "since": "2026-11-18T23:18:36Z"
    },
    "venue": "Paul Porter Arena",
@@ -7671,7 +7671,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/gardner-webb-bulldogs-mens-basketball-tickets-paul-porter-arena-2-3-2027--sports-ncaa-basketball/production/7629188?wsUser=717",
-    "low": 49.0,
+    "low": 32.0,
     "since": "2026-11-18T23:18:36Z"
    },
    "venue": "Paul Porter Arena",
@@ -7979,7 +7979,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/gardner-webb-bulldogs-mens-basketball-tickets-paul-porter-arena-2-11-2027--sports-ncaa-basketball/production/7629202?wsUser=717",
-    "low": 49.0,
+    "low": 32.0,
     "since": "2026-11-18T23:18:36Z"
    },
    "venue": "Paul Porter Arena",
@@ -8174,7 +8174,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/gardner-webb-bulldogs-mens-basketball-tickets-paul-porter-arena-2-13-2027--sports-ncaa-basketball/production/7629206?wsUser=717",
-    "low": 75.0,
+    "low": 49.0,
     "since": "2026-11-18T23:18:36Z"
    },
    "venue": "Paul Porter Arena",
@@ -8369,7 +8369,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/gardner-webb-bulldogs-mens-basketball-tickets-paul-porter-arena-2-20-2027--sports-ncaa-basketball/production/7629208?wsUser=717",
-    "low": 75.0,
+    "low": 49.0,
     "since": "2026-11-18T23:18:36Z"
    },
    "venue": "Paul Porter Arena",
@@ -8603,7 +8603,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/gardner-webb-bulldogs-mens-basketball-tickets-paul-porter-arena-2-25-2027--sports-ncaa-basketball/production/7629210?wsUser=717",
-    "low": 49.0,
+    "low": 32.0,
     "since": "2026-11-18T23:18:36Z"
    },
    "venue": "Paul Porter Arena",
@@ -8817,6 +8817,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-11-29T02:13:31+00:00"
+ ]
 }

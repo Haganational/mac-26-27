@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T23:24:25+00:00",
+ "fetched_at": "2026-11-29T18:20:35+00:00",
  "season": 2027,
  "games": [
   {
@@ -3350,11 +3350,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/seattle-university-redhawks-mens-basketball-tickets-seattle-university-redhawk-center-11-28-2026--sports-ncaa-basketball/production/7662428?wsUser=717",
-    "low": 44.0,
-    "since": "2026-11-18T23:09:25Z"
-   },
+   "tickets": null,
    "venue": "Redhawk Center",
    "venue_city": "Seattle",
    "venue_state": "WA",
@@ -3395,11 +3391,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/san-francisco-dons-mens-basketball-tickets-war-memorial-gymnasium-11-28-2026--sports-ncaa-basketball/production/7570904?wsUser=717",
-    "low": 26.0,
-    "since": "2026-11-18T23:09:25Z"
-   },
+   "tickets": null,
    "venue": "The Sobrato Center",
    "venue_city": "San Francisco",
    "venue_state": "CA",
@@ -3440,11 +3432,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/santa-clara-broncos-mens-basketball-tickets-leavey-event-center-11-28-2026--sports-ncaa-basketball/production/7469240?wsUser=717",
-    "low": 44.0,
-    "since": "2026-11-18T23:09:25Z"
-   },
+   "tickets": null,
    "venue": "Leavey Center",
    "venue_city": "Santa Clara",
    "venue_state": "CA",
@@ -3485,11 +3473,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/uc-san-diego-tritons-mens-basketball-tickets-liontree-arena-11-28-2026--sports-ncaa-basketball/production/7603596?wsUser=717",
-    "low": 27.0,
-    "since": "2026-11-18T23:09:25Z"
-   },
+   "tickets": null,
    "venue": "LionTree Arena",
    "venue_city": "San Diego",
    "venue_state": "CA",
@@ -3532,7 +3516,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/stanford-cardinal-mens-basketball-tickets-maples-pavilion-11-29-2026--sports-ncaa-basketball/production/7457242?wsUser=717",
-    "low": 7.0,
+    "low": 8.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Maples Pavilion",
@@ -5043,6 +5027,51 @@
    "detail": ""
   },
   {
+   "game_id": "401917572",
+   "date": "2026-12-13T21:00Z",
+   "name": "Eastern Washington Eagles at Portland Pilots",
+   "short_name": "EWU @ PORT",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": false,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
+   "tickets": {
+    "url": "https://www.vividseats.com/portland-pilots-mens-basketball-tickets-chiles-center-12-13-2026--sports-ncaa-basketball/production/7648006?wsUser=717",
+    "low": 24.0,
+    "since": "2026-11-18T23:09:25Z"
+   },
+   "venue": "Chiles Center",
+   "venue_city": "Portland",
+   "venue_state": "OR",
+   "home": {
+    "espn_id": "2501",
+    "key": "portland",
+    "name": "Portland Pilots",
+    "abbr": "PORT",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "331",
+    "key": null,
+    "name": "Eastern Washington Eagles",
+    "abbr": "EWU",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
    "game_id": "401920352",
    "date": "2026-12-13T22:00Z",
    "name": "Pepperdine Waves at Sacramento State Hornets",
@@ -5079,51 +5108,6 @@
     "key": "pepperdine",
     "name": "Pepperdine Waves",
     "abbr": "PEPP",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
-   "game_id": "401917572",
-   "date": "2026-12-13T22:00Z",
-   "name": "Eastern Washington Eagles at Portland Pilots",
-   "short_name": "EWU @ PORT",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": false,
-   "time_tba": false,
-   "broadcasts": [
-    {
-     "name": "ESPN+",
-     "kind": "Streaming",
-     "market": "National"
-    }
-   ],
-   "tickets": {
-    "url": "https://www.vividseats.com/portland-pilots-mens-basketball-tickets-chiles-center-12-13-2026--sports-ncaa-basketball/production/7648006?wsUser=717",
-    "low": 24.0,
-    "since": "2026-11-18T23:09:25Z"
-   },
-   "venue": "Chiles Center",
-   "venue_city": "Portland",
-   "venue_state": "OR",
-   "home": {
-    "espn_id": "2501",
-    "key": "portland",
-    "name": "Portland Pilots",
-    "abbr": "PORT",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "331",
-    "key": null,
-    "name": "Eastern Washington Eagles",
-    "abbr": "EWU",
     "score": null,
     "winner": null
    },
@@ -9723,6 +9707,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-11-29T05:07:32+00:00"
+ ]
 }

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T23:46:11+00:00",
+ "fetched_at": "2026-11-29T18:41:56+00:00",
  "season": 2027,
  "games": [
   {
@@ -2539,11 +2539,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/duquesne-dukes-mens-basketball-tickets-upmc-cooper-fieldhouse-11-28-2026--sports-ncaa-basketball/production/7627773?wsUser=717",
-    "low": 55.0,
-    "since": "2026-11-18T23:22:09Z"
-   },
+   "tickets": null,
    "venue": "UPMC Cooper Fieldhouse",
    "venue_city": "Pittsburgh",
    "venue_state": "PA",
@@ -2676,7 +2672,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/washington-huskies-mens-basketball-tickets-alaska-airlines-arena-11-29-2026--sports-ncaa-basketball/production/7540596?wsUser=717",
-    "low": 6.0,
+    "low": 5.0,
     "since": "2026-11-18T23:22:09Z"
    },
    "venue": "Alaska Airlines Arena",
@@ -2880,41 +2876,6 @@
    "detail": ""
   },
   {
-   "game_id": "401925711",
-   "date": "2026-12-02T05:00Z",
-   "name": "Winthrop Eagles at South Carolina State Bulldogs",
-   "short_name": "WIN @ SCST",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": false,
-   "time_tba": true,
-   "broadcasts": [],
-   "tickets": null,
-   "venue": "Smith-Hammond-Middleton Memorial Center",
-   "venue_city": "Orangeburg",
-   "venue_state": "SC",
-   "home": {
-    "espn_id": "2569",
-    "key": "south-carolina-state",
-    "name": "South Carolina State Bulldogs",
-    "abbr": "SCST",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2737",
-    "key": null,
-    "name": "Winthrop Eagles",
-    "abbr": "WIN",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401925842",
    "date": "2026-12-02T23:30Z",
    "name": "Maryland Eastern Shore Hawks at Stony Brook Seawolves",
@@ -2956,6 +2917,41 @@
     "key": "umes",
     "name": "Maryland Eastern Shore Hawks",
     "abbr": "UMES",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401925711",
+   "date": "2026-12-03T00:00Z",
+   "name": "Winthrop Eagles at South Carolina State Bulldogs",
+   "short_name": "WIN @ SCST",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": false,
+   "time_tba": false,
+   "broadcasts": [],
+   "tickets": null,
+   "venue": "Smith-Hammond-Middleton Memorial Center",
+   "venue_city": "Orangeburg",
+   "venue_state": "SC",
+   "home": {
+    "espn_id": "2569",
+    "key": "south-carolina-state",
+    "name": "South Carolina State Bulldogs",
+    "abbr": "SCST",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2737",
+    "key": null,
+    "name": "Winthrop Eagles",
+    "abbr": "WIN",
     "score": null,
     "winner": null
    },
@@ -3086,41 +3082,6 @@
     "key": null,
     "name": "Florida A&M Rattlers",
     "abbr": "FAMU",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
-   "game_id": "401911383",
-   "date": "2026-12-05T05:00Z",
-   "name": "Charleston Southern Buccaneers at South Carolina State Bulldogs",
-   "short_name": "CHSO @ SCST",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": false,
-   "time_tba": true,
-   "broadcasts": [],
-   "tickets": null,
-   "venue": "Smith-Hammond-Middleton Memorial Center",
-   "venue_city": "Orangeburg",
-   "venue_state": "SC",
-   "home": {
-    "espn_id": "2569",
-    "key": "south-carolina-state",
-    "name": "South Carolina State Bulldogs",
-    "abbr": "SCST",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2127",
-    "key": null,
-    "name": "Charleston Southern Buccaneers",
-    "abbr": "CHSO",
     "score": null,
     "winner": null
    },
@@ -3336,6 +3297,41 @@
     "key": null,
     "name": "South Carolina Upstate Spartans",
     "abbr": "UPST",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401911383",
+   "date": "2026-12-06T00:00Z",
+   "name": "Charleston Southern Buccaneers at South Carolina State Bulldogs",
+   "short_name": "CHSO @ SCST",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": false,
+   "time_tba": false,
+   "broadcasts": [],
+   "tickets": null,
+   "venue": "Smith-Hammond-Middleton Memorial Center",
+   "venue_city": "Orangeburg",
+   "venue_state": "SC",
+   "home": {
+    "espn_id": "2569",
+    "key": "south-carolina-state",
+    "name": "South Carolina State Bulldogs",
+    "abbr": "SCST",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2127",
+    "key": null,
+    "name": "Charleston Southern Buccaneers",
+    "abbr": "CHSO",
     "score": null,
     "winner": null
    },
@@ -5163,7 +5159,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/tennessee-vols-mens-basketball-tickets-thompson-boling-arena-at-food-city-center-12-29-2026--sports-ncaa-basketball/production/7350090?wsUser=717",
-    "low": 7.0,
+    "low": 6.0,
     "since": "2026-11-18T23:22:09Z"
    },
    "venue": "Food City Center",
@@ -7605,6 +7601,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-11-29T02:52:09+00:00"
+ ]
 }

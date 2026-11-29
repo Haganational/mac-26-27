@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T23:27:30+00:00",
+ "fetched_at": "2026-11-29T18:23:42+00:00",
  "season": 2027,
  "games": [
   {
@@ -4773,10 +4773,10 @@
     "score": null,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "10:29 - 1st"
   },
   {
    "game_id": "401921098",
@@ -4886,7 +4886,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/james-madison-dukes-mens-basketball-tickets-atlantic-union-bank-center-11-29-2026--sports-ncaa-basketball/production/7403501?wsUser=717",
-    "low": 8.0,
+    "low": 19.0,
     "since": "2026-11-18T23:11:12Z"
    },
    "venue": "Atlantic Union Bank Center",
@@ -5561,7 +5561,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/kentucky-wildcats-mens-basketball-tickets-rupp-arena-12-5-2026--sports-ncaa-basketball/production/7349662?wsUser=717",
-    "low": 10.0,
+    "low": 13.0,
     "since": "2026-11-18T23:11:12Z"
    },
    "venue": "Rupp Arena",
@@ -5606,7 +5606,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/georgia-southern-eagles-mens-basketball-tickets-jack-and-ruth-ann-hill-convocation-center-12-5-2026--sports-ncaa-basketball/production/7729273?wsUser=717",
-    "low": 131.0,
+    "low": 35.0,
     "since": "2026-11-18T23:11:12Z"
    },
    "venue": "Jack and Ruth Ann Hill Convocation Center",
@@ -12578,6 +12578,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-11-29T01:02:17+00:00"
+ ]
 }
