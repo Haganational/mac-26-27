@@ -27,9 +27,9 @@ Ingrid Solberg grew up in Grand Forks, worked a decade as a county snowplow disp
 
 ## Barometer
 
-**53 of 100, steady.** Record 4-4 (0-0 in conference), streak L1, last five LWWWL.
+**58 of 100, steady.** Record 5-4 (0-0 in conference), streak W1, last five WWWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Ingrid editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Ingrid editorializes: 65% of stories right now.
 
 ## School and town
 
@@ -89,3 +89,4 @@ Ingrid Solberg grew up in Grand Forks, worked a decade as a county snowplow disp
 - 2026-11-25: L 72-73 vs (neutral) SE Louisiana Lions. Barometer 53 (steady). <!-- g:401920548 -->
 - 2026-11-25: Social recap posted (L 72-73 vs SE Louisiana Lions): https://hardwoodbricks.com/southland/games/401920548.html <!-- post:401920548:recap -->
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/horizon/games/401928808.html <!-- post:401928808:preview -->
+- 2026-11-29: W 75-67 at Green Bay Phoenix. Barometer 58 (steady). <!-- g:401928808 -->

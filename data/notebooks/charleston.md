@@ -27,9 +27,9 @@ Bea Beauregard grew up on James Island in a Gullah Geechee family and ran one of
 
 ## Barometer
 
-**59 of 100, steady.** Record 5-2 (0-0 in conference), streak W1, last five WWLLW.
+**63 of 100, steady.** Record 6-2 (0-0 in conference), streak W2, last five WLLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Bea editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Bea editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Bea Beauregard grew up on James Island in a Gullah Geechee family and ran one of
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -88,3 +88,5 @@ Bea Beauregard grew up on James Island in a Gullah Geechee family and ran one of
 - 2026-11-25: W 91-77 vs (neutral) Kennesaw State Owls. Barometer 59 (steady). <!-- g:401920549 -->
 - 2026-11-26: Social recap posted (W 91-77 vs Kennesaw State Owls): https://hardwoodbricks.com/caa/games/401920549.html <!-- post:401920549:recap -->
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/caa/games/401926815.html <!-- post:401926815:preview -->
+- 2026-11-29: W 86-78 vs Howard Bison. Barometer 63 (steady). <!-- g:401926815 -->
+- 2026-11-29: Social recap posted (W 86-78 vs Howard Bison): https://hardwoodbricks.com/caa/games/401926815.html <!-- post:401926815:recap -->

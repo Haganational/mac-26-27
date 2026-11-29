@@ -27,9 +27,9 @@ Terrell Moss grew up in Carrollton, worked three years at an Atlanta startup tha
 
 ## Barometer
 
-**42 of 100, testy.** Record 2-5 (0-0 in conference), streak L1, last five LLWWL.
+**38 of 100, testy.** Record 2-6 (0-0 in conference), streak L2, last five LWWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Terrell editorializes: 65% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Terrell editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -66,7 +66,7 @@ Terrell Moss grew up in Carrollton, worked three years at an Atlanta startup tha
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -84,3 +84,5 @@ Terrell Moss grew up in Carrollton, worked three years at an Atlanta startup tha
 - 2026-11-25: L 85-124 at Tennessee Tech Golden Eagles. Barometer 42 (testy). <!-- g:401917904 -->
 - 2026-11-25: Social recap posted (L 85-124 vs Tennessee Tech Golden Eagles): https://hardwoodbricks.com/socon/games/401917904.html <!-- post:401917904:recap -->
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/uac/games/401917905.html <!-- post:401917905:preview -->
+- 2026-11-29: L 72-82 at South Carolina Upstate Spartans. Barometer 38 (testy). <!-- g:401917905 -->
+- 2026-11-29: Social recap posted (L 72-82 vs South Carolina Upstate Spartans): https://hardwoodbricks.com/uac/games/401917905.html <!-- post:401917905:recap -->

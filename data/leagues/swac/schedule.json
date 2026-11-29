@@ -3601,7 +3601,7 @@
     "key": null,
     "name": "Southern Miss Golden Eagles",
     "abbr": "USM",
-    "score": null,
+    "score": 11,
     "winner": null
    },
    "away": {
@@ -3609,13 +3609,13 @@
     "key": "grambling",
     "name": "Grambling Tigers",
     "abbr": "GRAM",
-    "score": null,
+    "score": 14,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "10:54 - 1st"
   },
   {
    "game_id": "401925665",
@@ -3688,7 +3688,7 @@
     "key": "texas-southern",
     "name": "Texas Southern Tigers",
     "abbr": "TXSO",
-    "score": null,
+    "score": 7,
     "winner": null
    },
    "away": {
@@ -3696,13 +3696,13 @@
     "key": null,
     "name": "Tarleton State Texans",
     "abbr": "TAR",
-    "score": null,
+    "score": 4,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:18 - 1st"
   },
   {
    "game_id": "401926789",
@@ -10904,5 +10904,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-11-29T21:19:21+00:00"
 }

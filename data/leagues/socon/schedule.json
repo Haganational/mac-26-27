@@ -3646,21 +3646,21 @@
     "key": "mercer",
     "name": "Mercer Bears",
     "abbr": "MER",
-    "score": 81,
-    "winner": null
+    "score": 95,
+    "winner": true
    },
    "away": {
     "espn_id": "134948",
     "key": null,
     "name": "Georgia Southern-East Georgia Golden Eagles",
     "abbr": "GSEG",
-    "score": 50,
-    "winner": null
+    "score": 56,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "3:41 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401925821",
@@ -3691,7 +3691,7 @@
     "key": null,
     "name": "Charlotte 49ers",
     "abbr": "CLT",
-    "score": 37,
+    "score": 54,
     "winner": null
    },
    "away": {
@@ -3699,13 +3699,13 @@
     "key": "western-carolina",
     "name": "Western Carolina Catamounts",
     "abbr": "WCU",
-    "score": 30,
+    "score": 42,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "3:00 - 1st"
+   "detail": "16:01 - 2nd"
   },
   {
    "game_id": "401920965",
@@ -3736,7 +3736,7 @@
     "key": "etsu",
     "name": "East Tennessee State Buccaneers",
     "abbr": "ETSU",
-    "score": null,
+    "score": 10,
     "winner": null
    },
    "away": {
@@ -3744,13 +3744,13 @@
     "key": null,
     "name": "Morehead State Eagles",
     "abbr": "MORE",
-    "score": null,
+    "score": 5,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "16:26 - 1st"
   },
   {
    "game_id": "401926754",
@@ -9872,5 +9872,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T20:37:45+00:00"
+ "live_at": "2026-11-29T21:09:15+00:00"
 }

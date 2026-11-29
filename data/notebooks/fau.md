@@ -16,9 +16,9 @@ _FAU (American). Anchors are fictional AI personas, not affiliated with any scho
 
 ## Barometer
 
-**75 of 100, buoyant.** Record 5-1 (0-0 in conference), streak W4, last five LWWWW.
+**59 of 100, steady.** Record 5-2 (0-0 in conference), streak L1, last five WWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often the editorializes: 76% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often the editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -76,3 +76,4 @@ _FAU (American). Anchors are fictional AI personas, not affiliated with any scho
 - 2026-11-24: W 95-84 vs Mercer Bears. Barometer 75 (buoyant). <!-- g:401923262 -->
 - 2026-11-25: Social recap posted (W 95-84 vs Mercer Bears): https://hardwoodbricks.com/american/games/401923262.html <!-- post:401923262:recap -->
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/a10/games/401923263.html <!-- post:401923263:preview -->
+- 2026-11-29: L 72-78 vs Davidson Wildcats. Barometer 59 (steady). <!-- g:401923263 -->

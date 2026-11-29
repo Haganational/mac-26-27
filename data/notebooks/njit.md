@@ -27,7 +27,7 @@ Priya Raman spent years as a structural engineer on bridge retrofits in North Je
 
 ## Barometer
 
-**14 of 100, despondent.** Record 1-8 (0-0 in conference), streak L6, last five LLLLL.
+**14 of 100, despondent.** Record 1-9 (0-0 in conference), streak L7, last five LLLLL.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Priya editorializes: 82% of stories right now.
 
@@ -92,3 +92,4 @@ Priya Raman spent years as a structural engineer on bridge retrofits in North Je
 - 2026-11-25: L 70-81 vs Manhattan Jaspers. Barometer 14 (despondent). <!-- g:401920868 -->
 - 2026-11-25: Social recap posted (L 70-81 vs Manhattan Jaspers): https://hardwoodbricks.com/metro/games/401920868.html <!-- post:401920868:recap -->
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/metro/games/401920869.html <!-- post:401920869:preview -->
+- 2026-11-29: L 103-108 at Sacred Heart Pioneers. Barometer 14 (despondent). <!-- g:401920869 -->

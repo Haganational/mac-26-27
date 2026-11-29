@@ -27,9 +27,9 @@ Imani Brooks worked as a recording engineer at a Macon studio, where she learned
 
 ## Barometer
 
-**40 of 100, testy.** Record 3-5 (0-0 in conference), streak L1, last five WLLWL.
+**50 of 100, steady.** Record 4-5 (0-0 in conference), streak W1, last five LLWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Imani editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Imani editorializes: 60% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Imani Brooks worked as a recording engineer at a Macon studio, where she learned
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -87,3 +87,5 @@ Imani Brooks worked as a recording engineer at a Macon studio, where she learned
 - 2026-11-24: L 84-95 at Florida Atlantic Owls. Barometer 40 (testy). <!-- g:401923262 -->
 - 2026-11-25: Social recap posted (L 84-95 vs Florida Atlantic Owls): https://hardwoodbricks.com/american/games/401923262.html <!-- post:401923262:recap -->
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/socon/games/401929389.html <!-- post:401929389:preview -->
+- 2026-11-29: W 95-56 vs Georgia Southern-East Georgia Golden Eagles. Barometer 50 (steady). <!-- g:401929389 -->
+- 2026-11-29: Social recap posted (W 95-56 vs Georgia Southern-East Georgia Golden Eagles): https://hardwoodbricks.com/socon/games/401929389.html <!-- post:401929389:recap -->

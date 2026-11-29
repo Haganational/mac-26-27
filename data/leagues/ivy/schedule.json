@@ -2901,21 +2901,21 @@
     "key": "yale",
     "name": "Yale Bulldogs",
     "abbr": "YALE",
-    "score": 53,
-    "winner": null
+    "score": 63,
+    "winner": true
    },
    "away": {
     "espn_id": "2514",
     "key": null,
     "name": "Quinnipiac Bobcats",
     "abbr": "QUIN",
-    "score": 46,
-    "winner": null
+    "score": 56,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "5:17 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920683",
@@ -7210,5 +7210,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T20:34:41+00:00"
+ "live_at": "2026-11-29T21:06:13+00:00"
 }

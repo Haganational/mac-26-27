@@ -3084,21 +3084,21 @@
     "key": "usc-upstate",
     "name": "South Carolina Upstate Spartans",
     "abbr": "UPST",
-    "score": 70,
-    "winner": null
+    "score": 82,
+    "winner": true
    },
    "away": {
     "espn_id": "2698",
     "key": null,
     "name": "West Georgia Wolves",
     "abbr": "WGA",
-    "score": 56,
-    "winner": null
+    "score": 72,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "7:43 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401922049",
@@ -3129,7 +3129,7 @@
     "key": "longwood",
     "name": "Longwood Lancers",
     "abbr": "LONG",
-    "score": 35,
+    "score": 48,
     "winner": null
    },
    "away": {
@@ -3137,13 +3137,13 @@
     "key": null,
     "name": "Maryland Eastern Shore Hawks",
     "abbr": "UMES",
-    "score": 24,
+    "score": 37,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "2:33 - 1st"
+   "detail": "15:59 - 2nd"
   },
   {
    "game_id": "401911382",
@@ -8818,5 +8818,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T20:42:42+00:00"
+ "live_at": "2026-11-29T21:14:07+00:00"
 }

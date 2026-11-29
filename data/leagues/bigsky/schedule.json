@@ -3502,7 +3502,7 @@
     "key": null,
     "name": "Wyoming Cowboys",
     "abbr": "WYO",
-    "score": 23,
+    "score": 47,
     "winner": null
    },
    "away": {
@@ -3510,13 +3510,13 @@
     "key": "eastern-washington",
     "name": "Eastern Washington Eagles",
     "abbr": "EWU",
-    "score": 6,
+    "score": 13,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "8:08 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401925881",
@@ -9758,5 +9758,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T20:38:53+00:00"
+ "live_at": "2026-11-29T21:10:21+00:00"
 }

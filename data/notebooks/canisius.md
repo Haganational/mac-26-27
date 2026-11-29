@@ -27,9 +27,9 @@ Paulie Brennan drove a Buffalo snowplow for most of his working life and tended 
 
 ## Barometer
 
-**48 of 100, steady.** Record 4-4 (0-0 in conference), streak L1, last five WLWWL.
+**41 of 100, testy.** Record 4-5 (0-0 in conference), streak L2, last five LWWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Paulie editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Paulie editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -67,7 +67,7 @@ Paulie Brennan drove a Buffalo snowplow for most of his working life and tended 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -90,3 +90,5 @@ Paulie Brennan drove a Buffalo snowplow for most of his working life and tended 
 - 2026-11-22: L 46-66 vs Western Illinois Leathernecks. Barometer 48 (steady). <!-- g:401929023 -->
 - 2026-11-22: Social recap posted (L 46-66 vs Western Illinois Leathernecks): https://hardwoodbricks.com/metro/games/401929023.html <!-- post:401929023:recap -->
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/metro/games/401920280.html <!-- post:401920280:preview -->
+- 2026-11-29: L 66-83 at UIC Flames. Barometer 41 (testy). <!-- g:401920280 -->
+- 2026-11-29: Social recap posted (L 66-83 vs UIC Flames): https://hardwoodbricks.com/metro/games/401920280.html <!-- post:401920280:recap -->

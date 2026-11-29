@@ -2783,7 +2783,7 @@
     "key": null,
     "name": "Florida State Seminoles",
     "abbr": "FSU",
-    "score": 15,
+    "score": 48,
     "winner": null
    },
    "away": {
@@ -2791,13 +2791,13 @@
     "key": "west-florida",
     "name": "West Florida Argonauts",
     "abbr": "UWF",
-    "score": 9,
+    "score": 31,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "13:07 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401922232",
@@ -8223,5 +8223,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T20:22:08+00:00"
+ "live_at": "2026-11-29T20:53:48+00:00"
 }

@@ -3330,7 +3330,7 @@
     "key": "kent-state",
     "name": "Kent State Golden Flashes",
     "abbr": "KENT",
-    "score": null,
+    "score": 14,
     "winner": null
    },
    "away": {
@@ -3338,13 +3338,13 @@
     "key": null,
     "name": "Malone Pioneers",
     "abbr": "MLN",
-    "score": null,
+    "score": 7,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:59 - 1st"
   },
   {
    "game_id": "401911037",
@@ -9684,5 +9684,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T20:20:42+00:00"
+ "live_at": "2026-11-29T20:52:23+00:00"
 }

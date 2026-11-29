@@ -4529,7 +4529,7 @@
     "name": "Dayton Flyers",
     "abbr": "DAY",
     "score": 78,
-    "winner": null
+    "winner": true
    },
    "away": {
     "espn_id": "235",
@@ -4537,12 +4537,12 @@
     "name": "Memphis Tigers",
     "abbr": "MEM",
     "score": 70,
-    "winner": null
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:11 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401927392",
@@ -4618,7 +4618,7 @@
     "key": null,
     "name": "Florida Atlantic Owls",
     "abbr": "FAU",
-    "score": 42,
+    "score": 72,
     "winner": null
    },
    "away": {
@@ -4626,13 +4626,13 @@
     "key": "davidson",
     "name": "Davidson Wildcats",
     "abbr": "DAV",
-    "score": 63,
+    "score": 78,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "8:35 - 2nd"
+   "detail": "0:00 - 2nd"
   },
   {
    "game_id": "401911255",
@@ -12994,5 +12994,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T20:28:31+00:00"
+ "live_at": "2026-11-29T21:00:09+00:00"
 }
