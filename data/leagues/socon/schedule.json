@@ -3736,7 +3736,7 @@
     "key": "etsu",
     "name": "East Tennessee State Buccaneers",
     "abbr": "ETSU",
-    "score": 39,
+    "score": 62,
     "winner": null
    },
    "away": {
@@ -3744,13 +3744,13 @@
     "key": null,
     "name": "Morehead State Eagles",
     "abbr": "MORE",
-    "score": 47,
+    "score": 62,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "8:56 - 2nd"
   },
   {
    "game_id": "401926754",
@@ -3781,7 +3781,7 @@
     "key": "samford",
     "name": "Samford Bulldogs",
     "abbr": "SAM",
-    "score": 2,
+    "score": 37,
     "winner": null
    },
    "away": {
@@ -3789,13 +3789,13 @@
     "key": null,
     "name": "Point Skyhawks",
     "abbr": "PONT",
-    "score": 2,
+    "score": 25,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "19:01 - 1st"
+   "detail": "3:58 - 1st"
   },
   {
    "game_id": "401911819",
@@ -9872,5 +9872,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T22:04:35+00:00"
+ "live_at": "2026-11-29T22:34:41+00:00"
 }

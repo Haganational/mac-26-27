@@ -3969,21 +3969,21 @@
     "key": null,
     "name": "Arkansas State Red Wolves",
     "abbr": "ARST",
-    "score": 110,
-    "winner": null
+    "score": 118,
+    "winner": true
    },
    "away": {
     "espn_id": "242",
     "key": "rice",
     "name": "Rice Owls",
     "abbr": "RICE",
-    "score": 105,
-    "winner": null
+    "score": 115,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "1:38 - 3OT"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final/3OT"
   },
   {
    "game_id": "401917984",
@@ -4149,7 +4149,7 @@
     "key": null,
     "name": "Saint Louis Billikens",
     "abbr": "SLU",
-    "score": 48,
+    "score": 66,
     "winner": null
    },
    "away": {
@@ -4157,13 +4157,13 @@
     "key": "south-florida",
     "name": "South Florida Bulls",
     "abbr": "USF",
-    "score": 41,
+    "score": 67,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "11:43 - 2nd"
   },
   {
    "game_id": "401926145",
@@ -4194,7 +4194,7 @@
     "key": null,
     "name": "SIU Edwardsville Cougars",
     "abbr": "SIUE",
-    "score": 38,
+    "score": 57,
     "winner": null
    },
    "away": {
@@ -4202,13 +4202,13 @@
     "key": "utsa",
     "name": "UTSA Roadrunners",
     "abbr": "UTSA",
-    "score": 39,
+    "score": 52,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "11:22 - 2nd"
   },
   {
    "game_id": "401925830",
@@ -12280,5 +12280,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T21:59:40+00:00"
+ "live_at": "2026-11-29T22:28:57+00:00"
 }

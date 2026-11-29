@@ -3601,7 +3601,7 @@
     "key": null,
     "name": "Southern Miss Golden Eagles",
     "abbr": "USM",
-    "score": 29,
+    "score": 43,
     "winner": null
    },
    "away": {
@@ -3609,13 +3609,13 @@
     "key": "grambling",
     "name": "Grambling Tigers",
     "abbr": "GRAM",
-    "score": 36,
+    "score": 45,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "16:23 - 2nd"
+   "detail": "7:25 - 2nd"
   },
   {
    "game_id": "401925665",
@@ -3647,7 +3647,7 @@
     "key": "alabama-state",
     "name": "Alabama State Hornets",
     "abbr": "ALST",
-    "score": 5,
+    "score": 31,
     "winner": null
    },
    "away": {
@@ -3655,13 +3655,13 @@
     "key": null,
     "name": "Arkansas Monticello Boll Weevils",
     "abbr": "UAM",
-    "score": 7,
+    "score": 19,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "12:52 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401929368",
@@ -3688,7 +3688,7 @@
     "key": "texas-southern",
     "name": "Texas Southern Tigers",
     "abbr": "TXSO",
-    "score": 28,
+    "score": 47,
     "winner": null
    },
    "away": {
@@ -3696,13 +3696,13 @@
     "key": null,
     "name": "Tarleton State Texans",
     "abbr": "TAR",
-    "score": 39,
+    "score": 63,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "19:44 - 2nd"
+   "detail": "6:28 - 2nd"
   },
   {
    "game_id": "401926789",
@@ -10905,5 +10905,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T22:13:13+00:00"
+ "live_at": "2026-11-29T22:44:38+00:00"
 }

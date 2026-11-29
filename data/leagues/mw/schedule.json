@@ -3057,21 +3057,21 @@
     "key": "wyoming",
     "name": "Wyoming Cowboys",
     "abbr": "WYO",
-    "score": 74,
-    "winner": null
+    "score": 88,
+    "winner": true
    },
    "away": {
     "espn_id": "331",
     "key": null,
     "name": "Eastern Washington Eagles",
     "abbr": "EWU",
-    "score": 39,
-    "winner": null
+    "score": 45,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "4:19 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911348",
@@ -9164,5 +9164,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T21:53:07+00:00"
+ "live_at": "2026-11-29T22:21:07+00:00"
 }
