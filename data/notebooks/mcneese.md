@@ -68,7 +68,7 @@ Jean-Luc Fontenot has measured every season of his life in crawfish boils. He ra
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -81,3 +81,4 @@ Jean-Luc Fontenot has measured every season of his life in crawfish boils. He ra
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401925033.html <!-- post:401925033:preview -->
 - 2026-11-28: W 54-49 at Louisiana Ragin' Cajuns. Barometer 55 (steady). <!-- g:401925033 -->
 - 2026-11-29: Social recap posted (W 54-49 vs Louisiana Ragin' Cajuns): https://hardwoodbricks.com/sunbelt/games/401925033.html <!-- post:401925033:recap -->
+- 2026-11-29: Social preview posted: https://hardwoodbricks.com/southland/games/401929596.html <!-- post:401929596:preview -->
