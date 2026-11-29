@@ -3696,21 +3696,21 @@
     "key": "american-u",
     "name": "American University Eagles",
     "abbr": "AMER",
-    "score": 64,
-    "winner": null
+    "score": 78,
+    "winner": true
    },
    "away": {
     "espn_id": "2261",
     "key": null,
     "name": "Hampton Pirates",
     "abbr": "HAMP",
-    "score": 51,
-    "winner": null
+    "score": 61,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "5:07 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401921267",
@@ -9398,5 +9398,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T22:42:01+00:00"
+ "live_at": "2026-11-29T23:19:26+00:00"
 }

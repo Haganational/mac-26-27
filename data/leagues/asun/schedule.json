@@ -2828,7 +2828,7 @@
     "key": null,
     "name": "Houston Cougars",
     "abbr": "HOU",
-    "score": 59,
+    "score": 91,
     "winner": null
    },
    "away": {
@@ -2836,13 +2836,13 @@
     "key": "queens",
     "name": "Queens University Royals",
     "abbr": "QUC",
-    "score": 38,
+    "score": 57,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "15:30 - 2nd"
+   "detail": "3:14 - 2nd"
   },
   {
    "game_id": "401922213",
@@ -2869,7 +2869,7 @@
     "key": null,
     "name": "LSU New Orleans Privateers",
     "abbr": "NOLA",
-    "score": 17,
+    "score": 37,
     "winner": null
    },
    "away": {
@@ -2877,13 +2877,13 @@
     "key": "fgcu",
     "name": "Florida Gulf Coast Eagles",
     "abbr": "FGCU",
-    "score": 29,
+    "score": 46,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "10:06 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401916320",
@@ -2914,7 +2914,7 @@
     "key": null,
     "name": "Ohio State Buckeyes",
     "abbr": "OSU",
-    "score": null,
+    "score": 23,
     "winner": null
    },
    "away": {
@@ -2922,13 +2922,13 @@
     "key": "lipscomb",
     "name": "Lipscomb Bisons",
     "abbr": "LIP",
-    "score": null,
+    "score": 23,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:14 - 1st"
   },
   {
    "game_id": "401920880",
@@ -8223,5 +8223,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T22:19:09+00:00"
+ "live_at": "2026-11-29T22:50:46+00:00"
 }

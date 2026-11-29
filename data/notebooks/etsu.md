@@ -27,9 +27,9 @@ Josie Blevins played point guard for her high school in Johnson City and then sp
 
 ## Barometer
 
-**49 of 100, steady.** Record 3-4 (0-0 in conference), streak L1, last five WLWWL.
+**55 of 100, steady.** Record 4-4 (0-0 in conference), streak W1, last five LWWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Josie editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Josie editorializes: 63% of stories right now.
 
 ## School and town
 
@@ -67,7 +67,7 @@ Josie Blevins played point guard for her high school in Johnson City and then sp
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -87,3 +87,5 @@ Josie Blevins played point guard for her high school in Johnson City and then sp
 - 2026-11-28: L 67-76 vs Charleston Southern Buccaneers. Barometer 49 (steady). <!-- g:401911380 -->
 - 2026-11-28: Social recap posted (L 67-76 vs Charleston Southern Buccaneers): https://hardwoodbricks.com/socon/games/401911380.html <!-- post:401911380:recap -->
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/socon/games/401920965.html <!-- post:401920965:preview -->
+- 2026-11-29: W 81-77 vs Morehead State Eagles. Barometer 55 (steady). <!-- g:401920965 -->
+- 2026-11-29: Social recap posted (W 81-77 vs Morehead State Eagles): https://hardwoodbricks.com/socon/games/401920965.html <!-- post:401920965:recap -->

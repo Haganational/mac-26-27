@@ -27,9 +27,9 @@ Opal Caudill edits The Morehead Ledger from a desk that faces the hills she grew
 
 ## Barometer
 
-**35 of 100, testy.** Record 3-5 (0-0 in conference), streak L3, last five WWLLL.
+**29 of 100, despondent.** Record 3-6 (0-0 in conference), streak L4, last five WLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Opal editorializes: 69% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Opal editorializes: 73% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Opal Caudill edits The Morehead Ledger from a desk that faces the hills she grew
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -93,3 +93,5 @@ Opal Caudill edits The Morehead Ledger from a desk that faces the hills she grew
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/socon/games/401920965.html <!-- post:401920965:preview -->
 - 2026-11-29: L 86-88 vs (neutral) Charleston Southern Buccaneers. Barometer 35 (testy). <!-- g:401911381 -->
 - 2026-11-29: Social recap posted (L 86-88 vs Charleston Southern Buccaneers): https://hardwoodbricks.com/bigsouth/games/401911381.html <!-- post:401911381:recap -->
+- 2026-11-29: L 77-81 at East Tennessee State Buccaneers. Barometer 29 (despondent). <!-- g:401920965 -->
+- 2026-11-29: Social recap posted (L 77-81 vs East Tennessee State Buccaneers): https://hardwoodbricks.com/socon/games/401920965.html <!-- post:401920965:recap -->

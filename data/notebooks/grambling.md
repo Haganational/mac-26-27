@@ -27,9 +27,9 @@ Keisha Robinson grew up in Grambling, where the band is not an activity but a we
 
 ## Barometer
 
-**52 of 100, steady.** Record 3-3 (0-0 in conference), streak W2, last five LLLWW.
+**62 of 100, steady.** Record 4-3 (0-0 in conference), streak W3, last five LLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Keisha editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Keisha editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -81,3 +81,4 @@ Keisha Robinson grew up in Grambling, where the band is not an activity but a we
 - 2026-11-25: W 81-80 at LSU New Orleans Privateers. Barometer 52 (steady). <!-- g:401925050 -->
 - 2026-11-25: Social recap posted (W 81-80 vs LSU New Orleans Privateers): https://hardwoodbricks.com/southland/games/401925050.html <!-- post:401925050:recap -->
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401928390.html <!-- post:401928390:preview -->
+- 2026-11-29: W 70-59 at Southern Miss Golden Eagles. Barometer 62 (steady). <!-- g:401928390 -->

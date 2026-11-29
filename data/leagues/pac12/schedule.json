@@ -2939,7 +2939,7 @@
     "key": "boise-state",
     "name": "Boise State Broncos",
     "abbr": "BOIS",
-    "score": 58,
+    "score": 97,
     "winner": null
    },
    "away": {
@@ -2947,13 +2947,13 @@
     "key": null,
     "name": "North Dakota State Bison",
     "abbr": "NDSU",
-    "score": 52,
+    "score": 69,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "14:49 - 2nd"
+   "detail": "1:42 - 2nd"
   },
   {
    "game_id": "401925067",
@@ -2984,7 +2984,7 @@
     "key": "texas-state",
     "name": "Texas State Bobcats",
     "abbr": "TXST",
-    "score": 21,
+    "score": 47,
     "winner": null
    },
    "away": {
@@ -2992,13 +2992,13 @@
     "key": null,
     "name": "Nicholls Colonels",
     "abbr": "NICH",
-    "score": 11,
+    "score": 19,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "10:26 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401929182",
@@ -8456,5 +8456,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T22:26:59+00:00"
+ "live_at": "2026-11-29T23:00:32+00:00"
 }

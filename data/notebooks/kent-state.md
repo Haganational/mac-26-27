@@ -27,9 +27,9 @@ Nick DeLuca grew up in Ravenna, played D-III ball, and sold cars in Cuyahoga Fal
 
 ## Barometer
 
-**53 of 100, steady.** Record 3-3 (0-0 in conference), streak W2, last five WLLWW.
+**63 of 100, steady.** Record 4-3 (0-0 in conference), streak W3, last five LLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Nick editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Nick editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Nick DeLuca grew up in Ravenna, played D-III ball, and sold cars in Cuyahoga Fal
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -86,3 +86,5 @@ Nick DeLuca grew up in Ravenna, played D-III ball, and sold cars in Cuyahoga Fal
 - 2026-11-24: W 78-75 vs (neutral) Wyoming Cowboys. Barometer 53 (steady). <!-- g:401921707 -->
 - 2026-11-25: Social recap posted (W 78-75 vs Wyoming Cowboys): https://hardwoodbricks.com/games/401921707.html <!-- post:401921707:recap -->
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/games/401928842.html <!-- post:401928842:preview -->
+- 2026-11-29: W 93-51 vs Malone Pioneers. Barometer 63 (steady). <!-- g:401928842 -->
+- 2026-11-29: Social recap posted (W 93-51 vs Malone Pioneers): https://hardwoodbricks.com/games/401928842.html <!-- post:401928842:recap -->

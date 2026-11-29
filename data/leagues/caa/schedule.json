@@ -4170,21 +4170,21 @@
     "key": null,
     "name": "American University Eagles",
     "abbr": "AMER",
-    "score": 54,
-    "winner": null
+    "score": 78,
+    "winner": true
    },
    "away": {
     "espn_id": "2261",
     "key": "hampton",
     "name": "Hampton Pirates",
     "abbr": "HAMP",
-    "score": 39,
-    "winner": null
+    "score": 61,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "8:46 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401918456",
@@ -4215,7 +4215,7 @@
     "key": null,
     "name": "James Madison Dukes",
     "abbr": "JMU",
-    "score": 71,
+    "score": 87,
     "winner": null
    },
    "away": {
@@ -4223,13 +4223,13 @@
     "key": "william-mary",
     "name": "William & Mary Tribe",
     "abbr": "W&M",
-    "score": 67,
+    "score": 86,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "8:20 - 2nd"
+   "detail": "0:37 - 2nd"
   },
   {
    "game_id": "401921159",
@@ -12074,5 +12074,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T22:32:30+00:00"
+ "live_at": "2026-11-29T23:07:22+00:00"
 }

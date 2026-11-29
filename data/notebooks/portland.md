@@ -27,9 +27,9 @@ Wendell Ashby piloted cargo ships up the Columbia and the Willamette for twenty-
 
 ## Barometer
 
-**43 of 100, testy.** Record 4-4 (0-0 in conference), streak L2, last five WLWLL.
+**34 of 100, testy.** Record 4-5 (0-0 in conference), streak L3, last five LWLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Capt. editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Capt. editorializes: 70% of stories right now.
 
 ## School and town
 
@@ -72,7 +72,7 @@ Wendell Ashby piloted cargo ships up the Columbia and the Willamette for twenty-
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -91,3 +91,5 @@ Wendell Ashby piloted cargo ships up the Columbia and the Willamette for twenty-
 - 2026-11-23: W 79-71 vs (neutral) California Baptist Lancers. Barometer 56 (steady). <!-- g:401917541 -->
 - 2026-11-23: Social recap posted (W 79-71 vs California Baptist Lancers): https://hardwoodbricks.com/bigwest/games/401917541.html <!-- post:401917541:recap -->
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/wcc/games/401917552.html <!-- post:401917552:preview -->
+- 2026-11-29: L 60-81 at Stanford Cardinal. Barometer 34 (testy). <!-- g:401917552 -->
+- 2026-11-29: Social recap posted (L 60-81 vs Stanford Cardinal): https://hardwoodbricks.com/wcc/games/401917552.html <!-- post:401917552:recap -->

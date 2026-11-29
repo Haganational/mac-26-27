@@ -3527,21 +3527,21 @@
     "key": null,
     "name": "Stanford Cardinal",
     "abbr": "STAN",
-    "score": 64,
-    "winner": null
+    "score": 81,
+    "winner": true
    },
    "away": {
     "espn_id": "2501",
     "key": "portland",
     "name": "Portland Pilots",
     "abbr": "PORT",
-    "score": 43,
-    "winner": null
+    "score": 60,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "12:19 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917969",
@@ -9708,5 +9708,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T22:27:54+00:00"
+ "live_at": "2026-11-29T23:01:38+00:00"
 }
