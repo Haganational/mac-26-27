@@ -27,9 +27,9 @@ Winnie Hollis taught skiing and led trail crews around Hanover before she ever p
 
 ## Barometer
 
-**52 of 100, steady.** Record 4-3 (0-0 in conference), streak L1, last five LWLWL.
+**46 of 100, steady.** Record 4-4 (0-0 in conference), streak L2, last five WLWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Winnie editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Winnie editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -87,3 +87,5 @@ Winnie Hollis taught skiing and led trail crews around Hanover before she ever p
 - 2026-11-25: L 65-67 vs Holy Cross Crusaders. Barometer 52 (steady). <!-- g:401920237 -->
 - 2026-11-26: Social recap posted (L 65-67 vs Holy Cross Crusaders): https://hardwoodbricks.com/ivy/games/401920237.html <!-- post:401920237:recap -->
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401920238.html <!-- post:401920238:preview -->
+- 2026-11-29: L 84-85 at App State Mountaineers. Barometer 46 (steady). <!-- g:401920238 -->
+- 2026-11-29: Social recap posted (L 84-85 vs App State Mountaineers): https://hardwoodbricks.com/sunbelt/games/401920238.html <!-- post:401920238:recap -->

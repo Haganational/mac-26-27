@@ -27,9 +27,9 @@ Ruthie Calloway spent sixteen winters on ski patrol in the High Country and is t
 
 ## Barometer
 
-**54 of 100, steady.** Record 5-3 (0-0 in conference), streak W1, last five WWLLW.
+**58 of 100, steady.** Record 6-3 (0-0 in conference), streak W2, last five WLLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Ruthie editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Ruthie editorializes: 65% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Ruthie Calloway spent sixteen winters on ski patrol in the High Country and is t
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -91,3 +91,5 @@ Ruthie Calloway spent sixteen winters on ski patrol in the High Country and is t
 - 2026-11-25: W 76-66 vs (neutral) Akron Zips. Barometer 54 (steady). <!-- g:401928836 -->
 - 2026-11-25: Social recap posted (W 76-66 vs Akron Zips): https://hardwoodbricks.com/games/401928836.html <!-- post:401928836:recap -->
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401920238.html <!-- post:401920238:preview -->
+- 2026-11-29: W 85-84 vs Dartmouth Big Green. Barometer 58 (steady). <!-- g:401920238 -->
+- 2026-11-29: Social recap posted (W 85-84 vs Dartmouth Big Green): https://hardwoodbricks.com/sunbelt/games/401920238.html <!-- post:401920238:recap -->

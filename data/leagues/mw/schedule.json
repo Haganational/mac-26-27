@@ -3012,7 +3012,7 @@
     "key": "new-mexico",
     "name": "New Mexico Lobos",
     "abbr": "UNM",
-    "score": 38,
+    "score": 49,
     "winner": null
    },
    "away": {
@@ -3020,13 +3020,13 @@
     "key": null,
     "name": "Utah State Aggies",
     "abbr": "USU",
-    "score": 31,
+    "score": 43,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "2:13 - 1st"
+   "detail": "15:35 - 2nd"
   },
   {
    "game_id": "401920722",
@@ -3057,7 +3057,7 @@
     "key": "wyoming",
     "name": "Wyoming Cowboys",
     "abbr": "WYO",
-    "score": null,
+    "score": 14,
     "winner": null
    },
    "away": {
@@ -3065,13 +3065,13 @@
     "key": null,
     "name": "Eastern Washington Eagles",
     "abbr": "EWU",
-    "score": null,
+    "score": 2,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "12:39 - 1st"
   },
   {
    "game_id": "401911348",
@@ -9164,5 +9164,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T19:50:16+00:00"
+ "live_at": "2026-11-29T20:24:13+00:00"
 }

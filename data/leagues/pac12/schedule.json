@@ -2853,7 +2853,7 @@
     "key": null,
     "name": "New Mexico Lobos",
     "abbr": "UNM",
-    "score": 40,
+    "score": 51,
     "winner": null
    },
    "away": {
@@ -2861,13 +2861,13 @@
     "key": "utah-state",
     "name": "Utah State Aggies",
     "abbr": "USU",
-    "score": 35,
+    "score": 47,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "0:32 - 1st"
+   "detail": "14:10 - 2nd"
   },
   {
    "game_id": "401926869",
@@ -2898,7 +2898,7 @@
     "key": "oregon-state",
     "name": "Oregon State Beavers",
     "abbr": "ORST",
-    "score": 19,
+    "score": 35,
     "winner": null
    },
    "away": {
@@ -2906,13 +2906,13 @@
     "key": null,
     "name": "Milwaukee Panthers",
     "abbr": "MILW",
-    "score": 19,
+    "score": 32,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "8:33 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401925831",
@@ -8456,5 +8456,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T19:56:36+00:00"
+ "live_at": "2026-11-29T20:30:00+00:00"
 }

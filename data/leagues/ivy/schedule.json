@@ -2856,21 +2856,21 @@
     "key": null,
     "name": "App State Mountaineers",
     "abbr": "APP",
-    "score": 74,
-    "winner": null
+    "score": 85,
+    "winner": true
    },
    "away": {
     "espn_id": "159",
     "key": "dartmouth",
     "name": "Dartmouth Big Green",
     "abbr": "DART",
-    "score": 74,
-    "winner": null
+    "score": 84,
+    "winner": false
    },
-   "status": "STATUS_END_PERIOD",
-   "completed": false,
-   "live": true,
-   "detail": "End of 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final/OT"
   },
   {
    "game_id": "401924745",
@@ -2901,7 +2901,7 @@
     "key": "yale",
     "name": "Yale Bulldogs",
     "abbr": "YALE",
-    "score": 33,
+    "score": 53,
     "winner": null
    },
    "away": {
@@ -2909,13 +2909,13 @@
     "key": null,
     "name": "Quinnipiac Bobcats",
     "abbr": "QUIN",
-    "score": 24,
+    "score": 46,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "5:17 - 2nd"
   },
   {
    "game_id": "401920683",
@@ -7210,5 +7210,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T20:01:38+00:00"
+ "live_at": "2026-11-29T20:34:41+00:00"
 }
