@@ -133,7 +133,7 @@ PAPERS: dict[str, dict[str, Any]] = {
                         "source": "https://www.loc.gov/item/ny1265/"}},
     "bigwest": {"name": "The Pyramid *Press*", "capital": "Long Beach, Calif.", "backup": "Santa Barbara, Calif.",
                 "motto": "Sun, salt and a blue pyramid by the sea.", "style": "pyramid", "accent": "#1d4e89", "second": "#e2673f",
-                "sidebar": "right", "photo": True, "tone": "cream", "banner": True,
+                "sidebar": "right", "photo": True, "tone": "bluewash", "banner": True,
                 "image": {"file": "paper-bigwest-pier.jpg", "caption": "The pier and the beach at Long Beach, about 1908",
                           "credit": "Panoramic Photographs collection, Library of Congress", "license": "No known restrictions",
                           "source": "https://www.loc.gov/item/2007660455/"}},
@@ -177,13 +177,17 @@ TONES: dict[str, dict[str, str]] = {
     "newsprint": {"p": "#ebeae4", "p2": "#f4f3ee", "ink": "#16171a"},
     "aged":      {"p": "#e9d9b8", "p2": "#f1e4c8", "ink": "#2b2014"},
     "ivory":     {"p": "#f7f3e8", "p2": "#fdfaf2", "ink": "#1b1916"},
+    # Faded blue newsprint, like a sun-bleached beach-town sheet (Matthew, Nov 29: Long Beach).
+    "bluewash":  {"p": "#dce6eb", "p2": "#e9f0f3", "ink": "#14202c"},
 }
+# Tones a paper can draw at random. Hand-picked stocks such as bluewash stay out of the draw.
+RANDOM_TONES = ("aged", "cream", "ivory", "newsprint", "sepia")
 
 
 def _layout(key: str, p: dict[str, Any]) -> dict[str, Any]:
     import random
     rnd = random.Random(f"bricksit:{key}")
-    side, photo, tone = rnd.choice(("left", "right")), rnd.random() < .5, rnd.choice(sorted(TONES))
+    side, photo, tone = rnd.choice(("left", "right")), rnd.random() < .5, rnd.choice(RANDOM_TONES)
     return {"sidebar": p.get("sidebar", side), "photo": p.get("photo", photo), "tone": p.get("tone", tone)}
 
 
