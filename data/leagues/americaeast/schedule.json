@@ -3223,7 +3223,7 @@
     "key": "maine",
     "name": "Maine Black Bears",
     "abbr": "ME",
-    "score": null,
+    "score": 2,
     "winner": null
    },
    "away": {
@@ -3231,13 +3231,13 @@
     "key": null,
     "name": "Niagara Purple Eagles",
     "abbr": "NIA",
-    "score": null,
+    "score": 3,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "18:41 - 1st"
   },
   {
    "game_id": "401921415",
@@ -8804,5 +8804,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T00:20:33+00:00"
+ "live_at": "2026-11-29T17:05:53+00:00"
 }
