@@ -2552,7 +2552,7 @@
     "key": null,
     "name": "Duquesne Dukes",
     "abbr": "DUQ",
-    "score": null,
+    "score": 8,
     "winner": null
    },
    "away": {
@@ -2560,13 +2560,13 @@
     "key": "south-carolina-state",
     "name": "South Carolina State Bulldogs",
     "abbr": "SCST",
-    "score": null,
+    "score": 8,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "12:47 - 1st"
   },
   {
    "game_id": "401926815",
@@ -7605,5 +7605,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-11-29T00:49:10+00:00"
 }

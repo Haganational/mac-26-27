@@ -3074,21 +3074,21 @@
     "key": "csu-bakersfield",
     "name": "Cal State Bakersfield Roadrunners",
     "abbr": "CSUB",
-    "score": 59,
-    "winner": null
+    "score": 61,
+    "winner": false
    },
    "away": {
     "espn_id": "2464",
     "key": null,
     "name": "Northern Arizona Lumberjacks",
     "abbr": "NAU",
-    "score": 59,
-    "winner": null
+    "score": 67,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "2:29 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920160",
@@ -3164,21 +3164,21 @@
     "key": null,
     "name": "Seattle U Redhawks",
     "abbr": "SEA",
-    "score": 67,
-    "winner": null
+    "score": 80,
+    "winner": false
    },
    "away": {
     "espn_id": "300",
     "key": "uc-irvine",
     "name": "UC Irvine Anteaters",
     "abbr": "UCI",
-    "score": 69,
-    "winner": null
+    "score": 83,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:32 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final/OT"
   },
   {
    "game_id": "401926778",
@@ -10255,5 +10255,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-28T23:59:05+00:00"
+ "live_at": "2026-11-29T00:33:47+00:00"
 }

@@ -3949,7 +3949,7 @@
     "key": null,
     "name": "Army Black Knights",
     "abbr": "ARMY",
-    "score": null,
+    "score": 17,
     "winner": null
    },
    "away": {
@@ -3957,13 +3957,13 @@
     "key": "rider",
     "name": "Rider Broncs",
     "abbr": "RID",
-    "score": null,
+    "score": 17,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:45 - 1st"
   },
   {
    "game_id": "401920776",
@@ -11344,5 +11344,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-28T23:57:34+00:00"
+ "live_at": "2026-11-29T00:32:49+00:00"
 }

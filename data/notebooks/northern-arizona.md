@@ -71,7 +71,7 @@ Rita Yazzie spent twenty-five years running the visitor programs at an observato
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -87,3 +87,4 @@ Rita Yazzie spent twenty-five years running the visitor programs at an observato
 - 2026-11-22: Social recap posted (L 88-89 vs Cal Poly Mustangs): https://hardwoodbricks.com/bigwest/games/401920125.html <!-- post:401920125:recap -->
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/bigwest/games/401920139.html <!-- post:401920139:preview -->
 - 2026-11-28: W 67-61 at Cal State Bakersfield Roadrunners. Barometer 46 (steady). <!-- g:401920139 -->
+- 2026-11-29: Social recap posted (W 67-61 vs Cal State Bakersfield Roadrunners): https://hardwoodbricks.com/bigwest/games/401920139.html <!-- post:401920139:recap -->

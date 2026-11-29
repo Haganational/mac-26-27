@@ -27,9 +27,9 @@ Jace Harmon spent fifteen years hosting a Seattle morning radio show, talking fa
 
 ## Barometer
 
-**76 of 100, buoyant.** Record 5-2 (0-0 in conference), streak W4, last five LWWWW.
+**60 of 100, steady.** Record 5-3 (0-0 in conference), streak L1, last five WWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Jace editorializes: 76% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Jace editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Jace Harmon spent fifteen years hosting a Seattle morning radio show, talking fa
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -89,3 +89,5 @@ Jace Harmon spent fifteen years hosting a Seattle morning radio show, talking fa
 - 2026-11-24: W 76-63 vs (neutral) Loyola Chicago Ramblers. Barometer 76 (buoyant). <!-- g:401921663 -->
 - 2026-11-24: Social recap posted (W 76-63 vs Loyola Chicago Ramblers): https://hardwoodbricks.com/a10/games/401921663.html <!-- post:401921663:recap -->
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/bigwest/games/401917548.html <!-- post:401917548:preview -->
+- 2026-11-28: L 80-83 vs UC Irvine Anteaters. Barometer 60 (steady). <!-- g:401917548 -->
+- 2026-11-29: Social recap posted (L 80-83 vs UC Irvine Anteaters): https://hardwoodbricks.com/bigwest/games/401917548.html <!-- post:401917548:recap -->
