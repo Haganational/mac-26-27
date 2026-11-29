@@ -3043,21 +3043,21 @@
     "key": null,
     "name": "UMass Lowell River Hawks",
     "abbr": "UML",
-    "score": 53,
-    "winner": null
+    "score": 69,
+    "winner": false
    },
    "away": {
     "espn_id": "2515",
     "key": "radford",
     "name": "Radford Highlanders",
     "abbr": "RAD",
-    "score": 57,
-    "winner": null
+    "score": 76,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "7:04 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917905",
@@ -3084,7 +3084,7 @@
     "key": "usc-upstate",
     "name": "South Carolina Upstate Spartans",
     "abbr": "UPST",
-    "score": 24,
+    "score": 42,
     "winner": null
    },
    "away": {
@@ -3092,13 +3092,13 @@
     "key": null,
     "name": "West Georgia Wolves",
     "abbr": "WGA",
-    "score": 24,
+    "score": 43,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "3:44 - 1st"
+   "detail": "15:31 - 2nd"
   },
   {
    "game_id": "401922049",
@@ -3129,7 +3129,7 @@
     "key": "longwood",
     "name": "Longwood Lancers",
     "abbr": "LONG",
-    "score": null,
+    "score": 11,
     "winner": null
    },
    "away": {
@@ -3137,13 +3137,13 @@
     "key": null,
     "name": "Maryland Eastern Shore Hawks",
     "abbr": "UMES",
-    "score": null,
+    "score": 3,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "16:09 - 1st"
   },
   {
    "game_id": "401911382",
@@ -8818,5 +8818,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T19:36:51+00:00"
+ "live_at": "2026-11-29T20:10:15+00:00"
 }

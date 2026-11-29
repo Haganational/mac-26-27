@@ -2593,7 +2593,7 @@
     "key": null,
     "name": "Charleston Cougars",
     "abbr": "COFC",
-    "score": 29,
+    "score": 40,
     "winner": null
    },
    "away": {
@@ -2601,13 +2601,13 @@
     "key": "howard",
     "name": "Howard Bison",
     "abbr": "HOW",
-    "score": 31,
+    "score": 46,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "2:04 - 1st"
+   "detail": "14:08 - 2nd"
   },
   {
    "game_id": "401922049",
@@ -2638,7 +2638,7 @@
     "key": null,
     "name": "Longwood Lancers",
     "abbr": "LONG",
-    "score": null,
+    "score": 13,
     "winner": null
    },
    "away": {
@@ -2646,13 +2646,13 @@
     "key": "umes",
     "name": "Maryland Eastern Shore Hawks",
     "abbr": "UMES",
-    "score": null,
+    "score": 3,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "14:45 - 1st"
   },
   {
    "game_id": "401925898",
@@ -7602,5 +7602,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T19:41:16+00:00"
+ "live_at": "2026-11-29T20:15:05+00:00"
 }

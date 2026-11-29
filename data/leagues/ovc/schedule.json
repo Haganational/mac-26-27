@@ -3048,7 +3048,7 @@
     "key": null,
     "name": "Oklahoma State Cowboys",
     "abbr": "OKST",
-    "score": null,
+    "score": 16,
     "winner": null
    },
    "away": {
@@ -3056,13 +3056,13 @@
     "key": "tennessee-state",
     "name": "Tennessee State Tigers",
     "abbr": "TNST",
-    "score": null,
+    "score": 5,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "14:50 - 1st"
   },
   {
    "game_id": "401920965",
@@ -8385,5 +8385,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-11-29T20:11:08+00:00"
 }

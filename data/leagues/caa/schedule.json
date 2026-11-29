@@ -4084,7 +4084,7 @@
     "key": "charleston",
     "name": "Charleston Cougars",
     "abbr": "COFC",
-    "score": 20,
+    "score": 35,
     "winner": null
    },
    "away": {
@@ -4092,13 +4092,13 @@
     "key": null,
     "name": "Howard Bison",
     "abbr": "HOW",
-    "score": 22,
+    "score": 33,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "7:03 - 1st"
+   "detail": "18:54 - 2nd"
   },
   {
    "game_id": "401924823",
@@ -4125,7 +4125,7 @@
     "key": "hofstra",
     "name": "Hofstra Pride",
     "abbr": "HOF",
-    "score": null,
+    "score": 29,
     "winner": null
    },
    "away": {
@@ -4133,13 +4133,13 @@
     "key": null,
     "name": "Vermont Catamounts",
     "abbr": "UVM",
-    "score": null,
+    "score": 19,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "6:19 - 1st"
   },
   {
    "game_id": "401912215",
@@ -12074,5 +12074,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T19:29:51+00:00"
+ "live_at": "2026-11-29T20:02:33+00:00"
 }

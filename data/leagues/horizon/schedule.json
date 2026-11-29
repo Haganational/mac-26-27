@@ -3955,7 +3955,7 @@
     "key": "green-bay",
     "name": "Green Bay Phoenix",
     "abbr": "GB",
-    "score": 12,
+    "score": 36,
     "winner": null
    },
    "away": {
@@ -3963,13 +3963,13 @@
     "key": null,
     "name": "North Dakota Fighting Hawks",
     "abbr": "UND",
-    "score": 16,
+    "score": 35,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "12:48 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401925866",
@@ -4000,7 +4000,7 @@
     "key": null,
     "name": "Tulsa Golden Hurricane",
     "abbr": "TLSA",
-    "score": 12,
+    "score": 39,
     "winner": null
    },
    "away": {
@@ -4008,13 +4008,13 @@
     "key": "iu-indy",
     "name": "IU Indianapolis Jaguars",
     "abbr": "IUIN",
-    "score": 6,
+    "score": 28,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "14:13 - 1st"
+   "detail": "2:56 - 1st"
   },
   {
    "game_id": "401926869",
@@ -4045,7 +4045,7 @@
     "key": null,
     "name": "Oregon State Beavers",
     "abbr": "ORST",
-    "score": null,
+    "score": 14,
     "winner": null
    },
    "away": {
@@ -4053,13 +4053,13 @@
     "key": "milwaukee",
     "name": "Milwaukee Panthers",
     "abbr": "MILW",
-    "score": null,
+    "score": 13,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:52 - 1st"
   },
   {
    "game_id": "401919205",
@@ -10629,5 +10629,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T19:17:40+00:00"
+ "live_at": "2026-11-29T19:48:59+00:00"
 }

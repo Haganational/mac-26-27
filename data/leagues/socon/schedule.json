@@ -3646,7 +3646,7 @@
     "key": "mercer",
     "name": "Mercer Bears",
     "abbr": "MER",
-    "score": 32,
+    "score": 48,
     "winner": null
    },
    "away": {
@@ -3654,13 +3654,13 @@
     "key": null,
     "name": "Georgia Southern-East Georgia Golden Eagles",
     "abbr": "GSEG",
-    "score": 21,
+    "score": 34,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "6:28 - 1st"
+   "detail": "18:42 - 2nd"
   },
   {
    "game_id": "401925821",
@@ -3691,7 +3691,7 @@
     "key": null,
     "name": "Charlotte 49ers",
     "abbr": "CLT",
-    "score": null,
+    "score": 2,
     "winner": null
    },
    "away": {
@@ -3699,13 +3699,13 @@
     "key": "western-carolina",
     "name": "Western Carolina Catamounts",
     "abbr": "WCU",
-    "score": null,
+    "score": 3,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "18:38 - 1st"
   },
   {
    "game_id": "401920965",
@@ -9872,5 +9872,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T19:32:02+00:00"
+ "live_at": "2026-11-29T20:04:57+00:00"
 }

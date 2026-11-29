@@ -4064,7 +4064,7 @@
     "key": null,
     "name": "UIC Flames",
     "abbr": "UIC",
-    "score": 43,
+    "score": 56,
     "winner": null
    },
    "away": {
@@ -4072,13 +4072,13 @@
     "key": "canisius",
     "name": "Canisius Golden Griffins",
     "abbr": "CAN",
-    "score": 26,
+    "score": 43,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "2:03 - 1st"
+   "detail": "14:00 - 2nd"
   },
   {
    "game_id": "401924764",
@@ -4109,7 +4109,7 @@
     "key": "fairfield",
     "name": "Fairfield Stags",
     "abbr": "FAIR",
-    "score": 11,
+    "score": 30,
     "winner": null
    },
    "away": {
@@ -4117,13 +4117,13 @@
     "key": null,
     "name": "Central Connecticut Blue Devils",
     "abbr": "CCSU",
-    "score": 9,
+    "score": 27,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "12:17 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401924745",
@@ -4154,7 +4154,7 @@
     "key": null,
     "name": "Yale Bulldogs",
     "abbr": "YALE",
-    "score": 11,
+    "score": 33,
     "winner": null
    },
    "away": {
@@ -4162,13 +4162,13 @@
     "key": "quinnipiac",
     "name": "Quinnipiac Bobcats",
     "abbr": "QUIN",
-    "score": 10,
+    "score": 24,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "12:09 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401920869",
@@ -4199,7 +4199,7 @@
     "key": "sacred-heart",
     "name": "Sacred Heart Pioneers",
     "abbr": "SHU",
-    "score": 25,
+    "score": 52,
     "winner": null
    },
    "away": {
@@ -4207,13 +4207,13 @@
     "key": null,
     "name": "NJIT Highlanders",
     "abbr": "NJIT",
-    "score": 22,
+    "score": 43,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "10:13 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401921192",
@@ -11336,5 +11336,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T19:19:43+00:00"
+ "live_at": "2026-11-29T19:51:18+00:00"
 }

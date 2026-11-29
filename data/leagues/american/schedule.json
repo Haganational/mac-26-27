@@ -3879,7 +3879,7 @@
     "key": null,
     "name": "Dayton Flyers",
     "abbr": "DAY",
-    "score": 37,
+    "score": 59,
     "winner": null
    },
    "away": {
@@ -3887,13 +3887,13 @@
     "key": "memphis",
     "name": "Memphis Tigers",
     "abbr": "MEM",
-    "score": 44,
+    "score": 57,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "13:53 - 2nd"
+   "detail": "3:44 - 2nd"
   },
   {
    "game_id": "401923263",
@@ -3924,7 +3924,7 @@
     "key": "fau",
     "name": "Florida Atlantic Owls",
     "abbr": "FAU",
-    "score": 14,
+    "score": 22,
     "winner": null
    },
    "away": {
@@ -3932,13 +3932,13 @@
     "key": null,
     "name": "Davidson Wildcats",
     "abbr": "DAV",
-    "score": 20,
+    "score": 35,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "8:57 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401921098",
@@ -3969,7 +3969,7 @@
     "key": null,
     "name": "Arkansas State Red Wolves",
     "abbr": "ARST",
-    "score": 16,
+    "score": 38,
     "winner": null
    },
    "away": {
@@ -3977,13 +3977,13 @@
     "key": "rice",
     "name": "Rice Owls",
     "abbr": "RICE",
-    "score": 22,
+    "score": 41,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "10:19 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401917984",
@@ -4014,7 +4014,7 @@
     "key": "tulane",
     "name": "Tulane Green Wave",
     "abbr": "TULN",
-    "score": 19,
+    "score": 46,
     "winner": null
    },
    "away": {
@@ -4022,13 +4022,13 @@
     "key": null,
     "name": "UL Monroe Warhawks",
     "abbr": "ULM",
-    "score": 12,
+    "score": 26,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "9:38 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401925866",
@@ -4059,7 +4059,7 @@
     "key": "tulsa",
     "name": "Tulsa Golden Hurricane",
     "abbr": "TLSA",
-    "score": 19,
+    "score": 45,
     "winner": null
    },
    "away": {
@@ -4067,13 +4067,13 @@
     "key": null,
     "name": "IU Indianapolis Jaguars",
     "abbr": "IUIN",
-    "score": 13,
+    "score": 31,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "10:38 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401925821",
@@ -12280,5 +12280,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T19:26:21+00:00"
+ "live_at": "2026-11-29T19:58:41+00:00"
 }

@@ -4528,7 +4528,7 @@
     "key": "dayton",
     "name": "Dayton Flyers",
     "abbr": "DAY",
-    "score": 37,
+    "score": 57,
     "winner": null
    },
    "away": {
@@ -4536,13 +4536,13 @@
     "key": null,
     "name": "Memphis Tigers",
     "abbr": "MEM",
-    "score": 44,
+    "score": 55,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "14:26 - 2nd"
+   "detail": "4:33 - 2nd"
   },
   {
    "game_id": "401927392",
@@ -4573,7 +4573,7 @@
     "key": null,
     "name": "Massachusetts Minutemen",
     "abbr": "MASS",
-    "score": 33,
+    "score": 60,
     "winner": null
    },
    "away": {
@@ -4581,13 +4581,13 @@
     "key": "loyola-chicago",
     "name": "Loyola Chicago Ramblers",
     "abbr": "LUC",
-    "score": 34,
+    "score": 57,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "16:29 - 2nd"
+   "detail": "1:41 - 2nd"
   },
   {
    "game_id": "401923263",
@@ -4618,7 +4618,7 @@
     "key": null,
     "name": "Florida Atlantic Owls",
     "abbr": "FAU",
-    "score": 14,
+    "score": 22,
     "winner": null
    },
    "away": {
@@ -4626,13 +4626,13 @@
     "key": "davidson",
     "name": "Davidson Wildcats",
     "abbr": "DAV",
-    "score": 18,
+    "score": 35,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "10:55 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401911255",
@@ -12994,5 +12994,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T19:23:01+00:00"
+ "live_at": "2026-11-29T19:55:00+00:00"
 }
