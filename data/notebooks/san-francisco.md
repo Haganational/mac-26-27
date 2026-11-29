@@ -27,9 +27,9 @@ Hollis Wexford spent thirty years as maître d' at a grand Nob Hill hotel dining
 
 ## Barometer
 
-**45 of 100, steady.** Record 4-3 (0-0 in conference), streak L2, last five WLWLL.
+**51 of 100, steady.** Record 5-3 (0-0 in conference), streak W1, last five LWLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Hollis editorializes: 63% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Hollis editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -67,7 +67,7 @@ Hollis Wexford spent thirty years as maître d' at a grand Nob Hill hotel dining
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -87,3 +87,5 @@ Hollis Wexford spent thirty years as maître d' at a grand Nob Hill hotel dining
 - 2026-11-24: L 73-87 vs (neutral) Oregon State Beavers. Barometer 45 (steady). <!-- g:401917676 -->
 - 2026-11-24: Social recap posted (L 73-87 vs Oregon State Beavers): https://hardwoodbricks.com/pac12/games/401917676.html <!-- post:401917676:recap -->
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/wcc/games/401921065.html <!-- post:401921065:preview -->
+- 2026-11-29: W 75-74 vs Bethune-Cookman Wildcats. Barometer 51 (steady). <!-- g:401921065 -->
+- 2026-11-29: Social recap posted (W 75-74 vs Bethune-Cookman Wildcats): https://hardwoodbricks.com/wcc/games/401921065.html <!-- post:401921065:recap -->

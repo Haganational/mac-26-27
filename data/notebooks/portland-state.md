@@ -72,7 +72,7 @@ Juniper Tran rode the streetcar to every Vikings home game as a student and neve
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -96,3 +96,4 @@ Juniper Tran rode the streetcar to every Vikings home game as a student and neve
 - 2026-11-26: Social recap posted (W 72-65 vs UC Riverside Highlanders): https://hardwoodbricks.com/bigwest/games/401925917.html <!-- post:401925917:recap -->
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/mvc/games/401920954.html <!-- post:401920954:preview -->
 - 2026-11-29: W 85-80 at Southern Illinois Salukis. Barometer 57 (steady). <!-- g:401920954 -->
+- 2026-11-29: Social recap posted (W 85-80 vs Southern Illinois Salukis): https://hardwoodbricks.com/mvc/games/401920954.html <!-- post:401920954:recap -->

@@ -27,9 +27,9 @@ Janelle Mims edits The Orangeburg Courier and wants the free throw percentage no
 
 ## Barometer
 
-**30 of 100, testy.** Record 3-4 (0-0 in conference), streak L4, last five WLLLL.
+**22 of 100, despondent.** Record 3-5 (0-0 in conference), streak L5, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Janelle editorializes: 72% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Janelle editorializes: 78% of stories right now.
 
 ## School and town
 
@@ -85,3 +85,4 @@ Janelle Mims edits The Orangeburg Courier and wants the free throw percentage no
 - 2026-11-24: L 60-62 vs North Carolina A&T Aggies. Barometer 30 (testy). <!-- g:401921157 -->
 - 2026-11-24: Social recap posted (L 60-62 vs North Carolina A&T Aggies): https://hardwoodbricks.com/caa/games/401921157.html <!-- post:401921157:recap -->
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/a10/games/401925783.html <!-- post:401925783:preview -->
+- 2026-11-29: L 53-79 at Duquesne Dukes. Barometer 22 (despondent). <!-- g:401925783 -->

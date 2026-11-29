@@ -27,9 +27,9 @@ Wade Crockett ran a TV repair shop in Abilene for twenty-five years and taught h
 
 ## Barometer
 
-**65 of 100, buoyant.** Record 4-3 (0-0 in conference), streak W3, last five LLWWW.
+**73 of 100, buoyant.** Record 5-3 (0-0 in conference), streak W4, last five LWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Wade editorializes: 69% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Wade editorializes: 74% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Wade Crockett ran a TV repair shop in Abilene for twenty-five years and taught h
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -89,3 +89,5 @@ Wade Crockett ran a TV repair shop in Abilene for twenty-five years and taught h
 - 2026-11-25: W 101-95 at South Dakota State Jackrabbits. Barometer 65 (buoyant). <!-- g:401917967 -->
 - 2026-11-25: Social recap posted (W 101-95 vs South Dakota State Jackrabbits): https://hardwoodbricks.com/summit/games/401917967.html <!-- post:401917967:recap -->
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/uac/games/401917968.html <!-- post:401917968:preview -->
+- 2026-11-29: W 106-62 vs Dallas Crusaders. Barometer 73 (buoyant). <!-- g:401917968 -->
+- 2026-11-29: Social recap posted (W 106-62 vs Dallas Crusaders): https://hardwoodbricks.com/uac/games/401917968.html <!-- post:401917968:recap -->
