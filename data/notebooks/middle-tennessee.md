@@ -27,9 +27,9 @@ Darlene Pruitt spent twenty-five years as a deputy clerk at the county courthous
 
 ## Barometer
 
-**63 of 100, steady.** Record 6-2 (0-0 in conference), streak W2, last five WWLWW.
+**72 of 100, buoyant.** Record 7-2 (0-0 in conference), streak W3, last five WLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Darlene editorializes: 68% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Darlene editorializes: 74% of stories right now.
 
 ## School and town
 
@@ -71,7 +71,7 @@ Darlene Pruitt spent twenty-five years as a deputy clerk at the county courthous
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -92,3 +92,5 @@ Darlene Pruitt spent twenty-five years as a deputy clerk at the county courthous
 - 2026-11-23: W 77-76 vs (neutral) Southern Illinois Salukis. Barometer 63 (steady). <!-- g:401921207 -->
 - 2026-11-23: Social recap posted (W 77-76 vs Southern Illinois Salukis): https://hardwoodbricks.com/mvc/games/401921207.html <!-- post:401921207:recap -->
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/cusa/games/401928620.html <!-- post:401928620:preview -->
+- 2026-11-28: W 91-56 vs Toccoa Falls Eagles. Barometer 72 (buoyant). <!-- g:401928620 -->
+- 2026-11-29: Social recap posted (W 91-56 vs Toccoa Falls Eagles): https://hardwoodbricks.com/cusa/games/401928620.html <!-- post:401928620:recap -->

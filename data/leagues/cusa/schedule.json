@@ -3251,7 +3251,7 @@
     "name": "Middle Tennessee Blue Raiders",
     "abbr": "MTSU",
     "score": 91,
-    "winner": null
+    "winner": true
    },
    "away": {
     "espn_id": "2648",
@@ -3259,12 +3259,12 @@
     "name": "Toccoa Falls Eagles",
     "abbr": "TOCC",
     "score": 56,
-    "winner": null
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:23 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401926789",
@@ -9112,5 +9112,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T01:04:49+00:00"
+ "live_at": "2026-11-29T01:32:08+00:00"
 }

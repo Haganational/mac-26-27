@@ -27,7 +27,7 @@ Vivian Sterling grew up in Des Moines, threw her first party at nine, and charge
 
 ## Barometer
 
-**47 of 100, steady.** Record 4-3 (0-0 in conference), streak L2, last five WLWLL.
+**54 of 100, steady.** Record 5-3 (0-0 in conference), streak W1, last five LWLLW.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Vivian editorializes: 62% of stories right now.
 
@@ -70,7 +70,7 @@ Vivian Sterling grew up in Des Moines, threw her first party at nine, and charge
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 10
+- Social posts on their games: 11
 
 ## Log
 
@@ -91,3 +91,5 @@ Vivian Sterling grew up in Des Moines, threw her first party at nine, and charge
 - 2026-11-27: L 71-88 vs (neutral) Boise State Broncos. Barometer 47 (steady). <!-- g:401927366 -->
 - 2026-11-28: Social recap posted (L 71-88 vs Boise State Broncos): https://hardwoodbricks.com/mvc/games/401927366.html <!-- post:401927366:recap -->
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/mvc/games/401925830.html <!-- post:401925830:preview -->
+- 2026-11-28: W 82-70 vs (neutral) North Dakota State Bison. Barometer 54 (steady). <!-- g:401927367 -->
+- 2026-11-29: Social recap posted (W 82-70 vs North Dakota State Bison): https://hardwoodbricks.com/mvc/games/401927367.html <!-- post:401927367:recap -->

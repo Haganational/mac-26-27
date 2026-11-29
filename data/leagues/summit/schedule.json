@@ -3079,8 +3079,8 @@
     "key": "north-dakota-state",
     "name": "North Dakota State Bison",
     "abbr": "NDSU",
-    "score": 69,
-    "winner": null
+    "score": 70,
+    "winner": false
    },
    "away": {
     "espn_id": "2181",
@@ -3088,12 +3088,12 @@
     "name": "Drake Bulldogs",
     "abbr": "DRKE",
     "score": 82,
-    "winner": null
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:37 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401929413",
@@ -8031,5 +8031,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T01:07:45+00:00"
+ "live_at": "2026-11-29T01:36:17+00:00"
 }
