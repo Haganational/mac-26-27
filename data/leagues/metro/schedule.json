@@ -3990,7 +3990,7 @@
     "key": null,
     "name": "Colgate Raiders",
     "abbr": "COLG",
-    "score": null,
+    "score": 4,
     "winner": null
    },
    "away": {
@@ -3998,13 +3998,13 @@
     "key": "merrimack",
     "name": "Merrimack Warriors",
     "abbr": "MRMK",
-    "score": null,
+    "score": 12,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "13:54 - 1st"
   },
   {
    "game_id": "401923306",
@@ -4031,7 +4031,7 @@
     "key": null,
     "name": "Maine Black Bears",
     "abbr": "ME",
-    "score": null,
+    "score": 12,
     "winner": null
    },
    "away": {
@@ -4039,13 +4039,13 @@
     "key": "niagara",
     "name": "Niagara Purple Eagles",
     "abbr": "NIA",
-    "score": null,
+    "score": 14,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "13:25 - 1st"
   },
   {
    "game_id": "401920280",
@@ -11344,5 +11344,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T02:29:11+00:00"
+ "live_at": "2026-11-29T17:16:44+00:00"
 }
