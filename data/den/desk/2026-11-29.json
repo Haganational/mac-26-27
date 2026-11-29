@@ -2,29 +2,29 @@
  "date": "2026-11-29",
  "desk": {
   "anchor": {
-   "alt": "Andre Whitlow, the SIUE AI anchor",
-   "color": "#E21836",
-   "color2": "#000000",
-   "initials": "AW",
+   "alt": "Brianna Jenkins, the West Florida AI anchor",
+   "color": "#004C97",
+   "color2": "#00843D",
+   "initials": "BJ",
    "ink": "#ffffff",
-   "key": "siue",
-   "name": "Andre Whitlow",
-   "portrait": "den/anchors/siue.webp",
-   "school": "SIUE",
+   "key": "west-florida",
+   "name": "Brianna Jenkins",
+   "portrait": "den/anchors/west-florida.webp",
+   "school": "West Florida",
    "tag": "AI anchor"
   },
-  "max": 217,
+  "max": 265,
   "picks": [
    {
-    "abbr": "SIUE",
-    "game_id": "401926145",
+    "abbr": "UWF",
+    "game_id": "401922254",
     "kind": "homer",
-    "short": "SIUE",
-    "side": "home",
-    "team_id": "2565",
-    "tip": "2026-11-29T21:00Z",
+    "short": "West Florida",
+    "side": "away",
+    "team_id": "2697",
+    "tip": "2026-11-29T20:00Z",
     "why": "Homer pick: the anchor's own school, always.",
-    "worth": 51
+    "worth": 97
    },
    {
     "abbr": "TXSO",
@@ -38,6 +38,17 @@
     "worth": 71
    },
    {
+    "abbr": "USU",
+    "game_id": "401924898",
+    "kind": "ratings",
+    "short": "Utah State",
+    "side": "away",
+    "team_id": "328",
+    "tip": "2026-11-29T19:00Z",
+    "why": "Our ratings 73%, pregame win chance 52%.",
+    "worth": 48
+   },
+   {
     "abbr": "UNT",
     "game_id": "401925830",
     "kind": "ratings",
@@ -47,17 +58,6 @@
     "tip": "2026-11-29T21:30Z",
     "why": "Our ratings 70%, pregame win chance 51%.",
     "worth": 49
-   },
-   {
-    "abbr": "USU",
-    "game_id": "401924898",
-    "kind": "ratings",
-    "short": "Utah State",
-    "side": "away",
-    "team_id": "328",
-    "tip": "2026-11-29T19:00Z",
-    "why": "Our ratings 73%, pregame win chance 54%.",
-    "worth": 46
    }
   ],
   "rule": "Pick 1 is the anchor's own school. Picks 2 to 4 are where our ratings disagree most with the pregame win chance, on our ratings' side."
@@ -121,7 +121,7 @@
    "team_id": "2168",
    "tip": "2026-11-29T18:00Z",
    "why": "Homer pick.",
-   "worth": 72
+   "worth": 71
   },
   {
    "abbr": "MEM",
@@ -133,7 +133,7 @@
    "team_id": "235",
    "tip": "2026-11-29T18:00Z",
    "why": "Homer pick.",
-   "worth": 28
+   "worth": 29
   },
   {
    "abbr": "APP",
@@ -241,7 +241,7 @@
    "team_id": "2908",
    "tip": "2026-11-29T19:00Z",
    "why": "Homer pick.",
-   "worth": 49
+   "worth": 48
   },
   {
    "abbr": "UWG",
@@ -265,7 +265,7 @@
    "team_id": "2655",
    "tip": "2026-11-29T19:00Z",
    "why": "Homer pick.",
-   "worth": 18
+   "worth": 20
   },
   {
    "abbr": "ULM",
@@ -277,7 +277,7 @@
    "team_id": "2433",
    "tip": "2026-11-29T19:00Z",
    "why": "Homer pick.",
-   "worth": 82
+   "worth": 80
   },
   {
    "abbr": "SHU",
@@ -313,7 +313,7 @@
    "team_id": "2032",
    "tip": "2026-11-29T19:00Z",
    "why": "Homer pick.",
-   "worth": 29
+   "worth": 30
   },
   {
    "abbr": "RICE",
@@ -361,7 +361,7 @@
    "team_id": "2166",
    "tip": "2026-11-29T19:00Z",
    "why": "Homer pick.",
-   "worth": 47
+   "worth": 48
   },
   {
    "abbr": "YALE",
@@ -421,7 +421,7 @@
    "team_id": "167",
    "tip": "2026-11-29T19:00Z",
    "why": "Homer pick.",
-   "worth": 54
+   "worth": 52
   },
   {
    "abbr": "USU",
@@ -433,7 +433,7 @@
    "team_id": "328",
    "tip": "2026-11-29T19:00Z",
    "why": "Homer pick.",
-   "worth": 46
+   "worth": 48
   },
   {
    "abbr": "TLSA",
@@ -445,7 +445,7 @@
    "team_id": "202",
    "tip": "2026-11-29T19:00Z",
    "why": "Homer pick.",
-   "worth": 12
+   "worth": 11
   },
   {
    "abbr": "IUIN",
@@ -457,7 +457,7 @@
    "team_id": "85",
    "tip": "2026-11-29T19:00Z",
    "why": "Homer pick.",
-   "worth": 88
+   "worth": 89
   },
   {
    "abbr": "COFC",
@@ -469,7 +469,7 @@
    "team_id": "232",
    "tip": "2026-11-29T19:00Z",
    "why": "Homer pick.",
-   "worth": 24
+   "worth": 23
   },
   {
    "abbr": "HOW",
@@ -481,7 +481,7 @@
    "team_id": "47",
    "tip": "2026-11-29T19:00Z",
    "why": "Homer pick.",
-   "worth": 76
+   "worth": 77
   },
   {
    "abbr": "GB",
@@ -565,7 +565,7 @@
    "team_id": "204",
    "tip": "2026-11-29T19:30Z",
    "why": "Homer pick.",
-   "worth": 6
+   "worth": 7
   },
   {
    "abbr": "MILW",
@@ -577,7 +577,7 @@
    "team_id": "270",
    "tip": "2026-11-29T19:30Z",
    "why": "Homer pick.",
-   "worth": 94
+   "worth": 93
   },
   {
    "abbr": "TNST",
@@ -793,7 +793,7 @@
    "team_id": "2803",
    "tip": "2026-11-29T21:00Z",
    "why": "Homer pick.",
-   "worth": 49
+   "worth": 48
   },
   {
    "abbr": "IONA",
@@ -805,7 +805,19 @@
    "team_id": "314",
    "tip": "2026-11-29T21:00Z",
    "why": "Homer pick.",
-   "worth": 51
+   "worth": 52
+  },
+  {
+   "abbr": "QUC",
+   "game_id": "401922232",
+   "key": "queens",
+   "kind": "homer",
+   "short": "Queens",
+   "side": "away",
+   "team_id": "2511",
+   "tip": "2026-11-29T21:00Z",
+   "why": "Homer pick.",
+   "worth": 97
   },
   {
    "abbr": "BOIS",
@@ -865,7 +877,7 @@
    "team_id": "2572",
    "tip": "2026-11-29T21:00Z",
    "why": "Homer pick.",
-   "worth": 24
+   "worth": 23
   },
   {
    "abbr": "GRAM",
@@ -877,7 +889,7 @@
    "team_id": "2755",
    "tip": "2026-11-29T21:00Z",
    "why": "Homer pick.",
-   "worth": 76
+   "worth": 77
   },
   {
    "abbr": "TXSO",
@@ -985,7 +997,7 @@
    "team_id": "288",
    "tip": "2026-11-29T22:30Z",
    "why": "Homer pick.",
-   "worth": 96
+   "worth": 97
   },
   {
    "abbr": "FRES",
