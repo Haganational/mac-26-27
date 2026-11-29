@@ -13,7 +13,7 @@
    "school": "SIUE",
    "tag": "AI anchor"
   },
-  "max": 212,
+  "max": 211,
   "picks": [
    {
     "abbr": "SIUE",
@@ -38,17 +38,6 @@
     "worth": 50
    },
    {
-    "abbr": "ME",
-    "game_id": "401923306",
-    "kind": "ratings",
-    "short": "Maine",
-    "side": "home",
-    "team_id": "311",
-    "tip": "2026-11-29T17:00Z",
-    "why": "Our ratings 77%, pregame win chance 57%.",
-    "worth": 43
-   },
-   {
     "abbr": "TXSO",
     "game_id": "401929368",
     "kind": "ratings",
@@ -58,6 +47,17 @@
     "tip": "2026-11-29T21:00Z",
     "why": "Our ratings 51%, pregame win chance 31%.",
     "worth": 69
+   },
+   {
+    "abbr": "ME",
+    "game_id": "401923306",
+    "kind": "ratings",
+    "short": "Maine",
+    "side": "home",
+    "team_id": "311",
+    "tip": "2026-11-29T17:00Z",
+    "why": "Our ratings 77%, pregame win chance 58%.",
+    "worth": 42
    }
   ],
   "rule": "Pick 1 is the anchor's own school. Picks 2 to 4 are where our ratings disagree most with the pregame win chance, on our ratings' side."
@@ -97,7 +97,7 @@
    "team_id": "311",
    "tip": "2026-11-29T17:00Z",
    "why": "Homer pick.",
-   "worth": 43
+   "worth": 42
   },
   {
    "abbr": "NIA",
@@ -109,7 +109,7 @@
    "team_id": "315",
    "tip": "2026-11-29T17:00Z",
    "why": "Homer pick.",
-   "worth": 57
+   "worth": 58
   },
   {
    "abbr": "DAY",
@@ -361,7 +361,7 @@
    "team_id": "2166",
    "tip": "2026-11-29T19:00Z",
    "why": "Homer pick.",
-   "worth": 46
+   "worth": 45
   },
   {
    "abbr": "YALE",
@@ -973,7 +973,7 @@
    "team_id": "2447",
    "tip": "2026-11-29T22:00Z",
    "why": "Homer pick.",
-   "worth": 94
+   "worth": 95
   },
   {
    "abbr": "LIP",
