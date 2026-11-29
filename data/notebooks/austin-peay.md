@@ -1,6 +1,6 @@
 # Shelby Ray, The Clarksville Spectator
 
-_Austin Peay (UAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-11-28._
+_Austin Peay (UAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-11-29._
 
 ## Who they are
 
@@ -56,7 +56,7 @@ Shelby Ray grew up in Clarksville, worked as a county election clerk for ten yea
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -72,3 +72,4 @@ Shelby Ray grew up in Clarksville, worked as a county election clerk for ten yea
 - 2026-11-21: Social recap posted (L 73-79 vs UT Rio Grande Valley Vaqueros): https://hardwoodbricks.com/southland/games/401917953.html <!-- post:401917953:recap -->
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/socon/games/401917954.html <!-- post:401917954:preview -->
 - 2026-11-28: L 86-90 at Furman Paladins. Barometer 44 (testy). <!-- g:401917954 -->
+- 2026-11-29: Social recap posted (L 86-90 vs Furman Paladins): https://hardwoodbricks.com/socon/games/401917954.html <!-- post:401917954:recap -->

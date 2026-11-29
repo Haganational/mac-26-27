@@ -3442,21 +3442,21 @@
     "key": "lafayette",
     "name": "Lafayette Leopards",
     "abbr": "LAF",
-    "score": null,
-    "winner": null
+    "score": 73,
+    "winner": false
    },
    "away": {
     "espn_id": "311",
     "key": null,
     "name": "Maine Black Bears",
     "abbr": "ME",
-    "score": null,
-    "winner": null
+    "score": 82,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:31 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401921186",
@@ -3487,7 +3487,7 @@
     "key": null,
     "name": "Pennsylvania Quakers",
     "abbr": "PENN",
-    "score": null,
+    "score": 60,
     "winner": null
    },
    "away": {
@@ -3495,13 +3495,13 @@
     "key": "bucknell",
     "name": "Bucknell Bison",
     "abbr": "BUCK",
-    "score": null,
+    "score": 41,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "3:33 - 1st"
+   "detail": "12:42 - 2nd"
   },
   {
    "game_id": "401912232",
@@ -3532,7 +3532,7 @@
     "key": "army",
     "name": "Army Black Knights",
     "abbr": "ARMY",
-    "score": null,
+    "score": 8,
     "winner": null
    },
    "away": {
@@ -3540,13 +3540,13 @@
     "key": null,
     "name": "Rider Broncs",
     "abbr": "RID",
-    "score": null,
+    "score": 10,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:59 - 1st"
   },
   {
    "game_id": "401920776",
@@ -9405,5 +9405,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-11-29T00:21:37+00:00"
 }

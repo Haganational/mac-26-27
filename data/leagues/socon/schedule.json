@@ -3527,21 +3527,21 @@
     "key": "furman",
     "name": "Furman Paladins",
     "abbr": "FUR",
-    "score": null,
-    "winner": null
+    "score": 90,
+    "winner": true
    },
    "away": {
     "espn_id": "2046",
     "key": null,
     "name": "Austin Peay Governors",
     "abbr": "APSU",
-    "score": null,
-    "winner": null
+    "score": 86,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:14 - OT"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final/OT"
   },
   {
    "game_id": "401926218",
@@ -3613,7 +3613,7 @@
     "key": null,
     "name": "Richmond Spiders",
     "abbr": "RICH",
-    "score": null,
+    "score": 57,
     "winner": null
    },
    "away": {
@@ -3621,13 +3621,13 @@
     "key": "vmi",
     "name": "VMI Keydets",
     "abbr": "VMI",
-    "score": null,
+    "score": 40,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "6:51 - 1st"
+   "detail": "16:05 - 2nd"
   },
   {
    "game_id": "401929389",
@@ -9879,5 +9879,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-11-29T00:12:41+00:00"
 }

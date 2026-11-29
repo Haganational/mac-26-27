@@ -1,6 +1,6 @@
 # Mitch Ogden, The Ogden Messenger
 
-_Weber State (Big Sky). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-11-28._
+_Weber State (Big Sky). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-11-29._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Mitch Ogden spent eighteen years as a tax preparer in Ogden and two weeks of eve
 
 ## Barometer
 
-**37 of 100, testy.** Record 2-5 (0-0 in conference), streak L1, last five LWLWL.
+**34 of 100, testy.** Record 2-6 (0-0 in conference), streak L2, last five WLWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Mitch editorializes: 68% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Mitch editorializes: 70% of stories right now.
 
 ## School and town
 
@@ -72,7 +72,7 @@ Mitch Ogden spent eighteen years as a tax preparer in Ogden and two weeks of eve
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -90,3 +90,5 @@ Mitch Ogden spent eighteen years as a tax preparer in Ogden and two weeks of eve
 - 2026-11-25: L 67-89 vs Cal State Northridge Matadors. Barometer 37 (testy). <!-- g:401920299 -->
 - 2026-11-26: Social recap posted (L 67-89 vs Cal State Northridge Matadors): https://hardwoodbricks.com/bigwest/games/401920299.html <!-- post:401920299:recap -->
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/bigwest/games/401920160.html <!-- post:401920160:preview -->
+- 2026-11-28: L 92-102 at Cal State Fullerton Titans. Barometer 34 (testy). <!-- g:401920160 -->
+- 2026-11-29: Social recap posted (L 92-102 vs Cal State Fullerton Titans): https://hardwoodbricks.com/bigwest/games/401920160.html <!-- post:401920160:recap -->

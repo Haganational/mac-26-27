@@ -3560,7 +3560,7 @@
     "key": null,
     "name": "San Francisco Dons",
     "abbr": "SF",
-    "score": null,
+    "score": 18,
     "winner": null
    },
    "away": {
@@ -3568,13 +3568,13 @@
     "key": "bethune-cookman",
     "name": "Bethune-Cookman Wildcats",
     "abbr": "BCU",
-    "score": null,
+    "score": 16,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "10:34 - 1st"
   },
   {
    "game_id": "401928390",
@@ -10908,5 +10908,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-11-29T00:24:48+00:00"
 }

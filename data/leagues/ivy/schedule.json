@@ -2774,7 +2774,7 @@
     "key": "penn",
     "name": "Pennsylvania Quakers",
     "abbr": "PENN",
-    "score": null,
+    "score": 47,
     "winner": null
    },
    "away": {
@@ -2782,13 +2782,13 @@
     "key": null,
     "name": "Bucknell Bison",
     "abbr": "BUCK",
-    "score": null,
+    "score": 35,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "9:28 - 1st"
+   "detail": "17:22 - 2nd"
   },
   {
    "game_id": "401924724",
@@ -2819,7 +2819,7 @@
     "key": "cornell",
     "name": "Cornell Big Red",
     "abbr": "COR",
-    "score": null,
+    "score": 11,
     "winner": null
    },
    "away": {
@@ -2827,13 +2827,13 @@
     "key": null,
     "name": "St. Lawrence Saints",
     "abbr": "USL",
-    "score": null,
+    "score": 9,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:22 - 1st"
   },
   {
    "game_id": "401920238",
@@ -7217,5 +7217,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-11-29T00:08:59+00:00"
 }

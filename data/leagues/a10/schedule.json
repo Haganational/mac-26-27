@@ -4400,7 +4400,7 @@
     "key": "richmond",
     "name": "Richmond Spiders",
     "abbr": "RICH",
-    "score": null,
+    "score": 48,
     "winner": null
    },
    "away": {
@@ -4408,13 +4408,13 @@
     "key": null,
     "name": "VMI Keydets",
     "abbr": "VMI",
-    "score": null,
+    "score": 37,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "13:10 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401920197",
@@ -13005,5 +13005,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-11-29T00:01:38+00:00"
 }

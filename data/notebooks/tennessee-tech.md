@@ -1,6 +1,6 @@
 # Ronnie Maddox, The Cookeville Gazette
 
-_Tennessee Tech (SoCon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-11-28._
+_Tennessee Tech (SoCon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-11-29._
 
 ## Who they are
 
@@ -70,7 +70,7 @@ Ronnie Maddox taught shop class in Cookeville for thirty years and now spends ev
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -92,3 +92,4 @@ Ronnie Maddox taught shop class in Cookeville for thirty years and now spends ev
 - 2026-11-25: Social recap posted (W 124-85 vs West Georgia Wolves): https://hardwoodbricks.com/socon/games/401917904.html <!-- post:401917904:recap -->
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/socon/games/401926218.html <!-- post:401926218:preview -->
 - 2026-11-28: W 95-70 at Eastern Kentucky Colonels. Barometer 85 (giddy). <!-- g:401926218 -->
+- 2026-11-29: Social recap posted (W 95-70 vs Eastern Kentucky Colonels): https://hardwoodbricks.com/socon/games/401926218.html <!-- post:401926218:recap -->

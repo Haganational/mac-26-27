@@ -4717,7 +4717,7 @@
     "key": null,
     "name": "South Dakota State Jackrabbits",
     "abbr": "SDST",
-    "score": null,
+    "score": 29,
     "winner": null
    },
    "away": {
@@ -4725,13 +4725,13 @@
     "key": "south-alabama",
     "name": "South Alabama Jaguars",
     "abbr": "USA",
-    "score": null,
+    "score": 39,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "8:01 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401920238",
@@ -12578,5 +12578,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-11-29T00:07:12+00:00"
 }

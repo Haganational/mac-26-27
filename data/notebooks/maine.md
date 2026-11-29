@@ -1,6 +1,6 @@
 # Hollis Grant, The Orono Courier
 
-_Maine (America East). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-11-28._
+_Maine (America East). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-11-29._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Hollis Grant plowed roads for the state and ran a hardware store in Old Town, an
 
 ## Barometer
 
-**45 of 100, steady.** Record 3-5 (0-0 in conference), streak W1, last five LLWLW.
+**52 of 100, steady.** Record 4-5 (0-0 in conference), streak W2, last five LWLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Hollis editorializes: 63% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Hollis editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -66,7 +66,7 @@ Hollis Grant plowed roads for the state and ran a hardware store in Old Town, an
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -86,3 +86,5 @@ Hollis Grant plowed roads for the state and ran a hardware store in Old Town, an
 - 2026-11-27: W 90-86 vs (neutral) Le Moyne Dolphins. Barometer 45 (steady). <!-- g:401919786 -->
 - 2026-11-27: Social recap posted (W 90-86 vs Le Moyne Dolphins): https://hardwoodbricks.com/americaeast/games/401919786.html <!-- post:401919786:recap -->
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/metro/games/401923306.html <!-- post:401923306:preview -->
+- 2026-11-28: W 82-73 at Lafayette Leopards. Barometer 52 (steady). <!-- g:401923305 -->
+- 2026-11-29: Social recap posted (W 82-73 vs Lafayette Leopards): https://hardwoodbricks.com/americaeast/games/401923305.html <!-- post:401923305:recap -->

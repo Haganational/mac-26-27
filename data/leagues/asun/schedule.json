@@ -2738,7 +2738,7 @@
     "key": "jacksonville",
     "name": "Jacksonville Dolphins",
     "abbr": "JAX",
-    "score": null,
+    "score": 48,
     "winner": null
    },
    "away": {
@@ -2746,13 +2746,13 @@
     "key": null,
     "name": "Trinity College of Jacksonville Eagles",
     "abbr": "TCJ",
-    "score": null,
+    "score": 29,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "15:31 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401922254",
@@ -8222,5 +8222,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-11-28T23:54:02+00:00"
 }

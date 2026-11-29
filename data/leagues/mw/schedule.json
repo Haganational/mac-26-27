@@ -2971,7 +2971,7 @@
     "key": "nevada",
     "name": "Nevada Wolf Pack",
     "abbr": "NEV",
-    "score": null,
+    "score": 85,
     "winner": null
    },
    "away": {
@@ -2979,13 +2979,13 @@
     "key": null,
     "name": "Cal Poly Humboldt Lumberjacks",
     "abbr": "CAPH",
-    "score": null,
+    "score": 48,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "19:44 - 2nd"
+   "detail": "0:43 - 2nd"
   },
   {
    "game_id": "401924898",
@@ -9167,5 +9167,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-11-28T23:56:26+00:00"
 }

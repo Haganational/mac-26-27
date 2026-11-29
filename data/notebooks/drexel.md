@@ -1,6 +1,6 @@
 # Draco McAllister, The Powelton Examiner
 
-_Drexel (CAA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-11-28._
+_Drexel (CAA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-11-29._
 
 ## Who they are
 
@@ -69,7 +69,7 @@ Draco McAllister designed escape rooms in Philadelphia before he started designi
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -85,3 +85,4 @@ Draco McAllister designed escape rooms in Philadelphia before he started designi
 - 2026-11-25: Social recap posted (L 74-89 vs Pennsylvania Quakers): https://hardwoodbricks.com/ivy/games/401921184.html <!-- post:401921184:recap -->
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/metro/games/401920924.html <!-- post:401920924:preview -->
 - 2026-11-28: W 70-60 at Mount St. Mary's Mountaineers. Barometer 55 (steady). <!-- g:401920924 -->
+- 2026-11-29: Social recap posted (W 70-60 vs Mount St. Mary's Mountaineers): https://hardwoodbricks.com/metro/games/401920924.html <!-- post:401920924:recap -->

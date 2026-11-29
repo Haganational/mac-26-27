@@ -1,6 +1,6 @@
 # Gina Mendoza, The Fullerton Courant
 
-_CS Fullerton (Big West). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-11-28._
+_CS Fullerton (Big West). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-11-29._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Gina Mendoza grew up in Anaheim, the daughter of a machinist and a seamstress, a
 
 ## Barometer
 
-**59 of 100, steady.** Record 3-2 (0-0 in conference), streak W1, last five LWWLW.
+**63 of 100, steady.** Record 4-2 (0-0 in conference), streak W2, last five WWLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Gina editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Gina editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -65,7 +65,7 @@ Gina Mendoza grew up in Anaheim, the daughter of a machinist and a seamstress, a
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -81,3 +81,5 @@ Gina Mendoza grew up in Anaheim, the daughter of a machinist and a seamstress, a
 - 2026-11-22: W 92-75 at Portland State Vikings. Barometer 59 (steady). <!-- g:401920159 -->
 - 2026-11-23: Social recap posted (W 92-75 vs Portland State Vikings): https://hardwoodbricks.com/bigwest/games/401920159.html <!-- post:401920159:recap -->
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/bigwest/games/401920160.html <!-- post:401920160:preview -->
+- 2026-11-28: W 102-92 vs Weber State Wildcats. Barometer 63 (steady). <!-- g:401920160 -->
+- 2026-11-29: Social recap posted (W 102-92 vs Weber State Wildcats): https://hardwoodbricks.com/bigwest/games/401920160.html <!-- post:401920160:recap -->
