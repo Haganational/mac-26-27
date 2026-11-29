@@ -266,6 +266,94 @@
   .bw:has(.pp-fq-board) .bw-foot::before { content: "5th quarter"; display: block; width: 100%; font: 700 12px/1 var(--cond); letter-spacing: .2em; text-transform: uppercase; color: var(--c2); }
   .bw:has(.pp-fq-board) .bw-foot a { color: var(--c2); }
   .bw:has(.pp-fq-board) .bw-notes article { border-top: 3px solid var(--ink); }
+  /* ---- The Hudson Line (Metro): four directions, Nov 29 2026. ---- */
+  /* A. Timetable: the commuter-rail schedule. Nameplate on a line-colored band, thirteen stops on the rail, notes as stations. */
+  .pp-hl-timetable .bw-plate { background: var(--c); color: #fff; padding: 16px 20px 14px; align-items: center; }
+  .pp-hl-timetable .bw-ear { color: rgba(255,255,255,.8); } .pp-hl-timetable .bw-ear b { color: var(--c2); }
+  .pp-hl-timetable .bw-name { font-family: var(--cond); text-transform: uppercase; font-weight: 700; letter-spacing: .05em; font-size: clamp(38px, 6.6vw, 80px); line-height: .9; }
+  .pp-hl-timetable .bw-name i { font-style: normal; color: var(--c2); }
+  .pp-hl-timetable .pp-orn { height: 20px; margin: 10px 0 6px; background:
+      radial-gradient(circle, #fff 0 4px, var(--c) 4.5px 7px, transparent 7.5px) 0 50% / calc(100% / 13) 20px repeat-x,
+      linear-gradient(var(--c2) 0 0) 0 50% / 100% 5px no-repeat; }
+  .pp-hl-timetable .pp-motto { font-family: var(--cond); font-style: normal; text-transform: uppercase; letter-spacing: .2em; font-size: 13px; font-weight: 600; color: var(--c); }
+  .bw:has(.pp-hl-timetable) .bw-photo img { filter: none; aspect-ratio: 16 / 6; }
+  .bw:has(.pp-hl-timetable) .bw-kick { color: var(--c); }
+  .bw:has(.pp-hl-timetable) .bw-col .bw-kick { background: var(--c); color: #fff; border: 0; padding: 8px 10px; }
+  .bw:has(.pp-hl-timetable) .bw-col p { border-bottom: 1px dotted var(--rule2); padding-bottom: .7em; }
+  .bw:has(.pp-hl-timetable) .bw-notes article { border-top: 0; border-left: 5px solid var(--c); padding: 0 0 0 18px; position: relative; }
+  .bw:has(.pp-hl-timetable) .bw-notes article::before { content: ""; position: absolute; left: -12px; top: 2px; width: 19px; height: 19px; border-radius: 50%; background: #fff; border: 5px solid var(--c); box-sizing: border-box; }
+  .bw:has(.pp-hl-timetable) .bw-notes h3 { font-family: var(--cond); text-transform: uppercase; letter-spacing: .03em; font-weight: 700; color: var(--c); }
+
+  /* B. Tabloid: the New York wood. A red flag nameplate, a cover photo with the headline printed across it. */
+  .pp-hl-tabloid .bw-plate { grid-template-columns: max-content 1fr; grid-template-rows: auto auto; align-items: end; gap: 4px 18px; }
+  .pp-hl-tabloid .bw-name { grid-column: 1; grid-row: 1 / 3; text-align: left; background: var(--c); color: #fff; padding: 10px 20px 4px;
+      font-family: var(--cond); text-transform: uppercase; font-weight: 700; letter-spacing: -.01em; font-size: clamp(44px, 8vw, 96px); line-height: .9; }
+  .pp-hl-tabloid .bw-name i { color: #fff; font-style: italic; }
+  .pp-hl-tabloid .bw-ear { grid-column: 2; text-align: right; } .pp-hl-tabloid .bw-ear.r { grid-row: 2; }
+  .pp-hl-tabloid .pp-orn { height: 8px; margin: 8px 0 6px; background: var(--ink); }
+  .pp-hl-tabloid .pp-motto { text-align: right; font: 700 italic 15px/1.2 var(--serif); }
+  .bw:has(.pp-hl-tabloid) .bw-lead { display: grid; grid-template-columns: minmax(0, 1fr); }
+  .bw:has(.pp-hl-tabloid) .bw-photo { grid-row: 1 / 3; grid-column: 1; margin: 0 0 12px; position: relative; }
+  .bw:has(.pp-hl-tabloid) .bw-photo img { aspect-ratio: 16 / 10; filter: grayscale(1) contrast(1.15); border: 0; }
+  .bw:has(.pp-hl-tabloid) .bw-photo::after { content: ""; position: absolute; inset: 35% 0 0; background: linear-gradient(transparent, rgba(0,0,0,.82)); pointer-events: none; }
+  .bw:has(.pp-hl-tabloid) .bw-photo figcaption { position: absolute; top: 8px; right: 10px; left: auto; z-index: 1; color: #fff; text-shadow: 0 1px 3px #000; font-size: 11px; display: block; text-align: right; max-width: 60%; }
+  .bw:has(.pp-hl-tabloid) .bw-photo figcaption span { display: block; }
+  .bw:has(.pp-hl-tabloid) .bw-photo figcaption span, .bw:has(.pp-hl-tabloid) .bw-photo figcaption a { color: #fff; }
+  .bw:has(.pp-hl-tabloid) .bw-lead .bw-kick { grid-row: 1; grid-column: 1; align-self: start; justify-self: start; z-index: 1; margin: 14px; background: var(--c); color: #fff; padding: 6px 9px 5px; }
+  .bw:has(.pp-hl-tabloid) .bw-lead h2 { grid-row: 2; grid-column: 1; align-self: end; z-index: 1; color: #fff; margin: 0 0 30px; padding: 0 22px;
+      font-family: var(--cond); text-transform: uppercase; font-weight: 700; font-size: clamp(36px, 5.6vw, 70px); line-height: .92; letter-spacing: -.01em; }
+  .bw:has(.pp-hl-tabloid) .bw-deck { font: 600 clamp(17px, 1.9vw, 21px)/1.35 var(--serif); font-style: normal; color: var(--ink); }
+  .bw:has(.pp-hl-tabloid) .bw-notes h3 { font-family: var(--cond); text-transform: uppercase; font-weight: 700; }
+  .bw:has(.pp-hl-tabloid) .bw-notes article { border-top: 4px solid var(--c); }
+  .bw:has(.pp-hl-tabloid) .bw-col .bw-kick { border-top-color: var(--c); color: var(--c); }
+
+  /* C. Hudson River School: the valley the painters made famous. An engraved plate in a gilt frame, an italic nameplate, fleurons. */
+  .pp-hl-school .bw-name { font-weight: 500; font-style: italic; letter-spacing: -.01em; font-size: clamp(40px, 7vw, 86px); }
+  .pp-hl-school .bw-name i { color: var(--c2); font-weight: 600; }
+  .pp-hl-school .pp-orn { height: 20px; background: linear-gradient(var(--ink) 0 0) 0 7px / 100% 1px no-repeat, linear-gradient(var(--ink) 0 0) 0 11px / 100% 1px no-repeat; position: relative; }
+  .pp-hl-school .pp-orn::after { content: "\2766"; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -52%); background: var(--p); color: var(--c2); padding: 0 14px; font-size: 22px; line-height: 1; }
+  .pp-hl-school .pp-motto { font-variant: small-caps; font-style: normal; letter-spacing: .14em; }
+  .bw:has(.pp-hl-school) .bw-photo { padding: 7px; border: 5px double var(--c2); outline: 1px solid var(--c2); outline-offset: 3px; margin: 6px 4px 18px; }
+  .bw:has(.pp-hl-school) .bw-photo img { filter: sepia(.55) contrast(1.05) brightness(.98); border: 0; aspect-ratio: 16 / 7.5; }
+  .bw:has(.pp-hl-school) .bw-photo figcaption { font-style: italic; font-family: var(--serif); justify-content: center; text-align: center; }
+  .bw:has(.pp-hl-school) .bw-kick { font: italic 500 15px/1.2 var(--serif); text-transform: none; letter-spacing: .02em; color: var(--c); }
+  .bw:has(.pp-hl-school) .bw-lead h2 { font-weight: 500; }
+  @media (min-width: 861px) { .bw.side-left:has(.pp-hl-school) .bw-col { border-right: 3px double var(--c2); } }
+  .bw:has(.pp-hl-school) .bw-col .bw-kick { border-top: 0; padding-top: 0; }
+  .bw:has(.pp-hl-school) .bw-notes article { border-top: 0; padding-top: 22px; position: relative; text-align: center; }
+  .bw:has(.pp-hl-school) .bw-notes article::before { content: "\2767"; position: absolute; top: 0; left: 0; right: 0; text-align: center; color: var(--c2); font-size: 16px; line-height: 1; }
+  .bw:has(.pp-hl-school) .bw-notes h3 { font-style: italic; font-weight: 500; }
+
+  /* D. Day Line: the river steamer's handbill. Ticket-stub ears, a rope rule, an arched saloon window for the photo. */
+  .pp-hl-dayline .bw-plate { align-items: center; }
+  .pp-hl-dayline .bw-ear { border: 2px solid var(--c2); padding: 9px 12px; text-align: center !important; justify-self: center; position: relative;
+      background: radial-gradient(circle at 0 50%, var(--p) 0 7px, transparent 7.5px), radial-gradient(circle at 100% 50%, var(--p) 0 7px, transparent 7.5px); }
+  .pp-hl-dayline .bw-ear::before, .pp-hl-dayline .bw-ear::after { content: ""; position: absolute; top: 50%; width: 14px; height: 14px; border-radius: 50%; border: 2px solid var(--c2); background: var(--p); transform: translateY(-50%); }
+  .pp-hl-dayline .bw-ear::before { left: -9px; clip-path: inset(0 0 0 50%); } .pp-hl-dayline .bw-ear::after { right: -9px; clip-path: inset(0 50% 0 0); }
+  .pp-hl-dayline .bw-name { font-family: var(--cond); text-transform: uppercase; font-weight: 600; letter-spacing: .3em; font-size: clamp(18px, 2.4vw, 28px); color: var(--c2); line-height: 1.2; }
+  .pp-hl-dayline .bw-name i { display: block; font-family: var(--serif); text-transform: none; font-style: italic; font-weight: 700; letter-spacing: -.02em; color: var(--c); font-size: 3.6em; line-height: .95; margin-top: .12em; }
+  .pp-hl-dayline .pp-orn { height: 10px; margin: 6px 0 8px; background: repeating-linear-gradient(-55deg, var(--c2) 0 3px, transparent 3px 7px); border-top: 1px solid var(--c2); border-bottom: 1px solid var(--c2); }
+  .pp-hl-dayline .pp-motto { display: table; margin: 0 auto 10px; background: var(--c2); color: var(--p); font: 600 13px/1 var(--cond); letter-spacing: .22em; text-transform: uppercase; padding: 8px 20px; }
+  .bw:has(.pp-hl-dayline) .bw-photo img { border-radius: 50% 50% 0 0 / 22% 22% 0 0; border: 3px solid var(--c2); filter: sepia(.25) contrast(1.05); aspect-ratio: 16 / 8; }
+  .bw:has(.pp-hl-dayline) .bw-kick { color: var(--c); }
+  .bw:has(.pp-hl-dayline) .bw-kick::before { content: "\2605  "; color: var(--c2); }
+  .bw:has(.pp-hl-dayline) .bw-col { border: 2px solid var(--c2); outline: 1px dashed var(--c2); outline-offset: -8px; padding: 18px 20px; }
+  .bw:has(.pp-hl-dayline) .bw-col .bw-kick { border-top: 0; padding-top: 0; text-align: center; }
+  .bw:has(.pp-hl-dayline) .bw-col h3 { text-align: center; }
+  .bw:has(.pp-hl-dayline) .bw-notes h3 { font-family: var(--cond); text-transform: uppercase; letter-spacing: .04em; font-weight: 700; color: var(--c2); }
+  .bw:has(.pp-hl-dayline) .bw-notes h3::before { content: "\2605  "; color: var(--c); }
+  .bw:has(.pp-hl-dayline) .bw-notes article { border-top: 2px solid var(--c2); }
+  @media (max-width: 860px) {
+    .bw:has(.pp-hl-tabloid) .bw-lead { display: block; }
+    .bw:has(.pp-hl-tabloid) .bw-lead h2 { color: var(--ink); padding: 0; margin: 0 0 12px; }
+    .bw:has(.pp-hl-tabloid) .bw-lead .bw-kick { display: inline-block; margin: 0 0 8px; }
+    .bw:has(.pp-hl-tabloid) .bw-photo::after { display: none; }
+    .bw:has(.pp-hl-tabloid) .bw-photo figcaption { position: static; color: var(--ink2); text-shadow: none; max-width: none; text-align: left; }
+    .bw:has(.pp-hl-tabloid) .bw-photo figcaption span, .bw:has(.pp-hl-tabloid) .bw-photo figcaption a { color: var(--mut); }
+    .pp-hl-tabloid .bw-plate { grid-template-columns: 1fr; } .pp-hl-tabloid .bw-name { grid-row: 1; } .pp-hl-tabloid .bw-ear { grid-column: 1; text-align: left; } .pp-hl-tabloid .bw-ear.r { grid-row: 3; }
+    .pp-hl-dayline .bw-name { font-size: 18px; } .pp-hl-dayline .bw-name i { font-size: 3em; }
+    .pp-hl-timetable .pp-orn { background-size: calc(100% / 7) 20px, 100% 5px; }
+  }
   @media (max-width: 860px) { .bw:has(.pp-fq-program) { outline: 0; box-shadow: none; } }
   @media (max-width: 860px) { .pp .bw-plate { grid-template-columns: 1fr 1fr; } .pp .bw-name { font-size: clamp(34px, 11vw, 60px); } }
 </style>
