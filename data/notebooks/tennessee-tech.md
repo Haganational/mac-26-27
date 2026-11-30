@@ -70,7 +70,7 @@ Ronnie Maddox taught shop class in Cookeville for thirty years and now spends ev
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -93,3 +93,4 @@ Ronnie Maddox taught shop class in Cookeville for thirty years and now spends ev
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/socon/games/401926218.html <!-- post:401926218:preview -->
 - 2026-11-28: W 95-70 at Eastern Kentucky Colonels. Barometer 85 (giddy). <!-- g:401926218 -->
 - 2026-11-29: Social recap posted (W 95-70 vs Eastern Kentucky Colonels): https://hardwoodbricks.com/socon/games/401926218.html <!-- post:401926218:recap -->
+- 2026-11-30: Social preview posted: https://hardwoodbricks.com/cusa/games/401926219.html <!-- post:401926219:preview -->

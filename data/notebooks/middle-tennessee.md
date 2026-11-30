@@ -71,7 +71,7 @@ Darlene Pruitt spent twenty-five years as a deputy clerk at the county courthous
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 10
+- Social posts on their games: 11
 
 ## Log
 
@@ -94,3 +94,4 @@ Darlene Pruitt spent twenty-five years as a deputy clerk at the county courthous
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/cusa/games/401928620.html <!-- post:401928620:preview -->
 - 2026-11-28: W 91-56 vs Toccoa Falls Eagles. Barometer 72 (buoyant). <!-- g:401928620 -->
 - 2026-11-29: Social recap posted (W 91-56 vs Toccoa Falls Eagles): https://hardwoodbricks.com/cusa/games/401928620.html <!-- post:401928620:recap -->
+- 2026-11-30: Social preview posted: https://hardwoodbricks.com/cusa/games/401926219.html <!-- post:401926219:preview -->

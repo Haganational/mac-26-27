@@ -65,7 +65,7 @@ Luis Ortega edits The West Haven Beacon and covers the Chargers like a new kid o
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -87,3 +87,4 @@ Luis Ortega edits The West Haven Beacon and covers the Chargers like a new kid o
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/nec/games/401929036.html <!-- post:401929036:preview -->
 - 2026-11-29: W 84-49 vs Mitchell Mariners. Barometer 71 (buoyant). <!-- g:401929036 -->
 - 2026-11-29: Social recap posted (W 84-49 vs Mitchell Mariners): https://hardwoodbricks.com/nec/games/401929036.html <!-- post:401929036:recap -->
+- 2026-11-30: Social preview posted: https://hardwoodbricks.com/nec/games/401927343.html <!-- post:401927343:preview -->
