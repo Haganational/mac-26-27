@@ -3441,7 +3441,7 @@
     "key": "texas-am-cc",
     "name": "Texas A&M-Corpus Christi Islanders",
     "abbr": "AMCC",
-    "score": null,
+    "score": 2,
     "winner": null
    },
    "away": {
@@ -3449,13 +3449,13 @@
     "key": null,
     "name": "Southwestern Adventist Knights",
     "abbr": "SWA",
-    "score": null,
+    "score": 0,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "17:14 - 1st"
   },
   {
    "game_id": "401929596",
@@ -10239,5 +10239,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-30T03:28:42+00:00"
+ "live_at": "2026-11-30T17:06:20+00:00"
 }
