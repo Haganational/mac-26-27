@@ -1,0 +1,283 @@
+{
+ "date": "2026-11-30",
+ "desk": {
+  "anchor": {
+   "alt": "Wes Ozark, the Missouri State AI anchor",
+   "color": "#5E0009",
+   "color2": "#FFFFFF",
+   "initials": "WO",
+   "ink": "#ffffff",
+   "key": "missouri-state",
+   "name": "Wes Ozark",
+   "portrait": "den/anchors/missouri-state.webp",
+   "school": "Missouri State",
+   "tag": "AI anchor"
+  },
+  "max": 90,
+  "picks": [
+   {
+    "abbr": "MOST",
+    "game_id": "401928625",
+    "kind": "homer",
+    "short": "Missouri State",
+    "side": "home",
+    "team_id": "2623",
+    "tip": "2026-12-01T01:00Z",
+    "why": "Homer pick: the anchor's own school, always.",
+    "worth": 25
+   },
+   {
+    "abbr": "MTST",
+    "game_id": "401925881",
+    "kind": "ratings",
+    "short": "Montana State",
+    "side": "away",
+    "team_id": "147",
+    "tip": "2026-12-01T01:00Z",
+    "why": "Our ratings 73%, pregame win chance 64%.",
+    "worth": 36
+   },
+   {
+    "abbr": "ASU",
+    "game_id": "401921735",
+    "kind": "ratings",
+    "short": "Arizona St",
+    "side": "home",
+    "team_id": "9",
+    "tip": "2026-12-01T02:00Z",
+    "why": "Our ratings 91%, pregame win chance 96%.",
+    "worth": 4
+   },
+   {
+    "abbr": "EVAN",
+    "game_id": "401919737",
+    "kind": "ratings",
+    "short": "Evansville",
+    "side": "home",
+    "team_id": "339",
+    "tip": "2026-12-01T01:00Z",
+    "why": "Our ratings 78%, pregame win chance 75%.",
+    "worth": 25
+   }
+  ],
+  "rule": "Pick 1 is the anchor's own school. Picks 2 to 4 are where our ratings disagree most with the pregame win chance, on our ratings' side."
+ },
+ "homer": [
+  {
+   "abbr": "RID",
+   "game_id": "401920687",
+   "key": "rider",
+   "kind": "homer",
+   "short": "Rider",
+   "side": "away",
+   "team_id": "2520",
+   "tip": "2026-11-30T23:30Z",
+   "why": "Homer pick.",
+   "worth": 97
+  },
+  {
+   "abbr": "FDU",
+   "game_id": "401911280",
+   "key": "fairleigh-dickinson",
+   "kind": "homer",
+   "short": "Fairleigh Dickinson",
+   "side": "home",
+   "team_id": "161",
+   "tip": "2026-12-01T00:00Z",
+   "why": "Homer pick.",
+   "worth": 42
+  },
+  {
+   "abbr": "BING",
+   "game_id": "401911280",
+   "key": "binghamton",
+   "kind": "homer",
+   "short": "Binghamton",
+   "side": "away",
+   "team_id": "2066",
+   "tip": "2026-12-01T00:00Z",
+   "why": "Homer pick.",
+   "worth": 58
+  },
+  {
+   "abbr": "KENN",
+   "game_id": "401926789",
+   "key": "kennesaw-state",
+   "kind": "homer",
+   "short": "Kennesaw State",
+   "side": "home",
+   "team_id": "338",
+   "tip": "2026-12-01T00:00Z",
+   "why": "Homer pick.",
+   "worth": 3
+  },
+  {
+   "abbr": "FAMU",
+   "game_id": "401926789",
+   "key": "florida-am",
+   "kind": "homer",
+   "short": "Florida A&M",
+   "side": "away",
+   "team_id": "50",
+   "tip": "2026-12-01T00:00Z",
+   "why": "Homer pick.",
+   "worth": 97
+  },
+  {
+   "abbr": "WICH",
+   "game_id": "401919034",
+   "key": "wichita-state",
+   "kind": "homer",
+   "short": "Wichita State",
+   "side": "home",
+   "team_id": "2724",
+   "tip": "2026-12-01T00:30Z",
+   "why": "Homer pick.",
+   "worth": 6
+  },
+  {
+   "abbr": "SEMO",
+   "game_id": "401919034",
+   "key": "southeast-missouri",
+   "kind": "homer",
+   "short": "SEMO",
+   "side": "away",
+   "team_id": "2546",
+   "tip": "2026-12-01T00:30Z",
+   "why": "Homer pick.",
+   "worth": 94
+  },
+  {
+   "abbr": "EVAN",
+   "game_id": "401919737",
+   "key": "evansville",
+   "kind": "homer",
+   "short": "Evansville",
+   "side": "home",
+   "team_id": "339",
+   "tip": "2026-12-01T01:00Z",
+   "why": "Homer pick.",
+   "worth": 25
+  },
+  {
+   "abbr": "CHS",
+   "game_id": "401919737",
+   "key": "chicago-state",
+   "kind": "homer",
+   "short": "Chicago State",
+   "side": "away",
+   "team_id": "2130",
+   "tip": "2026-12-01T01:00Z",
+   "why": "Homer pick.",
+   "worth": 75
+  },
+  {
+   "abbr": "HCU",
+   "game_id": "401924954",
+   "key": "houston-christian",
+   "kind": "homer",
+   "short": "Houston Christian",
+   "side": "home",
+   "team_id": "2277",
+   "tip": "2026-12-01T01:00Z",
+   "why": "Homer pick.",
+   "worth": 12
+  },
+  {
+   "abbr": "WIU",
+   "game_id": "401924954",
+   "key": "western-illinois",
+   "kind": "homer",
+   "short": "Western Illinois",
+   "side": "away",
+   "team_id": "2710",
+   "tip": "2026-12-01T01:00Z",
+   "why": "Homer pick.",
+   "worth": 88
+  },
+  {
+   "abbr": "SDAK",
+   "game_id": "401925881",
+   "key": "south-dakota",
+   "kind": "homer",
+   "short": "South Dakota",
+   "side": "home",
+   "team_id": "233",
+   "tip": "2026-12-01T01:00Z",
+   "why": "Homer pick.",
+   "worth": 64
+  },
+  {
+   "abbr": "MTST",
+   "game_id": "401925881",
+   "key": "montana-state",
+   "kind": "homer",
+   "short": "Montana State",
+   "side": "away",
+   "team_id": "147",
+   "tip": "2026-12-01T01:00Z",
+   "why": "Homer pick.",
+   "worth": 36
+  },
+  {
+   "abbr": "MUR",
+   "game_id": "401927383",
+   "key": "murray-state",
+   "kind": "homer",
+   "short": "Murray State",
+   "side": "home",
+   "team_id": "93",
+   "tip": "2026-12-01T01:00Z",
+   "why": "Homer pick.",
+   "worth": 17
+  },
+  {
+   "abbr": "WSU",
+   "game_id": "401927383",
+   "key": "washington-state",
+   "kind": "homer",
+   "short": "Washington St",
+   "side": "away",
+   "team_id": "265",
+   "tip": "2026-12-01T01:00Z",
+   "why": "Homer pick.",
+   "worth": 83
+  },
+  {
+   "abbr": "MOST",
+   "game_id": "401928625",
+   "key": "missouri-state",
+   "kind": "homer",
+   "short": "Missouri State",
+   "side": "home",
+   "team_id": "2623",
+   "tip": "2026-12-01T01:00Z",
+   "why": "Homer pick.",
+   "worth": 25
+  },
+  {
+   "abbr": "LIN",
+   "game_id": "401928625",
+   "key": "lindenwood",
+   "kind": "homer",
+   "short": "Lindenwood",
+   "side": "away",
+   "team_id": "2815",
+   "tip": "2026-12-01T01:00Z",
+   "why": "Homer pick.",
+   "worth": 75
+  },
+  {
+   "abbr": "MONT",
+   "game_id": "401921735",
+   "key": "montana",
+   "kind": "homer",
+   "short": "Montana",
+   "side": "away",
+   "team_id": "149",
+   "tip": "2026-12-01T02:00Z",
+   "why": "Homer pick.",
+   "worth": 96
+  }
+ ]
+}
