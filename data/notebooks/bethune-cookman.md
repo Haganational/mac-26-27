@@ -1,6 +1,6 @@
 # Isaiah Grant, The Daytona Beach Mercury
 
-_Bethune-Cookman (SWAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-11-29._
+_Bethune-Cookman (SWAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-11-30._
 
 ## Who they are
 
@@ -69,7 +69,7 @@ Isaiah Grant spent fifteen years changing tires on a regional stock-car pit crew
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 7
 
 ## Log
 

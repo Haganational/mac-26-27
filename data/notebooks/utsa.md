@@ -1,6 +1,6 @@
 # Ximena Salazar, The San Antonio Beacon
 
-_UTSA (American). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-11-29._
+_UTSA (American). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-11-30._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Ximena Salazar grew up on the South Side of San Antonio and coached high school 
 
 ## Barometer
 
-**53 of 100, steady.** Record 4-3 (0-0 in conference), streak L1, last five WLWWL.
+**45 of 100, steady.** Record 4-4 (0-0 in conference), streak L2, last five LWWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Ximena editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Ximena editorializes: 63% of stories right now.
 
 ## School and town
 
@@ -71,7 +71,7 @@ Ximena Salazar grew up on the South Side of San Antonio and coached high school 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -91,3 +91,5 @@ Ximena Salazar grew up on the South Side of San Antonio and coached high school 
 - 2026-11-26: L 61-79 vs Army Black Knights. Barometer 53 (steady). <!-- g:401912231 -->
 - 2026-11-26: Social recap posted (L 61-79 vs Army Black Knights): https://hardwoodbricks.com/american/games/401912231.html <!-- post:401912231:recap -->
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/american/games/401926145.html <!-- post:401926145:preview -->
+- 2026-11-29: L 65-81 at SIU Edwardsville Cougars. Barometer 45 (steady). <!-- g:401926145 -->
+- 2026-11-30: Social recap posted (L 65-81 vs SIU Edwardsville Cougars): https://hardwoodbricks.com/american/games/401926145.html <!-- post:401926145:recap -->

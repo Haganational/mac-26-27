@@ -1,6 +1,6 @@
 # Andre Whitlow, The Edwardsville Observer
 
-_SIUE (OVC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-11-29._
+_SIUE (OVC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-11-30._
 
 ## Who they are
 
@@ -68,7 +68,7 @@ Andre Whitlow edits The Edwardsville Observer and covers the Cougars with a lapt
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -88,3 +88,4 @@ Andre Whitlow edits The Edwardsville Observer and covers the Cougars with a lapt
 - 2026-11-26: Social recap posted (L 65-68 vs Northern Illinois Huskies): https://hardwoodbricks.com/horizon/games/401920916.html <!-- post:401920916:recap -->
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/american/games/401926145.html <!-- post:401926145:preview -->
 - 2026-11-29: W 81-65 vs UTSA Roadrunners. Barometer 51 (steady). <!-- g:401926145 -->
+- 2026-11-30: Social recap posted (W 81-65 vs UTSA Roadrunners): https://hardwoodbricks.com/american/games/401926145.html <!-- post:401926145:recap -->

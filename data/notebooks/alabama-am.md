@@ -1,6 +1,6 @@
 # Reginald Toney, The Huntsville Sentinel
 
-_Alabama A&M (SWAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-11-29._
+_Alabama A&M (SWAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-11-30._
 
 ## Who they are
 
@@ -66,7 +66,7 @@ Reginald Toney spent thirty-five years as a rocket-engine test technician in Hun
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 4
 
 ## Log
 

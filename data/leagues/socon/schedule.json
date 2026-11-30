@@ -3781,21 +3781,21 @@
     "key": "samford",
     "name": "Samford Bulldogs",
     "abbr": "SAM",
-    "score": 61,
-    "winner": null
+    "score": 108,
+    "winner": true
    },
    "away": {
     "espn_id": "2932",
     "key": null,
     "name": "Point Skyhawks",
     "abbr": "PONT",
-    "score": 39,
-    "winner": null
+    "score": 63,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "15:42 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911819",
@@ -9872,5 +9872,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T23:10:09+00:00"
+ "live_at": "2026-11-29T23:49:11+00:00"
 }

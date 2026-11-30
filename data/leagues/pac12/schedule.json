@@ -2940,20 +2940,20 @@
     "name": "Boise State Broncos",
     "abbr": "BOIS",
     "score": 97,
-    "winner": null
+    "winner": true
    },
    "away": {
     "espn_id": "2449",
     "key": null,
     "name": "North Dakota State Bison",
     "abbr": "NDSU",
-    "score": 69,
-    "winner": null
+    "score": 73,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "1:42 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401925067",
@@ -2984,7 +2984,7 @@
     "key": "texas-state",
     "name": "Texas State Bobcats",
     "abbr": "TXST",
-    "score": 47,
+    "score": 68,
     "winner": null
    },
    "away": {
@@ -2992,13 +2992,13 @@
     "key": null,
     "name": "Nicholls Colonels",
     "abbr": "NICH",
-    "score": 19,
+    "score": 41,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "6:30 - 2nd"
   },
   {
    "game_id": "401929182",
@@ -3025,7 +3025,7 @@
     "key": "fresno-state",
     "name": "Fresno State Bulldogs",
     "abbr": "FRES",
-    "score": null,
+    "score": 26,
     "winner": null
    },
    "away": {
@@ -3033,13 +3033,13 @@
     "key": null,
     "name": "South Dakota State Jackrabbits",
     "abbr": "SDST",
-    "score": null,
+    "score": 26,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "2:26 - 1st"
   },
   {
    "game_id": "401927383",
@@ -8456,5 +8456,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T23:00:32+00:00"
+ "live_at": "2026-11-29T23:39:24+00:00"
 }

@@ -3647,21 +3647,21 @@
     "key": "alabama-state",
     "name": "Alabama State Hornets",
     "abbr": "ALST",
-    "score": 52,
-    "winner": null
+    "score": 72,
+    "winner": true
    },
    "away": {
     "espn_id": "2028",
     "key": null,
     "name": "Arkansas Monticello Boll Weevils",
     "abbr": "UAM",
-    "score": 36,
-    "winner": null
+    "score": 60,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "8:52 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401929368",
@@ -10905,5 +10905,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T23:22:45+00:00"
+ "live_at": "2026-11-30T00:01:56+00:00"
 }

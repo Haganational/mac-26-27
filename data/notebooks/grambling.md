@@ -1,6 +1,6 @@
 # Keisha Robinson, The Grambling Ledger
 
-_Grambling (SWAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-11-29._
+_Grambling (SWAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-11-30._
 
 ## Who they are
 
@@ -82,3 +82,4 @@ Keisha Robinson grew up in Grambling, where the band is not an activity but a we
 - 2026-11-25: Social recap posted (W 81-80 vs LSU New Orleans Privateers): https://hardwoodbricks.com/southland/games/401925050.html <!-- post:401925050:recap -->
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401928390.html <!-- post:401928390:preview -->
 - 2026-11-29: W 70-59 at Southern Miss Golden Eagles. Barometer 62 (steady). <!-- g:401928390 -->
+- 2026-11-30: Social recap posted (W 70-59 vs Southern Miss Golden Eagles): https://hardwoodbricks.com/sunbelt/games/401928390.html <!-- post:401928390:recap -->

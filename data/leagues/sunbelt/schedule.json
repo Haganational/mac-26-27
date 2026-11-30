@@ -4897,21 +4897,21 @@
     "key": "james-madison",
     "name": "James Madison Dukes",
     "abbr": "JMU",
-    "score": 87,
-    "winner": null
+    "score": 90,
+    "winner": true
    },
    "away": {
     "espn_id": "2729",
     "key": null,
     "name": "William & Mary Tribe",
     "abbr": "W&M",
-    "score": 82,
-    "winner": null
+    "score": 86,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "1:12 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401928390",
@@ -4942,21 +4942,21 @@
     "key": "southern-miss",
     "name": "Southern Miss Golden Eagles",
     "abbr": "USM",
-    "score": 51,
-    "winner": null
+    "score": 59,
+    "winner": false
    },
    "away": {
     "espn_id": "2755",
     "key": null,
     "name": "Grambling Tigers",
     "abbr": "GRAM",
-    "score": 60,
-    "winner": null
+    "score": 70,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:55 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401929440",
@@ -12579,5 +12579,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T23:04:29+00:00"
+ "live_at": "2026-11-29T23:43:25+00:00"
 }

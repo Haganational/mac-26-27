@@ -1,6 +1,6 @@
 # Boone Rourke, The Boise Ledger
 
-_Boise State (Pac-12). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-11-29._
+_Boise State (Pac-12). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-11-30._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Boone Rourke spent ten summers as a seasonal ranger in the Idaho backcountry, wh
 
 ## Barometer
 
-**70 of 100, buoyant.** Record 6-2 (0-0 in conference), streak W3, last five LLWWW.
+**78 of 100, buoyant.** Record 7-2 (0-0 in conference), streak W4, last five LWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Boone editorializes: 72% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Boone editorializes: 78% of stories right now.
 
 ## School and town
 
@@ -73,7 +73,7 @@ Boone Rourke spent ten summers as a seasonal ranger in the Idaho backcountry, wh
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -97,3 +97,5 @@ Boone Rourke spent ten summers as a seasonal ranger in the Idaho backcountry, wh
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/pac12/games/401925831.html <!-- post:401925831:preview -->
 - 2026-11-28: W 84-71 vs (neutral) North Texas Mean Green. Barometer 70 (buoyant). <!-- g:401929172 -->
 - 2026-11-28: Social recap posted (W 84-71 vs North Texas Mean Green): https://hardwoodbricks.com/pac12/games/401929172.html <!-- post:401929172:recap -->
+- 2026-11-29: W 97-73 vs (neutral) North Dakota State Bison. Barometer 78 (buoyant). <!-- g:401925831 -->
+- 2026-11-30: Social recap posted (W 97-73 vs North Dakota State Bison): https://hardwoodbricks.com/pac12/games/401925831.html <!-- post:401925831:recap -->

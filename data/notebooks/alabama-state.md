@@ -1,6 +1,6 @@
 # Curtis Mayes, The Montgomery Beacon
 
-_Alabama State (SWAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-11-29._
+_Alabama State (SWAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-11-30._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Curtis Mayes spent thirty years as an aircraft mechanic at the Air Force base in
 
 ## Barometer
 
-**35 of 100, testy.** Record 2-5 (0-0 in conference), streak L2, last five WLWLL.
+**45 of 100, steady.** Record 3-5 (0-0 in conference), streak W1, last five LWLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Curtis editorializes: 69% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Curtis editorializes: 63% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Curtis Mayes spent thirty years as an aircraft mechanic at the Air Force base in
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -90,3 +90,5 @@ Curtis Mayes spent thirty years as an aircraft mechanic at the Air Force base in
 - 2026-11-24: L 54-96 at California Golden Bears. Barometer 35 (testy). <!-- g:401918057 -->
 - 2026-11-24: Social recap posted (L 54-96 vs California Golden Bears): https://hardwoodbricks.com/swac/games/401918057.html <!-- post:401918057:recap -->
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/swac/games/401925665.html <!-- post:401925665:preview -->
+- 2026-11-29: W 72-60 vs Arkansas Monticello Boll Weevils. Barometer 45 (steady). <!-- g:401925665 -->
+- 2026-11-30: Social recap posted (W 72-60 vs Arkansas Monticello Boll Weevils): https://hardwoodbricks.com/swac/games/401925665.html <!-- post:401925665:recap -->

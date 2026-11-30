@@ -1,6 +1,6 @@
 # Nico Albrecht, The Tampa Argus
 
-_South Florida (American). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-11-29._
+_South Florida (American). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-11-30._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Nico Albrecht grew up in Seminole Heights and spent his early twenties renting k
 
 ## Barometer
 
-**60 of 100, steady.** Record 4-3 (0-0 in conference), streak W1, last five LWWLW.
+**63 of 100, steady.** Record 5-3 (0-0 in conference), streak W2, last five WWLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Nico editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Nico editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Nico Albrecht grew up in Seminole Heights and spent his early twenties renting k
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -87,3 +87,5 @@ Nico Albrecht grew up in Seminole Heights and spent his early twenties renting k
 - 2026-11-25: W 100-67 vs Stetson Hatters. Barometer 60 (steady). <!-- g:401918996 -->
 - 2026-11-25: Social recap posted (W 100-67 vs Stetson Hatters): https://hardwoodbricks.com/asun/games/401918996.html <!-- post:401918996:recap -->
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/a10/games/401911255.html <!-- post:401911255:preview -->
+- 2026-11-29: W 87-84 vs (neutral) Saint Louis Billikens. Barometer 63 (steady). <!-- g:401911255 -->
+- 2026-11-30: Social recap posted (W 87-84 vs Saint Louis Billikens): https://hardwoodbricks.com/a10/games/401911255.html <!-- post:401911255:recap -->

@@ -3247,7 +3247,7 @@
     "key": null,
     "name": "Fresno State Bulldogs",
     "abbr": "FRES",
-    "score": 6,
+    "score": 33,
     "winner": null
    },
    "away": {
@@ -3255,13 +3255,13 @@
     "key": "south-dakota-state",
     "name": "South Dakota State Jackrabbits",
     "abbr": "SDST",
-    "score": 5,
+    "score": 31,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "15:47 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401921010",
@@ -8031,5 +8031,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T23:14:05+00:00"
+ "live_at": "2026-11-29T23:53:12+00:00"
 }

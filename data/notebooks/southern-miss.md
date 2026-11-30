@@ -1,6 +1,6 @@
 # Savannah Rowe, The Hattiesburg Courant
 
-_Southern Miss (Sun Belt). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-11-29._
+_Southern Miss (Sun Belt). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-11-30._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Savannah Rowe is a physical therapy assistant in Hattiesburg who runs the Longle
 
 ## Barometer
 
-**63 of 100, steady.** Record 5-3 (0-0 in conference), streak W3, last five LLWWW.
+**51 of 100, steady.** Record 5-4 (0-0 in conference), streak L1, last five LWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Savannah editorializes: 68% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Savannah editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Savannah Rowe is a physical therapy assistant in Hattiesburg who runs the Longle
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -91,3 +91,5 @@ Savannah Rowe is a physical therapy assistant in Hattiesburg who runs the Longle
 - 2026-11-22: W 99-89 vs (neutral) Valparaiso Beacons. Barometer 63 (steady). <!-- g:401928999 -->
 - 2026-11-23: Social recap posted (W 99-89 vs Valparaiso Beacons): https://hardwoodbricks.com/mvc/games/401928999.html <!-- post:401928999:recap -->
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401928390.html <!-- post:401928390:preview -->
+- 2026-11-29: L 59-70 vs Grambling Tigers. Barometer 51 (steady). <!-- g:401928390 -->
+- 2026-11-30: Social recap posted (L 59-70 vs Grambling Tigers): https://hardwoodbricks.com/sunbelt/games/401928390.html <!-- post:401928390:recap -->

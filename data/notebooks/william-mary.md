@@ -1,6 +1,6 @@
 # Sir Alistair Finch, The Williamsburg Courier
 
-_William & Mary (CAA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-11-29._
+_William & Mary (CAA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-11-30._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Sir Alistair Finch was born in Leicester to an Indian family, moved to Virginia 
 
 ## Barometer
 
-**74 of 100, buoyant.** Record 6-2 (0-0 in conference), streak W4, last five LWWWW.
+**58 of 100, steady.** Record 6-3 (0-0 in conference), streak L1, last five WWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Sir editorializes: 75% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Sir editorializes: 65% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Sir Alistair Finch was born in Leicester to an Indian family, moved to Virginia 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -92,3 +92,5 @@ Sir Alistair Finch was born in Leicester to an Indian family, moved to Virginia 
 - 2026-11-23: W 87-82 vs (neutral) IU Indianapolis Jaguars. Barometer 74 (buoyant). <!-- g:401921177 -->
 - 2026-11-23: Social recap posted (W 87-82 vs IU Indianapolis Jaguars): https://hardwoodbricks.com/horizon/games/401921177.html <!-- post:401921177:recap -->
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401918456.html <!-- post:401918456:preview -->
+- 2026-11-29: L 86-90 at James Madison Dukes. Barometer 58 (steady). <!-- g:401918456 -->
+- 2026-11-30: Social recap posted (L 86-90 vs James Madison Dukes): https://hardwoodbricks.com/sunbelt/games/401918456.html <!-- post:401918456:recap -->

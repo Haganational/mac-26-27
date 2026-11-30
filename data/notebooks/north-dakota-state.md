@@ -1,6 +1,6 @@
 # Lars Haugen, The Fargo Gazette
 
-_North Dakota State (Summit). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-11-29._
+_North Dakota State (Summit). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-11-30._
 
 ## Who they are
 
@@ -68,7 +68,7 @@ Lars Haugen has had football season tickets since he was eight and still measure
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -94,3 +94,4 @@ Lars Haugen has had football season tickets since he was eight and still measure
 - 2026-11-28: L 70-82 vs (neutral) Drake Bulldogs. Barometer 38 (testy). <!-- g:401927367 -->
 - 2026-11-29: Social recap posted (L 70-82 vs Drake Bulldogs): https://hardwoodbricks.com/mvc/games/401927367.html <!-- post:401927367:recap -->
 - 2026-11-29: L 73-97 vs (neutral) Boise State Broncos. Barometer 28 (despondent). <!-- g:401925831 -->
+- 2026-11-30: Social recap posted (L 73-97 vs Boise State Broncos): https://hardwoodbricks.com/pac12/games/401925831.html <!-- post:401925831:recap -->
