@@ -1,4 +1,4 @@
-{% import "_layout.html" as L %}
+{% import "_layout.html" as L %}{% from "_further.html" import pipeline %}
 <!doctype html>
 <html lang="en">
 <head>
@@ -232,6 +232,7 @@
     <div class="note">Named in previews or news but not on ESPN's current roster: mostly transfers out and graduates, sometimes a late addition ESPN has not listed yet.</div>
   </section>
   {% endif %}
+  {{ pipeline("team") }}
 
   {% if ctx.sources %}
   <section>

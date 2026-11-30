@@ -394,5 +394,14 @@
   .lead-v .lead-clip figcaption span { color: var(--c, var(--accent)); margin-right: 4px; }
   .lead-v .lead-more { display: inline-block; margin-top: 10px; font: 600 14px/1 var(--cond); letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
   .lead-v .lead-more:hover { text-decoration: underline; text-underline-offset: 3px; }
+  /* Further reading slip (templates/_further.html) */
+  .fr { margin: 22px 0 26px; border-top: 2px solid var(--ink); }
+  .fr a { display: flex; flex-direction: column; gap: 5px; padding: 10px 0 12px; color: var(--ink); text-decoration: none; }
+  .fr-k { font: 600 12px/1.2 var(--cond); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+  .fr-k i { font-style: normal; color: var(--gold); padding: 0 2px; }
+  .fr-t { font: 600 19px/1.25 var(--serif); }
+  .fr-d { font: 400 15px/1.45 var(--serif); color: var(--ink-2); }
+  .fr-go { font: 600 13px/1.2 var(--cond); letter-spacing: .06em; text-transform: uppercase; color: var(--ink-2); }
+  .fr a:hover .fr-t, .fr a:focus-visible .fr-t { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 </style>
 {% if not verify|default(false) %}{% include "_analytics.html" %}{% endif %}

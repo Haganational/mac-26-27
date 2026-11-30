@@ -1,4 +1,4 @@
-{% import "_layout.html" as L %}
+{% import "_layout.html" as L %}{% from "_further.html" import pipeline %}
 <!doctype html>
 <html lang="en">
 <head>
@@ -125,6 +125,7 @@
       </table>
       <div class="note">Sorted by conference record, then overall, then average margin.</div>
     </section>
+    {{ pipeline("front") }}
 
     </div>
   </div>
