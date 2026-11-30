@@ -1,0 +1,211 @@
+{
+ "date": "2026-11-30",
+ "picked_at": "2026-11-30T08:07-05:00",
+ "ratings_as_of": "2026-11-30T12:18:22+00:00",
+ "base": {
+  "median_em": -2.19,
+  "sd_em": 13.252353267346033,
+  "avg_total": 149.81410256410257,
+  "teams": 365
+ },
+ "bigmid": {
+  "game_id": "401925881",
+  "tip": "2026-12-01T01:00Z",
+  "neutral": false,
+  "matchup": "Montana St at South Dakota",
+  "home": {
+   "name": "South Dakota",
+   "rank": 259,
+   "adj_em": -8.52,
+   "conf": "49"
+  },
+  "away": {
+   "name": "Montana St",
+   "rank": 99,
+   "adj_em": 7.68,
+   "conf": "5"
+  },
+  "home_spread": 4.5,
+  "total": 146.5,
+  "from": "line",
+  "model": {
+   "home_margin": -7.4,
+   "total": 145.2
+  },
+  "mid": 1.3,
+  "parts": {
+   "home": -0.48,
+   "away": 0.74,
+   "spread": 0.9,
+   "total": -0.33
+  },
+  "mid_rank": 1
+ },
+ "board": [
+  {
+   "game_id": "401925881",
+   "tip": "2026-12-01T01:00Z",
+   "neutral": false,
+   "matchup": "Montana St at South Dakota",
+   "home": {
+    "name": "South Dakota",
+    "rank": 259,
+    "adj_em": -8.52,
+    "conf": "49"
+   },
+   "away": {
+    "name": "Montana St",
+    "rank": 99,
+    "adj_em": 7.68,
+    "conf": "5"
+   },
+   "home_spread": 4.5,
+   "total": 146.5,
+   "from": "line",
+   "model": {
+    "home_margin": -7.4,
+    "total": 145.2
+   },
+   "mid": 1.3,
+   "parts": {
+    "home": -0.48,
+    "away": 0.74,
+    "spread": 0.9,
+    "total": -0.33
+   },
+   "mid_rank": 1
+  },
+  {
+   "game_id": "401911280",
+   "tip": "2026-12-01T00:00Z",
+   "neutral": false,
+   "matchup": "Binghamton at FDU",
+   "home": {
+    "name": "FDU",
+    "rank": 293,
+    "adj_em": -11.46,
+    "conf": "19"
+   },
+   "away": {
+    "name": "Binghamton",
+    "rank": 287,
+    "adj_em": -10.85,
+    "conf": "1"
+   },
+   "home_spread": -3.5,
+   "total": 136.5,
+   "from": "line",
+   "model": {
+    "home_margin": 3.0,
+    "total": 137.5
+   },
+   "mid": 1.78,
+   "parts": {
+    "home": -0.7,
+    "away": -0.65,
+    "spread": 0.7,
+    "total": -1.33
+   },
+   "mid_rank": 2
+  },
+  {
+   "game_id": "401928625",
+   "tip": "2026-12-01T01:00Z",
+   "neutral": false,
+   "matchup": "Lindenwood at Missouri St",
+   "home": {
+    "name": "Missouri St",
+    "rank": 239,
+    "adj_em": -7.05,
+    "conf": "11"
+   },
+   "away": {
+    "name": "Lindenwood",
+    "rank": 261,
+    "adj_em": -8.78,
+    "conf": "20"
+   },
+   "home_spread": -7.5,
+   "total": 140.5,
+   "from": "line",
+   "model": {
+    "home_margin": 4.8,
+    "total": 138.2
+   },
+   "mid": 1.87,
+   "parts": {
+    "home": -0.37,
+    "away": -0.5,
+    "spread": 1.5,
+    "total": -0.93
+   },
+   "mid_rank": 3
+  },
+  {
+   "game_id": "401927383",
+   "tip": "2026-12-01T01:00Z",
+   "neutral": false,
+   "matchup": "Washington St at Murray St",
+   "home": {
+    "name": "Murray St",
+    "rank": 70,
+    "adj_em": 13.32,
+    "conf": "18"
+   },
+   "away": {
+    "name": "Washington St",
+    "rank": 126,
+    "adj_em": 3.73,
+    "conf": "21"
+   },
+   "home_spread": -10.5,
+   "total": 156.5,
+   "from": "line",
+   "model": {
+    "home_margin": 11.0,
+    "total": 159.6
+   },
+   "mid": 2.54,
+   "parts": {
+    "home": 1.17,
+    "away": 0.45,
+    "spread": 2.1,
+    "total": 0.67
+   },
+   "mid_rank": 4
+  },
+  {
+   "game_id": "401919737",
+   "tip": "2026-12-01T01:00Z",
+   "neutral": false,
+   "matchup": "Chicago St at Evansville",
+   "home": {
+    "name": "Evansville",
+    "rank": 253,
+    "adj_em": -8.09,
+    "conf": "18"
+   },
+   "away": {
+    "name": "Chicago St",
+    "rank": 342,
+    "adj_em": -17.42,
+    "conf": "19"
+   },
+   "home_spread": -8.5,
+   "total": 132.5,
+   "from": "line",
+   "model": {
+    "home_margin": 9.4,
+    "total": 140.4
+   },
+   "mid": 2.72,
+   "parts": {
+    "home": -0.45,
+    "away": -1.15,
+    "spread": 1.7,
+    "total": -1.73
+   },
+   "mid_rank": 5
+  }
+ ]
+}
