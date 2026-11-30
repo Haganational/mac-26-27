@@ -69,7 +69,7 @@ Jace Harmon spent fifteen years hosting a Seattle morning radio show, talking fa
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -91,3 +91,4 @@ Jace Harmon spent fifteen years hosting a Seattle morning radio show, talking fa
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/bigwest/games/401917548.html <!-- post:401917548:preview -->
 - 2026-11-28: L 80-83 vs UC Irvine Anteaters. Barometer 60 (steady). <!-- g:401917548 -->
 - 2026-11-29: Social recap posted (L 80-83 vs UC Irvine Anteaters): https://hardwoodbricks.com/bigwest/games/401917548.html <!-- post:401917548:recap -->
+- 2026-11-30: Social preview posted: https://hardwoodbricks.com/wcc/games/401917553.html <!-- post:401917553:preview -->
