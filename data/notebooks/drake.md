@@ -27,9 +27,9 @@ Vivian Sterling grew up in Des Moines, threw her first party at nine, and charge
 
 ## Barometer
 
-**61 of 100, steady.** Record 6-3 (0-0 in conference), streak W2, last five WLLWW.
+**46 of 100, steady.** Record 5-4 (0-0 in conference), streak L1, last five WLLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Vivian editorializes: 67% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Vivian editorializes: 62% of stories right now.
 
 ## School and town
 

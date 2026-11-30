@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T18:36:07+00:00",
+ "fetched_at": "2026-11-30T23:29:50+00:00",
  "season": 2027,
  "games": [
   {
@@ -3116,11 +3116,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/longwood-university-lancers-mens-basketball-tickets-joan-perry-brock-center-11-29-2026--sports-ncaa-basketball/production/7629222?wsUser=717",
-    "low": 26.0,
-    "since": "2026-11-18T23:18:36Z"
-   },
+   "tickets": null,
    "venue": "Joan Perry Brock Center",
    "venue_city": "Farmville",
    "venue_state": "VA",
@@ -3253,7 +3249,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/high-point-panthers-mens-basketball-tickets-high-point-qubein-center-12-2-2026/production/7099291?wsUser=717",
-    "low": 30.0,
+    "low": 25.0,
     "since": "2026-11-18T23:18:36Z"
    },
    "venue": "Qubein Center",
@@ -3343,7 +3339,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/butler-bulldogs-mens-basketball-tickets-hinkle-fieldhouse-12-2-2026--sports-ncaa-basketball/production/7356106?wsUser=717",
-    "low": 7.0,
+    "low": 6.0,
     "since": "2026-11-18T23:18:36Z"
    },
    "venue": "Hinkle Fieldhouse",
@@ -4649,7 +4645,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/wake-forest-demon-deacons-mens-basketball-tickets-lawrence-joel-veterans-memorial-coliseum-12-15-2026--sports-ncaa-basketball/production/7260425?wsUser=717",
-    "low": 7.0,
+    "low": 6.0,
     "since": "2026-11-18T23:18:36Z"
    },
    "venue": "LJVM Coliseum",
@@ -5084,7 +5080,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/navy-midshipmen-mens-basketball-tickets-alumni-hall---md-12-19-2026--sports-ncaa-basketball/production/7537668?wsUser=717",
     "low": 20.0,
@@ -5261,7 +5263,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/georgia-bulldogs-mens-basketball-tickets-stegeman-coliseum-12-20-2026--sports-ncaa-basketball/production/7402695?wsUser=717",
-    "low": 13.0,
+    "low": 11.0,
     "since": "2026-11-18T23:18:36Z"
    },
    "venue": "Stegeman Coliseum",
@@ -5351,7 +5353,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/miami-hurricanes-mens-basketball-tickets-watsco-center-12-21-2026--sports-ncaa-basketball/production/7339393?wsUser=717",
-    "low": 9.0,
+    "low": 7.0,
     "since": "2026-11-18T23:18:36Z"
    },
    "venue": "Watsco Center",
@@ -5842,7 +5844,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/kentucky-wildcats-mens-basketball-tickets-rupp-arena-12-28-2026--sports-ncaa-basketball/production/7166241?wsUser=717",
-    "low": 17.0,
+    "low": 16.0,
     "since": "2026-11-18T23:18:36Z"
    },
    "venue": "Rupp Arena",
@@ -8817,6 +8819,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-11-29T22:08:44+00:00"
+ ]
 }

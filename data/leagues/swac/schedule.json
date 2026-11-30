@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T18:42:59+00:00",
+ "fetched_at": "2026-11-30T23:34:52+00:00",
  "season": 2027,
  "games": [
   {
@@ -3588,11 +3588,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/southern-miss-golden-eagles-mens-basketball-tickets-reed-green-coliseum-11-29-2026--sports-ncaa-basketball/production/7892473?wsUser=717",
-    "low": 15.0,
-    "since": "2026-11-19T12:20:41Z"
-   },
+   "tickets": null,
    "venue": "Reed Green Coliseum",
    "venue_city": "Hattiesburg",
    "venue_state": "MS",
@@ -3611,52 +3607,6 @@
     "abbr": "GRAM",
     "score": 70,
     "winner": true
-   },
-   "status": "STATUS_FINAL",
-   "completed": true,
-   "live": false,
-   "detail": "Final"
-  },
-  {
-   "game_id": "401925665",
-   "date": "2026-11-29T21:00Z",
-   "name": "Arkansas Monticello Boll Weevils at Alabama State Hornets",
-   "short_name": "UAM @ ALST",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": false,
-   "time_tba": false,
-   "broadcasts": [
-    {
-     "name": "SWAC TV",
-     "kind": "Streaming",
-     "market": "Home"
-    },
-    {
-     "name": "Hornets Sports Network",
-     "kind": "Streaming",
-     "market": "Home"
-    }
-   ],
-   "tickets": null,
-   "venue": "Dunn-Oliver Acadome",
-   "venue_city": "Montgomery",
-   "venue_state": "AL",
-   "home": {
-    "espn_id": "2011",
-    "key": "alabama-state",
-    "name": "Alabama State Hornets",
-    "abbr": "ALST",
-    "score": 72,
-    "winner": true
-   },
-   "away": {
-    "espn_id": "2028",
-    "key": null,
-    "name": "Arkansas Monticello Boll Weevils",
-    "abbr": "UAM",
-    "score": 60,
-    "winner": false
    },
    "status": "STATUS_FINAL",
    "completed": true,
@@ -3698,6 +3648,52 @@
     "abbr": "TAR",
     "score": 76,
     "winner": true
+   },
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
+  },
+  {
+   "game_id": "401925665",
+   "date": "2026-11-29T22:00Z",
+   "name": "Arkansas Monticello Boll Weevils at Alabama State Hornets",
+   "short_name": "UAM @ ALST",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": false,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "SWAC TV",
+     "kind": "Streaming",
+     "market": "Home"
+    },
+    {
+     "name": "Hornets Sports Network",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
+   "tickets": null,
+   "venue": "Dunn-Oliver Acadome",
+   "venue_city": "Montgomery",
+   "venue_state": "AL",
+   "home": {
+    "espn_id": "2011",
+    "key": "alabama-state",
+    "name": "Alabama State Hornets",
+    "abbr": "ALST",
+    "score": 72,
+    "winner": true
+   },
+   "away": {
+    "espn_id": "2028",
+    "key": null,
+    "name": "Arkansas Monticello Boll Weevils",
+    "abbr": "UAM",
+    "score": 60,
+    "winner": false
    },
    "status": "STATUS_FINAL",
    "completed": true,
@@ -3802,7 +3798,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/chattanooga-mocs-mens-basketball-tickets-utc-mckenzie-arena-12-1-2026--sports-ncaa-basketball/production/7745860?wsUser=717",
-    "low": 29.0,
+    "low": 93.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "McKenzie Arena",
@@ -3847,7 +3843,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/michigan-wolverines-mens-basketball-tickets-crisler-center-12-1-2026--sports-ncaa-basketball/production/7522603?wsUser=717",
-    "low": 8.0,
+    "low": 6.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Crisler Center",
@@ -3892,7 +3888,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/iowa-state-cyclones-mens-basketball-tickets-hilton-coliseum-12-2-2026--sports-ncaa-basketball/production/7264749?wsUser=717",
-    "low": 7.0,
+    "low": 6.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Hilton Coliseum",
@@ -4545,7 +4541,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/uconn-huskies-mens-basketball-tickets-gampel-pavilion-12-8-2026--sports-ncaa-basketball/production/7581917?wsUser=717",
-    "low": 6.0,
+    "low": 8.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "M&T Bank Center at Gampel Pavilion",
@@ -4709,13 +4705,13 @@
   },
   {
    "game_id": "401932955",
-   "date": "2026-12-09T05:00Z",
+   "date": "2026-12-10T01:00Z",
    "name": "Jarvis Christian Bulldogs at Grambling Tigers",
    "short_name": "JVCU @ GRAM",
    "season_type": "reg",
    "neutral_site": false,
    "conference_game": false,
-   "time_tba": true,
+   "time_tba": false,
    "broadcasts": [],
    "tickets": null,
    "venue": "Fredrick C. Hobdy Assembly Center",
@@ -5009,41 +5005,6 @@
    "detail": ""
   },
   {
-   "game_id": "401925053",
-   "date": "2026-12-13T05:00Z",
-   "name": "LSU New Orleans Privateers at Grambling Tigers",
-   "short_name": "NOLA @ GRAM",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": false,
-   "time_tba": true,
-   "broadcasts": [],
-   "tickets": null,
-   "venue": "Fredrick C. Hobdy Assembly Center",
-   "venue_city": "Grambling",
-   "venue_state": "LA",
-   "home": {
-    "espn_id": "2755",
-    "key": "grambling",
-    "name": "Grambling Tigers",
-    "abbr": "GRAM",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2443",
-    "key": null,
-    "name": "LSU New Orleans Privateers",
-    "abbr": "NOLA",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401922214",
    "date": "2026-12-13T17:00Z",
    "name": "Alcorn State Braves at Florida Gulf Coast Eagles",
@@ -5134,6 +5095,41 @@
    "detail": ""
   },
   {
+   "game_id": "401925053",
+   "date": "2026-12-13T20:00Z",
+   "name": "LSU New Orleans Privateers at Grambling Tigers",
+   "short_name": "NOLA @ GRAM",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": false,
+   "time_tba": false,
+   "broadcasts": [],
+   "tickets": null,
+   "venue": "Fredrick C. Hobdy Assembly Center",
+   "venue_city": "Grambling",
+   "venue_state": "LA",
+   "home": {
+    "espn_id": "2755",
+    "key": "grambling",
+    "name": "Grambling Tigers",
+    "abbr": "GRAM",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2443",
+    "key": null,
+    "name": "LSU New Orleans Privateers",
+    "abbr": "NOLA",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
    "game_id": "401920801",
    "date": "2026-12-13T21:00Z",
    "name": "Alabama State Hornets at Auburn Tigers",
@@ -5151,7 +5147,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/auburn-tigers-mens-basketball-tickets-neville-arena-12-13-2026--sports-ncaa-basketball/production/7294908?wsUser=717",
-    "low": 32.0,
+    "low": 31.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Neville Arena",
@@ -5485,7 +5481,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/miami-hurricanes-mens-basketball-tickets-watsco-center-12-16-2026--sports-ncaa-basketball/production/7339389?wsUser=717",
-    "low": 9.0,
+    "low": 8.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Watsco Center",
@@ -5530,7 +5526,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/minnesota-golden-gophers-mens-basketball-tickets-the-barn-by-blue-cross-and-blue-shield-of-minnesota-12-16-2026--sports-ncaa-basketball/production/7493003?wsUser=717",
-    "low": 15.0,
+    "low": 13.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "The Barn by Blue Cross and Blue Shield of Minnesota",
@@ -5620,7 +5616,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/duke-blue-devils-mens-basketball-tickets-cameron-indoor-stadium-12-17-2026--sports-ncaa-basketball/production/7401255?wsUser=717",
-    "low": 68.0,
+    "low": 71.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Cameron Indoor Stadium",
@@ -5710,7 +5706,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/iowa-hawkeyes-mens-basketball-tickets-carver-hawkeye-arena-12-17-2026--sports-ncaa-basketball/production/7463013?wsUser=717",
-    "low": 7.0,
+    "low": 6.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Carver-Hawkeye Arena",
@@ -6003,7 +5999,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/minnesota-golden-gophers-mens-basketball-tickets-the-barn-by-blue-cross-and-blue-shield-of-minnesota-12-20-2026--sports-ncaa-basketball/production/7493007?wsUser=717",
-    "low": 24.0,
+    "low": 23.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "The Barn by Blue Cross and Blue Shield of Minnesota",
@@ -6093,7 +6089,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/california-golden-bears-mens-basketball-tickets-haas-pavilion-12-20-2026--sports-ncaa-basketball/production/7536127?wsUser=717",
-    "low": 13.0,
+    "low": 12.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Haas Pavilion",
@@ -6263,7 +6259,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/texas-longhorns-mens-basketball-tickets-moody-center-atx-12-21-2026--sports-ncaa-basketball/production/7383707?wsUser=717",
-    "low": 7.0,
+    "low": 9.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Moody Center",
@@ -6443,7 +6439,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/ohio-state-buckeyes-mens-basketball-tickets-value-city-arena-at-schottenstein-center-12-22-2026--sports-ncaa-basketball/production/7534733?wsUser=717",
-    "low": 11.0,
+    "low": 10.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Schottenstein Center",
@@ -6642,7 +6638,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/ole-miss-rebels-mens-basketball-tickets-the-sandy-and-john-black-pavilion-at-ole-miss-12-28-2026--sports-ncaa-basketball/production/7600232?wsUser=717",
-    "low": 12.0,
+    "low": 11.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "The Sandy and John Black Pavilion at Ole Miss",
@@ -6767,7 +6763,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/baylor-bears-mens-basketball-tickets-foster-pavilion-12-29-2026--sports-ncaa-basketball/production/7365210?wsUser=717",
-    "low": 11.0,
+    "low": 10.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Foster Pavilion",
@@ -6848,10 +6844,16 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "SECN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/texas-am-aggies-mens-basketball-tickets-reed-arena-12-29-2026--sports-ncaa-basketball/production/7350039?wsUser=717",
-    "low": 17.0,
+    "low": 13.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Reed Arena",
@@ -6896,7 +6898,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/vanderbilt-commodores-mens-basketball-tickets-vanderbilt-memorial-gym-12-29-2026--sports-ncaa-basketball/production/7457183?wsUser=717",
-    "low": 13.0,
+    "low": 12.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Memorial Gymnasium (TN)",
@@ -7422,41 +7424,6 @@
    "detail": ""
   },
   {
-   "game_id": "401925720",
-   "date": "2027-01-09T05:00Z",
-   "name": "Bethune-Cookman Wildcats at Grambling Tigers",
-   "short_name": "BCU @ GRAM",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": true,
-   "broadcasts": [],
-   "tickets": null,
-   "venue": "Fredrick C. Hobdy Assembly Center",
-   "venue_city": "Grambling",
-   "venue_state": "LA",
-   "home": {
-    "espn_id": "2755",
-    "key": "grambling",
-    "name": "Grambling Tigers",
-    "abbr": "GRAM",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2065",
-    "key": "bethune-cookman",
-    "name": "Bethune-Cookman Wildcats",
-    "abbr": "BCU",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401925741",
    "date": "2027-01-09T05:00Z",
    "name": "Prairie View A&M Panthers at Mississippi Valley State Delta Devils",
@@ -7601,14 +7568,14 @@
    "detail": ""
   },
   {
-   "game_id": "401928395",
-   "date": "2027-01-11T05:00Z",
-   "name": "Florida A&M Rattlers at Grambling Tigers",
-   "short_name": "FAMU @ GRAM",
+   "game_id": "401925720",
+   "date": "2027-01-09T22:30Z",
+   "name": "Bethune-Cookman Wildcats at Grambling Tigers",
+   "short_name": "BCU @ GRAM",
    "season_type": "reg",
    "neutral_site": false,
    "conference_game": true,
-   "time_tba": true,
+   "time_tba": false,
    "broadcasts": [],
    "tickets": null,
    "venue": "Fredrick C. Hobdy Assembly Center",
@@ -7623,10 +7590,10 @@
     "winner": null
    },
    "away": {
-    "espn_id": "50",
-    "key": "florida-am",
-    "name": "Florida A&M Rattlers",
-    "abbr": "FAMU",
+    "espn_id": "2065",
+    "key": "bethune-cookman",
+    "name": "Bethune-Cookman Wildcats",
+    "abbr": "BCU",
     "score": null,
     "winner": null
    },
@@ -7810,6 +7777,41 @@
     "key": "alabama-state",
     "name": "Alabama State Hornets",
     "abbr": "ALST",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401928395",
+   "date": "2027-01-12T00:30Z",
+   "name": "Florida A&M Rattlers at Grambling Tigers",
+   "short_name": "FAMU @ GRAM",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [],
+   "tickets": null,
+   "venue": "Fredrick C. Hobdy Assembly Center",
+   "venue_city": "Grambling",
+   "venue_state": "LA",
+   "home": {
+    "espn_id": "2755",
+    "key": "grambling",
+    "name": "Grambling Tigers",
+    "abbr": "GRAM",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "50",
+    "key": "florida-am",
+    "name": "Florida A&M Rattlers",
+    "abbr": "FAMU",
     "score": null,
     "winner": null
    },
@@ -8644,41 +8646,6 @@
    "detail": ""
   },
   {
-   "game_id": "401921049",
-   "date": "2027-01-30T05:00Z",
-   "name": "Jackson State Tigers at Grambling Tigers",
-   "short_name": "JKST @ GRAM",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": true,
-   "broadcasts": [],
-   "tickets": null,
-   "venue": "Fredrick C. Hobdy Assembly Center",
-   "venue_city": "Grambling",
-   "venue_state": "LA",
-   "home": {
-    "espn_id": "2755",
-    "key": "grambling",
-    "name": "Grambling Tigers",
-    "abbr": "GRAM",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2296",
-    "key": "jackson-state",
-    "name": "Jackson State Tigers",
-    "abbr": "JKST",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401926125",
    "date": "2027-01-30T05:00Z",
    "name": "Prairie View A&M Panthers at Texas Southern Tigers",
@@ -8823,6 +8790,41 @@
    "detail": ""
   },
   {
+   "game_id": "401921049",
+   "date": "2027-01-30T22:30Z",
+   "name": "Jackson State Tigers at Grambling Tigers",
+   "short_name": "JKST @ GRAM",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [],
+   "tickets": null,
+   "venue": "Fredrick C. Hobdy Assembly Center",
+   "venue_city": "Grambling",
+   "venue_state": "LA",
+   "home": {
+    "espn_id": "2755",
+    "key": "grambling",
+    "name": "Grambling Tigers",
+    "abbr": "GRAM",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2296",
+    "key": "jackson-state",
+    "name": "Jackson State Tigers",
+    "abbr": "JKST",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
    "game_id": "401925651",
    "date": "2027-02-01T05:00Z",
    "name": "Alabama A&M Bulldogs at Bethune-Cookman Wildcats",
@@ -8929,7 +8931,7 @@
   },
   {
    "game_id": "401925695",
-   "date": "2027-02-01T23:00Z",
+   "date": "2027-02-02T00:30Z",
    "name": "Alcorn State Braves at Grambling Tigers",
    "short_name": "ALCN @ GRAM",
    "season_type": "reg",
@@ -9434,41 +9436,6 @@
    "detail": ""
   },
   {
-   "game_id": "401928397",
-   "date": "2027-02-13T05:00Z",
-   "name": "Texas Southern Tigers at Grambling Tigers",
-   "short_name": "TXSO @ GRAM",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": true,
-   "broadcasts": [],
-   "tickets": null,
-   "venue": "Fredrick C. Hobdy Assembly Center",
-   "venue_city": "Grambling",
-   "venue_state": "LA",
-   "home": {
-    "espn_id": "2755",
-    "key": "grambling",
-    "name": "Grambling Tigers",
-    "abbr": "GRAM",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2640",
-    "key": "texas-southern",
-    "name": "Texas Southern Tigers",
-    "abbr": "TXSO",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401926127",
    "date": "2027-02-13T05:00Z",
    "name": "Prairie View A&M Panthers at Southern Jaguars",
@@ -9613,6 +9580,41 @@
    "detail": ""
   },
   {
+   "game_id": "401928397",
+   "date": "2027-02-13T22:30Z",
+   "name": "Texas Southern Tigers at Grambling Tigers",
+   "short_name": "TXSO @ GRAM",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [],
+   "tickets": null,
+   "venue": "Fredrick C. Hobdy Assembly Center",
+   "venue_city": "Grambling",
+   "venue_state": "LA",
+   "home": {
+    "espn_id": "2755",
+    "key": "grambling",
+    "name": "Grambling Tigers",
+    "abbr": "GRAM",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2640",
+    "key": "texas-southern",
+    "name": "Texas Southern Tigers",
+    "abbr": "TXSO",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
    "game_id": "401925655",
    "date": "2027-02-15T05:00Z",
    "name": "Alabama A&M Bulldogs at Arkansas-Pine Bluff Golden Lions",
@@ -9643,41 +9645,6 @@
     "key": "alabama-am",
     "name": "Alabama A&M Bulldogs",
     "abbr": "AAMU",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
-   "game_id": "401926128",
-   "date": "2027-02-15T05:00Z",
-   "name": "Prairie View A&M Panthers at Grambling Tigers",
-   "short_name": "PV @ GRAM",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": true,
-   "broadcasts": [],
-   "tickets": null,
-   "venue": "Fredrick C. Hobdy Assembly Center",
-   "venue_city": "Grambling",
-   "venue_state": "LA",
-   "home": {
-    "espn_id": "2755",
-    "key": "grambling",
-    "name": "Grambling Tigers",
-    "abbr": "GRAM",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2504",
-    "key": "prairie-view",
-    "name": "Prairie View A&M Panthers",
-    "abbr": "PV",
     "score": null,
     "winner": null
    },
@@ -9822,6 +9789,41 @@
     "key": "alcorn",
     "name": "Alcorn State Braves",
     "abbr": "ALCN",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401926128",
+   "date": "2027-02-16T00:30Z",
+   "name": "Prairie View A&M Panthers at Grambling Tigers",
+   "short_name": "PV @ GRAM",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [],
+   "tickets": null,
+   "venue": "Fredrick C. Hobdy Assembly Center",
+   "venue_city": "Grambling",
+   "venue_state": "LA",
+   "home": {
+    "espn_id": "2755",
+    "key": "grambling",
+    "name": "Grambling Tigers",
+    "abbr": "GRAM",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2504",
+    "key": "prairie-view",
+    "name": "Prairie View A&M Panthers",
+    "abbr": "PV",
     "score": null,
     "winner": null
    },
@@ -10010,41 +10012,6 @@
    "detail": ""
   },
   {
-   "game_id": "401928369",
-   "date": "2027-02-20T05:00Z",
-   "name": "Southern Jaguars at Grambling Tigers",
-   "short_name": "SOU @ GRAM",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": true,
-   "broadcasts": [],
-   "tickets": null,
-   "venue": "Fredrick C. Hobdy Assembly Center",
-   "venue_city": "Grambling",
-   "venue_state": "LA",
-   "home": {
-    "espn_id": "2755",
-    "key": "grambling",
-    "name": "Grambling Tigers",
-    "abbr": "GRAM",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2582",
-    "key": "southern-u",
-    "name": "Southern Jaguars",
-    "abbr": "SOU",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401925747",
    "date": "2027-02-20T05:00Z",
    "name": "Mississippi Valley State Delta Devils at Texas Southern Tigers",
@@ -10145,6 +10112,41 @@
     "key": "florida-am",
     "name": "Florida A&M Rattlers",
     "abbr": "FAMU",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401928369",
+   "date": "2027-02-20T22:30Z",
+   "name": "Southern Jaguars at Grambling Tigers",
+   "short_name": "SOU @ GRAM",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [],
+   "tickets": null,
+   "venue": "Fredrick C. Hobdy Assembly Center",
+   "venue_city": "Grambling",
+   "venue_state": "LA",
+   "home": {
+    "espn_id": "2755",
+    "key": "grambling",
+    "name": "Grambling Tigers",
+    "abbr": "GRAM",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2582",
+    "key": "southern-u",
+    "name": "Southern Jaguars",
+    "abbr": "SOU",
     "score": null,
     "winner": null
    },
@@ -10508,41 +10510,6 @@
    "detail": ""
   },
   {
-   "game_id": "401925659",
-   "date": "2027-03-02T05:00Z",
-   "name": "Alabama A&M Bulldogs at Grambling Tigers",
-   "short_name": "AAMU @ GRAM",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": true,
-   "broadcasts": [],
-   "tickets": null,
-   "venue": "Fredrick C. Hobdy Assembly Center",
-   "venue_city": "Grambling",
-   "venue_state": "LA",
-   "home": {
-    "espn_id": "2755",
-    "key": "grambling",
-    "name": "Grambling Tigers",
-    "abbr": "GRAM",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2010",
-    "key": "alabama-am",
-    "name": "Alabama A&M Bulldogs",
-    "abbr": "AAMU",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401921058",
    "date": "2027-03-02T05:00Z",
    "name": "Jackson State Tigers at Arkansas-Pine Bluff Golden Lions",
@@ -10652,6 +10619,41 @@
    "detail": ""
   },
   {
+   "game_id": "401925659",
+   "date": "2027-03-03T02:30Z",
+   "name": "Alabama A&M Bulldogs at Grambling Tigers",
+   "short_name": "AAMU @ GRAM",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [],
+   "tickets": null,
+   "venue": "Fredrick C. Hobdy Assembly Center",
+   "venue_city": "Grambling",
+   "venue_state": "LA",
+   "home": {
+    "espn_id": "2755",
+    "key": "grambling",
+    "name": "Grambling Tigers",
+    "abbr": "GRAM",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2010",
+    "key": "alabama-am",
+    "name": "Alabama A&M Bulldogs",
+    "abbr": "AAMU",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
    "game_id": "401925660",
    "date": "2027-03-04T05:00Z",
    "name": "Alabama A&M Bulldogs at Southern Jaguars",
@@ -10678,45 +10680,6 @@
     "key": "alabama-am",
     "name": "Alabama A&M Bulldogs",
     "abbr": "AAMU",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
-   "game_id": "401925680",
-   "date": "2027-03-04T05:00Z",
-   "name": "Alabama State Hornets at Grambling Tigers",
-   "short_name": "ALST @ GRAM",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": true,
-   "broadcasts": [],
-   "tickets": {
-    "url": "https://www.vividseats.com/alabama-state-hornets-mens-basketball-tickets-dunn-oliver-acadome-3-4-2027--sports-ncaa-basketball/production/7211190?wsUser=717",
-    "low": 37.0,
-    "since": "2026-11-18T23:22:50Z"
-   },
-   "venue": "Fredrick C. Hobdy Assembly Center",
-   "venue_city": "Grambling",
-   "venue_state": "LA",
-   "home": {
-    "espn_id": "2755",
-    "key": "grambling",
-    "name": "Grambling Tigers",
-    "abbr": "GRAM",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2011",
-    "key": "alabama-state",
-    "name": "Alabama State Hornets",
-    "abbr": "ALST",
     "score": null,
     "winner": null
    },
@@ -10831,6 +10794,45 @@
    "detail": ""
   },
   {
+   "game_id": "401925680",
+   "date": "2027-03-04T22:30Z",
+   "name": "Alabama State Hornets at Grambling Tigers",
+   "short_name": "ALST @ GRAM",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [],
+   "tickets": {
+    "url": "https://www.vividseats.com/alabama-state-hornets-mens-basketball-tickets-dunn-oliver-acadome-3-4-2027--sports-ncaa-basketball/production/7211190?wsUser=717",
+    "low": 37.0,
+    "since": "2026-11-18T23:22:50Z"
+   },
+   "venue": "Fredrick C. Hobdy Assembly Center",
+   "venue_city": "Grambling",
+   "venue_state": "LA",
+   "home": {
+    "espn_id": "2755",
+    "key": "grambling",
+    "name": "Grambling Tigers",
+    "abbr": "GRAM",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2011",
+    "key": "alabama-state",
+    "name": "Alabama State Hornets",
+    "abbr": "ALST",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
    "game_id": "401925701",
    "date": "2027-03-05T01:00Z",
    "name": "Alcorn State Braves at Arkansas-Pine Bluff Golden Lions",
@@ -10904,6 +10906,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-11-30T00:01:56+00:00"
+ ]
 }

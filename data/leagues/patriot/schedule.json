@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T18:39:28+00:00",
+ "fetched_at": "2026-11-30T23:32:16+00:00",
  "season": 2027,
  "games": [
   {
@@ -3597,11 +3597,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/holy-cross-crusaders-mens-basketball-tickets-hart-center-11-29-2026--sports-ncaa-basketball/production/7584097?wsUser=717",
-    "low": 33.0,
-    "since": "2026-11-18T23:20:39Z"
-   },
+   "tickets": null,
    "venue": "Hart Center Arena",
    "venue_city": "Worcester",
    "venue_state": "MA",
@@ -3683,11 +3679,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/american-university-eagles-mens-basketball-tickets-bender-arena-11-29-2026--sports-basketball/production/7444605?wsUser=717",
-    "low": 31.0,
-    "since": "2026-11-18T23:20:39Z"
-   },
+   "tickets": null,
    "venue": "Bender Arena",
    "venue_city": "Washington",
    "venue_state": "DC",
@@ -4279,7 +4271,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/colgate-raiders-mens-basketball-tickets-cotterell-court-12-5-2026--sports-ncaa-basketball/production/7628270?wsUser=717",
-    "low": 24.0,
+    "low": 23.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Cotterell Court",
@@ -4924,7 +4916,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/columbia-lions-mens-basketball-tickets-levien-gymnasium-12-11-2026--sports-ncaa-basketball/production/7490028?wsUser=717",
-    "low": 19.0,
+    "low": 17.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Levien Gymnasium",
@@ -5229,7 +5221,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/texas-am-aggies-mens-basketball-tickets-reed-arena-12-17-2026--sports-ncaa-basketball/production/7350035?wsUser=717",
-    "low": 12.0,
+    "low": 9.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Reed Arena",
@@ -5351,7 +5343,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/navy-midshipmen-mens-basketball-tickets-alumni-hall---md-12-19-2026--sports-ncaa-basketball/production/7537668?wsUser=717",
     "low": 20.0,
@@ -5534,7 +5532,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/colgate-raiders-mens-basketball-tickets-cotterell-court-12-20-2026--sports-ncaa-basketball/production/7628272?wsUser=717",
-    "low": 24.0,
+    "low": 23.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Cotterell Court",
@@ -5708,7 +5706,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/richmond-spiders-mens-basketball-tickets-robins-center-12-21-2026--sports-ncaa-basketball/production/7290639?wsUser=717",
-    "low": 15.0,
+    "low": 14.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Robins Center",
@@ -5888,7 +5886,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/auburn-tigers-mens-basketball-tickets-neville-arena-12-22-2026--sports-ncaa-basketball/production/7294910?wsUser=717",
-    "low": 41.0,
+    "low": 40.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Neville Arena",
@@ -9397,6 +9395,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-11-29T23:19:26+00:00"
+ ]
 }

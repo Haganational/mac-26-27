@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T18:20:35+00:00",
+ "fetched_at": "2026-11-30T23:18:50+00:00",
  "season": 2027,
  "games": [
   {
@@ -3514,11 +3514,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/stanford-cardinal-mens-basketball-tickets-maples-pavilion-11-29-2026--sports-ncaa-basketball/production/7457242?wsUser=717",
-    "low": 8.0,
-    "since": "2026-11-18T23:09:25Z"
-   },
+   "tickets": null,
    "venue": "Maples Pavilion",
    "venue_city": "Stanford",
    "venue_state": "CA",
@@ -3606,7 +3602,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/air-force-academy-falcons-mens-basketball-tickets-clune-arena-12-1-2026--sports-ncaa-basketball/production/7383944?wsUser=717",
-    "low": 12.0,
+    "low": 11.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Clune Arena",
@@ -3651,7 +3647,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/uc-davis-aggies-mens-basketball-tickets-university-credit-union-center-12-1-2026--sports-ncaa-basketball/production/7656410?wsUser=717",
-    "low": 20.0,
+    "low": 9.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "University Credit Union Center",
@@ -3696,7 +3692,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/st-marys-gaels-mens-basketball-tickets-university-credit-union-pavilion-12-1-2026--sports-ncaa-basketball/production/7686821?wsUser=717",
-    "low": 28.0,
+    "low": 47.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "University Credit Union Pavilion",
@@ -3741,7 +3737,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/san-diego-toreros-mens-basketball-tickets-jenny-craig-pavilion-12-1-2026--sports-ncaa-basketball/production/7647885?wsUser=717",
-    "low": 44.0,
+    "low": 43.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Jenny Craig Pavilion",
@@ -3831,7 +3827,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/nevada-wolf-pack-mens-basketball-tickets-lawlor-events-center-12-2-2026--sports-ncaa-basketball/production/7459084?wsUser=717",
-    "low": 14.0,
+    "low": 13.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Lawlor Events Center",
@@ -3876,7 +3872,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/san-francisco-dons-mens-basketball-tickets-war-memorial-gymnasium-12-2-2026--sports-ncaa-basketball/production/7570908?wsUser=717",
-    "low": 45.0,
+    "low": 41.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "The Sobrato Center",
@@ -3921,7 +3917,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/santa-clara-broncos-mens-basketball-tickets-leavey-event-center-12-2-2026--sports-ncaa-basketball/production/7469244?wsUser=717",
-    "low": 14.0,
+    "low": 12.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Leavey Center",
@@ -4011,7 +4007,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/st-marys-gaels-mens-basketball-tickets-gallagher-iba-arena-12-5-2026--sports-ncaa-basketball/production/7187452?wsUser=717",
-    "low": 15.0,
+    "low": 13.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Gallagher-Iba Arena",
@@ -4101,7 +4097,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/wyoming-cowboys-mens-basketball-tickets-arena-auditorium-12-5-2026--sports-ncaa-basketball/production/7699980?wsUser=717",
-    "low": 28.0,
+    "low": 40.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Arena-Auditorium",
@@ -4313,10 +4309,16 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ACCNX",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/stanford-cardinal-mens-basketball-tickets-maples-pavilion-12-6-2026--sports-ncaa-basketball/production/7457244?wsUser=717",
-    "low": 11.0,
+    "low": 9.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Maples Pavilion",
@@ -4710,7 +4712,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/portland-pilots-mens-basketball-tickets-chiles-center-12-10-2026--sports-ncaa-basketball/production/7648004?wsUser=717",
-    "low": 24.0,
+    "low": 15.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Chiles Center",
@@ -4824,51 +4826,6 @@
    "detail": ""
   },
   {
-   "game_id": "401917569",
-   "date": "2026-12-12T05:00Z",
-   "name": "Utah Valley Wolverines at Pacific Tigers",
-   "short_name": "UVU @ PAC",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": false,
-   "time_tba": true,
-   "broadcasts": [
-    {
-     "name": "ESPN+",
-     "kind": "Streaming",
-     "market": "National"
-    }
-   ],
-   "tickets": {
-    "url": "https://www.vividseats.com/pacific-tigers-mens-basketball-tickets-alex-g-spanos-center-12-12-2026--sports-ncaa-basketball/production/7647950?wsUser=717",
-    "low": 64.0,
-    "since": "2026-11-18T23:09:25Z"
-   },
-   "venue": "Alex G. Spanos Center",
-   "venue_city": "Stockton",
-   "venue_state": "CA",
-   "home": {
-    "espn_id": "279",
-    "key": "pacific",
-    "name": "Pacific Tigers",
-    "abbr": "PAC",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "3084",
-    "key": null,
-    "name": "Utah Valley Wolverines",
-    "abbr": "UVU",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401921068",
    "date": "2026-12-12T21:30Z",
    "name": "San Francisco Dons at Fresno State Bulldogs",
@@ -4899,6 +4856,51 @@
     "key": "san-francisco",
     "name": "San Francisco Dons",
     "abbr": "SF",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401917569",
+   "date": "2026-12-12T22:00Z",
+   "name": "Utah Valley Wolverines at Pacific Tigers",
+   "short_name": "UVU @ PAC",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": false,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
+   "tickets": {
+    "url": "https://www.vividseats.com/pacific-tigers-mens-basketball-tickets-alex-g-spanos-center-12-12-2026--sports-ncaa-basketball/production/7647950?wsUser=717",
+    "low": 64.0,
+    "since": "2026-11-18T23:09:25Z"
+   },
+   "venue": "Alex G. Spanos Center",
+   "venue_city": "Stockton",
+   "venue_state": "CA",
+   "home": {
+    "espn_id": "279",
+    "key": "pacific",
+    "name": "Pacific Tigers",
+    "abbr": "PAC",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "3084",
+    "key": null,
+    "name": "Utah Valley Wolverines",
+    "abbr": "UVU",
     "score": null,
     "winner": null
    },
@@ -4999,7 +5001,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/seattle-university-redhawks-mens-basketball-tickets-seattle-university-redhawk-center-12-12-2026--sports-ncaa-basketball/production/7662432?wsUser=717",
-    "low": 48.0,
+    "low": 42.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Redhawk Center",
@@ -6035,6 +6037,51 @@
    "detail": ""
   },
   {
+   "game_id": "401917588",
+   "date": "2026-12-22T23:00Z",
+   "name": "Wyoming Cowboys at Loyola Marymount Lions",
+   "short_name": "WYO @ LMU",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": false,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
+   "tickets": {
+    "url": "https://www.vividseats.com/loyola-marymount-lions-mens-basketball-tickets-gersten-pavilion-12-22-2026--sports-ncaa-basketball/production/7519459?wsUser=717",
+    "low": 10.0,
+    "since": "2026-11-18T23:09:25Z"
+   },
+   "venue": "Gersten Pavilion",
+   "venue_city": "Los Angeles",
+   "venue_state": "CA",
+   "home": {
+    "espn_id": "2351",
+    "key": "loyola-marymount",
+    "name": "Loyola Marymount Lions",
+    "abbr": "LMU",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2751",
+    "key": null,
+    "name": "Wyoming Cowboys",
+    "abbr": "WYO",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
    "game_id": "401917585",
    "date": "2026-12-23T02:00Z",
    "name": "Harvard Crimson at Saint Mary's Gaels",
@@ -6071,51 +6118,6 @@
     "key": null,
     "name": "Harvard Crimson",
     "abbr": "HARV",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
-   "game_id": "401917588",
-   "date": "2026-12-23T03:00Z",
-   "name": "Wyoming Cowboys at Loyola Marymount Lions",
-   "short_name": "WYO @ LMU",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": false,
-   "time_tba": false,
-   "broadcasts": [
-    {
-     "name": "ESPN+",
-     "kind": "Streaming",
-     "market": "National"
-    }
-   ],
-   "tickets": {
-    "url": "https://www.vividseats.com/loyola-marymount-lions-mens-basketball-tickets-gersten-pavilion-12-22-2026--sports-ncaa-basketball/production/7519459?wsUser=717",
-    "low": 10.0,
-    "since": "2026-11-18T23:09:25Z"
-   },
-   "venue": "Gersten Pavilion",
-   "venue_city": "Los Angeles",
-   "venue_state": "CA",
-   "home": {
-    "espn_id": "2351",
-    "key": "loyola-marymount",
-    "name": "Loyola Marymount Lions",
-    "abbr": "LMU",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2751",
-    "key": null,
-    "name": "Wyoming Cowboys",
-    "abbr": "WYO",
     "score": null,
     "winner": null
    },
@@ -6357,7 +6359,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/colorado-buffaloes-mens-basketball-tickets-cu-events-center-12-29-2026--sports-ncaa-basketball/production/7418339?wsUser=717",
-    "low": 13.0,
+    "low": 14.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "CU Events Center",
@@ -6604,45 +6606,6 @@
    "detail": ""
   },
   {
-   "game_id": "401917597",
-   "date": "2027-01-02T05:00Z",
-   "name": "Santa Clara Broncos at Pacific Tigers",
-   "short_name": "SCU @ PAC",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": true,
-   "broadcasts": [],
-   "tickets": {
-    "url": "https://www.vividseats.com/pacific-tigers-mens-basketball-tickets-alex-g-spanos-center-1-2-2027--sports-ncaa-basketball/production/7656374?wsUser=717",
-    "low": 32.0,
-    "since": "2026-11-18T23:09:25Z"
-   },
-   "venue": "Alex G. Spanos Center",
-   "venue_city": "Stockton",
-   "venue_state": "CA",
-   "home": {
-    "espn_id": "279",
-    "key": "pacific",
-    "name": "Pacific Tigers",
-    "abbr": "PAC",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2541",
-    "key": "santa-clara",
-    "name": "Santa Clara Broncos",
-    "abbr": "SCU",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401917598",
    "date": "2027-01-02T05:00Z",
    "name": "Pepperdine Waves at Portland Pilots",
@@ -6712,6 +6675,45 @@
     "key": "denver",
     "name": "Denver Pioneers",
     "abbr": "DEN",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401917597",
+   "date": "2027-01-03T00:00Z",
+   "name": "Santa Clara Broncos at Pacific Tigers",
+   "short_name": "SCU @ PAC",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [],
+   "tickets": {
+    "url": "https://www.vividseats.com/pacific-tigers-mens-basketball-tickets-alex-g-spanos-center-1-2-2027--sports-ncaa-basketball/production/7656374?wsUser=717",
+    "low": 32.0,
+    "since": "2026-11-18T23:09:25Z"
+   },
+   "venue": "Alex G. Spanos Center",
+   "venue_city": "Stockton",
+   "venue_state": "CA",
+   "home": {
+    "espn_id": "279",
+    "key": "pacific",
+    "name": "Pacific Tigers",
+    "abbr": "PAC",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2541",
+    "key": "santa-clara",
+    "name": "Santa Clara Broncos",
+    "abbr": "SCU",
     "score": null,
     "winner": null
    },
@@ -6838,45 +6840,6 @@
    "detail": ""
   },
   {
-   "game_id": "401917603",
-   "date": "2027-01-06T05:00Z",
-   "name": "Pacific Tigers at Portland Pilots",
-   "short_name": "PAC @ PORT",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": true,
-   "broadcasts": [],
-   "tickets": {
-    "url": "https://www.vividseats.com/portland-pilots-mens-basketball-tickets-chiles-center-1-5-2027--sports-ncaa-basketball/production/7656394?wsUser=717",
-    "low": 24.0,
-    "since": "2026-11-18T23:09:25Z"
-   },
-   "venue": "Chiles Center",
-   "venue_city": "Portland",
-   "venue_state": "OR",
-   "home": {
-    "espn_id": "2501",
-    "key": "portland",
-    "name": "Portland Pilots",
-    "abbr": "PORT",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "279",
-    "key": "pacific",
-    "name": "Pacific Tigers",
-    "abbr": "PAC",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401917604",
    "date": "2027-01-07T03:00Z",
    "name": "San Diego Toreros at Loyola Marymount Lions",
@@ -6907,6 +6870,45 @@
     "key": "san-diego",
     "name": "San Diego Toreros",
     "abbr": "USD",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401917603",
+   "date": "2027-01-07T03:00Z",
+   "name": "Pacific Tigers at Portland Pilots",
+   "short_name": "PAC @ PORT",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [],
+   "tickets": {
+    "url": "https://www.vividseats.com/portland-pilots-mens-basketball-tickets-chiles-center-1-5-2027--sports-ncaa-basketball/production/7656394?wsUser=717",
+    "low": 24.0,
+    "since": "2026-11-18T23:09:25Z"
+   },
+   "venue": "Chiles Center",
+   "venue_city": "Portland",
+   "venue_state": "OR",
+   "home": {
+    "espn_id": "2501",
+    "key": "portland",
+    "name": "Portland Pilots",
+    "abbr": "PORT",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "279",
+    "key": "pacific",
+    "name": "Pacific Tigers",
+    "abbr": "PAC",
     "score": null,
     "winner": null
    },
@@ -7341,45 +7343,6 @@
    "detail": ""
   },
   {
-   "game_id": "401917614",
-   "date": "2027-01-16T05:00Z",
-   "name": "Seattle U Redhawks at Pacific Tigers",
-   "short_name": "SEA @ PAC",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": true,
-   "broadcasts": [],
-   "tickets": {
-    "url": "https://www.vividseats.com/pacific-tigers-mens-basketball-tickets-alex-g-spanos-center-1-16-2027--sports-ncaa-basketball/production/7656376?wsUser=717",
-    "low": 125.0,
-    "since": "2026-11-18T23:09:25Z"
-   },
-   "venue": "Alex G. Spanos Center",
-   "venue_city": "Stockton",
-   "venue_state": "CA",
-   "home": {
-    "espn_id": "279",
-    "key": "pacific",
-    "name": "Pacific Tigers",
-    "abbr": "PAC",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2547",
-    "key": "seattle",
-    "name": "Seattle U Redhawks",
-    "abbr": "SEA",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401917616",
    "date": "2027-01-16T05:00Z",
    "name": "Saint Mary's Gaels at Pepperdine Waves",
@@ -7445,6 +7408,45 @@
     "key": "santa-clara",
     "name": "Santa Clara Broncos",
     "abbr": "SCU",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401917614",
+   "date": "2027-01-17T00:00Z",
+   "name": "Seattle U Redhawks at Pacific Tigers",
+   "short_name": "SEA @ PAC",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [],
+   "tickets": {
+    "url": "https://www.vividseats.com/pacific-tigers-mens-basketball-tickets-alex-g-spanos-center-1-16-2027--sports-ncaa-basketball/production/7656376?wsUser=717",
+    "low": 125.0,
+    "since": "2026-11-18T23:09:25Z"
+   },
+   "venue": "Alex G. Spanos Center",
+   "venue_city": "Stockton",
+   "venue_state": "CA",
+   "home": {
+    "espn_id": "279",
+    "key": "pacific",
+    "name": "Pacific Tigers",
+    "abbr": "PAC",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2547",
+    "key": "seattle",
+    "name": "Seattle U Redhawks",
+    "abbr": "SEA",
     "score": null,
     "winner": null
    },
@@ -7660,7 +7662,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/st-marys-gaels-mens-basketball-tickets-university-credit-union-pavilion-1-20-2027--sports-ncaa-basketball/production/7686910?wsUser=717",
-    "low": 45.0,
+    "low": 47.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "University Credit Union Pavilion",
@@ -7844,45 +7846,6 @@
    "detail": ""
   },
   {
-   "game_id": "401917629",
-   "date": "2027-01-27T05:00Z",
-   "name": "Denver Pioneers at Pacific Tigers",
-   "short_name": "DEN @ PAC",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": true,
-   "broadcasts": [],
-   "tickets": {
-    "url": "https://www.vividseats.com/pacific-tigers-mens-basketball-tickets-alex-g-spanos-center-1-26-2027--sports-ncaa-basketball/production/7656378?wsUser=717",
-    "low": 125.0,
-    "since": "2026-11-18T23:09:25Z"
-   },
-   "venue": "Alex G. Spanos Center",
-   "venue_city": "Stockton",
-   "venue_state": "CA",
-   "home": {
-    "espn_id": "279",
-    "key": "pacific",
-    "name": "Pacific Tigers",
-    "abbr": "PAC",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2172",
-    "key": "denver",
-    "name": "Denver Pioneers",
-    "abbr": "DEN",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401917626",
    "date": "2027-01-27T05:00Z",
    "name": "Santa Clara Broncos at Portland Pilots",
@@ -7952,6 +7915,45 @@
     "key": "san-diego",
     "name": "San Diego Toreros",
     "abbr": "USD",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401917629",
+   "date": "2027-01-28T03:00Z",
+   "name": "Denver Pioneers at Pacific Tigers",
+   "short_name": "DEN @ PAC",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [],
+   "tickets": {
+    "url": "https://www.vividseats.com/pacific-tigers-mens-basketball-tickets-alex-g-spanos-center-1-26-2027--sports-ncaa-basketball/production/7656378?wsUser=717",
+    "low": 125.0,
+    "since": "2026-11-18T23:09:25Z"
+   },
+   "venue": "Alex G. Spanos Center",
+   "venue_city": "Stockton",
+   "venue_state": "CA",
+   "home": {
+    "espn_id": "279",
+    "key": "pacific",
+    "name": "Pacific Tigers",
+    "abbr": "PAC",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2172",
+    "key": "denver",
+    "name": "Denver Pioneers",
+    "abbr": "DEN",
     "score": null,
     "winner": null
    },
@@ -8039,45 +8041,6 @@
    "detail": ""
   },
   {
-   "game_id": "401917633",
-   "date": "2027-01-30T05:00Z",
-   "name": "Pepperdine Waves at Pacific Tigers",
-   "short_name": "PEPP @ PAC",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": true,
-   "broadcasts": [],
-   "tickets": {
-    "url": "https://www.vividseats.com/pacific-tigers-mens-basketball-tickets-alex-g-spanos-center-1-30-2027--sports-ncaa-basketball/production/7656380?wsUser=717",
-    "low": 125.0,
-    "since": "2026-11-18T23:09:25Z"
-   },
-   "venue": "Alex G. Spanos Center",
-   "venue_city": "Stockton",
-   "venue_state": "CA",
-   "home": {
-    "espn_id": "279",
-    "key": "pacific",
-    "name": "Pacific Tigers",
-    "abbr": "PAC",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2492",
-    "key": "pepperdine",
-    "name": "Pepperdine Waves",
-    "abbr": "PEPP",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401917631",
    "date": "2027-01-30T21:00Z",
    "name": "San Francisco Dons at San Diego Toreros",
@@ -8156,6 +8119,45 @@
    "detail": ""
   },
   {
+   "game_id": "401917633",
+   "date": "2027-01-31T03:00Z",
+   "name": "Pepperdine Waves at Pacific Tigers",
+   "short_name": "PEPP @ PAC",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [],
+   "tickets": {
+    "url": "https://www.vividseats.com/pacific-tigers-mens-basketball-tickets-alex-g-spanos-center-1-30-2027--sports-ncaa-basketball/production/7656380?wsUser=717",
+    "low": 125.0,
+    "since": "2026-11-18T23:09:25Z"
+   },
+   "venue": "Alex G. Spanos Center",
+   "venue_city": "Stockton",
+   "venue_state": "CA",
+   "home": {
+    "espn_id": "279",
+    "key": "pacific",
+    "name": "Pacific Tigers",
+    "abbr": "PAC",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2492",
+    "key": "pepperdine",
+    "name": "Pepperdine Waves",
+    "abbr": "PEPP",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
    "game_id": "401917632",
    "date": "2027-01-31T03:00Z",
    "name": "Santa Clara Broncos at Saint Mary's Gaels",
@@ -8195,45 +8197,6 @@
    "detail": ""
   },
   {
-   "game_id": "401917635",
-   "date": "2027-02-03T05:00Z",
-   "name": "San Diego Toreros at Pacific Tigers",
-   "short_name": "USD @ PAC",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": true,
-   "broadcasts": [],
-   "tickets": {
-    "url": "https://www.vividseats.com/pacific-tigers-mens-basketball-tickets-alex-g-spanos-center-2-2-2027--sports-ncaa-basketball/production/7656382?wsUser=717",
-    "low": 125.0,
-    "since": "2026-11-18T23:09:25Z"
-   },
-   "venue": "Alex G. Spanos Center",
-   "venue_city": "Stockton",
-   "venue_state": "CA",
-   "home": {
-    "espn_id": "279",
-    "key": "pacific",
-    "name": "Pacific Tigers",
-    "abbr": "PAC",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "301",
-    "key": "san-diego",
-    "name": "San Diego Toreros",
-    "abbr": "USD",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401917637",
    "date": "2027-02-04T02:00Z",
    "name": "San Francisco Dons at Denver Pioneers",
@@ -8264,6 +8227,45 @@
     "key": "san-francisco",
     "name": "San Francisco Dons",
     "abbr": "SF",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401917635",
+   "date": "2027-02-04T03:00Z",
+   "name": "San Diego Toreros at Pacific Tigers",
+   "short_name": "USD @ PAC",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [],
+   "tickets": {
+    "url": "https://www.vividseats.com/pacific-tigers-mens-basketball-tickets-alex-g-spanos-center-2-2-2027--sports-ncaa-basketball/production/7656382?wsUser=717",
+    "low": 125.0,
+    "since": "2026-11-18T23:09:25Z"
+   },
+   "venue": "Alex G. Spanos Center",
+   "venue_city": "Stockton",
+   "venue_state": "CA",
+   "home": {
+    "espn_id": "279",
+    "key": "pacific",
+    "name": "Pacific Tigers",
+    "abbr": "PAC",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "301",
+    "key": "san-diego",
+    "name": "San Diego Toreros",
+    "abbr": "USD",
     "score": null,
     "winner": null
    },
@@ -8624,45 +8626,6 @@
    "detail": ""
   },
   {
-   "game_id": "401917646",
-   "date": "2027-02-10T05:00Z",
-   "name": "Portland Pilots at Pacific Tigers",
-   "short_name": "PORT @ PAC",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": true,
-   "broadcasts": [],
-   "tickets": {
-    "url": "https://www.vividseats.com/pacific-tigers-mens-basketball-tickets-alex-g-spanos-center-2-9-2027--sports-ncaa-basketball/production/7656384?wsUser=717",
-    "low": 125.0,
-    "since": "2026-11-18T23:09:25Z"
-   },
-   "venue": "Alex G. Spanos Center",
-   "venue_city": "Stockton",
-   "venue_state": "CA",
-   "home": {
-    "espn_id": "279",
-    "key": "pacific",
-    "name": "Pacific Tigers",
-    "abbr": "PAC",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2501",
-    "key": "portland",
-    "name": "Portland Pilots",
-    "abbr": "PORT",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401917644",
    "date": "2027-02-11T02:30Z",
    "name": "Seattle U Redhawks at Pepperdine Waves",
@@ -8741,36 +8704,36 @@
    "detail": ""
   },
   {
-   "game_id": "401917649",
-   "date": "2027-02-13T05:00Z",
-   "name": "Pacific Tigers at Denver Pioneers",
-   "short_name": "PAC @ DEN",
+   "game_id": "401917646",
+   "date": "2027-02-11T03:00Z",
+   "name": "Portland Pilots at Pacific Tigers",
+   "short_name": "PORT @ PAC",
    "season_type": "reg",
    "neutral_site": false,
    "conference_game": true,
-   "time_tba": true,
+   "time_tba": false,
    "broadcasts": [],
    "tickets": {
-    "url": "https://www.vividseats.com/denver-pioneers-mens-basketball-tickets-hamilton-gym---denver-2-13-2027--sports-ncaa-basketball/production/7662388?wsUser=717",
-    "low": 31.0,
+    "url": "https://www.vividseats.com/pacific-tigers-mens-basketball-tickets-alex-g-spanos-center-2-9-2027--sports-ncaa-basketball/production/7656384?wsUser=717",
+    "low": 125.0,
     "since": "2026-11-18T23:09:25Z"
    },
-   "venue": "Hamilton Gymnasium",
-   "venue_city": "Denver",
-   "venue_state": "CO",
+   "venue": "Alex G. Spanos Center",
+   "venue_city": "Stockton",
+   "venue_state": "CA",
    "home": {
-    "espn_id": "2172",
-    "key": "denver",
-    "name": "Denver Pioneers",
-    "abbr": "DEN",
-    "score": null,
-    "winner": null
-   },
-   "away": {
     "espn_id": "279",
     "key": "pacific",
     "name": "Pacific Tigers",
     "abbr": "PAC",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2501",
+    "key": "portland",
+    "name": "Portland Pilots",
+    "abbr": "PORT",
     "score": null,
     "winner": null
    },
@@ -8849,6 +8812,45 @@
     "key": "portland",
     "name": "Portland Pilots",
     "abbr": "PORT",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401917649",
+   "date": "2027-02-14T01:00Z",
+   "name": "Pacific Tigers at Denver Pioneers",
+   "short_name": "PAC @ DEN",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [],
+   "tickets": {
+    "url": "https://www.vividseats.com/denver-pioneers-mens-basketball-tickets-hamilton-gym---denver-2-13-2027--sports-ncaa-basketball/production/7662388?wsUser=717",
+    "low": 31.0,
+    "since": "2026-11-18T23:09:25Z"
+   },
+   "venue": "Hamilton Gymnasium",
+   "venue_city": "Denver",
+   "venue_state": "CO",
+   "home": {
+    "espn_id": "2172",
+    "key": "denver",
+    "name": "Denver Pioneers",
+    "abbr": "DEN",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "279",
+    "key": "pacific",
+    "name": "Pacific Tigers",
+    "abbr": "PAC",
     "score": null,
     "winner": null
    },
@@ -9362,13 +9364,13 @@
   },
   {
    "game_id": "401917675",
-   "date": "2027-02-24T05:00Z",
+   "date": "2027-02-25T02:30Z",
    "name": "Pacific Tigers at San Diego Toreros",
    "short_name": "PAC @ USD",
    "season_type": "reg",
    "neutral_site": false,
    "conference_game": true,
-   "time_tba": true,
+   "time_tba": false,
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/san-diego-toreros-mens-basketball-tickets-jenny-craig-pavilion-2-23-2027--sports-ncaa-basketball/production/7647912?wsUser=717",
@@ -9707,6 +9709,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-11-29T23:01:38+00:00"
+ ]
 }

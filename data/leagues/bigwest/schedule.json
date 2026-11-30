@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T18:14:36+00:00",
+ "fetched_at": "2026-11-30T23:14:33+00:00",
  "season": 2027,
  "games": [
   {
@@ -3937,7 +3937,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/sacramento-state-hornets-mens-basketball-tickets-sacramento-state-university---the-well-12-9-2026--sports-ncaa-basketball/production/7865588?wsUser=717",
-    "low": 36.0,
+    "low": 30.0,
     "since": "2026-11-18T23:05:53Z"
    },
    "venue": "Hornet Pavilion",
@@ -4096,51 +4096,6 @@
    "detail": ""
   },
   {
-   "game_id": "401917569",
-   "date": "2026-12-12T05:00Z",
-   "name": "Utah Valley Wolverines at Pacific Tigers",
-   "short_name": "UVU @ PAC",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": false,
-   "time_tba": true,
-   "broadcasts": [
-    {
-     "name": "ESPN+",
-     "kind": "Streaming",
-     "market": "National"
-    }
-   ],
-   "tickets": {
-    "url": "https://www.vividseats.com/pacific-tigers-mens-basketball-tickets-alex-g-spanos-center-12-12-2026--sports-ncaa-basketball/production/7647950?wsUser=717",
-    "low": 64.0,
-    "since": "2026-11-18T23:05:53Z"
-   },
-   "venue": "Alex G. Spanos Center",
-   "venue_city": "Stockton",
-   "venue_state": "CA",
-   "home": {
-    "espn_id": "279",
-    "key": null,
-    "name": "Pacific Tigers",
-    "abbr": "PAC",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "3084",
-    "key": "utah-valley",
-    "name": "Utah Valley Wolverines",
-    "abbr": "UVU",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401918061",
    "date": "2026-12-12T20:00Z",
    "name": "UC Riverside Highlanders at California Golden Bears",
@@ -4203,7 +4158,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/byu-cougars-mens-basketball-tickets-marriott-center-12-12-2026--sports-ncaa-basketball/production/7601287?wsUser=717",
-    "low": 25.0,
+    "low": 45.0,
     "since": "2026-11-18T23:05:53Z"
    },
    "venue": "Marriott Center",
@@ -4222,6 +4177,51 @@
     "key": "cal-state-fullerton",
     "name": "Cal State Fullerton Titans",
     "abbr": "CSUF",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401917569",
+   "date": "2026-12-12T22:00Z",
+   "name": "Utah Valley Wolverines at Pacific Tigers",
+   "short_name": "UVU @ PAC",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": false,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
+   "tickets": {
+    "url": "https://www.vividseats.com/pacific-tigers-mens-basketball-tickets-alex-g-spanos-center-12-12-2026--sports-ncaa-basketball/production/7647950?wsUser=717",
+    "low": 64.0,
+    "since": "2026-11-18T23:05:53Z"
+   },
+   "venue": "Alex G. Spanos Center",
+   "venue_city": "Stockton",
+   "venue_state": "CA",
+   "home": {
+    "espn_id": "279",
+    "key": null,
+    "name": "Pacific Tigers",
+    "abbr": "PAC",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "3084",
+    "key": "utah-valley",
+    "name": "Utah Valley Wolverines",
+    "abbr": "UVU",
     "score": null,
     "winner": null
    },
@@ -4586,7 +4586,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/colorado-buffaloes-mens-basketball-tickets-cu-events-center-12-15-2026--sports-ncaa-basketball/production/7418309?wsUser=717",
-    "low": 9.0,
+    "low": 8.0,
     "since": "2026-11-18T23:05:53Z"
    },
    "venue": "CU Events Center",
@@ -4625,7 +4625,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/boise-state-broncos-mens-basketball-tickets-extramile-arena-12-16-2026--sports-ncaa-basketball/production/7558444?wsUser=717",
-    "low": 9.0,
+    "low": 10.0,
     "since": "2026-11-18T23:05:53Z"
    },
    "venue": "ExtraMile Arena",
@@ -5018,7 +5018,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/purdue-boilermakers-mens-basketball-tickets-mackey-arena-12-21-2026--sports-ncaa-basketball/production/7037659?wsUser=717",
-    "low": 24.0,
+    "low": 21.0,
     "since": "2026-11-18T23:05:53Z"
    },
    "venue": "Mackey Arena",

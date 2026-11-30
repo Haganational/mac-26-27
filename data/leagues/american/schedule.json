@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T18:21:59+00:00",
+ "fetched_at": "2026-11-30T23:19:48+00:00",
  "season": 2027,
  "games": [
   {
@@ -3866,11 +3866,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/dayton-flyers-mens-basketball-tickets-nationwide-arena-11-29-2026--sports-ncaa-basketball/production/7397959?wsUser=717",
-    "low": 34.0,
-    "since": "2026-11-18T23:10:13Z"
-   },
+   "tickets": null,
    "venue": "Nationwide Arena",
    "venue_city": "Columbus",
    "venue_state": "OH",
@@ -3911,11 +3907,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/florida-atlantic-owls-mens-basketball-tickets-eleanor-r-baldwin-arena-11-29-2026--sports-ncaa-basketball/production/7612563?wsUser=717",
-    "low": 22.0,
-    "since": "2026-11-18T23:10:13Z"
-   },
+   "tickets": null,
    "venue": "Abessinio Court at Eleanor R. Baldwin Arena",
    "venue_city": "Boca Raton",
    "venue_state": "FL",
@@ -3956,11 +3948,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/arkansas-state-red-wolves-mens-basketball-tickets-first-national-bank-arena-11-29-2026--sports-ncaa-basketball/production/7469475?wsUser=717",
-    "low": 15.0,
-    "since": "2026-11-18T23:10:13Z"
-   },
+   "tickets": null,
    "venue": "First National Bank Arena",
    "venue_city": "Jonesboro",
    "venue_state": "AR",
@@ -4001,11 +3989,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/tulane-green-wave-mens-basketball-tickets-devlin-fieldhouse-11-29-2026--sports-ncaa-basketball/production/7647549?wsUser=717",
-    "low": 13.0,
-    "since": "2026-11-18T23:10:13Z"
-   },
+   "tickets": null,
    "venue": "Avron B. Fogelman Arena in the Devlin Fieldhouse",
    "venue_city": "New Orleans",
    "venue_state": "LA",
@@ -4046,11 +4030,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/tulsa-golden-hurricane-mens-basketball-tickets-reynolds-center-11-29-2026--sports-ncaa-basketball/production/7630461?wsUser=717",
-    "low": 15.0,
-    "since": "2026-11-18T23:10:13Z"
-   },
+   "tickets": null,
    "venue": "Reynolds Center",
    "venue_city": "Tulsa",
    "venue_state": "OK",
@@ -4091,11 +4071,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/unc-charlotte-49ers-mens-basketball-tickets-halton-arena-11-29-2026--sports-ncaa-basketball/production/7790802?wsUser=717",
-    "low": 74.0,
-    "since": "2026-11-18T23:10:13Z"
-   },
+   "tickets": null,
    "venue": "Halton Arena",
    "venue_city": "Charlotte",
    "venue_state": "NC",
@@ -4122,7 +4098,7 @@
   },
   {
    "game_id": "401911255",
-   "date": "2026-11-29T20:30Z",
+   "date": "2026-11-29T21:00Z",
    "name": "South Florida Bulls at Saint Louis Billikens",
    "short_name": "USF VS SLU",
    "season_type": "reg",
@@ -4136,11 +4112,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/dayton-flyers-mens-basketball-tickets-nationwide-arena-11-29-2026--sports-ncaa-basketball/production/7397959?wsUser=717",
-    "low": 47.0,
-    "since": "2026-11-18T23:10:13Z"
-   },
+   "tickets": null,
    "venue": "Nationwide Arena",
    "venue_city": "Columbus",
    "venue_state": "OH",
@@ -4181,11 +4153,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/southern-illinois-edwardsville-cougars-mens-basketball-tickets-first-community-arena-11-29-2026--sports-ncaa-basketball/production/7854345?wsUser=717",
-    "low": 32.0,
-    "since": "2026-11-18T23:10:13Z"
-   },
+   "tickets": null,
    "venue": "First Community Arena",
    "venue_city": "Edwardsville",
    "venue_state": "IL",
@@ -4213,8 +4181,8 @@
   {
    "game_id": "401925830",
    "date": "2026-11-29T23:30Z",
-   "name": "Drake Bulldogs at North Texas Mean Green",
-   "short_name": "DRKE VS UNT",
+   "name": "North Texas Mean Green at Drake Bulldogs",
+   "short_name": "UNT VS DRKE",
    "season_type": "reg",
    "neutral_site": true,
    "conference_game": false,
@@ -4231,18 +4199,18 @@
    "venue_city": "Idaho Falls",
    "venue_state": "ID",
    "home": {
-    "espn_id": "249",
-    "key": "north-texas",
-    "name": "North Texas Mean Green",
-    "abbr": "UNT",
-    "score": 47,
-    "winner": false
-   },
-   "away": {
     "espn_id": "2181",
     "key": null,
     "name": "Drake Bulldogs",
     "abbr": "DRKE",
+    "score": 47,
+    "winner": false
+   },
+   "away": {
+    "espn_id": "249",
+    "key": "north-texas",
+    "name": "North Texas Mean Green",
+    "abbr": "UNT",
     "score": 62,
     "winner": true
    },
@@ -4269,7 +4237,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/wichita-state-shockers-mens-basketball-tickets-charles-koch-arena-11-30-2026--sports-ncaa-basketball/production/7519343?wsUser=717",
-    "low": 40.0,
+    "low": 26.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Charles Koch Arena",
@@ -4449,7 +4417,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/florida-international-panthers-mens-basketball-tickets-ocean-bank-convocation-center-12-2-2026--sports-ncaa-basketball/production/7745948?wsUser=717",
-    "low": 22.0,
+    "low": 18.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Ocean Bank Convocation Center",
@@ -4494,7 +4462,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/south-florida-bulls-mens-basketball-tickets-yuengling-center-12-2-2026--sports-ncaa-basketball/production/7413175?wsUser=717",
-    "low": 9.0,
+    "low": 8.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Yuengling Center",
@@ -4584,7 +4552,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/unc-charlotte-49ers-mens-basketball-tickets-halton-arena-12-2-2026--sports-ncaa-basketball/production/7790804?wsUser=717",
-    "low": 41.0,
+    "low": 30.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Halton Arena",
@@ -4629,7 +4597,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/tulsa-golden-hurricane-mens-basketball-tickets-reynolds-center-12-2-2026--sports-ncaa-basketball/production/7630465?wsUser=717",
-    "low": 11.0,
+    "low": 8.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Reynolds Center",
@@ -4809,7 +4777,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/baylor-bears-mens-basketball-tickets-foster-pavilion-12-5-2026--sports-ncaa-basketball/production/7324078?wsUser=717",
-    "low": 29.0,
+    "low": 30.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Foster Pavilion",
@@ -4985,7 +4953,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/troy-trojans-mens-basketball-tickets-trojan-arena-12-5-2026--sports-ncaa-basketball/production/7851864?wsUser=717",
-    "low": 24.0,
+    "low": 20.0,
     "since": "2026-11-19T12:08:59Z"
    },
    "venue": "Trojan Arena",
@@ -5030,7 +4998,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/wichita-state-shockers-mens-basketball-tickets-charles-koch-arena-12-5-2026--sports-ncaa-basketball/production/7065864?wsUser=717",
-    "low": 46.0,
+    "low": 45.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Charles Koch Arena",
@@ -5526,7 +5494,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/south-florida-bulls-mens-basketball-tickets-yuengling-center-12-9-2026--sports-ncaa-basketball/production/7413177?wsUser=717",
-    "low": 11.0,
+    "low": 10.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Yuengling Center",
@@ -5657,7 +5625,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/memphis-tigers-mens-basketball-tickets-fedexforum-12-11-2026--sports-ncaa-basketball/production/7413993?wsUser=717",
-    "low": 23.0,
+    "low": 22.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "FedExForum",
@@ -5960,7 +5928,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/western-kentucky-hilltoppers-mens-basketball-tickets-diddle-arena-12-12-2026--sports-ncaa-basketball/production/7555402?wsUser=717",
-    "low": 8.0,
+    "low": 7.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "E.A. Diddle Arena",
@@ -6406,7 +6374,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/south-florida-bulls-mens-basketball-tickets-yuengling-center-12-16-2026--sports-ncaa-basketball/production/7340455?wsUser=717",
-    "low": 20.0,
+    "low": 26.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Yuengling Center",
@@ -6496,7 +6464,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/texas-longhorns-mens-basketball-tickets-moody-center-atx-12-16-2026--sports-ncaa-basketball/production/7276169?wsUser=717",
-    "low": 25.0,
+    "low": 27.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Moody Center",
@@ -6760,7 +6728,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/wichita-state-shockers-mens-basketball-tickets-charles-koch-arena-12-18-2026--sports-ncaa-basketball/production/7519357?wsUser=717",
-    "low": 39.0,
+    "low": 36.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Charles Koch Arena",
@@ -6805,7 +6773,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/south-florida-bulls-mens-basketball-tickets-yuengling-center-12-19-2026--sports-ncaa-basketball/production/7413183?wsUser=717",
-    "low": 15.0,
+    "low": 19.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Yuengling Center",
@@ -7180,7 +7148,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/wichita-state-shockers-mens-basketball-tickets-charles-koch-arena-12-21-2026--sports-ncaa-basketball/production/7519359?wsUser=717",
-    "low": 39.0,
+    "low": 38.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Charles Koch Arena",
@@ -7884,7 +7852,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/wichita-state-shockers-mens-basketball-tickets-charles-koch-arena-12-31-2026--sports-ncaa-basketball/production/7630252?wsUser=717",
-    "low": 47.0,
+    "low": 44.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Charles Koch Arena",
@@ -12279,6 +12247,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-11-30T01:40:52+00:00"
+ ]
 }

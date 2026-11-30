@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T18:31:04+00:00",
+ "fetched_at": "2026-11-30T23:26:13+00:00",
  "season": 2027,
  "games": [
   {
@@ -3489,11 +3489,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/wyoming-cowboys-mens-basketball-tickets-arena-auditorium-11-29-2026--sports-ncaa-basketball/production/7699976?wsUser=717",
-    "low": 29.0,
-    "since": "2026-11-18T23:15:35Z"
-   },
+   "tickets": null,
    "venue": "Arena-Auditorium",
    "venue_city": "Laramie",
    "venue_state": "WY",
@@ -4332,7 +4328,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/washington-huskies-mens-basketball-tickets-alaska-airlines-arena-12-8-2026--sports-ncaa-basketball/production/7540600?wsUser=717",
-    "low": 8.0,
+    "low": 7.0,
     "since": "2026-11-18T23:15:35Z"
    },
    "venue": "Alaska Airlines Arena",
@@ -4651,41 +4647,6 @@
    "detail": ""
   },
   {
-   "game_id": "401911476",
-   "date": "2026-12-12T22:00Z",
-   "name": "Southern Utah Thunderbirds at San Jos\u00e9 State Spartans",
-   "short_name": "SUU @ SJSU",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": false,
-   "time_tba": false,
-   "broadcasts": [],
-   "tickets": null,
-   "venue": "Provident Credit Union Event Center",
-   "venue_city": "San Jose",
-   "venue_state": "CA",
-   "home": {
-    "espn_id": "23",
-    "key": null,
-    "name": "San Jos\u00e9 State Spartans",
-    "abbr": "SJSU",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "253",
-    "key": "southern-utah",
-    "name": "Southern Utah Thunderbirds",
-    "abbr": "SUU",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401920126",
    "date": "2026-12-12T22:30Z",
    "name": "Montana Grizzlies at Cal Poly Mustangs",
@@ -4767,6 +4728,41 @@
     "key": null,
     "name": "Justice Lions",
     "abbr": "JUS",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401911476",
+   "date": "2026-12-13T02:00Z",
+   "name": "Southern Utah Thunderbirds at San Jos\u00e9 State Spartans",
+   "short_name": "SUU @ SJSU",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": false,
+   "time_tba": false,
+   "broadcasts": [],
+   "tickets": null,
+   "venue": "Provident Credit Union Event Center",
+   "venue_city": "San Jose",
+   "venue_state": "CA",
+   "home": {
+    "espn_id": "23",
+    "key": null,
+    "name": "San Jos\u00e9 State Spartans",
+    "abbr": "SJSU",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "253",
+    "key": "southern-utah",
+    "name": "Southern Utah Thunderbirds",
+    "abbr": "SUU",
     "score": null,
     "winner": null
    },
@@ -4915,7 +4911,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ACCNX",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/stanford-cardinal-mens-basketball-tickets-maples-pavilion-12-14-2026--sports-ncaa-basketball/production/7457246?wsUser=717",
     "low": 12.0,
@@ -9757,6 +9759,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-11-29T22:05:32+00:00"
+ ]
 }

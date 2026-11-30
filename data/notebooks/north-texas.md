@@ -27,9 +27,9 @@ Wade Kittredge spent twelve years holding a stop-slow sign on I-35 and has opini
 
 ## Barometer
 
-**41 of 100, testy.** Record 4-4 (0-0 in conference), streak L2, last five WLWLL.
+**56 of 100, steady.** Record 5-3 (0-0 in conference), streak W1, last five WLWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Wade editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Wade editorializes: 64% of stories right now.
 
 ## School and town
 

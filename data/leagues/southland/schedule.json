@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T18:32:29+00:00",
+ "fetched_at": "2026-11-30T23:27:16+00:00",
  "season": 2027,
  "games": [
   {
@@ -3342,11 +3342,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/texas-state-san-marcos-bobcats-mens-basketball-tickets-strahan-arena-at-the-university-events-center-11-29-2026--sports-ncaa-basketball/production/7633884?wsUser=717",
-    "low": 25.0,
-    "since": "2026-11-18T23:16:26Z"
-   },
+   "tickets": null,
    "venue": "Strahan Arena at the University Events Center",
    "venue_city": "San Marcos",
    "venue_state": "TX",
@@ -3387,11 +3383,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/grand-canyon-university-lopes-mens-basketball-tickets-global-credit-union-arena-11-29-2026--sports-ncaa-basketball/production/7436731?wsUser=717",
-    "low": 5.0,
-    "since": "2026-11-18T23:16:26Z"
-   },
+   "tickets": null,
    "venue": "Global Credit Union Arena",
    "venue_city": "Phoenix",
    "venue_state": "AZ",
@@ -3475,7 +3467,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/mcneese-state-cowboys-mens-basketball-tickets-townsley-law-arena-11-30-2026--sports-ncaa-basketball/production/7805056?wsUser=717",
-    "low": 29.0,
+    "low": 24.0,
     "since": "2026-11-18T23:16:26Z"
    },
    "venue": "Townsley Law Arena",
@@ -3606,7 +3598,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/george-washington-revolutionaries-mens-basketball-tickets-charles-e-smith-center-12-1-2026--sports-ncaa-basketball/production/7625616?wsUser=717",
-    "low": 8.0,
+    "low": 7.0,
     "since": "2026-11-18T23:16:26Z"
    },
    "venue": "Charles E. Smith Center",
@@ -3696,7 +3688,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/arizona-wildcats-mens-basketball-tickets-mckale-center-12-1-2026--sports-ncaa-basketball/production/7363511?wsUser=717",
-    "low": 11.0,
+    "low": 10.0,
     "since": "2026-11-18T23:16:26Z"
    },
    "venue": "McKale Center at ALKEME Arena",
@@ -3786,7 +3778,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/louisiana-ragin-cajuns-mens-basketball-tickets-cajundome-12-2-2026--sports-ncaa-basketball/production/7289384?wsUser=717",
-    "low": 30.0,
+    "low": 28.0,
     "since": "2026-11-18T23:16:26Z"
    },
    "venue": "Cajundome",
@@ -3994,51 +3986,6 @@
    "detail": ""
   },
   {
-   "game_id": "401920985",
-   "date": "2026-12-05T22:30Z",
-   "name": "East Texas A&M Lions at Stephen F. Austin Lumberjacks",
-   "short_name": "ETAM @ SFA",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": false,
-   "broadcasts": [
-    {
-     "name": "ESPN+",
-     "kind": "Streaming",
-     "market": "National"
-    }
-   ],
-   "tickets": {
-    "url": "https://www.vividseats.com/stephen-f-austin-lumberjacks-mens-basketball-tickets-william-r-johnson-coliseum-12-5-2026--sports-ncaa-basketball/production/7752081?wsUser=717",
-    "low": 26.0,
-    "since": "2026-11-18T23:16:26Z"
-   },
-   "venue": "William R. Johnson Coliseum",
-   "venue_city": "Nacogdoches",
-   "venue_state": "TX",
-   "home": {
-    "espn_id": "2617",
-    "key": "stephen-f-austin",
-    "name": "Stephen F. Austin Lumberjacks",
-    "abbr": "SFA",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2837",
-    "key": "east-texas-am",
-    "name": "East Texas A&M Lions",
-    "abbr": "ETAM",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401925051",
    "date": "2026-12-05T23:00Z",
    "name": "UT Rio Grande Valley Vaqueros at LSU New Orleans Privateers",
@@ -4116,6 +4063,51 @@
     "key": "northwestern-state",
     "name": "Northwestern State Demons",
     "abbr": "NWST",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401920985",
+   "date": "2026-12-06T01:00Z",
+   "name": "East Texas A&M Lions at Stephen F. Austin Lumberjacks",
+   "short_name": "ETAM @ SFA",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
+   "tickets": {
+    "url": "https://www.vividseats.com/stephen-f-austin-lumberjacks-mens-basketball-tickets-william-r-johnson-coliseum-12-5-2026--sports-ncaa-basketball/production/7752081?wsUser=717",
+    "low": 26.0,
+    "since": "2026-11-18T23:16:26Z"
+   },
+   "venue": "William R. Johnson Coliseum",
+   "venue_city": "Nacogdoches",
+   "venue_state": "TX",
+   "home": {
+    "espn_id": "2617",
+    "key": "stephen-f-austin",
+    "name": "Stephen F. Austin Lumberjacks",
+    "abbr": "SFA",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2837",
+    "key": "east-texas-am",
+    "name": "East Texas A&M Lions",
+    "abbr": "ETAM",
     "score": null,
     "winner": null
    },
@@ -4322,7 +4314,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/texas-state-san-marcos-bobcats-mens-basketball-tickets-strahan-arena-at-the-university-events-center-12-8-2026--sports-ncaa-basketball/production/7633888?wsUser=717",
-    "low": 21.0,
+    "low": 20.0,
     "since": "2026-11-18T23:16:26Z"
    },
    "venue": "Strahan Arena at the University Events Center",
@@ -4367,7 +4359,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/grand-canyon-university-lopes-mens-basketball-tickets-global-credit-union-arena-12-8-2026--sports-ncaa-basketball/production/7436789?wsUser=717",
-    "low": 7.0,
+    "low": 6.0,
     "since": "2026-11-18T23:16:26Z"
    },
    "venue": "Global Credit Union Arena",
@@ -4498,7 +4490,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/portland-pilots-mens-basketball-tickets-chiles-center-12-10-2026--sports-ncaa-basketball/production/7648004?wsUser=717",
-    "low": 24.0,
+    "low": 15.0,
     "since": "2026-11-18T23:16:26Z"
    },
    "venue": "Chiles Center",
@@ -4711,7 +4703,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/boise-state-broncos-mens-basketball-tickets-extramile-arena-12-12-2026--sports-ncaa-basketball/production/7558442?wsUser=717",
-    "low": 12.0,
+    "low": 10.0,
     "since": "2026-11-18T23:16:26Z"
    },
    "venue": "ExtraMile Arena",
@@ -4824,13 +4816,13 @@
   },
   {
    "game_id": "401925053",
-   "date": "2026-12-13T05:00Z",
+   "date": "2026-12-13T20:00Z",
    "name": "LSU New Orleans Privateers at Grambling Tigers",
    "short_name": "NOLA @ GRAM",
    "season_type": "reg",
    "neutral_site": false,
    "conference_game": false,
-   "time_tba": true,
+   "time_tba": false,
    "broadcasts": [],
    "tickets": null,
    "venue": "Fredrick C. Hobdy Assembly Center",
@@ -5205,7 +5197,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/texas-am-corpus-christi-islanders-mens-basketball-tickets-hilliard-center-12-19-2026--sports-ncaa-basketball/production/7692384?wsUser=717",
-    "low": 18.0,
+    "low": 17.0,
     "since": "2026-11-18T23:16:26Z"
    },
    "venue": "Hilliard Center",
@@ -5729,7 +5721,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/arizona-wildcats-mens-basketball-tickets-mckale-center-12-28-2026--sports-ncaa-basketball/production/7363517?wsUser=717",
-    "low": 15.0,
+    "low": 14.0,
     "since": "2026-11-18T23:16:26Z"
    },
    "venue": "McKale Center at ALKEME Arena",
@@ -5774,7 +5766,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/houston-cougars-mens-basketball-tickets-fertitta-center-12-29-2026--sports-ncaa-basketball/production/7106298?wsUser=717",
-    "low": 72.0,
+    "low": 78.0,
     "since": "2026-11-18T23:16:26Z"
    },
    "venue": "Fertitta Center",
@@ -10238,6 +10230,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-11-30T18:45:05+00:00"
+ ]
 }

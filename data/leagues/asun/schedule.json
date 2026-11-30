@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T18:09:06+00:00",
+ "fetched_at": "2026-11-30T23:10:33+00:00",
  "season": 2027,
  "games": [
   {
@@ -2770,11 +2770,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/west-florida-argonauts-mens-basketball-tickets-pensacola-bay-center-11-29-2026/production/7479262?wsUser=717",
-    "low": 19.0,
-    "since": "2026-11-18T23:02:30Z"
-   },
+   "tickets": null,
    "venue": "Pensacola Bay Center",
    "venue_city": "Pensacola",
    "venue_state": "FL",
@@ -2815,11 +2811,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/houston-cougars-mens-basketball-tickets-fertitta-center-11-29-2026--sports-ncaa-basketball/production/7589488?wsUser=717",
-    "low": 21.0,
-    "since": "2026-11-18T23:02:30Z"
-   },
+   "tickets": null,
    "venue": "Fertitta Center",
    "venue_city": "Houston",
    "venue_state": "TX",
@@ -2901,11 +2893,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/ohio-state-buckeyes-mens-basketball-tickets-value-city-arena-at-schottenstein-center-11-29-2026--sports-ncaa-basketball/production/7534729?wsUser=717",
-    "low": 10.0,
-    "since": "2026-11-18T23:02:30Z"
-   },
+   "tickets": null,
    "venue": "Schottenstein Center",
    "venue_city": "Columbus",
    "venue_state": "OH",
@@ -3083,7 +3071,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/south-florida-bulls-mens-basketball-tickets-yuengling-center-12-2-2026--sports-ncaa-basketball/production/7413175?wsUser=717",
-    "low": 9.0,
+    "low": 8.0,
     "since": "2026-11-18T23:02:30Z"
    },
    "venue": "Yuengling Center",
@@ -3656,7 +3644,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/colorado-state-rams-mens-basketball-tickets-moby-arena-12-8-2026--sports-ncaa-basketball/production/7575841?wsUser=717",
-    "low": 10.0,
+    "low": 9.0,
     "since": "2026-11-18T23:02:30Z"
    },
    "venue": "Moby Arena",
@@ -3701,7 +3689,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/south-florida-bulls-mens-basketball-tickets-yuengling-center-12-9-2026--sports-ncaa-basketball/production/7413177?wsUser=717",
-    "low": 11.0,
+    "low": 10.0,
     "since": "2026-11-18T23:02:30Z"
    },
    "venue": "Yuengling Center",
@@ -3746,7 +3734,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/baylor-bears-mens-basketball-tickets-foster-pavilion-12-9-2026--sports-ncaa-basketball/production/7365187?wsUser=717",
-    "low": 8.0,
+    "low": 7.0,
     "since": "2026-11-18T23:02:30Z"
    },
    "venue": "Foster Pavilion",
@@ -4137,7 +4125,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/florida-state-seminoles-mens-basketball-tickets-donald-tucker-center-at-leon-county-civic-center-12-16-2026--sports-ncaa-basketball/production/7398138?wsUser=717",
-    "low": 13.0,
+    "low": 11.0,
     "since": "2026-11-18T23:02:30Z"
    },
    "venue": "Donald L. Tucker Center",
@@ -4673,7 +4661,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/usc-trojans-mens-basketball-tickets-galen-center-12-19-2026--sports-ncaa-basketball/production/7508077?wsUser=717",
-    "low": 18.0,
+    "low": 15.0,
     "since": "2026-11-18T23:02:30Z"
    },
    "venue": "Galen Center",
@@ -4844,10 +4832,16 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "SECN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/texas-am-aggies-mens-basketball-tickets-reed-arena-12-21-2026--sports-ncaa-basketball/production/7350037?wsUser=717",
-    "low": 12.0,
+    "low": 9.0,
     "since": "2026-11-18T23:02:30Z"
    },
    "venue": "Reed Arena",
@@ -5289,7 +5283,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/georgia-bulldogs-mens-basketball-tickets-stegeman-coliseum-12-29-2026--sports-ncaa-basketball/production/7402697?wsUser=717",
-    "low": 13.0,
+    "low": 9.0,
     "since": "2026-11-18T23:02:30Z"
    },
    "venue": "Stegeman Coliseum",
@@ -8222,6 +8216,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-11-30T00:48:41+00:00"
+ ]
 }
