@@ -69,7 +69,7 @@ Fergus Byrne was the children's librarian in Moraga for twenty years and ran a S
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -92,3 +92,4 @@ Fergus Byrne was the children's librarian in Moraga for twenty years and ran a S
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/wcc/games/401921718.html <!-- post:401921718:preview -->
 - 2026-11-27: L 73-76 vs (neutral) Texas Longhorns. Barometer 66 (buoyant). <!-- g:401921718 -->
 - 2026-11-28: Social recap posted (L 73-76 vs Texas Longhorns): https://hardwoodbricks.com/wcc/games/401921718.html <!-- post:401921718:recap -->
+- 2026-11-30: Social preview posted: https://hardwoodbricks.com/wcc/games/401917554.html <!-- post:401917554:preview -->

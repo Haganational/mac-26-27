@@ -70,7 +70,7 @@ Kaleo Kekoa grew up in Kaimuki, kept bees on his grandfather's lot in Manoa, and
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -84,3 +84,4 @@ Kaleo Kekoa grew up in Kaimuki, kept bees on his grandfather's lot in Manoa, and
 - 2026-11-24: Social preview posted: https://hardwoodbricks.com/mw/games/401929005.html <!-- post:401929005:preview -->
 - 2026-11-26: W 83-81 vs Incarnate Word Cardinals. Barometer 54 (steady). <!-- g:401929005 -->
 - 2026-11-26: Social recap posted (W 83-81 vs Incarnate Word Cardinals): https://hardwoodbricks.com/mw/games/401929005.html <!-- post:401929005:recap -->
+- 2026-11-30: Social preview posted: https://hardwoodbricks.com/mw/games/401917555.html <!-- post:401917555:preview -->

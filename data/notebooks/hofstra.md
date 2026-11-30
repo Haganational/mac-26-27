@@ -67,7 +67,7 @@ Sal Rizzuto worked the counter at his family's deli on Long Island for twenty ye
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -89,3 +89,4 @@ Sal Rizzuto worked the counter at his family's deli on Long Island for twenty ye
 - 2026-11-28: Social recap posted (L 54-65 vs Merrimack Warriors): https://hardwoodbricks.com/metro/games/401924811.html <!-- post:401924811:recap -->
 - 2026-11-29: W 82-64 vs Vermont Catamounts. Barometer 43 (testy). <!-- g:401924823 -->
 - 2026-11-29: Social recap posted (W 82-64 vs Vermont Catamounts): https://hardwoodbricks.com/caa/games/401924823.html <!-- post:401924823:recap -->
+- 2026-11-30: Social preview posted: https://hardwoodbricks.com/wcc/games/401917554.html <!-- post:401917554:preview -->
