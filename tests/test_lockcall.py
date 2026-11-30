@@ -1,4 +1,5 @@
 import json
+import subprocess
 
 import pytest
 
@@ -114,3 +115,18 @@ def test_an_explicit_episode_is_flagged_in_the_feed(monkeypatch):
     items = xml.split("<item>")[1:]
     assert "<itunes:explicit>true</itunes:explicit>" in items[0]
     assert "<itunes:explicit>false</itunes:explicit>" in items[1]
+
+
+def test_publish_carries_the_episode_art(tmp_path, monkeypatch):
+    s = {"id": "2026-11-30-bi-daily", "date": "2026-11-30", "title": "T", "blurb": "B", "lines": [],
+         "cover": "static/podcast/bi-daily/2026-11-30-square.jpg", "plate": "static/podcast/bi-daily/2026-11-30-plate.jpg"}
+    sp = tmp_path / "2026-11-30-bi-daily.json"
+    sp.write_text(json.dumps(s))
+    mp3 = tmp_path / "a.mp3"
+    subprocess.run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i", "anullsrc", "-t", "1", str(mp3)], check=True)
+    monkeypatch.setattr(lockcall, "EPISODES", tmp_path / "episodes.json")
+    monkeypatch.setattr(lockcall, "POD_DIR", tmp_path / "data" / "podcast")
+    monkeypatch.setattr(lockcall, "TIMINGS", tmp_path / "timings")
+    monkeypatch.setattr(lockcall, "align", lambda *a: [])
+    row = lockcall.publish(sp, mp3)
+    assert row["cover"].endswith("square.jpg") and row["plate"].endswith("plate.jpg")
