@@ -27,9 +27,9 @@ Marisa Delgado grew up in Corpus Christi, spent ten years as a marine scientist 
 
 ## Barometer
 
-**27 of 100, despondent.** Record 2-5 (0-0 in conference), streak L4, last five WLLLL.
+**45 of 100, steady.** Record 3-5 (0-0 in conference), streak W1, last five LLLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Marisa editorializes: 74% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Marisa editorializes: 63% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Marisa Delgado grew up in Corpus Christi, spent ten years as a marine scientist 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -87,3 +87,5 @@ Marisa Delgado grew up in Corpus Christi, spent ten years as a marine scientist 
 - 2026-11-24: L 73-91 at Wichita State Shockers. Barometer 27 (despondent). <!-- g:401919032 -->
 - 2026-11-24: Social recap posted (L 73-91 vs Wichita State Shockers): https://hardwoodbricks.com/american/games/401919032.html <!-- post:401919032:recap -->
 - 2026-11-29: Social preview posted: https://hardwoodbricks.com/southland/games/401925100.html <!-- post:401925100:preview -->
+- 2026-11-30: W 79-36 vs Southwestern Adventist Knights. Barometer 45 (steady). <!-- g:401925100 -->
+- 2026-11-30: Social recap posted (W 79-36 vs Southwestern Adventist Knights): https://hardwoodbricks.com/southland/games/401925100.html <!-- post:401925100:recap -->
