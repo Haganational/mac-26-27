@@ -27,7 +27,7 @@
 {% include "_hub_style.html" %}
 </head>
 <body>
-{% from "_hub_bar.html" import hub_bar, hub_foot %}{{ hub_bar(eds, "", socials=True, mateo=True) }}
+{% from "_hub_bar.html" import hub_bar, hub_foot %}{% from "_further.html" import pipeline %}{{ hub_bar(eds, "", socials=True, mateo=True) }}
 <div class="bricks" aria-hidden="true"></div>
 {% macro conf_tile(e) %}{% set top = tops.get(e.key) %}
     <section class="conf" id="{{ e.key }}" style="--c:{{ e.color }}" aria-labelledby="h-{{ e.key }}">
@@ -143,6 +143,7 @@
         <ul class="wire">{% for s in river %}<li><a href="{{ s.href }}"><span class="kick" style="--c:{{ s.color }}"><span class="cf">{{ s.league }}</span>{% if s.video %}▶ Video · {% endif %}{{ s.age }}</span><span class="hd">{{ s.title|nobreak }}</span></a></li>{% endfor %}</ul>
       </section>
       {% endif %}
+      {{ pipeline("front") }}
     </aside>
   </div>
 
