@@ -123,7 +123,8 @@ def feed_xml(base: str) -> str:
             f"<link>{escape(base + SHOW['page'])}</link><guid isPermaLink=\"false\">hardwoodbricks-lockcall-{escape(e['id'])}</guid>"
             f"<pubDate>{format_datetime(when)}</pubDate>"
             f"<enclosure url={quoteattr(base + e['audio'])} length=\"{e['bytes']}\" type=\"audio/mpeg\"/>"
-            f"<itunes:duration>{e['seconds']}</itunes:duration><itunes:explicit>false</itunes:explicit>"
+            f"<itunes:duration>{e['seconds']}</itunes:duration>"
+            f"<itunes:explicit>{'true' if e.get('explicit') else 'false'}</itunes:explicit>"
             "<itunes:episodeType>full</itunes:episodeType></item>")
     cat, sub = SHOW["category"]
     return (
@@ -330,6 +331,8 @@ def publish(script_path: Path, mp3: Path, now: datetime | None = None) -> dict[s
            "seconds": round(secs), "script": f"data/podcast/{script_path.name}"}
     if ep_id != day:
         row["bonus"] = True
+    if script.get("explicit"):  # strong language (Matthew's own recordings): the feed flags that episode, not the show
+        row["explicit"] = True
     if len(bluesky_text(row)) > 300:
         raise ValueError(f"blurb too long: the Bluesky caption is {len(bluesky_text(row))} characters; it takes 300")
     rows = [r for r in (json.loads(EPISODES.read_text()) if EPISODES.exists() else []) if r["id"] != ep_id]

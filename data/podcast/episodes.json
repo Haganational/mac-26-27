@@ -136,5 +136,19 @@
   "bytes": 3235571,
   "seconds": 162,
   "script": "data/podcast/2026-11-30.json"
+ },
+ {
+  "id": "2026-11-30-bi-daily",
+  "date": "2026-11-30",
+  "published": "2026-11-30T14:53:07+00:00",
+  "title": "JuiceBox Bi-Daily: Who Picks Up the Tab",
+  "blurb": "Brett takes the big chair. Spain turns right, an AI swarm hits Ghana's banks, a billionaire bankrolls Vance, and Matthew on the USAID files.",
+  "audio": "static/podcast/lock-call-2026-11-30-bi-daily.mp3",
+  "bytes": 6981216,
+  "seconds": 436,
+  "script": "data/podcast/2026-11-30-bi-daily.json",
+  "bonus": true,
+  "explicit": true,
+  "disclosure": "Brett, Merv, Leslie and Edwin are fictional AI personas. Matthew Hagan is real, and his segment is his own recording."
  }
 ]
