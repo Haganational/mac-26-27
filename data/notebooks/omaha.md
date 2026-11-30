@@ -69,7 +69,7 @@ Tess Kowalczyk grew up in South Omaha and worked her way through college as an u
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -90,3 +90,4 @@ Tess Kowalczyk grew up in South Omaha and worked her way through college as an u
 - 2026-11-27: Social recap posted (L 62-71 vs Pacific Tigers): https://hardwoodbricks.com/wcc/games/401917546.html <!-- post:401917546:recap -->
 - 2026-11-28: L 69-78 vs (neutral) Jacksonville State Gamecocks. Barometer 28 (despondent). <!-- g:401926783 -->
 - 2026-11-28: Social recap posted (L 69-78 vs Jacksonville State Gamecocks): https://hardwoodbricks.com/cusa/games/401926783.html <!-- post:401926783:recap -->
+- 2026-11-30: Social preview posted: https://hardwoodbricks.com/summit/games/401929396.html <!-- post:401929396:preview -->

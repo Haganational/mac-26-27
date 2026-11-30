@@ -69,7 +69,7 @@ Toya Barnes edits The Durham Courant and roots openly for NC Central, with a rai
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -89,3 +89,4 @@ Toya Barnes edits The Durham Courant and roots openly for NC Central, with a rai
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401911395.html <!-- post:401911395:preview -->
 - 2026-11-28: L 69-82 at Gardner-Webb Runnin' Bulldogs. Barometer 41 (testy). <!-- g:401911395 -->
 - 2026-11-28: Social recap posted (L 69-82 vs Gardner-Webb Runnin' Bulldogs): https://hardwoodbricks.com/bigsouth/games/401911395.html <!-- post:401911395:recap -->
+- 2026-11-30: Social preview posted: https://hardwoodbricks.com/meac/games/401927354.html <!-- post:401927354:preview -->
