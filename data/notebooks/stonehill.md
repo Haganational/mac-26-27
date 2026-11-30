@@ -66,7 +66,7 @@ Megan Costa edits The Easton Chronicle and grades every Skyhawks performance lik
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -86,3 +86,4 @@ Megan Costa edits The Easton Chronicle and grades every Skyhawks performance lik
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/nec/games/401919851.html <!-- post:401919851:preview -->
 - 2026-11-29: L 51-70 at Notre Dame Fighting Irish. Barometer 42 (testy). <!-- g:401919851 -->
 - 2026-11-29: Social recap posted (L 51-70 vs Notre Dame Fighting Irish): https://hardwoodbricks.com/nec/games/401919851.html <!-- post:401919851:recap -->
+- 2026-11-30: Social preview posted: https://hardwoodbricks.com/nec/games/401909537.html <!-- post:401909537:preview -->

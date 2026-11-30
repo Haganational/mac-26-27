@@ -1,0 +1,139 @@
+{
+ "date": "2026-11-30",
+ "locked_at": "2026-11-30T12:53+00:00",
+ "board": 10,
+ "picks": {
+  "merv": [
+   {
+    "kind": "total",
+    "game": "401926789",
+    "tip": "2026-12-01T00:00Z",
+    "matchup": "Florida A&M Rattlers at Kennesaw State Owls",
+    "side": "under",
+    "line": 156.0,
+    "label": "Under 156",
+    "why": "Model has it 5.7 under the total."
+   },
+   {
+    "kind": "side",
+    "game": "401921735",
+    "tip": "2026-12-01T02:00Z",
+    "matchup": "Montana Grizzlies at Arizona State Sun Devils",
+    "side": "away",
+    "team": "Montana Grizzlies",
+    "abbr": "MONT",
+    "line": 23.5,
+    "label": "Montana Grizzlies +23.5",
+    "why": "Third-stingiest defense on the board: 66.8 allowed a game."
+   }
+  ],
+  "leslie": [
+   {
+    "kind": "total",
+    "game": "401919737",
+    "tip": "2026-12-01T01:00Z",
+    "matchup": "Chicago State Cougars at Evansville Purple Aces",
+    "side": "over",
+    "line": 132.5,
+    "label": "Over 132.5",
+    "why": "Model has it 7.9 over the total."
+   },
+   {
+    "kind": "side",
+    "game": "401927383",
+    "tip": "2026-12-01T01:00Z",
+    "matchup": "Washington State Cougars at Murray State Racers",
+    "side": "home",
+    "team": "Murray State Racers",
+    "abbr": "MUR",
+    "line": -10.5,
+    "label": "Murray State Racers -10.5",
+    "why": "Second-highest scoring team on the board: 87.9 a game."
+   }
+  ],
+  "brett": [
+   {
+    "kind": "side",
+    "game": "401920687",
+    "tip": "2026-11-30T23:30Z",
+    "matchup": "Rider Broncs at UConn Huskies",
+    "side": "away",
+    "team": "Rider Broncs",
+    "abbr": "RID",
+    "line": 45.0,
+    "label": "Rider Broncs +45",
+    "why": "Model is 10.0 points off the number."
+   },
+   {
+    "kind": "side",
+    "game": "401921735",
+    "tip": "2026-12-01T02:00Z",
+    "matchup": "Montana Grizzlies at Arizona State Sun Devils",
+    "side": "away",
+    "team": "Montana Grizzlies",
+    "abbr": "MONT",
+    "line": 23.5,
+    "label": "Montana Grizzlies +23.5",
+    "why": "Model is 7.6 points off the number."
+   }
+  ],
+  "shark": [
+   {
+    "kind": "side",
+    "game": "401925881",
+    "tip": "2026-12-01T01:00Z",
+    "matchup": "Montana State Bobcats at South Dakota Coyotes",
+    "side": "home",
+    "team": "South Dakota Coyotes",
+    "abbr": "SDAK",
+    "line": 4.5,
+    "label": "South Dakota Coyotes +4.5",
+    "why": "Home dog in the window. I like a building that owes me money."
+   },
+   {
+    "kind": "total",
+    "game": "401925881",
+    "tip": "2026-12-01T01:00Z",
+    "matchup": "Montana State Bobcats at South Dakota Coyotes",
+    "side": "under",
+    "line": 146.5,
+    "label": "Under 146.5",
+    "why": "A limo with out-of-state plates has idled outside the clam bar for nine hours. Engine's still warm. I'm on the under. You didn't hear it from me."
+   }
+  ]
+ },
+ "column": {
+  "byline": "brett",
+  "by": "Brett Busberger",
+  "head": "Tops: Brett. Bottoms: The Shark.",
+  "paras": [
+   "I don't have feelings about games. I have deltas.",
+   "Brett owned last night: 1-1, -0.09 units.",
+   "Bottom of the barrel: The Shark, 0-2, -2.00 units.",
+   "I'll be brief about my own night. I was great."
+  ],
+  "lines": [
+   {
+    "key": "merv",
+    "who": "Merv",
+    "text": "Under 156. Model has it 5.7 under the total. Nobody's scoring on anybody in my world. Montana Grizzlies +23.5. Third-stingiest defense on the board: 66.8 allowed a game. Defense travels."
+   },
+   {
+    "key": "leslie",
+    "who": "Leslie",
+    "text": "Over 132.5. Model has it 7.9 over the total. Turn the scoreboard up, honey. Murray State Racers -10.5. Second-highest scoring team on the board: 87.9 a game. Let 'em cook."
+   },
+   {
+    "key": "brett",
+    "who": "Brett",
+    "text": "Rider Broncs +45. Model is 10.0 points off the number. The spreadsheet has spoken. Montana Grizzlies +23.5. Model is 7.6 points off the number. I don't make the rules. The machine does."
+   },
+   {
+    "key": "shark",
+    "who": "The Shark",
+    "text": "South Dakota Coyotes +4.5. Home dog in the window. I like a building that owes me money. Under 146.5. A limo with out-of-state plates has idled outside the clam bar for nine hours. Engine's still warm. I'm on the under. You didn't hear it from me."
+   }
+  ],
+  "close": "Season ledger: Brett leads at 13-8-1, +3.83 units."
+ }
+}
