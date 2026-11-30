@@ -2984,21 +2984,21 @@
     "key": "texas-state",
     "name": "Texas State Bobcats",
     "abbr": "TXST",
-    "score": 68,
-    "winner": null
+    "score": 82,
+    "winner": true
    },
    "away": {
     "espn_id": "2447",
     "key": null,
     "name": "Nicholls Colonels",
     "abbr": "NICH",
-    "score": 41,
-    "winner": null
+    "score": 61,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "6:30 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401929182",
@@ -3025,7 +3025,7 @@
     "key": "fresno-state",
     "name": "Fresno State Bulldogs",
     "abbr": "FRES",
-    "score": 26,
+    "score": 51,
     "winner": null
    },
    "away": {
@@ -3033,13 +3033,13 @@
     "key": null,
     "name": "South Dakota State Jackrabbits",
     "abbr": "SDST",
-    "score": 26,
+    "score": 47,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "2:26 - 1st"
+   "detail": "11:54 - 2nd"
   },
   {
    "game_id": "401927383",
@@ -8456,5 +8456,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-11-29T23:39:24+00:00"
+ "live_at": "2026-11-30T00:18:48+00:00"
 }
