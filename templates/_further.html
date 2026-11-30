@@ -1,20 +1,14 @@
-{#- Further reading: a quiet outbound slip to work we rate (Matthew, Nov 30 2026).
-    First tenant: Depth Chart's free data study on where high-school players land in college.
-    Every figure in a dek is quoted from the study itself (2025-26 rosters, updated Sep 18 2026).
+{#- The Pipeline: a quiet outbound slip to Depth Chart's free data study (Matthew, Nov 30 2026).
+    "The Pipeline" is our name for the slot; the link carries the study's real title and its plain URL.
     Styled by .fr in static/site.css (edition pages) and _hub_style.html (hub pages). -#}
-{% set PIPELINE_URL = "https://mydepthchart.com/resources/data/state-of-hs-to-college-basketball-2026?utm_source=hardwoodbricks&utm_medium=referral" %}
-{% set PIPELINE_DEKS = {
-  "front": "4,209 players made an NCAA roster for the first time last season, 7.8 for every 1,000 high-school players. 42% stayed in their home state.",
-  "team": "24.2% of returning college players changed schools in 2025-26, up from 11.6% in 2021-22. The median D-I roster is 64% new each season.",
-  "towns": "Recruiting is regional, and the region is the state: 42% of college players stay home, from 8% of Arizona's to 66% of Pennsylvania's.",
-} %}
+{% set PIPELINE_URL = "https://mydepthchart.com/resources/data/state-of-hs-to-college-basketball-2026" %}
 {% macro pipeline(kind="front") %}
-<aside class="fr" aria-label="Further reading">
+<aside class="fr" aria-label="The Pipeline">
   <a href="{{ PIPELINE_URL }}" target="_blank" rel="noopener">
-    <span class="fr-k">Further reading <i>·</i> Depth Chart</span>
+    <span class="fr-k">The Pipeline <i>·</i> Depth Chart</span>
     <b class="fr-t">The state of high-school-to-college basketball, 2026</b>
-    <span class="fr-d">{{ PIPELINE_DEKS.get(kind, PIPELINE_DEKS.front) }}</span>
-    <span class="fr-go">Read the free data study <span aria-hidden="true">↗</span></span>
+    <span class="fr-d">Resources for the high school game, players, and parents.</span>
+    <span class="fr-go">mydepthchart.com <span aria-hidden="true">↗</span></span>
   </a>
 </aside>
 {% endmacro %}
