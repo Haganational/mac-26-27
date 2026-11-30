@@ -71,7 +71,7 @@ Hector Villalobos grew up in Segundo Barrio, wrestled at 165 pounds in high scho
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -91,3 +91,4 @@ Hector Villalobos grew up in Segundo Barrio, wrestled at 165 pounds in high scho
 - 2026-11-25: Social preview posted: https://hardwoodbricks.com/games/401920550.html <!-- post:401920550:preview -->
 - 2026-11-26: W 72-54 vs (neutral) Eastern Michigan Eagles. Barometer 85 (giddy). <!-- g:401920550 -->
 - 2026-11-26: Social recap posted (W 72-54 vs Eastern Michigan Eagles): https://hardwoodbricks.com/games/401920550.html <!-- post:401920550:recap -->
+- 2026-11-30: Social preview posted: https://hardwoodbricks.com/mw/games/401909764.html <!-- post:401909764:preview -->
