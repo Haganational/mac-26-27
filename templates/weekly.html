@@ -507,6 +507,83 @@
   .bw:has(.pp-silo) .bw-notes h3::before { content: "No. " counter(bin, decimal-leading-zero); display: block; width: max-content; margin-bottom: 5px; padding: 2px 6px 1px;
     font: 700 12px/1.2 var(--cond); letter-spacing: .16em; color: #f6efe2; background: var(--c); }
   @media (max-width: 860px) { .pp-silo .bw-name { grid-column: 1 / -1; letter-spacing: .1em; } .pp-quartzite .bw-plate { padding: 16px 14px; } .pp-riverwalk .bw-plate { grid-template-columns: 1fr 1fr; } .pp-riverwalk .bw-name { white-space: normal; font-size: clamp(32px, 10vw, 54px); } }
+
+  /* Front Porch (Big South): Asheville. Gingerbread valance over the nameplate, layered Blue Ridge for the rule, haint-blue beadboard column. */
+  .pp-porch::before { content: ""; display: block; height: 16px; margin-bottom: 8px;
+    background: radial-gradient(circle at 50% 0, var(--c) 7px, transparent 7.5px) 0 4px / 18px 12px repeat-x, linear-gradient(var(--c), var(--c)) 0 0 / 100% 5px no-repeat; }
+  .pp-porch .bw-name { color: var(--c); font-weight: 600; }
+  .pp-porch .bw-name i { color: var(--c2); }
+  .pp-porch .pp-orn { height: 26px; margin: 6px 0 8px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 30' preserveAspectRatio='none'%3E%3Cpath d='M0 18 L40 8 L80 14 L130 4 L180 13 L230 6 L290 15 L340 7 L400 14 V30 H0Z' fill='%23b7cbd6'/%3E%3Cpath d='M0 22 L60 13 L110 20 L170 11 L220 19 L280 12 L330 20 L400 15 V30 H0Z' fill='%237f9fb3'/%3E%3Cpath d='M0 27 L50 20 L120 26 L190 18 L250 25 L320 19 L400 25 V30 H0Z' fill='%234f6f8a'/%3E%3C/svg%3E") 0 0 / 100% 100% no-repeat; }
+  .pp-porch .pp-motto { color: var(--c); }
+  .bw:has(.pp-porch) .bw-kick { color: var(--c2); }
+  .bw:has(.pp-porch) .bw-photo img { filter: none; border: 10px solid #fbf7ee; box-shadow: 0 0 0 1px var(--rule2), 0 8px 18px -12px rgba(0,0,0,.5); aspect-ratio: 16 / 8.4; }
+  .bw:has(.pp-porch) .bw-col { border: 0; padding: 16px 18px; background: repeating-linear-gradient(90deg, #d3e6ea 0 22px, #b9d4da 22px 23px); }
+  .bw:has(.pp-porch) .bw-col .bw-kick { border-top: 0; padding-top: 0; color: var(--c); }
+  .bw:has(.pp-porch) .bw-notes article { border-top: 0; padding-top: 0; }
+  .bw:has(.pp-porch) .bw-notes article::before { content: ""; display: block; height: 9px; margin-bottom: 8px;
+    background: radial-gradient(circle at 50% 0, var(--c2) 4px, transparent 4.5px) 0 2px / 10px 7px repeat-x, linear-gradient(var(--c2), var(--c2)) 0 0 / 100% 2px no-repeat; }
+  .bw:has(.pp-porch) .bw-notes h3 { color: var(--c); }
+
+  /* Riverboat Gazette (OVC): Cape Girardeau. Twin feathered smokestacks flank the name, a wave rule, a river-stage gauge down the column, leadsman's calls over the notes. */
+  .pp-riverboat .bw-plate { grid-template-columns: minmax(110px, 1fr) auto minmax(110px, 1fr); }
+  .pp-riverboat .bw-name { position: relative; padding: 0 .62em; font-weight: 600; font-size: clamp(32px, 5.2vw, 62px); white-space: nowrap; }
+  .pp-riverboat .bw-name i { color: var(--c); }
+  .pp-riverboat .bw-name::before, .pp-riverboat .bw-name::after { content: ""; position: absolute; bottom: .08em; width: .2em; height: 1.15em; background: var(--ink);
+    clip-path: polygon(0 10%, 16% 0, 33% 8%, 50% 0, 67% 8%, 84% 0, 100% 10%, 82% 17%, 82% 100%, 18% 100%, 18% 17%); }
+  .pp-riverboat .bw-name::before { left: .1em; } .pp-riverboat .bw-name::after { right: .1em; }
+  .pp-riverboat .pp-orn { height: 12px; margin: 6px 0 8px; background: radial-gradient(circle at 50% 0, transparent 5px, var(--c2) 5.5px 7px, transparent 7.5px) 0 1px / 16px 12px repeat-x; }
+  .pp-riverboat .pp-motto { color: var(--c); }
+  .bw:has(.pp-riverboat) .bw-kick { color: var(--c); }
+  .bw:has(.pp-riverboat) .bw-photo img { filter: sepia(.7) contrast(1.12) brightness(.98); border: 3px solid var(--c2); border-radius: 14px; aspect-ratio: 16 / 8.4; }
+  .bw:has(.pp-riverboat) .bw-col { position: relative; padding-right: 34px; }
+  .bw:has(.pp-riverboat) .bw-col::after { content: ""; position: absolute; right: 0; top: 4px; bottom: 4px; width: 16px; border-right: 3px solid var(--ink);
+    background: repeating-linear-gradient(to bottom, var(--ink) 0 1px, transparent 1px 12px) 100% 0 / 8px 100% no-repeat, repeating-linear-gradient(to bottom, var(--c) 0 2px, transparent 2px 60px) 100% 0 / 16px 100% no-repeat; }
+  .bw:has(.pp-riverboat) .bw-notes h3::before { display: block; margin-bottom: 4px; font: 700 12px/1.2 var(--cond); letter-spacing: .18em; text-transform: uppercase; color: var(--c); }
+  .bw:has(.pp-riverboat) .bw-notes article:nth-child(1) h3::before { content: "Mark one"; }
+  .bw:has(.pp-riverboat) .bw-notes article:nth-child(2) h3::before { content: "Mark twain"; }
+  .bw:has(.pp-riverboat) .bw-notes article:nth-child(3) h3::before { content: "Mark three"; }
+  .bw:has(.pp-riverboat) .bw-notes article:nth-child(4) h3::before { content: "Quarter less four"; }
+  .bw:has(.pp-riverboat) .bw-notes article:nth-child(5) h3::before { content: "Mark four"; }
+  .bw:has(.pp-riverboat) .bw-notes article:nth-child(n+6) h3::before { content: "By the deep"; }
+
+  /* Covered Bridge (America East): Burlington. The nameplate is the bridge's barn-red gable portal, a Town lattice truss for the rule, Lake Champlain for the banner. */
+  .pp-coveredbridge .bw-plate { padding: 64px 24px 16px; color: #fbf3e6;
+    background: repeating-linear-gradient(90deg, #9e2b25 0 26px, #84231e 26px 27px, #a7322b 27px 52px, #84231e 52px 53px);
+    clip-path: polygon(0 34%, 50% 0, 100% 34%, 100% 100%, 0 100%); }
+  .pp-coveredbridge .bw-name { color: #fbf3e6; font-weight: 600; }
+  .pp-coveredbridge .bw-name i { color: #f1d9a0; }
+  .pp-coveredbridge .bw-ear, .pp-coveredbridge .bw-ear b { color: #fbf3e6; }
+  .pp-coveredbridge .bw-ear b { color: #f1d9a0; }
+  .pp-coveredbridge .pp-orn { height: 18px; margin: 0 0 8px; border-top: 3px solid var(--c2); border-bottom: 3px solid var(--c2);
+    background: repeating-linear-gradient(45deg, var(--c2) 0 1.5px, transparent 1.5px 11px), repeating-linear-gradient(-45deg, var(--c2) 0 1.5px, transparent 1.5px 11px); }
+  .pp-coveredbridge .pp-motto { color: var(--c2); }
+  .bw:has(.pp-coveredbridge) .bw-kick { color: var(--c); }
+  .bw:has(.pp-coveredbridge) .bw-banner img { filter: saturate(.85); max-height: 240px; object-position: center 60%; }
+  .bw:has(.pp-coveredbridge) .bw-col::before { content: ""; display: block; width: 74px; height: 18px; margin-bottom: 8px; background: var(--c); clip-path: polygon(0 100%, 50% 0, 100% 100%); }
+  .bw:has(.pp-coveredbridge) .bw-col .bw-kick { border-top: 0; padding-top: 0; color: var(--c2); }
+  .bw:has(.pp-coveredbridge) .bw-notes article { border-top: 1px solid var(--c2); }
+  .bw:has(.pp-coveredbridge) .bw-notes h3 { color: var(--c2); }
+  .bw:has(.pp-coveredbridge) .bw-notes h3::before { content: ""; display: inline-block; width: .9em; height: .55em; margin-right: .35em; background: var(--c); clip-path: polygon(0 100%, 0 45%, 50% 0, 100% 45%, 100% 100%, 70% 100%, 70% 60%, 30% 60%, 30% 100%); }
+
+  /* Patriot Broadside (Patriot): Bethlehem. A colonial broadside: centered capitals, a fleuron row, a Walker Evans plate, notices set like proclamations. */
+  .pp-broadside { border-top: 5px double var(--ink); padding-top: 10px; }
+  .pp-broadside .bw-name { text-transform: uppercase; font-weight: 600; letter-spacing: .1em; line-height: 1; font-size: clamp(34px, 5.6vw, 66px); }
+  .pp-broadside .bw-name i { display: block; font-style: normal; color: var(--c); letter-spacing: .32em; font-size: .62em; margin-top: .16em; padding-left: .32em; }
+  .pp-broadside .bw-ear b { color: var(--c); }
+  .pp-broadside .pp-orn { height: auto; margin: 6px 0 4px; text-align: center; overflow: hidden; white-space: nowrap; color: var(--c); font: 18px/1 var(--serif); letter-spacing: .5em; }
+  .pp-broadside .pp-orn::before { content: "\2766 \2720 \2766 \2720 \2766 \2720 \2766 \2720 \2766 \2720 \2766 \2720 \2766 \2720 \2766 \2720 \2766 \2720 \2766 \2720 \2766 \2720 \2766 \2720 \2766 \2720 \2766 \2720 \2766 \2720 \2766"; }
+  .pp-broadside .pp-motto { font-style: normal; font-variant: small-caps; letter-spacing: .06em; color: var(--c2); }
+  .bw:has(.pp-broadside) .bw-lead > .bw-kick, .bw:has(.pp-broadside) .bw-lead > h2, .bw:has(.pp-broadside) .bw-deck { text-align: center; text-wrap: balance; }
+  .bw:has(.pp-broadside) .bw-kick { color: var(--c); }
+  .bw:has(.pp-broadside) .bw-photo { padding: 5px; border: 1px solid var(--ink); outline: 1px solid var(--ink); outline-offset: 3px; margin: 8px 4px 18px; }
+  .bw:has(.pp-broadside) .bw-photo img { filter: grayscale(1) contrast(1.18); border: 0; aspect-ratio: 16 / 9; object-position: center 30%; }
+  .bw:has(.pp-broadside) .bw-photo figcaption { justify-content: center; text-align: center; font-style: italic; font-family: var(--serif); }
+  .bw:has(.pp-broadside) .bw-col .bw-kick { text-align: center; border-top: 3px double var(--ink); }
+  .bw:has(.pp-broadside) .bw-col h3 { text-align: center; }
+  .bw:has(.pp-broadside) .bw-notes article { text-align: center; border-top: 0; }
+  .bw:has(.pp-broadside) .bw-notes h3::before { content: "\2767"; display: block; color: var(--c); font-size: 18px; margin-bottom: 2px; }
+  .bw:has(.pp-broadside) .bw-notes h3 { font-variant: small-caps; letter-spacing: .03em; }
+  @media (max-width: 860px) { .pp-coveredbridge .bw-plate { padding-top: 46px; clip-path: polygon(0 18%, 50% 0, 100% 18%, 100% 100%, 0 100%); } .pp-riverboat .bw-plate { grid-template-columns: 1fr 1fr; } .pp-riverboat .bw-name { padding: 0 .5em; white-space: normal; font-size: clamp(30px, 9.5vw, 52px); } }
   @media (max-width: 860px) { .pp-bigsky .bw-plate { grid-template-columns: 1fr 1fr; padding: 14px 4px 22px; } .pp-bigsky .bw-name { white-space: normal; font-size: clamp(32px, 10vw, 54px); } .pp-bigsky .pp-sky img { min-height: 120px; } }
   @media (max-width: 860px) { .bw:has(.pp-fq-program) { outline: 0; box-shadow: none; } }
   @media (max-width: 860px) { .pp .bw-plate { grid-template-columns: 1fr 1fr; } .pp .bw-name { font-size: clamp(34px, 11vw, 60px); } }
