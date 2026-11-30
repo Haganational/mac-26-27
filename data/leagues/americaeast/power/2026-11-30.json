@@ -1,0 +1,806 @@
+{
+ "week": "2026-11-30",
+ "frozen_at": "2026-11-30T06:37-05:00",
+ "method": {
+  "half_life_days": 21.0,
+  "road_bonus_pts": 1.39,
+  "neutral_share": 0.5
+ },
+ "teams": [
+  {
+   "key": "umass-lowell",
+   "short": "UMass Lowell",
+   "rank": 1,
+   "score": 3.0,
+   "form": 1.1,
+   "road": 2.0,
+   "road_wins": [
+    {
+     "opp": "Merrimack Warriors",
+     "site": "road",
+     "score": "71-61",
+     "date": "Nov 5",
+     "bonus": 0.61
+    },
+    {
+     "opp": "Hampton Pirates",
+     "site": "neutral",
+     "score": "72-55",
+     "date": "Nov 27",
+     "bonus": 0.19
+    },
+    {
+     "opp": "American University Eagles",
+     "site": "road",
+     "score": "63-60",
+     "date": "Nov 28",
+     "bonus": 1.15
+    }
+   ],
+   "prev_rank": 1,
+   "record": "6-3",
+   "conf_record": "0-0",
+   "streak": "L1",
+   "last_week": [
+    {
+     "date": "Fri Nov 27",
+     "opp": "Hampton Pirates",
+     "site": "neutral",
+     "conf": false,
+     "result": "W 72-55"
+    },
+    {
+     "date": "Sat Nov 28",
+     "opp": "American University Eagles",
+     "site": "road",
+     "conf": false,
+     "result": "W 63-60"
+    },
+    {
+     "date": "Sun Nov 29",
+     "opp": "Radford Highlanders",
+     "site": "neutral",
+     "conf": false,
+     "result": "L 69-76"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Wed Dec 2",
+     "opp": "Georgetown Hoyas",
+     "site": "road",
+     "conf": false
+    },
+    {
+     "date": "Sat Dec 5",
+     "opp": "Boston College Eagles",
+     "site": "road",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Victor Okojie",
+     "class": "Sophomore",
+     "pos": "F",
+     "ppg": 13.0,
+     "rpg": 7.6,
+     "apg": 0.8,
+     "gp": 9
+    },
+    {
+     "name": "Jakai Newton",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 11.9,
+     "rpg": 6.4,
+     "apg": 1.4,
+     "gp": 9
+    },
+    {
+     "name": "Jayden Harris",
+     "class": "Sophomore",
+     "pos": "F",
+     "ppg": 11.9,
+     "rpg": 6.7,
+     "apg": 0.9,
+     "gp": 9
+    }
+   ]
+  },
+  {
+   "key": "vermont",
+   "short": "Vermont",
+   "rank": 2,
+   "score": -3.3,
+   "form": -3.5,
+   "road": 0.2,
+   "road_wins": [
+    {
+     "opp": "Fairfield Stags",
+     "site": "road",
+     "score": "79-67",
+     "date": "Nov 5",
+     "bonus": 0.2
+    }
+   ],
+   "prev_rank": 2,
+   "record": "3-7",
+   "conf_record": "0-0",
+   "streak": "L4",
+   "last_week": [
+    {
+     "date": "Tue Nov 24",
+     "opp": "Siena Saints",
+     "site": "road",
+     "conf": false,
+     "result": "L 88-98"
+    },
+    {
+     "date": "Fri Nov 27",
+     "opp": "Merrimack Warriors",
+     "site": "neutral",
+     "conf": false,
+     "result": "L 57-75"
+    },
+    {
+     "date": "Sat Nov 28",
+     "opp": "Colgate Raiders",
+     "site": "neutral",
+     "conf": false,
+     "result": "L 58-63"
+    },
+    {
+     "date": "Sun Nov 29",
+     "opp": "Hofstra Pride",
+     "site": "road",
+     "conf": false,
+     "result": "L 64-82"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Thu Dec 3",
+     "opp": "Princeton Tigers",
+     "site": "home",
+     "conf": false
+    },
+    {
+     "date": "Sun Dec 6",
+     "opp": "Florida Gators",
+     "site": "road",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Will Davies",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 16.5,
+     "rpg": 3.9,
+     "apg": 4.4,
+     "gp": 10
+    },
+    {
+     "name": "Gus Yalden",
+     "class": "Junior",
+     "pos": "F",
+     "ppg": 14.8,
+     "rpg": 4.0,
+     "apg": 1.2,
+     "gp": 4
+    },
+    {
+     "name": "Hayden Johns",
+     "class": "Freshman",
+     "pos": "G",
+     "ppg": 9.7,
+     "rpg": 3.3,
+     "apg": 0.6,
+     "gp": 7
+    }
+   ]
+  },
+  {
+   "key": "maine",
+   "short": "Maine",
+   "rank": 3,
+   "score": -5.6,
+   "form": -7.1,
+   "road": 1.5,
+   "road_wins": [
+    {
+     "opp": "Sacred Heart Pioneers",
+     "site": "road",
+     "score": "74-72",
+     "date": "Nov 5",
+     "bonus": 0.19
+    },
+    {
+     "opp": "Quinnipiac Bobcats",
+     "site": "road",
+     "score": "69-67",
+     "date": "Nov 19",
+     "bonus": 0.38
+    },
+    {
+     "opp": "Le Moyne Dolphins",
+     "site": "neutral",
+     "score": "90-86",
+     "date": "Nov 27",
+     "bonus": 0.19
+    },
+    {
+     "opp": "Lafayette Leopards",
+     "site": "road",
+     "score": "82-73",
+     "date": "Nov 28",
+     "bonus": 0.74
+    }
+   ],
+   "prev_rank": 7,
+   "record": "4-6",
+   "conf_record": "0-0",
+   "streak": "L1",
+   "last_week": [
+    {
+     "date": "Fri Nov 27",
+     "opp": "Le Moyne Dolphins",
+     "site": "neutral",
+     "conf": false,
+     "result": "W 90-86"
+    },
+    {
+     "date": "Sat Nov 28",
+     "opp": "Lafayette Leopards",
+     "site": "road",
+     "conf": false,
+     "result": "W 82-73"
+    },
+    {
+     "date": "Sun Nov 29",
+     "opp": "Niagara Purple Eagles",
+     "site": "neutral",
+     "conf": false,
+     "result": "L 80-89"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Tue Dec 1",
+     "opp": "Maine Augusta Moose",
+     "site": "home",
+     "conf": false
+    },
+    {
+     "date": "Sat Dec 5",
+     "opp": "Stony Brook Seawolves",
+     "site": "home",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Hudson Franz",
+     "class": "Freshman",
+     "pos": "G",
+     "ppg": 11.7,
+     "rpg": 2.5,
+     "apg": 2.2,
+     "gp": 10
+    },
+    {
+     "name": "Darius Lopes",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 10.6,
+     "rpg": 1.5,
+     "apg": 1.8,
+     "gp": 10
+    },
+    {
+     "name": "DeAndre Williams",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 9.0,
+     "rpg": 3.8,
+     "apg": 2.2,
+     "gp": 10
+    }
+   ]
+  },
+  {
+   "key": "binghamton",
+   "short": "Binghamton",
+   "rank": 4,
+   "score": -6.1,
+   "form": -7.0,
+   "road": 0.9,
+   "road_wins": [
+    {
+     "opp": "Saint Peter's Peacocks",
+     "site": "road",
+     "score": "58-55",
+     "date": "Nov 5",
+     "bonus": 0.19
+    },
+    {
+     "opp": "Misericordia Cougars",
+     "site": "road",
+     "score": "87-62",
+     "date": "Nov 11",
+     "bonus": 0.23
+    },
+    {
+     "opp": "Lehigh Mountain Hawks",
+     "site": "road",
+     "score": "90-83",
+     "date": "Nov 24",
+     "bonus": 0.48
+    }
+   ],
+   "prev_rank": 5,
+   "record": "5-3",
+   "conf_record": "0-0",
+   "streak": "W2",
+   "last_week": [
+    {
+     "date": "Tue Nov 24",
+     "opp": "Lehigh Mountain Hawks",
+     "site": "road",
+     "conf": false,
+     "result": "W 90-83"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Mon Nov 30",
+     "opp": "Fairleigh Dickinson Knights",
+     "site": "road",
+     "conf": false
+    },
+    {
+     "date": "Thu Dec 3",
+     "opp": "Le Moyne Dolphins",
+     "site": "road",
+     "conf": false
+    },
+    {
+     "date": "Sat Dec 5",
+     "opp": "Alfred State Pioneers",
+     "site": "home",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Jeremiah Quigley",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 16.8,
+     "rpg": 3.0,
+     "apg": 5.2,
+     "gp": 8
+    },
+    {
+     "name": "KiJan Robinson",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 13.0,
+     "rpg": 0.0,
+     "apg": 2.5,
+     "gp": 2
+    },
+    {
+     "name": "Dylan Godfrey",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 11.4,
+     "rpg": 2.2,
+     "apg": 0.2,
+     "gp": 8
+    }
+   ]
+  },
+  {
+   "key": "new-hampshire",
+   "short": "New Hampshire",
+   "rank": 5,
+   "score": -6.6,
+   "form": -7.3,
+   "road": 0.6,
+   "road_wins": [
+    {
+     "opp": "Brown Bears",
+     "site": "road",
+     "score": "59-55",
+     "date": "Nov 2",
+     "bonus": 0.17
+    },
+    {
+     "opp": "Rider Broncs",
+     "site": "road",
+     "score": "66-55",
+     "date": "Nov 5",
+     "bonus": 0.19
+    },
+    {
+     "opp": "Stonehill Skyhawks",
+     "site": "road",
+     "score": "90-70",
+     "date": "Nov 18",
+     "bonus": 0.28
+    }
+   ],
+   "prev_rank": 3,
+   "record": "5-4",
+   "conf_record": "0-0",
+   "streak": "W1",
+   "last_week": [
+    {
+     "date": "Tue Nov 24",
+     "opp": "Seton Hall Pirates",
+     "site": "road",
+     "conf": false,
+     "result": "L 27-73"
+    },
+    {
+     "date": "Sun Nov 29",
+     "opp": "Holy Cross Crusaders",
+     "site": "road",
+     "conf": false,
+     "result": "W 70-64"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Wed Dec 2",
+     "opp": "Harvard Crimson",
+     "site": "home",
+     "conf": false
+    },
+    {
+     "date": "Sat Dec 5",
+     "opp": "Boston University Terriers",
+     "site": "road",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Ryan Zan",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 13.0,
+     "rpg": 5.4,
+     "apg": 1.3,
+     "gp": 9
+    },
+    {
+     "name": "Tyler Bike",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 9.5,
+     "rpg": 1.5,
+     "apg": 4.6,
+     "gp": 8
+    },
+    {
+     "name": "Drew McKenna",
+     "class": "Junior",
+     "pos": "F",
+     "ppg": 8.4,
+     "rpg": 6.1,
+     "apg": 1.1,
+     "gp": 9
+    }
+   ]
+  },
+  {
+   "key": "bryant",
+   "short": "Bryant",
+   "rank": 6,
+   "score": -7.4,
+   "form": -8.5,
+   "road": 1.0,
+   "road_wins": [
+    {
+     "opp": "Massachusetts Minutemen",
+     "site": "road",
+     "score": "83-79",
+     "date": "Nov 17",
+     "bonus": 1.01
+    }
+   ],
+   "prev_rank": 6,
+   "record": "4-5",
+   "conf_record": "0-0",
+   "streak": "W1",
+   "last_week": [
+    {
+     "date": "Tue Nov 24",
+     "opp": "Marist Red Foxes",
+     "site": "road",
+     "conf": false,
+     "result": "L 57-58"
+    },
+    {
+     "date": "Sun Nov 29",
+     "opp": "Iona Gaels",
+     "site": "home",
+     "conf": false,
+     "result": "W 83-72"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Tue Dec 1",
+     "opp": "Vassar Brewers",
+     "site": "home",
+     "conf": false
+    },
+    {
+     "date": "Fri Dec 4",
+     "opp": "Brown Bears",
+     "site": "home",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Eric Chatfield Jr.",
+     "class": "Sophomore",
+     "pos": "F",
+     "ppg": 16.2,
+     "rpg": 2.4,
+     "apg": 3.2,
+     "gp": 5
+    },
+    {
+     "name": "Duane Thompson",
+     "class": "Junior",
+     "pos": "F",
+     "ppg": 11.0,
+     "rpg": 5.9,
+     "apg": 1.4,
+     "gp": 9
+    },
+    {
+     "name": "Keegan Harvey",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 10.9,
+     "rpg": 6.5,
+     "apg": 1.9,
+     "gp": 8
+    }
+   ]
+  },
+  {
+   "key": "ualbany",
+   "short": "UAlbany",
+   "rank": 7,
+   "score": -10.2,
+   "form": -10.8,
+   "road": 0.6,
+   "road_wins": [
+    {
+     "opp": "Manhattan Jaspers",
+     "site": "road",
+     "score": "72-68",
+     "date": "Nov 5",
+     "bonus": 0.19
+    },
+    {
+     "opp": "Holy Cross Crusaders",
+     "site": "road",
+     "score": "62-60",
+     "date": "Nov 15",
+     "bonus": 0.26
+    },
+    {
+     "opp": "Western Illinois Leathernecks",
+     "site": "neutral",
+     "score": "65-60",
+     "date": "Nov 20",
+     "bonus": 0.15
+    }
+   ],
+   "prev_rank": 8,
+   "record": "4-5",
+   "conf_record": "0-0",
+   "streak": "L3",
+   "last_week": [
+    {
+     "date": "Wed Nov 25",
+     "opp": "Syracuse Orange",
+     "site": "road",
+     "conf": false,
+     "result": "L 53-74"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Tue Dec 1",
+     "opp": "Penn State Nittany Lions",
+     "site": "road",
+     "conf": false
+    },
+    {
+     "date": "Sat Dec 5",
+     "opp": "Army Black Knights",
+     "site": "home",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Tyler Jones",
+     "class": "Freshman",
+     "pos": "G",
+     "ppg": 17.5,
+     "rpg": 3.0,
+     "apg": 3.0,
+     "gp": 8
+    },
+    {
+     "name": "Ollie Engen",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 15.0,
+     "rpg": 3.5,
+     "apg": 4.4,
+     "gp": 8
+    },
+    {
+     "name": "U-Mier Graham",
+     "class": "Freshman",
+     "pos": "F",
+     "ppg": 9.1,
+     "rpg": 6.6,
+     "apg": 1.4,
+     "gp": 8
+    }
+   ]
+  },
+  {
+   "key": "umbc",
+   "short": "UMBC",
+   "rank": 8,
+   "score": -10.4,
+   "form": -10.4,
+   "road": 0.0,
+   "road_wins": [],
+   "prev_rank": 4,
+   "record": "4-6",
+   "conf_record": "0-0",
+   "streak": "L2",
+   "last_week": [
+    {
+     "date": "Tue Nov 24",
+     "opp": "Iowa Hawkeyes",
+     "site": "road",
+     "conf": false,
+     "result": "L 48-87"
+    },
+    {
+     "date": "Fri Nov 27",
+     "opp": "George Washington Revolutionaries",
+     "site": "road",
+     "conf": false,
+     "result": "L 51-91"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Wed Dec 2",
+     "opp": "Army Black Knights",
+     "site": "road",
+     "conf": false
+    },
+    {
+     "date": "Sat Dec 5",
+     "opp": "Delaware State Hornets",
+     "site": "road",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Devin Ceaser",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 10.5,
+     "rpg": 3.2,
+     "apg": 1.0,
+     "gp": 10
+    },
+    {
+     "name": "Aidan Able",
+     "class": "Freshman",
+     "pos": "G",
+     "ppg": 9.6,
+     "rpg": 3.6,
+     "apg": 2.3,
+     "gp": 10
+    },
+    {
+     "name": "Riley Jacobs",
+     "class": "Sophomore",
+     "pos": "F",
+     "ppg": 9.3,
+     "rpg": 5.0,
+     "apg": 1.9,
+     "gp": 10
+    }
+   ]
+  },
+  {
+   "key": "njit",
+   "short": "NJIT",
+   "rank": 9,
+   "score": -15.2,
+   "form": -15.2,
+   "road": 0.0,
+   "road_wins": [],
+   "prev_rank": 9,
+   "record": "1-9",
+   "conf_record": "0-0",
+   "streak": "L7",
+   "last_week": [
+    {
+     "date": "Wed Nov 25",
+     "opp": "Manhattan Jaspers",
+     "site": "home",
+     "conf": false,
+     "result": "L 70-81"
+    },
+    {
+     "date": "Sun Nov 29",
+     "opp": "Sacred Heart Pioneers",
+     "site": "road",
+     "conf": false,
+     "result": "L 103-108"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Wed Dec 2",
+     "opp": "Navy Midshipmen",
+     "site": "home",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "David Bolden",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 11.9,
+     "rpg": 2.7,
+     "apg": 4.7,
+     "gp": 10
+    },
+    {
+     "name": "Matheo Coffi",
+     "class": "Sophomore",
+     "pos": "F",
+     "ppg": 9.7,
+     "rpg": 4.7,
+     "apg": 1.3,
+     "gp": 9
+    },
+    {
+     "name": "Victor Vanderstraeten",
+     "class": "Freshman",
+     "pos": "F",
+     "ppg": 9.3,
+     "rpg": 8.3,
+     "apg": 0.9,
+     "gp": 10
+    }
+   ]
+  }
+ ]
+}

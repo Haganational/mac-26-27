@@ -67,7 +67,7 @@ Marcus Bell graduated from business school, launched a startup selling artisanal
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -88,3 +88,4 @@ Marcus Bell graduated from business school, launched a startup selling artisanal
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/metro/games/401921192.html <!-- post:401921192:preview -->
 - 2026-11-29: W 83-72 vs Iona Gaels. Barometer 52 (steady). <!-- g:401921192 -->
 - 2026-11-29: Social recap posted (W 83-72 vs Iona Gaels): https://hardwoodbricks.com/metro/games/401921192.html <!-- post:401921192:recap -->
+- 2026-11-30: Social preview posted: https://hardwoodbricks.com/americaeast/games/401929615.html <!-- post:401929615:preview -->

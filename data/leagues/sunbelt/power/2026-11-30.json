@@ -1,0 +1,1183 @@
+{
+ "week": "2026-11-30",
+ "frozen_at": "2026-11-30T06:23-05:00",
+ "method": {
+  "half_life_days": 21.0,
+  "road_bonus_pts": 1.39,
+  "neutral_share": 0.5
+ },
+ "teams": [
+  {
+   "key": "james-madison",
+   "short": "James Madison",
+   "rank": 1,
+   "score": 8.8,
+   "form": 7.2,
+   "road": 1.7,
+   "road_wins": [
+    {
+     "opp": "Delaware Blue Hens",
+     "site": "road",
+     "score": "71-61",
+     "date": "Nov 11",
+     "bonus": 0.58
+    },
+    {
+     "opp": "Towson Tigers",
+     "site": "road",
+     "score": "70-52",
+     "date": "Nov 18",
+     "bonus": 1.08
+    }
+   ],
+   "prev_rank": 1,
+   "record": "6-2",
+   "conf_record": "0-0",
+   "streak": "W6",
+   "last_week": [
+    {
+     "date": "Tue Nov 24",
+     "opp": "Charleston Southern Buccaneers",
+     "site": "home",
+     "conf": false,
+     "result": "W 82-58"
+    },
+    {
+     "date": "Sun Nov 29",
+     "opp": "William & Mary Tribe",
+     "site": "home",
+     "conf": false,
+     "result": "W 90-86"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Thu Dec 3",
+     "opp": "Elon Phoenix",
+     "site": "road",
+     "conf": false
+    },
+    {
+     "date": "Sun Dec 6",
+     "opp": "Longwood Lancers",
+     "site": "home",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Brandon Lee",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 18.0,
+     "rpg": 3.1,
+     "apg": 1.7,
+     "gp": 7
+    },
+    {
+     "name": "AJ Evans",
+     "class": "Freshman",
+     "pos": "F",
+     "ppg": 12.0,
+     "rpg": 1.0,
+     "apg": 0.0,
+     "gp": 1
+    },
+    {
+     "name": "Adrian Myers",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 10.5,
+     "rpg": 5.5,
+     "apg": 2.0,
+     "gp": 8
+    }
+   ]
+  },
+  {
+   "key": "app-state",
+   "short": "App State",
+   "rank": 2,
+   "score": 5.7,
+   "form": 3.4,
+   "road": 2.3,
+   "road_wins": [
+    {
+     "opp": "Merrimack Warriors",
+     "site": "neutral",
+     "score": "63-49",
+     "date": "Nov 2",
+     "bonus": 0.27
+    },
+    {
+     "opp": "Charlotte 49ers",
+     "site": "road",
+     "score": "66-60",
+     "date": "Nov 13",
+     "bonus": 1.21
+    },
+    {
+     "opp": "Akron Zips",
+     "site": "neutral",
+     "score": "76-66",
+     "date": "Nov 25",
+     "bonus": 0.78
+    }
+   ],
+   "prev_rank": 2,
+   "record": "6-3",
+   "conf_record": "0-0",
+   "streak": "W2",
+   "last_week": [
+    {
+     "date": "Mon Nov 23",
+     "opp": "St. Bonaventure Bonnies",
+     "site": "neutral",
+     "conf": false,
+     "result": "L 65-71"
+    },
+    {
+     "date": "Tue Nov 24",
+     "opp": "Yale Bulldogs",
+     "site": "neutral",
+     "conf": false,
+     "result": "L 50-57"
+    },
+    {
+     "date": "Wed Nov 25",
+     "opp": "Akron Zips",
+     "site": "neutral",
+     "conf": false,
+     "result": "W 76-66"
+    },
+    {
+     "date": "Sun Nov 29",
+     "opp": "Dartmouth Big Green",
+     "site": "home",
+     "conf": false,
+     "result": "W 85-84"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Tue Dec 1",
+     "opp": "Carolina University Bruins",
+     "site": "home",
+     "conf": false
+    },
+    {
+     "date": "Sat Dec 5",
+     "opp": "Kentucky Wildcats",
+     "site": "road",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Ben Kopetzki",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 12.4,
+     "rpg": 4.9,
+     "apg": 2.6,
+     "gp": 9
+    },
+    {
+     "name": "Jaylen Colon",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 11.6,
+     "rpg": 4.4,
+     "apg": 2.8,
+     "gp": 9
+    },
+    {
+     "name": "Eren Banks",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 10.5,
+     "rpg": 2.6,
+     "apg": 2.4,
+     "gp": 8
+    }
+   ]
+  },
+  {
+   "key": "arkansas-state",
+   "short": "Arkansas State",
+   "rank": 3,
+   "score": 2.8,
+   "form": 1.3,
+   "road": 1.5,
+   "road_wins": [
+    {
+     "opp": "Southern Utah Thunderbirds",
+     "site": "neutral",
+     "score": "104-102",
+     "date": "Nov 23",
+     "bonus": 0.26
+    },
+    {
+     "opp": "Long Beach State Beach",
+     "site": "neutral",
+     "score": "106-81",
+     "date": "Nov 24",
+     "bonus": 0.22
+    },
+    {
+     "opp": "Florida International Panthers",
+     "site": "road",
+     "score": "92-88",
+     "date": "Nov 25",
+     "bonus": 1.05
+    }
+   ],
+   "prev_rank": 5,
+   "record": "7-2",
+   "conf_record": "0-0",
+   "streak": "W6",
+   "last_week": [
+    {
+     "date": "Mon Nov 23",
+     "opp": "Southern Utah Thunderbirds",
+     "site": "neutral",
+     "conf": false,
+     "result": "W 104-102"
+    },
+    {
+     "date": "Tue Nov 24",
+     "opp": "Long Beach State Beach",
+     "site": "neutral",
+     "conf": false,
+     "result": "W 106-81"
+    },
+    {
+     "date": "Wed Nov 25",
+     "opp": "Florida International Panthers",
+     "site": "road",
+     "conf": false,
+     "result": "W 92-88"
+    },
+    {
+     "date": "Sun Nov 29",
+     "opp": "Rice Owls",
+     "site": "home",
+     "conf": false,
+     "result": "W 118-115"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Thu Dec 3",
+     "opp": "Missouri State Bears",
+     "site": "home",
+     "conf": false
+    },
+    {
+     "date": "Sun Dec 6",
+     "opp": "Little Rock Trojans",
+     "site": "home",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Layne Taylor",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 19.2,
+     "rpg": 3.8,
+     "apg": 3.9,
+     "gp": 8
+    },
+    {
+     "name": "Jordan Pyke",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 15.1,
+     "rpg": 7.4,
+     "apg": 1.0,
+     "gp": 9
+    },
+    {
+     "name": "Aaron McGee",
+     "class": "Freshman",
+     "pos": "G",
+     "ppg": 12.7,
+     "rpg": 3.6,
+     "apg": 2.3,
+     "gp": 9
+    }
+   ]
+  },
+  {
+   "key": "marshall",
+   "short": "Marshall",
+   "rank": 4,
+   "score": 2.1,
+   "form": 2.1,
+   "road": 0.0,
+   "road_wins": [],
+   "prev_rank": 4,
+   "record": "4-4",
+   "conf_record": "0-0",
+   "streak": "W2",
+   "last_week": [
+    {
+     "date": "Wed Nov 25",
+     "opp": "Prairie View A&M Panthers",
+     "site": "home",
+     "conf": false,
+     "result": "W 64-58"
+    },
+    {
+     "date": "Sat Nov 28",
+     "opp": "East Texas A&M Lions",
+     "site": "home",
+     "conf": false,
+     "result": "W 88-59"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Wed Dec 2",
+     "opp": "UNC Wilmington Seahawks",
+     "site": "home",
+     "conf": false
+    },
+    {
+     "date": "Sat Dec 5",
+     "opp": "Bethune-Cookman Wildcats",
+     "site": "home",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Noah Otshudi",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 18.2,
+     "rpg": 4.2,
+     "apg": 4.0,
+     "gp": 8
+    },
+    {
+     "name": "Bryce Slay",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 17.2,
+     "rpg": 4.0,
+     "apg": 2.5,
+     "gp": 8
+    },
+    {
+     "name": "Fazl Oshodi",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 8.2,
+     "rpg": 1.8,
+     "apg": 0.4,
+     "gp": 8
+    }
+   ]
+  },
+  {
+   "key": "old-dominion",
+   "short": "Old Dominion",
+   "rank": 5,
+   "score": 1.3,
+   "form": 0.9,
+   "road": 0.4,
+   "road_wins": [
+    {
+     "opp": "Bucknell Bison",
+     "site": "road",
+     "score": "82-62",
+     "date": "Nov 7",
+     "bonus": 0.2
+    },
+    {
+     "opp": "Norfolk State Spartans",
+     "site": "road",
+     "score": "71-60",
+     "date": "Nov 11",
+     "bonus": 0.23
+    }
+   ],
+   "prev_rank": 3,
+   "record": "6-2",
+   "conf_record": "0-0",
+   "streak": "L1",
+   "last_week": [
+    {
+     "date": "Tue Nov 24",
+     "opp": "Hampton Pirates",
+     "site": "home",
+     "conf": false,
+     "result": "W 71-59"
+    },
+    {
+     "date": "Fri Nov 27",
+     "opp": "Virginia Tech Hokies",
+     "site": "road",
+     "conf": false,
+     "result": "L 61-70"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Tue Dec 1",
+     "opp": "Drexel Dragons",
+     "site": "home",
+     "conf": false
+    },
+    {
+     "date": "Sat Dec 5",
+     "opp": "Richmond Spiders",
+     "site": "home",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Zacch Wiggins",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 13.0,
+     "rpg": 4.5,
+     "apg": 2.9,
+     "gp": 8
+    },
+    {
+     "name": "Adante' Holiman",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 11.1,
+     "rpg": 0.9,
+     "apg": 1.9,
+     "gp": 8
+    },
+    {
+     "name": "Bubu Benjamin",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 9.9,
+     "rpg": 2.1,
+     "apg": 1.5,
+     "gp": 8
+    }
+   ]
+  },
+  {
+   "key": "louisiana-tech",
+   "short": "Louisiana Tech",
+   "rank": 6,
+   "score": -0.5,
+   "form": -0.5,
+   "road": 0.0,
+   "road_wins": [],
+   "prev_rank": 6,
+   "record": "5-3",
+   "conf_record": "0-0",
+   "streak": "L1",
+   "last_week": [
+    {
+     "date": "Tue Nov 24",
+     "opp": "Alcorn State Braves",
+     "site": "home",
+     "conf": false,
+     "result": "W 83-41"
+    },
+    {
+     "date": "Fri Nov 27",
+     "opp": "Texas State Bobcats",
+     "site": "home",
+     "conf": false,
+     "result": "L 70-78"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Wed Dec 2",
+     "opp": "Texas State Bobcats",
+     "site": "road",
+     "conf": false
+    },
+    {
+     "date": "Sun Dec 6",
+     "opp": "Jacksonville State Gamecocks",
+     "site": "road",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Braylon Wenger",
+     "class": "Junior",
+     "pos": "F",
+     "ppg": 18.2,
+     "rpg": 4.1,
+     "apg": 1.0,
+     "gp": 8
+    },
+    {
+     "name": "Jaylen Fenner",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 12.2,
+     "rpg": 9.1,
+     "apg": 2.6,
+     "gp": 8
+    },
+    {
+     "name": "Adam Boyd",
+     "class": "Freshman",
+     "pos": "G",
+     "ppg": 7.6,
+     "rpg": 1.0,
+     "apg": 4.1,
+     "gp": 7
+    }
+   ]
+  },
+  {
+   "key": "southern-miss",
+   "short": "Southern Miss",
+   "rank": 7,
+   "score": -0.9,
+   "form": -2.2,
+   "road": 1.3,
+   "road_wins": [
+    {
+     "opp": "Grambling Tigers",
+     "site": "road",
+     "score": "103-100",
+     "date": "Nov 19",
+     "bonus": 0.48
+    },
+    {
+     "opp": "Nicholls Colonels",
+     "site": "neutral",
+     "score": "80-69",
+     "date": "Nov 21",
+     "bonus": 0.17
+    },
+    {
+     "opp": "Valparaiso Beacons",
+     "site": "neutral",
+     "score": "99-89",
+     "date": "Nov 22",
+     "bonus": 0.62
+    }
+   ],
+   "prev_rank": 10,
+   "record": "5-4",
+   "conf_record": "0-0",
+   "streak": "L1",
+   "last_week": [
+    {
+     "date": "Sun Nov 29",
+     "opp": "Grambling Tigers",
+     "site": "home",
+     "conf": false,
+     "result": "L 59-70"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Wed Dec 2",
+     "opp": "Tulane Green Wave",
+     "site": "home",
+     "conf": false
+    },
+    {
+     "date": "Sat Dec 5",
+     "opp": "Oregon State Beavers",
+     "site": "road",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Jalyke Gaines-Wyatt",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 16.6,
+     "rpg": 2.8,
+     "apg": 2.7,
+     "gp": 9
+    },
+    {
+     "name": "Isaac Taveras",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 13.6,
+     "rpg": 7.3,
+     "apg": 1.8,
+     "gp": 9
+    },
+    {
+     "name": "Anthony Igiede",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 12.3,
+     "rpg": 4.0,
+     "apg": 1.1,
+     "gp": 9
+    }
+   ]
+  },
+  {
+   "key": "georgia-state",
+   "short": "Georgia State",
+   "rank": 8,
+   "score": -2.3,
+   "form": -2.6,
+   "road": 0.2,
+   "road_wins": [
+    {
+     "opp": "Tulane Green Wave",
+     "site": "neutral",
+     "score": "73-63",
+     "date": "Nov 23",
+     "bonus": 0.25
+    }
+   ],
+   "prev_rank": 9,
+   "record": "3-5",
+   "conf_record": "0-0",
+   "streak": "L1",
+   "last_week": [
+    {
+     "date": "Mon Nov 23",
+     "opp": "Tulane Green Wave",
+     "site": "neutral",
+     "conf": false,
+     "result": "W 73-63"
+    },
+    {
+     "date": "Wed Nov 25",
+     "opp": "Florida Gulf Coast Eagles",
+     "site": "neutral",
+     "conf": false,
+     "result": "L 72-77"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Tue Dec 1",
+     "opp": "Mercer Bears",
+     "site": "home",
+     "conf": false
+    },
+    {
+     "date": "Sat Dec 5",
+     "opp": "UL Monroe Warhawks",
+     "site": "road",
+     "conf": true
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Jaden Jackson",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 18.4,
+     "rpg": 2.4,
+     "apg": 1.5,
+     "gp": 8
+    },
+    {
+     "name": "Jacob Meyer",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 16.8,
+     "rpg": 2.9,
+     "apg": 4.8,
+     "gp": 8
+    },
+    {
+     "name": "Jacolb Fredson-Cole",
+     "class": "Junior",
+     "pos": "F",
+     "ppg": 12.6,
+     "rpg": 9.2,
+     "apg": 3.9,
+     "gp": 8
+    }
+   ]
+  },
+  {
+   "key": "south-alabama",
+   "short": "South Alabama",
+   "rank": 9,
+   "score": -3.1,
+   "form": -3.8,
+   "road": 0.8,
+   "road_wins": [
+    {
+     "opp": "Loyola Marymount Lions",
+     "site": "neutral",
+     "score": "79-72",
+     "date": "Nov 12",
+     "bonus": 0.35
+    },
+    {
+     "opp": "South Dakota State Jackrabbits",
+     "site": "neutral",
+     "score": "82-72",
+     "date": "Nov 28",
+     "bonus": 0.43
+    }
+   ],
+   "prev_rank": 7,
+   "record": "6-5",
+   "conf_record": "0-0",
+   "streak": "W1",
+   "last_week": [
+    {
+     "date": "Tue Nov 24",
+     "opp": "Florida A&M Rattlers",
+     "site": "home",
+     "conf": false,
+     "result": "W 74-49"
+    },
+    {
+     "date": "Fri Nov 27",
+     "opp": "Fresno State Bulldogs",
+     "site": "neutral",
+     "conf": false,
+     "result": "L 61-81"
+    },
+    {
+     "date": "Sat Nov 28",
+     "opp": "South Dakota State Jackrabbits",
+     "site": "neutral",
+     "conf": false,
+     "result": "W 82-72"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Sat Dec 5",
+     "opp": "UTSA Roadrunners",
+     "site": "home",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Jalen Langsy",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 20.4,
+     "rpg": 2.9,
+     "apg": 2.8,
+     "gp": 9
+    },
+    {
+     "name": "Aaron Goldstein",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 16.8,
+     "rpg": 1.8,
+     "apg": 1.8,
+     "gp": 4
+    },
+    {
+     "name": "Stephen Williams",
+     "class": "Junior",
+     "pos": "F",
+     "ppg": 16.1,
+     "rpg": 8.7,
+     "apg": 1.3,
+     "gp": 9
+    }
+   ]
+  },
+  {
+   "key": "troy",
+   "short": "Troy",
+   "rank": 10,
+   "score": -3.7,
+   "form": -3.9,
+   "road": 0.2,
+   "road_wins": [
+    {
+     "opp": "Nicholls Colonels",
+     "site": "neutral",
+     "score": "78-77",
+     "date": "Nov 22",
+     "bonus": 0.18
+    }
+   ],
+   "prev_rank": 8,
+   "record": "3-5",
+   "conf_record": "0-0",
+   "streak": "L1",
+   "last_week": [
+    {
+     "date": "Sat Nov 28",
+     "opp": "Chattanooga Mocs",
+     "site": "road",
+     "conf": false,
+     "result": "L 62-80"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Tue Dec 1",
+     "opp": "Furman Paladins",
+     "site": "home",
+     "conf": false
+    },
+    {
+     "date": "Sat Dec 5",
+     "opp": "UAB Blazers",
+     "site": "home",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Donovan Oday",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 18.8,
+     "rpg": 5.1,
+     "apg": 1.9,
+     "gp": 8
+    },
+    {
+     "name": "Jacoi Hutchinson",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 12.3,
+     "rpg": 3.7,
+     "apg": 3.7,
+     "gp": 7
+    },
+    {
+     "name": "Kerrington Kiel",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 8.0,
+     "rpg": 3.6,
+     "apg": 1.1,
+     "gp": 8
+    }
+   ]
+  },
+  {
+   "key": "georgia-southern",
+   "short": "Georgia Southern",
+   "rank": 11,
+   "score": -4.6,
+   "form": -5.8,
+   "road": 1.2,
+   "road_wins": [
+    {
+     "opp": "Houston Christian Huskies",
+     "site": "road",
+     "score": "86-79",
+     "date": "Nov 19",
+     "bonus": 0.9
+    },
+    {
+     "opp": "Northern Kentucky Norse",
+     "site": "road",
+     "score": "84-79",
+     "date": "Nov 23",
+     "bonus": 0.34
+    }
+   ],
+   "prev_rank": 11,
+   "record": "3-6",
+   "conf_record": "0-0",
+   "streak": "L2",
+   "last_week": [
+    {
+     "date": "Mon Nov 23",
+     "opp": "Northern Kentucky Norse",
+     "site": "road",
+     "conf": false,
+     "result": "W 84-79"
+    },
+    {
+     "date": "Tue Nov 24",
+     "opp": "Bellarmine Knights",
+     "site": "neutral",
+     "conf": false,
+     "result": "L 67-82"
+    },
+    {
+     "date": "Sat Nov 28",
+     "opp": "UNC Asheville Bulldogs",
+     "site": "road",
+     "conf": false,
+     "result": "L 84-91"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Wed Dec 2",
+     "opp": "South Carolina Upstate Spartans",
+     "site": "road",
+     "conf": false
+    },
+    {
+     "date": "Sat Dec 5",
+     "opp": "Johnson C. Smith Golden Bulls",
+     "site": "home",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Dallas Gardner",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 18.1,
+     "rpg": 6.8,
+     "apg": 2.6,
+     "gp": 9
+    },
+    {
+     "name": "Truman Claytor IV",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 16.8,
+     "rpg": 4.4,
+     "apg": 2.2,
+     "gp": 9
+    },
+    {
+     "name": "Eltramon Smith",
+     "class": "Junior",
+     "pos": "F",
+     "ppg": 15.3,
+     "rpg": 5.9,
+     "apg": 0.8,
+     "gp": 9
+    }
+   ]
+  },
+  {
+   "key": "coastal-carolina",
+   "short": "Coastal Carolina",
+   "rank": 12,
+   "score": -6.3,
+   "form": -6.3,
+   "road": 0.0,
+   "road_wins": [],
+   "prev_rank": 12,
+   "record": "3-5",
+   "conf_record": "0-0",
+   "streak": "W1",
+   "last_week": [
+    {
+     "date": "Tue Nov 24",
+     "opp": "Campbell Fighting Camels",
+     "site": "home",
+     "conf": false,
+     "result": "L 66-70"
+    },
+    {
+     "date": "Sat Nov 28",
+     "opp": "Western Illinois Leathernecks",
+     "site": "home",
+     "conf": false,
+     "result": "W 60-57"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Wed Dec 2",
+     "opp": "Queens University Royals",
+     "site": "road",
+     "conf": false
+    },
+    {
+     "date": "Sat Dec 5",
+     "opp": "Winthrop Eagles",
+     "site": "home",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Trey Perry",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 15.0,
+     "rpg": 4.5,
+     "apg": 2.5,
+     "gp": 8
+    },
+    {
+     "name": "Darius Washington III",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 10.5,
+     "rpg": 4.5,
+     "apg": 3.0,
+     "gp": 8
+    },
+    {
+     "name": "Jaylen Cross",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 9.5,
+     "rpg": 6.0,
+     "apg": 1.8,
+     "gp": 8
+    }
+   ]
+  },
+  {
+   "key": "louisiana",
+   "short": "Louisiana",
+   "rank": 13,
+   "score": -7.9,
+   "form": -7.9,
+   "road": 0.0,
+   "road_wins": [],
+   "prev_rank": 14,
+   "record": "2-5",
+   "conf_record": "0-0",
+   "streak": "L1",
+   "last_week": [
+    {
+     "date": "Tue Nov 24",
+     "opp": "Louisiana Christian Wildcats",
+     "site": "home",
+     "conf": false,
+     "result": "W 91-24"
+    },
+    {
+     "date": "Sat Nov 28",
+     "opp": "McNeese Cowboys",
+     "site": "home",
+     "conf": false,
+     "result": "L 49-54"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Wed Dec 2",
+     "opp": "Houston Christian Huskies",
+     "site": "home",
+     "conf": false
+    },
+    {
+     "date": "Sun Dec 6",
+     "opp": "Tulane Green Wave",
+     "site": "road",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Jamyron Keller",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 16.9,
+     "rpg": 3.9,
+     "apg": 2.1,
+     "gp": 7
+    },
+    {
+     "name": "Trent Middleton Jr.",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 9.7,
+     "rpg": 4.0,
+     "apg": 0.0,
+     "gp": 3
+    },
+    {
+     "name": "Mekhi Cooper",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 8.7,
+     "rpg": 2.3,
+     "apg": 3.3,
+     "gp": 3
+    }
+   ]
+  },
+  {
+   "key": "ul-monroe",
+   "short": "UL Monroe",
+   "rank": 14,
+   "score": -12.1,
+   "form": -12.1,
+   "road": 0.0,
+   "road_wins": [],
+   "prev_rank": 13,
+   "record": "2-8",
+   "conf_record": "0-0",
+   "streak": "L3",
+   "last_week": [
+    {
+     "date": "Tue Nov 24",
+     "opp": "Houston Christian Huskies",
+     "site": "home",
+     "conf": false,
+     "result": "L 58-84"
+    },
+    {
+     "date": "Sun Nov 29",
+     "opp": "Tulane Green Wave",
+     "site": "road",
+     "conf": false,
+     "result": "L 68-88"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Wed Dec 2",
+     "opp": "Lamar Cardinals",
+     "site": "road",
+     "conf": false
+    },
+    {
+     "date": "Sat Dec 5",
+     "opp": "Georgia State Panthers",
+     "site": "home",
+     "conf": true
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Dayjaun Anderson",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 17.8,
+     "rpg": 6.3,
+     "apg": 2.5,
+     "gp": 10
+    },
+    {
+     "name": "Quaran McPherson",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 12.9,
+     "rpg": 3.3,
+     "apg": 1.7,
+     "gp": 7
+    },
+    {
+     "name": "Khalil London",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 10.3,
+     "rpg": 2.4,
+     "apg": 1.9,
+     "gp": 9
+    }
+   ]
+  }
+ ]
+}

@@ -66,7 +66,7 @@ Hollis Grant plowed roads for the state and ran a hardware store in Old Town, an
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 10
+- Social posts on their games: 11
 
 ## Log
 
@@ -90,3 +90,4 @@ Hollis Grant plowed roads for the state and ran a hardware store in Old Town, an
 - 2026-11-29: Social recap posted (W 82-73 vs Lafayette Leopards): https://hardwoodbricks.com/americaeast/games/401923305.html <!-- post:401923305:recap -->
 - 2026-11-29: L 80-89 vs (neutral) Niagara Purple Eagles. Barometer 46 (steady). <!-- g:401923306 -->
 - 2026-11-29: Social recap posted (L 80-89 vs Niagara Purple Eagles): https://hardwoodbricks.com/metro/games/401923306.html <!-- post:401923306:recap -->
+- 2026-11-30: Social preview posted: https://hardwoodbricks.com/americaeast/games/401923307.html <!-- post:401923307:preview -->

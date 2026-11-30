@@ -70,7 +70,7 @@ Desmond Hale is a data analyst at Cone Health who tracks deflections in a spread
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -90,3 +90,4 @@ Desmond Hale is a data analyst at Cone Health who tracks deflections in a spread
 - 2026-11-24: Social recap posted (L 62-89 vs Pepperdine Waves): https://hardwoodbricks.com/wcc/games/401926183.html <!-- post:401926183:recap -->
 - 2026-11-25: L 65-85 at UC Santa Barbara Gauchos. Barometer 44 (testy). <!-- g:401926184 -->
 - 2026-11-25: Social recap posted (L 65-85 vs UC Santa Barbara Gauchos): https://hardwoodbricks.com/bigwest/games/401926184.html <!-- post:401926184:recap -->
+- 2026-11-30: Social preview posted: https://hardwoodbricks.com/socon/games/401911819.html <!-- post:401911819:preview -->

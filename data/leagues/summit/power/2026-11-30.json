@@ -1,0 +1,713 @@
+{
+ "week": "2026-11-30",
+ "frozen_at": "2026-11-30T06:32-05:00",
+ "method": {
+  "half_life_days": 21.0,
+  "road_bonus_pts": 1.39,
+  "neutral_share": 0.5
+ },
+ "teams": [
+  {
+   "key": "st-thomas",
+   "short": "St. Thomas",
+   "rank": 1,
+   "score": 4.2,
+   "form": 3.0,
+   "road": 1.2,
+   "road_wins": [
+    {
+     "opp": "Presbyterian Blue Hose",
+     "site": "road",
+     "score": "87-78",
+     "date": "Nov 2",
+     "bonus": 0.21
+    },
+    {
+     "opp": "Long Island University Sharks",
+     "site": "road",
+     "score": "79-70",
+     "date": "Nov 16",
+     "bonus": 0.27
+    },
+    {
+     "opp": "Milwaukee Panthers",
+     "site": "road",
+     "score": "98-70",
+     "date": "Nov 21",
+     "bonus": 0.73
+    }
+   ],
+   "prev_rank": 1,
+   "record": "5-6",
+   "conf_record": "0-0",
+   "streak": "L3",
+   "last_week": [
+    {
+     "date": "Wed Nov 25",
+     "opp": "UNC Wilmington Seahawks",
+     "site": "road",
+     "conf": false,
+     "result": "L 77-86"
+    },
+    {
+     "date": "Fri Nov 27",
+     "opp": "Liberty Flames",
+     "site": "neutral",
+     "conf": false,
+     "result": "L 67-76"
+    },
+    {
+     "date": "Sat Nov 28",
+     "opp": "Princeton Tigers",
+     "site": "neutral",
+     "conf": false,
+     "result": "L 76-77"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Thu Dec 3",
+     "opp": "North Central (MN) Rams",
+     "site": "home",
+     "conf": false
+    },
+    {
+     "date": "Sat Dec 5",
+     "opp": "Bucknell Bison",
+     "site": "road",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Hayden Tibbits",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 15.8,
+     "rpg": 3.0,
+     "apg": 4.2,
+     "gp": 11
+    },
+    {
+     "name": "Jeremy Lorenz",
+     "class": "Junior",
+     "pos": "F",
+     "ppg": 13.4,
+     "rpg": 7.1,
+     "apg": 2.0,
+     "gp": 11
+    },
+    {
+     "name": "Brogan Madson",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 10.1,
+     "rpg": 1.6,
+     "apg": 1.7,
+     "gp": 10
+    }
+   ]
+  },
+  {
+   "key": "oral-roberts",
+   "short": "Oral Roberts",
+   "rank": 2,
+   "score": -0.5,
+   "form": -1.6,
+   "road": 1.1,
+   "road_wins": [
+    {
+     "opp": "UT Arlington Mavericks",
+     "site": "road",
+     "score": "84-80",
+     "date": "Nov 24",
+     "bonus": 1.11
+    }
+   ],
+   "prev_rank": 3,
+   "record": "5-3",
+   "conf_record": "0-0",
+   "streak": "W3",
+   "last_week": [
+    {
+     "date": "Tue Nov 24",
+     "opp": "UT Arlington Mavericks",
+     "site": "road",
+     "conf": false,
+     "result": "W 84-80"
+    },
+    {
+     "date": "Fri Nov 27",
+     "opp": "Missouri State Bears",
+     "site": "home",
+     "conf": false,
+     "result": "W 72-66"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Tue Dec 1",
+     "opp": "Creighton Bluejays",
+     "site": "road",
+     "conf": false
+    },
+    {
+     "date": "Sat Dec 5",
+     "opp": "Arkansas Razorbacks",
+     "site": "neutral",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Luke Gray",
+     "class": "Junior",
+     "pos": "F",
+     "ppg": 17.8,
+     "rpg": 4.9,
+     "apg": 1.0,
+     "gp": 8
+    },
+    {
+     "name": "Boden Williams",
+     "class": "Freshman",
+     "pos": "G",
+     "ppg": 14.5,
+     "rpg": 4.0,
+     "apg": 3.6,
+     "gp": 8
+    },
+    {
+     "name": "Cal Furnish",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 13.2,
+     "rpg": 3.0,
+     "apg": 4.5,
+     "gp": 8
+    }
+   ]
+  },
+  {
+   "key": "south-dakota-state",
+   "short": "South Dakota State",
+   "rank": 3,
+   "score": -3.8,
+   "form": -4.5,
+   "road": 0.7,
+   "road_wins": [
+    {
+     "opp": "Kansas State Wildcats",
+     "site": "road",
+     "score": "68-66",
+     "date": "Nov 3",
+     "bonus": 0.56
+    },
+    {
+     "opp": "Northern Colorado Bears",
+     "site": "neutral",
+     "score": "71-46",
+     "date": "Nov 14",
+     "bonus": 0.12
+    }
+   ],
+   "prev_rank": 2,
+   "record": "5-4",
+   "conf_record": "0-0",
+   "streak": "L4",
+   "last_week": [
+    {
+     "date": "Wed Nov 25",
+     "opp": "Abilene Christian Wildcats",
+     "site": "home",
+     "conf": false,
+     "result": "L 95-101"
+    },
+    {
+     "date": "Sat Nov 28",
+     "opp": "South Alabama Jaguars",
+     "site": "neutral",
+     "conf": false,
+     "result": "L 72-82"
+    },
+    {
+     "date": "Sun Nov 29",
+     "opp": "Fresno State Bulldogs",
+     "site": "neutral",
+     "conf": false,
+     "result": "L 79-81"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Sat Dec 5",
+     "opp": "Abilene Christian Wildcats",
+     "site": "road",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Joe Sayler",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 17.0,
+     "rpg": 2.6,
+     "apg": 3.3,
+     "gp": 7
+    },
+    {
+     "name": "Jon Mekonnen",
+     "class": "Sophomore",
+     "pos": "F",
+     "ppg": 15.7,
+     "rpg": 5.0,
+     "apg": 0.6,
+     "gp": 7
+    },
+    {
+     "name": "Davis Kern",
+     "class": "Freshman",
+     "pos": "F",
+     "ppg": 12.6,
+     "rpg": 6.0,
+     "apg": 1.1,
+     "gp": 7
+    }
+   ]
+  },
+  {
+   "key": "south-dakota",
+   "short": "South Dakota",
+   "rank": 4,
+   "score": -4.6,
+   "form": -4.9,
+   "road": 0.3,
+   "road_wins": [
+    {
+     "opp": "Utah Tech Trailblazers",
+     "site": "neutral",
+     "score": "74-73",
+     "date": "Nov 22",
+     "bonus": 0.3
+    }
+   ],
+   "prev_rank": 6,
+   "record": "5-5",
+   "conf_record": "0-0",
+   "streak": "W3",
+   "last_week": [
+    {
+     "date": "Wed Nov 25",
+     "opp": "Arkansas-Pine Bluff Golden Lions",
+     "site": "home",
+     "conf": false,
+     "result": "W 86-50"
+    },
+    {
+     "date": "Fri Nov 27",
+     "opp": "Clarke Pride",
+     "site": "home",
+     "conf": false,
+     "result": "W 99-47"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Mon Nov 30",
+     "opp": "Montana State Bobcats",
+     "site": "home",
+     "conf": false
+    },
+    {
+     "date": "Thu Dec 3",
+     "opp": "North Florida Ospreys",
+     "site": "road",
+     "conf": false
+    },
+    {
+     "date": "Sat Dec 5",
+     "opp": "San Francisco Dons",
+     "site": "road",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Vince Buzelis",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 14.7,
+     "rpg": 5.8,
+     "apg": 2.1,
+     "gp": 10
+    },
+    {
+     "name": "Josiah Dotzler",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 12.5,
+     "rpg": 3.0,
+     "apg": 3.7,
+     "gp": 10
+    },
+    {
+     "name": "Kajus Kublickas",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 10.9,
+     "rpg": 2.4,
+     "apg": 2.6,
+     "gp": 10
+    }
+   ]
+  },
+  {
+   "key": "north-dakota-state",
+   "short": "North Dakota State",
+   "rank": 5,
+   "score": -4.7,
+   "form": -4.7,
+   "road": 0.0,
+   "road_wins": [],
+   "prev_rank": 4,
+   "record": "3-8",
+   "conf_record": "0-0",
+   "streak": "L3",
+   "last_week": [
+    {
+     "date": "Mon Nov 23",
+     "opp": "Wisconsin Stout Blue Devils",
+     "site": "home",
+     "conf": false,
+     "result": "W 84-49"
+    },
+    {
+     "date": "Fri Nov 27",
+     "opp": "North Texas Mean Green",
+     "site": "neutral",
+     "conf": false,
+     "result": "L 73-75"
+    },
+    {
+     "date": "Sat Nov 28",
+     "opp": "Drake Bulldogs",
+     "site": "neutral",
+     "conf": false,
+     "result": "L 70-82"
+    },
+    {
+     "date": "Sun Nov 29",
+     "opp": "Boise State Broncos",
+     "site": "neutral",
+     "conf": false,
+     "result": "L 73-97"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Thu Dec 3",
+     "opp": "UC Davis Aggies",
+     "site": "home",
+     "conf": false
+    },
+    {
+     "date": "Sun Dec 6",
+     "opp": "Washington State Cougars",
+     "site": "road",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Max Iversen",
+     "class": "Freshman",
+     "pos": "G",
+     "ppg": 14.5,
+     "rpg": 2.5,
+     "apg": 1.5,
+     "gp": 11
+    },
+    {
+     "name": "Rob Diaz III",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 12.9,
+     "rpg": 3.9,
+     "apg": 3.2,
+     "gp": 11
+    },
+    {
+     "name": "Riley Massey",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 11.4,
+     "rpg": 3.9,
+     "apg": 1.5,
+     "gp": 11
+    }
+   ]
+  },
+  {
+   "key": "omaha",
+   "short": "Omaha",
+   "rank": 6,
+   "score": -8.0,
+   "form": -8.4,
+   "road": 0.4,
+   "road_wins": [
+    {
+     "opp": "Jacksonville State Gamecocks",
+     "site": "neutral",
+     "score": "78-69",
+     "date": "Nov 27",
+     "bonus": 0.38
+    }
+   ],
+   "prev_rank": 8,
+   "record": "4-5",
+   "conf_record": "0-0",
+   "streak": "W1",
+   "last_week": [
+    {
+     "date": "Wed Nov 25",
+     "opp": "UC Davis Aggies",
+     "site": "neutral",
+     "conf": false,
+     "result": "L 78-80"
+    },
+    {
+     "date": "Thu Nov 26",
+     "opp": "Pacific Tigers",
+     "site": "neutral",
+     "conf": false,
+     "result": "L 62-71"
+    },
+    {
+     "date": "Fri Nov 27",
+     "opp": "Jacksonville State Gamecocks",
+     "site": "neutral",
+     "conf": false,
+     "result": "W 78-69"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Tue Dec 1",
+     "opp": "Mount Marty Lancers",
+     "site": "home",
+     "conf": false
+    },
+    {
+     "date": "Sat Dec 5",
+     "opp": "Lindenwood Lions",
+     "site": "road",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Deke Thompson",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 12.6,
+     "rpg": 5.6,
+     "apg": 1.7,
+     "gp": 9
+    },
+    {
+     "name": "Grant Stubblefield",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 11.6,
+     "rpg": 4.8,
+     "apg": 3.8,
+     "gp": 9
+    },
+    {
+     "name": "Justin Bolis",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 10.3,
+     "rpg": 4.8,
+     "apg": 0.8,
+     "gp": 9
+    }
+   ]
+  },
+  {
+   "key": "north-dakota",
+   "short": "North Dakota",
+   "rank": 7,
+   "score": -8.1,
+   "form": -8.5,
+   "road": 0.4,
+   "road_wins": [
+    {
+     "opp": "Winthrop Eagles",
+     "site": "road",
+     "score": "93-90",
+     "date": "Nov 7",
+     "bonus": 0.2
+    },
+    {
+     "opp": "Detroit Mercy Titans",
+     "site": "neutral",
+     "score": "77-67",
+     "date": "Nov 24",
+     "bonus": 0.17
+    }
+   ],
+   "prev_rank": 5,
+   "record": "5-4",
+   "conf_record": "0-0",
+   "streak": "W1",
+   "last_week": [
+    {
+     "date": "Tue Nov 24",
+     "opp": "Detroit Mercy Titans",
+     "site": "neutral",
+     "conf": false,
+     "result": "W 77-67"
+    },
+    {
+     "date": "Wed Nov 25",
+     "opp": "SE Louisiana Lions",
+     "site": "neutral",
+     "conf": false,
+     "result": "L 72-73"
+    },
+    {
+     "date": "Sun Nov 29",
+     "opp": "Green Bay Phoenix",
+     "site": "road",
+     "conf": false,
+     "result": "W 75-67"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Tue Dec 1",
+     "opp": "Waldorf Warriors",
+     "site": "home",
+     "conf": false
+    },
+    {
+     "date": "Sat Dec 5",
+     "opp": "UTEP Miners",
+     "site": "road",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Samuel Hincapie",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 13.8,
+     "rpg": 5.2,
+     "apg": 0.6,
+     "gp": 9
+    },
+    {
+     "name": "Luke Winkel",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 12.1,
+     "rpg": 1.6,
+     "apg": 3.8,
+     "gp": 9
+    },
+    {
+     "name": "Tyler Wagner",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 10.5,
+     "rpg": 4.2,
+     "apg": 0.2,
+     "gp": 4
+    }
+   ]
+  },
+  {
+   "key": "kansas-city",
+   "short": "Kansas City",
+   "rank": 8,
+   "score": -9.1,
+   "form": -9.2,
+   "road": 0.1,
+   "road_wins": [
+    {
+     "opp": "Florida A&M Rattlers",
+     "site": "neutral",
+     "score": "87-65",
+     "date": "Nov 11",
+     "bonus": 0.11
+    }
+   ],
+   "prev_rank": 7,
+   "record": "4-5",
+   "conf_record": "0-0",
+   "streak": "W1",
+   "last_week": [
+    {
+     "date": "Tue Nov 24",
+     "opp": "Green Bay Phoenix",
+     "site": "home",
+     "conf": false,
+     "result": "L 72-77"
+    },
+    {
+     "date": "Sat Nov 28",
+     "opp": "Southeast Missouri State Redhawks",
+     "site": "home",
+     "conf": false,
+     "result": "W 91-83"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Mon Nov 30",
+     "opp": "Peru State PERU STATE",
+     "site": "home",
+     "conf": false
+    },
+    {
+     "date": "Sat Dec 5",
+     "opp": "Duquesne Dukes",
+     "site": "neutral",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Jaylen Smith",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 14.9,
+     "rpg": 1.8,
+     "apg": 3.7,
+     "gp": 9
+    },
+    {
+     "name": "Lincoln Goodwin",
+     "class": "Freshman",
+     "pos": "G",
+     "ppg": 12.1,
+     "rpg": 2.8,
+     "apg": 3.4,
+     "gp": 8
+    },
+    {
+     "name": "Assane Diop",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 11.9,
+     "rpg": 8.3,
+     "apg": 2.3,
+     "gp": 9
+    }
+   ]
+  }
+ ]
+}
