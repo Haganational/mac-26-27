@@ -249,7 +249,8 @@ def video(ep: dict[str, Any], out: Path) -> tuple[int, int]:
     """A square video of an episode for the social networks: the cover, held from the first frame."""
     static = POD_DIR.parent.parent / "templates"
     still = out.with_suffix(".cover.png")  # scale the cover once; looping the 3000 px original is very slow
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(static / SHOW["cover"]), "-vf", "scale=1080:1080", str(still)],
+    cover = ep.get("cover") or SHOW["cover"]  # a show with its own art (the Bi-Daily) brings a square cover per episode
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(static / cover), "-vf", "scale=1080:1080", str(still)],
                    check=True)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-framerate", "15", "-i", str(still),
                     "-i", str(static / ep["audio"]), "-shortest", "-pix_fmt", "yuv420p",
@@ -331,6 +332,9 @@ def publish(script_path: Path, mp3: Path, now: datetime | None = None) -> dict[s
            "seconds": round(secs), "script": f"data/podcast/{script_path.name}"}
     if ep_id != day:
         row["bonus"] = True
+    for k in ("cover", "plate", "disclosure"):  # per-episode art and fine print, when the script brings them
+        if script.get(k):
+            row[k] = script[k]
     if script.get("explicit"):  # strong language (Matthew's own recordings): the feed flags that episode, not the show
         row["explicit"] = True
     if len(bluesky_text(row)) > 300:
