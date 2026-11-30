@@ -56,10 +56,12 @@ SITE = "https://hardwoodbricks.com"
 DISCLOSURE = "Anchors are fictional AI personas, not affiliated with any school."
 BSKY_MAX_SECONDS = 600  # Bluesky's video service refuses anything longer
 POLL_SECONDS, POLL_TRIES = 10, 60  # wait up to ten minutes for a network to finish processing
-SHOW_PAGE = {"midmaxx60": f"{SITE}/midmaxx60.html", "bigmid": f"{SITE}/watch.html", "lockclip": f"{SITE}/tops.html"}
-LINK_LABEL = {"lockclip": "Full episode"}  # default "Full slate"
+SHOW_PAGE = {"midmaxx60": f"{SITE}/midmaxx60.html", "bigmid": f"{SITE}/watch.html", "lockclip": f"{SITE}/tops.html",
+             "bidaily": f"{SITE}/tops.html"}
+LINK_LABEL = {"lockclip": "Full episode", "bidaily": "Full episode"}  # default "Full slate"
 # The Lock Call is a picks show: every post carries the gambling line too.
-SHOW_DISCLOSURE = {"lockclip": "Hosts are fictional AI personas. Picks are entertainment, not advice. 21+. 1-800-GAMBLER."}
+SHOW_DISCLOSURE = {"lockclip": "Hosts are fictional AI personas. Picks are entertainment, not advice. 21+. 1-800-GAMBLER.",
+                   "bidaily": "The crew are fictional AI personas. Matthew is real, and his segment is his own voice."}
 
 
 # ---------- the post text ----------
@@ -298,7 +300,8 @@ def networks(show: str, env: dict[str, str] | None = None) -> list[str]:
         out.append("threads")
     if e.get("BSKY_HANDLE") and e.get("BSKY_APP_PASSWORD"):
         out.append("bluesky")
-    return out
+    skip = {n.strip() for n in e.get("SKIP_NETWORKS", "").split(",")}  # e.g. Threads' one-a-day cap
+    return [n for n in out if n not in skip]
 
 
 def post_one(net: str, show: str, mp4: Path, description: str) -> str:
@@ -358,7 +361,7 @@ def run(out: Path, show: str) -> int:
     if not nets:
         print("reels: no Facebook, Instagram, Threads or Bluesky secrets set, skipped")
         return 0
-    name = {"bigmid": "The Big Mid", "lockclip": "The Lock Call clip"}.get(show, "MidMaxx60")
+    name = {"bigmid": "The Big Mid", "lockclip": "The Lock Call clip", "bidaily": "The JuiceBox Bi-Daily clip"}.get(show, "MidMaxx60")
     failed = 0
     for net in nets:
         try:

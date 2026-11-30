@@ -130,3 +130,12 @@ def test_publish_carries_the_episode_art(tmp_path, monkeypatch):
     monkeypatch.setattr(lockcall, "align", lambda *a: [])
     row = lockcall.publish(sp, mp3)
     assert row["cover"].endswith("square.jpg") and row["plate"].endswith("plate.jpg")
+
+
+def test_bidaily_clip_opens_on_matthew_and_skips_threads_when_asked():
+    from mac import bidailyclip, reels
+    ep = {"id": "2026-11-30-bi-daily", "clip": [300.76, 348.85]}
+    assert bidailyclip.window(ep, 50.0) == pytest.approx((300.76, 48.09))
+    env = {"THREADS_ACCESS_TOKEN": "t", "BSKY_HANDLE": "h", "BSKY_APP_PASSWORD": "p", "SKIP_NETWORKS": "threads"}
+    assert reels.networks("bidaily", env) == ["bluesky"]
+    assert "threads" in reels.networks("bidaily", {**env, "SKIP_NETWORKS": ""})

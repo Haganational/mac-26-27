@@ -31,8 +31,9 @@ SPORTS = "17"  # YouTube category id
 TAGS = ["MidMaxx60", "Midmaxxing", "mid-major basketball", "college basketball", "Hardwood Bricks"]
 SHOWS = {"midmaxx60": ("MidMaxx60: the mid-majors in 60 seconds", ("#Shorts",)),
          "bigmid": ("The Big Mid: the week in mid-majors", ()),
-         "lockclip": ("The Lock Call: the day's picks", ("#Shorts",))}
-VERTICAL = {"midmaxx60", "lockclip"}  # Shorts
+         "lockclip": ("The Lock Call: the day's picks", ("#Shorts",)),
+         "bidaily": ("The JuiceBox Bi-Daily", ("#Shorts",))}
+VERTICAL = {"midmaxx60", "lockclip", "bidaily"}  # Shorts
 
 
 def show_of(stem: str) -> str:
@@ -120,7 +121,7 @@ def main() -> None:
     ap.add_argument("--out", default="out")
     ap.add_argument("--show", default="midmaxx60", choices=sorted(SHOWS))
     a = ap.parse_args()
-    name = {"bigmid": "The Big Mid", "lockclip": "The Lock Call clip"}.get(a.show, "MidMaxx60")
+    name = {"bigmid": "The Big Mid", "lockclip": "The Lock Call clip", "bidaily": "The JuiceBox Bi-Daily clip"}.get(a.show, "MidMaxx60")
     cid, secret, refresh = (os.environ.get(k, "").strip() for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"))
     if not (cid and secret and refresh):
         print("::warning::YouTube upload skipped: the YT_CLIENT_ID, YT_CLIENT_SECRET and YT_REFRESH_TOKEN secrets are not set")
