@@ -69,7 +69,7 @@ Sir Alistair Finch was born in Leicester to an Indian family, moved to Virginia 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 10
+- Social posts on their games: 11
 
 ## Log
 
@@ -94,3 +94,4 @@ Sir Alistair Finch was born in Leicester to an Indian family, moved to Virginia 
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401918456.html <!-- post:401918456:preview -->
 - 2026-11-29: L 86-90 at James Madison Dukes. Barometer 58 (steady). <!-- g:401918456 -->
 - 2026-11-30: Social recap posted (L 86-90 vs James Madison Dukes): https://hardwoodbricks.com/sunbelt/games/401918456.html <!-- post:401918456:recap -->
+- 2026-11-30: Social preview posted: https://hardwoodbricks.com/caa/games/401918457.html <!-- post:401918457:preview -->
