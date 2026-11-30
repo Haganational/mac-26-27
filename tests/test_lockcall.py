@@ -102,3 +102,15 @@ def test_lockpod_plate_and_body():
     meta = lockpod.body(ep, "public")
     assert meta["snippet"]["title"] == ep["title"] and meta["status"]["containsSyntheticMedia"] is True
     assert "1-800-GAMBLER" in meta["snippet"]["description"] and "fictional AI persona" in meta["snippet"]["description"]
+
+
+def test_an_explicit_episode_is_flagged_in_the_feed(monkeypatch):
+    rows = [{"id": "2026-11-30-bi-daily", "date": "2026-11-30", "published": "2026-11-30T15:00:00+00:00", "title": "T",
+             "blurb": "B", "audio": "static/podcast/x.mp3", "bytes": 1, "seconds": 1, "explicit": True},
+            {"id": "2026-11-30", "date": "2026-11-30", "published": "2026-11-30T13:00:00+00:00", "title": "U",
+             "blurb": "B", "audio": "static/podcast/y.mp3", "bytes": 1, "seconds": 1}]
+    monkeypatch.setattr(lockcall, "episodes", lambda: rows)
+    xml = lockcall.feed_xml("https://hardwoodbricks.com/")
+    items = xml.split("<item>")[1:]
+    assert "<itunes:explicit>true</itunes:explicit>" in items[0]
+    assert "<itunes:explicit>false</itunes:explicit>" in items[1]
