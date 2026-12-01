@@ -116,7 +116,7 @@
 
     <div class="stack">
     <section id="standings">
-      <h2>Standings</h2>
+      <h2>Standings <a class="dim" style="font-size:14px;font-weight:400" href="standings.html">Full page →</a></h2>
       <table>
         {% set proj_on = d.standings|selectattr('proj', 'defined')|list|length > 0 %}
         <tr><th>Team</th><th class="num">{{ LG }}</th><th class="num">Overall</th>{% if proj_on %}<th class="num" title="Projected {{ LG }} record">Proj</th><th class="num" title="Chance to win or share the regular-season title">Title</th>{% endif %}<th class="num{% if proj_on %} st-x{% endif %}">Margin</th><th class="num{% if proj_on %} st-x{% endif %}">Strk</th></tr>
