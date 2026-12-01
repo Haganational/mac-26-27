@@ -22,7 +22,7 @@
         {% if poll_rank %} · Picked {{ poll_rank }}{{ 'st' if poll_rank == 1 else ('nd' if poll_rank == 2 else ('rd' if poll_rank == 3 else 'th')) }} in the {{ LG }} preseason poll{% endif %}
       </div>
       <div class="hero-actions">
-        <a href="../tv.html#{{ team.key }}">TV schedule</a><a href="../travel.html#{{ team.key }}">Travel map</a><a href="../news.html#{{ team.key }}">News</a><a href="../ratings.html">Ratings</a>
+        <a href="../tv.html#{{ team.key }}">TV schedule</a><a href="../travel.html#{{ team.key }}">Travel map</a><a href="../news.html#{{ team.key }}">News</a><a class="desklink" href="../ratings.html">Ratings</a>
         <button type="button" data-share data-share-title="{{ team.name }} · {{ LG }} {{ d.season }}">Share {{ team.short }}</button>
       </div>
     </div>
@@ -37,7 +37,7 @@
 
   {% if rating %}
   <div class="tiles">
-    <div class="tile"><div class="v">{{ "%+.1f"|format(rating.adj_em) }}</div><div class="k">net rating per 100 · #{{ rating.rk_adj_em }} in D-I · <a href="../ratings.html">model</a></div></div>
+    <div class="tile"><div class="v">{{ "%+.1f"|format(rating.adj_em) }}</div><div class="k">net rating per 100 · #{{ rating.rk_adj_em }} in D-I · <a class="desklink" href="../ratings.html">model</a></div></div>
     <div class="tile"><div class="v">{{ "%.1f"|format(rating.adj_o) }}</div><div class="k">adjusted offense · #{{ rating.rk_adj_o }}</div></div>
     <div class="tile"><div class="v">{{ "%.1f"|format(rating.adj_d) }}</div><div class="k">adjusted defense · #{{ rating.rk_adj_d }}</div></div>
     <div class="tile"><div class="v">{{ "%.1f"|format(rating.adj_t) }}</div><div class="k">pace, possessions / 40 · #{{ rating.rk_adj_t }}</div></div>
@@ -109,7 +109,7 @@
           <td class="num">{% if g.team_spread is not none %}{{ "%+.1f"|format(g.team_spread) }}{% if g.completed and g.ats %} <span class="dim">{{ g.ats }}</span>{% endif %}{% else %}<span class="dim">–</span>{% endif %}{% set pj = proj.get(g.game_id) %}{% set mv = mvs.get(g.game_id) %}{% if pj and mv and not g.completed %}<small style="display:block"><a href="../{{ gh or 'ratings.html' }}" title="Game preview: the model's projection, leans and players to watch">model {{ "%+.1f"|format(pj.model.spread if g.is_home else -pj.model.spread) }} · {{ mv.home_win if g.is_home else mv.away_win }}% win</a></small>{% if mv.side or mv.ou %}<span class="mc-leans" style="justify-content:flex-end">{{ L.lean_chip(mv.side) }}{{ L.lean_chip(mv.ou) }}</span>{% endif %}{% endif %}</td>
           <td class="num">{% if g.trav and g.trav.rest_days is not none %}{{ g.trav.rest_days }}{% else %}<span class="dim">–</span>{% endif %}</td>
           <td class="num">{% if g.trav and g.trav.miles_in %}{{ "{:,}".format(g.trav.miles_in) }}{% if g.trav.tz_shift %} <span class="dim">{{ '%+d'|format(g.trav.tz_shift) }}h</span>{% endif %}{% else %}<span class="dim">–</span>{% endif %}</td>
-          <td>{% if not g.completed and g.odds_event_id %}<a class="oddslink" href="../odds.html#ev{{ g.odds_event_id }}" title="Every book's price for this game">odds</a>{% endif %}</td>
+          <td>{% if not g.completed and g.odds_event_id %}<a class="oddslink desktag" href="../odds.html#ev{{ g.odds_event_id }}" title="Every book's price for this game, at the Desk">Desk</a>{% endif %}</td>
         </tr>
         {% endfor %}
       </table></div>

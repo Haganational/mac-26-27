@@ -28,8 +28,10 @@
         <a class="hb-lead" href="tops.html"{% if active == 'tops.html' %} aria-current="page"{% endif %}><b>Tops and Bottoms</b><small>Four handicappers, eight picks a night, every unit kept</small></a>
         <p class="hb-k">Big Board <span>every conference</span></p>
         {% for p in board %}<a href="{{ p[0] }}"{% if active == p[0] %} aria-current="page"{% endif %}><b>{{ p[1] }}</b><small>{{ p[2] }}</small></a>{% endfor %}
-        <p class="hb-k">The desk, by conference <span>code</span></p>
-        <div class="hb-chips">{% for e in eds|sort(attribute='short', case_sensitive=False) %}<a href="{{ e.prefix or '' }}odds.html" title="{{ e.name }} odds, ratings and data viz">{{ e.short }}</a>{% endfor %}</div>
+        {#- The Desk (Dec 1 2026): one row, not 27 chips. It opens on the conference the reader last used (nav.js), MAC first. -#}
+        {% set eds_sorted = eds|sort(attribute='short', case_sensitive=False)|list %}{% set macs = eds|selectattr('short', 'equalto', 'MAC')|list %}{% set mac = macs[0] if macs else (eds_sorted[0] if eds_sorted else {}) %}
+        <a class="hb-thedesk" href="{{ mac.prefix or '' }}odds.html" data-desk-door><svg class="desk-key" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" aria-hidden="true"><circle cx="7.5" cy="12" r="4"/><path d="M11.5 12H22M18 12v3.5M21 12v2.5"/></svg><span><b>The Desk</b><small>Board, numbers and clock for all {{ eds|length }} conferences</small></span><i class="desk-state" aria-hidden="true"></i></a>
+        <label class="hb-deskpick"><span>or open on</span><select data-desk-pick aria-label="Open the Desk on a conference"><option value="">Conference…</option>{% for e in eds_sorted %}<option value="{{ e.prefix or '' }}odds.html">{{ e.short }}</option>{% endfor %}</select></label>
         <p class="hb-k">Play <span>free</span></p>
         <a href="den.html"{% if active == 'den.html' %} aria-current="page"{% endif %}><b>The Den</b><small>Free games for the mid-major sicko, Anchor Pick'em first</small></a>
       </div>

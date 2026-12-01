@@ -99,7 +99,7 @@
         {% endfor %}
         <tr><td>Games this season</td><td class="num">{{ u.away.games }}</td><td class="num">{{ u.home.games }}</td></tr>
       </table>
-      <div class="note">Per 100 possessions, adjusted for opponent and venue; # is the D-I rank of 365. Defense: lower is better. Full table on the <a href="../ratings.html">ratings page</a>.</div>
+      <div class="note">Per 100 possessions, adjusted for opponent and venue; # is the D-I rank of 365. Defense: lower is better. Full table on the <a class="desklink" href="../ratings.html">ratings page</a>.</div>
     </section>
 
     <section id="line">
@@ -111,8 +111,8 @@
         <tr><td>Now <span class="dim">({{ g.line.latest.books }} books)</span></td><td class="num"><b>{{ spr(g.line.latest.spread) }}</b></td><td class="num"><b>{{ g.line.latest.total if g.line.latest.total is not none else '–' }}</b></td></tr>
         <tr><td>Model</td><td class="num">{{ mv.fav_line }}</td><td class="num">{{ '%.1f'|format(mv.total) }}</td></tr>
       </table>
-      <p style="margin:10px 0 0"><a class="oddslink" href="../odds.html#ev{{ g.line.odds_event_id }}">Every book's price →</a></p>
-      {% else %}<p class="empty" style="margin-top:0">No line posted yet. <a href="../viz.html">When {{ LG }} lines post →</a></p>{% endif %}
+      <p style="margin:10px 0 0"><a class="oddslink desktag" href="../odds.html#ev{{ g.line.odds_event_id }}">Every book's price at the Desk</a></p>
+      {% else %}<p class="empty" style="margin-top:0">No line posted yet. <a class="desklink" href="../viz.html">When {{ LG }} lines post</a></p>{% endif %}
       <table style="margin-top:12px">
         <tr><th>Team</th><th class="num">Rest days</th><th class="num">Miles in</th><th class="num">Time zone</th></tr>
         {% for side, c in [(away, g.travel_away), (home, g.travel_home)] %}

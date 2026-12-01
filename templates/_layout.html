@@ -91,8 +91,7 @@
           <p class="tb-k">Big Board</p>
           <a href="{{ root }}{{ site_up }}at-large.html"><b>At-Large Watch</b><small>Which mid-majors could crash the field without the auto bid</small></a>
           <a href="{{ root }}{{ site_up }}crunch-time.html"><b>Crunch Time</b><small>Comeback Kings, Final Exams, The Cardiologists, Foul Him, Dunking and Donuts</small></a>
-          {% if desk %}<p class="tb-k">The {{ LG }} desk</p>{% endif %}
-          {% for p in desk %}<a href="{{ root }}{{ p[0] }}" class="{{ 'on' if active == p[0] }} desk"{% if active == p[0] %} aria-current="page"{% endif %}><b>{{ p[1] }}<span class="tb-code" title="Opens with an access code">code</span></b><small>{{ p[2] }}</small></a>{% endfor %}
+          {% if desk %}<a class="tb-thedesk{{ ' on' if active in desk|map(attribute=0)|list }}" href="{{ root }}odds.html"{% if active in desk|map(attribute=0)|list %} aria-current="page"{% endif %}>{{ desk_key(18) }}<span><b>The Desk</b><small>Board, numbers and clock · opens on {{ LG }}</small></span><i class="desk-state" aria-hidden="true"></i></a>{% endif %}
           <p class="tb-k">Play</p>
           <a href="{{ root }}{{ site_up }}den.html"><b>The Den</b><small>Free games for the mid-major sicko, Anchor Pick'em first</small></a>
         </div>
@@ -267,3 +266,27 @@
 </section>{% endif %}
 {%- endmacro %}
 
+
+
+{#- The Desk (Dec 1 2026): Odds, Ratings and Data Viz are one room with three tabs, The Board, The Numbers and The Clock.
+    The key mark, and the bar that sits above <main> on those pages (outside the lock, so it shows at the door too). -#}
+{% macro desk_key(size=18) -%}
+<svg class="desk-key" width="{{ size }}" height="{{ size }}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" aria-hidden="true"><circle cx="7.5" cy="12" r="4"/><path d="M11.5 12H22M18 12v3.5M21 12v2.5"/></svg>
+{%- endmacro %}
+
+{% macro desk_bar(active, root="") -%}
+{% set tabs = [('odds.html', 'The Board', 'Every book, best price'), ('ratings.html', 'The Numbers', 'Ratings and projections'), ('viz.html', 'The Clock', 'When lines post and move')] %}
+<section class="deskbar" aria-label="The Desk">
+  <div class="deskbar-in">
+    <div class="deskbar-top">
+      <p class="deskbar-k">The Window · behind the counter</p>
+      <div class="deskbar-name">{{ desk_key(30) }}<h2>The Desk</h2><i class="desk-state" aria-hidden="true"></i></div>
+      <label class="deskbar-conf"><span>Conference</span>
+        <select aria-label="Conference" onchange="if (this.value) location.href = this.value;">{% for lg in leagues|sort(attribute='short') %}<option value="{{ root }}{{ site_up }}{{ lg.path }}{{ active }}"{% if lg.on %} selected{% endif %}>{{ lg.short }}</option>{% endfor %}</select>
+      </label>
+    </div>
+    <nav class="deskbar-tabs" aria-label="Desk tabs">{% for t in tabs %}<a href="{{ root }}{{ t[0] }}"{% if active == t[0] %} aria-current="page"{% endif %}><b>{{ t[1] }}</b><small>{{ t[2] }}</small></a>{% endfor %}</nav>
+  </div>
+</section>
+{% set heres = leagues|selectattr('on')|list %}{% if heres %}{% set here = heres[0] %}<script>try { localStorage.setItem('hb-desk-door', {{ (here.path ~ 'odds.html')|tojson }}); } catch (e) {}</script>{% endif %}
+{%- endmacro %}
