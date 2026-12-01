@@ -20,7 +20,7 @@ sit outside the games and never touch scoring.
   .dc { --dc-pink:#d4146f; --dc-ink:var(--ink,#1a1410); --dc-ink2:var(--ink-2,#4f453d); --dc-muted:var(--muted,#857a70);
         --dc-rule:var(--rule,rgba(26,20,16,.14)); --dc-surface:var(--surface,#fbf7ef); --dc-page:var(--page,#f4efe4);
         --dc-accent:var(--accent,#a8441c); --dc-good:var(--good,#2c7a4b); --dc-bad:var(--bad,#c62828); --dc-chip:var(--chip,#ece4d4);
-        --dc-cond:var(--cond,"Barlow Condensed","Arial Narrow",Arial,sans-serif); --dc-serif:var(--serif,"Newsreader",Georgia,serif); }
+        --dc-cond:var(--cond,"Sofia Sans Extra Condensed","Arial Narrow",Arial,sans-serif); --dc-serif:var(--serif,"Zilla Slab",Georgia,serif); }
   @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .dc { --dc-pink:#ff5fa2; } }
   :root[data-theme="dark"] .dc { --dc-pink:#ff5fa2; }
 
@@ -51,13 +51,13 @@ sit outside the games and never touch scoring.
   .dc-picks b { font:700 17px/1.1 var(--dc-cond); letter-spacing:.02em; }
   .dc-picks b a { color:inherit; text-decoration:underline; text-decoration-color:var(--dc-rule); text-underline-offset:3px; }
   .dc-picks .w { font:700 17px/1.1 var(--dc-cond); font-variant-numeric:tabular-nums; text-align:right; }
-  .dc-picks small { grid-column:1 / -1; font:13px/1.35 var(--sans,"Barlow",sans-serif); color:var(--dc-muted); }
+  .dc-picks small { grid-column:1 / -1; font:13px/1.35 var(--sans,"Sofia Sans",sans-serif); color:var(--dc-muted); }
   .dc-picks li.ok { box-shadow:inset 3px 0 0 var(--dc-good); } .dc-picks li.ok .w { color:var(--dc-good); }
   .dc-picks li.no { box-shadow:inset 3px 0 0 var(--dc-bad); } .dc-picks li.no .w { color:var(--dc-bad); text-decoration:line-through; }
   .dc-score { display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap; font:700 13px/1 var(--dc-cond); letter-spacing:.1em; text-transform:uppercase; }
   .dc-score b { color:var(--dc-accent); font-size:20px; }
   .dc-verdict { font:italic 16px/1.4 var(--dc-serif); margin:0; min-height:1.4em; }
-  .dc-rule { font:13px/1.45 var(--sans,"Barlow",sans-serif); color:var(--dc-muted); margin:0; }
+  .dc-rule { font:13px/1.45 var(--sans,"Sofia Sans",sans-serif); color:var(--dc-muted); margin:0; }
 
   .dc-call { display:flex; gap:12px; align-items:flex-start; padding:12px; background:var(--dc-chip); }
   .dc-call q { font:italic 16px/1.4 var(--dc-serif); quotes:"\201C" "\201D"; }
@@ -72,12 +72,12 @@ sit outside the games and never touch scoring.
   .dc-box.jb a.go { align-self:flex-start; font:700 12px/1 var(--dc-cond); letter-spacing:.1em; text-transform:uppercase; color:var(--dc-ink); border:1px solid var(--dc-ink); padding:9px 12px; text-decoration:none; }
   .dc-box.jb a.go:hover { background:var(--dc-ink); color:var(--dc-page); }
 
-  .dc-board { width:100%; border-collapse:collapse; font:14px/1.3 var(--sans,"Barlow",sans-serif); }
+  .dc-board { width:100%; border-collapse:collapse; font:14px/1.3 var(--sans,"Sofia Sans",sans-serif); }
   .dc-board th { font:600 11px/1 var(--dc-cond); letter-spacing:.12em; text-transform:uppercase; color:var(--dc-muted); text-align:left; padding:6px 8px; border-bottom:1px solid var(--dc-rule); }
   .dc-board td { padding:6px 8px; border-bottom:1px solid var(--dc-rule); }
   .dc-board .n { text-align:right; font-variant-numeric:tabular-nums; }
   .dc-board .dc-face { width:28px; height:28px; }
-  .dc-disclose { font:12px/1.45 var(--sans,"Barlow",sans-serif); color:var(--dc-muted); margin:0; }
+  .dc-disclose { font:12px/1.45 var(--sans,"Sofia Sans",sans-serif); color:var(--dc-muted); margin:0; }
 </style>
 {%- endmacro %}
 

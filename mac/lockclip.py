@@ -77,15 +77,15 @@ def card(ep: dict) -> Image.Image:
     bg = Image.blend(bg, Image.new("RGB", (W, H), (14, 10, 8)), 0.62)
     d = ImageDraw.Draw(bg)
     day = date.fromisoformat(ep["date"])
-    y = _center(d, 96, "TODAY'S LOCK CALL", _font("BarlowCondensed-SemiBold.ttf", 46), GOLD, spacing=6) + 22
-    y = _center(d, y, f"{day:%A}, {day:%B} {day.day}", _font("Newsreader-SemiBold.ttf", 74), CREAM) + 30
-    blurb = _font("Barlow-Regular.ttf", 38)
+    y = _center(d, 96, "TODAY'S LOCK CALL", _font("SofiaSansExtraCondensed-SemiBold.ttf", 46), GOLD, spacing=6) + 22
+    y = _center(d, y, f"{day:%A}, {day:%B} {day.day}", _font("ZillaSlab-SemiBold.ttf", 74), CREAM) + 30
+    blurb = _font("SofiaSans-Regular.ttf", 38)
     for line in balanced(ep["blurb"], 46)[:4]:
         y = _center(d, y, line, blurb, MUTED) + 12
     bg.paste(cover.resize((COVER, COVER), Image.LANCZOS), ((W - COVER) // 2, COVER_TOP))
     foot = WAVE_TOP + WAVE_H + 34
-    foot = _center(d, foot, "FULL EPISODE  ·  " + PAGE.upper(), _font("BarlowCondensed-SemiBold.ttf", 36), GOLD, spacing=2) + 18
-    small = _font("Barlow-Regular.ttf", 24)
+    foot = _center(d, foot, "FULL EPISODE  ·  " + PAGE.upper(), _font("SofiaSansExtraCondensed-SemiBold.ttf", 36), GOLD, spacing=2) + 18
+    small = _font("SofiaSans-Regular.ttf", 24)
     _center(d, foot, GAMBLING, small, MUTED)
     return bg
 

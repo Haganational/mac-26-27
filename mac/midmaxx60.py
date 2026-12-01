@@ -65,11 +65,11 @@ FONT_DIR = TEMPLATES_DIR / "static" / "fonts"
 
 def font_faces() -> str:
     """@font-face rules for the house faces, read from the vendored files so headless Chrome needs no network."""
-    faces = (("Newsreader", 400, "normal", "Newsreader-Regular.ttf"), ("Newsreader", 600, "normal", "Newsreader-SemiBold.ttf"),
-             ("Newsreader", 600, "italic", "Newsreader-SemiBoldItalic.ttf"), ("Newsreader", 400, "italic", "Newsreader-SemiBoldItalic.ttf"),
-             ("Barlow Condensed", 500, "normal", "BarlowCondensed-SemiBold.ttf"), ("Barlow Condensed", 600, "normal", "BarlowCondensed-SemiBold.ttf"),
-             ("Barlow Condensed", 700, "normal", "BarlowCondensed-Bold.ttf"), ("Barlow", 400, "normal", "Barlow-Regular.ttf"),
-             ("Barlow", 600, "normal", "Barlow-SemiBold.ttf"))
+    faces = (("Zilla Slab", 400, "normal", "ZillaSlab-Regular.ttf"), ("Zilla Slab", 600, "normal", "ZillaSlab-SemiBold.ttf"),
+             ("Zilla Slab", 600, "italic", "ZillaSlab-SemiBoldItalic.ttf"), ("Zilla Slab", 400, "italic", "ZillaSlab-SemiBoldItalic.ttf"),
+             ("Sofia Sans Extra Condensed", 500, "normal", "SofiaSansExtraCondensed-SemiBold.ttf"), ("Sofia Sans Extra Condensed", 600, "normal", "SofiaSansExtraCondensed-SemiBold.ttf"),
+             ("Sofia Sans Extra Condensed", 700, "normal", "SofiaSansExtraCondensed-ExtraBold.ttf"), ("Sofia Sans", 400, "normal", "SofiaSans-Regular.ttf"),
+             ("Sofia Sans", 600, "normal", "SofiaSans-SemiBold.ttf"))
     return "\n".join(f'@font-face {{ font-family: "{fam}"; font-weight: {w}; font-style: {st}; src: url("{(FONT_DIR / f).resolve().as_uri()}"); }}'
                      for fam, w, st, f in faces if (FONT_DIR / f).exists())
 
@@ -213,7 +213,7 @@ def ass_file(events: list[str], w: int = W, h: int = H, size: int = 86, margin_v
         "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, "
         "ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
         # Primary is the "already said" color, secondary the "coming up" color. Bottom-center, clear of the Shorts buttons.
-        f"Style: Cap,Barlow Condensed,{size},{_ass_color(GOLD)},{_ass_color(CREAM)},&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,6,3,2,90,150,{margin_v},1",
+        f"Style: Cap,Sofia Sans Extra Condensed,{size},{_ass_color(GOLD)},{_ass_color(CREAM)},&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,6,3,2,90,150,{margin_v},1",
         "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text", *events, ""])
 
 
