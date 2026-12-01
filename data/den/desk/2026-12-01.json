@@ -13,7 +13,7 @@
    "school": "Chattanooga",
    "tag": "AI anchor"
   },
-  "max": 138,
+  "max": 137,
   "picks": [
    {
     "abbr": "UTC",
@@ -38,17 +38,6 @@
     "worth": 62
    },
    {
-    "abbr": "GAST",
-    "game_id": "401929390",
-    "kind": "ratings",
-    "short": "Georgia State",
-    "side": "home",
-    "team_id": "2247",
-    "tip": "2026-12-02T00:00Z",
-    "why": "Our ratings 64%, pregame win chance 51%.",
-    "worth": 49
-   },
-   {
     "abbr": "CSU",
     "game_id": "401929177",
     "kind": "ratings",
@@ -57,7 +46,18 @@
     "team_id": "36",
     "tip": "2026-12-02T02:00Z",
     "why": "Our ratings 76%, pregame win chance 88%.",
-    "worth": 12
+    "worth": 13
+   },
+   {
+    "abbr": "GAST",
+    "game_id": "401929390",
+    "kind": "ratings",
+    "short": "Georgia State",
+    "side": "home",
+    "team_id": "2247",
+    "tip": "2026-12-02T00:00Z",
+    "why": "Our ratings 64%, pregame win chance 53%.",
+    "worth": 47
    }
   ],
   "rule": "Pick 1 is the anchor's own school. Picks 2 to 4 are where our ratings disagree most with the pregame win chance, on our ratings' side."
@@ -97,7 +97,7 @@
    "team_id": "2678",
    "tip": "2026-12-01T23:00Z",
    "why": "Homer pick.",
-   "worth": 42
+   "worth": 43
   },
   {
    "abbr": "UNCG",
@@ -109,7 +109,7 @@
    "team_id": "2430",
    "tip": "2026-12-01T23:00Z",
    "why": "Homer pick.",
-   "worth": 58
+   "worth": 57
   },
   {
    "abbr": "COLU",
@@ -133,7 +133,7 @@
    "team_id": "218",
    "tip": "2026-12-01T23:30Z",
    "why": "Homer pick.",
-   "worth": 79
+   "worth": 80
   },
   {
    "abbr": "STO",
@@ -349,7 +349,7 @@
    "team_id": "2325",
    "tip": "2026-12-02T00:00Z",
    "why": "Homer pick.",
-   "worth": 36
+   "worth": 35
   },
   {
    "abbr": "WOF",
@@ -361,7 +361,7 @@
    "team_id": "2747",
    "tip": "2026-12-02T00:00Z",
    "why": "Homer pick.",
-   "worth": 64
+   "worth": 65
   },
   {
    "abbr": "TROY",
@@ -445,7 +445,7 @@
    "team_id": "2247",
    "tip": "2026-12-02T00:00Z",
    "why": "Homer pick.",
-   "worth": 49
+   "worth": 47
   },
   {
    "abbr": "MER",
@@ -457,7 +457,7 @@
    "team_id": "2382",
    "tip": "2026-12-02T00:00Z",
    "why": "Homer pick.",
-   "worth": 51
+   "worth": 53
   },
   {
    "abbr": "WAG",
@@ -505,7 +505,7 @@
    "team_id": "2393",
    "tip": "2026-12-02T00:30Z",
    "why": "Homer pick.",
-   "worth": 59
+   "worth": 58
   },
   {
    "abbr": "TNTC",
@@ -697,7 +697,7 @@
    "team_id": "36",
    "tip": "2026-12-02T02:00Z",
    "why": "Homer pick.",
-   "worth": 12
+   "worth": 13
   },
   {
    "abbr": "UTA",
