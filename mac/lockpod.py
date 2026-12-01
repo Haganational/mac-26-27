@@ -58,18 +58,18 @@ def plate(ep: dict) -> Image.Image:
     d = ImageDraw.Draw(bg)
     day = date.fromisoformat(ep["date"])
     kicker = "LOCK CALL BONUS" if ep.get("bonus") else "TODAY'S LOCK CALL"
-    d.text((TEXT_X, TOP + 6), kicker, font=_font("BarlowCondensed-SemiBold.ttf", 48), fill=GOLD)
+    d.text((TEXT_X, TOP + 6), kicker, font=_font("SofiaSansExtraCondensed-SemiBold.ttf", 48), fill=GOLD)
     head = ep["title"].split(": ", 1)[1] if ep.get("bonus") and ": " in ep["title"] else f"{day:%A}, {day:%B} {day.day}"
     y = TOP + 78
     for line in balanced(head, 22)[:2]:
-        d.text((TEXT_X, y), line, font=_font("Newsreader-SemiBold.ttf", 84), fill=CREAM)
+        d.text((TEXT_X, y), line, font=_font("ZillaSlab-SemiBold.ttf", 84), fill=CREAM)
         y += 98
     y += 18
     for line in balanced(ep["blurb"], 52)[:4]:
-        d.text((TEXT_X, y), line, font=_font("Barlow-Regular.ttf", 36), fill=MUTED)
+        d.text((TEXT_X, y), line, font=_font("SofiaSans-Regular.ttf", 36), fill=MUTED)
         y += 48
-    d.text((LEFT, TOP + COVER + 26), PAGE.upper(), font=_font("BarlowCondensed-SemiBold.ttf", 40), fill=GOLD)
-    d.text((LEFT, H - 70), f"{DISCLOSURE} {GAMBLING}", font=_font("Barlow-Regular.ttf", 26), fill=MUTED)
+    d.text((LEFT, TOP + COVER + 26), PAGE.upper(), font=_font("SofiaSansExtraCondensed-SemiBold.ttf", 40), fill=GOLD)
+    d.text((LEFT, H - 70), f"{DISCLOSURE} {GAMBLING}", font=_font("SofiaSans-Regular.ttf", 26), fill=MUTED)
     return bg
 
 
@@ -126,7 +126,7 @@ def speaker_at(timings: list[dict], t: float) -> str | None:
 def panel_frames(ep: dict, frames: int, loud: np.ndarray, timings: list[dict]):
     """Yield the live panel for every frame, as RGBA bytes."""
     ball = _ball(BALL)
-    name_font = _font("BarlowCondensed-SemiBold.ttf", 30)
+    name_font = _font("SofiaSansExtraCondensed-SemiBold.ttf", 30)
     lit = {k: 0.0 for k, _, _ in CAST}
     cache: dict[tuple[str, int], Image.Image] = {}
     xs = [FACE_GAP // 2 + i * FACE_GAP for i in range(len(CAST))]

@@ -69,7 +69,7 @@ def test_game_card_renders_in_house_fonts(tmp_path):
     if not site_chrome.pillow_ok():
         return
     from PIL import Image
-    assert (site_chrome.FONT_DIR / "Newsreader-SemiBold.ttf").exists()
+    assert (site_chrome.FONT_DIR / "ZillaSlab-SemiBold.ttf").exists()
     g = {"date": "2026-11-12T23:00Z", "venue": "Rhodes Arena",
          "away": {"key": TEAMS[1].key, "abbr": "KENT", "name": TEAMS[1].name, "score": 71},
          "home": {"key": TEAMS[0].key, "abbr": "AKR", "name": TEAMS[0].name, "score": 78}}

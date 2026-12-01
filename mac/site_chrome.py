@@ -230,8 +230,8 @@ def build_search_index(sections: dict[str, list[tuple[str, str]]], games: list[d
 # Athens Block on the share cards: paper, ink and rules, the same faces as the site.
 FONT_DIR = Path(__file__).resolve().parent.parent / "templates" / "static" / "fonts"
 PAPER, INK, INK2, MUTED, GRID, BRICK = "#f4efe4", "#1a1410", "#4a4038", "#857a6c", "#ddd3c2", "#9e3b26"
-_FACES = {"serif": "Newsreader-SemiBold.ttf", "serif-reg": "Newsreader-Regular.ttf", "serif-it": "Newsreader-SemiBoldItalic.ttf",
-          "cond": "BarlowCondensed-SemiBold.ttf", "cond-bold": "BarlowCondensed-Bold.ttf", "sans": "Barlow-Regular.ttf"}
+_FACES = {"serif": "ZillaSlab-SemiBold.ttf", "serif-reg": "ZillaSlab-Regular.ttf", "serif-it": "ZillaSlab-SemiBoldItalic.ttf",
+          "cond": "SofiaSansExtraCondensed-SemiBold.ttf", "cond-bold": "SofiaSansExtraCondensed-ExtraBold.ttf", "sans": "SofiaSans-Regular.ttf"}
 
 
 def _font(size: int, bold: bool = True, face: str | None = None):

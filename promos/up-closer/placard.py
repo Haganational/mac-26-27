@@ -23,7 +23,7 @@ def framed(base, im, xy, label, sub, d):
     w, h = im.size
     d.rectangle((x - 8, y - 8, x + w + 7, y + h + 7), fill=GOLD)
     base.paste(im, (x, y))
-    f1, f2 = _font("BarlowCondensed-SemiBold.ttf", 46), _font("Barlow-Regular.ttf", 28)
+    f1, f2 = _font("SofiaSansExtraCondensed-SemiBold.ttf", 46), _font("SofiaSans-Regular.ttf", 28)
     d.text((x + w / 2, y + h + 26), label, font=f1, fill=CREAM, anchor="ma")
     d.text((x + w / 2, y + h + 80), sub, font=f2, fill=MUTED, anchor="ma")
 
@@ -46,24 +46,24 @@ def build(W, H):
         framed(base, me, (90, py), "MATTHEW HAGAN", "The boss. Real person.", d)
         framed(base, brett, (W - 90 - pw, py), "BRETT BUSBERGER", "AI character.", d)
         cx, ty = W / 2, 60
-    d.text((cx, ty), "A LOCK CALL BONUS  ·  EPISODE ONE", font=_font("BarlowCondensed-SemiBold.ttf", 44), fill=GOLD, anchor="ma")
-    d.text((cx, ty + 56), "Up Closer", font=_font("Newsreader-SemiBold.ttf", 150 if wide else 150), fill=CREAM, anchor="ma")
+    d.text((cx, ty), "A LOCK CALL BONUS  ·  EPISODE ONE", font=_font("SofiaSansExtraCondensed-SemiBold.ttf", 44), fill=GOLD, anchor="ma")
+    d.text((cx, ty + 56), "Up Closer", font=_font("ZillaSlab-SemiBold.ttf", 150 if wide else 150), fill=CREAM, anchor="ma")
     if wide:
-        d.text((cx, 300), "WITH", font=_font("BarlowCondensed-SemiBold.ttf", 40), fill=GOLD, anchor="ma")
-        d.text((cx, 346), "Brett", font=_font("Newsreader-SemiBold.ttf", 110), fill=CREAM, anchor="ma")
-        d.text((cx, 462), "Busberger", font=_font("Newsreader-SemiBold.ttf", 110), fill=CREAM, anchor="ma")
+        d.text((cx, 300), "WITH", font=_font("SofiaSansExtraCondensed-SemiBold.ttf", 40), fill=GOLD, anchor="ma")
+        d.text((cx, 346), "Brett", font=_font("ZillaSlab-SemiBold.ttf", 110), fill=CREAM, anchor="ma")
+        d.text((cx, 462), "Busberger", font=_font("ZillaSlab-SemiBold.ttf", 110), fill=CREAM, anchor="ma")
         d.line((cx - 150, 620, cx + 150, 620), fill=GOLD, width=4)
-        q = _font("Newsreader-SemiBold.ttf", 46)
+        q = _font("ZillaSlab-SemiBold.ttf", 46)
         for i, ln in enumerate(["“Most would say delusion.", "I would say drive.”"]):
             d.text((cx, 650 + i * 58), ln, font=q, fill=CREAM, anchor="ma")
-        d.text((cx, 800), "He built the newsroom. Brett asks why.", font=_font("Barlow-Regular.ttf", 32), fill=MUTED, anchor="ma")
-        d.text((cx, H - 96), PAGE.upper(), font=_font("BarlowCondensed-SemiBold.ttf", 44), fill=GOLD, anchor="ma")
+        d.text((cx, 800), "He built the newsroom. Brett asks why.", font=_font("SofiaSans-Regular.ttf", 32), fill=MUTED, anchor="ma")
+        d.text((cx, H - 96), PAGE.upper(), font=_font("SofiaSansExtraCondensed-SemiBold.ttf", 44), fill=GOLD, anchor="ma")
     else:
-        d.text((cx, ty + 236), "WITH BRETT BUSBERGER", font=_font("BarlowCondensed-SemiBold.ttf", 60), fill=GOLD, anchor="ma")
-        d.text((cx, H - 100), PAGE.upper(), font=_font("BarlowCondensed-SemiBold.ttf", 40), fill=GOLD, anchor="ma")
-        d.text((cx, H - 48), "Brett is a fictional AI persona. The guest is real.", font=_font("Barlow-Regular.ttf", 24), fill=MUTED, anchor="ma")
+        d.text((cx, ty + 236), "WITH BRETT BUSBERGER", font=_font("SofiaSansExtraCondensed-SemiBold.ttf", 60), fill=GOLD, anchor="ma")
+        d.text((cx, H - 100), PAGE.upper(), font=_font("SofiaSansExtraCondensed-SemiBold.ttf", 40), fill=GOLD, anchor="ma")
+        d.text((cx, H - 48), "Brett is a fictional AI persona. The guest is real.", font=_font("SofiaSans-Regular.ttf", 24), fill=MUTED, anchor="ma")
     if wide:
-        d.text((cx, H - 44), "Brett is a fictional AI persona. The guest is real.", font=_font("Barlow-Regular.ttf", 24), fill=MUTED, anchor="ma")
+        d.text((cx, H - 44), "Brett is a fictional AI persona. The guest is real.", font=_font("SofiaSans-Regular.ttf", 24), fill=MUTED, anchor="ma")
     return base
 
 

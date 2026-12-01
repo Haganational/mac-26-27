@@ -294,18 +294,18 @@ CSS = """
 :root{--night:#15120f;--paper:#efe7da;--ink:#e9e1d3;--dim:#a39787;--brick:#a8442c;--brick2:#8d3824;--mortar:#3a2f27;--gold:#d6a34a}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:1080px;height:1350px;overflow:hidden;background:var(--night)}
-body{font-family:"Barlow",sans-serif;color:var(--paper)}
+body{font-family:"Sofia Sans",sans-serif;color:var(--paper)}
 .card{position:relative;width:1080px;height:1350px;overflow:hidden;background:var(--night)}
-.kick{font-family:"Barlow Condensed";font-weight:600;text-transform:uppercase;letter-spacing:.16em;font-size:32px}
-.cond{font-family:"Barlow Condensed";font-weight:700;text-transform:uppercase}
-.serif{font-family:"Newsreader"}
+.kick{font-family:"Sofia Sans Extra Condensed";font-weight:600;text-transform:uppercase;letter-spacing:.16em;font-size:32px}
+.cond{font-family:"Sofia Sans Extra Condensed";font-weight:700;text-transform:uppercase}
+.serif{font-family:"Zilla Slab"}
 .por{position:absolute;bottom:0;right:-54px;width:540px;z-index:1}
 .bricks{position:absolute;left:0;right:0;bottom:0;height:26px;z-index:2;background:repeating-linear-gradient(90deg,var(--brick) 0 97px,var(--night) 97px 103px)}
 .bricks::before{content:"";position:absolute;left:-51px;right:0;top:-31px;height:26px;background:repeating-linear-gradient(90deg,var(--brick2) 0 97px,var(--night) 97px 103px)}
-.brand{position:absolute;left:54px;right:54px;bottom:46px;display:flex;justify-content:space-between;align-items:baseline;font-family:"Barlow Condensed";font-weight:600;text-transform:uppercase;letter-spacing:.12em;font-size:28px;color:var(--dim);z-index:3}
+.brand{position:absolute;left:54px;right:54px;bottom:46px;display:flex;justify-content:space-between;align-items:baseline;font-family:"Sofia Sans Extra Condensed";font-weight:600;text-transform:uppercase;letter-spacing:.12em;font-size:28px;color:var(--dim);z-index:3}
 .brand b{color:var(--paper);font-weight:700}
-.quote{font-family:"Newsreader";font-style:italic;font-size:36px;line-height:1.3}
-.who{font-family:"Barlow Condensed";font-weight:600;text-transform:uppercase;letter-spacing:.08em;font-size:26px;color:var(--dim);font-style:normal}
+.quote{font-family:"Zilla Slab";font-style:italic;font-size:36px;line-height:1.3}
+.who{font-family:"Sofia Sans Extra Condensed";font-weight:600;text-transform:uppercase;letter-spacing:.08em;font-size:26px;color:var(--dim);font-style:normal}
 """
 
 
