@@ -27,7 +27,7 @@ html.is-author .td-top, html.author .td-top { bottom: calc(66px + env(safe-area-
 /* The Desk (Dec 1 2026): Odds, Ratings and Data Viz as one room. Fonts ride the house tokens (--serif headings, --cond labels),
    so the site-wide font change carries through. Square corners, hickory and brick, like the rest of the house. */
 :root { --desk-dark: #1f140c; --desk-brass: #e6b54a; --desk-brick: #b5452b; --desk-cream: #f3e9d8; }
-.desk-state { font-style: normal; flex: none; font: 600 11px/1 var(--cond, "Barlow Condensed", sans-serif); letter-spacing: .12em; text-transform: uppercase; padding: 3px 6px; border: 1px solid currentColor; color: var(--desk-brass); }
+.desk-state { font-style: normal; flex: none; font: 600 11px/1 var(--cond, "Sofia Sans Extra Condensed", sans-serif); letter-spacing: .12em; text-transform: uppercase; padding: 3px 6px; border: 1px solid currentColor; color: var(--desk-brass); }
 .desk-state::before { content: "Locked"; }
 html.hb-has-key .desk-state { color: #7fcf9c; }
 html.hb-has-key .desk-state::before { content: "Open"; }
@@ -39,24 +39,24 @@ html.hb-has-key .desk-state::before { content: "Open"; }
 .tb-menu a.tb-thedesk b, .bar .hb-list a.hb-thedesk b { font: 700 18px/1.1 var(--serif, Georgia, serif); color: var(--desk-cream); }
 .tb-menu a.tb-thedesk small, .bar .hb-list a.hb-thedesk small { color: #cbbb9f; }
 .tb-menu a.tb-thedesk:hover, .bar .hb-list a.hb-thedesk:hover { background: #2e1e12; text-decoration: none; }
-.hb-deskpick { display: flex; align-items: center; gap: 8px; padding: 2px 10px 8px; font: 600 12px/1 var(--cond, "Barlow Condensed", sans-serif); letter-spacing: .1em; text-transform: uppercase; color: var(--muted, #7a6d5c); }
-.hb-deskpick select { flex: 1; min-width: 0; font: 600 14px/1.2 var(--cond, "Barlow Condensed", sans-serif); padding: 6px 8px; border: 1px solid var(--rule, rgba(0,0,0,.2)); border-radius: 0; background: transparent; color: var(--ink, #1a1410); }
+.hb-deskpick { display: flex; align-items: center; gap: 8px; padding: 2px 10px 8px; font: 600 12px/1 var(--cond, "Sofia Sans Extra Condensed", sans-serif); letter-spacing: .1em; text-transform: uppercase; color: var(--muted, #7a6d5c); }
+.hb-deskpick select { flex: 1; min-width: 0; font: 600 14px/1.2 var(--cond, "Sofia Sans Extra Condensed", sans-serif); padding: 6px 8px; border: 1px solid var(--rule, rgba(0,0,0,.2)); border-radius: 0; background: transparent; color: var(--ink, #1a1410); }
 
 /* the bar above <main> on the Desk's three tabs; it sits outside the lock, so it is also the front door's sign */
 .deskbar { background: var(--desk-dark); color: var(--desk-cream); padding: 22px 0 0; }
 .deskbar-in { max-width: 1180px; box-sizing: border-box; padding: 0 16px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
 .deskbar-top { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 10px 24px; }
-.deskbar-k { flex-basis: 100%; margin: 0; font: 600 13px/1 var(--cond, "Barlow Condensed", sans-serif); letter-spacing: .16em; text-transform: uppercase; color: var(--desk-brass); }
+.deskbar-k { flex-basis: 100%; margin: 0; font: 600 13px/1 var(--cond, "Sofia Sans Extra Condensed", sans-serif); letter-spacing: .16em; text-transform: uppercase; color: var(--desk-brass); }
 .deskbar-name { display: flex; align-items: center; gap: 14px; }
 .deskbar-name .desk-key { color: var(--desk-brass); }
 .deskbar-name h2 { margin: 0; font: 700 clamp(34px, 5vw, 52px)/1 var(--serif, Georgia, serif); color: var(--desk-cream); letter-spacing: -.005em; }
 .deskbar-conf { display: flex; align-items: center; gap: 10px; }
-.deskbar-conf span { font: 600 13px/1 var(--cond, "Barlow Condensed", sans-serif); letter-spacing: .12em; text-transform: uppercase; color: #cbbb9f; }
-.deskbar-conf select { min-height: 44px; font: 600 17px/1 var(--cond, "Barlow Condensed", sans-serif); padding: 8px 12px; background: #2a1a10; color: var(--desk-cream); border: 1px solid #5a4330; border-radius: 0; }
+.deskbar-conf span { font: 600 13px/1 var(--cond, "Sofia Sans Extra Condensed", sans-serif); letter-spacing: .12em; text-transform: uppercase; color: #cbbb9f; }
+.deskbar-conf select { min-height: 44px; font: 600 17px/1 var(--cond, "Sofia Sans Extra Condensed", sans-serif); padding: 8px 12px; background: #2a1a10; color: var(--desk-cream); border: 1px solid #5a4330; border-radius: 0; }
 .deskbar-tabs { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; }
 .deskbar-tabs::-webkit-scrollbar { display: none; }
 .deskbar-tabs a { flex: 0 0 auto; display: flex; flex-direction: column; gap: 2px; padding: 11px 20px 12px; min-height: 44px; box-sizing: border-box; color: #d9ccb6; text-decoration: none; border-top: 4px solid transparent; }
-.deskbar-tabs a b { font: 700 17px/1 var(--cond, "Barlow Condensed", sans-serif); letter-spacing: .07em; text-transform: uppercase; }
+.deskbar-tabs a b { font: 700 17px/1 var(--cond, "Sofia Sans Extra Condensed", sans-serif); letter-spacing: .07em; text-transform: uppercase; }
 .deskbar-tabs a small { font-size: 12px; color: #a8987e; }
 .deskbar-tabs a:hover { color: var(--desk-cream); text-decoration: none; }
 .deskbar-tabs a[aria-current="page"] { background: var(--page, #f4efe4); color: var(--ink, #1a1410); border-top-color: var(--desk-brick); }
@@ -70,20 +70,20 @@ html.hb-has-key .desk-state::before { content: "Open"; }
 .hb-gate-rooms ul { list-style: none; margin: 0; padding: 0; }
 .hb-gate-rooms li { display: flex; flex-direction: column; gap: 3px; padding: 14px 0 14px 16px; border-bottom: 1px solid var(--rule, var(--grid, rgba(0,0,0,.14))); border-left: 4px solid transparent; }
 .hb-gate-rooms li.on { border-left-color: var(--desk-brick); }
-.hb-gate-rooms li b { font: 700 18px/1.1 var(--cond, "Barlow Condensed", sans-serif); letter-spacing: .06em; text-transform: uppercase; }
+.hb-gate-rooms li b { font: 700 18px/1.1 var(--cond, "Sofia Sans Extra Condensed", sans-serif); letter-spacing: .06em; text-transform: uppercase; }
 .hb-gate-rooms li span { color: var(--ink-2, #4f483f); }
 .hb-gate-free { color: var(--muted, #6b645a); font-size: 14px; margin: 12px 0 0; }
 .hb-gate .hb-gate-in { flex: 1 1 320px; max-width: 440px; margin: 0 !important; text-align: left !important; border-radius: 0 !important; border: 2px solid var(--ink, #1a1410) !important; box-shadow: 6px 6px 0 rgba(29,26,22,.16) !important; }
-.hb-gate .hb-gate-k { background: none !important; padding: 0 !important; border-radius: 0 !important; color: var(--desk-brick) !important; font: 600 13px/1 var(--cond, "Barlow Condensed", sans-serif) !important; letter-spacing: .14em; }
+.hb-gate .hb-gate-k { background: none !important; padding: 0 !important; border-radius: 0 !important; color: var(--desk-brick) !important; font: 600 13px/1 var(--cond, "Sofia Sans Extra Condensed", sans-serif) !important; letter-spacing: .14em; }
 .hb-gate h1 { font: 700 30px/1.1 var(--serif, Georgia, serif) !important; margin: 8px 0 6px !important; }
 .hb-gate-form input, .hb-gate-form button { border-radius: 0 !important; min-height: 44px; }
-.hb-gate-form button { background: var(--desk-brick) !important; font: 700 16px/1 var(--cond, "Barlow Condensed", sans-serif) !important; letter-spacing: .08em; text-transform: uppercase; }
+.hb-gate-form button { background: var(--desk-brick) !important; font: 700 16px/1 var(--cond, "Sofia Sans Extra Condensed", sans-serif) !important; letter-spacing: .08em; text-transform: uppercase; }
 .hb-gate-form.sm { margin: 6px 0 2px !important; width: 100%; max-width: 360px; }
 
 /* unlock in place: Best number today and line moves open right where they are */
 .desk-inplace { display: grid !important; justify-items: center; gap: 6px; }
 .bp-lock.desk-inplace { justify-items: start; padding: 6px 0 2px; }
-.desk-inplace > b { font: 700 16px/1.1 var(--cond, "Barlow Condensed", sans-serif); letter-spacing: .08em; text-transform: uppercase; color: var(--ink, #1a1410); }
+.desk-inplace > b { font: 700 16px/1.1 var(--cond, "Sofia Sans Extra Condensed", sans-serif); letter-spacing: .08em; text-transform: uppercase; color: var(--ink, #1a1410); }
 .desk-inplace > span { font-size: 13px; color: var(--ink-2, #4f483f); }
 .desk-inplace .hb-gate-err { margin: 0; font-size: 13px; }
 
