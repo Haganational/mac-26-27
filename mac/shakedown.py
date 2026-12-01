@@ -208,7 +208,7 @@ CBBD_CONF = {"mac": "MAC", "asun": "ASUN", "horizon": "Horizon", "mw": "Mountain
              "southland": "Southland", "summit": "Summit", "uac": "UAC", "bigsouth": "Big South", "ovc": "OVC",
              "americaeast": "Am. East", "patriot": "Patriot", "nec": "NEC", "meac": "MEAC", "swac": "SWAC"}
 POWER = ("ACC", "Big Ten", "Big 12", "SEC", "Big East")
-BAD_TOTAL_SEASONS = {2021}  # 2020-21 totals in the source run ~9 points under the result; left out until checked
+BAD_TOTAL_SEASONS: set[int] = set()  # seasons to leave out of over rates (2020-21 was, until the junk-line filter)
 
 
 def load() -> dict[str, Any] | None:
