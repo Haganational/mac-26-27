@@ -73,7 +73,7 @@ Dale Kinnaird carried mail in Huntington for thirty-three years and knows which 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -95,3 +95,4 @@ Dale Kinnaird carried mail in Huntington for thirty-three years and knows which 
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401920859.html <!-- post:401920859:preview -->
 - 2026-11-28: W 88-59 vs East Texas A&M Lions. Barometer 57 (steady). <!-- g:401920859 -->
 - 2026-11-28: Social recap posted (W 88-59 vs East Texas A&M Lions): https://hardwoodbricks.com/sunbelt/games/401920859.html <!-- post:401920859:recap -->
+- 2026-12-01: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401920860.html <!-- post:401920860:preview -->
