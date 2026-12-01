@@ -45,6 +45,7 @@ PAGES: tuple[tuple[str, str, str, str, str], ...] = (
     ("notes.html", "Fieldhouse Notes", "Dispatches from the season, game by game", "#7a2e1e", "fieldhouse notes dispatches column blog writing game notes"),
     ("news.html", "News", "Men's basketball headlines from every school, plus the preseason picture", "#d03b3b", "news headlines ticker articles preseason poll previews all-mac"),
     ("viz.html", "Data Visualized", "Line movement for every game, and when each book posts, on a clock that runs to tip-off", "#c9962c", "data visualized charts clock posting time opener first line books when lines post line movement steam move"),
+    ("shakedown.html", "Conference Shakedown", "Ten seasons of home-court edge, ATS and over/unders by conference and gym", "#b5452b", "conference shakedown home court advantage gym ats against the spread over under totals ten years history"),
     ("travel.html", "Travel", "Routes, miles, road trips, rest days and time zones for every team", "#0f8fa8", "travel map miles rest road trip fatigue"),
 )
 
