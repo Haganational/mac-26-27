@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T12:48:11+00:00",
+ "fetched_at": "2026-12-01T18:41:37+00:00",
  "season": 2027,
  "games": [
   {
@@ -3760,7 +3760,7 @@
     "key": "southern-u",
     "name": "Southern Jaguars",
     "abbr": "SOU",
-    "score": 49,
+    "score": null,
     "winner": null
    },
    "away": {
@@ -3768,13 +3768,13 @@
     "key": null,
     "name": "Champion Christian Tigers",
     "abbr": "CHCC",
-    "score": 20,
+    "score": null,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "4:23 - 2nd"
   },
   {
    "game_id": "401920978",
@@ -3823,7 +3823,7 @@
   },
   {
    "game_id": "401925734",
-   "date": "2026-12-02T01:00Z",
+   "date": "2026-12-02T00:00Z",
    "name": "Mississippi Valley State Delta Devils at Michigan Wolverines",
    "short_name": "MVSU @ MICH",
    "season_type": "reg",
@@ -3974,7 +3974,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/xavier-musketeers-mens-basketball-tickets-cintas-center-12-2-2026--sports-ncaa-basketball/production/7339602?wsUser=717",
-    "low": 9.0,
+    "low": 7.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Cintas Center",
@@ -4019,7 +4019,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/st-louis-billikens-mens-basketball-tickets-chaifetz-arena-12-2-2026--sports-ncaa-basketball/production/7400623?wsUser=717",
-    "low": 7.0,
+    "low": 6.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Chaifetz Arena",
@@ -4447,7 +4447,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/mississippi-state-bulldogs-mens-basketball-tickets-humphrey-coliseum-12-7-2026--sports-ncaa-basketball/production/7349719?wsUser=717",
-    "low": 5.0,
+    "low": 8.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Humphrey Coliseum",
@@ -5567,7 +5567,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/oregon-ducks-mens-basketball-tickets-matthew-knight-arena-12-16-2026--sports-ncaa-basketball/production/7634533?wsUser=717",
-    "low": 11.0,
+    "low": 10.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Matthew Knight Arena",
@@ -6480,7 +6480,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/florida-state-seminoles-mens-basketball-tickets-donald-tucker-center-at-leon-county-civic-center-12-22-2026--sports-ncaa-basketball/production/7398146?wsUser=717",
-    "low": 13.0,
+    "low": 16.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Donald L. Tucker Center",
@@ -6894,7 +6894,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/vanderbilt-commodores-mens-basketball-tickets-vanderbilt-memorial-gym-12-29-2026--sports-ncaa-basketball/production/7457183?wsUser=717",
-    "low": 12.0,
+    "low": 10.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Memorial Gymnasium (TN)",
@@ -10902,6 +10902,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-01T17:52:48+00:00"
+ ]
 }

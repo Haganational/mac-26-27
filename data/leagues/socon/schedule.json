@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T12:34:02+00:00",
+ "fetched_at": "2026-12-01T18:27:09+00:00",
  "season": 2027,
  "games": [
   {
@@ -4244,7 +4244,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/vmi-keydets-mens-basketball-tickets-cameron-hall-12-5-2026--sports-ncaa-basketball/production/7767075?wsUser=717",
     "low": 30.0,
@@ -5788,7 +5794,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/virginia-tech-hokies-mens-basketball-tickets-cassell-coliseum-12-21-2026--sports-ncaa-basketball/production/7457651?wsUser=717",
-    "low": 25.0,
+    "low": 21.0,
     "since": "2026-11-18T23:14:44Z"
    },
    "venue": "Cassell Coliseum",
@@ -5968,7 +5974,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/east-tennessee-state-buccaneers-mens-basketball-tickets-freedom-hall-civic-center-tn-12-22-2026--sports-ncaa-basketball/production/7745427?wsUser=717",
-    "low": 19.0,
+    "low": 21.0,
     "since": "2026-11-18T23:14:44Z"
    },
    "venue": "Freedom Hall (TN)",
@@ -6367,7 +6373,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/citadel-bulldogs-mens-basketball-tickets-mcalister-field-house-1-2-2027--sports-ncaa-basketball/production/7746511?wsUser=717",
-    "low": 32.0,
+    "low": 30.0,
     "since": "2026-11-18T23:14:44Z"
    },
    "venue": "McAlister Field House",
@@ -6640,7 +6646,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/citadel-bulldogs-mens-basketball-tickets-mcalister-field-house-1-6-2027--sports-ncaa-basketball/production/7746513?wsUser=717",
-    "low": 32.0,
+    "low": 30.0,
     "since": "2026-11-18T23:14:44Z"
    },
    "venue": "McAlister Field House",
@@ -7065,7 +7071,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/citadel-bulldogs-mens-basketball-tickets-mcalister-field-house-1-13-2027--sports-ncaa-basketball/production/7746515?wsUser=717",
-    "low": 32.0,
+    "low": 30.0,
     "since": "2026-11-18T23:14:44Z"
    },
    "venue": "McAlister Field House",
@@ -7422,7 +7428,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/citadel-bulldogs-mens-basketball-tickets-mcalister-field-house-1-18-2027--sports-ncaa-basketball/production/7746519?wsUser=717",
-    "low": 32.0,
+    "low": 30.0,
     "since": "2026-11-18T23:14:44Z"
    },
    "venue": "McAlister Field House",
@@ -7740,7 +7746,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/citadel-bulldogs-mens-basketball-tickets-mcalister-field-house-1-23-2027--sports-ncaa-basketball/production/7746523?wsUser=717",
-    "low": 32.0,
+    "low": 30.0,
     "since": "2026-11-18T23:14:44Z"
    },
    "venue": "McAlister Field House",
@@ -8448,7 +8454,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/citadel-bulldogs-mens-basketball-tickets-mcalister-field-house-2-3-2027--sports-ncaa-basketball/production/7746525?wsUser=717",
-    "low": 32.0,
+    "low": 30.0,
     "since": "2026-11-18T23:14:44Z"
    },
    "venue": "McAlister Field House",
@@ -8717,7 +8723,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/citadel-bulldogs-mens-basketball-tickets-mcalister-field-house-2-10-2027--sports-ncaa-basketball/production/7746529?wsUser=717",
-    "low": 32.0,
+    "low": 30.0,
     "since": "2026-11-18T23:14:44Z"
    },
    "venue": "McAlister Field House",
@@ -9298,7 +9304,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/citadel-bulldogs-mens-basketball-tickets-mcalister-field-house-2-20-2027--sports-ncaa-basketball/production/7746531?wsUser=717",
-    "low": 32.0,
+    "low": 30.0,
     "since": "2026-11-18T23:14:44Z"
    },
    "venue": "McAlister Field House",
@@ -9723,7 +9729,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/citadel-bulldogs-mens-basketball-tickets-mcalister-field-house-2-27-2027--sports-ncaa-basketball/production/7746533?wsUser=717",
-    "low": 32.0,
+    "low": 30.0,
     "since": "2026-11-18T23:14:44Z"
    },
    "venue": "McAlister Field House",
