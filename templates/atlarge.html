@@ -18,8 +18,10 @@
 {% include "_hub_style.html" %}
 <style>
   .al { max-width: 1000px; }
-  .al h1 { font: 600 clamp(36px, 5.4vw, 60px)/1.02 var(--serif); letter-spacing: -.025em; margin: 22px 0 10px; }
-  .al .dek { font: 400 20px/1.5 var(--serif); color: var(--ink-2); max-width: 62ch; margin: 0 0 8px; }
+  .al h1 { font: 600 clamp(32px, 4.4vw, 46px)/1.02 var(--serif); letter-spacing: -.025em; margin: 16px 0 6px; }
+  .al .dek { font: 400 17px/1.45 var(--serif); color: var(--ink-2); margin: 0; }
+  .al .dek .how { font: 600 13px/1 var(--cond); letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin-left: 6px; white-space: nowrap; }
+  .al #ranking { border-top: 0; padding-top: 0; margin-top: 4px; }
   .al .meta { font: 600 13px/1.4 var(--cond); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 0 0 6px; }
   .al section { border-top: 3px solid var(--rule-2); padding-top: 12px; margin: 38px 0 0; }
   .al h2 { font: 600 28px/1.1 var(--serif); letter-spacing: -.01em; margin: 0 0 6px; }
@@ -34,7 +36,7 @@
   .formula dd { margin: 0; }
 
   /* Zone tally */
-  .tally { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 14px 0 0; font: 600 14px/1.3 var(--cond); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-2); }
+  .tally { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 10px 0 0; font: 600 14px/1.3 var(--cond); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-2); }
   .tally span::before, .zone::before { content: ""; display: inline-block; width: 9px; height: 9px; margin-right: 7px; vertical-align: 0; background: var(--z); }
   .z-in { --z: #2f6b3a; } .z-bubble { --z: #c58a1b; } .z-fringe { --z: #a8441c; } .z-auto { --z: #8a8078; }
   @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .z-in { --z: #6cb478; } :root:not([data-theme="light"]) .z-bubble { --z: #e3b04f; } :root:not([data-theme="light"]) .z-fringe { --z: #e3784a; } }
@@ -97,22 +99,10 @@
 <main class="al">
   <div class="dateline"><span>Ratings as of {{ as_of }}</span><span class="tag">The at-large picture, from the mid-major side</span><span>{{ season }}</span></div>
   <h1>At-Large Watch</h1>
-  <p class="dek">Most of our leagues send one team to the NCAA tournament: whoever wins the conference tournament. This is the short list of teams good enough to be in the conversation if they don't, ranked by how strong they are and how kindly the committee has treated their league lately.</p>
-  {% if not net_on %}<p class="meta">The NCAA's NET isn't out yet (it starts in early December). Until then the ranking uses our ratings alone.</p>
-  {% else %}<p class="meta">NET through {{ net_through }} averaged with our ratings.</p>{% endif %}
-
-  <div class="formula" role="group" aria-label="The formula">
-    <div class="eq">Watch rank = <b>S</b> − {{ boost|int }} × <b>C</b></div>
-    <dl>
-      <dt>S</dt><dd>Team strength rank among all {{ n_teams }} D-I teams: our rating rank{% if net_on %}, averaged with the NET rank{% else %} (averaged with the NET once it's published){% endif %}.</dd>
-      <dt>C</dt><dd>The conference's at-large bids per tournament since {{ first_year }}, recent seasons counting more (a season's weight halves every {{ half_life|int }} years).</dd>
-    </dl>
-  </div>
+  <p class="dek">Mid-majors good enough to get in without the auto bid. {% if not net_on %}Our ratings until the NET arrives in December.{% else %}NET through {{ net_through }}, averaged with our ratings.{% endif %} <a class="how" href="#method">How it works</a></p>
   <div class="tally">{% for z, label in zones %}<span class="z-{{ z }}">{{ label }}: {{ zone_counts[z] }}</span>{% endfor %}</div>
 
-  <section id="ranking" aria-labelledby="h-ranking">
-    <h2 id="h-ranking">The ranking</h2>
-    <p>Watch rank {{ in_line }} or better is <b>in the picture</b>, {{ in_line + 1 }} to {{ bubble }} is the <b>bubble</b>, {{ bubble + 1 }} to {{ fringe }} is the <b>fringe</b>. Past {{ fringe }}, the auto bid is the only realistic way in.</p>
+  <section id="ranking" aria-label="The ranking">
     <table class="tbl" id="tbl">
       <thead><tr><th>#</th><th class="l">Team</th><th class="hide-sm">Our rank</th><th class="hide-sm">NET</th><th class="hide-sm">Strength S</th><th>Boost</th><th>Watch</th><th class="l">Zone</th></tr></thead>
       <tbody>
@@ -153,6 +143,14 @@
   <section id="method" aria-labelledby="h-method">
     <h2 id="h-method">How it works</h2>
     <p>The ranking is meant to be read at a glance and checked by hand. A team's watch rank is its strength rank, moved up by its league's recent at-large record.</p>
+    <div class="formula" role="group" aria-label="The formula">
+      <div class="eq">Watch rank = <b>S</b> − {{ boost|int }} × <b>C</b></div>
+      <dl>
+        <dt>S</dt><dd>Team strength rank among all {{ n_teams }} D-I teams: our rating rank{% if net_on %}, averaged with the NET rank{% else %} (averaged with the NET once it's published){% endif %}.</dd>
+        <dt>C</dt><dd>The conference's at-large bids per tournament since {{ first_year }}, recent seasons counting more (a season's weight halves every {{ half_life|int }} years).</dd>
+      </dl>
+    </div>
+    <p>Watch rank {{ in_line }} or better is <b>in the picture</b>, {{ in_line + 1 }} to {{ bubble }} is the <b>bubble</b>, {{ bubble + 1 }} to {{ fringe }} is the <b>fringe</b>. Past {{ fringe }}, the auto bid is the only realistic way in.</p>
     <table class="wt"><thead><tr><th>Tournament</th><th>Weight</th></tr></thead><tbody>
       {% for w in weights_table %}<tr><td>{{ w.year }}</td><td>{{ "%.2f"|format(w.w) }}</td></tr>{% endfor %}
       <tr><td>…</td><td></td></tr>

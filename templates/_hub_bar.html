@@ -26,11 +26,12 @@
       <div class="hb-panel hb-list">
         <p class="hb-k">Tonight at the window</p>
         <a class="hb-lead" href="tops.html"{% if active == 'tops.html' %} aria-current="page"{% endif %}><b>Tops and Bottoms</b><small>Four handicappers, eight picks a night, every unit kept</small></a>
-        <a href="den.html"{% if active == 'den.html' %} aria-current="page"{% endif %}><b>The Den</b><small>Free games for the mid-major sicko, Anchor Pick'em first</small></a>
         <p class="hb-k">Big Board <span>every conference</span></p>
         {% for p in board %}<a href="{{ p[0] }}"{% if active == p[0] %} aria-current="page"{% endif %}><b>{{ p[1] }}</b><small>{{ p[2] }}</small></a>{% endfor %}
         <p class="hb-k">The desk, by conference <span>code</span></p>
         <div class="hb-chips">{% for e in eds|sort(attribute='short', case_sensitive=False) %}<a href="{{ e.prefix or '' }}odds.html" title="{{ e.name }} odds, ratings and data viz">{{ e.short }}</a>{% endfor %}</div>
+        <p class="hb-k">Play <span>free</span></p>
+        <a href="den.html"{% if active == 'den.html' %} aria-current="page"{% endif %}><b>The Den</b><small>Free games for the mid-major sicko, Anchor Pick'em first</small></a>
       </div>
     </details>
     <a class="hb-watch" href="watch.html"{% if active == 'watch.html' %} aria-current="page"{% endif %}>Watch<svg class="hb-eyes" viewBox="0 0 22 10" width="22" height="10" aria-hidden="true"><ellipse cx="5" cy="5" rx="4" ry="4.4" fill="#f3e9d8"/><ellipse cx="17" cy="5" rx="4" ry="4.4" fill="#f3e9d8"/><circle cx="6" cy="5.6" r="1.9" fill="#2a1a10"/><circle cx="18" cy="5.6" r="1.9" fill="#2a1a10"/></svg></a>
@@ -88,7 +89,7 @@ var f=d.querySelector('[data-ed-find]');if(f)f.addEventListener('input',function
 <footer class="hf">
   <nav class="hf-cols" aria-label="Site map">
     <div><h4>Conferences</h4><a href="./">All conferences</a>{% for e in eds|sort(attribute='short', case_sensitive=False) %}{% if loop.index <= 6 %}<a href="{{ e.href }}">{{ e.short }}</a>{% endif %}{% endfor %}{% if eds|length > 6 %}<span class="hf-more">and {{ eds|length - 6 }} more under Conferences</span>{% endif %}</div>
-    <div><h4>The Window</h4><a href="tops.html">Tops and Bottoms</a><a href="den.html">The Den</a><a href="at-large.html">At-Large Watch</a><a href="crunch-time.html">Crunch Time</a></div>
+    <div><h4>The Window</h4><a href="tops.html">Tops and Bottoms</a><a href="at-large.html">At-Large Watch</a><a href="crunch-time.html">Crunch Time</a><a href="den.html">The Den</a></div>
     <div><h4>Watch</h4><a href="watch.html">Watch</a><a href="https://www.youtube.com/@hardwoodbricks">YouTube</a><a href="https://www.instagram.com/hardwoodbricks/">Instagram</a><a href="https://www.threads.com/@hardwoodbricks">Threads</a><a href="https://bsky.app/profile/hardwoodbricks.bsky.social">Bluesky</a></div>
     <div><h4>About</h4><a href="masthead.html">About and masthead</a><a href="towns/">Our towns</a><a href="media.html">Media and credentials</a><a href="privacy.html">Privacy</a></div>
   </nav>
