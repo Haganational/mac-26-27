@@ -25,7 +25,8 @@ permissions:
   contents: write
 
 concurrency:
-  group: collect
+  # main shares the collector's lane (both commit to main); a branch run has its own lane
+  group: ${{ github.ref == 'refs/heads/main' && 'collect' || format('cbbd-{0}', github.ref) }}
   cancel-in-progress: false
 
 jobs:
