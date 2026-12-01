@@ -1,0 +1,211 @@
+{
+ "date": "2026-12-01",
+ "picked_at": "2026-12-01T08:07-05:00",
+ "ratings_as_of": "2026-12-01T12:10:32+00:00",
+ "base": {
+  "median_em": -2.01,
+  "sd_em": 13.265891002777735,
+  "avg_total": 149.87260168841135,
+  "teams": 365
+ },
+ "bigmid": {
+  "game_id": "401911243",
+  "tip": "2026-12-02T00:00Z",
+  "neutral": false,
+  "matchup": "Richmond at East Carolina",
+  "home": {
+   "name": "East Carolina",
+   "rank": 230,
+   "adj_em": -6.43,
+   "conf": "62"
+  },
+  "away": {
+   "name": "Richmond",
+   "rank": 144,
+   "adj_em": 1.73,
+   "conf": "3"
+  },
+  "home_spread": 2.0000272252217512,
+  "total": 149.5,
+  "from": "mixed",
+  "model": {
+   "home_margin": -2.0,
+   "total": 150.0
+  },
+  "mid": 0.59,
+  "parts": {
+   "home": -0.33,
+   "away": 0.28,
+   "spread": 0.4,
+   "total": -0.04
+  },
+  "mid_rank": 1
+ },
+ "board": [
+  {
+   "game_id": "401911243",
+   "tip": "2026-12-02T00:00Z",
+   "neutral": false,
+   "matchup": "Richmond at East Carolina",
+   "home": {
+    "name": "East Carolina",
+    "rank": 230,
+    "adj_em": -6.43,
+    "conf": "62"
+   },
+   "away": {
+    "name": "Richmond",
+    "rank": 144,
+    "adj_em": 1.73,
+    "conf": "3"
+   },
+   "home_spread": 2.0000272252217512,
+   "total": 149.5,
+   "from": "mixed",
+   "model": {
+    "home_margin": -2.0,
+    "total": 150.0
+   },
+   "mid": 0.59,
+   "parts": {
+    "home": -0.33,
+    "away": 0.28,
+    "spread": 0.4,
+    "total": -0.04
+   },
+   "mid_rank": 1
+  },
+  {
+   "game_id": "401929390",
+   "tip": "2026-12-02T00:00Z",
+   "neutral": false,
+   "matchup": "Mercer at Georgia St",
+   "home": {
+    "name": "Georgia St",
+    "rank": 195,
+    "adj_em": -3.05,
+    "conf": "27"
+   },
+   "away": {
+    "name": "Mercer",
+    "rank": 203,
+    "adj_em": -3.84,
+    "conf": "24"
+   },
+   "home_spread": -2.5,
+   "total": 155.5,
+   "from": "line",
+   "model": {
+    "home_margin": 4.3,
+    "total": 154.8
+   },
+   "mid": 0.77,
+   "parts": {
+    "home": -0.08,
+    "away": -0.14,
+    "spread": 0.5,
+    "total": 0.56
+   },
+   "mid_rank": 2
+  },
+  {
+   "game_id": "401926114",
+   "tip": "2026-12-02T00:00Z",
+   "neutral": false,
+   "matchup": "Furman at Troy",
+   "home": {
+    "name": "Troy",
+    "rank": 226,
+    "adj_em": -6.03,
+    "conf": "27"
+   },
+   "away": {
+    "name": "Furman",
+    "rank": 115,
+    "adj_em": 5.17,
+    "conf": "24"
+   },
+   "home_spread": 3.5,
+   "total": 146.5,
+   "from": "line",
+   "model": {
+    "home_margin": -3.9,
+    "total": 147.4
+   },
+   "mid": 0.99,
+   "parts": {
+    "home": -0.3,
+    "away": 0.54,
+    "spread": 0.7,
+    "total": -0.34
+   },
+   "mid_rank": 3
+  },
+  {
+   "game_id": "401911382",
+   "tip": "2026-12-02T00:00Z",
+   "neutral": false,
+   "matchup": "The Citadel at Charleston So",
+   "home": {
+    "name": "Charleston So",
+    "rank": 221,
+    "adj_em": -5.53,
+    "conf": "6"
+   },
+   "away": {
+    "name": "The Citadel",
+    "rank": 245,
+    "adj_em": -7.55,
+    "conf": "24"
+   },
+   "home_spread": -4.5,
+   "total": 150.5,
+   "from": "line",
+   "model": {
+    "home_margin": 5.1,
+    "total": 148.1
+   },
+   "mid": 1.03,
+   "parts": {
+    "home": -0.27,
+    "away": -0.42,
+    "spread": 0.9,
+    "total": 0.06
+   },
+   "mid_rank": 4
+  },
+  {
+   "game_id": "401917969",
+   "tip": "2026-12-02T01:00Z",
+   "neutral": false,
+   "matchup": "Pepperdine at Abilene Chrstn",
+   "home": {
+    "name": "Abilene Chrstn",
+    "rank": 243,
+    "adj_em": -7.38,
+    "conf": "30"
+   },
+   "away": {
+    "name": "Pepperdine",
+    "rank": 140,
+    "adj_em": 2.09,
+    "conf": "29"
+   },
+   "home_spread": 4.5,
+   "total": 151.5,
+   "from": "line",
+   "model": {
+    "home_margin": -2.9,
+    "total": 164.4
+   },
+   "mid": 1.05,
+   "parts": {
+    "home": -0.4,
+    "away": 0.31,
+    "spread": 0.9,
+    "total": 0.16
+   },
+   "mid_rank": 5
+  }
+ ]
+}
