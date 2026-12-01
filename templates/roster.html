@@ -1,0 +1,35 @@
+{% import "_layout.html" as L %}
+<!doctype html>
+<html lang="en">
+<head>
+{% set page_title %}{{ team.short }}{% if team_aka %} ({{ team_aka }}){% endif %} men's basketball roster {{ d.season }}: players, stats, hometowns{% endset %}{% set page_desc %}The {{ d.season }} {{ team.name }} men's basketball roster: {{ profiles|length }} players with number, position, height, class, hometown and per-game stats, updated through the day.{% endset %}
+{{ L.head(page_title, page_desc, root="../", path="teams/" ~ team.key ~ "-roster.html", image="static/og/team-" ~ team.key ~ ".png") }}
+<style>
+  .rost { table-layout: fixed; }
+  .rost th:nth-child(1), .rost td:nth-child(1) { width: 3.2em; text-align: right; padding-right: 10px; }
+  .rost th:nth-child(2), .rost td:nth-child(2) { width: 30%; }
+  .rost th:nth-child(3), .rost td:nth-child(3) { width: 3.4em; } .rost th:nth-child(4), .rost td:nth-child(4) { width: 4em; } .rost th:nth-child(5), .rost td:nth-child(5) { width: 7em; }
+  .rost td:nth-child(n+7), .rost th:nth-child(n+7) { text-align: right; font-variant-numeric: tabular-nums; width: 3.6em; }
+  @media (max-width: 640px) { .rost th:nth-child(4), .rost td:nth-child(4), .rost th:nth-child(6), .rost td:nth-child(6) { display: none; } .rost th:nth-child(2), .rost td:nth-child(2) { width: 42%; } }
+</style>
+</head>
+<body>
+{{ L.topbar(root="../", active="") }}
+<main id="main">
+  <nav class="crumbs"><a href="../{{ home }}">{{ LG }} {{ d.season }}</a> <span class="dim">/</span> <a href="../teams/{{ team.key }}.html">{{ team.short }}</a> <span class="dim">/</span> Roster</nav>
+  <h1>{{ team.name }} roster, {{ d.season }}</h1>
+  <p class="sub">{{ profiles|length }} players{% if town_page %} · <a href="../{{ site_up }}{{ town_page.href }}">{{ town_page.label }}</a>{% endif %} · <a href="../teams/{{ team.key }}.html">schedule, scores and TV</a></p>
+  <table class="rost">
+    <thead><tr><th>#</th><th>Player</th><th>Pos</th><th>Ht</th><th>Class</th><th>Hometown</th><th>PPG</th><th>RPG</th><th>APG</th></tr></thead>
+    <tbody>{% for p in profiles %}<tr>
+      <td>{{ p.jersey if p.jersey is not none else "" }}</td>
+      <td>{% if phref.get(p.espn_id|string) %}<a href="../{{ phref[p.espn_id|string] }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</td>
+      <td>{{ p.position or "" }}</td><td>{{ p.height or "" }}</td><td>{{ p.class_name or p["class"] or "" }}</td><td>{{ p.hometown or "" }}</td>
+      {% set pg = (p.season or {}).per_game or {} %}<td>{{ pg.pts if (p.season or {}).gp else "–" }}</td><td>{{ pg.reb if (p.season or {}).gp else "–" }}</td><td>{{ pg.ast if (p.season or {}).gp else "–" }}</td>
+    </tr>{% endfor %}</tbody>
+  </table>
+  <p class="sub">Roster and bios from ESPN; per-game numbers from every box score we hold. Player names link to full game logs.</p>
+</main>
+{{ L.footer(root="../", updated=d.generated_et) }}
+</body>
+</html>

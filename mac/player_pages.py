@@ -65,10 +65,12 @@ def context(p: dict[str, Any], season_label: str) -> dict[str, Any]:
     pg = (p.get("season") or {}).get("per_game") or {}
     gp = (p.get("season") or {}).get("gp") or 0
     lg = last_game(p)
-    title = f"{p['name']} stats"
+    # Searchers type the bare name (Search Console, Nov 30 2026: names at #5-10, no clicks), so the
+    # school and position sit right beside it to say which player this is.
+    title = f"{p['name']}, {team.short} {position_word(p.get('position'))}: {season_label} stats"
     if gp and pg.get("pts") is not None:
-        title += f": {pg['pts']} points per game"
-    title += f", {season_label} · {team.short}"
+        title += f", {pg['pts']} PPG"
+    title += " and game log"
     desc = f"{p['name']}, {team.short} {position_word(p.get('position'))}" + (f" from {ht}" if ht else "") + "."
     if gp:
         desc += f" {pg.get('pts')} points, {pg.get('reb')} rebounds and {pg.get('ast')} assists a game over {gp} games."
