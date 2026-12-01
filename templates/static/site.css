@@ -1631,3 +1631,8 @@ button, .yt-sub, .tj-btn, .ad-cta, .bp-go, .watch-out, .chips button, .onpage a,
 .fr-d { font: 400 15px/1.45 var(--serif); color: var(--ink-2); }
 .fr-go { font: 600 13px/1.2 var(--cond); letter-spacing: .06em; color: var(--ink-2); }
 .fr a:hover .fr-t, .fr a:focus-visible .fr-t { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+
+/* Projected standings (Dec 1 2026) */
+#standings td.st-t { font-weight: 700; }
+#standings td.st-p { color: var(--ink-2); }
+@media (max-width: 420px) { #standings .st-x { display: none; } }

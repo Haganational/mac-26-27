@@ -150,6 +150,23 @@ def tonight_games(upcoming: list[dict[str, Any]], now: datetime, hours: int = 36
     return soon
 
 
+def _with_projection(rows: list[dict[str, Any]], games: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Add the 10,000-run league projection (mac.confsim) to each standings row: proj record, title and top-4 odds."""
+    from . import atlarge, confsim
+    try:
+        ratings = atlarge.load_ratings()
+        sim = confsim.simulate([t.key for t in TEAMS], games, ratings) if ratings else {}
+    except Exception as e:  # noqa: BLE001 - the standings still render without odds
+        print(f"projection: skipped ({e})")
+        sim = {}
+    for r in rows:
+        p = sim.get(r["key"])
+        if p and p["games_left"]:
+            r["proj"] = f"{p['proj_w']}-{p['proj_l']}"
+            r["title"], r["top4"] = confsim.pct(p["title"]), confsim.pct(p["top4"])
+    return rows
+
+
 def dashboard_data(now: datetime | None = None) -> dict:
     now = now or datetime.now(timezone.utc)
     schedule = load_schedule()
@@ -184,7 +201,7 @@ def dashboard_data(now: datetime | None = None) -> dict:
         "espn_ids": {t.key: t.espn_id for t in TEAMS},
         "poll_rank": poll_rank_by_key(),
         "league": players.load_league_research(),
-        "standings": analysis.standings(games),
+        "standings": _with_projection(analysis.standings(games), games),
         "upcoming": upcoming,
         "days": window_days,
         "hour_range": list(range(lo, hi)),
