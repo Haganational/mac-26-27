@@ -30,3 +30,27 @@ def test_profile_counts_road_wins_and_close_losses():
     p = R._profile(games)
     assert p["2"] == {"road_w": 1, "close_l": 0, "games": 3}, "a neutral-site win isn't a road win"
     assert p["1"] == {"road_w": 0, "close_l": 2, "games": 2}
+
+
+def test_wab_pays_more_for_hard_wins():
+    teams = [{"id": str(i), "adj_em": 30.0 - i, "adj_t": 68, "rk_adj_em": i} for i in range(1, 61)]
+    ratings = {"hca": 3.0, "teams": teams}
+    games = [{"neutral": False, "home": {"id": "1", "pts": 60}, "away": {"id": "50", "pts": 70}},   # 50 wins at 1
+             {"neutral": False, "home": {"id": "51", "pts": 70}, "away": {"id": "60", "pts": 60}}]  # 51 beats 60 at home
+    w = R.wab(games, ratings)
+    assert w["50"] > 0.6, "a road win at the best team is nearly a full win above bubble"
+    assert 0 < w["51"] < 0.3, "a home win over a weak team banks little"
+    assert w["1"] < -0.6, "a home loss to a bubble-or-worse team costs nearly a full win"
+    assert R.wab(games, {"teams": teams[:10]}) == {}
+
+
+def test_ladder_counts_only_games_against_other_leagues():
+    from mac.leagues import ALL
+    mac = [t for t in ALL["mac"].teams][:2]
+    hz = ALL["horizon"].teams[0]
+    ratings = {"teams": [{"id": t.espn_id, "adj_em": e, "rk_adj_em": r} for t, e, r in ((mac[0], 5.0, 80), (mac[1], 1.0, 150), (hz, -2.0, 200))]}
+    games = [{"home": {"id": mac[0].espn_id, "pts": 70}, "away": {"id": mac[1].espn_id, "pts": 60}},
+             {"home": {"id": hz.espn_id, "pts": 70}, "away": {"id": mac[1].espn_id, "pts": 60}}]
+    lad = {c["conf"]: c for c in R.ladder(games, ratings)}
+    assert (lad["mac"]["nc_w"], lad["mac"]["nc_l"]) == (0, 1) and (lad["horizon"]["nc_w"], lad["horizon"]["nc_l"]) == (1, 0)
+    assert lad["mac"]["best"] == mac[0].short and lad["mac"]["top100"] == 1 and lad["mac"]["rank"] < lad["horizon"]["rank"]

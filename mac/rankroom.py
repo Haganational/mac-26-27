@@ -52,6 +52,70 @@ def _profile(games: list[dict[str, Any]]) -> dict[str, dict[str, int]]:
     return out
 
 
+BUBBLE = 45  # the rating rank a bubble team holds; Wins Above Bubble measures against it
+
+
+def wab(games: list[dict[str, Any]], ratings: dict[str, Any]) -> dict[str, float]:
+    """Wins Above Bubble, the resume number: for every finished D-I game, 1 for a win minus the chance a
+    bubble-level team (our {BUBBLE}th-rated) would have won that same game, at that site. Beat a good team on
+    the road and you bank most of a win; beat a bad one at home and you bank almost nothing."""
+    from .confsim import win_prob
+    teams = sorted(ratings.get("teams", []), key=lambda t: t["rk_adj_em"])
+    if len(teams) < BUBBLE:
+        return {}
+    bubble = {"adj_em": teams[BUBBLE - 1]["adj_em"], "adj_t": teams[BUBBLE - 1].get("adj_t", 68.0)}
+    by_id = {t["id"]: t for t in teams}
+    hca = float(ratings.get("hca") or 0.0)
+    out: dict[str, float] = {}
+    for g in games:
+        h, a = g.get("home") or {}, g.get("away") or {}
+        if h.get("pts") is None or a.get("pts") is None:
+            continue
+        neutral = bool(g.get("neutral"))
+        for me, opp, home in ((h, a, True), (a, h, False)):
+            o = by_id.get(str(opp.get("id")))
+            if not o or str(me.get("id")) not in by_id:
+                continue
+            p = win_prob(bubble, o, neutral, hca) if home else 1 - win_prob(o, bubble, neutral, hca)
+            out[str(me["id"])] = out.get(str(me["id"]), 0.0) + (1.0 if me["pts"] > opp["pts"] else 0.0) - p
+    return out
+
+
+def ladder(games: list[dict[str, Any]], ratings: dict[str, Any]) -> list[dict[str, Any]]:
+    """Our 27 leagues, strongest first: average rating, top-100 teams, best team, record against other leagues."""
+    by_id = {t["id"]: t for t in ratings.get("teams", [])}
+    league_of = {t.espn_id: k for k, lg in ALL.items() for t in lg.teams}
+    nc: dict[str, list[int]] = {k: [0, 0] for k in ALL}
+    for g in games:
+        h, a = g.get("home") or {}, g.get("away") or {}
+        if h.get("pts") is None or a.get("pts") is None:
+            continue
+        lh, la = league_of.get(str(h.get("id"))), league_of.get(str(a.get("id")))
+        if lh == la or h.get("conf") and h.get("conf") == a.get("conf"):
+            continue  # league games (ours, or two teams sharing an ESPN conference) don't count
+        hw = h["pts"] > a["pts"]
+        if lh:
+            nc[lh][0 if hw else 1] += 1
+        if la:
+            nc[la][1 if hw else 0] += 1
+    out = []
+    for k, lg in ALL.items():
+        rated = [by_id[t.espn_id] for t in lg.teams if t.espn_id in by_id]
+        if not rated:
+            continue
+        best = min(rated, key=lambda r: r["rk_adj_em"])
+        best_t = next(t for t in lg.teams if t.espn_id == best["id"])
+        ranks = sorted(r["rk_adj_em"] for r in rated)
+        out.append({"conf": k, "short": lg.short, "path": lg.path, "avg": sum(r["adj_em"] for r in rated) / len(rated),
+                    "median_rk": ranks[len(ranks) // 2], "top100": sum(1 for x in ranks if x <= 100),
+                    "teams": len(rated), "best": best_t.short, "best_rk": best["rk_adj_em"],
+                    "nc_w": nc[k][0], "nc_l": nc[k][1]})
+    out.sort(key=lambda x: -x["avg"])
+    for i, x in enumerate(out, 1):
+        x["rank"] = i
+    return out
+
+
 def reason(row: dict[str, Any]) -> tuple[str, str] | None:
     """(tag, one line) for a team whose rankings disagree, or None."""
     if row["games"] < SMALL:
@@ -104,6 +168,8 @@ def page_context(root: Path = SHARED_DIR, now: int = SEASON) -> dict[str, Any] |
         ranks = Q.net_by_espn(raw_net, Q.espn_index(root / "rankings" / "espn_d1.json"), now)
         quads = {k: v["q"] for k, v in Q.records(games, ranks).items()}
     by_id = {t["id"]: t for t in ratings.get("teams", [])}
+    wabs = wab(games, ratings)
+    wab_rank = {k: i for i, k in enumerate(sorted(wabs, key=lambda k: -wabs[k]), 1)}
     rows = []
     for key, lg in ALL.items():
         for t in lg.teams:
@@ -118,7 +184,8 @@ def page_context(root: Path = SHARED_DIR, now: int = SEASON) -> dict[str, Any] |
                    "ap": a.get("rank"), "coaches": c.get("rank"), "votes": a.get("points", 0) + c.get("points", 0), "ap_votes": a.get("points", 0), "co_votes": c.get("points", 0),
                    "games": p["games"], "road_w": p["road_w"], "close_l": p["close_l"],
                    "margin": (r["raw_margin"] * r["raw_poss"] / 100) if r.get("raw_margin") is not None and r.get("raw_poss") else None, "sos_rk": r.get("rk_sos"),
-                   "q1": f"{q[0][0]}-{q[0][1]}" if q else None, "q12_w": (q[0][0] + q[1][0]) if q else 0}
+                   "q1": f"{q[0][0]}-{q[0][1]}" if q else None,
+                   "wab": round(wabs[t.espn_id], 1) if t.espn_id in wabs else None, "wab_rk": wab_rank.get(t.espn_id), "q12_w": (q[0][0] + q[1][0]) if q else 0}
             ref = row["net"] or row["ap"] or row["coaches"]
             row["gap"] = (row["ours"] - ref) if ref else None  # positive = they rank us lower than the other side
             why = reason(row)
@@ -136,11 +203,16 @@ def page_context(root: Path = SHARED_DIR, now: int = SEASON) -> dict[str, Any] |
                    key=lambda x: x["net"] - x["ours"])
     voted = sorted(best(lambda x: x["votes"]), key=lambda x: -x["votes"])
     radar = best(lambda x: x["tag"] == "Under the radar")
+    # Resume vs predictive: the WAB rank against our rating rank, both over all of D-I.
+    earned = sorted(best(lambda x: x["wab_rk"] and x["ours"] - x["wab_rk"] >= GAP and x["wab_rk"] <= TOP),
+                    key=lambda x: x["wab_rk"] - x["ours"])
+    owed = sorted(best(lambda x: x["wab_rk"] and x["wab_rk"] - x["ours"] >= GAP and x["ours"] <= TOP),
+                  key=lambda x: x["ours"] - x["wab_rk"])
     ap_p = (snap or {}).get("polls", {}).get("ap", {})
     return {
         "rows": rows, "n_teams": len(ratings.get("teams", [])), "net_on": bool(net),
         "net_through": _day((raw_net or {}).get("through", "")) if net else "",
         "poll_week": ap_p.get("headline", "").split(" - ")[-1] if ap_p else "", "poll_date": (snap or {}).get("date", ""),
-        "over": over[:4], "under": under[:4], "voted": voted[:6], "radar": radar[:6], "gap": GAP, "small": SMALL,
+        "over": over[:4], "earned": earned[:4], "owed": owed[:4], "ladder": ladder(games, ratings), "bubble": BUBBLE, "under": under[:4], "voted": voted[:6], "radar": radar[:6], "gap": GAP, "small": SMALL,
         "as_of": _day(ratings.get("as_of", "")), "n_tagged": sum(1 for x in rows if x["tag"]),
     }
