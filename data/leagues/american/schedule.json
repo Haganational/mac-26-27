@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T18:18:43+00:00",
+ "fetched_at": "2026-12-01T23:22:29+00:00",
  "season": 2027,
  "games": [
   {
@@ -4278,7 +4278,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/temple-owls-mens-basketball-tickets-liacouras-center-12-1-2026--sports-ncaa-basketball/production/7483983?wsUser=717",
-    "low": 32.0,
+    "low": 22.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Liacouras Center",
@@ -4368,7 +4368,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/memphis-tigers-mens-basketball-tickets-fedexforum-12-2-2026--sports-ncaa-basketball/production/7413991?wsUser=717",
-    "low": 14.0,
+    "low": 15.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "FedExForum",
@@ -4458,7 +4458,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/south-florida-bulls-mens-basketball-tickets-yuengling-center-12-2-2026--sports-ncaa-basketball/production/7413175?wsUser=717",
-    "low": 6.0,
+    "low": 5.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Yuengling Center",
@@ -4503,7 +4503,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/uab-blazers-mens-basketball-tickets-bartow-arena-12-2-2026--sports-ncaa-basketball/production/7632069?wsUser=717",
-    "low": 17.0,
+    "low": 30.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Bartow Arena",
@@ -4994,7 +4994,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/wichita-state-shockers-mens-basketball-tickets-charles-koch-arena-12-5-2026--sports-ncaa-basketball/production/7065864?wsUser=717",
-    "low": 50.0,
+    "low": 51.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Charles Koch Arena",
@@ -5657,7 +5657,13 @@
    "neutral_site": true,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "TNT",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/kansas-state-wildcats-mens-basketball-tickets-t-mobile-center-12-11-2026--sports-ncaa-basketball/production/7097935?wsUser=717",
     "low": 43.0,
@@ -5875,6 +5881,11 @@
      "name": "ESPN+",
      "kind": "Streaming",
      "market": "National"
+    },
+    {
+     "name": "Spectrum News 1",
+     "kind": "Streaming",
+     "market": "Home"
     }
    ],
    "tickets": {
@@ -6055,7 +6066,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/coast-to-coast-challenge-tickets-dickies-arena-12-13-2026--sports-ncaa-basketball/production/7506172?wsUser=717",
-    "low": 47.0,
+    "low": 46.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Ariat Arena",
@@ -6100,7 +6111,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/wichita-state-shockers-mens-basketball-tickets-charles-koch-arena-12-14-2026--sports-ncaa-basketball/production/7519351?wsUser=717",
-    "low": 30.0,
+    "low": 34.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Charles Koch Arena",
@@ -6769,7 +6780,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/south-florida-bulls-mens-basketball-tickets-yuengling-center-12-19-2026--sports-ncaa-basketball/production/7413183?wsUser=717",
-    "low": 18.0,
+    "low": 19.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Yuengling Center",
@@ -7533,7 +7544,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/florida-atlantic-owls-mens-basketball-tickets-eleanor-r-baldwin-arena-12-27-2026--sports-ncaa-basketball/production/7612571?wsUser=717",
-    "low": 33.0,
+    "low": 26.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Abessinio Court at Eleanor R. Baldwin Arena",

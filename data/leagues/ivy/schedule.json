@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T18:22:45+00:00",
+ "fetched_at": "2026-12-01T23:25:50+00:00",
  "season": 2027,
  "games": [
   {
@@ -2927,7 +2927,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/st-johns-red-storm-mens-basketball-tickets-carnesecca-arena-12-1-2026--sports-ncaa-basketball/production/7555656?wsUser=717",
-    "low": 4.0,
+    "low": 5.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Carnesecca Arena",
@@ -3148,7 +3148,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/davidson-college-wildcats-mens-basketball-tickets-belk-arena-12-2-2026--sports-ncaa-basketball/production/7627850?wsUser=717",
-    "low": 9.0,
+    "low": 23.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "John M. Belk Arena",
@@ -3274,7 +3274,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "NEC Front Row",
+     "kind": "TV",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/new-haven-chargers-mens-basketball-tickets-jeffery-p-hazell-athletic-center-12-4-2026/production/7788716?wsUser=717",
     "low": 10.0,
@@ -3322,7 +3328,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/duke-blue-devils-mens-basketball-tickets-cameron-indoor-stadium-12-4-2026--sports-ncaa-basketball/production/7390386?wsUser=717",
-    "low": 72.0,
+    "low": 77.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Cameron Indoor Stadium",
@@ -3796,6 +3802,41 @@
    "detail": ""
   },
   {
+   "game_id": "401937694",
+   "date": "2026-12-10T00:00Z",
+   "name": "Bryant & Stratton-Syracuse Bobcats at Cornell Big Red",
+   "short_name": "B&SS @ COR",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": false,
+   "time_tba": false,
+   "broadcasts": [],
+   "tickets": null,
+   "venue": "Newman Arena",
+   "venue_city": "Ithaca",
+   "venue_state": "NY",
+   "home": {
+    "espn_id": "172",
+    "key": "cornell",
+    "name": "Cornell Big Red",
+    "abbr": "COR",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "131614",
+    "key": null,
+    "name": "Bryant & Stratton-Syracuse Bobcats",
+    "abbr": "B&SS",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
    "game_id": "401924746",
    "date": "2026-12-10T00:00Z",
    "name": "Rhode Island College Anchormen at Yale Bulldogs",
@@ -3939,7 +3980,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "NEC Front Row",
+     "kind": "TV",
+     "market": "Home"
+    }
+   ],
    "tickets": null,
    "venue": "Brooklyn Athletic Center",
    "venue_city": "Brooklyn",

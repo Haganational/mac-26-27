@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T18:37:46+00:00",
+ "fetched_at": "2026-12-01T23:38:50+00:00",
  "season": 2027,
  "games": [
   {
@@ -3773,7 +3773,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/fordham-rams-mens-basketball-tickets-rose-hill-gym-12-1-2026--sports-ncaa-basketball/production/7609089?wsUser=717",
-    "low": 11.0,
+    "low": 7.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Rose Hill Gym",
@@ -4044,7 +4044,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/dayton-flyers-mens-basketball-tickets-university-of-dayton-arena-12-2-2026--sports-ncaa-basketball/production/7413775?wsUser=717",
-    "low": 13.0,
+    "low": 12.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "UD Arena",
@@ -4452,6 +4452,11 @@
      "name": "ESPN+",
      "kind": "Streaming",
      "market": "National"
+    },
+    {
+     "name": "Patriot League TV",
+     "kind": "Streaming",
+     "market": "Home"
     }
    ],
    "tickets": {
@@ -4957,6 +4962,11 @@
      "name": "ESPN+",
      "kind": "Streaming",
      "market": "National"
+    },
+    {
+     "name": "Patriot League TV",
+     "kind": "Streaming",
+     "market": "Home"
     }
    ],
    "tickets": {
@@ -5047,6 +5057,11 @@
      "name": "ESPN+",
      "kind": "Streaming",
      "market": "National"
+    },
+    {
+     "name": "Patriot League TV",
+     "kind": "Streaming",
+     "market": "Home"
     }
    ],
    "tickets": {
@@ -5087,7 +5102,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "MEAC Network",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/maryland-eastern-shore-hawks-mens-basketball-tickets-hytche-athletic-center-12-13-2026--sports-ncaa-basketball/production/7854762?wsUser=717",
     "low": 30.0,
@@ -5131,6 +5152,11 @@
      "name": "ESPN+",
      "kind": "Streaming",
      "market": "National"
+    },
+    {
+     "name": "Patriot League TV",
+     "kind": "Streaming",
+     "market": "Home"
     }
    ],
    "tickets": null,
@@ -5397,7 +5423,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/penn-state-nittany-lions-mens-basketball-tickets-bryce-jordan-center-12-19-2026--sports-ncaa-basketball/production/7436711?wsUser=717",
-    "low": 27.0,
+    "low": 21.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Rec Hall",
@@ -6008,7 +6034,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/navy-midshipmen-mens-basketball-tickets-alumni-hall---md-12-30-2026--sports-ncaa-basketball/production/7537672?wsUser=717",
     "low": 18.0,

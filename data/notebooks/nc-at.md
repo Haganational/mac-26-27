@@ -27,9 +27,9 @@ Dominique Vance led the band as a drum major in college and spent years as a mid
 
 ## Barometer
 
-**73 of 100, buoyant.** Record 5-2 (0-0 in conference), streak W4, last five LWWWW.
+**81 of 100, giddy.** Record 6-2 (0-0 in conference), streak W5, last five WWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Dominique editorializes: 74% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Dominique editorializes: 79% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Dominique Vance led the band as a drum major in college and spent years as a mid
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -88,3 +88,5 @@ Dominique Vance led the band as a drum major in college and spent years as a mid
 - 2026-11-28: W 72-61 vs Delaware State Hornets. Barometer 73 (buoyant). <!-- g:401921158 -->
 - 2026-11-28: Social recap posted (W 72-61 vs Delaware State Hornets): https://hardwoodbricks.com/caa/games/401921158.html <!-- post:401921158:recap -->
 - 2026-11-30: Social preview posted: https://hardwoodbricks.com/caa/games/401921159.html <!-- post:401921159:preview -->
+- 2026-12-01: W 90-67 vs Washington Adventist Shock. Barometer 81 (giddy). <!-- g:401921159 -->
+- 2026-12-01: Social recap posted (W 90-67 vs Washington Adventist Shock): https://hardwoodbricks.com/caa/games/401921159.html <!-- post:401921159:recap -->

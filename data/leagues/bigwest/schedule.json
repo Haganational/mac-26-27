@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T18:10:41+00:00",
+ "fetched_at": "2026-12-01T23:15:36+00:00",
  "season": 2027,
  "games": [
   {
@@ -3889,7 +3889,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "YouTube",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/fresno-state-bulldogs-mens-basketball-tickets-save-mart-center-12-9-2026--sports-ncaa-basketball/production/7631488?wsUser=717",
     "low": 17.0,
@@ -4499,7 +4505,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "MW+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/uc-davis-aggies-mens-basketball-tickets-university-credit-union-center-12-14-2026--sports-ncaa-basketball/production/7656412?wsUser=717",
     "low": 26.0,
@@ -4538,7 +4550,18 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "Summit League Network",
+     "kind": "Streaming",
+     "market": "Home"
+    },
+    {
+     "name": "Midco Sports Plus",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/st-thomas-tommies-mens-basketball-tickets-lee-and-penny-anderson-arena-12-15-2026--sports-ncaa-basketball/production/7710780?wsUser=717",
     "low": 41.0,
@@ -4844,7 +4867,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/loyola-marymount-lions-mens-basketball-tickets-gersten-pavilion-12-19-2026--sports-ncaa-basketball/production/7519453?wsUser=717",
-    "low": 15.0,
+    "low": 10.0,
     "since": "2026-11-18T23:05:53Z"
    },
    "venue": "Gersten Pavilion",
@@ -5198,7 +5221,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/ucla-bruins-mens-basketball-tickets-pauley-pavilion---ucla-12-22-2026--sports-ncaa-basketball/production/7569882?wsUser=717",
-    "low": 11.0,
+    "low": 10.0,
     "since": "2026-11-18T23:05:53Z"
    },
    "venue": "Pauley Pavilion",

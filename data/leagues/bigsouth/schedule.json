@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T18:34:06+00:00",
+ "fetched_at": "2026-12-01T23:35:35+00:00",
  "season": 2027,
  "games": [
   {
@@ -4120,7 +4120,18 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "Summit League Network",
+     "kind": "Streaming",
+     "market": "Home"
+    },
+    {
+     "name": "Midco Sports Plus",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/st-thomas-tommies-mens-basketball-tickets-lee-and-penny-anderson-arena-12-10-2026--sports-ncaa-basketball/production/7710762?wsUser=717",
     "low": 40.0,
@@ -4243,7 +4254,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "MEAC Network",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/delaware-state-hornets-mens-basketball-tickets-memorial-hall---de-12-12-2026--sports-ncaa-basketball/production/7905547?wsUser=717",
     "low": 50.0,
@@ -4462,7 +4479,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "MW+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/wyoming-cowboys-mens-basketball-tickets-arena-auditorium-12-14-2026--sports-ncaa-basketball/production/7699982?wsUser=717",
     "low": 35.0,
@@ -4645,7 +4668,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/wake-forest-demon-deacons-mens-basketball-tickets-lawrence-joel-veterans-memorial-coliseum-12-15-2026--sports-ncaa-basketball/production/7260425?wsUser=717",
-    "low": 6.0,
+    "low": 7.0,
     "since": "2026-11-18T23:18:36Z"
    },
    "venue": "LJVM Coliseum",
@@ -5044,7 +5067,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/lsu-tigers-mens-basketball-tickets-lsu-pete-maravich-assembly-center-12-18-2026--sports-ncaa-basketball/production/7349945?wsUser=717",
-    "low": 9.0,
+    "low": 6.0,
     "since": "2026-11-18T23:18:36Z"
    },
    "venue": "Pete Maravich Assembly Center",
@@ -6527,7 +6550,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/gardner-webb-bulldogs-mens-basketball-tickets-paul-porter-arena-1-9-2027--sports-ncaa-basketball/production/7629182?wsUser=717",
-    "low": 32.0,
+    "low": 30.0,
     "since": "2026-11-18T23:18:36Z"
    },
    "venue": "Paul Porter Arena",
@@ -7330,7 +7353,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/gardner-webb-bulldogs-mens-basketball-tickets-paul-porter-arena-1-28-2027--sports-ncaa-basketball/production/7629186?wsUser=717",
-    "low": 32.0,
+    "low": 30.0,
     "since": "2026-11-18T23:18:36Z"
    },
    "venue": "Paul Porter Arena",
@@ -7981,7 +8004,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/gardner-webb-bulldogs-mens-basketball-tickets-paul-porter-arena-2-11-2027--sports-ncaa-basketball/production/7629202?wsUser=717",
-    "low": 32.0,
+    "low": 30.0,
     "since": "2026-11-18T23:18:36Z"
    },
    "venue": "Paul Porter Arena",

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T18:15:55+00:00",
+ "fetched_at": "2026-12-01T23:20:05+00:00",
  "season": 2027,
  "games": [
   {
@@ -3444,7 +3444,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/utah-state-aggies-mens-basketball-tickets-dee-glen-smith-spectrum-12-5-2026--sports-ncaa-basketball/production/7382786?wsUser=717",
-    "low": 50.0,
+    "low": 39.0,
     "since": "2026-11-18T23:08:43Z"
    },
    "venue": "Dee Glen Smith Spectrum",
@@ -3489,7 +3489,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/wichita-state-shockers-mens-basketball-tickets-charles-koch-arena-12-5-2026--sports-ncaa-basketball/production/7065864?wsUser=717",
-    "low": 50.0,
+    "low": 51.0,
     "since": "2026-11-18T23:08:43Z"
    },
    "venue": "Charles Koch Arena",
@@ -3579,7 +3579,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/colorado-buffaloes-mens-basketball-tickets-cu-events-center-12-5-2026--sports-ncaa-basketball/production/7418295?wsUser=717",
-    "low": 35.0,
+    "low": 34.0,
     "since": "2026-11-18T23:08:43Z"
    },
    "venue": "CU Events Center",
@@ -3836,7 +3836,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "YouTube",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/fresno-state-bulldogs-mens-basketball-tickets-save-mart-center-12-9-2026--sports-ncaa-basketball/production/7631488?wsUser=717",
     "low": 17.0,
@@ -4006,7 +4012,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "YouTube",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/oregon-state-beavers-mens-basketball-tickets-gill-coliseum-12-11-2026--sports-ncaa-basketball/production/7631677?wsUser=717",
     "low": 10.0,
@@ -4045,7 +4057,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "YouTube",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/san-diego-state-aztecs-mens-basketball-tickets-viejas-arena-12-11-2026--sports-ncaa-basketball/production/7563290?wsUser=717",
     "low": 9.0,
@@ -4084,10 +4102,16 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "USA Net",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/boise-state-broncos-mens-basketball-tickets-extramile-arena-12-12-2026--sports-ncaa-basketball/production/7558442?wsUser=717",
-    "low": 10.0,
+    "low": 8.0,
     "since": "2026-11-18T23:08:43Z"
    },
    "venue": "ExtraMile Arena",
@@ -4164,7 +4188,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "USA Net",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/fresno-state-bulldogs-mens-basketball-tickets-save-mart-center-12-12-2026--sports-ncaa-basketball/production/7631490?wsUser=717",
     "low": 11.0,
@@ -4212,7 +4242,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/creighton-bluejays-mens-basketball-tickets-chi-health-center-omaha-12-12-2026--sports-ncaa-basketball/production/7171618?wsUser=717",
-    "low": 57.0,
+    "low": 46.0,
     "since": "2026-11-18T23:08:43Z"
    },
    "venue": "CHI Health Center Omaha",
@@ -4302,7 +4332,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/coast-to-coast-challenge-tickets-dickies-arena-12-13-2026--sports-ncaa-basketball/production/7506172?wsUser=717",
-    "low": 47.0,
+    "low": 46.0,
     "since": "2026-11-18T23:08:43Z"
    },
    "venue": "Ariat Arena",
@@ -4739,7 +4769,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/san-diego-state-aztecs-mens-basketball-tickets-acrisure-arena-12-19-2026--sports-ncaa-basketball/production/7322643?wsUser=717",
-    "low": 66.0,
+    "low": 60.0,
     "since": "2026-11-18T23:08:43Z"
    },
    "venue": "Acrisure Arena",
@@ -7057,7 +7087,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/san-diego-state-aztecs-mens-basketball-tickets-viejas-arena-2-6-2027--sports-ncaa-basketball/production/7631883?wsUser=717",
-    "low": 65.0,
+    "low": 63.0,
     "since": "2026-11-18T23:08:43Z"
    },
    "venue": "Viejas Arena",
@@ -7952,7 +7982,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/san-diego-state-aztecs-mens-basketball-tickets-viejas-arena-2-25-2027--sports-ncaa-basketball/production/7631887?wsUser=717",
-    "low": 25.0,
+    "low": 26.0,
     "since": "2026-11-18T23:08:43Z"
    },
    "venue": "Viejas Arena",

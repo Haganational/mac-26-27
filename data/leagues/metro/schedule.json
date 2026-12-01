@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T18:08:49+00:00",
+ "fetched_at": "2026-12-01T23:14:01+00:00",
  "season": 2027,
  "games": [
   {
@@ -4893,7 +4893,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/providence-college-friars-mens-basketball-tickets-amica-mutual-pavilion-12-8-2026--sports-ncaa-basketball/production/7326168?wsUser=717",
-    "low": 8.0,
+    "low": 7.0,
     "since": "2026-11-18T23:04:51Z"
    },
    "venue": "Amica Mutual Pavilion",
@@ -5123,7 +5123,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/merrimack-warriors-mens-basketball-tickets-j-thom-lawler-arena-12-10-2026--sports-ncaa-basketball/production/7732992?wsUser=717",
-    "low": 17.0,
+    "low": 14.0,
     "since": "2026-11-18T23:04:51Z"
    },
    "venue": "Lawler Arena",
@@ -5159,7 +5159,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "MEAC Network",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/coppin-state-eagles-mens-basketball-tickets-physical-education-complex-at-coppin-state-university-12-10-2026--sports-ncaa-basketball/production/7804922?wsUser=717",
     "low": 30.0,
@@ -5293,7 +5299,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/quinnipiac-bobcats-mens-basketball-tickets-mt-bank-arena-12-12-2026--sports-ncaa-basketball/production/7608637?wsUser=717",
-    "low": 21.0,
+    "low": 20.0,
     "since": "2026-11-18T23:04:51Z"
    },
    "venue": "M&T Bank Arena",
@@ -5640,7 +5646,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "FloSports",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/monmouth-hawks-mens-basketball-tickets-oceanfirst-bank-center-12-15-2026--sports-ncaa-basketball/production/7883477?wsUser=717",
     "low": 27.0,
@@ -6132,7 +6144,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/ucla-bruins-mens-basketball-tickets-pauley-pavilion---ucla-12-19-2026--sports-ncaa-basketball/production/7569880?wsUser=717",
-    "low": 12.0,
+    "low": 10.0,
     "since": "2026-11-18T23:04:51Z"
    },
    "venue": "Pauley Pavilion",

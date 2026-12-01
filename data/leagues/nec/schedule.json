@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T18:39:13+00:00",
+ "fetched_at": "2026-12-01T23:40:03+00:00",
  "season": 2027,
  "games": [
   {
@@ -3203,7 +3203,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/west-virginia-mountaineers-mens-basketball-tickets-hope-coliseum-12-1-2026--sports-ncaa-basketball/production/7355649?wsUser=717",
-    "low": 12.0,
+    "low": 14.0,
     "since": "2026-11-18T23:21:25Z"
    },
    "venue": "Hope Coliseum",
@@ -3497,7 +3497,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "NEC Front Row",
+     "kind": "TV",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/new-haven-chargers-mens-basketball-tickets-jeffery-p-hazell-athletic-center-12-4-2026/production/7788716?wsUser=717",
     "low": 10.0,
@@ -3806,7 +3812,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/clemson-tigers-mens-basketball-tickets-littlejohn-coliseum-12-6-2026--sports-ncaa-basketball/production/7156718?wsUser=717",
-    "low": 6.0,
+    "low": 5.0,
     "since": "2026-11-18T23:21:25Z"
    },
    "venue": "Littlejohn Coliseum",
@@ -4025,7 +4031,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/st-johns-red-storm-mens-basketball-tickets-carnesecca-arena-12-8-2026--sports-ncaa-basketball/production/7555658?wsUser=717",
-    "low": 7.0,
+    "low": 6.0,
     "since": "2026-11-18T23:21:25Z"
    },
    "venue": "Carnesecca Arena",
@@ -4141,7 +4147,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "NEC Front Row",
+     "kind": "TV",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/wagner-college-seahawks-mens-basketball-tickets-spiro-sports-center-12-12-2026--sports-ncaa-basketball/production/7751071?wsUser=717",
     "low": 34.0,
@@ -4180,7 +4192,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "NEC Front Row",
+     "kind": "TV",
+     "market": "Home"
+    }
+   ],
    "tickets": null,
    "venue": "Brooklyn Athletic Center",
    "venue_city": "Brooklyn",
@@ -4355,6 +4373,11 @@
      "name": "ESPN+",
      "kind": "Streaming",
      "market": "National"
+    },
+    {
+     "name": "Patriot League TV",
+     "kind": "Streaming",
+     "market": "Home"
     }
    ],
    "tickets": null,
@@ -4436,7 +4459,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "NEC Front Row",
+     "kind": "TV",
+     "market": "Home"
+    }
+   ],
    "tickets": null,
    "venue": "Mercyhurst Athletic Center",
    "venue_city": "Erie",
@@ -4471,7 +4500,18 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "NESN",
+     "kind": "TV",
+     "market": "Home"
+    },
+    {
+     "name": "NEC Front Row",
+     "kind": "TV",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/stonehill-skyhawks-mens-basketball-tickets-merkert-gymnasium-12-15-2026--sports-ncaa-basketball/production/7580727?wsUser=717",
     "low": 34.0,
@@ -4515,6 +4555,11 @@
      "name": "ESPN+",
      "kind": "Streaming",
      "market": "National"
+    },
+    {
+     "name": "MASN",
+     "kind": "TV",
+     "market": "Home"
     }
    ],
    "tickets": {

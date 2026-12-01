@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T18:28:46+00:00",
+ "fetched_at": "2026-12-01T23:30:55+00:00",
  "season": 2027,
  "games": [
   {
@@ -3927,7 +3927,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/utah-state-aggies-mens-basketball-tickets-dee-glen-smith-spectrum-12-5-2026--sports-ncaa-basketball/production/7382786?wsUser=717",
-    "low": 50.0,
+    "low": 39.0,
     "since": "2026-11-18T23:15:35Z"
    },
    "venue": "Dee Glen Smith Spectrum",
@@ -4532,7 +4532,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "YouTube",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/san-diego-state-aztecs-mens-basketball-tickets-viejas-arena-12-11-2026--sports-ncaa-basketball/production/7563290?wsUser=717",
     "low": 9.0,
@@ -4571,7 +4577,18 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": true,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "Summit League Network",
+     "kind": "Streaming",
+     "market": "Home"
+    },
+    {
+     "name": "Midco Sports Plus",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/south-dakota-state-jackrabbits-mens-basketball-tickets-first-bank-and-trust-arena-12-12-2026--sports-ncaa-basketball/production/7749741?wsUser=717",
     "low": 64.0,
@@ -4741,7 +4758,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "MW+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Provident Credit Union Event Center",
    "venue_city": "San Jose",

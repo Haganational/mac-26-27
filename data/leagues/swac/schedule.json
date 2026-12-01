@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T18:41:37+00:00",
+ "fetched_at": "2026-12-01T23:42:11+00:00",
  "season": 2027,
  "games": [
   {
@@ -3884,7 +3884,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/iowa-state-cyclones-mens-basketball-tickets-hilton-coliseum-12-2-2026--sports-ncaa-basketball/production/7264749?wsUser=717",
-    "low": 6.0,
+    "low": 5.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Hilton Coliseum",
@@ -3929,7 +3929,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/memphis-tigers-mens-basketball-tickets-fedexforum-12-2-2026--sports-ncaa-basketball/production/7413991?wsUser=717",
-    "low": 14.0,
+    "low": 15.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "FedExForum",
@@ -4055,7 +4055,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "BET",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/howard-university-bison-mens-basketball-tickets-burr-gymnasium-12-3-2026--sports-ncaa-basketball/production/7849028?wsUser=717",
     "low": 61.0,
@@ -4312,7 +4318,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/marshall-thundering-herd-mens-basketball-tickets-cam-henderson-center-12-5-2026--sports-ncaa-basketball/production/7420270?wsUser=717",
-    "low": 16.0,
+    "low": 18.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Cam Henderson Center",
@@ -4447,7 +4453,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/mississippi-state-bulldogs-mens-basketball-tickets-humphrey-coliseum-12-7-2026--sports-ncaa-basketball/production/7349719?wsUser=717",
-    "low": 8.0,
+    "low": 5.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Humphrey Coliseum",
@@ -5179,7 +5185,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "SWAC TV",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": null,
    "venue": "William J. Nicks Building",
    "venue_city": "Prairie View",
@@ -5214,7 +5226,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "SWAC TV",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": null,
    "venue": "Event Center",
    "venue_city": "Huntsville",
@@ -5477,7 +5495,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/miami-hurricanes-mens-basketball-tickets-watsco-center-12-16-2026--sports-ncaa-basketball/production/7339389?wsUser=717",
-    "low": 8.0,
+    "low": 7.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Watsco Center",
@@ -10902,6 +10920,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-01T19:12:20+00:00"
+ ]
 }

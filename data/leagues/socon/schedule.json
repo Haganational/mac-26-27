@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T18:27:09+00:00",
+ "fetched_at": "2026-12-01T23:29:33+00:00",
  "season": 2027,
  "games": [
   {
@@ -3825,10 +3825,10 @@
     "score": null,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:38 - 1st"
   },
   {
    "game_id": "401920978",
@@ -4208,7 +4208,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/uab-blazers-mens-basketball-tickets-bartow-arena-12-2-2026--sports-ncaa-basketball/production/7632069?wsUser=717",
-    "low": 17.0,
+    "low": 30.0,
     "since": "2026-11-18T23:14:44Z"
    },
    "venue": "Bartow Arena",
@@ -5190,7 +5190,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/virginia-cavaliers-mens-basketball-tickets-credit-one-stadium-12-13-2026--sports-ncaa-basketball/production/7532401?wsUser=717",
-    "low": 7.0,
+    "low": 6.0,
     "since": "2026-11-18T23:14:44Z"
    },
    "venue": "John Paul Jones Arena",
@@ -5357,7 +5357,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "MW+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/new-mexico-lobos-mens-basketball-tickets-the-pit---university-arena-12-15-2026--sports-ncaa-basketball/production/7655487?wsUser=717",
     "low": 19.0,

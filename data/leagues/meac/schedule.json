@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T18:40:30+00:00",
+ "fetched_at": "2026-12-01T23:41:11+00:00",
  "season": 2027,
  "games": [
   {
@@ -2967,7 +2967,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/vcu-rams-mens-basketball-tickets-stuart-c-siegel-center-12-3-2026--sports-ncaa-basketball/production/7546785?wsUser=717",
-    "low": 21.0,
+    "low": 18.0,
     "since": "2026-11-18T23:22:09Z"
    },
    "venue": "Siegel Center",
@@ -3003,7 +3003,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "BET",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/howard-university-bison-mens-basketball-tickets-burr-gymnasium-12-3-2026--sports-ncaa-basketball/production/7849028?wsUser=717",
     "low": 61.0,
@@ -3559,7 +3565,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "MEAC Network",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/norfolk-state-spartans-mens-basketball-tickets-joseph-g-echols-memorial-hall-12-9-2026--sports-ncaa-basketball/production/7864432?wsUser=717",
     "low": 44.0,
@@ -3643,7 +3655,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "MEAC Network",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/coppin-state-eagles-mens-basketball-tickets-physical-education-complex-at-coppin-state-university-12-10-2026--sports-ncaa-basketball/production/7804922?wsUser=717",
     "low": 30.0,
@@ -3682,7 +3700,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "BET",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/howard-university-bison-mens-basketball-tickets-burr-gymnasium-12-10-2026--sports-ncaa-basketball/production/7849036?wsUser=717",
     "low": 61.0,
@@ -3811,7 +3835,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "MEAC Network",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/delaware-state-hornets-mens-basketball-tickets-memorial-hall---de-12-12-2026--sports-ncaa-basketball/production/7905547?wsUser=717",
     "low": 50.0,
@@ -3850,7 +3880,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "FloSports",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/hampton-pirates-mens-basketball-tickets-hampton-convocation-center-12-12-2026--sports-ncaa-basketball/production/7877380?wsUser=717",
     "low": 56.0,
@@ -3934,7 +3970,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "MEAC Network",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/maryland-eastern-shore-hawks-mens-basketball-tickets-hytche-athletic-center-12-13-2026--sports-ncaa-basketball/production/7854762?wsUser=717",
     "low": 30.0,
@@ -3982,7 +4024,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/west-virginia-mountaineers-mens-basketball-tickets-hope-coliseum-12-13-2026--sports-ncaa-basketball/production/7355655?wsUser=717",
-    "low": 15.0,
+    "low": 14.0,
     "since": "2026-11-18T23:22:09Z"
    },
    "venue": "Hope Coliseum",

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T18:30:17+00:00",
+ "fetched_at": "2026-12-01T23:32:13+00:00",
  "season": 2027,
  "games": [
   {
@@ -3532,8 +3532,53 @@
    "detail": "Final"
   },
   {
+   "game_id": "401911213",
+   "date": "2026-12-02T00:00Z",
+   "name": "SE Louisiana Lions at George Washington Revolutionaries",
+   "short_name": "SELA @ GW",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": false,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
+   "tickets": {
+    "url": "https://www.vividseats.com/george-washington-revolutionaries-mens-basketball-tickets-charles-e-smith-center-12-1-2026--sports-ncaa-basketball/production/7625616?wsUser=717",
+    "low": 6.0,
+    "since": "2026-11-18T23:16:26Z"
+   },
+   "venue": "Charles E. Smith Center",
+   "venue_city": "Washington",
+   "venue_state": "DC",
+   "home": {
+    "espn_id": "45",
+    "key": null,
+    "name": "George Washington Revolutionaries",
+    "abbr": "GW",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2545",
+    "key": "southeastern-louisiana",
+    "name": "SE Louisiana Lions",
+    "abbr": "SELA",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
    "game_id": "401925081",
-   "date": "2026-12-01T23:30Z",
+   "date": "2026-12-02T00:30Z",
    "name": "Ecclesia Royals at Northwestern State Demons",
    "short_name": "ECCL @ NWST",
    "season_type": "reg",
@@ -3573,51 +3618,6 @@
    "detail": ""
   },
   {
-   "game_id": "401911213",
-   "date": "2026-12-02T00:00Z",
-   "name": "SE Louisiana Lions at George Washington Revolutionaries",
-   "short_name": "SELA @ GW",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": false,
-   "time_tba": false,
-   "broadcasts": [
-    {
-     "name": "ESPN+",
-     "kind": "Streaming",
-     "market": "National"
-    }
-   ],
-   "tickets": {
-    "url": "https://www.vividseats.com/george-washington-revolutionaries-mens-basketball-tickets-charles-e-smith-center-12-1-2026--sports-ncaa-basketball/production/7625616?wsUser=717",
-    "low": 7.0,
-    "since": "2026-11-18T23:16:26Z"
-   },
-   "venue": "Charles E. Smith Center",
-   "venue_city": "Washington",
-   "venue_state": "DC",
-   "home": {
-    "espn_id": "45",
-    "key": null,
-    "name": "George Washington Revolutionaries",
-    "abbr": "GW",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2545",
-    "key": "southeastern-louisiana",
-    "name": "SE Louisiana Lions",
-    "abbr": "SELA",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401918973",
    "date": "2026-12-02T01:00Z",
    "name": "Stephen F. Austin Lumberjacks at SMU Mustangs",
@@ -3635,7 +3635,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/smu-mustangs-mens-basketball-tickets-moody-coliseum-12-1-2026--sports-ncaa-basketball/production/7558084?wsUser=717",
-    "low": 6.0,
+    "low": 5.0,
     "since": "2026-11-18T23:16:26Z"
    },
    "venue": "Moody Coliseum (Dallas)",
@@ -3680,7 +3680,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/arizona-wildcats-mens-basketball-tickets-mckale-center-12-1-2026--sports-ncaa-basketball/production/7363511?wsUser=717",
-    "low": 9.0,
+    "low": 8.0,
     "since": "2026-11-18T23:16:26Z"
    },
    "venue": "McKale Center at ALKEME Arena",
@@ -4653,7 +4653,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "YouTube",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/oregon-state-beavers-mens-basketball-tickets-gill-coliseum-12-11-2026--sports-ncaa-basketball/production/7631677?wsUser=717",
     "low": 10.0,
@@ -4692,10 +4698,16 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "USA Net",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/boise-state-broncos-mens-basketball-tickets-extramile-arena-12-12-2026--sports-ncaa-basketball/production/7558442?wsUser=717",
-    "low": 10.0,
+    "low": 8.0,
     "since": "2026-11-18T23:16:26Z"
    },
    "venue": "ExtraMile Arena",
@@ -4776,7 +4788,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "MW+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/hawaii-rainbow-warriors-mens-basketball-tickets-bankoh-arena-at-stan-sheriff-center-12-12-2026--sports-ncaa-basketball/production/7638793?wsUser=717",
     "low": 27.0,
@@ -5713,7 +5731,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/arizona-wildcats-mens-basketball-tickets-mckale-center-12-28-2026--sports-ncaa-basketball/production/7363517?wsUser=717",
-    "low": 14.0,
+    "low": 13.0,
     "since": "2026-11-18T23:16:26Z"
    },
    "venue": "McKale Center at ALKEME Arena",
@@ -5758,7 +5776,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/houston-cougars-mens-basketball-tickets-fertitta-center-12-29-2026--sports-ncaa-basketball/production/7106298?wsUser=717",
-    "low": 78.0,
+    "low": 77.0,
     "since": "2026-11-18T23:16:26Z"
    },
    "venue": "Fertitta Center",
@@ -5983,7 +6001,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/kansas-jayhawks-mens-basketball-tickets-allen-fieldhouse-12-29-2026--sports-ncaa-basketball/production/7109876?wsUser=717",
-    "low": 41.0,
+    "low": 42.0,
     "since": "2026-11-18T23:16:26Z"
    },
    "venue": "Allen Fieldhouse",
