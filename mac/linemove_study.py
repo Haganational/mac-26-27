@@ -22,7 +22,7 @@ from __future__ import annotations
 
 import json
 from collections import defaultdict
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from statistics import mean
 from typing import Any, Iterable
 
@@ -365,3 +365,92 @@ def main(lo: int, hi: int) -> None:
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(result, indent=1))
     print(json.dumps({k: result[k] for k in ("spreads", "totals")}, indent=1))
+
+
+# ---------------------------------------------------------------- when are CBBD's "open" and "close" taken?
+
+
+def _nm(n: str) -> str:
+    n = (n or "").lower().replace("&", "and").replace("saint ", "st ").replace("state", "st").replace("'", "").replace(".", "")
+    return "".join(ch for ch in n if ch.isalnum())
+
+
+def check_timing() -> None:
+    """Fetch CBBD lines for Nov 9-30 2026 (a few calls, NOT cached, so the live season's cache stays clean) and
+    compare each provider's open and close with our own half-hourly Odds API path for the same game.
+    Answers: is CBBD's 'close' the real close, and how long before tip is its 'open'? Aggregates only."""
+    from datetime import date
+    from statistics import median
+    from . import book
+    import requests
+    with requests.Session() as s:
+        rows = cbbd.fetch_window(cbbd.KINDS["lines"], 2027, date(2026, 11, 9), date(2026, 11, 30),
+                                 lambda path, params: cbbd.get(path, params, s))
+    print("cbbd 2027 line rows", len(rows), flush=True)
+    retail = ("draftkings", "fanduel", "betmgm", "espnbet", "betrivers", "hardrockbet", "bovada", "betonlineag", "pinnacle")
+    paths: dict[str, list[tuple[float, float | None, float | None, dict[str, Any]]]] = defaultdict(list)
+    meta: dict[str, tuple[datetime, str, str]] = {}
+    for snap in book.load_odds(2027):
+        cap = datetime.fromisoformat(snap["captured_at"])
+        for eid, com, h, a, books in snap["events"]:
+            c = datetime.fromisoformat(com.replace("Z", "+00:00"))
+            if cap >= c:
+                continue
+            meta[eid] = (c, h, a)
+            sp = [v[0] for k, v in books.items() if k in retail and v and v[0] is not None]
+            tt = [v[2] for k, v in books.items() if k in retail and v and v[2] is not None]
+            paths[eid].append(((c - cap).total_seconds() / 3600, median(sp) if len(sp) >= 3 else None,
+                               median(tt) if len(tt) >= 3 else None, books))
+    by_day: dict[str, list[str]] = defaultdict(list)
+    for eid, (c, h, a) in meta.items():
+        by_day[c.date().isoformat()].append(eid)
+    stats: dict[str, dict[str, list[float]]] = defaultdict(lambda: defaultdict(list))
+    matched = 0
+    for r in rows:
+        try:
+            c = datetime.fromisoformat(str(r.get("startDate")).replace("Z", "+00:00"))
+        except ValueError:
+            continue
+        hn, an = _nm(r.get("homeTeam")), _nm(r.get("awayTeam"))
+        eid = None
+        for d in {c.date().isoformat(), (c - timedelta(hours=8)).date().isoformat(), (c + timedelta(hours=8)).date().isoformat()}:
+            for e in by_day.get(d, []):
+                mc, mh, ma = meta[e]
+                if abs((mc - c).total_seconds()) < 6 * 3600 and _nm(mh).startswith(hn) and _nm(ma).startswith(an):
+                    eid = e
+        if not eid or len(paths[eid]) < 5:
+            continue
+        matched += 1
+        p = paths[eid]
+        for b in r.get("lines") or []:
+            prov = b.get("provider") or "?"
+            for key, idx, opn in (("spread", 1, "spreadOpen"), ("overUnder", 2, "overUnderOpen")):
+                close, op = b.get(key), b.get(opn)
+                pts = [(x[0], x[idx]) for x in p if x[idx] is not None]
+                if not pts:
+                    continue
+                if isinstance(close, (int, float)):
+                    stats[f"{prov}|{key}|close"]["diff_vs_true_close"].append(close - pts[-1][1])
+                    # hours-before-tip of the last time our consensus equalled CBBD's close
+                    eq = [h for h, v in pts if v == close]
+                    if eq:
+                        stats[f"{prov}|{key}|close"]["last_match_hrs"].append(min(eq))
+                if isinstance(op, (int, float)):
+                    stats[f"{prov}|{key}|open"]["diff_vs_first_seen"].append(op - pts[0][1])
+                    eq = [h for h, v in pts if v == op]
+                    if eq:
+                        stats[f"{prov}|{key}|open"]["first_match_hrs"].append(max(eq))
+    out: dict[str, Any] = {"cbbd_rows": len(rows), "matched_games": matched, "by": {}}
+    for k, d in stats.items():
+        o = {}
+        for name, xs in d.items():
+            if not xs:
+                continue
+            o[name] = {"n": len(xs), "mean": round(mean(xs), 2), "median": round(median(xs), 2),
+                       "exact_pct": round(sum(x == 0 for x in xs) / len(xs), 3) if name.startswith("diff") else None,
+                       "within_half_pct": round(sum(abs(x) <= 0.5 for x in xs) / len(xs), 3) if name.startswith("diff") else None,
+                       "abs_mean": round(mean(abs(x) for x in xs), 2)}
+        out["by"][k] = o
+    path = SHARED_DIR / "model" / "linemove_check.json"
+    path.write_text(json.dumps(out, indent=1))
+    print(json.dumps(out, indent=1))

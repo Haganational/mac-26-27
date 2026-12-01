@@ -257,6 +257,9 @@ if __name__ == "__main__":
     elif cmd == "linemove":
         from .linemove_study import main as linemove_main
         linemove_main(int(sys.argv[2]), int(sys.argv[3] if len(sys.argv) > 3 else sys.argv[2]))
+    elif cmd == "linemovecheck":
+        from .linemove_study import check_timing
+        check_timing()
     elif cmd == "halves":
         from .halves_study import main as halves_main
         halves_main(int(sys.argv[2]), int(sys.argv[3] if len(sys.argv) > 3 else sys.argv[2]))
