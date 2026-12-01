@@ -249,6 +249,20 @@ def sitemap(towns: list[dict[str, Any]], base: str = SITE_BASE) -> str:
     return f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{rows}</urlset>\n'
 
 
+# What searchers type that our team names don't say (Search Console, Nov 30 2026: "upenn basketball" showed
+# us 506 times at #5.9 with no clicks; "wmu", "cmu", "niu", "uncw", "uapb", "ipfw", "fau" queries too).
+AKA: dict[str, str] = {
+    "penn": "UPenn", "central-michigan": "CMU", "eastern-michigan": "EMU", "western-michigan": "WMU",
+    "northern-illinois": "NIU", "uncw": "UNCW", "purdue-fort-wayne": "PFW", "florida-atlantic": "FAU",
+    "uapb": "UAPB", "mvsu": "MVSU", "north-florida": "UNF", "unc-asheville": "UNCA", "unc-greensboro": "UNCG",
+    "uc-riverside": "UCR", "uc-irvine": "UCI", "csun": "Cal State Northridge", "uc-santa-barbara": "UC Santa Barbara",
+}
+
+
+def aka(team_key: str) -> str:
+    return AKA.get(team_key, "")
+
+
 def team_link(team_key: str) -> dict[str, str] | None:
     """The town page a team page links to: {'label': 'Akron, Ohio', 'href': 'towns/akron-oh.html'} from the site root."""
     f = _facts().get(team_key) or {}
@@ -262,7 +276,7 @@ def team_ld(team: Any, league: Any, games: list[dict[str, Any]], site_url: str, 
     """schema.org SportsTeam for a team page: its conference, its home floor and its town page."""
     url = f"{site_url}teams/{team.key}.html"
     ld: dict[str, Any] = {"@context": "https://schema.org", "@type": "SportsTeam", "@id": url + "#team", "name": team.name,
-                          "alternateName": team.short, "sport": "Basketball", "url": url,
+                          "alternateName": [n for n in (team.short, aka(team.key)) if n], "sport": "Basketball", "url": url,
                           "memberOf": {"@type": "SportsOrganization", "name": league.name}}
     t = team_link(team.key)
     arena = home_arena(team.key, games)

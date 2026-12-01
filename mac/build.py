@@ -644,7 +644,7 @@ def render_site() -> str:
             mvs={u["game_id"]: model_view.view(u) for u in m["upcoming"]} if m else {},
             prate=prate, prate_n=len(prate),
             town=gamer.around_town(team.key, flavor, on),
-            town_page=towns.team_link(team.key),
+            town_page=towns.team_link(team.key), team_aka=towns.aka(team.key),
             team_ld=json.dumps(towns.team_ld(team, LEAGUE, games, SITE_URL, SITE_BASE)).replace("</", "<\\/"),
             press_desk=press.desk(team.key),
             team_films=team_films.get(team.key, []), team_song=team_songs.get(team.key), team_honors=team_honors.get(team.key, []),
