@@ -683,6 +683,10 @@ def render_site() -> str:
             d=data, team=team, profiles=sorted(profiles[team.key], key=_num), phref=phref,
             town_page=towns.team_link(team.key), team_aka=towns.aka(team.key)))
     (SITE_DIR / "players.json").write_text(json.dumps(profiles))
+    # Standings on a page of their own: "<conference> basketball standings", "what conference is X in" and
+    # "<conference> map" are steady searches (Search Console, Nov 30 2026).
+    (SITE_DIR / "standings.html").write_text(env.get_template("standings.html").render(
+        d=data, members=[{"key": t.key, "name": t.name, "town": towns.team_link(t.key)} for t in sorted(TEAMS, key=lambda t: t.name)]))
     if LEAGUE.key in local.BETA:
         local.publish(SITE_DIR.joinpath(*[".."] * LEAGUE.path.count("/")).resolve())
 

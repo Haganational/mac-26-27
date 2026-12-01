@@ -21,6 +21,7 @@
         {% if ctx.coach.name %} · Coach {{ ctx.coach.name }}{% if ctx.coach.interim %} (interim){% endif %}{% if ctx.coach.since %} (since {{ ctx.coach.since }}){% endif %}{% endif %}
         {% if poll_rank %} · Picked {{ poll_rank }}{{ 'st' if poll_rank == 1 else ('nd' if poll_rank == 2 else ('rd' if poll_rank == 3 else 'th')) }} in the {{ LG }} preseason poll{% endif %}
       </div>
+      <div class="sub">{{ team.short }} plays in the <a href="../standings.html" style="color:inherit;text-decoration:underline">{{ LG_name }}</a>{% if LG not in LG_name %} ({{ LG }}){% endif %}{% if town_page %} and is based in <a href="../{{ site_up }}{{ town_page.href }}" style="color:inherit;text-decoration:underline">{{ town_page.label }}</a>{% endif %}.</div>
       <div class="hero-actions">
         <a href="../tv.html#{{ team.key }}">TV schedule</a><a href="../travel.html#{{ team.key }}">Travel map</a><a href="../news.html#{{ team.key }}">News</a><a class="desklink" href="../ratings.html">Ratings</a>
         <button type="button" data-share data-share-title="{{ team.name }} · {{ LG }} {{ d.season }}">Share {{ team.short }}</button>
