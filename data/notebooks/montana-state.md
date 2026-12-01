@@ -27,9 +27,9 @@ Brody Kessler moved to Bozeman for one ski season eight years ago and never left
 
 ## Barometer
 
-**50 of 100, steady.** Record 3-4 (0-0 in conference), streak W1, last five LWLLW.
+**57 of 100, steady.** Record 4-4 (0-0 in conference), streak W2, last five WLLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Brody editorializes: 60% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Brody editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -73,7 +73,7 @@ Brody Kessler moved to Bozeman for one ski season eight years ago and never left
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -93,3 +93,5 @@ Brody Kessler moved to Bozeman for one ski season eight years ago and never left
 - 2026-11-26: W 110-43 vs Northwest Indian RedHawks. Barometer 50 (steady). <!-- g:401925880 -->
 - 2026-11-26: Social recap posted (W 110-43 vs Northwest Indian RedHawks): https://hardwoodbricks.com/bigsky/games/401925880.html <!-- post:401925880:recap -->
 - 2026-11-29: Social preview posted: https://hardwoodbricks.com/bigsky/games/401925881.html <!-- post:401925881:preview -->
+- 2026-12-01: W 84-72 at South Dakota Coyotes. Barometer 57 (steady). <!-- g:401925881 -->
+- 2026-12-01: Social recap posted (W 84-72 vs South Dakota Coyotes): https://hardwoodbricks.com/bigsky/games/401925881.html <!-- post:401925881:recap -->

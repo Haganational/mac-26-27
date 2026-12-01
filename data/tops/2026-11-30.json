@@ -38,7 +38,9 @@
     "side": "over",
     "line": 132.5,
     "label": "Over 132.5",
-    "why": "Model has it 7.9 over the total."
+    "why": "Model has it 7.9 over the total.",
+    "result": "win",
+    "final": "81-85"
    },
    {
     "kind": "side",
@@ -50,7 +52,9 @@
     "abbr": "MUR",
     "line": -10.5,
     "label": "Murray State Racers -10.5",
-    "why": "Second-highest scoring team on the board: 87.9 a game."
+    "why": "Second-highest scoring team on the board: 87.9 a game.",
+    "result": "loss",
+    "final": "72-76"
    }
   ],
   "brett": [
@@ -92,7 +96,9 @@
     "abbr": "SDAK",
     "line": 4.5,
     "label": "South Dakota Coyotes +4.5",
-    "why": "Home dog in the window. I like a building that owes me money."
+    "why": "Home dog in the window. I like a building that owes me money.",
+    "result": "loss",
+    "final": "84-72"
    },
    {
     "kind": "total",
@@ -102,7 +108,9 @@
     "side": "under",
     "line": 146.5,
     "label": "Under 146.5",
-    "why": "A limo with out-of-state plates has idled outside the clam bar for nine hours. Engine's still warm. I'm on the under. You didn't hear it from me."
+    "why": "A limo with out-of-state plates has idled outside the clam bar for nine hours. Engine's still warm. I'm on the under. You didn't hear it from me.",
+    "result": "loss",
+    "final": "84-72"
    }
   ]
  },

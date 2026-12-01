@@ -3217,7 +3217,7 @@
     "name": "Missouri State Bears",
     "abbr": "MOST",
     "score": 61,
-    "winner": null
+    "winner": false
    },
    "away": {
     "espn_id": "2815",
@@ -3225,12 +3225,12 @@
     "name": "Lindenwood Lions",
     "abbr": "LIN",
     "score": 84,
-    "winner": null
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "1:16 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401924954",
@@ -8380,5 +8380,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-01T03:00:46+00:00"
+ "live_at": "2026-12-01T03:41:13+00:00"
 }

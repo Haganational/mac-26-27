@@ -27,9 +27,9 @@ Theo Whitlock grew up on a wheat farm outside Pullman and still manages the grai
 
 ## Barometer
 
-**60 of 100, steady.** Record 4-4 (0-0 in conference), streak W2, last five WWLWW.
+**52 of 100, steady.** Record 4-5 (0-0 in conference), streak L1, last five WLWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Theo editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Theo editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -72,7 +72,7 @@ Theo Whitlock grew up on a wheat farm outside Pullman and still manages the grai
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -94,3 +94,5 @@ Theo Whitlock grew up on a wheat farm outside Pullman and still manages the grai
 - 2026-11-28: W 69-61 vs Idaho Vandals. Barometer 60 (steady). <!-- g:401922264 -->
 - 2026-11-28: Social recap posted (W 69-61 vs Idaho Vandals): https://hardwoodbricks.com/pac12/games/401922264.html <!-- post:401922264:recap -->
 - 2026-11-29: Social preview posted: https://hardwoodbricks.com/mvc/games/401927383.html <!-- post:401927383:preview -->
+- 2026-12-01: L 72-76 at Murray State Racers. Barometer 52 (steady). <!-- g:401927383 -->
+- 2026-12-01: Social recap posted (L 72-76 vs Murray State Racers): https://hardwoodbricks.com/mvc/games/401927383.html <!-- post:401927383:recap -->

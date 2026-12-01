@@ -27,9 +27,9 @@ Kayla Two Bulls drove a school bus in Vermillion for twelve years and covers the
 
 ## Barometer
 
-**65 of 100, buoyant.** Record 5-5 (0-0 in conference), streak W3, last five WLWWW.
+**52 of 100, steady.** Record 5-6 (0-0 in conference), streak L1, last five LWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Kayla editorializes: 69% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Kayla editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Kayla Two Bulls drove a school bus in Vermillion for twelve years and covers the
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -94,3 +94,5 @@ Kayla Two Bulls drove a school bus in Vermillion for twelve years and covers the
 - 2026-11-27: W 99-47 vs Clarke Pride. Barometer 65 (buoyant). <!-- g:401929407 -->
 - 2026-11-27: Social recap posted (W 99-47 vs Clarke Pride): https://hardwoodbricks.com/summit/games/401929407.html <!-- post:401929407:recap -->
 - 2026-11-29: Social preview posted: https://hardwoodbricks.com/bigsky/games/401925881.html <!-- post:401925881:preview -->
+- 2026-12-01: L 72-84 vs Montana State Bobcats. Barometer 52 (steady). <!-- g:401925881 -->
+- 2026-12-01: Social recap posted (L 72-84 vs Montana State Bobcats): https://hardwoodbricks.com/bigsky/games/401925881.html <!-- post:401925881:recap -->
