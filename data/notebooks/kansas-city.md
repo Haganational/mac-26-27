@@ -27,9 +27,9 @@ Marcus Pryor was a certified barbecue judge for fifteen years before he judged a
 
 ## Barometer
 
-**49 of 100, steady.** Record 4-5 (0-0 in conference), streak W1, last five LWLLW.
+**57 of 100, steady.** Record 5-5 (0-0 in conference), streak W2, last five WLLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Marcus editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Marcus editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Marcus Pryor was a certified barbecue judge for fifteen years before he judged a
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -91,3 +91,5 @@ Marcus Pryor was a certified barbecue judge for fifteen years before he judged a
 - 2026-11-28: W 91-83 vs Southeast Missouri State Redhawks. Barometer 49 (steady). <!-- g:401921009 -->
 - 2026-11-28: Social recap posted (W 91-83 vs Southeast Missouri State Redhawks): https://hardwoodbricks.com/summit/games/401921009.html <!-- post:401921009:recap -->
 - 2026-11-29: Social preview posted: https://hardwoodbricks.com/summit/games/401921010.html <!-- post:401921010:preview -->
+- 2026-12-01: W 102-57 vs Peru State PERU STATE. Barometer 57 (steady). <!-- g:401921010 -->
+- 2026-12-01: Social recap posted (W 102-57 vs Peru State PERU STATE): https://hardwoodbricks.com/summit/games/401921010.html <!-- post:401921010:recap -->

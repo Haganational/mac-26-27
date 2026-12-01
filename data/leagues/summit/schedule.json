@@ -3289,21 +3289,21 @@
     "key": "kansas-city",
     "name": "Kansas City Roos",
     "abbr": "KC",
-    "score": 48,
-    "winner": null
+    "score": 102,
+    "winner": true
    },
    "away": {
     "espn_id": "596",
     "key": null,
     "name": "Peru State PERU STATE",
     "abbr": "PSC",
-    "score": 31,
-    "winner": null
+    "score": 57,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401925881",
@@ -3335,7 +3335,7 @@
     "key": "south-dakota",
     "name": "South Dakota Coyotes",
     "abbr": "SDAK",
-    "score": 29,
+    "score": 66,
     "winner": null
    },
    "away": {
@@ -3343,13 +3343,13 @@
     "key": null,
     "name": "Montana State Bobcats",
     "abbr": "MTST",
-    "score": 38,
+    "score": 78,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "1:15 - 2nd"
   },
   {
    "game_id": "401929412",
@@ -8033,5 +8033,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-01T01:57:05+00:00"
+ "live_at": "2026-12-01T02:57:31+00:00"
 }

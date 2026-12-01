@@ -3291,21 +3291,21 @@
     "key": "kennesaw-state",
     "name": "Kennesaw State Owls",
     "abbr": "KENN",
-    "score": 63,
-    "winner": null
+    "score": 70,
+    "winner": true
    },
    "away": {
     "espn_id": "50",
     "key": null,
     "name": "Florida A&M Rattlers",
     "abbr": "FAMU",
-    "score": 46,
-    "winner": null
+    "score": 54,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "2:34 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401928625",
@@ -3336,7 +3336,7 @@
     "key": "missouri-state",
     "name": "Missouri State Bears",
     "abbr": "MOST",
-    "score": 30,
+    "score": 59,
     "winner": null
    },
    "away": {
@@ -3344,13 +3344,13 @@
     "key": null,
     "name": "Lindenwood Lions",
     "abbr": "LIN",
-    "score": 35,
+    "score": 80,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "5:05 - 2nd"
   },
   {
    "game_id": "401926784",
@@ -9118,5 +9118,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-01T01:52:23+00:00"
+ "live_at": "2026-12-01T02:52:12+00:00"
 }

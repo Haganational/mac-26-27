@@ -27,9 +27,9 @@ Hank Dreiling sold combines and grain carts across south-central Kansas for twen
 
 ## Barometer
 
-**84 of 100, giddy.** Record 7-1 (0-0 in conference), streak W6, last five WWWWW.
+**87 of 100, giddy.** Record 8-1 (0-0 in conference), streak W7, last five WWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Hank editorializes: 81% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Hank editorializes: 83% of stories right now.
 
 ## School and town
 
@@ -72,7 +72,7 @@ Hank Dreiling sold combines and grain carts across south-central Kansas for twen
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -93,3 +93,5 @@ Hank Dreiling sold combines and grain carts across south-central Kansas for twen
 - 2026-11-28: W 73-71 at Kentucky Wildcats. Barometer 84 (giddy). <!-- g:401919033 -->
 - 2026-11-28: Social recap posted (W 73-71 vs Kentucky Wildcats): https://hardwoodbricks.com/american/games/401919033.html <!-- post:401919033:recap -->
 - 2026-11-29: Social preview posted: https://hardwoodbricks.com/american/games/401919034.html <!-- post:401919034:preview -->
+- 2026-12-01: W 97-70 vs Southeast Missouri State Redhawks. Barometer 87 (giddy). <!-- g:401919034 -->
+- 2026-12-01: Social recap posted (W 97-70 vs Southeast Missouri State Redhawks): https://hardwoodbricks.com/american/games/401919034.html <!-- post:401919034:recap -->

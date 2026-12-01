@@ -3544,7 +3544,7 @@
     "key": null,
     "name": "South Dakota Coyotes",
     "abbr": "SDAK",
-    "score": 29,
+    "score": 62,
     "winner": null
    },
    "away": {
@@ -3552,13 +3552,13 @@
     "key": "montana-state",
     "name": "Montana State Bobcats",
     "abbr": "MTST",
-    "score": 38,
+    "score": 74,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "2:00 - 2nd"
   },
   {
    "game_id": "401921735",
@@ -3589,7 +3589,7 @@
     "key": null,
     "name": "Arizona State Sun Devils",
     "abbr": "ASU",
-    "score": null,
+    "score": 41,
     "winner": null
    },
    "away": {
@@ -3597,13 +3597,13 @@
     "key": "montana",
     "name": "Montana Grizzlies",
     "abbr": "MONT",
-    "score": null,
+    "score": 25,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401913417",
@@ -9760,5 +9760,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-01T01:54:45+00:00"
+ "live_at": "2026-12-01T02:54:50+00:00"
 }
