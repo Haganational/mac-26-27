@@ -120,3 +120,22 @@ def test_bubble_watch_reads_like_a_sentence():
     assert bigmid._moved({"short": "Ohio", "delta": 12, "rank": 28, "zone": "in", "was_zone": "bubble"}) == "Ohio moves into the picture, now number 28 on our watch."
     assert bigmid._moved({"short": "Toledo", "delta": -6, "rank": 66, "zone": "fringe", "was_zone": "fringe"}) == "Toledo slips 6 spots to number 66."
     assert "bubble" in bigmid.DROP_FIRST
+
+
+def test_net_through_date_in_either_form():
+    assert A._through("Through Games 12/01/2026") == "2026-12-01"
+    assert A._through("NET Rankings through games of Dec. 1, 2026") == "2026-12-01"
+    assert A._through("Through Mar 15 2026") == "2026-03-15"
+    assert A._through("Updated today") == ""
+
+
+def test_net_season_from_records_when_the_date_is_missing():
+    from datetime import datetime, timezone
+    dec1 = datetime(2026, 12, 1, tzinfo=timezone.utc)
+    final = {"through": "", "teams": [{"record": r} for r in ("37-3", "35-3", "30-7", "18-14", "12-20")]}
+    fresh = {"through": "", "teams": [{"record": r} for r in ("7-1", "6-1", "3-4", "5-3", "2-6")]}
+    assert A.net_season(final, today=dec1, now=2027) is None, "last March's table is not this season's"
+    assert A.net_season(fresh, today=dec1, now=2027) == 2027
+    assert A.net_season({**final, "through": "2026-03-15"}, today=dec1, now=2027) is None
+    assert A.net_season({**fresh, "through": "2026-11-30"}, today=dec1, now=2027) == 2027
+    assert A.net_season(fresh, today=datetime(2026, 10, 1, tzinfo=timezone.utc), now=2027) is None
