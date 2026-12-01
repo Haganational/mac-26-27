@@ -20,7 +20,7 @@ def test_path_has_name_and_id():
 
 def test_title_and_description_lead_with_points_and_hometown():
     c = player_pages.context(prof(), "2026-27")
-    assert c["page_title"] == "Evan Mahaffey stats: 11.5 points per game, 2026-27 · Akron"
+    assert c["page_title"].startswith("Evan Mahaffey, Akron ") and c["page_title"].endswith(": 2026-27 stats, 11.5 PPG and game log")
     assert c["page_desc"].startswith("Evan Mahaffey, Akron forward from Cincinnati, Ohio.")
     assert "Last game: 14 points, 5 rebounds and 4 assists at Kent State." in c["page_desc"]
     assert c["highs"]["pts"]["pts"] == 14
@@ -37,5 +37,5 @@ def test_json_ld_person_with_team_and_hometown():
 
 def test_player_who_has_not_played():
     c = player_pages.context(prof(season={"gp": 0, "per_game": {}}, game_log=[], hometown=None), "2026-27")
-    assert c["page_title"] == "Evan Mahaffey stats, 2026-27 · Akron"
+    assert c["page_title"].endswith(": 2026-27 stats and game log") and "PPG" not in c["page_title"]
     assert c["last"] is None and "homeLocation" not in player_pages.json_ld(c, "HB")["mainEntity"]

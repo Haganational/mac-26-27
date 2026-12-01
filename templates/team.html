@@ -172,7 +172,7 @@
   {% endif %}
 
   <section data-fold="8" data-fold-items="article.player" data-fold-label="players">
-    <h2>Players</h2>
+    <h2>Players <a class="dim" style="font-size:14px;font-weight:400" href="../teams/{{ team.key }}-roster.html">Full roster →</a></h2>
     {% for p in profiles %}
     <article class="player" id="p{{ p.espn_id }}">
       {% set pr = prate.get(p.espn_id) %}

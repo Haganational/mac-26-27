@@ -652,6 +652,15 @@ def render_site() -> str:
             local_ad=local.ad(team.key, press.desk(team.key), team.short) if LEAGUE.key in local.BETA else None,
         )
         (SITE_DIR / "teams" / f"{team.key}.html").write_text(html)
+        # Roster page: "<school> basketball roster" is a steady search (Search Console, Nov 30 2026).
+        def _num(p: dict[str, Any]) -> tuple[int, str]:
+            try:
+                return (int(str(p.get("jersey"))), p["name"])
+            except (TypeError, ValueError):
+                return (999, p["name"])
+        (SITE_DIR / "teams" / f"{team.key}-roster.html").write_text(env.get_template("roster.html").render(
+            d=data, team=team, profiles=sorted(profiles[team.key], key=_num), phref=phref,
+            town_page=towns.team_link(team.key), team_aka=towns.aka(team.key)))
     (SITE_DIR / "players.json").write_text(json.dumps(profiles))
     if LEAGUE.key in local.BETA:
         local.publish(SITE_DIR.joinpath(*[".."] * LEAGUE.path.count("/")).resolve())
