@@ -1,0 +1,180 @@
+{% import "_layout.html" as L %}
+<!doctype html>
+<html lang="en">
+<head>
+{% set page_title %}The Conference Shakedown: {{ LG }} home courts, ATS and totals{% endset %}{% set page_desc %}Ten seasons of home-court edge, records against the spread and over/unders for every conference and every {{ LG }} gym, against the closing line.{% endset %}
+{{ L.head(page_title, page_desc, root="", path="shakedown.html") }}
+<style>
+  .sk { --sk-brick: #b5452b; --sk-green: #2f7a4f; --sk-line: #8a7c6c; font-variant-numeric: tabular-nums; }
+  html[data-theme="dark"] .sk, .dark .sk { --sk-brick: #e06a4e; --sk-green: #7fcf9c; --sk-line: #9c8e7c; }
+  @media (prefers-color-scheme: dark) { html:not([data-theme="light"]) .sk { --sk-brick: #e06a4e; --sk-green: #7fcf9c; --sk-line: #9c8e7c; } }
+  .sk h1 { font: 700 clamp(26px, 3.4vw, 38px)/1.08 var(--serif, Georgia, serif); letter-spacing: -.01em; margin: 6px 0 8px; max-width: 30ch; }
+  .sk h2 { font: 700 clamp(22px, 2.8vw, 30px)/1.1 var(--serif, Georgia, serif); margin: 0 0 4px; }
+  .sk .lede { color: var(--ink-2); max-width: 72ch; margin: 0; }
+  .sk-figs { display: grid; grid-template-columns: repeat(auto-fit, minmax(10em, 1fr)); border-top: 2px solid var(--ink); border-bottom: 1px solid var(--border); margin: 14px 0 4px; }
+  .sk-figs div { padding: 10px 14px 12px 0; }
+  .sk-figs b { display: block; font: 700 clamp(26px, 3.4vw, 38px)/1 var(--serif, Georgia, serif); white-space: nowrap; }
+  .sk-figs span { font-size: 14px; color: var(--ink-2); }
+  .sk-controls { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; margin: 18px 0 8px; }
+  .sk-seg { display: inline-flex; border: 1px solid var(--border); }
+  .sk-seg button { min-height: 40px; padding: 0 14px; font: 600 16px/1 var(--cond, "Arial Narrow", sans-serif); background: none; color: var(--ink); border: 0; cursor: pointer; }
+  .sk-seg button[aria-pressed="true"] { background: var(--ink); color: var(--page, #f4efe4); }
+  .sk-key { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 14px; color: var(--ink-2); }
+  .sk-dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; vertical-align: -1px; margin-right: 5px; }
+  .sk-scroll { overflow-x: auto; }
+  .sk table { width: 100%; border-collapse: collapse; }
+  .sk th { font: 700 14px/1.1 var(--cond, "Arial Narrow", sans-serif); text-align: left; color: var(--ink-2); padding: 8px 8px 6px; border-bottom: 2px solid var(--ink); white-space: nowrap; }
+  .sk td { padding: 7px 8px; border-bottom: 1px solid var(--border); vertical-align: middle; white-space: nowrap; }
+  .sk .num { text-align: right; }
+  .sk td.nm { font-weight: 600; white-space: normal; }
+  .sk td.nm a { color: inherit; }
+  .sk tr.pw { display: none; } .sk.all tr.pw { display: table-row; } .sk tr.pw td.nm { color: var(--ink-2); }
+  .sk tr.on td { background: color-mix(in srgb, #e6b54a 20%, transparent); }
+  .sk td.bell { width: 42%; min-width: 220px; padding-block: 4px; }
+  .sk-bell { position: relative; height: 26px; }
+  .sk-bell i { position: absolute; }
+  .sk-bell .bar { top: 11px; height: 4px; }
+  .sk-bell .pt { top: 7px; width: 12px; height: 12px; border-radius: 50%; margin-left: -6px; }
+  .sk-bell .ln { background: var(--sk-line); opacity: .85; } .sk-bell .re { background: var(--ink); }
+  .sk-bell span { position: absolute; top: 4px; font-size: 14px; color: var(--ink-2); margin-left: 10px; white-space: nowrap; }
+  .sk .hot { color: var(--sk-brick); } .sk .cool { color: var(--sk-green); }
+  .sk-flag { font: 700 12px/1 var(--cond, "Arial Narrow", sans-serif); padding: 2px 4px; margin-left: 6px; border: 1px solid currentColor; vertical-align: 1px; }
+  .sk small.rec { display: block; font-size: 13px; color: var(--ink-2); }
+  .sk td.spark svg { display: block; width: 96px; height: 24px; }
+  .sk-gyms { margin-top: 34px; }
+  .sk-gbar { position: relative; height: 14px; background: var(--surface); border: 1px solid var(--border); min-width: 120px; flex: 1; }
+  .sk-gbar i { position: absolute; left: 0; top: 0; bottom: 0; background: var(--ink); }
+  .sk-gbar em { position: absolute; top: -3px; bottom: -3px; width: 2px; background: var(--sk-brick); }
+  .sk td.v { color: var(--ink-2); font-size: 14px; white-space: normal; }
+  .sk-nat { margin-top: 38px; display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 24px 40px; align-items: start; }
+  .sk-nat svg { display: block; width: 100%; height: 220px; }
+  .sk-nat svg text { font: 13px var(--sans, sans-serif); fill: var(--ink-2); }
+  .sk-how { margin-top: 34px; border-top: 2px solid var(--ink); padding-top: 14px; display: grid; grid-template-columns: repeat(auto-fit, minmax(16em, 1fr)); gap: 8px 32px; font-size: 15px; color: var(--ink-2); }
+  .sk-how h3 { font: 700 18px/1.2 var(--serif, Georgia, serif); color: var(--ink); margin: 0 0 4px; }
+  .sk-how p { margin: 0 0 10px; }
+  .sk-foot { font-size: 14px; color: var(--ink-2); margin-top: 8px; }
+  @media (max-width: 720px) { .sk-nat { grid-template-columns: minmax(0, 1fr); } .sk td.spark, .sk th.spark { display: none; } }
+  @media (max-width: 560px) { .sk td, .sk th { padding: 6px 4px; font-size: 14px; } .sk td.bell { min-width: 150px; } .sk .hide-s { display: none; } }
+</style>
+</head>
+<body>
+{{ L.topbar(root="", active="shakedown.html") }}
+{{ L.desk_bar("shakedown.html") }}
+<main id="main">
+{% if not s %}
+  <p>The Shakedown's numbers aren't built yet. Check back soon.</p>
+{% else %}
+{% set p = s.pooled %}
+<div class="sk" id="sk">
+  <h1>The books price the home floor a touch too high in mid-major league play</h1>
+  <p class="lede">In ten seasons of league play across our 27 conferences ({{ s.first - 1 }}-{{ (s.first|string)[2:] }} to {{ s.last - 1 }}-{{ (s.last|string)[2:] }}), home teams beat the closing spread {{ "{:,}".format(p.cover) }} times and failed {{ "{:,}".format(p.fail) }} times. Home courts are real, just worth about {{ "%.1f"|format(p.line - p.edge) }} points less than the line assumes.{% if s.here %} {{ LG }} home teams covered {{ "%.1f"|format(100 * s.here.ats_pct) }}% ({{ s.here.ats[0] }}-{{ s.here.ats[1] }}).{% endif %}</p>
+  <div class="sk-figs">
+    <div><b>+{{ "%.1f"|format(p.edge) }}</b><span>real home edge, our 27 leagues</span></div>
+    <div><b>+{{ "%.1f"|format(p.line) }}</b><span>edge the closing line gave</span></div>
+    <div><b>{{ "%.1f"|format(100 * p.cover / (p.cover + p.fail)) }}%</b><span>home covers in league play</span></div>
+    <div><b>{{ "{:,}".format(p.games) }}</b><span>league games in ten seasons</span></div>
+  </div>
+
+  <div class="sk-controls">
+    <div class="sk-seg" role="group" aria-label="Which leagues"><button type="button" data-all="0" aria-pressed="true">Our 27</button><button type="button" data-all="1" aria-pressed="false">All 32</button></div>
+    <div class="sk-seg" role="group" aria-label="Sort"><button type="button" data-sort="edge" aria-pressed="true">Home edge</button><button type="button" data-sort="gap" aria-pressed="false">Gap to line</button><button type="button" data-sort="ats" aria-pressed="false">Home ATS</button><button type="button" data-sort="over" aria-pressed="false">Overs</button></div>
+    <div class="sk-key"><span><i class="sk-dot" style="background:var(--ink)"></i>Real home edge</span><span><i class="sk-dot" style="background:var(--sk-line)"></i>Edge the closing line gave</span><span class="hot">Brick: home overpriced</span><span class="cool">Green: underpriced</span></div>
+  </div>
+
+  {% set hi = (s.rows|map(attribute='edge')|max) + 1.4 %}{% set lo = 1.4 %}
+  {% macro x(v) %}{{ "%.2f"|format(4 + (v - lo) / (hi - lo) * 92) }}%{% endmacro %}
+  <div class="sk-scroll">
+    <table id="sk-leagues">
+      <thead><tr><th>League</th><th>Home edge vs the line (pts)</th><th class="num">Home ATS</th><th class="num">Overs</th><th class="spark">Edge, 10 yrs</th></tr></thead>
+      <tbody>
+      {% for r in s.rows %}
+        {% set col = 'var(--sk-brick)' if r.gap < -0.4 else ('var(--sk-green)' if r.gap > 0.4 else 'var(--ink-2)') %}
+        {% set a = [r.edge, r.line]|min %}{% set b = [r.edge, r.line]|max %}
+        <tr class="{{ 'pw' if r.power }}{{ ' on' if r.on }}" data-edge="{{ r.edge }}" data-gap="{{ r.gap }}" data-ats="{{ r.ats_pct or 0.5 }}" data-over="{{ r.over_pct or 0.5 }}">
+          <td class="nm">{% if r.path is not none and not r.on %}<a href="{{ site_up }}{{ r.path }}shakedown.html">{{ r.name }}</a>{% else %}{{ r.name }}{% endif %}</td>
+          <td class="bell"><div class="sk-bell"><i class="bar" style="left:{{ x(a) }};width:calc({{ x(b) }} - {{ x(a) }});background:{{ col }}"></i><i class="pt ln" style="left:{{ x(r.line) }}"></i><i class="pt re" style="left:{{ x(r.edge) }}"></i><span style="left:{{ x(b) }}">{{ "%.1f"|format(r.edge) }} vs {{ "%.1f"|format(r.line) }}</span></div></td>
+          <td class="num">{{ "%.1f"|format(100 * r.ats_pct) }}%{% if r.z <= -2 %}<span class="sk-flag hot">FADE HOME</span>{% elif r.z >= 2 %}<span class="sk-flag cool">BACK HOME</span>{% endif %}<small class="rec">{{ r.ats[0] }}-{{ r.ats[1] }}</small></td>
+          <td class="num">{{ "%.1f"|format(100 * r.over_pct) if r.over_pct is not none else "–" }}%</td>
+          <td class="spark">{% set pts = [] %}{% for y in r.years %}{% if y is not none %}{% set _ = pts.append(("M" if not pts else "L") ~ ("%.1f"|format(loop.index0 / (r.years|length - 1) * 92 + 2)) ~ " " ~ ("%.1f"|format(22 - y / 6 * 20))) %}{% endif %}{% endfor %}<svg viewBox="0 0 96 24" aria-hidden="true"><path d="{{ pts|join('') }}" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".6"/></svg></td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+
+  <section class="sk-gyms">
+    <h2>{{ LG }} gyms, toughest first</h2>
+    <p class="lede">{% if s.here %}League home edge {{ "%.1f"|format(s.here.edge) }} pts (brick tick). {% endif %}Current members with ten seasons of D-I play; the tick is the league each team played in most recently.{% if s.missing %} Too new to D-I for a ten-year read: {{ s.missing|join(", ") }}.{% endif %}</p>
+    {% set ghi = [6] + s.gyms|map(attribute='edge')|list %}{% set ghi = ghi|max %}
+    <div class="sk-scroll">
+      <table>
+        <thead><tr><th>Team</th><th class="hide-s">Gym</th><th>Gym edge (pts)</th><th class="num">Home W-L</th><th class="num">Home ATS</th><th class="num">O-U</th></tr></thead>
+        <tbody>
+        {% for g in s.gyms %}
+          <tr>
+            <td class="nm"><a href="teams/{{ g.key }}.html">{{ g.team }}</a></td>
+            <td class="v hide-s">{{ g.venue or "" }}</td>
+            <td><div style="display:flex;align-items:center;gap:8px"><div class="sk-gbar"><i style="width:{{ "%.1f"|format([0, g.edge]|max / ghi * 100) }}%"></i>{% if g.conf_edge is not none %}<em style="left:{{ "%.1f"|format(g.conf_edge / ghi * 100) }}%"></em>{% endif %}</div><span style="width:2.6em;text-align:right">{{ "%.1f"|format(g.edge) }}</span></div></td>
+            <td class="num">{{ g.w }}-{{ g.l }}</td>
+            <td class="num">{{ "%.1f"|format(100 * g.ats_pct) if g.ats_pct is not none else "–" }}%{% if g.z <= -2 %}<span class="sk-flag hot">FADE</span>{% elif g.z >= 2 %}<span class="sk-flag cool">BACK</span>{% endif %}</td>
+            <td class="num">{{ g.ou[0] }}-{{ g.ou[1] }}</td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="sk-nat">
+    <div>
+      <h2>Empty gyms cut the home edge by a third</h2>
+      <p class="lede">Every D-I home game, by season: real home margin (bars) and the closing line's (ticks).</p>
+      {% set W, H, ml, mb, mt = 560, 220, 30, 26, 12 %}{% set n = s.national|length %}{% set step = (W - ml - 8) / n %}
+      {% macro ny(v) %}{{ "%.1f"|format(mt + (6.5 - v) / 3.5 * (H - mt - mb)) }}{% endmacro %}
+      <svg viewBox="0 0 {{ W }} {{ H }}" role="img" aria-label="Home edge by season">
+        {% for v in [3, 4, 5, 6] %}<line x1="{{ ml }}" x2="{{ W - 8 }}" y1="{{ ny(v) }}" y2="{{ ny(v) }}" stroke="var(--border)"/><text x="{{ ml - 6 }}" y="{{ ny(v)|float + 4 }}" text-anchor="end">{{ v }}</text>{% endfor %}
+        {% for r in s.national %}{% set cx = ml + (loop.index0 + 0.5) * step %}
+          <rect x="{{ cx - 11 }}" y="{{ ny(r.edge) }}" width="22" height="{{ ny(3)|float - ny(r.edge)|float }}" fill="{{ 'var(--sk-brick)' if r.season == 2021 else 'var(--ink)' }}"/>
+          <line x1="{{ cx - 15 }}" x2="{{ cx + 15 }}" y1="{{ ny(r.line) }}" y2="{{ ny(r.line) }}" stroke="var(--sk-line)" stroke-width="3"/>
+          <text x="{{ cx }}" y="{{ H - 8 }}" text-anchor="middle">'{{ (r.season|string)[2:] }}</text>
+          {% if r.season == 2021 %}<text x="{{ cx + 16 }}" y="{{ ny(r.edge)|float + 16 }}" class="hot" style="fill:var(--sk-brick)">no fans</text>{% endif %}
+        {% endfor %}
+      </svg>
+    </div>
+    <div class="sk-how" style="margin-top:0;border-top:0;padding-top:0;grid-template-columns:1fr">
+      {% set n20 = s.national|selectattr('season', 'equalto', 2020)|first %}{% set n21 = s.national|selectattr('season', 'equalto', 2021)|first %}
+      {% if n20 and n21 %}<div><h3>The 2020-21 season</h3><p>With few or no fans, home teams won by {{ "%.1f"|format(n21.edge) }} points a game, down from {{ "%.1f"|format(n20.edge) }} the year before. The line caught on fast: it gave home teams {{ "%.1f"|format(n21.line) }}. Then the edge came back.</p></div>{% endif %}
+      <div><h3>The market knows the gym</h3><p>Across every D-I home game the line has landed within half a point of the real home edge in most seasons. The Shakedown shows where it knows it a little less.</p></div>
+    </div>
+  </section>
+
+  <section class="sk-how">
+    <div><h3>Home edge</h3><p>Average home margin in league games. Leagues play a near round robin, so team strength mostly cancels and what is left is the floor. Each row counts a league as it was that season.</p></div>
+    <div><h3>Edge the line gave</h3><p>The average closing spread for the home team over the same games. When the real edge is shorter, home teams fail to cover more often.</p></div>
+    <div><h3>Gym edge</h3><p>Half the gap between a team's home and road margins in league play, pulled toward its league average by sample size, so one hot year can't top the board.</p></div>
+    <div><h3>Luck check</h3><p>A <span class="sk-flag hot" style="margin:0">FADE</span> or <span class="sk-flag cool" style="margin:0">BACK</span> tag shows only when a cover rate sits two or more standard errors from 50%. Even then it is history, not a pick: you need 52.4% to beat a -110 price, and nothing here clears that.</p></div>
+  </section>
+  <p class="sk-foot">{{ s.source }}. Pregame closing lines; pushes left out. Line coverage was about 70% of D-I games before 2018-19 and 90%+ since. 2020-21 totals look wrong in the source and are left out of league over rates while we check them. Gym name is the most-used home floor in the decade.</p>
+</div>
+<script>
+(function () {
+  var sk = document.getElementById('sk'); if (!sk) return;
+  var body = sk.querySelector('#sk-leagues tbody');
+  var dir = { edge: -1, gap: 1, ats: 1, over: -1 };
+  sk.querySelectorAll('[data-all]').forEach(function (b) { b.addEventListener('click', function () {
+    sk.classList.toggle('all', b.dataset.all === '1');
+    sk.querySelectorAll('[data-all]').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+  }); });
+  sk.querySelectorAll('[data-sort]').forEach(function (b) { b.addEventListener('click', function () {
+    var k = b.dataset.sort, rows = Array.prototype.slice.call(body.rows);
+    rows.sort(function (p, q) { return dir[k] * (parseFloat(p.dataset[k]) - parseFloat(q.dataset[k])); });
+    rows.forEach(function (r) { body.appendChild(r); });
+    sk.querySelectorAll('[data-sort]').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+  }); });
+})();
+</script>
+{% endif %}
+</main>
+{{ L.footer(root="", updated=d.generated_et) }}
+</body>
+</html>

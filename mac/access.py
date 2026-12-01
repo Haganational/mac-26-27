@@ -29,11 +29,12 @@ from typing import Any
 from .config import LEAGUE
 
 # The Window (Nov 21 2026): only the betting tools stay behind the code. Players, Almanac and Travel are reading pages now.
-LOCKED_PAGES = ("odds.html", "ratings.html", "viz.html")
+LOCKED_PAGES = ("odds.html", "ratings.html", "viz.html", "shakedown.html")
 PAGE_BLURB = {
     "odds.html": ("Odds", "Every book's line, best prices, open vs now and where the market is off."),
     "ratings.html": ("Ratings", "Power ratings for all 365 D-I teams, projected spreads and totals, and where the model disagrees with the market."),
     "viz.html": ("Data Viz", "When each book posts each game, on a clock that runs to tip-off."),
+    "shakedown.html": ("Shakedown", "Ten seasons of home-court edge, ATS and over/unders for every conference and gym."),
     "players.html": ("Players", f"Box-score ratings for every {LEAGUE.short} player, tied to the team model."),
     "book.html": ("Almanac", "Team and player ratings for every D-I conference."),
     "travel.html": ("Travel", "Routes, miles, road trips, rest days and time zones for every team."),
@@ -126,6 +127,7 @@ DESK_TABS = (
     ("odds.html", "The Board", "Every book's spread, total and moneyline. Best price starred, stale prices struck, open vs now."),
     ("ratings.html", "The Numbers", "Power ratings for all 365 D-I teams, projected spreads and totals, and where the model disagrees with the market."),
     ("viz.html", "The Clock", "When each book hangs each number, and how it moves, on a clock that runs to tip-off."),
+    ("shakedown.html", "The Shakedown", "Ten seasons of home courts, spreads and totals: every conference and every gym against the closing line."),
 )
 
 

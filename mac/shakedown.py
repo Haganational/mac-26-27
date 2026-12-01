@@ -25,9 +25,9 @@ from statistics import mean
 from typing import Any
 
 from . import cbbd
-from .config import DATA_DIR
+from .config import SHARED_DIR
 
-OUT = DATA_DIR / "model" / "shakedown.json"
+OUT = SHARED_DIR / "model" / "shakedown.json"
 SHRINK_K = 25
 
 
@@ -51,7 +51,14 @@ def season_games(season: int) -> list[dict[str, Any]]:
     for g in games:
         if g["home"]["id"] not in d1 or g["away"]["id"] not in d1:
             continue
-        ln = lines.get(g["id"]) or {}
+        ln = dict(lines.get(g["id"]) or {})
+        margin, total = g["home"]["pts"] - g["away"]["pts"], g["home"]["pts"] + g["away"]["pts"]
+        # Some older feeds (teamrankings, numberfire) carry junk numbers: a 40-point miss on a total or a
+        # 45-point miss on a spread is a bad line, not a game, so it is dropped rather than counted.
+        if ln.get("total") is not None and (not 100 <= ln["total"] <= 200 or abs(total - ln["total"]) > 40):
+            ln["total"] = None
+        if ln.get("home_spread") is not None and (abs(ln["home_spread"]) > 45 or abs(margin + ln["home_spread"]) > 45):
+            ln["home_spread"] = None
         out.append({
             "season": season, "id": g["id"], "neutral": g["neutral"], "conf_game": g["conference_game"],
             "post": (g.get("season_type") or "").lower() == "postseason",
@@ -190,3 +197,90 @@ def main(lo: int, hi: int) -> dict[str, Any]:
         print(g["team"], g["conf"], g["gym_edge"], g["venue"])
     print("saved:", OUT)
     return result
+
+
+# ---------------------------------------------------------------- the Desk's Shakedown tab
+
+# Edition key -> the conference name CBBD uses. Power leagues ride along for the "All 32" view.
+CBBD_CONF = {"mac": "MAC", "asun": "ASUN", "horizon": "Horizon", "mw": "Mountain West", "metro": "Metro",
+             "bigwest": "Big West", "mvc": "MVC", "a10": "A-10", "pac12": "Pac-12", "wcc": "WCC", "american": "American",
+             "sunbelt": "Sun Belt", "ivy": "Ivy", "caa": "CAA", "cusa": "CUSA", "socon": "SoCon", "bigsky": "Big Sky",
+             "southland": "Southland", "summit": "Summit", "uac": "UAC", "bigsouth": "Big South", "ovc": "OVC",
+             "americaeast": "Am. East", "patriot": "Patriot", "nec": "NEC", "meac": "MEAC", "swac": "SWAC"}
+POWER = ("ACC", "Big Ten", "Big 12", "SEC", "Big East")
+BAD_TOTAL_SEASONS = {2021}  # 2020-21 totals in the source run ~9 points under the result; left out until checked
+
+
+def load() -> dict[str, Any] | None:
+    return json.loads(OUT.read_text()) if OUT.exists() else None
+
+
+def _z(a: int, b: int) -> float:
+    return ((a / (a + b)) - 0.5) / (0.25 / (a + b)) ** 0.5 if a + b else 0.0
+
+
+ALIASES = {"UMass": "Massachusetts", "FGCU": "Florida Gulf Coast", "Queens": "Queens University", "IU Indy": "IU Indianapolis",
+           "Cal Baptist": "California Baptist", "CSU Bakersfield": "Cal State Bakersfield", "CS Fullerton": "Cal State Fullerton",
+           "CSUN": "Cal State Northridge", "UCSB": "UC Santa Barbara", "LMU": "Loyola Marymount", "FAU": "Florida Atlantic",
+           "Penn": "Pennsylvania", "NC A&T": "North Carolina A&T", "FIU": "Florida International", "ETSU": "East Tennessee State",
+           "Texas A&M-CC": "Texas A&M-Corpus Christi", "UTRGV": "UT Rio Grande Valley", "St. Thomas": "St. Thomas-Minnesota",
+           "USC Upstate": "South Carolina Upstate", "SIUE": "SIU Edwardsville", "SEMO": "Southeast Missouri State",
+           "American": "American University", "LIU": "Long Island University", "NC Central": "North Carolina Central",
+           "Prairie View": "Prairie View A&M"}
+
+
+def _norm(name: str) -> str:
+    n = name.lower().replace("&", "and").replace("state", "st").replace("saint", "st").replace(".", "")
+    return "".join(ch for ch in n if ch.isalnum())
+
+
+def page_context(league: Any, leagues: list[Any]) -> dict[str, Any] | None:
+    """Everything shakedown.html shows for one edition: the league board and this edition's gyms."""
+    d = load()
+    if not d:
+        return None
+    seasons = d["seasons"]
+    by_conf = {v: lg for lg in leagues if (v := CBBD_CONF.get(lg.key))}
+    rows = []
+    for k, c in d["conferences"].items():
+        lg = by_conf.get(k)
+        if not lg and k not in POWER:
+            continue
+        ou = [0, 0]
+        for s, x in c["by_season"].items():
+            if int(s) not in BAD_TOTAL_SEASONS:
+                ou[0] += x["ou"][0]
+                ou[1] += x["ou"][1]
+        a, f = c["ats"][0], c["ats"][1]
+        rows.append({
+            "key": k, "name": lg.short if lg else k, "path": lg.path if lg else None, "power": lg is None,
+            "on": lg is not None and lg.key == league.key, "games": c["games"], "edge": c["edge"], "line": c["line_edge"],
+            "gap": round(c["edge"] - c["line_edge"], 2), "ats": [a, f], "ats_pct": a / (a + f) if a + f else None,
+            "z": _z(a, f), "ou": ou, "over_pct": ou[0] / sum(ou) if sum(ou) else None,
+            "years": [c["by_season"].get(str(s), {}).get("edge") for s in seasons],
+        })
+    rows.sort(key=lambda r: -r["edge"])
+    mids = [r for r in rows if not r["power"]]
+    games = sum(r["games"] for r in mids)
+    pooled = {
+        "edge": sum(r["edge"] * r["games"] for r in mids) / games, "line": sum(r["line"] * r["games"] for r in mids) / games,
+        "cover": sum(r["ats"][0] for r in mids), "fail": sum(r["ats"][1] for r in mids), "games": games,
+    }
+    conf_edge = {r["key"]: r["edge"] for r in rows}
+    gyms_by_name = {_norm(g["team"]): g for g in d["gyms"]}
+    gyms, missing = [], []
+    for t in league.teams:
+        g = gyms_by_name.get(_norm(ALIASES.get(t.short, t.short))) or gyms_by_name.get(_norm(t.name))
+        if not g:
+            missing.append(t.short)
+            continue
+        h = g["home"]
+        a, f = h["ats"][0], h["ats"][1]
+        gyms.append({"team": t.short, "key": t.key, "venue": g["venue"], "edge": g["gym_edge"], "conf": g["conf"],
+                     "conf_edge": conf_edge.get(g["conf"]), "w": h["wins"], "l": h["games"] - h["wins"],
+                     "ats": [a, f], "ats_pct": a / (a + f) if a + f else None, "z": _z(a, f), "ou": h["ou"][:2]})
+    gyms.sort(key=lambda g: -g["edge"])
+    here = next((r for r in rows if r["on"]), None)
+    nat = [{"season": int(s), "edge": v["edge"], "line": v["line_edge"]} for s, v in d["national"].items()]
+    return {"rows": rows, "pooled": pooled, "here": here, "gyms": gyms, "missing": missing, "national": nat,
+            "first": seasons[0], "last": seasons[-1], "coverage": d["coverage"], "source": d["source"]}
