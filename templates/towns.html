@@ -31,7 +31,6 @@
 <main class="mast">
   <h1>Our towns</h1>
   <p class="tw-dek">Mid-major basketball is a local business. These are the {{ n_towns }} towns on our beat, from the big cities that hold three programs to the places where the arena is the biggest room in the county. Pick a town for its home dates, the TV and a few things worth knowing.</p>
-  {{ pipeline("towns") }}
   <input class="tw-find" type="search" placeholder="Find a town or a school" aria-label="Find a town or a school" data-find>
   {% for st in states %}
   <section class="tw-st" data-st aria-labelledby="st-{{ st.abbr|lower }}">
@@ -39,6 +38,7 @@
     <ul>{% for t in st.towns %}<li data-q="{{ t.label|lower }} {% for s in t.schools %}{{ s.name|lower }} {{ s.conf|lower }} {% endfor %}"><a href="towns/{{ t.slug }}.html">{{ t.town if t.state != 'District of Columbia' else 'Washington' }}</a><span>{% for s in t.schools %}{{ s.short }} ({{ s.conf }}){{ ', ' if not loop.last }}{% endfor %}</span></li>{% endfor %}</ul>
   </section>
   {% endfor %}
+  {{ pipeline("towns") }}
 </main>
 {% call hub_foot(eds) %}Updated {{ built }}.{% endcall %}
 <script>(function(){var f=document.querySelector('[data-find]');if(!f)return;f.addEventListener('input',function(){var q=f.value.trim().toLowerCase();document.querySelectorAll('[data-st]').forEach(function(s){var any=false;s.querySelectorAll('[data-q]').forEach(function(li){var on=!q||li.dataset.q.indexOf(q)>=0;li.hidden=!on;any=any||on});s.hidden=!any})})})();</script>
