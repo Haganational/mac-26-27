@@ -67,7 +67,7 @@ Mary Beth Yount runs The Boiling Springs Sentinel out of a back room that smells
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -87,3 +87,4 @@ Mary Beth Yount runs The Boiling Springs Sentinel out of a back room that smells
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401911395.html <!-- post:401911395:preview -->
 - 2026-11-28: W 82-69 vs North Carolina Central Eagles. Barometer 40 (testy). <!-- g:401911395 -->
 - 2026-11-28: Social recap posted (W 82-69 vs North Carolina Central Eagles): https://hardwoodbricks.com/bigsouth/games/401911395.html <!-- post:401911395:recap -->
+- 2026-12-01: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401911396.html <!-- post:401911396:preview -->
