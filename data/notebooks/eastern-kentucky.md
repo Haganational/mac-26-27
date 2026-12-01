@@ -58,7 +58,7 @@ _Eastern Kentucky (UAC). Anchors are fictional AI personas, not affiliated with 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -81,3 +81,4 @@ _Eastern Kentucky (UAC). Anchors are fictional AI personas, not affiliated with 
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/socon/games/401926218.html <!-- post:401926218:preview -->
 - 2026-11-28: L 70-95 vs Tennessee Tech Golden Eagles. Barometer 46 (steady). <!-- g:401926218 -->
 - 2026-11-29: Social recap posted (L 70-95 vs Tennessee Tech Golden Eagles): https://hardwoodbricks.com/socon/games/401926218.html <!-- post:401926218:recap -->
+- 2026-12-01: Social preview posted: https://hardwoodbricks.com/uac/games/401926735.html <!-- post:401926735:preview -->
