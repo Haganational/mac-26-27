@@ -70,7 +70,7 @@ Savannah Rowe is a physical therapy assistant in Hattiesburg who runs the Longle
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -93,3 +93,4 @@ Savannah Rowe is a physical therapy assistant in Hattiesburg who runs the Longle
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401928390.html <!-- post:401928390:preview -->
 - 2026-11-29: L 59-70 vs Grambling Tigers. Barometer 51 (steady). <!-- g:401928390 -->
 - 2026-11-30: Social recap posted (L 59-70 vs Grambling Tigers): https://hardwoodbricks.com/sunbelt/games/401928390.html <!-- post:401928390:recap -->
+- 2026-12-01: Social preview posted: https://hardwoodbricks.com/american/games/401919008.html <!-- post:401919008:preview -->

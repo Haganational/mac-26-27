@@ -69,7 +69,7 @@ Jalen Pierce edits The High Point Examiner and reviews Panthers basketball like 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -89,3 +89,4 @@ Jalen Pierce edits The High Point Examiner and reviews Panthers basketball like 
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/socon/games/401920415.html <!-- post:401920415:preview -->
 - 2026-11-28: W 95-89 vs The Citadel Bulldogs. Barometer 86 (giddy). <!-- g:401920415 -->
 - 2026-11-28: Social recap posted (W 95-89 vs The Citadel Bulldogs): https://hardwoodbricks.com/socon/games/401920415.html <!-- post:401920415:recap -->
+- 2026-12-01: Social preview posted: https://hardwoodbricks.com/a10/games/401920078.html <!-- post:401920078:preview -->

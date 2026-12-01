@@ -87,3 +87,4 @@ Will Ashford is an insurance claims adjuster in Homewood who has spent more of h
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/socon/games/401926754.html <!-- post:401926754:preview -->
 - 2026-11-29: W 108-63 vs Point Skyhawks. Barometer 73 (buoyant). <!-- g:401926754 -->
 - 2026-11-30: Social recap posted (W 108-63 vs Point Skyhawks): https://hardwoodbricks.com/socon/games/401926754.html <!-- post:401926754:recap -->
+- 2026-12-01: Social preview posted: https://hardwoodbricks.com/american/games/401919022.html <!-- post:401919022:preview -->

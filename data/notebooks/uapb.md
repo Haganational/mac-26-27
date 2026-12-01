@@ -89,3 +89,4 @@ Tamika Jordan grew up in Pine Bluff fishing the Arkansas River with her grandmot
 - 2026-11-26: Social preview posted: https://hardwoodbricks.com/swac/games/401921818.html <!-- post:401921818:preview -->
 - 2026-11-27: L 61-97 at Missouri Tigers. Barometer 8 (despondent). <!-- g:401921818 -->
 - 2026-11-27: Social recap posted (L 61-97 vs Missouri Tigers): https://hardwoodbricks.com/swac/games/401921818.html <!-- post:401921818:recap -->
+- 2026-12-01: Social preview posted: https://hardwoodbricks.com/a10/games/401911256.html <!-- post:401911256:preview -->

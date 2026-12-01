@@ -98,3 +98,4 @@ Dusty Kincaid has rented inner tubes on the San Marcos River for thirty summers 
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/pac12/games/401925067.html <!-- post:401925067:preview -->
 - 2026-11-29: W 82-61 vs Nicholls Colonels. Barometer 92 (giddy). <!-- g:401925067 -->
 - 2026-11-30: Social recap posted (W 82-61 vs Nicholls Colonels): https://hardwoodbricks.com/pac12/games/401925067.html <!-- post:401925067:recap -->
+- 2026-12-01: Social preview posted: https://hardwoodbricks.com/pac12/games/401928469.html <!-- post:401928469:preview -->

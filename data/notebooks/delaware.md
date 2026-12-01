@@ -88,3 +88,4 @@ Hank Sorensen sold poultry feed up and down the Delmarva Peninsula for twenty-ei
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/caa/games/401920906.html <!-- post:401920906:preview -->
 - 2026-11-28: L 69-74 at Stony Brook Seawolves. Barometer 46 (steady). <!-- g:401920906 -->
 - 2026-11-28: Social recap posted (L 69-74 vs Stony Brook Seawolves): https://hardwoodbricks.com/caa/games/401920906.html <!-- post:401920906:recap -->
+- 2026-12-01: Social preview posted: https://hardwoodbricks.com/cusa/games/401920907.html <!-- post:401920907:preview -->

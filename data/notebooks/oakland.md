@@ -89,3 +89,4 @@ Brenda Whitfield grew up in Pontiac and spent thirty years as a school cafeteria
 - 2026-11-26: Social preview posted: https://hardwoodbricks.com/horizon/games/401925703.html <!-- post:401925703:preview -->
 - 2026-11-28: L 46-77 at Houston Cougars. Barometer 21 (despondent). <!-- g:401925703 -->
 - 2026-11-28: Social recap posted (L 46-77 vs Houston Cougars): https://hardwoodbricks.com/horizon/games/401925703.html <!-- post:401925703:recap -->
+- 2026-12-01: Social preview posted: https://hardwoodbricks.com/horizon/games/401919202.html <!-- post:401919202:preview -->

@@ -68,7 +68,7 @@ Monica Ruiz edits The Tenleytown Mercury and covers the Eagles as the hardest-wo
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 10
+- Social posts on their games: 11
 
 ## Log
 
@@ -93,3 +93,4 @@ Monica Ruiz edits The Tenleytown Mercury and covers the Eagles as the hardest-wo
 - 2026-11-28: Social recap posted (L 60-63 vs UMass Lowell River Hawks): https://hardwoodbricks.com/americaeast/games/401912214.html <!-- post:401912214:recap -->
 - 2026-11-29: W 78-61 vs Hampton Pirates. Barometer 64 (steady). <!-- g:401912215 -->
 - 2026-11-29: Social recap posted (W 78-61 vs Hampton Pirates): https://hardwoodbricks.com/caa/games/401912215.html <!-- post:401912215:recap -->
+- 2026-12-01: Social preview posted: https://hardwoodbricks.com/patriot/games/401912216.html <!-- post:401912216:preview -->

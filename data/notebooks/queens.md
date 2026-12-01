@@ -70,7 +70,7 @@ Monica Cho grew up in Charlotte's South End, the daughter of Korean immigrants w
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -90,3 +90,4 @@ Monica Cho grew up in Charlotte's South End, the daughter of Korean immigrants w
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/asun/games/401922232.html <!-- post:401922232:preview -->
 - 2026-11-29: L 60-95 at Houston Cougars. Barometer 28 (despondent). <!-- g:401922232 -->
 - 2026-11-30: Social recap posted (L 60-95 vs Houston Cougars): https://hardwoodbricks.com/asun/games/401922232.html <!-- post:401922232:recap -->
+- 2026-12-01: Social preview posted: https://hardwoodbricks.com/asun/games/401922233.html <!-- post:401922233:preview -->

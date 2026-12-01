@@ -95,3 +95,4 @@ Opal Caudill edits The Morehead Ledger from a desk that faces the hills she grew
 - 2026-11-29: Social recap posted (L 86-88 vs Charleston Southern Buccaneers): https://hardwoodbricks.com/bigsouth/games/401911381.html <!-- post:401911381:recap -->
 - 2026-11-29: L 77-81 at East Tennessee State Buccaneers. Barometer 29 (despondent). <!-- g:401920965 -->
 - 2026-11-29: Social recap posted (L 77-81 vs East Tennessee State Buccaneers): https://hardwoodbricks.com/socon/games/401920965.html <!-- post:401920965:recap -->
+- 2026-12-01: Social preview posted: https://hardwoodbricks.com/asun/games/401920966.html <!-- post:401920966:preview -->

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-30T23:30:36+00:00",
+ "fetched_at": "2026-12-01T18:35:15+00:00",
  "season": 2027,
  "games": [
   {
@@ -3158,11 +3158,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/wichita-state-shockers-mens-basketball-tickets-charles-koch-arena-11-30-2026--sports-ncaa-basketball/production/7519343?wsUser=717",
-    "low": 26.0,
-    "since": "2026-11-18T23:19:12Z"
-   },
+   "tickets": null,
    "venue": "Charles Koch Arena",
    "venue_city": "Wichita",
    "venue_state": "KS",
@@ -3203,11 +3199,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/missouri-state-bears-mens-basketball-tickets-great-southern-bank-arena-11-30-2026--sports-ncaa-basketball/production/7915086?wsUser=717",
-    "low": 37.0,
-    "since": "2026-11-25T12:26:55Z"
-   },
+   "tickets": null,
    "venue": "Great Southern Bank Arena",
    "venue_city": "Springfield",
    "venue_state": "MO",
@@ -3248,11 +3240,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/houston-christian-huskies-mens-basketball-tickets-sharp-gym-11-30-2026--sports-ncaa-basketball/production/7935859?wsUser=717",
-    "low": 26.0,
-    "since": "2026-11-27T23:31:18Z"
-   },
+   "tickets": null,
    "venue": "Sharp Gymnasium",
    "venue_city": "Houston",
    "venue_state": "TX",
@@ -3302,21 +3290,21 @@
     "key": null,
     "name": "West Georgia Wolves",
     "abbr": "WGA",
-    "score": null,
-    "winner": null
+    "score": 84,
+    "winner": true
    },
    "away": {
     "espn_id": "88",
     "key": "southern-indiana",
     "name": "Southern Indiana Screaming Eagles",
     "abbr": "USI",
-    "score": null,
-    "winner": null
+    "score": 68,
+    "winner": false
    },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "status": "STATUS_FINAL",
+   "completed": true,
    "live": false,
-   "detail": ""
+   "detail": "Final"
   },
   {
    "game_id": "401926146",
@@ -3381,7 +3369,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/eastern-kentucky-colonels-mens-basketball-tickets-alumni-coliseum-baptist-health-arena-12-2-2026--sports-ncaa-basketball/production/7662709?wsUser=717",
-    "low": 11.0,
+    "low": 10.0,
     "since": "2026-11-18T23:19:12Z"
    },
    "venue": "Baptist Health Arena",
@@ -4041,7 +4029,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/western-illinois-leathernecks-mens-basketball-tickets-western-hall-12-8-2026--sports-ncaa-basketball/production/7770306?wsUser=717",
-    "low": 29.0,
+    "low": 28.0,
     "since": "2026-11-18T23:19:12Z"
    },
    "venue": "Western Hall",
@@ -4297,7 +4285,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/western-illinois-leathernecks-mens-basketball-tickets-western-hall-12-11-2026--sports-ncaa-basketball/production/7770326?wsUser=717",
-    "low": 29.0,
+    "low": 28.0,
     "since": "2026-11-18T23:19:12Z"
    },
    "venue": "Western Hall",
@@ -4821,7 +4809,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/vanderbilt-commodores-mens-basketball-tickets-vanderbilt-memorial-gym-12-18-2026--sports-ncaa-basketball/production/7457179?wsUser=717",
-    "low": 13.0,
+    "low": 10.0,
     "since": "2026-11-18T23:19:12Z"
    },
    "venue": "Memorial Gymnasium (TN)",
@@ -5239,7 +5227,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/western-illinois-leathernecks-mens-basketball-tickets-western-hall-12-21-2026--sports-ncaa-basketball/production/7770362?wsUser=717",
-    "low": 29.0,
+    "low": 28.0,
     "since": "2026-11-18T23:19:12Z"
    },
    "venue": "Western Hall",
@@ -8379,6 +8367,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-01T03:41:13+00:00"
+ ]
 }

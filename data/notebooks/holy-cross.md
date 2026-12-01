@@ -91,3 +91,4 @@ Frank Moriarty edits The Worcester Clarion and believes every Crusaders win dese
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/americaeast/games/401921288.html <!-- post:401921288:preview -->
 - 2026-11-29: L 64-70 vs New Hampshire Wildcats. Barometer 32 (testy). <!-- g:401921288 -->
 - 2026-11-29: Social recap posted (L 64-70 vs New Hampshire Wildcats): https://hardwoodbricks.com/americaeast/games/401921288.html <!-- post:401921288:recap -->
+- 2026-12-01: Social preview posted: https://hardwoodbricks.com/caa/games/401920748.html <!-- post:401920748:preview -->

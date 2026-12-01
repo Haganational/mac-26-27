@@ -69,7 +69,7 @@ Kerry Flanagan grew up in Lowell's Acre neighborhood, the granddaughter of mill 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -93,3 +93,4 @@ Kerry Flanagan grew up in Lowell's Acre neighborhood, the granddaughter of mill 
 - 2026-11-28: Social recap posted (W 63-60 vs American University Eagles): https://hardwoodbricks.com/americaeast/games/401912214.html <!-- post:401912214:recap -->
 - 2026-11-29: L 69-76 vs (neutral) Radford Highlanders. Barometer 55 (steady). <!-- g:401921415 -->
 - 2026-11-29: Social recap posted (L 69-76 vs Radford Highlanders): https://hardwoodbricks.com/bigsouth/games/401921415.html <!-- post:401921415:recap -->
+- 2026-12-01: Social preview posted: https://hardwoodbricks.com/americaeast/games/401909518.html <!-- post:401909518:preview -->

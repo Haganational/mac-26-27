@@ -1,0 +1,39 @@
+{% import "_layout.html" as L %}
+<!doctype html>
+<html lang="en">
+<head>
+{% set page_title %}{{ LG }} basketball standings {{ d.season }}: {{ LG_name }} men's teams and records{% endset %}{% set page_desc %}{{ LG_name }} ({{ LG }}) men's basketball standings for {{ d.season }}: conference and overall records for all {{ d.standings|length }} teams, plus where every {{ LG }} school plays. Updated after every game.{% endset %}
+{{ L.head(page_title, page_desc, root="", path="standings.html", image="static/og/site.png") }}
+<style>
+  .stand, .memb { table-layout: fixed; }
+  .stand th:nth-child(1), .stand td:nth-child(1) { width: 2.4em; text-align: right; padding-right: 10px; }
+  .stand th:nth-child(2), .stand td:nth-child(2) { width: 40%; }
+  .memb th:nth-child(1), .memb td:nth-child(1) { width: 40%; }
+  @media (max-width: 600px) { .stand .st-x { display: none; } }
+</style>
+</head>
+<body>
+{{ L.topbar(root="", active="") }}
+<main id="main">
+  <nav class="crumbs"><a href="{{ home }}">{{ LG }} {{ d.season }}</a> <span class="dim">/</span> Standings</nav>
+  <h1>{{ LG }} men's basketball standings, {{ d.season }}</h1>
+  <p class="sub">{{ LG_name }} · {{ d.standings|length }} teams · updated {{ d.generated_et }}</p>
+  {% set proj_on = d.standings|selectattr('proj', 'defined')|list|length > 0 %}
+  <table class="stand">
+    <thead><tr><th></th><th>Team</th><th class="num">{{ LG }}</th><th class="num">Overall</th>{% if proj_on %}<th class="num" title="Projected {{ LG }} record">Proj</th><th class="num" title="Chance to win or share the regular-season title">Title</th>{% endif %}<th class="num st-x">Margin</th><th class="num st-x">Strk</th></tr></thead>
+    <tbody>{% for r in d.standings %}<tr class="t-{{ r.key }}"><td class="dim">{{ loop.index }}</td><td><a href="teams/{{ r.key }}.html"><i class="tdot"></i>{{ r.team }}</a></td><td class="num">{{ r.cw }}-{{ r.cl }}</td><td class="num">{{ r.w }}-{{ r.l }}</td>{% if proj_on %}<td class="num">{{ r.proj or "" }}</td><td class="num">{{ r.title or "" }}</td>{% endif %}<td class="num st-x">{{ "%+.1f"|format(r.margin) }}</td><td class="num st-x">{{ r.streak }}</td></tr>{% endfor %}</tbody>
+  </table>
+  <div class="note">Sorted by conference record, then overall, then average margin.{% if proj_on %} Proj and Title: every remaining {{ LG }} game played 10,000 times from our ratings; ties for first share the title.{% endif %}</div>
+
+  <section id="teams">
+    <h2>{{ LG }} teams and where they play</h2>
+    <p class="sub">The {{ d.standings|length }} schools in the {{ LG_name }} for {{ d.season }}{% if LG_region %} ({{ LG_region }}){% endif %}. <a href="travel.html">See them on the map →</a></p>
+    <table class="memb">
+      <thead><tr><th>School</th><th>Town</th><th class="num">Roster</th></tr></thead>
+      <tbody>{% for m in members %}<tr><td><a href="teams/{{ m.key }}.html">{{ m.name }}</a></td><td>{% if m.town %}<a href="{{ site_up }}{{ m.town.href }}">{{ m.town.label }}</a>{% endif %}</td><td class="num"><a href="teams/{{ m.key }}-roster.html">Roster</a></td></tr>{% endfor %}</tbody>
+    </table>
+  </section>
+</main>
+{{ L.footer(root="", updated=d.generated_et) }}
+</body>
+</html>

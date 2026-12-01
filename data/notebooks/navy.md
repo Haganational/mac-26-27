@@ -92,3 +92,4 @@ Jamal Pierce edits The Annapolis Ledger and reads a basketball game the way a sa
 - 2026-11-27: Social recap posted (L 59-75 vs Fairfield Stags): https://hardwoodbricks.com/metro/games/401921224.html <!-- post:401921224:recap -->
 - 2026-11-28: W 50-49 vs (neutral) Central Connecticut Blue Devils. Barometer 53 (steady). <!-- g:401921245 -->
 - 2026-11-28: Social recap posted (W 50-49 vs Central Connecticut Blue Devils): https://hardwoodbricks.com/patriot/games/401921245.html <!-- post:401921245:recap -->
+- 2026-12-01: Social preview posted: https://hardwoodbricks.com/americaeast/games/401920870.html <!-- post:401920870:preview -->

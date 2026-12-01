@@ -94,3 +94,4 @@ Darius Lyles edits The Spartanburg Observer and calls Spartanburg the Hub City a
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/uac/games/401917905.html <!-- post:401917905:preview -->
 - 2026-11-29: W 82-72 vs West Georgia Wolves. Barometer 46 (steady). <!-- g:401917905 -->
 - 2026-11-29: Social recap posted (W 82-72 vs West Georgia Wolves): https://hardwoodbricks.com/uac/games/401917905.html <!-- post:401917905:recap -->
+- 2026-12-01: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401921032.html <!-- post:401921032:preview -->

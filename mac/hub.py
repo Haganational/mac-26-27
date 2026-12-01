@@ -557,6 +557,15 @@ def build(site_root: Path | None = None, base: str = SITE_BASE) -> Path:
         (site_root / "at-large.html").write_text(env.get_template("atlarge.html").render(
             eds=eds, names=names, base=base, season=SEASON_LABEL, noindex=SITE_NOINDEX,
             built=datetime.now(timezone.utc).isoformat(timespec="minutes"), **al))
+    from . import rankroom
+    try:  # The Rankings Room: ours vs the NET and the polls
+        rr = rankroom.page_context()
+        if rr:
+            (site_root / "rankings.html").write_text(env.get_template("rankings.html").render(
+                eds=eds, names=names, base=base, season=SEASON_LABEL, noindex=SITE_NOINDEX,
+                built=datetime.now(timezone.utc).isoformat(timespec="minutes"), **rr))
+    except Exception as e:  # noqa: BLE001 - a bad poll file must not take the front page down
+        print(f"rankings: skipped ({e})")
     from . import clutch
     try:  # Crunch Time: Comeback Kings and Foul Him, from the book's play-by-play
         ct = clutch.page_context()

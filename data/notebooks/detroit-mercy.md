@@ -90,3 +90,4 @@ Nadia Haddad grew up in Dearborn, the daughter of a Lebanese-American grocer and
 - 2026-11-24: Social preview posted: https://hardwoodbricks.com/bigsky/games/401920547.html <!-- post:401920547:preview -->
 - 2026-11-25: L 83-93 vs (neutral) Northern Colorado Bears. Barometer 12 (despondent). <!-- g:401920547 -->
 - 2026-11-25: Social recap posted (L 83-93 vs Northern Colorado Bears): https://hardwoodbricks.com/horizon/games/401920547.html <!-- post:401920547:recap -->
+- 2026-12-01: Social preview posted: https://hardwoodbricks.com/horizon/games/401919203.html <!-- post:401919203:preview -->

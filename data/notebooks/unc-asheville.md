@@ -91,3 +91,4 @@ Fern Whitaker edits The Asheville Dispatch and reviews Bulldogs basketball like 
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401921031.html <!-- post:401921031:preview -->
 - 2026-11-28: W 91-84 vs Georgia Southern Eagles. Barometer 41 (testy). <!-- g:401921031 -->
 - 2026-11-28: Social recap posted (W 91-84 vs Georgia Southern Eagles): https://hardwoodbricks.com/sunbelt/games/401921031.html <!-- post:401921031:recap -->
+- 2026-12-01: Social preview posted: https://hardwoodbricks.com/asun/games/401920710.html <!-- post:401920710:preview -->

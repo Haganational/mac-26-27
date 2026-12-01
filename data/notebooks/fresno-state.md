@@ -92,3 +92,4 @@ Vic Ortega grew up in Fresno, the son of a raisin-grape picker and a cannery for
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/pac12/games/401929182.html <!-- post:401929182:preview -->
 - 2026-11-29: W 81-79 vs (neutral) South Dakota State Jackrabbits. Barometer 70 (buoyant). <!-- g:401929182 -->
 - 2026-11-30: Social recap posted (W 81-79 vs South Dakota State Jackrabbits): https://hardwoodbricks.com/pac12/games/401929182.html <!-- post:401929182:recap -->
+- 2026-12-01: Social preview posted: https://hardwoodbricks.com/pac12/games/401917556.html <!-- post:401917556:preview -->

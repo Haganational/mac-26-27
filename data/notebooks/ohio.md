@@ -90,3 +90,4 @@ Ray Abernathy was born in Nelsonville, rolled into Athens in the fall of 1985 wi
 - 2026-11-24: Social recap posted (W 69-68 vs New Mexico State Aggies): https://hardwoodbricks.com/games/401928791.html <!-- post:401928791:recap -->
 - 2026-11-25: L 74-82 vs (neutral) Rice Owls. Barometer 53 (steady). <!-- g:401928845 -->
 - 2026-11-25: Social recap posted (L 74-82 vs Rice Owls): https://hardwoodbricks.com/games/401928845.html <!-- post:401928845:recap -->
+- 2026-12-01: Social preview posted: https://hardwoodbricks.com/games/401911038.html <!-- post:401911038:preview -->

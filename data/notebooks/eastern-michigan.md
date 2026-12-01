@@ -88,3 +88,4 @@ Diane Okafor was born in Detroit to Nigerian parents and taught high school civi
 - 2026-11-25: Social preview posted: https://hardwoodbricks.com/games/401920550.html <!-- post:401920550:preview -->
 - 2026-11-26: L 54-72 vs (neutral) UTEP Miners. Barometer 56 (steady). <!-- g:401920550 -->
 - 2026-11-26: Social recap posted (L 54-72 vs UTEP Miners): https://hardwoodbricks.com/games/401920550.html <!-- post:401920550:recap -->
+- 2026-12-01: Social preview posted: https://hardwoodbricks.com/games/401911037.html <!-- post:401911037:preview -->

@@ -84,3 +84,4 @@ Hamza Vance was an undersized high school power forward who became a physical th
 - 2026-11-23: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401920742.html <!-- post:401920742:preview -->
 - 2026-11-25: W 70-66 at Coastal Carolina Chanticleers. Barometer 53 (steady). <!-- g:401920742 -->
 - 2026-11-25: Social recap posted (W 70-66 vs Coastal Carolina Chanticleers): https://hardwoodbricks.com/sunbelt/games/401920742.html <!-- post:401920742:recap -->
+- 2026-12-01: Social preview posted: https://hardwoodbricks.com/caa/games/401920743.html <!-- post:401920743:preview -->

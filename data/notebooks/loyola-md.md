@@ -70,7 +70,7 @@ Tessa Quinn edits The Charles Street Spectator and covers the Greyhounds with cr
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -88,3 +88,4 @@ Tessa Quinn edits The Charles Street Spectator and covers the Greyhounds with cr
 - 2026-11-29: Social preview posted: https://hardwoodbricks.com/patriot/games/401921267.html <!-- post:401921267:preview -->
 - 2026-12-01: W 62-54 vs Hartwick Hawks. Barometer 50 (steady). <!-- g:401921267 -->
 - 2026-12-01: Social recap posted (W 62-54 vs Hartwick Hawks): https://hardwoodbricks.com/patriot/games/401921267.html <!-- post:401921267:recap -->
+- 2026-12-01: Social preview posted: https://hardwoodbricks.com/a10/games/401921268.html <!-- post:401921268:preview -->

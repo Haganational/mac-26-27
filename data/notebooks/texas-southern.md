@@ -89,3 +89,4 @@ Simone Okafor grew up in Houston's Third Ward, the daughter of Nigerian-born par
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/uac/games/401929368.html <!-- post:401929368:preview -->
 - 2026-11-29: L 55-76 vs Tarleton State Texans. Barometer 16 (despondent). <!-- g:401929368 -->
 - 2026-11-29: Social recap posted (L 55-76 vs Tarleton State Texans): https://hardwoodbricks.com/uac/games/401929368.html <!-- post:401929368:recap -->
+- 2026-12-01: Social preview posted: https://hardwoodbricks.com/swac/games/401909546.html <!-- post:401909546:preview -->

@@ -89,3 +89,4 @@ Magnolia Dupree grew up in Murray, spent her teens walking hot horses on a Kentu
 - 2026-11-29: Social preview posted: https://hardwoodbricks.com/mvc/games/401927383.html <!-- post:401927383:preview -->
 - 2026-12-01: W 76-72 vs Washington State Cougars. Barometer 71 (buoyant). <!-- g:401927383 -->
 - 2026-12-01: Social recap posted (W 76-72 vs Washington State Cougars): https://hardwoodbricks.com/mvc/games/401927383.html <!-- post:401927383:recap -->
+- 2026-12-01: Social preview posted: https://hardwoodbricks.com/mvc/games/401919738.html <!-- post:401919738:preview -->

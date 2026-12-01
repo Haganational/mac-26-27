@@ -96,3 +96,4 @@ Brett Callahan grew up in Struthers, Ohio, the son of a steelworker and a lunch 
 - 2026-11-26: Social preview posted: https://hardwoodbricks.com/horizon/games/401920753.html <!-- post:401920753:preview -->
 - 2026-11-27: W 96-66 vs Bryant & Stratton (OH) Bobcats. Barometer 53 (steady). <!-- g:401920753 -->
 - 2026-11-27: Social recap posted (W 96-66 vs Bryant & Stratton (OH) Bobcats): https://hardwoodbricks.com/horizon/games/401920753.html <!-- post:401920753:recap -->
+- 2026-12-01: Social preview posted: https://hardwoodbricks.com/horizon/games/401919204.html <!-- post:401919204:preview -->

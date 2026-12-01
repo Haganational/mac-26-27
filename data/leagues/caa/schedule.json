@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-30T23:23:08+00:00",
+ "fetched_at": "2026-12-01T18:23:57+00:00",
  "season": 2027,
  "games": [
   {
@@ -4248,7 +4248,7 @@
     "key": "nc-at",
     "name": "North Carolina A&T Aggies",
     "abbr": "NCAT",
-    "score": null,
+    "score": 52,
     "winner": null
    },
    "away": {
@@ -4256,13 +4256,13 @@
     "key": null,
     "name": "Washington Adventist Shock",
     "abbr": "WAU",
-    "score": null,
+    "score": 38,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:20 - 2nd"
   },
   {
    "game_id": "401926822",
@@ -4282,7 +4282,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/old-dominion-monarchs-mens-basketball-tickets-chartway-arena-12-1-2026--sports-ncaa-basketball/production/7399882?wsUser=717",
-    "low": 30.0,
+    "low": 25.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Chartway Arena",
@@ -4327,7 +4327,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/william-and-mary-tribe-mens-basketball-tickets-kaplan-arena-12-1-2026--sports-ncaa-basketball/production/7565135?wsUser=717",
-    "low": 20.0,
+    "low": 17.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Kaplan Arena",
@@ -4422,7 +4422,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/stony-brook-seawolves-mens-basketball-tickets-stony-brook-arena-12-2-2026--sports-ncaa-basketball/production/7661801?wsUser=717",
-    "low": 18.0,
+    "low": 14.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Stony Brook Arena",
@@ -4512,7 +4512,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/cincinnati-bearcats-mens-basketball-tickets-fifth-third-arena-at-shoemaker-center-12-2-2026--sports-ncaa-basketball/production/7466792?wsUser=717",
-    "low": 5.0,
+    "low": 6.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Fifth Third Arena (OH)",
@@ -4639,7 +4639,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/marshall-thundering-herd-mens-basketball-tickets-cam-henderson-center-12-2-2026--sports-ncaa-basketball/production/7420258?wsUser=717",
-    "low": 16.0,
+    "low": 14.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Cam Henderson Center",
@@ -5257,7 +5257,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/stony-brook-seawolves-mens-basketball-tickets-stony-brook-arena-12-8-2026--sports-ncaa-basketball/production/7661803?wsUser=717",
-    "low": 12.0,
+    "low": 10.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Stony Brook Arena",
@@ -5818,7 +5818,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/furman-paladins-mens-basketball-tickets-timmons-arena-12-12-2026--sports-ncaa-basketball/production/7513297?wsUser=717",
-    "low": 32.0,
+    "low": 26.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Timmons Arena",
@@ -6631,7 +6631,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/penn-quakers-mens-basketball-tickets-palestra-12-19-2026--sports-ncaa-basketball/production/7546516?wsUser=717",
-    "low": 28.0,
+    "low": 24.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "The Palestra",
@@ -7287,7 +7287,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/radford-highlanders-mens-basketball-tickets-dedmon-center-12-22-2026--sports-ncaa-basketball/production/7629315?wsUser=717",
-    "low": 24.0,
+    "low": 22.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "The Dedmon Center",
@@ -7449,7 +7449,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/mississippi-state-bulldogs-mens-basketball-tickets-humphrey-coliseum-12-28-2026--sports-ncaa-basketball/production/7369256?wsUser=717",
-    "low": 10.0,
+    "low": 12.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Humphrey Coliseum",
@@ -12061,5 +12061,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-01T22:21:20+00:00"
 }

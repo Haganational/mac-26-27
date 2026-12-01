@@ -94,3 +94,4 @@ Celeste Broussard dispatched barges on the Ouachita River for twelve years and l
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/american/games/401917984.html <!-- post:401917984:preview -->
 - 2026-11-29: L 68-88 at Tulane Green Wave. Barometer 24 (despondent). <!-- g:401917984 -->
 - 2026-11-29: Social recap posted (L 68-88 vs Tulane Green Wave): https://hardwoodbricks.com/american/games/401917984.html <!-- post:401917984:recap -->
+- 2026-12-01: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401917985.html <!-- post:401917985:preview -->

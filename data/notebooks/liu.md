@@ -80,3 +80,4 @@ Victor Lam edits The Brooklyn Compass and narrates LIU basketball like a transit
 - 2026-11-21: Social preview posted: https://hardwoodbricks.com/metro/games/401919809.html <!-- post:401919809:preview -->
 - 2026-11-22: L 71-74 vs Fairfield Stags. Barometer 32 (testy). <!-- g:401919809 -->
 - 2026-11-22: Social recap posted (L 71-74 vs Fairfield Stags): https://hardwoodbricks.com/metro/games/401919809.html <!-- post:401919809:recap -->
+- 2026-12-01: Social preview posted: https://hardwoodbricks.com/ivy/games/401919810.html <!-- post:401919810:preview -->

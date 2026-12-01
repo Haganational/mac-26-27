@@ -86,3 +86,4 @@ Calvin Rhodes edits The Clinton Beacon and believes, with his whole chest, that 
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/bigwest/games/401920350.html <!-- post:401920350:preview -->
 - 2026-11-28: W 74-72 vs Sacramento State Hornets. Barometer 52 (steady). <!-- g:401920350 -->
 - 2026-11-28: Social recap posted (W 74-72 vs Sacramento State Hornets): https://hardwoodbricks.com/bigwest/games/401920350.html <!-- post:401920350:recap -->
+- 2026-12-01: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401902283.html <!-- post:401902283:preview -->

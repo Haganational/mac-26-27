@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Rankings Room · Hardwood Bricks</title>
+<meta name="description" content="Every mid-major in our {{ rows|length }} teams ranked four ways: our rating, the NCAA NET, the AP poll and the coaches poll, with the biggest disagreements explained.">
+{% if noindex %}<meta name="robots" content="noindex, nofollow">
+{% else %}<meta name="robots" content="max-image-preview:large">
+{% endif %}<link rel="canonical" href="{{ base }}rankings.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hardwood Bricks">
+<meta property="og:title" content="The Rankings Room: our numbers vs the NET and the polls">
+<meta property="og:url" content="{{ base }}rankings.html">
+<meta property="og:image" content="{{ base }}static/og/site.png">
+<meta name="theme-color" content="#2a1a10">
+<link rel="icon" href="static/og/icon-192.png" type="image/png">
+{% include "_hub_style.html" %}
+<style>
+  .rr { max-width: 1060px; }
+  .rr h1 { font: 600 clamp(32px, 4.4vw, 46px)/1.02 var(--serif); letter-spacing: -.025em; margin: 16px 0 6px; }
+  .rr .dek { font: 400 17px/1.45 var(--serif); color: var(--ink-2); margin: 0; }
+  .rr .dek .how { font: 600 13px/1 var(--cond); letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin-left: 6px; white-space: nowrap; }
+  .rr section { border-top: 3px solid var(--rule-2); padding-top: 12px; margin: 34px 0 0; }
+  .rr h2 { font: 600 26px/1.1 var(--serif); letter-spacing: -.01em; margin: 0 0 6px; }
+  .rr section > p { font: 400 17px/1.55 var(--serif); color: var(--ink-2); max-width: 66ch; }
+
+  /* The four boards: teams first */
+  .boards { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin: 18px 0 0; }
+  .board { border-top: 3px solid var(--ink); padding: 10px 0 0; }
+  .board h3 { font: 700 14px/1.2 var(--cond); letter-spacing: .1em; text-transform: uppercase; margin: 0 0 8px; }
+  .board ol { list-style: none; margin: 0; padding: 0; }
+  .board li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 10px; padding: 7px 0; border-bottom: 1px solid var(--rule); align-items: baseline; }
+  .board li a { font: 600 17px/1.2 var(--serif); }
+  .board li .chip, .tbl .chip { display: inline-block; width: 9px; height: 9px; margin-right: 7px; background: var(--c); box-shadow: inset 0 0 0 1px rgba(0,0,0,.15); }
+  .board li .n { font: 700 15px/1 var(--cond); letter-spacing: .04em; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .board li small { grid-column: 1 / -1; font: 600 12px/1.3 var(--cond); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  .board .none { font: italic 400 15px/1.4 var(--serif); color: var(--muted); padding: 6px 0; }
+
+  /* Controls */
+  .ctl { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; margin: 14px 0 0; font: 600 13px/1 var(--cond); letter-spacing: .1em; text-transform: uppercase; }
+  .ctl select, .ctl button { font: inherit; letter-spacing: inherit; text-transform: inherit; background: none; color: var(--ink); border: 1px solid var(--rule-2); padding: 9px 12px; cursor: pointer; }
+  .ctl button[aria-pressed="true"] { background: var(--ink); color: var(--page); border-color: var(--ink); }
+
+  /* The table */
+  .tbl { width: 100%; border-collapse: collapse; margin-top: 12px; font-variant-numeric: tabular-nums; }
+  .tbl th { font: 600 12.5px/1.2 var(--cond); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); text-align: right; padding: 0 8px 8px; border-bottom: 2px solid var(--rule-2); white-space: nowrap; }
+  .tbl td { padding: 9px 8px; border-bottom: 1px solid var(--rule); text-align: right; white-space: nowrap; vertical-align: top; }
+  .tbl th.l, .tbl td.l { text-align: left; }
+  .tbl td.rk { font: 600 20px/1.1 var(--serif); width: 1%; }
+  .tbl td.tm { white-space: normal; }
+  .tbl td.tm a { font: 600 18px/1.2 var(--serif); }
+  .tbl td.tm small { display: block; font: 600 12px/1.3 var(--cond); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 2px 0 0 16px; }
+  .tbl td.why { white-space: normal; text-align: left; max-width: 34ch; font: 400 14.5px/1.4 var(--serif); color: var(--ink-2); }
+  .tbl td.why b { display: block; font: 700 12.5px/1.3 var(--cond); letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
+  .gap { font: 700 16px/1 var(--cond); }
+  .gap.up { color: #2f6b3a; } .gap.dn { color: #a8441c; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .gap.up { color: #6cb478; } :root:not([data-theme="light"]) .gap.dn { color: #e3784a; } }
+  :root[data-theme="dark"] .gap.up { color: #6cb478; } :root[data-theme="dark"] .gap.dn { color: #e3784a; }
+  .dash { color: var(--muted); }
+  .tbl tr.more { display: none; } .tbl.open tr.more { display: table-row; }
+  .tbl tr[hidden] { display: none !important; }
+  .showall { margin: 12px 0 0; font: 600 13px/1 var(--cond); letter-spacing: .1em; text-transform: uppercase; color: var(--accent); background: none; border: 1px solid var(--rule-2); padding: 10px 14px; cursor: pointer; }
+  @media (max-width: 720px) {
+    .tbl .hide-sm { display: none; }
+    .tbl td, .tbl th { padding-left: 5px; padding-right: 5px; }
+    .tbl td.tm a { font-size: 16px; }
+    .tbl .why { display: none; }
+    .tbl tr.has-why td { border-bottom: 0; }
+    .tbl tr.why-sm:not(.more), .tbl.open tr.why-sm { display: table-row; }
+    .tbl tr.why-sm td { white-space: normal; text-align: left; padding-top: 0; font: 400 14px/1.4 var(--serif); color: var(--ink-2); }
+    .tbl tr.why-sm b { font: 700 12px/1.3 var(--cond); letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin-right: 6px; }
+  }
+  @media (min-width: 721px) { .tbl tr.why-sm { display: none !important; } }
+  .rr dl { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 6px 14px; font: 400 16px/1.5 var(--serif); color: var(--ink-2); max-width: 72ch; }
+  .rr dt { font: 700 13px/1.6 var(--cond); letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
+  .rr dd { margin: 0; }
+</style>
+</head>
+<body>
+{% from "_hub_bar.html" import hub_bar, hub_foot %}{{ hub_bar(eds, "rankings.html") }}
+<div class="bricks" aria-hidden="true"></div>
+<main class="rr">
+  <div class="dateline"><span>Ratings as of {{ as_of }}</span><span class="tag">Four rankings, one table, every argument settled</span><span>{{ season }}</span></div>
+  <h1>The Rankings Room</h1>
+  <p class="dek">Our rating against the {% if net_on %}NET (through {{ net_through }}), {% endif %}AP and coaches polls{% if poll_week %} ({{ poll_week }}){% endif %}.{% if not net_on %} The NET joins as soon as the NCAA publishes it.{% endif %} <a class="how" href="#method">How to read it</a></p>
+
+  <div class="boards">
+    {% if net_on %}
+    <div class="board"><h3>We like them more than the NET</h3>
+      {% if over %}<ol>{% for r in over %}<li><a href="{{ r.href }}"><span class="chip" style="--c:{{ r.color }}"></span>{{ r.short }}</a><span class="n">{{ r.ours }} vs {{ r.net }}</span><small>{{ r.tag or r.conf_short }}</small></li>{% endfor %}</ol>{% else %}<p class="none">No big gaps this week.</p>{% endif %}</div>
+    <div class="board"><h3>The NET likes them more</h3>
+      {% if under %}<ol>{% for r in under %}<li><a href="{{ r.href }}"><span class="chip" style="--c:{{ r.color }}"></span>{{ r.short }}</a><span class="n">{{ r.ours }} vs {{ r.net }}</span><small>{{ r.tag or r.conf_short }}</small></li>{% endfor %}</ol>{% else %}<p class="none">No big gaps this week.</p>{% endif %}</div>
+    {% endif %}
+    <div class="board"><h3>In the polls</h3>
+      {% if voted %}<ol>{% for r in voted %}<li><a href="{{ r.href }}"><span class="chip" style="--c:{{ r.color }}"></span>{{ r.short }}</a><span class="n">{% if r.ap %}AP {{ r.ap }}{% elif r.coaches %}Coaches {{ r.coaches }}{% else %}{{ r.votes }} pts{% endif %}</span><small>Ours {{ r.ours }}{% if r.net %} · NET {{ r.net }}{% endif %}</small></li>{% endfor %}</ol>{% else %}<p class="none">Not one vote for our leagues this week.</p>{% endif %}</div>
+    <div class="board"><h3>Under the radar</h3>
+      {% if radar %}<ol>{% for r in radar %}<li><a href="{{ r.href }}"><span class="chip" style="--c:{{ r.color }}"></span>{{ r.short }}</a><span class="n">Ours {{ r.ours }}{% if r.net %} · NET {{ r.net }}{% endif %}</span><small>{{ r.conf_short }} · no poll votes</small></li>{% endfor %}</ol>{% else %}<p class="none">No mid-major in the computers' top 40 is being ignored this week.</p>{% endif %}</div>
+  </div>
+
+  <section id="table" aria-label="Every team">
+    <div class="ctl">
+      <label>League <select id="lg"><option value="">All {{ rows|map(attribute='conf')|unique|list|length }}</option>{% for c in rows|map(attribute='conf_short')|unique|sort %}<option>{{ c }}</option>{% endfor %}</select></label>
+      <button type="button" id="by-ours" aria-pressed="true">Our order</button>
+      <button type="button" id="by-gap" aria-pressed="false">Biggest gaps</button>
+    </div>
+    <table class="tbl" id="tbl">
+      <thead><tr><th>Ours</th><th class="l">Team</th><th>NET</th><th>AP</th><th class="hide-sm">Coaches</th><th title="Our rank minus the {% if net_on %}NET{% else %}poll{% endif %} rank: green means we have them higher">Gap</th>{% if net_on %}<th class="hide-sm" title="Quad 1 record">Q1</th>{% endif %}<th class="hide-sm" title="Wins Above Bubble: the résumé number">WAB</th><th class="l why">Why</th></tr></thead>
+      <tbody>
+      {% for r in rows %}
+        <tr class="{% if loop.index > 30 %}more {% endif %}{% if r.tag %}has-why{% endif %}" data-lg="{{ r.conf_short }}" data-ours="{{ r.ours }}" data-gap="{{ (r.gap|abs) if r.gap is not none else -1 }}">
+          <td class="rk">{{ r.ours }}</td>
+          <td class="tm l"><a href="{{ r.href }}"><span class="chip" style="--c:{{ r.color }}"></span>{{ r.short }}</a><small>{{ r.conf_short }}</small></td>
+          <td>{{ r.net or "–" }}</td>
+          <td>{% if r.ap %}{{ r.ap }}{% elif r.ap_votes %}<span class="dash" title="Receiving votes">RV</span>{% else %}<span class="dash">–</span>{% endif %}</td>
+          <td class="hide-sm">{% if r.coaches %}{{ r.coaches }}{% elif r.co_votes %}<span class="dash" title="Receiving votes">RV</span>{% else %}<span class="dash">–</span>{% endif %}</td>
+          <td>{% if r.gap is none %}<span class="dash">–</span>{% elif r.gap < 0 %}<span class="gap up">+{{ -r.gap }}</span>{% elif r.gap > 0 %}<span class="gap dn">−{{ r.gap }}</span>{% else %}0{% endif %}</td>
+          {% if net_on %}<td class="hide-sm">{{ r.q1 or "0-0" }}</td>{% endif %}
+          <td class="hide-sm">{% if r.wab is not none %}{{ "%+.1f"|format(r.wab) }}{% else %}<span class="dash">–</span>{% endif %}</td>
+          <td class="why">{% if r.tag %}<b>{{ r.tag }}</b>{{ r.why }}{% endif %}</td>
+        </tr>
+        {% if r.tag %}<tr class="why-sm{% if loop.index > 30 %} more{% endif %}" data-lg="{{ r.conf_short }}" data-ours="{{ r.ours }}" data-gap="{{ (r.gap|abs) if r.gap is not none else -1 }}" data-sub="1"><td></td><td colspan="5"><b>{{ r.tag }}</b>{{ r.why }}</td></tr>{% endif %}
+      {% endfor %}
+      </tbody>
+    </table>
+    <button class="showall" id="more" type="button">Show all {{ rows|length }} teams</button>
+  </section>
+
+  <section id="resume" aria-labelledby="h-resume">
+    <h2 id="h-resume">Résumé against rating</h2>
+    <div class="boards">
+      <div class="board"><h3>The résumé is ahead of the team</h3>
+        {% if earned %}<ol>{% for r in earned %}<li><a href="{{ r.href }}"><span class="chip" style="--c:{{ r.color }}"></span>{{ r.short }}</a><span class="n">Résumé {{ r.wab_rk }} · Ours {{ r.ours }}</span><small>{{ r.conf_short }} · banked wins the rating doesn't back</small></li>{% endfor %}</ol>{% else %}<p class="none">No big splits this week.</p>{% endif %}</div>
+      <div class="board"><h3>The team is ahead of the résumé</h3>
+        {% if owed %}<ol>{% for r in owed %}<li><a href="{{ r.href }}"><span class="chip" style="--c:{{ r.color }}"></span>{{ r.short }}</a><span class="n">Ours {{ r.ours }} · Résumé {{ r.wab_rk }}</span><small>{{ r.conf_short }} · good enough, still owed the wins</small></li>{% endfor %}</ol>{% else %}<p class="none">No big splits this week.</p>{% endif %}</div>
+    </div>
+  </section>
+
+  <section id="ladder" aria-labelledby="h-ladder">
+    <h2 id="h-ladder">The conference ladder</h2>
+    <table class="tbl">
+      <thead><tr><th>#</th><th class="l">League</th><th title="Average rating, points per 100 possessions against an average D-I team">Avg</th><th class="hide-sm" title="Middle team's rating rank">Median</th><th title="Teams in our top 100">Top 100</th><th title="Record against teams from other leagues">Non-league</th><th class="l hide-sm">Best team</th></tr></thead>
+      <tbody>
+      {% for c in ladder %}
+        <tr><td class="rk">{{ c.rank }}</td><td class="tm l"><a href="{{ c.path }}index.html">{{ c.short }}</a><small>{{ c.teams }} teams</small></td>
+          <td>{{ "%+.1f"|format(c.avg) }}</td><td class="hide-sm">{{ c.median_rk }}</td><td>{{ c.top100 }}</td><td>{{ c.nc_w }}-{{ c.nc_l }}</td>
+          <td class="l hide-sm">{{ c.best }} <span class="dash">({{ c.best_rk }})</span></td></tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </section>
+
+  <section id="method" aria-labelledby="h-method">
+    <h2 id="h-method">How to read it</h2>
+    <dl>
+      <dt>Ours</dt><dd>Our adjusted efficiency rating rank among all {{ n_teams }} D-I teams, from every box score, adjusted for opponent and site.</dd>
+      <dt>NET</dt><dd>The NCAA's own ranking, the committee's main sorting tool. It mixes a team-value index (results, opponent, site) with an efficiency rating that caps margin.</dd>
+      <dt>AP, Coaches</dt><dd>The weekly polls. "RV" means receiving votes outside the top 25.</dd>
+      <dt>Gap</dt><dd>Our rank against the NET{% if not net_on %} (the AP or coaches rank until the NET is out){% endif %}. Green: we have them higher. Red: they do. A reason appears at {{ gap }} spots or more.</dd>
+      <dt>WAB</dt><dd>Wins Above Bubble, the résumé number the committee now uses too. Each game scores 1 for a win, minus the chance a bubble team (our {{ bubble }}th-rated) would have won the same game at the same site. Win at a good team's gym and you bank most of a win; beat a weak team at home and you bank next to nothing. "Résumé" ranks are WAB ranks across all of D-I.</dd>
+      <dt>Ladder</dt><dd>Our 27 leagues by their members' average rating. Non-league counts every D-I game against a team from another conference.</dd>
+            <dt>Why</dt><dd>Built from the games, never a guess: road wins, Quad 1-2 wins, scoring margin, close losses, poll votes, and games played (under {{ small }} is a small sample).</dd>
+    </dl>
+  </section>
+</main>
+{% call hub_foot(eds) %}Ratings from ESPN box scores{% if net_on %}, NET from NCAA.com{% endif %}, polls from ESPN. Built {{ built }} UTC.{% endcall %}
+<script>
+(function () {
+  var t = document.getElementById('tbl'), body = t.tBodies[0], sel = document.getElementById('lg'),
+      bo = document.getElementById('by-ours'), bg = document.getElementById('by-gap'), more = document.getElementById('more');
+  var rows = Array.prototype.slice.call(body.rows);
+  function groups() { var g = []; rows.forEach(function (r) { if (r.dataset.sub) g[g.length - 1].push(r); else g.push([r]); }); return g; }
+  function sort(key) {
+    var g = groups();
+    g.sort(function (a, b) { return key === 'gap' ? (+b[0].dataset.gap - +a[0].dataset.gap) || (+a[0].dataset.ours - +b[0].dataset.ours) : +a[0].dataset.ours - +b[0].dataset.ours; });
+    g.forEach(function (x, i) { x.forEach(function (r) { r.classList.toggle('more', i >= 30); body.appendChild(r); }); });
+    bo.setAttribute('aria-pressed', key !== 'gap'); bg.setAttribute('aria-pressed', key === 'gap');
+  }
+  function filt() { var v = sel.value; rows.forEach(function (r) { r.hidden = !!v && r.dataset.lg !== v; }); if (v) t.classList.add('open'); }
+  sel.addEventListener('change', filt);
+  bo.addEventListener('click', function () { sort('ours'); });
+  bg.addEventListener('click', function () { sort('gap'); });
+  more.addEventListener('click', function () { t.classList.add('open'); more.remove(); });
+})();
+</script>
+</body>
+</html>

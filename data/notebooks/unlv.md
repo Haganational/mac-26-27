@@ -69,7 +69,7 @@ Vanessa Cruz grew up in North Las Vegas, the daughter of a showroom stagehand, a
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -93,3 +93,4 @@ Vanessa Cruz grew up in North Las Vegas, the daughter of a showroom stagehand, a
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/mw/games/401924913.html <!-- post:401924913:preview -->
 - 2026-11-28: W 99-76 vs UT Rio Grande Valley Vaqueros. Barometer 58 (steady). <!-- g:401924913 -->
 - 2026-11-28: Social recap posted (W 99-76 vs UT Rio Grande Valley Vaqueros): https://hardwoodbricks.com/mw/games/401924913.html <!-- post:401924913:recap -->
+- 2026-12-01: Social preview posted: https://hardwoodbricks.com/mw/games/401921066.html <!-- post:401921066:preview -->

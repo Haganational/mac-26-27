@@ -89,3 +89,4 @@ Hattie Farmer taught fourth grade in Prince Edward County for most of her life a
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401922049.html <!-- post:401922049:preview -->
 - 2026-11-29: W 86-68 vs Maryland Eastern Shore Hawks. Barometer 52 (steady). <!-- g:401922049 -->
 - 2026-11-29: Social recap posted (W 86-68 vs Maryland Eastern Shore Hawks): https://hardwoodbricks.com/bigsouth/games/401922049.html <!-- post:401922049:recap -->
+- 2026-12-01: Social preview posted: https://hardwoodbricks.com/caa/games/401920743.html <!-- post:401920743:preview -->

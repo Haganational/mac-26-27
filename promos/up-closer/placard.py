@@ -1,4 +1,4 @@
-"""Promo placard for Up Closer with Brett Busberger, episode one. python promos/up-closer/placard.py OUTDIR"""
+"""Promo placard for Up Closer with Brett Busberger. python promos/up-closer/placard.py OUTDIR [EPISODE]"""
 import sys
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFilter, ImageOps
@@ -8,6 +8,14 @@ from mac.lockclip import CREAM, GOLD, MUTED, PAGE, _font
 ROOT = Path(__file__).resolve().parents[2]
 ART = ROOT / "templates/static"
 INK = (18, 14, 12)
+EPISODES = {
+    1: dict(word="ONE", photo="staff/matthew-hagan.jpg", focus=(0.35, 0.3), gray=True, name="MATTHEW HAGAN",
+            wide_sub="The boss. Real person. Really said all of it.", sq_sub="The boss. Real person.",
+            quote=["\u201cMost would say delusion.", "I would say drive.\u201d"], tag="He built the newsroom. Brett asks why."),
+    2: dict(word="TWO", photo="staff/darin-paintrags.jpg", focus=(0.5, 0.3), gray=False, name="DARIN PAINTRAGS",
+            wide_sub="Metro editor. Real person. Really said all of it.", sq_sub="Metro editor. Real person.",
+            quote=["\u201cClaude is a", "dream machine.\u201d"], tag="Stories, numbers and wonder."),
+}
 
 
 def portrait(path, size, focus, gray=False):
@@ -28,25 +36,26 @@ def framed(base, im, xy, label, sub, d):
     d.text((x + w / 2, y + h + 80), sub, font=f2, fill=MUTED, anchor="ma")
 
 
-def build(W, H):
+def build(W, H, n=1):
+    e = EPISODES[n]
     bg = ImageOps.fit(Image.open(ART / "art/tops/set.webp").convert("RGB"), (W, H)).filter(ImageFilter.GaussianBlur(26))
     base = Image.blend(bg, Image.new("RGB", (W, H), INK), 0.78)
     d = ImageDraw.Draw(base)
     wide = W > H
     pw, ph = (430, 540) if wide else (400, 400)
-    me = portrait(ART / "staff/matthew-hagan.jpg", (pw, ph), (0.35, 0.3), gray=True)
+    me = portrait(ART / e["photo"], (pw, ph), e["focus"], gray=e["gray"])
     brett = portrait(ART / "art/tops/brett.webp", (pw, ph), (0.5, 0.35))
     if wide:
         py = 300
-        framed(base, me, (120, py), "MATTHEW HAGAN", "The boss. Real person. Really said all of it.", d)
+        framed(base, me, (120, py), e["name"], e["wide_sub"], d)
         framed(base, brett, (W - 120 - pw, py), "BRETT BUSBERGER", "AI character. Very hydrated.", d)
         cx, ty = W / 2, 96
     else:
         py = 410
-        framed(base, me, (90, py), "MATTHEW HAGAN", "The boss. Real person.", d)
+        framed(base, me, (90, py), e["name"], e["sq_sub"], d)
         framed(base, brett, (W - 90 - pw, py), "BRETT BUSBERGER", "AI character.", d)
         cx, ty = W / 2, 60
-    d.text((cx, ty), "A LOCK CALL BONUS  ·  EPISODE ONE", font=_font("SofiaSansExtraCondensed-SemiBold.ttf", 44), fill=GOLD, anchor="ma")
+    d.text((cx, ty), f"A LOCK CALL BONUS  ·  EPISODE {e['word']}", font=_font("SofiaSansExtraCondensed-SemiBold.ttf", 44), fill=GOLD, anchor="ma")
     d.text((cx, ty + 56), "Up Closer", font=_font("ZillaSlab-SemiBold.ttf", 150 if wide else 150), fill=CREAM, anchor="ma")
     if wide:
         d.text((cx, 300), "WITH", font=_font("SofiaSansExtraCondensed-SemiBold.ttf", 40), fill=GOLD, anchor="ma")
@@ -54,9 +63,9 @@ def build(W, H):
         d.text((cx, 462), "Busberger", font=_font("ZillaSlab-SemiBold.ttf", 110), fill=CREAM, anchor="ma")
         d.line((cx - 150, 620, cx + 150, 620), fill=GOLD, width=4)
         q = _font("ZillaSlab-SemiBold.ttf", 46)
-        for i, ln in enumerate(["“Most would say delusion.", "I would say drive.”"]):
+        for i, ln in enumerate(e["quote"]):
             d.text((cx, 650 + i * 58), ln, font=q, fill=CREAM, anchor="ma")
-        d.text((cx, 800), "He built the newsroom. Brett asks why.", font=_font("SofiaSans-Regular.ttf", 32), fill=MUTED, anchor="ma")
+        d.text((cx, 800), e["tag"], font=_font("SofiaSans-Regular.ttf", 32), fill=MUTED, anchor="ma")
         d.text((cx, H - 96), PAGE.upper(), font=_font("SofiaSansExtraCondensed-SemiBold.ttf", 44), fill=GOLD, anchor="ma")
     else:
         d.text((cx, ty + 236), "WITH BRETT BUSBERGER", font=_font("SofiaSansExtraCondensed-SemiBold.ttf", 60), fill=GOLD, anchor="ma")
@@ -69,5 +78,6 @@ def build(W, H):
 
 if __name__ == "__main__":
     out = Path(sys.argv[1]); out.mkdir(parents=True, exist_ok=True)
-    build(1920, 1080).save(out / "up-closer-ep1-placard-16x9.jpg", quality=92)
-    build(1080, 1080).save(out / "up-closer-ep1-placard-1x1.jpg", quality=92)
+    n = int(sys.argv[2]) if len(sys.argv) > 2 else 1
+    build(1920, 1080, n).save(out / f"up-closer-ep{n}-placard-16x9.jpg", quality=92)
+    build(1080, 1080, n).save(out / f"up-closer-ep{n}-placard-1x1.jpg", quality=92)

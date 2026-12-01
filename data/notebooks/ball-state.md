@@ -71,7 +71,7 @@ Hannah Lindqvist grew up in a Muncie apartment over a tire shop, keeping a color
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -90,3 +90,4 @@ Hannah Lindqvist grew up in a Muncie apartment over a tire shop, keeping a color
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/games/401911031.html <!-- post:401911031:preview -->
 - 2026-11-28: W 62-60 at Southern Indiana Screaming Eagles. Barometer 53 (steady). <!-- g:401911031 -->
 - 2026-11-28: Social recap posted (W 62-60 vs Southern Indiana Screaming Eagles): https://hardwoodbricks.com/games/401911031.html <!-- post:401911031:recap -->
+- 2026-12-01: Social preview posted: https://hardwoodbricks.com/games/401911033.html <!-- post:401911033:preview -->

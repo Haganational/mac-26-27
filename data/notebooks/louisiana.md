@@ -92,3 +92,4 @@ Remy Fontenot repairs accordions for a living and plays rubboard in a zydeco ban
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401925033.html <!-- post:401925033:preview -->
 - 2026-11-28: L 49-54 vs McNeese Cowboys. Barometer 41 (testy). <!-- g:401925033 -->
 - 2026-11-29: Social recap posted (L 49-54 vs McNeese Cowboys): https://hardwoodbricks.com/sunbelt/games/401925033.html <!-- post:401925033:recap -->
+- 2026-12-01: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401924955.html <!-- post:401924955:preview -->
