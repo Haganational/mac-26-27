@@ -3478,7 +3478,7 @@
     "key": "mcneese",
     "name": "McNeese Cowboys",
     "abbr": "MCN",
-    "score": null,
+    "score": 9,
     "winner": null
    },
    "away": {
@@ -3486,13 +3486,13 @@
     "key": null,
     "name": "Champion Christian Tigers",
     "abbr": "CHCC",
-    "score": null,
+    "score": 7,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "16:00 - 1st"
   },
   {
    "game_id": "401924954",
@@ -10230,5 +10230,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-01T00:40:16+00:00"
 }

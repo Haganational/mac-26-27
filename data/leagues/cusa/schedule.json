@@ -3291,7 +3291,7 @@
     "key": "kennesaw-state",
     "name": "Kennesaw State Owls",
     "abbr": "KENN",
-    "score": null,
+    "score": 21,
     "winner": null
    },
    "away": {
@@ -3299,13 +3299,13 @@
     "key": null,
     "name": "Florida A&M Rattlers",
     "abbr": "FAMU",
-    "score": null,
+    "score": 21,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "5:25 - 1st"
   },
   {
    "game_id": "401928625",
@@ -9117,5 +9117,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-01T00:37:02+00:00"
 }
