@@ -104,7 +104,7 @@
 
   <section id="ranking" aria-label="The ranking">
     <table class="tbl" id="tbl">
-      <thead><tr><th>#</th><th class="l">Team</th><th class="hide-sm">Our rank</th><th class="hide-sm">NET</th><th class="hide-sm">Strength S</th><th>Boost</th><th>Watch</th><th class="l">Zone</th></tr></thead>
+      <thead><tr><th>#</th><th class="l">Team</th><th class="hide-sm">Our rank</th><th class="hide-sm">NET</th>{% if quads_on %}<th title="Quad 1 record: wins over the best teams, by NET and site">Q1</th><th class="hide-sm" title="Quad 2 record">Q2</th>{% endif %}<th class="hide-sm">Strength S</th><th>Boost</th><th>Watch</th><th class="l">Zone</th></tr></thead>
       <tbody>
       {% for r in rows %}
         <tr class="{% if loop.index > 25 %}more{% endif %}{% if r.zone != 'auto' and (loop.last or rows[loop.index].zone == 'auto') %} cut{% endif %}">
@@ -112,6 +112,7 @@
           <td class="tm l"><a href="{{ r.href }}"><span class="chip" style="--c:{{ r.color }}"></span>{{ r.short }}</a><small>{{ r.conf_short }}</small></td>
           <td class="hide-sm">{{ r.ours }}</td>
           <td class="hide-sm">{{ r.net or "–" }}</td>
+          {% if quads_on %}<td>{{ r.q[0] if r.q else "0-0" }}</td><td class="hide-sm">{{ r.q[1] if r.q else "0-0" }}</td>{% endif %}
           <td class="hide-sm">{{ r.strength|round(0)|int if r.strength == r.strength|round(0) else r.strength }}</td>
           <td>{% if r.boost >= 0.5 %}<span class="bst">−{{ r.boost }}</span>{% elif r.boost > 0 %}−{{ r.boost }}{% else %}0{% endif %}</td>
           <td class="w">{{ r.watch }}</td>
@@ -148,6 +149,7 @@
       <dl>
         <dt>S</dt><dd>Team strength rank among all {{ n_teams }} D-I teams: our rating rank{% if net_on %}, averaged with the NET rank{% else %} (averaged with the NET once it's published){% endif %}.</dd>
         <dt>C</dt><dd>The conference's at-large bids per tournament since {{ first_year }}, recent seasons counting more (a season's weight halves every {{ half_life|int }} years).</dd>
+        {% if quads_on %}<dt>Q1, Q2</dt><dd>Quad records, the committee's sorting tool, off the current NET. Quad 1 is a game at home against a NET top-30 team, on a neutral floor against the top 50, or away against the top 75. Quad 2 is home 31-75, neutral 51-100, away 76-135.</dd>{% endif %}
       </dl>
     </div>
     <p>Watch rank {{ in_line }} or better is <b>in the picture</b>, {{ in_line + 1 }} to {{ bubble }} is the <b>bubble</b>, {{ bubble + 1 }} to {{ fringe }} is the <b>fringe</b>. Past {{ fringe }}, the auto bid is the only realistic way in.</p>

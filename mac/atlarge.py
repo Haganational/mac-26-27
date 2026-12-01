@@ -299,13 +299,23 @@ def watch(ratings: dict[str, Any], bids: dict[str, dict[str, dict[str, Any]]], n
             s = (ours + n) / 2 if n else float(ours)
             w = s - BOOST * weights[key]
             out.append({"key": t.key, "short": t.short, "conf": key, "conf_short": lg.short, "href": f"{lg.path}teams/{t.key}.html",
-                        "color": t.color, "ours": ours, "net": n, "strength": round(s, 1), "c": round(weights[key], 2),
+                        "color": t.color, "espn_id": t.espn_id, "ours": ours, "net": n, "strength": round(s, 1), "c": round(weights[key], 2),
                         "boost": round(BOOST * weights[key], 1), "watch": round(w, 1), "zone": zone(w),
                         "net_pts": r.get("net_pts"), "games": r.get("games", 0), "of": n_teams})
     out.sort(key=lambda x: (x["watch"], x["ours"]))
     for i, x in enumerate(out, 1):
         x["rank"] = i
     return out
+
+
+def _quads(root: Path, raw_net: dict[str, Any] | None, now: int) -> dict[str, list[list[int]]]:
+    """Quad records off the current NET (they move when the NET does, so they're never cached)."""
+    from . import quads as Q
+    f = root / "ncaa" / f"games-{now}.json"
+    if not f.exists():
+        return {}
+    ranks = Q.net_by_espn(raw_net, Q.espn_index(root / "rankings" / "espn_d1.json"), now)
+    return {k: v["q"] for k, v in Q.records(json.loads(f.read_text()).get("games", []), ranks).items()}
 
 
 def page_context(root: Path = SHARED_DIR, now: int = SEASON) -> dict[str, Any] | None:
@@ -316,6 +326,10 @@ def page_context(root: Path = SHARED_DIR, now: int = SEASON) -> dict[str, Any] |
     raw_net = load_net(root / "atlarge" / "net.json")
     net = net_ranks(raw_net, now)
     rows = watch(ratings, bids, net, now)
+    quads = _quads(root, raw_net, now) if net else {}
+    for r in rows:
+        q = quads.get(r["espn_id"])
+        r["q"] = [f"{w}-{l}" for w, l in q] if q else None
     hist = history(bids, now, load_notes(root / "atlarge" / "bids.json"))
     years = sorted(int(y) for y in bids if int(y) < now)
     as_of = ratings.get("as_of", "")
@@ -329,7 +343,7 @@ def page_context(root: Path = SHARED_DIR, now: int = SEASON) -> dict[str, Any] |
         "zone_counts": {z: sum(1 for r in rows if r["zone"] == z) for z, _ in ZONES},
         "half_life": HALF_LIFE, "boost": BOOST, "in_line": IN_LINE, "bubble": BUBBLE, "fringe": FRINGE,
         "net_on": bool(net), "net_through": (raw_net or {}).get("through", "") if net else "",
-        "as_of": as_of_label, "n_teams": len(ratings.get("teams", [])),
+        "quads_on": bool(quads), "as_of": as_of_label, "n_teams": len(ratings.get("teams", [])),
         "weights_table": [{"year": y, "w": round(season_weight(y, now) / season_weight(years[-1], now), 2)} for y in reversed(years)][:6],
     }
 
