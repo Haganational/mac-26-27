@@ -3469,7 +3469,7 @@
     "key": null,
     "name": "Fairleigh Dickinson Knights",
     "abbr": "FDU",
-    "score": null,
+    "score": 13,
     "winner": null
    },
    "away": {
@@ -3477,13 +3477,13 @@
     "key": "binghamton",
     "name": "Binghamton Bearcats",
     "abbr": "BING",
-    "score": null,
+    "score": 11,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "14:18 - 1st"
   },
   {
    "game_id": "401929615",
@@ -8791,5 +8791,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-01T00:09:53+00:00"
 }

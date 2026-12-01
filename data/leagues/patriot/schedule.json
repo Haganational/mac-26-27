@@ -3734,7 +3734,7 @@
     "key": "loyola-md",
     "name": "Loyola Maryland Greyhounds",
     "abbr": "L-MD",
-    "score": null,
+    "score": 3,
     "winner": null
    },
    "away": {
@@ -3742,13 +3742,13 @@
     "key": null,
     "name": "Hartwick Hawks",
     "abbr": "HRTW",
-    "score": null,
+    "score": 2,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "14:40 - 1st"
   },
   {
    "game_id": "401911203",
@@ -9395,5 +9395,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-01T00:11:03+00:00"
 }

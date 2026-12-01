@@ -2716,7 +2716,7 @@
     "key": "coppin-state",
     "name": "Coppin State Eagles",
     "abbr": "COPP",
-    "score": null,
+    "score": 15,
     "winner": null
    },
    "away": {
@@ -2724,13 +2724,13 @@
     "key": null,
     "name": "Central Penn Knights",
     "abbr": "CPC",
-    "score": null,
+    "score": 0,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "13:56 - 1st"
   },
   {
    "game_id": "401927343",
@@ -7589,5 +7589,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-01T00:13:30+00:00"
 }
