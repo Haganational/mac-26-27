@@ -4248,7 +4248,7 @@
     "key": "wichita-state",
     "name": "Wichita State Shockers",
     "abbr": "WICH",
-    "score": null,
+    "score": 36,
     "winner": null
    },
    "away": {
@@ -4256,13 +4256,13 @@
     "key": null,
     "name": "Southeast Missouri State Redhawks",
     "abbr": "SEMO",
-    "score": null,
+    "score": 21,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "5:46 - 1st"
   },
   {
    "game_id": "401921778",
@@ -12247,5 +12247,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-01T01:08:01+00:00"
 }

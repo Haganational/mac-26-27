@@ -3171,7 +3171,7 @@
     "key": null,
     "name": "Wichita State Shockers",
     "abbr": "WICH",
-    "score": 21,
+    "score": 49,
     "winner": null
    },
    "away": {
@@ -3179,13 +3179,13 @@
     "key": "southeast-missouri",
     "name": "Southeast Missouri State Redhawks",
     "abbr": "SEMO",
-    "score": 7,
+    "score": 28,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "13:53 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401928625",
@@ -3216,7 +3216,7 @@
     "key": null,
     "name": "Missouri State Bears",
     "abbr": "MOST",
-    "score": null,
+    "score": 14,
     "winner": null
    },
    "away": {
@@ -3224,13 +3224,13 @@
     "key": "lindenwood",
     "name": "Lindenwood Lions",
     "abbr": "LIN",
-    "score": null,
+    "score": 15,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:54 - 1st"
   },
   {
    "game_id": "401924954",
@@ -3261,7 +3261,7 @@
     "key": null,
     "name": "Houston Christian Huskies",
     "abbr": "HCU",
-    "score": null,
+    "score": 25,
     "winner": null
    },
    "away": {
@@ -3269,13 +3269,13 @@
     "key": "western-illinois",
     "name": "Western Illinois Leathernecks",
     "abbr": "WIU",
-    "score": null,
+    "score": 12,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "9:22 - 1st"
   },
   {
    "game_id": "401917906",
@@ -8380,5 +8380,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-01T00:43:59+00:00"
+ "live_at": "2026-12-01T01:23:05+00:00"
 }

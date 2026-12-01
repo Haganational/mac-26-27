@@ -3058,7 +3058,7 @@
     "key": null,
     "name": "Murray State Racers",
     "abbr": "MUR",
-    "score": null,
+    "score": 0,
     "winner": null
    },
    "away": {
@@ -3066,13 +3066,13 @@
     "key": "washington-state",
     "name": "Washington State Cougars",
     "abbr": "WSU",
-    "score": null,
+    "score": 2,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "18:32 - 1st"
   },
   {
    "game_id": "401929177",
@@ -8443,5 +8443,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-01T01:05:29+00:00"
 }
