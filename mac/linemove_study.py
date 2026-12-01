@@ -362,6 +362,15 @@ def main(lo: int, hi: int) -> None:
         rows += season_rows(s, coverage)
     result = {"generated": datetime.now(timezone.utc).isoformat(timespec="seconds"), "source": "CollegeBasketballData.com",
               "seasons": [lo, hi], "coverage": coverage, **analyze(rows)}
+    # Same tests split by the provider whose open/close pair was used: CBBD's Bovada "close" is often
+    # hours before tip (see linemove_check.json), so a stale close would flatter "follow the move".
+    by_book: dict[str, Any] = {}
+    for key, bk in (("spreads", "sbook"), ("totals", "tbook")):
+        for b in sorted({r[bk] for r in rows if r[bk]}):
+            sub = [r if r[bk] == b else {**r, "so": None, "to": None} for r in rows]
+            sub = [{**r, "so": r["so"] if key == "spreads" else None, "to": r["to"] if key == "totals" else None} for r in sub]
+            by_book[f"{key}|{b}"] = analyze(sub)[key]
+    result["by_book"] = by_book
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(result, indent=1))
     print(json.dumps({k: result[k] for k in ("spreads", "totals")}, indent=1))
