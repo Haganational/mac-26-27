@@ -2,7 +2,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-{% set page_title %}{{ team.name }} basketball{% if town_page %} · {{ town_page.label }}{% endif %} · {{ LG }} {{ d.season }}{% endset %}{% set page_desc %}{{ team.name }} men's basketball {{ d.season }}{% if town_page %}, from {{ town_page.label }}{% endif %}: schedule and results, TV, roster, player profiles, lines and local coverage.{% endset %}
+{% set page_title %}{{ team.short }}{% if team_aka %} ({{ team_aka }}){% endif %} men's basketball {{ d.season }}: schedule, scores, roster{% endset %}{% set page_desc %}{{ team.name }}{% if team_aka %} ({{ team_aka }}){% endif %} men's basketball {{ d.season }}{% if town_page %}, from {{ town_page.label }}{% endif %}: schedule and scores, roster and player stats, TV, lines and local {{ LG }} coverage.{% endset %}
 {{ L.head(page_title, page_desc, root="../", path="teams/" ~ team.key ~ ".html", image="static/og/team-" ~ team.key ~ ".png") }}
 {% if team_ld %}<script type="application/ld+json">{{ team_ld|safe }}</script>{% endif %}
 </head>
