@@ -83,3 +83,4 @@ Brianna Coleman grew up in west Jackson, a few blocks from campus, braiding her 
 - 2026-11-24: Social preview posted: https://hardwoodbricks.com/swac/games/401919042.html <!-- post:401919042:preview -->
 - 2026-11-25: L 58-93 at Oklahoma State Cowboys. Barometer 32 (testy). <!-- g:401919042 -->
 - 2026-11-25: Social recap posted (L 58-93 vs Oklahoma State Cowboys): https://hardwoodbricks.com/swac/games/401919042.html <!-- post:401919042:recap -->
+- 2026-12-01: Social preview posted: https://hardwoodbricks.com/american/games/401918989.html <!-- post:401918989:preview -->
