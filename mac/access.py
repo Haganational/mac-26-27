@@ -122,20 +122,38 @@ def unlock_list() -> str:
     return ", ".join(names[:-1]) + " and " + names[-1]
 
 
+DESK_TABS = (
+    ("odds.html", "The Board", "Every book's spread, total and moneyline. Best price starred, stale prices struck, open vs now."),
+    ("ratings.html", "The Numbers", "Power ratings for all 365 D-I teams, projected spreads and totals, and where the model disagrees with the market."),
+    ("viz.html", "The Clock", "When each book hangs each number, and how it moves, on a clock that runs to tip-off."),
+)
+
+
+def key_form(err_id: str = "", compact: bool = False) -> str:
+    """The key slot: one code opens the whole Desk on this device. Used at the front door and in place on teases."""
+    label = "Open" if compact else "Open the Desk"
+    return (f'<form class="hb-gate-form{" sm" if compact else ""}" autocomplete="off">'
+            f'<input type="password" name="code" placeholder="Access code" aria-label="Access code" required autocapitalize="off" spellcheck="false">'
+            f'<button type="submit">{label}</button></form>'
+            f'<p class="hb-gate-err" role="alert" hidden>That code didn\'t work. Check it and try again.</p>')
+
+
 def gate_card(page: str = "") -> str:
-    label, blurb = PAGE_BLURB.get(page, ("Access", ""))
+    """The Desk's front door (Dec 1 2026): what each tab holds, the key slot and the 21+ rules."""
+    rooms = "".join(f'<li class="{"on" if p == page else ""}"><b>{name}</b><span>{blurb}</span></li>' for p, name, blurb in DESK_TABS)
     return f"""<div class="hb-gate" role="region" aria-label="Access code required">
+  <div class="hb-gate-rooms">
+    <h3>Three tabs inside</h3>
+    <ul>{rooms}</ul>
+    <p class="hb-gate-free">Matchups, tip times and TV stay free on <a href="tv.html">Schedule &amp; TV</a>. The numbers wait behind the key.</p>
+  </div>
   <div class="hb-gate-in">
-    <span class="hb-gate-k">&#128274; {label}</span>
-    <h1>Enter your access code</h1>
-    <p>{blurb} One code unlocks {unlock_list()}.</p>
-    <form class="hb-gate-form" autocomplete="off">
-      <input type="password" name="code" placeholder="Access code" aria-label="Access code" required autocapitalize="off" spellcheck="false">
-      <button type="submit">Unlock</button>
-    </form>
-    <p class="hb-gate-err" role="alert" hidden>That code didn't work. Check it and try again.</p>
+    <span class="hb-gate-k">Your key</span>
+    <h1>Step up to the Desk</h1>
+    <p>One code opens all three tabs in every conference, plus Best number today and line moves across the site. This device remembers it.</p>
+    {key_form()}
     <p class="hb-gate-ask">No code yet? Email {ask_links()} and we'll send one.</p>
-    <p class="hb-gate-fine"><b>Who can't use it:</b> {ELIGIBILITY} Lines and model numbers are information, not a guarantee.</p>
+    <p class="hb-gate-fine"><b>21 and over.</b> {ELIGIBILITY} Lines and model numbers are information, not a guarantee.</p>
   </div>
 </div>"""
 
@@ -166,8 +184,8 @@ def lock_best_play(page: str, sealer: Sealer, root: str = "") -> str:
     def sub(m: re.Match) -> str:
         inner = m.group(2)
         return (f'{m.group(1)}<div class="bp-body bp-locked">{_blob_tag(sealer.seal(json.dumps({"html": inner, "scripts": []})))}'
-                f'<span class="bp-lock">Access code needed. <a href="{root}odds.html">Enter code</a> or email '
-                f'{ask_links()}. 21+ only.</span></div></details>')
+                f'<div class="bp-lock desk-inplace"><b>Behind the Desk</b>{key_form(compact=True)}'
+                f'<span>21+ only. No code? Email {ask_links()}.</span></div></div></details>')
     return _BP_BODY.sub(sub, page)
 
 
@@ -186,7 +204,7 @@ def lock_regions(page: str, sealer: Sealer, root: str = "") -> str:
         body = _PLAIN_SCRIPT.sub("", inner)
         blob = _blob_tag(sealer.seal(json.dumps({"html": body, "scripts": scripts})))
         return (f'<div class="hb-region hb-{m.group(1)}">{blob}<div class="hb-tease" aria-hidden="true">{tease.group(1) if tease else ""}</div>'
-                f'<div class="hb-tease-lock"><b>&#128274; Behind the access wall</b><span><a href="{root}odds.html">Enter your code</a> or email {ask_links()}.</span></div></div>')
+                f'<div class="hb-tease-lock desk-inplace"><b>Behind the Desk</b>{key_form(compact=True)}<span>21+ only. No code? Email {ask_links()}.</span></div></div>')
     return _REGION.sub(sub, page)
 
 

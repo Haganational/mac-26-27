@@ -196,6 +196,8 @@ document.addEventListener('click', function (e) {
 // Access code: locked screens ship as AES-GCM ciphertext (mac/access.py). One code opens all
 // of them; it is remembered in this browser so the reader types it once.
 (function () {
+  // The Desk's lock state for menus and Desk tags on every page: a saved key reads as Open.
+  try { if (localStorage.getItem('hb-access-code')) document.documentElement.classList.add('hb-has-key'); } catch (e) {}
   var sealed = Array.prototype.slice.call(document.querySelectorAll('script.hb-sealed'));
   if (!sealed.length || !window.crypto || !crypto.subtle) return;
   var KEY = 'hb-access-code', cache = {};
@@ -238,18 +240,18 @@ document.addEventListener('click', function (e) {
     return Promise.all(sealed.map(function (el) { return openOne(el, code); })).then(function (all) {
       all.forEach(function (p, i) { place(sealed[i], p); });
       try { localStorage.setItem(KEY, code); } catch (e) {}
-      document.documentElement.classList.add('hb-unlocked');
+      document.documentElement.classList.add('hb-unlocked', 'hb-has-key');
       if (location.hash) { var t = document.getElementById(location.hash.slice(1)); if (t) t.scrollIntoView(); }
       return true;
     }, function () { return false; });
   }
   var saved = null; try { saved = localStorage.getItem(KEY); } catch (e) {}
-  if (saved) tryCode(saved).then(function (ok) { if (!ok) { try { localStorage.removeItem(KEY); } catch (e) {} } });
+  if (saved) tryCode(saved).then(function (ok) { if (!ok) { document.documentElement.classList.remove('hb-has-key'); try { localStorage.removeItem(KEY); } catch (e) {} } });
   document.addEventListener('submit', function (e) {
     var f = e.target.closest('.hb-gate-form');
     if (!f) return;
     e.preventDefault();
-    var err = document.querySelector('.hb-gate-err'), btn = f.querySelector('button');
+    var err = (f.nextElementSibling && f.nextElementSibling.classList.contains('hb-gate-err')) ? f.nextElementSibling : document.querySelector('.hb-gate-err'), btn = f.querySelector('button');
     btn.disabled = true; err.hidden = true;
     tryCode(f.elements.code.value.trim()).then(function (ok) { btn.disabled = false; if (!ok) { err.hidden = false; f.elements.code.select(); } });
   });

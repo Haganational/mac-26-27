@@ -110,3 +110,21 @@
     addEventListener('scroll', function () { top.hidden = scrollY < innerHeight * 2.5; }, { passive: true });
   }
 })();
+
+// The Desk (Dec 1 2026): the hub's one "The Desk" row opens on the conference this reader last used there;
+// the "or open on" picker goes straight to a conference and remembers it.
+(function () {
+  try { if (localStorage.getItem('hb-access-code')) document.documentElement.classList.add('hb-has-key'); } catch (e) {}
+  var KEY = 'hb-desk-door';
+  document.querySelectorAll('[data-desk-door]').forEach(function (a) {
+    var last = null; try { last = localStorage.getItem(KEY); } catch (e) {}
+    if (last && /^[a-z0-9\-\/]*odds\.html$/.test(last)) a.setAttribute('href', last);
+  });
+  document.querySelectorAll('[data-desk-pick]').forEach(function (sel) {
+    sel.addEventListener('change', function () {
+      if (!sel.value) return;
+      try { localStorage.setItem(KEY, sel.value); } catch (e) {}
+      location.href = sel.value;
+    });
+  });
+})();
