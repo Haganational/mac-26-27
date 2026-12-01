@@ -156,9 +156,43 @@ def parse_net(html: str) -> dict[str, Any]:
         teams.append({"rank": int(r[ir]), "school": r[isch],
                       "record": r[irec] if irec is not None and irec < len(r) else "",
                       "conf": r[iconf] if iconf is not None and iconf < len(r) else ""})
-    m = re.search(r"[Tt]hrough [Gg]ames\s+(\d{1,2})/(\d{1,2})/(\d{4})", " ".join(p.text))
-    through = f"{m.group(3)}-{int(m.group(1)):02d}-{int(m.group(2)):02d}" if m else ""
-    return {"through": through, "teams": teams}
+    return {"through": _through(" ".join(p.text)), "teams": teams}
+
+
+_MONTHS = {m: i for i, m in enumerate(("jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"), 1)}
+
+
+def _through(text: str) -> str:
+    """The NET's "through games" date as YYYY-MM-DD, in either the 12/1/2026 or the Dec. 1, 2026 form; "" if absent."""
+    m = re.search(r"through\s+(?:games\s+)?(?:of\s+)?(\d{1,2})/(\d{1,2})/(\d{4})", text, re.I)
+    if m:
+        return f"{m.group(3)}-{int(m.group(1)):02d}-{int(m.group(2)):02d}"
+    m = re.search(r"through\s+(?:games\s+)?(?:of\s+)?([A-Za-z]{3})[a-z]*\.?\s+(\d{1,2}),?\s+(\d{4})", text, re.I)
+    if m and m.group(1).lower() in _MONTHS:
+        return f"{m.group(3)}-{_MONTHS[m.group(1).lower()]:02d}-{int(m.group(2)):02d}"
+    return ""
+
+
+def _games(record: str) -> int | None:
+    m = re.match(r"\s*(\d+)-(\d+)", record or "")
+    return int(m.group(1)) + int(m.group(2)) if m else None
+
+
+def net_season(net: dict[str, Any], today: datetime | None = None, now: int = SEASON) -> int | None:
+    """Which season a fetched NET belongs to. Uses the "through" date when the page gives one. When it doesn't
+    (ncaa.com's wording has changed before, which left last March's table and December's looking alike), the
+    records decide: a table whose typical team has played far more games than the calendar allows is last season's."""
+    if net.get("through"):
+        return now if net["through"] >= f"{now - 1}-11-01" else None
+    games = sorted(g for g in (_games(t.get("record", "")) for t in net.get("teams", [])) if g is not None)
+    if not games:
+        return None
+    today = today or datetime.now(timezone.utc)
+    start = datetime(now - 1, 11, 1, tzinfo=timezone.utc)
+    if today < start:
+        return None
+    expected = (today - start).days / 3.0  # about two games a week, plus a cushion below
+    return now if games[len(games) // 2] <= expected + 6 else None
 
 
 def fetch_net(path: Path = NET) -> str:
@@ -173,7 +207,7 @@ def fetch_net(path: Path = NET) -> str:
             path.write_text(json.dumps({"teams": [], "season": None, "through": "", "fetched": datetime.now(timezone.utc).isoformat(timespec="minutes")}) + "\n")
         return "net: no table on the page; kept the old file"
     net["fetched"] = datetime.now(timezone.utc).isoformat(timespec="minutes")
-    net["season"] = SEASON if net["through"] >= f"{SEASON - 1}-11-01" else None
+    net["season"] = net_season(net)
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(net, indent=1) + "\n")
     return f"net: {len(net['teams'])} teams through {net['through'] or '?'} (season {net['season']})"
