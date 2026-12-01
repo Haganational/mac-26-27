@@ -3478,7 +3478,7 @@
     "key": "mcneese",
     "name": "McNeese Cowboys",
     "abbr": "MCN",
-    "score": 40,
+    "score": 68,
     "winner": null
    },
    "away": {
@@ -3486,13 +3486,13 @@
     "key": null,
     "name": "Champion Christian Tigers",
     "abbr": "CHCC",
-    "score": 26,
+    "score": 47,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "8:52 - 2nd"
   },
   {
    "game_id": "401924954",
@@ -3523,7 +3523,7 @@
     "key": "houston-christian",
     "name": "Houston Christian Huskies",
     "abbr": "HCU",
-    "score": 19,
+    "score": 38,
     "winner": null
    },
    "away": {
@@ -3531,13 +3531,13 @@
     "key": null,
     "name": "Western Illinois Leathernecks",
     "abbr": "WIU",
-    "score": 10,
+    "score": 30,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "11:41 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401925081",
@@ -10231,5 +10231,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-01T01:18:30+00:00"
+ "live_at": "2026-12-01T01:55:57+00:00"
 }

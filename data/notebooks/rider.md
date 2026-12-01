@@ -27,9 +27,9 @@ Denise Holloway spent a long career balancing state budgets in Trenton, and she 
 
 ## Barometer
 
-**33 of 100, testy.** Record 2-7 (0-0 in conference), streak L2, last five LLWLL.
+**26 of 100, despondent.** Record 2-8 (0-0 in conference), streak L3, last five LWLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Denise editorializes: 71% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Denise editorializes: 75% of stories right now.
 
 ## School and town
 
@@ -89,3 +89,4 @@ Denise Holloway spent a long career balancing state budgets in Trenton, and she 
 - 2026-11-29: L 64-65 at Army Black Knights. Barometer 33 (testy). <!-- g:401912232 -->
 - 2026-11-29: Social recap posted (L 64-65 vs Army Black Knights): https://hardwoodbricks.com/metro/games/401912232.html <!-- post:401912232:recap -->
 - 2026-11-29: Social preview posted: https://hardwoodbricks.com/metro/games/401920687.html <!-- post:401920687:preview -->
+- 2026-11-30: L 49-103 at UConn Huskies. Barometer 26 (despondent). <!-- g:401920687 -->
