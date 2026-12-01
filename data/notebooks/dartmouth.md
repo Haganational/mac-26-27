@@ -69,7 +69,7 @@ Winnie Hollis taught skiing and led trail crews around Hanover before she ever p
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -89,3 +89,4 @@ Winnie Hollis taught skiing and led trail crews around Hanover before she ever p
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401920238.html <!-- post:401920238:preview -->
 - 2026-11-29: L 84-85 at App State Mountaineers. Barometer 46 (steady). <!-- g:401920238 -->
 - 2026-11-29: Social recap posted (L 84-85 vs App State Mountaineers): https://hardwoodbricks.com/sunbelt/games/401920238.html <!-- post:401920238:recap -->
+- 2026-12-01: Social preview posted: https://hardwoodbricks.com/a10/games/401920239.html <!-- post:401920239:preview -->

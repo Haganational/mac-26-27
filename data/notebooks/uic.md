@@ -69,7 +69,7 @@ Enzo Moretti grew up on Taylor Street in Chicago's Little Italy, a few blocks fr
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -89,3 +89,4 @@ Enzo Moretti grew up on Taylor Street in Chicago's Little Italy, a few blocks fr
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/metro/games/401920280.html <!-- post:401920280:preview -->
 - 2026-11-29: W 83-66 vs Canisius Golden Griffins. Barometer 55 (steady). <!-- g:401920280 -->
 - 2026-11-29: Social recap posted (W 83-66 vs Canisius Golden Griffins): https://hardwoodbricks.com/metro/games/401920280.html <!-- post:401920280:recap -->
+- 2026-12-01: Social preview posted: https://hardwoodbricks.com/mvc/games/401922510.html <!-- post:401922510:preview -->
