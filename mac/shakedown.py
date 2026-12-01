@@ -58,7 +58,8 @@ def season_games(season: int) -> list[dict[str, Any]]:
             "h": g["home"]["id"], "a": g["away"]["id"], "hn": g["home"]["name"], "an": g["away"]["name"],
             "hc": g["home"]["conf"], "ac": g["away"]["conf"],
             "margin": g["home"]["pts"] - g["away"]["pts"], "total": g["home"]["pts"] + g["away"]["pts"],
-            "spread": ln.get("home_spread"), "ou": ln.get("total"), "venue": venues.get(g["id"]),
+            "spread": ln.get("home_spread"), "ou": ln.get("total"), "ou_book": ln.get("total_book"),
+            "venue": venues.get(g["id"]),
         })
     return out
 
@@ -117,6 +118,11 @@ def build(lo: int, hi: int) -> dict[str, Any]:
     coverage: dict[int, list[int]] = {}
     for s in seasons:
         games = season_games(s)
+        diag: dict[str, list[float]] = defaultdict(list)
+        for g in games:
+            if g["ou"] is not None:
+                diag[g["ou_book"] or "?"].append(g["total"] - g["ou"])
+        print("totals check", s, {b: (len(x), round(mean(x), 2), sum(abs(v) > 40 for v in x)) for b, x in diag.items()}, flush=True)
         coverage[s] = [len(games), sum(g["spread"] is not None for g in games)]
         for g in games:
             for side, tid, name, conf in (("h", g["h"], g["hn"], g["hc"]), ("a", g["a"], g["an"], g["ac"])):
