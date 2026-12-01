@@ -68,7 +68,7 @@ Tessa Morales grew up in Toledo's Old South End and is the first in her family t
 ## What we've made about them
 
 - Film: *A Hundred Dollars to Fumble* (https://youtu.be/S7vx_vBG8qk). Our film on Toledo's point-shaving scandal of the mid-2000s, and the betting business that followed it.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -86,3 +86,4 @@ Tessa Morales grew up in Toledo's Old South End and is the first in her family t
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/games/401928848.html <!-- post:401928848:preview -->
 - 2026-11-28: L 64-74 at Valparaiso Beacons. Barometer 48 (steady). <!-- g:401928848 -->
 - 2026-11-28: Social recap posted (L 64-74 vs Valparaiso Beacons): https://hardwoodbricks.com/games/401928848.html <!-- post:401928848:recap -->
+- 2026-12-01: Social preview posted: https://hardwoodbricks.com/games/401911038.html <!-- post:401911038:preview -->

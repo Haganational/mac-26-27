@@ -1,0 +1,141 @@
+{
+ "date": "2026-12-01",
+ "locked_at": "2026-12-01T12:49+00:00",
+ "board": 37,
+ "picks": {
+  "merv": [
+   {
+    "kind": "total",
+    "game": "401909528",
+    "tip": "2026-12-02T00:30Z",
+    "matchup": "Wagner Seahawks at Marquette Golden Eagles",
+    "side": "under",
+    "line": 137.0,
+    "label": "Under 137",
+    "why": "Model has it 9.8 under the total."
+   },
+   {
+    "kind": "side",
+    "game": "401909528",
+    "tip": "2026-12-02T00:30Z",
+    "matchup": "Wagner Seahawks at Marquette Golden Eagles",
+    "side": "home",
+    "team": "Marquette Golden Eagles",
+    "abbr": "MARQ",
+    "line": -36.5,
+    "label": "Marquette Golden Eagles -36.5",
+    "why": "Third-stingiest defense on the board: 61.6 allowed a game."
+   }
+  ],
+  "leslie": [
+   {
+    "kind": "total",
+    "game": "401917969",
+    "tip": "2026-12-02T01:00Z",
+    "matchup": "Pepperdine Waves at Abilene Christian Wildcats",
+    "side": "over",
+    "line": 152.0,
+    "label": "Over 152",
+    "why": "Model has it 12.4 over the total."
+   },
+   {
+    "kind": "side",
+    "game": "401917969",
+    "tip": "2026-12-02T01:00Z",
+    "matchup": "Pepperdine Waves at Abilene Christian Wildcats",
+    "side": "away",
+    "team": "Pepperdine Waves",
+    "abbr": "PEPP",
+    "line": -5.0,
+    "label": "Pepperdine Waves -5",
+    "why": "Second-highest scoring team on the board: 94.6 a game."
+   }
+  ],
+  "brett": [
+   {
+    "kind": "side",
+    "game": "401909528",
+    "tip": "2026-12-02T00:30Z",
+    "matchup": "Wagner Seahawks at Marquette Golden Eagles",
+    "side": "away",
+    "team": "Wagner Seahawks",
+    "abbr": "WAG",
+    "line": 36.5,
+    "label": "Wagner Seahawks +36.5",
+    "why": "Model is 11.8 points off the number."
+   },
+   {
+    "kind": "side",
+    "game": "401925734",
+    "tip": "2026-12-02T01:00Z",
+    "matchup": "Mississippi Valley State Delta Devils at Michigan Wolverines",
+    "side": "away",
+    "team": "Mississippi Valley State Delta Devils",
+    "abbr": "MVSU",
+    "line": 41.5,
+    "label": "Mississippi Valley State Delta Devils +41.5",
+    "why": "Model is 8.8 points off the number."
+   }
+  ],
+  "shark": [
+   {
+    "kind": "side",
+    "game": "401926114",
+    "tip": "2026-12-02T00:00Z",
+    "matchup": "Furman Paladins at Troy Trojans",
+    "side": "home",
+    "team": "Troy Trojans",
+    "abbr": "TROY",
+    "line": 3.5,
+    "label": "Troy Trojans +3.5",
+    "why": "Home dog in the window. I like a building that owes me money."
+   },
+   {
+    "kind": "total",
+    "game": "401926114",
+    "tip": "2026-12-02T00:00Z",
+    "matchup": "Furman Paladins at Troy Trojans",
+    "side": "over",
+    "line": 147.0,
+    "label": "Over 147",
+    "why": "Somebody's been buying every rubber duck in South Jersey. Every single one. I'm on the over. You didn't hear it from me."
+   }
+  ]
+ },
+ "column": {
+  "byline": "shark",
+  "by": "Edwin \u201cThe Shark\u201d Sinclair",
+  "head": "Tops: Merv. Bottoms: The Shark.",
+  "paras": [
+   "The sun's up over the boardwalk and so are my associates.",
+   "Merv owned last night: 2-0, +1.82 units.",
+   "And at the bottom, The Shark: 0-2, -2.00 units. Somebody check on them.",
+   "I'm not going to talk about my night. I'm going to talk about tonight.",
+   "Merv went 2-0. A clean sweep.",
+   "Under 146.5 went sideways with 48 seconds left on a layup. My associates are looking into it."
+  ],
+  "lines": [
+   {
+    "key": "merv",
+    "who": "Merv",
+    "text": "Under 137. Model has it 9.8 under the total. Nobody's scoring on anybody in my world. Marquette Golden Eagles -36.5. Third-stingiest defense on the board: 61.6 allowed a game. Defense travels."
+   },
+   {
+    "key": "leslie",
+    "who": "Leslie",
+    "text": "Over 152. Model has it 12.4 over the total. Turn the scoreboard up, honey. Pepperdine Waves -5. Second-highest scoring team on the board: 94.6 a game. I want the team that brings the buckets."
+   },
+   {
+    "key": "brett",
+    "who": "Brett",
+    "text": "Wagner Seahawks +36.5. Model is 11.8 points off the number. Big number, big hair, big night. Mississippi Valley State Delta Devils +41.5. Model is 8.8 points off the number. I don't make the rules. The machine does."
+   },
+   {
+    "key": "shark",
+    "who": "The Shark",
+    "text": "Troy Trojans +3.5. Home dog in the window. I like a building that owes me money. Over 147. Somebody's been buying every rubber duck in South Jersey. Every single one. I'm on the over. You didn't hear it from me."
+   }
+  ],
+  "close": "Season ledger: Brett leads at 14-9-1, +3.74 units."
+ }
+}
