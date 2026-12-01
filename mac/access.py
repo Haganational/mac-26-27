@@ -29,12 +29,13 @@ from typing import Any
 from .config import LEAGUE
 
 # The Window (Nov 21 2026): only the betting tools stay behind the code. Players, Almanac and Travel are reading pages now.
-LOCKED_PAGES = ("odds.html", "ratings.html", "viz.html", "shakedown.html")
+LOCKED_PAGES = ("odds.html", "ratings.html", "viz.html", "shakedown.html", "move.html")
 PAGE_BLURB = {
     "odds.html": ("Odds", "Every book's line, best prices, open vs now and where the market is off."),
     "ratings.html": ("Ratings", "Power ratings for all 365 D-I teams, projected spreads and totals, and where the model disagrees with the market."),
     "viz.html": ("Data Viz", "When each book posts each game, on a clock that runs to tip-off."),
     "shakedown.html": ("Shakedown", "Ten seasons of home-court edge, ATS and over/unders for every conference and gym."),
+    "move.html": ("The Move", "How every line moved open to close, where retail sits off Pinnacle, and two paper trades graded in public."),
     "players.html": ("Players", f"Box-score ratings for every {LEAGUE.short} player, tied to the team model."),
     "book.html": ("Almanac", "Team and player ratings for every D-I conference."),
     "travel.html": ("Travel", "Routes, miles, road trips, rest days and time zones for every team."),
@@ -128,6 +129,7 @@ DESK_TABS = (
     ("ratings.html", "The Numbers", "Power ratings for all 365 D-I teams, projected spreads and totals, and where the model disagrees with the market."),
     ("viz.html", "The Clock", "When each book hangs each number, and how it moves, on a clock that runs to tip-off."),
     ("shakedown.html", "The Shakedown", "Ten seasons of home courts, spreads and totals: every conference and every gym against the closing line."),
+    ("move.html", "The Move", "Open to close on every game, retail books against Pinnacle, and two paper trades graded in public."),
 )
 
 
@@ -152,7 +154,7 @@ def gate_card(page: str = "") -> str:
   <div class="hb-gate-in">
     <span class="hb-gate-k">Your key</span>
     <h1>Step up to the Desk</h1>
-    <p>One code opens all three tabs in every conference, plus Best number today and line moves across the site. This device remembers it.</p>
+    <p>One code opens every Desk tab in every conference, plus Best number today and line moves across the site. This device remembers it.</p>
     {key_form()}
     <p class="hb-gate-ask">No code yet? Email {ask_links()} and we'll send one.</p>
     <p class="hb-gate-fine"><b>21 and over.</b> {ELIGIBILITY} Lines and model numbers are information, not a guarantee.</p>

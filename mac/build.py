@@ -12,7 +12,7 @@ from typing import Any
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-from . import shakedown, bigmid, frontscore, tops, weekly, highlights, hub, nba_alumni, power, prep, preview_story, access, analysis, gamer, local, model, moments, press, player_pages, model_view, news, notes, oddsboard, ou_study, players, schedule_view, site_chrome, towns, travel, viz
+from . import shakedown, themove, bigmid, frontscore, tops, weekly, highlights, hub, nba_alumni, power, prep, preview_story, access, analysis, gamer, local, model, moments, press, player_pages, model_view, news, notes, oddsboard, ou_study, players, schedule_view, site_chrome, towns, travel, viz
 from .config import BY_KEY, DATA_DIR, HOME, SEARCH, SITE_BASE, HOME_PATH, LEAGUE, LEAGUES, SEASON_LABEL, SHARED_DIR, SITE_DIR, SITE_NOINDEX, SITE_URL, TEAMS, TEMPLATES_DIR
 from .espn import load_schedule
 from .odds import load_all_rows
@@ -554,6 +554,13 @@ def render_site() -> str:
     (SITE_DIR / "viz.html").write_text(env.get_template("viz.html").render(
         d=data, v=viz.page_context(analysis.posting_clocks(load_all_rows(), now)), ou=ou,
         ev_href={ev: h for gid, ev in mapping.items() if (h := game_href.get(gid, "")).startswith("games/")}))
+
+    # The Move (Desk tab, Dec 2026): open-to-close line moves, Pinnacle vs retail, two paper trades.
+    try:
+        (SITE_DIR / "move.html").write_text(env.get_template("move.html").render(
+            d=data, m=themove.page_context(load_all_rows(), games, mapping, now, LEAGUE, {t.key: t.short for t in TEAMS})))
+    except Exception as exc:  # noqa: BLE001 - the site must still publish
+        print(f"move: skipped ({exc!r})")
 
     # The Shakedown (Desk tab): ten seasons of home courts, ATS and totals from the CBBD study.
     (SITE_DIR / "shakedown.html").write_text(env.get_template("shakedown.html").render(

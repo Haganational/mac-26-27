@@ -46,6 +46,7 @@ PAGES: tuple[tuple[str, str, str, str, str], ...] = (
     ("news.html", "News", "Men's basketball headlines from every school, plus the preseason picture", "#d03b3b", "news headlines ticker articles preseason poll previews all-mac"),
     ("viz.html", "Data Visualized", "Line movement for every game, and when each book posts, on a clock that runs to tip-off", "#c9962c", "data visualized charts clock posting time opener first line books when lines post line movement steam move"),
     ("shakedown.html", "Conference Shakedown", "Ten seasons of home-court edge, ATS and over/unders by conference and gym", "#b5452b", "conference shakedown home court advantage gym ats against the spread over under totals ten years history"),
+    ("move.html", "The Move", "How every line moved open to close, retail against Pinnacle, and two paper trades graded in public", "#b8862b", "line movement open close steam reverse line move sharp pinnacle clv closing line value paper trade"),
     ("travel.html", "Travel", "Routes, miles, road trips, rest days and time zones for every team", "#0f8fa8", "travel map miles rest road trip fatigue"),
 )
 
