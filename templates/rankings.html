@@ -105,7 +105,7 @@
       <button type="button" id="by-gap" aria-pressed="false">Biggest gaps</button>
     </div>
     <table class="tbl" id="tbl">
-      <thead><tr><th>Ours</th><th class="l">Team</th><th>NET</th><th>AP</th><th class="hide-sm">Coaches</th><th title="Our rank minus the {% if net_on %}NET{% else %}poll{% endif %} rank: green means we have them higher">Gap</th>{% if net_on %}<th class="hide-sm" title="Quad 1 record">Q1</th>{% endif %}<th class="l why">Why</th></tr></thead>
+      <thead><tr><th>Ours</th><th class="l">Team</th><th>NET</th><th>AP</th><th class="hide-sm">Coaches</th><th title="Our rank minus the {% if net_on %}NET{% else %}poll{% endif %} rank: green means we have them higher">Gap</th>{% if net_on %}<th class="hide-sm" title="Quad 1 record">Q1</th>{% endif %}<th class="hide-sm" title="Wins Above Bubble: the résumé number">WAB</th><th class="l why">Why</th></tr></thead>
       <tbody>
       {% for r in rows %}
         <tr class="{% if loop.index > 30 %}more {% endif %}{% if r.tag %}has-why{% endif %}" data-lg="{{ r.conf_short }}" data-ours="{{ r.ours }}" data-gap="{{ (r.gap|abs) if r.gap is not none else -1 }}">
@@ -116,6 +116,7 @@
           <td class="hide-sm">{% if r.coaches %}{{ r.coaches }}{% elif r.co_votes %}<span class="dash" title="Receiving votes">RV</span>{% else %}<span class="dash">–</span>{% endif %}</td>
           <td>{% if r.gap is none %}<span class="dash">–</span>{% elif r.gap < 0 %}<span class="gap up">+{{ -r.gap }}</span>{% elif r.gap > 0 %}<span class="gap dn">−{{ r.gap }}</span>{% else %}0{% endif %}</td>
           {% if net_on %}<td class="hide-sm">{{ r.q1 or "0-0" }}</td>{% endif %}
+          <td class="hide-sm">{% if r.wab is not none %}{{ "%+.1f"|format(r.wab) }}{% else %}<span class="dash">–</span>{% endif %}</td>
           <td class="why">{% if r.tag %}<b>{{ r.tag }}</b>{{ r.why }}{% endif %}</td>
         </tr>
         {% if r.tag %}<tr class="why-sm{% if loop.index > 30 %} more{% endif %}" data-lg="{{ r.conf_short }}" data-ours="{{ r.ours }}" data-gap="{{ (r.gap|abs) if r.gap is not none else -1 }}" data-sub="1"><td></td><td colspan="5"><b>{{ r.tag }}</b>{{ r.why }}</td></tr>{% endif %}
@@ -125,6 +126,30 @@
     <button class="showall" id="more" type="button">Show all {{ rows|length }} teams</button>
   </section>
 
+  <section id="resume" aria-labelledby="h-resume">
+    <h2 id="h-resume">Résumé against rating</h2>
+    <div class="boards">
+      <div class="board"><h3>The résumé is ahead of the team</h3>
+        {% if earned %}<ol>{% for r in earned %}<li><a href="{{ r.href }}"><span class="chip" style="--c:{{ r.color }}"></span>{{ r.short }}</a><span class="n">Résumé {{ r.wab_rk }} · Ours {{ r.ours }}</span><small>{{ r.conf_short }} · banked wins the rating doesn't back</small></li>{% endfor %}</ol>{% else %}<p class="none">No big splits this week.</p>{% endif %}</div>
+      <div class="board"><h3>The team is ahead of the résumé</h3>
+        {% if owed %}<ol>{% for r in owed %}<li><a href="{{ r.href }}"><span class="chip" style="--c:{{ r.color }}"></span>{{ r.short }}</a><span class="n">Ours {{ r.ours }} · Résumé {{ r.wab_rk }}</span><small>{{ r.conf_short }} · good enough, still owed the wins</small></li>{% endfor %}</ol>{% else %}<p class="none">No big splits this week.</p>{% endif %}</div>
+    </div>
+  </section>
+
+  <section id="ladder" aria-labelledby="h-ladder">
+    <h2 id="h-ladder">The conference ladder</h2>
+    <table class="tbl">
+      <thead><tr><th>#</th><th class="l">League</th><th title="Average rating, points per 100 possessions against an average D-I team">Avg</th><th class="hide-sm" title="Middle team's rating rank">Median</th><th title="Teams in our top 100">Top 100</th><th title="Record against teams from other leagues">Non-league</th><th class="l hide-sm">Best team</th></tr></thead>
+      <tbody>
+      {% for c in ladder %}
+        <tr><td class="rk">{{ c.rank }}</td><td class="tm l"><a href="{{ c.path }}index.html">{{ c.short }}</a><small>{{ c.teams }} teams</small></td>
+          <td>{{ "%+.1f"|format(c.avg) }}</td><td class="hide-sm">{{ c.median_rk }}</td><td>{{ c.top100 }}</td><td>{{ c.nc_w }}-{{ c.nc_l }}</td>
+          <td class="l hide-sm">{{ c.best }} <span class="dash">({{ c.best_rk }})</span></td></tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </section>
+
   <section id="method" aria-labelledby="h-method">
     <h2 id="h-method">How to read it</h2>
     <dl>
@@ -132,7 +157,9 @@
       <dt>NET</dt><dd>The NCAA's own ranking, the committee's main sorting tool. It mixes a team-value index (results, opponent, site) with an efficiency rating that caps margin.</dd>
       <dt>AP, Coaches</dt><dd>The weekly polls. "RV" means receiving votes outside the top 25.</dd>
       <dt>Gap</dt><dd>Our rank against the NET{% if not net_on %} (the AP or coaches rank until the NET is out){% endif %}. Green: we have them higher. Red: they do. A reason appears at {{ gap }} spots or more.</dd>
-      <dt>Why</dt><dd>Built from the games, never a guess: road wins, Quad 1-2 wins, scoring margin, close losses, poll votes, and games played (under {{ small }} is a small sample).</dd>
+      <dt>WAB</dt><dd>Wins Above Bubble, the résumé number the committee now uses too. Each game scores 1 for a win, minus the chance a bubble team (our {{ bubble }}th-rated) would have won the same game at the same site. Win at a good team's gym and you bank most of a win; beat a weak team at home and you bank next to nothing. "Résumé" ranks are WAB ranks across all of D-I.</dd>
+      <dt>Ladder</dt><dd>Our 27 leagues by their members' average rating. Non-league counts every D-I game against a team from another conference.</dd>
+            <dt>Why</dt><dd>Built from the games, never a guess: road wins, Quad 1-2 wins, scoring margin, close losses, poll votes, and games played (under {{ small }} is a small sample).</dd>
     </dl>
   </section>
 </main>
