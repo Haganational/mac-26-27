@@ -3678,7 +3678,7 @@
     "key": "new-hampshire",
     "name": "New Hampshire Wildcats",
     "abbr": "UNH",
-    "score": null,
+    "score": 15,
     "winner": null
    },
    "away": {
@@ -3686,13 +3686,13 @@
     "key": null,
     "name": "Harvard Crimson",
     "abbr": "HARV",
-    "score": null,
+    "score": 10,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:33 - 1st"
   },
   {
    "game_id": "401909518",
@@ -8794,5 +8794,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-02T23:18:51+00:00"
 }

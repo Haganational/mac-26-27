@@ -4142,7 +4142,7 @@
     "key": "western-carolina",
     "name": "Western Carolina Catamounts",
     "abbr": "WCU",
-    "score": null,
+    "score": 15,
     "winner": null
    },
    "away": {
@@ -4150,13 +4150,13 @@
     "key": null,
     "name": "Piedmont Lions",
     "abbr": "PDMT",
-    "score": null,
+    "score": 5,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:14 - 1st"
   },
   {
    "game_id": "401919022",
@@ -9847,5 +9847,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-02T23:13:26+00:00"
 }
