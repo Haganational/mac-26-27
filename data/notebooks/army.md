@@ -27,9 +27,9 @@ Grant Holloway edits The West Point Dispatch and grades every Black Knights game
 
 ## Barometer
 
-**51 of 100, steady.** Record 4-5 (0-0 in conference), streak W2, last five LLLWW.
+**44 of 100, testy.** Record 4-6 (0-0 in conference), streak L1, last five LLWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Grant editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Grant editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -65,7 +65,7 @@ Grant Holloway edits The West Point Dispatch and grades every Black Knights game
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -89,3 +89,5 @@ Grant Holloway edits The West Point Dispatch and grades every Black Knights game
 - 2026-11-29: W 65-64 vs Rider Broncs. Barometer 51 (steady). <!-- g:401912232 -->
 - 2026-11-29: Social recap posted (W 65-64 vs Rider Broncs): https://hardwoodbricks.com/metro/games/401912232.html <!-- post:401912232:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/americaeast/games/401912233.html <!-- post:401912233:preview -->
+- 2026-12-02: L 58-72 vs UMBC Retrievers. Barometer 44 (testy). <!-- g:401912233 -->
+- 2026-12-02: Social recap posted (L 58-72 vs UMBC Retrievers): https://hardwoodbricks.com/americaeast/games/401912233.html <!-- post:401912233:recap -->
