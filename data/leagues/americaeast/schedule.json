@@ -3645,7 +3645,7 @@
     "key": null,
     "name": "Army Black Knights",
     "abbr": "ARMY",
-    "score": null,
+    "score": 14,
     "winner": null
    },
    "away": {
@@ -3653,13 +3653,13 @@
     "key": "umbc",
     "name": "UMBC Retrievers",
     "abbr": "UMBC",
-    "score": null,
+    "score": 16,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "8:57 - 1st"
   },
   {
    "game_id": "401920359",
@@ -8807,5 +8807,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-02T02:45:57+00:00"
+ "live_at": "2026-12-02T16:24:58+00:00"
 }
