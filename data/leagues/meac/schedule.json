@@ -2753,8 +2753,8 @@
     "key": "delaware-state",
     "name": "Delaware State Hornets",
     "abbr": "DSU",
-    "score": 71,
-    "winner": null
+    "score": 72,
+    "winner": true
    },
    "away": {
     "espn_id": "2441",
@@ -2762,12 +2762,12 @@
     "name": "New Haven Chargers",
     "abbr": "NHVN",
     "score": 68,
-    "winner": null
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:09 - OT"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final/OT"
   },
   {
    "game_id": "401927354",
@@ -2843,7 +2843,7 @@
     "key": null,
     "name": "Seattle U Redhawks",
     "abbr": "SEA",
-    "score": null,
+    "score": 30,
     "winner": null
    },
    "away": {
@@ -2851,13 +2851,13 @@
     "key": "norfolk-state",
     "name": "Norfolk State Spartans",
     "abbr": "NORF",
-    "score": null,
+    "score": 12,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:50 - 1st"
   },
   {
    "game_id": "401925842",
@@ -7628,5 +7628,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-02T02:49:43+00:00"
+ "live_at": "2026-12-02T03:38:54+00:00"
 }

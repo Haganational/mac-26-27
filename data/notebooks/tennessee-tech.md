@@ -27,7 +27,7 @@ Ronnie Maddox taught shop class in Cookeville for thirty years and now spends ev
 
 ## Barometer
 
-**85 of 100, giddy.** Record 7-2 (0-0 in conference), streak W5, last five WWWWW.
+**85 of 100, giddy.** Record 8-2 (0-0 in conference), streak W6, last five WWWWW.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Ronnie editorializes: 82% of stories right now.
 
@@ -94,3 +94,4 @@ Ronnie Maddox taught shop class in Cookeville for thirty years and now spends ev
 - 2026-11-28: W 95-70 at Eastern Kentucky Colonels. Barometer 85 (giddy). <!-- g:401926218 -->
 - 2026-11-29: Social recap posted (W 95-70 vs Eastern Kentucky Colonels): https://hardwoodbricks.com/socon/games/401926218.html <!-- post:401926218:recap -->
 - 2026-11-30: Social preview posted: https://hardwoodbricks.com/cusa/games/401926219.html <!-- post:401926219:preview -->
+- 2026-12-02: W 81-73 at Middle Tennessee Blue Raiders. Barometer 85 (giddy). <!-- g:401926219 -->

@@ -27,9 +27,9 @@ Hollis Pruett taught Texas history at the junior high in Nacogdoches for thirty 
 
 ## Barometer
 
-**72 of 100, buoyant.** Record 6-1 (0-0 in conference), streak W3, last five WLWWW.
+**59 of 100, steady.** Record 6-2 (0-0 in conference), streak L1, last five LWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Hollis editorializes: 74% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Hollis editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -88,3 +88,4 @@ Hollis Pruett taught Texas history at the junior high in Nacogdoches for thirty 
 - 2026-11-24: W 77-72 vs (neutral) Utah Valley Wolverines. Barometer 72 (buoyant). <!-- g:401921208 -->
 - 2026-11-24: Social recap posted (W 77-72 vs Utah Valley Wolverines): https://hardwoodbricks.com/bigwest/games/401921208.html <!-- post:401921208:recap -->
 - 2026-11-30: Social preview posted: https://hardwoodbricks.com/southland/games/401918973.html <!-- post:401918973:preview -->
+- 2026-12-02: L 92-98 at SMU Mustangs. Barometer 59 (steady). <!-- g:401918973 -->

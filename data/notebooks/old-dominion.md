@@ -72,7 +72,7 @@ Monique Tate spent eighteen years as a Navy officer and another ten as a harbor 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -92,3 +92,4 @@ Monique Tate spent eighteen years as a Navy officer and another ten as a harbor 
 - 2026-11-28: Social recap posted (L 61-70 vs Virginia Tech Hokies): https://hardwoodbricks.com/sunbelt/games/401920382.html <!-- post:401920382:recap -->
 - 2026-11-30: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401926822.html <!-- post:401926822:preview -->
 - 2026-12-02: W 65-55 vs Drexel Dragons. Barometer 61 (steady). <!-- g:401926822 -->
+- 2026-12-02: Social recap posted (W 65-55 vs Drexel Dragons): https://hardwoodbricks.com/sunbelt/games/401926822.html <!-- post:401926822:recap -->

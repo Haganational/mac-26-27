@@ -27,9 +27,9 @@ Darius Hill is a forester who spent twenty years walking the woods around Lorman
 
 ## Barometer
 
-**8 of 100, despondent.** Record 0-9 (0-0 in conference), streak L9, last five LLLLL.
+**7 of 100, despondent.** Record 0-10 (0-0 in conference), streak L10, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Darius editorializes: 86% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Darius editorializes: 87% of stories right now.
 
 ## School and town
 
@@ -74,3 +74,4 @@ Darius Hill is a forester who spent twenty years walking the woods around Lorman
 - 2026-11-28: L 77-97 at Georgia Tech Yellow Jackets. Barometer 8 (despondent). <!-- g:401920310 -->
 - 2026-11-28: Social recap posted (L 77-97 vs Georgia Tech Yellow Jackets): https://hardwoodbricks.com/swac/games/401920310.html <!-- post:401920310:recap -->
 - 2026-11-30: Social preview posted: https://hardwoodbricks.com/swac/games/401925689.html <!-- post:401925689:preview -->
+- 2026-12-02: L 50-96 at Iowa State Cyclones. Barometer 7 (despondent). <!-- g:401925689 -->

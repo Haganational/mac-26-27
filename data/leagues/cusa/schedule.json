@@ -3418,21 +3418,21 @@
     "key": "middle-tennessee",
     "name": "Middle Tennessee Blue Raiders",
     "abbr": "MTSU",
-    "score": 70,
-    "winner": null
+    "score": 73,
+    "winner": false
    },
    "away": {
     "espn_id": "2635",
     "key": null,
     "name": "Tennessee Tech Golden Eagles",
     "abbr": "TNTC",
-    "score": 73,
-    "winner": null
+    "score": 81,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "1:57 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920762",
@@ -9131,5 +9131,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-02T02:35:48+00:00"
+ "live_at": "2026-12-02T03:25:26+00:00"
 }
