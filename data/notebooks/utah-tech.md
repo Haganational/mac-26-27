@@ -92,3 +92,4 @@ Kenzie Larsen grew up in St. George watching the college move up a level at a ti
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/wcc/games/401917550.html <!-- post:401917550:preview -->
 - 2026-11-29: L 52-79 at Santa Clara Broncos. Barometer 37 (testy). <!-- g:401917550 -->
 - 2026-11-29: Social recap posted (L 52-79 vs Santa Clara Broncos): https://hardwoodbricks.com/wcc/games/401917550.html <!-- post:401917550:recap -->
+- 2026-12-02: Social preview posted: https://hardwoodbricks.com/bigsky/games/401913420.html <!-- post:401913420:preview -->

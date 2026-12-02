@@ -93,3 +93,4 @@ Tanner Holt sold RVs in Cedar City for a decade before taking over The Cedar Cit
 - 2026-11-24: Social recap posted (L 66-81 vs Florida International Panthers): https://hardwoodbricks.com/cusa/games/401928358.html <!-- post:401928358:recap -->
 - 2026-11-25: L 64-65 vs (neutral) Long Beach State Beach. Barometer 22 (despondent). <!-- g:401924268 -->
 - 2026-11-25: Social recap posted (L 64-65 vs Long Beach State Beach): https://hardwoodbricks.com/bigwest/games/401924268.html <!-- post:401924268:recap -->
+- 2026-12-02: Social preview posted: https://hardwoodbricks.com/bigsky/games/401913418.html <!-- post:401913418:preview -->

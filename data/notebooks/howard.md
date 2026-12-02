@@ -66,7 +66,7 @@ Malcolm Reed edits The Shaw Courier and talks about Howard basketball with the p
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -87,3 +87,4 @@ Malcolm Reed edits The Shaw Courier and talks about Howard basketball with the p
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/caa/games/401926815.html <!-- post:401926815:preview -->
 - 2026-11-29: L 78-86 at Charleston Cougars. Barometer 51 (steady). <!-- g:401926815 -->
 - 2026-11-29: Social recap posted (L 78-86 vs Charleston Cougars): https://hardwoodbricks.com/caa/games/401926815.html <!-- post:401926815:recap -->
+- 2026-12-02: Social preview posted: https://hardwoodbricks.com/meac/games/401928391.html <!-- post:401928391:preview -->
