@@ -139,3 +139,18 @@ def test_bidaily_clip_opens_on_matthew_and_skips_threads_when_asked():
     env = {"THREADS_ACCESS_TOKEN": "t", "BSKY_HANDLE": "h", "BSKY_APP_PASSWORD": "p", "SKIP_NETWORKS": "threads"}
     assert reels.networks("bidaily", env) == ["bluesky"]
     assert "threads" in reels.networks("bidaily", {**env, "SKIP_NETWORKS": ""})
+
+
+def test_conference_season_format():
+    from mac import lockcall
+    def ln(part, who, n):
+        return {"part": part, "who": who, "text": "x" * n}
+    lines = [ln("hook", "brett", 100), ln("open", "leslie", 300), ln("open", "brett", 300), ln("picks", "merv", 200),
+             ln("picks", "patty", 150), ln("conference", "leslie", 350), ln("conference", "brett", 350),
+             ln("bigmid", "merv", 200), ln("board", "brett", 150), ln("patty", "patty", 180),
+             ln("close", "leslie", 120)]
+    lines[-1]["text"] += " 1-800-GAMBLER"
+    s = {"date": "2026-12-02", "lines": lines, "notes": {"news": {"sources": ["x"]}}}
+    assert lockcall.check(s) == []
+    lines[7]["text"] = "x" * 500
+    assert any("Big Mid" in b for b in lockcall.check(s))

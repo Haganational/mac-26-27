@@ -37,6 +37,13 @@ TARGET_CHARS = (1300, 2000)  # about two minutes at ~14 characters a second
 BIGMID_FROM = "2026-11-28"
 PARTS_BIGMID = ("hook", "open", "picks", "bigmid", "board", "close")
 TARGET_CHARS_BIGMID = (1700, 2600)  # about two and a half to three minutes
+# Conference season (Matthew, Dec 2 2026): the Big Mid shrinks to last night's score and tonight's game (plus one
+# "most mid game of the year" line at most); conference talk fills the space. Edwin is suspended (the LimeWire CD) and
+# Patty Gallagher holds his chair: she doesn't bet, scolds the gang for not beating the closing number, and ends on
+# Patty's Predictions (good cheer, reason over superstition, no billionaire worship). Edwin's record stays on the board.
+CONF_FROM = "2026-12-02"
+PARTS_CONF = ("hook", "open", "picks", "conference", "bigmid", "board", "patty", "close")
+TARGET_CHARS_CONF = (1900, 2800)
 API = "https://api.elevenlabs.io/v1/text-to-dialogue"
 EPISODES = POD_DIR / "episodes.json"  # what has been posted, newest last; the page and the feed both read this
 FEED_PATH = "podcast/feed.xml"  # the RSS feed every podcast app reads (live Nov 23 2026)
@@ -47,7 +54,7 @@ SHOW = {
     "author": "Hardwood Bricks",
     "email": "press@hardwoodbricks.com",  # directories send their ownership check here
     "summary": ("A few minutes, every morning, from The Window at Hardwood Bricks. Leslie Phyllis and Brett Busberger "
-                "read the day's eight picks with Merv Crutch and Edwin \"The Shark\" Sinclair, recap and preview the Big Mid, "
+                "read the day's picks with Merv Crutch and Patty Gallagher, talk conference play, recap the Big Mid, "
                 "check the board, and take one swing at the news. The hosts are fictional AI personas. Picks are entertainment, not advice. "
                 "21+. If gambling is a problem, call 1-800-GAMBLER."),
     "cover": "static/podcast/cover.jpg",
@@ -161,6 +168,11 @@ def check(script: dict[str, Any]) -> list[str]:
     # The Big Mid runs from BIGMID_FROM on; notes.bigmid = "none" drops it for a day with no D-I slate or a feed outage.
     mid = str(script.get("date", "")) >= BIGMID_FROM and script.get("notes", {}).get("bigmid") != "none"
     parts, (lo, hi) = (PARTS_BIGMID, TARGET_CHARS_BIGMID) if mid else (PARTS, TARGET_CHARS)
+    if mid and str(script.get("date", "")) >= CONF_FROM and script.get("notes", {}).get("format") != "bigmid":
+        parts, (lo, hi) = PARTS_CONF, TARGET_CHARS_CONF
+        big = sum(len(ln.get("text", "")) for ln in lines if ln.get("part") == "bigmid")
+        if big > 380:
+            bad.append(f"the Big Mid is {big} characters; in conference season it is last night's score and tonight's game (380 at most)")
     if order != list(parts):
         bad.append(f"parts must run {' > '.join(parts)}; got {' > '.join(map(str, order))}")
     for ln in lines:
@@ -168,7 +180,7 @@ def check(script: dict[str, Any]) -> list[str]:
             bad.append(f"unknown speaker: {ln.get('who')}")
     n = sum(len(ln.get("text", "")) for ln in lines)
     if not lo <= n <= hi:
-        bad.append(f"{n} characters; aim for {lo}-{hi} ({'two and a half to three minutes' if mid else 'about two minutes'})")
+        bad.append(f"{n} characters; aim for {lo}-{hi} ({'about three minutes' if mid else 'about two minutes'})")
     talk: dict[str, int] = {}
     for ln in lines:
         talk[ln.get("who")] = talk.get(ln.get("who"), 0) + len(ln.get("text", ""))
