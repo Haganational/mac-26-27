@@ -3560,7 +3560,7 @@
     "key": null,
     "name": "George Washington Revolutionaries",
     "abbr": "GW",
-    "score": 40,
+    "score": 55,
     "winner": null
    },
    "away": {
@@ -3568,13 +3568,13 @@
     "key": "southeastern-louisiana",
     "name": "SE Louisiana Lions",
     "abbr": "SELA",
-    "score": 31,
+    "score": 42,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "10:43 - 2nd"
   },
   {
    "game_id": "401925081",
@@ -3601,7 +3601,7 @@
     "key": "northwestern-state",
     "name": "Northwestern State Demons",
     "abbr": "NWST",
-    "score": 31,
+    "score": 69,
     "winner": null
    },
    "away": {
@@ -3609,13 +3609,13 @@
     "key": null,
     "name": "Ecclesia Royals",
     "abbr": "ECCL",
-    "score": 12,
+    "score": 28,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "10:10 - 1st"
+   "detail": "17:31 - 2nd"
   },
   {
    "game_id": "401918973",
@@ -3646,7 +3646,7 @@
     "key": null,
     "name": "SMU Mustangs",
     "abbr": "SMU",
-    "score": null,
+    "score": 32,
     "winner": null
    },
    "away": {
@@ -3654,13 +3654,13 @@
     "key": "stephen-f-austin",
     "name": "Stephen F. Austin Lumberjacks",
     "abbr": "SFA",
-    "score": null,
+    "score": 29,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:37 - 1st"
   },
   {
    "game_id": "401909744",
@@ -10241,5 +10241,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-02T00:51:02+00:00"
+ "live_at": "2026-12-02T01:29:00+00:00"
 }

@@ -3814,21 +3814,21 @@
     "key": "vmi",
     "name": "VMI Keydets",
     "abbr": "VMI",
-    "score": 68,
-    "winner": null
+    "score": 83,
+    "winner": true
    },
    "away": {
     "espn_id": "2430",
     "key": "unc-greensboro",
     "name": "UNC Greensboro Spartans",
     "abbr": "UNCG",
-    "score": 71,
-    "winner": null
+    "score": 80,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "1:06 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final/OT"
   },
   {
    "game_id": "401920978",
@@ -3859,7 +3859,7 @@
     "key": "chattanooga",
     "name": "Chattanooga Mocs",
     "abbr": "UTC",
-    "score": 30,
+    "score": 50,
     "winner": null
    },
    "away": {
@@ -3867,13 +3867,13 @@
     "key": null,
     "name": "Alabama A&M Bulldogs",
     "abbr": "AAMU",
-    "score": 40,
+    "score": 54,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "11:06 - 2nd"
   },
   {
    "game_id": "401926107",
@@ -3904,7 +3904,7 @@
     "key": "etsu",
     "name": "East Tennessee State Buccaneers",
     "abbr": "ETSU",
-    "score": 51,
+    "score": 81,
     "winner": null
    },
    "away": {
@@ -3912,13 +3912,13 @@
     "key": null,
     "name": "Virginia Lynchburg Dragons",
     "abbr": "VUL",
-    "score": 31,
+    "score": 45,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "11:00 - 2nd"
   },
   {
    "game_id": "401926114",
@@ -3949,7 +3949,7 @@
     "key": null,
     "name": "Troy Trojans",
     "abbr": "TROY",
-    "score": 37,
+    "score": 57,
     "winner": null
    },
    "away": {
@@ -3957,13 +3957,13 @@
     "key": "furman",
     "name": "Furman Paladins",
     "abbr": "FUR",
-    "score": 34,
+    "score": 52,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "11:48 - 2nd"
   },
   {
    "game_id": "401929390",
@@ -3994,7 +3994,7 @@
     "key": null,
     "name": "Georgia State Panthers",
     "abbr": "GAST",
-    "score": 39,
+    "score": 61,
     "winner": null
    },
    "away": {
@@ -4002,13 +4002,13 @@
     "key": "mercer",
     "name": "Mercer Bears",
     "abbr": "MER",
-    "score": 37,
+    "score": 55,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "11:28 - 2nd"
   },
   {
    "game_id": "401911382",
@@ -4039,7 +4039,7 @@
     "key": null,
     "name": "Charleston Southern Buccaneers",
     "abbr": "CHSO",
-    "score": 38,
+    "score": 61,
     "winner": null
    },
    "away": {
@@ -4047,13 +4047,13 @@
     "key": "the-citadel",
     "name": "The Citadel Bulldogs",
     "abbr": "CIT",
-    "score": 46,
+    "score": 65,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "6:41 - 2nd"
   },
   {
    "game_id": "401925814",
@@ -4084,7 +4084,7 @@
     "key": null,
     "name": "La Salle Explorers",
     "abbr": "LAS",
-    "score": 43,
+    "score": 63,
     "winner": null
    },
    "away": {
@@ -4092,13 +4092,13 @@
     "key": "wofford",
     "name": "Wofford Terriers",
     "abbr": "WOF",
-    "score": 35,
+    "score": 52,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "10:03 - 2nd"
   },
   {
    "game_id": "401926219",
@@ -4129,7 +4129,7 @@
     "key": null,
     "name": "Middle Tennessee Blue Raiders",
     "abbr": "MTSU",
-    "score": 7,
+    "score": 30,
     "winner": null
    },
    "away": {
@@ -4137,13 +4137,13 @@
     "key": "tennessee-tech",
     "name": "Tennessee Tech Golden Eagles",
     "abbr": "TNTC",
-    "score": 13,
+    "score": 39,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "12:40 - 1st"
+   "detail": "0:53 - 1st"
   },
   {
    "game_id": "401926208",
@@ -9880,5 +9880,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-02T00:48:44+00:00"
+ "live_at": "2026-12-02T01:26:08+00:00"
 }

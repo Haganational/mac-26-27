@@ -3555,8 +3555,8 @@
     "key": "maine",
     "name": "Maine Black Bears",
     "abbr": "ME",
-    "score": 96,
-    "winner": null
+    "score": 97,
+    "winner": true
    },
    "away": {
     "espn_id": "126890",
@@ -3564,12 +3564,12 @@
     "name": "Maine Augusta Moose",
     "abbr": "UMA",
     "score": 60,
-    "winner": null
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:39 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917178",
@@ -3600,7 +3600,7 @@
     "key": null,
     "name": "Penn State Nittany Lions",
     "abbr": "PSU",
-    "score": 47,
+    "score": 57,
     "winner": null
    },
    "away": {
@@ -3608,13 +3608,13 @@
     "key": "ualbany",
     "name": "UAlbany Great Danes",
     "abbr": "UALB",
-    "score": 39,
+    "score": 48,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "10:58 - 2nd"
   },
   {
    "game_id": "401912233",
@@ -8807,5 +8807,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-02T00:55:43+00:00"
+ "live_at": "2026-12-02T01:34:50+00:00"
 }

@@ -3385,7 +3385,7 @@
     "key": "north-dakota",
     "name": "North Dakota Fighting Hawks",
     "abbr": "UND",
-    "score": null,
+    "score": 39,
     "winner": null
    },
    "away": {
@@ -3393,13 +3393,13 @@
     "key": null,
     "name": "Waldorf Warriors",
     "abbr": "WLDF",
-    "score": null,
+    "score": 31,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "6:11 - 1st"
   },
   {
    "game_id": "401929396",
@@ -3435,7 +3435,7 @@
     "key": "omaha",
     "name": "Omaha Mavericks",
     "abbr": "OMA",
-    "score": null,
+    "score": 30,
     "winner": null
    },
    "away": {
@@ -3443,13 +3443,13 @@
     "key": null,
     "name": "Mount Marty Lancers",
     "abbr": "MMU",
-    "score": null,
+    "score": 14,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "8:05 - 1st"
   },
   {
    "game_id": "401909496",
@@ -8125,5 +8125,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-02T01:30:21+00:00"
 }

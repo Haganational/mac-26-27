@@ -3805,7 +3805,7 @@
     "key": null,
     "name": "Chattanooga Mocs",
     "abbr": "UTC",
-    "score": 30,
+    "score": 61,
     "winner": null
    },
    "away": {
@@ -3813,13 +3813,13 @@
     "key": "alabama-am",
     "name": "Alabama A&M Bulldogs",
     "abbr": "AAMU",
-    "score": 40,
+    "score": 74,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "5:11 - 2nd"
   },
   {
    "game_id": "401925734",
@@ -3850,7 +3850,7 @@
     "key": null,
     "name": "Michigan Wolverines",
     "abbr": "MICH",
-    "score": 39,
+    "score": 82,
     "winner": null
    },
    "away": {
@@ -3858,13 +3858,13 @@
     "key": "mvsu",
     "name": "Mississippi Valley State Delta Devils",
     "abbr": "MVSU",
-    "score": 38,
+    "score": 62,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "3:54 - 2nd"
   },
   {
    "game_id": "401925689",
@@ -3895,7 +3895,7 @@
     "key": null,
     "name": "Iowa State Cyclones",
     "abbr": "ISU",
-    "score": null,
+    "score": 34,
     "winner": null
    },
    "away": {
@@ -3903,13 +3903,13 @@
     "key": "alcorn",
     "name": "Alcorn State Braves",
     "abbr": "ALCN",
-    "score": null,
+    "score": 15,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:58 - 1st"
   },
   {
    "game_id": "401918989",
@@ -10921,5 +10921,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-02T00:59:29+00:00"
+ "live_at": "2026-12-02T01:39:35+00:00"
 }
