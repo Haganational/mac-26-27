@@ -3373,21 +3373,21 @@
     "key": "jacksonville-state",
     "name": "Jacksonville State Gamecocks",
     "abbr": "JXST",
-    "score": 31,
-    "winner": null
+    "score": 73,
+    "winner": true
    },
    "away": {
     "espn_id": "2031",
     "key": null,
     "name": "Little Rock Trojans",
     "abbr": "LR",
-    "score": 25,
-    "winner": null
+    "score": 59,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "2:14 - 1st"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401926219",
@@ -3418,7 +3418,7 @@
     "key": "middle-tennessee",
     "name": "Middle Tennessee Blue Raiders",
     "abbr": "MTSU",
-    "score": 7,
+    "score": 70,
     "winner": null
    },
    "away": {
@@ -3426,13 +3426,13 @@
     "key": null,
     "name": "Tennessee Tech Golden Eagles",
     "abbr": "TNTC",
-    "score": 11,
+    "score": 73,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "12:50 - 1st"
+   "detail": "1:57 - 2nd"
   },
   {
    "game_id": "401920762",
@@ -3463,21 +3463,21 @@
     "key": "western-kentucky",
     "name": "Western Kentucky Hilltoppers",
     "abbr": "WKU",
-    "score": 16,
-    "winner": null
+    "score": 74,
+    "winner": true
    },
    "away": {
     "espn_id": "2057",
     "key": null,
     "name": "Belmont Bruins",
     "abbr": "BEL",
-    "score": 12,
-    "winner": null
+    "score": 62,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "10:03 - 1st"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920907",
@@ -9131,5 +9131,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-02T00:47:46+00:00"
+ "live_at": "2026-12-02T02:35:48+00:00"
 }

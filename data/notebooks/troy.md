@@ -27,9 +27,9 @@ Earl Weatherby directed high school marching bands across the Wiregrass for thir
 
 ## Barometer
 
-**41 of 100, testy.** Record 3-5 (0-0 in conference), streak L1, last five LWLWL.
+**49 of 100, steady.** Record 4-5 (0-0 in conference), streak W1, last five WLWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Earl editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Earl editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -67,7 +67,7 @@ Earl Weatherby directed high school marching bands across the Wiregrass for thir
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -88,3 +88,5 @@ Earl Weatherby directed high school marching bands across the Wiregrass for thir
 - 2026-11-28: L 62-80 at Chattanooga Mocs. Barometer 41 (testy). <!-- g:401920977 -->
 - 2026-11-28: Social recap posted (L 62-80 vs Chattanooga Mocs): https://hardwoodbricks.com/sunbelt/games/401920977.html <!-- post:401920977:recap -->
 - 2026-11-30: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401926114.html <!-- post:401926114:preview -->
+- 2026-12-02: W 76-70 vs Furman Paladins. Barometer 49 (steady). <!-- g:401926114 -->
+- 2026-12-02: Social recap posted (W 76-70 vs Furman Paladins): https://hardwoodbricks.com/sunbelt/games/401926114.html <!-- post:401926114:recap -->

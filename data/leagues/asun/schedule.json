@@ -2947,21 +2947,21 @@
     "key": null,
     "name": "UCF Knights",
     "abbr": "UCF",
-    "score": 28,
-    "winner": null
+    "score": 97,
+    "winner": true
    },
    "away": {
     "espn_id": "294",
     "key": "jacksonville",
     "name": "Jacksonville Dolphins",
     "abbr": "JAX",
-    "score": 22,
-    "winner": null
+    "score": 72,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "6:27 - 1st"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401922233",
@@ -8233,5 +8233,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-02T00:32:24+00:00"
+ "live_at": "2026-12-02T02:16:26+00:00"
 }

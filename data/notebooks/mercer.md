@@ -27,9 +27,9 @@ Imani Brooks worked as a recording engineer at a Macon studio, where she learned
 
 ## Barometer
 
-**50 of 100, steady.** Record 4-5 (0-0 in conference), streak W1, last five LLWLW.
+**55 of 100, steady.** Record 5-5 (0-0 in conference), streak W2, last five LWLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Imani editorializes: 60% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Imani editorializes: 63% of stories right now.
 
 ## School and town
 
@@ -90,3 +90,4 @@ Imani Brooks worked as a recording engineer at a Macon studio, where she learned
 - 2026-11-29: W 95-56 vs Georgia Southern-East Georgia Golden Eagles. Barometer 50 (steady). <!-- g:401929389 -->
 - 2026-11-29: Social recap posted (W 95-56 vs Georgia Southern-East Georgia Golden Eagles): https://hardwoodbricks.com/socon/games/401929389.html <!-- post:401929389:recap -->
 - 2026-11-30: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401929390.html <!-- post:401929390:preview -->
+- 2026-12-02: W 87-86 at Georgia State Panthers. Barometer 55 (steady). <!-- g:401929390 -->

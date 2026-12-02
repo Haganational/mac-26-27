@@ -27,9 +27,9 @@ Hollis Grant plowed roads for the state and ran a hardware store in Old Town, an
 
 ## Barometer
 
-**46 of 100, steady.** Record 4-6 (0-0 in conference), streak L1, last five WLWWL.
+**55 of 100, steady.** Record 5-6 (0-0 in conference), streak W1, last five LWWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Hollis editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Hollis editorializes: 63% of stories right now.
 
 ## School and town
 
@@ -66,7 +66,7 @@ Hollis Grant plowed roads for the state and ran a hardware store in Old Town, an
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 11
+- Social posts on their games: 12
 
 ## Log
 
@@ -91,3 +91,5 @@ Hollis Grant plowed roads for the state and ran a hardware store in Old Town, an
 - 2026-11-29: L 80-89 vs (neutral) Niagara Purple Eagles. Barometer 46 (steady). <!-- g:401923306 -->
 - 2026-11-29: Social recap posted (L 80-89 vs Niagara Purple Eagles): https://hardwoodbricks.com/metro/games/401923306.html <!-- post:401923306:recap -->
 - 2026-11-30: Social preview posted: https://hardwoodbricks.com/americaeast/games/401923307.html <!-- post:401923307:preview -->
+- 2026-12-01: W 97-60 vs Maine Augusta Moose. Barometer 55 (steady). <!-- g:401923307 -->
+- 2026-12-02: Social recap posted (W 97-60 vs Maine Augusta Moose): https://hardwoodbricks.com/americaeast/games/401923307.html <!-- post:401923307:recap -->

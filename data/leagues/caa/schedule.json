@@ -4289,21 +4289,21 @@
     "key": null,
     "name": "Old Dominion Monarchs",
     "abbr": "ODU",
-    "score": 28,
-    "winner": null
+    "score": 65,
+    "winner": true
    },
    "away": {
     "espn_id": "2182",
     "key": "drexel",
     "name": "Drexel Dragons",
     "abbr": "DREX",
-    "score": 22,
-    "winner": null
+    "score": 55,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "2:52 - 1st"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401918457",
@@ -4334,21 +4334,21 @@
     "key": "william-mary",
     "name": "William & Mary Tribe",
     "abbr": "W&M",
-    "score": 54,
-    "winner": null
+    "score": 91,
+    "winner": true
    },
    "away": {
     "espn_id": "2736",
     "key": null,
     "name": "Winston-Salem State Rams",
     "abbr": "WSSU",
-    "score": 39,
-    "winner": null
+    "score": 69,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:36 - 1st"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917554",
@@ -4379,7 +4379,7 @@
     "key": null,
     "name": "Saint Mary's Gaels",
     "abbr": "SMC",
-    "score": null,
+    "score": 3,
     "winner": null
    },
    "away": {
@@ -4387,13 +4387,13 @@
     "key": "hofstra",
     "name": "Hofstra Pride",
     "abbr": "HOF",
-    "score": null,
+    "score": 2,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "18:38 - 1st"
   },
   {
    "game_id": "401925842",
@@ -12096,5 +12096,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-02T00:46:27+00:00"
+ "live_at": "2026-12-02T02:34:07+00:00"
 }

@@ -3568,7 +3568,7 @@
     "key": null,
     "name": "Abilene Christian Wildcats",
     "abbr": "ACU",
-    "score": null,
+    "score": 43,
     "winner": null
    },
    "away": {
@@ -3576,13 +3576,13 @@
     "key": "pepperdine",
     "name": "Pepperdine Waves",
     "abbr": "PEPP",
-    "score": null,
+    "score": 40,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:52 - 2nd"
   },
   {
    "game_id": "401911339",
@@ -3613,7 +3613,7 @@
     "key": null,
     "name": "Air Force Falcons",
     "abbr": "AF",
-    "score": null,
+    "score": 15,
     "winner": null
    },
    "away": {
@@ -3621,13 +3621,13 @@
     "key": "denver",
     "name": "Denver Pioneers",
     "abbr": "DEN",
-    "score": null,
+    "score": 21,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "8:58 - 1st"
   },
   {
    "game_id": "401911525",
@@ -3658,7 +3658,7 @@
     "key": null,
     "name": "UC Davis Aggies",
     "abbr": "UCD",
-    "score": null,
+    "score": 15,
     "winner": null
    },
    "away": {
@@ -3666,13 +3666,13 @@
     "key": "portland",
     "name": "Portland Pilots",
     "abbr": "PORT",
-    "score": null,
+    "score": 11,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:36 - 1st"
   },
   {
    "game_id": "401917554",
@@ -9727,5 +9727,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-02T02:28:01+00:00"
 }

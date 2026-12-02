@@ -3170,21 +3170,21 @@
     "key": "charleston-southern",
     "name": "Charleston Southern Buccaneers",
     "abbr": "CHSO",
-    "score": 38,
-    "winner": null
+    "score": 83,
+    "winner": true
    },
    "away": {
     "espn_id": "2643",
     "key": null,
     "name": "The Citadel Bulldogs",
     "abbr": "CIT",
-    "score": 46,
-    "winner": null
+    "score": 75,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911396",
@@ -8843,5 +8843,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-02T00:53:53+00:00"
+ "live_at": "2026-12-02T02:04:08+00:00"
 }

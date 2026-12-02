@@ -3169,21 +3169,21 @@
     "key": null,
     "name": "Providence Friars",
     "abbr": "PROV",
-    "score": 41,
-    "winner": null
+    "score": 61,
+    "winner": true
    },
    "away": {
     "espn_id": "284",
     "key": "stonehill",
     "name": "Stonehill Skyhawks",
     "abbr": "STO",
-    "score": 28,
-    "winner": null
+    "score": 52,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401919830",
@@ -3214,21 +3214,21 @@
     "key": null,
     "name": "West Virginia Mountaineers",
     "abbr": "WVU",
-    "score": 36,
-    "winner": null
+    "score": 87,
+    "winner": true
    },
    "away": {
     "espn_id": "2385",
     "key": "mercyhurst",
     "name": "Mercyhurst Lakers",
     "abbr": "MERC",
-    "score": 19,
-    "winner": null
+    "score": 46,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401927343",
@@ -3255,7 +3255,7 @@
     "key": null,
     "name": "Delaware State Hornets",
     "abbr": "DSU",
-    "score": 20,
+    "score": 71,
     "winner": null
    },
    "away": {
@@ -3263,13 +3263,13 @@
     "key": "new-haven",
     "name": "New Haven Chargers",
     "abbr": "NHVN",
-    "score": 21,
+    "score": 68,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "7:39 - 1st"
+   "detail": "0:09 - OT"
   },
   {
    "game_id": "401909528",
@@ -3300,21 +3300,21 @@
     "key": null,
     "name": "Marquette Golden Eagles",
     "abbr": "MARQ",
-    "score": 27,
-    "winner": null
+    "score": 73,
+    "winner": true
    },
    "away": {
     "espn_id": "2681",
     "key": "wagner",
     "name": "Wagner Seahawks",
     "abbr": "WAG",
-    "score": 9,
-    "winner": null
+    "score": 47,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "7:59 - 1st"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401919810",
@@ -8440,5 +8440,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-02T00:57:44+00:00"
+ "live_at": "2026-12-02T02:48:31+00:00"
 }

@@ -27,9 +27,9 @@ Mallory Hayes gave campus tours at Western Kentucky for four years and walked up
 
 ## Barometer
 
-**54 of 100, steady.** Record 5-3 (0-0 in conference), streak L1, last five WLWWL.
+**60 of 100, steady.** Record 6-3 (0-0 in conference), streak W1, last five LWWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Mallory editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Mallory editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -92,3 +92,4 @@ Mallory Hayes gave campus tours at Western Kentucky for four years and walked up
 - 2026-11-27: L 76-116 at Illinois Fighting Illini. Barometer 54 (steady). <!-- g:401913531 -->
 - 2026-11-28: Social recap posted (L 76-116 vs Illinois Fighting Illini): https://hardwoodbricks.com/cusa/games/401913531.html <!-- post:401913531:recap -->
 - 2026-11-30: Social preview posted: https://hardwoodbricks.com/mvc/games/401920762.html <!-- post:401920762:preview -->
+- 2026-12-02: W 74-62 vs Belmont Bruins. Barometer 60 (steady). <!-- g:401920762 -->

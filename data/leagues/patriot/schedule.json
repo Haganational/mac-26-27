@@ -3784,21 +3784,21 @@
     "key": null,
     "name": "Fordham Rams",
     "abbr": "FOR",
-    "score": 34,
-    "winner": null
+    "score": 65,
+    "winner": true
    },
    "away": {
     "espn_id": "104",
     "key": "boston-u",
     "name": "Boston University Terriers",
     "abbr": "BU",
-    "score": 27,
-    "winner": null
+    "score": 55,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401912233",
@@ -9428,5 +9428,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-02T00:56:42+00:00"
+ "live_at": "2026-12-02T02:47:11+00:00"
 }

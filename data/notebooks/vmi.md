@@ -27,9 +27,9 @@ Sam Prentice graduated from VMI, became a land surveyor in the Shenandoah, and n
 
 ## Barometer
 
-**53 of 100, steady.** Record 5-4 (0-0 in conference), streak L1, last five WLWWL.
+**58 of 100, steady.** Record 6-4 (1-0 in conference), streak W1, last five LWWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Cadet editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Cadet editorializes: 65% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Sam Prentice graduated from VMI, became a land surveyor in the Shenandoah, and n
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -90,3 +90,5 @@ Sam Prentice graduated from VMI, became a land surveyor in the Shenandoah, and n
 - 2026-11-28: L 87-89 at Richmond Spiders. Barometer 53 (steady). <!-- g:401911242 -->
 - 2026-11-29: Social recap posted (L 87-89 vs Richmond Spiders): https://hardwoodbricks.com/a10/games/401911242.html <!-- post:401911242:recap -->
 - 2026-11-30: Social preview posted: https://hardwoodbricks.com/socon/games/401911819.html <!-- post:401911819:preview -->
+- 2026-12-01: W 83-80 vs UNC Greensboro. Barometer 58 (steady). <!-- g:401911819 -->
+- 2026-12-02: Social recap posted (W 83-80 vs UNC Greensboro): https://hardwoodbricks.com/socon/games/401911819.html <!-- post:401911819:recap -->
