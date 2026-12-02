@@ -1,0 +1,175 @@
+{% import "_layout.html" as L %}
+<!doctype html>
+<html lang="en">
+<head>
+{% set page_title %}The Move: {{ LG }} line moves, open to close{% endset %}{% set page_desc %}How every {{ LG }} line moved from open to now, where the retail books sit off Pinnacle, and two paper trades graded in public.{% endset %}
+{{ L.head(page_title, page_desc, root="", path="move.html") }}
+<style>
+  .mv { --mv-brick: #b5452b; --mv-green: #2f7a4f; --mv-gold: #b8862b; font-variant-numeric: tabular-nums; }
+  html[data-theme="dark"] .mv, .dark .mv { --mv-brick: #e06a4e; --mv-green: #7fcf9c; --mv-gold: #e6b54a; }
+  @media (prefers-color-scheme: dark) { html:not([data-theme="light"]) .mv { --mv-brick: #e06a4e; --mv-green: #7fcf9c; --mv-gold: #e6b54a; } }
+  .mv h1 { font: 700 clamp(26px, 3.4vw, 38px)/1.08 var(--serif, Georgia, serif); letter-spacing: -.01em; margin: 6px 0 8px; max-width: 30ch; }
+  .mv h2 { font: 700 clamp(22px, 2.8vw, 30px)/1.1 var(--serif, Georgia, serif); margin: 0 0 4px; }
+  .mv .lede { color: var(--ink-2); max-width: 72ch; margin: 0; }
+  .mv-figs { display: grid; grid-template-columns: repeat(auto-fit, minmax(10em, 1fr)); border-top: 2px solid var(--ink); border-bottom: 1px solid var(--border); margin: 14px 0 4px; }
+  .mv-figs div { padding: 10px 14px 12px 0; }
+  .mv-figs b { display: block; font: 700 clamp(26px, 3.4vw, 38px)/1 var(--serif, Georgia, serif); white-space: nowrap; }
+  .mv-figs span { font-size: 14px; color: var(--ink-2); }
+  .mv section { margin-top: 32px; }
+  .mv-scroll { overflow-x: auto; }
+  .mv table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+  .mv th { font: 700 14px/1.1 var(--cond, "Arial Narrow", sans-serif); text-align: left; color: var(--ink-2); padding: 8px 8px 6px; border-bottom: 2px solid var(--ink); white-space: nowrap; }
+  .mv td { padding: 7px 8px; border-bottom: 1px solid var(--border); vertical-align: middle; white-space: nowrap; }
+  .mv .num { text-align: right; }
+  .mv td.nm { font-weight: 600; white-space: normal; min-width: 11em; }
+  .mv td.dim, .mv .dim { color: var(--ink-2); font-size: 14px; }
+  .mv tr.on td { background: color-mix(in srgb, #e6b54a 20%, transparent); }
+  .mv td.nm a { color: inherit; }
+  .mv .arrow { font-weight: 700; }
+  .mv .to { display: block; font-size: 13px; color: var(--ink-2); font-weight: 400; }
+  .mv td.spark svg { display: block; width: 96px; height: 24px; }
+  .mv-flag { display: inline-block; font: 700 12px/1 var(--cond, "Arial Narrow", sans-serif); padding: 3px 5px; border: 1px solid currentColor; margin: 1px 4px 1px 0; white-space: nowrap; }
+  .mv-flag.sharp { color: var(--mv-gold); } .mv-flag.drop { color: var(--mv-green); }
+  .mv .hot { color: var(--mv-brick); } .mv .cool { color: var(--mv-green); }
+  .mv-pt { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 26em), 1fr)); gap: 24px 40px; }
+  .mv-card { border-top: 2px solid var(--ink); padding-top: 10px; }
+  .mv-card h3 { font: 700 20px/1.2 var(--serif, Georgia, serif); margin: 0 0 4px; }
+  .mv-card .rule { font-size: 15px; color: var(--ink-2); margin: 0 0 8px; }
+  .mv-rec { display: flex; gap: 22px; flex-wrap: wrap; margin: 6px 0 2px; }
+  .mv-rec div b { display: block; font: 700 26px/1 var(--serif, Georgia, serif); }
+  .mv-rec div span { font-size: 13px; color: var(--ink-2); }
+  .mv .W { color: var(--mv-green); font-weight: 700; } .mv .L { color: var(--mv-brick); font-weight: 700; } .mv .P { color: var(--ink-2); }
+  .mv-how { margin-top: 34px; border-top: 2px solid var(--ink); padding-top: 14px; display: grid; grid-template-columns: repeat(auto-fit, minmax(16em, 1fr)); gap: 8px 32px; font-size: 15px; color: var(--ink-2); }
+  .mv-how h3 { font: 700 18px/1.2 var(--serif, Georgia, serif); color: var(--ink); margin: 0 0 4px; }
+  .mv-how p { margin: 0 0 10px; }
+  .mv-empty { padding: 14px 0; color: var(--ink-2); }
+  @media (max-width: 720px) { .mv td.spark, .mv th.spark { display: none; } }
+  @media (max-width: 560px) { .mv td, .mv th { padding: 6px 4px; font-size: 14px; } .mv .hide-s { display: none; } }
+</style>
+</head>
+<body>
+{{ L.topbar(root="", active="move.html") }}
+{{ L.desk_bar("move.html") }}
+<main id="main">
+{% macro sp(v) %}{% if v is none %}–{% elif v == 0 %}PK{% else %}{{ "%+g"|format(v) }}{% endif %}{% endmacro %}
+{% macro pct(r) %}{% if r and r.pct is not none %}{{ "%.1f"|format(100 * r.pct) }}%{% else %}–{% endif %}{% endmacro %}
+{% macro wl(r) %}{{ r.w }}-{{ r.l }}{% if r.p %}-{{ r.p }}{% endif %}{% endmacro %}
+{% set se = m.season %}
+<div class="mv" id="mv">
+  <h1>{% if se.sp_moved %}{% set tf = se.to_fav / se.sp_moved %}{% if tf < 0.45 %}{{ LG }} money is running to the underdog{% elif tf > 0.55 %}{{ LG }} money is running to the favorite{% else %}{{ LG }} lines move both ways this season{% endif %}{% else %}How {{ LG }} lines move, open to close{% endif %}</h1>
+  <p class="lede">{% if se.sp_moved %}This season, {{ se.to_fav }} of {{ se.sp_moved }} spread moves in games with a {{ LG }} team went to the favorite{% if se.fav_n %}, and favorites covered the close {{ se.fav_cov }} of {{ se.fav_n }} times{% endif %}.{% endif %} The two paper trades below are graded on games picked before tip, starting {{ m.rules_set }}. You need 52.4% to beat a -110 price.</p>
+  <div class="mv-figs">
+    {% if se.sp_moved %}<div><b>{{ "%.0f"|format(100 * se.to_fav / se.sp_moved) }}%</b><span>spread moves to the favorite, this season</span></div>{% endif %}
+    {% if se.fav_n %}<div><b>{{ "%.0f"|format(100 * se.fav_cov / se.fav_n) }}%</b><span>favorites covering the close</span></div>{% endif %}
+    {% if se.t_moved %}<div><b>{{ "%.0f"|format(100 * (se.t_moved - se.t_up) / se.t_moved) }}%</b><span>totals that moved down</span></div>{% endif %}
+    <div><b>{{ wl(m.sharp.forward) }}</b><span>Sharp vs retail since {{ m.rules_set }}</span></div>
+  </div>
+
+  <section>
+    <h2>Tonight's movers</h2>
+    <p class="lede">Every {{ LG }} game in the next 36 hours: consensus open, consensus now and Pinnacle now. Home spread shown.</p>
+    {% if m.board %}
+    <div class="mv-scroll">
+      <table>
+        <thead><tr><th>Tip (ET)</th><th>Game</th><th class="num">Spread open</th><th class="num">Now</th><th class="spark">Path</th><th class="num hide-s">Pinnacle</th><th class="num">Total open</th><th class="num">Now</th><th>Flags</th></tr></thead>
+        <tbody>
+        {% for b in m.board %}
+          <tr>
+            <td class="dim">{{ b.tip_et }}</td>
+            <td class="nm">{{ b.away }} at {{ b.home }}</td>
+            <td class="num">{{ sp(b.s_open) }}</td>
+            <td class="num"><span class="arrow">{{ sp(b.s_now) }}</span>{% if b.toward %}<span class="to">{{ "%g"|format(b.s_move|abs) }} to {{ b.toward }}</span>{% endif %}</td>
+            <td class="spark">{% if b.spark %}<svg viewBox="0 0 96 24" aria-hidden="true"><path d="{{ b.spark }}" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".7"/></svg>{% endif %}</td>
+            <td class="num hide-s">{{ sp(b.pin_s) if b.pin_s is not none else "–" }}</td>
+            <td class="num">{{ "%g"|format(b.t_open) if b.t_open is not none else "–" }}</td>
+            <td class="num">{% if b.t_now is not none %}<span class="arrow">{{ "%g"|format(b.t_now) }}</span>{% if b.t_move %}<span class="to {{ 'cool' if b.t_move < 0 else 'hot' }}">{{ "%+g"|format(b.t_move) }}</span>{% endif %}{% else %}–{% endif %}</td>
+            <td>{% if b.flag %}<span class="mv-flag sharp" title="A retail book sits a point or more off Pinnacle">SHARP {{ b.flag.team }} {{ sp(b.flag.line) }} (Pin {{ sp(b.flag.pin) }})</span>{% endif %}{% if b.drop %}<span class="mv-flag drop" title="The total has dropped since it opened">DROP</span>{% endif %}</td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    {% else %}
+    <p class="mv-empty">No {{ LG }} games with lines in the next 36 hours.</p>
+    {% endif %}
+  </section>
+
+  <section>
+    <h2>The paper trades</h2>
+    <p class="lede">Two rules from the line-move study, set {{ m.rules_set }} and graded after every game. The forward record is the one that counts; the earlier games are a backtest on the same snapshots.</p>
+    <div class="mv-pt">
+      {% for key, title, rule in [("sharp", "Sharp vs retail", "At the last check 3+ hours before tip, a retail book sits 1+ point off Pinnacle. Take that retail number on Pinnacle's side."), ("drop", "Under after a drop", "The consensus total fell from open to close. Take the under at the close.")] %}
+      {% set t = m[key] %}
+      <div class="mv-card">
+        <h3>{{ title }}</h3>
+        <p class="rule">{{ rule }}</p>
+        <div class="mv-rec">
+          <div><b>{{ wl(t.forward) }}</b><span>since {{ m.rules_set }}{% if t.forward.n %} · {{ pct(t.forward) }}{% endif %}</span></div>
+          <div><b>{{ wl(t.backtest) }}</b><span>backtest{% if t.backtest.n %} · {{ pct(t.backtest) }}{% endif %}</span></div>
+          {% if t.backtest.clv is not none %}<div><b>{{ "%+.1f"|format(t.backtest.clv) }}</b><span>avg points beaten the close by</span></div>{% endif %}
+        </div>
+        {% if t.recent %}
+        <div class="mv-scroll"><table>
+          <thead><tr><th>Date</th><th>Game</th><th>Pick</th><th class="num">Final</th><th></th></tr></thead>
+          <tbody>{% for i in t.recent %}<tr><td class="dim">{{ i.date }}{% if not i.forward %} <span class="dim">bt</span>{% endif %}</td><td class="nm">{{ i.game }}</td><td>{{ i.pick }}</td><td class="num dim">{{ i.score }}</td><td class="{{ i.result }}">{{ i.result }}</td></tr>{% endfor %}</tbody>
+        </table></div>
+        {% endif %}
+      </div>
+      {% endfor %}
+    </div>
+  </section>
+
+  {% if m.leagues %}
+  <section>
+    <h2>Two seasons of moves, by league</h2>
+    <p class="lede">Every game with a team from that league, {{ m.pooled.seasons[0] - 1 }}-{{ (m.pooled.seasons[0]|string)[2:] }} and {{ m.pooled.seasons[1] - 1 }}-{{ (m.pooled.seasons[1]|string)[2:] }}, open and close from the same book. Sorted by how often favorites covered.</p>
+    <div class="mv-scroll">
+      <table>
+        <thead><tr><th>League</th><th class="num hide-s">Games</th><th class="num">Moves to favorite</th><th class="num hide-s">Avg move</th><th class="num">Favorites cover</th><th class="num hide-s">Totals up</th><th class="num">Follow total move</th></tr></thead>
+        <tbody>
+        {% for r in m.leagues %}
+          {% set lk = (leagues|selectattr('key', 'equalto', r.key)|first) if r.key else none %}
+          <tr class="{{ 'on' if r.on }}">
+            <td class="nm">{% if lk and not r.on %}<a href="{{ site_up }}{{ lk.path }}move.html">{{ lk.short }}</a>{% else %}{{ lk.short if lk else r.conf }}{% endif %}</td>
+            <td class="num hide-s">{{ "{:,}".format(r.games) }}</td>
+            <td class="num">{{ "%.0f"|format(100 * r.to_fav) }}%</td>
+            <td class="num hide-s">{{ "%.1f"|format(r.move) }}</td>
+            <td class="num {{ 'hot' if r.fav.z <= -2 else ('cool' if r.fav.z >= 2 else '') }}">{{ pct(r.fav) }} <span class="dim">{{ wl(r.fav) }}</span></td>
+            <td class="num hide-s">{{ "%.0f"|format(100 * r.up) if r.up is not none else "–" }}%</td>
+            <td class="num">{{ pct(r.follow_t) }} <span class="dim">{{ wl(r.follow_t) }}</span></td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </section>
+  {% endif %}
+
+  {% if m.teams %}
+  <section>
+    <h2>Who the {{ LG }} money chases</h2>
+    <p class="lede">Average points the line moved toward each team, open to close, and how they did against the close. Across all 286 of our teams, the more the money chased a team, the slightly worse it covered.</p>
+    <div class="mv-scroll">
+      <table>
+        <thead><tr><th>Team</th><th class="num">Games</th><th class="num">Avg move toward</th><th class="num">Moves for / against</th><th class="num">ATS at close</th></tr></thead>
+        <tbody>
+        {% for t in m.teams %}
+          <tr><td class="nm">{{ t.name }}</td><td class="num">{{ t.games }}</td><td class="num {{ 'hot' if t.avg_toward > 0.3 else ('cool' if t.avg_toward < -0.3 else '') }}">{{ "%+.2f"|format(t.avg_toward) }}</td><td class="num dim">{{ t.toward_n }} / {{ t.against_n }}</td><td class="num">{{ wl(t.ats_close) }} <span class="dim">{{ pct(t.ats_close) }}</span></td></tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </section>
+  {% endif %}
+
+  <section class="mv-how">
+    <div><h3>What the study found</h3><p>Over two seasons, lines in our 27 leagues moved to the favorite about half the time and to the over about half the time. The close finished nearer the result than the open. Betting a move after it happened did not clear 52.4%.</p></div>
+    <div><h3>Why Pinnacle</h3><p>Pinnacle takes the sharpest bets and moves first. When a retail book lags it by a point, that number has tended to beat the close. Beating the close is the habit of winning bettors, but it is not a win until the record says so.</p></div>
+    <div><h3>Consensus</h3><p>The median of eight retail books plus Pinnacle, after dropping any book more than 3 points (spread) or 6 (total) off the median. We check every 30 minutes.</p></div>
+    <div><h3>Fine print</h3><p>History and paper trades, not picks. Pushes are left out of percentages. Two-season tables: data provided by CollegeBasketballData.com.</p></div>
+  </section>
+</div>
+</main>
+{{ L.footer(root="", updated=d.generated_et) }}
+</body>
+</html>

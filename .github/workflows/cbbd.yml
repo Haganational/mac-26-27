@@ -18,7 +18,7 @@ on:
         description: "What to pull: teams, lines, games (scores by half), players; comma-separated"
         default: "teams,lines,games"
       study:
-        description: "Which study to run: cbbd (model v1.0 vs v1.1), halves (first half vs second half) or shakedown (home court, ATS, O/U by league and gym)"
+        description: "Which study to run: cbbd (model v1.0 vs v1.1), halves (first half vs second half) shakedown (home court, ATS, O/U by league and gym) or linemove (open-to-close line moves)"
         default: "cbbd"
 
 permissions:
@@ -54,13 +54,15 @@ jobs:
         with:
           path: data/cache/cbbd
           key: cbbd-${{ github.run_id }}
-      - name: Study (no API calls)
-        run: python -m mac.cbbd ${{ inputs.study == 'halves' && 'halves' || inputs.study == 'shakedown' && 'shakedown' || 'study' }} ${{ inputs.first }} ${{ inputs.last }}
+      - name: Study (no API calls, except linemovecheck's few uncached ones)
+        env:
+          CBBD_API_KEY: ${{ secrets.CBBD_API_KEY }}
+        run: python -m mac.cbbd ${{ inputs.study == 'halves' && 'halves' || inputs.study == 'shakedown' && 'shakedown' || inputs.study == 'linemove' && 'linemove' || inputs.study == 'linemovecheck' && 'linemovecheck' || 'study' }} ${{ inputs.first }} ${{ inputs.last }}
       - name: Commit summary
         if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
-          for f in data/cbbd_calls.jsonl data/model/cbbd_study.json data/model/halves_study.json data/model/shakedown.json; do if [ -f "$f" ]; then git add "$f"; fi; done
+          for f in data/cbbd_calls.jsonl data/model/cbbd_study.json data/model/halves_study.json data/model/shakedown.json data/model/linemove.json data/model/linemove_check.json; do if [ -f "$f" ]; then git add "$f"; fi; done
           git diff --cached --quiet && echo "nothing new" || git commit -m "model: CBBD ${{ inputs.study }} study ${{ inputs.first }}-${{ inputs.last }}"
           git push || { git pull --rebase origin main && git push; }
