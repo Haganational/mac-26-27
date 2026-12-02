@@ -27,9 +27,9 @@ Col. Avery Lang spent twenty-six years in the Army as a logistics officer and re
 
 ## Barometer
 
-**56 of 100, steady.** Record 5-3 (0-0 in conference), streak L1, last five WLWWL.
+**49 of 100, steady.** Record 5-4 (0-0 in conference), streak L2, last five LWWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Col. editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Col. editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -67,7 +67,7 @@ Col. Avery Lang spent twenty-six years in the Army as a logistics officer and re
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -90,3 +90,5 @@ Col. Avery Lang spent twenty-six years in the Army as a logistics officer and re
 - 2026-11-28: L 89-95 at High Point Panthers. Barometer 56 (steady). <!-- g:401920415 -->
 - 2026-11-28: Social recap posted (L 89-95 vs High Point Panthers): https://hardwoodbricks.com/socon/games/401920415.html <!-- post:401920415:recap -->
 - 2026-11-30: Social preview posted: https://hardwoodbricks.com/socon/games/401911382.html <!-- post:401911382:preview -->
+- 2026-12-02: L 75-83 at Charleston Southern Buccaneers. Barometer 49 (steady). <!-- g:401911382 -->
+- 2026-12-02: Social recap posted (L 75-83 vs Charleston Southern Buccaneers): https://hardwoodbricks.com/socon/games/401911382.html <!-- post:401911382:recap -->

@@ -2983,7 +2983,7 @@
     "key": null,
     "name": "Rhode Island Rams",
     "abbr": "URI",
-    "score": 41,
+    "score": 68,
     "winner": null
    },
    "away": {
@@ -2991,13 +2991,13 @@
     "key": "brown",
     "name": "Brown Bears",
     "abbr": "BRWN",
-    "score": 39,
+    "score": 58,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "16:11 - 2nd"
+   "detail": "5:15 - 2nd"
   },
   {
    "game_id": "401921187",
@@ -3028,21 +3028,21 @@
     "key": "penn",
     "name": "Pennsylvania Quakers",
     "abbr": "PENN",
-    "score": 76,
-    "winner": null
+    "score": 107,
+    "winner": true
    },
    "away": {
     "espn_id": "2315",
     "key": null,
     "name": "Kutztown Golden Bears",
     "abbr": "KUTZ",
-    "score": 37,
-    "winner": null
+    "score": 67,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "11:43 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920359",
@@ -7249,5 +7249,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-02T01:22:11+00:00"
+ "live_at": "2026-12-02T01:57:22+00:00"
 }

@@ -3682,7 +3682,7 @@
     "key": null,
     "name": "Western Kentucky Hilltoppers",
     "abbr": "WKU",
-    "score": 24,
+    "score": 37,
     "winner": null
    },
    "away": {
@@ -3690,13 +3690,13 @@
     "key": "belmont",
     "name": "Belmont Bruins",
     "abbr": "BEL",
-    "score": 33,
+    "score": 47,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "1:41 - 1st"
+   "detail": "14:08 - 2nd"
   },
   {
    "game_id": "401927358",
@@ -3727,7 +3727,7 @@
     "key": "bradley",
     "name": "Bradley Braves",
     "abbr": "BRAD",
-    "score": 9,
+    "score": 49,
     "winner": null
    },
    "away": {
@@ -3735,13 +3735,13 @@
     "key": null,
     "name": "Loras Duhawks",
     "abbr": "LOR",
-    "score": 0,
+    "score": 15,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "14:56 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401909790",
@@ -3772,7 +3772,7 @@
     "key": null,
     "name": "Kansas Jayhawks",
     "abbr": "KU",
-    "score": 5,
+    "score": 27,
     "winner": null
    },
    "away": {
@@ -3780,13 +3780,13 @@
     "key": "northern-iowa",
     "name": "Northern Iowa Panthers",
     "abbr": "UNI",
-    "score": 3,
+    "score": 20,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "15:59 - 1st"
+   "detail": "1:39 - 1st"
   },
   {
    "game_id": "401926146",
@@ -9800,5 +9800,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-02T01:12:43+00:00"
+ "live_at": "2026-12-02T01:51:22+00:00"
 }

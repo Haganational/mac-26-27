@@ -2976,21 +2976,21 @@
     "key": null,
     "name": "Jacksonville State Gamecocks",
     "abbr": "JXST",
-    "score": 49,
-    "winner": null
+    "score": 73,
+    "winner": true
    },
    "away": {
     "espn_id": "2031",
     "key": "little-rock",
     "name": "Little Rock Trojans",
     "abbr": "LR",
-    "score": 46,
-    "winner": null
+    "score": 59,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "11:34 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917969",
@@ -3021,7 +3021,7 @@
     "key": "abilene-christian",
     "name": "Abilene Christian Wildcats",
     "abbr": "ACU",
-    "score": 24,
+    "score": 39,
     "winner": null
    },
    "away": {
@@ -3029,13 +3029,13 @@
     "key": null,
     "name": "Pepperdine Waves",
     "abbr": "PEPP",
-    "score": 26,
+    "score": 35,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "7:44 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401909507",
@@ -3066,7 +3066,7 @@
     "key": null,
     "name": "DePaul Blue Demons",
     "abbr": "DEP",
-    "score": 24,
+    "score": 46,
     "winner": null
    },
    "away": {
@@ -3074,13 +3074,13 @@
     "key": "north-alabama",
     "name": "North Alabama Lions",
     "abbr": "UNA",
-    "score": 17,
+    "score": 39,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "9:44 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401929177",
@@ -8933,5 +8933,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-02T01:31:31+00:00"
+ "live_at": "2026-12-02T02:03:25+00:00"
 }

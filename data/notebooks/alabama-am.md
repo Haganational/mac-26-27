@@ -27,9 +27,9 @@ Reginald Toney spent thirty-five years as a rocket-engine test technician in Hun
 
 ## Barometer
 
-**52 of 100, steady.** Record 4-3 (0-0 in conference), streak L1, last five LWLWL.
+**58 of 100, steady.** Record 5-3 (0-0 in conference), streak W1, last five WLWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Reginald editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Reginald editorializes: 65% of stories right now.
 
 ## School and town
 
@@ -66,7 +66,7 @@ Reginald Toney spent thirty-five years as a rocket-engine test technician in Hun
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -85,3 +85,5 @@ Reginald Toney spent thirty-five years as a rocket-engine test technician in Hun
 - 2026-11-25: L 74-77 at North Alabama Lions. Barometer 52 (steady). <!-- g:401925642 -->
 - 2026-11-25: Social recap posted (L 74-77 vs North Alabama Lions): https://hardwoodbricks.com/uac/games/401925642.html <!-- post:401925642:recap -->
 - 2026-11-30: Social preview posted: https://hardwoodbricks.com/socon/games/401920978.html <!-- post:401920978:preview -->
+- 2026-12-02: W 85-74 at Chattanooga Mocs. Barometer 58 (steady). <!-- g:401920978 -->
+- 2026-12-02: Social recap posted (W 85-74 vs Chattanooga Mocs): https://hardwoodbricks.com/socon/games/401920978.html <!-- post:401920978:recap -->

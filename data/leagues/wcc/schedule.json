@@ -3568,7 +3568,7 @@
     "key": null,
     "name": "Abilene Christian Wildcats",
     "abbr": "ACU",
-    "score": 9,
+    "score": 39,
     "winner": null
    },
    "away": {
@@ -3576,13 +3576,13 @@
     "key": "pepperdine",
     "name": "Pepperdine Waves",
     "abbr": "PEPP",
-    "score": 10,
+    "score": 35,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "14:04 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401911339",
@@ -9728,5 +9728,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-02T01:17:14+00:00"
+ "live_at": "2026-12-02T01:54:11+00:00"
 }
