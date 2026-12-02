@@ -4367,7 +4367,7 @@
     "key": "memphis",
     "name": "Memphis Tigers",
     "abbr": "MEM",
-    "score": null,
+    "score": 83,
     "winner": null
    },
    "away": {
@@ -4375,13 +4375,13 @@
     "key": null,
     "name": "Jackson State Tigers",
     "abbr": "JKST",
-    "score": null,
+    "score": 57,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_END_PERIOD",
    "completed": false,
    "live": true,
-   "detail": "11:52 - 2nd"
+   "detail": "End of 2nd"
   },
   {
    "game_id": "401923264",
@@ -12281,5 +12281,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-02T18:59:23+00:00"
 }
