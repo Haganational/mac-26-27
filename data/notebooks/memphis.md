@@ -27,9 +27,9 @@ Calvin Booker played bass in Midtown bar bands for twenty years and tuned pianos
 
 ## Barometer
 
-**60 of 100, steady.** Record 6-2 (0-0 in conference), streak L1, last five WWWWL.
+**66 of 100, buoyant.** Record 7-2 (0-0 in conference), streak W1, last five WWWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Calvin editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Calvin editorializes: 70% of stories right now.
 
 ## School and town
 
@@ -73,7 +73,7 @@ Calvin Booker played bass in Midtown bar bands for twenty years and tuned pianos
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -96,3 +96,5 @@ Calvin Booker played bass in Midtown bar bands for twenty years and tuned pianos
 - 2026-11-29: L 70-78 vs (neutral) Dayton Flyers. Barometer 60 (steady). <!-- g:401911189 -->
 - 2026-11-29: Social recap posted (L 70-78 vs Dayton Flyers): https://hardwoodbricks.com/a10/games/401911189.html <!-- post:401911189:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/american/games/401918989.html <!-- post:401918989:preview -->
+- 2026-12-02: W 83-57 vs Jackson State Tigers. Barometer 66 (buoyant). <!-- g:401918989 -->
+- 2026-12-02: Social recap posted (W 83-57 vs Jackson State Tigers): https://hardwoodbricks.com/american/games/401918989.html <!-- post:401918989:recap -->
