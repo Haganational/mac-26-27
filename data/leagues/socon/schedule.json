@@ -3814,7 +3814,7 @@
     "key": "vmi",
     "name": "VMI Keydets",
     "abbr": "VMI",
-    "score": 41,
+    "score": 68,
     "winner": null
    },
    "away": {
@@ -3822,13 +3822,13 @@
     "key": "unc-greensboro",
     "name": "UNC Greensboro Spartans",
     "abbr": "UNCG",
-    "score": 44,
+    "score": 71,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "16:31 - 2nd"
+   "detail": "1:06 - 2nd"
   },
   {
    "game_id": "401920978",
@@ -3859,7 +3859,7 @@
     "key": "chattanooga",
     "name": "Chattanooga Mocs",
     "abbr": "UTC",
-    "score": 2,
+    "score": 30,
     "winner": null
    },
    "away": {
@@ -3867,13 +3867,13 @@
     "key": null,
     "name": "Alabama A&M Bulldogs",
     "abbr": "AAMU",
-    "score": 3,
+    "score": 40,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "16:40 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401926107",
@@ -3904,7 +3904,7 @@
     "key": "etsu",
     "name": "East Tennessee State Buccaneers",
     "abbr": "ETSU",
-    "score": 9,
+    "score": 51,
     "winner": null
    },
    "away": {
@@ -3912,13 +3912,13 @@
     "key": null,
     "name": "Virginia Lynchburg Dragons",
     "abbr": "VUL",
-    "score": 9,
+    "score": 31,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "15:47 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401926114",
@@ -3949,7 +3949,7 @@
     "key": null,
     "name": "Troy Trojans",
     "abbr": "TROY",
-    "score": 7,
+    "score": 37,
     "winner": null
    },
    "away": {
@@ -3957,13 +3957,13 @@
     "key": "furman",
     "name": "Furman Paladins",
     "abbr": "FUR",
-    "score": 5,
+    "score": 34,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "15:44 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401929390",
@@ -3994,7 +3994,7 @@
     "key": null,
     "name": "Georgia State Panthers",
     "abbr": "GAST",
-    "score": 13,
+    "score": 39,
     "winner": null
    },
    "away": {
@@ -4002,13 +4002,13 @@
     "key": "mercer",
     "name": "Mercer Bears",
     "abbr": "MER",
-    "score": 4,
+    "score": 37,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "15:39 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401911382",
@@ -4039,7 +4039,7 @@
     "key": null,
     "name": "Charleston Southern Buccaneers",
     "abbr": "CHSO",
-    "score": 6,
+    "score": 38,
     "winner": null
    },
    "away": {
@@ -4047,13 +4047,13 @@
     "key": "the-citadel",
     "name": "The Citadel Bulldogs",
     "abbr": "CIT",
-    "score": 8,
+    "score": 46,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "15:03 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401925814",
@@ -4084,7 +4084,7 @@
     "key": null,
     "name": "La Salle Explorers",
     "abbr": "LAS",
-    "score": 15,
+    "score": 43,
     "winner": null
    },
    "away": {
@@ -4092,13 +4092,13 @@
     "key": "wofford",
     "name": "Wofford Terriers",
     "abbr": "WOF",
-    "score": 14,
+    "score": 35,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "13:45 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401926219",
@@ -4129,7 +4129,7 @@
     "key": null,
     "name": "Middle Tennessee Blue Raiders",
     "abbr": "MTSU",
-    "score": null,
+    "score": 7,
     "winner": null
    },
    "away": {
@@ -4137,13 +4137,13 @@
     "key": "tennessee-tech",
     "name": "Tennessee Tech Golden Eagles",
     "abbr": "TNTC",
-    "score": null,
+    "score": 13,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "12:40 - 1st"
   },
   {
    "game_id": "401926208",
@@ -9880,5 +9880,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-02T00:10:23+00:00"
+ "live_at": "2026-12-02T00:48:44+00:00"
 }

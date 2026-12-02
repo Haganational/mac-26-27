@@ -4967,7 +4967,7 @@
     "key": "app-state",
     "name": "App State Mountaineers",
     "abbr": "APP",
-    "score": 41,
+    "score": 66,
     "winner": null
    },
    "away": {
@@ -4975,13 +4975,13 @@
     "key": null,
     "name": "Carolina University Bruins",
     "abbr": "CU",
-    "score": 18,
+    "score": 36,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "3:35 - 1st"
+   "detail": "11:56 - 2nd"
   },
   {
    "game_id": "401929390",
@@ -5012,7 +5012,7 @@
     "key": "georgia-state",
     "name": "Georgia State Panthers",
     "abbr": "GAST",
-    "score": 5,
+    "score": 39,
     "winner": null
    },
    "away": {
@@ -5020,13 +5020,13 @@
     "key": null,
     "name": "Mercer Bears",
     "abbr": "MER",
-    "score": 2,
+    "score": 32,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "18:30 - 1st"
+   "detail": "1:56 - 1st"
   },
   {
    "game_id": "401926822",
@@ -5057,7 +5057,7 @@
     "key": "old-dominion",
     "name": "Old Dominion Monarchs",
     "abbr": "ODU",
-    "score": null,
+    "score": 27,
     "winner": null
    },
    "away": {
@@ -5065,13 +5065,13 @@
     "key": null,
     "name": "Drexel Dragons",
     "abbr": "DREX",
-    "score": null,
+    "score": 22,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:48 - 1st"
   },
   {
    "game_id": "401926114",
@@ -5102,7 +5102,7 @@
     "key": "troy",
     "name": "Troy Trojans",
     "abbr": "TROY",
-    "score": 3,
+    "score": 37,
     "winner": null
    },
    "away": {
@@ -5110,13 +5110,13 @@
     "key": null,
     "name": "Furman Paladins",
     "abbr": "FUR",
-    "score": 3,
+    "score": 34,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "18:48 - 1st"
+   "detail": "0:07 - 1st"
   },
   {
    "game_id": "401922233",
@@ -12593,5 +12593,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-02T00:04:32+00:00"
+ "live_at": "2026-12-02T00:44:00+00:00"
 }

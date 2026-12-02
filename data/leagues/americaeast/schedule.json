@@ -3510,21 +3510,21 @@
     "key": "bryant",
     "name": "Bryant Bulldogs",
     "abbr": "BRY",
-    "score": 59,
-    "winner": null
+    "score": 88,
+    "winner": true
    },
    "away": {
     "espn_id": "185",
     "key": null,
     "name": "Vassar Brewers",
     "abbr": "VC",
-    "score": 38,
-    "winner": null
+    "score": 55,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "10:28 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401923307",
@@ -3555,7 +3555,7 @@
     "key": "maine",
     "name": "Maine Black Bears",
     "abbr": "ME",
-    "score": 66,
+    "score": 96,
     "winner": null
    },
    "away": {
@@ -3563,13 +3563,13 @@
     "key": null,
     "name": "Maine Augusta Moose",
     "abbr": "UMA",
-    "score": 41,
+    "score": 60,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "12:24 - 2nd"
+   "detail": "0:39 - 2nd"
   },
   {
    "game_id": "401917178",
@@ -3600,7 +3600,7 @@
     "key": null,
     "name": "Penn State Nittany Lions",
     "abbr": "PSU",
-    "score": 9,
+    "score": 47,
     "winner": null
    },
    "away": {
@@ -3608,13 +3608,13 @@
     "key": "ualbany",
     "name": "UAlbany Great Danes",
     "abbr": "UALB",
-    "score": 13,
+    "score": 39,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "13:05 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401912233",
@@ -8807,5 +8807,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-02T00:18:58+00:00"
+ "live_at": "2026-12-02T00:55:43+00:00"
 }

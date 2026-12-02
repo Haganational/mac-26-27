@@ -4289,7 +4289,7 @@
     "key": "temple",
     "name": "Temple Owls",
     "abbr": "TEM",
-    "score": 25,
+    "score": 41,
     "winner": null
    },
    "away": {
@@ -4297,13 +4297,13 @@
     "key": null,
     "name": "Villanova Wildcats",
     "abbr": "VILL",
-    "score": 27,
+    "score": 45,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "4:23 - 1st"
+   "detail": "15:57 - 2nd"
   },
   {
    "game_id": "401911243",
@@ -4334,7 +4334,7 @@
     "key": "east-carolina",
     "name": "East Carolina Pirates",
     "abbr": "ECU",
-    "score": null,
+    "score": 40,
     "winner": null
    },
    "away": {
@@ -4342,13 +4342,13 @@
     "key": null,
     "name": "Richmond Spiders",
     "abbr": "RICH",
-    "score": null,
+    "score": 46,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "0:00 - 1st"
   },
   {
    "game_id": "401918989",
@@ -12255,5 +12255,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-02T00:02:53+00:00"
+ "live_at": "2026-12-02T00:42:39+00:00"
 }

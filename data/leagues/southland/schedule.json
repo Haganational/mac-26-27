@@ -3560,7 +3560,7 @@
     "key": null,
     "name": "George Washington Revolutionaries",
     "abbr": "GW",
-    "score": 10,
+    "score": 40,
     "winner": null
    },
    "away": {
@@ -3568,13 +3568,13 @@
     "key": "southeastern-louisiana",
     "name": "SE Louisiana Lions",
     "abbr": "SELA",
-    "score": 6,
+    "score": 31,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "14:40 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401925081",
@@ -3601,7 +3601,7 @@
     "key": "northwestern-state",
     "name": "Northwestern State Demons",
     "abbr": "NWST",
-    "score": null,
+    "score": 31,
     "winner": null
    },
    "away": {
@@ -3609,13 +3609,13 @@
     "key": null,
     "name": "Ecclesia Royals",
     "abbr": "ECCL",
-    "score": null,
+    "score": 12,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "10:10 - 1st"
   },
   {
    "game_id": "401918973",
@@ -10241,5 +10241,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-02T00:13:14+00:00"
+ "live_at": "2026-12-02T00:51:02+00:00"
 }
