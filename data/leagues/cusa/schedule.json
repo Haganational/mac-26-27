@@ -3373,7 +3373,7 @@
     "key": "jacksonville-state",
     "name": "Jacksonville State Gamecocks",
     "abbr": "JXST",
-    "score": null,
+    "score": 12,
     "winner": null
    },
    "away": {
@@ -3381,13 +3381,13 @@
     "key": null,
     "name": "Little Rock Trojans",
     "abbr": "LR",
-    "score": null,
+    "score": 4,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "16:42 - 1st"
   },
   {
    "game_id": "401926219",
@@ -9130,5 +9130,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-02T00:09:12+00:00"
 }

@@ -4289,7 +4289,7 @@
     "key": null,
     "name": "Old Dominion Monarchs",
     "abbr": "ODU",
-    "score": null,
+    "score": 0,
     "winner": null
    },
    "away": {
@@ -4297,13 +4297,13 @@
     "key": "drexel",
     "name": "Drexel Dragons",
     "abbr": "DREX",
-    "score": null,
+    "score": 0,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "19:18 - 1st"
   },
   {
    "game_id": "401918457",
@@ -4334,7 +4334,7 @@
     "key": "william-mary",
     "name": "William & Mary Tribe",
     "abbr": "W&M",
-    "score": null,
+    "score": 11,
     "winner": null
    },
    "away": {
@@ -4342,13 +4342,13 @@
     "key": null,
     "name": "Winston-Salem State Rams",
     "abbr": "WSSU",
-    "score": null,
+    "score": 2,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "18:20 - 1st"
   },
   {
    "game_id": "401917554",
@@ -12095,5 +12095,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-02T00:07:34+00:00"
 }

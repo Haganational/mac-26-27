@@ -4289,7 +4289,7 @@
     "key": "temple",
     "name": "Temple Owls",
     "abbr": "TEM",
-    "score": null,
+    "score": 25,
     "winner": null
    },
    "away": {
@@ -4297,13 +4297,13 @@
     "key": null,
     "name": "Villanova Wildcats",
     "abbr": "VILL",
-    "score": null,
+    "score": 27,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "4:23 - 1st"
   },
   {
    "game_id": "401911243",
@@ -12254,5 +12254,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-02T00:02:53+00:00"
 }

@@ -3784,7 +3784,7 @@
     "key": null,
     "name": "Fordham Rams",
     "abbr": "FOR",
-    "score": null,
+    "score": 14,
     "winner": null
    },
    "away": {
@@ -3792,13 +3792,13 @@
     "key": "boston-u",
     "name": "Boston University Terriers",
     "abbr": "BU",
-    "score": null,
+    "score": 11,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:34 - 1st"
   },
   {
    "game_id": "401912233",
@@ -9427,5 +9427,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-02T00:20:08+00:00"
 }

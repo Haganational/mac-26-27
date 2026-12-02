@@ -3169,7 +3169,7 @@
     "key": null,
     "name": "Providence Friars",
     "abbr": "PROV",
-    "score": null,
+    "score": 10,
     "winner": null
    },
    "away": {
@@ -3177,13 +3177,13 @@
     "key": "stonehill",
     "name": "Stonehill Skyhawks",
     "abbr": "STO",
-    "score": null,
+    "score": 9,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:46 - 1st"
   },
   {
    "game_id": "401919830",
@@ -3214,7 +3214,7 @@
     "key": null,
     "name": "West Virginia Mountaineers",
     "abbr": "WVU",
-    "score": null,
+    "score": 15,
     "winner": null
    },
    "away": {
@@ -3222,13 +3222,13 @@
     "key": "mercyhurst",
     "name": "Mercyhurst Lakers",
     "abbr": "MERC",
-    "score": null,
+    "score": 9,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:32 - 1st"
   },
   {
    "game_id": "401927343",
@@ -8439,5 +8439,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-02T00:21:24+00:00"
 }

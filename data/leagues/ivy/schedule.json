@@ -2938,7 +2938,7 @@
     "key": null,
     "name": "St. John's Red Storm",
     "abbr": "SJU",
-    "score": null,
+    "score": 35,
     "winner": null
    },
    "away": {
@@ -2946,13 +2946,13 @@
     "key": "columbia",
     "name": "Columbia Lions",
     "abbr": "COLU",
-    "score": null,
+    "score": 21,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "4:46 - 1st"
   },
   {
    "game_id": "401911313",
@@ -2983,7 +2983,7 @@
     "key": null,
     "name": "Rhode Island Rams",
     "abbr": "URI",
-    "score": null,
+    "score": 6,
     "winner": null
    },
    "away": {
@@ -2991,13 +2991,13 @@
     "key": "brown",
     "name": "Brown Bears",
     "abbr": "BRWN",
-    "score": null,
+    "score": 4,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "17:26 - 1st"
   },
   {
    "game_id": "401921187",
@@ -3028,7 +3028,7 @@
     "key": "penn",
     "name": "Pennsylvania Quakers",
     "abbr": "PENN",
-    "score": null,
+    "score": 4,
     "winner": null
    },
    "away": {
@@ -3036,13 +3036,13 @@
     "key": null,
     "name": "Kutztown Golden Bears",
     "abbr": "KUTZ",
-    "score": null,
+    "score": 6,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "17:13 - 1st"
   },
   {
    "game_id": "401920359",
@@ -7248,5 +7248,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-02T00:06:29+00:00"
 }

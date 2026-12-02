@@ -4967,7 +4967,7 @@
     "key": "app-state",
     "name": "App State Mountaineers",
     "abbr": "APP",
-    "score": null,
+    "score": 41,
     "winner": null
    },
    "away": {
@@ -4975,13 +4975,13 @@
     "key": null,
     "name": "Carolina University Bruins",
     "abbr": "CU",
-    "score": null,
+    "score": 18,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:35 - 1st"
   },
   {
    "game_id": "401929390",
@@ -5012,7 +5012,7 @@
     "key": "georgia-state",
     "name": "Georgia State Panthers",
     "abbr": "GAST",
-    "score": null,
+    "score": 5,
     "winner": null
    },
    "away": {
@@ -5020,13 +5020,13 @@
     "key": null,
     "name": "Mercer Bears",
     "abbr": "MER",
-    "score": null,
+    "score": 2,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "18:30 - 1st"
   },
   {
    "game_id": "401926822",
@@ -5102,7 +5102,7 @@
     "key": "troy",
     "name": "Troy Trojans",
     "abbr": "TROY",
-    "score": null,
+    "score": 3,
     "winner": null
    },
    "away": {
@@ -5110,13 +5110,13 @@
     "key": null,
     "name": "Furman Paladins",
     "abbr": "FUR",
-    "score": null,
+    "score": 3,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "18:48 - 1st"
   },
   {
    "game_id": "401922233",
@@ -12592,5 +12592,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-02T00:04:32+00:00"
 }

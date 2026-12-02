@@ -3805,7 +3805,7 @@
     "key": null,
     "name": "Chattanooga Mocs",
     "abbr": "UTC",
-    "score": null,
+    "score": 18,
     "winner": null
    },
    "away": {
@@ -3813,13 +3813,13 @@
     "key": "alabama-am",
     "name": "Alabama A&M Bulldogs",
     "abbr": "AAMU",
-    "score": null,
+    "score": 15,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:22 - 1st"
   },
   {
    "game_id": "401925734",
@@ -3850,7 +3850,7 @@
     "key": null,
     "name": "Michigan Wolverines",
     "abbr": "MICH",
-    "score": null,
+    "score": 25,
     "winner": null
    },
    "away": {
@@ -3858,13 +3858,13 @@
     "key": "mvsu",
     "name": "Mississippi Valley State Delta Devils",
     "abbr": "MVSU",
-    "score": null,
+    "score": 20,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "10:01 - 1st"
   },
   {
    "game_id": "401925689",
@@ -10920,5 +10920,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-02T00:23:35+00:00"
 }
