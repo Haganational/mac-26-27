@@ -67,7 +67,7 @@ Joe Pawlowski edits The New Britain Gazette and believes Central Connecticut is 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -89,3 +89,4 @@ Joe Pawlowski edits The New Britain Gazette and believes Central Connecticut is 
 - 2026-11-28: Social recap posted (L 49-50 vs Navy Midshipmen): https://hardwoodbricks.com/patriot/games/401921245.html <!-- post:401921245:recap -->
 - 2026-11-29: L 46-71 at Fairfield Stags. Barometer 47 (steady). <!-- g:401924764 -->
 - 2026-11-29: Social recap posted (L 46-71 vs Fairfield Stags): https://hardwoodbricks.com/metro/games/401924764.html <!-- post:401924764:recap -->
+- 2026-12-02: Social preview posted: https://hardwoodbricks.com/nec/games/401925752.html <!-- post:401925752:preview -->

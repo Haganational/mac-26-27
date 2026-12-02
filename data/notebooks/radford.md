@@ -65,7 +65,7 @@ Ainsley MacRae edits The Radford Register and covers Highlanders basketball with
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -88,3 +88,4 @@ Ainsley MacRae edits The Radford Register and covers Highlanders basketball with
 - 2026-11-28: Social recap posted (W 74-54 vs Hampton Pirates): https://hardwoodbricks.com/caa/games/401921414.html <!-- post:401921414:recap -->
 - 2026-11-29: W 76-69 vs (neutral) UMass Lowell River Hawks. Barometer 58 (steady). <!-- g:401921415 -->
 - 2026-11-29: Social recap posted (W 76-69 vs UMass Lowell River Hawks): https://hardwoodbricks.com/bigsouth/games/401921415.html <!-- post:401921415:recap -->
+- 2026-12-02: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401922056.html <!-- post:401922056:preview -->
