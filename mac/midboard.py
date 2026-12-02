@@ -300,6 +300,26 @@ def pick_path(day: str) -> Path:
     return MID_DIR / f"{day}.json"
 
 
+def _conf_names() -> dict[str, str]:
+    try:
+        return {c["id"]: c.get("short") or c["name"] for c in json.loads((ROOT / "data/book/conferences.json").read_text())["conferences"]}
+    except (OSError, KeyError, ValueError):
+        return {}
+
+
+def conference_games(rows: list[dict[str, Any]], most: int = 20) -> list[dict[str, Any]]:
+    """Tonight's league games (both teams in the same conference), for the Lock Call's conference talk, by tip time."""
+    names = _conf_names()
+    out = []
+    for x in sorted(rows, key=lambda r: r["tip"]):
+        c = x["home"].get("conf")
+        if c and c == x["away"].get("conf"):
+            out.append({"conference": names.get(c, c), "matchup": x["matchup"], "tip_et": _et(x["tip"]),
+                        "home_spread": x.get("home_spread"), "total": x.get("total"),
+                        "rank": {"home": x["home"].get("rank"), "away": x["away"].get("rank")}})
+    return out[:most]
+
+
 def tonight(day: date, r: dict[str, Any], base: dict[str, float], known: dict[str, dict[str, Any]], save: bool = True) -> dict[str, Any]:
     """Tonight's Mid Board. The first run of the day freezes the Big Mid pick in data/midboard/DAY.json."""
     games = slate(scoreboard(day))
@@ -316,6 +336,7 @@ def tonight(day: date, r: dict[str, Any], base: dict[str, float], known: dict[st
         saved.write_text(json.dumps(frozen, indent=1) + "\n")
     pick = (frozen or {}).get("bigmid") or rows[0]
     return {"date": day.isoformat(), "games": len(rows), "bigmid": {**pick, "tip_et": _et(pick["tip"]), "why_not_zero": why(pick, base)},
+            "conference": conference_games(rows),
             "board": [{k: x[k] for k in ("mid_rank", "matchup", "mid", "home_spread", "total", "from")} | {"tip_et": _et(x["tip"])}
                       for x in rows[:BOARD]]}
 
@@ -352,6 +373,14 @@ def last_night(day: date, r: dict[str, Any], base: dict[str, float], known: dict
                               "kinds": u["kinds"], "winner_was_dog_by": u["dog_by"], "power_loser": u["power_loser"], **res})
     if len(ups) > MOST_UPSETS:
         out["more_upsets"] = len(ups) - MOST_UPSETS
+    names = _conf_names()
+    out["conference_finals"] = [
+        {"conference": names.get(g["home"]["conf"], g["home"]["conf"]),
+         "final": f"{g['away']['name']} {g['away']['pts']}, {g['home']['name']} {g['home']['pts']}"
+                  + ("" if g["neutral"] else f" (at {g['home']['name']})"),
+         "line_was": (g.get("line") or {}).get("home_spread")}
+        for g in games if g["final"] and g["home"]["conf"] and g["home"]["conf"] == g["away"]["conf"]
+        and g["home"]["pts"] is not None and g["away"]["pts"] is not None][:20]
     return out
 
 
