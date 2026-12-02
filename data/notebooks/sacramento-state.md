@@ -86,3 +86,4 @@ Connor Briggs grew up in West Sacramento, the son of a state worker and a dental
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/bigwest/games/401920350.html <!-- post:401920350:preview -->
 - 2026-11-28: L 72-74 at Presbyterian Blue Hose. Barometer 27 (despondent). <!-- g:401920350 -->
 - 2026-11-28: Social recap posted (L 72-74 vs Presbyterian Blue Hose): https://hardwoodbricks.com/bigwest/games/401920350.html <!-- post:401920350:recap -->
+- 2026-12-02: Social preview posted: https://hardwoodbricks.com/bigwest/games/401917374.html <!-- post:401917374:preview -->

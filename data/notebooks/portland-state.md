@@ -97,3 +97,4 @@ Juniper Tran rode the streetcar to every Vikings home game as a student and neve
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/mvc/games/401920954.html <!-- post:401920954:preview -->
 - 2026-11-29: W 85-80 at Southern Illinois Salukis. Barometer 57 (steady). <!-- g:401920954 -->
 - 2026-11-29: Social recap posted (W 85-80 vs Southern Illinois Salukis): https://hardwoodbricks.com/mvc/games/401920954.html <!-- post:401920954:recap -->
+- 2026-12-02: Social preview posted: https://hardwoodbricks.com/bigsky/games/401913416.html <!-- post:401913416:preview -->
