@@ -27,9 +27,9 @@ Rosa Treviño grew up in Arlington, worked ten years as a stadium operations man
 
 ## Barometer
 
-**61 of 100, steady.** Record 6-2 (0-0 in conference), streak L1, last five WWWWL.
+**51 of 100, steady.** Record 6-3 (0-0 in conference), streak L2, last five WWWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Rosa editorializes: 67% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Rosa editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -91,3 +91,4 @@ Rosa Treviño grew up in Arlington, worked ten years as a stadium operations man
 - 2026-11-25: L 80-84 vs Oral Roberts Golden Eagles. Barometer 61 (steady). <!-- g:401929359 -->
 - 2026-11-25: Social recap posted (L 80-84 vs Oral Roberts Golden Eagles): https://hardwoodbricks.com/summit/games/401929359.html <!-- post:401929359:recap -->
 - 2026-11-30: Social preview posted: https://hardwoodbricks.com/pac12/games/401929177.html <!-- post:401929177:preview -->
+- 2026-12-02: L 74-95 at Colorado State Rams. Barometer 51 (steady). <!-- g:401929177 -->

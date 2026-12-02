@@ -3773,20 +3773,20 @@
     "name": "Kansas Jayhawks",
     "abbr": "KU",
     "score": 80,
-    "winner": null
+    "winner": true
    },
    "away": {
     "espn_id": "2460",
     "key": "northern-iowa",
     "name": "Northern Iowa Panthers",
     "abbr": "UNI",
-    "score": 55,
-    "winner": null
+    "score": 57,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:46 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401926146",
@@ -9800,5 +9800,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-02T03:13:08+00:00"
+ "live_at": "2026-12-02T03:53:25+00:00"
 }

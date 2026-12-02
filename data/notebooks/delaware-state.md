@@ -92,3 +92,4 @@ Alicia Grant edits The Dover Register and brings small-state pride and a big per
 - 2026-11-28: Social recap posted (L 61-72 vs North Carolina A&T Aggies): https://hardwoodbricks.com/caa/games/401921158.html <!-- post:401921158:recap -->
 - 2026-11-30: Social preview posted: https://hardwoodbricks.com/nec/games/401927343.html <!-- post:401927343:preview -->
 - 2026-12-02: W 72-68 vs New Haven Chargers. Barometer 43 (testy). <!-- g:401927343 -->
+- 2026-12-02: Social recap posted (W 72-68 vs New Haven Chargers): https://hardwoodbricks.com/nec/games/401927343.html <!-- post:401927343:recap -->
