@@ -1,0 +1,139 @@
+{
+ "date": "2026-12-02",
+ "locked_at": "2026-12-02T12:30+00:00",
+ "board": 54,
+ "picks": {
+  "merv": [
+   {
+    "kind": "total",
+    "game": "401920359",
+    "tip": "2026-12-02T23:00Z",
+    "matchup": "Harvard Crimson at New Hampshire Wildcats",
+    "side": "under",
+    "line": 132.0,
+    "label": "Under 132",
+    "why": "Model has it 10.1 under the total."
+   },
+   {
+    "kind": "side",
+    "game": "401911460",
+    "tip": "2026-12-03T03:00Z",
+    "matchup": "Pacific Tigers at Nevada Wolf Pack",
+    "side": "away",
+    "team": "Pacific Tigers",
+    "abbr": "PAC",
+    "line": 11.0,
+    "label": "Pacific Tigers +11",
+    "why": "Third-stingiest defense on the board: 59.9 allowed a game."
+   }
+  ],
+  "leslie": [
+   {
+    "kind": "total",
+    "game": "401920966",
+    "tip": "2026-12-03T00:45Z",
+    "matchup": "Bellarmine Knights at Morehead State Eagles",
+    "side": "over",
+    "line": 143.5,
+    "label": "Over 143.5",
+    "why": "Model has it 8.7 over the total."
+   },
+   {
+    "kind": "side",
+    "game": "401911401",
+    "tip": "2026-12-03T01:00Z",
+    "matchup": "Grand Canyon Lopes at Oklahoma State Cowboys",
+    "side": "away",
+    "team": "Grand Canyon Lopes",
+    "abbr": "GCU",
+    "line": 5.5,
+    "label": "Grand Canyon Lopes +5.5",
+    "why": "Second-highest scoring team on the board: 92.9 a game."
+   }
+  ],
+  "brett": [
+   {
+    "kind": "side",
+    "game": "401909518",
+    "tip": "2026-12-02T23:30Z",
+    "matchup": "UMass Lowell River Hawks at Georgetown Hoyas",
+    "side": "away",
+    "team": "UMass Lowell River Hawks",
+    "abbr": "UML",
+    "line": 19.5,
+    "label": "UMass Lowell River Hawks +19.5",
+    "why": "Model is 8.7 points off the number."
+   },
+   {
+    "kind": "side",
+    "game": "401917921",
+    "tip": "2026-12-03T01:00Z",
+    "matchup": "Central Arkansas Bears at Houston Cougars",
+    "side": "away",
+    "team": "Central Arkansas Bears",
+    "abbr": "CARK",
+    "line": 33.0,
+    "label": "Central Arkansas Bears +33",
+    "why": "Model is 8.3 points off the number."
+   }
+  ],
+  "shark": [
+   {
+    "kind": "side",
+    "game": "401921032",
+    "tip": "2026-12-03T00:00Z",
+    "matchup": "Georgia Southern Eagles at South Carolina Upstate Spartans",
+    "side": "home",
+    "team": "South Carolina Upstate Spartans",
+    "abbr": "UPST",
+    "line": 4.5,
+    "label": "South Carolina Upstate Spartans +4.5",
+    "why": "Home dog in the window. I like a building that owes me money."
+   },
+   {
+    "kind": "total",
+    "game": "401921032",
+    "tip": "2026-12-03T00:00Z",
+    "matchup": "Georgia Southern Eagles at South Carolina Upstate Spartans",
+    "side": "under",
+    "line": 154.0,
+    "label": "Under 154",
+    "why": "Somebody painted over the 7 on the elevator in my building. Now it goes from 6 to 8. I'm on the under. You didn't hear it from me."
+   }
+  ]
+ },
+ "column": {
+  "byline": "merv",
+  "by": "Merv Crutch",
+  "head": "Tops: Brett. Bottoms: Leslie.",
+  "paras": [
+   "They put me in the Hall of Fame for knowing when to shut up and take the under.",
+   "Brett took the top of the board last night at 2-0, +1.82 units.",
+   "Leslie brought up the rear at 0-2, -2.00 units. It happens. It happens to Leslie a lot.",
+   "Brett went 2-0. A clean sweep."
+  ],
+  "lines": [
+   {
+    "key": "merv",
+    "who": "Merv",
+    "text": "Under 132. Model has it 10.1 under the total. Nobody's scoring on anybody in my world. Pacific Tigers +11. Third-stingiest defense on the board: 59.9 allowed a game. I've seen that team guard a man into retirement."
+   },
+   {
+    "key": "leslie",
+    "who": "Leslie",
+    "text": "Over 143.5. Model has it 8.7 over the total. Turn the scoreboard up, honey. Grand Canyon Lopes +5.5. Second-highest scoring team on the board: 92.9 a game. I want the team that brings the buckets."
+   },
+   {
+    "key": "brett",
+    "who": "Brett",
+    "text": "UMass Lowell River Hawks +19.5. Model is 8.7 points off the number. Big number, big hair, big night. Central Arkansas Bears +33. Model is 8.3 points off the number. The spreadsheet has spoken."
+   },
+   {
+    "key": "shark",
+    "who": "The Shark",
+    "text": "South Carolina Upstate Spartans +4.5. Home dog in the window. I like a building that owes me money. Under 154. Somebody painted over the 7 on the elevator in my building. Now it goes from 6 to 8. I'm on the under. You didn't hear it from me."
+   }
+  ],
+  "close": "Season ledger: Brett leads at 16-9-1, +5.56 units."
+ }
+}

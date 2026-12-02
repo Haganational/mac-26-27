@@ -63,7 +63,7 @@ Carmine Bellini grew up in the Bronx's Belmont neighborhood, the son of a butche
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 10
+- Social posts on their games: 11
 
 ## Log
 
@@ -89,3 +89,4 @@ Carmine Bellini grew up in the Bronx's Belmont neighborhood, the son of a butche
 - 2026-11-30: Social preview posted: https://hardwoodbricks.com/a10/games/401911203.html <!-- post:401911203:preview -->
 - 2026-12-02: W 65-55 vs Boston University Terriers. Barometer 74 (buoyant). <!-- g:401911203 -->
 - 2026-12-02: Social recap posted (W 65-55 vs Boston University Terriers): https://hardwoodbricks.com/a10/games/401911203.html <!-- post:401911203:recap -->
+- 2026-12-02: Social preview posted: https://hardwoodbricks.com/a10/games/401911204.html <!-- post:401911204:preview -->
