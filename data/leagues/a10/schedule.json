@@ -4697,21 +4697,21 @@
     "key": "fordham",
     "name": "Fordham Rams",
     "abbr": "FOR",
-    "score": 58,
-    "winner": null
+    "score": 65,
+    "winner": true
    },
    "away": {
     "espn_id": "104",
     "key": null,
     "name": "Boston University Terriers",
     "abbr": "BU",
-    "score": 45,
-    "winner": null
+    "score": 55,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "3:59 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911213",
@@ -4743,20 +4743,20 @@
     "name": "George Washington Revolutionaries",
     "abbr": "GW",
     "score": 78,
-    "winner": null
+    "winner": true
    },
    "away": {
     "espn_id": "2545",
     "key": null,
     "name": "SE Louisiana Lions",
     "abbr": "SELA",
-    "score": 59,
-    "winner": null
+    "score": 61,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "1:04 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401925814",
@@ -4787,21 +4787,21 @@
     "key": "la-salle",
     "name": "La Salle Explorers",
     "abbr": "LAS",
-    "score": 81,
-    "winner": null
+    "score": 93,
+    "winner": true
    },
    "away": {
     "espn_id": "2747",
     "key": null,
     "name": "Wofford Terriers",
     "abbr": "WOF",
-    "score": 72,
-    "winner": null
+    "score": 86,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "2:51 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911313",
@@ -4832,21 +4832,21 @@
     "key": "rhode-island",
     "name": "Rhode Island Rams",
     "abbr": "URI",
-    "score": 66,
-    "winner": null
+    "score": 78,
+    "winner": true
    },
    "away": {
     "espn_id": "225",
     "key": null,
     "name": "Brown Bears",
     "abbr": "BRWN",
-    "score": 54,
-    "winner": null
+    "score": 63,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "7:22 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911243",
@@ -4878,7 +4878,7 @@
     "name": "East Carolina Pirates",
     "abbr": "ECU",
     "score": 79,
-    "winner": null
+    "winner": false
    },
    "away": {
     "espn_id": "257",
@@ -4886,12 +4886,12 @@
     "name": "Richmond Spiders",
     "abbr": "RICH",
     "score": 87,
-    "winner": null
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:00 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920239",
@@ -13047,5 +13047,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-02T01:52:15+00:00"
+ "live_at": "2026-12-02T02:24:48+00:00"
 }

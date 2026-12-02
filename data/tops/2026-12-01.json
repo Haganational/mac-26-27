@@ -12,7 +12,9 @@
     "side": "under",
     "line": 137.0,
     "label": "Under 137",
-    "why": "Model has it 9.8 under the total."
+    "why": "Model has it 9.8 under the total.",
+    "result": "win",
+    "final": "47-73"
    },
    {
     "kind": "side",
@@ -24,7 +26,9 @@
     "abbr": "MARQ",
     "line": -36.5,
     "label": "Marquette Golden Eagles -36.5",
-    "why": "Third-stingiest defense on the board: 61.6 allowed a game."
+    "why": "Third-stingiest defense on the board: 61.6 allowed a game.",
+    "result": "loss",
+    "final": "47-73"
    }
   ],
   "leslie": [
@@ -62,7 +66,9 @@
     "abbr": "WAG",
     "line": 36.5,
     "label": "Wagner Seahawks +36.5",
-    "why": "Model is 11.8 points off the number."
+    "why": "Model is 11.8 points off the number.",
+    "result": "win",
+    "final": "47-73"
    },
    {
     "kind": "side",
@@ -90,7 +96,9 @@
     "abbr": "TROY",
     "line": 3.5,
     "label": "Troy Trojans +3.5",
-    "why": "Home dog in the window. I like a building that owes me money."
+    "why": "Home dog in the window. I like a building that owes me money.",
+    "result": "win",
+    "final": "70-76"
    },
    {
     "kind": "total",
@@ -100,7 +108,9 @@
     "side": "over",
     "line": 147.0,
     "label": "Over 147",
-    "why": "Somebody's been buying every rubber duck in South Jersey. Every single one. I'm on the over. You didn't hear it from me."
+    "why": "Somebody's been buying every rubber duck in South Jersey. Every single one. I'm on the over. You didn't hear it from me.",
+    "result": "loss",
+    "final": "70-76"
    }
   ]
  },

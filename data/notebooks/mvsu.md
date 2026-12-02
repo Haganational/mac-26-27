@@ -62,7 +62,7 @@ Lorraine Pickett grew up on her family's farm near Itta Bena and teaches high sc
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -78,3 +78,4 @@ Lorraine Pickett grew up on her family's farm near Itta Bena and teaches high sc
 - 2026-11-26: Social recap posted (L 77-100 vs New Mexico Lobos): https://hardwoodbricks.com/mw/games/401924897.html <!-- post:401924897:recap -->
 - 2026-11-30: Social preview posted: https://hardwoodbricks.com/swac/games/401925734.html <!-- post:401925734:preview -->
 - 2026-12-02: L 67-90 at Michigan Wolverines. Barometer 9 (despondent). <!-- g:401925734 -->
+- 2026-12-02: Social recap posted (L 67-90 vs Michigan Wolverines): https://hardwoodbricks.com/swac/games/401925734.html <!-- post:401925734:recap -->

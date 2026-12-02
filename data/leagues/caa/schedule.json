@@ -4289,21 +4289,21 @@
     "key": null,
     "name": "Old Dominion Monarchs",
     "abbr": "ODU",
-    "score": 58,
-    "winner": null
+    "score": 65,
+    "winner": true
    },
    "away": {
     "espn_id": "2182",
     "key": "drexel",
     "name": "Drexel Dragons",
     "abbr": "DREX",
-    "score": 49,
-    "winner": null
+    "score": 55,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "3:18 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401918457",
@@ -4379,7 +4379,7 @@
     "key": null,
     "name": "Saint Mary's Gaels",
     "abbr": "SMC",
-    "score": null,
+    "score": 3,
     "winner": null
    },
    "away": {
@@ -4387,13 +4387,13 @@
     "key": "hofstra",
     "name": "Hofstra Pride",
     "abbr": "HOF",
-    "score": null,
+    "score": 2,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "18:38 - 1st"
   },
   {
    "game_id": "401925842",
@@ -12096,5 +12096,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-02T01:58:03+00:00"
+ "live_at": "2026-12-02T02:34:07+00:00"
 }

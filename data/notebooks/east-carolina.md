@@ -27,9 +27,9 @@ Tamsin Whitley grew up in Pitt County in a family that has argued about vinegar 
 
 ## Barometer
 
-**51 of 100, steady.** Record 4-4 (0-0 in conference), streak W1, last five WLLLW.
+**45 of 100, steady.** Record 4-5 (0-0 in conference), streak L1, last five LLLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Tamsin editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Tamsin editorializes: 63% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Tamsin Whitley grew up in Pitt County in a family that has argued about vinegar 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -91,3 +91,5 @@ Tamsin Whitley grew up in Pitt County in a family that has argued about vinegar 
 - 2026-11-28: W 92-43 vs North Carolina Wesleyan Battling Bishops. Barometer 51 (steady). <!-- g:401918980 -->
 - 2026-11-28: Social recap posted (W 92-43 vs North Carolina Wesleyan Battling Bishops): https://hardwoodbricks.com/american/games/401918980.html <!-- post:401918980:recap -->
 - 2026-11-30: Social preview posted: https://hardwoodbricks.com/a10/games/401911243.html <!-- post:401911243:preview -->
+- 2026-12-02: L 79-87 vs Richmond Spiders. Barometer 45 (steady). <!-- g:401911243 -->
+- 2026-12-02: Social recap posted (L 79-87 vs Richmond Spiders): https://hardwoodbricks.com/a10/games/401911243.html <!-- post:401911243:recap -->
