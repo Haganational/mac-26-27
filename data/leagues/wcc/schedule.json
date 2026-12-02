@@ -3613,21 +3613,21 @@
     "key": null,
     "name": "Air Force Falcons",
     "abbr": "AF",
-    "score": 71,
-    "winner": null
+    "score": 75,
+    "winner": false
    },
    "away": {
     "espn_id": "2172",
     "key": "denver",
     "name": "Denver Pioneers",
     "abbr": "DEN",
-    "score": 86,
-    "winner": null
+    "score": 87,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "1:55 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911525",
@@ -3658,21 +3658,21 @@
     "key": null,
     "name": "UC Davis Aggies",
     "abbr": "UCD",
-    "score": 50,
-    "winner": null
+    "score": 60,
+    "winner": false
    },
    "away": {
     "espn_id": "2501",
     "key": "portland",
     "name": "Portland Pilots",
     "abbr": "PORT",
-    "score": 61,
-    "winner": null
+    "score": 66,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "2:52 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917554",
@@ -3703,21 +3703,21 @@
     "key": "saint-marys",
     "name": "Saint Mary's Gaels",
     "abbr": "SMC",
-    "score": 57,
-    "winner": null
+    "score": 81,
+    "winner": true
    },
    "away": {
     "espn_id": "2275",
     "key": null,
     "name": "Hofstra Pride",
     "abbr": "HOF",
-    "score": 49,
-    "winner": null
+    "score": 71,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "12:20 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917555",
@@ -3748,7 +3748,7 @@
     "key": "san-diego",
     "name": "San Diego Toreros",
     "abbr": "USD",
-    "score": 45,
+    "score": 68,
     "winner": null
    },
    "away": {
@@ -3756,13 +3756,13 @@
     "key": null,
     "name": "Hawai'i Rainbow Warriors",
     "abbr": "HAW",
-    "score": 44,
+    "score": 68,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "12:00 - 2nd"
+   "detail": "0:11 - 2nd"
   },
   {
    "game_id": "401917553",
@@ -3793,7 +3793,7 @@
     "key": "seattle",
     "name": "Seattle U Redhawks",
     "abbr": "SEA",
-    "score": 39,
+    "score": 66,
     "winner": null
    },
    "away": {
@@ -3801,13 +3801,13 @@
     "key": null,
     "name": "Norfolk State Spartans",
     "abbr": "NORF",
-    "score": 13,
+    "score": 27,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "9:14 - 2nd"
   },
   {
    "game_id": "401911460",
@@ -9728,5 +9728,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-02T03:57:02+00:00"
+ "live_at": "2026-12-02T04:34:40+00:00"
 }

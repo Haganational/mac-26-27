@@ -3135,21 +3135,21 @@
     "key": "air-force",
     "name": "Air Force Falcons",
     "abbr": "AF",
-    "score": 68,
-    "winner": null
+    "score": 75,
+    "winner": false
    },
    "away": {
     "espn_id": "2172",
     "key": null,
     "name": "Denver Pioneers",
     "abbr": "DEN",
-    "score": 81,
-    "winner": null
+    "score": 87,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "3:35 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911525",
@@ -3180,21 +3180,21 @@
     "key": "uc-davis",
     "name": "UC Davis Aggies",
     "abbr": "UCD",
-    "score": 47,
-    "winner": null
+    "score": 60,
+    "winner": false
    },
    "away": {
     "espn_id": "2501",
     "key": null,
     "name": "Portland Pilots",
     "abbr": "PORT",
-    "score": 57,
-    "winner": null
+    "score": 66,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "5:27 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401909764",
@@ -3270,7 +3270,7 @@
     "key": null,
     "name": "San Diego Toreros",
     "abbr": "USD",
-    "score": 43,
+    "score": 60,
     "winner": null
    },
    "away": {
@@ -3278,13 +3278,13 @@
     "key": "hawaii",
     "name": "Hawai'i Rainbow Warriors",
     "abbr": "HAW",
-    "score": 42,
+    "score": 60,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "13:50 - 2nd"
+   "detail": "3:34 - 2nd"
   },
   {
    "game_id": "401911401",
@@ -9212,5 +9212,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-02T03:49:54+00:00"
+ "live_at": "2026-12-02T04:25:58+00:00"
 }

@@ -68,7 +68,7 @@ Magnus Lindstrom is a Cedar Falls hog farmer's son who learned the old Norse sag
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -93,3 +93,4 @@ Magnus Lindstrom is a Cedar Falls hog farmer's son who learned the old Norse sag
 - 2026-11-28: Social recap posted (W 71-60 vs Robert Morris Colonials): https://hardwoodbricks.com/horizon/games/401927389.html <!-- post:401927389:recap -->
 - 2026-11-30: Social preview posted: https://hardwoodbricks.com/mvc/games/401909790.html <!-- post:401909790:preview -->
 - 2026-12-02: L 57-80 at Kansas Jayhawks. Barometer 39 (testy). <!-- g:401909790 -->
+- 2026-12-02: Social recap posted (L 57-80 vs Kansas Jayhawks): https://hardwoodbricks.com/mvc/games/401909790.html <!-- post:401909790:recap -->

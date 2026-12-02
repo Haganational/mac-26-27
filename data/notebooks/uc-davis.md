@@ -27,7 +27,7 @@ Walter Jennings farmed processing tomatoes outside Woodland for thirty years, th
 
 ## Barometer
 
-**53 of 100, steady.** Record 5-3 (0-0 in conference), streak L1, last five WLWWL.
+**47 of 100, steady.** Record 5-4 (0-0 in conference), streak L2, last five LWWLL.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Walter editorializes: 62% of stories right now.
 
@@ -65,7 +65,7 @@ Walter Jennings farmed processing tomatoes outside Woodland for thirty years, th
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -88,3 +88,5 @@ Walter Jennings farmed processing tomatoes outside Woodland for thirty years, th
 - 2026-11-28: L 61-78 vs (neutral) Pacific Tigers. Barometer 53 (steady). <!-- g:401911524 -->
 - 2026-11-28: Social recap posted (L 61-78 vs Pacific Tigers): https://hardwoodbricks.com/mw/games/401911524.html <!-- post:401911524:recap -->
 - 2026-11-30: Social preview posted: https://hardwoodbricks.com/mw/games/401911525.html <!-- post:401911525:preview -->
+- 2026-12-02: L 60-66 vs Portland Pilots. Barometer 47 (steady). <!-- g:401911525 -->
+- 2026-12-02: Social recap posted (L 60-66 vs Portland Pilots): https://hardwoodbricks.com/mw/games/401911525.html <!-- post:401911525:recap -->
