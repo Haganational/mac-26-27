@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T23:22:29+00:00",
+ "fetched_at": "2026-12-02T18:24:49+00:00",
  "season": 2027,
  "games": [
   {
@@ -4276,11 +4276,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/temple-owls-mens-basketball-tickets-liacouras-center-12-1-2026--sports-ncaa-basketball/production/7483983?wsUser=717",
-    "low": 22.0,
-    "since": "2026-11-18T23:10:13Z"
-   },
+   "tickets": null,
    "venue": "Liacouras Center",
    "venue_city": "Philadelphia",
    "venue_state": "PA",
@@ -4321,11 +4317,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/east-carolina-pirates-mens-basketball-tickets-williams-arena-at-minges-coliseum-12-1-2026--sports-ncaa-basketball/production/7387447?wsUser=717",
-    "low": 9.0,
-    "since": "2026-11-18T23:10:13Z"
-   },
+   "tickets": null,
    "venue": "Williams Arena at Minges Coliseum",
    "venue_city": "Greenville",
    "venue_state": "NC",
@@ -4366,11 +4358,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/memphis-tigers-mens-basketball-tickets-fedexforum-12-2-2026--sports-ncaa-basketball/production/7413991?wsUser=717",
-    "low": 15.0,
-    "since": "2026-11-18T23:10:13Z"
-   },
+   "tickets": null,
    "venue": "FedExForum",
    "venue_city": "Memphis",
    "venue_state": "TN",
@@ -4379,7 +4367,7 @@
     "key": "memphis",
     "name": "Memphis Tigers",
     "abbr": "MEM",
-    "score": 33,
+    "score": null,
     "winner": null
    },
    "away": {
@@ -4387,13 +4375,13 @@
     "key": null,
     "name": "Jackson State Tigers",
     "abbr": "JKST",
-    "score": 16,
+    "score": null,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "3:00 - 1st"
+   "detail": "11:52 - 2nd"
   },
   {
    "game_id": "401923264",
@@ -4413,7 +4401,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/florida-international-panthers-mens-basketball-tickets-ocean-bank-convocation-center-12-2-2026--sports-ncaa-basketball/production/7745948?wsUser=717",
-    "low": 18.0,
+    "low": 22.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Ocean Bank Convocation Center",
@@ -4458,7 +4446,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/south-florida-bulls-mens-basketball-tickets-yuengling-center-12-2-2026--sports-ncaa-basketball/production/7413175?wsUser=717",
-    "low": 5.0,
+    "low": 6.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Yuengling Center",
@@ -4503,7 +4491,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/uab-blazers-mens-basketball-tickets-bartow-arena-12-2-2026--sports-ncaa-basketball/production/7632069?wsUser=717",
-    "low": 30.0,
+    "low": 29.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Bartow Arena",
@@ -4548,7 +4536,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/unc-charlotte-49ers-mens-basketball-tickets-halton-arena-12-2-2026--sports-ncaa-basketball/production/7790804?wsUser=717",
-    "low": 30.0,
+    "low": 29.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Halton Arena",
@@ -4773,7 +4761,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/baylor-bears-mens-basketball-tickets-foster-pavilion-12-5-2026--sports-ncaa-basketball/production/7324078?wsUser=717",
-    "low": 28.0,
+    "low": 29.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Foster Pavilion",
@@ -4923,6 +4911,45 @@
     "key": "utsa",
     "name": "UTSA Roadrunners",
     "abbr": "UTSA",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401929279",
+   "date": "2026-12-05T21:30Z",
+   "name": "Temple Owls at Pennsylvania Quakers",
+   "short_name": "TEM VS PENN",
+   "season_type": "reg",
+   "neutral_site": true,
+   "conference_game": false,
+   "time_tba": false,
+   "broadcasts": [],
+   "tickets": {
+    "url": "https://www.vividseats.com/philadelphia-big-5-classic-tickets-xfinity-mobile-arena-12-5-2026--sports-basketball/production/7495310?wsUser=717",
+    "low": 48.0,
+    "since": "2026-12-02T18:24:49Z"
+   },
+   "venue": "Xfinity Mobile Arena",
+   "venue_city": "Philadelphia",
+   "venue_state": "PA",
+   "home": {
+    "espn_id": "219",
+    "key": null,
+    "name": "Pennsylvania Quakers",
+    "abbr": "PENN",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "218",
+    "key": "temple",
+    "name": "Temple Owls",
+    "abbr": "TEM",
     "score": null,
     "winner": null
    },
@@ -5129,7 +5156,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/north-texas-mean-green-mens-basketball-tickets-super-pit-at-unt-coliseum-12-6-2026--sports-ncaa-basketball/production/7589648?wsUser=717",
-    "low": 9.0,
+    "low": 8.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "The Super Pit",
@@ -5935,7 +5962,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/western-kentucky-hilltoppers-mens-basketball-tickets-diddle-arena-12-12-2026--sports-ncaa-basketball/production/7555402?wsUser=717",
-    "low": 7.0,
+    "low": 6.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "E.A. Diddle Arena",
@@ -6780,7 +6807,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/south-florida-bulls-mens-basketball-tickets-yuengling-center-12-19-2026--sports-ncaa-basketball/production/7413183?wsUser=717",
-    "low": 19.0,
+    "low": 20.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Yuengling Center",
@@ -7544,7 +7571,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/florida-atlantic-owls-mens-basketball-tickets-eleanor-r-baldwin-arena-12-27-2026--sports-ncaa-basketball/production/7612571?wsUser=717",
-    "low": 26.0,
+    "low": 16.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Abessinio Court at Eleanor R. Baldwin Arena",
@@ -11564,7 +11591,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/east-carolina-pirates-mens-basketball-tickets-williams-arena-at-minges-coliseum-2-27-2027--sports-ncaa-basketball/production/7631915?wsUser=717",
-    "low": 33.0,
+    "low": 30.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Williams Arena at Minges Coliseum",
@@ -12254,6 +12281,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-02T17:42:14+00:00"
+ ]
 }

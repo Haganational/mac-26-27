@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T23:25:50+00:00",
+ "fetched_at": "2026-12-02T18:27:57+00:00",
  "season": 2027,
  "games": [
   {
@@ -2925,11 +2925,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/st-johns-red-storm-mens-basketball-tickets-carnesecca-arena-12-1-2026--sports-ncaa-basketball/production/7555656?wsUser=717",
-    "low": 5.0,
-    "since": "2026-11-18T23:12:20Z"
-   },
+   "tickets": null,
    "venue": "Carnesecca Arena",
    "venue_city": "Queens",
    "venue_state": "NY",
@@ -2970,11 +2966,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/rhode-island-rams-mens-basketball-tickets-ryan-center-12-1-2026--sports-ncaa-basketball/production/7462739?wsUser=717",
-    "low": 9.0,
-    "since": "2026-11-18T23:12:20Z"
-   },
+   "tickets": null,
    "venue": "Thomas M. Ryan Center",
    "venue_city": "Kingston",
    "venue_state": "RI",
@@ -3015,11 +3007,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/penn-quakers-mens-basketball-tickets-palestra-12-1-2026--sports-ncaa-basketball/production/7546515?wsUser=717",
-    "low": 10.0,
-    "since": "2026-11-18T23:12:20Z"
-   },
+   "tickets": null,
    "venue": "The Palestra",
    "venue_city": "Philadelphia",
    "venue_state": "PA",
@@ -3148,7 +3136,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/davidson-college-wildcats-mens-basketball-tickets-belk-arena-12-2-2026--sports-ncaa-basketball/production/7627850?wsUser=717",
-    "low": 23.0,
+    "low": 17.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "John M. Belk Arena",
@@ -3193,7 +3181,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/vermont-catamounts-mens-basketball-tickets-roy-l-patrick-memorial-gymnasium-12-3-2026--sports-ncaa-basketball/production/7626611?wsUser=717",
-    "low": 11.0,
+    "low": 13.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Patrick Gymnasium",
@@ -3328,7 +3316,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/duke-blue-devils-mens-basketball-tickets-cameron-indoor-stadium-12-4-2026--sports-ncaa-basketball/production/7390386?wsUser=717",
-    "low": 77.0,
+    "low": 89.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Cameron Indoor Stadium",
@@ -3437,6 +3425,45 @@
     "key": "yale",
     "name": "Yale Bulldogs",
     "abbr": "YALE",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401929279",
+   "date": "2026-12-05T21:30Z",
+   "name": "Temple Owls at Pennsylvania Quakers",
+   "short_name": "TEM VS PENN",
+   "season_type": "reg",
+   "neutral_site": true,
+   "conference_game": false,
+   "time_tba": false,
+   "broadcasts": [],
+   "tickets": {
+    "url": "https://www.vividseats.com/philadelphia-big-5-classic-tickets-xfinity-mobile-arena-12-5-2026--sports-basketball/production/7495310?wsUser=717",
+    "low": 48.0,
+    "since": "2026-12-02T18:27:57Z"
+   },
+   "venue": "Xfinity Mobile Arena",
+   "venue_city": "Philadelphia",
+   "venue_state": "PA",
+   "home": {
+    "espn_id": "219",
+    "key": "penn",
+    "name": "Pennsylvania Quakers",
+    "abbr": "PENN",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "218",
+    "key": null,
+    "name": "Temple Owls",
+    "abbr": "TEM",
     "score": null,
     "winner": null
    },
@@ -3774,7 +3801,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/brown-university-bears-mens-basketball-tickets-pizzitola-memorial-sports-center-12-9-2027--sports-ncaa-basketball/production/7444655?wsUser=717",
-    "low": 10.0,
+    "low": 12.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Pizzitola Sports Center",
@@ -4245,7 +4272,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/dartmouth-big-green-mens-basketball-tickets-leede-arena-at-berry-sports-center-12-20-2026--sports-ncaa-basketball/production/7766039?wsUser=717",
-    "low": 35.0,
+    "low": 32.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Leede Arena",
@@ -4380,7 +4407,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/brown-university-bears-mens-basketball-tickets-pizzitola-memorial-sports-center-12-22-2027--sports-ncaa-basketball/production/7444657?wsUser=717",
-    "low": 10.0,
+    "low": 29.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Pizzitola Sports Center",
@@ -4560,7 +4587,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/washington-huskies-mens-basketball-tickets-alaska-airlines-arena-12-28-2026--sports-ncaa-basketball/production/7540614?wsUser=717",
-    "low": 13.0,
+    "low": 11.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Alaska Airlines Arena",
@@ -4691,7 +4718,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/brown-university-bears-mens-basketball-tickets-pizzitola-memorial-sports-center-12-29-2027--sports-ncaa-basketball/production/7444659?wsUser=717",
-    "low": 12.0,
+    "low": 29.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Pizzitola Sports Center",
@@ -4996,7 +5023,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/dartmouth-big-green-mens-basketball-tickets-leede-arena-at-berry-sports-center-1-4-2027--sports-ncaa-basketball/production/7766043?wsUser=717",
-    "low": 35.0,
+    "low": 34.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Leede Arena",
@@ -5242,7 +5269,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/dartmouth-big-green-mens-basketball-tickets-leede-arena-at-berry-sports-center-1-9-2027--sports-ncaa-basketball/production/7766045?wsUser=717",
-    "low": 35.0,
+    "low": 34.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Leede Arena",
@@ -5404,7 +5431,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/princeton-tigers-mens-basketball-tickets-jadwin-gymnasium-1-16-2027--sports-ncaa-basketball/production/7597836?wsUser=717",
-    "low": 30.0,
+    "low": 26.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Jadwin Gymnasium",
@@ -5560,7 +5587,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/princeton-tigers-mens-basketball-tickets-jadwin-gymnasium-1-18-2027--sports-ncaa-basketball/production/7616998?wsUser=717",
-    "low": 37.0,
+    "low": 36.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Jadwin Gymnasium",
@@ -5644,7 +5671,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/brown-university-bears-mens-basketball-tickets-pizzitola-memorial-sports-center-1-23-2027--sports-ncaa-basketball/production/7444663?wsUser=717",
-    "low": 21.0,
+    "low": 29.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Pizzitola Sports Center",
@@ -5806,7 +5833,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/dartmouth-big-green-mens-basketball-tickets-leede-arena-at-berry-sports-center-1-29-2027--sports-ncaa-basketball/production/7766047?wsUser=717",
-    "low": 35.0,
+    "low": 34.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Leede Arena",
@@ -6091,7 +6118,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/dartmouth-big-green-mens-basketball-tickets-leede-arena-at-berry-sports-center-1-30-2027--sports-ncaa-basketball/production/7766049?wsUser=717",
-    "low": 35.0,
+    "low": 34.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Leede Arena",
@@ -6651,7 +6678,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/dartmouth-big-green-mens-basketball-tickets-leede-arena-at-berry-sports-center-2-20-2027--sports-ncaa-basketball/production/7766051?wsUser=717",
-    "low": 35.0,
+    "low": 33.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Leede Arena",
@@ -6858,7 +6885,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/dartmouth-big-green-mens-basketball-tickets-leede-arena-at-berry-sports-center-2-26-2027--sports-ncaa-basketball/production/7766053?wsUser=717",
-    "low": 35.0,
+    "low": 33.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Leede Arena",
@@ -6936,7 +6963,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/dartmouth-big-green-mens-basketball-tickets-leede-arena-at-berry-sports-center-2-27-2027--sports-ncaa-basketball/production/7766055?wsUser=717",
-    "low": 35.0,
+    "low": 34.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Leede Arena",
@@ -7221,7 +7248,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/princeton-tigers-mens-basketball-tickets-jadwin-gymnasium-3-6-2027--sports-ncaa-basketball/production/7597838?wsUser=717",
-    "low": 39.0,
+    "low": 36.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Jadwin Gymnasium",
@@ -7248,6 +7275,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-02T02:33:02+00:00"
+ ]
 }

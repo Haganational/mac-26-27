@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T23:26:52+00:00",
+ "fetched_at": "2026-12-02T18:28:56+00:00",
  "season": 2027,
  "games": [
   {
@@ -4276,11 +4276,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/old-dominion-monarchs-mens-basketball-tickets-chartway-arena-12-1-2026--sports-ncaa-basketball/production/7399882?wsUser=717",
-    "low": 17.0,
-    "since": "2026-11-18T23:13:01Z"
-   },
+   "tickets": null,
    "venue": "Chartway Arena",
    "venue_city": "Norfolk",
    "venue_state": "VA",
@@ -4321,11 +4317,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/william-and-mary-tribe-mens-basketball-tickets-kaplan-arena-12-1-2026--sports-ncaa-basketball/production/7565135?wsUser=717",
-    "low": 17.0,
-    "since": "2026-11-18T23:13:01Z"
-   },
+   "tickets": null,
    "venue": "Kaplan Arena",
    "venue_city": "Williamsburg",
    "venue_state": "VA",
@@ -4366,11 +4358,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/st-marys-gaels-mens-basketball-tickets-university-credit-union-pavilion-12-1-2026--sports-ncaa-basketball/production/7686821?wsUser=717",
-    "low": 47.0,
-    "since": "2026-11-18T23:13:01Z"
-   },
+   "tickets": null,
    "venue": "University Credit Union Pavilion",
    "venue_city": "Moraga",
    "venue_state": "CA",
@@ -4680,7 +4668,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/unc-charlotte-49ers-mens-basketball-tickets-halton-arena-12-2-2026--sports-ncaa-basketball/production/7790804?wsUser=717",
-    "low": 30.0,
+    "low": 29.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Halton Arena",
@@ -4770,7 +4758,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/maine-black-bears-mens-basketball-tickets-memorial-gymnasium---university-of-maine-12-5-2026--sports-ncaa-basketball/production/7593887?wsUser=717",
-    "low": 26.0,
+    "low": 14.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Skip Chappelle Court in Memorial Gymnasium",
@@ -4830,6 +4818,45 @@
     "key": null,
     "name": "Norfolk State Spartans",
     "abbr": "NORF",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401929278",
+   "date": "2026-12-05T19:00Z",
+   "name": "La Salle Explorers at Drexel Dragons",
+   "short_name": "LAS @ DREX",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": false,
+   "time_tba": false,
+   "broadcasts": [],
+   "tickets": {
+    "url": "https://www.vividseats.com/philadelphia-big-5-classic-tickets-xfinity-mobile-arena-12-5-2026--sports-basketball/production/7495310?wsUser=717",
+    "low": 48.0,
+    "since": "2026-12-02T18:28:56Z"
+   },
+   "venue": "Xfinity Mobile Arena",
+   "venue_city": "Philadelphia",
+   "venue_state": "PA",
+   "home": {
+    "espn_id": "2182",
+    "key": "drexel",
+    "name": "Drexel Dragons",
+    "abbr": "DREX",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2325",
+    "key": null,
+    "name": "La Salle Explorers",
+    "abbr": "LAS",
     "score": null,
     "winner": null
    },
@@ -5208,7 +5235,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/ole-miss-rebels-mens-basketball-tickets-the-sandy-and-john-black-pavilion-at-ole-miss-12-7-2026--sports-ncaa-basketball/production/7600224?wsUser=717",
-    "low": 9.0,
+    "low": 10.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "The Sandy and John Black Pavilion at Ole Miss",
@@ -5928,7 +5955,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/richmond-spiders-mens-basketball-tickets-robins-center-12-12-2026--sports-ncaa-basketball/production/7290633?wsUser=717",
-    "low": 17.0,
+    "low": 14.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Robins Center",
@@ -7100,7 +7127,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/brown-university-bears-mens-basketball-tickets-pizzitola-memorial-sports-center-12-22-2027--sports-ncaa-basketball/production/7444657?wsUser=717",
-    "low": 10.0,
+    "low": 29.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Pizzitola Sports Center",
@@ -7475,7 +7502,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/mississippi-state-bulldogs-mens-basketball-tickets-humphrey-coliseum-12-28-2026--sports-ncaa-basketball/production/7369256?wsUser=717",
-    "low": 10.0,
+    "low": 12.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Humphrey Coliseum",
@@ -12095,6 +12122,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-02T04:40:37+00:00"
+ ]
 }

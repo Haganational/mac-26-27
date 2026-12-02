@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T23:42:11+00:00",
+ "fetched_at": "2026-12-02T18:43:34+00:00",
  "season": 2027,
  "games": [
   {
@@ -3792,11 +3792,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/chattanooga-mocs-mens-basketball-tickets-utc-mckenzie-arena-12-1-2026--sports-ncaa-basketball/production/7745860?wsUser=717",
-    "low": 95.0,
-    "since": "2026-11-18T23:22:50Z"
-   },
+   "tickets": null,
    "venue": "McKenzie Arena",
    "venue_city": "Chattanooga",
    "venue_state": "TN",
@@ -3837,11 +3833,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/michigan-wolverines-mens-basketball-tickets-crisler-center-12-1-2026--sports-ncaa-basketball/production/7522603?wsUser=717",
-    "low": 6.0,
-    "since": "2026-11-18T23:22:50Z"
-   },
+   "tickets": null,
    "venue": "Crisler Center",
    "venue_city": "Ann Arbor",
    "venue_state": "MI",
@@ -3882,11 +3874,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/iowa-state-cyclones-mens-basketball-tickets-hilton-coliseum-12-2-2026--sports-ncaa-basketball/production/7264749?wsUser=717",
-    "low": 5.0,
-    "since": "2026-11-18T23:22:50Z"
-   },
+   "tickets": null,
    "venue": "Hilton Coliseum",
    "venue_city": "Ames",
    "venue_state": "IA",
@@ -3927,11 +3915,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/memphis-tigers-mens-basketball-tickets-fedexforum-12-2-2026--sports-ncaa-basketball/production/7413991?wsUser=717",
-    "low": 15.0,
-    "since": "2026-11-18T23:22:50Z"
-   },
+   "tickets": null,
    "venue": "FedExForum",
    "venue_city": "Memphis",
    "venue_state": "TN",
@@ -3940,7 +3924,7 @@
     "key": null,
     "name": "Memphis Tigers",
     "abbr": "MEM",
-    "score": 35,
+    "score": null,
     "winner": null
    },
    "away": {
@@ -3948,13 +3932,13 @@
     "key": "jackson-state",
     "name": "Jackson State Tigers",
     "abbr": "JKST",
-    "score": 22,
+    "score": null,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "5:15 - 2nd"
   },
   {
    "game_id": "401909546",
@@ -3974,7 +3958,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/xavier-musketeers-mens-basketball-tickets-cintas-center-12-2-2026--sports-ncaa-basketball/production/7339602?wsUser=717",
-    "low": 7.0,
+    "low": 6.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Cintas Center",
@@ -4363,7 +4347,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/north-texas-mean-green-mens-basketball-tickets-super-pit-at-unt-coliseum-12-6-2026--sports-ncaa-basketball/production/7589648?wsUser=717",
-    "low": 9.0,
+    "low": 8.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "The Super Pit",
@@ -4453,7 +4437,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/mississippi-state-bulldogs-mens-basketball-tickets-humphrey-coliseum-12-7-2026--sports-ncaa-basketball/production/7349719?wsUser=717",
-    "low": 5.0,
+    "low": 7.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Humphrey Coliseum",
@@ -4543,7 +4527,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/uconn-huskies-mens-basketball-tickets-gampel-pavilion-12-8-2026--sports-ncaa-basketball/production/7581917?wsUser=717",
-    "low": 8.0,
+    "low": 6.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "M&T Bank Center at Gampel Pavilion",
@@ -4633,7 +4617,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/texas-longhorns-mens-basketball-tickets-moody-center-atx-12-8-2026--sports-ncaa-basketball/production/7383703?wsUser=717",
-    "low": 6.0,
+    "low": 7.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Moody Center",
@@ -4802,7 +4786,7 @@
     }
    ],
    "tickets": {
-    "url": "https://www.vividseats.com/pepperdine-waves-mens-basketball-tickets-the-mountain-at-mullin-park-12-9-2026--sports-ncaa-basketball/production/7711815?wsUser=717",
+    "url": "https://www.vividseats.com/oregon-ducks-mens-basketball-tickets-matthew-knight-arena-11-15-2026--sports-ncaa-basketball/production/7636968?wsUser=717",
     "low": 13.0,
     "since": "2026-11-18T23:22:50Z"
    },
@@ -5843,7 +5827,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/air-force-academy-falcons-mens-basketball-tickets-clune-arena-12-18-2026--sports-ncaa-basketball/production/7383952?wsUser=717",
-    "low": 15.0,
+    "low": 14.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Clune Arena",
@@ -6058,7 +6042,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/st-louis-billikens-mens-basketball-tickets-chaifetz-arena-12-20-2026--sports-ncaa-basketball/production/7400629?wsUser=717",
-    "low": 13.0,
+    "low": 14.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Chaifetz Arena",
@@ -6318,7 +6302,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/north-carolina-state-wolfpack-mens-basketball-tickets-lenovo-center-12-22-2026--sports-ncaa-basketball/production/7538363?wsUser=717",
-    "low": 8.0,
+    "low": 14.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Lenovo Center",
@@ -10920,6 +10904,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-02T18:03:53+00:00"
+ ]
 }
