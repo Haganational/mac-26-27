@@ -65,7 +65,7 @@ Walter Jennings farmed processing tomatoes outside Woodland for thirty years, th
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -90,3 +90,4 @@ Walter Jennings farmed processing tomatoes outside Woodland for thirty years, th
 - 2026-11-30: Social preview posted: https://hardwoodbricks.com/mw/games/401911525.html <!-- post:401911525:preview -->
 - 2026-12-02: L 60-66 vs Portland Pilots. Barometer 47 (steady). <!-- g:401911525 -->
 - 2026-12-02: Social recap posted (L 60-66 vs Portland Pilots): https://hardwoodbricks.com/mw/games/401911525.html <!-- post:401911525:recap -->
+- 2026-12-02: Social preview posted: https://hardwoodbricks.com/mw/games/401911526.html <!-- post:401911526:preview -->

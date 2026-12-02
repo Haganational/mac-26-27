@@ -69,7 +69,7 @@ Cleo Haddad grew up in Carbondale, where her Lebanese-American family runs a bak
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -91,3 +91,4 @@ Cleo Haddad grew up in Carbondale, where her Lebanese-American family runs a bak
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/mvc/games/401920954.html <!-- post:401920954:preview -->
 - 2026-11-29: L 80-85 vs Portland State Vikings. Barometer 42 (testy). <!-- g:401920954 -->
 - 2026-11-29: Social recap posted (L 80-85 vs Portland State Vikings): https://hardwoodbricks.com/mvc/games/401920954.html <!-- post:401920954:recap -->
+- 2026-12-02: Social preview posted: https://hardwoodbricks.com/mvc/games/401920955.html <!-- post:401920955:preview -->

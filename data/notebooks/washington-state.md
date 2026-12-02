@@ -72,7 +72,7 @@ Theo Whitlock grew up on a wheat farm outside Pullman and still manages the grai
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -96,3 +96,4 @@ Theo Whitlock grew up on a wheat farm outside Pullman and still manages the grai
 - 2026-11-29: Social preview posted: https://hardwoodbricks.com/mvc/games/401927383.html <!-- post:401927383:preview -->
 - 2026-12-01: L 72-76 at Murray State Racers. Barometer 52 (steady). <!-- g:401927383 -->
 - 2026-12-01: Social recap posted (L 72-76 vs Murray State Racers): https://hardwoodbricks.com/mvc/games/401927383.html <!-- post:401927383:recap -->
+- 2026-12-02: Social preview posted: https://hardwoodbricks.com/mvc/games/401920955.html <!-- post:401920955:preview -->
