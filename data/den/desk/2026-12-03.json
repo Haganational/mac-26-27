@@ -13,7 +13,7 @@
    "school": "Portland State",
    "tag": "AI anchor"
   },
-  "max": 143,
+  "max": 141,
   "picks": [
    {
     "abbr": "PRST",
@@ -38,17 +38,6 @@
     "worth": 28
    },
    {
-    "abbr": "UTU",
-    "game_id": "401913420",
-    "kind": "ratings",
-    "short": "Utah Tech",
-    "side": "home",
-    "team_id": "3101",
-    "tip": "2026-12-04T02:00Z",
-    "why": "Our ratings 81%, pregame win chance 69%.",
-    "worth": 31
-   },
-   {
     "abbr": "IDHO",
     "game_id": "401913417",
     "kind": "ratings",
@@ -58,6 +47,17 @@
     "tip": "2026-12-04T01:00Z",
     "why": "Our ratings 61%, pregame win chance 50%.",
     "worth": 50
+   },
+   {
+    "abbr": "UVU",
+    "game_id": "401917375",
+    "kind": "ratings",
+    "short": "Utah Valley",
+    "side": "away",
+    "team_id": "3084",
+    "tip": "2026-12-04T03:00Z",
+    "why": "Our ratings 60%, pregame win chance 71%.",
+    "worth": 29
    }
   ],
   "rule": "Pick 1 is the anchor's own school. Picks 2 to 4 are where our ratings disagree most with the pregame win chance, on our ratings' side."
@@ -85,7 +85,7 @@
    "team_id": "261",
    "tip": "2026-12-03T23:00Z",
    "why": "Homer pick.",
-   "worth": 55
+   "worth": 56
   },
   {
    "abbr": "PRIN",
@@ -97,7 +97,7 @@
    "team_id": "163",
    "tip": "2026-12-03T23:00Z",
    "why": "Homer pick.",
-   "worth": 45
+   "worth": 44
   },
   {
    "abbr": "LEM",
@@ -181,7 +181,7 @@
    "team_id": "2454",
    "tip": "2026-12-04T00:00Z",
    "why": "Homer pick.",
-   "worth": 47
+   "worth": 48
   },
   {
    "abbr": "SDAK",
@@ -193,7 +193,7 @@
    "team_id": "233",
    "tip": "2026-12-04T00:00Z",
    "why": "Homer pick.",
-   "worth": 53
+   "worth": 52
   },
   {
    "abbr": "GB",
@@ -301,7 +301,7 @@
    "team_id": "270",
    "tip": "2026-12-04T01:00Z",
    "why": "Homer pick.",
-   "worth": 60
+   "worth": 61
   },
   {
    "abbr": "WRST",
@@ -313,7 +313,7 @@
    "team_id": "2750",
    "tip": "2026-12-04T01:00Z",
    "why": "Homer pick.",
-   "worth": 40
+   "worth": 39
   },
   {
    "abbr": "SIU",
@@ -325,7 +325,7 @@
    "team_id": "79",
    "tip": "2026-12-04T01:00Z",
    "why": "Homer pick.",
-   "worth": 51
+   "worth": 52
   },
   {
    "abbr": "WSU",
@@ -337,7 +337,7 @@
    "team_id": "265",
    "tip": "2026-12-04T01:00Z",
    "why": "Homer pick.",
-   "worth": 49
+   "worth": 48
   },
   {
    "abbr": "NICH",
@@ -373,7 +373,7 @@
    "team_id": "47",
    "tip": "2026-12-04T01:00Z",
    "why": "Homer pick.",
-   "worth": 21
+   "worth": 20
   },
   {
    "abbr": "GRAM",
@@ -385,7 +385,7 @@
    "team_id": "2755",
    "tip": "2026-12-04T01:00Z",
    "why": "Homer pick.",
-   "worth": 79
+   "worth": 80
   },
   {
    "abbr": "ARST",
@@ -445,7 +445,7 @@
    "team_id": "3101",
    "tip": "2026-12-04T02:00Z",
    "why": "Homer pick.",
-   "worth": 31
+   "worth": 30
   },
   {
    "abbr": "WEB",
@@ -457,7 +457,7 @@
    "team_id": "2692",
    "tip": "2026-12-04T02:00Z",
    "why": "Homer pick.",
-   "worth": 69
+   "worth": 70
   },
   {
    "abbr": "CSUB",
@@ -529,7 +529,7 @@
    "team_id": "16",
    "tip": "2026-12-04T03:00Z",
    "why": "Homer pick.",
-   "worth": 72
+   "worth": 73
   },
   {
    "abbr": "LBSU",
