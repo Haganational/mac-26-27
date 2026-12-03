@@ -70,7 +70,7 @@ Kiki Takahashi grew up in Normal skating figures at the town rink before school 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -92,3 +92,4 @@ Kiki Takahashi grew up in Normal skating figures at the town rink before school 
 - 2026-11-25: Social recap posted (W 79-67 vs Tulsa Golden Hurricane): https://hardwoodbricks.com/mvc/games/401921666.html <!-- post:401921666:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/mvc/games/401926070.html <!-- post:401926070:preview -->
 - 2026-12-03: W 74-57 at Eastern Illinois Panthers. Barometer 64 (steady). <!-- g:401926070 -->
+- 2026-12-03: Social recap posted (W 74-57 vs Eastern Illinois Panthers): https://hardwoodbricks.com/mvc/games/401926070.html <!-- post:401926070:recap -->

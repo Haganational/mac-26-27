@@ -3275,21 +3275,21 @@
     "key": null,
     "name": "Wyoming Cowboys",
     "abbr": "WYO",
-    "score": 66,
-    "winner": null
+    "score": 93,
+    "winner": true
    },
    "away": {
     "espn_id": "2046",
     "key": "austin-peay",
     "name": "Austin Peay Governors",
     "abbr": "APSU",
-    "score": 57,
-    "winner": null
+    "score": 67,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "6:52 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917922",
@@ -8917,5 +8917,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-03T03:56:01+00:00"
+ "live_at": "2026-12-03T04:39:02+00:00"
 }

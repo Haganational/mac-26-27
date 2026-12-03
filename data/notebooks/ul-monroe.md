@@ -70,7 +70,7 @@ Celeste Broussard dispatched barges on the Ouachita River for twelve years and l
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -96,3 +96,4 @@ Celeste Broussard dispatched barges on the Ouachita River for twelve years and l
 - 2026-11-29: Social recap posted (L 68-88 vs Tulane Green Wave): https://hardwoodbricks.com/american/games/401917984.html <!-- post:401917984:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401917985.html <!-- post:401917985:preview -->
 - 2026-12-03: L 78-95 at Lamar Cardinals. Barometer 19 (despondent). <!-- g:401917985 -->
+- 2026-12-03: Social recap posted (L 78-95 vs Lamar Cardinals): https://hardwoodbricks.com/sunbelt/games/401917985.html <!-- post:401917985:recap -->

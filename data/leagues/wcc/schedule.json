@@ -3814,7 +3814,7 @@
     "key": null,
     "name": "Nevada Wolf Pack",
     "abbr": "NEV",
-    "score": 35,
+    "score": 68,
     "winner": null
    },
    "away": {
@@ -3822,13 +3822,13 @@
     "key": "pacific",
     "name": "Pacific Tigers",
     "abbr": "PAC",
-    "score": 17,
+    "score": 45,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "2:21 - 1st"
+   "detail": "10:03 - 2nd"
   },
   {
    "game_id": "401921066",
@@ -3859,7 +3859,7 @@
     "key": "san-francisco",
     "name": "San Francisco Dons",
     "abbr": "SF",
-    "score": 25,
+    "score": 31,
     "winner": null
    },
    "away": {
@@ -3867,13 +3867,13 @@
     "key": null,
     "name": "UNLV Rebels",
     "abbr": "UNLV",
-    "score": 29,
+    "score": 44,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "1:17 - 1st"
+   "detail": "15:03 - 2nd"
   },
   {
    "game_id": "401917556",
@@ -3904,7 +3904,7 @@
     "key": "santa-clara",
     "name": "Santa Clara Broncos",
     "abbr": "SCU",
-    "score": 52,
+    "score": 85,
     "winner": null
    },
    "away": {
@@ -3912,13 +3912,13 @@
     "key": null,
     "name": "Fresno State Bulldogs",
     "abbr": "FRES",
-    "score": 34,
+    "score": 51,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "9:41 - 2nd"
   },
   {
    "game_id": "401917557",
@@ -9704,5 +9704,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-03T03:45:59+00:00"
+ "live_at": "2026-12-03T04:24:17+00:00"
 }

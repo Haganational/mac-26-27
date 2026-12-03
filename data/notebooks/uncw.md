@@ -99,3 +99,4 @@ Surfer Sid was born on Oahu to a Samoan-Hawaiian family, moved to Wrightsville B
 - 2026-11-28: Social recap posted (W 83-80 vs Liberty Flames): https://hardwoodbricks.com/caa/games/401926796.html <!-- post:401926796:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401920860.html <!-- post:401920860:preview -->
 - 2026-12-03: W 86-75 at Marshall Thundering Herd. Barometer 82 (giddy). <!-- g:401920860 -->
+- 2026-12-03: Social recap posted (W 86-75 vs Marshall Thundering Herd): https://hardwoodbricks.com/sunbelt/games/401920860.html <!-- post:401920860:recap -->

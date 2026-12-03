@@ -69,7 +69,7 @@ Luke Bramlett spent ten years as a pest-control technician in Bulloch County, wh
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -94,3 +94,4 @@ Luke Bramlett spent ten years as a pest-control technician in Bulloch County, wh
 - 2026-11-28: Social recap posted (L 84-91 vs UNC Asheville Bulldogs): https://hardwoodbricks.com/sunbelt/games/401921031.html <!-- post:401921031:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401921032.html <!-- post:401921032:preview -->
 - 2026-12-03: L 81-88 at South Carolina Upstate Spartans. Barometer 32 (testy). <!-- g:401921032 -->
+- 2026-12-03: Social recap posted (L 81-88 vs South Carolina Upstate Spartans): https://hardwoodbricks.com/sunbelt/games/401921032.html <!-- post:401921032:recap -->

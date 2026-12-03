@@ -70,7 +70,7 @@ Opal Caudill edits The Morehead Ledger from a desk that faces the hills she grew
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -97,3 +97,4 @@ Opal Caudill edits The Morehead Ledger from a desk that faces the hills she grew
 - 2026-11-29: Social recap posted (L 77-81 vs East Tennessee State Buccaneers): https://hardwoodbricks.com/socon/games/401920965.html <!-- post:401920965:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/asun/games/401920966.html <!-- post:401920966:preview -->
 - 2026-12-03: L 51-58 vs Bellarmine Knights. Barometer 23 (despondent). <!-- g:401920966 -->
+- 2026-12-03: Social recap posted (L 51-58 vs Bellarmine Knights): https://hardwoodbricks.com/asun/games/401920966.html <!-- post:401920966:recap -->
