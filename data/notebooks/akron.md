@@ -27,9 +27,9 @@ Marcus Vance grew up in North Hill, the grandson of a Goodyear tire builder, and
 
 ## Barometer
 
-**54 of 100, steady.** Record 5-3 (0-0 in conference), streak L1, last five LWLWL.
+**61 of 100, steady.** Record 6-3 (1-0 in conference), streak W1, last five WLWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Marcus editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Marcus editorializes: 67% of stories right now.
 
 ## School and town
 
@@ -97,3 +97,4 @@ Marcus Vance grew up in North Hill, the grandson of a Goodyear tire builder, and
 - 2026-11-25: L 66-76 vs (neutral) App State Mountaineers. Barometer 54 (steady). <!-- g:401928836 -->
 - 2026-11-25: Social recap posted (L 66-76 vs App State Mountaineers): https://hardwoodbricks.com/games/401928836.html <!-- post:401928836:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/games/401911033.html <!-- post:401911033:preview -->
+- 2026-12-03: W 71-53 vs Ball State. Barometer 61 (steady). <!-- g:401911033 -->

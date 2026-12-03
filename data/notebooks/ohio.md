@@ -27,7 +27,7 @@ Ray Abernathy was born in Nelsonville, rolled into Athens in the fall of 1985 wi
 
 ## Barometer
 
-**53 of 100, steady.** Record 4-2 (0-0 in conference), streak L1, last five WLWWL.
+**47 of 100, steady.** Record 4-3 (0-1 in conference), streak L2, last five LWWLL.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Ray editorializes: 62% of stories right now.
 
@@ -91,3 +91,4 @@ Ray Abernathy was born in Nelsonville, rolled into Athens in the fall of 1985 wi
 - 2026-11-25: L 74-82 vs (neutral) Rice Owls. Barometer 53 (steady). <!-- g:401928845 -->
 - 2026-11-25: Social recap posted (L 74-82 vs Rice Owls): https://hardwoodbricks.com/games/401928845.html <!-- post:401928845:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/games/401911038.html <!-- post:401911038:preview -->
+- 2026-12-03: L 82-85 vs Toledo. Barometer 47 (steady). <!-- g:401911038 -->

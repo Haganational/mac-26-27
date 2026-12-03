@@ -27,9 +27,9 @@ Siobhan Kelly taught high school English in the Bronx, graded essays on the 1 tr
 
 ## Barometer
 
-**50 of 100, steady.** Record 3-5 (0-0 in conference), streak W2, last five LLLWW.
+**44 of 100, testy.** Record 3-6 (0-1 in conference), streak L1, last five LLWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Siobhan editorializes: 60% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Siobhan editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -86,3 +86,4 @@ Siobhan Kelly taught high school English in the Bronx, graded essays on the 1 tr
 - 2026-11-28: W 86-60 at Morgan State Bears. Barometer 50 (steady). <!-- g:401924779 -->
 - 2026-11-28: Social recap posted (W 86-60 vs Morgan State Bears): https://hardwoodbricks.com/metro/games/401924779.html <!-- post:401924779:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/metro/games/401924780.html <!-- post:401924780:preview -->
+- 2026-12-03: L 72-79 vs Saint Peter's. Barometer 44 (testy). <!-- g:401924780 -->

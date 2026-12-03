@@ -3413,7 +3413,7 @@
     "name": "Akron Zips",
     "abbr": "AKR",
     "score": 71,
-    "winner": null
+    "winner": true
    },
    "away": {
     "espn_id": "2050",
@@ -3421,12 +3421,12 @@
     "name": "Ball State Cardinals",
     "abbr": "BALL",
     "score": 53,
-    "winner": null
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:48 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911035",
@@ -3457,21 +3457,21 @@
     "key": "kent-state",
     "name": "Kent State Golden Flashes",
     "abbr": "KENT",
-    "score": 69,
-    "winner": null
+    "score": 82,
+    "winner": true
    },
    "away": {
     "espn_id": "189",
     "key": "bowling-green",
     "name": "Bowling Green Falcons",
     "abbr": "BGSU",
-    "score": 56,
-    "winner": null
+    "score": 74,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "4:54 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911036",
@@ -3498,21 +3498,21 @@
     "key": "western-michigan",
     "name": "Western Michigan Broncos",
     "abbr": "WMU",
-    "score": 64,
-    "winner": null
+    "score": 75,
+    "winner": true
    },
    "away": {
     "espn_id": "2084",
     "key": "buffalo",
     "name": "Buffalo Bulls",
     "abbr": "BUF",
-    "score": 53,
-    "winner": null
+    "score": 64,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "3:04 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911034",
@@ -3543,21 +3543,21 @@
     "key": "miami-oh",
     "name": "Miami (OH) RedHawks",
     "abbr": "M-OH",
-    "score": 87,
-    "winner": null
+    "score": 93,
+    "winner": true
    },
    "away": {
     "espn_id": "2117",
     "key": "central-michigan",
     "name": "Central Michigan Chippewas",
     "abbr": "CMU",
-    "score": 77,
-    "winner": null
+    "score": 83,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "1:19 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911038",
@@ -3588,21 +3588,21 @@
     "key": "ohio",
     "name": "Ohio Bobcats",
     "abbr": "OHIO",
-    "score": 81,
-    "winner": null
+    "score": 82,
+    "winner": false
    },
    "away": {
     "espn_id": "2649",
     "key": "toledo",
     "name": "Toledo Rockets",
     "abbr": "TOL",
-    "score": 80,
-    "winner": null
+    "score": 85,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "1:16 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911041",
@@ -9676,5 +9676,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-03T01:52:29+00:00"
+ "live_at": "2026-12-03T02:23:51+00:00"
 }

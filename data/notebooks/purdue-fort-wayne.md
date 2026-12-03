@@ -27,9 +27,9 @@ Samir Patel grew up in Fort Wayne's southwest side, the son of Gujarati motel ow
 
 ## Barometer
 
-**78 of 100, buoyant.** Record 6-2 (0-0 in conference), streak W5, last five WWWWW.
+**59 of 100, steady.** Record 6-3 (0-1 in conference), streak L1, last five WWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Samir editorializes: 78% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Samir editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -93,3 +93,4 @@ Samir Patel grew up in Fort Wayne's southwest side, the son of Gujarati motel ow
 - 2026-11-28: W 92-87 vs Wofford Terriers. Barometer 78 (buoyant). <!-- g:401926212 -->
 - 2026-11-28: Social recap posted (W 92-87 vs Wofford Terriers): https://hardwoodbricks.com/horizon/games/401926212.html <!-- post:401926212:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/horizon/games/401919203.html <!-- post:401919203:preview -->
+- 2026-12-03: L 58-65 vs Detroit Mercy. Barometer 59 (steady). <!-- g:401919203 -->

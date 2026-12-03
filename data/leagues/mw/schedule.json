@@ -3299,7 +3299,7 @@
     "key": null,
     "name": "Oklahoma State Cowboys",
     "abbr": "OKST",
-    "score": 39,
+    "score": 56,
     "winner": null
    },
    "away": {
@@ -3307,13 +3307,13 @@
     "key": "grand-canyon",
     "name": "Grand Canyon Lopes",
     "abbr": "GCU",
-    "score": 23,
+    "score": 34,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "13:29 - 2nd"
   },
   {
    "game_id": "401917955",
@@ -3344,7 +3344,7 @@
     "key": "wyoming",
     "name": "Wyoming Cowboys",
     "abbr": "WYO",
-    "score": null,
+    "score": 24,
     "winner": null
    },
    "away": {
@@ -3352,13 +3352,13 @@
     "key": null,
     "name": "Austin Peay Governors",
     "abbr": "APSU",
-    "score": null,
+    "score": 15,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:17 - 1st"
   },
   {
    "game_id": "401911460",
@@ -9196,5 +9196,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-03T01:55:26+00:00"
+ "live_at": "2026-12-03T02:27:29+00:00"
 }

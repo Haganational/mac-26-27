@@ -27,9 +27,9 @@ Opal Caudill edits The Morehead Ledger from a desk that faces the hills she grew
 
 ## Barometer
 
-**29 of 100, despondent.** Record 3-6 (0-0 in conference), streak L4, last five WLLLL.
+**23 of 100, despondent.** Record 3-7 (0-0 in conference), streak L5, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Opal editorializes: 73% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Opal editorializes: 77% of stories right now.
 
 ## School and town
 
@@ -96,3 +96,4 @@ Opal Caudill edits The Morehead Ledger from a desk that faces the hills she grew
 - 2026-11-29: L 77-81 at East Tennessee State Buccaneers. Barometer 29 (despondent). <!-- g:401920965 -->
 - 2026-11-29: Social recap posted (L 77-81 vs East Tennessee State Buccaneers): https://hardwoodbricks.com/socon/games/401920965.html <!-- post:401920965:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/asun/games/401920966.html <!-- post:401920966:preview -->
+- 2026-12-03: L 51-58 vs Bellarmine Knights. Barometer 23 (despondent). <!-- g:401920966 -->

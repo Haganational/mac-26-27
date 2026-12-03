@@ -27,7 +27,7 @@ Hamza Vance was an undersized high school power forward who became a physical th
 
 ## Barometer
 
-**53 of 100, steady.** Record 3-4 (0-0 in conference), streak W2, last five LWLWW.
+**47 of 100, steady.** Record 3-5 (0-0 in conference), streak L1, last five WLWWL.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Hamza editorializes: 62% of stories right now.
 
@@ -85,3 +85,4 @@ Hamza Vance was an undersized high school power forward who became a physical th
 - 2026-11-25: W 70-66 at Coastal Carolina Chanticleers. Barometer 53 (steady). <!-- g:401920742 -->
 - 2026-11-25: Social recap posted (W 70-66 vs Coastal Carolina Chanticleers): https://hardwoodbricks.com/sunbelt/games/401920742.html <!-- post:401920742:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/caa/games/401920743.html <!-- post:401920743:preview -->
+- 2026-12-03: L 76-79 at Longwood Lancers. Barometer 47 (steady). <!-- g:401920743 -->

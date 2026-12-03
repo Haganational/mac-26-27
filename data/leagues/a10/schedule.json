@@ -4902,8 +4902,8 @@
     "key": "davidson",
     "name": "Davidson Wildcats",
     "abbr": "DAV",
-    "score": 73,
-    "winner": null
+    "score": 74,
+    "winner": true
    },
    "away": {
     "espn_id": "159",
@@ -4911,12 +4911,12 @@
     "name": "Dartmouth Big Green",
     "abbr": "DART",
     "score": 59,
-    "winner": null
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:34 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401921268",
@@ -5042,7 +5042,7 @@
     "key": "saint-louis",
     "name": "Saint Louis Billikens",
     "abbr": "SLU",
-    "score": 46,
+    "score": 75,
     "winner": null
    },
    "away": {
@@ -5050,13 +5050,13 @@
     "key": null,
     "name": "Arkansas-Pine Bluff Golden Lions",
     "abbr": "UAPB",
-    "score": 33,
+    "score": 44,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "12:39 - 2nd"
   },
   {
    "game_id": "401911204",
@@ -13070,5 +13070,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-03T01:59:20+00:00"
+ "live_at": "2026-12-03T02:32:02+00:00"
 }

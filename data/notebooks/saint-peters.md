@@ -27,9 +27,9 @@ Carmen Rosario spent her whole career as a public school guidance counselor in J
 
 ## Barometer
 
-**12 of 100, despondent.** Record 0-7 (0-0 in conference), streak L7, last five LLLLL.
+**33 of 100, testy.** Record 1-7 (1-0 in conference), streak W1, last five LLLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Carmen editorializes: 84% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Carmen editorializes: 71% of stories right now.
 
 ## School and town
 
@@ -82,3 +82,4 @@ Carmen Rosario spent her whole career as a public school guidance counselor in J
 - 2026-11-25: L 44-65 at Columbia Lions. Barometer 12 (despondent). <!-- g:401924705 -->
 - 2026-11-25: Social recap posted (L 44-65 vs Columbia Lions): https://hardwoodbricks.com/metro/games/401924705.html <!-- post:401924705:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/metro/games/401924780.html <!-- post:401924780:preview -->
+- 2026-12-03: W 79-72 at Manhattan. Barometer 33 (testy). <!-- g:401924780 -->

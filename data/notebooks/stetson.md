@@ -27,9 +27,9 @@ Frankie Castellano grew up in Sanford, Florida, the son of a citrus grower and a
 
 ## Barometer
 
-**42 of 100, testy.** Record 2-6 (0-0 in conference), streak W1, last five LWLLW.
+**52 of 100, steady.** Record 3-6 (0-0 in conference), streak W2, last five WLLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Frankie editorializes: 65% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Frankie editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -90,3 +90,4 @@ Frankie Castellano grew up in Sanford, Florida, the son of a citrus grower and a
 - 2026-11-28: W 94-48 vs New College Mighty Banyans. Barometer 42 (testy). <!-- g:401922241 -->
 - 2026-11-28: Social recap posted (W 94-48 vs New College Mighty Banyans): https://hardwoodbricks.com/asun/games/401922241.html <!-- post:401922241:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/asun/games/401922242.html <!-- post:401922242:preview -->
+- 2026-12-03: W 105-53 vs Trinity College of Jacksonville Eagles. Barometer 52 (steady). <!-- g:401922242 -->

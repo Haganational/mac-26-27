@@ -67,7 +67,7 @@ Janelle Mims edits The Orangeburg Courier and wants the free throw percentage no
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -89,3 +89,4 @@ Janelle Mims edits The Orangeburg Courier and wants the free throw percentage no
 - 2026-11-29: Social recap posted (L 53-79 vs Duquesne Dukes): https://hardwoodbricks.com/a10/games/401925783.html <!-- post:401925783:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401925711.html <!-- post:401925711:preview -->
 - 2026-12-03: L 80-81 vs Winthrop Eagles. Barometer 21 (despondent). <!-- g:401925711 -->
+- 2026-12-03: Social recap posted (L 80-81 vs Winthrop Eagles): https://hardwoodbricks.com/bigsouth/games/401925711.html <!-- post:401925711:recap -->

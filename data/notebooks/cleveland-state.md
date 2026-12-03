@@ -27,9 +27,9 @@ Dan Kowalski grew up in Slavic Village, son of a steel mill electrician and a pa
 
 ## Barometer
 
-**52 of 100, steady.** Record 4-4 (0-0 in conference), streak W1, last five WWLLW.
+**45 of 100, steady.** Record 4-5 (0-1 in conference), streak L1, last five WLLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Dan editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Dan editorializes: 63% of stories right now.
 
 ## School and town
 
@@ -93,3 +93,4 @@ Dan Kowalski grew up in Slavic Village, son of a steel mill electrician and a pa
 - 2026-11-26: W 76-46 vs Case Western Reserve Spartans. Barometer 52 (steady). <!-- g:401921170 -->
 - 2026-11-26: Social recap posted (W 76-46 vs Case Western Reserve Spartans): https://hardwoodbricks.com/horizon/games/401921170.html <!-- post:401921170:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/horizon/games/401919204.html <!-- post:401919204:preview -->
+- 2026-12-03: L 77-87 vs Youngstown State. Barometer 45 (steady). <!-- g:401919204 -->

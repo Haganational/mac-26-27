@@ -5176,21 +5176,21 @@
     "key": null,
     "name": "South Carolina Upstate Spartans",
     "abbr": "UPST",
-    "score": 85,
-    "winner": null
+    "score": 88,
+    "winner": true
    },
    "away": {
     "espn_id": "290",
     "key": "georgia-southern",
     "name": "Georgia Southern Eagles",
     "abbr": "GASO",
-    "score": 78,
-    "winner": null
+    "score": 81,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:50 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920860",
@@ -5221,21 +5221,21 @@
     "key": "marshall",
     "name": "Marshall Thundering Herd",
     "abbr": "MRSH",
-    "score": 71,
-    "winner": null
+    "score": 75,
+    "winner": false
    },
    "away": {
     "espn_id": "350",
     "key": null,
     "name": "UNC Wilmington Seahawks",
     "abbr": "UNCW",
-    "score": 82,
-    "winner": null
+    "score": 86,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:33 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917985",
@@ -5267,20 +5267,20 @@
     "name": "Lamar Cardinals",
     "abbr": "LAM",
     "score": 95,
-    "winner": null
+    "winner": true
    },
    "away": {
     "espn_id": "2433",
     "key": "ul-monroe",
     "name": "UL Monroe Warhawks",
     "abbr": "ULM",
-    "score": 76,
-    "winner": null
+    "score": 78,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "1:36 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401924955",
@@ -5311,7 +5311,7 @@
     "key": "louisiana",
     "name": "Louisiana Ragin' Cajuns",
     "abbr": "UL",
-    "score": 30,
+    "score": 40,
     "winner": null
    },
    "away": {
@@ -5319,13 +5319,13 @@
     "key": null,
     "name": "Houston Christian Huskies",
     "abbr": "HCU",
-    "score": 33,
+    "score": 48,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "10:15 - 2nd"
   },
   {
    "game_id": "401928469",
@@ -5356,7 +5356,7 @@
     "key": null,
     "name": "Texas State Bobcats",
     "abbr": "TXST",
-    "score": 42,
+    "score": 66,
     "winner": null
    },
    "away": {
@@ -5364,13 +5364,13 @@
     "key": "louisiana-tech",
     "name": "Louisiana Tech Bulldogs",
     "abbr": "LT",
-    "score": 26,
+    "score": 43,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "6:26 - 2nd"
   },
   {
    "game_id": "401919008",
@@ -5401,7 +5401,7 @@
     "key": "southern-miss",
     "name": "Southern Miss Golden Eagles",
     "abbr": "USM",
-    "score": 20,
+    "score": 34,
     "winner": null
    },
    "away": {
@@ -5409,13 +5409,13 @@
     "key": null,
     "name": "Tulane Green Wave",
     "abbr": "TULN",
-    "score": 27,
+    "score": 41,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "7:57 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401921143",
@@ -12577,5 +12577,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-03T02:03:36+00:00"
+ "live_at": "2026-12-03T02:37:06+00:00"
 }
