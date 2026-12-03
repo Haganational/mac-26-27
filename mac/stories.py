@@ -87,6 +87,9 @@ def wanted(tag: str, name: str) -> str | None:
     # Tonight's Four and Beat the Desk are about one night's games, so only the timeless cards go.
     if name.endswith(".jpg") and name.startswith(("potn-", "bricked-")):
         return "image"
+    # Announcements (announce.yml) ship a vertical Story card next to the feed image.
+    if tag.startswith("announce-") and name.endswith("-9x16.jpg"):
+        return "image"
     return None
 
 

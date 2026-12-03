@@ -47,7 +47,10 @@ def test_routes_and_secrets(tmp_path):
     assert cardpost.networks("potn", man, env) == ["instagram", "facebook", "bluesky"]
     assert cardpost.networks("slate", man, env) == ["bluesky"]
     env["THREADS_ACCESS_TOKEN"] = "x"
-    assert all("threads" not in cardpost.networks(k, man, env) for k in cardpost.ROUTES)
+    # The daily automated cards stay off Threads (about one automated post a day); "announce" is
+    # Matthew's live push, run only by hand, so it may go there.
+    assert all("threads" not in cardpost.networks(k, man, env) for k in cardpost.ROUTES if k != "announce")
+    assert "threads" in cardpost.networks("announce", man, env)
     assert cardpost.networks("desk", man, {}) == []
 
 
