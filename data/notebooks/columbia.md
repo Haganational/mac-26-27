@@ -67,7 +67,7 @@ Henrietta Morningside grew up backstage, the daughter of a stagehand and a piano
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -90,3 +90,4 @@ Henrietta Morningside grew up backstage, the daughter of a stagehand and a piano
 - 2026-11-30: Social preview posted: https://hardwoodbricks.com/ivy/games/401920683.html <!-- post:401920683:preview -->
 - 2026-12-01: L 57-92 at St. John's Red Storm. Barometer 54 (steady). <!-- g:401920683 -->
 - 2026-12-02: Social recap posted (L 57-92 vs St. John's Red Storm): https://hardwoodbricks.com/ivy/games/401920683.html <!-- post:401920683:recap -->
+- 2026-12-03: Social preview posted: https://hardwoodbricks.com/ivy/games/401924706.html <!-- post:401924706:preview -->

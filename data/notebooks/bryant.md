@@ -91,3 +91,4 @@ Marcus Bell graduated from business school, launched a startup selling artisanal
 - 2026-11-30: Social preview posted: https://hardwoodbricks.com/americaeast/games/401929615.html <!-- post:401929615:preview -->
 - 2026-12-01: W 88-55 vs Vassar Brewers. Barometer 59 (steady). <!-- g:401929615 -->
 - 2026-12-02: Social recap posted (W 88-55 vs Vassar Brewers): https://hardwoodbricks.com/americaeast/games/401929615.html <!-- post:401929615:recap -->
+- 2026-12-03: Social preview posted: https://hardwoodbricks.com/ivy/games/401911314.html <!-- post:401911314:preview -->
