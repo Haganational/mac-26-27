@@ -64,7 +64,7 @@ Father Greg Connolly spent years as a high school chaplain and JV coach before p
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -85,3 +85,4 @@ Father Greg Connolly spent years as a high school chaplain and JV coach before p
 - 2026-11-27: Social preview posted: https://hardwoodbricks.com/metro/games/401920924.html <!-- post:401920924:preview -->
 - 2026-11-28: L 60-70 vs Drexel Dragons. Barometer 36 (testy). <!-- g:401920924 -->
 - 2026-11-29: Social recap posted (L 60-70 vs Drexel Dragons): https://hardwoodbricks.com/metro/games/401920924.html <!-- post:401920924:recap -->
+- 2026-12-03: Social preview posted: https://hardwoodbricks.com/metro/games/401920925.html <!-- post:401920925:preview -->
