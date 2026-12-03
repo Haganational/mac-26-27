@@ -15,6 +15,10 @@ EPISODES = {
     2: dict(word="TWO", photo="staff/darin-paintrags.jpg", focus=(0.5, 0.3), gray=False, name="DARIN PAINTRAGS",
             wide_sub="Metro editor. Real person. Really said all of it.", sq_sub="Metro editor. Real person.",
             quote=["\u201cClaude is a", "dream machine.\u201d"], tag="Stories, numbers and wonder."),
+    3: dict(word="THREE", photo="../../anchors/western-michigan.webp", focus=(0.5, 0.3), gray=False, name="PATTY GALLAGHER",
+            wide_sub="Western Michigan anchor. AI character.", sq_sub="Western Michigan. AI character.",
+            quote=["\u201cThe median, honey.", "Always the median.\u201d"], tag="Range fourteen, 1976 and the closing line.",
+            fine="Brett and Patty are fictional AI personas."),
 }
 
 
@@ -70,9 +74,9 @@ def build(W, H, n=1):
     else:
         d.text((cx, ty + 236), "WITH BRETT BUSBERGER", font=_font("SofiaSansExtraCondensed-SemiBold.ttf", 60), fill=GOLD, anchor="ma")
         d.text((cx, H - 100), PAGE.upper(), font=_font("SofiaSansExtraCondensed-SemiBold.ttf", 40), fill=GOLD, anchor="ma")
-        d.text((cx, H - 48), "Brett is a fictional AI persona. The guest is real.", font=_font("SofiaSans-Regular.ttf", 24), fill=MUTED, anchor="ma")
+        d.text((cx, H - 48), e.get("fine", "Brett is a fictional AI persona. The guest is real."), font=_font("SofiaSans-Regular.ttf", 24), fill=MUTED, anchor="ma")
     if wide:
-        d.text((cx, H - 44), "Brett is a fictional AI persona. The guest is real.", font=_font("SofiaSans-Regular.ttf", 24), fill=MUTED, anchor="ma")
+        d.text((cx, H - 44), e.get("fine", "Brett is a fictional AI persona. The guest is real."), font=_font("SofiaSans-Regular.ttf", 24), fill=MUTED, anchor="ma")
     return base
 
 
