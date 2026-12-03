@@ -62,7 +62,7 @@ Keisha Robinson grew up in Grambling, where the band is not an activity but a we
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -84,3 +84,4 @@ Keisha Robinson grew up in Grambling, where the band is not an activity but a we
 - 2026-11-29: W 70-59 at Southern Miss Golden Eagles. Barometer 62 (steady). <!-- g:401928390 -->
 - 2026-11-30: Social recap posted (W 70-59 vs Southern Miss Golden Eagles): https://hardwoodbricks.com/sunbelt/games/401928390.html <!-- post:401928390:recap -->
 - 2026-12-02: Social preview posted: https://hardwoodbricks.com/meac/games/401928391.html <!-- post:401928391:preview -->
+- 2026-12-03: Social preview posted: https://hardwoodbricks.com/ovc/games/401911708.html <!-- post:401911708:preview -->
