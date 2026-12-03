@@ -3061,7 +3061,7 @@
     "key": null,
     "name": "New Hampshire Wildcats",
     "abbr": "UNH",
-    "score": 29,
+    "score": 39,
     "winner": null
    },
    "away": {
@@ -3069,13 +3069,13 @@
     "key": "harvard",
     "name": "Harvard Crimson",
     "abbr": "HARV",
-    "score": 20,
+    "score": 31,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "0:50 - 1st"
+   "detail": "10:55 - 2nd"
   },
   {
    "game_id": "401919810",
@@ -3102,7 +3102,7 @@
     "key": null,
     "name": "Long Island University Sharks",
     "abbr": "LIU",
-    "score": null,
+    "score": 16,
     "winner": null
    },
    "away": {
@@ -3110,13 +3110,13 @@
     "key": "cornell",
     "name": "Cornell Big Red",
     "abbr": "COR",
-    "score": null,
+    "score": 21,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:52 - 1st"
   },
   {
    "game_id": "401920239",
@@ -3147,7 +3147,7 @@
     "key": null,
     "name": "Davidson Wildcats",
     "abbr": "DAV",
-    "score": null,
+    "score": 15,
     "winner": null
    },
    "away": {
@@ -3155,13 +3155,13 @@
     "key": "dartmouth",
     "name": "Dartmouth Big Green",
     "abbr": "DART",
-    "score": null,
+    "score": 11,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:17 - 1st"
   },
   {
    "game_id": "401920696",
@@ -7276,5 +7276,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-02T23:42:30+00:00"
+ "live_at": "2026-12-03T00:22:18+00:00"
 }

@@ -4902,7 +4902,7 @@
     "key": "davidson",
     "name": "Davidson Wildcats",
     "abbr": "DAV",
-    "score": null,
+    "score": 11,
     "winner": null
    },
    "away": {
@@ -4910,13 +4910,13 @@
     "key": null,
     "name": "Dartmouth Big Green",
     "abbr": "DART",
-    "score": null,
+    "score": 8,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:11 - 1st"
   },
   {
    "game_id": "401921268",
@@ -4952,7 +4952,7 @@
     "key": "dayton",
     "name": "Dayton Flyers",
     "abbr": "DAY",
-    "score": null,
+    "score": 2,
     "winner": null
    },
    "away": {
@@ -4960,13 +4960,13 @@
     "key": null,
     "name": "Loyola Maryland Greyhounds",
     "abbr": "L-MD",
-    "score": null,
+    "score": 0,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:53 - 1st"
   },
   {
    "game_id": "401920078",
@@ -4997,7 +4997,7 @@
     "key": null,
     "name": "High Point Panthers",
     "abbr": "HPU",
-    "score": null,
+    "score": 7,
     "winner": null
    },
    "away": {
@@ -5005,13 +5005,13 @@
     "key": "george-mason",
     "name": "George Mason Patriots",
     "abbr": "GMU",
-    "score": null,
+    "score": 7,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "14:26 - 1st"
   },
   {
    "game_id": "401911256",
@@ -13069,5 +13069,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-03T00:13:43+00:00"
 }

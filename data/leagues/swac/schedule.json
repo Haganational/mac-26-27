@@ -3969,7 +3969,7 @@
     "key": null,
     "name": "Xavier Musketeers",
     "abbr": "XAV",
-    "score": null,
+    "score": 41,
     "winner": null
    },
    "away": {
@@ -3977,13 +3977,13 @@
     "key": "texas-southern",
     "name": "Texas Southern Tigers",
     "abbr": "TXSO",
-    "score": null,
+    "score": 22,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "2:58 - 1st"
   },
   {
    "game_id": "401911256",
@@ -10905,5 +10905,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-02T19:12:50+00:00"
+ "live_at": "2026-12-03T00:40:36+00:00"
 }

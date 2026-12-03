@@ -3724,7 +3724,7 @@
     "key": "lamar",
     "name": "Lamar Cardinals",
     "abbr": "LAM",
-    "score": null,
+    "score": 23,
     "winner": null
    },
    "away": {
@@ -3732,13 +3732,13 @@
     "key": null,
     "name": "UL Monroe Warhawks",
     "abbr": "ULM",
-    "score": null,
+    "score": 10,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:42 - 1st"
   },
   {
    "game_id": "401924955",
@@ -10228,5 +10228,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-03T00:29:24+00:00"
 }

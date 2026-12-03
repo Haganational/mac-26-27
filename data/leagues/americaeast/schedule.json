@@ -3678,7 +3678,7 @@
     "key": "new-hampshire",
     "name": "New Hampshire Wildcats",
     "abbr": "UNH",
-    "score": 31,
+    "score": 44,
     "winner": null
    },
    "away": {
@@ -3686,13 +3686,13 @@
     "key": null,
     "name": "Harvard Crimson",
     "abbr": "HARV",
-    "score": 20,
+    "score": 35,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "7:31 - 2nd"
   },
   {
    "game_id": "401909518",
@@ -3723,7 +3723,7 @@
     "key": null,
     "name": "Georgetown Hoyas",
     "abbr": "GTWN",
-    "score": 24,
+    "score": 51,
     "winner": null
    },
    "away": {
@@ -3731,13 +3731,13 @@
     "key": "umass-lowell",
     "name": "UMass Lowell River Hawks",
     "abbr": "UML",
-    "score": 26,
+    "score": 43,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "7:37 - 1st"
+   "detail": "17:45 - 2nd"
   },
   {
    "game_id": "401920870",
@@ -3773,7 +3773,7 @@
     "key": "njit",
     "name": "NJIT Highlanders",
     "abbr": "NJIT",
-    "score": null,
+    "score": 5,
     "winner": null
    },
    "away": {
@@ -3781,13 +3781,13 @@
     "key": null,
     "name": "Navy Midshipmen",
     "abbr": "NAVY",
-    "score": null,
+    "score": 9,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:58 - 1st"
   },
   {
    "game_id": "401920696",
@@ -8795,5 +8795,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-02T23:52:52+00:00"
+ "live_at": "2026-12-03T00:35:35+00:00"
 }

@@ -2988,7 +2988,7 @@
     "key": "queens",
     "name": "Queens University Royals",
     "abbr": "QUC",
-    "score": null,
+    "score": 0,
     "winner": null
    },
    "away": {
@@ -2996,13 +2996,13 @@
     "key": null,
     "name": "Coastal Carolina Chanticleers",
     "abbr": "CCU",
-    "score": null,
+    "score": 2,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "19:30 - 1st"
   },
   {
    "game_id": "401922242",
@@ -3033,7 +3033,7 @@
     "key": "stetson",
     "name": "Stetson Hatters",
     "abbr": "STET",
-    "score": null,
+    "score": 0,
     "winner": null
    },
    "away": {
@@ -3041,13 +3041,13 @@
     "key": null,
     "name": "Trinity College of Jacksonville Eagles",
     "abbr": "TCJ",
-    "score": null,
+    "score": 0,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "19:32 - 1st"
   },
   {
    "game_id": "401918997",
@@ -3078,7 +3078,7 @@
     "key": null,
     "name": "South Florida Bulls",
     "abbr": "USF",
-    "score": null,
+    "score": 3,
     "winner": null
    },
    "away": {
@@ -3086,13 +3086,13 @@
     "key": "west-florida",
     "name": "West Florida Argonauts",
     "abbr": "UWF",
-    "score": null,
+    "score": 3,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "18:31 - 1st"
   },
   {
    "game_id": "401920966",
@@ -8228,5 +8228,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-03T00:05:13+00:00"
 }

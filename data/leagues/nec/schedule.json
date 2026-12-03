@@ -3329,7 +3329,7 @@
     "key": "liu",
     "name": "Long Island University Sharks",
     "abbr": "LIU",
-    "score": null,
+    "score": 28,
     "winner": null
    },
    "away": {
@@ -3337,13 +3337,13 @@
     "key": null,
     "name": "Cornell Big Red",
     "abbr": "COR",
-    "score": null,
+    "score": 32,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "5:49 - 1st"
   },
   {
    "game_id": "401919738",
@@ -8427,5 +8427,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-03T00:38:16+00:00"
 }

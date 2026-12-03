@@ -2885,7 +2885,7 @@
     "key": null,
     "name": "Stony Brook Seawolves",
     "abbr": "STBK",
-    "score": 14,
+    "score": 33,
     "winner": null
    },
    "away": {
@@ -2893,13 +2893,13 @@
     "key": "umes",
     "name": "Maryland Eastern Shore Hawks",
     "abbr": "UMES",
-    "score": 12,
+    "score": 29,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "9:36 - 1st"
+   "detail": "16:21 - 2nd"
   },
   {
    "game_id": "401925711",
@@ -2920,7 +2920,7 @@
     "key": "south-carolina-state",
     "name": "South Carolina State Bulldogs",
     "abbr": "SCST",
-    "score": null,
+    "score": 37,
     "winner": null
    },
    "away": {
@@ -2928,13 +2928,13 @@
     "key": null,
     "name": "Winthrop Eagles",
     "abbr": "WIN",
-    "score": null,
+    "score": 27,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:48 - 1st"
   },
   {
    "game_id": "401920203",
@@ -7620,5 +7620,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-02T23:55:57+00:00"
+ "live_at": "2026-12-03T00:39:30+00:00"
 }
