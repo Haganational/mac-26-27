@@ -2,29 +2,29 @@
  "date": "2026-12-03",
  "desk": {
   "anchor": {
-   "alt": "Malcolm Reed, the Howard AI anchor",
-   "color": "#003A63",
-   "color2": "#E51937",
-   "initials": "MR",
+   "alt": "Juniper Tran, the Portland State AI anchor",
+   "color": "#154734",
+   "color2": "#FFFFFF",
+   "initials": "JT",
    "ink": "#ffffff",
-   "key": "howard",
-   "name": "Malcolm Reed",
-   "portrait": "den/anchors/howard.webp",
-   "school": "Howard",
+   "key": "portland-state",
+   "name": "Juniper Tran",
+   "portrait": "den/anchors/portland-state.webp",
+   "school": "Portland State",
    "tag": "AI anchor"
   },
-  "max": 116,
+  "max": 145,
   "picks": [
    {
-    "abbr": "HOW",
-    "game_id": "401928391",
+    "abbr": "PRST",
+    "game_id": "401913416",
     "kind": "homer",
-    "short": "Howard",
+    "short": "Portland State",
     "side": "home",
-    "team_id": "47",
-    "tip": "2026-12-04T01:00Z",
+    "team_id": "2502",
+    "tip": "2026-12-04T03:00Z",
     "why": "Homer pick: the anchor's own school, always.",
-    "worth": 21
+    "worth": 32
    },
    {
     "abbr": "CSUF",
@@ -38,17 +38,6 @@
     "worth": 29
    },
    {
-    "abbr": "PRST",
-    "game_id": "401913416",
-    "kind": "ratings",
-    "short": "Portland State",
-    "side": "home",
-    "team_id": "2502",
-    "tip": "2026-12-04T03:00Z",
-    "why": "Our ratings 84%, pregame win chance 68%.",
-    "worth": 32
-   },
-   {
     "abbr": "UTU",
     "game_id": "401913420",
     "kind": "ratings",
@@ -58,11 +47,34 @@
     "tip": "2026-12-04T02:00Z",
     "why": "Our ratings 81%, pregame win chance 66%.",
     "worth": 34
+   },
+   {
+    "abbr": "IDHO",
+    "game_id": "401913417",
+    "kind": "ratings",
+    "short": "Idaho",
+    "side": "away",
+    "team_id": "70",
+    "tip": "2026-12-04T01:00Z",
+    "why": "Our ratings 61%, pregame win chance 50%.",
+    "worth": 50
    }
   ],
   "rule": "Pick 1 is the anchor's own school. Picks 2 to 4 are where our ratings disagree most with the pregame win chance, on our ratings' side."
  },
  "homer": [
+  {
+   "abbr": "WIU",
+   "game_id": "401916292",
+   "key": "western-illinois",
+   "kind": "homer",
+   "short": "Western Illinois",
+   "side": "away",
+   "team_id": "2710",
+   "tip": "2026-12-03T23:00Z",
+   "why": "Homer pick.",
+   "worth": 97
+  },
   {
    "abbr": "UVM",
    "game_id": "401920696",
@@ -253,7 +265,7 @@
    "team_id": "70",
    "tip": "2026-12-04T01:00Z",
    "why": "Homer pick.",
-   "worth": 51
+   "worth": 50
   },
   {
    "abbr": "NAU",
@@ -601,7 +613,7 @@
    "team_id": "28",
    "tip": "2026-12-04T03:30Z",
    "why": "Homer pick.",
-   "worth": 13
+   "worth": 14
   },
   {
    "abbr": "CBU",
@@ -613,7 +625,7 @@
    "team_id": "2856",
    "tip": "2026-12-04T03:30Z",
    "why": "Homer pick.",
-   "worth": 87
+   "worth": 86
   }
  ]
 }
