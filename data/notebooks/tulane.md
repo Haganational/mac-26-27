@@ -66,7 +66,7 @@ Beau Thibodeaux worked the fryer at a Magazine Street po'boy shop for fifteen ye
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -90,3 +90,4 @@ Beau Thibodeaux worked the fryer at a Magazine Street po'boy shop for fifteen ye
 - 2026-11-29: Social recap posted (W 88-68 vs UL Monroe Warhawks): https://hardwoodbricks.com/american/games/401917984.html <!-- post:401917984:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/american/games/401919008.html <!-- post:401919008:preview -->
 - 2026-12-03: W 94-84 at Southern Miss Golden Eagles. Barometer 52 (steady). <!-- g:401919008 -->
+- 2026-12-03: Social recap posted (W 94-84 vs Southern Miss Golden Eagles): https://hardwoodbricks.com/american/games/401919008.html <!-- post:401919008:recap -->

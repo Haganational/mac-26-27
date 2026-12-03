@@ -56,7 +56,7 @@ Shelby Ray grew up in Clarksville, worked as a county election clerk for ten yea
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -75,3 +75,4 @@ Shelby Ray grew up in Clarksville, worked as a county election clerk for ten yea
 - 2026-11-29: Social recap posted (L 86-90 vs Furman Paladins): https://hardwoodbricks.com/socon/games/401917954.html <!-- post:401917954:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/mw/games/401917955.html <!-- post:401917955:preview -->
 - 2026-12-03: L 67-93 at Wyoming Cowboys. Barometer 34 (testy). <!-- g:401917955 -->
+- 2026-12-03: Social recap posted (L 67-93 vs Wyoming Cowboys): https://hardwoodbricks.com/mw/games/401917955.html <!-- post:401917955:recap -->

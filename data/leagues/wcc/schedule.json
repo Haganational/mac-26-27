@@ -3859,21 +3859,21 @@
     "key": "san-francisco",
     "name": "San Francisco Dons",
     "abbr": "SF",
-    "score": 52,
-    "winner": null
+    "score": 58,
+    "winner": false
    },
    "away": {
     "espn_id": "2439",
     "key": null,
     "name": "UNLV Rebels",
     "abbr": "UNLV",
-    "score": 71,
-    "winner": null
+    "score": 75,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "2:35 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917556",
@@ -9704,5 +9704,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-03T05:04:13+00:00"
+ "live_at": "2026-12-03T05:33:56+00:00"
 }
