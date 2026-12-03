@@ -86,3 +86,4 @@ Vinnie Moretti sold restaurant supplies across Westchester for decades and calle
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/metro/games/401921192.html <!-- post:401921192:preview -->
 - 2026-11-29: L 72-83 at Bryant Bulldogs. Barometer 36 (testy). <!-- g:401921192 -->
 - 2026-11-29: Social recap posted (L 72-83 vs Bryant Bulldogs): https://hardwoodbricks.com/metro/games/401921192.html <!-- post:401921192:recap -->
+- 2026-12-03: Social preview posted: https://hardwoodbricks.com/metro/games/401921193.html <!-- post:401921193:preview -->

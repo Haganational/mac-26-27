@@ -1,0 +1,139 @@
+{
+ "date": "2026-12-03",
+ "locked_at": "2026-12-03T12:59+00:00",
+ "board": 24,
+ "picks": {
+  "merv": [
+   {
+    "kind": "total",
+    "game": "401917376",
+    "tip": "2026-12-04T03:00Z",
+    "matchup": "UC Riverside Highlanders at UC Irvine Anteaters",
+    "side": "under",
+    "line": 144.0,
+    "label": "Under 144",
+    "why": "Model has it 8.5 under the total."
+   },
+   {
+    "kind": "side",
+    "game": "401928626",
+    "tip": "2026-12-04T01:00Z",
+    "matchup": "Missouri State Bears at Arkansas State Red Wolves",
+    "side": "away",
+    "team": "Missouri State Bears",
+    "abbr": "MOST",
+    "line": 10.0,
+    "label": "Missouri State Bears +10",
+    "why": "Third-stingiest defense on the board: 67.0 allowed a game."
+   }
+  ],
+  "leslie": [
+   {
+    "kind": "total",
+    "game": "401917375",
+    "tip": "2026-12-04T03:00Z",
+    "matchup": "Utah Valley Wolverines at Long Beach State Beach",
+    "side": "over",
+    "line": 145.0,
+    "label": "Over 145",
+    "why": "Model has it 6.6 over the total."
+   },
+   {
+    "kind": "side",
+    "game": "401917374",
+    "tip": "2026-12-04T03:00Z",
+    "matchup": "Sacramento State Hornets at Cal State Fullerton Titans",
+    "side": "home",
+    "team": "Cal State Fullerton Titans",
+    "abbr": "CSUF",
+    "line": -6.5,
+    "label": "Cal State Fullerton Titans -6.5",
+    "why": "Second-highest scoring team on the board: 88.5 a game."
+   }
+  ],
+  "brett": [
+   {
+    "kind": "side",
+    "game": "401920203",
+    "tip": "2026-12-04T00:00Z",
+    "matchup": "Coppin State Eagles at VCU Rams",
+    "side": "away",
+    "team": "Coppin State Eagles",
+    "abbr": "COPP",
+    "line": 31.5,
+    "label": "Coppin State Eagles +31.5",
+    "why": "Model is 11.4 points off the number."
+   },
+   {
+    "kind": "side",
+    "game": "401917374",
+    "tip": "2026-12-04T03:00Z",
+    "matchup": "Sacramento State Hornets at Cal State Fullerton Titans",
+    "side": "home",
+    "team": "Cal State Fullerton Titans",
+    "abbr": "CSUF",
+    "line": -6.5,
+    "label": "Cal State Fullerton Titans -6.5",
+    "why": "Model is 9.6 points off the number."
+   }
+  ],
+  "shark": [
+   {
+    "kind": "side",
+    "game": "401919207",
+    "tip": "2026-12-04T01:00Z",
+    "matchup": "Wright State Raiders at Milwaukee Panthers",
+    "side": "home",
+    "team": "Milwaukee Panthers",
+    "abbr": "MILW",
+    "line": 4.0,
+    "label": "Milwaukee Panthers +4",
+    "why": "Home dog in the window. I like a building that owes me money."
+   },
+   {
+    "kind": "total",
+    "game": "401919207",
+    "tip": "2026-12-04T01:00Z",
+    "matchup": "Wright State Raiders at Milwaukee Panthers",
+    "side": "over",
+    "line": 148.0,
+    "label": "Over 148",
+    "why": "A limo with out-of-state plates has idled outside the clam bar for nine hours. Engine's still warm. Over. That's all I can say."
+   }
+  ]
+ },
+ "column": {
+  "byline": "leslie",
+  "by": "Leslie Phyllis",
+  "head": "Tops: Brett. Bottoms: Leslie.",
+  "paras": [
+   "Good morning from the Delta, where the buffet opens at seven and so do I.",
+   "Brett owned last night: 1-1, -0.09 units.",
+   "Leslie brought up the rear at 0-2, -2.00 units. It happens. It happens to Leslie a lot.",
+   "Yes, that was me at the bottom. We move."
+  ],
+  "lines": [
+   {
+    "key": "merv",
+    "who": "Merv",
+    "text": "Under 144. Model has it 8.5 under the total. Nobody's scoring on anybody in my world. Missouri State Bears +10. Third-stingiest defense on the board: 67.0 allowed a game. I've seen that team guard a man into retirement."
+   },
+   {
+    "key": "leslie",
+    "who": "Leslie",
+    "text": "Over 145. Model has it 6.6 over the total. Turn the scoreboard up, honey. Cal State Fullerton Titans -6.5. Second-highest scoring team on the board: 88.5 a game. Let 'em cook."
+   },
+   {
+    "key": "brett",
+    "who": "Brett",
+    "text": "Coppin State Eagles +31.5. Model is 11.4 points off the number. I don't make the rules. The machine does. Cal State Fullerton Titans -6.5. Model is 9.6 points off the number. I don't make the rules. The machine does."
+   },
+   {
+    "key": "shark",
+    "who": "The Shark",
+    "text": "Milwaukee Panthers +4. Home dog in the window. I like a building that owes me money. Over 148. A limo with out-of-state plates has idled outside the clam bar for nine hours. Engine's still warm. Over. That's all I can say."
+   }
+  ],
+  "close": "Season ledger: Brett leads at 17-10-1, +5.47 units."
+ }
+}

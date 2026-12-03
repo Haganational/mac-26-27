@@ -63,7 +63,7 @@ Olivia Romano grew up in Stratford, spent a few years keeping architects on sche
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -85,3 +85,4 @@ Olivia Romano grew up in Stratford, spent a few years keeping architects on sche
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/metro/games/401924764.html <!-- post:401924764:preview -->
 - 2026-11-29: W 71-46 vs Central Connecticut Blue Devils. Barometer 80 (giddy). <!-- g:401924764 -->
 - 2026-11-29: Social recap posted (W 71-46 vs Central Connecticut Blue Devils): https://hardwoodbricks.com/metro/games/401924764.html <!-- post:401924764:recap -->
+- 2026-12-03: Social preview posted: https://hardwoodbricks.com/metro/games/401924765.html <!-- post:401924765:preview -->

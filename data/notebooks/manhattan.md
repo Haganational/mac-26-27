@@ -63,7 +63,7 @@ Siobhan Kelly taught high school English in the Bronx, graded essays on the 1 tr
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -88,3 +88,4 @@ Siobhan Kelly taught high school English in the Bronx, graded essays on the 1 tr
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/metro/games/401924780.html <!-- post:401924780:preview -->
 - 2026-12-03: L 72-79 vs Saint Peter's. Barometer 44 (testy). <!-- g:401924780 -->
 - 2026-12-03: Social recap posted (L 72-79 vs Saint Peter's): https://hardwoodbricks.com/metro/games/401924780.html <!-- post:401924780:recap -->
+- 2026-12-03: Social preview posted: https://hardwoodbricks.com/metro/games/401924765.html <!-- post:401924765:preview -->

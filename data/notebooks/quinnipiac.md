@@ -66,7 +66,7 @@ Jared Goldstein was an insurance data analyst in Hartford until his weekly unsol
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -88,3 +88,4 @@ Jared Goldstein was an insurance data analyst in Hartford until his weekly unsol
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/metro/games/401924745.html <!-- post:401924745:preview -->
 - 2026-11-29: L 56-63 at Yale Bulldogs. Barometer 44 (testy). <!-- g:401924745 -->
 - 2026-11-29: Social recap posted (L 56-63 vs Yale Bulldogs): https://hardwoodbricks.com/metro/games/401924745.html <!-- post:401924745:recap -->
+- 2026-12-03: Social preview posted: https://hardwoodbricks.com/metro/games/401921193.html <!-- post:401921193:preview -->
