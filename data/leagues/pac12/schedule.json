@@ -3185,7 +3185,7 @@
     "key": null,
     "name": "Santa Clara Broncos",
     "abbr": "SCU",
-    "score": 13,
+    "score": 52,
     "winner": null
    },
    "away": {
@@ -3193,13 +3193,13 @@
     "key": "fresno-state",
     "name": "Fresno State Bulldogs",
     "abbr": "FRES",
-    "score": 5,
+    "score": 34,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "15:40 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401929187",
@@ -3226,7 +3226,7 @@
     "key": "gonzaga",
     "name": "Gonzaga Bulldogs",
     "abbr": "GONZ",
-    "score": 2,
+    "score": 43,
     "winner": null
    },
    "away": {
@@ -3234,13 +3234,13 @@
     "key": null,
     "name": "Eastern Oregon Mountaineers",
     "abbr": "EOU",
-    "score": 7,
+    "score": 30,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "17:28 - 1st"
+   "detail": "3:13 - 1st"
   },
   {
    "game_id": "401920955",
@@ -8466,5 +8466,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-03T03:09:09+00:00"
+ "live_at": "2026-12-03T03:45:09+00:00"
 }

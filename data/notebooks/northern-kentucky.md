@@ -71,7 +71,7 @@ Owen Fitzpatrick grew up in Fort Thomas, Kentucky, the youngest son of a firefig
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -93,3 +93,4 @@ Owen Fitzpatrick grew up in Fort Thomas, Kentucky, the youngest son of a firefig
 - 2026-11-26: Social recap posted (L 52-66 vs Bellarmine Knights): https://hardwoodbricks.com/asun/games/401921108.html <!-- post:401921108:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/horizon/games/401919202.html <!-- post:401919202:preview -->
 - 2026-12-03: W 84-75 at Oakland. Barometer 46 (steady). <!-- g:401919202 -->
+- 2026-12-03: Social recap posted (W 84-75 vs Oakland): https://hardwoodbricks.com/horizon/games/401919202.html <!-- post:401919202:recap -->

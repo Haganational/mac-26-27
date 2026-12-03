@@ -69,7 +69,7 @@ Samir Patel grew up in Fort Wayne's southwest side, the son of Gujarati motel ow
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -94,3 +94,4 @@ Samir Patel grew up in Fort Wayne's southwest side, the son of Gujarati motel ow
 - 2026-11-28: Social recap posted (W 92-87 vs Wofford Terriers): https://hardwoodbricks.com/horizon/games/401926212.html <!-- post:401926212:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/horizon/games/401919203.html <!-- post:401919203:preview -->
 - 2026-12-03: L 58-65 vs Detroit Mercy. Barometer 59 (steady). <!-- g:401919203 -->
+- 2026-12-03: Social recap posted (L 58-65 vs Detroit Mercy): https://hardwoodbricks.com/horizon/games/401919203.html <!-- post:401919203:recap -->

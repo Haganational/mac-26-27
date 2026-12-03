@@ -3299,21 +3299,21 @@
     "key": null,
     "name": "Oklahoma State Cowboys",
     "abbr": "OKST",
-    "score": 74,
-    "winner": null
+    "score": 77,
+    "winner": true
    },
    "away": {
     "espn_id": "2253",
     "key": "grand-canyon",
     "name": "Grand Canyon Lopes",
     "abbr": "GCU",
-    "score": 50,
-    "winner": null
+    "score": 58,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "1:50 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917955",
@@ -3344,7 +3344,7 @@
     "key": "wyoming",
     "name": "Wyoming Cowboys",
     "abbr": "WYO",
-    "score": 41,
+    "score": 57,
     "winner": null
    },
    "away": {
@@ -3352,13 +3352,13 @@
     "key": null,
     "name": "Austin Peay Governors",
     "abbr": "APSU",
-    "score": 33,
+    "score": 46,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "1:16 - 1st"
+   "detail": "12:27 - 2nd"
   },
   {
    "game_id": "401911460",
@@ -3389,7 +3389,7 @@
     "key": "nevada",
     "name": "Nevada Wolf Pack",
     "abbr": "NEV",
-    "score": null,
+    "score": 33,
     "winner": null
    },
    "away": {
@@ -3397,13 +3397,13 @@
     "key": null,
     "name": "Pacific Tigers",
     "abbr": "PAC",
-    "score": null,
+    "score": 17,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:37 - 1st"
   },
   {
    "game_id": "401921066",
@@ -3434,7 +3434,7 @@
     "key": null,
     "name": "San Francisco Dons",
     "abbr": "SF",
-    "score": 0,
+    "score": 18,
     "winner": null
    },
    "away": {
@@ -3442,13 +3442,13 @@
     "key": "unlv",
     "name": "UNLV Rebels",
     "abbr": "UNLV",
-    "score": 0,
+    "score": 29,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "19:38 - 1st"
+   "detail": "3:36 - 1st"
   },
   {
    "game_id": "401911526",
@@ -9196,5 +9196,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-03T03:03:19+00:00"
+ "live_at": "2026-12-03T03:39:51+00:00"
 }

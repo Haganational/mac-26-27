@@ -66,7 +66,7 @@ Will Ashford is an insurance claims adjuster in Homewood who has spent more of h
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -89,3 +89,4 @@ Will Ashford is an insurance claims adjuster in Homewood who has spent more of h
 - 2026-11-30: Social recap posted (W 108-63 vs Point Skyhawks): https://hardwoodbricks.com/socon/games/401926754.html <!-- post:401926754:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/american/games/401919022.html <!-- post:401919022:preview -->
 - 2026-12-03: W 85-83 at UAB Blazers. Barometer 78 (buoyant). <!-- g:401919022 -->
+- 2026-12-03: Social recap posted (W 85-83 vs UAB Blazers): https://hardwoodbricks.com/american/games/401919022.html <!-- post:401919022:recap -->

@@ -80,3 +80,4 @@ _FAU (American). Anchors are fictional AI personas, not affiliated with any scho
 - 2026-11-29: Social recap posted (L 72-78 vs Davidson Wildcats): https://hardwoodbricks.com/a10/games/401923263.html <!-- post:401923263:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/american/games/401923264.html <!-- post:401923264:preview -->
 - 2026-12-03: W 97-83 at Florida International Panthers. Barometer 64 (steady). <!-- g:401923264 -->
+- 2026-12-03: Social recap posted (W 97-83 vs Florida International Panthers): https://hardwoodbricks.com/american/games/401923264.html <!-- post:401923264:recap -->

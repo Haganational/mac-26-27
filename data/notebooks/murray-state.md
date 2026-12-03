@@ -27,9 +27,9 @@ Magnolia Dupree grew up in Murray, spent her teens walking hot horses on a Kentu
 
 ## Barometer
 
-**71 of 100, buoyant.** Record 7-1 (0-0 in conference), streak W2, last five WWLWW.
+**77 of 100, buoyant.** Record 8-1 (0-0 in conference), streak W3, last five WLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Magnolia editorializes: 73% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Magnolia editorializes: 77% of stories right now.
 
 ## School and town
 
@@ -90,3 +90,4 @@ Magnolia Dupree grew up in Murray, spent her teens walking hot horses on a Kentu
 - 2026-12-01: W 76-72 vs Washington State Cougars. Barometer 71 (buoyant). <!-- g:401927383 -->
 - 2026-12-01: Social recap posted (W 76-72 vs Washington State Cougars): https://hardwoodbricks.com/mvc/games/401927383.html <!-- post:401927383:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/mvc/games/401919738.html <!-- post:401919738:preview -->
+- 2026-12-03: W 89-53 vs Chicago State Cougars. Barometer 77 (buoyant). <!-- g:401919738 -->

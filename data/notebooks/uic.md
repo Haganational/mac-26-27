@@ -91,3 +91,4 @@ Enzo Moretti grew up on Taylor Street in Chicago's Little Italy, a few blocks fr
 - 2026-11-29: Social recap posted (W 83-66 vs Canisius Golden Griffins): https://hardwoodbricks.com/metro/games/401920280.html <!-- post:401920280:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/mvc/games/401922510.html <!-- post:401922510:preview -->
 - 2026-12-03: W 79-70 vs Valparaiso. Barometer 60 (steady). <!-- g:401922510 -->
+- 2026-12-03: Social recap posted (W 79-70 vs Valparaiso): https://hardwoodbricks.com/mvc/games/401922510.html <!-- post:401922510:recap -->

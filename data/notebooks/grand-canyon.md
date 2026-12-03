@@ -27,9 +27,9 @@ Chloe Alverez grew up in Maryvale, danced on every competition team that would t
 
 ## Barometer
 
-**88 of 100, giddy.** Record 7-0 (0-0 in conference), streak W7, last five WWWWW.
+**65 of 100, buoyant.** Record 7-1 (0-0 in conference), streak L1, last five WWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Chloe editorializes: 84% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Chloe editorializes: 69% of stories right now.
 
 ## School and town
 
@@ -90,3 +90,4 @@ Chloe Alverez grew up in Maryvale, danced on every competition team that would t
 - 2026-11-30: W 91-71 vs Incarnate Word Cardinals. Barometer 88 (giddy). <!-- g:401911348 -->
 - 2026-11-30: Social recap posted (W 91-71 vs Incarnate Word Cardinals): https://hardwoodbricks.com/mw/games/401911348.html <!-- post:401911348:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/mw/games/401911401.html <!-- post:401911401:preview -->
+- 2026-12-03: L 58-77 at Oklahoma State Cowboys. Barometer 65 (buoyant). <!-- g:401911401 -->

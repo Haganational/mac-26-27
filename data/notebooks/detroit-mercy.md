@@ -69,7 +69,7 @@ Nadia Haddad grew up in Dearborn, the daughter of a Lebanese-American grocer and
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -92,3 +92,4 @@ Nadia Haddad grew up in Dearborn, the daughter of a Lebanese-American grocer and
 - 2026-11-25: Social recap posted (L 83-93 vs Northern Colorado Bears): https://hardwoodbricks.com/horizon/games/401920547.html <!-- post:401920547:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/horizon/games/401919203.html <!-- post:401919203:preview -->
 - 2026-12-03: W 65-58 at Purdue Fort Wayne. Barometer 33 (testy). <!-- g:401919203 -->
+- 2026-12-03: Social recap posted (W 65-58 vs Purdue Fort Wayne): https://hardwoodbricks.com/horizon/games/401919203.html <!-- post:401919203:recap -->
