@@ -3299,7 +3299,7 @@
     "key": null,
     "name": "Oklahoma State Cowboys",
     "abbr": "OKST",
-    "score": 56,
+    "score": 74,
     "winner": null
    },
    "away": {
@@ -3307,13 +3307,13 @@
     "key": "grand-canyon",
     "name": "Grand Canyon Lopes",
     "abbr": "GCU",
-    "score": 34,
+    "score": 50,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "13:29 - 2nd"
+   "detail": "1:50 - 2nd"
   },
   {
    "game_id": "401917955",
@@ -3344,7 +3344,7 @@
     "key": "wyoming",
     "name": "Wyoming Cowboys",
     "abbr": "WYO",
-    "score": 24,
+    "score": 41,
     "winner": null
    },
    "away": {
@@ -3352,13 +3352,13 @@
     "key": null,
     "name": "Austin Peay Governors",
     "abbr": "APSU",
-    "score": 15,
+    "score": 33,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "11:17 - 1st"
+   "detail": "1:16 - 1st"
   },
   {
    "game_id": "401911460",
@@ -3434,7 +3434,7 @@
     "key": null,
     "name": "San Francisco Dons",
     "abbr": "SF",
-    "score": null,
+    "score": 0,
     "winner": null
    },
    "away": {
@@ -3442,13 +3442,13 @@
     "key": "unlv",
     "name": "UNLV Rebels",
     "abbr": "UNLV",
-    "score": null,
+    "score": 0,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "19:38 - 1st"
   },
   {
    "game_id": "401911526",
@@ -9196,5 +9196,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-03T02:27:29+00:00"
+ "live_at": "2026-12-03T03:03:19+00:00"
 }

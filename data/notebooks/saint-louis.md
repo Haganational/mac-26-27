@@ -27,9 +27,9 @@ Anastasia Volkov grew up in St. Louis's Tower Grove, the daughter of a Russian-b
 
 ## Barometer
 
-**45 of 100, steady.** Record 4-4 (0-0 in conference), streak L1, last five LLLWL.
+**54 of 100, steady.** Record 5-4 (0-0 in conference), streak W1, last five LLWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Anastasia editorializes: 63% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Anastasia editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -91,3 +91,4 @@ Anastasia Volkov grew up in St. Louis's Tower Grove, the daughter of a Russian-b
 - 2026-11-29: L 84-87 vs (neutral) South Florida Bulls. Barometer 45 (steady). <!-- g:401911255 -->
 - 2026-11-30: Social recap posted (L 84-87 vs South Florida Bulls): https://hardwoodbricks.com/a10/games/401911255.html <!-- post:401911255:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/a10/games/401911256.html <!-- post:401911256:preview -->
+- 2026-12-03: W 110-65 vs Arkansas-Pine Bluff Golden Lions. Barometer 54 (steady). <!-- g:401911256 -->

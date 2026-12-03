@@ -27,9 +27,9 @@ Fern Whitaker edits The Asheville Dispatch and reviews Bulldogs basketball like 
 
 ## Barometer
 
-**41 of 100, testy.** Record 3-6 (0-0 in conference), streak W1, last five LLLLW.
+**50 of 100, steady.** Record 4-6 (0-0 in conference), streak W2, last five LLLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Fern editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Fern editorializes: 60% of stories right now.
 
 ## School and town
 
@@ -92,3 +92,4 @@ Fern Whitaker edits The Asheville Dispatch and reviews Bulldogs basketball like 
 - 2026-11-28: W 91-84 vs Georgia Southern Eagles. Barometer 41 (testy). <!-- g:401921031 -->
 - 2026-11-28: Social recap posted (W 91-84 vs Georgia Southern Eagles): https://hardwoodbricks.com/sunbelt/games/401921031.html <!-- post:401921031:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/asun/games/401920710.html <!-- post:401920710:preview -->
+- 2026-12-03: W 75-60 at Lipscomb Bisons. Barometer 50 (steady). <!-- g:401920710 -->

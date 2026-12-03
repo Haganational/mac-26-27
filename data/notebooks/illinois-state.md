@@ -27,9 +27,9 @@ Kiki Takahashi grew up in Normal skating figures at the town rink before school 
 
 ## Barometer
 
-**58 of 100, steady.** Record 4-4 (0-0 in conference), streak W1, last five LWWLW.
+**64 of 100, steady.** Record 5-4 (0-0 in conference), streak W2, last five WWLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Kiki editorializes: 65% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Kiki editorializes: 69% of stories right now.
 
 ## School and town
 
@@ -91,3 +91,4 @@ Kiki Takahashi grew up in Normal skating figures at the town rink before school 
 - 2026-11-24: W 79-67 vs (neutral) Tulsa Golden Hurricane. Barometer 58 (steady). <!-- g:401921666 -->
 - 2026-11-25: Social recap posted (W 79-67 vs Tulsa Golden Hurricane): https://hardwoodbricks.com/mvc/games/401921666.html <!-- post:401921666:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/mvc/games/401926070.html <!-- post:401926070:preview -->
+- 2026-12-03: W 74-57 at Eastern Illinois Panthers. Barometer 64 (steady). <!-- g:401926070 -->

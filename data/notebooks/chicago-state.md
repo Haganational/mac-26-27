@@ -27,9 +27,9 @@ Andre Whitfield edits The Roseland Clarion and treats every Cougars game as proo
 
 ## Barometer
 
-**36 of 100, testy.** Record 3-7 (0-0 in conference), streak L1, last five LLLWL.
+**32 of 100, testy.** Record 3-8 (0-0 in conference), streak L2, last five LLWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Andre editorializes: 69% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Andre editorializes: 71% of stories right now.
 
 ## School and town
 
@@ -93,3 +93,4 @@ Andre Whitfield edits The Roseland Clarion and treats every Cougars game as proo
 - 2026-12-01: L 81-85 at Evansville Purple Aces. Barometer 36 (testy). <!-- g:401919737 -->
 - 2026-12-01: Social recap posted (L 81-85 vs Evansville Purple Aces): https://hardwoodbricks.com/mvc/games/401919737.html <!-- post:401919737:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/mvc/games/401919738.html <!-- post:401919738:preview -->
+- 2026-12-03: L 53-89 at Murray State Racers. Barometer 32 (testy). <!-- g:401919738 -->

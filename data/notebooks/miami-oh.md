@@ -88,3 +88,4 @@ Claire Beaumont is old Cincinnati money, a third-generation Miami legacy, Phi Be
 - 2026-11-25: Social recap posted (W 85-72 vs Eastern Kentucky Colonels): https://hardwoodbricks.com/games/401911029.html <!-- post:401911029:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/games/401911034.html <!-- post:401911034:preview -->
 - 2026-12-03: W 93-83 vs Central Michigan. Barometer 86 (giddy). <!-- g:401911034 -->
+- 2026-12-03: Social recap posted (W 93-83 vs Central Michigan): https://hardwoodbricks.com/games/401911034.html <!-- post:401911034:recap -->

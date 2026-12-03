@@ -27,9 +27,9 @@ Bo Jennings grew up in Stephenville, rode bulls for five years and broke enough 
 
 ## Barometer
 
-**57 of 100, steady.** Record 5-3 (0-0 in conference), streak W1, last five WWLLW.
+**63 of 100, steady.** Record 6-3 (0-0 in conference), streak W2, last five WLLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Bo editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Bo editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -90,3 +90,4 @@ Bo Jennings grew up in Stephenville, rode bulls for five years and broke enough 
 - 2026-11-29: W 76-55 at Texas Southern Tigers. Barometer 57 (steady). <!-- g:401929368 -->
 - 2026-11-29: Social recap posted (W 76-55 vs Texas Southern Tigers): https://hardwoodbricks.com/uac/games/401929368.html <!-- post:401929368:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/uac/games/401929367.html <!-- post:401929367:preview -->
+- 2026-12-03: W 93-49 vs Randall Saints. Barometer 63 (steady). <!-- g:401929367 -->

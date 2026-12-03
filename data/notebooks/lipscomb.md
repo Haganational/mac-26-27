@@ -27,9 +27,9 @@ Susan Whitaker was born in Franklin, Tennessee, and taught high school English f
 
 ## Barometer
 
-**37 of 100, testy.** Record 4-6 (0-0 in conference), streak L2, last five LLWLL.
+**30 of 100, testy.** Record 4-7 (0-0 in conference), streak L3, last five LWLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Susan editorializes: 68% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Susan editorializes: 72% of stories right now.
 
 ## School and town
 
@@ -97,3 +97,4 @@ Susan Whitaker was born in Franklin, Tennessee, and taught high school English f
 - 2026-11-29: L 71-93 at Ohio State Buckeyes. Barometer 37 (testy). <!-- g:401916320 -->
 - 2026-11-30: Social recap posted (L 71-93 vs Ohio State Buckeyes): https://hardwoodbricks.com/asun/games/401916320.html <!-- post:401916320:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/asun/games/401920710.html <!-- post:401920710:preview -->
+- 2026-12-03: L 60-75 vs UNC Asheville Bulldogs. Barometer 30 (testy). <!-- g:401920710 -->

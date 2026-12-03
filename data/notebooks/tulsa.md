@@ -27,9 +27,9 @@ Darla Pruitt spent thirty-four years as an aircraft mechanic at the American Air
 
 ## Barometer
 
-**54 of 100, steady.** Record 5-3 (0-0 in conference), streak W1, last five WLLLW.
+**61 of 100, steady.** Record 6-3 (0-0 in conference), streak W2, last five LLLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Darla editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Darla editorializes: 67% of stories right now.
 
 ## School and town
 
@@ -95,3 +95,4 @@ Darla Pruitt spent thirty-four years as an aircraft mechanic at the American Air
 - 2026-11-29: W 93-62 vs IU Indianapolis Jaguars. Barometer 54 (steady). <!-- g:401925866 -->
 - 2026-11-29: Social recap posted (W 93-62 vs IU Indianapolis Jaguars): https://hardwoodbricks.com/horizon/games/401925866.html <!-- post:401925866:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/american/games/401925867.html <!-- post:401925867:preview -->
+- 2026-12-03: W 134-40 vs Haskell Jayhawks. Barometer 61 (steady). <!-- g:401925867 -->

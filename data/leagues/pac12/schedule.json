@@ -3140,21 +3140,21 @@
     "key": "texas-state",
     "name": "Texas State Bobcats",
     "abbr": "TXST",
-    "score": 66,
-    "winner": null
+    "score": 82,
+    "winner": true
    },
    "away": {
     "espn_id": "2348",
     "key": null,
     "name": "Louisiana Tech Bulldogs",
     "abbr": "LT",
-    "score": 41,
-    "winner": null
+    "score": 54,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "6:55 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917556",
@@ -3185,7 +3185,7 @@
     "key": null,
     "name": "Santa Clara Broncos",
     "abbr": "SCU",
-    "score": null,
+    "score": 13,
     "winner": null
    },
    "away": {
@@ -3193,13 +3193,13 @@
     "key": "fresno-state",
     "name": "Fresno State Bulldogs",
     "abbr": "FRES",
-    "score": null,
+    "score": 5,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:40 - 1st"
   },
   {
    "game_id": "401929187",
@@ -3226,7 +3226,7 @@
     "key": "gonzaga",
     "name": "Gonzaga Bulldogs",
     "abbr": "GONZ",
-    "score": null,
+    "score": 2,
     "winner": null
    },
    "away": {
@@ -3234,13 +3234,13 @@
     "key": null,
     "name": "Eastern Oregon Mountaineers",
     "abbr": "EOU",
-    "score": null,
+    "score": 7,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "17:28 - 1st"
   },
   {
    "game_id": "401920955",
@@ -8466,5 +8466,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-03T02:33:40+00:00"
+ "live_at": "2026-12-03T03:09:09+00:00"
 }

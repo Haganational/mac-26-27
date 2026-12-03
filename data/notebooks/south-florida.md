@@ -69,7 +69,7 @@ Nico Albrecht grew up in Seminole Heights and spent his early twenties renting k
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -91,3 +91,4 @@ Nico Albrecht grew up in Seminole Heights and spent his early twenties renting k
 - 2026-11-30: Social recap posted (W 87-84 vs Saint Louis Billikens): https://hardwoodbricks.com/a10/games/401911255.html <!-- post:401911255:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/asun/games/401918997.html <!-- post:401918997:preview -->
 - 2026-12-03: W 94-60 vs West Florida Argonauts. Barometer 71 (buoyant). <!-- g:401918997 -->
+- 2026-12-03: Social recap posted (W 94-60 vs West Florida Argonauts): https://hardwoodbricks.com/asun/games/401918997.html <!-- post:401918997:recap -->

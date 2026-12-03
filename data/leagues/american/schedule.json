@@ -4547,21 +4547,21 @@
     "key": "charlotte",
     "name": "Charlotte 49ers",
     "abbr": "CLT",
-    "score": 43,
-    "winner": null
+    "score": 75,
+    "winner": true
    },
    "away": {
     "espn_id": "232",
     "key": null,
     "name": "Charleston Cougars",
     "abbr": "COFC",
-    "score": 41,
-    "winner": null
+    "score": 65,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "10:56 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401925867",
@@ -4592,21 +4592,21 @@
     "key": "tulsa",
     "name": "Tulsa Golden Hurricane",
     "abbr": "TLSA",
-    "score": 121,
-    "winner": null
+    "score": 134,
+    "winner": true
    },
    "away": {
     "espn_id": "535",
     "key": null,
     "name": "Haskell Jayhawks",
     "abbr": "HSKL",
-    "score": 33,
-    "winner": null
+    "score": 40,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "3:42 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401919008",
@@ -4637,7 +4637,7 @@
     "key": null,
     "name": "Southern Miss Golden Eagles",
     "abbr": "USM",
-    "score": 34,
+    "score": 50,
     "winner": null
    },
    "away": {
@@ -4645,13 +4645,13 @@
     "key": "tulane",
     "name": "Tulane Green Wave",
     "abbr": "TULN",
-    "score": 41,
+    "score": 67,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "8:34 - 2nd"
   },
   {
    "game_id": "401925832",
@@ -12282,5 +12282,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-03T02:35:43+00:00"
+ "live_at": "2026-12-03T03:11:06+00:00"
 }

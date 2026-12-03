@@ -71,7 +71,7 @@ Marcus Vance grew up in North Hill, the grandson of a Goodyear tire builder, and
 ## What we've made about them
 
 - Film: *The Magnet in the Nose* (https://youtu.be/IK-7KOKkbv0). Our film on the 1973 Soap Box Derby scandal in Akron, and who the real cheater was.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -98,3 +98,4 @@ Marcus Vance grew up in North Hill, the grandson of a Goodyear tire builder, and
 - 2026-11-25: Social recap posted (L 66-76 vs App State Mountaineers): https://hardwoodbricks.com/games/401928836.html <!-- post:401928836:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/games/401911033.html <!-- post:401911033:preview -->
 - 2026-12-03: W 71-53 vs Ball State. Barometer 61 (steady). <!-- g:401911033 -->
+- 2026-12-03: Social recap posted (W 71-53 vs Ball State): https://hardwoodbricks.com/games/401911033.html <!-- post:401911033:recap -->

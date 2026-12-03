@@ -27,9 +27,9 @@ Lacey Gaspard spent twenty years as the parish extension agent in Lincoln Parish
 
 ## Barometer
 
-**56 of 100, steady.** Record 5-3 (0-0 in conference), streak L1, last five LWWWL.
+**47 of 100, steady.** Record 5-4 (0-0 in conference), streak L2, last five WWWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Lacey editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Lacey editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -89,3 +89,4 @@ Lacey Gaspard spent twenty years as the parish extension agent in Lincoln Parish
 - 2026-11-27: L 70-78 vs Texas State Bobcats. Barometer 56 (steady). <!-- g:401928468 -->
 - 2026-11-27: Social recap posted (L 70-78 vs Texas State Bobcats): https://hardwoodbricks.com/pac12/games/401928468.html <!-- post:401928468:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/pac12/games/401928469.html <!-- post:401928469:preview -->
+- 2026-12-03: L 54-82 at Texas State Bobcats. Barometer 47 (steady). <!-- g:401928469 -->

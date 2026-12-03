@@ -3891,21 +3891,21 @@
     "key": null,
     "name": "Eastern Illinois Panthers",
     "abbr": "EIU",
-    "score": 43,
-    "winner": null
+    "score": 57,
+    "winner": false
    },
    "away": {
     "espn_id": "2287",
     "key": "illinois-state",
     "name": "Illinois State Redbirds",
     "abbr": "ILST",
-    "score": 65,
-    "winner": null
+    "score": 74,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "7:57 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401919738",
@@ -3936,7 +3936,7 @@
     "key": "murray-state",
     "name": "Murray State Racers",
     "abbr": "MUR",
-    "score": 58,
+    "score": 82,
     "winner": null
    },
    "away": {
@@ -3944,13 +3944,13 @@
     "key": null,
     "name": "Chicago State Cougars",
     "abbr": "CHST",
-    "score": 28,
+    "score": 51,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "14:36 - 2nd"
+   "detail": "2:05 - 2nd"
   },
   {
    "game_id": "401920955",
@@ -9788,5 +9788,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-03T02:30:53+00:00"
+ "live_at": "2026-12-03T03:06:32+00:00"
 }
