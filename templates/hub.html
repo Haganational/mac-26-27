@@ -66,7 +66,7 @@
       <article class="pin{{ ' pin-img' if pin.photo }}" id="pin" data-until="{{ pin.until_ms }}" style="--c:{{ pin.color }}">
         {% if pin.photo %}<a href="{{ pin.href }}" class="pin-fig"><img src="{{ pin.photo }}" alt="{{ pin.caption }}" loading="eager"></a>{% endif %}
         <div class="pin-txt">
-          <span class="kick" style="--c:{{ pin.color }}"><span class="cf">{{ pin.league }}</span>{{ pin.label }}{% if pin.author %} · {{ pin.author }}{% endif %}</span>
+          <span class="kick" style="--c:{{ pin.color }}">{% if pin.league %}<span class="cf">{{ pin.league }}</span>{% endif %}{{ pin.label }}{% if pin.author %} · {{ pin.author }}{% endif %}</span>
           <h2><a href="{{ pin.href }}">{{ pin.title|nobreak }}</a></h2>
           {% if pin.dek %}<p>{{ pin.dek }}</p>{% endif %}
           <a class="lead-more" href="{{ pin.href }}">{{ 'Read the article' if pin.article else 'Read the dispatch' }} →</a>
@@ -158,7 +158,7 @@
       <a class="more" href="{{ dispatches[0].href.split('#')[0] }}">All Fieldhouse Notes →</a>
     </div>
     <div class="notes">
-      {% for n in dispatches %}<article><a href="{{ n.href }}">{% if n.photo %}<img src="{{ n.photo }}" alt="" loading="lazy">{% endif %}<span class="kick">{{ n.league }} · {{ n.date_label }} · {{ n.kind_label }}</span><h3>{{ n.title }}</h3><p>{{ n.text }}</p></a></article>{% endfor %}
+      {% for n in dispatches %}<article><a href="{{ n.href }}">{% if n.photo %}<img src="{{ n.photo }}" alt="" loading="lazy">{% endif %}<span class="kick">{% if n.league %}{{ n.league }} · {% endif %}{{ n.date_label }} · {{ n.kind_label }}</span><h3>{{ n.title }}</h3><p>{{ n.text }}</p></a></article>{% endfor %}
     </div>
   </section>
   {% endif %}

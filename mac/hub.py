@@ -290,7 +290,7 @@ def front_pin(site_root: Path, now: datetime) -> dict[str, Any] | None:
         best = {"title": meta.get("title") or "From the fieldhouse", "author": meta.get("author") or "",
                 "dek": " ".join(words[:55]) + ("…" if len(words) > 55 else ""),
                 "kind": notes.kind_of(meta.get("kind") or meta.get("icon")), "article": article,
-                "label": "Article" if article else "Fieldhouse Notes", "league": lg.short, "color": CONF_COLORS.get(lg.key, "#a8441c"),
+                "label": "Article" if article else "Fieldhouse Notes", "league": "" if notes.unfiled(meta) else lg.short, "color": CONF_COLORS.get(lg.key, "#a8441c"),
                 "href": f"{lg.path}articles/{path.stem}.html" if article else f"{lg.path}notes.html#n-{path.stem}",
                 "photo": (lg.path + photos[0]["src"]) if photos else "", "caption": photos[0]["caption"] if photos else "",
                 "published": published, "until": until,
@@ -321,7 +321,7 @@ def front_dispatches(site_root: Path, most: int = 3) -> list[dict[str, Any]]:
         out.append({"title": meta.get("title") or "From the fieldhouse", "text": text,
                     "kind": notes.kind_of(meta.get("kind") or meta.get("icon")),
                     "published": notes._published(meta, path.stem), "date": meta.get("date") or path.stem[:10],
-                    "href": f"{lg.path}notes.html#n-{path.stem}", "league": lg.short,
+                    "href": f"{lg.path}notes.html#n-{path.stem}", "league": "" if notes.unfiled(meta) else lg.short,
                     "photo": (lg.path + photos[0]["src"]) if photos else ""})
     out.sort(key=lambda d: d["published"], reverse=True)
     for d in out:

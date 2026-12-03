@@ -925,10 +925,10 @@ html.author .tb-list a.tb-desk { display: block !important; border-top: 1px soli
 .sitefoot .sf-desk { opacity: .75; }
 
 /* Each kind of Fieldhouse Notes dispatch has its own color: in person is brick (the original),
-   newspaper is press-ink blue, television is broadcast amber, telephone is green. */
-.k-arena { --fh: #b5482a; } .k-paper { --fh: #2f5f96; } .k-tv { --fh: #a86f00; } .k-phone { --fh: #2c7a4b; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .k-arena { --fh: #e07a55; } :root:not([data-theme="light"]) .k-paper { --fh: #7fb2ea; } :root:not([data-theme="light"]) .k-tv { --fh: #e8b84a; } :root:not([data-theme="light"]) .k-phone { --fh: #6cc790; } }
-:root[data-theme="dark"] .k-arena { --fh: #e07a55; } :root[data-theme="dark"] .k-paper { --fh: #7fb2ea; } :root[data-theme="dark"] .k-tv { --fh: #e8b84a; } :root[data-theme="dark"] .k-phone { --fh: #6cc790; }
+   newspaper is press-ink blue, television is broadcast amber, telephone is green, computer is plum. */
+.k-arena { --fh: #b5482a; } .k-paper { --fh: #2f5f96; } .k-tv { --fh: #a86f00; } .k-phone { --fh: #2c7a4b; } .k-computer { --fh: #5d4a8c; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .k-arena { --fh: #e07a55; } :root:not([data-theme="light"]) .k-paper { --fh: #7fb2ea; } :root:not([data-theme="light"]) .k-tv { --fh: #e8b84a; } :root:not([data-theme="light"]) .k-phone { --fh: #6cc790; } :root:not([data-theme="light"]) .k-computer { --fh: #b9a6ec; } }
+:root[data-theme="dark"] .k-arena { --fh: #e07a55; } :root[data-theme="dark"] .k-paper { --fh: #7fb2ea; } :root[data-theme="dark"] .k-tv { --fh: #e8b84a; } :root[data-theme="dark"] .k-phone { --fh: #6cc790; } :root[data-theme="dark"] .k-computer { --fh: #b9a6ec; }
 
 /* Games in progress: LIVE tag, score and clock, refreshed every 15 minutes on game nights. */
 .livetag { display: inline-flex; align-items: center; gap: 5px; padding: 1px 7px; border-radius: 999px; background: var(--bad); color: #fff; font-size: 10.5px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; vertical-align: 1px; }

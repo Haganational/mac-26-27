@@ -157,3 +157,9 @@ def test_dispatch_runs_have_their_own_lane_and_never_post_or_commit():
         step = re.search(r"- name: " + re.escape(name) + r"\n(.*?)\n      - ", wf, re.S).group(1)
         assert "if: github.event_name != 'push'" in step
     assert "- name: Dispatches that landed mid-run" in wf
+
+
+def test_computer_kind_and_unfiled_letters():
+    assert notes.kind_of("computer") == "computer" and notes.kind_of("laptop") == "computer"
+    assert notes.KINDS["computer"][0] == "Computer"
+    assert notes.unfiled({"filing": "none"}) and not notes.unfiled({}) and not notes.unfiled({"filing": "mac"})
