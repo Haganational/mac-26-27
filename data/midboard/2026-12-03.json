@@ -1,0 +1,211 @@
+{
+ "date": "2026-12-03",
+ "picked_at": "2026-12-03T08:07-05:00",
+ "ratings_as_of": "2026-12-03T12:24:56+00:00",
+ "base": {
+  "median_em": -2.35,
+  "sd_em": 13.315982095777981,
+  "avg_total": 149.75294985250738,
+  "teams": 365
+ },
+ "bigmid": {
+  "game_id": "401920955",
+  "tip": "2026-12-04T01:00Z",
+  "neutral": false,
+  "matchup": "Washington St at S Illinois",
+  "home": {
+   "name": "S Illinois",
+   "rank": 166,
+   "adj_em": -0.77,
+   "conf": "18"
+  },
+  "away": {
+   "name": "Washington St",
+   "rank": 114,
+   "adj_em": 5.15,
+   "conf": "21"
+  },
+  "home_spread": 1.5,
+  "total": 150.5,
+  "from": "line",
+  "model": {
+   "home_margin": -0.5,
+   "total": 155.6
+  },
+  "mid": 0.65,
+  "parts": {
+   "home": 0.12,
+   "away": 0.56,
+   "spread": 0.3,
+   "total": 0.07
+  },
+  "mid_rank": 1
+ },
+ "board": [
+  {
+   "game_id": "401920955",
+   "tip": "2026-12-04T01:00Z",
+   "neutral": false,
+   "matchup": "Washington St at S Illinois",
+   "home": {
+    "name": "S Illinois",
+    "rank": 166,
+    "adj_em": -0.77,
+    "conf": "18"
+   },
+   "away": {
+    "name": "Washington St",
+    "rank": 114,
+    "adj_em": 5.15,
+    "conf": "21"
+   },
+   "home_spread": 1.5,
+   "total": 150.5,
+   "from": "line",
+   "model": {
+    "home_margin": -0.5,
+    "total": 155.6
+   },
+   "mid": 0.65,
+   "parts": {
+    "home": 0.12,
+    "away": 0.56,
+    "spread": 0.3,
+    "total": 0.07
+   },
+   "mid_rank": 1
+  },
+  {
+   "game_id": "401913418",
+   "tip": "2026-12-04T01:30Z",
+   "neutral": false,
+   "matchup": "Idaho St at Southern Utah",
+   "home": {
+    "name": "Southern Utah",
+    "rank": 248,
+    "adj_em": -7.69,
+    "conf": "5"
+   },
+   "away": {
+    "name": "Idaho St",
+    "rank": 242,
+    "adj_em": -6.98,
+    "conf": "5"
+   },
+   "home_spread": -2.5,
+   "total": 153.5,
+   "from": "line",
+   "model": {
+    "home_margin": 3.2,
+    "total": 157.3
+   },
+   "mid": 0.82,
+   "parts": {
+    "home": -0.4,
+    "away": -0.35,
+    "spread": 0.5,
+    "total": 0.37
+   },
+   "mid_rank": 2
+  },
+  {
+   "game_id": "401921143",
+   "tip": "2026-12-04T00:00Z",
+   "neutral": false,
+   "matchup": "James Madison at Elon",
+   "home": {
+    "name": "Elon",
+    "rank": 199,
+    "adj_em": -3.49,
+    "conf": "10"
+   },
+   "away": {
+    "name": "James Madison",
+    "rank": 101,
+    "adj_em": 8.25,
+    "conf": "27"
+   },
+   "home_spread": 2.5,
+   "total": 148.5,
+   "from": "line",
+   "model": {
+    "home_margin": -4.4,
+    "total": 149.1
+   },
+   "mid": 0.95,
+   "parts": {
+    "home": -0.09,
+    "away": 0.8,
+    "spread": 0.5,
+    "total": -0.13
+   },
+   "mid_rank": 3
+  },
+  {
+   "game_id": "401919206",
+   "tip": "2026-12-04T00:30Z",
+   "neutral": false,
+   "matchup": "N Illinois at Green Bay",
+   "home": {
+    "name": "Green Bay",
+    "rank": 256,
+    "adj_em": -8.18,
+    "conf": "45"
+   },
+   "away": {
+    "name": "N Illinois",
+    "rank": 155,
+    "adj_em": 0.18,
+    "conf": "45"
+   },
+   "home_spread": -1.5,
+   "total": 141.5,
+   "from": "line",
+   "model": {
+    "home_margin": -2.0,
+    "total": 143.7
+   },
+   "mid": 1.0,
+   "parts": {
+    "home": -0.44,
+    "away": 0.19,
+    "spread": 0.3,
+    "total": -0.83
+   },
+   "mid_rank": 4
+  },
+  {
+   "game_id": "401913417",
+   "tip": "2026-12-04T01:00Z",
+   "neutral": false,
+   "matchup": "Idaho at N Colorado",
+   "home": {
+    "name": "N Colorado",
+    "rank": 331,
+    "adj_em": -15.76,
+    "conf": "5"
+   },
+   "away": {
+    "name": "Idaho",
+    "rank": 223,
+    "adj_em": -5.5,
+    "conf": "5"
+   },
+   "home_spread": 1.5,
+   "total": 149.5,
+   "from": "line",
+   "model": {
+    "home_margin": -3.5,
+    "total": 146.5
+   },
+   "mid": 1.08,
+   "parts": {
+    "home": -1.01,
+    "away": -0.24,
+    "spread": 0.3,
+    "total": -0.03
+   },
+   "mid_rank": 5
+  }
+ ]
+}
