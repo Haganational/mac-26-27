@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-02T18:38:10+00:00",
+ "fetched_at": "2026-12-03T23:27:05+00:00",
  "season": 2027,
  "games": [
   {
@@ -3322,11 +3322,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/indiana-state-sycamores-mens-basketball-tickets-hulman-center-12-2-2026--sports-ncaa-basketball/production/7613064?wsUser=717",
-    "low": 12.0,
-    "since": "2026-11-18T23:19:12Z"
-   },
+   "tickets": null,
    "venue": "Hulman Center",
    "venue_city": "Terre Haute",
    "venue_state": "IN",
@@ -3367,11 +3363,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/eastern-kentucky-colonels-mens-basketball-tickets-alumni-coliseum-baptist-health-arena-12-2-2026--sports-ncaa-basketball/production/7662709?wsUser=717",
-    "low": 9.0,
-    "since": "2026-11-18T23:19:12Z"
-   },
+   "tickets": null,
    "venue": "Baptist Health Arena",
    "venue_city": "Richmond",
    "venue_state": "KY",
@@ -3412,11 +3404,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/morehead-state-eagles-mens-basketball-tickets-ellis-t-johnson-arena-12-2-2026--sports-ncaa-basketball/production/7606326?wsUser=717",
-    "low": 30.0,
-    "since": "2026-11-18T23:19:12Z"
-   },
+   "tickets": null,
    "venue": "Ellis T. Johnson Arena",
    "venue_city": "Morehead",
    "venue_state": "KY",
@@ -3522,10 +3510,10 @@
     "score": null,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "8:32 - 1st"
   },
   {
    "game_id": "401926155",
@@ -4206,7 +4194,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/north-alabama-lions-mens-basketball-tickets-university-of-north-alabama---flowers-hall-12-9-2026--sports-ncaa-basketball/production/7856639?wsUser=717",
-    "low": 27.0,
+    "low": 20.0,
     "since": "2026-11-18T23:19:12Z"
    },
    "venue": "CB&S Bank Arena at Flowers Hall",
@@ -4820,7 +4808,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/vanderbilt-commodores-mens-basketball-tickets-vanderbilt-memorial-gym-12-18-2026--sports-ncaa-basketball/production/7457179?wsUser=717",
-    "low": 10.0,
+    "low": 8.0,
     "since": "2026-11-18T23:19:12Z"
    },
    "venue": "Memorial Gymnasium (TN)",
@@ -5283,7 +5271,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/kansas-state-wildcats-mens-basketball-tickets-bramlage-coliseum-12-21-2026--sports-ncaa-basketball/production/7355616?wsUser=717",
-    "low": 12.0,
+    "low": 8.0,
     "since": "2026-11-18T23:19:12Z"
    },
    "venue": "Bramlage Coliseum",
@@ -5410,7 +5398,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/davidson-college-wildcats-mens-basketball-tickets-belk-arena-12-22-2026--sports-ncaa-basketball/production/7627877?wsUser=717",
-    "low": 17.0,
+    "low": 12.0,
     "since": "2026-11-18T23:19:12Z"
    },
    "venue": "John M. Belk Arena",
@@ -8378,6 +8366,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-03T03:23:03+00:00"
+ ]
 }

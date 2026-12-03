@@ -27,9 +27,9 @@ Lauren McAllister grew up in Coraopolis and spent fifteen years as a high school
 
 ## Barometer
 
-**30 of 100, testy.** Record 2-7 (0-1 in conference), streak L3, last five LWLLL.
+**29 of 100, despondent.** Record 2-7 (0-1 in conference), streak L3, last five LWLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Lauren editorializes: 72% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Lauren editorializes: 73% of stories right now.
 
 ## School and town
 

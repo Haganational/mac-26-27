@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-02T18:27:57+00:00",
+ "fetched_at": "2026-12-03T23:18:28+00:00",
  "season": 2027,
  "games": [
   {
@@ -3048,11 +3048,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/new-hampshire-wildcats-mens-basketball-tickets-lundholm-gymnasium-12-2-2026--sports-ncaa-basketball/production/7510186?wsUser=717",
-    "low": 143.0,
-    "since": "2026-11-18T23:12:20Z"
-   },
+   "tickets": null,
    "venue": "Lundholm Gymnasium",
    "venue_city": "Durham",
    "venue_state": "NH",
@@ -3134,11 +3130,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/davidson-college-wildcats-mens-basketball-tickets-belk-arena-12-2-2026--sports-ncaa-basketball/production/7627850?wsUser=717",
-    "low": 17.0,
-    "since": "2026-11-18T23:12:20Z"
-   },
+   "tickets": null,
    "venue": "John M. Belk Arena",
    "venue_city": "Davidson",
    "venue_state": "NC",
@@ -3181,7 +3173,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/vermont-catamounts-mens-basketball-tickets-roy-l-patrick-memorial-gymnasium-12-3-2026--sports-ncaa-basketball/production/7626611?wsUser=717",
-    "low": 13.0,
+    "low": 8.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Patrick Gymnasium",
@@ -3203,10 +3195,10 @@
     "score": null,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:57 - 1st"
   },
   {
    "game_id": "401911314",
@@ -3316,7 +3308,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/duke-blue-devils-mens-basketball-tickets-cameron-indoor-stadium-12-4-2026--sports-ncaa-basketball/production/7390386?wsUser=717",
-    "low": 89.0,
+    "low": 66.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Cameron Indoor Stadium",
@@ -3445,7 +3437,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/philadelphia-big-5-classic-tickets-xfinity-mobile-arena-12-5-2026--sports-basketball/production/7495310?wsUser=717",
-    "low": 48.0,
+    "low": 49.0,
     "since": "2026-12-02T18:27:57Z"
    },
    "venue": "Xfinity Mobile Arena",
@@ -4718,7 +4710,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/brown-university-bears-mens-basketball-tickets-pizzitola-memorial-sports-center-12-29-2027--sports-ncaa-basketball/production/7444659?wsUser=717",
-    "low": 29.0,
+    "low": 12.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Pizzitola Sports Center",
@@ -4808,7 +4800,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/michigan-state-spartans-mens-basketball-tickets-jack-breslin-student-events-center-12-29-2026--sports-ncaa-basketball/production/7575230?wsUser=717",
-    "low": 39.0,
+    "low": 32.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Breslin Center",
@@ -7275,6 +7267,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-03T02:04:56+00:00"
+ ]
 }
