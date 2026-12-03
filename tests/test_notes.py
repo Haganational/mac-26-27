@@ -163,3 +163,10 @@ def test_computer_kind_and_unfiled_letters():
     assert notes.kind_of("computer") == "computer" and notes.kind_of("laptop") == "computer"
     assert notes.KINDS["computer"][0] == "Computer"
     assert notes.unfiled({"filing": "none"}) and not notes.unfiled({}) and not notes.unfiled({"filing": "mac"})
+
+
+def test_announcements_route_everywhere_and_story_their_vertical():
+    from mac import cardpost, stories
+    assert cardpost.ROUTES["announce"] == ("instagram", "facebook", "threads", "bluesky")
+    assert stories.wanted("announce-archer-scott", "announce-archer-scott-9x16.jpg") == "image"
+    assert stories.wanted("announce-archer-scott", "announce-archer-scott-4x5.jpg") is None

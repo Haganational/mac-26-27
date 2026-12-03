@@ -1,0 +1,53 @@
+name: Announce
+
+# One-off announcements Matthew asks for (a welcome, house news): posts announce/<slug>/announce.json
+# with its feed image to Instagram, Facebook, Threads and Bluesky (mac/cardpost.py, kind "announce").
+# The images go on the release announce-<slug>; a *-9x16.jpg there becomes an immediate Story on the
+# next hourly Stories run (mac/stories.py). Never twice: cardpost marks each network on the release.
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: "Folder under announce/ to post"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: announce
+  cancel-in-progress: false
+
+jobs:
+  announce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+      FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+      THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+      BSKY_HANDLE: ${{ secrets.BSKY_HANDLE }}
+      BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
+      ALERT_SMTP_USER: ${{ secrets.ALERT_SMTP_USER }}
+      ALERT_SMTP_PASSWORD: ${{ secrets.ALERT_SMTP_PASSWORD }}
+      ALERT_TO: ${{ vars.ALERT_TO }}
+      SLUG: ${{ github.event.inputs.slug }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Post the announcement
+        run: |
+          case "$SLUG" in *[!a-z0-9-]*|"") echo "bad slug"; exit 1;; esac
+          dir="announce/$SLUG"; tag="announce-$SLUG"
+          [ -f "$dir/announce.json" ] || { echo "no $dir/announce.json"; exit 1; }
+          gh release view "$tag" >/dev/null 2>&1 || gh release create "$tag" --title "Announcement · $SLUG" --notes "Images for a one-off announcement (announce.yml)."
+          gh release upload "$tag" "$dir"/*.jpg --clobber
+          python -m mac.cardpost --dir "$dir" --kind announce --tag "$tag"

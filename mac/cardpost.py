@@ -47,8 +47,11 @@ ROUTES = {
     "bricked": ("facebook", "bluesky"),
     "slate": ("bluesky",),
     "desk": ("instagram", "facebook", "bluesky"),
+    # One-off announcements Matthew asks for (announce/<slug>/announce.json, workflow announce.yml):
+    # a live push, so Threads too.
+    "announce": ("instagram", "facebook", "threads", "bluesky"),
 }
-NAMES = {"potn": "Players of the Night", "bricked": "Bricked", "slate": "Tonight's Four", "desk": "Beat the Desk"}
+NAMES = {"potn": "Players of the Night", "bricked": "Bricked", "slate": "Tonight's Four", "desk": "Beat the Desk", "announce": "Announcement"}
 IG_MAX, TH_MAX, BSKY_MAX = 10, 20, 4
 
 
