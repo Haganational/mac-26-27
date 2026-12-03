@@ -139,7 +139,9 @@ def pick_new(items: list[Item], ledger: dict[str, Any], now: datetime) -> Item |
     fresh = [i for i in items if is_new(i, ledger, now)]
     if not fresh:
         return None
-    fresh.sort(key=lambda i: (i.kind != "video", i.published, i.name))
+    # Announcements Matthew pushes by hand (announce.yml) jump the line: a morning of Players of the
+    # Night cards would otherwise hold them past the NEW_HOURS window (Archer Scott, Dec 3 2026).
+    fresh.sort(key=lambda i: (not i.tag.startswith("announce-"), i.kind != "video", i.published, i.name))
     return fresh[0]
 
 
