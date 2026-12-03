@@ -27,9 +27,9 @@ Rex Stockwell sold used cars on a Stockton lot for twenty-five years, filmed his
 
 ## Barometer
 
-**68 of 100, buoyant.** Record 7-2 (0-0 in conference), streak W2, last five WWLWW.
+**57 of 100, steady.** Record 7-3 (0-0 in conference), streak L1, last five WLWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Rex editorializes: 71% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Rex editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -99,3 +99,4 @@ Rex Stockwell sold used cars on a Stockton lot for twenty-five years, filmed his
 - 2026-11-28: W 78-61 vs (neutral) UC Davis Aggies. Barometer 68 (buoyant). <!-- g:401911524 -->
 - 2026-11-28: Social recap posted (W 78-61 vs UC Davis Aggies): https://hardwoodbricks.com/mw/games/401911524.html <!-- post:401911524:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/mw/games/401911460.html <!-- post:401911460:preview -->
+- 2026-12-03: L 64-79 at Nevada Wolf Pack. Barometer 57 (steady). <!-- g:401911460 -->

@@ -3814,21 +3814,21 @@
     "key": null,
     "name": "Nevada Wolf Pack",
     "abbr": "NEV",
-    "score": 68,
-    "winner": null
+    "score": 79,
+    "winner": true
    },
    "away": {
     "espn_id": "279",
     "key": "pacific",
     "name": "Pacific Tigers",
     "abbr": "PAC",
-    "score": 45,
-    "winner": null
+    "score": 64,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "10:03 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401921066",
@@ -3859,7 +3859,7 @@
     "key": "san-francisco",
     "name": "San Francisco Dons",
     "abbr": "SF",
-    "score": 31,
+    "score": 52,
     "winner": null
    },
    "away": {
@@ -3867,13 +3867,13 @@
     "key": null,
     "name": "UNLV Rebels",
     "abbr": "UNLV",
-    "score": 44,
+    "score": 71,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "15:03 - 2nd"
+   "detail": "2:35 - 2nd"
   },
   {
    "game_id": "401917556",
@@ -3904,21 +3904,21 @@
     "key": "santa-clara",
     "name": "Santa Clara Broncos",
     "abbr": "SCU",
-    "score": 85,
-    "winner": null
+    "score": 101,
+    "winner": true
    },
    "away": {
     "espn_id": "278",
     "key": null,
     "name": "Fresno State Bulldogs",
     "abbr": "FRES",
-    "score": 51,
-    "winner": null
+    "score": 76,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "9:41 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917557",
@@ -9704,5 +9704,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-03T04:24:17+00:00"
+ "live_at": "2026-12-03T05:04:13+00:00"
 }

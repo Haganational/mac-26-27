@@ -72,7 +72,7 @@ Dusty Kincaid has rented inner tubes on the San Marcos River for thirty summers 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 10
+- Social posts on their games: 11
 
 ## Log
 
@@ -100,3 +100,4 @@ Dusty Kincaid has rented inner tubes on the San Marcos River for thirty summers 
 - 2026-11-30: Social recap posted (W 82-61 vs Nicholls Colonels): https://hardwoodbricks.com/pac12/games/401925067.html <!-- post:401925067:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/pac12/games/401928469.html <!-- post:401928469:preview -->
 - 2026-12-03: W 82-54 vs Louisiana Tech Bulldogs. Barometer 93 (giddy). <!-- g:401928469 -->
+- 2026-12-03: Social recap posted (W 82-54 vs Louisiana Tech Bulldogs): https://hardwoodbricks.com/pac12/games/401928469.html <!-- post:401928469:recap -->

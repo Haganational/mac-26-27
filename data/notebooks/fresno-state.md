@@ -27,9 +27,9 @@ Vic Ortega grew up in Fresno, the son of a raisin-grape picker and a cannery for
 
 ## Barometer
 
-**70 of 100, buoyant.** Record 6-2 (0-0 in conference), streak W3, last five WLWWW.
+**55 of 100, steady.** Record 6-3 (0-0 in conference), streak L1, last five LWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Vic editorializes: 72% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Vic editorializes: 63% of stories right now.
 
 ## School and town
 
@@ -93,3 +93,4 @@ Vic Ortega grew up in Fresno, the son of a raisin-grape picker and a cannery for
 - 2026-11-29: W 81-79 vs (neutral) South Dakota State Jackrabbits. Barometer 70 (buoyant). <!-- g:401929182 -->
 - 2026-11-30: Social recap posted (W 81-79 vs South Dakota State Jackrabbits): https://hardwoodbricks.com/pac12/games/401929182.html <!-- post:401929182:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/pac12/games/401917556.html <!-- post:401917556:preview -->
+- 2026-12-03: L 76-101 at Santa Clara Broncos. Barometer 55 (steady). <!-- g:401917556 -->

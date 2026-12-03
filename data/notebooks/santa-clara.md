@@ -27,9 +27,9 @@ Grant Silva grew up in Santa Clara, the son of a Portuguese-American orchard fam
 
 ## Barometer
 
-**61 of 100, steady.** Record 7-2 (0-0 in conference), streak W1, last five WLWLW.
+**66 of 100, buoyant.** Record 8-2 (0-0 in conference), streak W2, last five LWLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Grant editorializes: 67% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Grant editorializes: 70% of stories right now.
 
 ## School and town
 
@@ -91,3 +91,4 @@ Grant Silva grew up in Santa Clara, the son of a Portuguese-American orchard fam
 - 2026-11-29: W 79-52 vs Utah Tech Trailblazers. Barometer 61 (steady). <!-- g:401917550 -->
 - 2026-11-29: Social recap posted (W 79-52 vs Utah Tech Trailblazers): https://hardwoodbricks.com/wcc/games/401917550.html <!-- post:401917550:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/pac12/games/401917556.html <!-- post:401917556:preview -->
+- 2026-12-03: W 101-76 vs Fresno State Bulldogs. Barometer 66 (buoyant). <!-- g:401917556 -->
