@@ -170,3 +170,13 @@ def test_announcements_route_everywhere_and_story_their_vertical():
     assert cardpost.ROUTES["announce"] == ("instagram", "facebook", "threads", "bluesky")
     assert stories.wanted("announce-archer-scott", "announce-archer-scott-9x16.jpg") == "image"
     assert stories.wanted("announce-archer-scott", "announce-archer-scott-4x5.jpg") is None
+
+
+def test_announcement_story_jumps_the_new_queue():
+    from datetime import datetime, timezone
+    from mac import stories
+    now = datetime(2026, 12, 3, 12, tzinfo=timezone.utc)
+    led = {"posted": {}, "since": "2026-11-18T00:00:00Z"}
+    items = [stories.Item("cards-2026-12-02", "potn-2026-12-01-6.jpg", "2026-12-02T14:00:00Z", "image"),
+             stories.Item("announce-archer-scott", "announce-archer-scott-9x16.jpg", "2026-12-03T07:30:58Z", "image")]
+    assert stories.pick_new(items, led, now).tag == "announce-archer-scott"
