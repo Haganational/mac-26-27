@@ -4902,7 +4902,7 @@
     "key": "davidson",
     "name": "Davidson Wildcats",
     "abbr": "DAV",
-    "score": 11,
+    "score": 33,
     "winner": null
    },
    "away": {
@@ -4910,13 +4910,13 @@
     "key": null,
     "name": "Dartmouth Big Green",
     "abbr": "DART",
-    "score": 8,
+    "score": 28,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "15:11 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401921268",
@@ -4952,7 +4952,7 @@
     "key": "dayton",
     "name": "Dayton Flyers",
     "abbr": "DAY",
-    "score": 2,
+    "score": 42,
     "winner": null
    },
    "away": {
@@ -4960,13 +4960,13 @@
     "key": null,
     "name": "Loyola Maryland Greyhounds",
     "abbr": "L-MD",
-    "score": 0,
+    "score": 15,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "15:53 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401920078",
@@ -4997,7 +4997,7 @@
     "key": null,
     "name": "High Point Panthers",
     "abbr": "HPU",
-    "score": 7,
+    "score": 45,
     "winner": null
    },
    "away": {
@@ -5005,13 +5005,13 @@
     "key": "george-mason",
     "name": "George Mason Patriots",
     "abbr": "GMU",
-    "score": 7,
+    "score": 23,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "14:26 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401911256",
@@ -13070,5 +13070,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-03T00:13:43+00:00"
+ "live_at": "2026-12-03T00:56:18+00:00"
 }

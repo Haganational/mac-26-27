@@ -3252,7 +3252,7 @@
     "key": "high-point",
     "name": "High Point Panthers",
     "abbr": "HPU",
-    "score": 37,
+    "score": 57,
     "winner": null
    },
    "away": {
@@ -3260,13 +3260,13 @@
     "key": null,
     "name": "George Mason Patriots",
     "abbr": "GMU",
-    "score": 18,
+    "score": 30,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "4:32 - 1st"
+   "detail": "15:31 - 2nd"
   },
   {
    "game_id": "401920743",
@@ -3297,7 +3297,7 @@
     "key": "longwood",
     "name": "Longwood Lancers",
     "abbr": "LONG",
-    "score": 22,
+    "score": 42,
     "winner": null
    },
    "away": {
@@ -3305,13 +3305,13 @@
     "key": null,
     "name": "Campbell Fighting Camels",
     "abbr": "CAM",
-    "score": 15,
+    "score": 40,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "11:05 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401902283",
@@ -3342,7 +3342,7 @@
     "key": null,
     "name": "Butler Bulldogs",
     "abbr": "BTLR",
-    "score": 24,
+    "score": 39,
     "winner": null
    },
    "away": {
@@ -3350,13 +3350,13 @@
     "key": "presbyterian",
     "name": "Presbyterian Blue Hose",
     "abbr": "PRES",
-    "score": 25,
+    "score": 30,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "6:37 - 1st"
+   "detail": "16:13 - 2nd"
   },
   {
    "game_id": "401921032",
@@ -3387,7 +3387,7 @@
     "key": "usc-upstate",
     "name": "South Carolina Upstate Spartans",
     "abbr": "UPST",
-    "score": 19,
+    "score": 35,
     "winner": null
    },
    "away": {
@@ -3395,13 +3395,13 @@
     "key": null,
     "name": "Georgia Southern Eagles",
     "abbr": "GASO",
-    "score": 26,
+    "score": 38,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "6:34 - 1st"
+   "detail": "17:52 - 2nd"
   },
   {
    "game_id": "401925711",
@@ -3422,7 +3422,7 @@
     "key": null,
     "name": "South Carolina State Bulldogs",
     "abbr": "SCST",
-    "score": 31,
+    "score": 51,
     "winner": null
    },
    "away": {
@@ -3430,13 +3430,13 @@
     "key": "winthrop",
     "name": "Winthrop Eagles",
     "abbr": "WIN",
-    "score": 23,
+    "score": 43,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "5:48 - 1st"
+   "detail": "15:49 - 2nd"
   },
   {
    "game_id": "401920710",
@@ -3467,7 +3467,7 @@
     "key": null,
     "name": "Lipscomb Bisons",
     "abbr": "LIP",
-    "score": null,
+    "score": 12,
     "winner": null
    },
    "away": {
@@ -3475,13 +3475,13 @@
     "key": "unc-asheville",
     "name": "UNC Asheville Bulldogs",
     "abbr": "UNCA",
-    "score": null,
+    "score": 2,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:47 - 1st"
   },
   {
    "game_id": "401922056",
@@ -8835,5 +8835,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-03T00:33:16+00:00"
+ "live_at": "2026-12-03T01:11:37+00:00"
 }

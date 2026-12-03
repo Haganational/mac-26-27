@@ -3724,7 +3724,7 @@
     "key": "lamar",
     "name": "Lamar Cardinals",
     "abbr": "LAM",
-    "score": 23,
+    "score": 41,
     "winner": null
    },
    "away": {
@@ -3732,13 +3732,13 @@
     "key": null,
     "name": "UL Monroe Warhawks",
     "abbr": "ULM",
-    "score": 10,
+    "score": 25,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "7:42 - 1st"
+   "detail": "19:47 - 2nd"
   },
   {
    "game_id": "401924955",
@@ -3769,7 +3769,7 @@
     "key": null,
     "name": "Louisiana Ragin' Cajuns",
     "abbr": "UL",
-    "score": null,
+    "score": 3,
     "winner": null
    },
    "away": {
@@ -3777,13 +3777,13 @@
     "key": "houston-christian",
     "name": "Houston Christian Huskies",
     "abbr": "HCU",
-    "score": null,
+    "score": 0,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "17:41 - 1st"
   },
   {
    "game_id": "401925068",
@@ -10229,5 +10229,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-03T00:29:24+00:00"
+ "live_at": "2026-12-03T01:08:38+00:00"
 }

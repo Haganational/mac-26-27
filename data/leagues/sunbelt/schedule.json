@@ -5131,7 +5131,7 @@
     "key": null,
     "name": "Queens University Royals",
     "abbr": "QUC",
-    "score": 24,
+    "score": 47,
     "winner": null
    },
    "away": {
@@ -5139,13 +5139,13 @@
     "key": "coastal-carolina",
     "name": "Coastal Carolina Chanticleers",
     "abbr": "CCU",
-    "score": 14,
+    "score": 33,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "10:56 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401921032",
@@ -5176,7 +5176,7 @@
     "key": null,
     "name": "South Carolina Upstate Spartans",
     "abbr": "UPST",
-    "score": 11,
+    "score": 33,
     "winner": null
    },
    "away": {
@@ -5184,13 +5184,13 @@
     "key": "georgia-southern",
     "name": "Georgia Southern Eagles",
     "abbr": "GASO",
-    "score": 16,
+    "score": 34,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "11:54 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401920860",
@@ -5221,7 +5221,7 @@
     "key": "marshall",
     "name": "Marshall Thundering Herd",
     "abbr": "MRSH",
-    "score": 10,
+    "score": 25,
     "winner": null
    },
    "away": {
@@ -5229,13 +5229,13 @@
     "key": null,
     "name": "UNC Wilmington Seahawks",
     "abbr": "UNCW",
-    "score": 24,
+    "score": 44,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "11:24 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401917985",
@@ -5266,7 +5266,7 @@
     "key": null,
     "name": "Lamar Cardinals",
     "abbr": "LAM",
-    "score": 15,
+    "score": 39,
     "winner": null
    },
    "away": {
@@ -5274,13 +5274,13 @@
     "key": "ul-monroe",
     "name": "UL Monroe Warhawks",
     "abbr": "ULM",
-    "score": 5,
+    "score": 25,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "11:18 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401924955",
@@ -12577,5 +12577,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-03T00:20:14+00:00"
+ "live_at": "2026-12-03T01:01:28+00:00"
 }

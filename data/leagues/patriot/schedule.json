@@ -3866,7 +3866,7 @@
     "key": null,
     "name": "Maryland Terrapins",
     "abbr": "MD",
-    "score": 29,
+    "score": 54,
     "winner": null
    },
    "away": {
@@ -3874,13 +3874,13 @@
     "key": "american-u",
     "name": "American University Eagles",
     "abbr": "AMER",
-    "score": 24,
+    "score": 43,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "3:51 - 1st"
+   "detail": "15:12 - 2nd"
   },
   {
    "game_id": "401920907",
@@ -3911,7 +3911,7 @@
     "key": null,
     "name": "Delaware Blue Hens",
     "abbr": "DEL",
-    "score": 33,
+    "score": 62,
     "winner": null
    },
    "away": {
@@ -3919,13 +3919,13 @@
     "key": "bucknell",
     "name": "Bucknell Bison",
     "abbr": "BUCK",
-    "score": 17,
+    "score": 29,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "1:50 - 1st"
+   "detail": "11:57 - 2nd"
   },
   {
    "game_id": "401920748",
@@ -3952,7 +3952,7 @@
     "key": null,
     "name": "Northeastern Huskies",
     "abbr": "NE",
-    "score": 35,
+    "score": 61,
     "winner": null
    },
    "away": {
@@ -3966,7 +3966,7 @@
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "3:54 - 1st"
+   "detail": "15:35 - 2nd"
   },
   {
    "game_id": "401926758",
@@ -3997,7 +3997,7 @@
     "key": "lehigh",
     "name": "Lehigh Mountain Hawks",
     "abbr": "LEH",
-    "score": 51,
+    "score": 94,
     "winner": null
    },
    "away": {
@@ -4005,13 +4005,13 @@
     "key": null,
     "name": "Penn State Scranton Nittany Lions",
     "abbr": "PSSC",
-    "score": 9,
+    "score": 31,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "3:08 - 1st"
+   "detail": "10:58 - 2nd"
   },
   {
    "game_id": "401921268",
@@ -4047,7 +4047,7 @@
     "key": null,
     "name": "Dayton Flyers",
     "abbr": "DAY",
-    "score": 33,
+    "score": 55,
     "winner": null
    },
    "away": {
@@ -4055,13 +4055,13 @@
     "key": "loyola-md",
     "name": "Loyola Maryland Greyhounds",
     "abbr": "L-MD",
-    "score": 12,
+    "score": 23,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "3:30 - 1st"
+   "detail": "14:34 - 2nd"
   },
   {
    "game_id": "401920870",
@@ -4097,7 +4097,7 @@
     "key": null,
     "name": "NJIT Highlanders",
     "abbr": "NJIT",
-    "score": 5,
+    "score": 29,
     "winner": null
    },
    "away": {
@@ -4105,13 +4105,13 @@
     "key": "navy",
     "name": "Navy Midshipmen",
     "abbr": "NAVY",
-    "score": 9,
+    "score": 17,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "11:18 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401919763",
@@ -9420,5 +9420,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-03T00:36:51+00:00"
+ "live_at": "2026-12-03T01:14:27+00:00"
 }

@@ -2988,7 +2988,7 @@
     "key": "queens",
     "name": "Queens University Royals",
     "abbr": "QUC",
-    "score": 0,
+    "score": 47,
     "winner": null
    },
    "away": {
@@ -2996,13 +2996,13 @@
     "key": null,
     "name": "Coastal Carolina Chanticleers",
     "abbr": "CCU",
-    "score": 2,
+    "score": 33,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "19:30 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401922242",
@@ -3033,7 +3033,7 @@
     "key": "stetson",
     "name": "Stetson Hatters",
     "abbr": "STET",
-    "score": 0,
+    "score": 55,
     "winner": null
    },
    "away": {
@@ -3041,13 +3041,13 @@
     "key": null,
     "name": "Trinity College of Jacksonville Eagles",
     "abbr": "TCJ",
-    "score": 0,
+    "score": 19,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "19:32 - 1st"
+   "detail": "1:34 - 1st"
   },
   {
    "game_id": "401918997",
@@ -3078,7 +3078,7 @@
     "key": null,
     "name": "South Florida Bulls",
     "abbr": "USF",
-    "score": 3,
+    "score": 46,
     "winner": null
    },
    "away": {
@@ -3086,13 +3086,13 @@
     "key": "west-florida",
     "name": "West Florida Argonauts",
     "abbr": "UWF",
-    "score": 3,
+    "score": 30,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "18:31 - 1st"
+   "detail": "1:35 - 1st"
   },
   {
    "game_id": "401920966",
@@ -3123,7 +3123,7 @@
     "key": null,
     "name": "Morehead State Eagles",
     "abbr": "MORE",
-    "score": null,
+    "score": 0,
     "winner": null
    },
    "away": {
@@ -3131,13 +3131,13 @@
     "key": "bellarmine",
     "name": "Bellarmine Knights",
     "abbr": "BELL",
-    "score": null,
+    "score": 0,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "18:37 - 1st"
   },
   {
    "game_id": "401920710",
@@ -8229,5 +8229,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-03T00:05:13+00:00"
+ "live_at": "2026-12-03T00:49:31+00:00"
 }

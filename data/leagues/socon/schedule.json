@@ -4142,21 +4142,21 @@
     "key": "western-carolina",
     "name": "Western Carolina Catamounts",
     "abbr": "WCU",
-    "score": 80,
-    "winner": null
+    "score": 117,
+    "winner": true
    },
    "away": {
     "espn_id": "2496",
     "key": null,
     "name": "Piedmont Lions",
     "abbr": "PDMT",
-    "score": 37,
-    "winner": null
+    "score": 49,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "12:31 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401919022",
@@ -4187,7 +4187,7 @@
     "key": null,
     "name": "UAB Blazers",
     "abbr": "UAB",
-    "score": null,
+    "score": 26,
     "winner": null
    },
    "away": {
@@ -4195,13 +4195,13 @@
     "key": "samford",
     "name": "Samford Bulldogs",
     "abbr": "SAM",
-    "score": null,
+    "score": 21,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "4:12 - 1st"
   },
   {
    "game_id": "401911821",
@@ -9848,5 +9848,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-03T00:26:29+00:00"
+ "live_at": "2026-12-03T01:06:20+00:00"
 }

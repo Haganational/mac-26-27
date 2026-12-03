@@ -27,9 +27,9 @@ Prudence Ashworth grew up in Somerville, argued her way through a legal aid care
 
 ## Barometer
 
-**38 of 100, testy.** Record 3-6 (0-0 in conference), streak L2, last five LLWLL.
+**32 of 100, testy.** Record 3-7 (0-0 in conference), streak L3, last five LWLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Prudence editorializes: 68% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Prudence editorializes: 71% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Prudence Ashworth grew up in Somerville, argued her way through a legal aid care
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -93,3 +93,5 @@ Prudence Ashworth grew up in Somerville, argued her way through a legal aid care
 - 2026-11-28: L 60-63 vs Fordham Rams. Barometer 38 (testy). <!-- g:401911202 -->
 - 2026-11-28: Social recap posted (L 60-63 vs Fordham Rams): https://hardwoodbricks.com/a10/games/401911202.html <!-- post:401911202:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/ivy/games/401920359.html <!-- post:401920359:preview -->
+- 2026-12-02: L 48-55 at New Hampshire Wildcats. Barometer 32 (testy). <!-- g:401920359 -->
+- 2026-12-03: Social recap posted (L 48-55 vs New Hampshire Wildcats): https://hardwoodbricks.com/ivy/games/401920359.html <!-- post:401920359:recap -->

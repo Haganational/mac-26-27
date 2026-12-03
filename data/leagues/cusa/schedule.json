@@ -3496,7 +3496,7 @@
     "key": "delaware",
     "name": "Delaware Blue Hens",
     "abbr": "DEL",
-    "score": 22,
+    "score": 52,
     "winner": null
    },
    "away": {
@@ -3504,13 +3504,13 @@
     "key": null,
     "name": "Bucknell Bison",
     "abbr": "BUCK",
-    "score": 13,
+    "score": 27,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "7:48 - 1st"
+   "detail": "15:40 - 2nd"
   },
   {
    "game_id": "401923264",
@@ -3541,7 +3541,7 @@
     "key": "fiu",
     "name": "Florida International Panthers",
     "abbr": "FIU",
-    "score": 21,
+    "score": 41,
     "winner": null
    },
    "away": {
@@ -3549,13 +3549,13 @@
     "key": null,
     "name": "Florida Atlantic Owls",
     "abbr": "FAU",
-    "score": 17,
+    "score": 48,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "9:49 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401928626",
@@ -9119,5 +9119,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-03T00:25:11+00:00"
+ "live_at": "2026-12-03T01:05:19+00:00"
 }

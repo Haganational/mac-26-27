@@ -4412,7 +4412,7 @@
     "key": null,
     "name": "Florida International Panthers",
     "abbr": "FIU",
-    "score": 17,
+    "score": 41,
     "winner": null
    },
    "away": {
@@ -4420,13 +4420,13 @@
     "key": "fau",
     "name": "Florida Atlantic Owls",
     "abbr": "FAU",
-    "score": 15,
+    "score": 48,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "12:41 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401918997",
@@ -4457,7 +4457,7 @@
     "key": "south-florida",
     "name": "South Florida Bulls",
     "abbr": "USF",
-    "score": 19,
+    "score": 48,
     "winner": null
    },
    "away": {
@@ -4465,13 +4465,13 @@
     "key": null,
     "name": "West Florida Argonauts",
     "abbr": "UWF",
-    "score": 10,
+    "score": 34,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "12:46 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401919022",
@@ -4502,7 +4502,7 @@
     "key": "uab",
     "name": "UAB Blazers",
     "abbr": "UAB",
-    "score": null,
+    "score": 21,
     "winner": null
    },
    "away": {
@@ -4510,13 +4510,13 @@
     "key": null,
     "name": "Samford Bulldogs",
     "abbr": "SAM",
-    "score": null,
+    "score": 21,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "6:48 - 1st"
   },
   {
    "game_id": "401925822",
@@ -12282,5 +12282,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-03T00:18:24+00:00"
+ "live_at": "2026-12-03T01:00:05+00:00"
 }

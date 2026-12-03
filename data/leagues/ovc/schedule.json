@@ -3335,7 +3335,7 @@
     "key": null,
     "name": "Indiana State Sycamores",
     "abbr": "INST",
-    "score": 26,
+    "score": 42,
     "winner": null
    },
    "away": {
@@ -3343,13 +3343,13 @@
     "key": "siue",
     "name": "SIU Edwardsville Cougars",
     "abbr": "SIUE",
-    "score": 22,
+    "score": 42,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "4:29 - 1st"
+   "detail": "15:04 - 2nd"
   },
   {
    "game_id": "401926735",
@@ -3380,7 +3380,7 @@
     "key": null,
     "name": "Eastern Kentucky Colonels",
     "abbr": "EKU",
-    "score": 30,
+    "score": 45,
     "winner": null
    },
    "away": {
@@ -3388,13 +3388,13 @@
     "key": "ut-martin",
     "name": "UT Martin Skyhawks",
     "abbr": "UTM",
-    "score": 31,
+    "score": 46,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "3:58 - 1st"
+   "detail": "15:17 - 2nd"
   },
   {
    "game_id": "401920966",
@@ -3425,7 +3425,7 @@
     "key": "morehead-state",
     "name": "Morehead State Eagles",
     "abbr": "MORE",
-    "score": null,
+    "score": 12,
     "winner": null
    },
    "away": {
@@ -3433,13 +3433,13 @@
     "key": null,
     "name": "Bellarmine Knights",
     "abbr": "BELL",
-    "score": null,
+    "score": 14,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:24 - 1st"
   },
   {
    "game_id": "401926070",
@@ -3466,7 +3466,7 @@
     "key": "eastern-illinois",
     "name": "Eastern Illinois Panthers",
     "abbr": "EIU",
-    "score": null,
+    "score": 13,
     "winner": null
    },
    "away": {
@@ -3474,13 +3474,13 @@
     "key": null,
     "name": "Illinois State Redbirds",
     "abbr": "ILST",
-    "score": null,
+    "score": 10,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "14:41 - 1st"
   },
   {
    "game_id": "401916292",
@@ -8379,5 +8379,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-03T00:34:23+00:00"
+ "live_at": "2026-12-03T01:12:31+00:00"
 }

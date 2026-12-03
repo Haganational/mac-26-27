@@ -4417,7 +4417,7 @@
     "key": "stony-brook",
     "name": "Stony Brook Seawolves",
     "abbr": "STBK",
-    "score": 27,
+    "score": 48,
     "winner": null
    },
    "away": {
@@ -4425,13 +4425,13 @@
     "key": null,
     "name": "Maryland Eastern Shore Hawks",
     "abbr": "UMES",
-    "score": 23,
+    "score": 34,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "7:46 - 2nd"
   },
   {
    "game_id": "401920743",
@@ -4462,7 +4462,7 @@
     "key": null,
     "name": "Longwood Lancers",
     "abbr": "LONG",
-    "score": 13,
+    "score": 42,
     "winner": null
    },
    "away": {
@@ -4470,13 +4470,13 @@
     "key": "campbell",
     "name": "Campbell Fighting Camels",
     "abbr": "CAM",
-    "score": 8,
+    "score": 40,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "13:43 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401921749",
@@ -4507,7 +4507,7 @@
     "key": null,
     "name": "Cincinnati Bearcats",
     "abbr": "CIN",
-    "score": 11,
+    "score": 28,
     "winner": null
    },
    "away": {
@@ -4515,13 +4515,13 @@
     "key": "monmouth",
     "name": "Monmouth Hawks",
     "abbr": "MONM",
-    "score": 8,
+    "score": 22,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "10:17 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401920748",
@@ -4548,7 +4548,7 @@
     "key": "northeastern",
     "name": "Northeastern Huskies",
     "abbr": "NE",
-    "score": 15,
+    "score": 50,
     "winner": null
    },
    "away": {
@@ -4556,13 +4556,13 @@
     "key": null,
     "name": "Holy Cross Crusaders",
     "abbr": "HC",
-    "score": 8,
+    "score": 28,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "11:48 - 1st"
+   "detail": "19:03 - 2nd"
   },
   {
    "game_id": "401926839",
@@ -4589,7 +4589,7 @@
     "key": "towson",
     "name": "Towson Tigers",
     "abbr": "TOW",
-    "score": 36,
+    "score": 62,
     "winner": null
    },
    "away": {
@@ -4597,13 +4597,13 @@
     "key": null,
     "name": "Penn State York Nittany Lions",
     "abbr": "PSUY",
-    "score": 11,
+    "score": 28,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "7:57 - 1st"
+   "detail": "16:59 - 2nd"
   },
   {
    "game_id": "401920860",
@@ -4634,7 +4634,7 @@
     "key": null,
     "name": "Marshall Thundering Herd",
     "abbr": "MRSH",
-    "score": 10,
+    "score": 25,
     "winner": null
    },
    "away": {
@@ -4642,13 +4642,13 @@
     "key": "uncw",
     "name": "UNC Wilmington Seahawks",
     "abbr": "UNCW",
-    "score": 24,
+    "score": 44,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "10:47 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401925822",
@@ -4679,7 +4679,7 @@
     "key": null,
     "name": "Charlotte 49ers",
     "abbr": "CLT",
-    "score": null,
+    "score": 0,
     "winner": null
    },
    "away": {
@@ -4687,13 +4687,13 @@
     "key": "charleston",
     "name": "Charleston Cougars",
     "abbr": "COFC",
-    "score": null,
+    "score": 2,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "18:49 - 1st"
   },
   {
    "game_id": "401921143",
@@ -12123,5 +12123,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-03T00:23:26+00:00"
+ "live_at": "2026-12-03T01:03:59+00:00"
 }

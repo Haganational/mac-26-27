@@ -3367,7 +3367,7 @@
     "key": "eastern-michigan",
     "name": "Eastern Michigan Eagles",
     "abbr": "EMU",
-    "score": 14,
+    "score": 41,
     "winner": null
    },
    "away": {
@@ -3375,13 +3375,13 @@
     "key": "umass",
     "name": "Massachusetts Minutemen",
     "abbr": "MASS",
-    "score": 22,
+    "score": 35,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "6:23 - 1st"
+   "detail": "15:32 - 2nd"
   },
   {
    "game_id": "401911033",
@@ -3412,7 +3412,7 @@
     "key": "akron",
     "name": "Akron Zips",
     "abbr": "AKR",
-    "score": 3,
+    "score": 34,
     "winner": null
    },
    "away": {
@@ -3420,13 +3420,13 @@
     "key": "ball-state",
     "name": "Ball State Cardinals",
     "abbr": "BALL",
-    "score": 2,
+    "score": 22,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "19:11 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401911035",
@@ -3457,7 +3457,7 @@
     "key": "kent-state",
     "name": "Kent State Golden Flashes",
     "abbr": "KENT",
-    "score": 0,
+    "score": 32,
     "winner": null
    },
    "away": {
@@ -3465,13 +3465,13 @@
     "key": "bowling-green",
     "name": "Bowling Green Falcons",
     "abbr": "BGSU",
-    "score": 2,
+    "score": 29,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "19:36 - 1st"
+   "detail": "0:58 - 1st"
   },
   {
    "game_id": "401911036",
@@ -3498,7 +3498,7 @@
     "key": "western-michigan",
     "name": "Western Michigan Broncos",
     "abbr": "WMU",
-    "score": 0,
+    "score": 28,
     "winner": null
    },
    "away": {
@@ -3506,13 +3506,13 @@
     "key": "buffalo",
     "name": "Buffalo Bulls",
     "abbr": "BUF",
-    "score": 0,
+    "score": 22,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "19:58 - 1st"
+   "detail": "0:42 - 1st"
   },
   {
    "game_id": "401911034",
@@ -3543,7 +3543,7 @@
     "key": "miami-oh",
     "name": "Miami (OH) RedHawks",
     "abbr": "M-OH",
-    "score": null,
+    "score": 42,
     "winner": null
    },
    "away": {
@@ -3551,13 +3551,13 @@
     "key": "central-michigan",
     "name": "Central Michigan Chippewas",
     "abbr": "CMU",
-    "score": null,
+    "score": 34,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401911038",
@@ -3588,7 +3588,7 @@
     "key": "ohio",
     "name": "Ohio Bobcats",
     "abbr": "OHIO",
-    "score": null,
+    "score": 35,
     "winner": null
    },
    "away": {
@@ -3596,13 +3596,13 @@
     "key": "toledo",
     "name": "Toledo Rockets",
     "abbr": "TOL",
-    "score": null,
+    "score": 35,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "0:06 - 1st"
   },
   {
    "game_id": "401911041",
@@ -9676,5 +9676,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-03T00:03:25+00:00"
+ "live_at": "2026-12-03T00:48:04+00:00"
 }

@@ -3805,7 +3805,7 @@
     "key": "indiana-state",
     "name": "Indiana State Sycamores",
     "abbr": "INST",
-    "score": 12,
+    "score": 31,
     "winner": null
    },
    "away": {
@@ -3813,13 +3813,13 @@
     "key": null,
     "name": "SIU Edwardsville Cougars",
     "abbr": "SIUE",
-    "score": 7,
+    "score": 30,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "14:44 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401922510",
@@ -3850,7 +3850,7 @@
     "key": "uic",
     "name": "UIC Flames",
     "abbr": "UIC",
-    "score": 7,
+    "score": 30,
     "winner": null
    },
    "away": {
@@ -3858,13 +3858,13 @@
     "key": "valparaiso",
     "name": "Valparaiso Beacons",
     "abbr": "VAL",
-    "score": 7,
+    "score": 35,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "15:38 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401926070",
@@ -9788,5 +9788,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-03T00:12:16+00:00"
+ "live_at": "2026-12-03T00:55:06+00:00"
 }
