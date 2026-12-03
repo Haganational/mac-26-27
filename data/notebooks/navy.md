@@ -27,7 +27,7 @@ Jamal Pierce edits The Annapolis Ledger and reads a basketball game the way a sa
 
 ## Barometer
 
-**53 of 100, steady.** Record 6-4 (0-0 in conference), streak W1, last five LLWLW.
+**46 of 100, steady.** Record 6-5 (0-0 in conference), streak L1, last five LWLWL.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Jamal editorializes: 62% of stories right now.
 
@@ -93,3 +93,4 @@ Jamal Pierce edits The Annapolis Ledger and reads a basketball game the way a sa
 - 2026-11-28: W 50-49 vs (neutral) Central Connecticut Blue Devils. Barometer 53 (steady). <!-- g:401921245 -->
 - 2026-11-28: Social recap posted (W 50-49 vs Central Connecticut Blue Devils): https://hardwoodbricks.com/patriot/games/401921245.html <!-- post:401921245:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/americaeast/games/401920870.html <!-- post:401920870:preview -->
+- 2026-12-03: L 58-74 at NJIT Highlanders. Barometer 46 (steady). <!-- g:401920870 -->

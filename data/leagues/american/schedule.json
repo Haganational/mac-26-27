@@ -4412,7 +4412,7 @@
     "key": null,
     "name": "Florida International Panthers",
     "abbr": "FIU",
-    "score": 49,
+    "score": 77,
     "winner": null
    },
    "away": {
@@ -4420,13 +4420,13 @@
     "key": "fau",
     "name": "Florida Atlantic Owls",
     "abbr": "FAU",
-    "score": 64,
+    "score": 94,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "14:07 - 2nd"
+   "detail": "2:15 - 2nd"
   },
   {
    "game_id": "401918997",
@@ -4457,7 +4457,7 @@
     "key": "south-florida",
     "name": "South Florida Bulls",
     "abbr": "USF",
-    "score": 62,
+    "score": 86,
     "winner": null
    },
    "away": {
@@ -4465,13 +4465,13 @@
     "key": null,
     "name": "West Florida Argonauts",
     "abbr": "UWF",
-    "score": 39,
+    "score": 53,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "12:42 - 2nd"
+   "detail": "3:42 - 2nd"
   },
   {
    "game_id": "401919022",
@@ -4502,7 +4502,7 @@
     "key": "uab",
     "name": "UAB Blazers",
     "abbr": "UAB",
-    "score": 42,
+    "score": 75,
     "winner": null
    },
    "away": {
@@ -4510,13 +4510,13 @@
     "key": null,
     "name": "Samford Bulldogs",
     "abbr": "SAM",
-    "score": 43,
+    "score": 74,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "17:18 - 2nd"
+   "detail": "5:25 - 2nd"
   },
   {
    "game_id": "401925822",
@@ -4547,7 +4547,7 @@
     "key": "charlotte",
     "name": "Charlotte 49ers",
     "abbr": "CLT",
-    "score": 16,
+    "score": 32,
     "winner": null
    },
    "away": {
@@ -4555,13 +4555,13 @@
     "key": null,
     "name": "Charleston Cougars",
     "abbr": "COFC",
-    "score": 21,
+    "score": 27,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "7:17 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401925867",
@@ -4592,7 +4592,7 @@
     "key": "tulsa",
     "name": "Tulsa Golden Hurricane",
     "abbr": "TLSA",
-    "score": 58,
+    "score": 77,
     "winner": null
    },
    "away": {
@@ -4600,13 +4600,13 @@
     "key": null,
     "name": "Haskell Jayhawks",
     "abbr": "HSKL",
-    "score": 16,
+    "score": 22,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "4:33 - 1st"
+   "detail": "18:12 - 2nd"
   },
   {
    "game_id": "401919008",
@@ -4637,7 +4637,7 @@
     "key": null,
     "name": "Southern Miss Golden Eagles",
     "abbr": "USM",
-    "score": null,
+    "score": 20,
     "winner": null
    },
    "away": {
@@ -4645,13 +4645,13 @@
     "key": "tulane",
     "name": "Tulane Green Wave",
     "abbr": "TULN",
-    "score": null,
+    "score": 27,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "8:11 - 1st"
   },
   {
    "game_id": "401925832",
@@ -12282,5 +12282,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-03T01:32:16+00:00"
+ "live_at": "2026-12-03T02:02:27+00:00"
 }

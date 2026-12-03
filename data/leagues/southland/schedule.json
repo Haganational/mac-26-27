@@ -3724,21 +3724,21 @@
     "key": "lamar",
     "name": "Lamar Cardinals",
     "abbr": "LAM",
-    "score": 72,
-    "winner": null
+    "score": 95,
+    "winner": true
    },
    "away": {
     "espn_id": "2433",
     "key": null,
     "name": "UL Monroe Warhawks",
     "abbr": "ULM",
-    "score": 56,
-    "winner": null
+    "score": 78,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "9:06 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401924955",
@@ -3769,7 +3769,7 @@
     "key": null,
     "name": "Louisiana Ragin' Cajuns",
     "abbr": "UL",
-    "score": 18,
+    "score": 30,
     "winner": null
    },
    "away": {
@@ -3777,13 +3777,13 @@
     "key": "houston-christian",
     "name": "Houston Christian Huskies",
     "abbr": "HCU",
-    "score": 19,
+    "score": 33,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "5:51 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401925068",
@@ -10229,5 +10229,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-03T01:38:28+00:00"
+ "live_at": "2026-12-03T02:09:43+00:00"
 }

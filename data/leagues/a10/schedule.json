@@ -4902,7 +4902,7 @@
     "key": "davidson",
     "name": "Davidson Wildcats",
     "abbr": "DAV",
-    "score": 50,
+    "score": 73,
     "winner": null
    },
    "away": {
@@ -4910,13 +4910,13 @@
     "key": null,
     "name": "Dartmouth Big Green",
     "abbr": "DART",
-    "score": 41,
+    "score": 59,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "11:44 - 2nd"
+   "detail": "0:34 - 2nd"
   },
   {
    "game_id": "401921268",
@@ -4952,21 +4952,21 @@
     "key": "dayton",
     "name": "Dayton Flyers",
     "abbr": "DAY",
-    "score": 72,
-    "winner": null
+    "score": 87,
+    "winner": true
    },
    "away": {
     "espn_id": "2352",
     "key": null,
     "name": "Loyola Maryland Greyhounds",
     "abbr": "L-MD",
-    "score": 31,
-    "winner": null
+    "score": 43,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "7:56 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920078",
@@ -4997,21 +4997,21 @@
     "key": null,
     "name": "High Point Panthers",
     "abbr": "HPU",
-    "score": 64,
-    "winner": null
+    "score": 72,
+    "winner": true
    },
    "away": {
     "espn_id": "2244",
     "key": "george-mason",
     "name": "George Mason Patriots",
     "abbr": "GMU",
-    "score": 40,
-    "winner": null
+    "score": 49,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "7:40 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911256",
@@ -5042,7 +5042,7 @@
     "key": "saint-louis",
     "name": "Saint Louis Billikens",
     "abbr": "SLU",
-    "score": 25,
+    "score": 46,
     "winner": null
    },
    "away": {
@@ -5050,13 +5050,13 @@
     "key": null,
     "name": "Arkansas-Pine Bluff Golden Lions",
     "abbr": "UAPB",
-    "score": 16,
+    "score": 33,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "8:29 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401911204",
@@ -13070,5 +13070,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-03T01:29:33+00:00"
+ "live_at": "2026-12-03T01:59:20+00:00"
 }

@@ -27,9 +27,9 @@ Zelda Vance grew up in Fairfax, the daughter of a federal accountant and a dance
 
 ## Barometer
 
-**83 of 100, giddy.** Record 7-1 (0-0 in conference), streak W4, last five LWWWW.
+**63 of 100, steady.** Record 7-2 (0-0 in conference), streak L1, last five WWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Zelda editorializes: 81% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Zelda editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Zelda Vance grew up in Fairfax, the daughter of a federal accountant and a dance
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -93,3 +93,5 @@ Zelda Vance grew up in Fairfax, the daughter of a federal accountant and a dance
 - 2026-11-28: W 75-42 vs Marist Red Foxes. Barometer 83 (giddy). <!-- g:401920077 -->
 - 2026-11-28: Social recap posted (W 75-42 vs Marist Red Foxes): https://hardwoodbricks.com/metro/games/401920077.html <!-- post:401920077:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/a10/games/401920078.html <!-- post:401920078:preview -->
+- 2026-12-03: L 49-72 at High Point Panthers. Barometer 63 (steady). <!-- g:401920078 -->
+- 2026-12-03: Social recap posted (L 49-72 vs High Point Panthers): https://hardwoodbricks.com/a10/games/401920078.html <!-- post:401920078:recap -->

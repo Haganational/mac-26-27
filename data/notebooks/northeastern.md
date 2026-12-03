@@ -27,9 +27,9 @@ Nora Sullivan grew up in Dorchester, did a string of co-ops through school, and 
 
 ## Barometer
 
-**26 of 100, despondent.** Record 2-6 (0-0 in conference), streak L4, last five WLLLL.
+**44 of 100, testy.** Record 3-6 (0-0 in conference), streak W1, last five LLLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Nora editorializes: 75% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Nora editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Nora Sullivan grew up in Dorchester, did a string of co-ops through school, and 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -89,3 +89,5 @@ Nora Sullivan grew up in Dorchester, did a string of co-ops through school, and 
 - 2026-11-28: L 61-65 at Northwestern Wildcats. Barometer 26 (despondent). <!-- g:401920737 -->
 - 2026-11-28: Social recap posted (L 61-65 vs Northwestern Wildcats): https://hardwoodbricks.com/caa/games/401920737.html <!-- post:401920737:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/caa/games/401920748.html <!-- post:401920748:preview -->
+- 2026-12-03: W 89-54 vs Holy Cross Crusaders. Barometer 44 (testy). <!-- g:401920748 -->
+- 2026-12-03: Social recap posted (W 89-54 vs Holy Cross Crusaders): https://hardwoodbricks.com/caa/games/401920748.html <!-- post:401920748:recap -->

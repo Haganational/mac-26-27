@@ -3140,7 +3140,7 @@
     "key": "texas-state",
     "name": "Texas State Bobcats",
     "abbr": "TXST",
-    "score": 28,
+    "score": 42,
     "winner": null
    },
    "away": {
@@ -3148,13 +3148,13 @@
     "key": null,
     "name": "Louisiana Tech Bulldogs",
     "abbr": "LT",
-    "score": 16,
+    "score": 26,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "6:37 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401917556",
@@ -8466,5 +8466,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-03T01:30:42+00:00"
+ "live_at": "2026-12-03T02:00:41+00:00"
 }

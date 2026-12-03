@@ -27,7 +27,7 @@ Janelle Mims edits The Orangeburg Courier and wants the free throw percentage no
 
 ## Barometer
 
-**22 of 100, despondent.** Record 3-5 (0-0 in conference), streak L5, last five LLLLL.
+**21 of 100, despondent.** Record 3-6 (0-0 in conference), streak L6, last five LLLLL.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Janelle editorializes: 78% of stories right now.
 
@@ -88,3 +88,4 @@ Janelle Mims edits The Orangeburg Courier and wants the free throw percentage no
 - 2026-11-29: L 53-79 at Duquesne Dukes. Barometer 22 (despondent). <!-- g:401925783 -->
 - 2026-11-29: Social recap posted (L 53-79 vs Duquesne Dukes): https://hardwoodbricks.com/a10/games/401925783.html <!-- post:401925783:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401925711.html <!-- post:401925711:preview -->
+- 2026-12-03: L 80-81 vs Winthrop Eagles. Barometer 21 (despondent). <!-- g:401925711 -->

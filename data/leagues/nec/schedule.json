@@ -3329,21 +3329,21 @@
     "key": "liu",
     "name": "Long Island University Sharks",
     "abbr": "LIU",
-    "score": 64,
-    "winner": null
+    "score": 81,
+    "winner": false
    },
    "away": {
     "espn_id": "172",
     "key": null,
     "name": "Cornell Big Red",
     "abbr": "COR",
-    "score": 76,
-    "winner": null
+    "score": 92,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "5:42 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401919738",
@@ -3374,7 +3374,7 @@
     "key": null,
     "name": "Murray State Racers",
     "abbr": "MUR",
-    "score": 37,
+    "score": 45,
     "winner": null
    },
    "away": {
@@ -3382,13 +3382,13 @@
     "key": "chicago-state",
     "name": "Chicago State Cougars",
     "abbr": "CHST",
-    "score": 14,
+    "score": 22,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "5:43 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401925752",
@@ -8428,5 +8428,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-03T01:43:34+00:00"
+ "live_at": "2026-12-03T02:15:41+00:00"
 }

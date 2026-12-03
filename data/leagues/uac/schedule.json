@@ -3140,21 +3140,21 @@
     "key": "eastern-kentucky",
     "name": "Eastern Kentucky Colonels",
     "abbr": "EKU",
-    "score": 55,
-    "winner": null
+    "score": 67,
+    "winner": false
    },
    "away": {
     "espn_id": "2630",
     "key": null,
     "name": "UT Martin Skyhawks",
     "abbr": "UTM",
-    "score": 62,
-    "winner": null
+    "score": 72,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "4:27 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917921",
@@ -3185,7 +3185,7 @@
     "key": null,
     "name": "Houston Cougars",
     "abbr": "HOU",
-    "score": 26,
+    "score": 41,
     "winner": null
    },
    "away": {
@@ -3193,13 +3193,13 @@
     "key": "central-arkansas",
     "name": "Central Arkansas Bears",
     "abbr": "CARK",
-    "score": 17,
+    "score": 23,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "4:24 - 1st"
+   "detail": "16:30 - 2nd"
   },
   {
    "game_id": "401929367",
@@ -3230,7 +3230,7 @@
     "key": "tarleton-state",
     "name": "Tarleton State Texans",
     "abbr": "TAR",
-    "score": 44,
+    "score": 59,
     "winner": null
    },
    "away": {
@@ -3238,13 +3238,13 @@
     "key": null,
     "name": "Randall Saints",
     "abbr": "RDLL",
-    "score": 25,
+    "score": 29,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "1:15 - 1st"
+   "detail": "15:11 - 2nd"
   },
   {
    "game_id": "401917955",
@@ -3275,7 +3275,7 @@
     "key": null,
     "name": "Wyoming Cowboys",
     "abbr": "WYO",
-    "score": null,
+    "score": 10,
     "winner": null
    },
    "away": {
@@ -3283,13 +3283,13 @@
     "key": "austin-peay",
     "name": "Austin Peay Governors",
     "abbr": "APSU",
-    "score": null,
+    "score": 4,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "17:07 - 1st"
   },
   {
    "game_id": "401917922",
@@ -8917,5 +8917,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-03T01:39:59+00:00"
+ "live_at": "2026-12-03T02:11:29+00:00"
 }

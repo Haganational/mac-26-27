@@ -27,9 +27,9 @@ Tessa Quinn edits The Charles Street Spectator and covers the Greyhounds with cr
 
 ## Barometer
 
-**50 of 100, steady.** Record 3-5 (0-0 in conference), streak W2, last five LLLWW.
+**42 of 100, testy.** Record 3-6 (0-0 in conference), streak L1, last five LLWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Tessa editorializes: 60% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Tessa editorializes: 65% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Tessa Quinn edits The Charles Street Spectator and covers the Greyhounds with cr
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -89,3 +89,5 @@ Tessa Quinn edits The Charles Street Spectator and covers the Greyhounds with cr
 - 2026-12-01: W 62-54 vs Hartwick Hawks. Barometer 50 (steady). <!-- g:401921267 -->
 - 2026-12-01: Social recap posted (W 62-54 vs Hartwick Hawks): https://hardwoodbricks.com/patriot/games/401921267.html <!-- post:401921267:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/a10/games/401921268.html <!-- post:401921268:preview -->
+- 2026-12-03: L 43-87 at Dayton Flyers. Barometer 42 (testy). <!-- g:401921268 -->
+- 2026-12-03: Social recap posted (L 43-87 vs Dayton Flyers): https://hardwoodbricks.com/a10/games/401921268.html <!-- post:401921268:recap -->

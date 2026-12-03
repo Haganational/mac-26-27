@@ -27,9 +27,9 @@ Darius Lyles edits The Spartanburg Observer and calls Spartanburg the Hub City a
 
 ## Barometer
 
-**46 of 100, steady.** Record 3-7 (0-0 in conference), streak W2, last five LLLWW.
+**57 of 100, steady.** Record 4-7 (0-0 in conference), streak W3, last five LLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Darius editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Darius editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -95,3 +95,4 @@ Darius Lyles edits The Spartanburg Observer and calls Spartanburg the Hub City a
 - 2026-11-29: W 82-72 vs West Georgia Wolves. Barometer 46 (steady). <!-- g:401917905 -->
 - 2026-11-29: Social recap posted (W 82-72 vs West Georgia Wolves): https://hardwoodbricks.com/uac/games/401917905.html <!-- post:401917905:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401921032.html <!-- post:401921032:preview -->
+- 2026-12-03: W 88-81 vs Georgia Southern Eagles. Barometer 57 (steady). <!-- g:401921032 -->

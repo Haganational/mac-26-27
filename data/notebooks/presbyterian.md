@@ -27,9 +27,9 @@ Calvin Rhodes edits The Clinton Beacon and believes, with his whole chest, that 
 
 ## Barometer
 
-**52 of 100, steady.** Record 3-4 (0-0 in conference), streak W2, last five LWLWW.
+**46 of 100, steady.** Record 3-5 (0-0 in conference), streak L1, last five WLWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Calvin editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Calvin editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -87,3 +87,4 @@ Calvin Rhodes edits The Clinton Beacon and believes, with his whole chest, that 
 - 2026-11-28: W 74-72 vs Sacramento State Hornets. Barometer 52 (steady). <!-- g:401920350 -->
 - 2026-11-28: Social recap posted (W 74-72 vs Sacramento State Hornets): https://hardwoodbricks.com/bigwest/games/401920350.html <!-- post:401920350:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401902283.html <!-- post:401902283:preview -->
+- 2026-12-03: L 70-74 at Butler Bulldogs. Barometer 46 (steady). <!-- g:401902283 -->
