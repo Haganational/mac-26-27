@@ -2988,7 +2988,7 @@
     "key": "queens",
     "name": "Queens University Royals",
     "abbr": "QUC",
-    "score": 47,
+    "score": 64,
     "winner": null
    },
    "away": {
@@ -2996,13 +2996,13 @@
     "key": null,
     "name": "Coastal Carolina Chanticleers",
     "abbr": "CCU",
-    "score": 33,
+    "score": 38,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "11:44 - 2nd"
   },
   {
    "game_id": "401922242",
@@ -3033,7 +3033,7 @@
     "key": "stetson",
     "name": "Stetson Hatters",
     "abbr": "STET",
-    "score": 55,
+    "score": 77,
     "winner": null
    },
    "away": {
@@ -3041,13 +3041,13 @@
     "key": null,
     "name": "Trinity College of Jacksonville Eagles",
     "abbr": "TCJ",
-    "score": 19,
+    "score": 32,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "1:34 - 1st"
+   "detail": "13:09 - 2nd"
   },
   {
    "game_id": "401918997",
@@ -3078,7 +3078,7 @@
     "key": null,
     "name": "South Florida Bulls",
     "abbr": "USF",
-    "score": 46,
+    "score": 55,
     "winner": null
    },
    "away": {
@@ -3086,13 +3086,13 @@
     "key": "west-florida",
     "name": "West Florida Argonauts",
     "abbr": "UWF",
-    "score": 30,
+    "score": 37,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "1:35 - 1st"
+   "detail": "15:50 - 2nd"
   },
   {
    "game_id": "401920966",
@@ -3123,7 +3123,7 @@
     "key": null,
     "name": "Morehead State Eagles",
     "abbr": "MORE",
-    "score": 0,
+    "score": 14,
     "winner": null
    },
    "away": {
@@ -3131,13 +3131,13 @@
     "key": "bellarmine",
     "name": "Bellarmine Knights",
     "abbr": "BELL",
-    "score": 0,
+    "score": 20,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "18:37 - 1st"
+   "detail": "2:21 - 1st"
   },
   {
    "game_id": "401920710",
@@ -3168,7 +3168,7 @@
     "key": "lipscomb",
     "name": "Lipscomb Bisons",
     "abbr": "LIP",
-    "score": null,
+    "score": 19,
     "winner": null
    },
    "away": {
@@ -3176,13 +3176,13 @@
     "key": null,
     "name": "UNC Asheville Bulldogs",
     "abbr": "UNCA",
-    "score": null,
+    "score": 7,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:08 - 1st"
   },
   {
    "game_id": "401922225",
@@ -8229,5 +8229,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-03T00:49:31+00:00"
+ "live_at": "2026-12-03T01:24:43+00:00"
 }

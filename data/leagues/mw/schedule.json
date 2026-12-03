@@ -3299,7 +3299,7 @@
     "key": null,
     "name": "Oklahoma State Cowboys",
     "abbr": "OKST",
-    "score": null,
+    "score": 22,
     "winner": null
    },
    "away": {
@@ -3307,13 +3307,13 @@
     "key": "grand-canyon",
     "name": "Grand Canyon Lopes",
     "abbr": "GCU",
-    "score": null,
+    "score": 10,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "9:06 - 1st"
   },
   {
    "game_id": "401917955",
@@ -9195,5 +9195,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-03T01:26:15+00:00"
 }

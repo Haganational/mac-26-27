@@ -27,9 +27,9 @@ Pete Lindqvist edits The Lewisburg Ledger and follows the Bison as closely as th
 
 ## Barometer
 
-**19 of 100, despondent.** Record 1-8 (0-0 in conference), streak L4, last five WLLLL.
+**14 of 100, despondent.** Record 1-9 (0-0 in conference), streak L5, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Pete editorializes: 79% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Pete editorializes: 82% of stories right now.
 
 ## School and town
 
@@ -90,3 +90,4 @@ Pete Lindqvist edits The Lewisburg Ledger and follows the Bison as closely as th
 - 2026-11-28: L 68-83 at Pennsylvania Quakers. Barometer 19 (despondent). <!-- g:401921186 -->
 - 2026-11-29: Social recap posted (L 68-83 vs Pennsylvania Quakers): https://hardwoodbricks.com/ivy/games/401921186.html <!-- post:401921186:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/cusa/games/401920907.html <!-- post:401920907:preview -->
+- 2026-12-03: L 54-79 at Delaware Blue Hens. Barometer 14 (despondent). <!-- g:401920907 -->

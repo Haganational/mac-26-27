@@ -3102,7 +3102,7 @@
     "key": null,
     "name": "Long Island University Sharks",
     "abbr": "LIU",
-    "score": 34,
+    "score": 56,
     "winner": null
    },
    "away": {
@@ -3110,13 +3110,13 @@
     "key": "cornell",
     "name": "Cornell Big Red",
     "abbr": "COR",
-    "score": 42,
+    "score": 69,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "10:38 - 2nd"
   },
   {
    "game_id": "401920239",
@@ -3147,7 +3147,7 @@
     "key": null,
     "name": "Davidson Wildcats",
     "abbr": "DAV",
-    "score": 33,
+    "score": 52,
     "winner": null
    },
    "away": {
@@ -3155,13 +3155,13 @@
     "key": "dartmouth",
     "name": "Dartmouth Big Green",
     "abbr": "DART",
-    "score": 28,
+    "score": 41,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "10:33 - 2nd"
   },
   {
    "game_id": "401920696",
@@ -7276,5 +7276,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-03T01:03:04+00:00"
+ "live_at": "2026-12-03T01:34:25+00:00"
 }

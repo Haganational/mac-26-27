@@ -27,9 +27,9 @@ Kerry Flanagan grew up in Lowell's Acre neighborhood, the granddaughter of mill 
 
 ## Barometer
 
-**55 of 100, steady.** Record 6-3 (0-0 in conference), streak L1, last five WLWWL.
+**47 of 100, steady.** Record 6-4 (0-0 in conference), streak L2, last five LWWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Kerry editorializes: 63% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Kerry editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Kerry Flanagan grew up in Lowell's Acre neighborhood, the granddaughter of mill 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -94,3 +94,5 @@ Kerry Flanagan grew up in Lowell's Acre neighborhood, the granddaughter of mill 
 - 2026-11-29: L 69-76 vs (neutral) Radford Highlanders. Barometer 55 (steady). <!-- g:401921415 -->
 - 2026-11-29: Social recap posted (L 69-76 vs Radford Highlanders): https://hardwoodbricks.com/bigsouth/games/401921415.html <!-- post:401921415:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/americaeast/games/401909518.html <!-- post:401909518:preview -->
+- 2026-12-02: L 82-93 at Georgetown Hoyas. Barometer 47 (steady). <!-- g:401909518 -->
+- 2026-12-03: Social recap posted (L 82-93 vs Georgetown Hoyas): https://hardwoodbricks.com/americaeast/games/401909518.html <!-- post:401909518:recap -->

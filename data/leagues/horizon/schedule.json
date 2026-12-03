@@ -4078,7 +4078,7 @@
     "key": "iu-indy",
     "name": "IU Indianapolis Jaguars",
     "abbr": "IUIN",
-    "score": 40,
+    "score": 65,
     "winner": null
    },
    "away": {
@@ -4086,13 +4086,13 @@
     "key": "robert-morris",
     "name": "Robert Morris Colonials",
     "abbr": "RMU",
-    "score": 50,
+    "score": 61,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "12:28 - 2nd"
+   "detail": "0:30 - 2nd"
   },
   {
    "game_id": "401919204",
@@ -4123,7 +4123,7 @@
     "key": "cleveland-state",
     "name": "Cleveland State Vikings",
     "abbr": "CLE",
-    "score": 40,
+    "score": 49,
     "winner": null
    },
    "away": {
@@ -4131,13 +4131,13 @@
     "key": "youngstown-state",
     "name": "Youngstown State Penguins",
     "abbr": "YSU",
-    "score": 44,
+    "score": 61,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "1:42 - 1st"
+   "detail": "15:56 - 2nd"
   },
   {
    "game_id": "401919203",
@@ -4164,7 +4164,7 @@
     "key": "purdue-fort-wayne",
     "name": "Purdue Fort Wayne Mastodons",
     "abbr": "PFW",
-    "score": 28,
+    "score": 46,
     "winner": null
    },
    "away": {
@@ -4172,13 +4172,13 @@
     "key": "detroit-mercy",
     "name": "Detroit Mercy Titans",
     "abbr": "DETM",
-    "score": 35,
+    "score": 49,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "11:21 - 2nd"
   },
   {
    "game_id": "401919202",
@@ -4209,7 +4209,7 @@
     "key": "oakland",
     "name": "Oakland Golden Grizzlies",
     "abbr": "OAK",
-    "score": 38,
+    "score": 54,
     "winner": null
    },
    "away": {
@@ -4217,13 +4217,13 @@
     "key": "northern-kentucky",
     "name": "Northern Kentucky Norse",
     "abbr": "NKU",
-    "score": 40,
+    "score": 60,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "11:00 - 2nd"
   },
   {
    "game_id": "401919206",
@@ -10617,5 +10617,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-03T00:50:26+00:00"
+ "live_at": "2026-12-03T01:25:23+00:00"
 }

@@ -27,9 +27,9 @@ Skipper Callahan captained a Long Island Sound ferry for decades and spent his s
 
 ## Barometer
 
-**73 of 100, buoyant.** Record 5-2 (0-0 in conference), streak W4, last five LWWWW.
+**79 of 100, buoyant.** Record 6-2 (0-0 in conference), streak W5, last five WWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Skipper editorializes: 74% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Skipper editorializes: 78% of stories right now.
 
 ## School and town
 
@@ -65,7 +65,7 @@ Skipper Callahan captained a Long Island Sound ferry for decades and spent his s
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -85,3 +85,5 @@ Skipper Callahan captained a Long Island Sound ferry for decades and spent his s
 - 2026-11-28: W 74-69 vs Delaware Blue Hens. Barometer 73 (buoyant). <!-- g:401920906 -->
 - 2026-11-28: Social recap posted (W 74-69 vs Delaware Blue Hens): https://hardwoodbricks.com/caa/games/401920906.html <!-- post:401920906:recap -->
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/caa/games/401925842.html <!-- post:401925842:preview -->
+- 2026-12-02: W 62-47 vs Maryland Eastern Shore Hawks. Barometer 79 (buoyant). <!-- g:401925842 -->
+- 2026-12-03: Social recap posted (W 62-47 vs Maryland Eastern Shore Hawks): https://hardwoodbricks.com/caa/games/401925842.html <!-- post:401925842:recap -->

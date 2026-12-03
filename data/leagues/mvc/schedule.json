@@ -3805,7 +3805,7 @@
     "key": "indiana-state",
     "name": "Indiana State Sycamores",
     "abbr": "INST",
-    "score": 31,
+    "score": 51,
     "winner": null
    },
    "away": {
@@ -3813,13 +3813,13 @@
     "key": null,
     "name": "SIU Edwardsville Cougars",
     "abbr": "SIUE",
-    "score": 30,
+    "score": 51,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "7:32 - 2nd"
   },
   {
    "game_id": "401922510",
@@ -3850,7 +3850,7 @@
     "key": "uic",
     "name": "UIC Flames",
     "abbr": "UIC",
-    "score": 30,
+    "score": 46,
     "winner": null
    },
    "away": {
@@ -3858,13 +3858,13 @@
     "key": "valparaiso",
     "name": "Valparaiso Beacons",
     "abbr": "VAL",
-    "score": 35,
+    "score": 51,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "11:40 - 2nd"
   },
   {
    "game_id": "401926070",
@@ -3891,7 +3891,7 @@
     "key": null,
     "name": "Eastern Illinois Panthers",
     "abbr": "EIU",
-    "score": null,
+    "score": 20,
     "winner": null
    },
    "away": {
@@ -3899,13 +3899,13 @@
     "key": "illinois-state",
     "name": "Illinois State Redbirds",
     "abbr": "ILST",
-    "score": null,
+    "score": 21,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:37 - 1st"
   },
   {
    "game_id": "401919738",
@@ -3936,7 +3936,7 @@
     "key": "murray-state",
     "name": "Murray State Racers",
     "abbr": "MUR",
-    "score": null,
+    "score": 26,
     "winner": null
    },
    "away": {
@@ -3944,13 +3944,13 @@
     "key": null,
     "name": "Chicago State Cougars",
     "abbr": "CHST",
-    "score": null,
+    "score": 10,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "9:49 - 1st"
   },
   {
    "game_id": "401920955",
@@ -9788,5 +9788,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-03T00:55:06+00:00"
+ "live_at": "2026-12-03T01:28:43+00:00"
 }

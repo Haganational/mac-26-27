@@ -4902,7 +4902,7 @@
     "key": "davidson",
     "name": "Davidson Wildcats",
     "abbr": "DAV",
-    "score": 33,
+    "score": 50,
     "winner": null
    },
    "away": {
@@ -4910,13 +4910,13 @@
     "key": null,
     "name": "Dartmouth Big Green",
     "abbr": "DART",
-    "score": 28,
+    "score": 41,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "11:44 - 2nd"
   },
   {
    "game_id": "401921268",
@@ -4952,7 +4952,7 @@
     "key": "dayton",
     "name": "Dayton Flyers",
     "abbr": "DAY",
-    "score": 42,
+    "score": 72,
     "winner": null
    },
    "away": {
@@ -4960,13 +4960,13 @@
     "key": null,
     "name": "Loyola Maryland Greyhounds",
     "abbr": "L-MD",
-    "score": 15,
+    "score": 31,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "7:56 - 2nd"
   },
   {
    "game_id": "401920078",
@@ -4997,7 +4997,7 @@
     "key": null,
     "name": "High Point Panthers",
     "abbr": "HPU",
-    "score": 45,
+    "score": 64,
     "winner": null
    },
    "away": {
@@ -5005,13 +5005,13 @@
     "key": "george-mason",
     "name": "George Mason Patriots",
     "abbr": "GMU",
-    "score": 23,
+    "score": 40,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "7:40 - 2nd"
   },
   {
    "game_id": "401911256",
@@ -5042,7 +5042,7 @@
     "key": "saint-louis",
     "name": "Saint Louis Billikens",
     "abbr": "SLU",
-    "score": null,
+    "score": 25,
     "winner": null
    },
    "away": {
@@ -5050,13 +5050,13 @@
     "key": null,
     "name": "Arkansas-Pine Bluff Golden Lions",
     "abbr": "UAPB",
-    "score": null,
+    "score": 16,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "8:29 - 1st"
   },
   {
    "game_id": "401911204",
@@ -13070,5 +13070,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-03T00:56:18+00:00"
+ "live_at": "2026-12-03T01:29:33+00:00"
 }
