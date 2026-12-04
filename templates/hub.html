@@ -177,6 +177,9 @@
     ['pointerdown','wheel','touchstart','keydown','focusin'].forEach(function(ev){rk.addEventListener(ev,stop,{passive:true,once:true});});
     rk.addEventListener('mouseenter',function(){rk._h=1;});rk.addEventListener('mouseleave',function(){rk._h=0;});
     (function tick(){if(!go)return;var r=rk.getBoundingClientRect();if(!rk._h&&r.top<innerHeight&&r.bottom>0){x+=.35;if(x>=1){rk.scrollLeft+=Math.floor(x);x-=Math.floor(x);}if(rk.scrollLeft+rk.clientWidth>=rk.scrollWidth-1)go=false;}requestAnimationFrame(tick);})();}
+  /* Each clickable thing pulses once the first time it scrolls into view; one observer, no layout work. */
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){var n=0;es.forEach(function(e){if(!e.isIntersecting)return;io.unobserve(e.target);e.target.style.animationDelay=(n++*90)+'ms';e.target.classList.add('tap');});},{threshold:.6});
+    document.querySelectorAll('.fp .go, .dr a, .rc > a, .rot a, .rack a, .lead-clip a').forEach(function(a){io.observe(a);});}
   var d=document.querySelector('.desk-more'); if(d&&matchMedia('(min-width:861px)').matches)d.open=true;
   var q=document.getElementById('fq'),hits=document.getElementById('fhits'),chips=document.getElementById('fchips'); if(!q)return;
   var idx=null,loading=null,ORDER={Team:0,Conference:1,Town:2,Coach:3,Player:3};
