@@ -1,4 +1,4 @@
-"""The Rankings Room: our rating beside the NET, the AP poll and the coaches poll (Matthew, Dec 1 2026).
+"""The Bricks Index (was the Rankings Room; renamed by Matthew Dec 4 2026): The National Poll (our rating) beside the NET, the AP poll and the coaches poll.
 
 Every team in our 27 editions, one row each: our rank, NET, AP, coaches, and the gap between us and the NET
 (or, until the NET is out, between us and the polls). Each big gap gets a one-line reason built from the
@@ -180,7 +180,7 @@ def page_context(root: Path = SHARED_DIR, now: int = SEASON) -> dict[str, Any] |
             q = quads.get(t.espn_id)
             a, c = ap.get(t.key, {}), co.get(t.key, {})
             row = {"key": t.key, "short": t.short, "conf": key, "conf_short": lg.short, "color": t.color,
-                   "href": f"{lg.path}teams/{t.key}.html", "ours": r["rk_adj_em"], "net": net.get(t.key),
+                   "href": f"{lg.path}teams/{t.key}.html", "ours": r.get("rk_poll") or r["rk_adj_em"], "net": net.get(t.key),
                    "ap": a.get("rank"), "coaches": c.get("rank"), "votes": a.get("points", 0) + c.get("points", 0), "ap_votes": a.get("points", 0), "co_votes": c.get("points", 0),
                    "games": p["games"], "road_w": p["road_w"], "close_l": p["close_l"],
                    "margin": (r["raw_margin"] * r["raw_poss"] / 100) if r.get("raw_margin") is not None and r.get("raw_poss") else None, "sos_rk": r.get("rk_sos"),

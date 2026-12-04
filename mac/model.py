@@ -14,6 +14,7 @@ Writes, under data/model/:
 from __future__ import annotations
 
 import json
+from dataclasses import replace
 from datetime import datetime, timedelta, timezone
 from typing import Any
 from zoneinfo import ZoneInfo
@@ -31,6 +32,10 @@ MAC_HISTORY = MODEL_DIR / "mac_history.jsonl"
 
 PARAMS = R.Params()
 MODEL_VERSION = "1.1"  # bump when the method or knobs change, so logged projections stay comparable
+# The National Poll (Matthew, Dec 4 2026): predictive, but with a shorter memory than the betting model.
+# Backtest on 2025-26: 45 days cost 0.04 pts of margin MAE against 90 (9.85 vs 9.81) and the same
+# winner rate (73.9% vs 74.0%); 30 days cost 0.11, 21 days 0.17. Projections keep PARAMS.half_life.
+POLL_HALF_LIFE = 45.0
 EDGE_FLAG = 3.0  # points of disagreement with the market worth a look
 MAC_IDS = {t.espn_id for t in TEAMS}
 
@@ -270,11 +275,22 @@ def opp_form(rows: list[dict[str, Any]], upcoming: list[dict[str, Any]], now: da
     return out
 
 
+def add_poll(table: list[dict[str, Any]], fast: R.Ratings) -> None:
+    """The National Poll: each team's net rating from the short-memory fit, and its D-I rank by that number."""
+    for t in table:
+        f = fast.teams.get(t["id"])
+        t["poll_em"] = (f["o"] - f["d"]) if f else None
+    ranked = sorted((t for t in table if t["poll_em"] is not None), key=lambda t: -t["poll_em"])
+    for i, t in enumerate(ranked, 1):
+        t["rk_poll"] = i
+
+
 def build_model(now: datetime | None = None, log: bool = False) -> dict[str, Any]:
     now = now or datetime.now(timezone.utc)
     r, prior, rows, names = current_ratings(now)
     games = load_schedule()["games"]
     mac, table = mac_table(r, prior, rows, names, games, now)
+    add_poll(table, R.fit(rows, now, replace(PARAMS, half_life=POLL_HALF_LIFE), prior))
     upcoming = project_upcoming(r, games, now, season_start=min((x["date"] for x in rows), default=None))
     by_id = {t["id"]: t for t in table}
     for u in upcoming:  # each side's ratings and D-I ranks, for the game preview pages
