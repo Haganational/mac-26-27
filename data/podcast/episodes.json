@@ -234,5 +234,20 @@
   "bytes": 4142543,
   "seconds": 207,
   "script": "data/podcast/2026-12-03.json"
+ },
+ {
+  "id": "2026-12-04-bi-daily",
+  "date": "2026-12-04",
+  "published": "2026-12-04T10:27:30+00:00",
+  "title": "JuiceBox Bi-Daily: Who Gets the VIP Treatment",
+  "blurb": "Jensen Huang admits chips were smuggled into China, Nvidia's $25 million ballroom check, DraftKings' VIPs, Toledo's uncounted ballots, and Matthew on performative bipartisanship.",
+  "audio": "static/podcast/lock-call-2026-12-04-bi-daily.mp3",
+  "bytes": 6135684,
+  "seconds": 383,
+  "script": "data/podcast/2026-12-04-bi-daily.json",
+  "bonus": true,
+  "cover": "static/podcast/bi-daily/2026-12-04-square.jpg",
+  "plate": "static/podcast/bi-daily/2026-12-04-plate.jpg",
+  "disclosure": "Brett, Merv and Leslie are fictional AI personas. Matthew Hagan is real, and his segment is his own recording."
  }
 ]
