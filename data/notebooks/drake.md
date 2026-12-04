@@ -70,7 +70,7 @@ Vivian Sterling grew up in Des Moines, threw her first party at nine, and charge
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -95,3 +95,4 @@ Vivian Sterling grew up in Des Moines, threw her first party at nine, and charge
 - 2026-11-29: Social recap posted (W 82-70 vs North Dakota State Bison): https://hardwoodbricks.com/mvc/games/401927367.html <!-- post:401927367:recap -->
 - 2026-11-29: W 62-47 vs (neutral) North Texas Mean Green. Barometer 61 (steady). <!-- g:401925830 -->
 - 2026-11-30: Social recap posted (W 62-47 vs North Texas Mean Green): https://hardwoodbricks.com/mvc/games/401925830.html <!-- post:401925830:recap -->
+- 2026-12-04: Social preview posted: https://hardwoodbricks.com/mvc/games/401925758.html <!-- post:401925758:preview -->

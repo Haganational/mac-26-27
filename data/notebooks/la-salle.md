@@ -93,3 +93,4 @@ Yvette Moreau grew up in Philadelphia's Germantown, the daughter of a Haitian-bo
 - 2026-11-30: Social preview posted: https://hardwoodbricks.com/a10/games/401925814.html <!-- post:401925814:preview -->
 - 2026-12-02: W 93-86 vs Wofford Terriers. Barometer 64 (steady). <!-- g:401925814 -->
 - 2026-12-02: Social recap posted (W 93-86 vs Wofford Terriers): https://hardwoodbricks.com/a10/games/401925814.html <!-- post:401925814:recap -->
+- 2026-12-04: Social preview posted: https://hardwoodbricks.com/a10/games/401929278.html <!-- post:401929278:preview -->

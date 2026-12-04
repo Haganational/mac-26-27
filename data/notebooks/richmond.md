@@ -68,7 +68,7 @@ Savannah Beaumont grew up in Richmond's Fan District, the daughter of a jazz tru
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -94,3 +94,4 @@ Savannah Beaumont grew up in Richmond's Fan District, the daughter of a jazz tru
 - 2026-11-30: Social preview posted: https://hardwoodbricks.com/a10/games/401911243.html <!-- post:401911243:preview -->
 - 2026-12-02: W 87-79 at East Carolina Pirates. Barometer 70 (buoyant). <!-- g:401911243 -->
 - 2026-12-02: Social recap posted (W 87-79 vs East Carolina Pirates): https://hardwoodbricks.com/a10/games/401911243.html <!-- post:401911243:recap -->
+- 2026-12-04: Social preview posted: https://hardwoodbricks.com/a10/games/401911244.html <!-- post:401911244:preview -->
