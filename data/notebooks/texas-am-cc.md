@@ -69,7 +69,7 @@ Marisa Delgado grew up in Corpus Christi, spent ten years as a marine scientist 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -89,3 +89,4 @@ Marisa Delgado grew up in Corpus Christi, spent ten years as a marine scientist 
 - 2026-11-29: Social preview posted: https://hardwoodbricks.com/southland/games/401925100.html <!-- post:401925100:preview -->
 - 2026-11-30: W 79-36 vs Southwestern Adventist Knights. Barometer 45 (steady). <!-- g:401925100 -->
 - 2026-11-30: Social recap posted (W 79-36 vs Southwestern Adventist Knights): https://hardwoodbricks.com/southland/games/401925100.html <!-- post:401925100:recap -->
+- 2026-12-04: Social preview posted: https://hardwoodbricks.com/southland/games/401925069.html <!-- post:401925069:preview -->

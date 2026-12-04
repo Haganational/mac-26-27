@@ -90,3 +90,4 @@ Remy Thibodeaux grew up on Bayou Lafourche and drove a shrimp boat for his uncle
 - 2026-12-02: Social preview posted: https://hardwoodbricks.com/southland/games/401925068.html <!-- post:401925068:preview -->
 - 2026-12-04: L 72-77 vs UTRGV. Barometer 19 (despondent). <!-- g:401925068 -->
 - 2026-12-04: Social recap posted (L 72-77 vs UTRGV): https://hardwoodbricks.com/southland/games/401925068.html <!-- post:401925068:recap -->
+- 2026-12-04: Social preview posted: https://hardwoodbricks.com/southland/games/401925069.html <!-- post:401925069:preview -->

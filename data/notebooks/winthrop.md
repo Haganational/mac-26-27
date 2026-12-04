@@ -92,3 +92,4 @@ Royce Bynum edits The Rock Hill Courant and treats every Winthrop game like Sund
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401925711.html <!-- post:401925711:preview -->
 - 2026-12-03: W 81-80 at South Carolina State Bulldogs. Barometer 45 (steady). <!-- g:401925711 -->
 - 2026-12-03: Social recap posted (W 81-80 vs South Carolina State Bulldogs): https://hardwoodbricks.com/bigsouth/games/401925711.html <!-- post:401925711:recap -->
+- 2026-12-04: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401925712.html <!-- post:401925712:preview -->

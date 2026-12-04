@@ -93,3 +93,4 @@ Ximena Salazar grew up on the South Side of San Antonio and coached high school 
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/american/games/401926145.html <!-- post:401926145:preview -->
 - 2026-11-29: L 65-81 at SIU Edwardsville Cougars. Barometer 45 (steady). <!-- g:401926145 -->
 - 2026-11-30: Social recap posted (L 65-81 vs SIU Edwardsville Cougars): https://hardwoodbricks.com/american/games/401926145.html <!-- post:401926145:recap -->
+- 2026-12-04: Social preview posted: https://hardwoodbricks.com/american/games/401929621.html <!-- post:401929621:preview -->

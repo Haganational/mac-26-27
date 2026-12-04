@@ -95,3 +95,4 @@ Tucker Boyd sells irrigation systems to peach growers across the Upstate, and he
 - 2026-11-30: Social preview posted: https://hardwoodbricks.com/a10/games/401925814.html <!-- post:401925814:preview -->
 - 2026-12-02: L 86-93 at La Salle Explorers. Barometer 48 (steady). <!-- g:401925814 -->
 - 2026-12-02: Social recap posted (L 86-93 vs La Salle Explorers): https://hardwoodbricks.com/a10/games/401925814.html <!-- post:401925814:recap -->
+- 2026-12-04: Social preview posted: https://hardwoodbricks.com/socon/games/401911823.html <!-- post:401911823:preview -->
