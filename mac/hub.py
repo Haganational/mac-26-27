@@ -127,7 +127,7 @@ def edition(lg: Any, site_root: Path) -> dict[str, Any] | None:
              if g.get("game_id") and not (g["game_id"] in seen or seen.add(g["game_id"]))]
     return {
         "key": lg.key, "short": lg.short, "name": lg.name, "region": lg.region,
-        "href": front_page(lg), "prefix": prefix, "weekly": bool(weekly.issues(lg.key)), "n_teams": len(lg.teams),
+        "href": front_page(lg), "prefix": prefix, "weekly": bool(weekly.issues(lg.key)), "paper": weekly.paper(lg.key), "n_teams": len(lg.teams),
         "tonight": [_game(g, site_root, prefix) for g in upcoming[:6]],
         "upcoming_all": [_game(g, site_root, prefix) for g in upcoming[:12]],
         "finals": [_game(g, site_root, prefix) for g in finals],

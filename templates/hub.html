@@ -110,6 +110,16 @@
     {% else %}<a class="t" href="#h-confs"><em>{{ n_schools }}</em><b>Schools, every one a page</b><span class="lab">{{ n_conf }} conferences · {{ season }}</span><span class="go">Find yours →</span></a>{% endif %}
   </section></div>
 
+  {#- The newsstand (Matthew, Dec 4 2026: "I do want to push the magazines"): all 27 conference weeklies on one rack,
+      each nameplate on its own paper stock and accent, home desk first. -#}
+  {% set rack = (eds|selectattr('key', 'in', ['mac', 'horizon'])|list + eds|rejectattr('key', 'in', ['mac', 'horizon'])|sort(attribute='short', case_sensitive=False)|list)|selectattr('weekly')|selectattr('paper')|list %}
+  {% if rack %}
+  <section class="stand" aria-labelledby="h-stand">
+    <div class="in stand-hd"><h2 class="big" id="h-stand">{{ rack|length }} <span>magazines</span></h2><p class="lab">One for every conference · a new issue every week</p></div>
+    <div class="rack">{% for e in rack %}{% set p = e.paper %}<a href="{{ e.prefix }}weekly.html" style="--p:{{ p.stock.p }};--k:{{ p.stock.ink }};--a:{{ p.accent }}"><i>{{ e.short }}</i><b>{% for part in p.parts %}{% if part.accent %}<em>{{ part.text }}</em>{% else %}{{ part.text }}{% endif %}{% endfor %}</b><small>{{ p.capital }}</small><span>Read it →</span></a>{% endfor %}</div>
+  </section>
+  {% endif %}
+
   <section class="in two">
     <div class="rc" aria-labelledby="h-wire">
       <h2 class="big" id="h-wire">Just <span>went final</span></h2>
