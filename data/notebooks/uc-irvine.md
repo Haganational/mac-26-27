@@ -27,9 +27,9 @@ Tiffany Park grew up in Irvine's Woodbridge, the daughter of Korean-American sof
 
 ## Barometer
 
-**52 of 100, steady.** Record 4-3 (0-0 in conference), streak W1, last five WLLLW.
+**58 of 100, steady.** Record 5-3 (1-0 in conference), streak W2, last five LLLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Tiffany editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Tiffany editorializes: 65% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Tiffany Park grew up in Irvine's Woodbridge, the daughter of Korean-American sof
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -90,3 +90,5 @@ Tiffany Park grew up in Irvine's Woodbridge, the daughter of Korean-American sof
 - 2026-11-28: W 83-80 at Seattle U Redhawks. Barometer 52 (steady). <!-- g:401917548 -->
 - 2026-11-29: Social recap posted (W 83-80 vs Seattle U Redhawks): https://hardwoodbricks.com/bigwest/games/401917548.html <!-- post:401917548:recap -->
 - 2026-12-02: Social preview posted: https://hardwoodbricks.com/bigwest/games/401917376.html <!-- post:401917376:preview -->
+- 2026-12-04: W 87-78 vs UC Riverside. Barometer 58 (steady). <!-- g:401917376 -->
+- 2026-12-04: Social recap posted (W 87-78 vs UC Riverside): https://hardwoodbricks.com/bigwest/games/401917376.html <!-- post:401917376:recap -->

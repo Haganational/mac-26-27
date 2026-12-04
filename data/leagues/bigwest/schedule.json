@@ -3321,7 +3321,7 @@
     "name": "Cal State Northridge Matadors",
     "abbr": "CSUN",
     "score": 96,
-    "winner": null
+    "winner": true
    },
    "away": {
     "espn_id": "13",
@@ -3329,12 +3329,12 @@
     "name": "Cal Poly Mustangs",
     "abbr": "CP",
     "score": 92,
-    "winner": null
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:10 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917374",
@@ -3365,8 +3365,8 @@
     "key": "cal-state-fullerton",
     "name": "Cal State Fullerton Titans",
     "abbr": "CSUF",
-    "score": 89,
-    "winner": null
+    "score": 94,
+    "winner": true
    },
    "away": {
     "espn_id": "16",
@@ -3374,12 +3374,12 @@
     "name": "Sacramento State Hornets",
     "abbr": "SAC",
     "score": 84,
-    "winner": null
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "1:49 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917375",
@@ -3455,21 +3455,21 @@
     "key": "uc-irvine",
     "name": "UC Irvine Anteaters",
     "abbr": "UCI",
-    "score": 83,
-    "winner": null
+    "score": 87,
+    "winner": true
    },
    "away": {
     "espn_id": "27",
     "key": "uc-riverside",
     "name": "UC Riverside Highlanders",
     "abbr": "UCR",
-    "score": 75,
-    "winner": null
+    "score": 78,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:58 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917377",
@@ -3500,21 +3500,21 @@
     "key": "uc-san-diego",
     "name": "UC San Diego Tritons",
     "abbr": "UCSD",
-    "score": 49,
-    "winner": null
+    "score": 77,
+    "winner": false
    },
    "away": {
     "espn_id": "2856",
     "key": "cal-baptist",
     "name": "California Baptist Lancers",
     "abbr": "CBU",
-    "score": 52,
-    "winner": null
+    "score": 83,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "11:20 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917382",
@@ -10254,5 +10254,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-04T05:04:30+00:00"
+ "live_at": "2026-12-04T05:45:27+00:00"
 }

@@ -27,9 +27,9 @@ Gina Mendoza grew up in Anaheim, the daughter of a machinist and a seamstress, a
 
 ## Barometer
 
-**63 of 100, steady.** Record 4-2 (0-0 in conference), streak W2, last five WWLWW.
+**70 of 100, buoyant.** Record 5-2 (1-0 in conference), streak W3, last five WLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Gina editorializes: 68% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Gina editorializes: 72% of stories right now.
 
 ## School and town
 
@@ -65,7 +65,7 @@ Gina Mendoza grew up in Anaheim, the daughter of a machinist and a seamstress, a
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -84,3 +84,5 @@ Gina Mendoza grew up in Anaheim, the daughter of a machinist and a seamstress, a
 - 2026-11-28: W 102-92 vs Weber State Wildcats. Barometer 63 (steady). <!-- g:401920160 -->
 - 2026-11-29: Social recap posted (W 102-92 vs Weber State Wildcats): https://hardwoodbricks.com/bigwest/games/401920160.html <!-- post:401920160:recap -->
 - 2026-12-02: Social preview posted: https://hardwoodbricks.com/bigwest/games/401917374.html <!-- post:401917374:preview -->
+- 2026-12-04: W 94-84 vs Sacramento St. Barometer 70 (buoyant). <!-- g:401917374 -->
+- 2026-12-04: Social recap posted (W 94-84 vs Sacramento St): https://hardwoodbricks.com/bigwest/games/401917374.html <!-- post:401917374:recap -->

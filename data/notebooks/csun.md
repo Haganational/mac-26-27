@@ -27,9 +27,9 @@ Devon Brooks grew up in Pacoima, the son of a Belizean-American mechanic and a V
 
 ## Barometer
 
-**48 of 100, steady.** Record 2-4 (0-0 in conference), streak W1, last five LWLLW.
+**54 of 100, steady.** Record 3-4 (1-0 in conference), streak W2, last five WLLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Devon editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Devon editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -66,7 +66,7 @@ Devon Brooks grew up in Pacoima, the son of a Belizean-American mechanic and a V
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -85,3 +85,5 @@ Devon Brooks grew up in Pacoima, the son of a Belizean-American mechanic and a V
 - 2026-11-25: W 89-67 at Weber State Wildcats. Barometer 48 (steady). <!-- g:401920299 -->
 - 2026-11-26: Social recap posted (W 89-67 vs Weber State Wildcats): https://hardwoodbricks.com/bigwest/games/401920299.html <!-- post:401920299:recap -->
 - 2026-12-02: Social preview posted: https://hardwoodbricks.com/bigwest/games/401917379.html <!-- post:401917379:preview -->
+- 2026-12-04: W 96-92 vs Cal Poly. Barometer 54 (steady). <!-- g:401917379 -->
+- 2026-12-04: Social recap posted (W 96-92 vs Cal Poly): https://hardwoodbricks.com/bigwest/games/401917379.html <!-- post:401917379:recap -->

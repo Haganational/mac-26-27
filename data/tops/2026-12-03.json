@@ -12,7 +12,9 @@
     "side": "under",
     "line": 144.0,
     "label": "Under 144",
-    "why": "Model has it 8.5 under the total."
+    "why": "Model has it 8.5 under the total.",
+    "result": "loss",
+    "final": "78-87"
    },
    {
     "kind": "side",
@@ -52,7 +54,9 @@
     "abbr": "CSUF",
     "line": -6.5,
     "label": "Cal State Fullerton Titans -6.5",
-    "why": "Second-highest scoring team on the board: 88.5 a game."
+    "why": "Second-highest scoring team on the board: 88.5 a game.",
+    "result": "win",
+    "final": "84-94"
    }
   ],
   "brett": [
@@ -80,7 +84,9 @@
     "abbr": "CSUF",
     "line": -6.5,
     "label": "Cal State Fullerton Titans -6.5",
-    "why": "Model is 9.6 points off the number."
+    "why": "Model is 9.6 points off the number.",
+    "result": "win",
+    "final": "84-94"
    }
   ],
   "shark": [
