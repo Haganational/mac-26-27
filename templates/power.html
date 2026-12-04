@@ -5,7 +5,7 @@
 <head>
 {% set page_title %}{{ LG }} Power Rankings · Week of {{ wk(snap.week) }}{% endset %}
 {% set lead = snap.teams[0] if snap.teams else None %}
-{% set page_desc %}The Bricks Index for every {{ LG }} team, week of {{ wk(snap.week) }}: recent form plus road wins{% if lead %}. {{ lead.short }} is No. 1{% endif %}.{% endset %}
+{% set page_desc %}Power rankings for every {{ LG }} team, week of {{ wk(snap.week) }}: recent form plus road wins{% if lead %}. {{ lead.short }} is No. 1{% endif %}.{% endset %}
 {{ L.head(page_title, page_desc, root=root, path=path, image="static/og/power.png", og_type="article" if caps else "website",
           canonical=(site_url ~ "power/" ~ snap.week ~ ".html") if latest else "") }}
 {% if caps %}<script type="application/ld+json">{{ {"@context": "https://schema.org", "@type": "NewsArticle",
@@ -36,7 +36,7 @@
   <nav class="crumbs"><a href="{{ root }}{{ home }}">{{ LG }} {{ d.season }}</a> <span class="dim">/</span> Power Rankings</nav>
   <header>
     <h1>Power rankings {{ L.add_dispatch("", "this week's power rankings", small=True, conf=True, root=root) }}</h1>
-    <span class="sub">Week of {{ wk(snap.week) }}. The Bricks Index leans on the last three weeks and pays extra for winning away from home.</span>
+    <span class="sub">Week of {{ wk(snap.week) }}. Our power rankings lean on the last three weeks and pays extra for winning away from home.</span>
     <div class="wknav">
       {% if prev_week %}<a href="{{ root }}power/{{ prev_week }}.html">← Week of {{ wk(prev_week) }}</a>{% endif %}
       {% if next_week %}<a href="{{ root }}power/{{ next_week }}.html">Week of {{ wk(next_week) }} →</a>{% endif %}
@@ -66,7 +66,7 @@
     </ol>
   </section>
   <section class="method">
-    <h2>How the Bricks Index works</h2>
+    <h2>How the power rankings work</h2>
     <p><b>Recent form</b> is our ratings model, adjusted for opponent and venue, fit again with a short memory: a game's weight halves every {{ snap.method.half_life_days|int }} days, so the last three weeks carry the number. <b>Road-win bonus</b>: every win away from home adds {{ '%.1f'|format(snap.method.road_bonus_pts) }} points for beating an average D-I team on its floor, more for a better opponent, less for a weaker one, fading on the same {{ snap.method.half_life_days|int }}-day clock. A neutral-site win counts {{ (snap.method.neutral_share * 100)|int }}%. Both are in points per game. The ranking is frozen Monday morning; capsules are written from that week's facts.</p>
   </section>
 </main>

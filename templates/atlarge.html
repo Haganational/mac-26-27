@@ -104,7 +104,7 @@
 
   <section id="ranking" aria-label="The ranking">
     <table class="tbl" id="tbl">
-      <thead><tr><th>#</th><th class="l">Team</th><th class="hide-sm">Our rank</th><th class="hide-sm">NET</th>{% if quads_on %}<th title="Quad 1 record: wins over the best teams, by NET and site">Q1</th><th class="hide-sm" title="Quad 2 record">Q2</th>{% endif %}<th class="hide-sm">Strength S</th><th>Boost</th><th>Watch</th><th class="l">Zone</th></tr></thead>
+      <thead><tr><th>#</th><th class="l">Team</th><th class="hide-sm" title="The National Poll: our model's rank">Natl Poll</th><th class="hide-sm">NET</th>{% if quads_on %}<th title="Quad 1 record: wins over the best teams, by NET and site">Q1</th><th class="hide-sm" title="Quad 2 record">Q2</th>{% endif %}<th class="hide-sm">Strength S</th><th>Boost</th><th>Watch</th><th class="l">Zone</th></tr></thead>
       <tbody>
       {% for r in rows %}
         <tr class="{% if loop.index > 25 %}more{% endif %}{% if r.zone != 'auto' and (loop.last or rows[loop.index].zone == 'auto') %} cut{% endif %}">
