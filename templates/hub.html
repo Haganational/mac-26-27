@@ -37,7 +37,7 @@
     black paint lettering), the big picture with the Home Desk beside it, the strip of what else could lead,
     three numbers, the finals and Find anything. -#}
 {% if ribbon %}
-{% macro cell(g) %}{% set started = g.live or g.completed %}{% if g.desk %}<a class="ng-plus" hidden href="{{ g.desk }}" title="Add a dispatch about {{ g.away_name }} at {{ g.home_name }}" aria-label="Add a dispatch about {{ g.away_name }} at {{ g.home_name }}">+</a>{% endif %}<a class="g{{ ' is-live' if g.live }}{{ ' is-final' if g.completed }}" href="{{ g.href }}" title="{% if started %}{{ g.away_name }} {{ g.away_score or 0 }}, {{ g.home_name }} {{ g.home_score or 0 }}{% else %}{{ g.away_name }} at {{ g.home_name }}{% endif %}"><i>{{ g.league }} · {% if g.live %}{{ g.detail or 'Live' }}{% elif g.completed %}{{ g.detail or 'Final' }}{% else %}{{ g.when }}{% if g.tv %} · {{ g.tv }}{% endif %}{% endif %}</i><span{% if g.completed and not g.away_win %} class="lose"{% endif %}>{{ g.away_name }}{% if started %}<b>{{ g.away_score if g.away_score is not none else 0 }}</b>{% endif %}</span><span{% if g.completed and not g.home_win %} class="lose"{% endif %}>{{ g.home_name }}{% if started %}<b>{{ g.home_score if g.home_score is not none else 0 }}</b>{% endif %}</span></a>{% endmacro %}
+{% macro cell(g) %}{% set started = g.live or g.completed %}{% if g.desk %}<a class="ng-plus" hidden href="{{ g.desk }}" title="Add a dispatch about {{ g.away_name }} at {{ g.home_name }}" aria-label="Add a dispatch about {{ g.away_name }} at {{ g.home_name }}">+</a>{% endif %}<a class="g{{ ' is-live' if g.live }}{{ ' is-final' if g.completed }}" href="{{ g.href }}" data-gid="{{ g.game_id }}" data-t="{{ g.date }}" data-lg="{{ g.league }}" title="{% if started %}{{ g.away_name }} {{ g.away_score or 0 }}, {{ g.home_name }} {{ g.home_score or 0 }}{% else %}{{ g.away_name }} at {{ g.home_name }}{% endif %}"><i>{{ g.league }} · {% if g.live %}{{ g.detail or 'Live' }}{% elif g.completed %}{{ g.detail or 'Final' }}{% else %}{{ g.when }}{% if g.tv %} · {{ g.tv }}{% endif %}{% endif %}</i><span{% if g.completed and not g.away_win %} class="lose"{% endif %}>{{ g.away_name }}{% if started %}<b>{{ g.away_score if g.away_score is not none else 0 }}</b>{% endif %}</span><span{% if g.completed and not g.home_win %} class="lose"{% endif %}>{{ g.home_name }}{% if started %}<b>{{ g.home_score if g.home_score is not none else 0 }}</b>{% endif %}</span></a>{% endmacro %}
 <section class="rib" aria-labelledby="h-night">
   <div class="rib-hd">{% if night %}<h2 id="h-night">{% if night.live %}<b>Live</b> {% endif %}Tonight's games</h2><span>{{ night.label }} · {{ night.n }} game{{ '' if night.n == 1 else 's' }}{% if night.live %} · {{ night.live }} live{% endif %}{% if night.left %} · {{ night.left }} still to tip{% endif %}{% if night.finals %} · {{ night.finals }} final{{ '' if night.finals == 1 else 's' }}{% endif %}</span>{% else %}<h2 id="h-night">Scores</h2><span>{% if ribbon.finals %}{{ ribbon.finals }} final{{ '' if ribbon.finals == 1 else 's' }}, then what tips next{% else %}What tips next{% endif %}</span>{% endif %}</div>
   <div class="rib-row">{% for g in ribbon.games %}{{ cell(g) }}{% endfor %}</div>
@@ -94,7 +94,7 @@
     <aside class="desk" aria-labelledby="h-home">
       <span class="lab">Home desk</span>
       <h2 id="h-home">MAC · Horizon</h2>
-      {% macro row(t) %}<div class="dr"><a class="dn" href="{{ t.href }}">{{ t.short }}</a>{% if t.last %}{% if t.last_href %}<a class="dl" href="{{ t.last_href }}">{{ t.last|nobreak }}</a>{% else %}<span class="dl">{{ t.last|nobreak }}</span>{% endif %}{% endif %}{% if t.next %}<i>Next: {{ t.next }}</i>{% endif %}</div>{% endmacro %}
+      {% macro row(t) %}<div class="dr"><a class="dn" href="{{ t.href }}">{{ t.short }}</a>{% if t.last %}{% if t.last_href %}<a class="dl" href="{{ t.last_href }}">{{ t.last|nobreak }}</a>{% else %}<span class="dl">{{ t.last|nobreak }}</span>{% endif %}{% endif %}{% if t.next %}<i{% if t.next_gid %} data-gid="{{ t.next_gid }}" data-t="{{ t.next_date }}"{% endif %}>Next: {{ t.next }}</i>{% endif %}</div>{% endmacro %}
       {% for t in home[:2] %}{{ row(t) }}{% endfor %}
       {% if home|length > 2 %}<details class="desk-more"><summary>{{ home|length - 2 }} more team{{ '' if home|length == 3 else 's' }}</summary>{% for t in home[2:] %}{{ row(t) }}{% endfor %}</details>{% endif %}
     </aside>
@@ -209,6 +209,36 @@
   /* Each clickable thing pulses once the first time it scrolls into view; one observer, no layout work. */
   if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){var n=0;es.forEach(function(e){if(!e.isIntersecting)return;io.unobserve(e.target);e.target.style.animationDelay=(n++*90)+'ms';e.target.classList.add('tap');});},{threshold:.6});
     document.querySelectorAll('.fp .go, .dr a, .rc > a, .rot a, .rack a, .lead-clip a').forEach(function(a){io.observe(a);});}
+  /* Live scores (Matthew, Dec 4 2026): while a game on this page is being played, the reader's browser asks ESPN's public
+     scoreboard for the current score about once a minute and updates the ribbon and the Home Desk in place. No back end;
+     if the feed fails the page simply keeps the scores it was built with. Stops when every game is final or the tab is hidden. */
+  (function(){
+    var els=[].slice.call(document.querySelectorAll('[data-gid][data-t]')).filter(function(e){return e.dataset.gid&&e.dataset.t&&!e.classList.contains('is-final');});
+    if(!els.length||!window.fetch)return;
+    var API='https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?groups=50&limit=500&dates=';
+    var fmt=new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'});
+    function day(t){return fmt.format(new Date(t)).replace(/-/g,'');}
+    function open(){var now=Date.now();return els.filter(function(e){return !e._done&&Date.parse(e.dataset.t)<=now+6e5&&Date.parse(e.dataset.t)>now-18e6;});}
+    function put(e,ev){var c=ev.competitions[0],st=ev.status.type,H,A;c.competitors.forEach(function(x){if(x.homeAway==='home')H=x;else A=x;});
+      if(!H||!A||st.state==='pre')return; var fin=st.state==='post',det=fin?(st.shortDetail||'Final'):(st.shortDetail||'Live');
+      if(e.tagName==='A'){var sp=e.querySelectorAll('span');if(sp.length<2)return;
+        e.classList.toggle('is-live',!fin);e.classList.toggle('is-final',fin);
+        e.querySelector('i').textContent=(e.dataset.lg?e.dataset.lg+' · ':'')+det;
+        [[sp[0],A,H],[sp[1],H,A]].forEach(function(r){var b=r[0].querySelector('b');if(!b){b=document.createElement('b');r[0].appendChild(b);}b.textContent=r[1].score;
+          r[0].classList.toggle('lose',fin&&+r[1].score<+r[2].score);});
+      }else{e.textContent=(fin?'Final: ':'Live: ')+A.team.shortDisplayName+' '+A.score+', '+H.team.shortDisplayName+' '+H.score+(fin?'':' · '+det);e.classList.toggle('live-now',!fin);}
+      if(fin)e._done=1;}
+    function tick(){var o=open();
+      if(!o.length){var nx=els.filter(function(e){return !e._done&&Date.parse(e.dataset.t)>Date.now();}).map(function(e){return Date.parse(e.dataset.t);}).sort()[0];
+        if(nx)setTimeout(tick,Math.min(nx-Date.now()-3e5,36e5)>0?Math.min(nx-Date.now()-3e5,36e5):6e4);return;}
+      if(document.hidden){setTimeout(tick,6e4);return;}
+      var days={};o.forEach(function(e){days[day(e.dataset.t)]=1;});
+      Promise.all(Object.keys(days).map(function(d){return fetch(API+d).then(function(r){return r.json();});})).then(function(rs){
+        var by={};rs.forEach(function(j){(j.events||[]).forEach(function(ev){by[ev.id]=ev;});});
+        els.forEach(function(e){var ev=by[e.dataset.gid];if(ev&&!e._done)try{put(e,ev);}catch(x){}});
+      }).catch(function(){}).then(function(){setTimeout(tick,6e4);});}
+    tick();
+  })();
   var d=document.querySelector('.desk-more'); if(d&&matchMedia('(min-width:861px)').matches)d.open=true;
   var q=document.getElementById('fq'),hits=document.getElementById('fhits'),chips=document.getElementById('fchips'); if(!q)return;
   var idx=null,loading=null,ORDER={Team:0,Conference:1,Town:2,Coach:3,Player:3};
