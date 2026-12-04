@@ -2,8 +2,9 @@
 <!doctype html>
 <html lang="en">
 <head>
-{% set page_title %}{{ n.title or 'Article' }} · {{ site_name }}{% endset %}{% set page_desc %}{{ n.text|truncate(155) }}{% endset %}
+{% set page_title %}{{ n.search_title or n.title or 'Article' }} · Hardwood Bricks{% endset %}{% set page_desc %}{{ n.text|truncate(155) }}{% endset %}
 {{ L.head(page_title, page_desc, root="../", path="articles/" ~ n.slug ~ ".html", image=(n.photos[0].src if n.photos else "static/og/notes.png"), og_type="article") }}
+{% if ld_json %}<script type="application/ld+json">{{ ld_json|safe }}</script>{% endif %}
 <style>
   .article { max-width: 720px; }
   .article h1 { margin: 6px 0 8px; line-height: 1.15; }

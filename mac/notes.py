@@ -250,6 +250,7 @@ def load(notes_dir: Path | None = None, include_drafts: bool = False,
             "player": meta.get("player") or None,
             "kind": kind, "kind_label": KINDS[kind][0],
             "title": meta.get("title") or "",
+            "search_title": meta.get("search_title") or "",  # optional: what search engines see as the page title
             "author": meta.get("author") or "",
             "date": meta.get("date") or path.stem[:10],
             "published": _published(meta, path.stem),
