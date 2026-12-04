@@ -67,7 +67,7 @@ Earl Weatherby directed high school marching bands across the Wiregrass for thir
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -90,3 +90,4 @@ Earl Weatherby directed high school marching bands across the Wiregrass for thir
 - 2026-11-30: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401926114.html <!-- post:401926114:preview -->
 - 2026-12-02: W 76-70 vs Furman Paladins. Barometer 49 (steady). <!-- g:401926114 -->
 - 2026-12-02: Social recap posted (W 76-70 vs Furman Paladins): https://hardwoodbricks.com/sunbelt/games/401926114.html <!-- post:401926114:recap -->
+- 2026-12-04: Social preview posted: https://hardwoodbricks.com/american/games/401919023.html <!-- post:401919023:preview -->

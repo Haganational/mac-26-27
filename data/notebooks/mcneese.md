@@ -68,7 +68,7 @@ Jean-Luc Fontenot has measured every season of his life in crawfish boils. He ra
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -84,3 +84,4 @@ Jean-Luc Fontenot has measured every season of his life in crawfish boils. He ra
 - 2026-11-29: Social preview posted: https://hardwoodbricks.com/southland/games/401929596.html <!-- post:401929596:preview -->
 - 2026-12-01: W 86-64 vs Champion Christian Tigers. Barometer 62 (steady). <!-- g:401929596 -->
 - 2026-12-01: Social recap posted (W 86-64 vs Champion Christian Tigers): https://hardwoodbricks.com/southland/games/401929596.html <!-- post:401929596:recap -->
+- 2026-12-04: Social preview posted: https://hardwoodbricks.com/southland/games/401924956.html <!-- post:401924956:preview -->

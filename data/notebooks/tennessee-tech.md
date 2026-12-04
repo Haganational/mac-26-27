@@ -70,7 +70,7 @@ Ronnie Maddox taught shop class in Cookeville for thirty years and now spends ev
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -96,3 +96,4 @@ Ronnie Maddox taught shop class in Cookeville for thirty years and now spends ev
 - 2026-11-30: Social preview posted: https://hardwoodbricks.com/cusa/games/401926219.html <!-- post:401926219:preview -->
 - 2026-12-02: W 81-73 at Middle Tennessee Blue Raiders. Barometer 85 (giddy). <!-- g:401926219 -->
 - 2026-12-02: Social recap posted (W 81-73 vs Middle Tennessee Blue Raiders): https://hardwoodbricks.com/cusa/games/401926219.html <!-- post:401926219:recap -->
+- 2026-12-04: Social preview posted: https://hardwoodbricks.com/socon/games/401911824.html <!-- post:401911824:preview -->
