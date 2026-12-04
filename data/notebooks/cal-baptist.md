@@ -68,7 +68,7 @@ Jordan Whitaker grew up in Moreno Valley, the son of a youth pastor and a dental
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -90,3 +90,4 @@ Jordan Whitaker grew up in Moreno Valley, the son of a youth pastor and a dental
 - 2026-12-02: Social preview posted: https://hardwoodbricks.com/bigwest/games/401917377.html <!-- post:401917377:preview -->
 - 2026-12-04: W 83-77 at UC San Diego. Barometer 50 (steady). <!-- g:401917377 -->
 - 2026-12-04: Social recap posted (W 83-77 vs UC San Diego): https://hardwoodbricks.com/bigwest/games/401917377.html <!-- post:401917377:recap -->
+- 2026-12-04: Social preview posted: https://hardwoodbricks.com/bigwest/games/401917383.html <!-- post:401917383:preview -->
