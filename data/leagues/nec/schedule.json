@@ -3497,7 +3497,7 @@
     "key": "new-haven",
     "name": "New Haven Chargers",
     "abbr": "NHVN",
-    "score": null,
+    "score": 30,
     "winner": null
    },
    "away": {
@@ -3505,13 +3505,13 @@
     "key": null,
     "name": "Columbia Lions",
     "abbr": "COLU",
-    "score": null,
+    "score": 24,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "2:27 - 1st"
   },
   {
    "game_id": "401919763",
@@ -8419,5 +8419,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-04T23:41:33+00:00"
 }

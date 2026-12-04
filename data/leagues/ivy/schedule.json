@@ -3225,7 +3225,7 @@
     "key": null,
     "name": "Bryant Bulldogs",
     "abbr": "BRY",
-    "score": null,
+    "score": 22,
     "winner": null
    },
    "away": {
@@ -3233,13 +3233,13 @@
     "key": "brown",
     "name": "Brown Bears",
     "abbr": "BRWN",
-    "score": null,
+    "score": 31,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "5:54 - 1st"
   },
   {
    "game_id": "401924706",
@@ -3270,7 +3270,7 @@
     "key": null,
     "name": "New Haven Chargers",
     "abbr": "NHVN",
-    "score": null,
+    "score": 25,
     "winner": null
    },
    "away": {
@@ -3278,13 +3278,13 @@
     "key": "columbia",
     "name": "Columbia Lions",
     "abbr": "COLU",
-    "score": null,
+    "score": 24,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "5:30 - 1st"
   },
   {
    "game_id": "401909569",
@@ -7269,5 +7269,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-04T23:32:27+00:00"
 }
