@@ -73,7 +73,7 @@ Hank Ramsey was a county agricultural extension agent around Fort Collins for tw
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -98,3 +98,4 @@ Hank Ramsey was a county agricultural extension agent around Fort Collins for tw
 - 2026-11-30: Social preview posted: https://hardwoodbricks.com/pac12/games/401929177.html <!-- post:401929177:preview -->
 - 2026-12-02: W 95-74 vs UT Arlington Mavericks. Barometer 60 (steady). <!-- g:401929177 -->
 - 2026-12-02: Social recap posted (W 95-74 vs UT Arlington Mavericks): https://hardwoodbricks.com/pac12/games/401929177.html <!-- post:401929177:recap -->
+- 2026-12-04: Social preview posted: https://hardwoodbricks.com/pac12/games/401909765.html <!-- post:401909765:preview -->
