@@ -37,7 +37,7 @@ def test_build_links_canonical_copy_and_writes_robots(tmp_path):
     hub.build(tmp_path, "https://x.com/")
     html = (tmp_path / "index.html").read_text()
     assert '<link rel="canonical" href="https://x.com/">' in html and 'href="mac/index.html"' in html
-    assert html.count('href="games/1.html"') == 2, "the Horizon card links the MAC copy Google indexes"
+    assert html.count('href="games/1.html"') == 3 and "horizon/games/1.html" not in html, "the ribbon and both conference tiles link the MAC copy Google indexes"
     assert "A2 at Akron" in html and "A3 at Youngstown State" in html and "A1 at Akron" not in html, "finished games are not 'next up'"
     robots = (tmp_path / "robots.txt").read_text()
     assert "Sitemap: https://x.com/horizon/sitemap.xml" in robots and "Sitemap: https://x.com/news-sitemap.xml" in robots
@@ -74,7 +74,7 @@ def test_front_page_leads_with_our_newest_recap(tmp_path):
     lead = html.index('class="lead')
     assert html.index('Akron rolled past Toledo <span class="nw">90-70</span>') > lead
     assert "Akron won going away." not in html, "with the score card the dek would say the score a third time"
-    assert 'src="static/og/game-7.png"' in html, "card images are site-relative"
+    assert 'href="games/7.html"' in html and "static/og/game-7.png" not in html, "the lead is type on ink, not the score card (Dec 4 2026)"
     assert html.index("Akron rolled past Toledo") < html.index("Ohio beat Kent State"), "newest first"
 
 
@@ -152,7 +152,7 @@ def test_den_page_and_its_quiet_front_page_line(tmp_path, monkeypatch):
     (tmp_path / "den" / f"slate-{today}.json").write_text(json.dumps({"date": today, "games": [
         {"id": "g1", "home": side(1, "mac"), "away": side(2, None)}, {"id": "g2", "home": side(3, "horizon"), "away": side(1, "mac")}]}))
     hub.build(tmp_path, "https://x.com/")
-    assert "Tonight's Bricksanity: 2 teams eligible" in (tmp_path / "index.html").read_text()
+    assert '<em>2</em><b>Bricksanity</b><span class="lab">The Den · teams eligible tonight' in (tmp_path / "index.html").read_text()
 
 
 def test_margin_reads_the_headline_score():
@@ -209,7 +209,7 @@ def test_game_night_puts_tonight_on_main_not_yesterdays_finals(tmp_path):
     assert hub.game_night(eds, datetime(2026, 11, 19, 6, 30, tzinfo=timezone.utc)) is None, "all final after midnight: recaps lead"
 
 
-def test_game_night_renders_scoreboard_in_place_of_lead(tmp_path):
+def test_game_night_fills_the_scores_ribbon(tmp_path):
     from datetime import datetime, timezone
     site = _night_site(tmp_path)
     with patch.object(hub, "datetime", wraps=datetime) as dt:
@@ -217,7 +217,8 @@ def test_game_night_renders_scoreboard_in_place_of_lead(tmp_path):
         hub.build(site, "https://x.com/")
     html = (site / "index.html").read_text()
     assert 'id="h-night"' in html and "Tonight's games" in html and "1 live" in html
-    assert 'class="lead' not in html
+    rib = html[html.index('class="rib"'):html.index('class="wall"')]
+    assert rib.count('class="g') == 3 and 'class="g is-live"' in rib, "tonight's three games, each a link, last night's final left out"
 
 
 def test_a_contributor_short_link_opens_their_desk(tmp_path):
@@ -276,3 +277,25 @@ def test_tops_page_links_each_pick_to_its_game(tmp_path):
     html = env.get_template("tops.html").render(eds=[], names="", base="https://x.com/", season="", noindex=True,
                                                 today_label="", built="", **tops.page_context(now, d))
     assert html.count('href="a10/games/401.html">VCU Rams vs. Providence Friars</a>') == 2, "today's card and the past night's slip"
+
+
+def test_front_rotation_and_find_index(tmp_path):
+    from datetime import datetime, timezone
+    now = datetime(2026, 12, 4, 5, tzinfo=timezone.utc)
+    lead = {"title": "Akron beat Toledo 70-60", "href": "games/7.html", "kind": "recap", "league": "MAC", "age": "1h ago", "photo": "", "clip": "", "dek": "d", "fs": {"why": "Upset"}}
+    note = {"title": "From the gym", "href": "notes.html#n-1", "photo": "photos/a.jpg", "published": "2026-12-03T20:00:00-05:00", "date_label": "Dec 3", "league": ""}
+    home = [{"short": "Ohio", "last": "L 82-85 vs. Toledo", "last_href": "games/9.html", "league": "MAC"}]
+    rot = hub.front_rotation(None, lead, home, [note], now)
+    assert [r["label"] for r in rot] == ["Fieldhouse Notes", "Upset", "Home desk"], "a fresh note with a photo leads a photo-less recap"
+    old = hub.front_rotation(None, lead, home, [{**note, "published": "2026-11-20T20:00:00-05:00"}], now)
+    assert [r["label"] for r in old] == ["Upset", "Home desk", "Fieldhouse Notes"]
+    pin = {"label": "Article", "title": "Pinned", "href": "articles/x.html", "league": "", "photo": "", "dek": "", "author": "M", "until_ms": 1, "article": True}
+    assert hub.front_rotation(pin, lead, home, [], now)[0]["title"] == "Pinned"
+    assert hub.splitscore("Akron beat Toledo 70-60") == ("Akron beat Toledo", "70-60")
+    (tmp_path / "search.json").write_text(json.dumps({"items": [{"k": "Player", "t": "Pat Guard", "u": "players/pat-1.html"}, {"k": "Game", "t": "x", "u": "g"}]}))
+    eds = [{"key": "mac", "name": ALL["mac"].name, "short": "MAC", "href": "mac/index.html", "n_teams": 13, "region": "r"}]
+    hub.find_index(tmp_path, eds)
+    items = json.loads((tmp_path / "find.json").read_text())["items"]
+    kinds = {i["k"] for i in items}
+    assert {"Conference", "Team", "Player"} <= kinds and "Game" not in kinds
+    assert any(i["k"] == "Team" and "zips" in i.get("h", "") for i in items), "nicknames are searchable"

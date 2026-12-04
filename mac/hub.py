@@ -127,7 +127,8 @@ def edition(lg: Any, site_root: Path) -> dict[str, Any] | None:
              if g.get("game_id") and not (g["game_id"] in seen or seen.add(g["game_id"]))]
     return {
         "key": lg.key, "short": lg.short, "name": lg.name, "region": lg.region,
-        "href": front_page(lg), "prefix": prefix, "weekly": bool(weekly.issues(lg.key)), "n_teams": len(lg.teams),
+        "href": front_page(lg), "prefix": prefix, "weekly": bool(weekly.issues(lg.key)), "paper": weekly.paper(lg.key),
+        "paper_day": next((DAY_NAMES[d] for d, keys in weekly.ROTATION.items() if lg.key in keys), ""), "n_teams": len(lg.teams),
         "tonight": [_game(g, site_root, prefix) for g in upcoming[:6]],
         "upcoming_all": [_game(g, site_root, prefix) for g in upcoming[:12]],
         "finals": [_game(g, site_root, prefix) for g in finals],
@@ -136,6 +137,18 @@ def edition(lg: Any, site_root: Path) -> dict[str, Any] | None:
         "updated": d.get("generated_et") or "",
     }
 
+
+def cream(key: str, accent: str, n: int) -> str:
+    """A cream of its own for each magazine on the front-page rack (Matthew, Dec 4 2026: "unique creams for each mag"):
+    the base walks from butter to buff across the rack, then takes a touch of the paper's accent."""
+    import colorsys
+    h = (32 + (n * 37) % 17) / 360  # 32 to 48 degrees: buff through butter, never green
+    r, g, b = colorsys.hls_to_rgb(h, 0.875 + ((n * 5) % 4) * 0.012, 0.5 + ((n * 7) % 5) * 0.08)
+    a = [int(accent[i:i + 2], 16) / 255 for i in (1, 3, 5)] if re.fullmatch(r"#[0-9a-fA-F]{6}", accent or "") else [r, g, b]
+    return "#" + "".join(f"{round((c * 0.94 + x * 0.06) * 255):02x}" for c, x in zip((r, g, b), a))
+
+
+DAY_NAMES = {"Mon": "Monday", "Tue": "Tuesday", "Wed": "Wednesday", "Thu": "Thursday", "Fri": "Friday", "Sat": "Saturday", "Sun": "Sunday"}
 
 # One accent per conference, used for its tag on the front page. Muted so they sit with the hickory and brick.
 CONF_COLORS = {"mac": "#a8441c", "asun": "#2e7258", "horizon": "#3d5a80", "mw": "#7b5b8f", "metro": "#7a2e3a", "bigwest": "#b0772a", "mvc": "#5c6b2e", "a10": "#4a4f8a", "pac12": "#2f5d62", "wcc": "#8a5a3c", "american": "#356b8c", "sunbelt": "#9a4f6b", "ivy": "#3b4f2a", "caa": "#1f7a7a", "cusa": "#8a2f3c", "socon": "#4f5f8a", "bigsky": "#2f5f8a", "southland": "#5f6b2f", "summit": "#3a7a55", "uac": "#a0522d", "bigsouth": "#b5523a", "ovc": "#3a6f9a", "americaeast": "#7a3b34", "patriot": "#2f4470", "nec": "#2f6a8a", "meac": "#8a4a6a", "swac": "#8a3a3a"}
@@ -479,9 +492,128 @@ def json_ld(eds: list[dict[str, Any]], base: str = SITE_BASE, mh: dict[str, Any]
 PRIVACY_UPDATED = "November 25, 2026"
 
 
+def ribbon(eds: list[dict[str, Any]], night: dict[str, Any] | None) -> dict[str, Any] | None:
+    """The scores ribbon across the top of the front page (Dec 4 2026): every game a link.
+    On game nights it is tonight's slate (mac.hub.game_night's order). Otherwise the latest night's finals,
+    home teams first, then the next games to tip."""
+    if night:
+        return {"night": True, "games": night["games"] + night["more"]}
+    seen, finals = set(), []
+    for e in eds:
+        for g in e.get("night", []):
+            if g["completed"] and g["game_id"] not in seen:
+                seen.add(g["game_id"])
+                finals.append({**g, "league": e["short"], "color": CONF_COLORS.get(e["key"], "#a8441c")})
+    day = max((g["day_key"] for g in finals), default="")
+    finals = sorted((g for g in finals if g["day_key"] == day), key=lambda g: g["date"], reverse=True)
+    finals.sort(key=lambda g: -max([frontscore.HOME_TEAM.get(k, 0) for k in g["keys"]] + [0]))
+    games = finals[:16] + [g for g in tonight_across(eds, 12) if g["game_id"] not in seen]
+    return {"night": False, "games": games, "finals": len(finals)} if games else None
+
+
+FRESH_NOTE_HOURS = 36  # a Fieldhouse Note with a photo leads over a photo-less recap this long
+
+
+def front_rotation(pin: dict[str, Any] | None, lead: dict[str, Any] | None, home: list[dict[str, Any]],
+                   dispatches: list[dict[str, Any]], now: datetime) -> list[dict[str, Any]]:
+    """What can lead the front page, best first (Matthew, Dec 4 2026: "the biggest upset, a local, or current
+    article or fieldhouse note"). The first is the big picture; the rest sit in the strip under it.
+    Order: his pin; the night's top recap when it has a photo or a highlight; a fresh Fieldhouse Note with a
+    photo; the top recap; the home desk's latest result; the newest Fieldhouse Note."""
+    out: list[dict[str, Any]] = []
+
+    def add(label: str, title: str, href: str, **kw: Any) -> None:
+        if href and not any(x["href"] == href for x in out):
+            out.append({"label": label, "title": title, "href": href, "dek": "", "photo": "", "clip": "", "go": "Read it", **kw})
+
+    def recap() -> None:
+        if lead:
+            why = (lead.get("fs") or {}).get("why") or ("Recap" if lead["kind"] == "recap" else "Preview")
+            add(why, lead["title"], lead["href"], league=lead["league"], age=lead["age"], photo=lead["photo"], clip=lead["clip"],
+                dek=lead["dek"] if lead["photo"] or lead["clip"] else "", go="Recap and box score" if lead["kind"] == "recap" else "Read the preview")
+
+    def note(d: dict[str, Any]) -> None:
+        add("Fieldhouse Notes", d["title"], d["href"], league=d.get("league", ""), photo=d["photo"], age=d.get("date_label", ""), go="Read the note")
+
+    if pin:
+        add(pin["label"], pin["title"], pin["href"], league=pin["league"], photo=pin["photo"], dek=pin["dek"] if pin["photo"] else "",
+            author=pin["author"], until_ms=pin["until_ms"], go="Read the article" if pin["article"] else "Read the dispatch")
+    if lead and (lead["photo"] or lead["clip"]):
+        recap()
+    for d in dispatches[:1]:
+        try:
+            fresh = now - datetime.fromisoformat(d["published"]) < timedelta(hours=FRESH_NOTE_HOURS)
+        except (ValueError, TypeError):
+            fresh = False
+        if d["photo"] and fresh:
+            note(d)
+    recap()
+    for h in home:
+        if h["last"] and h["last_href"]:
+            add("Home desk", f"{h['short']}: {h['last']}", h["last_href"], league=h["league"], go="Recap and box score")
+            break
+    for d in dispatches[:1]:
+        note(d)
+    return out[:4]
+
+
+def find_index(site_root: Path, eds: list[dict[str, Any]]) -> int:
+    """site/find.json: the front page's "Find anything" (Matthew, Dec 4 2026: "player, coach, team, nickname,
+    conference, city"). Joins what each edition's own search already lists (teams, coaches, players) and adds
+    the conferences, nicknames and college towns. The page fetches it on the first tap in the box."""
+    from . import towns
+    from .site_chrome import search_entry
+    items: list[dict[str, str]] = []
+    for e in eds:
+        items.append(search_entry("Conference", e["name"], e["href"], f"{e['n_teams']} teams · {e['region']}", extra=e["short"]))
+    for lg in LEAGUES.values():
+        if not any(e["key"] == lg.key for e in eds):
+            continue
+        for t in lg.teams:
+            tl = towns.team_link(t.key) or {}
+            items.append(search_entry("Team", t.name, f"{lg.path}teams/{t.key}.html", " · ".join(x for x in (lg.short, tl.get("label", "")) if x),
+                                      extra=f"{t.abbr} {t.short} {towns.aka(t.key)} {lg.name}"))
+        try:
+            own = json.loads((site_root / lg.path / "search.json").read_text()).get("items") or []
+        except (OSError, ValueError):
+            own = []
+        for it in own:
+            if it.get("k") in ("Coach", "Player") and it.get("t") and it.get("u"):
+                x = {"k": it["k"], "t": it["t"], "u": lg.path + it["u"]}
+                if it.get("s"):
+                    x["s"] = it["s"]
+                if it.get("h"):
+                    x["h"] = it["h"]
+                items.append(x)
+    try:
+        for tw in towns.collect(site_root):
+            items.append(search_entry("Town", tw["label"], f"{towns.FOLDER}/{tw['slug']}.html",
+                                      ", ".join(s["short"] for s in tw["schools"]), extra=tw.get("abbr", "")))
+    except Exception as e:  # noqa: BLE001 - the towns file must not take the search down
+        print(f"find: towns skipped ({e})")
+    (site_root / "find.json").write_text(json.dumps({"items": items}, separators=(",", ":")))
+    return len(items)
+
+
+def top_hundred() -> int | None:
+    """How many of our schools sit in the top 100 of all of D-I by our rating (the number band's third number)."""
+    from . import rankroom
+    try:
+        rr = rankroom.page_context()
+    except Exception:  # noqa: BLE001
+        return None
+    return sum(1 for r in rr["rows"] if r["ours"] <= 100) if rr else None
+
+
 def nobreak(text: str) -> Markup:
     """Keep a score ("73-71") on one line: big headlines were breaking it at the hyphen."""
     return Markup(re.sub(r"(\d+-\d+)", r'<span class="nw">\1</span>', str(escape(text))))
+
+
+def splitscore(title: str) -> tuple[str, str]:
+    """("Akron rolled past Toledo", "90-70") from a recap headline, so the finals list can set the score big."""
+    m = re.match(r"^(.*?)[\s,]+(\d+-\d+(?:\s*\(\d?OT\))?)\s*$", title.strip())
+    return (m.group(1), m.group(2)) if m else (title, "")
 
 
 def build(site_root: Path | None = None, base: str = SITE_BASE) -> Path:
@@ -492,6 +624,7 @@ def build(site_root: Path | None = None, base: str = SITE_BASE) -> Path:
     names = ", ".join(e["short"] for e in eds[:-1]) + (f" and {eds[-1]['short']}" if len(eds) > 1 else (eds[0]["short"] if eds else ""))
     # Counts for page titles and the dateline: a list of every conference's name stops reading well past a handful.
     env.filters["nobreak"] = nobreak
+    env.filters["splitscore"] = splitscore
     import hashlib
     env.globals["specs_v"] = hashlib.sha1((TEMPLATES_DIR / "static" / "specs.js").read_bytes()).hexdigest()[:8]
     env.globals["game_link"] = game_links(site_root)  # every game name on a hub page links its game page
@@ -508,29 +641,33 @@ def build(site_root: Path | None = None, base: str = SITE_BASE) -> Path:
     top_day = (ranked[0].get("fs") or {}).get("day") if ranked else None
     lead = next((x for x in ranked[:3] if (x["image"] or x["photo"]) and (x.get("fs") or {}).get("day") == top_day),
                 ranked[0] if ranked else (sts[0] if sts else None))
-    rest = [x for x in ranked if x is not lead]
-    cards = [x for x in rest if x["image"]][:4]
     today_et = now.astimezone(ET).date().isoformat()
     home = home_desk(scorer, today_et, site_root) if scorer else []
     tops = edition_tops(ranked, eds)
     mh = load_masthead()
     editor = (staff(mh) or [{}])[0]
-    for e in eds:
+    for i, e in enumerate(eds):
         e["color"] = CONF_COLORS.get(e["key"], "#a8441c")
+        e["cream"] = cream(e["key"], (e.get("paper") or {}).get("accent", ""), i)
     den_data(site_root, now)  # site/den/*.json first, so the page and the front-page line read tonight's games
     den = den_page(env, site_root, eds, names, base, now)
     tb = tops_page(env, site_root, eds, names, base, now)
-    night = game_night(eds, now)
-    if night:  # game night: tonight's games take the main column; last night's recaps move to the rail
-        lead, cards = None, []
+    night = game_night(eds, now)  # game night: tonight's games fill the scores ribbon in place of last night's finals
     pin = front_pin(site_root, now)
-    if pin:  # above the fold: the pinned story takes the lead's place; the lead recap drops into the river
-        lead = None
+    dispatches = front_dispatches(site_root)
+    # The big picture and the strip under it: his pin, the top recap, a fresh Fieldhouse Note, the home desk.
+    rotation = front_rotation(pin, lead, home, dispatches, now)
+    try:
+        n_find = find_index(site_root, eds)
+    except Exception as e:  # noqa: BLE001 - search must never take the front page down
+        print(f"find: skipped ({e})")
+        n_find = 0
     html = env.get_template("hub.html").render(den=den, tb=tb, weave=weave_billing(now), night=night, pin=pin,
         eds=eds, names=names, base=base, season=SEASON_LABEL, noindex=SITE_NOINDEX,
-        lead=lead, cards=cards, river=[x for x in recaps if x is not lead and x not in cards][:8], home=home, tops=tops,
-        tonight=tonight_across(eds), dispatches=front_dispatches(site_root), editor=editor,
-        today=now.astimezone(ET).strftime("%A, %B %-d, %Y"),
+        rotation=rotation, ribbon=ribbon(eds, night), top100=top_hundred(), n_find=n_find,
+        lead=lead, river=[x for x in ranked if not any(r["href"] == x["href"] for r in rotation[:1])][:7], n_recaps=len(recaps), home=home, tops=tops,
+        tonight=tonight_across(eds), dispatches=dispatches, editor=editor,
+        today=now.astimezone(ET).strftime("%A, %B %-d, %Y"), weekday=now.astimezone(ET).strftime("%A"),
         ld_json=json.dumps(json_ld(eds, base)).replace("</", "<\\/"),
         built=datetime.now(timezone.utc).isoformat(timespec="minutes"))
     site_root.mkdir(parents=True, exist_ok=True)
