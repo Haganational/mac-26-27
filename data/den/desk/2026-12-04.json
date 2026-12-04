@@ -38,17 +38,6 @@
     "worth": 45
    },
    {
-    "abbr": "CAN",
-    "game_id": "401920281",
-    "kind": "ratings",
-    "short": "Canisius",
-    "side": "home",
-    "team_id": "2099",
-    "tip": "2026-12-05T00:00Z",
-    "why": "Our ratings 67%, pregame win chance 59%.",
-    "worth": 41
-   },
-   {
     "abbr": "BRY",
     "game_id": "401911314",
     "kind": "ratings",
@@ -58,6 +47,17 @@
     "tip": "2026-12-04T23:00Z",
     "why": "Our ratings 63%, pregame win chance 55%.",
     "worth": 45
+   },
+   {
+    "abbr": "CAN",
+    "game_id": "401920281",
+    "kind": "ratings",
+    "short": "Canisius",
+    "side": "home",
+    "team_id": "2099",
+    "tip": "2026-12-05T00:00Z",
+    "why": "Our ratings 67%, pregame win chance 59%.",
+    "worth": 41
    }
   ],
   "rule": "Pick 1 is the anchor's own school. Picks 2 to 4 are where our ratings disagree most with the pregame win chance, on our ratings' side."
@@ -277,7 +277,7 @@
    "team_id": "2217",
    "tip": "2026-12-05T00:00Z",
    "why": "Homer pick.",
-   "worth": 24
+   "worth": 25
   },
   {
    "abbr": "MAN",
@@ -397,7 +397,7 @@
    "team_id": "2450",
    "tip": "2026-12-05T01:30Z",
    "why": "Homer pick.",
-   "worth": 27
+   "worth": 28
   },
   {
    "abbr": "FAMU",
