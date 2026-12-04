@@ -4088,7 +4088,7 @@
     "key": "prairie-view",
     "name": "Prairie View A&M Panthers",
     "abbr": "PV",
-    "score": null,
+    "score": 30,
     "winner": null
    },
    "away": {
@@ -4096,13 +4096,13 @@
     "key": null,
     "name": "Jarvis Christian Bulldogs",
     "abbr": "JVCU",
-    "score": null,
+    "score": 5,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "10:44 - 1st"
   },
   {
    "game_id": "401911708",
@@ -10904,5 +10904,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-04T21:16:37+00:00"
 }
