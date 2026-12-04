@@ -18,10 +18,11 @@
   <div class="rib-row">{% for g in d.tonight %}{{ rcell(g) }}{% endfor %}{% for g in rib_fin %}{{ rcell(g) }}{% endfor %}</div>
 </section>
 {% endif %}
-<div class="wall" data-floor="{{ floor }}">
+<div class="wall{{ ' has-town' if home_photo }}">{% if home_photo %}<i class="wall-town" aria-hidden="true" style="background-image:url({{ home_photo.src }})"></i>{% endif %}
 {{ L.topbar(root="", active="index.html") }}
 <div class="plate"><a class="plate-hb" href="{{ site_up }}index.html">Hardwood <span>Bricks</span></a><h1 class="plate-name">{{ LG }}</h1><p class="plate-tag">Men's basketball · {{ d.season }}</p>
 <div class="hh-stripe" aria-hidden="true">{% for t in nav_teams %}<i style="background:{{ t.color }}"></i>{% endfor %}</div></div>
+{% if home_photo %}<a class="wall-cred" href="{{ home_photo.source }}" rel="noopener">{{ home_photo.town }}{% if home_photo.year %}, {{ home_photo.year }}{% endif %} · {{ home_photo.credit }}</a>{% endif %}
 </div>
 <script src="static/live.js?v={{ asset_v }}" defer></script>
 <main id="main">
