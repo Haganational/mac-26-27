@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-03T23:19:18+00:00",
+ "fetched_at": "2026-12-04T12:15:17+00:00",
  "season": 2027,
  "games": [
   {
@@ -4691,11 +4691,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/elon-university-phoenix-mens-basketball-tickets-schar-center-12-3-2026--sports-ncaa-basketball/production/7883578?wsUser=717",
-    "low": 36.0,
-    "since": "2026-11-20T12:11:33Z"
-   },
+   "tickets": null,
    "venue": "Schar Center",
    "venue_city": "Elon",
    "venue_state": "NC",
@@ -4815,10 +4811,16 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "NBC Sports Phil",
+     "kind": "TV",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/philadelphia-big-5-classic-tickets-xfinity-mobile-arena-12-5-2026--sports-basketball/production/7495310?wsUser=717",
-    "low": 49.0,
+    "low": 52.0,
     "since": "2026-12-02T18:28:56Z"
    },
    "venue": "Xfinity Mobile Arena",
@@ -5125,7 +5127,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/charleston-cougars-mens-basketball-tickets-td-arena-12-6-2026--sports-ncaa-basketball/production/7604196?wsUser=717",
-    "low": 22.0,
+    "low": 20.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "TD Arena",
@@ -5530,7 +5532,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/davidson-college-wildcats-mens-basketball-tickets-belk-arena-12-9-2026--sports-ncaa-basketball/production/7627854?wsUser=717",
-    "low": 11.0,
+    "low": 10.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "John M. Belk Arena",
@@ -7482,7 +7484,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/mississippi-state-bulldogs-mens-basketball-tickets-humphrey-coliseum-12-28-2026--sports-ncaa-basketball/production/7369256?wsUser=717",
-    "low": 12.0,
+    "low": 10.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Humphrey Coliseum",
@@ -8067,7 +8069,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/campbell-fighting-camels-mens-basketball-tickets-john-w-pope-convocation-center-1-7-2027--sports-ncaa-basketball/production/7608224?wsUser=717",
-    "low": 27.0,
+    "low": 26.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "John W. Pope Jr. Convocation Center",
@@ -9962,7 +9964,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/campbell-fighting-camels-mens-basketball-tickets-john-w-pope-convocation-center-1-30-2027--sports-ncaa-basketball/production/7608238?wsUser=717",
-    "low": 27.0,
+    "low": 26.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "John W. Pope Jr. Convocation Center",
@@ -10730,7 +10732,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/campbell-fighting-camels-mens-basketball-tickets-john-w-pope-convocation-center-2-13-2027--sports-ncaa-basketball/production/7608244?wsUser=717",
-    "low": 27.0,
+    "low": 26.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "John W. Pope Jr. Convocation Center",
@@ -12102,6 +12104,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-04T02:33:54+00:00"
+ ]
 }

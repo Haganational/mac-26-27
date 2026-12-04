@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-03T23:31:32+00:00",
+ "fetched_at": "2026-12-04T12:26:14+00:00",
  "season": 2027,
  "games": [
   {
@@ -4038,11 +4038,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/howard-university-bison-mens-basketball-tickets-burr-gymnasium-12-3-2026--sports-ncaa-basketball/production/7849028?wsUser=717",
-    "low": 61.0,
-    "since": "2026-11-18T23:22:50Z"
-   },
+   "tickets": null,
    "venue": "Burr Gymnasium",
    "venue_city": "Washington",
    "venue_state": "DC",
@@ -4110,7 +4106,7 @@
   },
   {
    "game_id": "401911708",
-   "date": "2026-12-04T22:00Z",
+   "date": "2026-12-04T23:00Z",
    "name": "Grambling Tigers at Tennessee State Tigers",
    "short_name": "GRAM VS TNST",
    "season_type": "reg",
@@ -4294,7 +4290,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/marshall-thundering-herd-mens-basketball-tickets-cam-henderson-center-12-5-2026--sports-ncaa-basketball/production/7420270?wsUser=717",
-    "low": 14.0,
+    "low": 15.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Cam Henderson Center",
@@ -4429,7 +4425,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/mississippi-state-bulldogs-mens-basketball-tickets-humphrey-coliseum-12-7-2026--sports-ncaa-basketball/production/7349719?wsUser=717",
-    "low": 7.0,
+    "low": 5.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Humphrey Coliseum",
@@ -4519,7 +4515,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/uconn-huskies-mens-basketball-tickets-gampel-pavilion-12-8-2026--sports-ncaa-basketball/production/7581917?wsUser=717",
-    "low": 8.0,
+    "low": 6.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "M&T Bank Center at Gampel Pavilion",
@@ -7065,7 +7061,11 @@
    "conference_game": true,
    "time_tba": true,
    "broadcasts": [],
-   "tickets": null,
+   "tickets": {
+    "url": "https://www.vividseats.com/florida-am-rattlers-mens-basketball-tickets-famu-al-lawson-jr-multipurpose-center-1-2-2027/production/7978337?wsUser=717",
+    "low": 33.0,
+    "since": "2026-12-04T12:26:14Z"
+   },
    "venue": "Al Lawson Center",
    "venue_city": "Tallahassee",
    "venue_state": "FL",
@@ -10904,6 +10904,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-04T03:31:39+00:00"
+ ]
 }

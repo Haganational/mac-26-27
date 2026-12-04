@@ -69,7 +69,7 @@ Marcus Pryor was a certified barbecue judge for fifteen years before he judged a
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -93,3 +93,4 @@ Marcus Pryor was a certified barbecue judge for fifteen years before he judged a
 - 2026-11-29: Social preview posted: https://hardwoodbricks.com/summit/games/401921010.html <!-- post:401921010:preview -->
 - 2026-12-01: W 102-57 vs Peru State PERU STATE. Barometer 57 (steady). <!-- g:401921010 -->
 - 2026-12-01: Social recap posted (W 102-57 vs Peru State PERU STATE): https://hardwoodbricks.com/summit/games/401921010.html <!-- post:401921010:recap -->
+- 2026-12-04: Social preview posted: https://hardwoodbricks.com/a10/games/401921011.html <!-- post:401921011:preview -->

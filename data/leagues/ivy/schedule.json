@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-03T23:18:28+00:00",
+ "fetched_at": "2026-12-04T12:14:32+00:00",
  "season": 2027,
  "games": [
   {
@@ -3171,11 +3171,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/vermont-catamounts-mens-basketball-tickets-roy-l-patrick-memorial-gymnasium-12-3-2026--sports-ncaa-basketball/production/7626611?wsUser=717",
-    "low": 8.0,
-    "since": "2026-11-18T23:12:20Z"
-   },
+   "tickets": null,
    "venue": "Patrick Gymnasium",
    "venue_city": "Burlington",
    "venue_state": "VT",
@@ -3218,7 +3214,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/bryant-bulldogs-mens-basketball-tickets-chace-athletic-center-12-4-2026--sports-ncaa-basketball/production/7877158?wsUser=717",
-    "low": 58.0,
+    "low": 52.0,
     "since": "2026-11-24T23:20:01Z"
    },
    "venue": "Chace Athletic Center",
@@ -3308,7 +3304,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/duke-blue-devils-mens-basketball-tickets-cameron-indoor-stadium-12-4-2026--sports-ncaa-basketball/production/7390386?wsUser=717",
-    "low": 66.0,
+    "low": 72.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Cameron Indoor Stadium",
@@ -3427,17 +3423,23 @@
   },
   {
    "game_id": "401929279",
-   "date": "2026-12-05T21:30Z",
+   "date": "2026-12-05T21:45Z",
    "name": "Temple Owls at Pennsylvania Quakers",
    "short_name": "TEM VS PENN",
    "season_type": "reg",
    "neutral_site": true,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "NBC Sports Phil",
+     "kind": "TV",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/philadelphia-big-5-classic-tickets-xfinity-mobile-arena-12-5-2026--sports-basketball/production/7495310?wsUser=717",
-    "low": 49.0,
+    "low": 52.0,
     "since": "2026-12-02T18:27:57Z"
    },
    "venue": "Xfinity Mobile Arena",
@@ -3568,7 +3570,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/basketball-hall-of-fame-classic-tickets-massmutual-center-12-6-2026--sports-ncaa-basketball/production/7035281?wsUser=717",
-    "low": 48.0,
+    "low": 46.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "MassMutual Center",
@@ -3918,7 +3920,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/columbia-lions-mens-basketball-tickets-levien-gymnasium-12-11-2026--sports-ncaa-basketball/production/7490028?wsUser=717",
-    "low": 17.0,
+    "low": 18.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Levien Gymnasium",
@@ -4890,7 +4892,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/san-francisco-dons-mens-basketball-tickets-war-memorial-gymnasium-12-29-2026--sports-ncaa-basketball/production/7570918?wsUser=717",
-    "low": 41.0,
+    "low": 32.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "The Sobrato Center",
@@ -7267,6 +7269,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-04T01:11:32+00:00"
+ ]
 }

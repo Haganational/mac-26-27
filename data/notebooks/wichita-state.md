@@ -72,7 +72,7 @@ Hank Dreiling sold combines and grain carts across south-central Kansas for twen
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -95,3 +95,4 @@ Hank Dreiling sold combines and grain carts across south-central Kansas for twen
 - 2026-11-29: Social preview posted: https://hardwoodbricks.com/american/games/401919034.html <!-- post:401919034:preview -->
 - 2026-12-01: W 97-70 vs Southeast Missouri State Redhawks. Barometer 87 (giddy). <!-- g:401919034 -->
 - 2026-12-01: Social recap posted (W 97-70 vs Southeast Missouri State Redhawks): https://hardwoodbricks.com/american/games/401919034.html <!-- post:401919034:recap -->
+- 2026-12-04: Social preview posted: https://hardwoodbricks.com/pac12/games/401919035.html <!-- post:401919035:preview -->

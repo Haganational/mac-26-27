@@ -71,7 +71,7 @@ Wes Talbot grew up in Logan, scooped ice cream at the campus creamery through co
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -93,3 +93,4 @@ Wes Talbot grew up in Logan, scooped ice cream at the campus creamery through co
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/mw/games/401924898.html <!-- post:401924898:preview -->
 - 2026-11-29: L 71-77 at New Mexico Lobos. Barometer 68 (buoyant). <!-- g:401924898 -->
 - 2026-11-29: Social recap posted (L 71-77 vs New Mexico Lobos): https://hardwoodbricks.com/mw/games/401924898.html <!-- post:401924898:recap -->
+- 2026-12-04: Social preview posted: https://hardwoodbricks.com/pac12/games/401922033.html <!-- post:401922033:preview -->

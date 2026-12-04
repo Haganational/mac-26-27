@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-03T23:27:05+00:00",
+ "fetched_at": "2026-12-04T12:22:13+00:00",
  "season": 2027,
  "games": [
   {
@@ -3486,11 +3486,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/indiana-hoosiers-mens-basketball-tickets-simon-skjodt-assembly-hall-12-3-2026--sports-ncaa-basketball/production/7478283?wsUser=717",
-    "low": 6.0,
-    "since": "2026-11-18T23:19:12Z"
-   },
+   "tickets": null,
    "venue": "Simon Skjodt Assembly Hall",
    "venue_city": "Bloomington",
    "venue_state": "IN",
@@ -3558,7 +3554,7 @@
   },
   {
    "game_id": "401911708",
-   "date": "2026-12-04T22:00Z",
+   "date": "2026-12-04T23:00Z",
    "name": "Grambling Tigers at Tennessee State Tigers",
    "short_name": "GRAM VS TNST",
    "season_type": "reg",
@@ -3615,7 +3611,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/bellarmine-knights-mens-basketball-tickets-knights-hall---bellarmine-university-12-5-2026--sports-ncaa-basketball/production/7710576?wsUser=717",
-    "low": 43.0,
+    "low": 40.0,
     "since": "2026-11-18T23:19:12Z"
    },
    "venue": "Knights Hall",
@@ -4136,47 +4132,6 @@
    "detail": ""
   },
   {
-   "game_id": "401920767",
-   "date": "2026-12-10T00:00Z",
-   "name": "Oakwood Ambassadors at Tennessee State Tigers",
-   "short_name": "OAKW @ TNST",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": false,
-   "time_tba": false,
-   "broadcasts": [
-    {
-     "name": "ESPN+",
-     "kind": "Streaming",
-     "market": "National"
-    }
-   ],
-   "tickets": null,
-   "venue": "Gentry Center",
-   "venue_city": "Nashville",
-   "venue_state": "TN",
-   "home": {
-    "espn_id": "2634",
-    "key": "tennessee-state",
-    "name": "Tennessee State Tigers",
-    "abbr": "TNST",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "3083",
-    "key": null,
-    "name": "Oakwood Ambassadors",
-    "abbr": "OAKW",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401926736",
    "date": "2026-12-10T00:30Z",
    "name": "UT Martin Skyhawks at North Alabama Lions",
@@ -4258,6 +4213,47 @@
     "key": "southeast-missouri",
     "name": "Southeast Missouri State Redhawks",
     "abbr": "SEMO",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401920767",
+   "date": "2026-12-10T01:00Z",
+   "name": "Oakwood Ambassadors at Tennessee State Tigers",
+   "short_name": "OAKW @ TNST",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": false,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
+   "tickets": null,
+   "venue": "Gentry Center",
+   "venue_city": "Nashville",
+   "venue_state": "TN",
+   "home": {
+    "espn_id": "2634",
+    "key": "tennessee-state",
+    "name": "Tennessee State Tigers",
+    "abbr": "TNST",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "3083",
+    "key": null,
+    "name": "Oakwood Ambassadors",
+    "abbr": "OAKW",
     "score": null,
     "winner": null
    },
@@ -8366,6 +8362,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-04T02:42:14+00:00"
+ ]
 }
