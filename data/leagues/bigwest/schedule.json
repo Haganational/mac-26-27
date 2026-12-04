@@ -3279,7 +3279,7 @@
     "key": "csu-bakersfield",
     "name": "Cal State Bakersfield Roadrunners",
     "abbr": "CSUB",
-    "score": 18,
+    "score": 38,
     "winner": null
    },
    "away": {
@@ -3287,13 +3287,13 @@
     "key": "uc-santa-barbara",
     "name": "UC Santa Barbara Gauchos",
     "abbr": "UCSB",
-    "score": 22,
+    "score": 37,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "8:18 - 1st"
+   "detail": "15:53 - 2nd"
   },
   {
    "game_id": "401917379",
@@ -3320,7 +3320,7 @@
     "key": "csun",
     "name": "Cal State Northridge Matadors",
     "abbr": "CSUN",
-    "score": null,
+    "score": 39,
     "winner": null
    },
    "away": {
@@ -3328,13 +3328,13 @@
     "key": "cal-poly",
     "name": "Cal Poly Mustangs",
     "abbr": "CP",
-    "score": null,
+    "score": 34,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "2:34 - 1st"
   },
   {
    "game_id": "401917374",
@@ -3365,7 +3365,7 @@
     "key": "cal-state-fullerton",
     "name": "Cal State Fullerton Titans",
     "abbr": "CSUF",
-    "score": null,
+    "score": 33,
     "winner": null
    },
    "away": {
@@ -3373,13 +3373,13 @@
     "key": "sacramento-state",
     "name": "Sacramento State Hornets",
     "abbr": "SAC",
-    "score": null,
+    "score": 26,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:56 - 1st"
   },
   {
    "game_id": "401917375",
@@ -3410,7 +3410,7 @@
     "key": "long-beach-state",
     "name": "Long Beach State Beach",
     "abbr": "LBSU",
-    "score": null,
+    "score": 30,
     "winner": null
    },
    "away": {
@@ -3418,13 +3418,13 @@
     "key": "utah-valley",
     "name": "Utah Valley Wolverines",
     "abbr": "UVU",
-    "score": null,
+    "score": 30,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:39 - 1st"
   },
   {
    "game_id": "401917376",
@@ -3455,7 +3455,7 @@
     "key": "uc-irvine",
     "name": "UC Irvine Anteaters",
     "abbr": "UCI",
-    "score": null,
+    "score": 38,
     "winner": null
    },
    "away": {
@@ -3463,13 +3463,13 @@
     "key": "uc-riverside",
     "name": "UC Riverside Highlanders",
     "abbr": "UCR",
-    "score": null,
+    "score": 16,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "2:23 - 1st"
   },
   {
    "game_id": "401917377",
@@ -3500,7 +3500,7 @@
     "key": "uc-san-diego",
     "name": "UC San Diego Tritons",
     "abbr": "UCSD",
-    "score": null,
+    "score": 11,
     "winner": null
    },
    "away": {
@@ -3508,13 +3508,13 @@
     "key": "cal-baptist",
     "name": "California Baptist Lancers",
     "abbr": "CBU",
-    "score": null,
+    "score": 10,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "14:23 - 1st"
   },
   {
    "game_id": "401917382",
@@ -10254,5 +10254,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-04T03:01:50+00:00"
+ "live_at": "2026-12-04T03:43:51+00:00"
 }

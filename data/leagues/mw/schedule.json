@@ -3473,21 +3473,21 @@
     "key": null,
     "name": "North Dakota State Bison",
     "abbr": "NDSU",
-    "score": 91,
-    "winner": null
+    "score": 95,
+    "winner": false
    },
    "away": {
     "espn_id": "302",
     "key": "uc-davis",
     "name": "UC Davis Aggies",
     "abbr": "UCD",
-    "score": 95,
-    "winner": null
+    "score": 98,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:14 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917557",
@@ -9180,5 +9180,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-04T02:58:51+00:00"
+ "live_at": "2026-12-04T03:41:17+00:00"
 }

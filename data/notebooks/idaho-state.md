@@ -27,9 +27,9 @@ Dale Pickett has kept a backyard weather station in Pocatello since 1994 and rep
 
 ## Barometer
 
-**46 of 100, steady.** Record 2-5 (0-0 in conference), streak W1, last five LLWLW.
+**55 of 100, steady.** Record 3-5 (1-0 in conference), streak W2, last five LWLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Dale editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Dale editorializes: 63% of stories right now.
 
 ## School and town
 
@@ -72,7 +72,7 @@ Dale Pickett has kept a backyard weather station in Pocatello since 1994 and rep
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -92,3 +92,5 @@ Dale Pickett has kept a backyard weather station in Pocatello since 1994 and rep
 - 2026-11-28: W 102-59 vs Azusa Pacific Cougars. Barometer 46 (steady). <!-- g:401922024 -->
 - 2026-11-28: Social recap posted (W 102-59 vs Azusa Pacific Cougars): https://hardwoodbricks.com/bigsky/games/401922024.html <!-- post:401922024:recap -->
 - 2026-12-02: Social preview posted: https://hardwoodbricks.com/bigsky/games/401913418.html <!-- post:401913418:preview -->
+- 2026-12-04: W 86-70 at Southern Utah. Barometer 55 (steady). <!-- g:401913418 -->
+- 2026-12-04: Social recap posted (W 86-70 vs Southern Utah): https://hardwoodbricks.com/bigsky/games/401913418.html <!-- post:401913418:recap -->
