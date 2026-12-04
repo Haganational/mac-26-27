@@ -70,7 +70,7 @@ Mike Brandt edits The St. Charles Register and believes every Lions win deserves
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -91,3 +91,4 @@ Mike Brandt edits The St. Charles Register and believes every Lions win deserves
 - 2026-11-29: Social preview posted: https://hardwoodbricks.com/cusa/games/401928625.html <!-- post:401928625:preview -->
 - 2026-12-01: W 84-61 at Missouri State Bears. Barometer 44 (testy). <!-- g:401928625 -->
 - 2026-12-01: Social recap posted (W 84-61 vs Missouri State Bears): https://hardwoodbricks.com/cusa/games/401928625.html <!-- post:401928625:recap -->
+- 2026-12-04: Social preview posted: https://hardwoodbricks.com/summit/games/401929041.html <!-- post:401929041:preview -->

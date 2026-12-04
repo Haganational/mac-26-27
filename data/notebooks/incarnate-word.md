@@ -70,7 +70,7 @@ Rudy Salinas grew up in San Antonio's North Side, worked fifteen years as a phar
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -90,3 +90,4 @@ Rudy Salinas grew up in San Antonio's North Side, worked fifteen years as a phar
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/mw/games/401911348.html <!-- post:401911348:preview -->
 - 2026-11-30: L 71-91 at Grand Canyon Lopes. Barometer 30 (testy). <!-- g:401911348 -->
 - 2026-11-30: Social recap posted (L 71-91 vs Grand Canyon Lopes): https://hardwoodbricks.com/mw/games/401911348.html <!-- post:401911348:recap -->
+- 2026-12-04: Social preview posted: https://hardwoodbricks.com/southland/games/401920820.html <!-- post:401920820:preview -->
