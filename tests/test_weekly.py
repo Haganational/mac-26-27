@@ -106,3 +106,17 @@ def test_extra_pages_load_by_edition(tmp_path):
     (n / "002.json").write_text(json.dumps({"items": [{"headline": "H", "body": "B"}]}))
     x = weekly.extra_page("nuisance", 2, "summit", tmp_path)
     assert x["kicker"] == "Nuisance Notes" and x["page"] == "Back cover" and x["entries"] == [{"headline": "H", "html": "B"}]
+
+
+def test_reprint_points_back_to_first_appearance(tmp_path):
+    d = tmp_path / "summit" / "buried"
+    d.mkdir(parents=True)
+    (d / "002.json").write_text(json.dumps({"title": "Nextel", "body": ["x"]}))
+    (d / "005.json").write_text(json.dumps({"reprint": 2}))
+    (d / "006.json").write_text(json.dumps({"reprint": 9}))
+    first = weekly.extra_page("buried", 2, "summit", tmp_path)
+    again = weekly.extra_page("buried", 5, "summit", tmp_path)
+    assert (first["first"], first["reprint"], first["href"]) == (2, False, "weekly/002-page-2.html")
+    assert (again["first"], again["reprint"], again["href"], again["title"]) == (2, True, "weekly/002-page-2.html", "Nextel")
+    assert weekly.extra_page("buried", 6, "summit", tmp_path) is None
+    assert [x["first"] for x in weekly.archive("summit", tmp_path)] == [2]
