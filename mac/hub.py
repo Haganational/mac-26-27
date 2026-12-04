@@ -242,7 +242,7 @@ def home_desk(scorer: frontscore.Scorer, today: str, site_root: Path) -> list[di
             continue
         t, lg = tl
         item = {"key": t.key, "short": t.short, "league": lg.short, "color": CONF_COLORS.get(lg.key, "#a8441c"),
-                "href": f"{lg.path}teams/{t.key}.html", "pin": t.key in frontscore.TOP3, "last": "", "last_href": "", "next": ""}
+                "href": f"{lg.path}teams/{t.key}.html", "pin": t.key in frontscore.TOP3, "last": "", "last_href": "", "next": "", "next_gid": "", "next_date": ""}
         g = row["last"]
         if g:
             us, them = (g["home"], g["away"]) if g["home"].get("key") == t.key else (g["away"], g["home"])
@@ -258,6 +258,7 @@ def home_desk(scorer: frontscore.Scorer, today: str, site_root: Path) -> list[di
             them = g["away"] if g["home"].get("key") == t.key else g["home"]
             where = "vs." if g["home"].get("key") == t.key or g.get("neutral_site") else "at"
             tv = ", ".join(b["name"] for b in (g.get("broadcasts") or [])[:1])
+            item["next_gid"], item["next_date"] = str(g.get("game_id") or ""), g.get("date") or ""  # for live scores in the browser
             item["next"] = f"{where} {frontscore._name(them)} · {_when(g['date'], today)}{' · ' + tv if tv else ''}"
         if item["last"] or item["next"]:
             out.append(item)
