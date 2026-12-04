@@ -99,6 +99,8 @@ def test_extra_pages_load_by_edition(tmp_path):
     assert (b["title"], b["byline"], b["kicker"], b["page"]) == ("T", "Matthew Hagan", "Buried Copy", "Page 2")
     assert b["paras"] == ["One <i>two</i>", "Three"]
     assert weekly.extra_page("buried", 1, "summit", tmp_path) is None
+    (d / "003.json").write_text(json.dumps({"title": "P", "images": [{"file": "a.jpg", "caption": "C"}, {"caption": "no file"}]}))
+    assert weekly.extra_page("buried", 3, "summit", tmp_path)["images"] == [{"src": "static/weekly/a.jpg", "caption": "C", "credit": ""}]
     n = tmp_path / "summit" / "nuisance"
     n.mkdir()
     (n / "002.json").write_text(json.dumps({"items": [{"headline": "H", "body": "B"}]}))
