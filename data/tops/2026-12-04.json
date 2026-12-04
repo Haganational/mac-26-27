@@ -1,0 +1,141 @@
+{
+ "date": "2026-12-04",
+ "locked_at": "2026-12-04T12:33+00:00",
+ "board": 16,
+ "picks": {
+  "merv": [
+   {
+    "kind": "total",
+    "game": "401909569",
+    "tip": "2026-12-05T00:00Z",
+    "matchup": "Harvard Crimson at Duke Blue Devils",
+    "side": "under",
+    "line": 141.5,
+    "label": "Under 141.5",
+    "why": "Model has it 6.7 under the total."
+   },
+   {
+    "kind": "side",
+    "game": "401920416",
+    "tip": "2026-12-05T00:00Z",
+    "matchup": "Wagner Seahawks at High Point Panthers",
+    "side": "home",
+    "team": "High Point Panthers",
+    "abbr": "HPU",
+    "line": -27.5,
+    "label": "High Point Panthers -27.5",
+    "why": "Third-stingiest defense on the board: 64.0 allowed a game."
+   }
+  ],
+  "leslie": [
+   {
+    "kind": "total",
+    "game": "401924797",
+    "tip": "2026-12-05T00:00Z",
+    "matchup": "Sacred Heart Pioneers at Marist Red Foxes",
+    "side": "over",
+    "line": 143.0,
+    "label": "Over 143",
+    "why": "Model has it 8.2 over the total."
+   },
+   {
+    "kind": "side",
+    "game": "401921099",
+    "tip": "2026-12-05T01:00Z",
+    "matchup": "Sam Houston Bearkats at Rice Owls",
+    "side": "home",
+    "team": "Rice Owls",
+    "abbr": "RICE",
+    "line": 1.5,
+    "label": "Rice Owls +1.5",
+    "why": "Second-highest scoring team on the board: 84.0 a game."
+   }
+  ],
+  "brett": [
+   {
+    "kind": "side",
+    "game": "401920416",
+    "tip": "2026-12-05T00:00Z",
+    "matchup": "Wagner Seahawks at High Point Panthers",
+    "side": "away",
+    "team": "Wagner Seahawks",
+    "abbr": "WAG",
+    "line": 27.5,
+    "label": "Wagner Seahawks +27.5",
+    "why": "Model is 4.0 points off the number."
+   },
+   {
+    "kind": "side",
+    "game": "401909569",
+    "tip": "2026-12-05T00:00Z",
+    "matchup": "Harvard Crimson at Duke Blue Devils",
+    "side": "away",
+    "team": "Harvard Crimson",
+    "abbr": "HARV",
+    "line": 32.5,
+    "label": "Harvard Crimson +32.5",
+    "why": "Model is 2.7 points off the number."
+   }
+  ],
+  "shark": [
+   {
+    "kind": "side",
+    "game": "401924706",
+    "tip": "2026-12-04T23:00Z",
+    "matchup": "Columbia Lions at New Haven Chargers",
+    "side": "home",
+    "team": "New Haven Chargers",
+    "abbr": "NHVN",
+    "line": 8.5,
+    "label": "New Haven Chargers +8.5",
+    "why": "Home dog in the window. I like a building that owes me money."
+   },
+   {
+    "kind": "total",
+    "game": "401924706",
+    "tip": "2026-12-04T23:00Z",
+    "matchup": "Columbia Lions at New Haven Chargers",
+    "side": "under",
+    "line": 131.5,
+    "label": "Under 131.5",
+    "why": "My guy in shipping says a crate marked 'BOWLING BALLS' is way too light to be bowling balls. I'm on the under. You didn't hear it from me."
+   }
+  ]
+ },
+ "column": {
+  "byline": "brett",
+  "by": "Brett Busberger",
+  "head": "Tops: Leslie. Bottoms: Merv.",
+  "paras": [
+   "The machine ran all night and so did the hair dryer.",
+   "Leslie owned last night: 2-0, +1.82 units.",
+   "Merv brought up the rear at 0-2, -2.00 units. It happens. It happens to Merv a lot.",
+   "Leslie went 2-0. A clean sweep.",
+   "Merv had Under 144 in the bag until with 2:54 left. Then Tyus Parrish-Tillman hit a layup.",
+   "Leslie got Over 145 home with 37 seconds left, on Dominick Nelson's jumper."
+  ],
+  "lines": [
+   {
+    "key": "merv",
+    "who": "Merv",
+    "text": "Under 141.5. Model has it 6.7 under the total. Nobody's scoring on anybody in my world. High Point Panthers -27.5. Third-stingiest defense on the board: 64.0 allowed a game. Defense travels."
+   },
+   {
+    "key": "leslie",
+    "who": "Leslie",
+    "text": "Over 143. Model has it 8.2 over the total. Turn the scoreboard up, honey. Rice Owls +1.5. Second-highest scoring team on the board: 84.0 a game. I want the team that brings the buckets."
+   },
+   {
+    "key": "brett",
+    "who": "Brett",
+    "text": "Wagner Seahawks +27.5. Model is 4.0 points off the number. Big number, big hair, big night. Harvard Crimson +32.5. Model is 2.7 points off the number. The spreadsheet has spoken."
+   },
+   {
+    "key": "shark",
+    "who": "The Shark",
+    "text": "New Haven Chargers +8.5. Home dog in the window. I like a building that owes me money. Under 131.5. My guy in shipping says a crate marked 'BOWLING BALLS' is way too light to be bowling balls. I'm on the under. You didn't hear it from me."
+   }
+  ],
+  "close": "Season ledger: Brett leads at 18-11-1, +5.38 units."
+ }
+}

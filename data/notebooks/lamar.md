@@ -70,7 +70,7 @@ Cassie Boudreaux grew up in Port Arthur, worked six years as a refinery process 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -89,3 +89,4 @@ Cassie Boudreaux grew up in Port Arthur, worked six years as a refinery process 
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401917985.html <!-- post:401917985:preview -->
 - 2026-12-03: W 95-78 vs UL Monroe Warhawks. Barometer 69 (buoyant). <!-- g:401917985 -->
 - 2026-12-03: Social recap posted (W 95-78 vs UL Monroe Warhawks): https://hardwoodbricks.com/sunbelt/games/401917985.html <!-- post:401917985:recap -->
+- 2026-12-04: Social preview posted: https://hardwoodbricks.com/southland/games/401925015.html <!-- post:401925015:preview -->

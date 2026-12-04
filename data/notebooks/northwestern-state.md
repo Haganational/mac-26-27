@@ -65,7 +65,7 @@ Darla LaCour taught history at the high school in Natchitoches for twenty-eight 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -83,3 +83,4 @@ Darla LaCour taught history at the high school in Natchitoches for twenty-eight 
 - 2026-11-30: Social preview posted: https://hardwoodbricks.com/southland/games/401925081.html <!-- post:401925081:preview -->
 - 2026-12-02: W 126-54 vs Ecclesia Royals. Barometer 54 (steady). <!-- g:401925081 -->
 - 2026-12-02: Social recap posted (W 126-54 vs Ecclesia Royals): https://hardwoodbricks.com/southland/games/401925081.html <!-- post:401925081:recap -->
+- 2026-12-04: Social preview posted: https://hardwoodbricks.com/southland/games/401925015.html <!-- post:401925015:preview -->
