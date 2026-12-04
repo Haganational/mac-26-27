@@ -44,7 +44,8 @@ EXTRA_PAGES = {"buried": ("Page 2", "Buried Copy"), "nuisance": ("Back cover", "
 
 def extra_page(kind: str, edition: int, league_key: str | None = None, root: Path = WEEKLY_DIR) -> dict[str, Any] | None:
     """Buried Copy (Page 2, an essay) or Nuisance Notes (the back cover). Body paragraphs and/or short
-    {headline, body} items; byline defaults to Matthew."""
+    {headline, body} items; byline defaults to Matthew. Photos: images [{file, caption, credit}], with each
+    file in templates/static/weekly/."""
     f = root / (league_key or LEAGUE.key) / kind / f"{int(edition):03d}.json"
     if not f.exists():
         return None
@@ -53,6 +54,8 @@ def extra_page(kind: str, edition: int, league_key: str | None = None, root: Pat
     return {"kind": kind, "page": page, "kicker": b.get("kicker") or kicker, "title": b.get("title", ""),
             "deck": b.get("deck", ""), "byline": b.get("byline") or "Matthew Hagan",
             "paras": [_inline(x) for x in b.get("body") or []],
+            "images": [{"src": f"static/weekly/{i['file']}", "caption": i.get("caption", ""), "credit": i.get("credit", "")}
+                       for i in b.get("images") or [] if i.get("file")],
             "entries": [{"headline": n.get("headline", ""), "html": _inline(n.get("body", ""))} for n in b.get("items") or []]}
 
 
