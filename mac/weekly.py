@@ -37,6 +37,25 @@ def latest(league_key: str | None = None, root: Path = WEEKLY_DIR) -> dict[str, 
     return json.loads(files[-1].read_text()) if files else None
 
 
+# Matthew's own pages (Dec 4 2026), kept apart from the issue file so the morning run never writes,
+# edits or overwrites them: <league>/<folder>/<NNN>.json shows with the issue of the same number.
+EXTRA_PAGES = {"buried": ("Page 2", "Buried Copy"), "nuisance": ("Back cover", "Nuisance Notes")}
+
+
+def extra_page(kind: str, edition: int, league_key: str | None = None, root: Path = WEEKLY_DIR) -> dict[str, Any] | None:
+    """Buried Copy (Page 2, an essay) or Nuisance Notes (the back cover). Body paragraphs and/or short
+    {headline, body} items; byline defaults to Matthew."""
+    f = root / (league_key or LEAGUE.key) / kind / f"{int(edition):03d}.json"
+    if not f.exists():
+        return None
+    b = json.loads(f.read_text())
+    page, kicker = EXTRA_PAGES[kind]
+    return {"kind": kind, "page": page, "kicker": b.get("kicker") or kicker, "title": b.get("title", ""),
+            "deck": b.get("deck", ""), "byline": b.get("byline") or "Matthew Hagan",
+            "paras": [_inline(x) for x in b.get("body") or []],
+            "entries": [{"headline": n.get("headline", ""), "html": _inline(n.get("body", ""))} for n in b.get("items") or []]}
+
+
 def _inline(text: str) -> str:
     """Escape, then allow **bold** and *italic*, the only markup a column needs."""
     t = html.escape(text, quote=False)
@@ -93,7 +112,8 @@ def context(issue: dict[str, Any], data: dict[str, Any], dispatches: list[dict[s
         dateline = issue.get("date", "")
     return {"issue": issue, "lead": lead, "column": col, "notes": notes, "dateline": dateline,
             "chart": chart(data.get("standings") or [], data.get("model_mac") or {}), "name": NAME,
-            "number": f"{int(issue.get('edition', 0)):03d}", "paper": paper()}
+            "number": f"{int(issue.get('edition', 0)):03d}", "paper": paper(),
+            "extras": [x for k in EXTRA_PAGES if (x := extra_page(k, issue.get("edition", 0)))]}
 
 
 # ------------------------------------------------------------------ the papers

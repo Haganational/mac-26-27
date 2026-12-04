@@ -33,6 +33,10 @@ today's conferences (Eastern date).
 
 ## Rules
 
+- **Buried Copy (Page 2)** and **Nuisance Notes (back cover)** are Matthew's own pages, stored at
+  `data/weekly/<key>/buried/<NNN>.json` and `data/weekly/<key>/nuisance/<NNN>.json` and shown with the issue of the
+  same number. Never write, edit, move or delete anything in a `buried/` or `nuisance/` folder.
+
 - Every score, record, spread, rank and stat comes from the brief. If a news headline
   carries the story (an injury, a coaching change), name the outlet in the text. Nothing from
   memory, nothing invented. When the brief doesn't have it, leave it out.

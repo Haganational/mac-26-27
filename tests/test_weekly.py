@@ -89,3 +89,18 @@ def test_papers_layout_is_stable_and_photo_prefers_the_lead_school():
     assert weekly.photo({"edition": 0, "lead": {"headline": "Toledo wins"}}, teams, bd)["file"] == "toledo.jpg"
     assert weekly.photo({"edition": 1, "lead": {"headline": "x"}}, teams, bd)["file"] == "toledo.jpg"
     assert weekly.photo({"edition": 1}, [T("akron", "Akron")], bd) is None
+
+
+def test_extra_pages_load_by_edition(tmp_path):
+    d = tmp_path / "summit" / "buried"
+    d.mkdir(parents=True)
+    (d / "002.json").write_text(json.dumps({"title": "T", "body": ["One *two*", "Three"]}))
+    b = weekly.extra_page("buried", 2, "summit", tmp_path)
+    assert (b["title"], b["byline"], b["kicker"], b["page"]) == ("T", "Matthew Hagan", "Buried Copy", "Page 2")
+    assert b["paras"] == ["One <i>two</i>", "Three"]
+    assert weekly.extra_page("buried", 1, "summit", tmp_path) is None
+    n = tmp_path / "summit" / "nuisance"
+    n.mkdir()
+    (n / "002.json").write_text(json.dumps({"items": [{"headline": "H", "body": "B"}]}))
+    x = weekly.extra_page("nuisance", 2, "summit", tmp_path)
+    assert x["kicker"] == "Nuisance Notes" and x["page"] == "Back cover" and x["entries"] == [{"headline": "H", "html": "B"}]
