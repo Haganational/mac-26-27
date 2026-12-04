@@ -3492,21 +3492,21 @@
     "key": "radford",
     "name": "Radford Highlanders",
     "abbr": "RAD",
-    "score": 116,
-    "winner": null
+    "score": 147,
+    "winner": true
    },
    "away": {
     "espn_id": "3229",
     "key": null,
     "name": "Virginia Lynchburg Dragons",
     "abbr": "VUL",
-    "score": 48,
-    "winner": null
+    "score": 59,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "6:57 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920416",
@@ -8815,5 +8815,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-04T01:22:29+00:00"
+ "live_at": "2026-12-04T02:06:01+00:00"
 }

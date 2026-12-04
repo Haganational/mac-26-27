@@ -3630,7 +3630,7 @@
     "key": "northern-colorado",
     "name": "Northern Colorado Bears",
     "abbr": "UNCO",
-    "score": 5,
+    "score": 25,
     "winner": null
    },
    "away": {
@@ -3638,13 +3638,13 @@
     "key": "idaho",
     "name": "Idaho Vandals",
     "abbr": "IDHO",
-    "score": 13,
+    "score": 37,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "11:45 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401913419",
@@ -3671,7 +3671,7 @@
     "key": "northern-arizona",
     "name": "Northern Arizona Lumberjacks",
     "abbr": "NAU",
-    "score": 12,
+    "score": 31,
     "winner": null
    },
    "away": {
@@ -3679,13 +3679,13 @@
     "key": "montana",
     "name": "Montana Grizzlies",
     "abbr": "MONT",
-    "score": 10,
+    "score": 35,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "12:25 - 1st"
+   "detail": "19:42 - 2nd"
   },
   {
    "game_id": "401913418",
@@ -3716,7 +3716,7 @@
     "key": "southern-utah",
     "name": "Southern Utah Thunderbirds",
     "abbr": "SUU",
-    "score": null,
+    "score": 11,
     "winner": null
    },
    "away": {
@@ -3724,13 +3724,13 @@
     "key": "idaho-state",
     "name": "Idaho State Bengals",
     "abbr": "IDST",
-    "score": null,
+    "score": 30,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:36 - 1st"
   },
   {
    "game_id": "401913420",
@@ -9779,5 +9779,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-04T01:17:18+00:00"
+ "live_at": "2026-12-04T02:01:23+00:00"
 }

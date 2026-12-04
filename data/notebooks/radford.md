@@ -27,9 +27,9 @@ Ainsley MacRae edits The Radford Register and covers Highlanders basketball with
 
 ## Barometer
 
-**58 of 100, steady.** Record 4-5 (0-0 in conference), streak W2, last five LWLWW.
+**67 of 100, buoyant.** Record 5-5 (0-0 in conference), streak W3, last five WLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Ainsley editorializes: 65% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Ainsley editorializes: 71% of stories right now.
 
 ## School and town
 
@@ -65,7 +65,7 @@ Ainsley MacRae edits The Radford Register and covers Highlanders basketball with
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -89,3 +89,5 @@ Ainsley MacRae edits The Radford Register and covers Highlanders basketball with
 - 2026-11-29: W 76-69 vs (neutral) UMass Lowell River Hawks. Barometer 58 (steady). <!-- g:401921415 -->
 - 2026-11-29: Social recap posted (W 76-69 vs UMass Lowell River Hawks): https://hardwoodbricks.com/bigsouth/games/401921415.html <!-- post:401921415:recap -->
 - 2026-12-02: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401922056.html <!-- post:401922056:preview -->
+- 2026-12-04: W 147-59 vs Virginia Lynchburg Dragons. Barometer 67 (buoyant). <!-- g:401922056 -->
+- 2026-12-04: Social recap posted (W 147-59 vs Virginia Lynchburg Dragons): https://hardwoodbricks.com/bigsouth/games/401922056.html <!-- post:401922056:recap -->

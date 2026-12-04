@@ -27,9 +27,9 @@ Derrick Fields edits The Mondawmin Courant and carries a West Baltimore chip on 
 
 ## Barometer
 
-**38 of 100, testy.** Record 2-7 (0-0 in conference), streak W1, last five LLLLW.
+**32 of 100, testy.** Record 2-8 (0-0 in conference), streak L1, last five LLLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Derrick editorializes: 68% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Derrick editorializes: 71% of stories right now.
 
 ## School and town
 
@@ -88,3 +88,4 @@ Derrick Fields edits The Mondawmin Courant and carries a West Baltimore chip on 
 - 2026-12-01: W 106-27 vs Central Penn Knights. Barometer 38 (testy). <!-- g:401925633 -->
 - 2026-12-01: Social recap posted (W 106-27 vs Central Penn Knights): https://hardwoodbricks.com/meac/games/401925633.html <!-- post:401925633:recap -->
 - 2026-12-02: Social preview posted: https://hardwoodbricks.com/a10/games/401920203.html <!-- post:401920203:preview -->
+- 2026-12-04: L 55-93 at VCU Rams. Barometer 32 (testy). <!-- g:401920203 -->

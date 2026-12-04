@@ -3851,21 +3851,21 @@
     "key": null,
     "name": "Le Moyne Dolphins",
     "abbr": "LEM",
-    "score": 41,
-    "winner": null
+    "score": 59,
+    "winner": false
    },
    "away": {
     "espn_id": "2066",
     "key": "binghamton",
     "name": "Binghamton Bearcats",
     "abbr": "BING",
-    "score": 36,
-    "winner": null
+    "score": 60,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "11:10 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911314",
@@ -8783,5 +8783,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-04T01:24:50+00:00"
+ "live_at": "2026-12-04T02:08:09+00:00"
 }

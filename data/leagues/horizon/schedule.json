@@ -4242,7 +4242,7 @@
     "key": "green-bay",
     "name": "Green Bay Phoenix",
     "abbr": "GB",
-    "score": 24,
+    "score": 39,
     "winner": null
    },
    "away": {
@@ -4250,13 +4250,13 @@
     "key": "northern-illinois",
     "name": "Northern Illinois Huskies",
     "abbr": "NIU",
-    "score": 15,
+    "score": 38,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "9:29 - 1st"
+   "detail": "17:39 - 2nd"
   },
   {
    "game_id": "401919207",
@@ -4287,7 +4287,7 @@
     "key": "milwaukee",
     "name": "Milwaukee Panthers",
     "abbr": "MILW",
-    "score": null,
+    "score": 23,
     "winner": null
    },
    "away": {
@@ -4295,13 +4295,13 @@
     "key": "wright-state",
     "name": "Wright State Raiders",
     "abbr": "WRST",
-    "score": null,
+    "score": 34,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "2:58 - 1st"
   },
   {
    "game_id": "401919210",
@@ -10605,5 +10605,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-04T00:55:33+00:00"
+ "live_at": "2026-12-04T01:41:59+00:00"
 }
