@@ -27,9 +27,9 @@ Juniper Tran rode the streetcar to every Vikings home game as a student and neve
 
 ## Barometer
 
-**57 of 100, steady.** Record 5-4 (0-0 in conference), streak W2, last five LWLWW.
+**65 of 100, buoyant.** Record 6-4 (1-0 in conference), streak W3, last five WLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Juniper editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Juniper editorializes: 69% of stories right now.
 
 ## School and town
 
@@ -98,3 +98,5 @@ Juniper Tran rode the streetcar to every Vikings home game as a student and neve
 - 2026-11-29: W 85-80 at Southern Illinois Salukis. Barometer 57 (steady). <!-- g:401920954 -->
 - 2026-11-29: Social recap posted (W 85-80 vs Southern Illinois Salukis): https://hardwoodbricks.com/mvc/games/401920954.html <!-- post:401920954:recap -->
 - 2026-12-02: Social preview posted: https://hardwoodbricks.com/bigsky/games/401913416.html <!-- post:401913416:preview -->
+- 2026-12-04: W 86-71 vs Eastern Washington. Barometer 65 (buoyant). <!-- g:401913416 -->
+- 2026-12-04: Social recap posted (W 86-71 vs Eastern Washington): https://hardwoodbricks.com/bigsky/games/401913416.html <!-- post:401913416:recap -->

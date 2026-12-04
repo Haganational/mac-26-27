@@ -27,9 +27,9 @@ Whitney Sorenson grew up in Provo, the daughter of a dairy farmer and a seamstre
 
 ## Barometer
 
-**51 of 100, steady.** Record 5-2 (0-0 in conference), streak L2, last five WWWLL.
+**41 of 100, testy.** Record 5-3 (0-1 in conference), streak L3, last five WWLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Whitney editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Whitney editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Whitney Sorenson grew up in Provo, the daughter of a dairy farmer and a seamstre
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -91,3 +91,5 @@ Whitney Sorenson grew up in Provo, the daughter of a dairy farmer and a seamstre
 - 2026-11-28: L 66-81 vs San José State Spartans. Barometer 51 (steady). <!-- g:401920436 -->
 - 2026-11-28: Social recap posted (L 66-81 vs San José State Spartans): https://hardwoodbricks.com/mw/games/401920436.html <!-- post:401920436:recap -->
 - 2026-12-02: Social preview posted: https://hardwoodbricks.com/bigwest/games/401917375.html <!-- post:401917375:preview -->
+- 2026-12-04: L 68-80 at Long Beach St. Barometer 41 (testy). <!-- g:401917375 -->
+- 2026-12-04: Social recap posted (L 68-80 vs Long Beach St): https://hardwoodbricks.com/bigwest/games/401917375.html <!-- post:401917375:recap -->

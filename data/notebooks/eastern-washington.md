@@ -27,9 +27,9 @@ Cody Lindqvist sold insurance in Spokane for fifteen years and moved to Cheney a
 
 ## Barometer
 
-**29 of 100, despondent.** Record 2-6 (0-0 in conference), streak L3, last five WWLLL.
+**23 of 100, despondent.** Record 2-7 (0-1 in conference), streak L4, last five WLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Cody editorializes: 73% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Cody editorializes: 77% of stories right now.
 
 ## School and town
 
@@ -72,7 +72,7 @@ Cody Lindqvist sold insurance in Spokane for fifteen years and moved to Cheney a
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -93,3 +93,5 @@ Cody Lindqvist sold insurance in Spokane for fifteen years and moved to Cheney a
 - 2026-11-29: L 45-88 at Wyoming Cowboys. Barometer 29 (despondent). <!-- g:401920722 -->
 - 2026-11-29: Social recap posted (L 45-88 vs Wyoming Cowboys): https://hardwoodbricks.com/mw/games/401920722.html <!-- post:401920722:recap -->
 - 2026-12-02: Social preview posted: https://hardwoodbricks.com/bigsky/games/401913416.html <!-- post:401913416:preview -->
+- 2026-12-04: L 71-86 at Portland State. Barometer 23 (despondent). <!-- g:401913416 -->
+- 2026-12-04: Social recap posted (L 71-86 vs Portland State): https://hardwoodbricks.com/bigsky/games/401913416.html <!-- post:401913416:recap -->

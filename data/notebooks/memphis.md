@@ -73,7 +73,7 @@ Calvin Booker played bass in Midtown bar bands for twenty years and tuned pianos
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 10
+- Social posts on their games: 11
 
 ## Log
 
@@ -98,3 +98,4 @@ Calvin Booker played bass in Midtown bar bands for twenty years and tuned pianos
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/american/games/401918989.html <!-- post:401918989:preview -->
 - 2026-12-02: W 83-57 vs Jackson State Tigers. Barometer 66 (buoyant). <!-- g:401918989 -->
 - 2026-12-02: Social recap posted (W 83-57 vs Jackson State Tigers): https://hardwoodbricks.com/american/games/401918989.html <!-- post:401918989:recap -->
+- 2026-12-04: Social preview posted: https://hardwoodbricks.com/american/games/401909754.html <!-- post:401909754:preview -->
