@@ -65,7 +65,7 @@ Lauren Cho edits The Hamilton Courant and reports Raiders basketball with the ca
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -89,3 +89,4 @@ Lauren Cho edits The Hamilton Courant and reports Raiders basketball with the ca
 - 2026-11-28: Social recap posted (W 63-58 vs Vermont Catamounts): https://hardwoodbricks.com/americaeast/games/401920775.html <!-- post:401920775:recap -->
 - 2026-11-29: W 61-54 vs (neutral) Merrimack Warriors. Barometer 75 (buoyant). <!-- g:401920776 -->
 - 2026-11-29: Social recap posted (W 61-54 vs Merrimack Warriors): https://hardwoodbricks.com/metro/games/401920776.html <!-- post:401920776:recap -->
+- 2026-12-04: Social preview posted: https://hardwoodbricks.com/ivy/games/401920777.html <!-- post:401920777:preview -->

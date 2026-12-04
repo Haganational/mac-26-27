@@ -65,7 +65,7 @@ Carl Brenner edits The Bethlehem Mercury and compares every Mountain Hawks team 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -93,3 +93,4 @@ Carl Brenner edits The Bethlehem Mercury and compares every Mountain Hawks team 
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/patriot/games/401926758.html <!-- post:401926758:preview -->
 - 2026-12-03: W 128-51 vs Penn State Scranton Nittany Lions. Barometer 51 (steady). <!-- g:401926758 -->
 - 2026-12-03: Social recap posted (W 128-51 vs Penn State Scranton Nittany Lions): https://hardwoodbricks.com/patriot/games/401926758.html <!-- post:401926758:recap -->
+- 2026-12-04: Social preview posted: https://hardwoodbricks.com/caa/games/401926759.html <!-- post:401926759:preview -->

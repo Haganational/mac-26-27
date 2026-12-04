@@ -27,17 +27,6 @@
     "worth": 98
    },
    {
-    "abbr": "CAN",
-    "game_id": "401920281",
-    "kind": "ratings",
-    "short": "Canisius",
-    "side": "home",
-    "team_id": "2099",
-    "tip": "2026-12-05T00:00Z",
-    "why": "Our ratings 67%, pregame win chance 58%.",
-    "worth": 42
-   },
-   {
     "abbr": "MRST",
     "game_id": "401924797",
     "kind": "ratings",
@@ -47,6 +36,17 @@
     "tip": "2026-12-05T00:00Z",
     "why": "Our ratings 69%, pregame win chance 60%.",
     "worth": 40
+   },
+   {
+    "abbr": "CAN",
+    "game_id": "401920281",
+    "kind": "ratings",
+    "short": "Canisius",
+    "side": "home",
+    "team_id": "2099",
+    "tip": "2026-12-05T00:00Z",
+    "why": "Our ratings 67%, pregame win chance 58%.",
+    "worth": 42
    },
    {
     "abbr": "BRY",
@@ -313,7 +313,7 @@
    "team_id": "2529",
    "tip": "2026-12-05T00:00Z",
    "why": "Homer pick.",
-   "worth": 61
+   "worth": 60
   },
   {
    "abbr": "SIE",
