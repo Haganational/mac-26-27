@@ -422,6 +422,9 @@ def render_site() -> str:
     env.filters["etday"] = lambda iso: (lambda t: f"{t:%a}, {t:%b} {t.day}, {t.year}")(schedule_view.to_et(iso)) if iso else ""
     env.globals["game_href"] = {}  # filled once box score and preview pages exist
     env.globals["site_up"] = "../" * LEAGUE.path.count("/")  # from an edition's root back to the site root (anchor pages live there)
+    # Any D-I team we cover, by ESPN id, to its own edition's team page (from the site root), so a game page
+    # links the opponent and its players even when they play in another conference.
+    env.globals["xteam"] = {str(t.espn_id): f"{lg.path}teams/{t.key}.html" for lg in LEAGUES.values() for t in lg.teams}
     env.globals["bylines"] = bylines()  # masthead staff by name: a dispatch byline gets their face and a masthead link
     env.globals["edition_editor"] = edition_editor()  # the human editor featured on this edition's front page
     env.globals.update(site_url=SITE_URL, noindex=SITE_NOINDEX, season=SEASON_LABEL, brand=site_chrome.BRAND, site_name=site_chrome.SITE_NAME, floor=site_chrome.FLOOR, twitch=site_chrome.TWITCH_CHANNEL, youtube=site_chrome.YOUTUBE_CHANNEL, house_ad=site_chrome.AD, tip=site_chrome.TIP, desk_pages=access.LOCKED_PAGES, asset_v=hashlib.sha1((TEMPLATES_DIR / 'static' / 'site.css').read_bytes() + (TEMPLATES_DIR / 'static' / 'nav.js').read_bytes() + (TEMPLATES_DIR / 'static' / 'specs.js').read_bytes() + (TEMPLATES_DIR / 'static' / 'tidy.css').read_bytes() + (TEMPLATES_DIR / 'static' / 'tidy.js').read_bytes()).hexdigest()[:8], notes_repo=notes.REPO, notes_kinds=notes.KINDS, notes_color=notes.COLOR,

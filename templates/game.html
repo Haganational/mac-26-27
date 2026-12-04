@@ -12,7 +12,6 @@
 {{ L.topbar(root="../", active="") }}
 <main id="main">
   <nav class="crumbs"><a href="../{{ home }}">{{ LG }} {{ d.season }}</a> <span class="dim">/</span> Box score
-    <span class="teamnav">{% for t in teamlinks %}<a href="../teams/{{ t.key }}.html" class="t-{{ t.key }}">{{ t.short }}</a>{% endfor %}</span>
   </nav>
 
   <header class="scorehead">
@@ -20,19 +19,20 @@
     <div class="side {{ 'win' if side.winner else '' }}{{ ' t-' ~ side.key if side.key }}">
       <img src="https://a.espncdn.com/i/teamlogos/ncaa/500/{{ side.espn_id }}.png" alt="" width="48" height="48">
       <div>
-        <div class="tname">{% if side.key %}<a href="../teams/{{ side.key }}.html">{{ side.name }}</a>{% else %}{{ side.name }}{% endif %}</div>
+        <div class="tname">{% if side.key %}<a href="../teams/{{ side.key }}.html">{{ side.name }}</a>{% elif xteam.get(side.espn_id|string) %}<a href="../{{ site_up }}{{ xteam[side.espn_id|string] }}">{{ side.name }}</a>{% else %}{{ side.name }}{% endif %}</div>
         <div class="sub">{{ 'Home' if loop.last and not g.neutral_site else ('Neutral' if g.neutral_site else 'Away') }}</div>
       </div>
       <div class="big">{{ side.score }}</div>
     </div>
     {% endfor %}
   </header>
-  <div class="sub" style="margin:-8px 0 18px">
-    Final · {{ g.date|etday }} · {{ g.venue }}, {{ g.venue_city }}, {{ g.venue_state }}{% if box.attendance %} · attendance {{ "{:,}".format(box.attendance) }}{% endif %}
-    {% if g.conference_game %} · <span class="pill">{{ LG }}</span>{% endif %}
-    · <a href="https://www.espn.com/mens-college-basketball/game/_/gameId/{{ g.game_id }}">ESPN gamecast</a>
-    · <a href="#" data-share data-share-title="{{ away.abbr }} {{ away.score }}, {{ home.abbr }} {{ home.score }} (final)">Share this box score</a>
-  </div>
+  <p class="gmeta">
+    <b>Final</b> · {{ g.date|etday }} · {{ g.venue }}, {{ g.venue_city }}, {{ g.venue_state }}{% if box.attendance %} · {{ "{:,}".format(box.attendance) }} there{% endif %}
+  </p>
+  <p class="glinks">
+    <a href="https://www.espn.com/mens-college-basketball/game/_/gameId/{{ g.game_id }}" target="_blank" rel="noopener">Gamecast</a>
+    <a href="#" data-share data-share-title="{{ away.abbr }} {{ away.score }}, {{ home.abbr }} {{ home.score }} (final)">Share</a>
+  </p>
 
   <article class="gamer" id="gamer">
     <h1>{{ gm.headline }}</h1>
@@ -82,7 +82,6 @@
     </div>
     {{ L.lean_legend() }}
     {% endif %}
-    <div class="note">Leans are against the DraftKings closing line ESPN carries. Season record on the <a class="desklink" href="../ratings.html">ratings page</a>.</div>
   </section>
   {% endif %}
 
@@ -132,7 +131,6 @@
           {% else %}<td colspan="4" class="dim">non-{{ LG }} team, not tracked</td>{% endif %}</tr>
         {% endfor %}
       </table>
-      <div class="note">Rest is full days off between games. Miles are an estimate from the travel model (see the travel page).</div>
     </section>
   </div>
 
@@ -146,17 +144,16 @@
       <tr><td>Possessions (est.)</td><td class="num">{{ away.poss }}</td><td class="num">{{ home.poss }}</td></tr>
       <tr><td>Points per 100 possessions</td><td class="num">{{ away.ortg }}</td><td class="num">{{ home.ortg }}</td></tr>
     </table></div>
-    <div class="note">Possessions = FGA − OREB + TO + 0.475 × FTA.</div>
   </section>
 
   {% for side in [away, home] %}
   <section>
-    <h2>{{ side.name }}</h2>
+    <h2>{% if side.key %}<a href="../teams/{{ side.key }}.html">{{ side.name }}</a>{% elif xteam.get(side.espn_id|string) %}<a href="../{{ site_up }}{{ xteam[side.espn_id|string] }}">{{ side.name }}</a>{% else %}{{ side.name }}{% endif %}</h2>
     <div class="scroll"><table class="log">
       <tr><th>Player</th><th class="num">MIN</th><th class="num">PTS</th><th class="num">FG</th><th class="num">3PT</th><th class="num">FT</th><th class="num">OREB</th><th class="num">REB</th><th class="num">AST</th><th class="num">TO</th><th class="num">STL</th><th class="num">BLK</th><th class="num">PF</th></tr>
       {% for p in side.players %}
       <tr{% if loop.index == 6 %} class="benchsplit"{% endif %}>
-        <td>{% if phref.get(p.espn_id|string) %}<a href="../{{ phref[p.espn_id|string] }}">{{ p.name }}</a>{% elif side.key %}<a href="../teams/{{ side.key }}.html#p{{ p.espn_id }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}{% if p.starter %} <span class="dim">{{ p.position or "" }}</span>{% endif %}</td>
+        <td>{% if phref.get(p.espn_id|string) %}<a href="../{{ phref[p.espn_id|string] }}">{{ p.name }}</a>{% elif side.key %}<a href="../teams/{{ side.key }}.html#p{{ p.espn_id }}">{{ p.name }}</a>{% elif xteam.get(side.espn_id|string) %}<a href="../{{ site_up }}{{ xteam[side.espn_id|string] }}#p{{ p.espn_id }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}{% if p.starter %} <span class="dim">{{ p.position or "" }}</span>{% endif %}</td>
         {% if p.dnp %}<td colspan="12" class="dim">DNP</td>{% else %}
         <td class="num">{{ p.min }}</td><td class="num"><b>{{ p.pts }}</b></td><td class="num">{{ p.fgm }}-{{ p.fga }}</td><td class="num">{{ p.tpm }}-{{ p.tpa }}</td><td class="num">{{ p.ftm }}-{{ p.fta }}</td>
         <td class="num">{{ p.oreb }}</td><td class="num">{{ p.reb }}</td><td class="num">{{ p.ast }}</td><td class="num">{{ p.to }}</td><td class="num">{{ p.stl }}</td><td class="num">{{ p.blk }}</td><td class="num">{{ p.pf }}</td>{% endif %}
@@ -165,6 +162,14 @@
     </table></div>
   </section>
   {% endfor %}
+  <section class="fineprint" data-nojump>
+    <h2>How to read this page</h2>
+    <ul>
+      {% if mp %}<li>Leans are against the DraftKings closing line ESPN carries. Season record on the <a class="desklink" href="../ratings.html">ratings page</a>.</li>{% endif %}
+      <li>Rest is full days off between games. Miles are an estimate from the travel model (see the travel page).</li>
+      <li>Possessions = FGA − OREB + TO + 0.475 × FTA.</li>
+    </ul>
+  </section>
 </main>
 {{ L.footer(root="../", updated=d.generated_et) }}
 </body>

@@ -11,10 +11,9 @@
 <body>
 {{ L.topbar(root="../", active="") }}
 <main id="main">
-{% macro tlink(side) %}{% if side.key %}<a href="../teams/{{ side.key }}.html">{{ side.name }}</a>{% else %}{{ side.name }}{% endif %}{% endmacro %}
+{% macro tlink(side) %}{% if side.key %}<a href="../teams/{{ side.key }}.html">{{ side.name }}</a>{% elif xteam.get(side.espn_id|string) %}<a href="../{{ site_up }}{{ xteam[side.espn_id|string] }}">{{ side.name }}</a>{% else %}{{ side.name }}{% endif %}{% endmacro %}
 {% macro spr(v) %}{% if v is none %}–{% elif v < 0 %}{{ home.abbr }} {{ '%g'|format(v) }}{% elif v > 0 %}{{ away.abbr }} {{ '%g'|format(-v) }}{% else %}PK{% endif %}{% endmacro %}
   <nav class="crumbs"><a href="../{{ home }}">{{ LG }} {{ d.season }}</a> <span class="dim">/</span> <a href="../tv.html#g{{ g.game_id }}">Schedule</a> <span class="dim">/</span> Preview
-    <span class="teamnav">{% for t in teamlinks %}<a href="../teams/{{ t.key }}.html" class="t-{{ t.key }}">{{ t.short }}</a>{% endfor %}</span>
   </nav>
 
   <header class="scorehead">
@@ -23,22 +22,23 @@
       <img src="https://a.espncdn.com/i/teamlogos/ncaa/500/{{ side.espn_id }}.png" alt="" width="48" height="48">
       <div>
         <div class="tname">{{ tlink(side) }}</div>
-        <div class="sub">{{ 'Neutral' if g.neutral_site else ('Home' if loop.last else 'Away') }} · model win chance {{ mv.home_win if loop.last else mv.away_win }}%</div>
+        <div class="sub">{{ 'Neutral' if g.neutral_site else ('Home' if loop.last else 'Away') }} · {{ mv.home_win if loop.last else mv.away_win }}% to win</div>
       </div>
       {% if g.live %}<div class="big live" title="Live score · model projected {{ pts }}">{{ side.score if side.score is not none else 0 }}</div>{% else %}<div class="big" title="Model's projected points">{{ pts }}</div>{% endif %}
     </div>
     {% endfor %}
   </header>
-  <div class="sub" style="margin:-8px 0 18px">
-    {% if g.live %}<span class="livetag"><i aria-hidden="true"></i>Live</span> <b class="livescore"><small>{{ L.clock(g) }}</small></b> · the model projected {{ away.abbr }} {{ mv.away_pts }}, {{ home.abbr }} {{ mv.home_pts }} · {% endif %}Preview · <b>{{ g.et.weekday }} {{ g.et.md }}{% if not g.et.tba %}, {{ g.et.time }} ET{% endif %}</b> <span class="cd" data-tip="{{ g.date }}"></span>
-    · How to watch: {% for n in g.watch.nets %}{{ n.name }}{{ ', ' if not loop.last }}{% else %}TV not listed yet{% endfor %}
-    {% if g.tickets and g.tickets.url %} · <a href="{{ g.tickets.url }}" rel="nofollow sponsored noopener" target="_blank">Tickets{% if g.tickets.low %} from ${{ '%.0f'|format(g.tickets.low) }}{% endif %}</a>{% endif %}
+  <p class="gmeta">
+    {% if g.live %}<span class="livetag"><i aria-hidden="true"></i>Live</span> <b class="livescore"><small>{{ L.clock(g) }}</small></b> · model had {{ away.abbr }} {{ mv.away_pts }}, {{ home.abbr }} {{ mv.home_pts }} · {% else %}Projected score · {% endif %}<b>{{ g.et.weekday }} {{ g.et.md }}{% if not g.et.tba %}, {{ g.et.time }} ET{% endif %}</b> <span class="cd" data-tip="{{ g.date }}"></span>
+    {% if g.watch.nets %} · {% for n in g.watch.nets %}{{ n.name }}{{ ', ' if not loop.last }}{% endfor %}{% endif %}
     {% if g.venue %} · {{ g.venue }}{% if g.venue_city %}, {{ g.venue_city }}{% endif %}{% if g.venue_state %}, {{ g.venue_state }}{% endif %}{% endif %}
-    {% if g.conference_game %} · <span class="pill">{{ LG }}</span>{% endif %}
-    · <a href="https://www.espn.com/mens-college-basketball/game/_/gameId/{{ g.game_id }}" target="_blank" rel="noopener">ESPN gamecast ↗</a>
-    · <a href="{{ g.game_id }}-notes.html">Game notes (printable)</a>
-    · <a href="#" data-share data-share-title="{{ away.abbr }} at {{ home.abbr }}: the model says {{ mv.fav_line }}">Share this preview</a>
-  </div>
+  </p>
+  <p class="glinks">
+    {% if g.tickets and g.tickets.url %}<a href="{{ g.tickets.url }}" rel="nofollow sponsored noopener" target="_blank">Tickets{% if g.tickets.low %} from ${{ '%.0f'|format(g.tickets.low) }}{% endif %}</a>{% endif %}
+    <a href="https://www.espn.com/mens-college-basketball/game/_/gameId/{{ g.game_id }}" target="_blank" rel="noopener">Gamecast</a>
+    <a href="{{ g.game_id }}-notes.html">Game notes</a>
+    <a href="#" data-share data-share-title="{{ away.abbr }} at {{ home.abbr }}: the model says {{ mv.fav_line }}">Share</a>
+  </p>
 
   {% if story %}
   <article class="gamer" id="gamer">
@@ -51,7 +51,7 @@
   {% endif %}
 
   <section id="model">
-    <div class="sechead"><h2>The model's call</h2><span class="dim">Rating model v1 · updated {{ d.generated_et }}</span></div>
+    <div class="sechead"><h2>The model's call</h2></div>
     <div class="pv-model">
       <div>
         <div class="pv-score">
@@ -77,14 +77,12 @@
         {{ L.lean_legend() }}
       </div>
     </div>
-    <div class="note">Projections come from opponent-adjusted offense, defense and pace for every D-I team, with home court. Player absences are not in the number yet. A lean is the gap between the model and the market, not a guarantee. 21+.</div>
   </section>
 
   {% if g.ptw %}
   <section id="watch">
-    <div class="sechead"><h2>Players to watch</h2><span class="dim">Box-score ratings, points per 100 possessions vs an average D-I player</span></div>
+    <div class="sechead"><h2>Players to watch</h2></div>
     {{ L.watch_list(g.ptw, root="../") }}
-    <div class="note">Best overall is the top net rating among regulars in this game; offensive engine and defensive anchor are the best on each end. Ranks are among {{ g.ptw[0].of }} rated {{ LG }} players. Early in the season these lean on last year's numbers. Tap a player for his profile.</div>
   </section>
   {% endif %}
 
@@ -99,7 +97,6 @@
         {% endfor %}
         <tr><td>Games this season</td><td class="num">{{ u.away.games }}</td><td class="num">{{ u.home.games }}</td></tr>
       </table>
-      <div class="note">Per 100 possessions, adjusted for opponent and venue; # is the D-I rank of 365. Defense: lower is better. Full table on the <a class="desklink" href="../ratings.html">ratings page</a>.</div>
     </section>
 
     <section id="line">
@@ -120,7 +117,6 @@
         {% else %}<td colspan="3" class="dim">non-{{ LG }} team, not tracked</td>{% endif %}</tr>
         {% endfor %}
       </table>
-      <div class="note">Miles are an estimate from the <a href="../travel.html">travel model</a>.</div>
     </section>
   </div>
 
@@ -133,6 +129,15 @@
   {% else %}
   <div class="author-only" style="margin:-6px 0 16px">{{ L.add_dispatch(g.game_id, away.abbr ~ " at " ~ home.abbr, root="../") }}</div>
   {% endif %}
+  <section class="fineprint" data-nojump>
+    <h2>How to read this page</h2>
+    <ul>
+      <li>Projections come from opponent-adjusted offense, defense and pace for every D-I team, with home court. Player absences are not in the number yet. A lean is the gap between the model and the market, not a guarantee. 21+.</li>
+      {% if g.ptw %}<li>Best overall is the top net rating among regulars in this game; offensive engine and defensive anchor are the best on each end. Ranks are among {{ g.ptw[0].of }} rated {{ LG }} players. Early in the season these lean on last year's numbers. Tap a player for his profile.</li>{% endif %}
+      <li>Per 100 possessions, adjusted for opponent and venue; # is the D-I rank of 365. Defense: lower is better. Full table on the <a class="desklink" href="../ratings.html">ratings page</a>.</li>
+      <li>Miles are an estimate from the <a href="../travel.html">travel model</a>.</li>
+    </ul>
+  </section>
 </main>
 {{ L.footer(root="../", updated=d.generated_et) }}
 <script>
