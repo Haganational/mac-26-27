@@ -13,7 +13,7 @@
    "school": "Harvard",
    "tag": "AI anchor"
   },
-  "max": 227,
+  "max": 229,
   "picks": [
    {
     "abbr": "HARV",
@@ -34,18 +34,7 @@
     "side": "home",
     "team_id": "2368",
     "tip": "2026-12-05T00:00Z",
-    "why": "Our ratings 69%, pregame win chance 57%.",
-    "worth": 43
-   },
-   {
-    "abbr": "BRY",
-    "game_id": "401911314",
-    "kind": "ratings",
-    "short": "Bryant",
-    "side": "home",
-    "team_id": "2803",
-    "tip": "2026-12-04T23:00Z",
-    "why": "Our ratings 63%, pregame win chance 55%.",
+    "why": "Our ratings 69%, pregame win chance 55%.",
     "worth": 45
    },
    {
@@ -58,6 +47,17 @@
     "tip": "2026-12-05T00:00Z",
     "why": "Our ratings 67%, pregame win chance 59%.",
     "worth": 41
+   },
+   {
+    "abbr": "BRY",
+    "game_id": "401911314",
+    "kind": "ratings",
+    "short": "Bryant",
+    "side": "home",
+    "team_id": "2803",
+    "tip": "2026-12-04T23:00Z",
+    "why": "Our ratings 63%, pregame win chance 55%.",
+    "worth": 45
    }
   ],
   "rule": "Pick 1 is the anchor's own school. Picks 2 to 4 are where our ratings disagree most with the pregame win chance, on our ratings' side."
@@ -121,7 +121,7 @@
    "team_id": "2441",
    "tip": "2026-12-04T23:00Z",
    "why": "Homer pick.",
-   "worth": 78
+   "worth": 77
   },
   {
    "abbr": "COLU",
@@ -133,7 +133,7 @@
    "team_id": "171",
    "tip": "2026-12-04T23:00Z",
    "why": "Homer pick.",
-   "worth": 22
+   "worth": 23
   },
   {
    "abbr": "NIA",
@@ -301,7 +301,7 @@
    "team_id": "2368",
    "tip": "2026-12-05T00:00Z",
    "why": "Homer pick.",
-   "worth": 43
+   "worth": 45
   },
   {
    "abbr": "SHU",
@@ -313,7 +313,7 @@
    "team_id": "2529",
    "tip": "2026-12-05T00:00Z",
    "why": "Homer pick.",
-   "worth": 57
+   "worth": 55
   },
   {
    "abbr": "SIE",
