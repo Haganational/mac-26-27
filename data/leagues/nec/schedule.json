@@ -3411,7 +3411,7 @@
     "key": "central-connecticut",
     "name": "Central Connecticut Blue Devils",
     "abbr": "CCSU",
-    "score": 38,
+    "score": 80,
     "winner": null
    },
    "away": {
@@ -3419,13 +3419,13 @@
     "key": null,
     "name": "Mitchell Mariners",
     "abbr": "MITC",
-    "score": 32,
+    "score": 41,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "3:06 - 2nd"
   },
   {
    "game_id": "401911281",
@@ -3456,7 +3456,7 @@
     "key": "le-moyne",
     "name": "Le Moyne Dolphins",
     "abbr": "LEM",
-    "score": 20,
+    "score": 41,
     "winner": null
    },
    "away": {
@@ -3464,13 +3464,13 @@
     "key": null,
     "name": "Binghamton Bearcats",
     "abbr": "BING",
-    "score": 26,
+    "score": 38,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "3:27 - 1st"
+   "detail": "10:01 - 2nd"
   },
   {
    "game_id": "401924706",
@@ -8424,5 +8424,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-04T00:39:51+00:00"
+ "live_at": "2026-12-04T01:27:28+00:00"
 }

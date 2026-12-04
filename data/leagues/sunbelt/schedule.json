@@ -5418,7 +5418,7 @@
     "key": null,
     "name": "Elon Phoenix",
     "abbr": "ELON",
-    "score": 27,
+    "score": 43,
     "winner": null
    },
    "away": {
@@ -5426,13 +5426,13 @@
     "key": "james-madison",
     "name": "James Madison Dukes",
     "abbr": "JMU",
-    "score": 16,
+    "score": 36,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "9:28 - 1st"
+   "detail": "15:48 - 2nd"
   },
   {
    "game_id": "401928626",
@@ -5463,7 +5463,7 @@
     "key": "arkansas-state",
     "name": "Arkansas State Red Wolves",
     "abbr": "ARST",
-    "score": null,
+    "score": 9,
     "winner": null
    },
    "away": {
@@ -5471,13 +5471,13 @@
     "key": null,
     "name": "Missouri State Bears",
     "abbr": "MOST",
-    "score": null,
+    "score": 2,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "16:23 - 1st"
   },
   {
    "game_id": "401921805",
@@ -12549,5 +12549,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-04T00:23:03+00:00"
+ "live_at": "2026-12-04T01:09:27+00:00"
 }

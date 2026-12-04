@@ -3184,21 +3184,21 @@
     "key": null,
     "name": "Vermont Catamounts",
     "abbr": "UVM",
-    "score": 58,
-    "winner": null
+    "score": 73,
+    "winner": false
    },
    "away": {
     "espn_id": "163",
     "key": "princeton",
     "name": "Princeton Tigers",
     "abbr": "PRIN",
-    "score": 59,
-    "winner": null
+    "score": 78,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "7:48 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911314",
@@ -7268,5 +7268,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-04T00:24:59+00:00"
+ "live_at": "2026-12-04T01:11:32+00:00"
 }

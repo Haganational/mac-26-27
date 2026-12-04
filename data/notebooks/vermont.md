@@ -27,9 +27,9 @@ Asa Whitcomb grew up on a hill farm outside Burlington and ran a sugarhouse for 
 
 ## Barometer
 
-**27 of 100, despondent.** Record 3-7 (0-0 in conference), streak L4, last five WLLLL.
+**22 of 100, despondent.** Record 3-8 (0-0 in conference), streak L5, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Asa editorializes: 74% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Asa editorializes: 78% of stories right now.
 
 ## School and town
 
@@ -71,7 +71,7 @@ Asa Whitcomb grew up on a hill farm outside Burlington and ran a sugarhouse for 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 11
+- Social posts on their games: 12
 
 ## Log
 
@@ -98,3 +98,5 @@ Asa Whitcomb grew up on a hill farm outside Burlington and ran a sugarhouse for 
 - 2026-11-29: L 64-82 at Hofstra Pride. Barometer 27 (despondent). <!-- g:401924823 -->
 - 2026-11-29: Social recap posted (L 64-82 vs Hofstra Pride): https://hardwoodbricks.com/caa/games/401924823.html <!-- post:401924823:recap -->
 - 2026-12-02: Social preview posted: https://hardwoodbricks.com/ivy/games/401920696.html <!-- post:401920696:preview -->
+- 2026-12-03: L 73-78 vs Princeton Tigers. Barometer 22 (despondent). <!-- g:401920696 -->
+- 2026-12-04: Social recap posted (L 73-78 vs Princeton Tigers): https://hardwoodbricks.com/ivy/games/401920696.html <!-- post:401920696:recap -->

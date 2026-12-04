@@ -3507,7 +3507,7 @@
     "key": null,
     "name": "North Florida Ospreys",
     "abbr": "UNF",
-    "score": 17,
+    "score": 43,
     "winner": null
    },
    "away": {
@@ -3515,13 +3515,13 @@
     "key": "south-dakota",
     "name": "South Dakota Coyotes",
     "abbr": "SDAK",
-    "score": 29,
+    "score": 57,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "6:00 - 1st"
+   "detail": "11:58 - 2nd"
   },
   {
    "game_id": "401911526",
@@ -3562,7 +3562,7 @@
     "key": "north-dakota-state",
     "name": "North Dakota State Bison",
     "abbr": "NDSU",
-    "score": null,
+    "score": 13,
     "winner": null
    },
    "away": {
@@ -3570,13 +3570,13 @@
     "key": null,
     "name": "UC Davis Aggies",
     "abbr": "UCD",
-    "score": null,
+    "score": 14,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "13:24 - 1st"
   },
   {
    "game_id": "401920850",
@@ -3612,7 +3612,7 @@
     "key": "st-thomas",
     "name": "St. Thomas Tommies",
     "abbr": "STMN",
-    "score": null,
+    "score": 24,
     "winner": null
    },
    "away": {
@@ -3620,13 +3620,13 @@
     "key": null,
     "name": "North Central (MN) Rams",
     "abbr": "NCU",
-    "score": null,
+    "score": 8,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "12:16 - 1st"
   },
   {
    "game_id": "401929041",
@@ -8118,5 +8118,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-04T00:32:58+00:00"
+ "live_at": "2026-12-04T01:20:07+00:00"
 }

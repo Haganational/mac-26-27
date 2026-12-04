@@ -27,9 +27,9 @@ Chip Van Doren ran banquets at a hotel near Princeton for years and still treats
 
 ## Barometer
 
-**58 of 100, steady.** Record 6-3 (0-0 in conference), streak W1, last five LWWLW.
+**62 of 100, steady.** Record 7-3 (0-0 in conference), streak W2, last five WWLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Chip editorializes: 65% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Chip editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -66,7 +66,7 @@ Chip Van Doren ran banquets at a hotel near Princeton for years and still treats
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -90,3 +90,5 @@ Chip Van Doren ran banquets at a hotel near Princeton for years and still treats
 - 2026-11-28: L 76-77 vs (neutral) St. Thomas Tommies. Barometer 48 (steady). <!-- g:401920849 -->
 - 2026-11-28: Social recap posted (L 76-77 vs St. Thomas Tommies): https://hardwoodbricks.com/ivy/games/401920849.html <!-- post:401920849:recap -->
 - 2026-12-02: Social preview posted: https://hardwoodbricks.com/ivy/games/401920696.html <!-- post:401920696:preview -->
+- 2026-12-03: W 78-73 at Vermont Catamounts. Barometer 62 (steady). <!-- g:401920696 -->
+- 2026-12-04: Social recap posted (W 78-73 vs Vermont Catamounts): https://hardwoodbricks.com/ivy/games/401920696.html <!-- post:401920696:recap -->

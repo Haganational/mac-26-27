@@ -3806,21 +3806,21 @@
     "key": "vermont",
     "name": "Vermont Catamounts",
     "abbr": "UVM",
-    "score": 68,
-    "winner": null
+    "score": 73,
+    "winner": false
    },
    "away": {
     "espn_id": "163",
     "key": null,
     "name": "Princeton Tigers",
     "abbr": "PRIN",
-    "score": 68,
-    "winner": null
+    "score": 78,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "2:53 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911281",
@@ -3851,7 +3851,7 @@
     "key": null,
     "name": "Le Moyne Dolphins",
     "abbr": "LEM",
-    "score": 20,
+    "score": 41,
     "winner": null
    },
    "away": {
@@ -3859,13 +3859,13 @@
     "key": "binghamton",
     "name": "Binghamton Bearcats",
     "abbr": "BING",
-    "score": 24,
+    "score": 36,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "4:07 - 1st"
+   "detail": "11:10 - 2nd"
   },
   {
    "game_id": "401911314",
@@ -8783,5 +8783,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-04T00:37:23+00:00"
+ "live_at": "2026-12-04T01:24:50+00:00"
 }

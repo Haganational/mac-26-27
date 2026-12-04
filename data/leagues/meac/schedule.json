@@ -2966,7 +2966,7 @@
     "key": null,
     "name": "VCU Rams",
     "abbr": "VCU",
-    "score": 23,
+    "score": 67,
     "winner": null
    },
    "away": {
@@ -2974,13 +2974,13 @@
     "key": "coppin-state",
     "name": "Coppin State Eagles",
     "abbr": "COPP",
-    "score": 14,
+    "score": 39,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "6:15 - 1st"
+   "detail": "12:14 - 2nd"
   },
   {
    "game_id": "401928391",
@@ -3011,7 +3011,7 @@
     "key": "howard",
     "name": "Howard Bison",
     "abbr": "HOW",
-    "score": null,
+    "score": 15,
     "winner": null
    },
    "away": {
@@ -3019,13 +3019,13 @@
     "key": null,
     "name": "Grambling Tigers",
     "abbr": "GRAM",
-    "score": null,
+    "score": 11,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:50 - 1st"
   },
   {
    "game_id": "401925899",
@@ -7616,5 +7616,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-04T00:41:00+00:00"
+ "live_at": "2026-12-04T01:28:42+00:00"
 }

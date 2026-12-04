@@ -5071,7 +5071,7 @@
     "key": "fordham",
     "name": "Fordham Rams",
     "abbr": "FOR",
-    "score": 16,
+    "score": 48,
     "winner": null
    },
    "away": {
@@ -5079,13 +5079,13 @@
     "key": null,
     "name": "St. Francis (IL) Fighting Saints",
     "abbr": "SFIL",
-    "score": 11,
+    "score": 25,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "12:05 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401920203",
@@ -5121,7 +5121,7 @@
     "key": "vcu",
     "name": "VCU Rams",
     "abbr": "VCU",
-    "score": 5,
+    "score": 44,
     "winner": null
    },
    "away": {
@@ -5129,13 +5129,13 @@
     "key": null,
     "name": "Coppin State Eagles",
     "abbr": "COPP",
-    "score": 6,
+    "score": 28,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "15:22 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401927393",
@@ -13054,5 +13054,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-04T00:16:57+00:00"
+ "live_at": "2026-12-04T01:02:58+00:00"
 }
