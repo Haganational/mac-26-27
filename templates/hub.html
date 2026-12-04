@@ -158,7 +158,6 @@
       <h2 class="bulletin" id="h-wire"><span>Final</span></h2>
       {% for s in river %}{% set m = s.title|splitscore %}<a href="{{ s.href }}"><i>{{ s.league }}{% if s.video %} · ▶ Video{% endif %} · {{ s.age }}</i><span>{{ m[0] }}</span>{% if m[1] %}<b>{{ m[1] }}</b>{% endif %}</a>{% endfor %}
       {% if not river %}<p class="none">No finals yet. The ribbon up top has what tips next.</p>{% endif %}
-      {{ pipeline("front") }}
     </div>
     <div class="find" aria-labelledby="h-find">
       <h2 class="big" id="h-find">Find <span>anything</span></h2>
@@ -184,6 +183,8 @@
     </div>
   </section>
   {% endif %}
+
+  {{ pipeline("front") }}
 
   <section class="confs-wrap" aria-labelledby="h-confs">
   <div class="sh"><h2 id="h-confs">Every conference</h2><span class="sub">Each edition's top story</span></div>
