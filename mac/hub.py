@@ -328,6 +328,13 @@ def front_dispatches(site_root: Path, most: int = 3) -> list[dict[str, Any]]:
         lg = eds.get((meta.get("league") or "mac").lower())
         if lg is None or not (site_root / lg.path / "notes.html").exists():
             continue
+        if meta.get("league_from_team") and lg.path and (meta.get("format") or "").lower() == "article":
+            # filed by its team's conference: the old front-desk address forwards there
+            to = f"../{lg.path}articles/{path.stem}.html"
+            (site_root / "articles").mkdir(parents=True, exist_ok=True)
+            (site_root / "articles" / f"{path.stem}.html").write_text(
+                f'<!doctype html><meta charset="utf-8"><title>Moved</title>'
+                f'<meta http-equiv="refresh" content="0; url={to}"><a href="{to}">This story moved.</a>', encoding="utf-8")
         text = re.sub(r"\s+", " ", re.sub(r"[*_>#\[\]]|\(https?://[^)]*\)", "", body)).strip()
         photos = notes.photos_of(meta, "")
         if not (text or photos):

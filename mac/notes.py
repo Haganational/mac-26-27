@@ -76,7 +76,31 @@ def parse(text: str) -> tuple[dict[str, str], str]:
                     else:
                         meta[key] = val
             body = parts[1].split("\n", 1)[1] if "\n" in parts[1] else ""
+    if not meta.get("league"):
+        lg = _league_of_teams(meta)
+        if lg:
+            meta["league"] = lg
+            meta["league_from_team"] = "1"
     return meta, body.strip()
+
+
+_TEAM_LEAGUE: dict[str, str] = {}
+
+
+def _league_of_teams(meta: dict[str, str]) -> str:
+    """A note with no league: line is filed with its team's conference, not MAC by default."""
+    if not _TEAM_LEAGUE:
+        from .config import LEAGUES
+        for lg in LEAGUES.values():
+            for t in lg.teams:
+                if lg.key == "mac" or t.key not in _TEAM_LEAGUE:
+                    _TEAM_LEAGUE[t.key] = lg.key
+    keys = [k.strip() for k in re.split(r"[,\s]+", meta.get("team") or "") if k.strip()]
+    m = re.search(r"teams/([a-z0-9-]+)\.html", meta.get("ref") or "")
+    if m and not keys:
+        keys = [m.group(1)]
+    found = {_TEAM_LEAGUE[k] for k in keys if k in _TEAM_LEAGUE}
+    return found.pop() if len(found) == 1 else ""
 
 
 def _inline(s: str) -> str:

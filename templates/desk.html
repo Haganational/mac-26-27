@@ -125,7 +125,7 @@
       <div class="hint co-only">Photos are resized and their location data stripped on your phone. When you hit Send, your phone's share sheet opens with the dispatch and the photos together: pick your email app and send it to {{ editor_email }}.</div>
       <div class="hint ed-only">Each photo is resized to 1600 px and its location data stripped on your phone before it uploads. Photos you have not published yet are kept on this phone, so a dropped signal or a closed tab does not lose them. Add a caption: who, what, when.</div>
       <details class="more" id="more">
-        <summary id="moresum">More: teams, player, byline, date</summary>
+        <summary id="moresum">More: teams, player, byline, search title, tags, date</summary>
       <label>Teams</label>
       <div class="teamchk">{% for t in nav_teams %}<label><input type="checkbox" name="team" value="{{ t.key }}">{{ t.short }}</label>{% endfor %}</div>
       <div class="hint">A game note is filed with both teams automatically.</div>
@@ -135,6 +135,10 @@
       <div class="hint" id="playerhint" aria-live="polite"></div>
       <label for="author">Byline</label>
       <input type="text" id="author" placeholder="Leave blank for your own notes; a contributor's name otherwise">
+      <label for="stitle">Search title</label>
+      <input type="text" id="stitle" maxlength="110" placeholder="What Google shows, e.g. Frank Martin out at UMass. Your headline stays as written.">
+      <label for="tagsin">Tags</label>
+      <input type="text" id="tagsin" placeholder="Optional extras, comma separated. Names, teams and the conference are tagged for you.">
       <label for="date">Date</label>
       <input type="date" id="date">
       </details>
@@ -222,7 +226,7 @@
     const g = lookup($('#game').value, gameByLabel), p = lookup($('#player').value, playerByLabel);
     hint('#gamehint', $('#game').value, g, 'game'); hint('#playerhint', $('#player').value, p, 'player');
     return { kind: ($('input[name=kind]:checked') || {}).value || 'arena', game: g ? g.id : '', teams: $$('input[name=team]:checked').map(i => i.value),
-             player: p ? p.id : '', playerName: p ? p.name : '', article: $('#article').checked, pin: $('#pin').value, author: $('#author').value.trim(), title: $('#title').value.trim(), date: $('#date').value || today(), body: $('#body').value };
+             player: p ? p.id : '', playerName: p ? p.name : '', article: $('#article').checked, pin: $('#pin').value, author: $('#author').value.trim(), title: $('#title').value.trim(), stitle: $('#stitle').value.trim(), tags: $('#tagsin').value.trim(), date: $('#date').value || today(), body: $('#body').value };
   }
   function toFile(f) {
     const L = ['---', 'kind: ' + f.kind];
@@ -230,6 +234,8 @@
     if (f.teams.length) L.push('team: ' + f.teams.join(', '));
     if (f.player) L.push('player: ' + f.player + (f.playerName ? '   # ' + f.playerName : ''));
     if (f.title) L.push('title: ' + f.title.replace(/\n/g, ' '));
+    if (f.stitle) L.push('search_title: ' + f.stitle.replace(/[\n#]/g, ' '));
+    if (f.tags) L.push('tags: ' + f.tags.replace(/[\n#]/g, ' '));
     if (LEAGUE !== 'mac') L.push('league: ' + LEAGUE);
     if (f.author) L.push('author: ' + f.author.replace(/\n/g, ' '));
     if (about.conf) L.push('about: conference');
@@ -273,7 +279,7 @@
       const until = meta.pin_until ? new Date(meta.pin_until) : null;
       if (until && until > new Date()) { const o = document.createElement('option'); o.className = 'keep'; o.value = 'keep:' + meta.pin_until;
         o.textContent = 'Pinned until ' + until.toLocaleString([], { weekday: 'short', hour: 'numeric', minute: '2-digit' }); sel.append(o); sel.value = o.value; } }
-    $('#author').value = meta.author || ''; $('#title').value = meta.title || ''; $('#date').value = (meta.date || today()).slice(0, 10); $('#body').value = body;
+    $('#author').value = meta.author || ''; $('#title').value = meta.title || ''; $('#stitle').value = meta.search_title || ''; $('#tagsin').value = meta.tags || ''; $('#date').value = (meta.date || today()).slice(0, 10); $('#body').value = body;
     render();
   }
   function setAbout(conf, video, ref) {
@@ -294,7 +300,7 @@
     editing = null; $('#formtitle').textContent = CONTRIB ? 'New dispatch from ' + CONTRIB : 'New dispatch'; $('#save').textContent = 'Save draft';
     $('#author').value = CONTRIB || ''; $('#article').checked = false; $('#pin').value = ''; setAbout(false, null);
     $$('input[name=kind]').forEach(i => i.checked = i.value === 'arena'); $('#game').value = ''; $$('input[name=team]').forEach(i => i.checked = false);
-    $('#player').value = ''; $('#title').value = ''; $('#date').value = today(); $('#body').value = ''; photos.forEach(ph => ph.blob && kept.drop(ph.name)); photos = []; drawPhotos(); drawChips(); render();
+    $('#player').value = ''; $('#title').value = ''; $('#stitle').value = ''; $('#tagsin').value = ''; $('#date').value = today(); $('#body').value = ''; photos.forEach(ph => ph.blob && kept.drop(ph.name)); photos = []; drawPhotos(); drawChips(); render();
   }
 
   /* ---------- photos: resized and re-encoded on the device (drops EXIF, including GPS) */

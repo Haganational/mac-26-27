@@ -313,3 +313,12 @@ def test_tags_find_people_teams_and_conference(tmp_path):
     assert "Ohio Bobcats" not in got
     assert got["Coaching changes"]["kind"] == "Topic" and "Mid-American Conference" in got
     assert [t["kind"] for t in got.values()][0] == "Coach"  # people lead
+
+
+def test_note_without_league_files_with_its_teams_conference():
+    from mac import notes
+    meta, _ = notes.parse("---\nteam: st-thomas\ntitle: x\n---\n\nbody")
+    assert meta["league"] == "summit"
+    assert notes.parse("---\nteam: akron\n---\n\nb")[0]["league"] == "mac"
+    assert "league" not in notes.parse("---\ntitle: x\n---\n\nb")[0]
+    assert notes.parse("---\nleague: mac\nteam: st-thomas\n---\n\nb")[0]["league"] == "mac"
