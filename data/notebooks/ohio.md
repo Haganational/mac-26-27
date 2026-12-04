@@ -70,7 +70,7 @@ Ray Abernathy was born in Nelsonville, rolled into Athens in the fall of 1985 wi
 
 - Film: *South Bridge* (https://youtu.be/H6GUKT38RN0). Our film on Athens, Ohio, its river, its bricks and its Bobcats.
 - Fight song: *Stand Up and Cheer* (https://youtu.be/Zc_R-kJrtxo)
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -93,3 +93,4 @@ Ray Abernathy was born in Nelsonville, rolled into Athens in the fall of 1985 wi
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/games/401911038.html <!-- post:401911038:preview -->
 - 2026-12-03: L 82-85 vs Toledo. Barometer 47 (steady). <!-- g:401911038 -->
 - 2026-12-03: Social recap posted (L 82-85 vs Toledo): https://hardwoodbricks.com/games/401911038.html <!-- post:401911038:recap -->
+- 2026-12-04: Social preview posted: https://hardwoodbricks.com/games/401911043.html <!-- post:401911043:preview -->
