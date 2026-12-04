@@ -72,7 +72,7 @@ Kenzie Larsen grew up in St. George watching the college move up a level at a ti
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -95,3 +95,4 @@ Kenzie Larsen grew up in St. George watching the college move up a level at a ti
 - 2026-12-02: Social preview posted: https://hardwoodbricks.com/bigsky/games/401913420.html <!-- post:401913420:preview -->
 - 2026-12-04: W 82-77 vs Weber State. Barometer 45 (steady). <!-- g:401913420 -->
 - 2026-12-04: Social recap posted (W 82-77 vs Weber State): https://hardwoodbricks.com/bigsky/games/401913420.html <!-- post:401913420:recap -->
+- 2026-12-04: Social preview posted: https://hardwoodbricks.com/bigsky/games/401913423.html <!-- post:401913423:preview -->
