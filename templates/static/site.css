@@ -1636,3 +1636,15 @@ button, .yt-sub, .tj-btn, .ad-cta, .bp-go, .watch-out, .chips button, .onpage a,
 #standings td.st-t { font-weight: 700; }
 #standings td.st-p { color: var(--ink-2); }
 @media (max-width: 420px) { #standings .st-x { display: none; } }
+
+/* Game pages: one line of facts, one row of links (Dec 4 2026) */
+.gmeta { margin: 0 0 8px; font: 500 15px/1.5 var(--sans); color: var(--ink-2); }
+.gmeta b { color: var(--ink); }
+.glinks { margin: 0 0 22px; display: flex; flex-wrap: wrap; gap: 8px 22px; font: 800 14px/1 var(--cond); letter-spacing: .12em; text-transform: uppercase; }
+.glinks a { padding-bottom: 3px; border-bottom: 2px solid currentColor; }
+.glinks a:hover { text-decoration: none; opacity: .8; }
+section h2 a { color: inherit; }
+.fineprint { margin-top: 34px; padding-top: 14px; border-top: 1px solid var(--rule, var(--border)); }
+.fineprint h2 { font: 800 13px/1 var(--cond); letter-spacing: .14em; text-transform: uppercase; color: var(--muted, var(--ink-2)); margin: 0 0 8px; }
+.fineprint ul { margin: 0; padding-left: 18px; font: 400 13px/1.5 var(--sans); color: var(--muted, var(--ink-2)); }
+.fineprint li { margin: 0 0 4px; }

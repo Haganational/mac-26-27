@@ -422,6 +422,10 @@ def render_site() -> str:
     env.filters["etday"] = lambda iso: (lambda t: f"{t:%a}, {t:%b} {t.day}, {t.year}")(schedule_view.to_et(iso)) if iso else ""
     env.globals["game_href"] = {}  # filled once box score and preview pages exist
     env.globals["site_up"] = "../" * LEAGUE.path.count("/")  # from an edition's root back to the site root (anchor pages live there)
+    # Any D-I team we cover, by ESPN id, to its own edition's team page (from the site root), so a game page
+    # links the opponent and its players even when they play in another conference.
+    env.globals["xteam"] = {str(t.espn_id): f"{lg.path}teams/{t.key}.html" for lg in LEAGUES.values() for t in lg.teams}
+    env.globals["xplayer"] = XPLAYER = all_player_pages()
     env.globals["bylines"] = bylines()  # masthead staff by name: a dispatch byline gets their face and a masthead link
     env.globals["edition_editor"] = edition_editor()  # the human editor featured on this edition's front page
     env.globals.update(site_url=SITE_URL, noindex=SITE_NOINDEX, season=SEASON_LABEL, brand=site_chrome.BRAND, site_name=site_chrome.SITE_NAME, floor=site_chrome.FLOOR, twitch=site_chrome.TWITCH_CHANNEL, youtube=site_chrome.YOUTUBE_CHANNEL, house_ad=site_chrome.AD, tip=site_chrome.TIP, desk_pages=access.LOCKED_PAGES, asset_v=hashlib.sha1((TEMPLATES_DIR / 'static' / 'site.css').read_bytes() + (TEMPLATES_DIR / 'static' / 'nav.js').read_bytes() + (TEMPLATES_DIR / 'static' / 'specs.js').read_bytes() + (TEMPLATES_DIR / 'static' / 'tidy.css').read_bytes() + (TEMPLATES_DIR / 'static' / 'tidy.js').read_bytes()).hexdigest()[:8], notes_repo=notes.REPO, notes_kinds=notes.KINDS, notes_color=notes.COLOR,
@@ -487,8 +491,10 @@ def render_site() -> str:
         gc["highs"] = moments.shared().highs() if gc["moments"] is not None else None
         gm = gamer.write(gc, mp, flavor, bios, nba=nba)
         pre = previews_saved.get(gid)  # the preview we ran before tip, kept under the recap
-        links = {pl["name"]: "../" + phref[str(pl["espn_id"])] for side in ("home", "away") for pl in gc[side]["players"]
-                 if str(pl.get("espn_id")) in phref}
+        up = "../" + "../" * LEAGUE.path.count("/")
+        links = {pl["name"]: ("../" + phref[pid] if pid in phref else up + XPLAYER[pid])
+                 for side in ("home", "away") for pl in gc[side]["players"]
+                 if (pid := str(pl.get("espn_id"))) in phref or pid in XPLAYER}
         gm["html"] = [gamer.linkify(t, links) for t in gm["paragraphs"]]
         gm["scoring_html"] = gamer.linkify(gm["scoring"], links)
         pub = gamer.stamp(published, gid, built_at, g["date"])
@@ -771,6 +777,27 @@ def write_front(html: str) -> None:
     html = html.replace("<head>", '<head>\n<base href="../">', 1).replace('href="#', f'href="{HOME}#')
     (SITE_DIR / HOME).parent.mkdir(parents=True, exist_ok=True)
     (SITE_DIR / HOME).write_text(html)
+
+
+def all_player_pages() -> dict[str, str]:
+    """{espn_id: '<edition path>players/....html'} for every rostered player in every edition, from the site root.
+
+    Each edition writes a page per rostered player, so a box score can link the other team's players too.
+    """
+    out: dict[str, str] = {}
+    for lg in LEAGUES.values():
+        f = lg.data_dir / "rosters.json"
+        if not f.exists():
+            continue
+        try:
+            rosters = json.loads(f.read_text()).get("rosters") or {}
+        except ValueError:
+            continue
+        for plist in rosters.values():
+            for pl in plist if isinstance(plist, list) else []:
+                if pl.get("espn_id") and pl.get("name"):
+                    out.setdefault(str(pl["espn_id"]), lg.path + player_pages.path(pl))
+    return out
 
 
 def league_links() -> list[dict[str, Any]]:
