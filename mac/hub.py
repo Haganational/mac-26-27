@@ -138,6 +138,16 @@ def edition(lg: Any, site_root: Path) -> dict[str, Any] | None:
     }
 
 
+def cream(key: str, accent: str, n: int) -> str:
+    """A cream of its own for each magazine on the front-page rack (Matthew, Dec 4 2026: "unique creams for each mag"):
+    the base walks from butter to buff across the rack, then takes a touch of the paper's accent."""
+    import colorsys
+    h = (32 + (n * 37) % 17) / 360  # 32 to 48 degrees: buff through butter, never green
+    r, g, b = colorsys.hls_to_rgb(h, 0.875 + ((n * 5) % 4) * 0.012, 0.5 + ((n * 7) % 5) * 0.08)
+    a = [int(accent[i:i + 2], 16) / 255 for i in (1, 3, 5)] if re.fullmatch(r"#[0-9a-fA-F]{6}", accent or "") else [r, g, b]
+    return "#" + "".join(f"{round((c * 0.94 + x * 0.06) * 255):02x}" for c, x in zip((r, g, b), a))
+
+
 DAY_NAMES = {"Mon": "Monday", "Tue": "Tuesday", "Wed": "Wednesday", "Thu": "Thursday", "Fri": "Friday", "Sat": "Saturday", "Sun": "Sunday"}
 
 # One accent per conference, used for its tag on the front page. Muted so they sit with the hickory and brick.
@@ -636,8 +646,9 @@ def build(site_root: Path | None = None, base: str = SITE_BASE) -> Path:
     tops = edition_tops(ranked, eds)
     mh = load_masthead()
     editor = (staff(mh) or [{}])[0]
-    for e in eds:
+    for i, e in enumerate(eds):
         e["color"] = CONF_COLORS.get(e["key"], "#a8441c")
+        e["cream"] = cream(e["key"], (e.get("paper") or {}).get("accent", ""), i)
     den_data(site_root, now)  # site/den/*.json first, so the page and the front-page line read tonight's games
     den = den_page(env, site_root, eds, names, base, now)
     tb = tops_page(env, site_root, eds, names, base, now)

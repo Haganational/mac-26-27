@@ -96,7 +96,7 @@
   .stand-hd { display: flex; align-items: baseline; justify-content: space-between; gap: 6px 20px; flex-wrap: wrap; }
   .stand-hd .lab { color: var(--ink-2); margin: 0 0 12px; }
   .rack { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x proximity; scroll-padding-left: max(16px, calc((100vw - 1160px) / 2 + 16px)); padding: 4px max(16px, calc((100vw - 1160px) / 2 + 16px)) 18px; scrollbar-width: thin; }
-  .rack a { flex: 0 0 188px; min-height: 250px; scroll-snap-align: start; display: flex; flex-direction: column; padding: 14px 14px 12px; background: #f3e4c3; background: color-mix(in srgb, var(--p) 30%, #f5e3bb); color: var(--k); border-top: 8px solid var(--a); border-bottom: 2px solid var(--k); }
+  .rack a { flex: 0 0 188px; min-height: 250px; scroll-snap-align: start; display: flex; flex-direction: column; padding: 14px 14px 12px; background: var(--p); color: var(--k); border-top: 8px solid var(--a); border-bottom: 2px solid var(--k); }
   .rack i { font: 800 13px/1 var(--cond); font-style: normal; letter-spacing: .16em; text-transform: uppercase; padding-bottom: 8px; border-bottom: 1px solid var(--k); }
   .rack b { font: 700 30px/1 var(--serif); margin: 14px 0 10px; text-wrap: balance; }
   .rack b em { font-style: italic; color: var(--a); }
@@ -112,6 +112,10 @@
   @media (max-width: 860px) { .two { grid-template-columns: 1fr; } }
   h2.big { font: 900 clamp(40px, 5vw, 60px)/.88 var(--cond); text-transform: uppercase; margin: 0 0 12px; }
   h2.big span { color: var(--brick); }
+  /* FINAL, set like a 1970s newscast bulletin slide (Matthew, Dec 4 2026): wide extended caps on a slant, three speed bars */
+  h2.bulletin { margin: 0 0 14px; display: flex; align-items: center; gap: 14px; }
+  h2.bulletin span { font: 400 clamp(38px, 5vw, 56px)/1 "Krona One", "Arial Black", var(--cond); text-transform: uppercase; letter-spacing: .02em; color: var(--brick); transform: skewX(-12deg); transform-origin: left bottom; }
+  h2.bulletin::after { content: ""; flex: 1; height: 30px; transform: skewX(-12deg); background: linear-gradient(var(--brick) 0 6px, transparent 6px 12px, var(--brick) 12px 18px, transparent 18px 24px, var(--brick) 24px 30px); }
   .rc > a { display: grid; grid-template-columns: 1fr auto auto; gap: 0 12px; border-top: 1px solid var(--ink); padding: 9px 0; }
   .rc > a i { grid-column: 1 / -1; font: 800 13px/1.2 var(--cond); font-style: normal; letter-spacing: .14em; text-transform: uppercase; color: var(--brick); }
   .rc > a span { font: 700 19px/1.2 var(--serif); } .rc > a b { font: 900 26px/1 var(--cond); white-space: nowrap; }

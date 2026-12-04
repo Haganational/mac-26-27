@@ -25,6 +25,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <script type="application/ld+json">{{ ld_json|safe }}</script>
 {% include "_hub_style.html" %}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Krona+One&text=FINAL&display=swap">
 {% include "_front_style.html" %}
 <link rel="preload" as="image" href="static/art/floor.webp" type="image/webp">
 </head>
@@ -116,13 +117,13 @@
   {% if rack %}
   <section class="stand" aria-labelledby="h-stand">
     <div class="in stand-hd"><h2 class="big" id="h-stand">{{ rack|length }} <span>magazines</span></h2><p class="lab">One for every conference · each with its own day of the week</p></div>
-    <div class="rack">{% for e in rack %}{% set p = e.paper %}<a href="{{ e.prefix }}weekly.html" style="--p:{{ p.stock.p }};--k:{{ p.stock.ink }};--a:{{ p.accent }}"><i>{{ e.short }}</i><b>{% for part in p.parts %}{% if part.accent %}<em>{{ part.text }}</em>{% else %}{{ part.text }}{% endif %}{% endfor %}</b><small>{{ p.capital }}</small>{% if e.paper_day %}<u{% if e.paper_day == weekday %} class="new"{% endif %}>{% if e.paper_day == weekday %}New today{% else %}New every {{ e.paper_day }}{% endif %}</u>{% endif %}<span>Read it →</span></a>{% endfor %}</div>
+    <div class="rack">{% for e in rack %}{% set p = e.paper %}<a href="{{ e.prefix }}weekly.html" style="--p:{{ e.cream }};--k:{{ p.stock.ink }};--a:{{ p.accent }}"><i>{{ e.short }}</i><b>{% for part in p.parts %}{% if part.accent %}<em>{{ part.text }}</em>{% else %}{{ part.text }}{% endif %}{% endfor %}</b><small>{{ p.capital }}</small>{% if e.paper_day %}<u{% if e.paper_day == weekday %} class="new"{% endif %}>{% if e.paper_day == weekday %}New today{% else %}New every {{ e.paper_day }}{% endif %}</u>{% endif %}<span>Read it →</span></a>{% endfor %}</div>
   </section>
   {% endif %}
 
   <section class="in two">
     <div class="rc" aria-labelledby="h-wire">
-      <h2 class="big" id="h-wire">Just <span>went final</span></h2>
+      <h2 class="bulletin" id="h-wire"><span>Final</span></h2>
       {% for s in river %}{% set m = s.title|splitscore %}<a href="{{ s.href }}"><i>{{ s.league }}{% if s.video %} · ▶ Video{% endif %} · {{ s.age }}</i><span>{{ m[0] }}</span>{% if m[1] %}<b>{{ m[1] }}</b>{% endif %}</a>{% endfor %}
       {% if not river %}<p class="none">No finals yet. The ribbon up top has what tips next.</p>{% endif %}
       {{ pipeline("front") }}
