@@ -3630,21 +3630,21 @@
     "key": "northern-colorado",
     "name": "Northern Colorado Bears",
     "abbr": "UNCO",
-    "score": 54,
-    "winner": null
+    "score": 76,
+    "winner": true
    },
    "away": {
     "espn_id": "70",
     "key": "idaho",
     "name": "Idaho Vandals",
     "abbr": "IDHO",
-    "score": 64,
-    "winner": null
+    "score": 74,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "7:57 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401913419",
@@ -3671,21 +3671,21 @@
     "key": "northern-arizona",
     "name": "Northern Arizona Lumberjacks",
     "abbr": "NAU",
-    "score": 52,
-    "winner": null
+    "score": 62,
+    "winner": false
    },
    "away": {
     "espn_id": "149",
     "key": "montana",
     "name": "Montana Grizzlies",
     "abbr": "MONT",
-    "score": 66,
-    "winner": null
+    "score": 80,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "5:10 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401913418",
@@ -3716,7 +3716,7 @@
     "key": "southern-utah",
     "name": "Southern Utah Thunderbirds",
     "abbr": "SUU",
-    "score": 22,
+    "score": 61,
     "winner": null
    },
    "away": {
@@ -3724,13 +3724,13 @@
     "key": "idaho-state",
     "name": "Idaho State Bengals",
     "abbr": "IDST",
-    "score": 52,
+    "score": 82,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "19:19 - 2nd"
+   "detail": "4:14 - 2nd"
   },
   {
    "game_id": "401913420",
@@ -3761,7 +3761,7 @@
     "key": "utah-tech",
     "name": "Utah Tech Trailblazers",
     "abbr": "UTU",
-    "score": 28,
+    "score": 63,
     "winner": null
    },
    "away": {
@@ -3769,13 +3769,13 @@
     "key": "weber-state",
     "name": "Weber State Wildcats",
     "abbr": "WEB",
-    "score": 35,
+    "score": 54,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "4:00 - 1st"
+   "detail": "13:11 - 2nd"
   },
   {
    "game_id": "401913416",
@@ -3802,7 +3802,7 @@
     "key": "portland-state",
     "name": "Portland State Vikings",
     "abbr": "PRST",
-    "score": null,
+    "score": 26,
     "winner": null
    },
    "away": {
@@ -3810,13 +3810,13 @@
     "key": "eastern-washington",
     "name": "Eastern Washington Eagles",
     "abbr": "EWU",
-    "score": null,
+    "score": 2,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:59 - 1st"
   },
   {
    "game_id": "401913421",
@@ -9779,5 +9779,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-04T02:37:23+00:00"
+ "live_at": "2026-12-04T03:19:03+00:00"
 }

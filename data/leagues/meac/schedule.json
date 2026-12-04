@@ -3011,21 +3011,21 @@
     "key": "howard",
     "name": "Howard Bison",
     "abbr": "HOW",
-    "score": 60,
-    "winner": null
+    "score": 81,
+    "winner": true
    },
    "away": {
     "espn_id": "2755",
     "key": null,
     "name": "Grambling Tigers",
     "abbr": "GRAM",
-    "score": 50,
-    "winner": null
+    "score": 71,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "9:40 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401925899",
@@ -7616,5 +7616,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-04T02:46:09+00:00"
+ "live_at": "2026-12-04T03:30:32+00:00"
 }

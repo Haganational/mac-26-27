@@ -27,9 +27,9 @@ Keisha Robinson grew up in Grambling, where the band is not an activity but a we
 
 ## Barometer
 
-**62 of 100, steady.** Record 4-3 (0-0 in conference), streak W3, last five LLWWW.
+**50 of 100, steady.** Record 4-4 (0-0 in conference), streak L1, last five LWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Keisha editorializes: 68% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Keisha editorializes: 60% of stories right now.
 
 ## School and town
 
@@ -62,7 +62,7 @@ Keisha Robinson grew up in Grambling, where the band is not an activity but a we
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -85,3 +85,5 @@ Keisha Robinson grew up in Grambling, where the band is not an activity but a we
 - 2026-11-30: Social recap posted (W 70-59 vs Southern Miss Golden Eagles): https://hardwoodbricks.com/sunbelt/games/401928390.html <!-- post:401928390:recap -->
 - 2026-12-02: Social preview posted: https://hardwoodbricks.com/meac/games/401928391.html <!-- post:401928391:preview -->
 - 2026-12-03: Social preview posted: https://hardwoodbricks.com/ovc/games/401911708.html <!-- post:401911708:preview -->
+- 2026-12-04: L 71-81 at Howard Bison. Barometer 50 (steady). <!-- g:401928391 -->
+- 2026-12-04: Social recap posted (L 71-81 vs Howard Bison): https://hardwoodbricks.com/meac/games/401928391.html <!-- post:401928391:recap -->

@@ -3263,21 +3263,21 @@
     "key": null,
     "name": "Southern Illinois Salukis",
     "abbr": "SIU",
-    "score": 69,
-    "winner": null
+    "score": 84,
+    "winner": true
    },
    "away": {
     "espn_id": "265",
     "key": "washington-state",
     "name": "Washington State Cougars",
     "abbr": "WSU",
-    "score": 55,
-    "winner": null
+    "score": 69,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "10:08 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401928362",
@@ -8464,5 +8464,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-04T02:28:01+00:00"
+ "live_at": "2026-12-04T03:06:45+00:00"
 }

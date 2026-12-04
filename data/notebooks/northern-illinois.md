@@ -27,9 +27,9 @@ Rachelle Novak grew up in Downers Grove and spent twenty years as a crop insuran
 
 ## Barometer
 
-**68 of 100, buoyant.** Record 6-3 (0-0 in conference), streak W3, last five WLWWW.
+**73 of 100, buoyant.** Record 7-3 (1-0 in conference), streak W4, last five LWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Rachelle editorializes: 71% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Rachelle editorializes: 74% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Rachelle Novak grew up in Downers Grove and spent twenty years as a crop insuran
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -94,3 +94,5 @@ Rachelle Novak grew up in Downers Grove and spent twenty years as a crop insuran
 - 2026-11-28: W 72-68 at Eastern Illinois Panthers. Barometer 68 (buoyant). <!-- g:401920917 -->
 - 2026-11-28: Social recap posted (W 72-68 vs Eastern Illinois Panthers): https://hardwoodbricks.com/horizon/games/401920917.html <!-- post:401920917:recap -->
 - 2026-12-02: Social preview posted: https://hardwoodbricks.com/horizon/games/401919206.html <!-- post:401919206:preview -->
+- 2026-12-04: W 74-71 at Green Bay. Barometer 73 (buoyant). <!-- g:401919206 -->
+- 2026-12-04: Social recap posted (W 74-71 vs Green Bay): https://hardwoodbricks.com/horizon/games/401919206.html <!-- post:401919206:recap -->

@@ -27,9 +27,9 @@ Gus Ferraro ran a diner on Eighth Avenue in Greeley for thirty-one years and sti
 
 ## Barometer
 
-**44 of 100, testy.** Record 4-5 (0-0 in conference), streak L1, last five LWLWL.
+**51 of 100, steady.** Record 5-5 (1-0 in conference), streak W1, last five WLWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Gus editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Gus editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -73,7 +73,7 @@ Gus Ferraro ran a diner on Eighth Avenue in Greeley for thirty-one years and sti
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -97,3 +97,5 @@ Gus Ferraro ran a diner on Eighth Avenue in Greeley for thirty-one years and sti
 - 2026-11-28: L 66-78 at San Diego Toreros. Barometer 44 (testy). <!-- g:401917549 -->
 - 2026-11-28: Social recap posted (L 66-78 vs San Diego Toreros): https://hardwoodbricks.com/wcc/games/401917549.html <!-- post:401917549:recap -->
 - 2026-12-02: Social preview posted: https://hardwoodbricks.com/bigsky/games/401913417.html <!-- post:401913417:preview -->
+- 2026-12-04: W 76-74 vs Idaho. Barometer 51 (steady). <!-- g:401913417 -->
+- 2026-12-04: Social recap posted (W 76-74 vs Idaho): https://hardwoodbricks.com/bigsky/games/401913417.html <!-- post:401913417:recap -->
