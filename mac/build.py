@@ -432,7 +432,7 @@ def render_site() -> str:
                        nav_pages=site_chrome.PAGES, nav_teams=site_chrome.nav_teams(),
                        LG=LEAGUE.short, LG_name=LEAGUE.name, LG_region=LEAGUE.region, LG_key=LEAGUE.key, LG_tourney=LEAGUE.tournament,
                        n_teams=len(TEAMS), feat=LEAGUE.features, theme=LEAGUE.theme, art=f"backdrop-{LEAGUE.key}" if LEAGUE.key != "mac" else "backdrop",
-                       leagues=league_links(), site_up="../" * LEAGUE.path.count("/"), home=HOME, home_path=HOME_PATH)
+                       leagues=league_links(), site_up="../" * LEAGUE.path.count("/"), home=HOME, front=HOME, home_path=HOME_PATH)
     SITE_DIR.mkdir(parents=True, exist_ok=True)
     (SITE_DIR / "teams").mkdir(exist_ok=True)
 

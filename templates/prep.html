@@ -36,7 +36,7 @@
 {{ L.topbar(root="../", active="") }}
 <main id="main" class="prep">
 {% macro spr(v) %}{% if v is none %}–{% elif v < 0 %}{{ H.abbr }} {{ '%g'|format(v) }}{% elif v > 0 %}{{ A.abbr }} {{ '%g'|format(-v) }}{% else %}PK{% endif %}{% endmacro %}
-  <nav class="crumbs"><a href="../{{ home }}">{{ LG }} {{ d.season }}</a> <span class="dim">/</span> <a href="{{ g.game_id }}.html">Preview</a> <span class="dim">/</span> Game notes</nav>
+  <nav class="crumbs"><a href="../{{ front }}">{{ LG }} {{ d.season }}</a> <span class="dim">/</span> <a href="{{ g.game_id }}.html">Preview</a> <span class="dim">/</span> Game notes</nav>
   <h1>{{ an }} at {{ hn }}{% if g.neutral_site %} (neutral site){% endif %}</h1>
   <div class="meta">{{ g.et.weekday }} {{ g.et.md }}{% if not g.et.tba %}, {{ g.et.time }} ET{% endif %}{% if g.venue %} · {{ g.venue }}{% if g.venue_city %}, {{ g.venue_city }}{% endif %}{% if g.venue_state %}, {{ g.venue_state }}{% endif %}{% endif %}{% if p.tv %} · TV/stream: {{ p.tv }}{% endif %}{% if g.conference_game %} · {{ LG }} game{% endif %}
     · <button class="printbtn" onclick="window.print()">Print</button></div>
