@@ -13,7 +13,7 @@
 <main id="main">
 {% macro tlink(side) %}{% if side.key %}<a href="../teams/{{ side.key }}.html">{{ side.name }}</a>{% elif xteam.get(side.espn_id|string) %}<a href="../{{ site_up }}{{ xteam[side.espn_id|string] }}">{{ side.name }}</a>{% else %}{{ side.name }}{% endif %}{% endmacro %}
 {% macro spr(v) %}{% if v is none %}–{% elif v < 0 %}{{ home.abbr }} {{ '%g'|format(v) }}{% elif v > 0 %}{{ away.abbr }} {{ '%g'|format(-v) }}{% else %}PK{% endif %}{% endmacro %}
-  <nav class="crumbs"><a href="../{{ home }}">{{ LG }} {{ d.season }}</a> <span class="dim">/</span> <a href="../tv.html#g{{ g.game_id }}">Schedule</a> <span class="dim">/</span> Preview
+  <nav class="crumbs"><a href="../{{ front }}">{{ LG }} {{ d.season }}</a> <span class="dim">/</span> <a href="../tv.html#g{{ g.game_id }}">Schedule</a> <span class="dim">/</span> Preview
   </nav>
 
   <header class="scorehead{{ '' if g.live else ' proj' }}"{% if not g.live %} data-stamp="Model prediction"{% endif %}>
