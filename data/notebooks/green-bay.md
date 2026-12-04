@@ -69,7 +69,7 @@ Mitch Carlson grew up on a dairy farm outside De Pere and drove a snowplow for t
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -95,3 +95,4 @@ Mitch Carlson grew up on a dairy farm outside De Pere and drove a snowplow for t
 - 2026-12-02: Social preview posted: https://hardwoodbricks.com/horizon/games/401919206.html <!-- post:401919206:preview -->
 - 2026-12-04: L 71-74 vs Northern Illinois. Barometer 38 (testy). <!-- g:401919206 -->
 - 2026-12-04: Social recap posted (L 71-74 vs Northern Illinois): https://hardwoodbricks.com/horizon/games/401919206.html <!-- post:401919206:recap -->
+- 2026-12-04: Social preview posted: https://hardwoodbricks.com/horizon/games/401919209.html <!-- post:401919209:preview -->

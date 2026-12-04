@@ -70,7 +70,7 @@ Craig Halvorsen grew up in Louisville's Germantown, the son of a church organist
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -100,3 +100,4 @@ Craig Halvorsen grew up in Louisville's Germantown, the son of a church organist
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/asun/games/401920966.html <!-- post:401920966:preview -->
 - 2026-12-03: W 58-51 at Morehead State Eagles. Barometer 55 (steady). <!-- g:401920966 -->
 - 2026-12-03: Social recap posted (W 58-51 vs Morehead State Eagles): https://hardwoodbricks.com/asun/games/401920966.html <!-- post:401920966:recap -->
+- 2026-12-04: Social preview posted: https://hardwoodbricks.com/asun/games/401921109.html <!-- post:401921109:preview -->
