@@ -93,3 +93,4 @@ Nadia Haddad grew up in Dearborn, the daughter of a Lebanese-American grocer and
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/horizon/games/401919203.html <!-- post:401919203:preview -->
 - 2026-12-03: W 65-58 at Purdue Fort Wayne. Barometer 33 (testy). <!-- g:401919203 -->
 - 2026-12-03: Social recap posted (W 65-58 vs Purdue Fort Wayne): https://hardwoodbricks.com/horizon/games/401919203.html <!-- post:401919203:recap -->
+- 2026-12-04: Social preview posted: https://hardwoodbricks.com/horizon/games/401919210.html <!-- post:401919210:preview -->

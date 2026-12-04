@@ -91,3 +91,4 @@ Diane Okafor was born in Detroit to Nigerian parents and taught high school civi
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/games/401911037.html <!-- post:401911037:preview -->
 - 2026-12-02: W 68-64 vs UMass. Barometer 60 (steady). <!-- g:401911037 -->
 - 2026-12-03: Social recap posted (W 68-64 vs UMass): https://hardwoodbricks.com/games/401911037.html <!-- post:401911037:recap -->
+- 2026-12-04: Social preview posted: https://hardwoodbricks.com/games/401911041.html <!-- post:401911041:preview -->

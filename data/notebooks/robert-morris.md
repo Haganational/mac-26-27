@@ -69,7 +69,7 @@ Lauren McAllister grew up in Coraopolis and spent fifteen years as a high school
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -95,3 +95,4 @@ Lauren McAllister grew up in Coraopolis and spent fifteen years as a high school
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/horizon/games/401919205.html <!-- post:401919205:preview -->
 - 2026-12-02: L 67-69 at IU Indy. Barometer 30 (testy). <!-- g:401919205 -->
 - 2026-12-03: Social recap posted (L 67-69 vs IU Indy): https://hardwoodbricks.com/horizon/games/401919205.html <!-- post:401919205:recap -->
+- 2026-12-04: Social preview posted: https://hardwoodbricks.com/horizon/games/401919213.html <!-- post:401919213:preview -->
