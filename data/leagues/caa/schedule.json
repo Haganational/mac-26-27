@@ -4704,7 +4704,7 @@
     "key": "elon",
     "name": "Elon Phoenix",
     "abbr": "ELON",
-    "score": null,
+    "score": 27,
     "winner": null
    },
    "away": {
@@ -4712,13 +4712,13 @@
     "key": null,
     "name": "James Madison Dukes",
     "abbr": "JMU",
-    "score": null,
+    "score": 16,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "8:17 - 1st"
   },
   {
    "game_id": "401923308",
@@ -12102,5 +12102,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-04T00:26:04+00:00"
 }

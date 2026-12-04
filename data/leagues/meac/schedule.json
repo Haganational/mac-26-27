@@ -2966,7 +2966,7 @@
     "key": null,
     "name": "VCU Rams",
     "abbr": "VCU",
-    "score": null,
+    "score": 23,
     "winner": null
    },
    "away": {
@@ -2974,13 +2974,13 @@
     "key": "coppin-state",
     "name": "Coppin State Eagles",
     "abbr": "COPP",
-    "score": null,
+    "score": 14,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "6:15 - 1st"
   },
   {
    "game_id": "401928391",
@@ -7615,5 +7615,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-04T00:41:00+00:00"
 }
