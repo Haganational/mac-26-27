@@ -3499,7 +3499,7 @@
     "key": null,
     "name": "Indiana Hoosiers",
     "abbr": "IU",
-    "score": null,
+    "score": 46,
     "winner": null
    },
    "away": {
@@ -3507,13 +3507,13 @@
     "key": "western-illinois",
     "name": "Western Illinois Leathernecks",
     "abbr": "WIU",
-    "score": null,
+    "score": 24,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "8:32 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401926155",
@@ -8366,5 +8366,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-03T23:58:22+00:00"
 }

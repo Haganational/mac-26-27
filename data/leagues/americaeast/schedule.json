@@ -3806,7 +3806,7 @@
     "key": "vermont",
     "name": "Vermont Catamounts",
     "abbr": "UVM",
-    "score": null,
+    "score": 35,
     "winner": null
    },
    "away": {
@@ -3814,13 +3814,13 @@
     "key": null,
     "name": "Princeton Tigers",
     "abbr": "PRIN",
-    "score": null,
+    "score": 37,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "7:48 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401911281",
@@ -8782,5 +8782,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-03T23:59:11+00:00"
 }
