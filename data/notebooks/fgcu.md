@@ -69,7 +69,7 @@ Elena Navarro grew up in Cape Coral, the daughter of a Cuban-American charter bo
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -94,3 +94,4 @@ Elena Navarro grew up in Cape Coral, the daughter of a Cuban-American charter bo
 - 2026-11-28: Social preview posted: https://hardwoodbricks.com/asun/games/401922213.html <!-- post:401922213:preview -->
 - 2026-11-29: W 95-86 at LSU New Orleans Privateers. Barometer 53 (steady). <!-- g:401922213 -->
 - 2026-11-30: Social recap posted (W 95-86 vs LSU New Orleans Privateers): https://hardwoodbricks.com/asun/games/401922213.html <!-- post:401922213:recap -->
+- 2026-12-04: Social preview posted: https://hardwoodbricks.com/asun/games/401917559.html <!-- post:401917559:preview -->

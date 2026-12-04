@@ -71,7 +71,7 @@ Rita Yazzie spent twenty-five years running the visitor programs at an observato
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -91,3 +91,4 @@ Rita Yazzie spent twenty-five years running the visitor programs at an observato
 - 2026-12-02: Social preview posted: https://hardwoodbricks.com/bigsky/games/401913419.html <!-- post:401913419:preview -->
 - 2026-12-04: L 62-80 vs Montana. Barometer 39 (testy). <!-- g:401913419 -->
 - 2026-12-04: Social recap posted (L 62-80 vs Montana): https://hardwoodbricks.com/bigsky/games/401913419.html <!-- post:401913419:recap -->
+- 2026-12-04: Social preview posted: https://hardwoodbricks.com/bigsky/games/401913424.html <!-- post:401913424:preview -->
