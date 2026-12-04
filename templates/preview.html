@@ -16,7 +16,7 @@
   <nav class="crumbs"><a href="../{{ home }}">{{ LG }} {{ d.season }}</a> <span class="dim">/</span> <a href="../tv.html#g{{ g.game_id }}">Schedule</a> <span class="dim">/</span> Preview
   </nav>
 
-  <header class="scorehead">
+  <header class="scorehead{{ '' if g.live else ' proj' }}"{% if not g.live %} data-stamp="Model prediction"{% endif %}>
     {% for side, pts in [(away, mv.away_pts), (home, mv.home_pts)] %}
     <div class="side{{ ' t-' ~ side.key if side.key }}">
       <img src="https://a.espncdn.com/i/teamlogos/ncaa/500/{{ side.espn_id }}.png" alt="" width="48" height="48">

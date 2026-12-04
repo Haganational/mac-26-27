@@ -1648,3 +1648,9 @@ section h2 a { color: inherit; }
 .fineprint h2 { font: 800 13px/1 var(--cond); letter-spacing: .14em; text-transform: uppercase; color: var(--muted, var(--ink-2)); margin: 0 0 8px; }
 .fineprint ul { margin: 0; padding-left: 18px; font: 400 13px/1.5 var(--sans); color: var(--muted, var(--ink-2)); }
 .fineprint li { margin: 0 0 4px; }
+/* Preview plates: a translucent stamp so a projected score is never read as a real one */
+.scorehead.proj { position: relative; }
+.scorehead.proj::after { content: attr(data-stamp); position: absolute; inset: 0; display: grid; place-items: center; pointer-events: none;
+  font: 900 clamp(34px, 11.5vw, 60px)/.85 var(--cond); letter-spacing: .04em; text-transform: uppercase; text-align: center; white-space: nowrap;
+  color: color-mix(in srgb, var(--ink) 16%, transparent); transform: rotate(-5deg); }
+.scorehead.proj .side { position: relative; z-index: 1; }
