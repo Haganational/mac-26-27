@@ -1,7 +1,7 @@
-"""Weekly power rankings: the Bricks Index, a frozen Monday snapshot, and the capsules.
+"""Weekly power rankings: a frozen Monday snapshot, and the capsules.
 
-The Bricks Index, in plain terms
---------------------------------
+The power rankings, in plain terms
+---------------------------------
 1. Recent form. The same opponent- and venue-adjusted rating model as the ratings page,
    fit again with a much shorter memory: a game's weight halves every HALF_LIFE days
    (21, against 90 on the ratings page), so the last three weeks carry the number.
@@ -53,7 +53,7 @@ def _site(row: dict[str, Any], tid: str) -> str:
 
 def index(rows: list[dict[str, Any]], season: R.Ratings, prior: R.Ratings | None, now: datetime,
           teams: list[tuple[str, str, str]], p: R.Params = R.Params()) -> list[dict[str, Any]]:
-    """The Bricks Index for `teams` [(espn id, key, short)], best first, with rank."""
+    """Weekly power ranking for `teams` [(espn id, key, short)], best first, with rank."""
     fast = R.fit(rows, now, replace(p, half_life=HALF_LIFE), prior)
     pts = fast.tau / 100  # per 100 possessions -> per game
     out = []

@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Rankings Room · Hardwood Bricks</title>
-<meta name="description" content="Every mid-major in our {{ rows|length }} teams ranked four ways: our rating, the NCAA NET, the AP poll and the coaches poll, with the biggest disagreements explained.">
+<title>The Bricks Index · Hardwood Bricks</title>
+<meta name="description" content="Every mid-major in our {{ rows|length }} teams ranked four ways: The National Poll (our model), the NCAA NET, the AP poll and the coaches poll, with the biggest disagreements explained.">
 {% if noindex %}<meta name="robots" content="noindex, nofollow">
 {% else %}<meta name="robots" content="max-image-preview:large">
 {% endif %}<link rel="canonical" href="{{ base }}rankings.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Hardwood Bricks">
-<meta property="og:title" content="The Rankings Room: our numbers vs the NET and the polls">
+<meta property="og:title" content="The Bricks Index: The National Poll vs the NET and the polls">
 <meta property="og:url" content="{{ base }}rankings.html">
 <meta property="og:image" content="{{ base }}static/og/site.png">
 <meta name="theme-color" content="#2a1a10">
@@ -82,8 +82,8 @@
 <div class="bricks" aria-hidden="true"></div>
 <main class="rr">
   <div class="dateline"><span>Ratings as of {{ as_of }}</span><span class="tag">Four rankings, one table, every argument settled</span><span>{{ season }}</span></div>
-  <h1>The Rankings Room</h1>
-  <p class="dek">Our rating against the {% if net_on %}NET (through {{ net_through }}), {% endif %}AP and coaches polls{% if poll_week %} ({{ poll_week }}){% endif %}.{% if not net_on %} The NET joins as soon as the NCAA publishes it.{% endif %} <a class="how" href="#method">How to read it</a></p>
+  <h1>The Bricks Index</h1>
+  <p class="dek">The National Poll (our model) against the {% if net_on %}NET (through {{ net_through }}), {% endif %}AP and coaches polls{% if poll_week %} ({{ poll_week }}){% endif %}.{% if not net_on %} The NET joins as soon as the NCAA publishes it.{% endif %} <a class="how" href="#method">How to read it</a></p>
 
   <div class="boards">
     {% if net_on %}
@@ -105,7 +105,7 @@
       <button type="button" id="by-gap" aria-pressed="false">Biggest gaps</button>
     </div>
     <table class="tbl" id="tbl">
-      <thead><tr><th>Ours</th><th class="l">Team</th><th>NET</th><th>AP</th><th class="hide-sm">Coaches</th><th title="Our rank minus the {% if net_on %}NET{% else %}poll{% endif %} rank: green means we have them higher">Gap</th>{% if net_on %}<th class="hide-sm" title="Quad 1 record">Q1</th>{% endif %}<th class="hide-sm" title="Wins Above Bubble: the résumé number">WAB</th><th class="l why">Why</th></tr></thead>
+      <thead><tr><th title="The National Poll: our model's rank">Natl Poll</th><th class="l">Team</th><th>NET</th><th>AP</th><th class="hide-sm">Coaches</th><th title="Our rank minus the {% if net_on %}NET{% else %}poll{% endif %} rank: green means we have them higher">Gap</th>{% if net_on %}<th class="hide-sm" title="Quad 1 record">Q1</th>{% endif %}<th class="hide-sm" title="Wins Above Bubble: the résumé number">WAB</th><th class="l why">Why</th></tr></thead>
       <tbody>
       {% for r in rows %}
         <tr class="{% if loop.index > 30 %}more {% endif %}{% if r.tag %}has-why{% endif %}" data-lg="{{ r.conf_short }}" data-ours="{{ r.ours }}" data-gap="{{ (r.gap|abs) if r.gap is not none else -1 }}">
@@ -153,7 +153,7 @@
   <section id="method" aria-labelledby="h-method">
     <h2 id="h-method">How to read it</h2>
     <dl>
-      <dt>Ours</dt><dd>Our adjusted efficiency rating rank among all {{ n_teams }} D-I teams, from every box score, adjusted for opponent and site.</dd>
+      <dt>Natl Poll</dt><dd>The National Poll, our model's rank: adjusted efficiency rating rank among all {{ n_teams }} D-I teams, from every box score, adjusted for opponent and site.</dd>
       <dt>NET</dt><dd>The NCAA's own ranking, the committee's main sorting tool. It mixes a team-value index (results, opponent, site) with an efficiency rating that caps margin.</dd>
       <dt>AP, Coaches</dt><dd>The weekly polls. "RV" means receiving votes outside the top 25.</dd>
       <dt>Gap</dt><dd>Our rank against the NET{% if not net_on %} (the AP or coaches rank until the NET is out){% endif %}. Green: we have them higher. Red: they do. A reason appears at {{ gap }} spots or more.</dd>

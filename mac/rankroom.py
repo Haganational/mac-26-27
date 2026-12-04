@@ -1,4 +1,4 @@
-"""The Rankings Room: our rating beside the NET, the AP poll and the coaches poll (Matthew, Dec 1 2026).
+"""The Bricks Index (was the Rankings Room; renamed by Matthew Dec 4 2026): The National Poll (our rating) beside the NET, the AP poll and the coaches poll.
 
 Every team in our 27 editions, one row each: our rank, NET, AP, coaches, and the gap between us and the NET
 (or, until the NET is out, between us and the polls). Each big gap gets a one-line reason built from the
