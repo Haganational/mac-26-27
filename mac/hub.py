@@ -668,7 +668,7 @@ def build(site_root: Path | None = None, base: str = SITE_BASE) -> Path:
     except Exception as e:  # noqa: BLE001 - search must never take the front page down
         print(f"find: skipped ({e})")
         n_find = 0
-    html = env.get_template("hub.html").render(den=den, tb=tb, weave=weave_billing(now), night=night, pin=pin,
+    html = env.get_template("hub.html").render(stand_faces=weekly.face_css_url([e["key"] for e in eds]), den=den, tb=tb, weave=weave_billing(now), night=night, pin=pin,
         eds=eds, names=names, base=base, season=SEASON_LABEL, noindex=SITE_NOINDEX,
         rotation=rotation, ribbon=ribbon(eds, night), top100=top_hundred(), n_find=n_find,
         lead=lead, river=[x for x in ranked if not any(r["href"] == x["href"] for r in rotation[:1])][:7], n_recaps=len(recaps), home=home, tops=tops,

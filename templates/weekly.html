@@ -18,7 +18,10 @@
   "headline": lead.headline, "description": lead.deck, "datePublished": issue.date, "articleSection": paper.plain if paper else name,
   "author": {"@type": "Person", "name": "Matthew Hagan"}, "publisher": {"@id": site_url ~ "#org"},
   "mainEntityOfPage": site_url ~ "weekly/" ~ number ~ ".html"}|tojson }}</script>
+{% if paper and paper.face_url %}<link rel="stylesheet" href="{{ paper.face_url }}">{% endif %}
 <style>
+  {% if paper and paper.face %}.bw-head.pp.has-face .bw-name, .bw-head.pp.has-face .bw-name i { font-family: {{ paper.face.stack|safe }}; font-weight: 400; letter-spacing: 0; {% if paper.face.case == "none" %}text-transform: none;{% endif %}{% if paper.face.lh %} line-height: {{ paper.face.lh }}; padding-top: .08em;{% endif %} }
+  {% if paper.face.scale %}.bw-head.pp.has-face .bw-name { font-size: calc(clamp(40px, 8.4vw, 92px) * {{ paper.face.scale }}); }{% endif %}{% endif %}
   /* A sheet of newsprint: the same paper in light and dark mode, like a page laid on the desk. */
   .bw { --p:#f4efe4; --ink:#1a1410; --ink2:#4a4038; --mut:#857a6c; --rule:rgba(29,22,17,.16); --rule2:rgba(29,22,17,.6); --c:{{ accent }};
         background: var(--p); color: var(--ink); font-family: var(--serif); max-width: 1120px; margin: 14px auto 28px;
@@ -675,7 +678,7 @@
 <main id="main">
 <article class="bw{% if paper and paper.sidebar == 'left' %} side-left{% endif %}{% if paper %} tone-{{ paper.tone }}{% endif %}">
   {% if paper %}
-  <div class="bw-head pp pp-{{ paper.style }}">
+  <div class="bw-head pp pp-{{ paper.style }}{% if paper.face %} has-face{% endif %}">
     <div class="bw-plate">
       <div class="bw-ear"><b>Vol. {{ volume or 1 }} · No. {{ issue.edition }}</b>{{ issue.label or "Published weekly" }}</div>
       <h1 class="bw-name">{% for p in paper.parts %}{% if p.accent %}<i>{{ p.text }}</i>{% else %}{{ p.text }}{% endif %}{% endfor %}</h1>
