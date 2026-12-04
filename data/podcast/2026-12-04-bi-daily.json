@@ -1,0 +1,235 @@
+{
+ "id": "2026-12-04-bi-daily",
+ "date": "2026-12-04",
+ "title": "JuiceBox Bi-Daily: Who Gets the VIP Treatment",
+ "blurb": "Jensen Huang admits chips were smuggled into China, Nvidia's $25 million ballroom check, DraftKings' VIPs, Toledo's uncounted ballots, and Matthew on performative bipartisanship.",
+ "explicit": false,
+ "kind": "bonus: the JuiceBox Bi-Daily, Mon/Wed/Fri morning news show. Crew lines voiced with ElevenLabs (eleven_v3); Matthew's segment is his own recording, never synthesized (raw recording kept out of the repo). Not made by the daily render.",
+ "disclosure": "Brett, Merv and Leslie are fictional AI personas. Matthew Hagan is real, and his segment is his own recording.",
+ "cover": "static/podcast/bi-daily/2026-12-04-square.jpg",
+ "plate": "static/podcast/bi-daily/2026-12-04-plate.jpg",
+ "clip": [
+  274.0,
+  307.6
+ ],
+ "notes": {
+  "voices": {
+   "brett": "TX3LPaxmHKxFdv7VOQHJ",
+   "merv": "bew5PORIqWCGEshwlj2t (Bi-Daily news voice)",
+   "leslie": "EXAVITQu4vr4xnSDxMaL",
+   "matthew": "the real Matthew, recorded Dec 4 2026"
+  },
+  "transcript": "Matthew's lines are a machine transcript of his recording (ElevenLabs scribe_v1).",
+  "music": "original sine pad (A minor, F, C, G), made with ffmpeg",
+  "news": {
+   "item": "Stories: Jensen Huang's public Senate hearing (BBC); Nvidia's $25M ballroom donation and China chip approval (The Lever); parents sue Google over Gemini in schools (Florida Phoenix/Stateline); DraftKings' VIP program (ProPublica); Lucas County's uncounted ballots (Ohio Capital Journal); Nevada U.S. attorney nominee asks to withdraw (Nevada Independent); Florida AG sues medical marijuana companies (Florida Phoenix); Toledo 85, Ohio 82 (Hardwood Bricks data); Downtown Cleveland holiday storefront contest (Signal Cleveland). The crew's lines are opinion.",
+   "sources": [
+    "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
+    "https://www.levernews.com/the-white-house-asked-nvidia-for-25m-ballroom-donation-before-okaying-chip-sales-to-china/",
+    "https://floridaphoenix.com/2026/12/03/repub/parents-across-8-states-sue-google-over-ai-in-schools/",
+    "https://www.propublica.org/article/sports-betting-draftkings-fanduel-addiction-profile",
+    "https://ohiocapitaljournal.com/2026/12/03/lucas-county-missed-more-than-2500-ballots-enough-to-flip-an-ohio-house-race/",
+    "https://thenevadaindependent.com/article/nevadas-us-attorney-nominee-asks-to-be-withdrawn-says-doj-has-no-intention-of-advancing-him/",
+    "https://floridaphoenix.com/2026/12/03/uthmeier-sues-marijuana-companies-in-florida-alleging-deceptive-marketing/",
+    "https://signalcleveland.org/downtown-cleveland-holiday-window-decorating-competition-storefronts-memories-of-christmases-past/"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "part": "hook",
+   "who": "brett",
+   "text": "Good morning, and welcome to the JuiceBox Bi-Daily. I'm Brett Busberger, with Merv and Leslie. Edwin is still suspended, and my laptop still plays Lee Greenwood when it boots. The theme this Friday. Who gets the VIP treatment."
+  },
+  {
+   "part": "talk",
+   "who": "leslie",
+   "text": "[laughs] Not us. We get Lee Greenwood."
+  },
+  {
+   "part": "talk",
+   "who": "brett",
+   "text": "Start in the Senate. Jensen Huang, the Nvidia boss, sat for his first public hearing yesterday. Three hours. And he said, regretfully, he does believe computers carrying Nvidia chips are being smuggled into China. He blamed customers, not the company."
+  },
+  {
+   "part": "talk",
+   "who": "merv",
+   "text": "Senators from both parties accused him of lying and endangering national security. He was reinstated as chief executive eleven days after stepping down, at the president's urging."
+  },
+  {
+   "part": "talk",
+   "who": "leslie",
+   "text": "And while the hearing was still going, the president told the New York Times he still supports him, but he could very easily change his mind."
+  },
+  {
+   "part": "talk",
+   "who": "merv",
+   "text": "[dry] VIP treatment. Revocable at any time."
+  },
+  {
+   "part": "talk",
+   "who": "brett",
+   "text": "Leslie. Who Paid For It."
+  },
+  {
+   "part": "talk",
+   "who": "leslie",
+   "text": "[bright] Oh, this is the good one. The White House asked Nvidia for twenty five million dollars for the East Wing ballroom. Months later, the White House approved Nvidia's H two hundred chips for sale in China."
+  },
+  {
+   "part": "talk",
+   "who": "brett",
+   "text": "And yesterday Huang explained the check. He said it wasn't for President Trump's ballroom. It was for the United States' ballroom."
+  },
+  {
+   "part": "talk",
+   "who": "merv",
+   "text": "Then I'd like my invitation."
+  },
+  {
+   "part": "talk",
+   "who": "leslie",
+   "text": "Senator Warren and Congressman Dave Min have been asking tech companies about those ballroom checks for a year. They wrote that Meta and Nvidia did not deny a possible quid pro quo."
+  },
+  {
+   "part": "talk",
+   "who": "brett",
+   "text": "Twenty five million dollars. That is a very expensive ticket to a dance. Merv, the A I desk."
+  },
+  {
+   "part": "talk",
+   "who": "merv",
+   "text": "Parents in eight states have filed a class action against Google. They say Google told school districts to accept its Gemini A I tools, or risk losing search in their classrooms in 2027."
+  },
+  {
+   "part": "talk",
+   "who": "leslie",
+   "text": "So the kids get the chatbot whether they want it or not. That's not a VIP pass. That's a wristband you can't take off."
+  },
+  {
+   "part": "talk",
+   "who": "brett",
+   "text": "And the VIP treatment nobody should get. ProPublica followed a young Celtics fan who drained his retirement account and lost his home on the way to nearly a hundred thousand dollars in losses. DraftKings made him a diamond VIP. A suite at the Garden. Dinner with old Celtics."
+  },
+  {
+   "part": "talk",
+   "who": "merv",
+   "text": "The reporter tested it. Bet like a problem gambler on purpose. Lost nearly six thousand dollars in three weeks. And got made a VIP too."
+  },
+  {
+   "part": "talk",
+   "who": "leslie",
+   "text": "The house always remembers your name, honey. Especially when you can't afford it."
+  },
+  {
+   "part": "talk",
+   "who": "brett",
+   "text": "We post our record every day on this network, and it's entertainment. If it stops being fun, one eight hundred GAMBLER."
+  },
+  {
+   "part": "talk",
+   "who": "brett",
+   "text": "Let's come home. Merv."
+  },
+  {
+   "part": "talk",
+   "who": "merv",
+   "text": "In Toledo, Lucas County found more than two thousand five hundred early ballots that were never counted. They found them after the election was certified. And they flipped a state House race. The Republican had been up by forty votes. Now the Democrat leads by three hundred twelve."
+  },
+  {
+   "part": "talk",
+   "who": "leslie",
+   "text": "And the Democrat credits his wife. She kept tracking the absentee numbers and noticed they didn't add up."
+  },
+  {
+   "part": "talk",
+   "who": "merv",
+   "text": "The secretary of state says the county board needs new leadership. The recount goes ahead anyway."
+  },
+  {
+   "part": "talk",
+   "who": "brett",
+   "text": "Count every ballot. Even the ones in the back room. Spin around the towns. In Las Vegas, the man the White House nominated as Nevada's top federal prosecutor asked the president to withdraw him. He says the Justice Department never even sent his paperwork to the Senate, almost ten months in."
+  },
+  {
+   "part": "talk",
+   "who": "leslie",
+   "text": "So the interim prosecutor stays, even though courts keep saying that's illegal. VIP treatment for the placeholder."
+  },
+  {
+   "part": "talk",
+   "who": "brett",
+   "text": "In Florida, the attorney general is suing the state's biggest medical marijuana companies, saying their health claims aren't backed by the evidence."
+  },
+  {
+   "part": "talk",
+   "who": "merv",
+   "text": "[dry] In Florida. The state that sold you the Fountain of Youth."
+  },
+  {
+   "part": "talk",
+   "who": "brett",
+   "text": "And in Athens, the Bobcats dropped a three-point thriller to Toledo on Wednesday night, eighty five to eighty two."
+  },
+  {
+   "part": "talk",
+   "who": "leslie",
+   "text": "Next time, Cats."
+  },
+  {
+   "part": "talk",
+   "who": "brett",
+   "text": "One good thing. Downtown Cleveland's holiday storefront contest is back. Nearly seventy businesses are decorating their windows, a nod to the old May Company and Higbee's displays, and you get to vote through December thirteenth."
+  },
+  {
+   "part": "talk",
+   "who": "merv",
+   "text": "Finally, a VIP list anybody can get on. Walk downtown."
+  },
+  {
+   "part": "talk",
+   "who": "brett",
+   "text": "[laughs] Okay. The boss watched that hearing all day yesterday."
+  },
+  {
+   "part": "talk",
+   "who": "leslie",
+   "text": "[laughs] He took notes."
+  },
+  {
+   "part": "talk",
+   "who": "brett",
+   "text": "Matthew, you've heard all of it. What stuck?"
+  },
+  {
+   "part": "talk",
+   "who": "matthew",
+   "text": "Performative bipartisan, that's what stuck, Brett."
+  },
+  {
+   "part": "talk",
+   "who": "brett",
+   "text": "[warm] Performative bipartisan. I like it. Then it's all yours. A few minutes with Matthew."
+  },
+  {
+   "part": "talk",
+   "who": "matthew",
+   "text": "Well, here we go. Uh, Jensen Huang dragged in front of a bipartisan Senate committee. Bipartisan just for show. These folks know what's coming, both in a month when a whole new cast of characters is sworn into both chambers, um, and in two years when a lot of them will be facing reelection in what they formerly thought were safe seats. So take the grilling of NVIDIA's CEO for what it's worth. Um, but by the by, this is a good thing, and this guy is dead to rights. Elizabeth Warren made him perjure himself. Um, his entire board is going to be seeing subpoenas. Uh, congratulations on that reinstatement. You earned yourself a grilling in front of a newly unified bipartisan Senate committee. Um, and the depth of this scandal is, uh, you know, it's some real treasonous stuff. It will make Watergate, the Iran-Contra affair, Trump's previous dozen or so impeachable offenses, it's gonna make that all look like child's play. Uh, so what a moment. Uh, I look forward to more to come. Uh, but democracy working on Thursday, December 3rd. How about that?"
+  },
+  {
+   "part": "talk",
+   "who": "brett",
+   "text": "That's the Bi-Daily. Leslie, Merv, thank you. Edwin, we'll see you when IT says so."
+  },
+  {
+   "part": "talk",
+   "who": "leslie",
+   "text": "[laughs] Scan your files, Edwin."
+  },
+  {
+   "part": "talk",
+   "who": "brett",
+   "text": "Growth. See you Monday."
+  }
+ ]
+}
