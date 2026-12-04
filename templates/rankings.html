@@ -153,7 +153,7 @@
   <section id="method" aria-labelledby="h-method">
     <h2 id="h-method">How to read it</h2>
     <dl>
-      <dt>Natl Poll</dt><dd>The National Poll, our model's rank: adjusted efficiency rating rank among all {{ n_teams }} D-I teams, from every box score, adjusted for opponent and site.</dd>
+      <dt>Natl Poll</dt><dd>The National Poll, our model's rank: adjusted efficiency rating rank among all {{ n_teams }} D-I teams, from every box score, adjusted for opponent and site. Built to predict, with a short memory: a game's weight halves every 45 days, so how a team is playing now counts most.</dd>
       <dt>NET</dt><dd>The NCAA's own ranking, the committee's main sorting tool. It mixes a team-value index (results, opponent, site) with an efficiency rating that caps margin.</dd>
       <dt>AP, Coaches</dt><dd>The weekly polls. "RV" means receiving votes outside the top 25.</dd>
       <dt>Gap</dt><dd>Our rank against the NET{% if not net_on %} (the AP or coaches rank until the NET is out){% endif %}. Green: we have them higher. Red: they do. A reason appears at {{ gap }} spots or more.</dd>
