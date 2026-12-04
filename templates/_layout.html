@@ -203,6 +203,7 @@
   <div class="body">{{ n.html|safe }}</div>
   {% if n.video %}<p class="on-video"><a href="{{ n.video.url }}" target="_blank" rel="noopener">▶ On the video: {{ n.video.title }}</a></p>{% endif %}
   {% if n.ref %}<p class="on-video"><a href="{{ n.ref.url }}">↗ About: {{ n.ref.title }}</a></p>{% endif %}
+  {% if n.tags %}<p class="tagrow" style="display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13.5px;margin:10px 0">{% for t in n.tags %}<a href="{{ root }}{{ site_up }}tags/{{ t.slug }}.html" rel="tag">{{ t.name }}</a>{% endfor %}</p>{% endif %}
   {% for ph in n.photos %}<figure class="photo"><a href="{{ root }}{{ ph.src }}"><img src="{{ root }}{{ ph.src }}" alt="{{ ph.caption or n.title or 'Game photo' }}" loading="lazy"></a>
     <figcaption>{{ ph.caption }}{% if ph.credit %}{% if ph.caption %} · {% endif %}<span class="credit">Photo: {{ ph.credit }}</span>{% endif %}</figcaption></figure>
   {% endfor %}{% endif %}

@@ -2,13 +2,15 @@
 <!doctype html>
 <html lang="en">
 <head>
-{% set page_title %}{{ n.title or 'Article' }} · {{ site_name }}{% endset %}{% set page_desc %}{{ n.text|truncate(155) }}{% endset %}
+{% set page_title %}{{ n.search_title or n.title or 'Article' }} · Hardwood Bricks{% endset %}{% set page_desc %}{{ n.text|truncate(155) }}{% endset %}
 {{ L.head(page_title, page_desc, root="../", path="articles/" ~ n.slug ~ ".html", image=(n.photos[0].src if n.photos else "static/og/notes.png"), og_type="article") }}
+{% if ld_json %}<script type="application/ld+json">{{ ld_json|safe }}</script>{% endif %}
 <style>
   .article { max-width: 720px; }
   .article h1 { margin: 6px 0 8px; line-height: 1.15; }
   .article .meta { font-size: 13px; color: var(--muted); }
   .article .body { font-size: 17.5px; line-height: 1.65; }
+  .tagrow { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 14px 0; font-size: 14px; } .tagrow a { text-decoration: underline; text-underline-offset: 3px; }
   .article figure.photo img { max-width: 100%; border-radius: 8px; }
 </style>
 </head>
@@ -24,6 +26,7 @@
     {% if n.author %}{{ L.byline(n, "../") }}{% endif %}
     <div class="body">{{ n.html|safe }}</div>
     {% if n.video %}<p class="on-video"><a href="{{ n.video.url }}" target="_blank" rel="noopener">▶ On the video: {{ n.video.title }}</a></p>{% endif %}
+  {% if n.tags %}<p class="tagrow">{% for t in n.tags %}<a href="../{{ site_up }}tags/{{ t.slug }}.html" rel="tag">{{ t.name }}</a>{% endfor %}</p>{% endif %}
   {% if n.ref %}<p class="on-video"><a href="{{ n.ref.url }}">↗ About: {{ n.ref.title }}</a></p>{% endif %}
     {% for ph in n.photos %}<figure class="photo"><a href="../{{ ph.src }}"><img src="../{{ ph.src }}" alt="{{ ph.caption or n.title or 'Photo' }}" loading="lazy"></a>
       <figcaption>{{ ph.caption }}{% if ph.credit %}{% if ph.caption %} · {% endif %}<span class="credit">Photo: {{ ph.credit }}</span>{% endif %}</figcaption></figure>

@@ -299,3 +299,17 @@ def test_front_rotation_and_find_index(tmp_path):
     kinds = {i["k"] for i in items}
     assert {"Conference", "Team", "Player"} <= kinds and "Game" not in kinds
     assert any(i["k"] == "Team" and "zips" in i.get("h", "") for i in items), "nicknames are searchable"
+
+
+def test_tags_find_people_teams_and_conference(tmp_path):
+    """Fieldhouse Notes are tagged from their own words: a coach by name, a team by its short name inside its
+    own conference, and never a state after a comma ("Athens, Ohio")."""
+    from mac import storytags as tags
+    meta = {"title": "Potty Mouthed Martin Out at UMass", "ref": "/teams/umass.html | Massachusetts Minutemen", "tags": "Coaching changes"}
+    body = "Frank Martin has been relieved of his duties at UMass. The Minutemen lost to Eastern Michigan. Filed from Athens, Ohio."
+    got = {t["name"]: t for t in tags.detect(meta, body, "mac", tmp_path)}
+    assert got["Frank Martin"]["kind"] == "Coach" and got["Frank Martin"]["href"] == "teams/umass.html"
+    assert "Massachusetts Minutemen" in got and "Eastern Michigan Eagles" in got
+    assert "Ohio Bobcats" not in got
+    assert got["Coaching changes"]["kind"] == "Topic" and "Mid-American Conference" in got
+    assert [t["kind"] for t in got.values()][0] == "Coach"  # people lead

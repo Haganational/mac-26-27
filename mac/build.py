@@ -389,6 +389,13 @@ def render_site() -> str:
     game_teams = {g["game_id"]: [t for t in (g["home"].get("key"), g["away"].get("key")) if t] for g in sched}
     # Fieldhouse Notes: filed with games, teams, players and in the feed (MAC only for now).
     dispatches = notes.load(game_teams=game_teams) if LEAGUE.has("notes") else []
+    # A story filed "about" one of this edition's team pages belongs on that team's page too (Dec 4 2026: the
+    # Frank Martin article linked to UMass but UMass did not link back, so search had no path from team to story).
+    own = {t["key"] for t in data["teams"]}
+    for n in dispatches:
+        m_ref = re.match(rf"/{re.escape(LEAGUE.path)}teams/([\w-]+)\.html", (n.get("ref") or {}).get("url") or "")
+        if m_ref and m_ref.group(1) in own and m_ref.group(1) not in n["teams"]:
+            n["teams"].append(m_ref.group(1))
     notes.copy_photos(dispatches, SITE_DIR)
     data["news"] = notes.merge_feed(news.view(now, limit=30), dispatches, now, limit=30)
     try:
@@ -605,6 +612,9 @@ def render_site() -> str:
         (SITE_DIR / "games" / f"{g['game_id']}-notes.html").write_text(prep_tpl.render(
             d=data, g=g, p=prep.context(g, games, standings, profiles, coach_for, (m or {}).get("opp_form") or {})))
     preview_story.save(previews_saved)
+    for n in dispatches:  # original articles are news too, so Google News hears about them the day they run
+        if n.get("article") and n.get("title"):
+            news_items.append((n["href"], n.get("search_title") or n["title"], n["published"]))
     (SITE_DIR / "news-sitemap.xml").write_text(site_chrome.news_sitemap(news_items, built_at))
     desk.sort(key=lambda x: x["published"], reverse=True)
     # The Bricks Score picks the lead (mac.frontscore); on this edition's own front only its own home teams
@@ -818,7 +828,23 @@ def render_notes(env: Environment, data: dict[str, Any], season: list[dict[str, 
     for n in dispatches:
         if n.get("article"):
             (SITE_DIR / "articles").mkdir(parents=True, exist_ok=True)
-            (SITE_DIR / "articles" / f"{n['slug']}.html").write_text(art_tpl.render(d=data, n=n))
+            ld = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": (n.get("search_title") or n["title"] or "Article")[:110],
+                  "datePublished": n["published"], "dateModified": n["published"],
+                  "mainEntityOfPage": f"{site_chrome.SITE_URL}articles/{n['slug']}.html",
+                  "description": n["text"][:200],
+                  "author": ({"@type": "Person", "name": n["author"]} if n.get("author")
+                             else {"@type": "Organization", "name": "Hardwood Bricks", "url": "https://hardwoodbricks.com/"}),
+                  "publisher": {"@type": "Organization", "name": "Hardwood Bricks", "url": "https://hardwoodbricks.com/"}}
+            if n["photos"]:
+                ld["image"] = [f"{site_chrome.SITE_URL}{ph['src']}" for ph in n["photos"][:3]]
+            about = [t for t in data["teams"] if t["key"] in n["teams"]]
+            if n.get("tags"):
+                ld["keywords"] = ", ".join(t["name"] for t in n["tags"])
+                ld["mentions"] = [{"@type": "Person", "name": t["name"]} for t in n["tags"] if t["kind"] in ("Coach", "Player")]
+            if about:
+                ld["about"] = [{"@type": "SportsTeam", "name": t.get("name") or t.get("short"), "url": f"{site_chrome.SITE_URL}teams/{t['key']}.html"} for t in about]
+            (SITE_DIR / "articles" / f"{n['slug']}.html").write_text(art_tpl.render(
+                d=data, n=n, ld_json=json.dumps(ld).replace("</", "<\\/")))
 
     (SITE_DIR / "notes.html").write_text(env.get_template("notes.html").render(
         d=data, notes=dispatches, game_links=links, author_games=[(k, v) for k, v in groups if v],

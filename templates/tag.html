@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<base href="../">
+<title>{{ tag.name }}: news and notes · Hardwood Bricks</title>
+<meta name="description" content="{{ tag.stories|length }} {{ 'story' if tag.stories|length == 1 else 'stories' }} about {{ tag.name }}{% if tag.sub %} ({{ tag.sub }}){% endif %} from Hardwood Bricks. Latest: {{ tag.stories[0].title }}.">
+{% if noindex %}<meta name="robots" content="noindex, nofollow">
+{% else %}<meta name="robots" content="max-image-preview:large">
+{% endif %}<link rel="canonical" href="{{ base }}tags/{{ tag.slug }}.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hardwood Bricks">
+<meta property="og:title" content="{{ tag.name }}: news and notes">
+<meta property="og:url" content="{{ base }}tags/{{ tag.slug }}.html">
+<meta property="og:image" content="{{ base }}static/og/site.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2a1a10">
+<link rel="icon" href="static/og/icon-192.png" type="image/png">
+{% include "_hub_style.html" %}
+{% include "_tag_style.html" %}
+<script type="application/ld+json">{{ ld_json|safe }}</script>
+</head>
+<body>
+{% from "_hub_bar.html" import hub_bar, hub_foot %}{{ hub_bar(eds, "tags/") }}
+<main class="mast">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="./">Hardwood Bricks</a> / <a href="tags/">Tags</a> / {{ tag.name }}</nav>
+  <p class="tg-kind">{{ tag.kind }}{% if tag.sub %} · {{ tag.sub }}{% endif %}</p>
+  <h1>{{ tag.name }}</h1>
+  {% if tag.href %}<p class="tg-go"><a href="{{ tag.href }}">{% if tag.kind == 'Player' %}Stats and game log{% elif tag.kind == 'Conference' %}Scores and standings{% elif tag.kind == 'Team' %}Schedule, scores and roster{% else %}Team page{% endif %} →</a></p>{% endif %}
+  <ul class="tg-list">
+    {% for s in tag.stories %}<li><span class="k">{{ s.league }} · {{ s.date }}{% if s.author %} · {{ s.author }}{% endif %}</span><a href="{{ s.href }}">{{ s.title }}</a><p>{{ s.dek }}</p></li>
+    {% endfor %}
+  </ul>
+</main>
+{% call hub_foot(eds) %}<a href="tags/">Every tag</a>.{% endcall %}
+</body>
+</html>
