@@ -4088,21 +4088,21 @@
     "key": "prairie-view",
     "name": "Prairie View A&M Panthers",
     "abbr": "PV",
-    "score": 68,
-    "winner": null
+    "score": 87,
+    "winner": true
    },
    "away": {
     "espn_id": "2299",
     "key": null,
     "name": "Jarvis Christian Bulldogs",
     "abbr": "JVCU",
-    "score": 33,
-    "winner": null
+    "score": 38,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "9:07 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911708",
@@ -4129,7 +4129,7 @@
     "key": null,
     "name": "Tennessee State Tigers",
     "abbr": "TNST",
-    "score": null,
+    "score": 4,
     "winner": null
    },
    "away": {
@@ -4137,13 +4137,13 @@
     "key": "grambling",
     "name": "Grambling Tigers",
     "abbr": "GRAM",
-    "score": null,
+    "score": 1,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "18:39 - 1st"
   },
   {
    "game_id": "401925899",
@@ -10905,5 +10905,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-04T22:27:03+00:00"
+ "live_at": "2026-12-04T23:05:24+00:00"
 }
