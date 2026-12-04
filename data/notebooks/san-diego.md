@@ -70,7 +70,7 @@ Rafa Ibarra grew up in Linda Vista, a few blocks below Alcala Park, and paid for
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -93,3 +93,4 @@ Rafa Ibarra grew up in Linda Vista, a few blocks below Alcala Park, and paid for
 - 2026-11-30: Social preview posted: https://hardwoodbricks.com/mw/games/401917555.html <!-- post:401917555:preview -->
 - 2026-12-02: W 69-68 vs Hawai'i Rainbow Warriors. Barometer 83 (giddy). <!-- g:401917555 -->
 - 2026-12-02: Social recap posted (W 69-68 vs Hawai'i Rainbow Warriors): https://hardwoodbricks.com/mw/games/401917555.html <!-- post:401917555:recap -->
+- 2026-12-04: Social preview posted: https://hardwoodbricks.com/mw/games/401917560.html <!-- post:401917560:preview -->

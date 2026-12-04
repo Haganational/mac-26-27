@@ -70,7 +70,7 @@ Carlos Varga grew up in Chula Vista and spent twenty-five years as an interpreti
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -92,3 +92,4 @@ Carlos Varga grew up in Chula Vista and spent twenty-five years as an interpreti
 - 2026-11-26: Social preview posted: https://hardwoodbricks.com/pac12/games/401920535.html <!-- post:401920535:preview -->
 - 2026-11-28: L 75-78 vs (neutral) Texas Tech Red Raiders. Barometer 57 (steady). <!-- g:401920535 -->
 - 2026-11-28: Social recap posted (L 75-78 vs Texas Tech Red Raiders): https://hardwoodbricks.com/pac12/games/401920535.html <!-- post:401920535:recap -->
+- 2026-12-04: Social preview posted: https://hardwoodbricks.com/mw/games/401924914.html <!-- post:401924914:preview -->

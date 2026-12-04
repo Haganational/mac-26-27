@@ -70,7 +70,7 @@ Siobhan Doyle edits The Kenmore Clarion and covers the Terriers with a big heart
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -93,3 +93,4 @@ Siobhan Doyle edits The Kenmore Clarion and covers the Terriers with a big heart
 - 2026-11-30: Social preview posted: https://hardwoodbricks.com/a10/games/401911203.html <!-- post:401911203:preview -->
 - 2026-12-02: L 55-65 at Fordham Rams. Barometer 53 (steady). <!-- g:401911203 -->
 - 2026-12-02: Social recap posted (L 55-65 vs Fordham Rams): https://hardwoodbricks.com/a10/games/401911203.html <!-- post:401911203:recap -->
+- 2026-12-04: Social preview posted: https://hardwoodbricks.com/americaeast/games/401923403.html <!-- post:401923403:preview -->
