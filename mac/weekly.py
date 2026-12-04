@@ -158,7 +158,7 @@ PAPERS: dict[str, dict[str, Any]] = {
     "asun": {"name": "The River City *Rebound*", "capital": "Jacksonville, Fla.", "backup": "Fort Myers, Fla.",
              "motto": "Young league. Always coming back.", "style": "river", "accent": "#1d6b74", "second": "#d08a3a",
              "sidebar": "right", "photo": False, "tone": "cream"},
-    "mw": {"name": "The Pit *Report*", "capital": "Albuquerque, N.M.", "backup": "Las Vegas, Nev.",
+    "mw": {"name": "Pit *Report*", "capital": "Albuquerque, N.M.", "backup": "Las Vegas, Nev.",
            "motto": "High desert. Thin air. Loud nights.", "style": "mesa", "accent": "#23827f", "second": "#b9572c",
            "sidebar": "left", "photo": False, "tone": "aged"},
     "pac12": {"name": "The Timberline *Telegraph*", "capital": "Boise, Idaho", "backup": "Spokane, Wash.",
@@ -173,7 +173,7 @@ PAPERS: dict[str, dict[str, Any]] = {
     "sunbelt": {"name": "The Live Oak *Ledger*", "capital": "Mobile, Ala.", "backup": "Boone, N.C.",
                 "motto": "Porch talk under the Spanish moss.", "style": "oak", "accent": "#4f6b3a", "second": "#8a5a2b",
                 "sidebar": "right", "photo": False, "tone": "cream"},
-    "metro": {"name": "The Hudson *Line*", "capital": "Poughkeepsie, N.Y.", "backup": "Buffalo, N.Y.",
+    "metro": {"name": "Hudson *Line*", "capital": "Poughkeepsie, N.Y.", "backup": "Buffalo, N.Y.",
               "motto": "Thirteen stops from Buffalo to Emmitsburg. All aboard.", "style": "hl-timetable", "accent": "#1f5e4a", "second": "#d49a1f",
               "sidebar": "right", "photo": True, "tone": "ivory",
               "image": {"file": "paper-metro-walkway.jpg", "caption": "The Poughkeepsie Bridge over the Hudson, now the Walkway Over the Hudson",
@@ -185,13 +185,13 @@ PAPERS: dict[str, dict[str, Any]] = {
                 "image": {"file": "paper-bigwest-pier.jpg", "caption": "The pier and the beach at Long Beach, about 1908",
                           "credit": "Panoramic Photographs collection, Library of Congress", "license": "No known restrictions",
                           "source": "https://www.loc.gov/item/2007660455/"}},
-    "mvc": {"name": "The Valley *Almanac*", "capital": "Des Moines, Iowa", "backup": "Terre Haute, Ind.",
+    "mvc": {"name": "Valley *Almanac*", "capital": "Des Moines, Iowa", "backup": "Terre Haute, Ind.",
             "motto": "Records, weather and who's in the Valley this week.", "style": "almanac", "accent": "#8e2b1f", "second": "#b88a35",
             "sidebar": "left", "photo": True, "tone": "aged", "banner": True,
             "image": {"file": "paper-mvc-desmoines.jpg", "caption": "Des Moines looking east toward the Iowa State Capitol, 1907",
                       "credit": "Panoramic Photographs collection, Library of Congress", "license": "No known restrictions",
                       "source": "https://www.loc.gov/item/2007660957/"}},
-    "a10": {"name": "The Fall Line *Dispatch*", "capital": "Richmond, Va.", "backup": "Dayton, Ohio",
+    "a10": {"name": "Fall Line *Dispatch*", "capital": "Richmond, Va.", "backup": "Dayton, Ohio",
             "motto": "Where the river drops, the league runs.", "style": "survey", "accent": "#2f4f6f", "second": "#b23a2a",
             "sidebar": "right", "photo": True, "tone": "newsprint",
             "image": {"file": "paper-a10-falls.jpg", "caption": "Belle Isle and the falls of the James River at Richmond, about 1908",
@@ -203,7 +203,7 @@ PAPERS: dict[str, dict[str, Any]] = {
                "image": {"file": "paper-bigsky-missoula.jpg", "caption": "Missoula and the Clark Fork from the Penwell Block, 1922",
                          "credit": "R. H. McKay, Panoramic Photographs collection, Library of Congress", "license": "No known restrictions",
                          "source": "https://www.loc.gov/item/2007662448/"}},
-    "southland": {"name": "The River Walk *Review*", "capital": "San Antonio, Texas", "backup": "Lake Charles, La.",
+    "southland": {"name": "River Walk *Review*", "capital": "San Antonio, Texas", "backup": "Lake Charles, La.",
                   "motto": "From the River Walk to the bayou, Texas and Louisiana in one breath.", "style": "riverwalk", "accent": "#12707a", "second": "#c4512f",
                   "sidebar": "right", "photo": True, "tone": "aged",
                   "image": {"file": "paper-southland-riverwalk.jpg", "caption": "A tourist barge rounds the bend of the San Antonio River on the River Walk",
@@ -239,7 +239,7 @@ PAPERS: dict[str, dict[str, Any]] = {
                     "image": {"file": "paper-americaeast-champlain.jpg", "caption": "The harbor on Lake Champlain at Burlington, 2017",
                               "credit": "Carol M. Highsmith Archive, Library of Congress", "license": "No known restrictions",
                               "source": "https://www.loc.gov/item/2017884087/"}},
-    "patriot": {"name": "The Patriot *Broadside*", "capital": "Bethlehem, Pa.", "backup": "Annapolis, Md.",
+    "patriot": {"name": "Patriot *Broadside*", "capital": "Bethlehem, Pa.", "backup": "Annapolis, Md.",
                 "motto": "Posted for the Patriot League, from the Lehigh to the academies.", "style": "broadside", "accent": "#7a1f1f", "second": "#1f2f4f",
                 "sidebar": "right", "photo": True, "tone": "cream",
                 "image": {"file": "paper-patriot-bethlehem.jpg", "caption": "Bethlehem houses and the steel mill, November 1935",
@@ -263,13 +263,13 @@ PAPERS: dict[str, dict[str, Any]] = {
     "ivy": {"name": "The *Footnote*", "capital": "Princeton, N.J.", "backup": "Ithaca, N.Y.",
             "motto": "Annotated, overthought and very well cited.", "style": "footnote", "accent": "#8c1d2c", "second": "#24375e",
             "sidebar": "left", "photo": False, "tone": "ivory"},
-    "caa": {"name": "The Battery *Brief*", "capital": "Charleston, S.C.", "backup": "Wilmington, N.C.",
+    "caa": {"name": "Battery *Brief*", "capital": "Charleston, S.C.", "backup": "Wilmington, N.C.",
             "motto": "Ports from the harbor wall, in brief.", "style": "battery", "accent": "#21506b", "second": "#b48a3c",
             "sidebar": "right", "photo": False, "tone": "newsprint"},
-    "cusa": {"name": "The Water Tower *Weekly*", "capital": "Murfreesboro, Tenn.", "backup": "Bowling Green, Ky.",
+    "cusa": {"name": "Water Tower *Weekly*", "capital": "Murfreesboro, Tenn.", "backup": "Bowling Green, Ky.",
              "motto": "Every town's name up on the tower.", "style": "tower", "accent": "#3b6c8c", "second": "#c4862c",
              "sidebar": "left", "photo": False, "tone": "aged"},
-    "socon": {"name": "The Choo‑Choo *Chronicle*", "capital": "Chattanooga, Tenn.", "backup": "Greenville, S.C.",
+    "socon": {"name": "Choo‑Choo *Chronicle*", "capital": "Chattanooga, Tenn.", "backup": "Greenville, S.C.",
               "motto": "Old league. Mountain towns. Long memories.", "style": "rail", "accent": "#7b2e2a", "second": "#3e4c5a",
               "sidebar": "right", "photo": False, "tone": "sepia"},
 }
@@ -299,6 +299,31 @@ def _layout(key: str, p: dict[str, Any]) -> dict[str, Any]:
     return {"sidebar": p.get("sidebar", side), "photo": p.get("photo", photo), "tone": p.get("tone", tone)}
 
 
+# Display faces (Matthew, Dec 4 2026: "font diversity on our cards as well as our page landers"). A few papers
+# set their nameplate in a face of their own (Google Fonts, OFL); the rest keep the house faces.
+# family: the Google Fonts name; stack: CSS font-family; case: "none" keeps lowercase where a style shouts;
+# scale shrinks a wide face so the name still fits the card and nameplate.
+FACES: dict[str, dict[str, str]] = {
+    "swac": {"family": "Alfa Slab One", "stack": "'Alfa Slab One', var(--serif)", "lh": "1"},
+    "ovc": {"family": "UnifrakturMaguntia", "stack": "'UnifrakturMaguntia', var(--serif)", "case": "none"},
+    "mw": {"family": "Rye", "stack": "'Rye', var(--serif)"},
+    "ivy": {"family": "Special Elite", "stack": "'Special Elite', var(--serif)"},
+    "mvc": {"family": "IM Fell English", "stack": "'IM Fell English', var(--serif)", "case": "none"},
+    "patriot": {"family": "IM Fell English SC", "stack": "'IM Fell English SC', var(--serif)", "case": "none"},
+    "nec": {"family": "Limelight", "stack": "'Limelight', var(--serif)", "scale": ".8"},
+    "bigsky": {"family": "Old Standard TT", "stack": "'Old Standard TT', var(--serif)", "case": "none"},
+    "socon": {"family": "Ultra", "stack": "'Ultra', var(--serif)", "scale": ".78"},
+}
+
+
+def face_css_url(keys: list[str]) -> str | None:
+    """One Google Fonts stylesheet for the faces these papers use."""
+    fams = sorted({FACES[k]["family"] for k in keys if k in FACES})
+    if not fams:
+        return None
+    return "https://fonts.googleapis.com/css2?" + "&".join("family=" + f.replace(" ", "+") for f in fams) + "&display=swap"
+
+
 def paper(league_key: str | None = None) -> dict[str, Any] | None:
     """This conference's paper with its name split for the nameplate, or None for the BricksIt default."""
     key = league_key or LEAGUE.key
@@ -307,7 +332,8 @@ def paper(league_key: str | None = None) -> dict[str, Any] | None:
         return None
     parts = [{"text": t, "accent": i % 2 == 1} for i, t in enumerate(p["name"].split("*")) if t]
     lay = _layout(key, p)
-    return {**p, **lay, "stock": TONES[lay["tone"]], "parts": parts, "plain": p["name"].replace("*", "")}
+    return {**p, **lay, "stock": TONES[lay["tone"]], "parts": parts, "plain": p["name"].replace("*", ""),
+            "face": FACES.get(key), "face_url": face_css_url([key])}
 
 
 def photo(issue: dict[str, Any], teams: list[Any], backdrops: dict[str, dict[str, Any]]) -> dict[str, Any] | None:
