@@ -262,11 +262,22 @@ def load(notes_dir: Path | None = None, include_drafts: bool = False,
             "about": (meta.get("about") or "").lower(),
             "video": video_of(meta.get("video")),
             "ref": ref_of(meta.get("ref")),
+            "tags": _tags(meta, body),
             "article": (meta.get("format") or "").lower() == "article",
             "href": f"articles/{path.stem}.html" if (meta.get("format") or "").lower() == "article" else f"notes.html#n-{path.stem}",
         })
     out.sort(key=lambda d: (d["published"], d["file"]), reverse=True)
     return out
+
+
+def _tags(meta: dict[str, str], body: str) -> list[dict[str, Any]]:
+    """The people, teams and conference the dispatch names (mac.storytags); tagging never stops a build."""
+    try:
+        from . import storytags as tags
+        return tags.detect(meta, body, LEAGUE.key)
+    except Exception as e:  # noqa: BLE001
+        print(f"tags: {e}")
+        return []
 
 
 def for_team(dispatches: list[dict[str, Any]], team_key: str) -> list[dict[str, Any]]:

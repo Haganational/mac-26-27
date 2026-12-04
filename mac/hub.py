@@ -406,6 +406,7 @@ def robots(base: str = SITE_BASE, noindex: bool = SITE_NOINDEX) -> str:
     if noindex:
         return "User-agent: *\nDisallow: /\n"
     maps = "".join(f"Sitemap: {base}{lg.path}{m}\n" for lg in LEAGUES.values() for m in ("sitemap.xml", "news-sitemap.xml"))
+    maps += f"Sitemap: {base}tags/sitemap.xml\n"  # Tags (mac.storytags): every story about a person, team or conference
     maps += f"Sitemap: {base}towns/sitemap.xml\n"  # Our towns (mac.towns): one landing page per college town
     return f"User-agent: *\nAllow: /\n{maps}"
 
@@ -687,6 +688,11 @@ def build(site_root: Path | None = None, base: str = SITE_BASE) -> Path:
         towns.build(site_root, base, eds, now)
     except Exception as e:
         print(f"towns: skipped ({e})")
+    try:  # Tags: a page per person, team and conference named in Fieldhouse Notes (mac.storytags). Never takes the front page down.
+        from . import storytags as tags
+        print(f"tags: {len(tags.build(site_root, base, eds, now))} pages")
+    except Exception as e:  # noqa: BLE001
+        print(f"tags: skipped ({e})")
     ppl = staff(mh)
     ld = {"@context": "https://schema.org", "@graph": [org_ld(mh, base)] + [
         {"@type": "Person", "@id": f"{base}masthead.html#{p['slug']}", "name": p["name"], "jobTitle": p.get("title", ""),

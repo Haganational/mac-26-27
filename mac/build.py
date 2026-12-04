@@ -838,6 +838,9 @@ def render_notes(env: Environment, data: dict[str, Any], season: list[dict[str, 
             if n["photos"]:
                 ld["image"] = [f"{site_chrome.SITE_URL}{ph['src']}" for ph in n["photos"][:3]]
             about = [t for t in data["teams"] if t["key"] in n["teams"]]
+            if n.get("tags"):
+                ld["keywords"] = ", ".join(t["name"] for t in n["tags"])
+                ld["mentions"] = [{"@type": "Person", "name": t["name"]} for t in n["tags"] if t["kind"] in ("Coach", "Player")]
             if about:
                 ld["about"] = [{"@type": "SportsTeam", "name": t.get("name") or t.get("short"), "url": f"{site_chrome.SITE_URL}teams/{t['key']}.html"} for t in about]
             (SITE_DIR / "articles" / f"{n['slug']}.html").write_text(art_tpl.render(

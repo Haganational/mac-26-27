@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<base href="../">
+<title>Tags: every person, team and conference in Fieldhouse Notes · Hardwood Bricks</title>
+<meta name="description" content="{{ n }} people, teams and conferences written about in Hardwood Bricks' Fieldhouse Notes and articles, each with every story about them.">
+{% if noindex %}<meta name="robots" content="noindex, nofollow">
+{% endif %}<link rel="canonical" href="{{ base }}tags/">
+<meta property="og:site_name" content="Hardwood Bricks">
+<meta property="og:image" content="{{ base }}static/og/site.png">
+<meta name="theme-color" content="#2a1a10">
+<link rel="icon" href="static/og/icon-192.png" type="image/png">
+{% include "_hub_style.html" %}
+{% include "_tag_style.html" %}
+</head>
+<body>
+{% from "_hub_bar.html" import hub_bar, hub_foot %}{{ hub_bar(eds, "tags/") }}
+<main class="mast">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="./">Hardwood Bricks</a> / Tags</nav>
+  <h1>Tags</h1>
+  {% for g in groups %}<section class="tg-group"><h2>{{ {'Coach': 'Coaches', 'Player': 'Players', 'Team': 'Teams', 'Conference': 'Conferences', 'Topic': 'Topics'}[g.kind] }}</h2>
+    <p class="tg-all">{% for t in g.tags %}<span><a href="tags/{{ t.slug }}.html">{{ t.name }}</a> <small>{{ t.stories|length }}</small></span>{% endfor %}</p></section>
+  {% endfor %}
+</main>
+{% call hub_foot(eds) %}Updated {{ built }}.{% endcall %}
+</body>
+</html>
