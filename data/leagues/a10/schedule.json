@@ -5072,7 +5072,7 @@
     "name": "Fordham Rams",
     "abbr": "FOR",
     "score": 92,
-    "winner": null
+    "winner": true
    },
    "away": {
     "espn_id": "2595",
@@ -5080,12 +5080,12 @@
     "name": "St. Francis (IL) Fighting Saints",
     "abbr": "SFIL",
     "score": 43,
-    "winner": null
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:24 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920203",
@@ -5121,21 +5121,21 @@
     "key": "vcu",
     "name": "VCU Rams",
     "abbr": "VCU",
-    "score": 91,
-    "winner": null
+    "score": 93,
+    "winner": true
    },
    "away": {
     "espn_id": "2154",
     "key": null,
     "name": "Coppin State Eagles",
     "abbr": "COPP",
-    "score": 48,
-    "winner": null
+    "score": 55,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "4:21 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401927393",
@@ -13054,5 +13054,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-04T01:48:35+00:00"
+ "live_at": "2026-12-04T02:26:26+00:00"
 }

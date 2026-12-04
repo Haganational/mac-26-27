@@ -27,9 +27,9 @@ Carmine Bellini grew up in the Bronx's Belmont neighborhood, the son of a butche
 
 ## Barometer
 
-**74 of 100, buoyant.** Record 8-2 (0-0 in conference), streak W3, last five WLWWW.
+**81 of 100, giddy.** Record 9-2 (0-0 in conference), streak W4, last five LWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Carmine editorializes: 75% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Carmine editorializes: 79% of stories right now.
 
 ## School and town
 
@@ -63,7 +63,7 @@ Carmine Bellini grew up in the Bronx's Belmont neighborhood, the son of a butche
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 11
+- Social posts on their games: 12
 
 ## Log
 
@@ -90,3 +90,5 @@ Carmine Bellini grew up in the Bronx's Belmont neighborhood, the son of a butche
 - 2026-12-02: W 65-55 vs Boston University Terriers. Barometer 74 (buoyant). <!-- g:401911203 -->
 - 2026-12-02: Social recap posted (W 65-55 vs Boston University Terriers): https://hardwoodbricks.com/a10/games/401911203.html <!-- post:401911203:recap -->
 - 2026-12-02: Social preview posted: https://hardwoodbricks.com/a10/games/401911204.html <!-- post:401911204:preview -->
+- 2026-12-04: W 92-43 vs St. Francis (IL) Fighting Saints. Barometer 81 (giddy). <!-- g:401911204 -->
+- 2026-12-04: Social recap posted (W 92-43 vs St. Francis (IL) Fighting Saints): https://hardwoodbricks.com/a10/games/401911204.html <!-- post:401911204:recap -->

@@ -27,9 +27,9 @@ Nora Lindgren taught Latin at a St. Paul parochial school for twenty-six years a
 
 ## Barometer
 
-**41 of 100, testy.** Record 5-6 (0-0 in conference), streak L3, last five WWLLL.
+**54 of 100, steady.** Record 6-6 (0-0 in conference), streak W1, last five WLLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Nora editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Nora editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Nora Lindgren taught Latin at a St. Paul parochial school for twenty-six years a
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 10
+- Social posts on their games: 11
 
 ## Log
 
@@ -97,3 +97,5 @@ Nora Lindgren taught Latin at a St. Paul parochial school for twenty-six years a
 - 2026-11-28: W 77-76 vs (neutral) Princeton Tigers. Barometer 54 (steady). <!-- g:401920849 -->
 - 2026-11-28: Social recap posted (W 77-76 vs Princeton Tigers): https://hardwoodbricks.com/ivy/games/401920849.html <!-- post:401920849:recap -->
 - 2026-12-02: Social preview posted: https://hardwoodbricks.com/summit/games/401920850.html <!-- post:401920850:preview -->
+- 2026-12-04: W 106-44 vs North Central (MN) Rams. Barometer 54 (steady). <!-- g:401920850 -->
+- 2026-12-04: Social recap posted (W 106-44 vs North Central (MN) Rams): https://hardwoodbricks.com/summit/games/401920850.html <!-- post:401920850:recap -->
