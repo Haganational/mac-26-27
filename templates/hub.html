@@ -25,7 +25,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <script type="application/ld+json">{{ ld_json|safe }}</script>
 {% include "_hub_style.html" %}
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Krona+One&text=FINAL&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Krona+One&text=FINALEWSTD&display=swap">
 {% include "_front_style.html" %}
 <link rel="preload" as="image" href="static/art/floor.webp" type="image/webp">
 </head>
@@ -116,8 +116,10 @@
   {% set rack = (eds|selectattr('key', 'in', ['mac', 'horizon'])|list + eds|rejectattr('key', 'in', ['mac', 'horizon'])|sort(attribute='short', case_sensitive=False)|list)|selectattr('weekly')|selectattr('paper')|list %}
   {% if rack %}
   <section class="stand" aria-labelledby="h-stand">
-    <div class="in stand-hd"><h2 class="big" id="h-stand">{{ rack|length }} <span>magazines</span></h2><p class="lab">One for every conference · each with its own day of the week</p></div>
+    <div class="awning" aria-hidden="true"></div>
+    <div class="in stand-hd"><h2 id="h-stand"><span>Newsstand</span></h2><p class="lab"><b>{{ rack|length }} magazines</b> · one for every conference · a new one every day</p></div>
     <div class="rack">{% for e in rack %}{% set p = e.paper %}<a href="{{ e.prefix }}weekly.html" style="--p:{{ e.cream }};--k:{{ p.stock.ink }};--a:{{ p.accent }}"><i>{{ e.short }}</i><b>{% for part in p.parts %}{% if part.accent %}<em>{{ part.text }}</em>{% else %}{{ part.text }}{% endif %}{% endfor %}</b><small>{{ p.capital }}</small>{% if e.paper_day %}<u{% if e.paper_day == weekday %} class="new"{% endif %}>{% if e.paper_day == weekday %}New today{% else %}New every {{ e.paper_day }}{% endif %}</u>{% endif %}<span>Read it →</span></a>{% endfor %}</div>
+    <div class="shelf" aria-hidden="true"></div>
   </section>
   {% endif %}
 
