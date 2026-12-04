@@ -836,6 +836,7 @@ def render_weekly(env: Environment, data: dict[str, Any], dispatches: list[dict[
     up = "../" * (LEAGUE.path.count("/"))  # from this edition's folder back to the site root
     others = [{"short": lg.short, "href": f"{up}{lg.path}weekly.html"} for lg in LEAGUES.values()
               if lg.key != LEAGUE.key and weekly.issues(lg.key)]
+    pages = weekly.archive()
     for i, f in enumerate(files):
         ctx = weekly.context(json.loads(f.read_text()), data, dispatches)
         pp = ctx.get("paper")
@@ -844,11 +845,20 @@ def render_weekly(env: Environment, data: dict[str, Any], dispatches: list[dict[
             ctx["photo"] = pp.get("image") or weekly.photo(ctx["issue"], list(TEAMS), {k: b for t in TEAMS if (b := local.backdrop(t.key)) for k in [t.key]})
             if ctx["photo"]:
                 local.publish(SITE_DIR.joinpath(*[".."] * LEAGUE.path.count("/")).resolve())
-        kw = dict(d=data, accent=pp["accent"] if pp else hub.CONF_COLORS.get(LEAGUE.key, "#a8441c"), **ctx)
+        kw = dict(d=data, accent=pp["accent"] if pp else hub.CONF_COLORS.get(LEAGUE.key, "#a8441c"),
+                  path_front=f"weekly/{f.stem}.html", has_archive=bool(pages), volume=weekly.VOLUME, **ctx)
         (SITE_DIR / "weekly" / f"{f.stem}.html").write_text(tpl.render(
             root="../", path=f"weekly/{f.stem}.html", others=[{**o, "href": "../" + o["href"]} for o in others], **kw))
         if i == len(files) - 1:
             (SITE_DIR / "weekly.html").write_text(tpl.render(root="", path="weekly.html", latest=True, others=others, **kw))
+            if pages:  # the archive index rides on the newest issue's paper
+                (SITE_DIR / "weekly" / "pages.html").write_text(tpl.render(
+                    root="../", path="weekly/pages.html", pages_index=pages, others=[{**o, "href": "../" + o["href"]} for o in others], **kw))
+        # Matthew's pages, each on its own shareable page where it first ran (Vol., No.)
+        for x in ctx.get("extras") or []:
+            if not x["reprint"]:
+                (SITE_DIR / x["href"]).write_text(tpl.render(
+                    root="../", path=x["href"], only=x, others=[{**o, "href": "../" + o["href"]} for o in others], **kw))
 
 
 def render_power(env: Environment, data: dict[str, Any], m: dict[str, Any], games: list[dict[str, Any]],

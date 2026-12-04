@@ -39,24 +39,49 @@ def latest(league_key: str | None = None, root: Path = WEEKLY_DIR) -> dict[str, 
 
 # Matthew's own pages (Dec 4 2026), kept apart from the issue file so the morning run never writes,
 # edits or overwrites them: <league>/<folder>/<NNN>.json shows with the issue of the same number.
-EXTRA_PAGES = {"buried": ("Page 2", "Buried Copy"), "nuisance": ("Back cover", "Nuisance Notes")}
+# Each page is archived by its first appearance (Vol., No.) at weekly/<NNN>-<slug>.html; a later issue
+# can run it again as copy with {"reprint": <first edition>} in its own file.
+EXTRA_PAGES = {"buried": ("Page 2", "Buried Copy", "page-2"), "nuisance": ("Back cover", "Nuisance Notes", "back-cover")}
+VOLUME = 1  # the 2026-27 season
 
 
 def extra_page(kind: str, edition: int, league_key: str | None = None, root: Path = WEEKLY_DIR) -> dict[str, Any] | None:
     """Buried Copy (Page 2, an essay) or Nuisance Notes (the back cover). Body paragraphs and/or short
     {headline, body} items; byline defaults to Matthew. Photos: images [{file, caption, credit}], with each
-    file in templates/static/weekly/."""
-    f = root / (league_key or LEAGUE.key) / kind / f"{int(edition):03d}.json"
+    file in templates/static/weekly/. `first` is the edition it first ran in; `href` its archived page."""
+    folder = root / (league_key or LEAGUE.key) / kind
+    f = folder / f"{int(edition):03d}.json"
     if not f.exists():
         return None
     b = json.loads(f.read_text())
-    page, kicker = EXTRA_PAGES[kind]
-    return {"kind": kind, "page": page, "kicker": b.get("kicker") or kicker, "title": b.get("title", ""),
+    first = int(edition)
+    if b.get("reprint") is not None:
+        first = int(b["reprint"])
+        orig = folder / f"{first:03d}.json"
+        if first >= int(edition) or not orig.exists():
+            return None
+        b = json.loads(orig.read_text())
+    page, kicker, slug = EXTRA_PAGES[kind]
+    return {"kind": kind, "page": page, "slug": slug, "kicker": b.get("kicker") or kicker, "title": b.get("title", ""),
             "deck": b.get("deck", ""), "byline": b.get("byline") or "Matthew Hagan",
+            "first": first, "volume": VOLUME, "reprint": first != int(edition),
+            "href": f"weekly/{first:03d}-{slug}.html",
             "paras": [_inline(x) for x in b.get("body") or []],
             "images": [{"src": f"static/weekly/{i['file']}", "caption": i.get("caption", ""), "credit": i.get("credit", "")}
                        for i in b.get("images") or [] if i.get("file")],
             "entries": [{"headline": n.get("headline", ""), "html": _inline(n.get("body", ""))} for n in b.get("items") or []]}
+
+
+def archive(league_key: str | None = None, root: Path = WEEKLY_DIR) -> list[dict[str, Any]]:
+    """Every original page (not reprints), newest first, for the archive index."""
+    out = []
+    for kind in EXTRA_PAGES:
+        d = root / (league_key or LEAGUE.key) / kind
+        for f in sorted(d.glob("[0-9][0-9][0-9].json")) if d.exists() else []:
+            x = extra_page(kind, int(f.stem), league_key, root)
+            if x and not x["reprint"]:
+                out.append(x)
+    return sorted(out, key=lambda x: (-x["first"], x["kind"] != "buried"))
 
 
 def _inline(text: str) -> str:

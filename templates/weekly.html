@@ -1,11 +1,17 @@
 {% import "_layout.html" as L %}
+{% macro share(url, title, label="Share this page") %}<button type="button" class="bw-share" data-share data-share-url="{{ site_url }}{{ url }}" data-share-title="{{ title }}">{{ label }} <span aria-hidden="true">&#8599;</span></button>{% endmacro %}
 {% macro photo_fig(extra="") %}<figure class="bw-photo{{ extra }}"><img src="{{ root }}{{ site_up }}backdrops/{{ photo.file }}" alt="{{ photo.caption }}" loading="eager">
         <figcaption>{{ photo.caption }}<span>Photo: {% if photo.source %}<a href="{{ photo.source }}" target="_blank" rel="noopener">{{ photo.credit }}</a>{% else %}{{ photo.credit }}{% endif %}{% if photo.license %}, {% if photo.license_url %}<a href="{{ photo.license_url }}" target="_blank" rel="noopener license">{{ photo.license }}</a>{% else %}{{ photo.license }}{% endif %}{% endif %}</span></figcaption></figure>{% endmacro %}
 <!doctype html>
 <html lang="en">
 <head>
-{% set page_title %}{{ paper.plain if paper else name }}: {{ LG }} · Edition {{ issue.edition }}{% endset %}
-{% set page_desc %}{{ lead.headline }} {{ lead.deck }}{% endset %}
+{% set pname = paper.plain if paper else name %}
+{% if only %}{% set page_title %}{{ only.title or only.kicker }}: {{ only.kicker }}, {{ pname }} · Vol. {{ only.volume }}, No. {{ only.first }}{% endset %}
+{% set page_desc %}{{ only.deck or (only.kicker ~ " from " ~ pname ~ ", the " ~ LG ~ " weekly. By " ~ only.byline ~ ".") }}{% endset %}
+{% elif pages_index %}{% set page_title %}{{ pname }}: the archive · Buried Copy and Nuisance Notes{% endset %}
+{% set page_desc %}Every Page 2 essay and back cover from {{ pname }}, the {{ LG }} weekly, by volume and number.{% endset %}
+{% else %}{% set page_title %}{{ pname }}: {{ LG }} · Edition {{ issue.edition }}{% endset %}
+{% set page_desc %}{{ lead.headline }} {{ lead.deck }}{% endset %}{% endif %}
 {{ L.head(page_title, page_desc, root=root, path=path, og_type="article",
           canonical=(site_url ~ "weekly/" ~ number ~ ".html") if latest else "") }}
 <script type="application/ld+json">{{ {"@context": "https://schema.org", "@type": "NewsArticle",
@@ -75,6 +81,16 @@
   .bw-p2-pics img { width: 100%; height: 100%; max-height: 460px; object-fit: cover; display: block; filter: sepia(.12) contrast(1.04); border: 1px solid var(--rule2); }
   .bw-p2-pics figcaption { font: 13px/1.4 var(--cond); color: var(--ink2); margin-top: 6px; }
   .bw-p2-pics figcaption span { color: var(--mut); text-transform: uppercase; letter-spacing: .06em; font-size: 11px; }
+  .bw-sharebar { display: flex; justify-content: flex-end; align-items: center; gap: 8px 18px; flex-wrap: wrap; margin: 10px 0 0; font: 600 12px/1.3 var(--cond); letter-spacing: .1em; text-transform: uppercase; color: var(--mut); }
+  .bw-share { font: inherit; letter-spacing: inherit; text-transform: inherit; color: var(--c); background: none; border: 1px solid currentColor; border-radius: 2px; padding: 6px 10px; cursor: pointer; }
+  .bw-share:hover, .bw-share:focus-visible { background: var(--c); color: var(--p); }
+  .bw-back { color: var(--ink); }
+  .bw-arch-list { list-style: none; margin: 14px 0 0; padding: 0; columns: 2 320px; column-gap: 30px; column-rule: 1px solid var(--rule); }
+  .bw-arch-list li { break-inside: avoid; border-top: 1px solid var(--rule2); padding: 10px 0 12px; }
+  .bw-arch-list a { display: grid; gap: 4px; text-decoration: none; }
+  .bw-arch-list span { font: 600 11.5px/1.3 var(--cond); letter-spacing: .1em; text-transform: uppercase; color: var(--c); }
+  .bw-arch-list b { font: 700 22px/1.15 var(--serif); }
+  .bw-arch-list i { color: var(--ink2); }
   .bw-p2-end { text-align: center; color: var(--c); margin: 6px 0 0; font-size: 18px; }
   .bw-foot { margin-top: 20px; border-top: 1px solid var(--rule2); padding-top: 8px; font: 12px/1.5 var(--cond); color: var(--mut); display: flex; justify-content: space-between; gap: 6px 16px; flex-wrap: wrap; }
   .bw-foot a { color: var(--c); }
@@ -661,7 +677,7 @@
   {% if paper %}
   <div class="bw-head pp pp-{{ paper.style }}">
     <div class="bw-plate">
-      <div class="bw-ear"><b>Vol. 1 · No. {{ issue.edition }}</b>{{ issue.label or "Published weekly" }}</div>
+      <div class="bw-ear"><b>Vol. {{ volume or 1 }} · No. {{ issue.edition }}</b>{{ issue.label or "Published weekly" }}</div>
       <h1 class="bw-name">{% for p in paper.parts %}{% if p.accent %}<i>{{ p.text }}</i>{% else %}{{ p.text }}{% endif %}{% endfor %}</h1>
       <div class="bw-ear r"><b>{{ paper.capital }}</b>{{ LG_name }} men's basketball</div>
     </div>
@@ -681,6 +697,7 @@
   </div>
   {% endif %}
 
+  {% if not only and not pages_index %}
   {% if photo and paper.banner and not paper.sky %}{{ photo_fig(" bw-banner") }}{% endif %}
   <div class="bw-top">
     <div class="bw-lead">
@@ -701,6 +718,8 @@
       {% if column.href %}<a class="more" href="{{ root }}{{ column.href }}">More Fieldhouse Notes →</a>{% endif %}
     </aside>
   </div>
+
+  <div class="bw-sharebar">{{ share(path_front, pname ~ ": " ~ lead.headline, "Share the front page") }}</div>
 
   <div class="bw-fold" role="presentation">Below the fold · News &amp; notes</div>
 
@@ -726,9 +745,17 @@
     {% endif %}
   </div>
 
-  {% for x in extras %}
+  {% endif %}
+
+  {% if pages_index %}
+  <section class="bw-p2 bw-arch" id="archive" aria-label="The archive">
+    <div class="bw-p2-strip"><span>The archive</span><span>Buried Copy · Nuisance Notes</span><span>Vol. {{ volume }}</span></div>
+    <ol class="bw-arch-list">{% for x in pages_index %}<li><a href="{{ root }}{{ x.href }}"><span>Vol. {{ x.volume }}, No. {{ x.first }} · {{ x.page }} · {{ x.kicker }}</span><b>{{ x.title or x.kicker }}</b>{% if x.deck %}<i>{{ x.deck }}</i>{% endif %}</a></li>{% endfor %}</ol>
+  </section>
+  {% endif %}
+  {% for x in ([only] if only else ([] if pages_index else extras)) %}
   <section class="bw-p2 bw-{{ x.kind }}" id="{{ 'page-2' if x.kind == 'buried' else 'back-cover' }}" aria-label="{{ x.page }}: {{ x.kicker }}">
-    <div class="bw-p2-strip"><span>{{ x.page }}</span><span>{{ x.kicker }}</span><span>{{ dateline }}</span></div>
+    <div class="bw-p2-strip"><span>{{ x.page }}</span><span>{{ x.kicker }}</span><span>Vol. {{ x.volume }}, No. {{ x.first }}{% if not only %} · {{ dateline }}{% endif %}</span></div>
     <div class="bw-p2-head">
       {% if x.title %}<h2>{{ x.title }}</h2>{% endif %}
       {% if x.deck %}<p class="bw-deck" style="margin:0 auto">{{ x.deck }}</p>{% endif %}
@@ -739,11 +766,12 @@
     {% if x.paras %}<div class="bw-p2-body">{% for p in x.paras %}<p>{{ p|safe }}</p>{% endfor %}</div>{% endif %}
     {% if x.entries %}<div class="bw-p2-index">{% for n in x.entries %}<p><b>{{ n.headline }}.</b> {{ n.html|safe }}</p>{% endfor %}</div>{% endif %}
     <p class="bw-p2-end" aria-hidden="true">&#9632;</p>
+    <div class="bw-sharebar">{% if x.reprint %}<span class="bw-first">First printed in Vol. {{ x.volume }}, No. {{ x.first }}</span>{% endif %}{% if only %}<a class="bw-back" href="{{ root }}weekly/{{ '%03d'|format(x.first) }}.html">Read the whole issue, No. {{ x.first }} &rarr;</a>{% endif %}{{ share(x.href, (x.title or x.kicker) ~ " · " ~ pname) }}</div>
   </section>
   {% endfor %}
 
   <div class="bw-foot">
-    <span>{{ name }} runs one edition per conference, with a new issue most weeks of the season. Ratings as of this page's last build.</span>
+    <span>{% if has_archive %}<a href="{{ root }}weekly/pages.html">The archive: every Page 2 and back cover</a> · {% endif %}{{ name }} runs one edition per conference, with a new issue most weeks of the season. Ratings as of this page's last build.</span>
     <span>{% for o in others %}<a href="{{ o.href }}">{{ o.short }} edition</a>{% if not loop.last %} · {% endif %}{% endfor %}</span>
   </div>
 </article>
