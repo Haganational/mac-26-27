@@ -649,6 +649,12 @@ def build(site_root: Path | None = None, base: str = SITE_BASE) -> Path:
     for i, e in enumerate(eds):
         e["color"] = CONF_COLORS.get(e["key"], "#a8441c")
         e["cream"] = cream(e["key"], (e.get("paper") or {}).get("accent", ""), i)
+        try:  # this week's town on the magazine's cover (mac.covers); a missing photo just leaves the plain plate
+            from . import covers
+            e["cover"] = covers.pick(LEAGUES[e["key"]], weekly.latest(e["key"])) if e["key"] in LEAGUES else None
+        except Exception as exc:  # noqa: BLE001
+            print(f"covers: {e['key']} skipped ({exc})")
+            e["cover"] = None
     den_data(site_root, now)  # site/den/*.json first, so the page and the front-page line read tonight's games
     den = den_page(env, site_root, eds, names, base, now)
     tb = tops_page(env, site_root, eds, names, base, now)

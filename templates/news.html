@@ -22,7 +22,7 @@
     </div>
     {% if n.headlines %}
     <ul class="newslist" id="news" data-fold="25" data-fold-label="headlines" data-fold-off="[data-team]">
-      {% for i in n.headlines %}<li data-teams="{{ i.teams|join(' ') }}"{% if i.mine %} class="mine k-{{ i.kind }}"{% endif %}><span class="age{{ ' fresh' if i.fresh }}" title="{{ i.published }}">{{ i.age }}</span> {% for t in i.teams[:3] %}<a class="pill t-{{ t }}" href="teams/{{ t }}.html">{{ (d.teams|selectattr('key','equalto',t)|first).abbr }}</a> {% endfor %}{% if i.mine %}{{ L.kind_icon(i.kind, 15) }} <a href="{{ i.url }}">{{ i.title }}</a>{% else %}<a href="{{ i.url }}" target="_blank" rel="noopener">{{ i.title }}</a>{% endif %} <span class="dim">{{ i.source }}</span></li>
+      {% for i in n.headlines %}<li data-teams="{{ i.teams|join(' ') }}"{% if i.mine %} class="mine k-{{ i.kind }}"{% endif %}><span class="age{{ ' fresh' if i.fresh }}" title="{{ i.published }}">{{ i.age }}</span> {% for t in i.teams[:3] %}{% set tm = d.teams|selectattr('key','equalto',t)|list %}{% if tm %}<a class="pill t-{{ t }}" href="teams/{{ t }}.html">{{ tm[0].abbr }}</a> {% endif %}{% endfor %}{% if i.mine %}{{ L.kind_icon(i.kind, 15) }} <a href="{{ i.url }}">{{ i.title }}</a>{% else %}<a href="{{ i.url }}" target="_blank" rel="noopener">{{ i.title }}</a>{% endif %} <span class="dim">{{ i.source }}</span></li>
       {% endfor %}
     </ul>
     <p class="dim" id="empty" hidden>No headlines for this team in the window.</p>
@@ -45,7 +45,7 @@
       <div class="scroll"><table>
         <tr><th>Feed</th><th>Team</th><th class="num">Kept</th><th>Status</th></tr>
         {% for key, s in n.status %}
-        <tr><td><a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.source if s.kind != 'google' else 'Google News' }}</a></td><td>{{ (d.teams|selectattr('key','equalto',s.team)|first).abbr if s.team else LG }}</td><td class="num">{{ s.kept if s.ok else '–' }}</td><td>{% if s.ok %}<span class="ok">ok</span>{% else %}<span class="bad" title="{{ s.error }}">failing</span>{% if s.last_ok %} <span class="dim">since {{ s.last_ok[:10] }}</span>{% endif %}{% endif %}</td></tr>
+        <tr><td><a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.source if s.kind != 'google' else 'Google News' }}</a></td><td>{{ (d.teams|selectattr('key','equalto',s.team)|map(attribute='abbr')|first|default(LG)) if s.team else LG }}</td><td class="num">{{ s.kept if s.ok else '–' }}</td><td>{% if s.ok %}<span class="ok">ok</span>{% else %}<span class="bad" title="{{ s.error }}">failing</span>{% if s.last_ok %} <span class="dim">since {{ s.last_ok[:10] }}</span>{% endif %}{% endif %}</td></tr>
         {% else %}<tr><td colspan="4" class="dim">No runs yet.</td></tr>{% endfor %}
       </table></div>
     </section>
