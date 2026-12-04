@@ -127,7 +127,8 @@ def edition(lg: Any, site_root: Path) -> dict[str, Any] | None:
              if g.get("game_id") and not (g["game_id"] in seen or seen.add(g["game_id"]))]
     return {
         "key": lg.key, "short": lg.short, "name": lg.name, "region": lg.region,
-        "href": front_page(lg), "prefix": prefix, "weekly": bool(weekly.issues(lg.key)), "paper": weekly.paper(lg.key), "n_teams": len(lg.teams),
+        "href": front_page(lg), "prefix": prefix, "weekly": bool(weekly.issues(lg.key)), "paper": weekly.paper(lg.key),
+        "paper_day": next((DAY_NAMES[d] for d, keys in weekly.ROTATION.items() if lg.key in keys), ""), "n_teams": len(lg.teams),
         "tonight": [_game(g, site_root, prefix) for g in upcoming[:6]],
         "upcoming_all": [_game(g, site_root, prefix) for g in upcoming[:12]],
         "finals": [_game(g, site_root, prefix) for g in finals],
@@ -136,6 +137,8 @@ def edition(lg: Any, site_root: Path) -> dict[str, Any] | None:
         "updated": d.get("generated_et") or "",
     }
 
+
+DAY_NAMES = {"Mon": "Monday", "Tue": "Tuesday", "Wed": "Wednesday", "Thu": "Thursday", "Fri": "Friday", "Sat": "Saturday", "Sun": "Sunday"}
 
 # One accent per conference, used for its tag on the front page. Muted so they sit with the hickory and brick.
 CONF_COLORS = {"mac": "#a8441c", "asun": "#2e7258", "horizon": "#3d5a80", "mw": "#7b5b8f", "metro": "#7a2e3a", "bigwest": "#b0772a", "mvc": "#5c6b2e", "a10": "#4a4f8a", "pac12": "#2f5d62", "wcc": "#8a5a3c", "american": "#356b8c", "sunbelt": "#9a4f6b", "ivy": "#3b4f2a", "caa": "#1f7a7a", "cusa": "#8a2f3c", "socon": "#4f5f8a", "bigsky": "#2f5f8a", "southland": "#5f6b2f", "summit": "#3a7a55", "uac": "#a0522d", "bigsouth": "#b5523a", "ovc": "#3a6f9a", "americaeast": "#7a3b34", "patriot": "#2f4470", "nec": "#2f6a8a", "meac": "#8a4a6a", "swac": "#8a3a3a"}
@@ -653,7 +656,7 @@ def build(site_root: Path | None = None, base: str = SITE_BASE) -> Path:
         rotation=rotation, ribbon=ribbon(eds, night), top100=top_hundred(), n_find=n_find,
         lead=lead, river=[x for x in ranked if not any(r["href"] == x["href"] for r in rotation[:1])][:7], n_recaps=len(recaps), home=home, tops=tops,
         tonight=tonight_across(eds), dispatches=dispatches, editor=editor,
-        today=now.astimezone(ET).strftime("%A, %B %-d, %Y"),
+        today=now.astimezone(ET).strftime("%A, %B %-d, %Y"), weekday=now.astimezone(ET).strftime("%A"),
         ld_json=json.dumps(json_ld(eds, base)).replace("</", "<\\/"),
         built=datetime.now(timezone.utc).isoformat(timespec="minutes"))
     site_root.mkdir(parents=True, exist_ok=True)
