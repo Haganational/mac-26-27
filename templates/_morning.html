@@ -1,7 +1,7 @@
-{#- Mid-Major Mid-Morning sign-up (Matthew, Dec 5 2026). A plain HTML form posted to Buttondown: no script, no cookie
-    set by us. One label, one box, one button. `where` keeps the input ids unique when a page carries two forms. -#}
+{#- Mid-Major Mid-Morning sign-up (Matthew, Dec 5 2026). A plain HTML form posted to Buttondown in the same tab (Buttondown's docs say not to post it
+    with fetch); Buttondown sends the reader back to morning/welcome/. No script, no cookie set by us. One label, one box, one button. `where` keeps the input ids unique when a page carries two forms. -#}
 {% macro morning_form(m, where="top", root="") %}
-<form class="mm-form" action="https://buttondown.com/api/emails/embed-subscribe/{{ m.buttondown }}" method="post" target="_blank" rel="noopener">
+<form class="mm-form" action="https://buttondown.com/api/emails/embed-subscribe/{{ m.buttondown }}" method="post">
   <label for="mm-{{ where }}">Your email</label>
   <div class="mm-row"><input id="mm-{{ where }}" type="email" name="email" autocomplete="email" placeholder="you@example.com" required><button type="submit">Deliver it</button></div>
   <p class="mm-fine">Free. {{ m.days }}. No tracking cookies, and one click to quit. <a href="{{ root }}privacy.html#morning">Privacy</a></p>
