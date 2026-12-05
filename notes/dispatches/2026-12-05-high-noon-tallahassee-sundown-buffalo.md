@@ -15,15 +15,15 @@ date: 2026-12-05
 
 High noon in Tallahassee. Sundown in Buffalo.
 
-The fate of the Miami Valley's blue-ish-blood mids in this brand-new 76-team world could hinge on Saturday more than anybody wants to admit in the first week of December. Dayton tips at Florida State at noon on The CW. Miami is at Buffalo at 5 on ESPN+. Two road gyms, two campuses an hour apart, and one question: how many seats at the big table does a mid actually get now?
+The fate of the Miami Valley's blue-ish-blood mids in this brand-new 76-team world could hinge on Saturday more than anybody wants to admit in the first week of December. Dayton tips at Florida State at noon on The CW. Miami is at Buffalo at 5 on ESPN+. Oxford and Dayton sit an hour apart, and both are about to find out how many seats at the big table a mid actually gets now.
 
-Pull up our board and they're practically roommates. Miami (OH) is 109th of 365. Dayton is 112th. Akron is two spots behind that, lurking like Akron does. Same neighborhood on the map, same neighborhood in the numbers. To the selection committee, they live on different planets.
+Pull up our board and they're practically roommates. Miami (OH) is 109th of 365. Dayton is 112th. Akron is two spots behind that, lurking like Akron does. Neighbors on the map and on the board, yet the selection committee treats them like they live on different planets.
 
-**The MAC tax.** In the Mid-American, you win three games in three days in Cleveland, or you don't lose. That's the whole contract. Sixteen tournaments since 2010, one at-large bid. One. Our At-Large Watch gives the league a history boost of 1.8 spots, which is a rounding error with a logo.
+**The MAC tax.** In the Mid-American, you win three games in three days in Cleveland, or you don't lose. Sixteen tournaments since 2010 have produced exactly one MAC at-large bid. Our At-Large Watch gives the league a history boost of 1.8 spots, which is a rounding error with a logo.
 
-That lone tan block on the chart is last year's Miami. Thirty-one and oh in the regular season, and they still got side-eyed in plenty of corners because the NET had their schedule 344th. They squeaked in, beat SMU 89-79 in the First Four, then caught Tennessee, 78-56. Fair enough. But think about what it took: perfection, and a committee that still held its nose.
+That lone tan block on the chart is last year's Miami. Thirty-one and oh in the regular season, and they still got side-eyed in plenty of corners because the NET had their schedule 344th. They squeaked in, beat SMU 89-79 in the First Four, then caught Tennessee, 78-56. It took a perfect regular season, and the committee still held its nose.
 
-Travis Steele's group hasn't lost a regular-season game since March 1, 2025. That's 40 straight, the longest Division I run since Kentucky's 42 in 2014-16. Evan Ipsaro dropped 25 and Stevie Elam 19 on Central Michigan Tuesday. And here's the rub: Buffalo is 202nd in our ratings, has lost two straight and should be a speed bump. It also took Miami to 73-71 in that same building last February. Our numbers put Miami's schedule 271st so far. Our résumé ladder already has the RedHawks 34th, ahead of a team the ratings call about 110th: banked wins the rating doesn't back. Lose at Buffalo and nobody in a committee room remembers the 40. They remember the Buffalo.
+Travis Steele's group hasn't lost a regular-season game since March 1, 2025. That's 40 straight, the longest Division I run since Kentucky's 42 in 2014-16. Evan Ipsaro dropped 25 and Stevie Elam 19 on Central Michigan Tuesday. Buffalo is 202nd in our ratings, has lost two straight and should be a speed bump. It also took Miami to 73-71 in that same building last February. Our numbers put Miami's schedule 271st so far. Our résumé ladder already has the RedHawks 34th, ahead of a team the ratings call about 110th: banked wins the rating doesn't back. A loss at Buffalo would follow them to Selection Sunday, streak or no streak.
 
 **The A-10's shrinking runway.** Dayton has always had the wider door. The A-10 has 29 at-large bids since 2010, multiple bids in 14 of 16 tournaments, and the Flyers walked through that side door five times (2014 through 2017, then 2024). Some years they're the sexy sleeper. That's a 10.9-spot boost on our Watch, six times what the MAC gets.
 
@@ -35,11 +35,9 @@ The league is still strong, second only to the Pac-12 on our conference ladder. 
 
 Look at the gray on our Watch right now. Dayton sits at 101.1, Miami at 107.2, Akron at 112.2, all in "auto bid or bust." The fringe starts at 85. Even with the bigger field, that's 16 spots of climbing for Dayton and 22 for Miami.
 
-For the power leagues, those seven new chairs are a cushion for the .500-in-conference crowd. For the Miami Valley, the math is sharper. The A-10 should drift back toward two or three bids in a good year, and Dayton has a real path into an opening round played, of all places, on its own floor. The MAC isn't getting two bids a year out of this. What it might get is forgiveness: the 28-win MAC team with one bad December night on the road may not have to be 31-0 to survive Selection Sunday.
+For the power leagues, those seven new chairs are a cushion for the .500-in-conference crowd. For the Miami Valley, the math is sharper. The A-10 should drift back toward two or three bids in a good year, and Dayton has a real path into an opening round played on its own floor. The MAC isn't getting two bids a year out of this. What it might get is forgiveness: the 28-win MAC team with one bad December night on the road may not have to be 31-0 to survive Selection Sunday.
 
-May not. Nobody's tested it yet.
-
-Which brings us back to Saturday. Noon in Tallahassee for Dayton to prove it can win away from home. Five o'clock in Buffalo for Miami to keep the streak alive. Two road tests, two conference realities, one valley trying to punch two tickets to a bigger March.
+Which brings us back to Saturday. Noon in Tallahassee for Dayton to prove it can win away from home. Five o'clock in Buffalo for Miami to keep the streak alive. Get both, and the valley has two teams with a real argument for a bigger March.
 
 Keep it mid. Keep it real.
 
