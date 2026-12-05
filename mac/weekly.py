@@ -48,7 +48,7 @@ VOLUME = 1  # the 2026-27 season
 def extra_page(kind: str, edition: int, league_key: str | None = None, root: Path = WEEKLY_DIR) -> dict[str, Any] | None:
     """Buried Copy (Page 2, an essay) or Nuisance Notes (the back cover). Body paragraphs and/or short
     {headline, body} items; byline defaults to Matthew. Photos: images [{file, caption, credit}], with each
-    file in templates/static/weekly/. `first` is the edition it first ran in; `href` its archived page."""
+    file in templates/static/weekly/ (fit: lead = one photo across the page, wide = a chart or graphic shown whole across the page, tall = a phone screenshot shown whole). `first` is the edition it first ran in; `href` its archived page."""
     folder = root / (league_key or LEAGUE.key) / kind
     f = folder / f"{int(edition):03d}.json"
     if not f.exists():
@@ -67,7 +67,7 @@ def extra_page(kind: str, edition: int, league_key: str | None = None, root: Pat
             "first": first, "volume": VOLUME, "reprint": first != int(edition),
             "href": f"weekly/{first:03d}-{slug}.html",
             "paras": [_inline(x) for x in b.get("body") or []],
-            "images": [{"src": f"static/weekly/{i['file']}", "caption": i.get("caption", ""), "credit": i.get("credit", "")}
+            "images": [{"src": f"static/weekly/{i['file']}", "caption": i.get("caption", ""), "credit": i.get("credit", ""), "fit": i.get("fit", "")}
                        for i in b.get("images") or [] if i.get("file")],
             "entries": [{"headline": n.get("headline", ""), "html": _inline(n.get("body", ""))} for n in b.get("items") or []]}
 

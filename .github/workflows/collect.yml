@@ -112,7 +112,9 @@ jobs:
           fi
           LIST=$(python -m mac.leagues editions)
           if [ "${{ github.event_name == 'push' || inputs.mode == 'notes' }}" = "true" ] && [ "${EDITIONS:-ALL}" != "ALL" ]; then
-            LIST=$(for L in $EDITIONS; do [ "$L" != "mac" ] && echo "$L"; done)
+            # "|| true": when mac is last in the list the test is false, and under bash -e that failed the whole step
+            # before any edition rendered (Dec 5 2026: A-10's Page 2 never published).
+            LIST=$(for L in $EDITIONS; do [ "$L" != "mac" ] && echo "$L" || true; done)
           fi
           failed=""
           for L in $LIST; do
