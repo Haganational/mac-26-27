@@ -27,9 +27,9 @@ Jared Goldstein was an insurance data analyst in Hartford until his weekly unsol
 
 ## Barometer
 
-**44 of 100, testy.** Record 3-5 (0-0 in conference), streak L1, last five LLLWL.
+**40 of 100, testy.** Record 3-6 (0-1 in conference), streak L2, last five LLWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Jared editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Jared editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -66,7 +66,7 @@ Jared Goldstein was an insurance data analyst in Hartford until his weekly unsol
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -89,3 +89,5 @@ Jared Goldstein was an insurance data analyst in Hartford until his weekly unsol
 - 2026-11-29: L 56-63 at Yale Bulldogs. Barometer 44 (testy). <!-- g:401924745 -->
 - 2026-11-29: Social recap posted (L 56-63 vs Yale Bulldogs): https://hardwoodbricks.com/metro/games/401924745.html <!-- post:401924745:recap -->
 - 2026-12-03: Social preview posted: https://hardwoodbricks.com/metro/games/401921193.html <!-- post:401921193:preview -->
+- 2026-12-05: L 82-86 at Iona. Barometer 40 (testy). <!-- g:401921193 -->
+- 2026-12-05: Social recap posted (L 82-86 vs Iona): https://hardwoodbricks.com/metro/games/401921193.html <!-- post:401921193:recap -->

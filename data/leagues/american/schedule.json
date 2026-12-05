@@ -4658,21 +4658,21 @@
     "key": "north-texas",
     "name": "North Texas Mean Green",
     "abbr": "UNT",
-    "score": 64,
-    "winner": null
+    "score": 76,
+    "winner": true
    },
    "away": {
     "espn_id": "71",
     "key": null,
     "name": "Bradley Braves",
     "abbr": "BRAD",
-    "score": 38,
-    "winner": null
+    "score": 49,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "6:42 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401921099",
@@ -4703,21 +4703,21 @@
     "key": "rice",
     "name": "Rice Owls",
     "abbr": "RICE",
-    "score": 69,
-    "winner": null
+    "score": 79,
+    "winner": true
    },
    "away": {
     "espn_id": "2534",
     "key": null,
     "name": "Sam Houston Bearkats",
     "abbr": "SHSU",
-    "score": 62,
-    "winner": null
+    "score": 71,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "6:09 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401909754",
@@ -12264,5 +12264,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T02:37:34+00:00"
+ "live_at": "2026-12-05T03:12:53+00:00"
 }

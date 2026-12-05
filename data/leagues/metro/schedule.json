@@ -4490,21 +4490,21 @@
     "key": "iona",
     "name": "Iona Gaels",
     "abbr": "IONA",
-    "score": 73,
-    "winner": null
+    "score": 86,
+    "winner": true
    },
    "away": {
     "espn_id": "2514",
     "key": "quinnipiac",
     "name": "Quinnipiac Bobcats",
     "abbr": "QUIN",
-    "score": 72,
-    "winner": null
+    "score": 82,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "2:41 - 2OT"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final/2OT"
   },
   {
    "game_id": "401924797",
@@ -11324,5 +11324,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T02:31:25+00:00"
+ "live_at": "2026-12-05T03:04:40+00:00"
 }
