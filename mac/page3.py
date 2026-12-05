@@ -208,9 +208,11 @@ def check(page: dict[str, Any], key: str) -> list[str]:
         ln = b.get("link")
         if ln and not (ln.get("text") and str(ln.get("url", "")).startswith(("http", "../", "/"))):
             bad.append(f"block {n}: link needs text and url")
-    wiki = [u for u in sources(page) if "wikipedia.org" in u]
-    if wiki:
-        bad.append(f"fact desk: {len(wiki)} Wikipedia source(s); Page 3 cites the primary source (follow the article's own reference and open it)")
+    # Matthew, Dec 5: Wikipedia is allowed, just never the whole diet. At most a quarter of a page's sources.
+    srcs = sources(page)
+    wiki = [u for u in srcs if "wikipedia.org" in u]
+    if wiki and len(wiki) * 4 > len(srcs):
+        bad.append(f"fact desk: {len(wiki)} of {len(srcs)} sources are Wikipedia; at most a quarter may be (follow the article's own references to primary sources)")
     for t in texts(page):
         for pat in BANNED:
             if re.search(pat, t, re.I):
