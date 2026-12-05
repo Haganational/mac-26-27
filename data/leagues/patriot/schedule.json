@@ -4299,21 +4299,21 @@
     "key": "lehigh",
     "name": "Lehigh Mountain Hawks",
     "abbr": "LEH",
-    "score": 73,
-    "winner": null
+    "score": 74,
+    "winner": true
    },
    "away": {
     "espn_id": "2405",
     "key": null,
     "name": "Monmouth Hawks",
     "abbr": "MONM",
-    "score": 69,
-    "winner": null
+    "score": 71,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:07 - OT"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final/OT"
   },
   {
    "game_id": "401923403",
@@ -4349,7 +4349,7 @@
     "key": "boston-u",
     "name": "Boston University Terriers",
     "abbr": "BU",
-    "score": 8,
+    "score": 36,
     "winner": null
    },
    "away": {
@@ -4357,13 +4357,13 @@
     "key": null,
     "name": "New Hampshire Wildcats",
     "abbr": "UNH",
-    "score": 8,
+    "score": 38,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "16:14 - 1st"
+   "detail": "0:05 - 1st"
   },
   {
    "game_id": "401912234",
@@ -9628,5 +9628,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T21:37:09+00:00"
+ "live_at": "2026-12-05T22:25:37+00:00"
 }

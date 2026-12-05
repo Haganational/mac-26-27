@@ -27,9 +27,9 @@ Kendra Brooks grew up in Indianapolis's Irvington neighborhood, the daughter of 
 
 ## Barometer
 
-**49 of 100, steady.** Record 5-4 (1-0 in conference), streak W1, last five LWLLW.
+**54 of 100, steady.** Record 6-4 (2-0 in conference), streak W2, last five WLLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Kendra editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Kendra editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -96,3 +96,4 @@ Kendra Brooks grew up in Indianapolis's Irvington neighborhood, the daughter of 
 - 2026-12-02: W 69-67 vs Robert Morris. Barometer 49 (steady). <!-- g:401919205 -->
 - 2026-12-03: Social recap posted (W 69-67 vs Robert Morris): https://hardwoodbricks.com/horizon/games/401919205.html <!-- post:401919205:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/horizon/games/401919211.html <!-- post:401919211:preview -->
+- 2026-12-05: W 104-101 vs Oakland. Barometer 54 (steady). <!-- g:401919211 -->

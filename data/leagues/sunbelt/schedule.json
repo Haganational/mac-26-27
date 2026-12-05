@@ -5676,7 +5676,7 @@
     "key": "coastal-carolina",
     "name": "Coastal Carolina Chanticleers",
     "abbr": "CCU",
-    "score": 57,
+    "score": 84,
     "winner": null
    },
    "away": {
@@ -5684,13 +5684,13 @@
     "key": null,
     "name": "Winthrop Eagles",
     "abbr": "WIN",
-    "score": 55,
+    "score": 80,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "15:02 - 2nd"
+   "detail": "0:59 - 2nd"
   },
   {
    "game_id": "401929621",
@@ -5721,21 +5721,21 @@
     "key": "south-alabama",
     "name": "South Alabama Jaguars",
     "abbr": "USA",
-    "score": 49,
-    "winner": null
+    "score": 75,
+    "winner": true
    },
    "away": {
     "espn_id": "2636",
     "key": null,
     "name": "UTSA Roadrunners",
     "abbr": "UTSA",
-    "score": 37,
-    "winner": null
+    "score": 65,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "10:25 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401919023",
@@ -12877,5 +12877,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T21:21:24+00:00"
+ "live_at": "2026-12-05T22:07:44+00:00"
 }

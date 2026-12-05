@@ -3972,7 +3972,7 @@
     "key": null,
     "name": "Oklahoma State Cowboys",
     "abbr": "OKST",
-    "score": 43,
+    "score": 78,
     "winner": null
    },
    "away": {
@@ -3980,13 +3980,13 @@
     "key": "saint-marys",
     "name": "Saint Mary's Gaels",
     "abbr": "SMC",
-    "score": 28,
+    "score": 58,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "3:58 - 2nd"
   },
   {
    "game_id": "401926147",
@@ -4017,7 +4017,7 @@
     "key": null,
     "name": "SIU Edwardsville Cougars",
     "abbr": "SIUE",
-    "score": 14,
+    "score": 27,
     "winner": null
    },
    "away": {
@@ -4025,13 +4025,13 @@
     "key": "denver",
     "name": "Denver Pioneers",
     "abbr": "DEN",
-    "score": 12,
+    "score": 31,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "11:15 - 1st"
+   "detail": "18:11 - 2nd"
   },
   {
    "game_id": "401917560",
@@ -4062,7 +4062,7 @@
     "key": null,
     "name": "Wyoming Cowboys",
     "abbr": "WYO",
-    "score": 3,
+    "score": 25,
     "winner": null
    },
    "away": {
@@ -4070,13 +4070,13 @@
     "key": "san-diego",
     "name": "San Diego Toreros",
     "abbr": "USD",
-    "score": 8,
+    "score": 26,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "14:32 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401921067",
@@ -9892,5 +9892,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T21:18:24+00:00"
+ "live_at": "2026-12-05T22:04:13+00:00"
 }

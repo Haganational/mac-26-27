@@ -27,9 +27,9 @@ Maya Delgado grew up in Fairborn, right outside the base, the daughter of an Air
 
 ## Barometer
 
-**63 of 100, steady.** Record 7-2 (1-0 in conference), streak W1, last five WWLLW.
+**55 of 100, steady.** Record 7-3 (1-1 in conference), streak L1, last five WLLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Maya editorializes: 68% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Maya editorializes: 63% of stories right now.
 
 ## School and town
 
@@ -99,3 +99,4 @@ Maya Delgado grew up in Fairborn, right outside the base, the daughter of an Air
 - 2026-12-04: W 86-67 at Milwaukee. Barometer 63 (steady). <!-- g:401919207 -->
 - 2026-12-04: Social recap posted (W 86-67 vs Milwaukee): https://hardwoodbricks.com/horizon/games/401919207.html <!-- post:401919207:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/horizon/games/401919209.html <!-- post:401919209:preview -->
+- 2026-12-05: L 75-83 at Green Bay. Barometer 55 (steady). <!-- g:401919209 -->

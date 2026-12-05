@@ -27,9 +27,9 @@ Ximena Salazar grew up on the South Side of San Antonio and coached high school 
 
 ## Barometer
 
-**45 of 100, steady.** Record 4-4 (0-0 in conference), streak L2, last five LWWLL.
+**36 of 100, testy.** Record 4-5 (0-0 in conference), streak L3, last five WWLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Ximena editorializes: 63% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Ximena editorializes: 69% of stories right now.
 
 ## School and town
 
@@ -94,3 +94,4 @@ Ximena Salazar grew up on the South Side of San Antonio and coached high school 
 - 2026-11-29: L 65-81 at SIU Edwardsville Cougars. Barometer 45 (steady). <!-- g:401926145 -->
 - 2026-11-30: Social recap posted (L 65-81 vs SIU Edwardsville Cougars): https://hardwoodbricks.com/american/games/401926145.html <!-- post:401926145:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/american/games/401929621.html <!-- post:401929621:preview -->
+- 2026-12-05: L 65-75 at South Alabama Jaguars. Barometer 36 (testy). <!-- g:401929621 -->

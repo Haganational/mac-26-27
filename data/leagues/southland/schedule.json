@@ -3892,7 +3892,7 @@
     "key": "nicholls",
     "name": "Nicholls Colonels",
     "abbr": "NICH",
-    "score": 0,
+    "score": 24,
     "winner": null
    },
    "away": {
@@ -3900,13 +3900,13 @@
     "key": "texas-am-cc",
     "name": "Texas A&M-Corpus Christi Islanders",
     "abbr": "AMCC",
-    "score": 0,
+    "score": 39,
     "winner": null
    },
-   "status": "STATUS_DELAYED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "Delayed"
+   "detail": "Halftime"
   },
   {
    "game_id": "401924956",
@@ -3937,7 +3937,7 @@
     "key": "mcneese",
     "name": "McNeese Cowboys",
     "abbr": "MCN",
-    "score": null,
+    "score": 16,
     "winner": null
    },
    "away": {
@@ -3945,13 +3945,13 @@
     "key": "houston-christian",
     "name": "Houston Christian Huskies",
     "abbr": "HCU",
-    "score": null,
+    "score": 17,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "12:01 - 1st"
   },
   {
    "game_id": "401925051",
@@ -10520,5 +10520,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T21:30:03+00:00"
+ "live_at": "2026-12-05T22:17:39+00:00"
 }

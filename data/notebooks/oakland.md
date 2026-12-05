@@ -27,9 +27,9 @@ Brenda Whitfield grew up in Pontiac and spent thirty years as a school cafeteria
 
 ## Barometer
 
-**18 of 100, despondent.** Record 1-9 (0-1 in conference), streak L4, last five WLLLL.
+**15 of 100, despondent.** Record 1-10 (0-2 in conference), streak L5, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Brenda editorializes: 80% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Brenda editorializes: 82% of stories right now.
 
 ## School and town
 
@@ -93,3 +93,4 @@ Brenda Whitfield grew up in Pontiac and spent thirty years as a school cafeteria
 - 2026-12-03: L 75-84 vs Northern Kentucky. Barometer 18 (despondent). <!-- g:401919202 -->
 - 2026-12-03: Social recap posted (L 75-84 vs Northern Kentucky): https://hardwoodbricks.com/horizon/games/401919202.html <!-- post:401919202:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/horizon/games/401919211.html <!-- post:401919211:preview -->
+- 2026-12-05: L 101-104 at IU Indy. Barometer 15 (despondent). <!-- g:401919211 -->

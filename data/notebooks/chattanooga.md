@@ -69,7 +69,7 @@ Rhett Caldwell spent eighteen years as a conductor on a vintage excursion railro
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -94,3 +94,4 @@ Rhett Caldwell spent eighteen years as a conductor on a vintage excursion railro
 - 2026-12-02: Social recap posted (L 74-85 vs Alabama A&M Bulldogs): https://hardwoodbricks.com/socon/games/401920978.html <!-- post:401920978:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/socon/games/401920979.html <!-- post:401920979:preview -->
 - 2026-12-05: W 98-39 vs Brescia Bearcats. Barometer 62 (steady). <!-- g:401920979 -->
+- 2026-12-05: Social recap posted (W 98-39 vs Brescia Bearcats): https://hardwoodbricks.com/socon/games/401920979.html <!-- post:401920979:recap -->

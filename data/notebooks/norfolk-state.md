@@ -69,7 +69,7 @@ Terrence Boyd edits The Norfolk Spectator and reads Spartans games like tides, w
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 10
+- Social posts on their games: 11
 
 ## Log
 
@@ -100,3 +100,4 @@ Terrence Boyd edits The Norfolk Spectator and reads Spartans games like tides, w
 - 2026-12-05: W 70-59 vs (neutral) Florida A&M Rattlers. Barometer 33 (testy). <!-- g:401925899 -->
 - 2026-12-05: Social recap posted (W 70-59 vs Florida A&M Rattlers): https://hardwoodbricks.com/meac/games/401925899.html <!-- post:401925899:recap -->
 - 2026-12-05: L 72-84 at Campbell Fighting Camels. Barometer 29 (despondent). <!-- g:401920744 -->
+- 2026-12-05: Social recap posted (L 72-84 vs Campbell Fighting Camels): https://hardwoodbricks.com/caa/games/401920744.html <!-- post:401920744:recap -->

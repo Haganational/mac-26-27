@@ -3835,7 +3835,7 @@
     "key": "northern-colorado",
     "name": "Northern Colorado Bears",
     "abbr": "UNCO",
-    "score": 19,
+    "score": 41,
     "winner": null
    },
    "away": {
@@ -3843,13 +3843,13 @@
     "key": "eastern-washington",
     "name": "Eastern Washington Eagles",
     "abbr": "EWU",
-    "score": 16,
+    "score": 33,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "10:30 - 1st"
+   "detail": "18:10 - 2nd"
   },
   {
    "game_id": "401913422",
@@ -3881,7 +3881,7 @@
     "key": "portland-state",
     "name": "Portland State Vikings",
     "abbr": "PRST",
-    "score": null,
+    "score": 11,
     "winner": null
    },
    "away": {
@@ -3889,13 +3889,13 @@
     "key": "idaho",
     "name": "Idaho Vandals",
     "abbr": "IDHO",
-    "score": null,
+    "score": 14,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "12:36 - 1st"
   },
   {
    "game_id": "401922033",
@@ -10035,5 +10035,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T21:28:46+00:00"
+ "live_at": "2026-12-05T22:16:12+00:00"
 }

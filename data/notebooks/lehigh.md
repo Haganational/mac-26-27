@@ -27,9 +27,9 @@ Carl Brenner edits The Bethlehem Mercury and compares every Mountain Hawks team 
 
 ## Barometer
 
-**51 of 100, steady.** Record 5-5 (0-0 in conference), streak W1, last five WLLLW.
+**57 of 100, steady.** Record 6-5 (0-0 in conference), streak W2, last five LLLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Carl editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Carl editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -94,3 +94,4 @@ Carl Brenner edits The Bethlehem Mercury and compares every Mountain Hawks team 
 - 2026-12-03: W 128-51 vs Penn State Scranton Nittany Lions. Barometer 51 (steady). <!-- g:401926758 -->
 - 2026-12-03: Social recap posted (W 128-51 vs Penn State Scranton Nittany Lions): https://hardwoodbricks.com/patriot/games/401926758.html <!-- post:401926758:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/caa/games/401926759.html <!-- post:401926759:preview -->
+- 2026-12-05: W 74-71 vs Monmouth Hawks. Barometer 57 (steady). <!-- g:401926759 -->

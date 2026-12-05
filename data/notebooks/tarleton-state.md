@@ -27,9 +27,9 @@ Bo Jennings grew up in Stephenville, rode bulls for five years and broke enough 
 
 ## Barometer
 
-**63 of 100, steady.** Record 6-3 (0-0 in conference), streak W2, last five WLLWW.
+**53 of 100, steady.** Record 6-4 (0-0 in conference), streak L1, last five LLWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Bo editorializes: 68% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Bo editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -93,3 +93,4 @@ Bo Jennings grew up in Stephenville, rode bulls for five years and broke enough 
 - 2026-12-03: W 93-49 vs Randall Saints. Barometer 63 (steady). <!-- g:401929367 -->
 - 2026-12-03: Social recap posted (W 93-49 vs Randall Saints): https://hardwoodbricks.com/uac/games/401929367.html <!-- post:401929367:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/uac/games/401909711.html <!-- post:401909711:preview -->
+- 2026-12-05: L 50-70 at Pittsburgh Panthers. Barometer 53 (steady). <!-- g:401909711 -->

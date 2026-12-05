@@ -27,7 +27,7 @@ Jersey Jo Romano ran a boardwalk ring-toss stand every summer and drove a school
 
 ## Barometer
 
-**15 of 100, despondent.** Record 1-7 (0-0 in conference), streak L5, last five LLLLL.
+**15 of 100, despondent.** Record 1-8 (0-0 in conference), streak L6, last five LLLLL.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Jersey editorializes: 82% of stories right now.
 
@@ -93,3 +93,4 @@ Jersey Jo Romano ran a boardwalk ring-toss stand every summer and drove a school
 - 2026-12-03: L 53-75 at Cincinnati Bearcats. Barometer 15 (despondent). <!-- g:401921749 -->
 - 2026-12-03: Social recap posted (L 53-75 vs Cincinnati Bearcats): https://hardwoodbricks.com/caa/games/401921749.html <!-- post:401921749:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/caa/games/401926759.html <!-- post:401926759:preview -->
+- 2026-12-05: L 71-74 at Lehigh Mountain Hawks. Barometer 15 (despondent). <!-- g:401926759 -->

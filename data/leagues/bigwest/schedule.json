@@ -3525,7 +3525,7 @@
     "key": "utah-valley",
     "name": "Utah Valley Wolverines",
     "abbr": "UVU",
-    "score": 6,
+    "score": 39,
     "winner": null
    },
    "away": {
@@ -3533,13 +3533,13 @@
     "key": "sacramento-state",
     "name": "Sacramento State Hornets",
     "abbr": "SAC",
-    "score": 6,
+    "score": 26,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "14:53 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401917385",
@@ -10558,5 +10558,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T21:12:34+00:00"
+ "live_at": "2026-12-05T21:57:35+00:00"
 }
