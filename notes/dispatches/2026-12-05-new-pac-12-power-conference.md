@@ -7,6 +7,7 @@ title: The New Pac-12 Looks Like a Power Conference. Just Don't Thank the Holdov
 photo: 2026-12-05-pacific-sundown.jpg | Sundown on the Pacific. The old Pac-12 went down with it.
 photo: 2026-12-05-ladder.jpg | Our conference ladder, Friday night. The Pac-12 nearly doubles the A-10.
 photo: 2026-12-05-surfers.jpg | The new tenants, about to jump in.
+photo: 2026-12-05-author-pacific.jpg | The author, on site, checking the water before the new tenants got in.
 photo: 2026-12-05-pac12-standings.jpg | Projected Pac-12 standings from 10,000 runs of the league schedule.
 credit: Matthew Hagan (photos); Hardwood Bricks Rankings Room (charts)
 date: 2026-12-05
