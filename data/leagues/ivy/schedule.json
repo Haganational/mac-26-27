@@ -3225,7 +3225,7 @@
     "key": null,
     "name": "Bryant Bulldogs",
     "abbr": "BRY",
-    "score": 39,
+    "score": 62,
     "winner": null
    },
    "away": {
@@ -3233,13 +3233,13 @@
     "key": "brown",
     "name": "Brown Bears",
     "abbr": "BRWN",
-    "score": 48,
+    "score": 67,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "17:31 - 2nd"
+   "detail": "1:21 - 2nd"
   },
   {
    "game_id": "401924706",
@@ -3270,7 +3270,7 @@
     "key": null,
     "name": "New Haven Chargers",
     "abbr": "NHVN",
-    "score": 34,
+    "score": 55,
     "winner": null
    },
    "away": {
@@ -3278,13 +3278,13 @@
     "key": "columbia",
     "name": "Columbia Lions",
     "abbr": "COLU",
-    "score": 28,
+    "score": 69,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "18:02 - 2nd"
+   "detail": "2:46 - 2nd"
   },
   {
    "game_id": "401909569",
@@ -3315,7 +3315,7 @@
     "key": null,
     "name": "Duke Blue Devils",
     "abbr": "DUKE",
-    "score": null,
+    "score": 28,
     "winner": null
    },
    "away": {
@@ -3323,13 +3323,13 @@
     "key": "harvard",
     "name": "Harvard Crimson",
     "abbr": "HARV",
-    "score": null,
+    "score": 24,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "4:13 - 1st"
   },
   {
    "game_id": "401920777",
@@ -7270,5 +7270,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T00:04:50+00:00"
+ "live_at": "2026-12-05T00:44:35+00:00"
 }
