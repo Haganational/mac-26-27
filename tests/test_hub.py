@@ -288,7 +288,7 @@ def test_front_rotation_and_find_index(tmp_path):
     rot = hub.front_rotation(None, lead, home, [note], now)
     assert [r["label"] for r in rot] == ["Fieldhouse Notes", "Upset", "Home desk"], "a fresh note with a photo leads a photo-less recap"
     old = hub.front_rotation(None, lead, home, [{**note, "published": "2026-11-20T20:00:00-05:00"}], now)
-    assert [r["label"] for r in old] == ["Upset", "Home desk", "Fieldhouse Notes"]
+    assert [r["label"] for r in old] == ["Upset", "Fieldhouse Notes", "Home desk"], "his posts sit right after the lead"
     pin = {"label": "Article", "title": "Pinned", "href": "articles/x.html", "league": "", "photo": "", "dek": "", "author": "M", "until_ms": 1, "article": True}
     assert hub.front_rotation(pin, lead, home, [], now)[0]["title"] == "Pinned"
     assert hub.splitscore("Akron beat Toledo 70-60") == ("Akron beat Toledo", "70-60")

@@ -14,7 +14,7 @@
 {% set rib_ids = d.tonight|map(attribute='game_id')|list %}{% set rib_fin = (d.recent|selectattr('md','equalto',d.recent[0].md)|rejectattr('game_id','in',rib_ids)|list)[:10] if d.recent else [] %}
 {% if d.tonight or rib_fin %}{% set n_live = d.tonight|selectattr('live')|list|length %}
 <section class="rib" aria-labelledby="h-rib">
-  <div class="rib-hd"><h2 id="h-rib">{% if n_live %}<b>Live</b> {% endif %}{{ LG }} scores</h2><span>{% if d.tonight %}{{ d.tonight|length }} next up{% endif %}{% if d.tonight and rib_fin %} · {% endif %}{% if rib_fin %}{{ rib_fin|length }} final{{ '' if rib_fin|length == 1 else 's' }} {{ rib_fin[0].md }}{% endif %}</span></div>
+  <div class="rib-hd"><h2 id="h-rib">{% if n_live %}<b>Live</b> {% endif %}{{ LG }} scores</h2><span>{% if d.tonight %}{{ d.tonight|length }} game{{ '' if d.tonight|length == 1 else 's' }} on deck{% endif %}{% if d.tonight and rib_fin %} · {% endif %}{% if rib_fin %}{{ rib_fin|length }} final{{ '' if rib_fin|length == 1 else 's' }} {{ rib_fin[0].md }}{% endif %}</span></div>
   <div class="rib-row">{% for g in d.tonight %}{{ rcell(g) }}{% endfor %}{% for g in rib_fin %}{{ rcell(g) }}{% endfor %}</div>
 </section>
 {% endif %}

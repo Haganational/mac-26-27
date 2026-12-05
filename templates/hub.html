@@ -101,7 +101,7 @@
     {% endif %}
   </section>
   {% if rotation|length > 1 %}
-  <nav class="rot" aria-label="Also leading">{% for r in rotation %}<a{% if loop.first %} class="on" aria-current="true"{% endif %} href="{{ r.href }}">{{ r.label }}<b>{{ r.title }}</b></a>{% endfor %}</nav>
+  <nav class="rot" aria-label="Also leading">{% for r in rotation %}<a{% if loop.first %} class="on" aria-current="true"{% endif %} href="{{ r.href }}">{{ r.label }}<b>{{ r.title }}</b></a>{% endfor %}<a class="rot-more" href="notes.html">More<b>All stories →</b></a></nav>
   {% endif %}
 
   <div class="band"><section class="in tiles" aria-label="Tonight in three numbers">

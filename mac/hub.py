@@ -570,9 +570,12 @@ def front_rotation(pin: dict[str, Any] | None, lead: dict[str, Any] | None, home
         if h["last"] and h["last_href"]:
             add("Home desk", f"{h['short']}: {h['last']}", h["last_href"], league=h["league"], go="Recap and box score")
             break
-    for d in dispatches[:1]:
+    # Matthew, Dec 4 2026: the strip under the lead always links the second and third newest articles or posts.
+    for d in dispatches[:3]:
         note(d)
-    return out[:4]
+    posts = {d["href"] for d in dispatches[:3]}
+    out[1:] = sorted(out[1:], key=lambda x: x["href"] not in posts)  # stable: his posts sit right after the lead
+    return out[:5]
 
 
 def find_index(site_root: Path, eds: list[dict[str, Any]]) -> int:
