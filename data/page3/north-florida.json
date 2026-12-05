@@ -3,7 +3,7 @@
  "stringer": "Odalys",
  "filed": "2026-12-05",
  "title": "Swoop Report From the Sawmill Slough",
- "dek": "Conditions by Tyler Sato: mostly mellow, with threes building along the south-side railing.",
+ "dek": "Numbers from the Southside, where every 3-pointer earns a placard on the south-side railing.",
  "style": {
   "frame": "rule",
   "ornament": "▲",
@@ -14,7 +14,7 @@
  "blocks": [
   {
    "form": "index",
-   "title": "Conditions, by the numbers",
+   "title": "By the numbers",
    "items": [
     {
      "label": "3-pointers North Florida made in 2019-20, the most in the nation",
@@ -37,19 +37,14 @@
      "src": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/unfospreys.com/documents/2026/11/5/2_atUCLA_110626.pdf"
     },
     {
-     "label": "Cost of UNF Arena, opened Jan. 16, 1993",
-     "value": "$9.2 million",
-     "src": "https://en.wikipedia.org/wiki/UNF_Arena"
-    },
-    {
-     "label": "Seats the school lists for it",
+     "label": "Seats the school lists for UNF Arena",
      "value": "5,400",
      "src": "https://unfospreys.com/facilities/unf-arena/54"
     },
     {
-     "label": "People in it on March 8, 2015, for the Atlantic Sun title game",
+     "label": "People in the arena on March 8, 2015, standing room only, when the Ospreys beat USC Upstate for the Atlantic Sun title",
      "value": "6,155",
-     "src": "https://en.wikipedia.org/wiki/UNF_Arena"
+     "src": "https://www.news4jax.com/sports/2015/03/09/unf-clinches-berth-in-ncaa-tournament/"
     },
     {
      "label": "Acres of Sawmill Slough Preserve on campus",
@@ -66,19 +61,19 @@
   },
   {
    "form": "cw",
-   "title": "The lineup, dawn patrol",
+   "title": "Conventional wisdom, Southside",
    "items": [
     {
      "who": "The railing",
      "arrow": "up",
-     "line": "A numeral goes up on the south side for every made 3, and the crowd yells Swoop on a good free throw. Pretty chill until the fourth one hangs and then IT IS FIRING OUT THERE.",
+     "line": "A numeral goes up on the south side for every made 3, and the crowd yells Swoop on a good free throw. Visiting teams are advised to bring something to read.",
      "src": "https://www.stadiumjourney.com/stadiums/unf-arena-s642"
     },
     {
-     "who": "Last season",
+     "who": "2025-26",
      "arrow": "down",
-     "line": "Went 7-25 and finished 11th in the ASUN at 5-13. Flat water for months. We paddled out anyway.",
-     "src": "https://en.wikipedia.org/wiki/2025%E2%80%9326_North_Florida_Ospreys_men%27s_basketball_team"
+     "line": "Went 7-25 and finished 11th in the ASUN at 5-13. The railing had a quiet winter.",
+     "src": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/unfospreys.com/documents/2026/11/5/2_atUCLA_110626.pdf"
     },
     {
      "who": "Bobby Kennen",
@@ -89,19 +84,19 @@
     {
      "who": "The schedule",
      "arrow": "flat",
-     "line": "UCLA, Miami, Texas A&M and Georgia outside the league, six NCAA tournament teams in all. Overhead and closing out. Respect the ocean.",
+     "line": "UCLA, Miami, Texas A&M and Georgia outside the league, six 2026 NCAA tournament teams in all. Nobody will call this record soft.",
      "src": "https://unfospreys.com/news/2026/9/2/mens-basketball-announces-2026-27-schedule"
     },
     {
      "who": "Kent Jackson",
      "arrow": "up",
-     "line": "Came over from Jacksonville, made 106 3-pointers last season and averaged 14.8 points. Knows the local break.",
+     "line": "Came over from Jacksonville, made 106 3-pointers in 2025-26 and averaged 14.8 points. Knows the way across town.",
      "src": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/unfospreys.com/documents/2026/11/5/2_atUCLA_110626.pdf"
     },
     {
      "who": "The Old Wooden Barrel",
      "arrow": "flat",
-     "line": "The trophy for the all-sports series with Jacksonville University, begun in fall 2005. It recalls how the city's cargo once shipped on the St. Johns. Currently bobbing.",
+     "line": "The trophy for the all-sports series with Jacksonville University, begun in fall 2005. It recalls how the city's cargo once shipped on the St. Johns. Still in play.",
      "src": "https://unfspinnaker.com/42026/sports/the-old-wooden-barrel-a-look-at-the-decade-old-rivalry-where-unf-prevails"
     }
    ]
@@ -126,23 +121,23 @@
   {
    "beat": "arena",
    "headline": "The night 6,155 fit in a 5,400-seat gym",
-   "pitch": "UNF Arena's record crowd came on March 8, 2015, when the Ospreys beat USC Upstate 63-57 for the league title and their NCAA bid. Rebuild that afternoon from the railing where the 3s hang, and ask what the building has been for Jacksonville's Southside since it opened in 1993.",
+   "pitch": "UNF Arena's record crowd, 6,155, standing room only, came on March 8, 2015, when the Ospreys beat USC Upstate 63-57 for the league title and their first NCAA bid. Rebuild that afternoon from the railing where the 3s hang, and ask what the building has been for Jacksonville's Southside since it opened.",
    "sources": [
-    "https://en.wikipedia.org/wiki/UNF_Arena",
+    "https://www.news4jax.com/sports/2015/03/09/unf-clinches-berth-in-ncaa-tournament/",
     "https://unfospreys.com/facilities/unf-arena/54",
     "https://www.stadiumjourney.com/stadiums/unf-arena-s642"
    ],
-   "still_to_check": "How the attendance exceeded the listed capacity (standing room, bleacher configuration), the fire-code capacity, and who started the railing tradition."
+   "still_to_check": "How the attendance exceeded the listed 5,400 capacity (standing room, bleacher configuration), the fire-code capacity, the arena's opening date and cost, and who started the railing tradition."
   },
   {
    "beat": "community",
    "headline": "A 382-acre swamp in the middle of the Southside boom",
-   "pitch": "The Sawmill Slough Preserve sits inside a 1,300-acre campus in one of the fastest-building parts of the city. The pitch is a land-use story: what protects it, what has been proposed at its edges, and who on campus speaks for it.",
+   "pitch": "The Sawmill Slough Preserve, 382 acres, sits inside the campus in one of the fastest-building parts of the city. The pitch is a land-use story: what protects it, what has been proposed at its edges, and who on campus speaks for it.",
    "sources": [
     "https://www.unf.edu/environment/preserve.html",
-    "https://en.wikipedia.org/wiki/University_of_North_Florida"
+    "https://libguides.unf.edu/universityarchives/factsandhistory"
    ],
-   "still_to_check": "The preserve's legal status, any road or building projects that have touched it, and the university's current master plan."
+   "still_to_check": "The preserve's legal status, total campus acreage, any road or building projects that have touched it, and the university's current master plan."
   }
  ]
 }

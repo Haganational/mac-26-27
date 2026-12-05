@@ -3,11 +3,11 @@
  "stringer": "Ichiro",
  "filed": "2026-12-05",
  "title": "The Rubber City Time Card",
- "dek": "Marcus Vance keeps the hours at the JAR. Effort draws overtime, a lazy closeout gets docked and nobody is paid to stand around.",
+ "dek": "A rubber town's gym, kept on the clock. Effort draws overtime and nobody is paid to stand around.",
  "style": {
   "frame": "box",
   "ornament": "▲",
-  "stamp": "Punched in at 373 Carroll St.",
+  "stamp": "Punched in at the JAR",
   "cols": 2,
   "accent": "#041e42"
  },
@@ -17,29 +17,29 @@
    "title": "Clock-ins",
    "items": [
     {
-     "year": "1901",
-     "text": "Buchtel College plays its first basketball game and loses to Mount Union, 120-9. Marcus has reviewed the tape he imagines exists and docked everyone.",
-     "src": "https://en.wikipedia.org/wiki/Akron_Zips_men%27s_basketball"
-    },
-    {
      "year": "1927",
      "text": "A campus contest produces the Zippers, after a rubber overshoe sold by the city's B.F. Goodrich Co. The town named its team for footwear and has not apologized.",
      "src": "https://www.uakron.edu/about_ua/history/athletics_history_traditions.dot"
     },
     {
      "year": "1950",
-     "text": "The athletic director trims the name to Zips. Management calls it efficiency.",
+     "text": "Athletic director Kenneth Cochrane trims the name to Zips. Management calls it efficiency.",
      "src": "https://www.uakron.edu/about_ua/history/athletics_history_traditions.dot"
     },
     {
-     "year": "1983",
-     "text": "James A. Rhodes Arena opens on Dec. 3 at 373 Carroll Street. It cost $12.5 million and holds 5,500.",
-     "src": "https://en.wikipedia.org/wiki/James_A._Rhodes_Arena"
+     "year": "1953",
+     "text": "Zippy the kangaroo is officially declared the mascot on May 1, and has yet to put in for a day off.",
+     "src": "https://www.uakron.edu/about_ua/history/athletics_history_traditions.dot"
     },
     {
      "year": "2005",
      "text": "The AK-Rowdies form with fewer than 100 members. The section has since passed 1,000, all of them on the clock.",
      "src": "https://gozips.com/sports/2019/8/1/ak-rowdies-history"
+    },
+    {
+     "year": "2024",
+     "text": "Enrique Freeman, who arrived as a walk-on, leaves with a school-record 1,405 rebounds and goes 50th to the Pacers, the first Zip drafted since 1987.",
+     "src": "https://gozips.com/news/2024/6/27/mens-basketball-from-walk-on-to-the-nba-enrique-freeman-selected-by-the-pacers-in-the-2024-nba-draft"
     },
     {
      "year": "2026",
@@ -51,7 +51,7 @@
   {
    "form": "bars",
    "title": "Where the 5,500 sit",
-   "note": "Every seat in the building retracts. Marcus admires furniture that knows when the shift is over.",
+   "note": "Every seat in the building retracts, which is more than most of us manage at the end of a shift.",
    "items": [
     {
      "label": "Bleachers",
@@ -75,32 +75,35 @@
   },
   {
    "form": "list",
-   "title": "Shop rules, posted by M. Vance",
+   "title": "Shop rules, posted by the time clock",
    "items": [
     {
      "text": "Box-outs are shift work. Nobody claps for shift work, and it gets done anyway."
     },
     {
-     "text": "Zeke Marshall blocked 368 shots for this outfit between 2009 and 2013. Closeouts are therefore not optional.",
-     "src": "https://en.wikipedia.org/wiki/Akron_Zips_men%27s_basketball_statistical_leaders"
+     "text": "Keith Dambrot, an Akron native who coached LeBron James in high school, won a school-record 305 games in 13 seasons here. The standard is posted so nobody has to ask.",
+     "src": "https://gozips.com/honors/hall-of-fame/keith-dambrot/64"
     },
     {
-     "text": "The building carries a governor's name, Jim Rhodes, and the state paid for it. Thank a taxpayer on the way in.",
-     "src": "https://en.wikipedia.org/wiki/James_A._Rhodes_Arena"
+     "text": "Promotion is from within. Dustin Ford spent nine seasons as associate head coach before he got the foreman's job this spring.",
+     "src": "https://gozips.com/news/2026/4/15/dustin-ford-introduced-as-university-of-akron-head-mens-basketball-coach"
     },
     {
-     "text": "Tony Laterza went 178-59 here in the 1960s, a .751 winning percentage that is still the best in program history. The standard is posted so nobody has to ask.",
-     "src": "https://en.wikipedia.org/wiki/Akron_Zips_men%27s_basketball"
+     "text": "Hire local. Romeo Travis, from Akron, was the first Zip named MAC Player of the Year.",
+     "src": "https://gozips.com/news/2020/1/23/mens-basketball-romeo-travis-no-24-jersey-to-be-honored"
     },
     {
-     "text": "The kangaroo is a she. Zippy was accepted by the student council on May 1, 1953, and has yet to put in for a day off.",
-     "src": "https://en.wikipedia.org/wiki/Zippy_(mascot)"
+     "text": "The first shift against Kent State, in 1915-16, ended Akron 37, Kent State 16, on their floor. Mileage was not reimbursed then either.",
+     "src": "https://gozips.com/news/2022/1/13/mens-basketball-crystal-clinic-wagon-wheel-challenge-game-1-at-kent-state-on-cbs-sports-network"
     },
     {
-     "text": "Kent is about 10 miles up the road. Mileage will not be reimbursed.",
-     "src": "https://en.wikipedia.org/wiki/Kent,_Ohio"
+     "text": "Nothing goes in the nose of anything. This town has been through that once."
     }
-   ]
+   ],
+   "link": {
+    "text": "Watch The Magnet in the Nose, our film on the 1973 Soap Box Derby scandal in Akron",
+    "url": "https://youtu.be/IK-7KOKkbv0"
+   }
   }
  ],
  "design_ideas": [
@@ -115,10 +118,9 @@
    "headline": "The governor on the gym",
    "pitch": "Akron's arena is named for James A. Rhodes, and Akron's oldest rival is Kent State. A reporter should lay out what Rhodes's name means on each campus, how the 1983 naming was decided, and whether anyone at either school has ever asked to revisit it. It is an arena story and a justice story 10 miles apart.",
    "sources": [
-    "https://en.wikipedia.org/wiki/James_A._Rhodes_Arena",
     "https://www.kent.edu/today/news/kent-state-vs-akron-comes-down-fierce-competition-and-wagon-wheel"
    ],
-   "still_to_check": "Rhodes's role in sending the Ohio National Guard to Kent State in May 1970 (not in our brief; needs primary sourcing), who voted on the arena name and when, and any record of objections."
+   "still_to_check": "That the arena is named for Gov. James A. Rhodes and was state-funded (our only source so far is Wikipedia), Rhodes's role in sending the Ohio National Guard to Kent State in May 1970, who voted on the arena name and when, and any record of objections."
   },
   {
    "beat": "local-sports",

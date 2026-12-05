@@ -2,7 +2,7 @@
  "key": "san-jose-state",
  "stringer": "Tuck",
  "filed": "2026-12-05",
- "title": "Changelog, 290 South 7th Street",
+ "title": "Release Notes for a Downtown Arena",
  "dek": "Priya Deshmukh reviews the Spartans like software. This build has known issues, and she has filed every one.",
  "style": {
   "frame": "box",
@@ -12,41 +12,58 @@
  },
  "blocks": [
   {
-   "form": "timeline",
-   "title": "Version history",
+   "form": "index",
+   "title": "Changelog",
    "items": [
     {
-     "year": "1922",
-     "text": "Rebrand. The team ships as the Spartans after earlier releases called the Daniels, the Teachers, the Pedagogues, the Normals and the Normalites. Marketing was right, for once.",
-     "src": "https://en.wikipedia.org/wiki/San_Jose_State_Spartans"
+     "label": "Median household income in San Jose",
+     "value": "$148,226",
+     "src": "https://censusreporter.org/profiles/16000US0668000-san-jose-ca/"
     },
     {
-     "year": "1989",
-     "text": "Hardware upgrade. The Event Center opens Sept. 8 at a cost of $31 million, with 5,000 seats for basketball. Early plans called for 7,500. Scope was cut before launch.",
-     "src": "https://en.wikipedia.org/wiki/Provident_Credit_Union_Event_Center"
+     "label": "Median home value",
+     "value": "$1,271,200",
+     "src": "https://censusreporter.org/profiles/16000US0668000-san-jose-ca/"
     },
     {
-     "year": "1996",
-     "text": "The good patch. A No. 6 seed wins the Big West tournament in Reno with three games in three days, the last 76-75 over Utah State in overtime. The reward is Kentucky.",
-     "src": "https://en.wikipedia.org/wiki/1995%E2%80%9396_San_Jose_State_Spartans_men%27s_basketball_team"
+     "label": "Share of residents born abroad",
+     "value": "42.9 percent",
+     "src": "https://censusreporter.org/profiles/16000US0668000-san-jose-ca/"
     },
     {
-     "year": "2019",
-     "text": "Monetization. A 20-year, $8.1 million deal puts Provident Credit Union on the building.",
-     "src": "https://en.wikipedia.org/wiki/Provident_Credit_Union_Event_Center"
+     "label": "In-state tuition and fees at San José State, 2024-25",
+     "value": "$8,410",
+     "src": "https://nces.ed.gov/collegenavigator/?id=122755"
     },
     {
-     "year": "2023",
-     "text": "The first postseason win in program history, 77-52 over Southern Indiana in the CBI. The ticket had been open for some time.",
-     "src": "https://en.wikipedia.org/wiki/2022%E2%80%9323_San_Jose_State_Spartans_men%27s_basketball_team"
+     "label": "Share of undergraduates on Pell grants, 2023-24",
+     "value": "36 percent",
+     "src": "https://nces.ed.gov/collegenavigator/?id=122755"
     },
     {
-     "year": "2026",
-     "text": "Major refactor. After a 9-24 season, seven transfers and six freshmen are merged into the roster, among them a 7-foot center.",
-     "src": "https://en.wikipedia.org/wiki/2026%E2%80%9327_San_Jose_State_Spartans_men%27s_basketball_team"
+     "label": "Price of Provident Credit Union's name on the arena, over 20 years, announced in 2019",
+     "value": "$8.1 million",
+     "src": "https://blogs.sjsu.edu/newsroom/2019/sjsu-and-provident-credit-union-announce-partnership-agreement-for-event-center/",
+     "via": "search"
+    },
+    {
+     "label": "That, per year",
+     "value": "$405,000",
+     "src": "https://blogs.sjsu.edu/newsroom/2019/sjsu-and-provident-credit-union-announce-partnership-agreement-for-event-center/",
+     "via": "search"
+    },
+    {
+     "label": "Score of the home opener, Nov. 2, over UTSA",
+     "value": "95-74",
+     "src": "https://sjsuspartans.com/sports/mens-basketball/schedule"
+    },
+    {
+     "label": "Opponent for the first Mountain West game, Jan. 2, at home",
+     "value": "Hawaii",
+     "src": "https://sjsuspartans.com/sports/mens-basketball/schedule"
     }
    ],
-   "note": "Priya's review of the current build: compiles, runs, needs users."
+   "note": "Known issue: the median house in town costs a little more than three years of naming rights."
   },
   {
    "form": "classifieds",
@@ -78,7 +95,7 @@
  ],
  "design_ideas": [
   "Set the page as release notes in a monospace face inside a dialog box: a title bar with three window buttons, version tags (v1922, v1989) in Spartan blue chips, the whole thing pasted onto the Pit Report's aged stock like a printout nobody threw away.",
-  "A commit graph down the left margin in place of the timeline rule, with a branch that forks at 1989 for the 2,500 seats that were planned and never merged.",
+  "A commit graph down the left margin in place of a rule, with one branch labeled 'naming rights' that merges in 2019 and never closes.",
   "Tower Hall in one-pixel line art as the ornament, with a blinking cursor where the clock should be.",
   "Recurring gag: a status badge in the corner that reads 'passing' after a win and 'build failed' after a loss, with the box score as the stack trace."
  ],
@@ -86,31 +103,27 @@
   {
    "beat": "anti-corruption",
    "headline": "$8.1 million for 20 years: what a name costs in the Capital of Silicon Valley",
-   "pitch": "Provident Credit Union's name went on San José State's arena in 2019 for a reported $8.1 million over 20 years, which works out to $405,000 a year in a city that houses Cisco, eBay, Adobe, PayPal and Zoom. Who negotiated it, what the comparable deals pay and why the tech money stays home on game night is Priya's whole beat in one invoice.",
+   "pitch": "Provident Credit Union's name went on San José State's arena in 2019 for a reported $8.1 million over 20 years, about $405,000 a year, in a city where the median household earns $148,226. Who negotiated it, what comparable deals pay and why the tech money stays home on game night is Priya's whole beat in one invoice.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Provident_Credit_Union_Event_Center",
-    "https://en.wikipedia.org/wiki/San_Jose,_California"
+    "https://blogs.sjsu.edu/newsroom/2019/sjsu-and-provident-credit-union-announce-partnership-agreement-for-event-center/",
+    "https://sjsuspartans.com/news/2021/09/30/san-jose-state-extends-partnership-with-provident-credit-union",
+    "https://censusreporter.org/profiles/16000US0668000-san-jose-ca/"
    ],
-   "still_to_check": "The contract itself through a CSU public records request, payment schedule and escalators, and naming deals at peer arenas for comparison."
+   "still_to_check": "The contract itself through a CSU public records request, the 2021 extension's terms (a 2021 release appears to describe a different term), payment schedule and escalators, and naming deals at peer arenas."
   },
   {
    "beat": "social-justice",
    "headline": "The campus that remembers 1968",
    "pitch": "San José State's public memory is tied to athlete protest in a way few campuses can claim. A piece on how today's Spartans, in a 5,000-seat arena downtown, live with that inheritance fits our social justice beat.",
-   "sources": [
-    "https://en.wikipedia.org/wiki/San_Jose_State_University"
-   ],
+   "sources": [],
    "still_to_check": "All specifics: the Smith and Carlos history and the campus monument are from the reporter's general knowledge, not from anything opened tonight. Confirm dates, the statue's details and current athlete activism on campus before a word is written."
   },
   {
    "beat": "architecture",
    "headline": "Tower Hall and the arena that shrank",
-   "pitch": "Tower Hall has been a California Historical Landmark since 1949, and a few blocks away sits an arena planned for 7,500 and built for 5,000. Nineteen square blocks of downtown campus make a compact architecture walk about what a commuter university chose to build and what it cut.",
-   "sources": [
-    "https://en.wikipedia.org/wiki/San_Jose_State_University",
-    "https://en.wikipedia.org/wiki/Provident_Credit_Union_Event_Center"
-   ],
-   "still_to_check": "Why the Event Center's capacity was reduced in planning, the architect, and any current renovation plans."
+   "pitch": "Tower Hall and the downtown campus around it, and a few blocks away an arena that the university's own records may show was planned larger than it was built, make a compact architecture walk about what a commuter university chose to build and what it cut.",
+   "sources": [],
+   "still_to_check": "Tower Hall's landmark status and date, the Event Center's planned versus built capacity, its opening date and cost, the architect, and any renovation plans. Nothing here was confirmed tonight."
   }
  ]
 }

@@ -2,8 +2,8 @@
  "key": "canisius",
  "stringer": "Vinny-Marie",
  "filed": "2026-12-05",
- "title": "Slightly Wrong on Main Street",
- "dek": "Paulie Brennan tells it from the corner stool. The Picayune's copy desk follows behind with a broom.",
+ "title": "Wings, Sears and Four Overtimes on Main Street",
+ "dek": "Buffalo tells its stories at the bar. The Picayune checks them against the record.",
  "style": {
   "frame": "scallop",
   "ornament": "●",
@@ -14,48 +14,50 @@
  "blocks": [
   {
    "form": "ledger",
-   "title": "The old days, reconciled",
+   "title": "Main Street legends, reconciled",
    "heads": [
-    "How Paulie tells it",
+    "What they tell you on Main Street",
     "What the record shows"
    ],
    "items": [
     {
-     "left": "We beat N.C. State in six overtimes in '57, at the Aud, in a blizzard.",
-     "right": "Four overtimes, in 1956, at Madison Square Garden. Canisius 79, No. 2 North Carolina State 78.",
+     "left": "Canisius beat N.C. State in six overtimes at the Aud.",
+     "right": "Four overtimes, at Madison Square Garden, in the 1956 NCAA tournament. Canisius 79, No. 2 North Carolina State 78.",
      "src": "https://gogriffs.com/news/2012/1/30/205371186"
     },
     {
-     "left": "The first Niagara game ended 2-0 because the snow got into the gym.",
-     "right": "The score is right. Canisius won 2-0 on Dec. 1, 1904. The record is silent on snow.",
+     "left": "The first Niagara game was a blowout.",
+     "right": "It ended 2-0, Canisius, on Dec. 1, 1904. Defense traveled well even then.",
      "src": "https://gogriffs.com/news/2018/1/26/mens-basketball-battle-of-the-bridge-113-years-two-teams-one-rivalry"
     },
     {
-     "left": "Science Hall used to be a Woolworth's. I bought a parakeet there.",
-     "right": "It was built in 1929 as a Sears and Roebuck store. The parakeet cannot be confirmed.",
-     "src": "https://en.wikipedia.org/wiki/Canisius_College"
+     "left": "Science Hall was always a college building.",
+     "right": "It was built in 1929 as a Sears, Roebuck & Co. department store and stayed one until the 1980s.",
+     "src": "https://www.canisius.edu/news/canisius-receives-44-million-hecap-grant-science-hall",
+     "via": "search"
     },
     {
-     "left": "Beilein won a hundred games here, easy.",
-     "right": "John Beilein went 89-62 in five seasons. The two national title games came later, at Michigan.",
-     "src": "https://en.wikipedia.org/wiki/John_Beilein"
+     "left": "The wing was born at the Anchor Bar in 1964.",
+     "right": "The Anchor Bar's own history says Teressa Bellissimo fried the first platter on March 4, 1964. The bar stands at 1047 Main St., on the same street as the campus.",
+     "src": "https://anchorbar.com/history/",
+     "via": "search"
     },
     {
-     "left": "The wing was invented across from campus by a fella named Frank.",
-     "right": "Teressa Bellissimo is credited, in 1964, at the Anchor Bar, 1047 Main Street. It is the same street as the campus, so he gets partial credit.",
-     "src": "https://en.wikipedia.org/wiki/Anchor_Bar"
+     "left": "Nobody in Buffalo sold wings before the Anchor Bar.",
+     "right": "The Buffalo News has a column arguing the Anchor Bar story can't be true, and notes that John Young opened Wings 'n Things on Jefferson Avenue in 1963.",
+     "src": "https://buffalonews.com/life-entertainment/local/article_ed89fe00-fd1c-431b-b5ca-091ea000113a.html",
+     "via": "search"
     },
     {
-     "left": "The Griffin comes off an old ship. That one I've got right.",
-     "right": "He has. Charles A. Brady traced it to La Salle's ship the Griffon.",
+     "left": "The Griffin comes off an old ship.",
+     "right": "This one holds. Charles A. Brady traced it to La Salle's ship the Griffon.",
      "src": "https://gogriffs.com/sports/2020/11/13/all-about-petey.aspx"
     }
-   ],
-   "note": "Mr. Brennan has reviewed these corrections and stands by his versions."
+   ]
   },
   {
    "form": "index",
-   "title": "Counted from the corner stool",
+   "title": "Counted on Main Street",
    "items": [
     {
      "label": "Seats in the Koessler Athletic Center",
@@ -68,14 +70,19 @@
      "src": "https://gogriffs.com/sports/2008/6/27/1498522"
     },
     {
-     "label": "Inches of snow Buffalo averages in a year",
-     "value": "95.4",
-     "src": "https://en.wikipedia.org/wiki/Buffalo,_New_York"
+     "label": "Chair-back seats put in by the 2002 renovation",
+     "value": "1,100",
+     "src": "https://gogriffs.com/sports/2008/6/27/1498522"
     },
     {
-     "label": "Average January temperature, in degrees",
-     "value": "25.5",
-     "src": "https://en.wikipedia.org/wiki/Buffalo,_New_York"
+     "label": "People in Buffalo",
+     "value": "276,618",
+     "src": "https://censusreporter.org/profiles/16000US3611000-buffalo-ny/"
+    },
+    {
+     "label": "Share of them living below the poverty line",
+     "value": "23 percent",
+     "src": "https://censusreporter.org/profiles/16000US3611000-buffalo-ny/"
     },
     {
      "label": "Miles to Niagara's campus, over the Grand Island Bridge",
@@ -96,11 +103,6 @@
      "label": "Year of the most recent of the Griffs' four NCAA tournament trips",
      "value": "1996",
      "src": "https://www.cnhi.com/rss_feed/john-beilein-took-canisius-to-the-maac-pinnacle-30-years-ago-starting-his-run-of-march-magic/"
-    },
-    {
-     "label": "Wins last season, up from 3 the season before",
-     "value": "10",
-     "src": "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/2025%E2%80%9326_Canisius_Golden_Griffins_men's_basketball_team"
     }
    ]
   },
@@ -110,15 +112,15 @@
    "items": [
     {
      "head": "Wanted",
-     "text": "Listener, patient, for a story about the 1956 team. Must have the evening free. Stool provided."
-    },
-    {
-     "head": "For sale",
-     "text": "Snow shovel, one owner, retired when the owner took a desk job. Sentimental value high. Will not actually sell."
+     "text": "Second witness to the 1904 Niagara game. The first witness says it was close, and it was."
     },
     {
      "head": "Lost",
-     "text": "One parakeet, bought at a department store that Mr. Brennan and the historical record cannot agree on. Answers to nothing."
+     "text": "One department store, last seen on Main Street. Now answers to Science Hall. No reward; it is in good hands."
+    },
+    {
+     "head": "Dispute resolution",
+     "text": "Wing origin arguments heard Tuesdays. Bring your own napkins and your own newspaper clippings."
     },
     {
      "head": "Public notice",
@@ -139,7 +141,7 @@
    "headline": "The Sears on Main Street that became a science hall",
    "pitch": "Canisius' Science Hall was built in 1929 as a Sears and Roebuck store. Walk the building with someone who knows where the escalators were, and tell the story of a Jesuit school turning a department store into laboratories.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Canisius_College"
+    "https://www.canisius.edu/news/canisius-receives-44-million-hecap-grant-science-hall"
    ],
    "still_to_check": "The architect, the year Canisius bought and converted it, what original store fabric survives, and how it sits beside Buffalo's Wright and Olmsted landmarks in preservation terms."
   },

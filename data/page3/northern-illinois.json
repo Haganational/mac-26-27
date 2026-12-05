@@ -3,11 +3,11 @@
  "stringer": "LizSue",
  "filed": "2026-12-05",
  "title": "Farther Than You Think",
- "dek": "Notes from Barb City by Rachelle Novak, who has clocked the drive and intends to be fair about it.",
+ "dek": "A fair hearing for a college town that city people keep placing closer to the city than it is.",
  "style": {
   "frame": "ledgerline",
   "ornament": "❧",
-  "stamp": "Mile 65, westbound",
+  "stamp": "Westbound, past the corn",
   "accent": "#ba0c2f"
  },
  "blocks": [
@@ -16,39 +16,39 @@
    "title": "The fair-minded scoreboard",
    "items": [
     {
-     "who": "The drive",
-     "arrow": "down",
-     "line": "About 65 miles west of downtown Chicago. People from the city guess 40 and arrive late, with opinions.",
-     "src": "https://en.wikipedia.org/wiki/DeKalb,_Illinois"
-    },
-    {
-     "who": "Joseph Glidden",
+     "who": "The Huskies",
      "arrow": "up",
-     "line": "Patented double-strand barbed wire in 1874 and handed the town a nickname. Sharp work, and credit where due.",
-     "src": "https://en.wikipedia.org/wiki/DeKalb,_Illinois"
-    },
-    {
-     "who": "The flying ear of corn",
-     "arrow": "up",
-     "line": "The DeKalb Agricultural Association began selling seed under it in 1934. No bad shot has ever looked that sure of itself.",
-     "src": "https://en.wikipedia.org/wiki/DeKalb,_Illinois"
-    },
-    {
-     "who": "Indiana, Jan. 4, 1972",
-     "arrow": "down",
-     "line": "Arrived ranked fifth and unbeaten, left an 85-71 loser before a sellout of 4,442. A fine team, fairly beaten, and Rachelle says so annually.",
-     "src": "https://northernstar.info/89899/uncategorized/huskies-battle-hooisers-50-years-after-upset"
+     "line": "Named in 1940 by a four-man committee, replacing a run of earlier names that included Profs, Cardinals and Evansmen. The committee chose well.",
+     "src": "https://niuhuskies.com/sports/2016/6/13/trads-niu-trads-html.aspx"
     },
     {
      "who": "The letter Y",
      "arrow": "down",
-     "line": "It is Huskie, after a 1940 story about a Huskie dog. Correspondents who write Husky will be answered, coolly.",
+     "line": "It is Huskie, after a 1940 story that referred to a Huskie dog. Correspondents who write Husky will be answered, coolly.",
+     "src": "https://niuhuskies.com/sports/2016/6/13/trads-niu-trads-html.aspx"
+    },
+    {
+     "who": "Yellow and white",
+     "arrow": "flat",
+     "line": "The school colors since 1899. Red and black turned up as a second set of athletic colors by 1907 and never left.",
+     "src": "https://niuhuskies.com/sports/2016/6/13/trads-niu-trads-html.aspx"
+    },
+    {
+     "who": "Indiana, Jan. 4, 1972",
+     "arrow": "down",
+     "line": "Arrived ranked fifth and unbeaten, left an 85-71 loser before a sellout of 4,442. A fine team, fairly beaten. Jim Bradley had 24 and 20.",
+     "src": "https://northernstar.info/89899/uncategorized/huskies-battle-hooisers-50-years-after-upset"
+    },
+    {
+     "who": "The Huskie Fight Song",
+     "arrow": "up",
+     "line": "Lyrics by a former men's swimming coach, approved by the Student Senate on April 30, 1963. Still in tune.",
      "src": "https://niuhuskies.com/sports/2016/6/13/trads-niu-trads-html.aspx"
     },
     {
      "who": "The Horizon League",
      "arrow": "flat",
-     "line": "Says the average trip to DeKalb's 11 new neighbors is less than 350 miles. It did not say what the miles look like.",
+     "line": "Says the average trip from DeKalb to its 11 new neighbors is less than 350 miles. It did not say what the miles look like.",
      "src": "https://horizonleague.org/news/2025/2/27/general-horizon-league-welcomes-niu.aspx"
     }
    ]
@@ -72,14 +72,14 @@
      "src": "https://niuhuskies.com/news/2025/2/27/general-niu-sports-moving-to-horizon-league-in-2026-27.aspx"
     },
     {
-     "left": "The 1982 team made the NCAA tournament.",
-     "right": "It finished 16-14 and won its first two MAC tournament games by a combined three points.",
-     "src": "https://en.wikipedia.org/wiki/1981%E2%80%9382_Northern_Illinois_Huskies_men%27s_basketball_team"
+     "left": "The 1990-91 team won 25 games, still the school record.",
+     "right": "It lost the Mid-Continent final on Green Bay's floor and went to the NCAA tournament anyway.",
+     "src": "https://niuhuskies.com/honors/hall-of-fame/1990-1991-mens-basketball-team/239"
     },
     {
-     "left": "Football plays in the Mountain West.",
-     "right": "Everything else plays in the Horizon. The athletic department owns a good many maps.",
-     "src": "https://en.wikipedia.org/wiki/Northern_Illinois_University"
+     "left": "Eight Huskies have been taken in the NBA draft.",
+     "right": "The last was Tim Dillon, by the Bulls, in the third round in 1984.",
+     "src": "https://niuhuskies.com/sports/2016/6/13/sports-m-baskbl-spec-rel-in-the-pros-html"
     },
     {
      "left": "New coach Matt Majkrzak went 136-73 in seven seasons at Northern Michigan.",
@@ -103,7 +103,7 @@
    "sources": [
     "https://en.wikipedia.org/wiki/DeKalb,_Illinois"
    ],
-   "still_to_check": "Architect, restoration history, ownership and public money in the building."
+   "still_to_check": "Confirm the 1929 date and landmark status in city or National Register records (our note was Wikipedia); architect, restoration history, ownership and public money in the building."
   },
   {
    "beat": "arena",

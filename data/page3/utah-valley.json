@@ -3,7 +3,7 @@
  "stringer": "Koa",
  "filed": "2026-12-05",
  "title": "A Kind Word and a Firm Fact From Orem",
- "dek": "Whitney Sorenson has something nice to say about every visitor to Orem. She also has the box score.",
+ "dek": "Something nice to say about every visitor to Orem, and the numbers to go with it.",
  "style": {
   "frame": "rule",
   "ornament": "✦",
@@ -14,7 +14,7 @@
  "blocks": [
   {
    "form": "ledger",
-   "title": "Whitney's two columns",
+   "title": "Two columns, both sincere",
    "heads": [
     "The kind word",
     "The firm fact"
@@ -22,69 +22,34 @@
    "items": [
     {
      "left": "BYU keeps a lovely building in Provo, and so close by.",
-     "right": "Utah Valley 114, BYU 101, on Nov. 26, 2016, with 16,003 in the Marriott Center.",
-     "src": "https://en.wikipedia.org/wiki/2016%E2%80%9317_Utah_Valley_Wolverines_men%27s_basketball_team"
+     "right": "Utah Valley 114, BYU 101, at the Marriott Center on Nov. 26, 2016, in the game the schools call the UCCU Crosstown Clash.",
+     "src": "https://gouvu.com/news/2016/11/26/mens-basketball-uvu-defeats-crosstown-foe-byu-in-marriott-center-114-101.aspx",
+     "via": "search"
     },
     {
-     "left": "Oregon was a gracious host that December.",
-     "right": "Utah Valley 77, Oregon 72, in 2022. It came within 13 days of a 75-60 win at BYU.",
-     "src": "https://en.wikipedia.org/wiki/2022%E2%80%9323_Utah_Valley_Wolverines_men%27s_basketball_team"
+     "left": "Orem is such a young town, and so full of energy.",
+     "right": "Median age: 26.7.",
+     "src": "https://censusreporter.org/profiles/16000US4957300-orem-ut/"
     },
     {
-     "left": "Cincinnati came a long way to see us, and we appreciated the visit.",
-     "right": "Utah Valley 74, Cincinnati 68, in the 2023 NIT quarterfinals, before 5,289 in Orem.",
-     "src": "https://en.wikipedia.org/wiki/2022%E2%80%9323_Utah_Valley_Wolverines_men%27s_basketball_team"
+     "left": "Our friends on the coast have such lovely houses.",
+     "right": "Median home value in Orem: $528,700.",
+     "src": "https://censusreporter.org/profiles/16000US4957300-orem-ut/"
     },
     {
-     "left": "Visiting teams always say such nice things about the mountain air.",
-     "right": "Twenty-seven straight home wins, Nov. 4, 2024, through Feb. 28, 2026, the longest home streak in program history.",
-     "src": "https://en.wikipedia.org/wiki/Utah_Valley_Wolverines_men%27s_basketball"
+     "left": "We do hope visiting families enjoy the campus.",
+     "right": "In-state tuition and fees for 2026-27: $6,873 a year.",
+     "src": "https://www.uvu.edu/financialaid/cost/"
     },
     {
-     "left": "California Baptist played a fine game in the WAC final, and congratulations to them.",
-     "right": "It was 63-61. Whitney has the rematch circled on her calendar, in pencil, to be polite.",
-     "src": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Utah_Valley_Wolverines_men%27s_basketball_team"
+     "left": "Students from out of state are especially welcome.",
+     "right": "They pay $19,577.",
+     "src": "https://www.uvu.edu/financialaid/cost/"
     },
     {
-     "left": "People do assume the big schools are up north.",
-     "right": "Utah Valley enrolled 48,670 in fall 2025, which makes it the largest university in Utah.",
-     "src": "https://en.wikipedia.org/wiki/Utah_Valley_University"
-    }
-   ]
-  },
-  {
-   "form": "timeline",
-   "title": "What we have answered to",
-   "items": [
-    {
-     "year": "1941",
-     "text": "Opens in Provo as Central Utah Vocational School.",
-     "src": "https://en.wikipedia.org/wiki/Utah_Valley_University"
-    },
-    {
-     "year": "1996",
-     "text": "The McKay Events Center opens in Orem in January. It cost $27.7 million and seats 8,500.",
-     "src": "https://en.wikipedia.org/wiki/UCCU_Center"
-    },
-    {
-     "year": "2003",
-     "text": "The Wolverines jump straight from junior college ball to NCAA Division I.",
-     "src": "https://en.wikipedia.org/wiki/Utah_Valley_Wolverines_men%27s_basketball"
-    },
-    {
-     "year": "2008",
-     "text": "Becomes Utah Valley University on July 1, after five other names since 1941.",
-     "src": "https://en.wikipedia.org/wiki/Utah_Valley_University"
-    },
-    {
-     "year": "2010",
-     "text": "Utah Community Credit Union acquires the naming rights to the arena, which until then carried the name of David O. McKay.",
-     "src": "https://en.wikipedia.org/wiki/UCCU_Center"
-    },
-    {
-     "year": "2026",
-     "text": "Joins the Big West on July 1, a move announced on June 4, 2025.",
-     "src": "https://en.wikipedia.org/wiki/Utah_Valley_Wolverines_men%27s_basketball"
+     "left": "Nobody here is ever late to tipoff.",
+     "right": "Average commute: 21.2 minutes.",
+     "src": "https://censusreporter.org/profiles/16000US4957300-orem-ut/"
     }
    ]
   },
@@ -93,92 +58,76 @@
    "title": "Orem, counted carefully",
    "items": [
     {
-     "label": "Elevation of Orem, in feet",
-     "value": "4,767",
-     "src": "https://en.wikipedia.org/wiki/Orem,_Utah"
-    },
-    {
-     "label": "Median age of an Orem resident",
-     "value": "26.7",
+     "label": "Residents, 2024 estimate",
+     "value": "96,642",
      "src": "https://censusreporter.org/profiles/16000US4957300-orem-ut/"
     },
     {
-     "label": "Miles from the Utah Valley campus to BYU",
-     "value": "3.4",
-     "src": "https://en.wikipedia.org/wiki/Utah_Valley_Wolverines"
+     "label": "Median household income",
+     "value": "$85,292",
+     "src": "https://censusreporter.org/profiles/16000US4957300-orem-ut/"
     },
     {
-     "label": "Software companies the Orem entry credits the town with starting (WordPerfect, Novell)",
-     "value": "2",
-     "src": "https://en.wikipedia.org/wiki/Orem,_Utah"
+     "label": "Percent of residents 25 and older with at least a bachelor's degree",
+     "value": "44.2",
+     "src": "https://censusreporter.org/profiles/16000US4957300-orem-ut/"
     },
     {
-     "label": "Blender companies, same entry",
-     "value": "1",
-     "src": "https://en.wikipedia.org/wiki/Orem,_Utah"
+     "label": "Percent living below the poverty line",
+     "value": "10.8",
+     "src": "https://censusreporter.org/profiles/16000US4957300-orem-ut/"
     },
     {
-     "label": "Rebounds per game by Fardaws Aimaq in 2020-21, the most in Division I",
-     "value": "15.0",
-     "src": "https://en.wikipedia.org/wiki/Fardaws_Aimaq"
+     "label": "Share of Orem residents who were born abroad, in percent",
+     "value": "13.8",
+     "src": "https://censusreporter.org/profiles/16000US4957300-orem-ut/"
     },
     {
-     "label": "NBA games played by Ronnie Price, undrafted in 2005",
-     "value": "544",
-     "src": "https://en.wikipedia.org/wiki/Ronnie_Price"
+     "label": "Veterans",
+     "value": "2,146",
+     "src": "https://censusreporter.org/profiles/16000US4957300-orem-ut/"
     },
     {
-     "label": "NIT appearances",
-     "value": "4",
-     "src": "https://en.wikipedia.org/wiki/Utah_Valley_Wolverines_men%27s_basketball"
-    },
-    {
-     "label": "NCAA tournament bids as a Division I program, so far",
-     "value": "0",
-     "src": "https://en.wikipedia.org/wiki/Utah_Valley_Wolverines_men%27s_basketball"
+     "label": "Fees a Utah Valley student pays each year on top of tuition, resident or not",
+     "value": "$669.10",
+     "src": "https://www.uvu.edu/financialaid/cost/"
     }
-   ],
-   "note": "Whitney asks that the last line be read with the emphasis on 'so far.'"
+   ]
   }
  ],
  "design_ideas": [
   "The Timpanogos ridgeline in a single pen stroke as the top rule, in Wolverine green over the Pyramid Press bluewash, a long way from the sea.",
   "Set the ledger as a thank-you note on the left and a box score clipping pasted on the right, with a visible glue edge.",
-  "Pencil circles, never ink, around dates of rematches.",
-  "A small counter in the corner, 'Days since an unkind word: all of them', that never changes."
+  "Pencil circles, never ink, around the dates of rematches."
  ],
  "pitches": [
   {
    "beat": "social-justice",
    "headline": "The ICE agreements next door to Utah's largest campus",
-   "pitch": "The Utah County Commission approved agreements with ICE in July 2025 over what KUER's headline called a flood of opposition. Utah Valley enrolls 48,670 in a town where the Census puts the foreign-born share at 13.8 percent. Report what the agreements let deputies do, and what students, international athletes and their families have changed about their days since.",
+   "pitch": "The Utah County Commission approved agreements with ICE in July 2025 over what KUER's headline called a flood of opposition. Utah Valley sits in Orem, where the Census puts the foreign-born share at 13.8 percent. Report what the agreements let deputies do, and what students, international athletes and their families have changed about their days since.",
    "sources": [
     "https://www.kuer.org/politics-government/2025-07-17/utah-county-commission-approves-ice-agreements-despite-flood-of-opposition",
-    "https://en.wikipedia.org/wiki/Utah_Valley_University",
     "https://censusreporter.org/profiles/16000US4957300-orem-ut/"
    ],
-   "still_to_check": "Read the KUER story and the agreements themselves (which 287(g) models, effective dates, arrests to date); the university's policy and any campus police role; students and families willing to speak, with care for their safety."
+   "still_to_check": "Read the KUER story and the agreements themselves (which 287(g) models, effective dates, arrests to date); the university's enrollment and international student count; its policy and any campus police role; students and families willing to speak, with care for their safety."
   },
   {
    "beat": "arena",
-   "headline": "From David O. McKay's name to a credit union's",
-   "pitch": "The arena opened in 1996 as the McKay Events Center, named for David O. McKay, and has been the UCCU Center since a credit union acquired the naming rights in 2010. Find out what the rights cost, who signed, how the McKay family and the neighbors took it, and what an 8,500-seat building earns a commuter university.",
+   "headline": "David O. McKay's name, sold to a credit union",
+   "pitch": "Research leads say the arena opened in 1996 as the McKay Events Center, named for David O. McKay, and became the UCCU Center when a credit union bought the naming rights around 2010. Confirm it, then find out what the rights cost, who signed, how the McKay family and the neighbors took it, and what the building earns a commuter university.",
    "sources": [
-    "https://en.wikipedia.org/wiki/UCCU_Center",
-    "https://en.wikipedia.org/wiki/Utah_Valley_University"
+    "https://gouvu.com/news/2016/11/26/mens-basketball-uvu-defeats-crosstown-foe-byu-in-marriott-center-114-101.aspx"
    ],
-   "still_to_check": "Price and term of the naming deal; who David O. McKay was to this campus and why the name was chosen in 1996; the arena's ownership and finances; reaction at the time."
+   "still_to_check": "Every fact above at a primary source: opening date, cost, capacity, naming dates; price and term of the naming deal; the arena's ownership and finances; reaction at the time."
   },
   {
    "beat": "local-sports",
-   "headline": "3.4 miles: the game Provo would rather not schedule",
-   "pitch": "Utah Valley's campus sits 3.4 miles from BYU. The Wolverines scored 114 in the Marriott Center in 2016 and won there again by 15 in December 2022. Ask both athletic departments why the neighbors do not play every year, and who decides.",
+   "headline": "The game Provo would rather not schedule",
+   "pitch": "Utah Valley beat BYU 114-101 in the Marriott Center in 2016, and the schools sit a short drive apart in the same valley. Ask both athletic departments why the neighbors do not play every year, and who decides.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Utah_Valley_Wolverines",
-    "https://en.wikipedia.org/wiki/2016%E2%80%9317_Utah_Valley_Wolverines_men%27s_basketball_team",
-    "https://en.wikipedia.org/wiki/2022%E2%80%9323_Utah_Valley_Wolverines_men%27s_basketball_team"
+    "https://gouvu.com/news/2016/11/26/mens-basketball-uvu-defeats-crosstown-foe-byu-in-marriott-center-114-101.aspx"
    ],
-   "still_to_check": "The full series record and the last and next scheduled meetings; contract terms; both athletic directors on the record."
+   "still_to_check": "The distance between campuses; the full series record and the last and next scheduled meetings; the attendance that night (one box score says 16,003); contract terms; both athletic directors on the record."
   }
  ]
 }

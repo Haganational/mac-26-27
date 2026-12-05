@@ -1,0 +1,103 @@
+{
+ "key": "seattle",
+ "stringer": "Beppe",
+ "filed": "2026-12-05",
+ "title": "Notes From Profanity Hill",
+ "dek": "A hill named for cursing lawyers, and a building that took a bad name down.",
+ "style": {
+  "frame": "tape",
+  "ornament": "☞",
+  "stamp": "Filed from First Hill",
+  "cols": 1,
+  "accent": "#aa0000"
+ },
+ "blocks": [
+  {
+   "form": "list",
+   "title": "What the hill has been called",
+   "items": [
+    {
+     "text": "Yesler's Hill, by the pioneers, for its southern slope.",
+     "src": "https://historylink.org/File/3095"
+    },
+    {
+     "text": "A hill of mansions and high society, about 40 big houses in all.",
+     "src": "https://historylink.org/File/3095"
+    },
+    {
+     "text": "Profanity Hill, for the cursing of attorneys and litigants who climbed it to the King County Courthouse at Eighth and Terrace.",
+     "src": "https://historylink.org/File/3095"
+    },
+    {
+     "text": "Pill Hill, for its hospitals. Swedish was founded in 1908.",
+     "src": "https://historylink.org/File/3095"
+    },
+    {
+     "text": "First Hill, which is a lot of name for a 344-foot rise.",
+     "src": "https://historylink.org/File/3095"
+    }
+   ]
+  },
+  {
+   "form": "ledger",
+   "title": "One building, two names",
+   "heads": [
+    "The old name",
+    "The new name"
+   ],
+   "items": [
+    {
+     "left": "The Connolly Center, for Archbishop Thomas Connolly, who died in 1991.",
+     "right": "The Redhawk Center, for the school's mascot, by vote of the board of trustees in 2018.",
+     "src": "https://www.heraldnet.com/northwest/seattle-university-removes-archbishops-name-from-complex"
+    },
+    {
+     "left": "As archbishop, documents show, Connolly moved a priest he knew had abused children from parish to parish in the 1960s and 1970s.",
+     "right": "President Stephen Sundborg brought those documents to the board, and the name came off.",
+     "src": "https://www.heraldnet.com/northwest/seattle-university-removes-archbishops-name-from-complex"
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the First Hill Dispatch want ads",
+   "items": [
+    {
+     "head": "Wanted",
+     "text": "Attorney with strong calves and clean language. Apply at the top of the hill. Do not swear on the way up."
+    },
+    {
+     "head": "For sale",
+     "text": "Cable car, lightly used, Yesler line. Brakes sold separately and strongly recommended."
+    },
+    {
+     "head": "Free to good home",
+     "text": "Rain gauge, never once emptied. Will deliver to Portland, where they think they have weather."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Draw the list as a hill in profile, each name set at its own elevation, Profanity at the courthouse summit.",
+  "Strike through 'Connolly' in red in the ledger's left head, and leave it legible.",
+  "A rain-streaked tape frame, the strips peeling a little at the corners."
+ ],
+ "pitches": [
+  {
+   "beat": "anti-corruption",
+   "headline": "After the Redhawk Center: whose names are still up?",
+   "pitch": "Seattle U took Archbishop Connolly's name off its gym in 2018 over his part in covering up abuse. Audit the names on Catholic campus buildings across the WCC's Jesuit and Lasallian schools and ask which ones have been reviewed.",
+   "sources": [
+    "https://www.heraldnet.com/northwest/seattle-university-removes-archbishops-name-from-complex"
+   ],
+   "still_to_check": "Each school's naming-review policy and any building names tied to abuse findings, from diocesan records and university statements."
+  },
+  {
+   "beat": "local-sports",
+   "headline": "Elgin Baylor's court",
+   "pitch": "Baylor came to Seattle from segregated Washington, D.C., took the Chieftains to the 1958 title game and later had the court named for him. A piece on what the city and the school did with that legacy.",
+   "sources": [],
+   "still_to_check": "1958 title game details from NCAA records; the court dedication year and ceremony from Seattle U."
+  }
+ ]
+}

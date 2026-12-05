@@ -1,0 +1,597 @@
+{
+ "key": "gonzaga",
+ "title": "Going My Way, Sharp Avenue",
+ "dek": "Bing Crosby's boyhood home, an Oscar on the main floor and, up the street, a basketball team that wants different hardware.",
+ "style": {
+  "frame": "rule",
+  "ornament": "♦",
+  "stamp": "Admission free. Crooning extra.",
+  "accent": "#041E42"
+ },
+ "blocks": [
+  {
+   "form": "talk",
+   "title": "Talk of Sharp Avenue",
+   "paras": [
+    "Bing Crosby's childhood home still stands where it was built in 1911, and Gonzaga keeps it as a museum. Its main floor holds more than 200 Crosby items: gold records, trophies, awards and the Oscar he won for Going My Way in 1944. Admission is free, which on a campus where a year runs $59,490 is the best price in the neighborhood.",
+    "A visitor can look at the statuette, walk over and watch Mark Few's Zags chase a heavier piece of hardware. Crosby would have understood both errands."
+   ],
+   "sources": [
+    "https://www.gonzaga.edu/student-life/arts-culture/crosby-museum",
+    "https://www.gonzaga.edu/admission/tuition-scholarships-aid/student-accounts/tuition-fees/undergraduate-programs",
+    "https://gozags.com/staff.aspx?staff=111"
+   ]
+  },
+  {
+   "form": "map",
+   "title": "The Palouse commute",
+   "stops": [
+    {
+     "label": "McCarthey Athletic Center",
+     "lat": 47.6597,
+     "lon": -117.4291
+    },
+    {
+     "label": "Beasley Coliseum",
+     "lat": 46.7313,
+     "lon": -117.1796
+    }
+   ],
+   "route": [
+    [
+     -117.4291,
+     47.6591
+    ],
+    [
+     -117.427,
+     47.6586
+    ],
+    [
+     -117.4283,
+     47.6585
+    ],
+    [
+     -117.4311,
+     47.6578
+    ],
+    [
+     -117.4325,
+     47.6571
+    ],
+    [
+     -117.4346,
+     47.6566
+    ],
+    [
+     -117.4356,
+     47.6555
+    ],
+    [
+     -117.4355,
+     47.6545
+    ],
+    [
+     -117.4355,
+     47.653
+    ],
+    [
+     -117.436,
+     47.6517
+    ],
+    [
+     -117.4464,
+     47.6489
+    ],
+    [
+     -117.451,
+     47.6481
+    ],
+    [
+     -117.4522,
+     47.6475
+    ],
+    [
+     -117.4494,
+     47.6427
+    ],
+    [
+     -117.4458,
+     47.6341
+    ],
+    [
+     -117.4405,
+     47.6254
+    ],
+    [
+     -117.4315,
+     47.6185
+    ],
+    [
+     -117.421,
+     47.6118
+    ],
+    [
+     -117.4141,
+     47.6043
+    ],
+    [
+     -117.4077,
+     47.5978
+    ],
+    [
+     -117.4033,
+     47.5889
+    ],
+    [
+     -117.4035,
+     47.58
+    ],
+    [
+     -117.3988,
+     47.5681
+    ],
+    [
+     -117.3962,
+     47.5514
+    ],
+    [
+     -117.4005,
+     47.5333
+    ],
+    [
+     -117.3957,
+     47.5244
+    ],
+    [
+     -117.3972,
+     47.5187
+    ],
+    [
+     -117.4006,
+     47.5126
+    ],
+    [
+     -117.4008,
+     47.4927
+    ],
+    [
+     -117.3996,
+     47.4754
+    ],
+    [
+     -117.3992,
+     47.4676
+    ],
+    [
+     -117.3876,
+     47.4562
+    ],
+    [
+     -117.3852,
+     47.4431
+    ],
+    [
+     -117.3853,
+     47.4386
+    ],
+    [
+     -117.3899,
+     47.4237
+    ],
+    [
+     -117.3916,
+     47.404
+    ],
+    [
+     -117.3905,
+     47.3847
+    ],
+    [
+     -117.3825,
+     47.3705
+    ],
+    [
+     -117.3806,
+     47.3303
+    ],
+    [
+     -117.3886,
+     47.3194
+    ],
+    [
+     -117.3902,
+     47.3111
+    ],
+    [
+     -117.3856,
+     47.3044
+    ],
+    [
+     -117.3607,
+     47.2889
+    ],
+    [
+     -117.3691,
+     47.2768
+    ],
+    [
+     -117.3697,
+     47.2653
+    ],
+    [
+     -117.3626,
+     47.2592
+    ],
+    [
+     -117.3614,
+     47.2521
+    ],
+    [
+     -117.3623,
+     47.2389
+    ],
+    [
+     -117.3537,
+     47.2251
+    ],
+    [
+     -117.3541,
+     47.2202
+    ],
+    [
+     -117.362,
+     47.2101
+    ],
+    [
+     -117.3759,
+     47.1835
+    ],
+    [
+     -117.3802,
+     47.1724
+    ],
+    [
+     -117.3787,
+     47.1648
+    ],
+    [
+     -117.3789,
+     47.154
+    ],
+    [
+     -117.3795,
+     47.1382
+    ],
+    [
+     -117.3792,
+     47.1206
+    ],
+    [
+     -117.379,
+     47.104
+    ],
+    [
+     -117.3802,
+     47.0897
+    ],
+    [
+     -117.3831,
+     47.0774
+    ],
+    [
+     -117.3818,
+     47.0641
+    ],
+    [
+     -117.3788,
+     47.047
+    ],
+    [
+     -117.3698,
+     47.0378
+    ],
+    [
+     -117.3603,
+     47.0263
+    ],
+    [
+     -117.3551,
+     47.0144
+    ],
+    [
+     -117.354,
+     46.9997
+    ],
+    [
+     -117.3527,
+     46.9916
+    ],
+    [
+     -117.347,
+     46.9847
+    ],
+    [
+     -117.3256,
+     46.9744
+    ],
+    [
+     -117.3224,
+     46.9701
+    ],
+    [
+     -117.3254,
+     46.9649
+    ],
+    [
+     -117.3324,
+     46.9579
+    ],
+    [
+     -117.3351,
+     46.9467
+    ],
+    [
+     -117.3337,
+     46.9393
+    ],
+    [
+     -117.3369,
+     46.9316
+    ],
+    [
+     -117.3452,
+     46.9255
+    ],
+    [
+     -117.3498,
+     46.9178
+    ],
+    [
+     -117.3509,
+     46.9104
+    ],
+    [
+     -117.3478,
+     46.9046
+    ],
+    [
+     -117.3497,
+     46.9029
+    ],
+    [
+     -117.3573,
+     46.9007
+    ],
+    [
+     -117.361,
+     46.8962
+    ],
+    [
+     -117.3628,
+     46.8921
+    ],
+    [
+     -117.3642,
+     46.8897
+    ],
+    [
+     -117.3644,
+     46.8878
+    ],
+    [
+     -117.3647,
+     46.8811
+    ],
+    [
+     -117.3649,
+     46.8776
+    ],
+    [
+     -117.365,
+     46.8747
+    ],
+    [
+     -117.3623,
+     46.8732
+    ],
+    [
+     -117.3563,
+     46.8724
+    ],
+    [
+     -117.3549,
+     46.8699
+    ],
+    [
+     -117.3572,
+     46.8655
+    ],
+    [
+     -117.3541,
+     46.8637
+    ],
+    [
+     -117.35,
+     46.8616
+    ],
+    [
+     -117.3481,
+     46.8561
+    ],
+    [
+     -117.3393,
+     46.8507
+    ],
+    [
+     -117.3399,
+     46.8453
+    ],
+    [
+     -117.3384,
+     46.838
+    ],
+    [
+     -117.3317,
+     46.8337
+    ],
+    [
+     -117.325,
+     46.8248
+    ],
+    [
+     -117.3174,
+     46.8049
+    ],
+    [
+     -117.3109,
+     46.7921
+    ],
+    [
+     -117.2993,
+     46.7823
+    ],
+    [
+     -117.2777,
+     46.7728
+    ],
+    [
+     -117.2643,
+     46.7615
+    ],
+    [
+     -117.2557,
+     46.7585
+    ],
+    [
+     -117.2433,
+     46.7592
+    ],
+    [
+     -117.2391,
+     46.7551
+    ],
+    [
+     -117.2356,
+     46.7493
+    ],
+    [
+     -117.2341,
+     46.7451
+    ],
+    [
+     -117.2318,
+     46.7415
+    ],
+    [
+     -117.2255,
+     46.7364
+    ],
+    [
+     -117.2175,
+     46.7344
+    ],
+    [
+     -117.2111,
+     46.7337
+    ],
+    [
+     -117.1959,
+     46.7337
+    ],
+    [
+     -117.1888,
+     46.7316
+    ],
+    [
+     -117.1851,
+     46.7317
+    ],
+    [
+     -117.1822,
+     46.732
+    ],
+    [
+     -117.1798,
+     46.7302
+    ],
+    [
+     -117.1792,
+     46.7312
+    ]
+   ],
+   "miles": 74.8,
+   "minutes": 102,
+   "src": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=47.65966%2C-117.42908%3B46.73127%2C-117.17962",
+   "caption": "McCarthey Athletic Center to Beasley Coliseum, one way. Bring a thermos."
+  },
+  {
+   "form": "index",
+   "title": "Spokane, by the numbers",
+   "items": [
+    {
+     "label": "Gonzaga tuition and fees, 2026-27",
+     "value": "$59,490",
+     "src": "https://www.gonzaga.edu/admission/tuition-scholarships-aid/student-accounts/tuition-fees/undergraduate-programs"
+    },
+    {
+     "label": "Per capita income in Spokane",
+     "value": "$40,880",
+     "src": "https://censusreporter.org/profiles/16000US5367000-spokane-wa"
+    },
+    {
+     "label": "Median value of a Spokane home",
+     "value": "$379,300",
+     "src": "https://censusreporter.org/profiles/16000US5367000-spokane-wa"
+    },
+    {
+     "label": "Median age of a Spokane resident",
+     "value": "37",
+     "src": "https://censusreporter.org/profiles/16000US5367000-spokane-wa"
+    },
+    {
+     "label": "Veterans living in the city",
+     "value": "13,617",
+     "src": "https://censusreporter.org/profiles/16000US5367000-spokane-wa"
+    },
+    {
+     "label": "Crosby items on the main floor of his old house",
+     "value": "200-plus",
+     "src": "https://www.gonzaga.edu/student-life/arts-culture/crosby-museum",
+     "via": "search"
+    },
+    {
+     "label": "Miles of road from the McCarthey to Beasley Coliseum in Pullman",
+     "value": "74.8",
+     "src": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=47.65966%2C-117.42908%3B46.73127%2C-117.17962"
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "A small gold-record ornament (a disc with a label hole) in place of the diamond, Gonzaga navy on the timber ivory.",
+  "Set the talk block like a 1940s radio-program card, with a Kraft Music Hall style rule and a microphone at the top.",
+  "Tint the Palouse map's land a pale wheat tone so the drive to Pullman reads as fields."
+ ],
+ "pitches": [
+  {
+   "beat": "architecture",
+   "headline": "The house on Sharp Avenue",
+   "pitch": "Crosby's 1911 boyhood home is now Gonzaga's free museum. An architecture and town story on how a Craftsman house in a college neighborhood became a shrine, and what the campus around it has torn down and built since the Zags got famous.",
+   "sources": [
+    "https://www.gonzaga.edu/student-life/arts-culture/crosby-museum"
+   ],
+   "still_to_check": "Open the museum page directly (it blocked our fetcher); confirm the 1911 date, the address and the collection's history with Gonzaga archives."
+  },
+  {
+   "beat": "community",
+   "headline": "Seventy-five miles of Palouse",
+   "pitch": "Gonzaga and Washington State are a 74.8-mile drive apart. A road story along the route: who drives it on game nights, what the towns in between get from it, and whether the series still matters to either side.",
+   "sources": [
+    "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=47.65966%2C-117.42908%3B46.73127%2C-117.17962"
+   ],
+   "still_to_check": "Series history and dates at a primary source; interviews in Rosalia, Colfax and Steptoe."
+  }
+ ],
+ "stringer": "Hollis",
+ "filed": "2026-12-05"
+}

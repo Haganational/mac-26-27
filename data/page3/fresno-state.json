@@ -1,0 +1,116 @@
+{
+ "key": "fresno-state",
+ "title": "Nine Billion Out of the Valley Floor",
+ "dek": "The crop report is the real front page in Fresno. The Bulldogs know their place, which is right after the almonds.",
+ "style": {
+  "frame": "ledgerline",
+  "ornament": "❧",
+  "stamp": "No. 1 ag county, again",
+  "cols": 2,
+  "accent": "#C8102E"
+ },
+ "blocks": [
+  {
+   "form": "bars",
+   "title": "Fresno County's top five, 2024",
+   "items": [
+    {
+     "label": "Almonds",
+     "value": 1460,
+     "show": "$1.46 billion",
+     "src": "https://sjvsun.com/?p=101661"
+    },
+    {
+     "label": "Grapes",
+     "value": 1040,
+     "show": "$1.04 billion",
+     "src": "https://sjvsun.com/?p=101661"
+    },
+    {
+     "label": "Pistachios",
+     "value": 860,
+     "show": "$860 million",
+     "src": "https://sjvsun.com/?p=101661"
+    },
+    {
+     "label": "Cattle",
+     "value": 726,
+     "show": "$726 million",
+     "src": "https://sjvsun.com/?p=101661"
+    },
+    {
+     "label": "Milk",
+     "value": 555,
+     "show": "$555 million",
+     "src": "https://sjvsun.com/?p=101661"
+    }
+   ],
+   "note": "Gross value, from the county's 2024 Crop and Livestock Report. Over 300 commodities made the list."
+  },
+  {
+   "form": "cw",
+   "title": "Conventional wisdom, harvest edition",
+   "items": [
+    {
+     "who": "Fresno County",
+     "arrow": "up",
+     "line": "The No. 1 agricultural county in the country again, with more than $9 billion in 2024.",
+     "src": "https://sjvsun.com/?p=101661"
+    },
+    {
+     "who": "Kern County",
+     "arrow": "down",
+     "line": "Down about 8 percent, to $7.9 billion, and watching the almond trucks go by on 99.",
+     "src": "https://sjvsun.com/?p=101661"
+    },
+    {
+     "who": "Grapes",
+     "arrow": "flat",
+     "line": "A billion dollars and change, and still runner-up to a nut in their own county.",
+     "src": "https://sjvsun.com/?p=101661"
+    },
+    {
+     "who": "Mexico",
+     "arrow": "up",
+     "line": "The county's top export market in 2024, ahead of South Korea, Canada, Taiwan and Japan.",
+     "src": "https://sjvsun.com/?p=101661"
+    },
+    {
+     "who": "Fresno paychecks",
+     "arrow": "down",
+     "line": "Per capita income is $31,943 and 18.7 percent of the city lives below the poverty line. The people who bring it in see the least of it.",
+     "src": "https://censusreporter.org/profiles/16000US0627000-fresno-ca/"
+    },
+    {
+     "who": "The coast",
+     "arrow": "down",
+     "line": "Eats the almonds, drinks the milk, and still calls this nowhere."
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "Inside the Save Mart Center, the scoreboard shows the county crop report in place of the score. A referee squints up at it with his whistle half raised.",
+   "caption": "\"Almonds by 420 million. I'm calling it.\""
+  }
+ ],
+ "design_ideas": [
+  "A crate-label border around the bars, the old Valley fruit-box art, in Bulldog red on the ivory stock.",
+  "Fill each bar with a tiny repeating pattern of its crop: almonds, grape clusters, pistachios, a cow, a milk bottle.",
+  "On harvest weeks swap the stamp to the county's current top crop, as if the page were a packing-shed chalkboard."
+ ],
+ "pitches": [
+  {
+   "beat": "social-justice",
+   "headline": "The richest farm county and the poorest paychecks",
+   "pitch": "Fresno County grew more than $9 billion in 2024, and the city's per capita income is $31,943 with an 18.7 percent poverty rate. A story on farmworker wages, housing and heat rules in the No. 1 ag county, and what the Bulldogs' NIL collective or athletic department does, or does not do, in those neighborhoods.",
+   "sources": [
+    "https://sjvsun.com/?p=101661",
+    "https://censusreporter.org/profiles/16000US0627000-fresno-ca/"
+   ],
+   "still_to_check": "Farmworker wage data (EDD/BLS), county housing data, any Fresno State athletics community programs in rural Fresno County."
+  }
+ ],
+ "stringer": "Hollis",
+ "filed": "2026-12-05"
+}

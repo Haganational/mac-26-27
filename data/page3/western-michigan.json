@@ -3,11 +3,11 @@
  "stringer": "Ichiro",
  "filed": "2026-12-05",
  "title": "A Gal in Kalamazoo Keeps Count",
- "dek": "Patty Gallagher calls everybody hon and writes the turnovers down in ink. Kalamazoo has lately had some turnover.",
+ "dek": "Kalamazoo keeps the count in ink, and lately the count is mostly new names.",
  "style": {
   "frame": "rule",
   "ornament": "●",
-  "stamp": "In pen, hon",
+  "stamp": "Kept in pen",
   "accent": "#6c4023"
  },
  "blocks": [
@@ -31,19 +31,20 @@
      "src": "https://wmubroncos.com/staff-directory/kahil-fennell/1772"
     },
     {
-     "label": "Degrees the court at University Arena was turned in the 1994 renovation",
-     "value": "90",
-     "src": "https://en.wikipedia.org/wiki/University_Arena_(Western_Michigan_University)"
+     "label": "Price of the 1994 project in which the court at Read Fieldhouse was turned to fit more chairback seats",
+     "value": "$50 million",
+     "src": "https://wmubroncos.com/sports/2016/7/25/read-fieldhouse-university-arena",
+     "via": "search"
     },
     {
-     "label": "Seats the building had left afterward, down from more than 10,000",
+     "label": "Seats in University Arena today",
      "value": "5,421",
-     "src": "https://en.wikipedia.org/wiki/University_Arena_(Western_Michigan_University)"
+     "src": "https://wmubroncos.com/sports/2016/7/25/read-fieldhouse-university-arena"
     },
     {
-     "label": "Shots Ben Handlogten missed in 13 tries against Toledo on Jan. 22, 1996",
-     "value": "0",
-     "src": "https://en.wikipedia.org/wiki/Western_Michigan_Broncos_men%27s_basketball"
+     "label": "Year the building opened for men's basketball",
+     "value": "1957",
+     "src": "https://wmubroncos.com/sports/2016/7/25/read-fieldhouse-university-arena"
     },
     {
      "label": "Dollars John Gill won in 1939 for suggesting \"Broncos,\" all of which he gave to the stadium fund",
@@ -51,14 +52,9 @@
      "src": "https://thelowmajor.substack.com/p/name-a-day-calendar-october-25-western"
     },
     {
-     "label": "Years a funicular carried students up the hill to class, starting in 1907",
-     "value": "42",
-     "src": "https://en.wikipedia.org/wiki/Western_Michigan_University"
-    },
-    {
-     "label": "Year the country first heard there was a gal in Kalamazoo",
-     "value": "1942",
-     "src": "https://en.wikipedia.org/wiki/Kalamazoo"
+     "label": "Points Kalamazoo College scored in Kahil Fennell's first win, 99-52 on Nov. 5",
+     "value": "52",
+     "src": "https://wmubroncos.com/sports/mens-basketball/schedule"
     }
    ]
   },
@@ -66,19 +62,24 @@
    "form": "ledger",
    "title": "Fair to everyone",
    "heads": [
-    "Bless your heart, hon",
+    "What Kalamazoo says",
     "The count"
    ],
    "items": [
     {
-     "left": "The 1976 team made the Sweet Sixteen, and wasn't that something.",
-     "right": "Lost it to Marquette. Waited 29 years and beat Marquette 54-50 in the 2005 NIT. I keep a list.",
-     "src": "https://en.wikipedia.org/wiki/Western_Michigan_Broncos_men%27s_basketball"
+     "left": "Buck Read was the coach around here.",
+     "right": "345-169 over 27 years. The fieldhouse took his name during a 1963 game against defending national champion Loyola.",
+     "src": "https://wmubroncos.com/sports/2016/7/25/read-fieldhouse-university-arena"
     },
     {
-     "left": "Steve Hawkins won 291 games here in 17 seasons, the dear.",
-     "right": "Buck Read won 345.",
-     "src": "https://en.wikipedia.org/wiki/Western_Michigan_Broncos_men%27s_basketball"
+     "left": "This program has been perfect before.",
+     "right": "17-0 in 1929-30.",
+     "src": "https://wmubroncos.com/sports/2016/7/25/read-fieldhouse-university-arena"
+    },
+    {
+     "left": "The 1998 team made some noise.",
+     "right": "An 11 seed, it beat sixth-seeded Clemson 75-72, with 32 from Rashod Johnson and 24 from Saddi Washington.",
+     "src": "https://wmubroncos.com/news/2022/12/20/mens-basketball-announces-25-year-anniversary-celebration-for-1998-mac-championship-team"
     },
     {
      "left": "Central Michigan came to town in January with four straight in the series.",
@@ -89,16 +90,6 @@
      "left": "Last year's team tried very hard.",
      "right": "10-21, tied for last in the league.",
      "src": "https://www.foxsports.com/articles/cbk/kahil-fennell-of-texasrio-grande-valley-takes-over-struggling-western-michigan-program"
-    },
-    {
-     "left": "The Michigan MAC Trophy lives in Kalamazoo for now.",
-     "right": "Western has nine of them, Central seven, Eastern five.",
-     "src": "https://en.wikipedia.org/wiki/Michigan_MAC_Trophy"
-    },
-    {
-     "left": "Kalamazoo opened the first outdoor pedestrian shopping mall in the United States in 1959.",
-     "right": "Nobody has been whistled for walking on it since.",
-     "src": "https://en.wikipedia.org/wiki/Kalamazoo"
     }
    ]
   },
@@ -115,8 +106,8 @@
      "text": "One basketball court, turned sideways some years back and never turned around. Seller has made her peace."
     },
     {
-     "head": "Lost",
-     "text": "A funicular. Went down the hill one day and did not come back up. Sentimental value."
+     "head": "Notice",
+     "text": "The ten-dollar nickname has held up well. The contest committee wishes it known that no refund was ever requested."
     },
     {
      "head": "Personal",
@@ -126,8 +117,8 @@
   }
  ],
  "design_ideas": [
-  "Hand-ruled scorebook page: Patty's index numbers in blue ballpoint over the Bugle's sepia, with one figure per page crossed out and corrected, in pen, because she does not own a pencil.",
-  "A tiny funicular car that rides a diagonal rule up the right margin as the reader scrolls and rides back down at the footer.",
+  "Hand-ruled scorebook page: the index numbers in blue ballpoint over the Bugle's sepia, with one figure per page crossed out and corrected, in pen.",
+  "The court drawn as a small rectangle in the corner ornament, rotated a quarter turn on every page load.",
   "A Gibson headstock as the ornament in Bronco brown and gold, six tuning pegs standing in for the six block bullets.",
   "A small tally-mark counter in the corner labeled 'turnovers, season' that the template updates after every game, never erased, only added to."
  ],
@@ -146,13 +137,11 @@
   {
    "beat": "arena",
    "headline": "The night they turned the court",
-   "pitch": "In 1994 Western Michigan rotated its floor 90 degrees inside Read Fieldhouse and gave up nearly half its seats, ending at 5,421. Find the people who made that call and the fans who lost their seats, and ask whether a smaller, louder room was the right trade for a program that has made four NCAA tournaments.",
+   "pitch": "In 1994 Western Michigan turned its floor inside Read Fieldhouse to fit more chairback seats, as part of a $50 million recreation and athletics project, and the room now seats 5,421. Find the people who made that call and the fans who lost their old seats, and ask whether a smaller, louder room was the right trade.",
    "sources": [
-    "https://en.wikipedia.org/wiki/University_Arena_(Western_Michigan_University)",
-    "https://wmubroncos.com/sports/2016/7/25/read-fieldhouse-university-arena",
-    "https://en.wikipedia.org/wiki/Western_Michigan_Broncos_men%27s_basketball"
+    "https://wmubroncos.com/sports/2016/7/25/read-fieldhouse-university-arena"
    ],
-   "still_to_check": "The renovation's cost and rationale from university records, pre-1994 attendance figures, and any current plans for the fieldhouse."
+   "still_to_check": "The capacity before 1994 (Wikipedia says more than 10,000), the degree of rotation, the renovation's cost share and rationale from university records, and any current plans for the fieldhouse. The athletics page would not load for our fetcher; read it directly."
   },
   {
    "beat": "architecture",
@@ -161,7 +150,7 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Western_Michigan_University"
    ],
-   "still_to_check": "The route and any surviving structures, the fate of the hilltop buildings, and preservation fights on record with the city or state."
+   "still_to_check": "Everything; so far only Wikipedia and secondary sites. Start dates (1907 or 1908), the route and any surviving structures, the fate of the hilltop buildings, and preservation fights on record."
   }
  ]
 }

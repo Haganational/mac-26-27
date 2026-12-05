@@ -3,18 +3,18 @@
  "stringer": "Ichiro",
  "filed": "2026-12-05",
  "title": "The Snake Pit Fight Card",
- "dek": "Trevor Holloway explains basketball in wrestling terms. Nobody asked, and here it is anyway.",
+ "dek": "Mount Pleasant's record nights and rivalries, billed like a Saturday night card.",
  "style": {
   "frame": "tape",
   "ornament": "◆",
-  "stamp": "That's a takedown. I'm out.",
+  "stamp": "Tickets at the Snake Pit door",
   "cols": 2,
   "accent": "#6a0032"
  },
  "blocks": [
   {
    "form": "superlatives",
-   "title": "Title belts, as awarded by T. Holloway",
+   "title": "Title belts",
    "items": [
     {
      "award": "Champion of the dead clock",
@@ -25,7 +25,7 @@
     {
      "award": "Iron man, five-overtime division",
      "who": "The 1978 Chippewas",
-     "line": "Won 109-107 at Toledo on March 4. Trevor calls it a 65-minute Broadway. He is right about the minutes.",
+     "line": "Won 109-107 at Toledo on March 4. A 65-minute main event, and nobody left early.",
      "src": "https://cmuchippewas.com/news/2003/11/11/100th_Season_of_Hoops_Timeline"
     },
     {
@@ -56,7 +56,7 @@
   },
   {
    "form": "list",
-   "title": "The Holloway glossary",
+   "title": "The Snake Pit glossary",
    "note": "Wrestling terms for basketball things. Use at your own risk.",
    "items": [
     {
@@ -79,7 +79,7 @@
      "src": "https://cmuchippewas.com/news/2026/6/4/mens-basketball-announces-the-signing-of-seven-players"
     },
     {
-     "text": "Pinfall: a win. Trevor counts to three out loud. He has been asked to stop."
+     "text": "Pinfall: a win. The student section counts to three out loud."
     },
     {
      "text": "Title match: the MAC Tournament, March 11-13 in Cleveland, the city where Central Michigan won its last one in 2003.",
@@ -92,14 +92,10 @@
    "title": "Tale of the tape",
    "items": [
     {
-     "label": "Seats in McGuirk Arena",
-     "value": "5,300",
-     "src": "https://en.wikipedia.org/wiki/McGuirk_Arena"
-    },
-    {
-     "label": "Crowd on Jan. 28, 2023, when Central beat Western by a point",
+     "label": "Crowd at McGuirk Arena on Jan. 28, 2023, when Central beat Western 70-69 and topped the old mark of 5,412",
      "value": "5,425",
-     "src": "https://en.wikipedia.org/wiki/McGuirk_Arena"
+     "src": "https://cmuchippewas.com/news/2023/1/28/mens-basketball-defeats-western-michigan-on-brian-taylor-3-pointer-with-five-seconds-to-play-70-69",
+     "via": "search"
     },
     {
      "label": "Price of the building when it opened as Rose Arena in 1973",
@@ -107,14 +103,14 @@
      "src": "https://cmuchippewas.com/news/2003/11/11/100th_Season_of_Hoops_Timeline"
     },
     {
+     "label": "Rose Arena's record crowd, for an 85-71 win over Western on Feb. 18, 1987",
+     "value": "6,455",
+     "src": "https://cmuchippewas.com/news/2003/11/11/100th_Season_of_Hoops_Timeline"
+    },
+    {
      "label": "Miles of the Chippewa River the university advertises for tubing",
      "value": "80",
      "src": "https://www.cmich.edu/undergraduate/visit/explore-mount-pleasant"
-    },
-    {
-     "label": "Year oil was found near town, which is why the high school plays as the Oilers",
-     "value": "1928",
-     "src": "https://en.wikipedia.org/wiki/Mount_Pleasant,_Michigan"
     },
     {
      "label": "Andy Bronkema's record at Ferris State",
@@ -147,7 +143,6 @@
    "pitch": "Central Michigan says it honors its bond with the Saginaw Chippewa Indian Tribe through Tradition Days and drum ceremonies at games, and part of Mount Pleasant lies inside the Isabella Indian Reservation. Ask the tribe, not the athletic department, how the arrangement works in practice and what it would take to lose the name.",
    "sources": [
     "https://cmuchippewas.com/sports/2026/5/1/central-michigan-traditions",
-    "https://en.wikipedia.org/wiki/Mount_Pleasant,_Michigan",
     "https://www.cmich.edu/undergraduate/visit/explore-mount-pleasant"
    ],
    "still_to_check": "The text and term of any agreement between the university and the tribe, tribal council views on the record, and how the NCAA treats the nickname."
@@ -155,10 +150,10 @@
   {
    "beat": "arena",
    "headline": "Twenty years without a toss",
-   "pitch": "The Toilet Paper Toss started in 1982-83, vanished for two decades and came back on the night McGuirk set its attendance record. Tell the story of who banned it, who revived it and what a mid-major will do to fill 5,300 seats.",
+   "pitch": "The Toilet Paper Toss started in 1982-83, vanished for two decades and came back on the night McGuirk set its attendance record. Tell the story of who banned it, who revived it and what a mid-major will do to fill its seats.",
    "sources": [
     "https://cmuchippewas.com/sports/2026/5/1/central-michigan-traditions",
-    "https://en.wikipedia.org/wiki/McGuirk_Arena"
+    "https://cmuchippewas.com/news/2023/1/28/mens-basketball-defeats-western-michigan-on-brian-taylor-3-pointer-with-five-seconds-to-play-70-69"
    ],
    "still_to_check": "Why the toss ended (league rule or school decision), who approved the 2023 return, and whether it has been repeated since."
   },

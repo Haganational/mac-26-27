@@ -1,0 +1,88 @@
+{
+ "key": "pacific",
+ "stringer": "Beppe",
+ "filed": "2026-12-05",
+ "title": "Now Shooting at Hollywood North",
+ "dek": "Stockton's campus has played other colleges on film since 1949. The temple on Grant Street has only ever played itself.",
+ "style": {
+  "frame": "postcard",
+  "ornament": "✽",
+  "stamp": "Hollywood North, Stockton",
+  "cols": 1,
+  "accent": "#c25a12"
+ },
+ "blocks": [
+  {
+   "form": "list",
+   "title": "The Stockton campus filmography, abridged",
+   "note": "Titles from the university archive's own collection on film and television shot at Pacific.",
+   "items": [
+    {
+     "text": "All the King's Men (1949). Morris Chapel plays the Willie Stark Library, the campus's earliest credit on the archive's list.",
+     "src": "https://scholarlycommons.pacific.edu/ua-film-tv-pacific"
+    },
+    {
+     "text": "The World's Greatest Athlete (1973). The eligibility office is still reviewing his paperwork.",
+     "src": "https://scholarlycommons.pacific.edu/ua-film-tv-pacific"
+    },
+    {
+     "text": "Raiders of the Lost Ark (1981), with a return visit for Kingdom of the Crystal Skull (2008). Twenty-seven years between visits, which in faculty hiring counts as fast.",
+     "src": "https://scholarlycommons.pacific.edu/ua-film-tv-pacific"
+    },
+    {
+     "text": "The Sure Thing (1985) and Dead Man on Campus (1998). College movies, shot at a college. Method acting.",
+     "src": "https://scholarlycommons.pacific.edu/ua-film-tv-pacific"
+    },
+    {
+     "text": "Flubber (1997). The basketball office would still like to borrow the formula.",
+     "src": "https://scholarlycommons.pacific.edu/ua-film-tv-pacific"
+    },
+    {
+     "text": "Rooster (2026). The newest title on the list, so the lot is still open for business.",
+     "src": "https://scholarlycommons.pacific.edu/ua-film-tv-pacific"
+    }
+   ]
+  },
+  {
+   "form": "talk",
+   "title": "Talk of Grant Street",
+   "paras": [
+    "The first Sikh congregational prayer in the United States was held on Nov. 1, 1911, at a camp near Stockton, according to UC Davis's Punjabi diaspora archive. The next year the congregation formed the Pacific Coast Khalsa Diwan Society, bought a lot on Grant Street and set to building. A wooden temple was finished in 1915 and a brick one in 1929.",
+    "The archive calls it the first Sikh house of worship established in the United States, and it is a California historical landmark. Across town the university lends its quad to anyone with a camera and a permit. The temple has never needed a stand-in."
+   ],
+   "sources": [
+    "https://punjabidiaspora.ucdavis.edu/contributions/religion/stockton-temple/"
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A director's chair on the Pacific quad, its canvas back stenciled TIGERS. A basketball coach in orange sits in it with a megaphone, watching a scoreboard that reads 58-71.",
+   "caption": "\"Cut. We'll fix the second half in post.\""
+  }
+ ],
+ "design_ideas": [
+  "A film-strip border in Pacific orange, sprocket holes down both edges, with the list items as frames.",
+  "Set the list's title as a clapperboard: SCENE: Stockton, TAKE: 17, DIRECTOR: whoever has the permit.",
+  "A small postcard cut of Morris Chapel as the stamp art, since it was the campus's first screen role."
+ ],
+ "pitches": [
+  {
+   "beat": "community",
+   "headline": "The oldest gurdwara and the city around it",
+   "pitch": "Stockton's Sikh temple began with a 1911 prayer at a camp outside town and is now a state landmark. A story on the congregation today, the Punjabi farm families of the Central Valley, and whether Pacific's teams and campus have ever shown up for them.",
+   "sources": [
+    "https://punjabidiaspora.ucdavis.edu/contributions/religion/stockton-temple/"
+   ],
+   "still_to_check": "Current congregation size, the 1912 founding date the temple itself uses, and any university ties."
+  },
+  {
+   "beat": "architecture",
+   "headline": "Casting the campus",
+   "pitch": "Pacific's archive counts more than a dozen films and shows shot on its Stockton grounds. Which buildings got the parts, what the studios paid, and what it says about how Hollywood pictures a college.",
+   "sources": [
+    "https://scholarlycommons.pacific.edu/ua-film-tv-pacific"
+   ],
+   "still_to_check": "Which buildings appear in which films, and any location fees, from the archive and the Pacifican."
+  }
+ ]
+}

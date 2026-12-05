@@ -3,7 +3,7 @@
  "stringer": "Odalys",
  "filed": "2026-12-05",
  "title": "Hats Lost and Found in Persimmon Hollow",
- "dek": "A notice board and a play in three acts, kept by Frankie Castellano, who remembers the ending differently.",
+ "dek": "A notice board and a long-running show from DeLand, where the hat came first and the basketball followed.",
  "style": {
   "frame": "ticket",
   "ornament": "♦",
@@ -16,23 +16,18 @@
    "title": "From the DeLand Spectator want ads",
    "items": [
     {
-     "head": "Lost",
-     "text": "One hat, green, left on a seat at the Edmunds Center during the second act of a game Mr. Castellano is certain Stetson won. Fourth such notice this season. He would also like the ending back."
+     "head": "Wanted",
+     "text": "Patient fan, able to wait 49 years between 20-win seasons. References from 1975 preferred. Must bring own hat."
     },
     {
-     "head": "Wanted",
+     "head": "Casting",
      "text": "Understudy for the part of Lurch. Must be tall and must have played basketball here. The original, Ted Cassidy, majored in drama and speech and graduated in 1955.",
      "src": "https://www2.stetson.edu/today/2023/10/ted-cassidy-55-featured-on-wucf-tvs-florida-road-trip/"
     },
     {
-     "head": "For sale",
-     "text": "Baking soda, in bulk. Seller had a town named for him in 1876 and considers his affairs in order.",
-     "src": "https://en.wikipedia.org/wiki/DeLand,_Florida"
-    },
-    {
      "head": "Notice",
-     "text": "This being the skydiving capital of the world, parachutists are asked to land outside the 3-point line.",
-     "src": "https://en.wikipedia.org/wiki/DeLand,_Florida"
+     "text": "Settlers will meet in the Rich cabin, Dec. 6, at 2 p.m., to vote on a name for the place. Persimmon Hollow is on the table. One of the visitors is said to have a suggestion.",
+     "src": "https://www.deland.org/320/History-of-DeLand"
     },
     {
      "head": "Personal",
@@ -43,17 +38,17 @@
   },
   {
    "form": "talk",
-   "title": "A play in three acts",
+   "title": "Forty-nine years between twenties",
    "paras": [
-    "Act One opened 52 years ago tonight. On Dec. 5, 1974, Stetson beat Marshall, 73-58, in the first game at the Edmunds Center, went 16-0 in the building that season and won the first 20 it played there.",
-    "The intermission ran long. After 1974-75, the Hatters did not win 20 games in a season again until 2023-24, when they finished 22-13.",
-    "Act Three: a 94-91 win over Austin Peay in the ASUN final, a first NCAA tournament bid, and then top-seeded Connecticut, 91-52, at the Barclays Center in Brooklyn. Mr. Castellano tells the third act with a different final score. The box office has declined to issue a correction on his behalf."
+    "The Edmunds Center opened on Dec. 5, 1974, with a 73-58 win over Marshall. Stetson went 16-0 in the building that season and won the first 20 games it played there.",
+    "Then came the long wait. After 1974-75, the Hatters did not win 20 games in a season again until 2023-24, when they finished 22-13.",
+    "That team beat Austin Peay 94-91 in the ASUN final for the program's first NCAA tournament bid, and its season ended against top-seeded Connecticut at the Barclays Center in Brooklyn. DeLand took the result well. The town had been waiting a long time to be asked."
    ],
    "sources": [
     "https://gohatters.com/facilities/?id=1",
     "https://gohatters.com/news/2024/3/22/mens-basketball-concludes-historic-season-in-brooklyn.aspx",
     "https://www.clickorlando.com/sports/2024/03/20/whats-a-hatter-spotlight-shines-on-stetson-university-thanks-to-march-madness",
-    "https://en.wikipedia.org/wiki/Stetson_Hatters_men%27s_basketball"
+    "https://stetson_ftp.sidearmsports.com/custompages/pdf/2016-17_MBB_Fact_Book.pdf"
    ]
   },
   {
@@ -63,26 +58,21 @@
     {
      "award": "Longest run",
      "who": "Glenn Wilkes",
-     "line": "Coached the Hatters from 1957 to 1993 and won 551 games. The National Collegiate Basketball Hall of Fame called in 2014.",
-     "src": "https://en.wikipedia.org/wiki/Glenn_Wilkes"
+     "line": "Coached the Hatters from 1957-58 through 1992-93 and went 552-435. The floor at the Edmunds Center has been Glenn Wilkes Court since Dec. 2, 2004.",
+     "src": "https://stetson_ftp.sidearmsports.com/custompages/pdf/2016-17_MBB_Fact_Book.pdf"
     },
     {
      "award": "Senior member of the cast",
      "who": "DeLand Hall",
-     "line": "Opened in 1884 at a cost of $4,000 and known as the oldest building in Florida in continuous use for higher education.",
-     "src": "https://en.wikipedia.org/wiki/Stetson_University"
+     "line": "Opened Oct. 13, 1884, as the first academic building on campus, and billed by the university as the oldest building in Florida in continuous use for higher education.",
+     "src": "https://www2.stetson.edu/today/2022/10/celebrate-deland-hall-day-on-campus-today/",
+     "via": "search"
     },
     {
      "award": "Best costume",
      "who": "John B., the mascot",
      "line": "Debuted on Jan. 20, 2012, in a Stetson hat, a green bandana and alligator skin boots. Has not lost the hat.",
      "src": "https://www.clickorlando.com/sports/2024/03/20/whats-a-hatter-spotlight-shines-on-stetson-university-thanks-to-march-madness"
-    },
-    {
-     "award": "Best lighting",
-     "who": "The city of DeLand",
-     "line": "The first city in the state to have electricity. It has kept the lights on for every act since.",
-     "src": "https://en.wikipedia.org/wiki/DeLand,_Florida"
     },
     {
      "award": "Longest engagement",
@@ -100,41 +90,40 @@
   }
  ],
  "design_ideas": [
-  "A playbill: the title in a fat theatrical face, 'Act One' through 'Act Three' as run-in heads, and the stamp printed as a torn ticket stub with a seat in the Edmunds Center.",
-  "A lost-hat counter in the upper corner, like a days-since-last-accident sign, that Frankie resets to zero after every home game.",
+  "A playbill: the title in a fat theatrical face, the talk block's paragraphs run in as scenes, and the stamp printed as a torn ticket stub with a seat in the Edmunds Center.",
+  "A small hat-rack ornament in the upper corner, one peg per home win, filled in green as the season goes.",
   "A hatband across the head of the page in Stetson green with a small buckle where the ornament sits, laid on the River City Rebound's cream stock.",
   "Split the superlatives down the middle, award names in green on the left and white-on-green on the right, for the Go Green, Fight White cheer."
  ],
  "pitches": [
   {
    "beat": "architecture",
-   "headline": "The town that got the lights first",
-   "pitch": "DeLand Hall has stood since 1884, John B. Stetson built his winter mansion in 1886 with Thomas Edison overseeing the wiring, and DeLand was the first city in Florida with electricity. A walking-tour feature on what a hat fortune built here, what survives and who pays to keep it standing.",
+   "headline": "What a hat fortune built in DeLand",
+   "pitch": "DeLand Hall has stood since 1884, and John B. Stetson built his winter mansion here in 1886 with Thomas Edison overseeing the wiring. A walking-tour feature on what the hat money built, what survives and who pays to keep it standing.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Stetson_University",
+    "https://www2.stetson.edu/today/2022/10/celebrate-deland-hall-day-on-campus-today/",
     "https://savingplaces.org/distinctive-destinations/stetson-mansion",
-    "https://en.wikipedia.org/wiki/DeLand,_Florida"
+    "https://stetson_ftp.sidearmsports.com/custompages/pdf/2016-17_MBB_Fact_Book.pdf",
+    "https://www.deland.org/320/History-of-DeLand"
    ],
-   "still_to_check": "Dates and circumstances of the city's electrification, current ownership and condition of the mansion and DeLand Hall, and preservation funding."
+   "still_to_check": "The city's own claims about early electrification, current ownership and condition of the mansion and DeLand Hall, the cost of upkeep, and preservation funding."
   },
   {
    "beat": "arena",
-   "headline": "Two names on one gym: the Edmunds Center at 52",
+   "headline": "Two names on one gym: the Edmunds Center, open since 1974",
    "pitch": "The building that opened Dec. 5, 1974, is now formally Insight Credit Union Arena at J. Ollie Edmunds Center. Ask what a credit union paid to stand in front of a university president's name, where the money went, and what a half-century-old gym needs next.",
    "sources": [
     "https://gohatters.com/facilities/?id=1",
-    "https://en.wikipedia.org/wiki/Edmunds_Center"
+    "https://stetson_ftp.sidearmsports.com/custompages/pdf/2016-17_MBB_Fact_Book.pdf"
    ],
    "still_to_check": "Terms and length of the naming deal (a private university need not disclose them), renovation history and plans, and current capacity."
   },
   {
    "beat": "community",
    "headline": "Can you take the train to a Hatters game?",
-   "pitch": "DeLand has been the northern end of the SunRail line since 2024. Test it on a weeknight tip: can a fan from Sanford or Orlando ride up, see the game and get home, or does the last train leave before the second half?",
-   "sources": [
-    "https://en.wikipedia.org/wiki/DeLand,_Florida"
-   ],
-   "still_to_check": "SunRail's current timetable and weekend service, distance and transit from DeLand station to campus, and ridership numbers for the stop."
+   "pitch": "Test the commuter rail on a weeknight tip: can a fan from Sanford or Orlando ride SunRail up to DeLand, see the game and get home, or does the last train leave before the second half?",
+   "sources": [],
+   "still_to_check": "Whether and since when SunRail serves DeLand, its current timetable and weekend service, distance and transit from the station to campus, and ridership numbers for the stop."
   }
  ]
 }

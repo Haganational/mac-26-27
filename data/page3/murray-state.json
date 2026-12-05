@@ -3,7 +3,7 @@
  "stringer": "Delphine",
  "filed": "2026-12-05",
  "title": "The Calloway County Past Performances",
- "dek": "Magnolia Dupree handicaps a town that has run under four names and a team that has run under two. She is wearing a hat you have not seen before.",
+ "dek": "Magnolia Dupree handicaps a barn that has run under two names and paid out on both.",
  "style": {
   "frame": "ledgerline",
   "ornament": "❧",
@@ -17,49 +17,48 @@
    "title": "The form",
    "items": [
     {
-     "label": "Names the town has carried: Williston, Pooltown, Pleasant Springs and, since 1844, Murray",
-     "value": "4",
-     "src": "https://en.wikipedia.org/wiki/Murray,_Kentucky"
+     "label": "The Kentucky legislature's commitment toward the arena that opened in fall 1998 as the Regional Special Events Center",
+     "value": "$18 million",
+     "src": "https://goracers.com/facilities/cfsb-center/85",
+     "via": "search"
     },
     {
-     "label": "Jersey numbers Murray State has retired, the most of any Division I men's program",
-     "value": "15",
-     "src": "https://en.wikipedia.org/wiki/Murray_State_Racers_men%27s_basketball"
+     "label": "Murray State's own contribution",
+     "value": "$2 million",
+     "src": "https://goracers.com/facilities/cfsb-center/85",
+     "via": "search"
     },
     {
-     "label": "Assists by Ja Morant, to go with 17 points and 11 rebounds, against Marquette in the 2019 NCAA tournament",
-     "value": "16",
-     "src": "https://en.wikipedia.org/wiki/Murray_State_Racers_men%27s_basketball"
+     "label": "Share of the building's start-up money that came from the state",
+     "value": "90 percent",
+     "src": "https://goracers.com/facilities/cfsb-center/85",
+     "via": "search"
     },
     {
-     "label": "Winning margin that day for the 12th-seeded Racers, in points",
-     "value": "19",
-     "src": "https://en.wikipedia.org/wiki/Murray_State_Racers_men%27s_basketball"
+     "label": "Year Murray State became the first Ohio Valley school to put video boards in its arena",
+     "value": "2009",
+     "src": "https://goracers.com/facilities/cfsb-center/85",
+     "via": "search"
     },
     {
-     "label": "Winning margin when Danero Thomas beat Vanderbilt at the buzzer in 2010",
-     "value": "1",
-     "src": "https://en.wikipedia.org/wiki/Murray_State_Racers_men%27s_basketball"
+     "label": "Residents of Murray",
+     "value": "18,080",
+     "src": "https://censusreporter.org/profiles/16000US2154642-murray-ky/"
     },
     {
-     "label": "Seasons run in the Ohio Valley Conference before the move to the Missouri Valley in 2022",
-     "value": "74",
-     "src": "https://en.wikipedia.org/wiki/Murray_State_Racers_men%27s_basketball"
+     "label": "Median age of a Murray resident, in years",
+     "value": "25.8",
+     "src": "https://censusreporter.org/profiles/16000US2154642-murray-ky/"
     },
     {
-     "label": "Regular-season titles collected there",
-     "value": "28",
-     "src": "https://en.wikipedia.org/wiki/Murray_State_Racers_men%27s_basketball"
+     "label": "Share of Murray living below the poverty line",
+     "value": "24.1 percent",
+     "src": "https://censusreporter.org/profiles/16000US2154642-murray-ky/"
     },
     {
-     "label": "Seats in the CFSB Center, finished in June 1998 for $20 million",
-     "value": "8,602",
-     "src": "https://en.wikipedia.org/wiki/Murray_State_Racers_men%27s_basketball"
-    },
-    {
-     "label": "Size of the gift from Community Financial Services Bank that renamed it in September 2010",
-     "value": "$3.3 million",
-     "src": "https://en.wikipedia.org/wiki/Murray_State_Racers_men%27s_basketball"
+     "label": "A year of in-state tuition at Murray State, 2026-27, before fees",
+     "value": "$10,530",
+     "src": "https://www.murraystate.edu/admissions/BursarsOffice/tuition/UndergraduateTuition.aspx"
     }
    ]
   },
@@ -68,62 +67,55 @@
    "title": "The tote board",
    "items": [
     {
-     "who": "Racer One",
+     "who": "The Kentucky General Assembly",
      "arrow": "up",
-     "line": "The live mascot. Has never been whistled for traveling.",
-     "src": "https://en.wikipedia.org/wiki/Murray_State_University"
+     "line": "Put up $18 million of the first $20 million. The owners' box is theirs whenever they want it.",
+     "src": "https://goracers.com/facilities/cfsb-center/85",
+     "via": "search"
     },
     {
-     "who": "Dunker",
-     "arrow": "flat",
-     "line": "The costumed mascot, sharing a barn with a live one. Takes second billing like a gentleman.",
-     "src": "https://en.wikipedia.org/wiki/Murray_State_University"
-    },
-    {
-     "who": "The Thoroughbreds",
+     "who": "The Regional Special Events Center",
      "arrow": "down",
-     "line": "The old team name, scratched one sport at a time. Baseball was last to the gate, in 2014.",
-     "src": "https://en.wikipedia.org/wiki/Murray_State_University"
+     "line": "The name on the program from 1998 to 2010. Scratched, and nobody claimed the horse.",
+     "src": "https://goracers.com/news/2010/9/16/GEN_0916104014",
+     "via": "search"
     },
     {
-     "who": "Racer Arena",
-     "arrow": "flat",
-     "line": "Opened in 1954 with 5,500 seats and held the Racers for 43 years. It is volleyball's alone now, bless its heart.",
-     "src": "https://en.wikipedia.org/wiki/Murray_State_Racers_men%27s_basketball"
+     "who": "Community Financial Services Bank",
+     "arrow": "up",
+     "line": "Gave $3.3 million in 2010, the largest gift in Murray State athletics history, and got its name on the building. A sound wager.",
+     "src": "https://goracers.com/news/2010/9/16/GEN_0916104014",
+     "via": "search"
     },
     {
-     "who": "Belmont",
+     "who": "Northwestern State",
      "arrow": "down",
-     "line": "Met the Racers in three straight OVC tournament finals, 2018 to 2020, and then turned up in the same new league. Some horses simply like your stall.",
-     "src": "https://en.wikipedia.org/wiki/Murray_State_Racers_men%27s_basketball"
-    },
-    {
-     "who": "The court square, east side",
-     "arrow": "down",
-     "line": "Murray and Calloway County were strongly pro-Confederate, and in the winter of 1864-65 Union soldiers from Paducah burned every building on it. The town had backed the wrong horse.",
-     "src": "https://en.wikipedia.org/wiki/Murray,_Kentucky"
+     "line": "First visitors to the renovated building in November 2026, on a night the athletics department headlined \"The Bank is Open!\" They left 93-71 poorer.",
+     "src": "https://goracers.com/news/2026/11/7/mens-basketball-the-bank-is-open-racers-down-demons-in-cfsb-reopening",
+     "via": "search"
     }
    ]
   },
   {
    "form": "cartoon",
-   "scene": "The center circle at the CFSB Center. A thoroughbred in a basketball jersey waits for the opening tip opposite a nervous center. In the front row, a woman in an enormous Derby hat blocks the view of the four rows behind her.",
-   "caption": "\"He's been standing in the gate two minutes, ref. Toss it up or scratch him.\""
+   "scene": "A bank teller's window has been set up at center court of the CFSB Center. A Racer in full uniform slides a basketball under the glass to a teller in a green eyeshade, while a referee waits with his whistle.",
+   "caption": "\"Deposit, please. Two points, and I'll want a receipt.\""
   }
  ],
  "design_ideas": [
   "Set the index like a chart line in a racing paper: agate type, tight abbreviations, a thin rule under each entry, on the almanac stock.",
   "Jockey silks in navy and gold as the ornament, a different pattern for each block.",
-  "A spot drawing of Magnolia's hat of the week beside her name, never repeated, with a running count that nobody audits.",
-  "Fifteen small numbered saddlecloths across the foot of the page, one for each retired jersey."
+  "A tote-board ticker along the top edge, the odds board replaced by the arena's two names and their years.",
+  "A small teller's-window grille as the frame for the cartoon, in Racer navy on the almanac stock."
  ],
  "pitches": [
   {
    "beat": "arena",
    "headline": "What $3.3 million bought on a $20 million door",
-   "pitch": "A public arena finished in 1998 has carried a local bank's name since 2010 for a $3.3 million gift. Murray State is a public university; the agreement is a record. Report how long the name runs, what happens when it lapses, and what the money paid for.",
+   "pitch": "A public arena that opened in 1998 on $18 million from the state has carried a local bank's name since 2010 for a $3.3 million gift. Murray State is a public university; the agreement is a record. Report how long the name runs, what happens when it lapses, and what the money paid for.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Murray_State_Racers_men%27s_basketball"
+    "https://goracers.com/facilities/cfsb-center/85",
+    "https://goracers.com/news/2010/9/16/GEN_0916104014"
    ],
    "still_to_check": "The gift agreement's term and conditions via a Kentucky open-records request, how the money was spent."
   },

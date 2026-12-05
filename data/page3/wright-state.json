@@ -2,98 +2,101 @@
  "key": "wright-state",
  "stringer": "LizSue",
  "filed": "2026-12-05",
- "title": "Preflight, 3640 Colonel Glenn Highway",
- "dek": "Maya Delgado walks around the aircraft before every game. The aircraft is a basketball team and the checklist is hers.",
+ "title": "Other Nights at the Nutter Center",
+ "dek": "A Fairborn arena that has hosted hockey, a presidential campaign rally and the naming of a running mate, and still makes room for the Raiders.",
  "style": {
   "frame": "ticket",
   "ornament": "✦",
-  "stamp": "Boarding: Gate WSU",
+  "stamp": "Booked since Dec. 1, 1990",
   "accent": "#007a33"
  },
  "blocks": [
   {
    "form": "list",
-   "title": "The checklist",
+   "title": "Things Fairborn knows",
    "items": [
     {
-     "text": "Runway: the Nutter Center, 9,500 seats for basketball, first official event on Dec. 1, 1990. Clear.",
-     "src": "https://en.wikipedia.org/wiki/Nutter_Center"
+     "text": "Fairborn has 44,828 people, and about 12 percent of them were born outside the United States.",
+     "src": "https://censusreporter.org/profiles/16000US3925970-fairborn-oh/"
     },
     {
-     "text": "Airframe: named for Orville and Wilbur Wright of nearby Dayton. The standard for a good takeoff was set early.",
-     "src": "https://en.wikipedia.org/wiki/Wright_State_University"
+     "text": "Northern Kentucky is about 70 miles away. The two became Horizon League travel partners when the Norse joined in 2015.",
+     "src": "https://www.wsuguardian.com/article/2015/05/wsu-ready-for-new-conference-rival"
     },
     {
-     "text": "Ground: much of the land under campus was donated by the Air Force out of excess acreage at Wright-Patterson. The neighbors are understanding about noise.",
-     "src": "https://en.wikipedia.org/wiki/Wright_State_University"
+     "text": "They were regular Division II opponents before Wright State moved up to Division I in 1987. Old neighbors, new letterhead.",
+     "src": "https://www.wsuguardian.com/article/2015/05/wsu-ready-for-new-conference-rival"
     },
     {
-     "text": "Flight plan: the mail says Dayton. The law says Fairborn, in Greene County. File both.",
-     "src": "https://en.wikipedia.org/wiki/Fairborn,_Ohio"
+     "text": "Clint Sargent's base salary for 2025-26, as the Guardian reported from his contract: $357,200, plus $30,000 for an NCAA bid and $10,000 a tournament win.",
+     "src": "https://www.wsuguardian.com/article/2026/04/wright-state-mens-basketball-coach-inside-coach-clint-sargents-contract"
     },
     {
-     "text": "Previous crew: the mascot was a red-bearded Viking in a horned helmet until a wolf replaced him in 1997. No distress call was logged.",
-     "src": "https://en.wikipedia.org/wiki/Wright_State_Raiders"
+     "text": "In-state tuition and required fees for this year's entering class: $12,635.",
+     "src": "https://www.wright.edu/bursar/tuition-fees"
     },
     {
-     "text": "Ceiling: 152 blocked shots last season, a program record. Every one was somebody else's aborted takeoff.",
-     "src": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Wright_State_Raiders_men%27s_basketball_team"
-    },
-    {
-     "text": "Pilot: Clint Sargent went 15-18 and finished eighth in his first season, then 23-12 and first in his second. Maya liked the angle of climb.",
-     "src": "https://en.wikipedia.org/wiki/Clint_Sargent"
+     "text": "Greene County has no 287(g) agreement with ICE, according to the ACLU of Ohio's 2026 review.",
+     "src": "https://www.acluohio.org/app/uploads/2026/03/ICEinOhio260409Web.pdf"
     }
    ]
   },
   {
    "form": "talk",
    "title": "Talk of the tunnels",
+   "via": "search",
+   "via_note": "wright.edu refused our fetcher (rate-limited safety check); these facts stand on search results quoting the university's own pages.",
    "paras": [
-    "Underground tunnels connect 20 of the 22 buildings on the Wright State campus. They went in during 1964 and 1965 for maintenance access, and they have left a university named for two aviators with a student body that travels by burrow. Maya has stopped pointing this out. The tunnels are warm.",
-    "Fairborn itself is a merger. The villages of Fairfield and Osborn joined in 1950, and the new city took a piece of each name. About 200 Osborn houses had been moved in the early 1920s, and many now stand in the Historic Osborn District. Around here even the houses have logged some travel."
+    "Wright State began as the Dayton Campus of Ohio State and Miami universities, and its first building, Allyn Hall, opened in 1964 with 3,203 students. Independence came in 1967.",
+    "Underneath runs a tunnel system that began as a plain maintenance link between Allyn and Oelman halls. Faculty and students took to it in winter, and it now runs about two miles under 20 of the 22 academic buildings. Some Wright State students spend a good part of January underground, which is one sensible way to handle Ohio weather."
    ],
    "sources": [
-    "https://en.wikipedia.org/wiki/Wright_State_University",
-    "https://en.wikipedia.org/wiki/Fairborn,_Ohio"
+    "https://www.wright.edu/about/wright-state-history",
+    "http://webapp2.wright.edu/web1/newsroom/2013/02/13/digging-into-the-history-of-wright-states-tunnels/"
    ]
   },
   {
    "form": "timeline",
-   "title": "Flight log",
+   "title": "The Nutter Center, by date",
    "items": [
     {
-     "year": "1970-71",
-     "text": "First season. The Raiders go 7-17 under John Ross. Every program taxis before it flies.",
-     "src": "https://en.wikipedia.org/wiki/Wright_State_Raiders_men%27s_basketball"
+     "year": "1986",
+     "text": "Ervin J. Nutter, a local engineer and inventor, gives $1.5 million to start construction. The state and student fees add $8 million; about 400 workers take 20 months.",
+     "src": "https://www.nuttercenter.com/arena-information/history"
     },
     {
-     "year": "1983",
-     "text": "Division II national champions under Ralph Underhill, 28-4, beating District of Columbia 92-73 in the final.",
-     "src": "https://en.wikipedia.org/wiki/Wright_State_Raiders_men%27s_basketball"
+     "year": "1990",
+     "text": "First event, Dec. 1. The building books 120 events in its first seven months and holds up to 11,200.",
+     "src": "https://www.nuttercenter.com/arena-information/history"
     },
     {
-     "year": "1993",
-     "text": "The first Division I tournament trip, as a No. 16 seed. The draw is top-seeded Indiana. Turbulence.",
-     "src": "https://en.wikipedia.org/wiki/Wright_State_Raiders_men%27s_basketball"
+     "year": "1996",
+     "text": "The Dayton Bombers move in from Hara Arena with an ice floor, and stay through 2009. The ice still comes out for skating shows.",
+     "src": "https://www.nuttercenter.com/arena-information/history"
     },
     {
-     "year": "2022",
-     "text": "A 93-82 win over Bryant in the First Four, which earns a meeting with top-seeded Arizona.",
-     "src": "https://en.wikipedia.org/wiki/Wright_State_Raiders_men%27s_basketball"
+     "year": "2008",
+     "text": "Barack Obama holds his Keeping America's Promise rally on Feb. 25.",
+     "src": "https://www.nuttercenter.com/arena-information/history"
     },
     {
-     "year": "2026",
-     "text": "As a No. 14 seed, the Raiders lose 82-73 to third-seeded Virginia in Philadelphia. Maya's ruling: rough landing, lovely takeoff.",
-     "src": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Wright_State_Raiders_men%27s_basketball_team"
+     "year": "2008",
+     "text": "On Aug. 29, John McCain announces Sarah Palin as his running mate on the floor where the Raiders play.",
+     "src": "https://www.nuttercenter.com/arena-information/history"
+    },
+    {
+     "year": "Since 1990",
+     "text": "Every Wright State commencement, and every Raiders home game since the doors opened.",
+     "src": "https://www.nuttercenter.com/arena-information/history"
     }
    ]
   }
  ],
  "design_ideas": [
-  "Set the whole page as a boarding pass on the ticket frame: gate, seat and a tear-off stub carrying the night's opponent.",
-  "Checklist boxes ticked in hunter green; one box left open until the final horn.",
-  "A map of the campus tunnels drawn as a subway diagram, as the footer rule.",
-  "Steel Rim nod: the ornament as a riveted aluminum wing panel, catching the league paper's steel blue."
+  "A booking-office ledger as the timeline's frame: dates in a rubber-stamp face, a carbon-copy blue for the political nights.",
+  "A subway-style map of the campus tunnels as the footer rule, 20 stations out of 22.",
+  "An ice-resurfacer silhouette as the ornament, for the Bombers' 13 winters.",
+  "Steel Rim nod: the ticket frame drawn as a riveted steel turnstile arm."
  ],
  "pitches": [
   {
@@ -101,9 +104,9 @@
    "headline": "The university under the university",
    "pitch": "Tunnels built for maintenance crews in 1964 and 1965 now connect 20 of 22 buildings at Wright State. Who uses them now, who depends on them, and what it means to design a campus you can cross without going outside.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Wright_State_University"
+    "http://webapp2.wright.edu/web1/newsroom/2013/02/13/digging-into-the-history-of-wright-states-tunnels/"
    ],
-   "still_to_check": "Total length; accessibility history and the students who depend on the tunnels; which two buildings are left out and why."
+   "still_to_check": "Open the university's tunnel history directly (we saw it only in search); accessibility history and the students who depend on the tunnels; which two buildings are left out and why."
   },
   {
    "beat": "anti-corruption",

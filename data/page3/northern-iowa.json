@@ -2,8 +2,8 @@
  "key": "northern-iowa",
  "stringer": "Delphine",
  "filed": "2026-12-05",
- "title": "The Saga of Sturgis Falls",
- "dek": "Sung at volume by Magnus Lindstrom, who has had his helmet confiscated twice and regards the Cedar River as a fjord with ambitions.",
+ "title": "The Saga of the Four Names",
+ "dek": "Sung by Magnus Lindstrom, of a school in Cedar Falls that began as a home for soldiers' orphans and has answered to four names since.",
  "style": {
   "frame": "box",
   "ornament": "▲",
@@ -14,73 +14,79 @@
  "blocks": [
   {
    "form": "cartoon",
-   "scene": "A Viking longship has run aground in a snowbank outside the McLeod Center. A bearded man in a horned helmet stands at the prow with a drinking horn, addressing an arena security guard who is already holding an identical helmet.",
-   "caption": "\"That one is the spare. You have taken the spare before.\""
+   "scene": "A sign painter on a ladder at the campus gate. Leaning against the foot of the ladder are three old boards, IOWA STATE NORMAL SCHOOL, IOWA STATE TEACHERS COLLEGE and STATE COLLEGE OF IOWA, and a fourth that is still blank.",
+   "caption": "\"Leave the ladder up. They always call back.\""
   },
   {
    "form": "list",
    "title": "The saga, in nine verses",
    "items": [
     {
-     "text": "In March 1845, William R. Sturgis and Erasmus D. Adams settled on the Cedar River, and the place was first called Sturgis Falls. It was a fine name for a hall, and they changed it.",
-     "src": "https://en.wikipedia.org/wiki/Cedar_Falls,_Iowa"
+     "text": "In 1869, 300 orphans of Civil War soldiers crowded into a new Soldiers' Orphans' Home on 40 acres the City of Cedar Falls had donated. The building, later Central Hall, became the first classroom of the Normal School.",
+     "src": "https://150.uni.edu/timeline"
     },
     {
-     "text": "In 1853 Cedar Falls was chosen the first seat of Black Hawk County. In April 1855 a referendum carried the seat off to Waterloo. The grievance is 171 years old and the skalds consider it fresh.",
-     "src": "https://en.wikipedia.org/wiki/Cedar_Falls,_Iowa"
+     "text": "On Wednesday, Sept. 6, 1876, the Iowa State Normal School held its first classes, with 27 students. Through 1882 tuition was free to anyone who meant to teach in Iowa. The skalds call that the golden age.",
+     "src": "https://150.uni.edu/timeline"
     },
     {
-     "text": "In 1876, when the state no longer needed the orphan home it had run for the children of its Civil War veterans, the Iowa State Normal School was founded.",
-     "src": "https://en.wikipedia.org/wiki/University_of_Northern_Iowa"
+     "text": "It became the Iowa State Teachers College on July 1, 1909, the State College of Iowa on July 4, 1961, and the University of Northern Iowa on July 1, 1967. A hero may carry many names.",
+     "src": "https://scua.library.uni.edu/university-archives/historical-information-and-essays/uni-fact-sheet"
     },
     {
-     "text": "The school was the Iowa State Teachers College from 1909 to 1961 and the State College of Iowa until 1967. A hero may carry many names. Its panther carries two letters, TC, for The Cat, and has a sister, TK.",
-     "src": "https://en.wikipedia.org/wiki/University_of_Northern_Iowa"
+     "text": "In 1931 the College Eye ran a contest and the purple panther won. In 2010, at Homecoming, the panther TC was given a little sister, TK.",
+     "src": "https://150.uni.edu/timeline"
     },
     {
-     "text": "In 1911 the entrepreneurs of the town founded what became Viking Pump, a maker of industrial pumps. Magnus did not invent this and asks that you stop accusing him.",
-     "src": "https://en.wikipedia.org/wiki/Cedar_Falls,_Iowa"
+     "text": "In 1942 the college became a boot camp for 1,000 WAVES, and 400 Army Air Corps cadets followed. By the war's end its service flag held 69 gold stars, and nine former students had received the Medal of Honor.",
+     "src": "https://150.uni.edu/timeline"
     },
     {
-     "text": "In 1990 the Panthers, seeded 14th, slew third-seeded Missouri, 74-71, and fell to Minnesota in the next round.",
-     "src": "https://en.wikipedia.org/wiki/Northern_Iowa_Panthers_men%27s_basketball"
+     "text": "In 1964 President James Maucker and his wife marched with students to the Cedar Falls post office to mail letters urging Congress to pass the Civil Rights Bill.",
+     "src": "https://150.uni.edu/timeline"
     },
     {
-     "text": "In 2010 Ali Farokhmanesh loosed the clinching shot, ninth-seeded Northern Iowa felled top-seeded Kansas, 69-67, and the mead ran all the way to the Sweet Sixteen.",
-     "src": "https://en.wikipedia.org/wiki/Northern_Iowa_Panthers_men%27s_basketball"
+     "text": "In 1965 fire took Central Hall, the orphans' home itself. Its bell fell and cracked, and it sits in the UNI Museum.",
+     "src": "https://150.uni.edu/timeline"
     },
     {
-     "text": "In 2016 came Texas, beaten 75-72, and then Texas A&M, 92-88 in two overtimes. Every saga requires a sorrow. This is the sorrow.",
-     "src": "https://en.wikipedia.org/wiki/Northern_Iowa_Panthers_men%27s_basketball"
+     "text": "On Feb. 7, 1976, the UNI-Dome opened with wrestling, and 10,214 people watched Iowa win, 31-8. Every saga requires a sorrow.",
+     "src": "https://150.uni.edu/timeline"
     },
     {
-     "text": "In 2026 a sixth seed won the Valley tournament, the lowest to have done it to that point. On March 30 the old chieftain, Ben Jacobson, left for Utah State, and on April 1 Kyle Green was raised on the shields as the 26th coach.",
-     "src": "https://en.wikipedia.org/wiki/Northern_Iowa_Panthers_men%27s_basketball"
+     "text": "On March 20, 2010, Ben Jacobson's Panthers upset Kansas, the No. 1 seed, and went to the Sweet Sixteen. Of all the verses, the skalds sing this one longest.",
+     "src": "https://150.uni.edu/timeline"
     }
    ]
   },
   {
    "form": "bars",
-   "title": "How low the Panthers were seeded when the giant fell",
-   "note": "The taller the bar, the longer the odds. Magnus reads the chart as a mountain range and wishes to climb it.",
+   "title": "What a semester cost",
+   "note": "Full-time resident tuition and mandatory fees, per semester, as the university archives list them. Before 1883 it was free to anyone who meant to teach in Iowa.",
    "items": [
     {
-     "label": "1990, over No. 3 Missouri",
-     "value": 14,
-     "show": "No. 14",
-     "src": "https://en.wikipedia.org/wiki/Northern_Iowa_Panthers_men%27s_basketball"
+     "label": "1957",
+     "value": 80,
+     "show": "$80",
+     "src": "https://scua.library.uni.edu/university-archives/historical-information-and-essays/uni-fact-sheet"
     },
     {
-     "label": "2010, over No. 1 Kansas",
-     "value": 9,
-     "show": "No. 9",
-     "src": "https://en.wikipedia.org/wiki/Northern_Iowa_Panthers_men%27s_basketball"
+     "label": "1975",
+     "value": 300,
+     "show": "$300",
+     "src": "https://scua.library.uni.edu/university-archives/historical-information-and-essays/uni-fact-sheet"
     },
     {
-     "label": "2026, champions of the Valley tournament",
-     "value": 6,
-     "show": "No. 6",
-     "src": "https://en.wikipedia.org/wiki/Northern_Iowa_Panthers_men%27s_basketball"
+     "label": "2000",
+     "value": 1453,
+     "show": "$1,453",
+     "src": "https://scua.library.uni.edu/university-archives/historical-information-and-essays/uni-fact-sheet"
+    },
+    {
+     "label": "2025",
+     "value": 5100,
+     "show": "$5,100",
+     "src": "https://scua.library.uni.edu/university-archives/historical-information-and-essays/uni-fact-sheet"
     }
    ]
   }
@@ -89,7 +95,7 @@
   "Block titles in display caps that look cut into wood with a chisel but stay legible, in Panther purple on the almanac stock.",
   "A longship prow rising up the left margin, with its oars serving as the verse numbers for the saga.",
   "In place of the almanac's weather box, a snow gauge graded 'warm-up', 'brisk' and 'saga'.",
-  "A tally of confiscated helmets scratched into the footer, updated by hand."
+  "A small drawing of the cracked Central Hall bell as the ornament at the foot of the saga, crack and all."
  ],
  "pitches": [
   {
@@ -97,8 +103,7 @@
    "headline": "Nearly seventeen years to the first full house",
    "pitch": "The $26 million McLeod Center opened in November 2006 and did not sell every seat until Nov. 12, 2023, for a women's game against Iowa and Caitlin Clark. Use that night to ask what the men's program, with a Kansas upset and a 2026 Valley title on its wall, actually draws, and why.",
    "sources": [
-    "https://en.wikipedia.org/wiki/McLeod_Center",
-    "https://en.wikipedia.org/wiki/Northern_Iowa_Panthers_men%27s_basketball"
+    "https://150.uni.edu/timeline"
    ],
    "still_to_check": "Season-by-season attendance for both programs, how the building was financed, ticket prices against Drake's."
   },

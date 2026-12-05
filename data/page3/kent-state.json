@@ -3,7 +3,7 @@
  "stringer": "Ichiro",
  "filed": "2026-12-05",
  "title": "The Tree City Scorecard, Roughly",
- "dek": "Nick DeLuca was in the building for all of it, fists up, and could not tell you the score. The Dispatch checked.",
+ "dek": "The town remembers the M.A.C. Center one way. The scorebook remembers it another.",
  "style": {
   "frame": "ticket",
   "ornament": "☙",
@@ -16,19 +16,14 @@
    "form": "ledger",
    "title": "For the record",
    "heads": [
-    "What Nick yelled",
+    "What the town says",
     "What the scorer wrote"
    ],
    "items": [
     {
-     "left": "\"We opened this gym by running Pitt out of it.\"",
-     "right": "Kent State 51, Pittsburgh 46, on Dec. 2, 1950, before about 4,000.",
-     "src": "https://en.wikipedia.org/wiki/Memorial_Athletic_and_Convocation_Center"
-    },
-    {
-     "left": "\"Indiana never knew what hit them.\"",
-     "right": "A 13th seed beat fourth-seeded Indiana in San Diego in 2001. Indiana got even in the next year's regional final, 81-69.",
-     "src": "https://en.wikipedia.org/wiki/Kent_State_Golden_Flashes_men%27s_basketball"
+     "left": "\"That gym has been here forever.\"",
+     "right": "Since Dec. 2, 1950, when it opened as the Men's Physical Education Building. It became the Memorial Athletic and Convocation Center in November 1991.",
+     "src": "https://www.kent.edu/today/news/mac-center-celebrates-75-years-campus-memories"
     },
     {
      "left": "\"Thirty wins. Could have been forty.\"",
@@ -36,19 +31,19 @@
      "src": "https://kentstatesports.com/news/2010/2/24/2_24_2010_2842"
     },
     {
-     "left": "\"Biggest crowd this place ever saw, and we gave them a show.\"",
-     "right": "7,778 on Jan. 10, 1970. St. Bonaventure won.",
-     "src": "https://en.wikipedia.org/wiki/Memorial_Athletic_and_Convocation_Center"
+     "left": "\"Best team in the country that year.\"",
+     "right": "Twelfth in the final ESPN/USA Today coaches poll.",
+     "src": "https://kentstatesports.com/news/2010/2/24/2_24_2010_2842"
     },
     {
-     "left": "\"Nobody walks in here and beats us in front of a full house.\"",
-     "right": "Akron 66, Kent State 64, overtime, March 4, 2007, before 6,567, the largest crowd since the renovation.",
-     "src": "https://en.wikipedia.org/wiki/Memorial_Athletic_and_Convocation_Center"
+     "left": "\"Antonio Gates was a basketball player first.\"",
+     "right": "20.6 points a game and 640 points as a senior, then three first-team All-Pro seasons at tight end for the San Diego Chargers.",
+     "src": "https://kentstatesports.com/news/2010/2/24/2_24_2010_2842"
     },
     {
-     "left": "\"We own that series!\"",
-     "right": "Akron came into this season ahead, 89-83.",
-     "src": "https://en.wikipedia.org/wiki/Kent_State_Golden_Flashes_men%27s_basketball"
+     "left": "\"Biggest room in Ohio on a Saturday night.\"",
+     "right": "6,327 seats. It only sounds bigger.",
+     "src": "https://www.kent.edu/today/news/mac-center-celebrates-75-years-campus-memories"
     }
    ]
   },
@@ -67,13 +62,8 @@
      "src": "https://kentstatesports.com/sports/2022/8/3/kent-state-traditions"
     },
     {
-     "year": "1961",
-     "text": "The head groundskeeper brings black squirrels down from Canada. They have run the campus since.",
-     "src": "https://en.wikipedia.org/wiki/Kent,_Ohio"
-    },
-    {
      "year": "1975",
-     "text": "The Eagles play the gym on May 3. General admission is $5.50.",
+     "text": "The Eagles play the gym on May 3. General admission is $5.50, reserved seats $6.",
      "src": "https://www.kent.edu/today/news/mac-center-celebrates-75-years-campus-memories"
     },
     {
@@ -82,13 +72,13 @@
      "src": "https://kentstatesports.com/sports/2022/8/3/kent-state-traditions"
     },
     {
-     "year": "1992",
-     "text": "A renovation finishes, and the building's swimming pool is now a three-story lobby. Nick maintains he once dove for a loose ball there.",
-     "src": "https://en.wikipedia.org/wiki/Memorial_Athletic_and_Convocation_Center"
+     "year": "1996",
+     "text": "The women's team starts a home winning streak that runs 43 games, into 2002.",
+     "src": "https://www.kent.edu/today/news/mac-center-celebrates-75-years-campus-memories"
     },
     {
      "year": "2001",
-     "text": "A high schooler named LeBron James plays here in December with Akron's St. Vincent-St. Mary. Nick booed on principle.",
+     "text": "A high schooler named LeBron James plays here in December with Akron's St. Vincent-St. Mary. Kent boos on principle.",
      "src": "https://www.kent.edu/today/news/mac-center-celebrates-75-years-campus-memories"
     }
    ]
@@ -102,7 +92,7 @@
  "design_ideas": [
   "Print it as a boxing-night ticket in Kent blue on the Bugle's sepia, with the score box in the corner left blank and a pencil scrawl beside it: 'ask the desk.'",
   "A black squirrel silhouette that runs along the bottom rule and sits in a different spot every visit.",
-  "Nick's column of the ledger set in a hand-lettered shout that gets bigger down the page; the scorer's column in small, level typewriter face.",
+  "The town's column of the ledger set in a hand-lettered shout that gets bigger down the page; the scorer's column in small, level typewriter face.",
   "On Akron week, a wagon wheel replaces the leaf ornament, stuck at an angle as if in mud."
  ],
  "pitches": [
@@ -118,12 +108,11 @@
   {
    "beat": "arena",
    "headline": "Seventy-six winters in the same gym",
-   "pitch": "Wikipedia called the M.A.C. Center the oldest arena in the conference as of 2024, a 1950 building that has been a phys-ed hall, a concert stop for Duke Ellington and Pink Floyd and a campaign stage. Kent State is 149-23 there since 1998 by the same account. Ask whether the age is the advantage, and how long the university means to keep it.",
+   "pitch": "The M.A.C. Center opened on Dec. 2, 1950, and has been a phys-ed hall, a concert stop and a campaign stage. A reporter should ask whether its age is the home advantage the town believes it is, and how long the university means to keep it.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Memorial_Athletic_and_Convocation_Center",
     "https://www.kent.edu/today/news/mac-center-celebrates-75-years-campus-memories"
    ],
-   "still_to_check": "Current home record, the status of the 2013 and 2016 renovation plans, deferred-maintenance costs and any talk of replacement."
+   "still_to_check": "Whether it is the oldest arena in the MAC (Wikipedia says so; confirm), the home record since 1998, the status of the 2013 and 2016 renovation plans, deferred-maintenance costs and any talk of replacement."
   },
   {
    "beat": "social-justice",

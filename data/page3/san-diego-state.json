@@ -1,0 +1,136 @@
+{
+ "key": "san-diego-state",
+ "title": "Eighteen Feet at the Horn",
+ "dek": "San Diego State, Houston, April 1, 2023, and the one night the patient team did not have to wait.",
+ "style": {
+  "frame": "ticket",
+  "ornament": "✶",
+  "stamp": "Houston, April 1, 2023",
+  "cols": 2,
+  "accent": "#A6192E"
+ },
+ "blocks": [
+  {
+   "form": "superlatives",
+   "title": "Class of 2023, Houston chapter",
+   "items": [
+    {
+     "award": "Best decision not made",
+     "who": "Brian Dutcher",
+     "line": "Did not call timeout, so Florida Atlantic never got to set its defense.",
+     "src": "https://www.si.com/college/2023/04/02/march-madness-mens-ncaa-tournament-san-diego-state-reaches-final"
+    },
+    {
+     "award": "Least hurried hands",
+     "who": "Nathan Mensah",
+     "line": "Collected the rebound and found Lamont Butler with about 7.5 seconds left.",
+     "src": "https://www.si.com/college/2023/04/02/march-madness-mens-ncaa-tournament-san-diego-state-reaches-final"
+    },
+    {
+     "award": "Most likely to take it himself",
+     "who": "Lamont Butler",
+     "line": "An 18-foot jump shot at the final horn. San Diego State 72, Florida Atlantic 71.",
+     "src": "https://www.si.com/college/2023/04/02/march-madness-mens-ncaa-tournament-san-diego-state-reaches-final"
+    },
+    {
+     "award": "Most patient comeback",
+     "who": "The Aztecs",
+     "line": "Down 14 with under 14 minutes to play, then up one when it counted.",
+     "src": "https://www.si.com/college/2023/04/02/march-madness-mens-ncaa-tournament-san-diego-state-reaches-final"
+    }
+   ]
+  },
+  {
+   "form": "bars",
+   "title": "What a house costs in the new Pac-12",
+   "items": [
+    {
+     "label": "San Diego",
+     "value": 980700,
+     "show": "$980,700",
+     "src": "https://censusreporter.org/profiles/16000US0666000-san-diego-ca/"
+    },
+    {
+     "label": "Fort Collins",
+     "value": 612600,
+     "show": "$612,600",
+     "src": "https://censusreporter.org/profiles/16000US0827425-fort-collins-co/"
+    },
+    {
+     "label": "Corvallis",
+     "value": 502900,
+     "show": "$502,900",
+     "src": "https://censusreporter.org/profiles/16000US4115800-corvallis-or/"
+    },
+    {
+     "label": "Boise",
+     "value": 498500,
+     "show": "$498,500",
+     "src": "https://censusreporter.org/profiles/16000US1608830-boise-city-id/"
+    },
+    {
+     "label": "Pullman",
+     "value": 424800,
+     "show": "$424,800",
+     "src": "https://censusreporter.org/profiles/16000US5356625-pullman-wa/"
+    },
+    {
+     "label": "Fresno",
+     "value": 396300,
+     "show": "$396,300",
+     "src": "https://censusreporter.org/profiles/16000US0627000-fresno-ca/"
+    },
+    {
+     "label": "Logan",
+     "value": 383600,
+     "show": "$383,600",
+     "src": "https://censusreporter.org/profiles/16000US4945860-logan-ut/"
+    },
+    {
+     "label": "Spokane",
+     "value": 379300,
+     "show": "$379,300",
+     "src": "https://censusreporter.org/profiles/16000US5367000-spokane-wa"
+    },
+    {
+     "label": "San Marcos",
+     "value": 364600,
+     "show": "$364,600",
+     "src": "https://censusreporter.org/profiles/16000US4865600-san-marcos-tx/"
+    }
+   ],
+   "note": "Median home values, Census Bureau American Community Survey. The road trip is cheaper than the rent."
+  },
+  {
+   "form": "quote",
+   "text": "The fate-kissed Aztecs will play for their first national championship.",
+   "by": "Sports Illustrated, April 2, 2023",
+   "src": "https://www.si.com/college/2023/04/02/march-madness-mens-ncaa-tournament-san-diego-state-reaches-final"
+  }
+ ],
+ "design_ideas": [
+  "Print the seat line on the frame as \"Sec. 18, Row FT, Seat 72-71\", in Aztec red on the ivory stock.",
+  "Draw the bars as stucco rooflines of descending height, a San Diego bungalow on the tall one and a Hill Country cabin on the short one.",
+  "A small roadrunner crossing the bottom rule of the quote block, once, never again."
+ ],
+ "pitches": [
+  {
+   "beat": "community",
+   "headline": "The veterans' town and its team",
+   "pitch": "San Diego counts 64,888 veterans. A look at how San Diego State's athletics and its veterans' center serve that population, and who shows up at Viejas Arena on military appreciation nights.",
+   "sources": [
+    "https://censusreporter.org/profiles/16000US0666000-san-diego-ca/"
+   ],
+   "still_to_check": "SDSU veterans enrollment and services from the university; any athletics military programs."
+  },
+  {
+   "beat": "arena",
+   "headline": "Whose name is on the arena",
+   "pitch": "Viejas Arena carries the name of the Viejas Band of Kumeyaay Indians. A story on the tribe, the naming deal and what it means for a Native nation to hold the marquee at a public university.",
+   "sources": [],
+   "still_to_check": "Deal terms, start date and renewals from SDSU or CSU records; tribal government comment."
+  }
+ ],
+ "stringer": "Hollis",
+ "filed": "2026-12-05"
+}

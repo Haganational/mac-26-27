@@ -3,7 +3,7 @@
  "stringer": "Ichiro",
  "filed": "2026-12-05",
  "title": "The Oxford Social Register",
- "dek": "Who is received in Oxford this season and who is not, as kept by Claire Beaumont, who smiles the whole time she is writing it down.",
+ "dek": "Who is received in Oxford this season and who is not, with a word on the house itself.",
  "style": {
   "frame": "scallop",
   "ornament": "❧",
@@ -34,22 +34,10 @@
      "src": "https://umassathletics.com/news/2026/3/12/mens-basketball-umass-set-for-semifinal-showdown-with-toledo"
     },
     {
-     "who": "Tennessee",
-     "arrow": "down",
-     "line": "Won 78-56 in the NCAA first round. It is not discussed at table.",
-     "src": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Miami_RedHawks_men%27s_basketball_team"
-    },
-    {
-     "who": "Travis Steele",
-     "arrow": "up",
-     "line": "His four Miami seasons read 12-20, 15-17, 25-9 and 32-2. Posture improves with instruction.",
-     "src": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Miami_RedHawks_men%27s_basketball_team"
-    },
-    {
      "who": "Millett Hall",
      "arrow": "down",
-     "line": "Drew 10,640 three times last winter. On Feb. 27 the trustees authorized her replacement. In Oxford one is thanked first and demolished after.",
-     "src": "https://en.wikipedia.org/wiki/Millett_Hall"
+     "line": "Built in 1968 for a single varsity sport. On Feb. 27 the trustees authorized up to $281 million for her successor at Cook Field, and her own lot is promised to intramural fields. In Oxford one is thanked first.",
+     "src": "https://miamioh.edu/news/2026/02/new-multipurpose-arena-approved-by-miami-board-of-trustees.html"
     }
    ]
   },
@@ -58,29 +46,34 @@
    "title": "The price of good bones",
    "items": [
     {
-     "label": "Cost of Millett Hall when it opened on Dec. 2, 1968",
-     "value": "$7.5 million",
-     "src": "https://en.wikipedia.org/wiki/Millett_Hall"
+     "label": "Year Millett Hall was built",
+     "value": "1968",
+     "src": "https://miamioh.edu/news/2026/02/new-multipurpose-arena-approved-by-miami-board-of-trustees.html"
     },
     {
-     "label": "Score that night, Adolph Rupp's Kentucky over the hosts",
-     "value": "86-77",
-     "src": "https://en.wikipedia.org/wiki/Millett_Hall"
+     "label": "Varsity sports it was built to house",
+     "value": "1, men's basketball",
+     "src": "https://miamioh.edu/news/2026/02/new-multipurpose-arena-approved-by-miami-board-of-trustees.html"
     },
     {
-     "label": "Least it would cost to renovate Millett to the university's present needs",
+     "label": "Least it would cost to renovate Millett, by the university's own figure",
      "value": "$175 million",
-     "src": "https://en.wikipedia.org/wiki/Millett_Hall"
+     "src": "https://miamioh.edu/news/2026/02/new-multipurpose-arena-approved-by-miami-board-of-trustees.html"
     },
     {
-     "label": "Budget for the arena authorized at Cook Field instead",
+     "label": "Expected price of the arena at Cook Field",
+     "value": "$242 million",
+     "src": "https://miamioh.edu/news/2026/02/new-multipurpose-arena-approved-by-miami-board-of-trustees.html"
+    },
+    {
+     "label": "Most the trustees authorized for it, ancillary costs included",
      "value": "$281 million",
-     "src": "https://en.wikipedia.org/wiki/Millett_Hall"
+     "src": "https://miamioh.edu/news/2026/02/new-multipurpose-arena-approved-by-miami-board-of-trustees.html"
     },
     {
-     "label": "Season the new arena is meant to open",
-     "value": "2028-29",
-     "src": "https://en.wikipedia.org/wiki/Millett_Hall"
+     "label": "When the new arena is expected to be ready",
+     "value": "fall 2028",
+     "src": "https://miamioh.edu/news/2026/02/new-multipurpose-arena-approved-by-miami-board-of-trustees.html"
     },
     {
      "label": "Out-of-state tuition and fees for 2024-25",
@@ -91,44 +84,43 @@
      "label": "Share of Miami undergraduates receiving Pell grants in 2023-24",
      "value": "13 percent",
      "src": "https://nces.ed.gov/collegenavigator/?id=204024"
-    },
-    {
-     "label": "Games won as Miami's coach by Charlie Coles, who has the last word below",
-     "value": "263",
-     "src": "https://en.wikipedia.org/wiki/Miami_RedHawks_men%27s_basketball"
     }
    ]
   },
   {
-   "form": "quote",
-   "title": "A word from the late host",
-   "text": "When you play at Millett the fans are so far away, and that has affected our student crowd.",
-   "by": "Charlie Coles, Miami coach, to the Columbus Dispatch in 2007",
-   "src": "https://en.wikipedia.org/wiki/Millett_Hall"
+   "form": "talk",
+   "title": "Talk of Cook Field",
+   "paras": [
+    "Cook Field sits where State Route 73 meets U.S. 27, at the front door of Oxford, and the trustees have chosen it for the next arena. Renovating Millett Hall in place, by the university's account, would have cost at least $175 million and taken the building offline for several years.",
+    "So Millett, which went up in 1968 to house men's basketball and nothing else, will step aside with good manners. The university plans intramural fields and a walking path on its site. Students will go on running in circles there, only now on grass and with nobody keeping score."
+   ],
+   "sources": [
+    "https://miamioh.edu/news/2026/02/new-multipurpose-arena-approved-by-miami-board-of-trustees.html"
+   ]
   }
  ],
  "design_ideas": [
   "Set the page as an engraved at-home card on the Bugle's sepia: scalloped edge, copperplate block titles, a deckle border in Miami red.",
   "Lay a course of Oxford brick, in running bond, along the bottom margin. Remove one brick each month until Millett Hall comes down.",
-  "Draw Claire's arrows as a raised fan for up, a closed fan for flat and a dropped glove for down.",
+  "Draw the Conventional Wisdom arrows as a raised fan for up, a closed fan for flat and a dropped glove for down.",
   "A small RSVP line in the footer that the template fills with the next home opponent and the words 'the favour of a reply is not expected.'"
  ],
  "pitches": [
   {
    "beat": "architecture",
    "headline": "The last winters of Millett Hall",
-   "pitch": "Miami's trustees authorized a $281 million arena at Cook Field on Feb. 27, and the 1968 hall that held 10,640 three times last season is to be demolished once it opens. Write the building's obituary while it is still standing: who designed it, why it was built for convocations and not for basketball, and what Oxford loses along with the intramural fields.",
+   "pitch": "Miami's trustees authorized up to $281 million for an arena at Cook Field on Feb. 27, and the 1968 hall's site is to become intramural fields and a walking path. Write the building's obituary while it is still standing: who designed it, why it was built as it was, and what Oxford loses along with the old intramural fields.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Millett_Hall"
+    "https://miamioh.edu/news/2026/02/new-multipurpose-arena-approved-by-miami-board-of-trustees.html"
    ],
-   "still_to_check": "The architect of record, the financing plan and debt service for the $281 million, the trustees' vote count, and what residents and students said about giving up Cook Field."
+   "still_to_check": "The architect of record, the financing plan and debt service, the trustees' vote count, whether and when Millett will be demolished, and what residents and students said about giving up Cook Field (WCPO reported protests before the vote)."
   },
   {
    "beat": "anti-corruption",
    "headline": "Who pays for $281 million",
-   "pitch": "A university where 13 percent of undergraduates receive Pell grants and out-of-state tuition runs $41,221 has committed $281 million to a basketball arena. Follow the money: bonds, student fees, donors and what was cut or deferred to make room.",
+   "pitch": "A university where 13 percent of undergraduates receive Pell grants and out-of-state tuition runs $41,221 has authorized up to $281 million for a basketball arena and its ancillary costs. Follow the money: bonds, student fees, donors and what was cut or deferred to make room.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Millett_Hall",
+    "https://miamioh.edu/news/2026/02/new-multipurpose-arena-approved-by-miami-board-of-trustees.html",
     "https://nces.ed.gov/collegenavigator/?id=204024"
    ],
    "still_to_check": "Bond documents, any student fee attached to the project, donor commitments to date, and the alternatives the arena committee rejected."

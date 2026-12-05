@@ -3,7 +3,7 @@
  "stringer": "Koa",
  "filed": "2026-12-05",
  "title": "Office Hours at the Bren",
- "dek": "Tiffany Park has run the numbers on Irvine. They break right, and she is trying not to smile about it.",
+ "dek": "Irvine runs the numbers on everything, including the night in 1965 when it elected an anteater.",
  "style": {
   "frame": "ledgerline",
   "ornament": "§",
@@ -17,72 +17,87 @@
    "title": "Problem set",
    "items": [
     {
-     "label": "Cost of the Bren Events Center, opened Jan. 8, 1987, against Utah State",
-     "value": "$14 million",
-     "src": "https://en.wikipedia.org/wiki/Bren_Events_Center"
+     "label": "Residents of Irvine, 2024 estimate",
+     "value": "318,693",
+     "src": "https://censusreporter.org/profiles/16000US0636770-irvine-ca/"
     },
     {
-     "label": "Donation after which it was named for Donald Bren, chairman of the Irvine Company",
-     "value": "$1.5 million",
-     "src": "https://en.wikipedia.org/wiki/Bren_Events_Center"
+     "label": "Median household income",
+     "value": "$145,731",
+     "src": "https://censusreporter.org/profiles/16000US0636770-irvine-ca/"
     },
     {
-     "label": "That donation as a share of the cost",
-     "value": "10.7 percent",
-     "src": "https://en.wikipedia.org/wiki/Bren_Events_Center"
+     "label": "Median home value",
+     "value": "$1,510,300",
+     "src": "https://censusreporter.org/profiles/16000US0636770-irvine-ca/"
     },
     {
-     "label": "Percent of Irvine residents holding a bachelor's degree, the curve the visitors are graded on",
+     "label": "Percent of residents 25 and older with at least a bachelor's degree, the curve visitors are graded on",
      "value": "71.3",
      "src": "https://censusreporter.org/profiles/16000US0636770-irvine-ca/"
     },
     {
-     "label": "Conference regular-season titles from 2014 through 2026, all under Russell Turner",
-     "value": "8",
-     "src": "https://en.wikipedia.org/wiki/UC_Irvine_Anteaters_men%27s_basketball"
+     "label": "Percent born outside the United States",
+     "value": "41.5",
+     "src": "https://censusreporter.org/profiles/16000US0636770-irvine-ca/"
     },
     {
-     "label": "NIT appearances, 1982 through 2026",
-     "value": "10",
-     "src": "https://en.wikipedia.org/wiki/UC_Irvine_Anteaters_men%27s_basketball"
+     "label": "Average commute, in minutes, in a city where the arena is a drive for most",
+     "value": "25.7",
+     "src": "https://censusreporter.org/profiles/16000US0636770-irvine-ca/"
     },
     {
-     "label": "Consecutive seasons that have ended in the NIT",
-     "value": "4",
-     "src": "https://en.wikipedia.org/wiki/UC_Irvine_Anteaters_men%27s_basketball"
+     "label": "Signatures a proposed mascot needed to make the 1965 ballot",
+     "value": "100",
+     "src": "https://sites.uci.edu/anteaterantics/2009/11/03/other-mascots-considered"
     },
     {
-     "label": "NCAA tournament wins, all time",
-     "value": "1",
-     "src": "https://en.wikipedia.org/wiki/UC_Irvine_Anteaters_men%27s_basketball"
-    },
-    {
-     "label": "Seed of the Kansas State team on the wrong end of it, 70-64, in 2019",
-     "value": "4",
-     "src": "https://en.wikipedia.org/wiki/UC_Irvine_Anteaters_men%27s_basketball"
+     "label": "Mascots the administration had a local designer draw up before the students took over",
+     "value": "5",
+     "src": "https://sites.uci.edu/anteaterantics/2009/11/03/other-mascots-considered"
     }
    ],
-   "note": "Show your work. Tiffany did."
+   "note": "Show your work."
   },
   {
    "form": "bars",
-   "title": "The plan and the city",
-   "note": "William Pereira and the Irvine Company drew up a city of 50,000 around the new university. Residents incorporated something larger on Dec. 28, 1971.",
+   "title": "The ballot of Nov. 29, 1965",
+   "note": "There were also 49 write-ins. The Anteater carried the day; None of These finished a respectable second.",
    "items": [
     {
-     "label": "Residents in the master plan",
-     "value": 50000,
-     "src": "https://en.wikipedia.org/wiki/Irvine,_California"
+     "label": "Anteater",
+     "value": 559,
+     "src": "https://sites.uci.edu/anteaterantics/2009/11/03/other-mascots-considered"
     },
     {
-     "label": "Residents in the 2020 census",
-     "value": 307670,
-     "src": "https://en.wikipedia.org/wiki/Irvine,_California"
+     "label": "None of these",
+     "value": 121,
+     "src": "https://sites.uci.edu/anteaterantics/2009/11/03/other-mascots-considered"
     },
     {
-     "label": "Residents in the 2024 estimate",
-     "value": 318693,
-     "src": "https://censusreporter.org/profiles/16000US0636770-irvine-ca/"
+     "label": "Sea Hawks",
+     "value": 113,
+     "src": "https://sites.uci.edu/anteaterantics/2009/11/03/other-mascots-considered"
+    },
+    {
+     "label": "Centaurs",
+     "value": 47,
+     "src": "https://sites.uci.edu/anteaterantics/2009/11/03/other-mascots-considered"
+    },
+    {
+     "label": "Roadrunners",
+     "value": 42,
+     "src": "https://sites.uci.edu/anteaterantics/2009/11/03/other-mascots-considered"
+    },
+    {
+     "label": "Toros",
+     "value": 37,
+     "src": "https://sites.uci.edu/anteaterantics/2009/11/03/other-mascots-considered"
+    },
+    {
+     "label": "Bison",
+     "value": 31,
+     "src": "https://sites.uci.edu/anteaterantics/2009/11/03/other-mascots-considered"
     }
    ]
   },
@@ -90,18 +105,17 @@
    "form": "talk",
    "title": "Extra credit: the ballot",
    "paras": [
-    "In 1965 the students of UC Irvine were invited to nominate a mascot and put the candidates to a campus election. They passed over a roadrunner, a unicorn, a seahawk and a golden bison, and they elected an anteater. The comic strip B.C. usually gets the credit, though the encyclopedia entry holds that the original drawing was based on the Playboy bunny, a citation Tiffany has flagged for follow-up.",
-    "The anteater has since presided over a program that wins its league most years and then goes to the NIT, where in 2025 it reached the final and lost to Chattanooga, 85-84, in overtime. Tiffany's view is that the unicorn would have recruited worse."
+    "Before the students had their say, the UC Irvine administration had suggested mascots of its own and paid a local designer to draw five of them: Mariners, Explorers, Toros, Clippers and Dolphins. Students instead put the question on a petition ballot, with a threshold of 100 signatures to qualify.",
+    "On Monday, Nov. 29, 1965, the Anteater took 559 votes. The administration's Toros, the one of its five to reach the ballot, took 37 and finished behind None of These, which is the kind of result a new campus remembers. The Mariners, Explorers, Clippers and Dolphins remain available."
    ],
    "sources": [
-    "https://en.wikipedia.org/wiki/UC_Irvine_Anteaters",
-    "https://en.wikipedia.org/wiki/UC_Irvine_Anteaters_men%27s_basketball"
+    "https://sites.uci.edu/anteaterantics/2009/11/03/other-mascots-considered"
    ]
   }
  ],
  "design_ideas": [
   "Dress the page as a blue-book exam: ruled ledger lines, a name-and-section box up top, the Pyramid Press nameplate where the university seal would go.",
-  "Red-pen marginalia in Tiffany's hand beside the index ('see me', 'good', a circled 10.7).",
+  "Red-pen marginalia beside the index ('see me', 'good', a circled 559).",
   "A bell curve drawn as the rule between blocks, with a tiny anteater standing at the far right tail.",
   "Use the anteater's snout as the footnote marker, pointing at each source."
  ],
@@ -109,21 +123,20 @@
   {
    "beat": "architecture",
    "headline": "The city drawn for 50,000 and built for cars",
-   "pitch": "William Pereira and the Irvine Company planned a city of 50,000 around the new campus, and the 2020 census counted 307,670. Wikipedia's account says only automobile travel was planned for. Walk the villages with planners and students and ask how anyone without a car gets to a game at the Bren.",
+   "pitch": "Irvine is a planned city, built by the Irvine Company around the new campus, and the census now counts 318,693 residents and an average commute of 25.7 minutes. Walk the villages with planners and students and ask how anyone without a car gets to a game at the Bren.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Irvine,_California",
     "https://censusreporter.org/profiles/16000US0636770-irvine-ca/"
    ],
-   "still_to_check": "The Pereira plan documents (UCI Special Collections); transit service to campus and arena on game nights; student car ownership; the Irvine Company's current holdings around campus."
+   "still_to_check": "The William Pereira plan and its target population (UCI Special Collections); transit service to campus and arena on game nights; student car ownership; the Irvine Company's current holdings around campus."
   },
   {
    "beat": "anti-corruption",
    "headline": "A name on the arena for a tenth of the price",
-   "pitch": "The arena cost $14 million and opened in 1987. It was renamed for Donald Bren, chairman of the Irvine Company, in 1988 after a $1.5 million donation. Trace who paid the other nine-tenths, what the Irvine Company and the university have given each other since, and what the naming agreement says.",
+   "pitch": "The Bren Events Center opened in 1987 and carries the name of Donald Bren, chairman of the Irvine Company, after a donation that a research lead puts at $1.5 million against a $14 million building. Trace who paid the rest, what the Irvine Company and the university have given each other since, and what the naming agreement says.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Bren_Events_Center"
+    "https://ucirvinesports.com/news/2026/5/22/mens-basketball-inks-talented-guard-josiah-johnson"
    ],
-   "still_to_check": "How the $14 million was financed, including any student fees; the terms and duration of the naming; the full record of Bren and Irvine Company gifts and land dealings with the university; comment from all parties."
+   "still_to_check": "Everything above at a primary source: opening date, cost, gift amount and naming year (university records and the regents' minutes); how construction was financed, including any student fees; the full record of Bren and Irvine Company gifts and land dealings with the university; comment from all parties."
   }
  ]
 }

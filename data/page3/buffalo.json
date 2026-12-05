@@ -3,66 +3,54 @@
  "stringer": "Ichiro",
  "filed": "2026-12-05",
  "title": "The February Test",
- "dek": "Simone Baptiste asks one thing of any team, which is how it would manage a lake-effect February. Buffalo is excused from the question.",
+ "dek": "How a team handles February is the only question asked in Buffalo, and the city has the snow table to grade the answers.",
  "style": {
   "frame": "postcard",
   "ornament": "✽",
-  "stamp": "Postmarked under 95.4 inches",
+  "stamp": "Postmarked in a drift",
   "accent": "#005bbb"
  },
  "blocks": [
   {
    "form": "bars",
-   "title": "Snow, in inches a year, around the league",
-   "note": "The three Michigan schools did not send figures. Simone assumes they were busy with a dusting.",
+   "title": "Buffalo winters, in inches of snow",
+   "note": "Seasonal totals from the National Weather Service office in Buffalo, which calls its table unofficial. The city does not.",
    "items": [
     {
-     "label": "Buffalo",
-     "value": 95.4,
-     "show": "95.4",
-     "src": "https://en.wikipedia.org/wiki/Buffalo,_New_York"
+     "label": "1976-77",
+     "value": 199.4,
+     "show": "199.4",
+     "src": "https://www.weather.gov/buf/BuffaloSnow"
     },
     {
-     "label": "Kent",
-     "value": 47.5,
-     "show": "47.5",
-     "src": "https://en.wikipedia.org/wiki/Kent,_Ohio"
+     "label": "2000-01",
+     "value": 158.7,
+     "show": "158.7",
+     "src": "https://www.weather.gov/buf/BuffaloSnow"
     },
     {
-     "label": "Akron",
-     "value": 47.2,
-     "show": "47.2",
-     "src": "https://en.wikipedia.org/wiki/Akron,_Ohio"
+     "label": "2022-23",
+     "value": 133.6,
+     "show": "133.6",
+     "src": "https://www.weather.gov/buf/BuffaloSnow"
     },
     {
-     "label": "Toledo",
-     "value": 37.4,
-     "show": "37.4",
-     "src": "https://en.wikipedia.org/wiki/Toledo,_Ohio"
+     "label": "2018-19, the year of the ranked Bulls",
+     "value": 118.8,
+     "show": "118.8",
+     "src": "https://www.weather.gov/buf/BuffaloSnow"
     },
     {
-     "label": "Amherst, Mass.",
-     "value": 36.5,
-     "show": "36.5",
-     "src": "https://en.wikipedia.org/wiki/Amherst,_Massachusetts"
+     "label": "2024-25",
+     "value": 77.3,
+     "show": "77.3",
+     "src": "https://www.weather.gov/buf/BuffaloSnow"
     },
     {
-     "label": "Muncie",
-     "value": 25.4,
-     "show": "25.4",
-     "src": "https://en.wikipedia.org/wiki/Muncie,_Indiana"
-    },
-    {
-     "label": "Bowling Green",
-     "value": 21.3,
-     "show": "21.3",
-     "src": "https://en.wikipedia.org/wiki/Bowling_Green,_Ohio"
-    },
-    {
-     "label": "Athens",
-     "value": 17.6,
-     "show": "17.6",
-     "src": "https://en.wikipedia.org/wiki/Athens,_Ohio"
+     "label": "2011-12, the low on the table",
+     "value": 36.7,
+     "show": "36.7",
+     "src": "https://www.weather.gov/buf/BuffaloSnow"
     }
    ]
   },
@@ -73,51 +61,41 @@
     {
      "who": "The 2018-19 Bulls",
      "arrow": "up",
-     "line": "Went 32-4, climbed to No. 14 in the AP poll, and won at Syracuse, 71-59, and at No. 13 West Virginia, 99-94 in overtime. Road games are easy when home is harder.",
-     "src": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Buffalo_Bulls_men%27s_basketball_team"
-    },
-    {
-     "who": "Arizona, 2018",
-     "arrow": "down",
-     "line": "A fourth seed that drew the 13th-seeded Bulls and lost 89-68. Tucson has no February to speak of.",
-     "src": "https://en.wikipedia.org/wiki/Buffalo_Bulls_men%27s_basketball"
-    },
-    {
-     "who": "Syracuse",
-     "arrow": "flat",
-     "line": "Has the only on-campus college basketball building in New York larger than ours. Credit where due: they put a roof on the weather.",
-     "src": "https://en.wikipedia.org/wiki/Broadview_Arena"
-    },
-    {
-     "who": "The coaching ladder",
-     "arrow": "flat",
-     "line": "Bobby Hurley went 42-20 and left after two seasons. Nate Oats went 96-43 and left after four. February is not for everyone.",
-     "src": "https://en.wikipedia.org/wiki/Buffalo_Bulls_men%27s_basketball"
+     "line": "Ranked for 19 straight weeks and as high as 14th in the AP poll. Road trips come easy to a team that practices getting to the gym.",
+     "src": "https://ubbulls.com/sports/2019/7/1/mens-basketball-archives",
+     "via": "search"
     },
     {
      "who": "The name on the building",
      "arrow": "down",
-     "line": "Alumni Arena since Dec. 3, 1982, and Broadview Arena since March. The 6,783 seats were not consulted.",
-     "src": "https://en.wikipedia.org/wiki/Broadview_Arena"
+     "line": "A credit union bought the naming rights in March, about $31 million worth, and Alumni Arena became Broadview Arena. The seats were not consulted.",
+     "src": "https://www.buffalo.edu/news/ub-in-the-news/2026/03/004.html",
+     "via": "search"
+    },
+    {
+     "who": "George Halcovage III",
+     "arrow": "flat",
+     "line": "Signed a contract extension in July. A coach who commits to more Buffalo winters has seen the forecast and stayed anyway.",
+     "src": "https://ubbulls.com/news/2026/7/1/mens-basketball-halcovage-signs-contract-extension"
     },
     {
      "who": "UMass",
      "arrow": "down",
-     "line": "The new rival, from the Amherst that gets 36.5 inches. Our arena is in the other Amherst, where that is a long weekend.",
-     "src": "https://en.wikipedia.org/wiki/Broadview_Arena"
+     "line": "The new rival arrives Jan. 5. Someone should tell Massachusetts about February before the bus leaves.",
+     "src": "https://umassathletics.com/news/2026/8/12/mens-basketball-mens-basketball-mac-schedule-announced"
     }
    ]
   },
   {
    "form": "talk",
-   "title": "Talk of Webster Road",
+   "title": "Talk of the snow table",
    "paras": [
-    "The University at Buffalo plays its home games in Amherst, N.Y., at 175 Webster Road, a detail that should entertain the Massachusetts party when it arrives on Jan. 5 from an Amherst of its own.",
-    "On Aug. 22, 2013, President Barack Obama filled the building to talk about the rising cost of college. The hardwood under him was the largest free-floating hardwood floor in the United States when the building went up, with courts set inside a 200-meter track. Simone Baptiste adds that the track is indoors, which in this county is the amenity."
+    "On Aug. 22, 2013, President Barack Obama came to the University at Buffalo to talk about what college costs. He came in August, which this paper took as a sign of good staff work.",
+    "The weather service office in Buffalo keeps the city's snow by month and by season. The worst February on its table came in 1957-58, at 54.2 inches. The whole of 2011-12 brought 36.7, a winter the city still mentions the way other towns mention a drought."
    ],
    "sources": [
-    "https://en.wikipedia.org/wiki/Broadview_Arena",
-    "https://umassathletics.com/news/2026/8/12/mens-basketball-mens-basketball-mac-schedule-announced"
+    "https://obamawhitehouse.archives.gov/photos-and-video/photo/2013/08/president-barack-obama-delivers-remarks-university-buffalo-state-univ",
+    "https://www.weather.gov/buf/BuffaloSnow"
    ]
   }
  ],
@@ -125,7 +103,7 @@
   "Print the page as a winter postcard: sepia Bugle stock with a scalloped drift of white climbing the bottom edge, higher in January and February than in November.",
   "Make the snowfall bars out of stacked shovel blades, Buffalo's in royal blue and the rest in pencil gray.",
   "A postmark cancel in the corner that reads AMHERST, N.Y., with a second, fainter AMHERST, MASS. cancel struck through on the nights UMass visits.",
-  "Simone's arrows drawn as wind socks: full for up, limp for down."
+  "The Conventional Wisdom arrows drawn as wind socks: full for up, limp for down."
  ],
  "pitches": [
   {
@@ -140,9 +118,10 @@
   {
    "beat": "anti-corruption",
    "headline": "What a name costs in Amherst",
-   "pitch": "A credit union bought the arena's name in March 2026 after 43 years as Alumni Arena, and a Buffalo News headline cited on Wikipedia puts a naming deal at $2 million a year without making clear which building it covers. File for the contract: the term, the price, the exit clauses, and where the money lands in a public university's budget.",
+   "pitch": "A credit union bought the arena's name in March 2026 after 43 years as Alumni Arena, in a 15-year deal Credit Union Times put at $31.76 million and UB's own news page at $31 million, and the deal appears to cover the football stadium as well. File for the contract: the term, the price, the exit clauses, and where the money lands in a public university's budget.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Broadview_Arena"
+    "https://www.cutimes.com/amp/2026/03/12/broadview-fcu-lands-3176-million-15-year-deal-with-university-at-buffalo/",
+    "https://www.buffalo.edu/news/ub-in-the-news/2026/03/004.html"
    ],
    "still_to_check": "The contract itself via public-records request, whether the reported figure covers the arena, the football stadium or both, and how the revenue is allocated."
   },

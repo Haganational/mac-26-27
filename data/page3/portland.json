@@ -1,0 +1,87 @@
+{
+ "key": "portland",
+ "stringer": "Beppe",
+ "filed": "2026-12-05",
+ "title": "Best Two Out of Three",
+ "dek": "The city got its name from a coin toss. The team got its name from a committee. Only one of them was a fair fight.",
+ "style": {
+  "frame": "ticket",
+  "ornament": "●",
+  "stamp": "Heads, Portland",
+  "cols": 1,
+  "accent": "#1e1656"
+ },
+ "blocks": [
+  {
+   "form": "ledger",
+   "title": "How Portland settles things",
+   "heads": [
+    "The dispute",
+    "The settlement"
+   ],
+   "items": [
+    {
+     "left": "Asa Lovejoy wanted to call the new town Boston. Francis Pettygrove wanted Portland.",
+     "right": "A coin toss, best two out of three, in 1845.",
+     "src": "https://oregonencyclopedia.org/articles/portland_penny/",
+     "via": "search"
+    },
+    {
+     "left": "The coin was Pettygrove's own, an 1835 copper penny.",
+     "right": "Pettygrove won the third toss. The penny went to the Oregon Historical Society around 1910 and is on display.",
+     "src": "https://oregonencyclopedia.org/articles/portland_penny/",
+     "via": "search"
+    },
+    {
+     "left": "University teams answered to the Irish, and also to the Cliffdwellers.",
+     "right": "On April 12, 1935, university officials adopted the Pilots for the newly renamed University of Portland.",
+     "src": "https://sites.up.edu/museum/april-12-1935-pilots-on-the-bluff"
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Portland Register want ads",
+   "items": [
+    {
+     "head": "Lost",
+     "text": "Boston, Oregon. Never found, possibly never existed. Inquire at the Historical Society's coin case."
+    },
+    {
+     "head": "Wanted",
+     "text": "Opponent willing to settle the Seattle series two out of three. We will supply the penny."
+    },
+    {
+     "head": "For rent",
+     "text": "Cliff dwelling, river view, previous tenants moved out in 1935 and changed their name. Pilots welcome."
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "Two men in 1840s frock coats lean over a dinner table where a penny lies heads up. Between them stands a modern referee in stripes, holding the possession arrow and pointing it at the man who just lost.",
+   "caption": "\"By rule, Boston gets the next jump ball.\""
+  }
+ ],
+ "design_ideas": [
+  "A copper penny as the ornament, heads side up, with 1835 in the rim.",
+  "Print the ledger on a ticket stub with a perforated edge reading ADMIT ONE: BEST OF THREE.",
+  "A faint nautical chart of the Willamette behind the page, with the Pilots' bluff marked like a lighthouse."
+ ],
+ "pitches": [
+  {
+   "beat": "social-justice",
+   "headline": "Vanport, Albina and the arena down the bluff",
+   "pitch": "The 1948 Vanport flood and the redlining that followed pushed Black families into Albina, a few miles from the University of Portland. A story on that history and what North Portland's university and its arena owe the neighborhoods around them.",
+   "sources": [],
+   "still_to_check": "Vanport and Albina history from the Oregon Historical Society and City of Portland records; the university's community programs."
+  },
+  {
+   "beat": "arena",
+   "headline": "Two teams, one Chiles Center",
+   "pitch": "The Pilots reportedly share their arena with the Trail Blazers' G League team. Who gets the dates, who pays for upkeep, and whether the deal helps or crowds the college team.",
+   "sources": [],
+   "still_to_check": "The lease terms, schedule sharing and attendance for both teams, from the university and the Rip City Remix."
+  }
+ ]
+}

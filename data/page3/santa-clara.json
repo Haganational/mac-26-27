@@ -1,0 +1,121 @@
+{
+ "key": "santa-clara",
+ "stringer": "Beppe",
+ "filed": "2026-12-05",
+ "title": "Release Notes for an Inflatable Arena",
+ "dek": "The arena's roof was once held up by air pressure. The Broncos have won on less.",
+ "style": {
+  "frame": "double",
+  "ornament": "⁂",
+  "stamp": "Build 2000, stable",
+  "cols": 2,
+  "accent": "#862633"
+ },
+ "blocks": [
+  {
+   "form": "index",
+   "title": "The Santa Clara Index",
+   "items": [
+    {
+     "label": "Cost of the 1975 Toso Pavilion, known for its air-supported fabric roof",
+     "value": "$4.6 million",
+     "src": "https://santaclarabroncos.com/facilities/leavey-center/3",
+     "via": "search"
+    },
+    {
+     "label": "Santa Clara's seed in the 1993 NCAA tournament",
+     "value": "15",
+     "src": "https://www.upi.com/Archives/1993/03/18/Santa-Clara-64-Arizona-61/1150732430800/"
+    },
+    {
+     "label": "Free throws freshman Steve Nash made in the last 31 seconds against Arizona",
+     "value": "6",
+     "src": "https://www.upi.com/Archives/1993/03/18/Santa-Clara-64-Arizona-61/1150732430800/"
+    },
+    {
+     "label": "Final score in Salt Lake City",
+     "value": "64-61",
+     "src": "https://www.upi.com/Archives/1993/03/18/Santa-Clara-64-Arizona-61/1150732430800/"
+    },
+    {
+     "label": "Size of the run Arizona made, and lost anyway",
+     "value": "25 points",
+     "src": "https://www.upi.com/Archives/1993/03/18/Santa-Clara-64-Arizona-61/1150732430800/"
+    },
+    {
+     "label": "No. 15 seeds that had won a tournament game since the 1985 expansion, Santa Clara included",
+     "value": "2",
+     "src": "https://www.upi.com/Archives/1993/03/18/Santa-Clara-64-Arizona-61/1150732430800/"
+    },
+    {
+     "label": "Share of Santa Clara residents born outside the United States",
+     "value": "48.3 percent",
+     "src": "https://censusreporter.org/profiles/16000US0669084-santa-clara-ca/"
+    },
+    {
+     "label": "Median home value in the city",
+     "value": "$1,648,300",
+     "src": "https://censusreporter.org/profiles/16000US0669084-santa-clara-ca/"
+    },
+    {
+     "label": "Herb Sendek's season as head coach, beginning now",
+     "value": "11th",
+     "src": "https://santaclarabroncos.com/news/2026/8/21/mens-basketball-announces-2026-27-nonconference-schedule.aspx"
+    }
+   ]
+  },
+  {
+   "form": "list",
+   "title": "Known issues, Toso Pavilion v1.0",
+   "items": [
+    {
+     "text": "Roof is inflated. Please do not hold the doors open."
+    },
+    {
+     "text": "Fixed in v2.0: roof now made of something other than air."
+    },
+    {
+     "text": "Will not fix: Damon Stoudamire's tying 3-pointer at the buzzer in 1993 hit the backboard and stayed there.",
+     "src": "https://www.upi.com/Archives/1993/03/18/Santa-Clara-64-Arizona-61/1150732430800/"
+    },
+    {
+     "text": "Deprecated: Arizona's 1992-93 season, ended at 24-4, its second straight first-round exit.",
+     "src": "https://www.upi.com/Archives/1993/03/18/Santa-Clara-64-Arizona-61/1150732430800/"
+    },
+    {
+     "text": "Roadmap: a second 15-over-2. No release date announced."
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A deflated vinyl dome lies draped over the bleachers like a bedsheet. A maintenance man in a Broncos polo kneels at the edge with a bicycle pump while both teams wait at center court.",
+   "caption": "\"Give me twenty minutes and we can tip off.\""
+  }
+ ],
+ "design_ideas": [
+  "Set the known-issues list in a monospaced changelog face, version numbers in Bronco red.",
+  "A small dome silhouette as the ornament, drawn half-inflated.",
+  "A red PATCHED stamp across the index's 1975 line."
+ ],
+ "pitches": [
+  {
+   "beat": "architecture",
+   "headline": "When the arena was a balloon",
+   "pitch": "Santa Clara played under an air-supported fabric roof from 1975 until it was replaced around 2000. How do you run a basketball game in a building held up by fans, and what finally brought it down?",
+   "sources": [
+    "https://santaclarabroncos.com/facilities/leavey-center/3"
+   ],
+   "still_to_check": "Number of blowers, the tears and the 2000 deflation date, from SCU archives or the Santa Clara student paper."
+  },
+  {
+   "beat": "local-sports",
+   "headline": "Six free throws in Salt Lake City",
+   "pitch": "Steve Nash was a freshman when he iced the 1993 upset of Arizona. Talk to the 1993 Broncos about the night before the program had a two-time NBA MVP on its hands.",
+   "sources": [
+    "https://www.upi.com/Archives/1993/03/18/Santa-Clara-64-Arizona-61/1150732430800/"
+   ],
+   "still_to_check": "Interviews with players and Dick Davey; Nash's own recollection."
+  }
+ ]
+}

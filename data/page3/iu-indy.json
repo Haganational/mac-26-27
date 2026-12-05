@@ -3,17 +3,17 @@
  "stringer": "LizSue",
  "filed": "2026-12-05",
  "title": "It Is IU Indianapolis Now",
- "dek": "A correction that has run daily since 2024. Kendra Brooks will say the name once, slowly, and then she expects you to keep up.",
+ "dek": "The program has played as the Metros, the Jaguars, IUPUI and IU Indianapolis, and at last it has a building of its own.",
  "style": {
   "frame": "double",
   "ornament": "▲",
-  "stamp": "Not those five letters",
+  "stamp": "Home at last: The Jim",
   "accent": "#990000"
  },
  "blocks": [
   {
    "form": "timeline",
-   "title": "Names this program has answered to",
+   "title": "The long way to The Jim",
    "items": [
     {
      "year": "1972",
@@ -21,14 +21,19 @@
      "src": "https://library.indianapolis.iu.edu/static/exhibits/jagshistory/home.html"
     },
     {
-     "year": "1982",
-     "text": "The Jungle opens: 1,215 seats on the main concourse of the natatorium building.",
-     "src": "https://www.stadiumjourney.com/stadiums/the-jungle-iu-indy-jaguars"
+     "year": "1985",
+     "text": "The Metros win the NAIA District 21 title and reach the national tournament for the first time. The 2025 team wore their throwbacks.",
+     "src": "https://iuindyjags.com/news/2025/1/24/mens-basketball-jaguars-to-turn-back-the-clock-against-dons-on-saturday.aspx"
+    },
+    {
+     "year": "1996",
+     "text": "Carlos Knox is named NCAA Division II Player of the Year.",
+     "src": "https://library.indianapolis.iu.edu/static/exhibits/jagshistory/home.html"
     },
     {
      "year": "1998",
-     "text": "The Metros become the Jaguars. Indy Hawks and Riverhawks are passed over, and nobody has asked after them.",
-     "src": "https://www.stadiumjourney.com/stadiums/the-jungle-iu-indy-jaguars"
+     "text": "The Metros become the Jaguars, in a student vote, with a logo by SME Branding of New York.",
+     "src": "https://liberalarts.indianapolis.iu.edu/about/archive/2018-archive/roaring-back-to-98-from-metros-to-jaguars_4-19-18.html"
     },
     {
      "year": "2003",
@@ -36,13 +41,8 @@
      "src": "https://iuindyjags.com/news/2017/10/7/mens-basketball-march-madness-remembering-the-run-of-the-2003-jaguars"
     },
     {
-     "year": "2024",
-     "text": "On July 1, IUPUI is split into separate Indiana and Purdue operations, and IU Indianapolis becomes its own campus. Kendra has been correcting people ever since.",
-     "src": "https://en.wikipedia.org/wiki/Indiana_University_Indianapolis"
-    },
-    {
      "year": "2026",
-     "text": "The first game at James T. Morris Arena is scheduled for an 11 a.m. tip on Nov. 2, against Miami Middletown. The building is to be called The Jim.",
+     "text": "The first game at James T. Morris Arena, known as The Jim, was scheduled for an 11 a.m. tip on Nov. 2, against Miami Middletown.",
      "src": "https://iuindyjags.com/news/2026/7/8/mens-basketball-mens-basketball-announces-five-games-for-the-2026-2027-season.aspx"
     }
    ]
@@ -50,10 +50,10 @@
   {
    "form": "bars",
    "title": "Seats, by building",
-   "note": "The swimming pool still outseats the basketball arena by 200. Kendra regards this as a temporary condition.",
+   "note": "The new building has room for 3,285 more people than the old gym. The Jungle sat on the main concourse of the natatorium building.",
    "items": [
     {
-     "label": "The Jungle, the old gym",
+     "label": "The Jungle, opened 1982",
      "value": 1215,
      "src": "https://www.stadiumjourney.com/stadiums/the-jungle-iu-indy-jaguars"
     },
@@ -61,23 +61,19 @@
      "label": "The Jim, as designed",
      "value": 4500,
      "src": "https://iuindyjags.com/facilities/james-t-morris-arena/1036"
-    },
-    {
-     "label": "IU Natatorium, same campus",
-     "value": 4700,
-     "src": "https://en.wikipedia.org/wiki/Indiana_University_Indianapolis"
     }
    ]
   },
   {
    "form": "list",
-   "title": "House style, effective immediately",
+   "title": "Notes for a first visit to The Jim",
    "items": [
     {
-     "text": "It is IU Indianapolis. On second reference, IU Indy. On no reference, the old five letters."
+     "text": "The arena is named for James T. Morris, an IU alumnus and trustee who was vice chairman of Pacers Sports and Entertainment and president of Lilly Endowment.",
+     "src": "https://iuindyjags.com/facilities/james-t-morris-arena/1036"
     },
     {
-     "text": "The arena is The Jim, for James T. Morris, an IU alumnus and trustee. He is not to be called Jimmy.",
+     "text": "It also houses offices for USA Track and Field. Do not be alarmed by people running in the hallways.",
      "src": "https://iuindyjags.com/facilities/james-t-morris-arena/1036"
     },
     {
@@ -85,23 +81,23 @@
      "src": "https://aux.indianapolis.iu.edu/mascot-program/meet-mascots.html"
     },
     {
-     "text": "The student section is the Red Zone. Around here that is a basketball term.",
-     "src": "https://en.wikipedia.org/wiki/IU_Indy_Jaguars_men%27s_basketball"
+     "text": "Before The Jungle, the Metros played at the Naval Armory, Market Square Arena and the State Fairgrounds Coliseum. Now they have one of their own.",
+     "src": "https://www.stadiumjourney.com/stadiums/the-jungle-iu-indy-jaguars"
     },
     {
-     "text": "The city is the Circle City, after the 1821 plan that put a traffic circle at the center of the Mile Square. The Jaguars play downtown, where a main event belongs.",
-     "src": "https://en.wikipedia.org/wiki/Nicknames_of_Indianapolis"
+     "text": "In 1998 the school passed on Indy Hawks and Riverhawks. Nobody has asked after them.",
+     "src": "https://www.stadiumjourney.com/stadiums/the-jungle-iu-indy-jaguars"
     },
     {
-     "text": "The NCAA makes its home in this city. Kendra considers the short commute a standing invitation.",
-     "src": "https://en.wikipedia.org/wiki/Nicknames_of_Indianapolis"
+     "text": "The coach, Ben Howlett, went 217-37 at Division II West Liberty and won eight straight Mountain East titles there.",
+     "src": "https://www.foxsports.com/articles/cbk/iu-indianapolis-hires-ben-howlett-as-coach-following-his-dominant-run-at-division-ii-west-liberty"
     }
    ]
   }
  ],
  "design_ideas": [
   "A proofreader's red strike through a ghosted 'IUPUI' watermark behind the title, restruck fresh each day.",
-  "Pool lane lines as the rules between blocks, since the natatorium is the neighbor that still has more seats.",
+  "Pool lane lines as the rules between blocks, since the old gym lived in the natatorium building.",
   "A small neon sign reading 'The Jim' as the ornament, flickering on when the Jaguars are home.",
   "Steel Rim nod: the double frame drawn as a new rim still wearing its factory sticker."
  ],
@@ -130,9 +126,9 @@
    "headline": "Two years after the split",
    "pitch": "IUPUI became two schools on July 1, 2024. What did students, staff and the athletic department gain and lose when the Purdue half left, and does the new name sell tickets?",
    "sources": [
-    "https://en.wikipedia.org/wiki/Indiana_University_Indianapolis"
+    "https://iuindyjags.com/facilities/james-t-morris-arena/1036"
    ],
-   "still_to_check": "Current enrollment (the published figures predate the split); athletics budget before and after; season-ticket counts."
+   "still_to_check": "The date and terms of the IUPUI split from university records (our only source was Wikipedia); current enrollment; athletics budget before and after; season-ticket counts."
   }
  ]
 }

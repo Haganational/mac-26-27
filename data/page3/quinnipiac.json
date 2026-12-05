@@ -2,8 +2,8 @@
  "key": "quinnipiac",
  "stringer": "Vinny-Marie",
  "filed": "2026-12-05",
- "title": "The Sleeping Giant Declines to Overreact",
- "dek": "Jared Goldstein has reviewed the process. The arrows are where the evidence put them.",
+ "title": "Four Banks, One Building",
+ "dek": "Quinnipiac's arena on York Hill has changed its name more often than its address.",
  "style": {
   "frame": "box",
   "ornament": "◆",
@@ -17,71 +17,77 @@
    "title": "Conventional wisdom, regressed to the mean",
    "items": [
     {
-     "who": "Back-to-back titles",
+     "who": "TD Banknorth",
      "arrow": "flat",
-     "line": "The Bobcats went 15-5 in the league in 2024 and 15-5 again in 2025, first place both times. Identical, therefore repeatable, therefore not news.",
-     "src": "https://en.wikipedia.org/wiki/Tom_Pecora"
+     "line": "The building's first name, when it opened on York Hill in January 2007. Gordie Howe dropped the first puck.",
+     "src": "https://today.qu.edu/so-much-to-cheer-about-in-15-years-2022-01-26/",
+     "via": "search"
     },
     {
-     "who": "Last March",
-     "arrow": "flat",
-     "line": "A 77-75 quarterfinal loss to Marist as the 4 seed. One possession is noise. He has checked.",
-     "src": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Quinnipiac_Bobcats_men%27s_basketball_team"
-    },
-    {
-     "who": "The name on the building",
+     "who": "TD Bank",
      "arrow": "down",
-     "line": "Four since 2007, every one of them a bank. Jared updates the spreadsheet header and feels nothing.",
-     "src": "https://en.wikipedia.org/wiki/M%26T_Bank_Arena"
+     "line": "The second name. Same bank, shorter sign.",
+     "src": "https://gobobcats.com/sports/2015/8/3/TDBank_Center",
+     "via": "search"
     },
     {
-     "who": "Sleeping Giant",
+     "who": "People's United",
+     "arrow": "down",
+     "line": "The third name, retired when M&T took over the bank.",
+     "src": "https://quchronicle.com/79149/uncategorized/quinnipiac-installs-energy-efficient-leds-at-mt-bank-arena/",
+     "via": "search"
+    },
+    {
+     "who": "M&T",
      "arrow": "up",
-     "line": "The traprock mountain next door tops out at 739 feet and has not reacted to a single result. A model analyst.",
-     "src": "https://en.wikipedia.org/wiki/Sleeping_Giant_(Connecticut)"
+     "line": "The current name, adopted in a September rebrand during the merger. Four names so far, every one a bank.",
+     "src": "https://quchronicle.com/79149/uncategorized/quinnipiac-installs-energy-efficient-leds-at-mt-bank-arena/",
+     "via": "search"
     },
     {
-     "who": "Eli Whitney",
+     "who": "The floor plan",
      "arrow": "up",
-     "line": "Introduced interchangeable parts at a mill site in Hamden. Every bench rotation in town is in his debt.",
-     "src": "https://en.wikipedia.org/wiki/Hamden,_Connecticut"
+     "line": "One building with separate arenas for basketball and hockey. The rooms have stayed put; only the sign moves.",
+     "src": "https://gobobcats.com/facilities/m-t-bank-arena/6",
+     "via": "search"
     },
     {
-     "who": "The scoreboard",
-     "arrow": "flat",
-     "line": "It reports outcomes. Outcomes are downstream."
+     "who": "Tuition and fees",
+     "arrow": "up",
+     "line": "$59,430 this year for a returning student. No naming rights included.",
+     "src": "https://www.qu.edu/paying-for-college/undergraduate/costs-and-budgets/"
     }
-   ],
-   "note": "Two arrows point up on this page. Jared considers that a hot streak and expects it to end."
+   ]
   },
   {
    "form": "bars",
    "title": "A poll of one building: its names, by bank",
+   "note": "n = 4. The sample is small and the trend is clear anyway.",
    "items": [
     {
      "label": "TD, as TD Banknorth Sports Center and then TD Bank Sports Center",
      "value": 2,
-     "src": "https://en.wikipedia.org/wiki/M%26T_Bank_Arena"
+     "src": "https://today.qu.edu/so-much-to-cheer-about-in-15-years-2022-01-26/",
+     "via": "search"
     },
     {
      "label": "People's United",
      "value": 1,
-     "src": "https://en.wikipedia.org/wiki/M%26T_Bank_Arena"
+     "src": "https://today.qu.edu/so-much-to-cheer-about-in-15-years-2022-01-26/",
+     "via": "search"
     },
     {
      "label": "M&T",
      "value": 1,
-     "src": "https://en.wikipedia.org/wiki/M%26T_Bank_Arena"
+     "src": "https://quchronicle.com/79149/uncategorized/quinnipiac-installs-energy-efficient-leds-at-mt-bank-arena/",
+     "via": "search"
     }
-   ],
-   "note": "n = 4. The sample is small and the trend is clear anyway."
+   ]
   },
   {
-   "form": "quote",
-   "text": "the most significant player among a number of schools that have established a national polling footprint",
-   "by": "Politico, in 2017, on the Quinnipiac University Polling Institute",
-   "src": "https://en.wikipedia.org/wiki/Quinnipiac_University",
-   "note": "The poll began in 1988 as part of a marketing class. Jared's ratings began as a weekly email nobody had requested."
+   "form": "cartoon",
+   "scene": "A sign painter on a tall ladder at the York Hill arena entrance, scraping one bank's name off the facade. At the foot of the ladder a second painter waits with the next bank's stencil, and a third stencil leans against the van.",
+   "caption": "\"Don't bother with the good paint.\""
   }
  ],
  "design_ideas": [
@@ -96,7 +102,8 @@
    "headline": "Four banks, one building: what the names at York Hill paid",
    "pitch": "Quinnipiac's $52 million arena has worn four names since 2007, all of them banks, some of them the same bank after a merger. Naming-rights money at private universities is rarely disclosed. Ask what each deal was worth, who signed it and where the money went.",
    "sources": [
-    "https://en.wikipedia.org/wiki/M%26T_Bank_Arena"
+    "https://quchronicle.com/79149/uncategorized/quinnipiac-installs-energy-efficient-leds-at-mt-bank-arena/",
+    "https://today.qu.edu/so-much-to-cheer-about-in-15-years-2022-01-26/"
    ],
    "still_to_check": "Contract values and terms for each naming deal, which changes followed bank mergers, and whether any figures appear in university tax filings."
   },
@@ -104,20 +111,14 @@
    "beat": "social-justice",
    "headline": "The volleyball ruling, 16 years on",
    "pitch": "On July 21, 2010, a federal judge ruled that Quinnipiac had violated Title IX, citing the elimination of women's volleyball, the counting of competitive cheer as a sport and the way the school reported its athlete numbers. Volleyball now plays in the old basketball gym. Check what the school's rosters and spending look like today against what the court ordered.",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Quinnipiac_University",
-    "https://en.wikipedia.org/wiki/Burt_Kahn_Court"
-   ],
+   "sources": [],
    "still_to_check": "The case name and later rulings or settlements, current participation and spending data by sex, and plaintiffs' and coaches' views now."
   },
   {
    "beat": "architecture",
    "headline": "The tower on the Giant",
    "pitch": "The stone tower on top of Sleeping Giant was built by the Works Progress Administration in 1936 and looks down on a university that did not arrive in Hamden until 1966. A short architecture piece on New Deal stonework, how the mountain became a park and the view across to the arena on York Hill.",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Sleeping_Giant_(Connecticut)",
-    "https://en.wikipedia.org/wiki/Quinnipiac_University"
-   ],
+   "sources": [],
    "still_to_check": "The tower's designer and builders, the park's founding history, and current condition and maintenance funding."
   }
  ]

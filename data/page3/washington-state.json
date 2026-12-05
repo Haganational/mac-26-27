@@ -1,0 +1,124 @@
+{
+ "key": "washington-state",
+ "title": "Canned in Pullman",
+ "dek": "A wheat town that put its cheese in a tin and its coliseum on a sliding scale.",
+ "style": {
+  "frame": "postcard",
+  "ornament": "☙",
+  "stamp": "Postmarked Pullman, Wash.",
+  "accent": "#981E32"
+ },
+ "blocks": [
+  {
+   "form": "list",
+   "title": "Things a Coug will tell you, unprompted",
+   "items": [
+    {
+     "text": "The cheese comes in a can. In the late 1930s wax cracked and plastic did not exist yet, so the creamery tried tins.",
+     "src": "https://timeline.wsu.edu/timeline/wsc-creamery-produces-the-first-can-of-cougar-gold-cheese/"
+    },
+    {
+     "text": "The U.S. government and the American Can Company paid for the research.",
+     "src": "https://timeline.wsu.edu/timeline/wsc-creamery-produces-the-first-can-of-cougar-gold-cheese/"
+    },
+    {
+     "text": "Cougar Gold is named for Dr. N.S. Golding, one of the researchers, which spares everyone the obvious pun.",
+     "src": "https://timeline.wsu.edu/timeline/wsc-creamery-produces-the-first-can-of-cougar-gold-cheese/"
+    },
+    {
+     "text": "The creamery makes about 250,000 cans a year, roughly 80 percent of them Cougar Gold.",
+     "src": "https://timeline.wsu.edu/timeline/wsc-creamery-produces-the-first-can-of-cougar-gold-cheese/"
+    },
+    {
+     "text": "Colorado State's coach, Ali Farokhmanesh, was born in Pullman, and his mother coached volleyball at Washington State. Boo accordingly, and gently.",
+     "src": "https://www.spokesman.com/stories/2010/mar/21/panthers-rock-jayhawks"
+    },
+    {
+     "text": "The median Pullman resident is 23.2 years old, which is about the age a can of Cougar Gold starts telling stories.",
+     "src": "https://censusreporter.org/profiles/16000US5356625-pullman-wa/"
+    }
+   ]
+  },
+  {
+   "form": "bars",
+   "title": "Beasley Coliseum, by the seat",
+   "items": [
+    {
+     "label": "Major concerts",
+     "value": 12500,
+     "show": "12,500",
+     "src": "https://beasley.wsu.edu/history/",
+     "via": "search"
+    },
+    {
+     "label": "Cougar basketball, Friel Court",
+     "value": 12000,
+     "show": "12,000",
+     "src": "https://beasley.wsu.edu/history/",
+     "via": "search"
+    },
+    {
+     "label": "Mini-Arena",
+     "value": 4700,
+     "show": "4,700",
+     "src": "https://beasley.wsu.edu/history/",
+     "via": "search"
+    },
+    {
+     "label": "Theatre",
+     "value": 2500,
+     "show": "2,500",
+     "src": "https://beasley.wsu.edu/history/",
+     "via": "search"
+    },
+    {
+     "label": "Mini-Theatre",
+     "value": 1000,
+     "show": "1,000",
+     "src": "https://beasley.wsu.edu/history/",
+     "via": "search"
+    },
+    {
+     "label": "Chamber Theatre",
+     "value": 275,
+     "show": "275",
+     "src": "https://beasley.wsu.edu/history/",
+     "via": "search"
+    }
+   ],
+   "note": "One building, six sizes. Pullman picks the one that fits the night."
+  },
+  {
+   "form": "cartoon",
+   "scene": "A Gonzaga fan and a Washington State fan lean on a fence at the edge of a Palouse wheat field at dusk, a can of cheese open on the post between them.",
+   "caption": "\"It's aged well. The argument hasn't.\""
+  }
+ ],
+ "design_ideas": [
+  "A postcard frame with a rolling-hills wheat-field illustration across the top, crimson postmark from Pullman, Wash.",
+  "Draw the bars as cans of descending height, the tallest labeled for concerts, the shortest a tiny tin for the Chamber Theatre.",
+  "Use a crimson can-lid circle as the stamp shape instead of a rectangle."
+ ],
+ "pitches": [
+  {
+   "beat": "community",
+   "headline": "The can that pays tuition",
+   "pitch": "WSU's creamery makes about 250,000 cans a year and the cheese came out of 1940s research paid for by the government and the American Can Company. A story on the creamery's student jobs and the dairy herd behind it, and what happens to a land-grant institution's side businesses in a budget squeeze.",
+   "sources": [
+    "https://timeline.wsu.edu/timeline/wsc-creamery-produces-the-first-can-of-cougar-gold-cheese/"
+   ],
+   "still_to_check": "Creamery revenue and student employment, WSU budget documents; the creamery site blocked our fetcher."
+  },
+  {
+   "beat": "arena",
+   "headline": "Beasley at 53",
+   "pitch": "Beasley Coliseum opened in 1973 with a commencement and hosted an NBA exhibition between Seattle and Portland that September. An arena history and a look at what WSU plans for it in the new Pac-12.",
+   "sources": [
+    "https://beasley.wsu.edu/history/"
+   ],
+   "still_to_check": "Open the Beasley history page directly (blocked our fetcher): opening dates, cost, renaming year, concert history."
+  }
+ ],
+ "stringer": "Hollis",
+ "filed": "2026-12-05"
+}
