@@ -27,9 +27,9 @@ Rafa Ibarra grew up in Linda Vista, a few blocks below Alcala Park, and paid for
 
 ## Barometer
 
-**83 of 100, giddy.** Record 8-1 (0-0 in conference), streak W6, last five WWWWW.
+**64 of 100, steady.** Record 8-2 (0-0 in conference), streak L1, last five WWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Rafa editorializes: 81% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Rafa editorializes: 69% of stories right now.
 
 ## School and town
 
@@ -94,3 +94,4 @@ Rafa Ibarra grew up in Linda Vista, a few blocks below Alcala Park, and paid for
 - 2026-12-02: W 69-68 vs Hawai'i Rainbow Warriors. Barometer 83 (giddy). <!-- g:401917555 -->
 - 2026-12-02: Social recap posted (W 69-68 vs Hawai'i Rainbow Warriors): https://hardwoodbricks.com/mw/games/401917555.html <!-- post:401917555:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/mw/games/401917560.html <!-- post:401917560:preview -->
+- 2026-12-05: L 62-65 at Wyoming Cowboys. Barometer 64 (steady). <!-- g:401917560 -->

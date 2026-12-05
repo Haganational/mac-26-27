@@ -27,9 +27,9 @@ Ingrid Solberg grew up in Grand Forks, worked a decade as a county snowplow disp
 
 ## Barometer
 
-**64 of 100, steady.** Record 6-4 (0-0 in conference), streak W2, last five WWLWW.
+**71 of 100, buoyant.** Record 7-4 (0-0 in conference), streak W3, last five WLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Ingrid editorializes: 69% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Ingrid editorializes: 73% of stories right now.
 
 ## School and town
 
@@ -95,3 +95,4 @@ Ingrid Solberg grew up in Grand Forks, worked a decade as a county snowplow disp
 - 2026-12-02: W 106-73 vs Waldorf Warriors. Barometer 64 (steady). <!-- g:401929412 -->
 - 2026-12-02: Social recap posted (W 106-73 vs Waldorf Warriors): https://hardwoodbricks.com/summit/games/401929412.html <!-- post:401929412:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/mw/games/401911536.html <!-- post:401911536:preview -->
+- 2026-12-05: W 79-75 at UTEP Miners. Barometer 71 (buoyant). <!-- g:401911536 -->

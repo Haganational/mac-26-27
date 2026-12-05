@@ -27,9 +27,9 @@ Remy Thibodeaux grew up on Bayou Lafourche and drove a shrimp boat for his uncle
 
 ## Barometer
 
-**19 of 100, despondent.** Record 2-7 (0-1 in conference), streak L5, last five LLLLL.
+**16 of 100, despondent.** Record 2-8 (0-2 in conference), streak L6, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Remy editorializes: 79% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Remy editorializes: 81% of stories right now.
 
 ## School and town
 
@@ -91,3 +91,4 @@ Remy Thibodeaux grew up on Bayou Lafourche and drove a shrimp boat for his uncle
 - 2026-12-04: L 72-77 vs UTRGV. Barometer 19 (despondent). <!-- g:401925068 -->
 - 2026-12-04: Social recap posted (L 72-77 vs UTRGV): https://hardwoodbricks.com/southland/games/401925068.html <!-- post:401925068:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/southland/games/401925069.html <!-- post:401925069:preview -->
+- 2026-12-05: L 66-86 vs Texas A&M-CC. Barometer 16 (despondent). <!-- g:401925069 -->

@@ -69,7 +69,7 @@ Curtis Delchamps grew up on Mobile Bay's Eastern Shore and spent fifteen years r
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -98,3 +98,4 @@ Curtis Delchamps grew up on Mobile Bay's Eastern Shore and spent fifteen years r
 - 2026-11-29: Social recap posted (W 82-72 vs South Dakota State Jackrabbits): https://hardwoodbricks.com/sunbelt/games/401929413.html <!-- post:401929413:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/american/games/401929621.html <!-- post:401929621:preview -->
 - 2026-12-05: W 75-65 vs UTSA Roadrunners. Barometer 62 (steady). <!-- g:401929621 -->
+- 2026-12-05: Social recap posted (W 75-65 vs UTSA Roadrunners): https://hardwoodbricks.com/american/games/401929621.html <!-- post:401929621:recap -->

@@ -3388,7 +3388,7 @@
     "key": "austin-peay",
     "name": "Austin Peay Governors",
     "abbr": "APSU",
-    "score": 12,
+    "score": 32,
     "winner": null
    },
    "away": {
@@ -3396,13 +3396,13 @@
     "key": null,
     "name": "Kennesaw State Owls",
     "abbr": "KENN",
-    "score": 14,
+    "score": 41,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "9:54 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401917970",
@@ -9141,5 +9141,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T23:01:16+00:00"
+ "live_at": "2026-12-05T23:47:23+00:00"
 }

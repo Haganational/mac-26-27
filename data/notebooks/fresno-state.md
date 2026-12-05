@@ -70,7 +70,7 @@ Vic Ortega grew up in Fresno, the son of a raisin-grape picker and a cannery for
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -97,3 +97,4 @@ Vic Ortega grew up in Fresno, the son of a raisin-grape picker and a cannery for
 - 2026-12-03: Social recap posted (L 76-101 vs Santa Clara Broncos): https://hardwoodbricks.com/pac12/games/401917556.html <!-- post:401917556:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/pac12/games/401928362.html <!-- post:401928362:preview -->
 - 2026-12-05: W 87-69 vs Southern Jaguars. Barometer 62 (steady). <!-- g:401928362 -->
+- 2026-12-05: Social recap posted (W 87-69 vs Southern Jaguars): https://hardwoodbricks.com/pac12/games/401928362.html <!-- post:401928362:recap -->

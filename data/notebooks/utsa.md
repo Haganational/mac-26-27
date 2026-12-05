@@ -71,7 +71,7 @@ Ximena Salazar grew up on the South Side of San Antonio and coached high school 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -95,3 +95,4 @@ Ximena Salazar grew up on the South Side of San Antonio and coached high school 
 - 2026-11-30: Social recap posted (L 65-81 vs SIU Edwardsville Cougars): https://hardwoodbricks.com/american/games/401926145.html <!-- post:401926145:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/american/games/401929621.html <!-- post:401929621:preview -->
 - 2026-12-05: L 65-75 at South Alabama Jaguars. Barometer 36 (testy). <!-- g:401929621 -->
+- 2026-12-05: Social recap posted (L 65-75 vs South Alabama Jaguars): https://hardwoodbricks.com/american/games/401929621.html <!-- post:401929621:recap -->

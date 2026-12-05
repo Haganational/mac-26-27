@@ -4069,21 +4069,21 @@
     "key": null,
     "name": "Boston University Terriers",
     "abbr": "BU",
-    "score": 71,
-    "winner": null
+    "score": 80,
+    "winner": true
    },
    "away": {
     "espn_id": "160",
     "key": "new-hampshire",
     "name": "New Hampshire Wildcats",
     "abbr": "UNH",
-    "score": 69,
-    "winner": null
+    "score": 77,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "3:52 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401912234",
@@ -8969,5 +8969,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T23:04:25+00:00"
+ "live_at": "2026-12-05T23:51:11+00:00"
 }

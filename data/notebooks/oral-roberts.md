@@ -27,9 +27,9 @@ Hal Brennan drove a delivery truck along old Route 66 for thirty years and remem
 
 ## Barometer
 
-**66 of 100, buoyant.** Record 5-3 (0-0 in conference), streak W3, last five WLWWW.
+**53 of 100, steady.** Record 5-4 (0-0 in conference), streak L1, last five LWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Hal editorializes: 70% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Hal editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -94,3 +94,4 @@ Hal Brennan drove a delivery truck along old Route 66 for thirty years and remem
 - 2026-11-28: Social recap posted (W 72-66 vs Missouri State Bears): https://hardwoodbricks.com/cusa/games/401928624.html <!-- post:401928624:recap -->
 - 2026-11-30: Social preview posted: https://hardwoodbricks.com/summit/games/401909496.html <!-- post:401909496:preview -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/summit/games/401929374.html <!-- post:401929374:preview -->
+- 2026-12-05: L 69-80 vs (neutral) Arkansas Razorbacks. Barometer 53 (steady). <!-- g:401929374 -->

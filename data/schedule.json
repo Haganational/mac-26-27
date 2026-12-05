@@ -3748,7 +3748,7 @@
     "key": "buffalo",
     "name": "Buffalo Bulls",
     "abbr": "BUF",
-    "score": 22,
+    "score": 43,
     "winner": null
    },
    "away": {
@@ -3756,13 +3756,13 @@
     "key": "miami-oh",
     "name": "Miami (OH) RedHawks",
     "abbr": "M-OH",
-    "score": 26,
+    "score": 49,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "6:13 - 1st"
+   "detail": "15:44 - 2nd"
   },
   {
    "game_id": "401911039",
@@ -3793,7 +3793,7 @@
     "key": "toledo",
     "name": "Toledo Rockets",
     "abbr": "TOL",
-    "score": null,
+    "score": 5,
     "winner": null
    },
    "away": {
@@ -3801,13 +3801,13 @@
     "key": "kent-state",
     "name": "Kent State Golden Flashes",
     "abbr": "KENT",
-    "score": null,
+    "score": 10,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "13:51 - 1st"
   },
   {
    "game_id": "401909732",
@@ -9938,5 +9938,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T22:36:36+00:00"
+ "live_at": "2026-12-05T23:16:40+00:00"
 }

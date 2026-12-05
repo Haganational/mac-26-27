@@ -27,9 +27,9 @@ Augustus Pike ran the ring-toss booth at Colorado county fairs for twenty years 
 
 ## Barometer
 
-**42 of 100, testy.** Record 2-6 (0-0 in conference), streak W1, last five WLLLW.
+**39 of 100, testy.** Record 2-7 (0-0 in conference), streak L1, last five LLLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Augustus editorializes: 65% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Augustus editorializes: 67% of stories right now.
 
 ## School and town
 
@@ -95,3 +95,4 @@ Augustus Pike ran the ring-toss booth at Colorado county fairs for twenty years 
 - 2026-12-02: W 87-75 at Air Force Falcons. Barometer 42 (testy). <!-- g:401911339 -->
 - 2026-12-02: Social recap posted (W 87-75 vs Air Force Falcons): https://hardwoodbricks.com/mw/games/401911339.html <!-- post:401911339:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/wcc/games/401926147.html <!-- post:401926147:preview -->
+- 2026-12-05: L 56-58 at SIU Edwardsville Cougars. Barometer 39 (testy). <!-- g:401926147 -->

@@ -27,9 +27,9 @@ Connor Briggs grew up in West Sacramento, the son of a state worker and a dental
 
 ## Barometer
 
-**21 of 100, despondent.** Record 1-5 (0-1 in conference), streak L5, last five LLLLL.
+**17 of 100, despondent.** Record 1-6 (0-2 in conference), streak L6, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Connor editorializes: 78% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Connor editorializes: 81% of stories right now.
 
 ## School and town
 
@@ -90,3 +90,4 @@ Connor Briggs grew up in West Sacramento, the son of a state worker and a dental
 - 2026-12-04: L 84-94 at CS Fullerton. Barometer 21 (despondent). <!-- g:401917374 -->
 - 2026-12-04: Social recap posted (L 84-94 vs CS Fullerton): https://hardwoodbricks.com/bigwest/games/401917374.html <!-- post:401917374:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/bigwest/games/401917382.html <!-- post:401917382:preview -->
+- 2026-12-05: L 59-86 at Utah Valley. Barometer 17 (despondent). <!-- g:401917382 -->
