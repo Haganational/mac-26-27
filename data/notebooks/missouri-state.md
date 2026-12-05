@@ -72,7 +72,7 @@ Wes Ozark runs a tackle shop on the edge of Springfield and guides bass anglers 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -94,3 +94,4 @@ Wes Ozark runs a tackle shop on the edge of Springfield and guides bass anglers 
 - 2026-12-02: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401928626.html <!-- post:401928626:preview -->
 - 2026-12-04: L 69-89 at Arkansas State Red Wolves. Barometer 40 (testy). <!-- g:401928626 -->
 - 2026-12-04: Social recap posted (L 69-89 vs Arkansas State Red Wolves): https://hardwoodbricks.com/sunbelt/games/401928626.html <!-- post:401928626:recap -->
+- 2026-12-05: Social preview posted: https://hardwoodbricks.com/american/games/401925868.html <!-- post:401925868:preview -->
