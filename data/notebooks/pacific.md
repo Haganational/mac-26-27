@@ -72,7 +72,7 @@ Rex Stockwell sold used cars on a Stockton lot for twenty-five years, filmed his
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -101,3 +101,4 @@ Rex Stockwell sold used cars on a Stockton lot for twenty-five years, filmed his
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/mw/games/401911460.html <!-- post:401911460:preview -->
 - 2026-12-03: L 64-79 at Nevada Wolf Pack. Barometer 57 (steady). <!-- g:401911460 -->
 - 2026-12-03: Social recap posted (L 64-79 vs Nevada Wolf Pack): https://hardwoodbricks.com/mw/games/401911460.html <!-- post:401911460:recap -->
+- 2026-12-05: Social preview posted: https://hardwoodbricks.com/wcc/games/401917561.html <!-- post:401917561:preview -->

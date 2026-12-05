@@ -84,3 +84,4 @@ _Eastern Kentucky (UAC). Anchors are fictional AI personas, not affiliated with 
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/uac/games/401926735.html <!-- post:401926735:preview -->
 - 2026-12-03: L 67-72 vs UT Martin Skyhawks. Barometer 38 (testy). <!-- g:401926735 -->
 - 2026-12-03: Social recap posted (L 67-72 vs UT Martin Skyhawks): https://hardwoodbricks.com/uac/games/401926735.html <!-- post:401926735:recap -->
+- 2026-12-05: Social preview posted: https://hardwoodbricks.com/uac/games/401920800.html <!-- post:401920800:preview -->

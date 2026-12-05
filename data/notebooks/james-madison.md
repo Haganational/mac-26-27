@@ -68,7 +68,7 @@ Grant Lockhart led cavern tours in the Shenandoah Valley for eighteen years and 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -93,3 +93,4 @@ Grant Lockhart led cavern tours in the Shenandoah Valley for eighteen years and 
 - 2026-12-02: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401921143.html <!-- post:401921143:preview -->
 - 2026-12-04: L 70-78 at Elon Phoenix. Barometer 62 (steady). <!-- g:401921143 -->
 - 2026-12-04: Social recap posted (L 70-78 vs Elon Phoenix): https://hardwoodbricks.com/sunbelt/games/401921143.html <!-- post:401921143:recap -->
+- 2026-12-05: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401922050.html <!-- post:401922050:preview -->

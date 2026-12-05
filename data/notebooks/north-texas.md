@@ -70,7 +70,7 @@ Wade Kittredge spent twelve years holding a stop-slow sign on I-35 and has opini
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -93,3 +93,4 @@ Wade Kittredge spent twelve years holding a stop-slow sign on I-35 and has opini
 - 2026-12-03: Social preview posted: https://hardwoodbricks.com/mvc/games/401925832.html <!-- post:401925832:preview -->
 - 2026-12-05: W 76-49 vs Bradley Braves. Barometer 62 (steady). <!-- g:401925832 -->
 - 2026-12-05: Social recap posted (W 76-49 vs Bradley Braves): https://hardwoodbricks.com/mvc/games/401925832.html <!-- post:401925832:recap -->
+- 2026-12-05: Social preview posted: https://hardwoodbricks.com/american/games/401925833.html <!-- post:401925833:preview -->
