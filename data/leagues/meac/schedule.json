@@ -3044,7 +3044,7 @@
     "key": "norfolk-state",
     "name": "Norfolk State Spartans",
     "abbr": "NORF",
-    "score": null,
+    "score": 0,
     "winner": null
    },
    "away": {
@@ -3052,13 +3052,13 @@
     "key": null,
     "name": "Florida A&M Rattlers",
     "abbr": "FAMU",
-    "score": null,
+    "score": 0,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "19:43 - 1st"
   },
   {
    "game_id": "401919831",
@@ -7607,5 +7607,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-05T01:32:46+00:00"
 }

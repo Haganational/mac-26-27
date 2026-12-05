@@ -3889,7 +3889,7 @@
     "name": "Bryant Bulldogs",
     "abbr": "BRY",
     "score": 64,
-    "winner": null
+    "winner": false
    },
    "away": {
     "espn_id": "225",
@@ -3897,12 +3897,12 @@
     "name": "Brown Bears",
     "abbr": "BRWN",
     "score": 67,
-    "winner": null
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:01 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401923308",
@@ -8775,5 +8775,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T00:53:28+00:00"
+ "live_at": "2026-12-05T01:30:07+00:00"
 }

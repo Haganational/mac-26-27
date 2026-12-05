@@ -5158,7 +5158,7 @@
     "key": "loyola-chicago",
     "name": "Loyola Chicago Ramblers",
     "abbr": "LUC",
-    "score": null,
+    "score": 15,
     "winner": null
    },
    "away": {
@@ -5166,13 +5166,13 @@
     "key": null,
     "name": "Augustana (IL) Vikings",
     "abbr": "AUGC",
-    "score": null,
+    "score": 8,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "12:53 - 1st"
   },
   {
    "game_id": "401909700",
@@ -13051,5 +13051,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-05T01:15:16+00:00"
 }

@@ -4010,7 +4010,7 @@
     "key": null,
     "name": "North Texas Mean Green",
     "abbr": "UNT",
-    "score": null,
+    "score": 10,
     "winner": null
    },
    "away": {
@@ -4018,13 +4018,13 @@
     "key": "bradley",
     "name": "Bradley Braves",
     "abbr": "BRAD",
-    "score": null,
+    "score": 5,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "14:51 - 1st"
   },
   {
    "game_id": "401927390",
@@ -4055,7 +4055,7 @@
     "key": "northern-iowa",
     "name": "Northern Iowa Panthers",
     "abbr": "UNI",
-    "score": null,
+    "score": 16,
     "winner": null
    },
    "away": {
@@ -4063,13 +4063,13 @@
     "key": null,
     "name": "Wartburg Knights",
     "abbr": "WTBG",
-    "score": null,
+    "score": 7,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "12:50 - 1st"
   },
   {
    "game_id": "401927370",
@@ -9771,5 +9771,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-05T01:14:15+00:00"
 }
