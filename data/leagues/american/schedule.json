@@ -4736,7 +4736,7 @@
     "key": null,
     "name": "Baylor Bears",
     "abbr": "BAY",
-    "score": 41,
+    "score": 70,
     "winner": null
    },
    "away": {
@@ -4744,13 +4744,13 @@
     "key": "memphis",
     "name": "Memphis Tigers",
     "abbr": "MEM",
-    "score": 34,
+    "score": 56,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "7:48 - 2nd"
   },
   {
    "game_id": "401911265",
@@ -4777,7 +4777,7 @@
     "key": null,
     "name": "St. Bonaventure Bonnies",
     "abbr": "SBU",
-    "score": null,
+    "score": 51,
     "winner": null
    },
    "away": {
@@ -4785,13 +4785,13 @@
     "key": "fau",
     "name": "Florida Atlantic Owls",
     "abbr": "FAU",
-    "score": null,
+    "score": 37,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "4:01 - 1st"
+   "detail": "16:00 - 2nd"
   },
   {
    "game_id": "401918981",
@@ -12509,5 +12509,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-05T18:51:49+00:00"
 }

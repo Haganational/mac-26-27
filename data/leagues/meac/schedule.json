@@ -3079,7 +3079,7 @@
     "key": "morgan-state",
     "name": "Morgan State Bears",
     "abbr": "MORG",
-    "score": null,
+    "score": 6,
     "winner": null
    },
    "away": {
@@ -3087,13 +3087,13 @@
     "key": null,
     "name": "Mercyhurst Lakers",
     "abbr": "MERC",
-    "score": null,
+    "score": 2,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:31 - 1st"
   },
   {
    "game_id": "401920744",
@@ -3120,7 +3120,7 @@
     "key": null,
     "name": "Campbell Fighting Camels",
     "abbr": "CAM",
-    "score": null,
+    "score": 13,
     "winner": null
    },
    "away": {
@@ -3128,13 +3128,13 @@
     "key": "norfolk-state",
     "name": "Norfolk State Spartans",
     "abbr": "NORF",
-    "score": null,
+    "score": 13,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "13:02 - 1st"
   },
   {
    "game_id": "401921089",
@@ -3165,7 +3165,7 @@
     "key": "delaware-state",
     "name": "Delaware State Hornets",
     "abbr": "DSU",
-    "score": null,
+    "score": 8,
     "winner": null
    },
    "away": {
@@ -3173,13 +3173,13 @@
     "key": null,
     "name": "UMBC Retrievers",
     "abbr": "UMBC",
-    "score": null,
+    "score": 4,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "14:05 - 1st"
   },
   {
    "game_id": "401921160",
@@ -3210,7 +3210,7 @@
     "key": "umes",
     "name": "Maryland Eastern Shore Hawks",
     "abbr": "UMES",
-    "score": null,
+    "score": 4,
     "winner": null
    },
    "away": {
@@ -3218,13 +3218,13 @@
     "key": null,
     "name": "North Carolina A&T Aggies",
     "abbr": "NCAT",
-    "score": null,
+    "score": 11,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "14:49 - 1st"
   },
   {
    "game_id": "401922286",
@@ -3255,7 +3255,7 @@
     "key": "nc-central",
     "name": "North Carolina Central Eagles",
     "abbr": "NCCU",
-    "score": null,
+    "score": 4,
     "winner": null
    },
    "away": {
@@ -3263,13 +3263,13 @@
     "key": null,
     "name": "South Carolina Upstate Spartans",
     "abbr": "UPST",
-    "score": null,
+    "score": 13,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "12:51 - 1st"
   },
   {
    "game_id": "401911383",
@@ -7609,5 +7609,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-05T19:13:52+00:00"
 }

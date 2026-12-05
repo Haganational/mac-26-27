@@ -3621,7 +3621,7 @@
     "key": "stonehill",
     "name": "Stonehill Skyhawks",
     "abbr": "STO",
-    "score": null,
+    "score": 33,
     "winner": null
    },
    "away": {
@@ -3629,13 +3629,13 @@
     "key": null,
     "name": "Holy Cross Crusaders",
     "abbr": "HC",
-    "score": null,
+    "score": 29,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "8:34 - 1st"
+   "detail": "15:16 - 2nd"
   },
   {
    "game_id": "401919739",
@@ -3666,7 +3666,7 @@
     "key": "chicago-state",
     "name": "Chicago State Cougars",
     "abbr": "CHST",
-    "score": null,
+    "score": 9,
     "winner": null
    },
    "away": {
@@ -3674,13 +3674,13 @@
     "key": null,
     "name": "Illinois State Redbirds",
     "abbr": "ILST",
-    "score": null,
+    "score": 4,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "17:04 - 1st"
   },
   {
    "game_id": "401919831",
@@ -3701,7 +3701,7 @@
     "key": null,
     "name": "Morgan State Bears",
     "abbr": "MORG",
-    "score": null,
+    "score": 4,
     "winner": null
    },
    "away": {
@@ -3709,13 +3709,13 @@
     "key": "mercyhurst",
     "name": "Mercyhurst Lakers",
     "abbr": "MERC",
-    "score": null,
+    "score": 2,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "16:16 - 1st"
   },
   {
    "game_id": "401919811",
@@ -3746,7 +3746,7 @@
     "key": null,
     "name": "George Washington Revolutionaries",
     "abbr": "GW",
-    "score": null,
+    "score": 13,
     "winner": null
    },
    "away": {
@@ -3754,13 +3754,13 @@
     "key": "liu",
     "name": "Long Island University Sharks",
     "abbr": "LIU",
-    "score": null,
+    "score": 4,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:13 - 1st"
   },
   {
    "game_id": "401918078",
@@ -8413,5 +8413,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-05T19:12:33+00:00"
 }

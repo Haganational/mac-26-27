@@ -5500,7 +5500,7 @@
     "key": null,
     "name": "Kentucky Wildcats",
     "abbr": "UK",
-    "score": null,
+    "score": 40,
     "winner": null
    },
    "away": {
@@ -5508,13 +5508,13 @@
     "key": "app-state",
     "name": "App State Mountaineers",
     "abbr": "APP",
-    "score": null,
+    "score": 30,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "14:41 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401921033",
@@ -5545,7 +5545,7 @@
     "key": "georgia-southern",
     "name": "Georgia Southern Eagles",
     "abbr": "GASO",
-    "score": null,
+    "score": 57,
     "winner": null
    },
    "away": {
@@ -5553,13 +5553,13 @@
     "key": null,
     "name": "Johnson C. Smith Golden Bulls",
     "abbr": "JCSU",
-    "score": null,
+    "score": 22,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "15:49 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401911944",
@@ -12876,5 +12876,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-05T18:53:43+00:00"
 }

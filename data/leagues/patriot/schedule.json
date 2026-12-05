@@ -4164,7 +4164,7 @@
     "key": null,
     "name": "Stonehill Skyhawks",
     "abbr": "STO",
-    "score": null,
+    "score": 31,
     "winner": null
    },
    "away": {
@@ -4172,13 +4172,13 @@
     "key": "holy-cross",
     "name": "Holy Cross Crusaders",
     "abbr": "HC",
-    "score": null,
+    "score": 29,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "8:48 - 1st"
+   "detail": "16:24 - 2nd"
   },
   {
    "game_id": "401920851",
@@ -4209,7 +4209,7 @@
     "key": "bucknell",
     "name": "Bucknell Bison",
     "abbr": "BUCK",
-    "score": null,
+    "score": 9,
     "winner": null
    },
    "away": {
@@ -4217,13 +4217,13 @@
     "key": null,
     "name": "St. Thomas Tommies",
     "abbr": "STMN",
-    "score": null,
+    "score": 3,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:38 - 1st"
   },
   {
    "game_id": "401920777",
@@ -4254,7 +4254,7 @@
     "key": "colgate",
     "name": "Colgate Raiders",
     "abbr": "COLG",
-    "score": null,
+    "score": 4,
     "winner": null
    },
    "away": {
@@ -4262,13 +4262,13 @@
     "key": null,
     "name": "Cornell Big Red",
     "abbr": "COR",
-    "score": null,
+    "score": 9,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:51 - 1st"
   },
   {
    "game_id": "401926759",
@@ -4299,7 +4299,7 @@
     "key": "lehigh",
     "name": "Lehigh Mountain Hawks",
     "abbr": "LEH",
-    "score": null,
+    "score": 9,
     "winner": null
    },
    "away": {
@@ -4307,13 +4307,13 @@
     "key": null,
     "name": "Monmouth Hawks",
     "abbr": "MONM",
-    "score": null,
+    "score": 7,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:53 - 1st"
   },
   {
    "game_id": "401923403",
@@ -9627,5 +9627,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-05T19:11:05+00:00"
 }

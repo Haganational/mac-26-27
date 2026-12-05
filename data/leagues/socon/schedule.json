@@ -4224,7 +4224,7 @@
     "key": "vmi",
     "name": "VMI Keydets",
     "abbr": "VMI",
-    "score": null,
+    "score": 31,
     "winner": null
    },
    "away": {
@@ -4232,13 +4232,13 @@
     "key": "etsu",
     "name": "East Tennessee State Buccaneers",
     "abbr": "ETSU",
-    "score": null,
+    "score": 33,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "12:15 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401911820",
@@ -4269,7 +4269,7 @@
     "key": "western-carolina",
     "name": "Western Carolina Catamounts",
     "abbr": "WCU",
-    "score": null,
+    "score": 38,
     "winner": null
    },
    "away": {
@@ -4277,13 +4277,13 @@
     "key": "the-citadel",
     "name": "The Citadel Bulldogs",
     "abbr": "CIT",
-    "score": null,
+    "score": 22,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "11:58 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401920979",
@@ -10075,5 +10075,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-05T19:00:20+00:00"
 }

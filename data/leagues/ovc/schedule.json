@@ -3622,7 +3622,7 @@
     "key": null,
     "name": "Bellarmine Knights",
     "abbr": "BELL",
-    "score": null,
+    "score": 9,
     "winner": null
    },
    "away": {
@@ -3630,13 +3630,13 @@
     "key": "eastern-illinois",
     "name": "Eastern Illinois Panthers",
     "abbr": "EIU",
-    "score": null,
+    "score": 6,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:59 - 1st"
   },
   {
    "game_id": "401929041",
@@ -3672,7 +3672,7 @@
     "key": "lindenwood",
     "name": "Lindenwood Lions",
     "abbr": "LIN",
-    "score": null,
+    "score": 4,
     "winner": null
    },
    "away": {
@@ -3680,13 +3680,13 @@
     "key": null,
     "name": "Omaha Mavericks",
     "abbr": "OMA",
-    "score": null,
+    "score": 6,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "16:58 - 1st"
   },
   {
    "game_id": "401920967",
@@ -3717,7 +3717,7 @@
     "key": "morehead-state",
     "name": "Morehead State Eagles",
     "abbr": "MORE",
-    "score": null,
+    "score": 2,
     "winner": null
    },
    "away": {
@@ -3725,13 +3725,13 @@
     "key": null,
     "name": "Presbyterian Blue Hose",
     "abbr": "PRES",
-    "score": null,
+    "score": 0,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "16:31 - 1st"
   },
   {
    "game_id": "401926147",
@@ -8554,5 +8554,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-05T19:08:26+00:00"
 }

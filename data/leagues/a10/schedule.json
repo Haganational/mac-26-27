@@ -5195,7 +5195,7 @@
     "key": null,
     "name": "Florida State Seminoles",
     "abbr": "FSU",
-    "score": 51,
+    "score": 77,
     "winner": null
    },
    "away": {
@@ -5203,13 +5203,13 @@
     "key": "dayton",
     "name": "Dayton Flyers",
     "abbr": "DAY",
-    "score": 48,
+    "score": 62,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "9:46 - 2nd"
   },
   {
    "game_id": "401909538",
@@ -5236,7 +5236,7 @@
     "key": "rhode-island",
     "name": "Rhode Island Rams",
     "abbr": "URI",
-    "score": 33,
+    "score": 54,
     "winner": null
    },
    "away": {
@@ -5244,13 +5244,13 @@
     "key": null,
     "name": "Providence Friars",
     "abbr": "PROV",
-    "score": 38,
+    "score": 53,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "9:17 - 2nd"
   },
   {
    "game_id": "401911265",
@@ -5277,7 +5277,7 @@
     "key": "st-bonaventure",
     "name": "St. Bonaventure Bonnies",
     "abbr": "SBU",
-    "score": null,
+    "score": 48,
     "winner": null
    },
    "away": {
@@ -5285,13 +5285,13 @@
     "key": null,
     "name": "Florida Atlantic Owls",
     "abbr": "FAU",
-    "score": null,
+    "score": 35,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "5:56 - 1st"
+   "detail": "17:22 - 2nd"
   },
   {
    "game_id": "401919811",
@@ -13237,5 +13237,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-05T18:46:54+00:00"
 }

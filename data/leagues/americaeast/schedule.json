@@ -3929,7 +3929,7 @@
     "key": "maine",
     "name": "Maine Black Bears",
     "abbr": "ME",
-    "score": null,
+    "score": 32,
     "winner": null
    },
    "away": {
@@ -3937,13 +3937,13 @@
     "key": null,
     "name": "Stony Brook Seawolves",
     "abbr": "STBK",
-    "score": null,
+    "score": 38,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "10:15 - 1st"
+   "detail": "14:53 - 2nd"
   },
   {
    "game_id": "401921089",
@@ -3974,7 +3974,7 @@
     "key": null,
     "name": "Delaware State Hornets",
     "abbr": "DSU",
-    "score": null,
+    "score": 6,
     "winner": null
    },
    "away": {
@@ -3982,13 +3982,13 @@
     "key": "umbc",
     "name": "UMBC Retrievers",
     "abbr": "UMBC",
-    "score": null,
+    "score": 4,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:32 - 1st"
   },
   {
    "game_id": "401911282",
@@ -8968,5 +8968,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-05T19:09:45+00:00"
 }

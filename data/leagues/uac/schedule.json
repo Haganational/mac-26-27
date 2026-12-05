@@ -3298,7 +3298,7 @@
     "key": "central-arkansas",
     "name": "Central Arkansas Bears",
     "abbr": "CARK",
-    "score": null,
+    "score": 10,
     "winner": null
    },
    "away": {
@@ -3306,13 +3306,13 @@
     "key": null,
     "name": "Kansas Christian Falcons",
     "abbr": "KCC",
-    "score": null,
+    "score": 5,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "17:59 - 1st"
   },
   {
    "game_id": "401909711",
@@ -9140,5 +9140,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-05T19:06:00+00:00"
 }
