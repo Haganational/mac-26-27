@@ -70,7 +70,7 @@ Buck Tolley edits The Martin Argus and believes every Skyhawks win belongs on a 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -96,3 +96,4 @@ Buck Tolley edits The Martin Argus and believes every Skyhawks win belongs on a 
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/uac/games/401926735.html <!-- post:401926735:preview -->
 - 2026-12-03: W 72-67 at Eastern Kentucky Colonels. Barometer 73 (buoyant). <!-- g:401926735 -->
 - 2026-12-03: Social recap posted (W 72-67 vs Eastern Kentucky Colonels): https://hardwoodbricks.com/uac/games/401926735.html <!-- post:401926735:recap -->
+- 2026-12-05: Social preview posted: https://hardwoodbricks.com/ovc/games/401921822.html <!-- post:401921822:preview -->

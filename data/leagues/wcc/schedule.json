@@ -3931,21 +3931,21 @@
     "key": "loyola-marymount",
     "name": "Loyola Marymount Lions",
     "abbr": "LMU",
-    "score": 41,
-    "winner": null
+    "score": 56,
+    "winner": false
    },
    "away": {
     "espn_id": "62",
     "key": null,
     "name": "Hawai'i Rainbow Warriors",
     "abbr": "HAW",
-    "score": 49,
-    "winner": null
+    "score": 61,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "9:47 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917558",
@@ -9692,5 +9692,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T04:23:57+00:00"
+ "live_at": "2026-12-05T05:01:21+00:00"
 }
