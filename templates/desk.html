@@ -148,6 +148,7 @@
         <button class="btn go co-only" id="send" type="button">Send</button>
         <button class="btn" id="clear" type="button">New</button>
         <span class="msg" id="msg"></span>
+        <div class="postready ed-only" id="postready" hidden style="margin-top:10px;padding:10px 12px;border:1px solid var(--grid)"></div>
       </div>
     </section>
     <section>
@@ -447,15 +448,38 @@
   }
 
   // One click: save (new draft or update) and merge it straight away.
+  // Copy post (Dec 5 2026): the dispatch is on the site within seconds of Publish ("Just in"); its own page,
+  // which the link card on Threads and Bluesky reads, follows a few minutes later. The text names the game,
+  // the gym and the date instead of "tonight", so the post still reads right next week.
+  function postReady(f, path) {
+    const stem = path.split('/').pop().replace(/\.md$/, '');
+    const url = location.origin + location.pathname.replace(/desk\.html$/, '') + (f.article ? 'articles/' : 'notes/') + stem + '.html';
+    const g = f.game ? gameById.get(f.game) : null;
+    const text = [f.title, g && g.post, url].filter(Boolean).join('\n');
+    const box = $('#postready');
+    box.hidden = false;
+    box.innerHTML = `<b>Copy post</b> for Threads, Bluesky and YouTube: <pre style="white-space:pre-wrap;font-size:13px;margin:6px 0">${esc(text)}</pre><button class="btn go" type="button" id="copypost">Copy post</button> <span class="dim" id="pagestate">Its page is going up (a few minutes). The dispatch already shows on the site as "Just in".</span>`;
+    $('#copypost').onclick = () => navigator.clipboard.writeText(text).then(() => { $('#copypost').textContent = 'Copied'; });
+    let tries = 0;
+    const poll = setInterval(async () => {
+      if (++tries > 40) return clearInterval(poll);
+      try {
+        const r = await fetch(url, { method: 'HEAD', cache: 'no-store' });
+        if (r.ok) { clearInterval(poll); const el = $('#pagestate'); if (el) el.innerHTML = `Its page is live: <a href="${esc(url)}" target="_blank" rel="noopener">open it</a>. Link cards will show the photo and headline now.`; }
+      } catch (e) {}
+    }, 30000);
+  }
+
   async function publishNow() {
     if (!(await save(true))) return;
-    const pr = editing.pr, branch = editing.branch;
+    const pr = editing.pr, branch = editing.branch, f = form(), path = editing.path;
     $('#save').disabled = $('#pubnow').disabled = true;
     say('Publishing…');
     try {
       await merge(pr, branch);
       reset();
-      say('Published. The site updates for everyone in about 3 minutes.');
+      say('Published. It shows on the site as "Just in" right away; its own page follows in a few minutes.');
+      postReady(f, path);
     } catch (e) { say('Saved as a draft, but publishing failed: ' + esc(e.message) + '. Try Publish on it below.', true); }
     $('#save').disabled = $('#pubnow').disabled = false;
     loadDrafts();
@@ -491,7 +515,7 @@
       } else if (b.dataset.act === 'publish') {
         await merge(pr, branch);
         if (editing && editing.pr === pr) reset();
-        say('Published. The site updates for everyone in about 3 minutes.');
+        say('Published. It shows on the site as "Just in" right away; its own page follows in a few minutes.');
       } else if (b.dataset.act === 'discard') {
         await gh(`/pulls/${pr}`, { method: 'PATCH', body: JSON.stringify({ state: 'closed' }) });
         await gh(`/git/refs/heads/${branch}`, { method: 'DELETE' }).catch(() => {});

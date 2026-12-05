@@ -124,7 +124,7 @@ def collect(site_root: Path | None = None) -> list[dict[str, Any]]:
         article = (meta.get("format") or "").lower() == "article"
         words = re.sub(r"\s+", " ", re.sub(r"[*_>#\[\]]|\(https?://[^)]*\)", "", body)).strip().split()
         story = {"title": meta.get("title") or "From the fieldhouse", "league": lg.short,
-                 "href": f"{lg.path}articles/{path.stem}.html" if article else f"{lg.path}notes.html#n-{path.stem}",
+                 "href": lg.path + notes.href_of(meta, path.stem),
                  "published": notes._published(meta, path.stem), "date": meta.get("date") or path.stem[:10],
                  "dek": " ".join(words[:40]) + ("…" if len(words) > 40 else ""), "author": meta.get("author") or ""}
         for t in detect(meta, body, lg.key, site_root):

@@ -120,6 +120,8 @@
     </section>
   </div>
 
+  <div data-live-notes hidden data-game="{{ g.game_id }}" data-root="../" data-known="{{ (game_notes or [])|map(attribute='slug')|join(' ') }}"></div>
+  <script src="../static/livenotes.js?v={{ asset_v }}" defer></script>
   {% if game_notes %}
   <section>
     <h2>Fieldhouse Notes</h2>

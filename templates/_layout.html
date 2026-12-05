@@ -196,8 +196,9 @@
     {%- if n.game_id and game_links.get(n.game_id) %} · <a href="{{ root }}{{ game_links[n.game_id].href }}">{{ game_links[n.game_id].label }}</a>{% endif %}
     {%- for t in n.teams %}{% set tm = nav_teams|selectattr('key', 'equalto', t)|first %}{% if tm %} · <a href="{{ root }}teams/{{ t }}.html">{{ tm.short }}</a>{% endif %}{% endfor %}
     {%- if n.player and player_links.get(n.player) %} · <a href="{{ root }}{{ player_links[n.player].href }}">{{ player_links[n.player].label }}</a>{% endif %}
+    {%- if not n.article and n.href %} · <a class="perma" href="{{ root }}{{ n.href }}" title="This dispatch's own page">link</a>{% endif %}
     <a class="author-only edit" href="{{ root }}desk.html?edit={{ n.file|urlencode }}">edit</a></div>
-  {% if n.article %}<h3><a href="{{ root }}{{ n.href }}">{{ n.title or 'Article' }}</a></h3>{% elif n.title %}<h3>{{ n.title }}</h3>{% endif %}
+  {% if n.article %}<h3><a href="{{ root }}{{ n.href }}">{{ n.title or 'Article' }}</a></h3>{% elif n.title %}<h3><a href="{{ root }}{{ n.href }}">{{ n.title }}</a></h3>{% endif %}
   {% if n.author %}{{ byline(n, root) }}{% endif %}
   {% if n.article %}<div class="body"><p>{{ n.text|truncate(260) }}</p><p><a class="read-on" href="{{ root }}{{ n.href }}">Read the article →</a></p></div>{% else %}
   <div class="body">{{ n.html|safe }}</div>
