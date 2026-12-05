@@ -4320,7 +4320,7 @@
     "key": "detroit-mercy",
     "name": "Detroit Mercy Titans",
     "abbr": "DETM",
-    "score": 46,
+    "score": 65,
     "winner": null
    },
    "away": {
@@ -4328,13 +4328,13 @@
     "key": "northern-kentucky",
     "name": "Northern Kentucky Norse",
     "abbr": "NKU",
-    "score": 39,
+    "score": 65,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "11:34 - 2nd"
+   "detail": "0:15 - 2nd"
   },
   {
    "game_id": "401919213",
@@ -4365,7 +4365,7 @@
     "key": "robert-morris",
     "name": "Robert Morris Colonials",
     "abbr": "RMU",
-    "score": 26,
+    "score": 59,
     "winner": null
    },
    "away": {
@@ -4373,13 +4373,13 @@
     "key": "youngstown-state",
     "name": "Youngstown State Penguins",
     "abbr": "YSU",
-    "score": 47,
+    "score": 69,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_END_PERIOD",
    "completed": false,
    "live": true,
-   "detail": "11:43 - 2nd"
+   "detail": "End of 2nd"
   },
   {
    "game_id": "401919212",
@@ -4410,7 +4410,7 @@
     "key": "purdue-fort-wayne",
     "name": "Purdue Fort Wayne Mastodons",
     "abbr": "PFW",
-    "score": 15,
+    "score": 37,
     "winner": null
    },
    "away": {
@@ -4418,13 +4418,13 @@
     "key": "cleveland-state",
     "name": "Cleveland State Vikings",
     "abbr": "CLE",
-    "score": 22,
+    "score": 33,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "9:37 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401919209",
@@ -4455,7 +4455,7 @@
     "key": "green-bay",
     "name": "Green Bay Phoenix",
     "abbr": "GB",
-    "score": 21,
+    "score": 43,
     "winner": null
    },
    "away": {
@@ -4463,13 +4463,13 @@
     "key": "wright-state",
     "name": "Wright State Raiders",
     "abbr": "WRST",
-    "score": 14,
+    "score": 37,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "11:00 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401919211",
@@ -4500,7 +4500,7 @@
     "key": "iu-indy",
     "name": "IU Indianapolis Jaguars",
     "abbr": "IUIN",
-    "score": 19,
+    "score": 42,
     "winner": null
    },
    "away": {
@@ -4508,13 +4508,13 @@
     "key": "oakland",
     "name": "Oakland Golden Grizzlies",
     "abbr": "OAK",
-    "score": 28,
+    "score": 55,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "9:16 - 1st"
+   "detail": "18:19 - 2nd"
   },
   {
    "game_id": "401919208",
@@ -4541,7 +4541,7 @@
     "key": "northern-illinois",
     "name": "Northern Illinois Huskies",
     "abbr": "NIU",
-    "score": null,
+    "score": 2,
     "winner": null
    },
    "away": {
@@ -4549,13 +4549,13 @@
     "key": "milwaukee",
     "name": "Milwaukee Panthers",
     "abbr": "MILW",
-    "score": null,
+    "score": 0,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "18:48 - 1st"
   },
   {
    "game_id": "401928813",
@@ -10897,5 +10897,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T19:26:07+00:00"
+ "live_at": "2026-12-05T20:04:49+00:00"
 }

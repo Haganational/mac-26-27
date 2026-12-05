@@ -27,9 +27,9 @@ Mary Beth Yount runs The Boiling Springs Sentinel out of a back room that smells
 
 ## Barometer
 
-**50 of 100, steady.** Record 3-6 (0-0 in conference), streak W2, last five LLLWW.
+**44 of 100, testy.** Record 3-7 (0-0 in conference), streak L1, last five LLWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Mary editorializes: 60% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Mary editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -91,3 +91,4 @@ Mary Beth Yount runs The Boiling Springs Sentinel out of a back room that smells
 - 2026-12-02: W 100-68 vs Bob Jones Bruins. Barometer 50 (steady). <!-- g:401911396 -->
 - 2026-12-02: Social recap posted (W 100-68 vs Bob Jones Bruins): https://hardwoodbricks.com/bigsouth/games/401911396.html <!-- post:401911396:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/asun/games/401911397.html <!-- post:401911397:preview -->
+- 2026-12-05: L 75-86 vs Queens University Royals. Barometer 44 (testy). <!-- g:401911397 -->

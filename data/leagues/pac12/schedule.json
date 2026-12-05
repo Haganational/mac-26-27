@@ -3304,7 +3304,7 @@
     "key": "fresno-state",
     "name": "Fresno State Bulldogs",
     "abbr": "FRES",
-    "score": null,
+    "score": 29,
     "winner": null
    },
    "away": {
@@ -3312,13 +3312,13 @@
     "key": null,
     "name": "Southern Jaguars",
     "abbr": "SOU",
-    "score": null,
+    "score": 21,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "6:14 - 1st"
   },
   {
    "game_id": "401924914",
@@ -8507,5 +8507,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-05T20:10:23+00:00"
 }

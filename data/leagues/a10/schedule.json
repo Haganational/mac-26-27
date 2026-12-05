@@ -5277,21 +5277,21 @@
     "key": "st-bonaventure",
     "name": "St. Bonaventure Bonnies",
     "abbr": "SBU",
-    "score": 73,
-    "winner": null
+    "score": 77,
+    "winner": true
    },
    "away": {
     "espn_id": "2226",
     "key": null,
     "name": "Florida Atlantic Owls",
     "abbr": "FAU",
-    "score": 64,
-    "winner": null
+    "score": 72,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "2:52 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401919811",
@@ -5322,7 +5322,7 @@
     "key": "george-washington",
     "name": "George Washington Revolutionaries",
     "abbr": "GW",
-    "score": 22,
+    "score": 41,
     "winner": null
    },
    "away": {
@@ -5330,13 +5330,13 @@
     "key": null,
     "name": "Long Island University Sharks",
     "abbr": "LIU",
-    "score": 12,
+    "score": 26,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "5:39 - 1st"
+   "detail": "17:01 - 2nd"
   },
   {
    "game_id": "401929278",
@@ -5367,7 +5367,7 @@
     "key": null,
     "name": "Drexel Dragons",
     "abbr": "DREX",
-    "score": 13,
+    "score": 23,
     "winner": null
    },
    "away": {
@@ -5375,13 +5375,13 @@
     "key": "la-salle",
     "name": "La Salle Explorers",
     "abbr": "LAS",
-    "score": 25,
+    "score": 35,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "9:45 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401911244",
@@ -5412,7 +5412,7 @@
     "key": null,
     "name": "Old Dominion Monarchs",
     "abbr": "ODU",
-    "score": 27,
+    "score": 40,
     "winner": null
    },
    "away": {
@@ -5420,13 +5420,13 @@
     "key": "richmond",
     "name": "Richmond Spiders",
     "abbr": "RICH",
-    "score": 21,
+    "score": 43,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "5:08 - 1st"
+   "detail": "14:48 - 2nd"
   },
   {
    "game_id": "401921011",
@@ -13238,5 +13238,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T19:32:11+00:00"
+ "live_at": "2026-12-05T20:09:10+00:00"
 }

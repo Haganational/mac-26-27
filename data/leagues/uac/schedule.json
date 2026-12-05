@@ -3298,7 +3298,7 @@
     "key": "central-arkansas",
     "name": "Central Arkansas Bears",
     "abbr": "CARK",
-    "score": 72,
+    "score": 115,
     "winner": null
    },
    "away": {
@@ -3306,13 +3306,13 @@
     "key": null,
     "name": "Kansas Christian Falcons",
     "abbr": "KCC",
-    "score": 33,
+    "score": 44,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "5:37 - 2nd"
   },
   {
    "game_id": "401909711",
@@ -3343,7 +3343,7 @@
     "key": null,
     "name": "Pittsburgh Panthers",
     "abbr": "PITT",
-    "score": null,
+    "score": 16,
     "winner": null
    },
    "away": {
@@ -3351,13 +3351,13 @@
     "key": "tarleton-state",
     "name": "Tarleton State Texans",
     "abbr": "TAR",
-    "score": null,
+    "score": 13,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "10:11 - 1st"
   },
   {
    "game_id": "401917956",
@@ -9141,5 +9141,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T19:47:11+00:00"
+ "live_at": "2026-12-05T20:19:54+00:00"
 }

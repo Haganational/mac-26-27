@@ -5500,21 +5500,21 @@
     "key": null,
     "name": "Kentucky Wildcats",
     "abbr": "UK",
-    "score": 65,
-    "winner": null
+    "score": 76,
+    "winner": true
    },
    "away": {
     "espn_id": "2026",
     "key": "app-state",
     "name": "App State Mountaineers",
     "abbr": "APP",
-    "score": 54,
-    "winner": null
+    "score": 65,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "7:10 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401921033",
@@ -5545,21 +5545,21 @@
     "key": "georgia-southern",
     "name": "Georgia Southern Eagles",
     "abbr": "GASO",
-    "score": 86,
-    "winner": null
+    "score": 103,
+    "winner": true
    },
    "away": {
     "espn_id": "2304",
     "key": null,
     "name": "Johnson C. Smith Golden Bulls",
     "abbr": "JCSU",
-    "score": 46,
-    "winner": null
+    "score": 62,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "7:31 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911944",
@@ -5586,7 +5586,7 @@
     "key": "ul-monroe",
     "name": "UL Monroe Warhawks",
     "abbr": "ULM",
-    "score": 31,
+    "score": 55,
     "winner": null
    },
    "away": {
@@ -5594,13 +5594,13 @@
     "key": "georgia-state",
     "name": "Georgia State Panthers",
     "abbr": "GAST",
-    "score": 33,
+    "score": 56,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "2:32 - 1st"
+   "detail": "14:28 - 2nd"
   },
   {
    "game_id": "401911244",
@@ -5631,7 +5631,7 @@
     "key": "old-dominion",
     "name": "Old Dominion Monarchs",
     "abbr": "ODU",
-    "score": 27,
+    "score": 43,
     "winner": null
    },
    "away": {
@@ -5639,13 +5639,13 @@
     "key": null,
     "name": "Richmond Spiders",
     "abbr": "RICH",
-    "score": 28,
+    "score": 43,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "3:13 - 1st"
+   "detail": "12:37 - 2nd"
   },
   {
    "game_id": "401925712",
@@ -5676,7 +5676,7 @@
     "key": "coastal-carolina",
     "name": "Coastal Carolina Chanticleers",
     "abbr": "CCU",
-    "score": null,
+    "score": 9,
     "winner": null
    },
    "away": {
@@ -5684,13 +5684,13 @@
     "key": null,
     "name": "Winthrop Eagles",
     "abbr": "WIN",
-    "score": null,
+    "score": 5,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "16:06 - 1st"
   },
   {
    "game_id": "401929621",
@@ -5721,7 +5721,7 @@
     "key": "south-alabama",
     "name": "South Alabama Jaguars",
     "abbr": "USA",
-    "score": null,
+    "score": 6,
     "winner": null
    },
    "away": {
@@ -5729,13 +5729,13 @@
     "key": null,
     "name": "UTSA Roadrunners",
     "abbr": "UTSA",
-    "score": null,
+    "score": 9,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "14:36 - 1st"
   },
   {
    "game_id": "401919023",
@@ -12877,5 +12877,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T19:37:33+00:00"
+ "live_at": "2026-12-05T20:13:01+00:00"
 }

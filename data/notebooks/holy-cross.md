@@ -27,9 +27,9 @@ Frank Moriarty edits The Worcester Clarion and believes every Crusaders win dese
 
 ## Barometer
 
-**28 of 100, despondent.** Record 1-8 (0-0 in conference), streak L2, last five LLWLL.
+**25 of 100, despondent.** Record 1-9 (0-0 in conference), streak L3, last five LWLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Frank editorializes: 74% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Frank editorializes: 76% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Frank Moriarty edits The Worcester Clarion and believes every Crusaders win dese
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -95,3 +95,5 @@ Frank Moriarty edits The Worcester Clarion and believes every Crusaders win dese
 - 2026-12-03: L 54-89 at Northeastern Huskies. Barometer 28 (despondent). <!-- g:401920748 -->
 - 2026-12-03: Social recap posted (L 54-89 vs Northeastern Huskies): https://hardwoodbricks.com/caa/games/401920748.html <!-- post:401920748:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/patriot/games/401919852.html <!-- post:401919852:preview -->
+- 2026-12-05: L 68-70 at Stonehill Skyhawks. Barometer 25 (despondent). <!-- g:401919852 -->
+- 2026-12-05: Social recap posted (L 68-70 vs Stonehill Skyhawks): https://hardwoodbricks.com/patriot/games/401919852.html <!-- post:401919852:recap -->

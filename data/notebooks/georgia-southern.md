@@ -27,9 +27,9 @@ Luke Bramlett spent ten years as a pest-control technician in Bulloch County, wh
 
 ## Barometer
 
-**32 of 100, testy.** Record 3-7 (0-0 in conference), streak L3, last five WWLLL.
+**45 of 100, steady.** Record 4-7 (0-0 in conference), streak W1, last five WLLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Luke editorializes: 71% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Luke editorializes: 63% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Luke Bramlett spent ten years as a pest-control technician in Bulloch County, wh
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -96,3 +96,5 @@ Luke Bramlett spent ten years as a pest-control technician in Bulloch County, wh
 - 2026-12-03: L 81-88 at South Carolina Upstate Spartans. Barometer 32 (testy). <!-- g:401921032 -->
 - 2026-12-03: Social recap posted (L 81-88 vs South Carolina Upstate Spartans): https://hardwoodbricks.com/sunbelt/games/401921032.html <!-- post:401921032:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401921033.html <!-- post:401921033:preview -->
+- 2026-12-05: W 103-62 vs Johnson C. Smith Golden Bulls. Barometer 45 (steady). <!-- g:401921033 -->
+- 2026-12-05: Social recap posted (W 103-62 vs Johnson C. Smith Golden Bulls): https://hardwoodbricks.com/sunbelt/games/401921033.html <!-- post:401921033:recap -->

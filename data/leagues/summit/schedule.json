@@ -3650,7 +3650,7 @@
     "key": null,
     "name": "Lindenwood Lions",
     "abbr": "LIN",
-    "score": 28,
+    "score": 44,
     "winner": null
    },
    "away": {
@@ -3658,13 +3658,13 @@
     "key": "omaha",
     "name": "Omaha Mavericks",
     "abbr": "OMA",
-    "score": 37,
+    "score": 53,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "2:12 - 1st"
+   "detail": "16:28 - 2nd"
   },
   {
    "game_id": "401920851",
@@ -3695,7 +3695,7 @@
     "key": null,
     "name": "Bucknell Bison",
     "abbr": "BUCK",
-    "score": 30,
+    "score": 52,
     "winner": null
    },
    "away": {
@@ -3703,13 +3703,13 @@
     "key": "st-thomas",
     "name": "St. Thomas Tommies",
     "abbr": "STMN",
-    "score": 27,
+    "score": 49,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "11:16 - 2nd"
   },
   {
    "game_id": "401911536",
@@ -8106,5 +8106,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T19:46:13+00:00"
+ "live_at": "2026-12-05T20:19:13+00:00"
 }

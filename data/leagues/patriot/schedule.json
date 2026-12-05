@@ -4164,21 +4164,21 @@
     "key": null,
     "name": "Stonehill Skyhawks",
     "abbr": "STO",
-    "score": 59,
-    "winner": null
+    "score": 70,
+    "winner": true
    },
    "away": {
     "espn_id": "107",
     "key": "holy-cross",
     "name": "Holy Cross Crusaders",
     "abbr": "HC",
-    "score": 59,
-    "winner": null
+    "score": 68,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "1:44 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final/OT"
   },
   {
    "game_id": "401920851",
@@ -4209,7 +4209,7 @@
     "key": "bucknell",
     "name": "Bucknell Bison",
     "abbr": "BUCK",
-    "score": 30,
+    "score": 53,
     "winner": null
    },
    "away": {
@@ -4217,13 +4217,13 @@
     "key": null,
     "name": "St. Thomas Tommies",
     "abbr": "STMN",
-    "score": 27,
+    "score": 52,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "9:26 - 2nd"
   },
   {
    "game_id": "401920777",
@@ -4254,7 +4254,7 @@
     "key": "colgate",
     "name": "Colgate Raiders",
     "abbr": "COLG",
-    "score": 42,
+    "score": 59,
     "winner": null
    },
    "away": {
@@ -4262,13 +4262,13 @@
     "key": null,
     "name": "Cornell Big Red",
     "abbr": "COR",
-    "score": 44,
+    "score": 60,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "9:45 - 2nd"
   },
   {
    "game_id": "401926759",
@@ -4299,7 +4299,7 @@
     "key": "lehigh",
     "name": "Lehigh Mountain Hawks",
     "abbr": "LEH",
-    "score": 28,
+    "score": 39,
     "winner": null
    },
    "away": {
@@ -4307,13 +4307,13 @@
     "key": null,
     "name": "Monmouth Hawks",
     "abbr": "MONM",
-    "score": 27,
+    "score": 36,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "15:00 - 1st"
+   "detail": "13:35 - 2nd"
   },
   {
    "game_id": "401923403",
@@ -9628,5 +9628,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T19:51:11+00:00"
+ "live_at": "2026-12-05T20:22:50+00:00"
 }

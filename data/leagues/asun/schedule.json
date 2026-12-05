@@ -3234,7 +3234,7 @@
     "key": null,
     "name": "Gardner-Webb Runnin' Bulldogs",
     "abbr": "GWEB",
-    "score": 47,
+    "score": 74,
     "winner": null
    },
    "away": {
@@ -3242,13 +3242,13 @@
     "key": "queens",
     "name": "Queens University Royals",
     "abbr": "QUC",
-    "score": 57,
+    "score": 81,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "11:55 - 2nd"
+   "detail": "1:12 - 2nd"
   },
   {
    "game_id": "401921109",
@@ -3279,7 +3279,7 @@
     "key": "bellarmine",
     "name": "Bellarmine Knights",
     "abbr": "BELL",
-    "score": 28,
+    "score": 50,
     "winner": null
    },
    "away": {
@@ -3287,13 +3287,13 @@
     "key": null,
     "name": "Eastern Illinois Panthers",
     "abbr": "EIU",
-    "score": 15,
+    "score": 40,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "9:00 - 1st"
+   "detail": "17:18 - 2nd"
   },
   {
    "game_id": "401922226",
@@ -3320,7 +3320,7 @@
     "key": "north-florida",
     "name": "North Florida Ospreys",
     "abbr": "UNF",
-    "score": 20,
+    "score": 44,
     "winner": null
    },
    "away": {
@@ -3328,13 +3328,13 @@
     "key": null,
     "name": "Florida Polytechnic Phoenix",
     "abbr": "FLO",
-    "score": 14,
+    "score": 34,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "10:19 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401922255",
@@ -3365,7 +3365,7 @@
     "key": "west-florida",
     "name": "West Florida Argonauts",
     "abbr": "UWF",
-    "score": 18,
+    "score": 58,
     "winner": null
    },
    "away": {
@@ -3373,13 +3373,13 @@
     "key": null,
     "name": "Pensacola Christian PENSACOLA CHRISTIAN",
     "abbr": "PCC",
-    "score": 6,
+    "score": 17,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "11:36 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401920881",
@@ -3406,7 +3406,7 @@
     "key": "jacksonville",
     "name": "Jacksonville Dolphins",
     "abbr": "JAX",
-    "score": null,
+    "score": 2,
     "winner": null
    },
    "away": {
@@ -3414,13 +3414,13 @@
     "key": null,
     "name": "Florida International Panthers",
     "abbr": "FIU",
-    "score": null,
+    "score": 0,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "19:14 - 1st"
   },
   {
    "game_id": "401920711",
@@ -8427,5 +8427,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T19:25:10+00:00"
+ "live_at": "2026-12-05T20:04:08+00:00"
 }
