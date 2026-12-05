@@ -96,3 +96,4 @@ Monica Ruiz edits The Tenleytown Mercury and covers the Eagles as the hardest-wo
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/patriot/games/401912216.html <!-- post:401912216:preview -->
 - 2026-12-03: L 81-89 at Maryland Terrapins. Barometer 55 (steady). <!-- g:401912216 -->
 - 2026-12-03: Social recap posted (L 81-89 vs Maryland Terrapins): https://hardwoodbricks.com/patriot/games/401912216.html <!-- post:401912216:recap -->
+- 2026-12-05: Social preview posted: https://hardwoodbricks.com/patriot/games/401912217.html <!-- post:401912217:preview -->

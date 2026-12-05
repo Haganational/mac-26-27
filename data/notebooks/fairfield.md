@@ -88,3 +88,4 @@ Olivia Romano grew up in Stratford, spent a few years keeping architects on sche
 - 2026-12-03: Social preview posted: https://hardwoodbricks.com/metro/games/401924765.html <!-- post:401924765:preview -->
 - 2026-12-05: W 81-70 vs Manhattan. Barometer 82 (giddy). <!-- g:401924765 -->
 - 2026-12-05: Social recap posted (W 81-70 vs Manhattan): https://hardwoodbricks.com/metro/games/401924765.html <!-- post:401924765:recap -->
+- 2026-12-05: Social preview posted: https://hardwoodbricks.com/metro/games/401924766.html <!-- post:401924766:preview -->

@@ -68,7 +68,7 @@ Clint Mattingly edits The Evansville Lantern and is as proud of the Screaming Ea
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -95,3 +95,4 @@ Clint Mattingly edits The Evansville Lantern and is as proud of the Screaming Ea
 - 2026-11-30: Social preview posted: https://hardwoodbricks.com/uac/games/401917906.html <!-- post:401917906:preview -->
 - 2026-12-01: L 68-84 at West Georgia Wolves. Barometer 23 (despondent). <!-- g:401917906 -->
 - 2026-12-01: Social recap posted (L 68-84 vs West Georgia Wolves): https://hardwoodbricks.com/uac/games/401917906.html <!-- post:401917906:recap -->
+- 2026-12-05: Social preview posted: https://hardwoodbricks.com/mvc/games/401923396.html <!-- post:401923396:preview -->

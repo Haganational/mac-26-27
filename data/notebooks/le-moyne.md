@@ -68,7 +68,7 @@ Gina Russo edits The Syracuse Courant and believes the most important part of an
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 10
+- Social posts on their games: 11
 
 ## Log
 
@@ -99,3 +99,4 @@ Gina Russo edits The Syracuse Courant and believes the most important part of an
 - 2026-12-02: Social preview posted: https://hardwoodbricks.com/americaeast/games/401911281.html <!-- post:401911281:preview -->
 - 2026-12-04: L 59-60 vs Binghamton Bearcats. Barometer 41 (testy). <!-- g:401911281 -->
 - 2026-12-04: Social recap posted (L 59-60 vs Binghamton Bearcats): https://hardwoodbricks.com/americaeast/games/401911281.html <!-- post:401911281:recap -->
+- 2026-12-05: Social preview posted: https://hardwoodbricks.com/nec/games/401918078.html <!-- post:401918078:preview -->

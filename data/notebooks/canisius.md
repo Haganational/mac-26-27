@@ -95,3 +95,4 @@ Paulie Brennan drove a Buffalo snowplow for most of his working life and tended 
 - 2026-12-03: Social preview posted: https://hardwoodbricks.com/metro/games/401920281.html <!-- post:401920281:preview -->
 - 2026-12-05: L 59-70 vs Rider. Barometer 33 (testy). <!-- g:401920281 -->
 - 2026-12-05: Social recap posted (L 59-70 vs Rider): https://hardwoodbricks.com/metro/games/401920281.html <!-- post:401920281:recap -->
+- 2026-12-05: Social preview posted: https://hardwoodbricks.com/metro/games/401920282.html <!-- post:401920282:preview -->

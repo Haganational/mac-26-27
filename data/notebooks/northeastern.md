@@ -68,7 +68,7 @@ Nora Sullivan grew up in Dorchester, did a string of co-ops through school, and 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -91,3 +91,4 @@ Nora Sullivan grew up in Dorchester, did a string of co-ops through school, and 
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/caa/games/401920748.html <!-- post:401920748:preview -->
 - 2026-12-03: W 89-54 vs Holy Cross Crusaders. Barometer 44 (testy). <!-- g:401920748 -->
 - 2026-12-03: Social recap posted (W 89-54 vs Holy Cross Crusaders): https://hardwoodbricks.com/caa/games/401920748.html <!-- post:401920748:recap -->
+- 2026-12-05: Social preview posted: https://hardwoodbricks.com/ivy/games/401920749.html <!-- post:401920749:preview -->

@@ -63,7 +63,7 @@ Brooke Tremblay talks fast, roots hard, and has not taken off her headset since 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -88,3 +88,4 @@ Brooke Tremblay talks fast, roots hard, and has not taken off her headset since 
 - 2026-12-03: Social preview posted: https://hardwoodbricks.com/metro/games/401924812.html <!-- post:401924812:preview -->
 - 2026-12-05: L 75-78 at Siena. Barometer 43 (testy). <!-- g:401924812 -->
 - 2026-12-05: Social recap posted (L 75-78 vs Siena): https://hardwoodbricks.com/metro/games/401924812.html <!-- post:401924812:recap -->
+- 2026-12-05: Social preview posted: https://hardwoodbricks.com/metro/games/401924766.html <!-- post:401924766:preview -->

@@ -66,7 +66,7 @@ Chip Van Doren ran banquets at a hotel near Princeton for years and still treats
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -92,3 +92,4 @@ Chip Van Doren ran banquets at a hotel near Princeton for years and still treats
 - 2026-12-02: Social preview posted: https://hardwoodbricks.com/ivy/games/401920696.html <!-- post:401920696:preview -->
 - 2026-12-03: W 78-73 at Vermont Catamounts. Barometer 62 (steady). <!-- g:401920696 -->
 - 2026-12-04: Social recap posted (W 78-73 vs Vermont Catamounts): https://hardwoodbricks.com/ivy/games/401920696.html <!-- post:401920696:recap -->
+- 2026-12-05: Social preview posted: https://hardwoodbricks.com/ivy/games/401920749.html <!-- post:401920749:preview -->
