@@ -4256,7 +4256,7 @@
     "key": "florida-am",
     "name": "Florida A&M Rattlers",
     "abbr": "FAMU",
-    "score": null,
+    "score": 5,
     "winner": null
    },
    "away": {
@@ -4264,13 +4264,13 @@
     "key": null,
     "name": "Tennessee State Tigers",
     "abbr": "TNST",
-    "score": null,
+    "score": 9,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "16:44 - 1st"
   },
   {
    "game_id": "401920861",
@@ -10937,5 +10937,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T21:40:50+00:00"
+ "live_at": "2026-12-05T23:08:54+00:00"
 }

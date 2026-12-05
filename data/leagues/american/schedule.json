@@ -4912,7 +4912,7 @@
     "key": null,
     "name": "Pennsylvania Quakers",
     "abbr": "PENN",
-    "score": 22,
+    "score": 47,
     "winner": null
    },
    "away": {
@@ -4920,13 +4920,13 @@
     "key": "temple",
     "name": "Temple Owls",
     "abbr": "TEM",
-    "score": 17,
+    "score": 49,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "13:13 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401919023",
@@ -4957,7 +4957,7 @@
     "key": null,
     "name": "Troy Trojans",
     "abbr": "TROY",
-    "score": null,
+    "score": 2,
     "winner": null
    },
    "away": {
@@ -4965,13 +4965,13 @@
     "key": "uab",
     "name": "UAB Blazers",
     "abbr": "UAB",
-    "score": null,
+    "score": 0,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "19:20 - 1st"
   },
   {
    "game_id": "401919035",
@@ -12510,5 +12510,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T22:05:43+00:00"
+ "live_at": "2026-12-05T22:49:31+00:00"
 }

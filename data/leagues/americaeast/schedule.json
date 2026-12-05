@@ -4019,21 +4019,21 @@
     "key": "binghamton",
     "name": "Binghamton Bearcats",
     "abbr": "BING",
-    "score": 71,
-    "winner": null
+    "score": 81,
+    "winner": true
    },
    "away": {
     "espn_id": "108820",
     "key": null,
     "name": "Alfred State Pioneers",
     "abbr": "AFST",
-    "score": 71,
-    "winner": null
+    "score": 76,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:10 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final/OT"
   },
   {
    "game_id": "401923403",
@@ -4069,7 +4069,7 @@
     "key": null,
     "name": "Boston University Terriers",
     "abbr": "BU",
-    "score": 36,
+    "score": 71,
     "winner": null
    },
    "away": {
@@ -4077,13 +4077,13 @@
     "key": "new-hampshire",
     "name": "New Hampshire Wildcats",
     "abbr": "UNH",
-    "score": 38,
+    "score": 69,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "0:05 - 1st"
+   "detail": "3:52 - 2nd"
   },
   {
    "game_id": "401912234",
@@ -8969,5 +8969,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T22:24:15+00:00"
+ "live_at": "2026-12-05T23:04:25+00:00"
 }

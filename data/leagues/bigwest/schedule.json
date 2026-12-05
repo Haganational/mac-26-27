@@ -3525,7 +3525,7 @@
     "key": "utah-valley",
     "name": "Utah Valley Wolverines",
     "abbr": "UVU",
-    "score": 39,
+    "score": 61,
     "winner": null
    },
    "away": {
@@ -3533,13 +3533,13 @@
     "key": "sacramento-state",
     "name": "Sacramento State Hornets",
     "abbr": "SAC",
-    "score": 26,
+    "score": 40,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "9:23 - 2nd"
   },
   {
    "game_id": "401917385",
@@ -3570,7 +3570,7 @@
     "key": "csu-bakersfield",
     "name": "Cal State Bakersfield Roadrunners",
     "abbr": "CSUB",
-    "score": null,
+    "score": 22,
     "winner": null
    },
    "away": {
@@ -3578,13 +3578,13 @@
     "key": "csun",
     "name": "Cal State Northridge Matadors",
     "abbr": "CSUN",
-    "score": null,
+    "score": 24,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:37 - 1st"
   },
   {
    "game_id": "401917381",
@@ -10558,5 +10558,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T21:57:35+00:00"
+ "live_at": "2026-12-05T22:43:05+00:00"
 }

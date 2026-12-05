@@ -3349,7 +3349,7 @@
     "key": "san-diego-state",
     "name": "San Diego State Aztecs",
     "abbr": "SDSU",
-    "score": 15,
+    "score": 41,
     "winner": null
    },
    "away": {
@@ -3357,13 +3357,13 @@
     "key": null,
     "name": "UNLV Rebels",
     "abbr": "UNLV",
-    "score": 10,
+    "score": 27,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "10:55 - 1st"
+   "detail": "18:40 - 2nd"
   },
   {
    "game_id": "401925704",
@@ -3394,7 +3394,7 @@
     "key": null,
     "name": "Houston Cougars",
     "abbr": "HOU",
-    "score": null,
+    "score": 7,
     "winner": null
    },
    "away": {
@@ -3402,13 +3402,13 @@
     "key": "texas-state",
     "name": "Texas State Bobcats",
     "abbr": "TXST",
-    "score": null,
+    "score": 8,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:43 - 1st"
   },
   {
    "game_id": "401922033",
@@ -8508,5 +8508,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T22:02:54+00:00"
+ "live_at": "2026-12-05T22:47:16+00:00"
 }

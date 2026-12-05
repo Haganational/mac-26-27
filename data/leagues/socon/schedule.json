@@ -4404,7 +4404,7 @@
     "key": "mercer",
     "name": "Mercer Bears",
     "abbr": "MER",
-    "score": 38,
+    "score": 70,
     "winner": null
    },
    "away": {
@@ -4412,13 +4412,13 @@
     "key": "wofford",
     "name": "Wofford Terriers",
     "abbr": "WOF",
-    "score": 33,
+    "score": 63,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "14:45 - 2nd"
+   "detail": "2:16 - 2nd"
   },
   {
    "game_id": "401911824",
@@ -4449,7 +4449,7 @@
     "key": "tennessee-tech",
     "name": "Tennessee Tech Golden Eagles",
     "abbr": "TNTC",
-    "score": 6,
+    "score": 35,
     "winner": null
    },
    "away": {
@@ -4457,13 +4457,13 @@
     "key": "samford",
     "name": "Samford Bulldogs",
     "abbr": "SAM",
-    "score": 11,
+    "score": 39,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "12:14 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401926209",
@@ -10076,5 +10076,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T22:14:39+00:00"
+ "live_at": "2026-12-05T22:56:33+00:00"
 }

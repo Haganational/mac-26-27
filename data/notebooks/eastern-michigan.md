@@ -68,7 +68,7 @@ Diane Okafor was born in Detroit to Nigerian parents and taught high school civi
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -93,3 +93,4 @@ Diane Okafor was born in Detroit to Nigerian parents and taught high school civi
 - 2026-12-03: Social recap posted (W 68-64 vs UMass): https://hardwoodbricks.com/games/401911037.html <!-- post:401911037:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/games/401911041.html <!-- post:401911041:preview -->
 - 2026-12-05: L 83-87 at Ball State. Barometer 53 (steady). <!-- g:401911041 -->
+- 2026-12-05: Social recap posted (L 83-87 vs Ball State): https://hardwoodbricks.com/games/401911041.html <!-- post:401911041:recap -->

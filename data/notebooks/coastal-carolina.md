@@ -27,9 +27,9 @@ Jada Pinckney managed a surf shop in Myrtle Beach and scouted rec-league talent 
 
 ## Barometer
 
-**38 of 100, testy.** Record 3-6 (0-0 in conference), streak L1, last five LLLWL.
+**46 of 100, steady.** Record 4-6 (0-0 in conference), streak W1, last five LLWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Jada editorializes: 68% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Jada editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -95,3 +95,4 @@ Jada Pinckney managed a surf shop in Myrtle Beach and scouted rec-league talent 
 - 2026-12-03: L 62-86 at Queens University Royals. Barometer 38 (testy). <!-- g:401922233 -->
 - 2026-12-03: Social recap posted (L 62-86 vs Queens University Royals): https://hardwoodbricks.com/asun/games/401922233.html <!-- post:401922233:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401925712.html <!-- post:401925712:preview -->
+- 2026-12-05: W 88-80 vs Winthrop Eagles. Barometer 46 (steady). <!-- g:401925712 -->

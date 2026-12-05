@@ -66,7 +66,7 @@ Pete Lindqvist edits The Lewisburg Ledger and follows the Bison as closely as th
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -94,3 +94,4 @@ Pete Lindqvist edits The Lewisburg Ledger and follows the Bison as closely as th
 - 2026-12-03: Social recap posted (L 54-79 vs Delaware Blue Hens): https://hardwoodbricks.com/cusa/games/401920907.html <!-- post:401920907:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/summit/games/401920851.html <!-- post:401920851:preview -->
 - 2026-12-05: W 79-69 vs St. Thomas Tommies. Barometer 35 (testy). <!-- g:401920851 -->
+- 2026-12-05: Social recap posted (W 79-69 vs St. Thomas Tommies): https://hardwoodbricks.com/summit/games/401920851.html <!-- post:401920851:recap -->

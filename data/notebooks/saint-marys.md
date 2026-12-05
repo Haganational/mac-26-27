@@ -27,9 +27,9 @@ Fergus Byrne was the children's librarian in Moraga for twenty years and ran a S
 
 ## Barometer
 
-**69 of 100, buoyant.** Record 8-2 (0-0 in conference), streak W1, last five WWWLW.
+**57 of 100, steady.** Record 8-3 (0-0 in conference), streak L1, last five WWLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Fergus editorializes: 72% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Fergus editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -96,3 +96,4 @@ Fergus Byrne was the children's librarian in Moraga for twenty years and ran a S
 - 2026-12-02: W 81-71 vs Hofstra Pride. Barometer 69 (buoyant). <!-- g:401917554 -->
 - 2026-12-02: Social recap posted (W 81-71 vs Hofstra Pride): https://hardwoodbricks.com/wcc/games/401917554.html <!-- post:401917554:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/wcc/games/401917558.html <!-- post:401917558:preview -->
+- 2026-12-05: L 65-87 at Oklahoma State Cowboys. Barometer 57 (steady). <!-- g:401917558 -->

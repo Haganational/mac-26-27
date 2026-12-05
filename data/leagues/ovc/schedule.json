@@ -3762,21 +3762,21 @@
     "key": "siue",
     "name": "SIU Edwardsville Cougars",
     "abbr": "SIUE",
-    "score": 41,
-    "winner": null
+    "score": 58,
+    "winner": true
    },
    "away": {
     "espn_id": "2172",
     "key": null,
     "name": "Denver Pioneers",
     "abbr": "DEN",
-    "score": 42,
-    "winner": null
+    "score": 56,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "9:52 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911709",
@@ -3803,7 +3803,7 @@
     "key": null,
     "name": "Florida A&M Rattlers",
     "abbr": "FAMU",
-    "score": null,
+    "score": 0,
     "winner": null
    },
    "away": {
@@ -3811,13 +3811,13 @@
     "key": "tennessee-state",
     "name": "Tennessee State Tigers",
     "abbr": "TNST",
-    "score": null,
+    "score": 0,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "20:00 - 1st"
   },
   {
    "game_id": "401921822",
@@ -8555,5 +8555,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T22:22:56+00:00"
+ "live_at": "2026-12-05T23:03:18+00:00"
 }

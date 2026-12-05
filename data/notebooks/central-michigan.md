@@ -27,9 +27,9 @@ Trevor Holloway grew up in Midland, walked on at Central Michigan, and spent fou
 
 ## Barometer
 
-**30 of 100, testy.** Record 4-4 (0-1 in conference), streak L4, last five WLLLL.
+**23 of 100, despondent.** Record 4-5 (0-2 in conference), streak L5, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Trevor editorializes: 72% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Trevor editorializes: 77% of stories right now.
 
 ## School and town
 
@@ -91,3 +91,4 @@ Trevor Holloway grew up in Midland, walked on at Central Michigan, and spent fou
 - 2026-12-03: L 83-93 at Miami (OH). Barometer 30 (testy). <!-- g:401911034 -->
 - 2026-12-03: Social recap posted (L 83-93 vs Miami (OH)): https://hardwoodbricks.com/games/401911034.html <!-- post:401911034:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/games/401911043.html <!-- post:401911043:preview -->
+- 2026-12-05: L 77-91 vs Ohio. Barometer 23 (despondent). <!-- g:401911043 -->

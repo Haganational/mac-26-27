@@ -3600,7 +3600,7 @@
     "key": "utep",
     "name": "UTEP Miners",
     "abbr": "UTEP",
-    "score": 40,
+    "score": 61,
     "winner": null
    },
    "away": {
@@ -3608,13 +3608,13 @@
     "key": null,
     "name": "North Dakota Fighting Hawks",
     "abbr": "UND",
-    "score": 47,
+    "score": 70,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "7:59 - 2nd"
   },
   {
    "game_id": "401917560",
@@ -3645,7 +3645,7 @@
     "key": "wyoming",
     "name": "Wyoming Cowboys",
     "abbr": "WYO",
-    "score": 23,
+    "score": 47,
     "winner": null
    },
    "away": {
@@ -3653,13 +3653,13 @@
     "key": null,
     "name": "San Diego Toreros",
     "abbr": "USD",
-    "score": 26,
+    "score": 47,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "0:13 - 1st"
+   "detail": "8:54 - 2nd"
   },
   {
    "game_id": "401924914",
@@ -3690,7 +3690,7 @@
     "key": null,
     "name": "San Diego State Aztecs",
     "abbr": "SDSU",
-    "score": 8,
+    "score": 39,
     "winner": null
    },
    "away": {
@@ -3698,13 +3698,13 @@
     "key": "unlv",
     "name": "UNLV Rebels",
     "abbr": "UNLV",
-    "score": 10,
+    "score": 27,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "14:07 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401911350",
@@ -9218,5 +9218,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T21:54:20+00:00"
+ "live_at": "2026-12-05T22:40:32+00:00"
 }

@@ -27,9 +27,9 @@ Andre Whitlow edits The Edwardsville Observer and covers the Cougars with a lapt
 
 ## Barometer
 
-**44 of 100, testy.** Record 4-6 (0-0 in conference), streak L1, last five LWLWL.
+**49 of 100, steady.** Record 5-6 (0-0 in conference), streak W1, last five WLWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Andre editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Andre editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -93,3 +93,4 @@ Andre Whitlow edits The Edwardsville Observer and covers the Cougars with a lapt
 - 2026-12-03: L 55-69 at Indiana State Sycamores. Barometer 44 (testy). <!-- g:401926146 -->
 - 2026-12-03: Social recap posted (L 55-69 vs Indiana State Sycamores): https://hardwoodbricks.com/mvc/games/401926146.html <!-- post:401926146:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/wcc/games/401926147.html <!-- post:401926147:preview -->
+- 2026-12-05: W 58-56 vs Denver Pioneers. Barometer 49 (steady). <!-- g:401926147 -->

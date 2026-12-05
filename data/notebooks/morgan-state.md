@@ -66,7 +66,7 @@ Cedric Ward edits The Northwood Clarion and believes in defense, fundamentals an
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -89,3 +89,4 @@ Cedric Ward edits The Northwood Clarion and believes in defense, fundamentals an
 - 2026-11-28: Social recap posted (L 60-86 vs Manhattan Jaspers): https://hardwoodbricks.com/metro/games/401924779.html <!-- post:401924779:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/nec/games/401919831.html <!-- post:401919831:preview -->
 - 2026-12-05: L 69-71 vs Mercyhurst Lakers. Barometer 23 (despondent). <!-- g:401919831 -->
+- 2026-12-05: Social recap posted (L 69-71 vs Mercyhurst Lakers): https://hardwoodbricks.com/nec/games/401919831.html <!-- post:401919831:recap -->

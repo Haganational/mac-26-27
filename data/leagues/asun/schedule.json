@@ -3406,21 +3406,21 @@
     "key": "jacksonville",
     "name": "Jacksonville Dolphins",
     "abbr": "JAX",
-    "score": 67,
-    "winner": null
+    "score": 77,
+    "winner": false
    },
    "away": {
     "espn_id": "2229",
     "key": null,
     "name": "Florida International Panthers",
     "abbr": "FIU",
-    "score": 71,
-    "winner": null
+    "score": 79,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "3:36 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920711",
@@ -3451,7 +3451,7 @@
     "key": "lipscomb",
     "name": "Lipscomb Bisons",
     "abbr": "LIP",
-    "score": null,
+    "score": 45,
     "winner": null
    },
    "away": {
@@ -3459,13 +3459,13 @@
     "key": null,
     "name": "Rhodes Lynx",
     "abbr": "RHDS",
-    "score": null,
+    "score": 23,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:00 - 1st"
   },
   {
    "game_id": "401921724",
@@ -3496,7 +3496,7 @@
     "key": null,
     "name": "Miami Hurricanes",
     "abbr": "MIA",
-    "score": null,
+    "score": 43,
     "winner": null
    },
    "away": {
@@ -3504,13 +3504,13 @@
     "key": "stetson",
     "name": "Stetson Hatters",
     "abbr": "STET",
-    "score": null,
+    "score": 28,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:32 - 1st"
   },
   {
    "game_id": "401917559",
@@ -8427,5 +8427,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T21:51:31+00:00"
+ "live_at": "2026-12-05T22:38:12+00:00"
 }

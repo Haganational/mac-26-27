@@ -27,9 +27,9 @@ Darius Boone grew up on Jacksonville's Northside, where his dad drove a city bus
 
 ## Barometer
 
-**37 of 100, testy.** Record 3-6 (0-0 in conference), streak L1, last five LLLWL.
+**34 of 100, testy.** Record 3-7 (0-0 in conference), streak L2, last five LLWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Darius editorializes: 68% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Darius editorializes: 70% of stories right now.
 
 ## School and town
 
@@ -94,3 +94,4 @@ Darius Boone grew up on Jacksonville's Northside, where his dad drove a city bus
 - 2026-12-02: L 72-97 at UCF Knights. Barometer 37 (testy). <!-- g:401920880 -->
 - 2026-12-02: Social recap posted (L 72-97 vs UCF Knights): https://hardwoodbricks.com/asun/games/401920880.html <!-- post:401920880:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/asun/games/401920881.html <!-- post:401920881:preview -->
+- 2026-12-05: L 77-79 vs Florida International Panthers. Barometer 34 (testy). <!-- g:401920881 -->

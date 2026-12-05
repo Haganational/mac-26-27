@@ -3438,7 +3438,7 @@
     "key": "penn",
     "name": "Pennsylvania Quakers",
     "abbr": "PENN",
-    "score": 27,
+    "score": 47,
     "winner": null
    },
    "away": {
@@ -3446,13 +3446,13 @@
     "key": null,
     "name": "Temple Owls",
     "abbr": "TEM",
-    "score": 21,
+    "score": 49,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "11:01 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401920749",
@@ -7389,5 +7389,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T22:10:04+00:00"
+ "live_at": "2026-12-05T22:52:46+00:00"
 }
