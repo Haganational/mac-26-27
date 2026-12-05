@@ -6,45 +6,27 @@
 {{ L.head(page_title, page_desc, root="", path=home_path, image="static/og/site.png") }}
 </head>
 <body>
+{#- Conference front top (Matthew, Dec 4 2026: "the top bar should echo the home feel, with that conference's games up top").
+    Same order as the home page: this conference's scores ribbon (tonight first, then the latest night's finals; live
+    scores update in the browser via static/live.js), then the menu and nameplate on the hardwood-to-brick wall. -#}
+{% macro rname(side) %}{{ (d.teams|selectattr('key','equalto',side.key)|first).short if side.key else side.name|school }}{% endmacro %}
+{% macro rcell(g) %}{% set started = g.live or g.completed %}<a class="g{{ ' is-live' if g.live }}{{ ' is-final' if g.completed }}" href="{{ game_href.get(g.game_id) or (('games/' ~ g.game_id ~ '.html') if (g.mv or g.completed) else ('tv.html#g' ~ g.game_id)) }}" data-gid="{{ g.game_id }}" data-t="{{ g.date }}" data-lg=""><i>{% if g.live %}{{ g.detail or 'Live' }}{% elif g.completed %}{{ g.detail or 'Final' }}{% if g.md %} · {{ g.md }}{% endif %}{% else %}{{ g.et.weekday }} {{ g.et.time if not g.et.tba else 'TBA' }}{% for n in g.watch.nets[:1] %} · {{ n.name }}{% endfor %}{% endif %}</i><span{% if g.completed and (g.away.score or 0) < (g.home.score or 0) %} class="lose"{% endif %}>{{ rname(g.away) }}{% if started %}<b>{{ g.away.score if g.away.score is not none else 0 }}</b>{% endif %}</span><span{% if g.completed and (g.home.score or 0) < (g.away.score or 0) %} class="lose"{% endif %}>{{ rname(g.home) }}{% if started %}<b>{{ g.home.score if g.home.score is not none else 0 }}</b>{% endif %}</span></a>{% endmacro %}
+{% set rib_ids = d.tonight|map(attribute='game_id')|list %}{% set rib_fin = (d.recent|selectattr('md','equalto',d.recent[0].md)|rejectattr('game_id','in',rib_ids)|list)[:10] if d.recent else [] %}
+{% if d.tonight or rib_fin %}{% set n_live = d.tonight|selectattr('live')|list|length %}
+<section class="rib" aria-labelledby="h-rib">
+  <div class="rib-hd"><h2 id="h-rib">{% if n_live %}<b>Live</b> {% endif %}{{ LG }} scores</h2><span>{% if d.tonight %}{{ d.tonight|length }} game{{ '' if d.tonight|length == 1 else 's' }} on deck{% endif %}{% if d.tonight and rib_fin %} · {% endif %}{% if rib_fin %}{{ rib_fin|length }} final{{ '' if rib_fin|length == 1 else 's' }} {{ rib_fin[0].md }}{% endif %}</span></div>
+  <div class="rib-row">{% for g in d.tonight %}{{ rcell(g) }}{% endfor %}{% for g in rib_fin %}{{ rcell(g) }}{% endfor %}</div>
+</section>
+{% endif %}
+<div class="wall{{ ' has-town' if home_photo }}">{% if home_photo %}<i class="wall-town" aria-hidden="true" style="background-image:url({{ home_photo.src }})"></i>{% endif %}
 {{ L.topbar(root="", active="index.html") }}
+<div class="plate"><a class="plate-hb" href="{{ site_up }}index.html">Hardwood <span>Bricks</span></a><h1 class="plate-name">{{ LG }}</h1><p class="plate-tag">Men's basketball · {{ d.season }}</p>
+<div class="hh-stripe" aria-hidden="true">{% for t in nav_teams %}<i style="background:{{ t.color }}"></i>{% endfor %}</div></div>
+{% if home_photo %}<a class="wall-cred" href="{{ home_photo.source }}" rel="noopener">{{ home_photo.town }}{% if home_photo.year %}, {{ home_photo.year }}{% endif %} · {{ home_photo.credit }}</a>{% endif %}
+</div>
+<script src="static/live.js?v={{ asset_v }}" defer></script>
 <main id="main">
 {% macro tm(side, bold=False) %}<span class="tm-c{% if side.key %} t-{{ side.key }}{% endif %}">{{ side.abbr }}</span>{% endmacro %}
-  <header class="homehero compact" data-floor="{{ floor }}">
-    <div class="hh-title">
-      <span class="kick">{{ site_name }}</span>
-      <h1><span class="hh-mac">{{ LG }}</span> men's basketball <span class="hh-yr">{{ d.season }} <span class="hh-line">News · Data · Edge</span></span></h1>
-      <span class="sub">Updated {{ d.generated_et }}</span>
-    </div>
-    <div class="hh-stripe" aria-hidden="true">{% for t in nav_teams %}<i style="background:{{ t.color }}"></i>{% endfor %}</div>
-  </header>
-
-  {% if edition_editor %}{% set ed = edition_editor %}
-  <aside class="ed-card" aria-label="{{ LG }} editor">
-    {% if ed.photo %}<a href="{{ site_up }}masthead.html#{{ ed.slug }}" class="ed-pic"><img src="{{ site_up }}{{ ed.photo }}" alt="{{ ed.name }}" width="84" height="105"{% if ed.photo_fx %} class="specs" data-fx="{{ ed.photo_fx }}"{% endif %}></a>{% endif %}
-    <div class="ed-txt">
-      <span class="ed-role">{{ ed.role }}</span>
-      <a class="ed-name" href="{{ site_up }}masthead.html#{{ ed.slug }}">{{ ed.name }}</a>
-      {% if ed.bio %}<p>{{ ed.bio }}</p>{% endif %}
-      <span class="ed-more">{% if 'notes' in feat %}<a href="notes.html">Fieldhouse Notes →</a> · {% endif %}<a href="{{ site_up }}masthead.html">Masthead</a></span>
-    </div>
-  </aside>
-  {% endif %}
-
-  {% if desk %}
-  <section id="stories" class="stories">
-    <div class="sechead"><h2>Latest from Hardwood Bricks</h2>{{ L.add_dispatch("", "the " ~ LG, small=True, conf=True) }}{{ L.add_dispatch("", "", small=True, article=True) }}<span class="dim">Recaps and previews</span><a class="more" href="news.html">School news →</a></div>
-    <div class="st-grid">
-      {% for x in desk %}<a class="st{{ ' st-lead' if loop.first }}" href="{{ x.href }}">{% if loop.first and x.photo %}<img src="{{ x.photo.src }}" alt="{{ x.photo.caption }}" loading="lazy">{% endif %}<span class="st-k">{{ 'Recap' if x.kind == 'recap' else 'Preview' }}{% if x.video %} · <span class="st-v">▶ Video</span>{% endif %} · {{ x.age }}</span><b>{{ x.title|nobreak }}</b>{% if loop.index <= 3 and x.dek %}<span class="st-d">{{ x.dek }}</span>{% endif %}</a>{% endfor %}
-    </div>
-  </section>
-  {% endif %}
-
-  {% if around %}
-  <section class="around" aria-labelledby="h-around">
-    <div class="sechead"><h2 id="h-around">Around the mid-majors</h2><span class="dim">Last night's top finals elsewhere</span></div>
-    <div class="ar-row">{% for a in around %}<a class="ar" href="{{ a.href }}" style="--c:{{ a.color }}"><span class="ar-k">{{ a.league }}{% if a.why %} · {{ a.why }}{% endif %}</span><b>{{ a.text|nobreak }}</b></a>{% endfor %}</div>
-  </section>
-  {% endif %}
 
   {% if d.tonight %}
   <section id="tonight">
@@ -74,12 +56,6 @@
   </section>
   {% endif %}
 
-  {% if scene %}
-  <section id="scene" class="scene">
-    <div class="sechead"><h2>Setting the scene</h2><span class="dim">From the research desk, one note per game</span></div>
-    <div class="scene-grid">{% for x in scene %}<a class="sc-note t-{{ x.key }}" href="teams/{{ x.key }}.html#around-town"><span class="sc-k">{{ x.game }}{% if x.when %} · {{ x.when }}{% endif %}</span><p>{{ x.text }}</p><span class="sc-w">{{ x.label }}{% if x.where %} · {{ x.where }}{% endif %}</span></a>{% endfor %}</div>
-  </section>
-  {% endif %}
 
 {% set icons = {
   'tv.html': '<path d="M3 5h14v9H3zM7 17h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>',
@@ -130,6 +106,22 @@
 
     </div>
   </div>
+
+  {% if desk %}
+  <section id="stories" class="stories">
+    <div class="sechead"><h2>Latest from Hardwood Bricks</h2>{{ L.add_dispatch("", "the " ~ LG, small=True, conf=True) }}{{ L.add_dispatch("", "", small=True, article=True) }}<span class="dim">Recaps and previews</span><a class="more" href="news.html">School news →</a></div>
+    <div class="st-grid">
+      {% for x in desk %}<a class="st{{ ' st-lead' if loop.first }}" href="{{ x.href }}">{% if loop.first and x.photo %}<img src="{{ x.photo.src }}" alt="{{ x.photo.caption }}" loading="lazy">{% endif %}<span class="st-k">{{ 'Recap' if x.kind == 'recap' else 'Preview' }}{% if x.video %} · <span class="st-v">▶ Video</span>{% endif %} · {{ x.age }}</span><b>{{ x.title|nobreak }}</b>{% if loop.index <= 3 and x.dek %}<span class="st-d">{{ x.dek }}</span>{% endif %}</a>{% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
+  {% if scene %}
+  <section id="scene" class="scene">
+    <div class="sechead"><h2>Setting the scene</h2><span class="dim">From the research desk, one note per game</span></div>
+    <div class="scene-grid">{% for x in scene %}<a class="sc-note t-{{ x.key }}" href="teams/{{ x.key }}.html#around-town"><span class="sc-k">{{ x.game }}{% if x.when %} · {{ x.when }}{% endif %}</span><p>{{ x.text }}</p><span class="sc-w">{{ x.label }}{% if x.where %} · {{ x.where }}{% endif %}</span></a>{% endfor %}</div>
+  </section>
+  {% endif %}
 
   <section id="teams">
     <h2>Teams</h2>
@@ -185,6 +177,25 @@
     {{ L.tip_jar(tip) }}
   </div>
 
+
+  {% if around %}
+  <section class="around" aria-labelledby="h-around">
+    <div class="sechead"><h2 id="h-around">Around the mid-majors</h2><span class="dim">Last night's top finals elsewhere</span></div>
+    <div class="ar-row">{% for a in around %}<a class="ar" href="{{ a.href }}" style="--c:{{ a.color }}"><span class="ar-k">{{ a.league }}{% if a.why %} · {{ a.why }}{% endif %}</span><b>{{ a.text|nobreak }}</b></a>{% endfor %}</div>
+  </section>
+  {% endif %}
+
+  {% if edition_editor %}{% set ed = edition_editor %}
+  <aside class="ed-card" aria-label="{{ LG }} editor">
+    {% if ed.photo %}<a href="{{ site_up }}masthead.html#{{ ed.slug }}" class="ed-pic"><img src="{{ site_up }}{{ ed.photo }}" alt="{{ ed.name }}" width="84" height="105"{% if ed.photo_fx %} class="specs" data-fx="{{ ed.photo_fx }}"{% endif %}></a>{% endif %}
+    <div class="ed-txt">
+      <span class="ed-role">{{ ed.role }}</span>
+      <a class="ed-name" href="{{ site_up }}masthead.html#{{ ed.slug }}">{{ ed.name }}</a>
+      {% if ed.bio %}<p>{{ ed.bio }}</p>{% endif %}
+      <span class="ed-more">{% if 'notes' in feat %}<a href="notes.html">Fieldhouse Notes →</a> · {% endif %}<a href="{{ site_up }}masthead.html">Masthead</a></span>
+    </div>
+  </aside>
+  {% endif %}
 </main>
 {{ L.footer(root="", updated=d.generated_et) }}
 

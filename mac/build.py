@@ -83,6 +83,12 @@ TWO_WORD_MASCOTS = ("Nittany Lions", "Fighting Camels", "Golden Flashes", "Blue 
                     "Blue Demons", "Runnin' Bulldogs", "Ragin' Cajuns", "Wolf Pack", "Screaming Eagles", "River Hawks")
 
 
+def home_photo() -> dict[str, Any] | None:
+    """The conference's home-city photo (mac.covers, the one tagged with this league) for the front's nameplate."""
+    from . import covers
+    return next(({**p, "src": f"static/covers/{p['file']}"} for p in covers.load().values() if p.get("league") == LEAGUE.key), None)
+
+
 def school(name: str) -> str:
     """ "Cleveland State Vikings" -> "Cleveland State": the team name without its mascot."""
     for m in TWO_WORD_MASCOTS:
@@ -433,7 +439,8 @@ def render_site() -> str:
                        nav_pages=site_chrome.PAGES, nav_teams=site_chrome.nav_teams(),
                        LG=LEAGUE.short, LG_name=LEAGUE.name, LG_region=LEAGUE.region, LG_key=LEAGUE.key, LG_tourney=LEAGUE.tournament,
                        n_teams=len(TEAMS), feat=LEAGUE.features, theme=LEAGUE.theme, art=f"backdrop-{LEAGUE.key}" if LEAGUE.key != "mac" else "backdrop",
-                       leagues=league_links(), site_up="../" * LEAGUE.path.count("/"), home=HOME, front=HOME, home_path=HOME_PATH)
+                       leagues=league_links(), site_up="../" * LEAGUE.path.count("/"), home=HOME, front=HOME, home_path=HOME_PATH,
+                       home_photo=home_photo())
     SITE_DIR.mkdir(parents=True, exist_ok=True)
     (SITE_DIR / "teams").mkdir(exist_ok=True)
 
