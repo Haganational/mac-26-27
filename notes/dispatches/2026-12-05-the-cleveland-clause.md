@@ -21,6 +21,6 @@ Here's the part that ought to bother you. Miami is 109th in our ratings right no
 
 The bigger field arrives this March, 76 teams and 44 at-large spots. Don't let anybody tell you that means two MAC bids. Power-conference bubbles will eat the new chairs like it's a Sunday buffet. What the extra seats might buy is a little forgiveness: the 28-win MAC team with one bad December road night may not need to be 31-0 to get the benefit of the doubt. May not. Nobody's tested it.
 
-Which is why tonight matters more than it should. Miami takes a 40-game regular-season streak into Buffalo, the longest in Division I since Kentucky's 42 in 2014-16. Buffalo is 202nd in our ratings, has lost two straight and took Miami to the wire, 73-71, in that same building last February. Our numbers have Miami's schedule 271st so far. Win, and nobody in a committee room notices. Lose, and it's the only thing they notice.
+Which is why Saturday in Buffalo matters more than it should. Miami takes a 40-game regular-season streak into Buffalo, the longest in Division I since Kentucky's 42 in 2014-16. Buffalo is 202nd in our ratings, has lost two straight and took Miami to the wire, 73-71, in that same building last February. Our numbers have Miami's schedule 271st so far. Win, and nobody in a committee room notices. Lose, and it's the only thing they notice.
 
 That's the clause. Read it, sign it, and go win in Cleveland anyway.
