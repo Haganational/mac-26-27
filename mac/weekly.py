@@ -129,7 +129,7 @@ def context(issue: dict[str, Any], data: dict[str, Any], dispatches: list[dict[s
         d = next((x for x in dispatches if x.get("slug") == col["dispatch"]), None)
         if d:
             col.update({"title": d["title"], "byline": d.get("author") or col.get("byline") or "Matthew Hagan",
-                        "html": d["html"], "href": f"notes.html#n-{d['slug']}"})
+                        "html": d["html"], "href": d.get("href") or f"notes/{d['slug']}.html"})
     if "html" not in col:
         col["html"] = "".join(f"<p>{_inline(p)}</p>" for p in col.get("body") or [])
     notes = [{"headline": n.get("headline", ""), "html": _inline(n.get("body", ""))} for n in issue.get("notes") or []]

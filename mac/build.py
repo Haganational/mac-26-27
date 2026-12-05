@@ -421,6 +421,7 @@ def render_site() -> str:
     env.filters["nobreak"] = hub.nobreak  # "73-71" never splits at the hyphen in a headline
     env.filters["etday"] = lambda iso: (lambda t: f"{t:%a}, {t:%b} {t.day}, {t.year}")(schedule_view.to_et(iso)) if iso else ""
     env.globals["game_href"] = {}  # filled once box score and preview pages exist
+    env.globals["league_key"] = LEAGUE.key  # livenotes.js: which edition's dispatches a page shows
     env.globals["site_up"] = "../" * LEAGUE.path.count("/")  # from an edition's root back to the site root (anchor pages live there)
     # Any D-I team we cover, by ESPN id, to its own edition's team page (from the site root), so a game page
     # links the opponent and its players even when they play in another conference.
@@ -833,12 +834,15 @@ def render_notes(env: Environment, data: dict[str, Any], season: list[dict[str, 
         ("Later this season", sorted((r for r in rows if r["dt"] > now + week), key=lambda r: r["dt"])),
     ]
     # Author desk: private page for writing dispatches (noindex, not in nav, sitemap or search).
+    by_season = {g["game_id"]: g for g in season}
     players_list = sorted(({"id": str(p["espn_id"]), "name": p["name"], "label": f"{p['name']} ({key_abbr.get(key, key)})"}
                            for key, plist in profiles.items() for p in plist), key=lambda p: p["label"])
     desk = {
         "games": [{"id": r["game_id"], "label": f"{r['when']} · {r['label']}", "teams": game_keys.get(r["game_id"], []),
                    "also": " ".join(key_abbr.get(k, k) for k in game_keys.get(r["game_id"], [])),  # "WMU" finds the game too
                    "short": r["title"],
+                   # Copy post after Publish (Dec 5 2026): who, where and when, in words that read right later.
+                   "post": post_line(by_season.get(r["game_id"])),
                    "day": r["dt"].astimezone(ZoneInfo("America/New_York")).date().isoformat()}  # for the desk's one-tap game buttons
                   for r in sorted(rows, key=lambda r: r["dt"])],
         "players": players_list,
@@ -850,12 +854,34 @@ def render_notes(env: Environment, data: dict[str, Any], season: list[dict[str, 
         d=data, games=desk["games"], players=players_list, editor_email=_editor_email(),
         desk_json=json.dumps(desk).replace("</", "<\\/")))
 
-    # Original articles (format: article) each get their own page; Fieldhouse Notes shows a teaser.
+    # Every dispatch gets its own permanent page (Dec 5 2026): original articles at articles/<slug>.html, the rest at
+    # notes/<slug>.html. A game-night dispatch names the game, the gym and (once it's in) the final, so a link
+    # shared on Threads or Bluesky that night still reads right weeks later.
+    by_id = {g["game_id"]: g for g in season}
+    for n in dispatches:
+        n["game"] = dispatch_game(by_id.get(str(n.get("game_id") or "")), links)
+        n["same_game"] = [x for x in notes_by_game.get(str(n.get("game_id") or ""), []) if x["slug"] != n["slug"]][:6]
     art_tpl = env.get_template("article.html")
     for n in dispatches:
+        if not n.get("article"):
+            (SITE_DIR / "notes").mkdir(parents=True, exist_ok=True)
+            g = n["game"]
+            ld = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": (n.get("search_title") or dispatch_title(n))[:110],
+                  "datePublished": n["published"], "dateModified": n["published"],
+                  "mainEntityOfPage": f"{site_chrome.SITE_URL}notes/{n['slug']}.html", "description": n["text"][:200],
+                  "author": ({"@type": "Person", "name": n["author"]} if n.get("author")
+                             else {"@type": "Organization", "name": "Hardwood Bricks", "url": "https://hardwoodbricks.com/"}),
+                  "publisher": {"@type": "Organization", "name": "Hardwood Bricks", "url": "https://hardwoodbricks.com/"}}
+            if n["photos"]:
+                ld["image"] = [f"{site_chrome.SITE_URL}{ph['src']}" for ph in n["photos"][:3]]
+            if g and g.get("venue"):
+                ld["contentLocation"] = {"@type": "Place", "name": g["venue"]}
+            (SITE_DIR / "notes" / f"{n['slug']}.html").write_text(art_tpl.render(
+                d=data, n=n, ld_json=json.dumps(ld).replace("</", "<\\/"), page_heading=dispatch_title(n)))
+            continue
         if n.get("article"):
             (SITE_DIR / "articles").mkdir(parents=True, exist_ok=True)
-            ld = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": (n.get("search_title") or n["title"] or "Article")[:110],
+            ld = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": (n.get("search_title") or dispatch_title(n) or "Article")[:110],
                   "datePublished": n["published"], "dateModified": n["published"],
                   "mainEntityOfPage": f"{site_chrome.SITE_URL}articles/{n['slug']}.html",
                   "description": n["text"][:200],
@@ -871,12 +897,60 @@ def render_notes(env: Environment, data: dict[str, Any], season: list[dict[str, 
             if about:
                 ld["about"] = [{"@type": "SportsTeam", "name": t.get("name") or t.get("short"), "url": f"{site_chrome.SITE_URL}teams/{t['key']}.html"} for t in about]
             (SITE_DIR / "articles" / f"{n['slug']}.html").write_text(art_tpl.render(
-                d=data, n=n, ld_json=json.dumps(ld).replace("</", "<\\/")))
+                d=data, n=n, ld_json=json.dumps(ld).replace("</", "<\\/"), page_heading=dispatch_title(n)))
 
     (SITE_DIR / "notes.html").write_text(env.get_template("notes.html").render(
         d=data, notes=dispatches, game_links=links, author_games=[(k, v) for k, v in groups if v],
         player_links={str(p["espn_id"]): {"href": f"teams/{key}.html#p{p['espn_id']}", "label": p["name"]}
                       for key, plist in profiles.items() for p in plist}))
+
+
+_SHORT: dict[str, str] = {}  # team key -> short name, every edition's teams
+
+
+def dispatch_game(g: dict[str, Any] | None, links: dict[str, dict[str, str]]) -> dict[str, Any] | None:
+    """The game a dispatch is filed to, in words that don't go stale: who, where, when and (once it's in) the final."""
+    if not g:
+        return None
+    a, h = g["away"], g["home"]
+    if not _SHORT:
+        from .config import LEAGUES
+        for lg in LEAGUES.values():
+            for t in lg.teams:
+                _SHORT.setdefault(t.key, t.short)
+    an = a.get("short") or _SHORT.get(a.get("key") or "") or a["name"]
+    hn = h.get("short") or _SHORT.get(h.get("key") or "") or h["name"]
+    try:
+        day = datetime.fromisoformat(g["date"].replace("Z", "+00:00")).astimezone(ZoneInfo("America/New_York"))
+        when = day.strftime("%b %-d, %Y")
+    except (ValueError, KeyError):
+        when = ""
+    final = ""
+    if g.get("completed") and a.get("score") is not None and h.get("score") is not None:
+        (wn, ws), (ln, ls) = sorted(((an, a["score"]), (hn, h["score"])), key=lambda x: -x[1])
+        final = f"Final: {wn} {ws}, {ln} {ls}"
+    place = ", ".join(x for x in (g.get("venue_city"), g.get("venue_state")) if x)
+    return {"matchup": f"{an} {'vs.' if g.get('neutral_site') else 'at'} {hn}", "when": when, "final": final,
+            "venue": g.get("venue") or "", "place": place, "href": (links.get(g["game_id"]) or {}).get("href", ""),
+            "teams": [k for k in (a.get("key"), h.get("key")) if k]}
+
+
+def post_line(g: dict[str, Any] | None) -> str:
+    """"Rider at Canisius · Koessler Athletic Center, Buffalo, NY · Dec 4, 2026" for a social post about the game."""
+    x = dispatch_game(g, {})
+    if not x:
+        return ""
+    where = ", ".join(v for v in (x["venue"], x["place"]) if v)
+    return " · ".join(v for v in (x["matchup"], where, x["when"]) if v)
+
+
+def dispatch_title(n: dict[str, Any]) -> str:
+    """A search- and share-friendly title: "Rider at Canisius, Dec 4, 2026: <headline>" for a game note."""
+    g, t = n.get("game"), n.get("title") or ""
+    if g:
+        lead = f"{g['matchup']}, {g['when']}" if g["when"] else g["matchup"]
+        return f"{lead}: {t}" if t else f"{lead}: from the gym"
+    return t or f"Fieldhouse Notes, {n.get('date', '')}"
 
 
 def render_weekly(env: Environment, data: dict[str, Any], dispatches: list[dict[str, Any]]) -> None:

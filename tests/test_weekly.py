@@ -41,7 +41,7 @@ def test_context_uses_a_dispatch_as_the_column():
              "column": {"dispatch": "s1"}, "notes": [{"headline": "N", "body": "b"}]}
     ctx = weekly.context(issue, {}, [{"slug": "s1", "title": "T", "author": "", "html": "<p>x</p>"}])
     assert ctx["column"]["title"] == "T" and ctx["column"]["byline"] == "Matthew Hagan"
-    assert ctx["column"]["href"] == "notes.html#n-s1"
+    assert ctx["column"]["href"] == "notes/s1.html"
     assert ctx["dateline"] == "Thursday, November 12, 2026" and ctx["number"] == "000"
     look = weekly.context({**issue, "column": {"title": "Picks", "body": ["**A.** yes"]}}, {}, [])
     assert look["column"]["html"] == "<p><b>A.</b> yes</p>"

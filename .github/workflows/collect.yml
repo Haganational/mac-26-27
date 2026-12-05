@@ -84,7 +84,8 @@ jobs:
           SITE_NOINDEX: ${{ vars.SITE_NOINDEX }}
         run: |
           if [ "${{ github.event_name }}" = "push" ]; then
-            python -m mac.collect site
+            # Dec 5 2026: a dispatch for another edition leaves the MAC as it is on the live site (saves ~2 minutes).
+            case " ${EDITIONS:-ALL} " in *" ALL "*|*" mac "*) python -m mac.collect site;; *) echo "MAC unchanged: dispatch is for $EDITIONS";; esac
           elif [ "${{ inputs.mode }}" = "live" ]; then
             python -m mac.collect live
           elif { [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.mode }}" = "tick" ]; } && ! { case "$(date -u +%H)" in 12|18|23) [ "$(date -u +%M)" -lt 15 ];; *) false;; esac; }; then
