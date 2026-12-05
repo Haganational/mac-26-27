@@ -213,3 +213,12 @@ def test_dispatch_game_names_who_where_and_the_final():
     assert x["when"] == "Dec 4, 2026" and x["href"] == "games/9.html" and x["place"] == "Buffalo, NY"
     assert build.post_line(g) == "Rider at Canisius · Koessler Athletic Center, Buffalo, NY · Dec 4, 2026"
     assert build.dispatch_title({"game": x, "title": "Quiet gym"}) == "Rider at Canisius, Dec 4, 2026: Quiet gym"
+
+
+def test_dispatches_are_bylined_by_default_and_can_be_turned_off(tmp_path):
+    _write(tmp_path, "2026-12-04-1-2100.md", "---\nkind: arena\ntitle: Mine\n---\nBody.")
+    _write(tmp_path, "2026-12-04-1-2200.md", "---\nkind: arena\ntitle: Theirs\nauthor: Darin Paintrags\n---\nBody.")
+    _write(tmp_path, "2026-12-04-1-2300.md", "---\nkind: arena\ntitle: Nobody's\nbyline: off\n---\nBody.")
+    by = {d["title"]: d["author"] for d in notes.load(tmp_path)}
+    assert by["Mine"] == notes.house_editor() and by["Mine"]
+    assert by["Theirs"] == "Darin Paintrags" and by["Nobody's"] == ""

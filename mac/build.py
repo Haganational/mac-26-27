@@ -402,6 +402,9 @@ def render_site() -> str:
         m_ref = re.match(rf"/{re.escape(LEAGUE.path)}teams/([\w-]+)\.html", (n.get("ref") or {}).get("url") or "")
         if m_ref and m_ref.group(1) in own and m_ref.group(1) not in n["teams"]:
             n["teams"].append(m_ref.group(1))
+    sched_by_id = {g["game_id"]: g for g in sched}
+    for n in dispatches:  # the game line, early: the news sitemap's titles name the matchup (render_notes adds links)
+        n["game"] = dispatch_game(sched_by_id.get(str(n.get("game_id") or "")), {})
     notes.copy_photos(dispatches, SITE_DIR)
     data["news"] = notes.merge_feed(news.view(now, limit=30), dispatches, now, limit=30)
     try:
@@ -626,9 +629,12 @@ def render_site() -> str:
         (SITE_DIR / "games" / f"{g['game_id']}-notes.html").write_text(prep_tpl.render(
             d=data, g=g, p=prep.context(g, games, standings, profiles, coach_for, (m or {}).get("opp_form") or {})))
     preview_story.save(previews_saved)
-    for n in dispatches:  # original articles are news too, so Google News hears about them the day they run
-        if n.get("article") and n.get("title"):
-            news_items.append((n["href"], n.get("search_title") or n["title"], n["published"]))
+    # Every dispatch is news (Dec 5 2026, Matthew: "Would love all of these dispatches to be formatted to land on
+    # Google News"; "Post everything to Bluesky until we get pushback"). The news sitemap tells Google News, and
+    # mac.social posts what it lists to Bluesky (Threads link posts stay off: the Threads cap).
+    for n in dispatches:
+        if n.get("title") or n.get("game"):
+            news_items.append((n["href"], (n.get("search_title") or dispatch_title(n))[:110], n["published"]))
     (SITE_DIR / "news-sitemap.xml").write_text(site_chrome.news_sitemap(news_items, built_at))
     desk.sort(key=lambda x: x["published"], reverse=True)
     # The Bricks Score picks the lead (mac.frontscore); on this edition's own front only its own home teams

@@ -5,6 +5,7 @@
 {% set dir = 'articles' if n.article else 'notes' %}
 {% set page_title %}{{ n.search_title or page_heading or n.title or 'Article' }} · Hardwood Bricks{% endset %}{% set page_desc %}{% if n.game %}{{ n.game.final or n.game.matchup }}{% if n.game.venue %} at {{ n.game.venue }}{% endif %}{% if n.game.when %}, {{ n.game.when }}{% endif %}. {% endif %}{{ n.text|truncate(155 if not n.game else 110) }}{% endset %}
 {{ L.head(page_title, page_desc, root="../", path=dir ~ "/" ~ n.slug ~ ".html", image=(n.photos[0].src if n.photos else ("https://i.ytimg.com/vi/" ~ n.video.id ~ "/hqdefault.jpg" if n.video and n.clip else "static/og/notes.png")), og_type="article") }}
+<meta property="article:published_time" content="{{ n.published }}">{% if n.author %}<meta name="author" content="{{ n.author }}">{% endif %}
 {% if ld_json %}<script type="application/ld+json">{{ ld_json|safe }}</script>{% endif %}
 <style>
   .article { max-width: 720px; }
