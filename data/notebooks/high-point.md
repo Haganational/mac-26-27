@@ -27,9 +27,9 @@ Jalen Pierce edits The High Point Examiner and reviews Panthers basketball like 
 
 ## Barometer
 
-**88 of 100, giddy.** Record 9-0 (0-0 in conference), streak W9, last five WWWWW.
+**90 of 100, giddy.** Record 10-0 (0-0 in conference), streak W10, last five WWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Jalen editorializes: 84% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Jalen editorializes: 85% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Jalen Pierce edits The High Point Examiner and reviews Panthers basketball like 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -93,3 +93,5 @@ Jalen Pierce edits The High Point Examiner and reviews Panthers basketball like 
 - 2026-12-03: W 72-49 vs George Mason Patriots. Barometer 88 (giddy). <!-- g:401920078 -->
 - 2026-12-03: Social recap posted (W 72-49 vs George Mason Patriots): https://hardwoodbricks.com/a10/games/401920078.html <!-- post:401920078:recap -->
 - 2026-12-03: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401920416.html <!-- post:401920416:preview -->
+- 2026-12-05: W 79-46 vs Wagner Seahawks. Barometer 90 (giddy). <!-- g:401920416 -->
+- 2026-12-05: Social recap posted (W 79-46 vs Wagner Seahawks): https://hardwoodbricks.com/bigsouth/games/401920416.html <!-- post:401920416:recap -->

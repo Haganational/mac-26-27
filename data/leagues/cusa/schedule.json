@@ -3619,7 +3619,7 @@
     "key": null,
     "name": "Rice Owls",
     "abbr": "RICE",
-    "score": 13,
+    "score": 40,
     "winner": null
    },
    "away": {
@@ -3627,13 +3627,13 @@
     "key": "sam-houston",
     "name": "Sam Houston Bearkats",
     "abbr": "SHSU",
-    "score": 25,
+    "score": 36,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "10:05 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401926797",
@@ -9107,5 +9107,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T01:23:04+00:00"
+ "live_at": "2026-12-05T02:03:03+00:00"
 }
