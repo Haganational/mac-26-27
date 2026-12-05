@@ -30,3 +30,9 @@ def test_metadata_is_real_footage_and_links_the_page():
     assert m["status"]["containsSyntheticMedia"] is False and m["status"]["privacyStatus"] == "unlisted"
     assert m["snippet"]["title"] == "Loud in the Convo"
     assert "notes/2026-12-04-1-2100.html" in m["snippet"]["description"]
+
+
+def test_privacy_is_chosen_per_clip_and_defaults_to_unlisted():
+    assert dc.privacy_of({"clip_privacy": "public"}) == "public"
+    assert dc.privacy_of({"clip_privacy": "Unlisted"}) == "unlisted"
+    assert dc.privacy_of({}) == "unlisted" and dc.privacy_of({"clip_privacy": "loud"}) == "unlisted"

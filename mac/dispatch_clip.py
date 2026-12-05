@@ -10,7 +10,8 @@ clip: line and no video: line yet, it
   1. fetches the clip from its branch,
   2. puts a cover frame in the first second (house rule: every video opens with one; the clip's own first frame
      with the headline over it),
-  3. uploads it to the Hardwood Bricks YouTube channel (DISPATCH_CLIP_PRIVACY: public, the default, or unlisted),
+  3. uploads it to the Hardwood Bricks YouTube channel, public or unlisted as Matthew set it on the desk for that
+     clip (clip_privacy:, Dec 5 2026: "I'll choose per clip"; unlisted when the line is missing),
      declared as real footage, not synthetic,
   4. writes "video: <id> | <title>" and "clip_shape: vertical|wide" into the dispatch and pushes to main, which
      republishes the site with the player on the dispatch's page (and the newsletter can use the same id),
@@ -79,6 +80,12 @@ def game_line(meta: dict[str, str]) -> str:
     return ""
 
 
+def privacy_of(meta: dict[str, str], default: str = "unlisted") -> str:
+    """The clip's own choice from the desk (clip_privacy: public | unlisted), else the default."""
+    v = (meta.get("clip_privacy") or "").strip().lower()
+    return v if v in ("public", "unlisted") else (default if default in ("public", "unlisted", "private") else "unlisted")
+
+
 def metadata(meta: dict[str, str], body: str, stem: str, privacy: str) -> dict:
     from .config import LEAGUES
     from .site_chrome import SITE_URL
@@ -92,7 +99,7 @@ def metadata(meta: dict[str, str], body: str, stem: str, privacy: str) -> dict:
                                    "Fieldhouse Notes from Hardwood Bricks. Keep it mid. Keep it real.", "#Midmaxxing #CollegeBasketball") if x)
     return {"snippet": {"title": title[:100], "description": desc[:5000], "tags": TAGS, "categoryId": youtube.SPORTS,
                         "defaultLanguage": "en", "defaultAudioLanguage": "en"},
-            "status": {"privacyStatus": privacy if privacy in ("public", "unlisted", "private") else "public",
+            "status": {"privacyStatus": privacy if privacy in ("public", "unlisted", "private") else "unlisted",
                        "selfDeclaredMadeForKids": False, "containsSyntheticMedia": False}}  # his own footage
 
 
@@ -211,7 +218,7 @@ def run(dry: bool = False) -> int:
         print("::warning::dispatch clips not uploaded: the YouTube secrets are not set")
         return 0
     token = youtube.access_token(cid, secret, refresh)
-    privacy = os.environ.get("DISPATCH_CLIP_PRIVACY", "").strip() or "public"
+    privacy = os.environ.get("DISPATCH_CLIP_PRIVACY", "").strip() or "unlisted"  # only when a dispatch says nothing
     done = 0
     with tempfile.TemporaryDirectory() as tmp:
         work = Path(tmp)
@@ -220,7 +227,7 @@ def run(dry: bool = False) -> int:
             src = fetch_clip(path.stem, name, work)
             if not src:
                 continue
-            meta_yt = metadata(meta, body, path.stem, privacy)
+            meta_yt = metadata(meta, body, path.stem, privacy_of(meta, privacy))
             title = meta_yt["snippet"]["title"]
             try:
                 if youtube.already_up(token, title):
@@ -234,7 +241,7 @@ def run(dry: bool = False) -> int:
             except urllib.error.HTTPError as e:
                 alert.send("A dispatch clip did not upload to YouTube", f"{path.name}: YouTube answered {e.code}: {e.read().decode(errors='replace')[:600]}")
                 continue
-            print(f"dispatch_clip: {path.stem}: https://youtu.be/{vid} ({privacy})")
+            print(f"dispatch_clip: {path.stem}: https://youtu.be/{vid} ({meta_yt['status']['privacyStatus']})")
             write_video(path, vid, meta.get("title") or title, shape(src))
             done += 1
     return done
