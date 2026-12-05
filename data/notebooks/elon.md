@@ -66,7 +66,7 @@ Phoenix Fontaine taught high school drama in Burlington, North Carolina, and she
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -89,3 +89,4 @@ Phoenix Fontaine taught high school drama in Burlington, North Carolina, and she
 - 2026-12-02: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401921143.html <!-- post:401921143:preview -->
 - 2026-12-04: W 78-70 vs James Madison Dukes. Barometer 45 (steady). <!-- g:401921143 -->
 - 2026-12-04: Social recap posted (W 78-70 vs James Madison Dukes): https://hardwoodbricks.com/sunbelt/games/401921143.html <!-- post:401921143:recap -->
+- 2026-12-05: Social preview posted: https://hardwoodbricks.com/caa/games/401921144.html <!-- post:401921144:preview -->
