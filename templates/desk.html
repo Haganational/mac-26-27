@@ -139,6 +139,7 @@
       <input type="text" id="player" list="players" placeholder="Start typing a name (leave blank for none)">
       <datalist id="players">{% for p in players %}<option value="{{ p.label }}"></option>{% endfor %}</datalist>
       <div class="hint" id="playerhint" aria-live="polite"></div>
+      <label class="artchk" for="bylineon"><input type="checkbox" id="bylineon" checked> <span><b>Byline</b> on this dispatch (your name, or the contributor's below). Untick for none.</span></label>
       <label for="author">Byline</label>
       <input type="text" id="author" placeholder="Leave blank for your own notes; a contributor's name otherwise">
       <label for="stitle">Search title</label>
@@ -236,7 +237,7 @@
     const g = lookup($('#game').value, gameByLabel), p = lookup($('#player').value, playerByLabel);
     hint('#gamehint', $('#game').value, g, 'game'); hint('#playerhint', $('#player').value, p, 'player');
     return { kind: ($('input[name=kind]:checked') || {}).value || 'arena', game: g ? g.id : '', teams: $$('input[name=team]:checked').map(i => i.value),
-             player: p ? p.id : '', playerName: p ? p.name : '', article: $('#article').checked, pin: $('#pin').value, author: $('#author').value.trim(), title: $('#title').value.trim(), stitle: $('#stitle').value.trim(), tags: $('#tagsin').value.trim(), date: $('#date').value || today(), body: $('#body').value };
+             player: p ? p.id : '', playerName: p ? p.name : '', article: $('#article').checked, pin: $('#pin').value, author: $('#author').value.trim(), bylineOff: !$('#bylineon').checked, title: $('#title').value.trim(), stitle: $('#stitle').value.trim(), tags: $('#tagsin').value.trim(), date: $('#date').value || today(), body: $('#body').value };
   }
   function toFile(f) {
     const L = ['---', 'kind: ' + f.kind];
@@ -248,6 +249,7 @@
     if (f.tags) L.push('tags: ' + f.tags.replace(/[\n#]/g, ' '));
     if (LEAGUE !== 'mac') L.push('league: ' + LEAGUE);
     if (f.author) L.push('author: ' + f.author.replace(/\n/g, ' '));
+    if (f.bylineOff) L.push('byline: off');
     if (about.conf) L.push('about: conference');
     if (about.video) L.push('video: ' + about.video.id + (about.video.title ? ' | ' + about.video.title.replace(/[\n#]/g, ' ') : ''));
     if (about.ref) L.push('ref: ' + about.ref.url.replace(/#/g, '%23') + (about.ref.title ? ' | ' + about.ref.title.replace(/[\n#|]/g, ' ') : ''));
@@ -293,7 +295,7 @@
       const until = meta.pin_until ? new Date(meta.pin_until) : null;
       if (until && until > new Date()) { const o = document.createElement('option'); o.className = 'keep'; o.value = 'keep:' + meta.pin_until;
         o.textContent = 'Pinned until ' + until.toLocaleString([], { weekday: 'short', hour: 'numeric', minute: '2-digit' }); sel.append(o); sel.value = o.value; } }
-    $('#author').value = meta.author || ''; $('#title').value = meta.title || ''; $('#stitle').value = meta.search_title || ''; $('#tagsin').value = meta.tags || ''; $('#date').value = (meta.date || today()).slice(0, 10); $('#body').value = body;
+    $('#bylineon').checked = !/^(off|no|none|false|0)$/i.test(meta.byline || ''); $('#author').value = meta.author || ''; $('#title').value = meta.title || ''; $('#stitle').value = meta.search_title || ''; $('#tagsin').value = meta.tags || ''; $('#date').value = (meta.date || today()).slice(0, 10); $('#body').value = body;
     render();
   }
   function setAbout(conf, video, ref) {
@@ -313,7 +315,7 @@
   function reset() {
     clip = null; clipShape = ''; drawClip();
     editing = null; $('#formtitle').textContent = CONTRIB ? 'New dispatch from ' + CONTRIB : 'New dispatch'; $('#save').textContent = 'Save draft';
-    $('#author').value = CONTRIB || ''; $('#article').checked = false; $('#pin').value = ''; setAbout(false, null);
+    $('#author').value = CONTRIB || ''; $('#bylineon').checked = true; $('#article').checked = false; $('#pin').value = ''; setAbout(false, null);
     $$('input[name=kind]').forEach(i => i.checked = i.value === 'arena'); $('#game').value = ''; $$('input[name=team]').forEach(i => i.checked = false);
     $('#player').value = ''; $('#title').value = ''; $('#stitle').value = ''; $('#tagsin').value = ''; $('#date').value = today(); $('#body').value = ''; photos.forEach(ph => ph.blob && kept.drop(ph.name)); photos = []; drawPhotos(); drawChips(); render();
   }
@@ -679,7 +681,7 @@
   });
 
   /* ---------- start: ?game= / ?team= / ?player= prefill, ?edit= loads a published dispatch */
-  $$('#game, #player, #title, #date, #body, #author').forEach(el => el.addEventListener('input', render));
+  $$('#game, #player, #title, #date, #body, #author, #bylineon').forEach(el => el.addEventListener('input', render));
   $$('input[name=kind], input[name=team]').forEach(el => el.addEventListener('change', render));
   $('#save').onclick = () => save(); $('#pubnow').onclick = publishNow; $('#clear').onclick = () => { reset(); say(''); };
   const q = new URLSearchParams(location.search);

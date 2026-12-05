@@ -10,7 +10,9 @@ Each dispatch is a Markdown file in notes/dispatches/, committed to the repo:
     title: Short headline
     date: 2026-11-12
     league: asun             optional: which edition it belongs to (the MAC when left out)
-    author: Craig            optional: byline, for contributors (Matthew's own notes leave it out)
+    author: Craig            optional: byline, for contributors (Matthew's own notes leave it out and carry his)
+    byline: off              optional: no byline at all (Dec 5 2026: every dispatch is bylined by default; the
+                             desk's Byline box turns it off)
     draft: true              optional: stays off the site
     photo: 2026-11-12-akron-1.jpg | Caption   optional, repeatable: a photo in notes/photos/
     credit: Matthew Hagan    optional: photo credit (the byline, else the masthead editor)
@@ -226,6 +228,24 @@ def ref_of(v: str | None) -> dict[str, str] | None:
     return {"url": url, "title": title.strip() or url}
 
 
+def byline_of(meta: dict[str, str]) -> str:
+    """Matthew, Dec 5 2026: "The dispatches should have a byline. It can be clicked off but the default should be
+    bylined." A contributor's author: line, else the editor's own name; byline: off leaves it blank."""
+    if (meta.get("byline") or "").strip().lower() in ("off", "no", "none", "false", "0"):
+        return ""
+    return meta.get("author") or house_editor()
+
+
+def house_editor() -> str:
+    """The site's editor (data/masthead.json), not an edition's conference editor: his notes carry his name."""
+    from .config import SHARED_DIR
+    import json
+    try:
+        return json.loads((SHARED_DIR / "masthead.json").read_text()).get("editor") or ""
+    except (OSError, ValueError):
+        return ""
+
+
 def default_credit() -> str:
     from .config import DATA_DIR, SHARED_DIR
     import json
@@ -282,7 +302,7 @@ def load(notes_dir: Path | None = None, include_drafts: bool = False,
             "kind": kind, "kind_label": KINDS[kind][0],
             "title": meta.get("title") or "",
             "search_title": meta.get("search_title") or "",  # optional: what search engines see as the page title
-            "author": meta.get("author") or "",
+            "author": byline_of(meta),
             "date": meta.get("date") or path.stem[:10],
             "published": _published(meta, path.stem),
             "html": render_markdown(body),
