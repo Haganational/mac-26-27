@@ -126,7 +126,7 @@
         <label>Video clip</label>
         <div class="snap"><label class="btn" for="clipin">🎥 Add a clip</label><input type="file" id="clipin" accept="video/*"></div>
         <div id="clipbox"></div>
-        <div class="hint">One clip, up to 60 MB (about a minute of phone video). It uploads when you save, goes to our YouTube channel with a cover frame, and plays on the dispatch's page a few minutes after you publish. Keep this tab open until it says saved.</div>
+        <div class="hint">One clip, up to 60 MB (about a minute of phone video). Pick Unlisted (plays on our site and in the email) or Public (also a Short on our channel). It uploads when you save, goes to YouTube with a cover frame, and plays on the dispatch's page a few minutes after you publish. Keep this tab open until it says saved.</div>
       </div>
       <div class="hint co-only">Photos are resized and their location data stripped on your phone. When you hit Send, your phone's share sheet opens with the dispatch and the photos together: pick your email app and send it to {{ editor_email }}.</div>
       <div class="hint ed-only">Each photo is resized to 1600 px and its location data stripped on your phone before it uploads. Photos you have not published yet are kept on this phone, so a dropped signal or a closed tab does not lose them. Add a caption: who, what, when.</div>
@@ -256,6 +256,7 @@
     if (f.pin) L.push('pin_until: ' + (f.pin.startsWith('keep:') ? f.pin.slice(5) : new Date(Date.now() + (+f.pin) * 3600e3).toISOString().slice(0, 16) + 'Z'));
     photos.forEach(ph => L.push('photo: ' + ph.name + (ph.caption ? ' | ' + ph.caption.replace(/[\n#]/g, ' ') : '')));
     if (clip && !(clip.name.startsWith('pending.') && !clip.blob)) L.push('clip: ' + clip.name + (clip.caption ? ' | ' + clip.caption.replace(/[\n#|]/g, ' ') : ''));
+    if (clip && !(clip.name.startsWith('pending.') && !clip.blob)) L.push('clip_privacy: ' + (clip.privacy === 'public' ? 'public' : 'unlisted'));
     if (clip && clipShape) L.push('clip_shape: ' + clipShape);
     L.push('date: ' + f.date, '---', '', f.body.trim(), '');
     return L.join('\n');
@@ -283,7 +284,7 @@
     const p = playerById.get(meta.player || ''); $('#player').value = p ? p.label : '';
     photos = (meta.photos || []).map(v => { const [name, ...cap] = v.split('|'); return { name: name.trim(), caption: cap.join('|').trim(), url: 'photos/' + name.trim() }; }).filter(ph => ph.name);
     drawPhotos();
-    { const cm = (meta.clip || '').split('|'); clip = cm[0].trim() ? { name: cm[0].trim(), caption: cm.slice(1).join('|').trim() } : null; clipShape = meta.clip_shape || ''; drawClip(); }
+    { const cm = (meta.clip || '').split('|'); clip = cm[0].trim() ? { name: cm[0].trim(), caption: cm.slice(1).join('|').trim(), privacy: (meta.clip_privacy || 'unlisted') === 'public' ? 'public' : 'unlisted' } : null; clipShape = meta.clip_shape || ''; drawClip(); }
     const vm = (meta.video || '').split('|'), rm = (meta.ref || '').split('|');
     setAbout(meta.about === 'conference', vm[0].trim() ? { id: vm[0].trim(), title: vm.slice(1).join('|').trim() } : null,
              rm[0].trim() ? { url: rm[0].trim().replace(/%23/g, '#'), title: rm.slice(1).join('|').trim() } : null);
@@ -375,9 +376,11 @@
     const box = $('#clipbox'); if (!box) return;
     box.innerHTML = !clip ? '' : `<div class="ph">${clip.url ? `<video src="${esc(clip.url)}" muted playsinline style="width:96px;max-height:96px;background:#000"></video>` : '🎥'}
       <input type="text" id="clipcap" placeholder="Caption: who, what, when" value="${esc(clip.caption)}">
+      <label class="clippriv" title="Public posts it to the channel as a Short; unlisted plays on our site and in the email only"><select id="clippriv"><option value="unlisted"${clip.privacy !== 'public' ? ' selected' : ''}>Unlisted: site and email only</option><option value="public"${clip.privacy === 'public' ? ' selected' : ''}>Public: also a Short on our channel</option></select></label>
       <button class="btn" type="button" id="cliprm" title="Remove">✕</button>${clip.blob ? '<small class="dim">uploads when you save</small>' : '<small class="dim">' + esc(clip.name) + '</small>'}</div>`;
     if (!clip) return;
     $('#clipcap').oninput = (e) => { clip.caption = e.target.value; render(); };
+    $('#clippriv').onchange = (e) => { clip.privacy = e.target.value; render(); };
     $('#cliprm').onclick = () => { clip = null; clipShape = ''; drawClip(); render(); };
   }
   $('#clipin').addEventListener('change', (e) => {
@@ -385,7 +388,7 @@
     if (!file) return;
     if (file.size > CLIP_MAX) { say(`That clip is ${Math.round(file.size / 1048576)} MB; the limit is 60 MB. Trim it on your phone first.`, true); return; }
     const ext = ((file.name.match(/\.(mp4|mov|m4v|webm)$/i) || [, 'mp4'])[1]).toLowerCase();
-    clip = { name: 'pending.' + ext, caption: clip ? clip.caption : '', blob: file, url: URL.createObjectURL(file) };
+    clip = { name: 'pending.' + ext, caption: clip ? clip.caption : '', privacy: clip ? clip.privacy : 'unlisted', blob: file, url: URL.createObjectURL(file) };
     clipShape = ''; drawClip(); render();
   });
   async function uploadClip(stem) {

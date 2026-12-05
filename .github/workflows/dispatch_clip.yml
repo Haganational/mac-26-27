@@ -4,7 +4,7 @@ name: Dispatch clips to YouTube
 # never to main (the repo is already several GB). Once the dispatch is published, this uploads the clip to the
 # Hardwood Bricks YouTube channel with a cover frame first, writes "video: <id>" into the dispatch, deletes the
 # clip branch, and asks collect.yml for a dispatch-lane republish so the player shows on the dispatch's page.
-# DISPATCH_CLIP_PRIVACY (repo variable): public (default) or unlisted.
+# Public or unlisted is chosen per clip on the desk (clip_privacy:); unlisted when a dispatch doesn't say.
 
 on:
   push:
