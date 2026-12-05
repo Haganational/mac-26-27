@@ -3888,21 +3888,21 @@
     "key": "bryant",
     "name": "Bryant Bulldogs",
     "abbr": "BRY",
-    "score": null,
-    "winner": null
+    "score": 64,
+    "winner": false
    },
    "away": {
     "espn_id": "225",
     "key": null,
     "name": "Brown Bears",
     "abbr": "BRWN",
-    "score": null,
-    "winner": null
+    "score": 67,
+    "winner": true
    },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "status": "STATUS_FINAL",
+   "completed": true,
    "live": false,
-   "detail": ""
+   "detail": "Final"
   },
   {
    "game_id": "401923308",
@@ -8774,5 +8774,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-05T01:30:07+00:00"
 }

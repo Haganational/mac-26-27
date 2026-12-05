@@ -4129,21 +4129,21 @@
     "key": null,
     "name": "Tennessee State Tigers",
     "abbr": "TNST",
-    "score": 4,
-    "winner": null
+    "score": 64,
+    "winner": true
    },
    "away": {
     "espn_id": "2755",
     "key": "grambling",
     "name": "Grambling Tigers",
     "abbr": "GRAM",
-    "score": 1,
-    "winner": null
+    "score": 56,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "18:39 - 1st"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401925899",
@@ -4170,7 +4170,7 @@
     "key": null,
     "name": "Norfolk State Spartans",
     "abbr": "NORF",
-    "score": null,
+    "score": 0,
     "winner": null
    },
    "away": {
@@ -4178,13 +4178,13 @@
     "key": "florida-am",
     "name": "Florida A&M Rattlers",
     "abbr": "FAMU",
-    "score": null,
+    "score": 0,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "18:53 - 1st"
   },
   {
    "game_id": "401928362",
@@ -10905,5 +10905,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-04T23:05:24+00:00"
+ "live_at": "2026-12-05T01:33:31+00:00"
 }

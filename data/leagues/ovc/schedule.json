@@ -3577,21 +3577,21 @@
     "key": "tennessee-state",
     "name": "Tennessee State Tigers",
     "abbr": "TNST",
-    "score": null,
-    "winner": null
+    "score": 64,
+    "winner": true
    },
    "away": {
     "espn_id": "2755",
     "key": null,
     "name": "Grambling Tigers",
     "abbr": "GRAM",
-    "score": null,
-    "winner": null
+    "score": 56,
+    "winner": false
    },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "status": "STATUS_FINAL",
+   "completed": true,
    "live": false,
-   "detail": ""
+   "detail": "Final"
   },
   {
    "game_id": "401921109",
@@ -8362,5 +8362,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-05T01:29:17+00:00"
 }

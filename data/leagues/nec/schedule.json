@@ -3497,21 +3497,21 @@
     "key": "new-haven",
     "name": "New Haven Chargers",
     "abbr": "NHVN",
-    "score": null,
-    "winner": null
+    "score": 64,
+    "winner": false
    },
    "away": {
     "espn_id": "171",
     "key": null,
     "name": "Columbia Lions",
     "abbr": "COLU",
-    "score": null,
-    "winner": null
+    "score": 79,
+    "winner": true
    },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "status": "STATUS_FINAL",
+   "completed": true,
    "live": false,
-   "detail": ""
+   "detail": "Final"
   },
   {
    "game_id": "401919763",
@@ -3543,7 +3543,7 @@
     "key": "fairleigh-dickinson",
     "name": "Fairleigh Dickinson Knights",
     "abbr": "FDU",
-    "score": null,
+    "score": 61,
     "winner": null
    },
    "away": {
@@ -3551,13 +3551,13 @@
     "key": null,
     "name": "Lafayette Leopards",
     "abbr": "LAF",
-    "score": null,
+    "score": 57,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "10:51 - 2nd"
   },
   {
    "game_id": "401920416",
@@ -3588,7 +3588,7 @@
     "key": null,
     "name": "High Point Panthers",
     "abbr": "HPU",
-    "score": null,
+    "score": 63,
     "winner": null
    },
    "away": {
@@ -3596,13 +3596,13 @@
     "key": "wagner",
     "name": "Wagner Seahawks",
     "abbr": "WAG",
-    "score": null,
+    "score": 35,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "8:06 - 2nd"
   },
   {
    "game_id": "401919852",
@@ -8419,5 +8419,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-05T01:31:56+00:00"
 }

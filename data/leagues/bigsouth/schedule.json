@@ -3533,7 +3533,7 @@
     "key": "high-point",
     "name": "High Point Panthers",
     "abbr": "HPU",
-    "score": null,
+    "score": 63,
     "winner": null
    },
    "away": {
@@ -3541,13 +3541,13 @@
     "key": null,
     "name": "Wagner Seahawks",
     "abbr": "WAG",
-    "score": null,
+    "score": 35,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "8:06 - 2nd"
   },
   {
    "game_id": "401911397",
@@ -8810,5 +8810,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-05T01:28:30+00:00"
 }

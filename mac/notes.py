@@ -17,7 +17,12 @@ Each dispatch is a Markdown file in notes/dispatches/, committed to the repo:
     about: conference        optional: a note about the whole conference rather than one game or team
     filing: none             optional: show no conference tag on the front page (a letter from the editor, house news)
     video: dQw4w9WgXcQ | Title   optional: the YouTube video the dispatch is about
-    format: article          optional: an original article, published on its own page (articles/<slug>.html)
+    format: article          optional: an original article, published on its own page (articles/<slug>.html).
+                             Every other dispatch gets its own permanent page too (notes/<slug>.html, Dec 5 2026), so a
+                             link shared on game night still reads right a month later.
+    front: yes               optional: yes = feature it near the front of the front page; no = keep it off the front
+                             (it still files to its game, teams, players and tags). Left out, the front picks the most
+                             intriguing dispatches on its own (front_score).
     ref: /tops.html | Title  optional: the page of the site it is about (a pick, a ranking, a list): a path from the site root
     pin_until: 2026-11-22T16:00Z   optional: leads the front page ("above the fold") in place of the lead game card
                              until this time (UTC). The desk writes it from "Above the fold: 12 / 24 hours".
@@ -288,10 +293,58 @@ def load(notes_dir: Path | None = None, include_drafts: bool = False,
             "ref": ref_of(meta.get("ref")),
             "tags": _tags(meta, body),
             "article": (meta.get("format") or "").lower() == "article",
-            "href": f"articles/{path.stem}.html" if (meta.get("format") or "").lower() == "article" else f"notes.html#n-{path.stem}",
+            "href": href_of(meta, path.stem),
+            "front": front_flag(meta),
         })
     out.sort(key=lambda d: (d["published"], d["file"]), reverse=True)
     return out
+
+
+def href_of(meta: dict[str, str], stem: str) -> str:
+    """A dispatch's permanent page, from its edition's root: articles/<slug>.html or notes/<slug>.html."""
+    return f"articles/{stem}.html" if (meta.get("format") or "").lower() == "article" else f"notes/{stem}.html"
+
+
+def front_flag(meta: dict[str, str]) -> bool | None:
+    """front: yes / no from the file; None leaves it to front_score."""
+    v = (meta.get("front") or "").strip().lower()
+    if v in ("yes", "true", "1", "feature", "featured", "lead"):
+        return True
+    if v in ("no", "false", "0", "tuck", "off", "none"):
+        return False
+    return None
+
+
+FRONT_DAYS = 7  # a dispatch fades off the front over a week unless it is marked front: yes
+
+
+def front_score(meta: dict[str, str], body: str, n_photos: int, published: str, now: datetime) -> float | None:
+    """How strongly a dispatch belongs near the front (Matthew, Dec 5 2026: "keep the best and most intriguing near
+    the front, tuck the game notes and dispatches to the teams and players and games tagged").
+
+    None = tuck it: it stays on its game, team, player and tag pages and in Fieldhouse Notes, just not the front.
+    Routine game-night notes (short, no photo, filed to one game) are tucked; articles, photos, in-person reports,
+    longer pieces and anything with a video or a pin score higher. Fresher scores higher; it fades over a week."""
+    flag = front_flag(meta)
+    if flag is False:
+        return None
+    try:
+        age_h = max(0.0, (now - datetime.fromisoformat(published)).total_seconds() / 3600)
+    except (ValueError, TypeError):
+        age_h = 1e9
+    fresh = max(0.0, 1 - age_h / (FRONT_DAYS * 24))
+    words = len(body.split())
+    article = (meta.get("format") or "").lower() == "article"
+    quality = (3.0 if article else 0) + (2.0 if n_photos else 0) + min(words, 400) / 100 \
+        + (1.0 if kind_of(meta.get("kind") or meta.get("icon")) == "arena" else 0) \
+        + (1.0 if meta.get("video") else 0) + (1.0 if meta.get("pin_until") or meta.get("pin") else 0) \
+        + (0.5 if (meta.get("about") or "").lower() == "conference" or unfiled(meta) else 0)
+    if flag:
+        return 100 + fresh
+    routine = meta.get("game") and not article and not n_photos and words < 60
+    if routine or quality < 1.5 or fresh <= 0:
+        return None
+    return quality * (0.4 + 0.6 * fresh) + 2 * fresh
 
 
 def _tags(meta: dict[str, str], body: str) -> list[dict[str, Any]]:
@@ -322,7 +375,7 @@ def feed_items(dispatches: list[dict[str, Any]], root: str = "") -> list[dict[st
     out = []
     for d in dispatches:
         title = d["title"] or (d["text"][:110] + ("…" if len(d["text"]) > 110 else ""))
-        out.append({"title": title, "url": f"{root}{d.get('href') or 'notes.html#n-' + d['slug']}", "source": "Fieldhouse Notes",
+        out.append({"title": title, "url": f"{root}{d.get('href') or 'notes/' + d['slug'] + '.html'}", "source": "Fieldhouse Notes",
                     "teams": d["teams"], "published": d["published"], "mine": True,
                     "kind": d["kind"], "kind_label": d["kind_label"]})
     return out

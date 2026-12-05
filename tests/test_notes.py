@@ -103,7 +103,7 @@ def test_articles_videos_and_conference_notes(tmp_path):
     art, note = notes.load(tmp_path)[1], notes.load(tmp_path)[0]
     assert art["article"] and art["href"] == "articles/2026-11-19-metro-1400.html" and art["about"] == "conference"
     assert art["video"] == {"id": "dQw4w9WgXcQ", "title": "The Big Mid: Week 3", "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ"}
-    assert note["video"] is None and note["href"] == "notes.html#n-2026-11-19-bad-1500"
+    assert note["video"] is None and note["href"] == "notes/2026-11-19-bad-1500.html"
     assert notes.feed_items([art])[0]["url"] == "articles/2026-11-19-metro-1400.html"
 
 
@@ -180,3 +180,36 @@ def test_announcement_story_jumps_the_new_queue():
     items = [stories.Item("cards-2026-12-02", "potn-2026-12-01-6.jpg", "2026-12-02T14:00:00Z", "image"),
              stories.Item("announce-archer-scott", "announce-archer-scott-9x16.jpg", "2026-12-03T07:30:58Z", "image")]
     assert stories.pick_new(items, led, now).tag == "announce-archer-scott"
+
+
+def test_every_dispatch_has_a_permanent_page_and_front_flag(tmp_path):
+    _write(tmp_path, "2026-12-04-401920281-2100.md", "---\nkind: arena\ngame: 401920281\nfront: no\n---\nQuiet gym.")
+    d = notes.load(tmp_path)[0]
+    assert d["href"] == "notes/2026-12-04-401920281-2100.html" and d["front"] is False
+
+
+def test_front_score_tucks_routine_game_notes_and_keeps_the_best():
+    from datetime import datetime, timezone
+    now = datetime(2026, 12, 5, 2, 0, tzinfo=timezone.utc)
+    pub = "2026-12-05T01:00:00+00:00"
+    routine = notes.front_score({"game": "1", "kind": "tv"}, "Fairfield up ten.", 0, pub, now)
+    photo = notes.front_score({"game": "1", "kind": "arena"}, "Decent crowd. " * 20, 1, pub, now)
+    article = notes.front_score({"format": "article"}, "word " * 300, 0, pub, now)
+    stale = notes.front_score({"format": "article"}, "word " * 300, 0, "2026-11-20T01:00:00+00:00", now)
+    pinned = notes.front_score({"game": "1", "front": "yes"}, "Short.", 0, pub, now)
+    assert routine is None and stale is None
+    assert pinned > article and pinned > photo and photo > 0 and article > 0
+    assert notes.front_score({"format": "article", "front": "no"}, "word " * 300, 2, pub, now) is None
+
+
+def test_dispatch_game_names_who_where_and_the_final():
+    from mac import build
+    g = {"game_id": "9", "date": "2026-12-05T00:00Z", "neutral_site": False, "completed": True,
+         "venue": "Koessler Athletic Center", "venue_city": "Buffalo", "venue_state": "NY",
+         "home": {"key": "canisius", "name": "Canisius Golden Griffins", "score": 65},
+         "away": {"key": "rider", "name": "Rider Broncs", "score": 70}}
+    x = build.dispatch_game(g, {"9": {"href": "games/9.html"}})
+    assert x["matchup"] == "Rider at Canisius" and x["final"] == "Final: Rider 70, Canisius 65"
+    assert x["when"] == "Dec 4, 2026" and x["href"] == "games/9.html" and x["place"] == "Buffalo, NY"
+    assert build.post_line(g) == "Rider at Canisius · Koessler Athletic Center, Buffalo, NY · Dec 4, 2026"
+    assert build.dispatch_title({"game": x, "title": "Quiet gym"}) == "Rider at Canisius, Dec 4, 2026: Quiet gym"

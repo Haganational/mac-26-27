@@ -1,6 +1,6 @@
 # Marcus Bell, The Smithfield Pilot
 
-_Bryant (America East). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-04._
+_Bryant (America East). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-05._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Marcus Bell graduated from business school, launched a startup selling artisanal
 
 ## Barometer
 
-**59 of 100, steady.** Record 5-5 (0-0 in conference), streak W2, last five WWLWW.
+**52 of 100, steady.** Record 5-6 (0-0 in conference), streak L1, last five WLWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Marcus editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Marcus editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -92,3 +92,5 @@ Marcus Bell graduated from business school, launched a startup selling artisanal
 - 2026-12-01: W 88-55 vs Vassar Brewers. Barometer 59 (steady). <!-- g:401929615 -->
 - 2026-12-02: Social recap posted (W 88-55 vs Vassar Brewers): https://hardwoodbricks.com/americaeast/games/401929615.html <!-- post:401929615:recap -->
 - 2026-12-03: Social preview posted: https://hardwoodbricks.com/ivy/games/401911314.html <!-- post:401911314:preview -->
+- 2026-12-04: L 64-67 vs Brown Bears. Barometer 52 (steady). <!-- g:401911314 -->
+- 2026-12-05: Social recap posted (L 64-67 vs Brown Bears): https://hardwoodbricks.com/ivy/games/401911314.html <!-- post:401911314:recap -->

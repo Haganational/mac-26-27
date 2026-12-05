@@ -2,8 +2,9 @@
 <!doctype html>
 <html lang="en">
 <head>
-{% set page_title %}{{ n.search_title or n.title or 'Article' }} · Hardwood Bricks{% endset %}{% set page_desc %}{{ n.text|truncate(155) }}{% endset %}
-{{ L.head(page_title, page_desc, root="../", path="articles/" ~ n.slug ~ ".html", image=(n.photos[0].src if n.photos else "static/og/notes.png"), og_type="article") }}
+{% set dir = 'articles' if n.article else 'notes' %}
+{% set page_title %}{{ n.search_title or page_heading or n.title or 'Article' }} · Hardwood Bricks{% endset %}{% set page_desc %}{% if n.game %}{{ n.game.final or n.game.matchup }}{% if n.game.venue %} at {{ n.game.venue }}{% endif %}{% if n.game.when %}, {{ n.game.when }}{% endif %}. {% endif %}{{ n.text|truncate(155 if not n.game else 110) }}{% endset %}
+{{ L.head(page_title, page_desc, root="../", path=dir ~ "/" ~ n.slug ~ ".html", image=(n.photos[0].src if n.photos else "static/og/notes.png"), og_type="article") }}
 {% if ld_json %}<script type="application/ld+json">{{ ld_json|safe }}</script>{% endif %}
 <style>
   .article { max-width: 720px; }
@@ -12,17 +13,26 @@
   .article .body { font-size: 17.5px; line-height: 1.65; }
   .tagrow { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 14px 0; font-size: 14px; } .tagrow a { text-decoration: underline; text-underline-offset: 3px; }
   .article figure.photo img { max-width: 100%; border-radius: 8px; }
+  .gameline { border-left: 3px solid var(--fh, #b5482a); padding: 6px 12px; margin: 10px 0 14px; font-size: 14.5px; line-height: 1.5; }
+  .gameline b { font-size: 15.5px; } .gameline a { text-decoration: underline; text-underline-offset: 3px; }
+  .samegame { margin-top: 22px; font-size: 14.5px; } .samegame li { margin: 4px 0; }
+  .copypost { margin-left: 8px; font-size: 12.5px; }
 </style>
 </head>
 <body>
 {{ L.topbar(root="../", active="notes.html") }}
 <main id="main">
-  <nav class="crumbs"><a href="../{{ home }}">{{ site_name }}</a> <span class="dim">/</span> <a href="../notes.html">Fieldhouse Notes</a> <span class="dim">/</span> Article</nav>
+  <nav class="crumbs"><a href="../{{ home }}">{{ site_name }}</a> <span class="dim">/</span> <a href="../notes.html">Fieldhouse Notes</a> <span class="dim">/</span> {{ 'Article' if n.article else 'Dispatch' }}</nav>
   <article class="article dispatch k-{{ n.kind }}" id="n-{{ n.slug }}">
     <div class="meta"><span class="fh-kind">{{ L.kind_icon(n.kind, 15) }} {{ n.kind_label }}</span> · {{ n.date }}
       {%- for t in n.teams %}{% set tm = nav_teams|selectattr('key', 'equalto', t)|first %}{% if tm %} · <a href="../teams/{{ t }}.html">{{ tm.short }}</a>{% endif %}{% endfor %}
-      <a class="author-only edit" href="../desk.html?edit={{ n.file|urlencode }}">edit</a></div>
-    <h1>{{ n.title or 'Article' }}</h1>
+      <a class="author-only edit" href="../desk.html?edit={{ n.file|urlencode }}">edit</a>
+      <button class="author-only btn copypost" type="button" data-post="{{ n.title or '' }}{% if n.game %}&#10;{{ n.game.final or n.game.matchup }}{% if n.game.venue %} · {{ n.game.venue }}{% if n.game.place %}, {{ n.game.place }}{% endif %}{% endif %}{% if n.game.when %} · {{ n.game.when }}{% endif %}{% endif %}&#10;{{ site_url }}{{ dir }}/{{ n.slug }}.html">Copy post</button></div>
+    <h1>{{ n.title or ('Article' if n.article else page_heading) }}</h1>
+    {% if n.game %}<p class="gameline"><b>{{ n.game.final or n.game.matchup }}</b>{% if n.game.final %} · {{ n.game.matchup }}{% endif %}<br>
+      {% if n.game.venue %}{{ n.game.venue }}{% if n.game.place %}, {{ n.game.place }}{% endif %} · {% endif %}{{ n.game.when }}
+      {%- if n.game.href %} · <a href="../{{ n.game.href }}">{{ 'Box score' if n.game.final else 'The game' }}</a>{% endif %}
+      {%- for t in n.game.teams %}{% set tm = nav_teams|selectattr('key', 'equalto', t)|first %}{% if tm %} · <a href="../teams/{{ t }}.html">{{ tm.short }}</a>{% endif %}{% endfor %}</p>{% endif %}
     {% if n.author %}{{ L.byline(n, "../") }}{% endif %}
     <div class="body">{{ n.html|safe }}</div>
     {% if n.video %}<p class="on-video"><a href="{{ n.video.url }}" target="_blank" rel="noopener">▶ On the video: {{ n.video.title }}</a></p>{% endif %}
@@ -31,8 +41,10 @@
     {% for ph in n.photos %}<figure class="photo"><a href="../{{ ph.src }}"><img src="../{{ ph.src }}" alt="{{ ph.caption or n.title or 'Photo' }}" loading="lazy"></a>
       <figcaption>{{ ph.caption }}{% if ph.credit %}{% if ph.caption %} · {% endif %}<span class="credit">Photo: {{ ph.credit }}</span>{% endif %}</figcaption></figure>
     {% endfor %}
+  {% if n.same_game %}<section class="samegame"><h2>More from this game</h2><ul>{% for x in n.same_game %}<li><a href="../{{ x.href }}">{{ x.title or x.text|truncate(80) }}</a> <span class="dim">· {{ x.kind_label }}</span></li>{% endfor %}</ul></section>{% endif %}
   </article>
   <p><a href="../notes.html">← More Fieldhouse Notes</a></p>
+  <script>(function(){var b=document.querySelector('.copypost');if(!b)return;b.addEventListener('click',function(){var t=b.dataset.post.replace(/^\n+/,'');navigator.clipboard.writeText(t).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy post'},1800)},function(){prompt('Copy this post',t)})})})();</script>
 </main>
 {{ L.footer(root="../", updated=d.generated_et) }}
 </body>

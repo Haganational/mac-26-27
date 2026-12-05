@@ -25,6 +25,8 @@
   <div class="grid two">
     <section>
       <h2>Dispatches</h2>
+      <div data-live-notes hidden data-league="{{ league_key }}" data-known="{{ notes|map(attribute='slug')|join(' ') }}"></div>
+      <script src="static/livenotes.js?v={{ asset_v }}" defer></script>
       {% if notes %}{{ L.dispatches(notes, root="", game_links=game_links, player_links=player_links) }}{% else %}<p class="empty">No dispatches yet. The first one is on its way.</p>{% endif %}
     </section>
 
