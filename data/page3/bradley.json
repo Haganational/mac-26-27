@@ -1,0 +1,108 @@
+{
+ "key": "bradley",
+ "stringer": "Delphine",
+ "filed": "2026-12-05",
+ "title": "The Cantaloupe Manifest",
+ "dek": "Captain Clyde Hargrove inventories the hold of a river port that gave the world a wonder drug and gave Kansas a bad afternoon.",
+ "style": {
+  "frame": "postcard",
+  "ornament": "✠",
+  "stamp": "Cleared customs, Port of Peoria",
+  "cols": 2,
+  "accent": "#a50000"
+ },
+ "blocks": [
+  {
+   "form": "ledger",
+   "title": "The ship's books",
+   "heads": [
+    "Plunder",
+    "Lost at sea"
+   ],
+   "items": [
+    {
+     "left": "Four NIT championships: 1957, 1960, 1964 and 1982.",
+     "right": "Two NCAA title games, in 1950 and 1954, lost to CCNY and to La Salle, the second by 92-76.",
+     "src": "https://en.wikipedia.org/wiki/Bradley_Braves_men%27s_basketball"
+    },
+    {
+     "left": "2006: Kansas and Pittsburgh, both taken by a No. 13 seed, for the first Sweet Sixteen since 1955.",
+     "right": "Top-seeded Memphis, 80-64, at the next port.",
+     "src": "https://en.wikipedia.org/wiki/Bradley_Braves_men%27s_basketball"
+    },
+    {
+     "left": "A moldy cantaloupe bought at a Peoria grocery in 1942, from which came the fungus used to make penicillin industrially.",
+     "right": "The Captain's standing at that grocery. He has been asked to stop inspecting the produce.",
+     "src": "https://en.wikipedia.org/wiki/Peoria,_Illinois"
+    },
+    {
+     "left": "More than 24 distilleries and 73 breweries, working between 1837 and 1919.",
+     "right": "The count stops at 1919. The Captain blames a different class of pirate.",
+     "src": "https://en.wikipedia.org/wiki/Peoria,_Illinois"
+    },
+    {
+     "left": "Caterpillar's world headquarters, held here for more than 110 years.",
+     "right": "Gone to Deerfield, Illinois, the move complete in 2018. Nobody saw the mutiny coming.",
+     "src": "https://en.wikipedia.org/wiki/Peoria,_Illinois"
+    }
+   ]
+  },
+  {
+   "form": "talk",
+   "title": "Talk of the Civic Center",
+   "paras": [
+    "Carver Arena belongs to the Peoria Civic Center, which opened on June 6, 1982, to designs by Philip Johnson and John Burgee. The Braves therefore play their home games inside a Philip Johnson, a distinction the Captain believes to be rare in this league. He has not checked.",
+    "The city owns the place, and on March 14, 2023, the City Council voted unanimously to borrow $20 million for its repairs, beside a $25 million state grant from 2019 and against a needs list of $47 million. Much of the talk concerned an ice plant for the hockey tenant. Bob Seger holds the house record for a concert gross, set Jan. 22, 2019, at the expense of Elton John."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Carver_Arena",
+    "https://en.wikipedia.org/wiki/Peoria_Civic_Center",
+    "https://www.wcbu.org/local-news/2023-03-15/peoria-city-council-oks-20m-funding-plan-for-the-civic-center"
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A pirate in a feathered hat stands at the rail of a pontoon boat tied to a dock on the Illinois River, spyglass fixed on a distant highway sign for I-74 East. Water is visibly coming in over the stern.",
+   "caption": "\"We raid Normal at dawn, lads, or whenever she floats.\""
+  }
+ ],
+ "design_ideas": [
+  "Run the Illinois River down the gutter between the two columns as a hand-drawn chart, soundings and all, with an X at the Civic Center.",
+  "Lydia Moss Bradley bought a watchmaking school before she founded the college: use a watch-movement gear as the ornament and draw Westlake Hall's clock tower as the dateline cut, hands set to tipoff.",
+  "A thin line elevation of the Johnson and Burgee complex under the nameplate, in Bradley red on the almanac stock.",
+  "A leak gauge for the Captain's boat in the corner, which rises one notch with every loss to Illinois State and never goes down."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "Who pays for the Philip Johnson?",
+   "pitch": "Peoria's council voted unanimously in March 2023 to take on $20 million in debt for the Civic Center, repaid from hotel, restaurant and amusement taxes and interest-only until 2030, on top of a $25 million state grant. Bradley is a private university with a $394 million endowment that plays in the city's arena. The story is what the Braves pay to be there and what the public pays to keep them and the hockey team housed.",
+   "sources": [
+    "https://www.wcbu.org/local-news/2023-03-15/peoria-city-council-oks-20m-funding-plan-for-the-civic-center",
+    "https://en.wikipedia.org/wiki/Peoria_Civic_Center",
+    "https://en.wikipedia.org/wiki/Bradley_University"
+   ],
+   "still_to_check": "Bradley's lease terms with the Civic Center Authority, final cost of the 2024 work, what fell off the $47 million needs list, the status of the hockey lease."
+  },
+  {
+   "beat": "architecture",
+   "headline": "Peoria's Philip Johnson, renovated twice and counting",
+   "pitch": "A 1982 civic complex by Johnson and Burgee is an odd thing for a river city of 116,000 to own. Walk it with an architectural historian: what the $55 million renovation of 2005 to 2007 and the 2024 work kept, and what they erased.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Peoria_Civic_Center",
+    "https://en.wikipedia.org/wiki/Carver_Arena",
+    "https://censusreporter.org/profiles/16000US1759000-peoria-il/"
+   ],
+   "still_to_check": "Which original elements survive, any landmark or preservation status, who made the design decisions in each renovation."
+  },
+  {
+   "beat": "local-sports",
+   "headline": "March without the state finals",
+   "pitch": "For two weeks every March from 1996 until 2019 the Illinois high school boys' finals filled Carver Arena. Measure what downtown lost when they stopped coming, bar by bar and hotel by hotel.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Carver_Arena"
+   ],
+   "still_to_check": "Why and where the tournament moved, hotel-tax receipts before and after, whether Peoria is bidding to get it back."
+  }
+ ]
+}

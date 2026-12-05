@@ -1,0 +1,122 @@
+{
+ "key": "drake",
+ "stringer": "Delphine",
+ "filed": "2026-12-05",
+ "title": "Who Got In at the Knapp",
+ "dek": "Vivian Sterling works the door in the capital city, where the dome is gold, the room just got smaller and the bulldogs are judged on looks.",
+ "style": {
+  "frame": "scallop",
+  "ornament": "♦",
+  "stamp": "RSVP: V. Sterling, the Courant",
+  "cols": 1,
+  "accent": "#004477"
+ },
+ "blocks": [
+  {
+   "form": "cw",
+   "title": "The guest list",
+   "items": [
+    {
+     "who": "The 1969 Bulldogs",
+     "arrow": "up",
+     "line": "Reached the Final Four, lost to UCLA by three, 85-82, then hung 104 on North Carolina for third place. Always welcome, never carded.",
+     "src": "https://en.wikipedia.org/wiki/Drake_Bulldogs_men%27s_basketball"
+    },
+    {
+     "who": "The lower bowl",
+     "arrow": "down",
+     "line": "The Knapp Center seated 7,152 until renovations brought it to 6,424 in 2022. A smaller room makes a better party, darling, but 728 chairs did leave early.",
+     "src": "https://en.wikipedia.org/wiki/Knapp_Center"
+    },
+    {
+     "who": "The Beautiful Bulldog Contest",
+     "arrow": "up",
+     "line": "Held at the Knapp Center during the Drake Relays. A pageant where drooling is scored as poise.",
+     "src": "https://en.wikipedia.org/wiki/Knapp_Center"
+    },
+    {
+     "who": "Ducklings and Ganders",
+     "arrow": "down",
+     "line": "Drake answered to both until 1904, when a sportswriter noticed John L. Griffith bringing his pet bulldogs to practice. Off the list, and they know why.",
+     "src": "https://en.wikipedia.org/wiki/Drake_University"
+    },
+    {
+     "who": "Northern Iowa",
+     "arrow": "flat",
+     "line": "Beat Drake 70-43 in 2020, then lost to Drake 77-56 six days later at Arch Madness as the top seed. Invited, but seated by the kitchen.",
+     "src": "https://en.wikipedia.org/wiki/Drake_Bulldogs_men%27s_basketball"
+    },
+    {
+     "who": "Fort Raccoon",
+     "arrow": "down",
+     "line": "Capt. James Allen's name for the fort he built in May 1843. Fort Des Moines was preferred. For once the committee had taste.",
+     "src": "https://en.wikipedia.org/wiki/Des_Moines,_Iowa"
+    }
+   ]
+  },
+  {
+   "form": "bars",
+   "title": "The cover charge",
+   "note": "Tuition is for students entering in 2026-27, with the activity and wellness fees. The neighbors' figures are the Census Bureau's for 2024.",
+   "items": [
+    {
+     "label": "One year at Drake, tuition and fees",
+     "value": 53598,
+     "show": "$53,598",
+     "src": "https://drake.edu/accounts/tuitionfees"
+    },
+    {
+     "label": "What the median Des Moines household earns in a year",
+     "value": 67297,
+     "show": "$67,297",
+     "src": "https://censusreporter.org/profiles/16000US1921000-des-moines-ia/"
+    },
+    {
+     "label": "Per-capita income in Des Moines",
+     "value": 36822,
+     "show": "$36,822",
+     "src": "https://censusreporter.org/profiles/16000US1921000-des-moines-ia/"
+    }
+   ]
+  },
+  {
+   "form": "talk",
+   "title": "Talk of the capital",
+   "paras": [
+    "Des Moines keeps its State Capitol under a dome 275 feet high and covered in 23-karat gold leaf, and keeps its money in insurance, which is why it is sometimes called the Hartford of the West. Iowa taxes insurance premiums at 1 percent, and the insurers have found the address agreeable.",
+    "The city also knows what a claim looks like. On July 11, 1993, floodwater went over the Des Moines Water Works, and about 250,000 people did without running water for 12 days. Ronald Reagan was once a sportscaster here, for WHO, at 1040 on the dial. The Knapp Center opened on Dec. 1, 1992, and the Bulldogs played their first game in it on Dec. 5. This page was filed on that date, 34 years on."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Des_Moines,_Iowa",
+    "https://en.wikipedia.org/wiki/Knapp_Center"
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Engraved-invitation lettering for the nameplate, with one foil stamp the color of the Capitol dome pressed into the Valley Almanac's aged stock.",
+  "A velvet rope as the rule between blocks: two brass stanchions and a slack line.",
+  "Redraw the up and down arrows as a doorman's hand stamps, 'IN' and 'OUT', inked slightly crooked.",
+  "Every Dec. 5, a single birthday candle beside the Knapp Center line, and the count of years goes up by one."
+ ],
+ "pitches": [
+  {
+   "beat": "community",
+   "headline": "A $53,598 school on a $67,297 block",
+   "pitch": "A year at Drake now lists at nearly four-fifths of what the median Des Moines household earns. Report what the university actually charges Des Moines kids after aid, what it pays the city in lieu of taxes, and whether the neighborhood around the Knapp Center sees the Bulldogs as its team or its landlord.",
+   "sources": [
+    "https://drake.edu/accounts/tuitionfees",
+    "https://censusreporter.org/profiles/16000US1921000-des-moines-ia/"
+   ],
+   "still_to_check": "Net price for local students, Drake's discount rate, any payments in lieu of taxes, neighborhood association views."
+  },
+  {
+   "beat": "arena",
+   "headline": "Who lost a seat when the Knapp got smaller",
+   "pitch": "The Knapp Center dropped 728 seats in the lower bowl by 2022. Find out which seats went, what replaced them, whether the new ones cost more, and what the longtime ticket holders in those rows were offered.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Knapp_Center"
+   ],
+   "still_to_check": "What the renovation installed, new ticket prices by section, season-ticket relocation terms, who paid for the work."
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "key": "new-mexico",
+ "stringer": "Tuck",
+ "filed": "2026-12-05",
+ "title": "Thirty-Seven Feet Down, Ten Points Up",
+ "dek": "Mateo Sandoval, in sequins, measures the Pit the only way he trusts, which is by ear.",
+ "style": {
+  "frame": "double",
+  "ornament": "✶",
+  "stamp": "From the Pit, let's go.",
+  "cols": 2,
+  "accent": "#BA0C2F"
+ },
+ "blocks": [
+  {
+   "form": "bars",
+   "title": "The Pit, by head count",
+   "items": [
+    {
+     "label": "Jan. 17, 1976, with UNLV in the building: the record",
+     "value": 19452,
+     "show": "19,452",
+     "src": "https://en.wikipedia.org/wiki/The_Pit_(arena)"
+    },
+    {
+     "label": "Seats after the 1975 expansion",
+     "value": 18018,
+     "show": "18,018",
+     "src": "https://en.wikipedia.org/wiki/The_Pit_(arena)"
+    },
+    {
+     "label": "Average crowd in 1997-98, also a record",
+     "value": 17625,
+     "show": "17,625",
+     "src": "https://en.wikipedia.org/wiki/New_Mexico_Lobos_men%27s_basketball"
+    },
+    {
+     "label": "Seats today, all of them filled for San Diego State on Feb. 28, 2026",
+     "value": 15411,
+     "show": "15,411",
+     "src": "https://en.wikipedia.org/wiki/2025%E2%80%9326_New_Mexico_Lobos_men%27s_basketball_team"
+    }
+   ],
+   "note": "Mateo's meter does not read below 15,411. He had it adjusted."
+  },
+  {
+   "form": "talk",
+   "title": "Talk of the ramp",
+   "paras": [
+    "The Pit was built roof first. The lid, 338 feet by 300, went on just above street level in 1966, and then New Mexico dug until the floor sat 37 feet below the sidewalk and no pillar stood between a seat and the game. It cost about $1.4 million. Renovating it for the 2010-11 season cost about $60 million, which is the going rate for improving a hole.",
+    "The tramway up Sandia Peak opened the same year and runs 2.7 miles to a station at 10,378 feet. Offered a choice in 1966 between going up and going down, Albuquerque declined to choose. On Feb. 26, 2026, the university announced a 10-year naming deal, and the building became The Pit - Powered by Nusenda. Mateo maintains that it is powered by Mateo."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Pit_(arena)",
+    "https://en.wikipedia.org/wiki/Sandia_Peak_Tramway"
+   ]
+  },
+  {
+   "form": "list",
+   "title": "Mateo's house rules",
+   "items": [
+    {
+     "text": "Arrive early. The Lobos won 41 straight in this building between Feb. 10, 1996, and Feb. 19, 1998, and nobody who beat the traffic regrets it.",
+     "src": "https://en.wikipedia.org/wiki/The_Pit_(arena)"
+    },
+    {
+     "text": "Red or green is a question about chile. On game night the answer is cherry and silver, worn since 1897.",
+     "src": "https://en.wikipedia.org/wiki/New_Mexico_Lobos"
+    },
+    {
+     "text": "Howl on the beat. I put out sleep music and I put out club music, and the Pit is the one room I know that asks for both in a single evening."
+    },
+    {
+     "text": "Respect 1983. North Carolina State beat Houston down here, 54-52, in the last men's Final Four held on a college campus.",
+     "src": "https://en.wikipedia.org/wiki/The_Pit_(arena)"
+    },
+    {
+     "text": "Know your mountains. Sandia is Spanish for watermelon, for the pink and green they turn at sunset. I turn red and silver at tipoff, and I hold it longer.",
+     "src": "https://en.wikipedia.org/wiki/Albuquerque,_New_Mexico"
+    },
+    {
+     "text": "Be sweet to El Paso. We have played UTEP more than 140 times since 1929, and nobody stays angry at family that long. You stay loud at them.",
+     "src": "https://en.wikipedia.org/wiki/New_Mexico_Lobos_men%27s_basketball"
+    },
+    {
+     "text": "Afterward, the Frontier, across Central from campus. I will be the one in sequins. I am, I admit, always the one in sequins.",
+     "src": "https://en.wikipedia.org/wiki/University_of_New_Mexico"
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "A cross-section drawing of the Pit as the page's spine: street level as a hairline across the sheet, the bars block sunk 37 feet (scaled) beneath it, so the reader descends the ramp to read. This is the capital page of the Pit Report and should show the hole the paper is named for.",
+  "Sequin texture, sparingly: a single row of cherry and silver dots along the double rule that catch the 'light' on hover, and nowhere else. Mateo is a lot; the page should be elegant about it.",
+  "A decibel needle beside the stamp that sits at 'ten points' by default and pins to the right after a home win.",
+  "Sandia sunset gradient, watermelon pink over green, as a thin band at the foot of the page in place of the conference mesa, keeping the teal accent for links only."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "Powered by Nusenda, paid to whom?",
+   "pitch": "The most famous hole in college basketball took a sponsor's name in February on a 10-year deal. The public should know the price, the split and what the university promised in return, and the Pit Report is the paper to ask.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Pit_(arena)"
+   ],
+   "still_to_check": "Dollar value and terms of the naming agreement (public records request to UNM), where the revenue is budgeted, and what signage or naming limits the deal carries."
+  },
+  {
+   "beat": "architecture",
+   "headline": "Roof first: how Albuquerque built an arena by digging",
+   "pitch": "The Pit's roof was finished at street level before the bowl under it was excavated, which is why no pillar blocks a seat. Pair the engineering with John Gaw Meem's Pueblo Revival campus up the hill and there is a proper architecture feature on how this university builds.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Pit_(arena)",
+    "https://en.wikipedia.org/wiki/University_of_New_Mexico"
+   ],
+   "still_to_check": "The architect and engineer of record for the 1966 building, surviving drawings, and what the roughly $60 million renovation changed structurally."
+  },
+  {
+   "beat": "local-sports",
+   "headline": "Family again: Lobos and Miners share a league",
+   "pitch": "New Mexico and UTEP first met in 1929, have played more than 140 times and were Border Conference and WAC rivals before realignment split them. UTEP's arrival in the Mountain West puts the series back on the league schedule, and a joint piece with the El Paso desk writes itself.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/New_Mexico_Lobos_men%27s_basketball",
+    "https://golobos.com/news/2021/12/11/lobos-and-miners-resume-series-sunday-at-the-pit"
+   ],
+   "still_to_check": "The exact series record and this season's dates; the last time the two met as conference opponents."
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "key": "illinois-state",
+ "stringer": "Delphine",
+ "filed": "2026-12-05",
+ "title": "Perfectly Normal: The Judges' Protocol",
+ "dek": "Kiki Takahashi marks a town named for a teachers college on execution, artistry and whether anybody stuck the landing.",
+ "style": {
+  "frame": "box",
+  "ornament": "◆",
+  "stamp": "Marks are final. Bradley: 0.0",
+  "cols": 2,
+  "accent": "#ce1126"
+ },
+ "blocks": [
+  {
+   "form": "bars",
+   "title": "Required elements, by size",
+   "note": "Nearly one ear for every resident. The panel finds this well executed.",
+   "items": [
+    {
+     "label": "Residents of Normal",
+     "value": 53569,
+     "show": "53,569",
+     "src": "https://censusreporter.org/profiles/16000US1753234-normal-il/"
+    },
+    {
+     "label": "Ears of sweet corn served each August at the Sweet Corn Blues Festival",
+     "value": 50000,
+     "show": "50,000-plus",
+     "src": "https://en.wikipedia.org/wiki/Normal,_Illinois"
+    },
+    {
+     "label": "Illinois State enrollment, fall 2026",
+     "value": 21577,
+     "show": "21,577",
+     "src": "https://en.wikipedia.org/wiki/Illinois_State_University"
+    },
+    {
+     "label": "Seats in CEFCU Arena",
+     "value": 10200,
+     "show": "10,200",
+     "src": "https://en.wikipedia.org/wiki/CEFCU_Arena"
+    }
+   ]
+  },
+  {
+   "form": "list",
+   "title": "Bonuses and deductions",
+   "items": [
+    {
+     "text": "Plus 1.0, originality. The town took its name in February 1865 from Illinois State Normal University, the teacher-training school at its center. It had been North Bloomington, which the panel marks as derivative.",
+     "src": "https://en.wikipedia.org/wiki/Normal,_Illinois"
+    },
+    {
+     "text": "Plus 0.5, footwork. The university was founded in 1857, and the lawyer who drew up the documents securing its funding, as the board's attorney, was Abraham Lincoln.",
+     "src": "https://en.wikipedia.org/wiki/Illinois_State_University"
+    },
+    {
+     "text": "Plus 1.0, difficulty. The Gamma Phi Circus, founded in 1929, is one of two collegiate circuses in the United States and the oldest in the world. The panel has waited a whole career to score a trapeze.",
+     "src": "https://en.wikipedia.org/wiki/Illinois_State_University"
+    },
+    {
+     "text": "Minus 0.5, costume change. The building was Redbird Arena until a 10-year naming-rights deal with CEFCU began with the 2023-24 academic year.",
+     "src": "https://en.wikipedia.org/wiki/CEFCU_Arena"
+    },
+    {
+     "text": "Plus 1.0, first ordinal. Doug Collins went first overall to the Philadelphia 76ers in the 1973 draft. His No. 20 is the only number the program has retired.",
+     "src": "https://en.wikipedia.org/wiki/Illinois_State_Redbirds_men%27s_basketball"
+    },
+    {
+     "text": "Plus 0.5, held landing. Ninth-seeded Illinois State 82, eighth-seeded Tennessee 81, in overtime, 1998. Top-seeded Arizona was not moved by the program that followed.",
+     "src": "https://en.wikipedia.org/wiki/Illinois_State_Redbirds_men%27s_basketball"
+    },
+    {
+     "text": "Plus 0.5, clean re-entry. The auto plant that Diamond-Star Motors opened in 1986 closed in 2016. Rivian bought it in January 2017 to build electric vehicles.",
+     "src": "https://en.wikipedia.org/wiki/Normal,_Illinois"
+    },
+    {
+     "text": "Base value, for reference. Coach Ryan Pedon's base salary under his 2025 extension is $550,000. The panel's marks are supplied free.",
+     "src": "https://www.wglt.org/local-news/2025-05-01/isu-extends-mens-basketball-coach-ryan-pedons-contract-through-2029-30-season"
+    },
+    {
+     "text": "Minus 1.0, Bradley. No element is specified. The deduction is standing."
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "Center court. A row of figure-skating judges in heavy coats sits at the scorer's table holding up cards. A cardinal mascot is frozen mid-pivot at the free-throw line. High above, a circus aerialist swings through the rafters, and nobody is looking.",
+   "caption": "\"The trapeze is exhibition only. We are scoring the pivot.\""
+  }
+ ],
+ "design_ideas": [
+  "Set the page as a skating protocol sheet: monospaced columns, the plus and minus marks pulled into a right-hand column, a boxed total at the foot in Redbird red.",
+  "Circus-poster wood type for the single word 'Normal' in the title, the one loud thing on a quiet almanac sheet.",
+  "Fill the bar chart with kernel rows, so each bar reads as an ear of corn lying on its side.",
+  "On Bradley weeks the standing deduction grows by a tenth, and the sheet prints the running total since the page began."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "What ten years of a credit union's name cost",
+   "pitch": "Redbird Arena, a $17.4 million public building opened in 1989, became CEFCU Arena in 2023-24 under a 10-year deal. Illinois State is a public university, so the contract is a public record. Get it, and report the price, the escape clauses and where the money goes.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/CEFCU_Arena"
+   ],
+   "still_to_check": "Contract value and term via an Illinois FOIA request, how the revenue is split between athletics and the general fund."
+  },
+  {
+   "beat": "community",
+   "headline": "The plant that came back",
+   "pitch": "Normal lost its Mitsubishi plant in 2016 and saw an electric-vehicle maker buy the building the next year. Nearly a decade on, measure what the town gave to land it and what it got, and how a factory town inside a college town has changed who fills the arena.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Normal,_Illinois"
+   ],
+   "still_to_check": "Tax abatement terms and whether hiring targets were met, current employment, the company's ties to Redbird athletics."
+  },
+  {
+   "beat": "local-sports",
+   "headline": "The other team with a home date: a college circus at 97",
+   "pitch": "The Gamma Phi Circus has been tumbling at Illinois State since 1929. Spend a week with the student performers, who train as hard as the scholarship athletes and get none of the scholarship.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Illinois_State_University"
+   ],
+   "still_to_check": "Where and when it performs, its budget and funding, injury and insurance arrangements."
+  }
+ ]
+}

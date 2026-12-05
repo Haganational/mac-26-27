@@ -1,0 +1,121 @@
+{
+ "key": "bowling-green",
+ "stringer": "Ichiro",
+ "filed": "2026-12-05",
+ "title": "A Stiff Breeze off Route 6",
+ "dek": "Gary Mercer swears this page reminds him of one he read years ago. He cannot say which.",
+ "style": {
+  "frame": "rule",
+  "ornament": "☞",
+  "stamp": "Wind out of the west, as usual",
+  "accent": "#c9460a"
+ },
+ "blocks": [
+  {
+   "form": "talk",
+   "title": "Talk of the Black Swamp",
+   "paras": [
+    "Bowling Green was named for Bowling Green, Kentucky, by a retired postal worker who had once delivered mail there. The town has been modest about its origins since, having little choice.",
+    "It stands on what was the Great Black Swamp, drained in the 19th century, and nothing has stood between Gary Mercer and the weather since. Along U.S. Route 6, just west of the city limits, four turbines rise 257 feet apiece on what Wikipedia calls Ohio's first utility-sized wind farm. Together they can make up to 7.2 megawatts. Mr. Mercer holds that the same wind explains several missed free throws at the Stroh Center, a building with a roof."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bowling_Green,_Ohio"
+   ]
+  },
+  {
+   "form": "timeline",
+   "title": "The classics Gary can't place",
+   "note": "The Mercury looked them up so he could stop guessing.",
+   "items": [
+    {
+     "year": "1916",
+     "text": "The first game, on Jan. 8, is a 33-15 loss to the school now called Eastern Michigan. The season ends 3-8. Gary says it reminds him of a better one.",
+     "src": "https://www.bgsu.edu/news/2016/02/a-century-on-the-court.html"
+    },
+    {
+     "year": "1927",
+     "text": "The Normals, sometimes the Teachers, become the Falcons.",
+     "src": "https://www.bgsu.edu/news/2016/02/a-century-on-the-court.html"
+    },
+    {
+     "year": "1945",
+     "text": "A 24-4 team finishes second in the NIT.",
+     "src": "https://www.bgsu.edu/news/2016/02/a-century-on-the-court.html"
+    },
+    {
+     "year": "1963",
+     "text": "Bowling Green beats Notre Dame 77-72 in the NCAA tournament. The program's record in that event is 1-5, and this is the 1.",
+     "src": "https://en.wikipedia.org/wiki/Bowling_Green_Falcons_men%27s_basketball"
+    },
+    {
+     "year": "1968",
+     "text": "Marquette wins by a point, 72-71, in the Falcons' most recent NCAA tournament game.",
+     "src": "https://en.wikipedia.org/wiki/Bowling_Green_Falcons_men%27s_basketball"
+    },
+    {
+     "year": "2011",
+     "text": "The Stroh Center opens. The men beat Howard 63-48 on Nov. 11 before 3,476, under the eye of a bronze falcon that stands 23 feet and weighs two tons.",
+     "src": "https://en.wikipedia.org/wiki/Stroh_Center"
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Bowling Green Mercury want ads",
+   "items": [
+    {
+     "head": "Found",
+     "text": "One wind, northwest, answers to nothing. Owner may claim it at the Mercury office, where it has rearranged the mail."
+    },
+    {
+     "head": "Wanted",
+     "text": "The name of the game this one reminds me of. It was cold, we won, somebody hit a shot. Reply G. Mercer, this paper."
+    },
+    {
+     "head": "For sale",
+     "text": "Umbrella, opened once, last seen crossing Wood County at altitude. Buyer collects."
+    },
+    {
+     "head": "Notice",
+     "text": "The bronze falcon outside the arena has not moved. Callers reporting otherwise are asked to check which way they were leaning."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Tilt every headline on the page two degrees to the east, as if the wind had been at the type. The Bugle nameplate stays level; only Bowling Green leans.",
+  "A four-blade row of turbines as the ornament strip, drawn in falcon orange line on sepia, with the blades at a different angle each time the page loads.",
+  "Flat-horizon layout: one long hairline across the whole sheet at the same height, with the bronze falcon as the only thing that breaks it.",
+  "Gary's block gets a recurring blank: a rubber-stamped 'YEAR: ______' beside the timeline that he never fills in."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "The 28 percent who bought the Stroh",
+   "pitch": "Wikipedia's account says students approved a $60-a-semester fee for the arena in a March 2009 online vote, 2,630 to 1,182, with 28 percent taking part. Every student since has paid it. Follow the fee: how long it runs, what it has raised against the $30 million building, and what students get for it.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Stroh_Center"
+   ],
+   "still_to_check": "The fee's current amount and end date, total collected, the bond schedule, and the vote totals against BGSU's own records."
+  },
+  {
+   "beat": "community",
+   "headline": "Prisoners at the ketchup plant",
+   "pitch": "During World War II, Italian and German prisoners of war held nearby staffed Bowling Green's Heinz ketchup factory, which closed in 1975. That is a local labor story with living witnesses' children still in Wood County, and almost nobody outside town knows it.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bowling_Green,_Ohio"
+   ],
+   "still_to_check": "Camp location and dates, numbers of prisoners, wages paid, local newspaper coverage from the 1940s, and what stands on the plant site now."
+  },
+  {
+   "beat": "architecture",
+   "headline": "One architect, two MAC arenas, very different crowds",
+   "pitch": "Rossetti Architects is credited with both Bowling Green's Stroh Center, sized around 4,400 to 5,200, and Eastern Michigan's 8,800-seat arena that rarely fills. Compare the two briefs and ask which school sized its building honestly.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Stroh_Center",
+    "https://en.wikipedia.org/wiki/George_Gervin_GameAbove_Center"
+   ],
+   "still_to_check": "Rossetti's own project records, each school's stated capacity (sources disagree on the Stroh figure: 4,387 or 4,700), and recent average attendance at both."
+  }
+ ]
+}

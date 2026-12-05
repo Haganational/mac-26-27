@@ -1,0 +1,150 @@
+{
+ "key": "murray-state",
+ "stringer": "Delphine",
+ "filed": "2026-12-05",
+ "title": "The Calloway County Past Performances",
+ "dek": "Magnolia Dupree handicaps a town that has run under four names and a team that has run under two. She is wearing a hat you have not seen before.",
+ "style": {
+  "frame": "ledgerline",
+  "ornament": "❧",
+  "stamp": "Official. No inquiry.",
+  "cols": 2,
+  "accent": "#002148"
+ },
+ "blocks": [
+  {
+   "form": "index",
+   "title": "The form",
+   "items": [
+    {
+     "label": "Names the town has carried: Williston, Pooltown, Pleasant Springs and, since 1844, Murray",
+     "value": "4",
+     "src": "https://en.wikipedia.org/wiki/Murray,_Kentucky"
+    },
+    {
+     "label": "Jersey numbers Murray State has retired, the most of any Division I men's program",
+     "value": "15",
+     "src": "https://en.wikipedia.org/wiki/Murray_State_Racers_men%27s_basketball"
+    },
+    {
+     "label": "Assists by Ja Morant, to go with 17 points and 11 rebounds, against Marquette in the 2019 NCAA tournament",
+     "value": "16",
+     "src": "https://en.wikipedia.org/wiki/Murray_State_Racers_men%27s_basketball"
+    },
+    {
+     "label": "Winning margin that day for the 12th-seeded Racers, in points",
+     "value": "19",
+     "src": "https://en.wikipedia.org/wiki/Murray_State_Racers_men%27s_basketball"
+    },
+    {
+     "label": "Winning margin when Danero Thomas beat Vanderbilt at the buzzer in 2010",
+     "value": "1",
+     "src": "https://en.wikipedia.org/wiki/Murray_State_Racers_men%27s_basketball"
+    },
+    {
+     "label": "Seasons run in the Ohio Valley Conference before the move to the Missouri Valley in 2022",
+     "value": "74",
+     "src": "https://en.wikipedia.org/wiki/Murray_State_Racers_men%27s_basketball"
+    },
+    {
+     "label": "Regular-season titles collected there",
+     "value": "28",
+     "src": "https://en.wikipedia.org/wiki/Murray_State_Racers_men%27s_basketball"
+    },
+    {
+     "label": "Seats in the CFSB Center, finished in June 1998 for $20 million",
+     "value": "8,602",
+     "src": "https://en.wikipedia.org/wiki/Murray_State_Racers_men%27s_basketball"
+    },
+    {
+     "label": "Size of the gift from Community Financial Services Bank that renamed it in September 2010",
+     "value": "$3.3 million",
+     "src": "https://en.wikipedia.org/wiki/Murray_State_Racers_men%27s_basketball"
+    }
+   ]
+  },
+  {
+   "form": "cw",
+   "title": "The tote board",
+   "items": [
+    {
+     "who": "Racer One",
+     "arrow": "up",
+     "line": "The live mascot. Has never been whistled for traveling.",
+     "src": "https://en.wikipedia.org/wiki/Murray_State_University"
+    },
+    {
+     "who": "Dunker",
+     "arrow": "flat",
+     "line": "The costumed mascot, sharing a barn with a live one. Takes second billing like a gentleman.",
+     "src": "https://en.wikipedia.org/wiki/Murray_State_University"
+    },
+    {
+     "who": "The Thoroughbreds",
+     "arrow": "down",
+     "line": "The old team name, scratched one sport at a time. Baseball was last to the gate, in 2014.",
+     "src": "https://en.wikipedia.org/wiki/Murray_State_University"
+    },
+    {
+     "who": "Racer Arena",
+     "arrow": "flat",
+     "line": "Opened in 1954 with 5,500 seats and held the Racers for 43 years. It is volleyball's alone now, bless its heart.",
+     "src": "https://en.wikipedia.org/wiki/Murray_State_Racers_men%27s_basketball"
+    },
+    {
+     "who": "Belmont",
+     "arrow": "down",
+     "line": "Met the Racers in three straight OVC tournament finals, 2018 to 2020, and then turned up in the same new league. Some horses simply like your stall.",
+     "src": "https://en.wikipedia.org/wiki/Murray_State_Racers_men%27s_basketball"
+    },
+    {
+     "who": "The court square, east side",
+     "arrow": "down",
+     "line": "Murray and Calloway County were strongly pro-Confederate, and in the winter of 1864-65 Union soldiers from Paducah burned every building on it. The town had backed the wrong horse.",
+     "src": "https://en.wikipedia.org/wiki/Murray,_Kentucky"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "The center circle at the CFSB Center. A thoroughbred in a basketball jersey waits for the opening tip opposite a nervous center. In the front row, a woman in an enormous Derby hat blocks the view of the four rows behind her.",
+   "caption": "\"He's been standing in the gate two minutes, ref. Toss it up or scratch him.\""
+  }
+ ],
+ "design_ideas": [
+  "Set the index like a chart line in a racing paper: agate type, tight abbreviations, a thin rule under each entry, on the almanac stock.",
+  "Jockey silks in navy and gold as the ornament, a different pattern for each block.",
+  "A spot drawing of Magnolia's hat of the week beside her name, never repeated, with a running count that nobody audits.",
+  "Fifteen small numbered saddlecloths across the foot of the page, one for each retired jersey."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "What $3.3 million bought on a $20 million door",
+   "pitch": "A public arena finished in 1998 has carried a local bank's name since 2010 for a $3.3 million gift. Murray State is a public university; the agreement is a record. Report how long the name runs, what happens when it lapses, and what the money paid for.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Murray_State_Racers_men%27s_basketball"
+   ],
+   "still_to_check": "The gift agreement's term and conditions via a Kentucky open-records request, how the money was spent."
+  },
+  {
+   "beat": "social-justice",
+   "headline": "Who is poor in a town where the median age is 25.8",
+   "pitch": "The Census puts Murray's poverty rate at 24.1 percent, a figure college towns like to wave away as students. Separate the students from the neighbors and report what is left, and what a university of nearly 10,000 does to rents in a town of 18,080.",
+   "sources": [
+    "https://censusreporter.org/profiles/16000US2154642-murray-ky/",
+    "https://en.wikipedia.org/wiki/Murray_State_University"
+   ],
+   "still_to_check": "Poverty rate with off-campus students excluded, rent trends, local food-bank and school-lunch numbers."
+  },
+  {
+   "beat": "architecture",
+   "headline": "The old barn",
+   "pitch": "Racer Arena opened in 1954 and still stands, in use for volleyball, a 5,500-seat fieldhouse of the kind most campuses tore down. A photo essay and oral history before somebody decides it needs replacing.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Murray_State_Racers_men%27s_basketball"
+   ],
+   "still_to_check": "The building's condition, any capital plan that touches it, who played and coached there and will talk."
+  }
+ ]
+}

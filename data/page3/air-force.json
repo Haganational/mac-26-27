@@ -1,0 +1,150 @@
+{
+ "key": "air-force",
+ "stringer": "Tuck",
+ "filed": "2026-12-05",
+ "title": "Inspection Report: Cadet Field House",
+ "dek": "Col. Hank Sterling walked the building with a clipboard at 0600. The building passed. Last season has been confined to quarters.",
+ "style": {
+  "frame": "box",
+  "ornament": "▲",
+  "stamp": "Inspected 0600. Passed, mostly.",
+  "cols": 2,
+  "accent": "#003594"
+ },
+ "blocks": [
+  {
+   "form": "ledger",
+   "title": "Findings",
+   "heads": [
+    "Item inspected",
+    "Finding"
+   ],
+   "items": [
+    {
+     "left": "The Cadet Field House, built on academy grounds in 1968.",
+     "right": "Contains a basketball arena, a 2,217-seat ice arena, a six-lane, 293-yard indoor track and a 97-yard turf field. The inspector commends the economy of roofs.",
+     "src": "https://en.wikipedia.org/wiki/Clune_Arena"
+    },
+    {
+     "left": "Elevation of the home floor.",
+     "right": "About 7,080 feet. Visiting teams are reminded that air is issued in limited quantities and must be signed for.",
+     "src": "https://en.wikipedia.org/wiki/Clune_Arena"
+    },
+    {
+     "left": "Tuition.",
+     "right": "None. The Air Force pays tuition, room and board and a monthly stipend, and collects afterward in years of service. The colonel considers this the only honest pricing in college sports.",
+     "src": "https://en.wikipedia.org/wiki/United_States_Air_Force_Academy"
+    },
+    {
+     "left": "NCAA tournament record.",
+     "right": "Four trips, in 1960, 1962, 2004 and 2006, and four losses, none by more than 11 points. Entered as orderly.",
+     "src": "https://en.wikipedia.org/wiki/Air_Force_Falcons_men%27s_basketball"
+    },
+    {
+     "left": "Last season.",
+     "right": "3-29 overall and 0-20 in the Mountain West. Finding: unsatisfactory. The inspector declines to elaborate in front of the cadets.",
+     "src": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Air_Force_Falcons_men%27s_basketball_team"
+    },
+    {
+     "left": "Change of command, basketball.",
+     "right": "Joe Crispin, announced March 18, 2026. His playing career ran through Greece, Poland, Italy, Spain, Turkey and Ukraine, which the inspector is logging as six deployments.",
+     "src": "https://en.wikipedia.org/wiki/Joe_Crispin"
+    },
+    {
+     "left": "Trophy storage.",
+     "right": "The Commander-in-Chief's Trophy lives in the Field House in the years the Falcons hold it. The shelf is to be dusted in the other years as well.",
+     "src": "https://en.wikipedia.org/wiki/Clune_Arena"
+    }
+   ]
+  },
+  {
+   "form": "index",
+   "title": "Roll call",
+   "items": [
+    {
+     "label": "Cadets enrolled at the academy",
+     "value": "4,094",
+     "src": "https://en.wikipedia.org/wiki/United_States_Air_Force_Academy"
+    },
+    {
+     "label": "Veterans living down the hill in Colorado Springs",
+     "value": "54,526",
+     "src": "https://censusreporter.org/profiles/16000US0816000-colorado-springs-co/"
+    },
+    {
+     "label": "Points by which the Falcons missed the 1962 NCAA tournament's next round, against Texas Tech",
+     "value": "2",
+     "src": "https://en.wikipedia.org/wiki/Air_Force_Falcons_men%27s_basketball"
+    },
+    {
+     "label": "Points by which they missed the 2007 NIT final, against Clemson",
+     "value": "1",
+     "src": "https://en.wikipedia.org/wiki/Air_Force_Falcons_men%27s_basketball"
+    },
+    {
+     "label": "Olympians among the basketball alumni who founded the academy's team handball program",
+     "value": "2",
+     "src": "https://en.wikipedia.org/wiki/Air_Force_Falcons_men%27s_basketball"
+    },
+    {
+     "label": "Members of this year's six-man freshman class who came up through the academy's own prep school",
+     "value": "4",
+     "src": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Air_Force_Falcons_men%27s_basketball_team"
+    },
+    {
+     "label": "Average January temperature in Colorado Springs, in degrees",
+     "value": "31.8",
+     "src": "https://en.wikipedia.org/wiki/Colorado_Springs,_Colorado"
+    },
+    {
+     "label": "Date the Falcons are due at the Thomas & Mack Center for the Mountain West tournament",
+     "value": "March 10, 2027",
+     "src": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Air_Force_Falcons_men%27s_basketball_team"
+    }
+   ],
+   "note": "The colonel's addendum to the last item: report 15 minutes early."
+  },
+  {
+   "form": "cartoon",
+   "scene": "A colonel in dress blues stands at midcourt with a clipboard, grading the layup line. Behind him the cadet section is in full chant, and one cadet holds a neatly lettered sign that says only NOISE.",
+   "caption": "\"I have reviewed the chant, cadets, and I cannot find it in the manual.\""
+  }
+ ],
+ "design_ideas": [
+  "Set the whole page as a government inspection form: numbered boxes, a form number in the corner (AF Form 3, naturally) and a rubber 'PASSED, MOSTLY' stamp in Falcon blue over the Pit Report's aged stock.",
+  "A thin contour line for the Rampart Range across the top where the conference sheet keeps its mesa, with a small tick at 7,080 feet marking the floor.",
+  "Recurring gag: a checkbox column down the right margin. After a win, one box is ticked. After a loss, the box reads 'see me'.",
+  "Swap the ornament for a tiny paper airplane on nights the Falcons play Wyoming, flying left to right across the rule."
+ ],
+ "pitches": [
+  {
+   "beat": "anti-corruption",
+   "headline": "The one coach in the league whose pay nobody can look up",
+   "pitch": "Every other Mountain West school pays its coach through a state or private payroll that reporters can chase. Air Force is a federal academy whose coaching pay sits outside state salary databases, and it changed coaches last spring. A plain account of what the academy discloses, what it does not and who funds the athletic corporation is ours to write because nobody local is writing it.",
+   "sources": [
+    "https://www.smdailyjournal.com/sports/air-force-hires-penn-state-assistant-joe-crispin-as-mens-basketball-coach/article_01e20345-106f-59b4-ba2d-cc84553f901d.html",
+    "https://en.wikipedia.org/wiki/Joe_Crispin"
+   ],
+   "still_to_check": "Crispin's contract terms; how the academy's athletic corporation is funded and what it must disclose; the circumstances of the previous coach's departure, on the record. A FOIA request is the likely route."
+  },
+  {
+   "beat": "arena",
+   "headline": "One roof, 1968: a hardwood floor, a sheet of ice, a track and a football field",
+   "pitch": "The Cadet Field House puts basketball, hockey, a 293-yard track and 97 yards of turf under a single 58-year-old roof at 7,080 feet. A walk-through with the people who keep it running, and what it would cost to replace, is an arena story no other league town can offer.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Clune_Arena"
+   ],
+   "still_to_check": "Any renovation or replacement plan, its budget and whether the money is appropriated or donated; public access rules for the building."
+  },
+  {
+   "beat": "social-justice",
+   "headline": "The sheriff next door quit the ICE jail program. What changed?",
+   "pitch": "The El Paso County Sheriff's Office says it ended its 287(g) immigration enforcement program at the jail. In a county with more than 54,000 veterans and a federal academy on the hill, the story is what replaced it and who noticed.",
+   "sources": [
+    "https://epcsheriffsoffice.com/news-releases/sheriff%E2%80%99s-office-ends-287g-immigration-enforcement-program",
+    "https://censusreporter.org/profiles/16000US0816000-colorado-springs-co/"
+   ],
+   "still_to_check": "The date and reason the program ended, current practice at the jail, and whether state law forced the change."
+  }
+ ]
+}

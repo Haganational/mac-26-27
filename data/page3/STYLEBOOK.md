@@ -8,8 +8,8 @@ hometown paper.
 
 ## What you file
 One file per school: data/page3/<team key>.json. Gold samples to study first: ohio.json (index + talk +
-cartoon), toledo.json (conventional wisdom + timeline + want ads), ball-state.json (yearbook superlatives +
-bars + ledger). Match their quality, never their shape or jokes.
+cartoon, with a film link), toledo.json (conventional wisdom + route map + timeline + want ads), ball-state.json
+(yearbook superlatives + ledger + cartoon). Match their quality, never their shape or jokes.
 
     {"key": "<team key>", "stringer": "<your desk name>", "filed": "2026-12-05",
      "title": "...", "dek": "one italic line",
@@ -29,6 +29,7 @@ bars + ledger). Match their quality, never their shape or jokes.
 - classifieds: mock want ads from the hometown paper. items [{head, text}]. Jokes only, 3 to 5.
 - quote: one real, sourced pull quote. text, by, src.
 - timeline: items [{year, text, src}]. 4 to 6.
+- map: a traced route (see above). stops, route, miles, minutes, src come from the tool.
 - bars: a small bar chart. items [{label, value (a number), src, show?}]. `show` is the printed figure ("$97,200").
 A block may carry a `title` and a one-line italic `note`.
 Style: frame is one of rule, box, double, ticket, scallop, tape, ledgerline, postcard. Ornament is one of
@@ -44,9 +45,29 @@ The sheet already wears your conference's BricksIt paper stock and nameplate fac
 - Build each page around what is singular about the place: the arena, a building, an upset, a strange vote,
   a famous graduate, the weather, the river, the factory.
 
+## Matthew's notes on the first samples (Dec 5, 1:40 AM): read twice
+- "Six freaking Wikipedia citations... COME ON." Wikipedia is never a printed source on Page 3. `python -m mac.page3`
+  fails any page that cites it. Follow the article's own footnote to the primary source and open that, or go
+  straight to primary: the school's athletics site and media guide or record book, the university's own news and
+  archives, the student paper, the local paper, NCAA records, Census (censusreporter.org is fine), NCES, city and
+  county records, court and state documents. Fewer facts from real sources beat many from the encyclopedia.
+  If a fact has no primary source you could open, cut it. If a site blocks the fetcher, a search result that
+  quotes the exact fact from that page may stand, with that page's URL as `src` and `"via": "search"` on the item.
+- "This is getting too sing-songy... let's not let them devolve to slop cliche tropes." The anchor's lean is a
+  point of view, not a running gag. No jokes about the anchor's tics (caps lock, binders, bees, catchphrases,
+  "back in '85"). The anchor may appear once, lightly, or not at all. The town is the star.
+- He wants tie-ins to our own work. Link our films with a block `link` {text, url} where they fit
+  (data/films.json lists them by school, YouTube ids: https://youtu.be/<id>), and our own pages.
+- Route maps are wanted. The `map` form draws a traced driving route: run
+  `python tools/page3_route.py "Label=?Place name, Town" "Label=?Place name, Town"` and paste the block it
+  prints, then add a `title` and an optional `caption`. Use it for a rivalry drive, a road-trip leg, the walk
+  from the old gym to the new one. No more than one map per league in three; make it earn its space.
+- Our editor, Matthew Hagan, gets a credit line on every page automatically. Do not write it in.
+
 ## Facts
-- Run `python tools/page3_brief.py <league key>` for the sourced material: checked town and campus facts,
-  the research desk's notes, the paper, the anchor. Prefer these. Copy the source URL beside each fact into `src`.
+- Run `python tools/page3_brief.py <league key>` for leads: checked town and campus facts, the research desk's
+  notes, the paper, the anchor. Census, NCES and school-site URLs there are usable as is. Anything there that
+  cites Wikipedia is a lead only: find and open the primary source before you print it.
 - Every number, date, score, name-and-deed and record on the page must trace to a `src` (or to a talk block's
   `sources`). If you do sums (a share, a gap in years), keep them simple and correct, and cite the inputs' source.
 - No superlatives ("first", "only", "largest") unless the source says so in those words.

@@ -1,0 +1,126 @@
+{
+ "key": "green-bay",
+ "stringer": "LizSue",
+ "filed": "2026-12-05",
+ "title": "The Ashwaubenon Thermometer",
+ "dek": "Mitch Carlson reads the mercury so you do not have to. He has a pun ready and has already laughed at it.",
+ "style": {
+  "frame": "postcard",
+  "ornament": "✽",
+  "stamp": "Wish you were warm",
+  "accent": "#006f44"
+ },
+ "blocks": [
+  {
+   "form": "index",
+   "title": "The Carlson Index",
+   "note": "Mitch asked us to add that the Phoenix are heating up. Added, under protest.",
+   "items": [
+    {
+     "label": "Average January temperature in Green Bay, in degrees Fahrenheit",
+     "value": "18.3",
+     "src": "https://en.wikipedia.org/wiki/Green_Bay,_Wisconsin"
+    },
+    {
+     "label": "Inches of snow in an average year",
+     "value": "55.6",
+     "src": "https://en.wikipedia.org/wiki/Green_Bay,_Wisconsin"
+    },
+    {
+     "label": "Seats in the Resch Center for basketball",
+     "value": "9,729",
+     "src": "https://en.wikipedia.org/wiki/Resch_Center"
+    },
+    {
+     "label": "People it found room for when Elton John played on May 30, 2003",
+     "value": "10,414",
+     "src": "https://en.wikipedia.org/wiki/Resch_Center"
+    },
+    {
+     "label": "Municipality the Resch Center actually sits in, whatever its Green Bay address says",
+     "value": "Ashwaubenon",
+     "src": "https://en.wikipedia.org/wiki/Resch_Center"
+    },
+    {
+     "label": "Overtimes Wisconsin and Cornell needed there in 2006 to produce one hockey goal",
+     "value": "3",
+     "src": "https://en.wikipedia.org/wiki/Resch_Center"
+    },
+    {
+     "label": "Votes by which, campus lore holds, Tomatoes won the 1970 nickname contest",
+     "value": "10",
+     "src": "https://news.uwgb.edu/?p=12615"
+    },
+    {
+     "label": "Reason the same lore gives for the Tomatoes being thrown out",
+     "value": "No reproducible drawing",
+     "src": "https://news.uwgb.edu/?p=12615"
+    },
+    {
+     "label": "Team grade-point average last spring, the highest in program history",
+     "value": "3.40",
+     "src": "https://greenbayphoenix.com/news/2026/6/19/mens-basketball-doug-gottlieb-signs-extension-through-2030-31-season-.aspx"
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Green Bay Ledger want ads",
+   "items": [
+    {
+     "head": "Help wanted",
+     "text": "Artist who can draw a tomato the same way twice. Position has been open since 1970."
+    },
+    {
+     "head": "Lost",
+     "text": "Feeling in toes, somewhere between the parking lot and the north doors. Sentimental value."
+    },
+    {
+     "head": "For sale",
+     "text": "Thermometer. Only goes down. Seller says it has great range."
+    },
+    {
+     "head": "Personal",
+     "text": "To the gentleman behind me who asked if it was cold enough for me: sir, I have a column. I got there first. M.C."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "A mercury column down the left edge of the postcard that drops to the day's forecast low; the bulb is a basketball.",
+  "Frost creeping in at the four corners of the card, heavier on game days in January.",
+  "A recurring tomato, drawn slightly differently every time it appears, as the page's running gag.",
+  "Steel Rim nod: icicles hanging off the nameplate's rim, one more for each degree below zero."
+ ],
+ "pitches": [
+  {
+   "beat": "social-justice",
+   "headline": "What the Brown County sheriff signed with ICE",
+   "pitch": "Our research desk lists a 287(g) Warrant Service Officer agreement between ICE and the Brown County Sheriff's Office dated October 2020. Six years on, in a different Washington, what has the county done under it, what has it cost, and who in Green Bay was asked?",
+   "sources": [
+    "https://www.ice.gov/doclib/287gMOA/287gWSO_BrownCoWI_10-16-2020.pdf"
+   ],
+   "still_to_check": "The desk could not open the ice.gov document; read the agreement itself, confirm it is still in force, and request the jail's ICE detainer and transfer counts."
+  },
+  {
+   "beat": "arena",
+   "headline": "A Green Bay arena that is not in Green Bay",
+   "pitch": "The Resch Center has a Green Bay address, sits inside Ashwaubenon across from Lambeau Field and wears the name of an office-furniture executive. Who owns it, who taxes it, and what the Phoenix pay to play there when they also list the 4,018-seat Kress Events Center as a home floor.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Resch_Center",
+    "https://en.wikipedia.org/wiki/Green_Bay_Phoenix_men%27s_basketball"
+   ],
+   "still_to_check": "Ownership and lease terms; naming-rights price; how many men's dates go to each building this season."
+  },
+  {
+   "beat": "local-sports",
+   "headline": "Picked last, finished third, got a 3.40",
+   "pitch": "Green Bay was picked to finish last in the preseason poll, tied for third, and posted the best team grade-point average in program history in the same spring. A plain look at what changed in Doug Gottlieb's second year.",
+   "sources": [
+    "https://greenbayphoenix.com/news/2026/6/19/mens-basketball-doug-gottlieb-signs-extension-through-2030-31-season-.aspx",
+    "https://en.wikipedia.org/wiki/2025%E2%80%9326_Green_Bay_Phoenix_men%27s_basketball_team"
+   ],
+   "still_to_check": "Roster turnover between the two seasons; how the academic number was earned; terms of the extension, which the school did not release."
+  }
+ ]
+}

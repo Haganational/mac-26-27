@@ -1,0 +1,151 @@
+{
+ "key": "uic",
+ "stringer": "Delphine",
+ "filed": "2026-12-05",
+ "title": "What Stood at Harrison and Halsted",
+ "dek": "Enzo Moretti, raised on Taylor Street, counts the house before the bullfight, and then counts the houses that were here before the house.",
+ "style": {
+  "frame": "rule",
+  "ornament": "§",
+  "stamp": "Olé, with footnotes",
+  "cols": 2,
+  "accent": "#001e62"
+ },
+ "blocks": [
+  {
+   "form": "index",
+   "title": "The count",
+   "items": [
+    {
+     "label": "Homes in Little Italy demolished to build the Chicago campus, approximately",
+     "value": "800",
+     "src": "https://en.wikipedia.org/wiki/University_of_Illinois_Chicago"
+    },
+    {
+     "label": "Businesses",
+     "value": "200",
+     "src": "https://en.wikipedia.org/wiki/University_of_Illinois_Chicago"
+    },
+    {
+     "label": "Residents displaced, roughly",
+     "value": "5,000",
+     "src": "https://en.wikipedia.org/wiki/University_of_Illinois_Chicago"
+    },
+    {
+     "label": "Buildings in the Hull House settlement at its fullest",
+     "value": "13",
+     "src": "https://en.wikipedia.org/wiki/Hull_House"
+    },
+    {
+     "label": "Left standing as a museum after the mid-1960s: the mansion and a dining hall",
+     "value": "2",
+     "src": "https://en.wikipedia.org/wiki/Hull_House"
+    },
+    {
+     "label": "Grocery stores owned by Italians in Chicago by 1927",
+     "value": "500",
+     "src": "https://en.wikipedia.org/wiki/Little_Italy,_Chicago"
+    },
+    {
+     "label": "Pastry shops",
+     "value": "240",
+     "src": "https://en.wikipedia.org/wiki/Little_Italy,_Chicago"
+    },
+    {
+     "label": "Year the city moved the Maxwell Street Market to Canal Street to make way for the university's expansion",
+     "value": "1994",
+     "src": "https://en.wikipedia.org/wiki/Maxwell_Street"
+    },
+    {
+     "label": "Cost of the arena that opened at 525 S. Racine Ave. on May 31, 1982",
+     "value": "$10 million",
+     "src": "https://en.wikipedia.org/wiki/Credit_Union_1_Arena"
+    }
+   ]
+  },
+  {
+   "form": "talk",
+   "title": "Talk of the Near West Side",
+   "paras": [
+    "The Flames play in a building by Skidmore, Owings and Merrill, the firm whose Walter Netsch drew the original Circle campus in the brutalist style, with walkways a story above the ground. The walkways came down in phases in the early 1990s. The concrete stayed.",
+    "The arena opened as the UIC Pavilion and has been Credit Union 1 Arena since Nov. 15, 2018, on a 15-year agreement. Madonna played it on May 18, 1985, on her first tour, with the Beastie Boys opening. Starrcade came on Nov. 26, 1987. Brandon Johnson was inaugurated as mayor on the same floor on May 15, 2023. Enzo holds that a ring is a ring. Florence Scala led the neighborhood's marches against the campus and lost, and he would like this ring to remember who was moved to make room for it."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Credit_Union_1_Arena",
+    "https://en.wikipedia.org/wiki/University_of_Illinois_Chicago"
+   ]
+  },
+  {
+   "form": "timeline",
+   "title": "The bill, in order",
+   "items": [
+    {
+     "year": "1856",
+     "text": "Charles Hull builds a mansion at 800 S. Halsted St.",
+     "src": "https://en.wikipedia.org/wiki/Hull_House"
+    },
+    {
+     "year": "1889",
+     "text": "Sept. 18: Jane Addams and Ellen Gates Starr found Hull House in it.",
+     "src": "https://en.wikipedia.org/wiki/Hull_House"
+    },
+    {
+     "year": "1946",
+     "text": "October: the University of Illinois opens a temporary branch on Navy Pier.",
+     "src": "https://en.wikipedia.org/wiki/University_of_Illinois_Chicago"
+    },
+    {
+     "year": "1965",
+     "text": "February: the degree-granting campus opens at Harrison and Halsted.",
+     "src": "https://en.wikipedia.org/wiki/University_of_Illinois_Chicago"
+    },
+    {
+     "year": "1998",
+     "text": "Jimmy Collins's Flames go 22-6 and reach the NCAA tournament, the earliest of the program's three trips. Charlotte, then Oklahoma in 2002 and Kansas in 2004, did the goring.",
+     "src": "https://en.wikipedia.org/wiki/UIC_Flames_men%27s_basketball"
+    },
+    {
+     "year": "2022",
+     "text": "After 28 years in the Horizon League, UIC enters the Missouri Valley.",
+     "src": "https://en.wikipedia.org/wiki/UIC_Flames_men%27s_basketball"
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Print a faint street grid of the old neighborhood as an underlayer, with the campus footprint knocked out of it in bare paper.",
+  "Board-marked concrete texture for the block headers, after Netsch, with the Valley Almanac's red held back for one word in the index: 'displaced'.",
+  "Game-day editions laid out as a bullfight poster, the opponent billed as the bull, with a single thrown rose as the tailpiece.",
+  "A one-line footer for Enzo's sandwich of the week, with the neighborhood credited before the sandwich."
+ ],
+ "pitches": [
+  {
+   "beat": "social-justice",
+   "headline": "The five thousand",
+   "pitch": "Building the Circle campus took roughly 800 homes and 200 businesses out of Little Italy and moved about 5,000 people, over marches led by Florence Scala. Six decades after the campus opened, find the families and ask the university what, if anything, it believes it owes them.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/University_of_Illinois_Chicago",
+    "https://en.wikipedia.org/wiki/Hull_House"
+   ],
+   "still_to_check": "Surviving former residents and their descendants, UIC's official acknowledgments, relocation payments made at the time, city council records of the site vote."
+  },
+  {
+   "beat": "architecture",
+   "headline": "Netsch's Circle, half erased",
+   "pitch": "UIC pulled down the elevated walkways of its brutalist campus in the early 1990s and has been softening the rest since. Walk what remains with people who love it and people who were glad to see it go, and report what is scheduled to come down next.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/University_of_Illinois_Chicago"
+   ],
+   "still_to_check": "Current campus master plan, any landmark protections, which Netsch buildings face demolition or recladding."
+  },
+  {
+   "beat": "arena",
+   "headline": "The mayor, Madonna and the Flames",
+   "pitch": "A public university's arena has hosted a mayoral inauguration, a wrestling supercard and a pop star's first tour. Get the 15-year naming contract and the event ledger and report how much of the building's life is basketball and who profits from the rest.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Credit_Union_1_Arena"
+   ],
+   "still_to_check": "Naming-rights price and terms via Illinois FOIA, annual event counts and revenue, men's basketball attendance."
+  }
+ ]
+}

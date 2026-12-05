@@ -1,0 +1,116 @@
+{
+ "key": "san-jose-state",
+ "stringer": "Tuck",
+ "filed": "2026-12-05",
+ "title": "Changelog, 290 South 7th Street",
+ "dek": "Priya Deshmukh reviews the Spartans like software. This build has known issues, and she has filed every one.",
+ "style": {
+  "frame": "box",
+  "ornament": "●",
+  "stamp": "Build 2026-27. Not yet stable.",
+  "accent": "#0038A8"
+ },
+ "blocks": [
+  {
+   "form": "timeline",
+   "title": "Version history",
+   "items": [
+    {
+     "year": "1922",
+     "text": "Rebrand. The team ships as the Spartans after earlier releases called the Daniels, the Teachers, the Pedagogues, the Normals and the Normalites. Marketing was right, for once.",
+     "src": "https://en.wikipedia.org/wiki/San_Jose_State_Spartans"
+    },
+    {
+     "year": "1989",
+     "text": "Hardware upgrade. The Event Center opens Sept. 8 at a cost of $31 million, with 5,000 seats for basketball. Early plans called for 7,500. Scope was cut before launch.",
+     "src": "https://en.wikipedia.org/wiki/Provident_Credit_Union_Event_Center"
+    },
+    {
+     "year": "1996",
+     "text": "The good patch. A No. 6 seed wins the Big West tournament in Reno with three games in three days, the last 76-75 over Utah State in overtime. The reward is Kentucky.",
+     "src": "https://en.wikipedia.org/wiki/1995%E2%80%9396_San_Jose_State_Spartans_men%27s_basketball_team"
+    },
+    {
+     "year": "2019",
+     "text": "Monetization. A 20-year, $8.1 million deal puts Provident Credit Union on the building.",
+     "src": "https://en.wikipedia.org/wiki/Provident_Credit_Union_Event_Center"
+    },
+    {
+     "year": "2023",
+     "text": "The first postseason win in program history, 77-52 over Southern Indiana in the CBI. The ticket had been open for some time.",
+     "src": "https://en.wikipedia.org/wiki/2022%E2%80%9323_San_Jose_State_Spartans_men%27s_basketball_team"
+    },
+    {
+     "year": "2026",
+     "text": "Major refactor. After a 9-24 season, seven transfers and six freshmen are merged into the roster, among them a 7-foot center.",
+     "src": "https://en.wikipedia.org/wiki/2026%E2%80%9327_San_Jose_State_Spartans_men%27s_basketball_team"
+    }
+   ],
+   "note": "Priya's review of the current build: compiles, runs, needs users."
+  },
+  {
+   "form": "classifieds",
+   "title": "From the San Jose Dispatch job board",
+   "items": [
+    {
+     "head": "Seeking investor",
+     "text": "Established local basketball program seeks angel willing to do something unconventional with capital, namely buy a ticket. No pitch deck. There is a game."
+    },
+    {
+     "head": "For sale",
+     "text": "Standing desk, never stood at. Owner is at the Event Center, sitting, as Dr. Naismith intended."
+    },
+    {
+     "head": "Help wanted",
+     "text": "Growth lead for student section. Must fill an arena without a rewrite. Compensation is a T-shirt, fully vested at tipoff."
+    },
+    {
+     "head": "Lost",
+     "text": "One unicorn, last seen on North First Street carrying a term sheet. Walked past the box office without slowing. Typical."
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A half-empty row of arena seats. A woman with a sticker-covered laptop types a bug report while two men in fleece vests behind her study their phones with their backs to the court.",
+   "caption": "\"Severity: high. Steps to reproduce: fund everything in this valley except the home team.\""
+  }
+ ],
+ "design_ideas": [
+  "Set the page as release notes in a monospace face inside a dialog box: a title bar with three window buttons, version tags (v1922, v1989) in Spartan blue chips, the whole thing pasted onto the Pit Report's aged stock like a printout nobody threw away.",
+  "A commit graph down the left margin in place of the timeline rule, with a branch that forks at 1989 for the 2,500 seats that were planned and never merged.",
+  "Tower Hall in one-pixel line art as the ornament, with a blinking cursor where the clock should be.",
+  "Recurring gag: a status badge in the corner that reads 'passing' after a win and 'build failed' after a loss, with the box score as the stack trace."
+ ],
+ "pitches": [
+  {
+   "beat": "anti-corruption",
+   "headline": "$8.1 million for 20 years: what a name costs in the Capital of Silicon Valley",
+   "pitch": "Provident Credit Union's name went on San José State's arena in 2019 for a reported $8.1 million over 20 years, which works out to $405,000 a year in a city that houses Cisco, eBay, Adobe, PayPal and Zoom. Who negotiated it, what the comparable deals pay and why the tech money stays home on game night is Priya's whole beat in one invoice.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Provident_Credit_Union_Event_Center",
+    "https://en.wikipedia.org/wiki/San_Jose,_California"
+   ],
+   "still_to_check": "The contract itself through a CSU public records request, payment schedule and escalators, and naming deals at peer arenas for comparison."
+  },
+  {
+   "beat": "social-justice",
+   "headline": "The campus that remembers 1968",
+   "pitch": "San José State's public memory is tied to athlete protest in a way few campuses can claim. A piece on how today's Spartans, in a 5,000-seat arena downtown, live with that inheritance fits our social justice beat.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/San_Jose_State_University"
+   ],
+   "still_to_check": "All specifics: the Smith and Carlos history and the campus monument are from the reporter's general knowledge, not from anything opened tonight. Confirm dates, the statue's details and current athlete activism on campus before a word is written."
+  },
+  {
+   "beat": "architecture",
+   "headline": "Tower Hall and the arena that shrank",
+   "pitch": "Tower Hall has been a California Historical Landmark since 1949, and a few blocks away sits an arena planned for 7,500 and built for 5,000. Nineteen square blocks of downtown campus make a compact architecture walk about what a commuter university chose to build and what it cut.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/San_Jose_State_University",
+    "https://en.wikipedia.org/wiki/Provident_Credit_Union_Event_Center"
+   ],
+   "still_to_check": "Why the Event Center's capacity was reduced in planning, the architect, and any current renovation plans."
+  }
+ ]
+}

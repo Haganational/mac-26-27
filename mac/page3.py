@@ -39,6 +39,7 @@ FORMS: dict[str, tuple[tuple[str, ...], bool]] = {
     "quote": ((), True),                        # one pull quote: `text`, `by`, `src`
     "timeline": (("year", "text"), True),       # dated entries down a rule
     "bars": (("label", "value"), True),         # a small bar chart of sourced numbers
+    "map": ((), False),                         # a traced driving route (tools/page3_route.py): stops, route, miles, src
 }
 FRAMES = ("rule", "box", "double", "ticket", "scallop", "tape", "ledgerline", "postcard")
 ORNAMENTS = ("❦", "✶", "◆", "☞", "§", "✠", "❧", "✦", "⁂", "♦", "☙", "✽", "▲", "●", "")
@@ -70,12 +71,75 @@ def texts(page: dict[str, Any]) -> list[str]:
     """Every string a reader sees, for the copy desk checks."""
     out = [page.get("title", ""), page.get("dek", ""), (page.get("style") or {}).get("stamp", "")]
     for b in page.get("blocks", []):
-        out += [b.get("title", ""), b.get("note", ""), b.get("scene", ""), b.get("caption", ""), b.get("text", ""), b.get("by", "")]
+        out += [(b.get("link") or {}).get("text", ""), b.get("title", ""), b.get("note", ""), b.get("scene", ""), b.get("caption", ""), b.get("text", ""), b.get("by", "")]
         out += list(b.get("paras", []))
         out += list(b.get("heads", []))
         for i in b.get("items", []):
             out += [str(v) for k, v in i.items() if k != "src"]
     return [t for t in out if t]
+
+
+def sources(page: dict[str, Any]) -> list[str]:
+    """Every source URL a page prints."""
+    out: list[str] = []
+    for b in page.get("blocks", []):
+        out += [str(u) for u in b.get("sources", [])]
+        if b.get("src"):
+            out.append(str(b["src"]))
+        out += [str(i["src"]) for i in b.get("items", []) if i.get("src")]
+    return out
+
+
+@lru_cache(maxsize=1)
+def _basemap() -> dict[str, Any]:
+    from .config import TEMPLATES_DIR
+    try:
+        return json.loads((TEMPLATES_DIR / "static" / "basemap.json").read_text())
+    except (OSError, ValueError):
+        return {}
+
+
+def _map_svg(b: dict[str, Any], w: int = 640, h: int = 300) -> dict[str, Any]:
+    """Project the route, its stops, and any state lines and lakes nearby into a small SVG."""
+    import math
+    pts = [tuple(p) for p in b["route"]] + [(s["lon"], s["lat"]) for s in b["stops"]]
+    x0, x1 = min(p[0] for p in pts), max(p[0] for p in pts)
+    y0, y1 = min(p[1] for p in pts), max(p[1] for p in pts)
+    k = math.cos(math.radians((y0 + y1) / 2))
+    span = max((x1 - x0) * k / w, (y1 - y0) / h, 1e-4) * 1.35
+    cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
+
+    def xy(lon: float, lat: float) -> tuple[float, float]:
+        return round(w / 2 + (lon - cx) * k / span, 1), round(h / 2 - (lat - cy) / span, 1)
+
+    def d(ring: list[list[float]]) -> str:
+        return "M" + " L".join(f"{a},{c}" for a, c in (xy(*p[:2]) for p in ring))
+
+    def near(ring: list[list[float]]) -> bool:
+        return any(-w * .5 < x < w * 1.5 and -h * .5 < y < h * 1.5 for x, y in (xy(*p[:2]) for p in ring[::3] or ring))
+
+    def rings(fc: dict[str, Any]) -> list[str]:
+        out = []
+        for f in (fc or {}).get("features", []):
+            g = f.get("geometry") or {}
+            polys = g.get("coordinates", [])
+            if g.get("type") == "Polygon":
+                polys = [polys]
+            elif g.get("type") in ("LineString",):
+                polys = [[polys]]
+            elif g.get("type") == "MultiLineString":
+                polys = [polys]
+            for poly in polys if g.get("type") in ("Polygon", "MultiPolygon", "LineString", "MultiLineString") else []:
+                out += [d(r) for r in poly if near(r)]
+        return out
+
+    bm = _basemap()
+    miles_px = 1 / (span / k) * (1 / 69.0) / (1 / k) if span else 0  # pixels per mile, roughly (69 miles a degree of latitude)
+    miles_px = 1 / (span * 69.0)
+    bar = next((m for m in (1, 2, 5, 10, 20, 50, 100, 200, 500) if m * miles_px >= 60), 500)
+    return {"w": w, "h": h, "route": d(b["route"]), "stops": [{"label": s["label"], "x": xy(s["lon"], s["lat"])[0], "y": xy(s["lon"], s["lat"])[1]} for s in b["stops"]],
+            "states": rings(bm.get("states")) + rings(bm.get("borders")), "lakes": rings(bm.get("lakes")),
+            "bar_miles": bar, "bar_px": round(bar * miles_px, 1)}
 
 
 def check(page: dict[str, Any], key: str) -> list[str]:
@@ -113,6 +177,9 @@ def check(page: dict[str, Any], key: str) -> list[str]:
         elif form == "cartoon":
             if not (b.get("scene") and b.get("caption")):
                 bad.append(f"block {n}: cartoon needs scene and caption")
+        elif form == "map":
+            if len(b.get("stops") or []) < 2 or len(b.get("route") or []) < 2 or not str(b.get("src", "")).startswith("http"):
+                bad.append(f"block {n}: map needs stops, a route and src (run tools/page3_route.py)")
         elif form == "quote":
             if not (b.get("text") and b.get("by") and str(b.get("src", "")).startswith("http")):
                 bad.append(f"block {n}: quote needs text, by and src")
@@ -137,6 +204,13 @@ def check(page: dict[str, Any], key: str) -> list[str]:
     for n, x in enumerate(page.get("pitches") or []):
         if x.get("beat") not in BEATS or not (x.get("headline") and x.get("pitch")):
             bad.append(f"pitch {n}: needs beat in {BEATS}, headline and pitch")
+    for n, b in enumerate(blocks):
+        ln = b.get("link")
+        if ln and not (ln.get("text") and str(ln.get("url", "")).startswith(("http", "../", "/"))):
+            bad.append(f"block {n}: link needs text and url")
+    wiki = [u for u in sources(page) if "wikipedia.org" in u]
+    if wiki:
+        bad.append(f"fact desk: {len(wiki)} Wikipedia source(s); Page 3 cites the primary source (follow the article's own reference and open it)")
     for t in texts(page):
         for pat in BANNED:
             if re.search(pat, t, re.I):
@@ -167,8 +241,10 @@ def view(key: str, paper: dict[str, Any] | None = None, desk: dict[str, Any] | N
         b = {**b}
         if b["form"] == "talk":
             b["sources"] = [{"url": u, "host": _host(u)} for u in b.get("sources", [])]
-        if b["form"] == "quote":
+        if b["form"] in ("quote", "map"):
             b["host"] = _host(b["src"])
+        if b["form"] == "map":
+            b["svg"] = _map_svg(b)
         items = []
         for i in b.get("items", []):
             i = {**i, "host": _host(i.get("src", ""))}

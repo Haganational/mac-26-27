@@ -1,0 +1,143 @@
+{
+ "key": "akron",
+ "stringer": "Ichiro",
+ "filed": "2026-12-05",
+ "title": "The Rubber City Time Card",
+ "dek": "Marcus Vance keeps the hours at the JAR. Effort draws overtime, a lazy closeout gets docked and nobody is paid to stand around.",
+ "style": {
+  "frame": "box",
+  "ornament": "▲",
+  "stamp": "Punched in at 373 Carroll St.",
+  "cols": 2,
+  "accent": "#041e42"
+ },
+ "blocks": [
+  {
+   "form": "timeline",
+   "title": "Clock-ins",
+   "items": [
+    {
+     "year": "1901",
+     "text": "Buchtel College plays its first basketball game and loses to Mount Union, 120-9. Marcus has reviewed the tape he imagines exists and docked everyone.",
+     "src": "https://en.wikipedia.org/wiki/Akron_Zips_men%27s_basketball"
+    },
+    {
+     "year": "1927",
+     "text": "A campus contest produces the Zippers, after a rubber overshoe sold by the city's B.F. Goodrich Co. The town named its team for footwear and has not apologized.",
+     "src": "https://www.uakron.edu/about_ua/history/athletics_history_traditions.dot"
+    },
+    {
+     "year": "1950",
+     "text": "The athletic director trims the name to Zips. Management calls it efficiency.",
+     "src": "https://www.uakron.edu/about_ua/history/athletics_history_traditions.dot"
+    },
+    {
+     "year": "1983",
+     "text": "James A. Rhodes Arena opens on Dec. 3 at 373 Carroll Street. It cost $12.5 million and holds 5,500.",
+     "src": "https://en.wikipedia.org/wiki/James_A._Rhodes_Arena"
+    },
+    {
+     "year": "2005",
+     "text": "The AK-Rowdies form with fewer than 100 members. The section has since passed 1,000, all of them on the clock.",
+     "src": "https://gozips.com/sports/2019/8/1/ak-rowdies-history"
+    },
+    {
+     "year": "2026",
+     "text": "Akron beats Toledo 79-76 and becomes the first team in MAC tournament history to win three straight championships. Overtime pay approved.",
+     "src": "https://gozips.com/news/2026/3/14/mens-basketball-akron-captures-third-consecutive-mac-tournament-title-with-79-76-victory-past-toledo"
+    }
+   ]
+  },
+  {
+   "form": "bars",
+   "title": "Where the 5,500 sit",
+   "note": "Every seat in the building retracts. Marcus admires furniture that knows when the shift is over.",
+   "items": [
+    {
+     "label": "Bleachers",
+     "value": 3404,
+     "show": "3,404",
+     "src": "https://gozips.com/facilities/james-a-rhodes-arena/2"
+    },
+    {
+     "label": "Armchairs, lower level",
+     "value": 1323,
+     "show": "1,323",
+     "src": "https://gozips.com/facilities/james-a-rhodes-arena/2"
+    },
+    {
+     "label": "Armchairs, west upper level",
+     "value": 773,
+     "show": "773",
+     "src": "https://gozips.com/facilities/james-a-rhodes-arena/2"
+    }
+   ]
+  },
+  {
+   "form": "list",
+   "title": "Shop rules, posted by M. Vance",
+   "items": [
+    {
+     "text": "Box-outs are shift work. Nobody claps for shift work, and it gets done anyway."
+    },
+    {
+     "text": "Zeke Marshall blocked 368 shots for this outfit between 2009 and 2013. Closeouts are therefore not optional.",
+     "src": "https://en.wikipedia.org/wiki/Akron_Zips_men%27s_basketball_statistical_leaders"
+    },
+    {
+     "text": "The building carries a governor's name, Jim Rhodes, and the state paid for it. Thank a taxpayer on the way in.",
+     "src": "https://en.wikipedia.org/wiki/James_A._Rhodes_Arena"
+    },
+    {
+     "text": "Tony Laterza went 178-59 here in the 1960s, a .751 winning percentage that is still the best in program history. The standard is posted so nobody has to ask.",
+     "src": "https://en.wikipedia.org/wiki/Akron_Zips_men%27s_basketball"
+    },
+    {
+     "text": "The kangaroo is a she. Zippy was accepted by the student council on May 1, 1953, and has yet to put in for a day off.",
+     "src": "https://en.wikipedia.org/wiki/Zippy_(mascot)"
+    },
+    {
+     "text": "Kent is about 10 miles up the road. Mileage will not be reimbursed.",
+     "src": "https://en.wikipedia.org/wiki/Kent,_Ohio"
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Set the page as a punch-clock time card: a row of inked IN and OUT stamps down the left margin, one per block, on the Bugle's sepia stock.",
+  "Run a zipper down the gutter between the two columns, teeth closed on off days and pulled halfway open on game days, for the overshoe that named the team.",
+  "Use a tire-tread impression as the section rule, pressed in navy, as if a Goodyear had rolled across the sheet.",
+  "A small 'DOCKED' rubber stamp that the template can drop beside any item after a loss to Kent State."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "The governor on the gym",
+   "pitch": "Akron's arena is named for James A. Rhodes, and Akron's oldest rival is Kent State. A reporter should lay out what Rhodes's name means on each campus, how the 1983 naming was decided, and whether anyone at either school has ever asked to revisit it. It is an arena story and a justice story 10 miles apart.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/James_A._Rhodes_Arena",
+    "https://www.kent.edu/today/news/kent-state-vs-akron-comes-down-fierce-competition-and-wagon-wheel"
+   ],
+   "still_to_check": "Rhodes's role in sending the Ohio National Guard to Kent State in May 1970 (not in our brief; needs primary sourcing), who voted on the arena name and when, and any record of objections."
+  },
+  {
+   "beat": "local-sports",
+   "headline": "The gym where LeBron was the home team",
+   "pitch": "In the early 2000s the JAR hosted some St. Vincent-St. Mary home games because a high school gym could not hold the crowd. Find the ushers, ticket takers and Zips players who shared the building, and ask what the university made and what the neighborhood remembers.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/James_A._Rhodes_Arena"
+   ],
+   "still_to_check": "Dates and attendance of the SVSM games at the JAR, the rental terms, and who is willing to talk on the record."
+  },
+  {
+   "beat": "community",
+   "headline": "A third of the students, a fifth of the city",
+   "pitch": "Thirty-three percent of Akron undergraduates receive Pell grants and the city's poverty rate is 22.1 percent, while the basketball team has gone to three straight NCAA tournaments. Ask what a winning program returns to a commuter campus: ticket prices, student attendance, who is actually in the 5,500 seats.",
+   "sources": [
+    "https://nces.ed.gov/collegenavigator/?id=200800",
+    "https://censusreporter.org/profiles/16000US3901000-akron-oh/"
+   ],
+   "still_to_check": "Student ticket policy and actual student attendance, athletics subsidy from student fees, season-ticket base by ZIP code."
+  }
+ ]
+}

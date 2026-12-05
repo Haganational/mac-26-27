@@ -1,0 +1,135 @@
+{
+ "key": "robert-morris",
+ "stringer": "LizSue",
+ "filed": "2026-12-05",
+ "title": "An Audit of the Moon",
+ "dek": "Lauren McAllister keeps the books at a school that began as an accounting class. She dislikes padding, in ledgers and in box scores.",
+ "style": {
+  "frame": "ledgerline",
+  "ornament": "§",
+  "stamp": "Audited. No time wasted.",
+  "accent": "#14234b"
+ },
+ "blocks": [
+  {
+   "form": "index",
+   "title": "The books",
+   "items": [
+    {
+     "label": "Year the school opened, as the Pittsburgh School of Accountancy",
+     "value": "1921",
+     "src": "https://en.wikipedia.org/wiki/Robert_Morris_University"
+    },
+    {
+     "label": "Year it bought Pine Hill Manor and Farm, a department-store executive's place in Moon Township",
+     "value": "1962",
+     "src": "https://en.wikipedia.org/wiki/Robert_Morris_University"
+    },
+    {
+     "label": "Square miles Moon Township may once have covered",
+     "value": "145",
+     "src": "https://en.wikipedia.org/wiki/Moon_Township,_Pennsylvania"
+    },
+    {
+     "label": "Days, by legend, a man on horseback needed to cross it",
+     "value": "2",
+     "src": "https://en.wikipedia.org/wiki/Moon_Township,_Pennsylvania"
+    },
+    {
+     "label": "Square miles it covers today",
+     "value": "24.12",
+     "src": "https://en.wikipedia.org/wiki/Moon_Township,_Pennsylvania"
+    },
+    {
+     "label": "Year the airport terminal moved next door to Findlay Township, and traffic and tax revenue went with it",
+     "value": "1991",
+     "src": "https://en.wikipedia.org/wiki/Moon_Township,_Pennsylvania"
+    },
+    {
+     "label": "Present use of the township's Cold War Nike missile site",
+     "value": "Nature preserve",
+     "src": "https://en.wikipedia.org/wiki/Moon_Township,_Pennsylvania"
+    },
+    {
+     "label": "Seats in the UPMC Events Center, opened in May 2019",
+     "value": "4,000",
+     "src": "https://en.wikipedia.org/wiki/Robert_Morris_Colonials_men%27s_basketball"
+    },
+    {
+     "label": "Final score, Robert Morris over Kentucky, first round of the 2013 NIT",
+     "value": "59-57",
+     "src": "https://en.wikipedia.org/wiki/Robert_Morris_Colonials_men%27s_basketball"
+    }
+   ]
+  },
+  {
+   "form": "list",
+   "title": "What Lauren counts as style points",
+   "items": [
+    {
+     "text": "Taking second-seeded Villanova to overtime as a No. 15 seed in 2010. It ended 73-70 the wrong way, and nobody wasted her time.",
+     "src": "https://en.wikipedia.org/wiki/Robert_Morris_Colonials_men%27s_basketball"
+    },
+    {
+     "text": "Beating Kentucky in the 2013 NIT and St. John's, 89-78, in the 2014 NIT. Big names bruise like anyone else.",
+     "src": "https://en.wikipedia.org/wiki/Robert_Morris_Colonials_men%27s_basketball"
+    },
+    {
+     "text": "Drawing a No. 1 seed three times: Arizona in 1989, UCLA in 1992 and Duke in 2015. You cannot take a charge from a team that will not play you.",
+     "src": "https://en.wikipedia.org/wiki/Robert_Morris_Colonials_men%27s_basketball"
+    },
+    {
+     "text": "Sweeping the Horizon League in 2025, regular season and tournament. The case already held nine Northeast Conference tournament trophies and was not rearranged.",
+     "src": "https://en.wikipedia.org/wiki/Robert_Morris_Colonials_men%27s_basketball"
+    },
+    {
+     "text": "Several Moon police officers appearing as non-speaking extras in The Silence of the Lambs. Showing up and saying nothing is a skill.",
+     "src": "https://en.wikipedia.org/wiki/Moon_Township,_Pennsylvania"
+    },
+    {
+     "text": "Andy Toole, in his 17th season. He was introduced on May 11, 2010, and has not required a second introduction.",
+     "src": "https://rmucolonials.com/staff.aspx?staff=136"
+    },
+    {
+     "text": "A good hard screen. No citation needed."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Green-bar accounting paper under the ledger lines, with the index values right-aligned in a debit column.",
+  "A small moon as the running ornament whose phase follows the Colonials' record: full when they lead the league, new when they do not.",
+  "A spot drawing of a tricorn hat resting on an adding machine, tape curling out.",
+  "Steel Rim nod: the stamp as an auditor's steel embosser, pressed into the corner of the sheet."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "The hospital's name on the gym",
+   "pitch": "Robert Morris plays in the UPMC Events Center, a 4,000-seat building opened in 2019 and named for UPMC, the Pittsburgh hospital and insurance system. What a hospital system paid a private university for the sign, and what each side says it bought.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Robert_Morris_Colonials_men%27s_basketball",
+    "https://en.wikipedia.org/wiki/Robert_Morris_University"
+   ],
+   "still_to_check": "Naming-rights price and term; total construction cost and financing; what the old Sewall Center was and when it came down. None of this is in our notes."
+  },
+  {
+   "beat": "architecture",
+   "headline": "Mooncrest, the war-worker village",
+   "pitch": "In 1943 the federal government built Mooncrest in Moon Township to house defense workers from the nearby Dravo Corp.; the Air Force ran it after 1945 and the homes were sold to private investors in the 1950s. What eight decades did to a planned wartime neighborhood in the Colonials' township.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Moon_Township,_Pennsylvania"
+   ],
+   "still_to_check": "Historic-district status; current ownership patterns and conditions; distance from campus; residents willing to talk."
+  },
+  {
+   "beat": "community",
+   "headline": "The township that lost its terminal",
+   "pitch": "Moon lost traffic and tax revenue when Pittsburgh's airport terminal moved to Findlay Township in 1991, then rebuilt around air cargo and a university that, by one account, feeds much of the economy along University Boulevard. A town-and-gown balance sheet, which is the Colonials' kind of story.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Moon_Township,_Pennsylvania"
+   ],
+   "still_to_check": "Township tax figures before and after 1991; what Robert Morris pays in lieu of taxes, if anything; the university's own economic-impact claims."
+  }
+ ]
+}

@@ -76,6 +76,23 @@
 .p3-bars .bar{height:9px;background:color-mix(in srgb,var(--p3i) 12%,transparent);margin-top:3px}
 .p3-bars .bar i{display:block;height:100%;background:var(--p3a)}
 .p3-bars .r:nth-child(even) .bar i{background:var(--p3b)}
+.p3-link{margin:8px 0 0;font:700 13px/1.3 var(--sans, system-ui, sans-serif);letter-spacing:.03em}
+.p3-link a{color:var(--p3a);text-decoration:none;border-bottom:1px solid currentColor}
+/* map */
+.p3-map{margin:0}
+.p3-map svg{width:100%;height:auto;display:block;background:var(--p3p2);border:1px solid color-mix(in srgb,var(--p3i) 35%,transparent)}
+.p3-map .gr{stroke:color-mix(in srgb,var(--p3a) 13%,transparent);stroke-width:1}
+.p3-map svg{max-height:420px}
+.p3-map .lk{fill:color-mix(in srgb,#5f8fa8 22%,var(--p3p2));stroke:color-mix(in srgb,#5f8fa8 60%,transparent);stroke-width:.8}
+.p3-map .st{fill:none;stroke:color-mix(in srgb,var(--p3i) 35%,transparent);stroke-width:1;stroke-dasharray:5 3}
+.p3-map .rt-shadow{fill:none;stroke:var(--p3p2);stroke-width:9;stroke-linejoin:round;stroke-linecap:round}
+.p3-map .rt{fill:none;stroke:var(--p3a);stroke-width:3.2;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:1 0}
+.p3-map .dot{fill:var(--p3p2);stroke:var(--p3i);stroke-width:2.5}
+.p3-map .lb{font:700 14px/1 var(--sans, system-ui, sans-serif);fill:var(--p3i);paint-order:stroke;stroke:var(--p3p2);stroke-width:4px}
+.p3-map .sb{stroke:var(--p3i);stroke-width:3}
+.p3-map .sbl,.p3-map .nr text{font:700 11px/1 var(--sans, system-ui, sans-serif);fill:var(--p3i);letter-spacing:.08em}
+.p3-map .nr path{fill:var(--p3i)}
+.p3-map figcaption{font:500 13px/1.4 var(--sans, system-ui, sans-serif);margin-top:6px;opacity:.85}
 /* frames */
 .p3-f-box{border:2px solid var(--p3i)}
 .p3-f-double{border:1px solid var(--p3i);outline:1px solid var(--p3i);outline-offset:-6px;padding:28px 30px 20px}
@@ -120,13 +137,23 @@
       <blockquote class="p3-q"><p>{{ b.text }}</p><footer>{{ b.by }} <a class="src" href="{{ b.src }}" target="_blank" rel="noopener">{{ b.host }}</a></footer></blockquote>
       {% elif b.form == 'timeline' %}
       <ul class="p3-tl">{% for i in b['items'] %}<li><b>{{ i.year }}</b>{{ i.text }}{{ src(i) }}</li>{% endfor %}</ul>
+      {% elif b.form == 'map' %}{% set m = b.svg %}
+      <figure class="p3-map"><svg viewBox="0 0 {{ m.w }} {{ m.h }}" role="img" aria-label="{{ b.title or 'Route' }}: {{ b.stops|map(attribute='label')|join(' to ') }}, {{ b.miles }} miles">
+        <defs><pattern id="p3g-{{ loop.index }}" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24,0 V24 M0,24 H24" fill="none" class="gr"/></pattern></defs><rect width="100%" height="100%" fill="url(#p3g-{{ loop.index }})"/>
+        {% for l in m.lakes %}<path d="{{ l }}" class="lk"/>{% endfor %}{% for l in m.states %}<path d="{{ l }}" class="st"/>{% endfor %}
+        <path d="{{ m.route }}" class="rt-shadow"/><path d="{{ m.route }}" class="rt"/>
+        {% for s in m.stops %}<circle cx="{{ s.x }}" cy="{{ s.y }}" r="6" class="dot"/><text x="{{ s.x + 11 }}" y="{{ s.y + 5 }}" class="lb">{{ s.label }}</text>{% endfor %}
+        <g transform="translate(18 {{ m.h - 20 }})"><path d="M0,0 H{{ m.bar_px }}" class="sb"/><text x="0" y="-7" class="sbl">{{ m.bar_miles }} mi</text></g>
+        <g transform="translate({{ m.w - 28 }} 34)" class="nr"><path d="M0,-18 L6,4 L0,0 L-6,4 Z"/><text y="18" text-anchor="middle">N</text></g>
+      </svg><figcaption>{{ b.miles }} miles, about {{ b.minutes }} minutes by car{% if b.caption %}. {{ b.caption }}{% endif %} <a class="src" href="{{ b.src }}" target="_blank" rel="noopener">route: openstreetmap.org</a></figcaption></figure>
       {% elif b.form == 'bars' %}
       <div class="p3-bars">{% for i in b['items'] %}<div class="r"><div class="t"><span>{{ i.label }}{{ src(i) }}</span><b>{{ i.shown }}</b></div><div class="bar"><i style="width:{{ i.pct }}%"></i></div></div>{% endfor %}</div>
       {% endif %}
       {% if b.note %}<p class="p3-note">{{ b.note }}</p>{% endif %}
+      {% if b.link %}<p class="p3-link"><a href="{{ b.link.url }}"{% if b.link.url.startswith('http') %} target="_blank" rel="noopener"{% endif %}>{{ b.link.text }} →</a></p>{% endif %}
     </div>
   {% endfor %}
   </div>
-  <p class="p3-foot">Page 3 is {{ team.short }}'s page in the living yearbook{% if p3.editor %}, kept by {{ p3.editor }}{% if p3.paper %} of <i>{{ p3.paper }}</i>{% endif %}, a fictional AI anchor{% endif %}{% if p3.stringer %}, and filed overnight by {{ p3.stringer }} of the {{ LG }} desk{% endif %}. Every number links to where we found it. The want ads, drawings and arrows are jokes.</p>
+  <p class="p3-foot">Page 3 is {{ team.short }}'s page in the living yearbook{% if p3.editor %}, kept by {{ p3.editor }}{% if p3.paper %} of <i>{{ p3.paper }}</i>{% endif %}, a fictional AI anchor{% endif %}{% if p3.stringer %}, and filed overnight by {{ p3.stringer }} of the {{ LG }} desk{% endif %}. With editing and additional writing by Matthew Hagan. Every number links to where we found it. The want ads, drawings and arrows are jokes.</p>
 </section>
 {% endif %}

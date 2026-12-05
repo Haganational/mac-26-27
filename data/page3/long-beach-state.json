@@ -1,0 +1,155 @@
+{
+ "key": "long-beach-state",
+ "stringer": "Koa",
+ "filed": "2026-12-05",
+ "title": "Harbor Lights, Blue Pyramid",
+ "dek": "Sharon Nakayama has seen a few ports. She files from this one at sunset and finds the comparison flatters it.",
+ "style": {
+  "frame": "double",
+  "ornament": "❧",
+  "stamp": "Cleared at the Port of Long Beach",
+  "cols": 2,
+  "accent": "#0b3d91"
+ },
+ "blocks": [
+  {
+   "form": "talk",
+   "title": "Talk of the Harbor",
+   "paras": [
+    "By Long Beach State's count there are four true pyramids in the United States, and the cobalt one on campus stands 18 stories tall and 345 feet along each side. The seats ride on platforms of 81 tons apiece, which rise hydraulically to bare the floor. Sharon has toured older pyramids. None of them could do that.",
+    "The building opened on Nov. 30, 1994, with a 71-64 win over Detroit before 5,021. Custom holds that the home crowd stays on its feet until the visitors score their first basket. Travelers should understand this as hospitality, of a kind, and should know that some nights it runs long."
+   ],
+   "sources": [
+    "https://longbeachstate.com/sports/2018/7/31/facilities-pyramid-html",
+    "https://longbeachstate.com/sports/2018/8/1/_trads_traditions_html"
+   ]
+  },
+  {
+   "form": "ledger",
+   "title": "Rechristenings",
+   "note": "A port renames things. The hull stays the same.",
+   "heads": [
+    "Sailed as",
+    "Now flies"
+   ],
+   "items": [
+    {
+     "left": "Los Angeles-Orange County State College, 169 students in a converted apartment building, 1949",
+     "right": "Long Beach State",
+     "src": "https://csulb.edu/node/591771"
+    },
+    {
+     "left": "Brown and gold",
+     "right": "Black and gold, by student referendum in 2000",
+     "src": "https://longbeachstate.com/sports/2018/8/1/_trads_traditions_html"
+    },
+    {
+     "left": "The 49ers",
+     "right": "The Beach, since before the 2019-20 season",
+     "src": "https://en.wikipedia.org/wiki/Long_Beach_State_Beach_men's_basketball"
+    },
+    {
+     "left": "A mascot question, put to the students in 2019",
+     "right": "A shark, with 53 percent of the vote, in a nod to the campus Shark Lab",
+     "src": "https://lbpost.com/news/final-verdict-sharks-are-in-as-csulbs-new-mascot/"
+    },
+    {
+     "left": "The Walter Pyramid, from 2005",
+     "right": "The LBS Financial Credit Union Pyramid, as of Nov. 19, 2025",
+     "src": "https://en.wikipedia.org/wiki/LBS_Financial_Credit_Union_Pyramid"
+    },
+    {
+     "left": "RMS Queen Mary, maiden voyage May 1936",
+     "right": "Moored in Long Beach since 1967, all 1,019 feet of her, and the one item here that kept its name",
+     "src": "https://visitlongbeach.com/things-to-do/attractions/the-queen-mary"
+    }
+   ]
+  },
+  {
+   "form": "index",
+   "title": "Bills of lading",
+   "items": [
+    {
+     "label": "Jerry Tarkanian's record at Long Beach State, 1968 to 1973",
+     "value": "122-20",
+     "src": "https://longbeachstate.com/sports/2018/8/1/_trads_coaches_html"
+    },
+    {
+     "label": "Seasons Lute Olson stayed",
+     "value": "1",
+     "src": "https://longbeachstate.com/sports/2018/8/1/_trads_coaches_html"
+    },
+    {
+     "label": "His record in it",
+     "value": "24-2",
+     "src": "https://longbeachstate.com/sports/2018/8/1/_trads_coaches_html"
+    },
+    {
+     "label": "Points between Long Beach State and UCLA in the 1971 West Regional final",
+     "value": "2",
+     "src": "https://longbeachstate.com/sports/2018/8/1/_trads_centuryclub50_html"
+    },
+    {
+     "label": "Ranking of the Kansas team beaten in Lawrence in 1993",
+     "value": "No. 1",
+     "src": "https://longbeachstate.com/sports/2018/8/1/_trads_centuryclub50_html"
+    },
+    {
+     "label": "Record crowd at the Pyramid, for North Carolina on Nov. 16, 2012",
+     "value": "6,912",
+     "src": "https://en.wikipedia.org/wiki/LBS_Financial_Credit_Union_Pyramid"
+    },
+    {
+     "label": "Crowd at the Long Beach Arena for Marquette on March 3, 1973, the largest to see a home game",
+     "value": "12,987",
+     "src": "https://longbeachstate.com/sports/2018/8/1/_trads_centuryclub50_html"
+    },
+    {
+     "label": "Consecutive NBA Three-Point Contests won by Craig Hodges, beginning in 1990",
+     "value": "3",
+     "src": "https://en.wikipedia.org/wiki/Craig_Hodges"
+    },
+    {
+     "label": "Miles from campus to the Pacific, approximately",
+     "value": "3",
+     "src": "https://en.wikipedia.org/wiki/CSULB"
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "This is the conference paper's home port, so let the Pyramid Press pyramid itself do the work: a cobalt triangle as the drop cap, its base 345 points wide.",
+  "Set the ledger as a ship's register, with the old names struck through in red ink and the new ones entered in a different hand.",
+  "A row of maritime signal flags along the foot of the page spelling BEACH.",
+  "A sunset gradient behind the stamp that deepens through the season, with a container ship crossing the rule one pixel per game."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "What does it cost to put your name on a pyramid?",
+   "pitch": "The building carried the Walter name from 2005, honoring a $2.1 million gift from a former business dean and his wife, and became the LBS Financial Credit Union Pyramid on Nov. 19, 2025. Get the naming contract from the university, compare the price with the old gift and ask what became of the Walters' name.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/LBS_Financial_Credit_Union_Pyramid"
+   ],
+   "still_to_check": "Dollar value and term of the credit union deal (public records request to CSULB); whether the Walter family was consulted and how they are now recognized; where the money goes."
+  },
+  {
+   "beat": "architecture",
+   "headline": "Eighteen stories, 81-ton bleachers: inside the Pyramid at 32",
+   "pitch": "Each seating platform in the Pyramid weighs 81 tons and lifts hydraulically to clear the floor. A mechanical and architectural tour of a building the school calls one of four true pyramids in the country, with the crew that still raises the seats.",
+   "sources": [
+    "https://longbeachstate.com/sports/2018/7/31/facilities-pyramid-html"
+   ],
+   "still_to_check": "Architect and construction cost; condition of the hydraulics and the exterior cladding; any deferred maintenance bill; who the other three pyramids are, by the school's count."
+  },
+  {
+   "beat": "local-sports",
+   "headline": "The city that cut football and kept the Beach",
+   "pitch": "Long Beach State dropped football after the 1991 season for budget reasons and has leaned on basketball and a pyramid since. Thirty-five years on, ask the players from that last team and the people who made the cut what the school bought with the savings.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Long_Beach_State_Beach"
+   ],
+   "still_to_check": "The 1991 budget figures and the vote; where the money went; members of the last team and its staff; the current athletics budget."
+  }
+ ]
+}

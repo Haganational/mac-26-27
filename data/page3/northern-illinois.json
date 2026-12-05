@@ -1,0 +1,129 @@
+{
+ "key": "northern-illinois",
+ "stringer": "LizSue",
+ "filed": "2026-12-05",
+ "title": "Farther Than You Think",
+ "dek": "Notes from Barb City by Rachelle Novak, who has clocked the drive and intends to be fair about it.",
+ "style": {
+  "frame": "ledgerline",
+  "ornament": "❧",
+  "stamp": "Mile 65, westbound",
+  "accent": "#ba0c2f"
+ },
+ "blocks": [
+  {
+   "form": "cw",
+   "title": "The fair-minded scoreboard",
+   "items": [
+    {
+     "who": "The drive",
+     "arrow": "down",
+     "line": "About 65 miles west of downtown Chicago. People from the city guess 40 and arrive late, with opinions.",
+     "src": "https://en.wikipedia.org/wiki/DeKalb,_Illinois"
+    },
+    {
+     "who": "Joseph Glidden",
+     "arrow": "up",
+     "line": "Patented double-strand barbed wire in 1874 and handed the town a nickname. Sharp work, and credit where due.",
+     "src": "https://en.wikipedia.org/wiki/DeKalb,_Illinois"
+    },
+    {
+     "who": "The flying ear of corn",
+     "arrow": "up",
+     "line": "The DeKalb Agricultural Association began selling seed under it in 1934. No bad shot has ever looked that sure of itself.",
+     "src": "https://en.wikipedia.org/wiki/DeKalb,_Illinois"
+    },
+    {
+     "who": "Indiana, Jan. 4, 1972",
+     "arrow": "down",
+     "line": "Arrived ranked fifth and unbeaten, left an 85-71 loser before a sellout of 4,442. A fine team, fairly beaten, and Rachelle says so annually.",
+     "src": "https://northernstar.info/89899/uncategorized/huskies-battle-hooisers-50-years-after-upset"
+    },
+    {
+     "who": "The letter Y",
+     "arrow": "down",
+     "line": "It is Huskie, after a 1940 story about a Huskie dog. Correspondents who write Husky will be answered, coolly.",
+     "src": "https://niuhuskies.com/sports/2016/6/13/trads-niu-trads-html.aspx"
+    },
+    {
+     "who": "The Horizon League",
+     "arrow": "flat",
+     "line": "Says the average trip to DeKalb's 11 new neighbors is less than 350 miles. It did not say what the miles look like.",
+     "src": "https://horizonleague.org/news/2025/2/27/general-horizon-league-welcomes-niu.aspx"
+    }
+   ]
+  },
+  {
+   "form": "ledger",
+   "title": "The brochure and the fine print",
+   "heads": [
+    "The brochure",
+    "The fine print"
+   ],
+   "items": [
+    {
+     "left": "A crowd of 8,041 came out for DePaul in the Convocation Center's first season, 2002.",
+     "right": "Kansas State lost there in overtime in 2005, 75-70. Attendance: 5,389.",
+     "src": "https://niuhuskies.com/facilities/convocation-center/5"
+    },
+    {
+     "left": "The Huskies are back in a league they belonged to between 1994 and 1997.",
+     "right": "It was the Midwestern Collegiate Conference then. They return as its 12th member.",
+     "src": "https://niuhuskies.com/news/2025/2/27/general-niu-sports-moving-to-horizon-league-in-2026-27.aspx"
+    },
+    {
+     "left": "The 1982 team made the NCAA tournament.",
+     "right": "It finished 16-14 and won its first two MAC tournament games by a combined three points.",
+     "src": "https://en.wikipedia.org/wiki/1981%E2%80%9382_Northern_Illinois_Huskies_men%27s_basketball_team"
+    },
+    {
+     "left": "Football plays in the Mountain West.",
+     "right": "Everything else plays in the Horizon. The athletic department owns a good many maps.",
+     "src": "https://en.wikipedia.org/wiki/Northern_Illinois_University"
+    },
+    {
+     "left": "New coach Matt Majkrzak went 136-73 in seven seasons at Northern Michigan.",
+     "right": "He is from Elkhart Lake, Wisconsin, with a degree from Green Bay. The drive will not frighten him.",
+     "src": "https://niuhuskies.com/sports/mens-basketball/roster/coaches/matt-majkrzak/2625"
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Double-strand barbed wire as the rule between blocks, drawn fine, with one barb in Huskie red.",
+  "Figures set as odometer wheels, the last digit caught mid-roll.",
+  "The winged ear of corn as the page ornament in place of the leaf, flying toward the right margin, which is to say east.",
+  "Title lettering borrowed from a 1929 movie-palace marquee, for the Egyptian Theatre downtown."
+ ],
+ "pitches": [
+  {
+   "beat": "architecture",
+   "headline": "An Egyptian temple on a prairie main street",
+   "pitch": "DeKalb counts the 1929 Egyptian Theatre among its landmarks. How a pharaoh's movie palace landed in corn country, who saved it and what it costs to keep.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/DeKalb,_Illinois"
+   ],
+   "still_to_check": "Architect, restoration history, ownership and public money in the building."
+  },
+  {
+   "beat": "arena",
+   "headline": "Ten thousand seats, and how many of them are warm",
+   "pitch": "The Convocation Center cost $36 million in 2002 and seats 10,000 for basketball; the crowd figures the school itself likes to cite top out at 8,041. A plain accounting of attendance, debt and student fees as the Huskies enter a bus league.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Convocation_Center_(Northern_Illinois_University)",
+    "https://niuhuskies.com/facilities/convocation-center/5"
+   ],
+   "still_to_check": "Average attendance by season; outstanding bonds; the student fee that supports the building."
+  },
+  {
+   "beat": "anti-corruption",
+   "headline": "Two conferences, one budget: follow the travel money",
+   "pitch": "Northern Illinois now sends football to the Mountain West and everything else to the Horizon League. Request the exit fees, entry fees and projected travel costs, and ask who signed off in a town where about a quarter of residents live below the poverty line.",
+   "sources": [
+    "https://niuhuskies.com/news/2025/2/27/general-niu-sports-moving-to-horizon-league-in-2026-27.aspx",
+    "https://censusreporter.org/profiles/16000US1719161-dekalb-il/"
+   ],
+   "still_to_check": "MAC exit fee, Mountain West and Horizon terms, board minutes, and the athletics subsidy from student fees."
+  }
+ ]
+}

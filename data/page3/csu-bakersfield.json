@@ -1,0 +1,151 @@
+{
+ "key": "csu-bakersfield",
+ "stringer": "Koa",
+ "filed": "2026-12-05",
+ "title": "The Bako Time Card",
+ "dek": "Ramon Cisneros checks the hours. A cold shooting night is weather. A lazy closeout comes out of your pay.",
+ "style": {
+  "frame": "ticket",
+  "ornament": "◆",
+  "stamp": "Punched in at the Icardo",
+  "cols": 2,
+  "accent": "#003594"
+ },
+ "blocks": [
+  {
+   "form": "index",
+   "title": "Hours logged",
+   "items": [
+    {
+     "label": "Seats in the Icardo Center",
+     "value": "3,497",
+     "src": "https://en.wikipedia.org/wiki/Icardo_Center"
+    },
+    {
+     "label": "Square feet under its roof, shared with volleyball and wrestling",
+     "value": "44,000",
+     "src": "https://gorunners.com/facilities/icardo-center/1"
+    },
+    {
+     "label": "Seasons the Roadrunners played downtown before coming home full-time in 2014-15",
+     "value": "16",
+     "src": "https://gorunners.com/facilities/icardo-center/1"
+    },
+    {
+     "label": "Division II national titles in men's basketball, all between 1993 and 1997",
+     "value": "3",
+     "src": "https://en.wikipedia.org/wiki/Cal_State_Bakersfield_Roadrunners_men%27s_basketball"
+    },
+    {
+     "label": "Losses by the 1992-93 team, in 33 games",
+     "value": "0",
+     "src": "https://en.wikipedia.org/wiki/Pat_Douglass"
+    },
+    {
+     "label": "Overtimes worked to beat Utah Valley 81-80 in the 2017 WAC semifinals",
+     "value": "4",
+     "src": "https://en.wikipedia.org/wiki/2016%E2%80%9317_Cal_State_Bakersfield_Roadrunners_men%27s_basketball_team"
+    },
+    {
+     "label": "Seed carried to the 2017 NIT semifinals at Madison Square Garden",
+     "value": "8",
+     "src": "https://en.wikipedia.org/wiki/2016%E2%80%9317_Cal_State_Bakersfield_Roadrunners_men%27s_basketball_team"
+    },
+    {
+     "label": "Big West wins last season, in 20 tries",
+     "value": "2",
+     "src": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Cal_State_Bakersfield_Roadrunners_men%27s_basketball_team"
+    },
+    {
+     "label": "Inches of snow in an average Bakersfield year",
+     "value": "0.1",
+     "src": "https://en.wikipedia.org/wiki/Bakersfield,_California"
+    }
+   ],
+   "note": "Ramon's ruling: the last number is the weather's fault. The one above it is not."
+  },
+  {
+   "form": "ledger",
+   "title": "The work orders",
+   "heads": [
+    "The order",
+    "The work"
+   ],
+   "items": [
+    {
+     "left": "Open the building. Feb. 18, 1989.",
+     "right": "Roadrunners 99, Cal Poly Pomona 86.",
+     "src": "https://gorunners.com/facilities/icardo-center/1"
+    },
+    {
+     "left": "Bring home a national title. 1993.",
+     "right": "Bakersfield 85, Troy State 72, in Springfield, Mass.",
+     "src": "https://en.wikipedia.org/wiki/1993_NCAA_Division_II_men%27s_basketball_tournament"
+    },
+    {
+     "left": "Do it a third time. 1997.",
+     "right": "Northern Kentucky by one, 57-56, in Louisville, to finish 29-4.",
+     "src": "https://en.wikipedia.org/wiki/1997_NCAA_Division_II_men%27s_basketball_tournament"
+    },
+    {
+     "left": "Beat the top seed for a Division I bid. 2016.",
+     "right": "New Mexico State, 57-54, at Orleans Arena. Then Oklahoma, a 15 seed's wages, 82-68.",
+     "src": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Cal_State_Bakersfield_Roadrunners_men%27s_basketball_team"
+    },
+    {
+     "left": "Paint the floor. Fall 2011.",
+     "right": "A blue court, which the school bills as the first of its kind in college basketball.",
+     "src": "https://gorunners.com/facilities/icardo-center/1"
+    },
+    {
+     "left": "Name the dormitories.",
+     "right": "Rivendell, Rohan and Lorien, out of Tolkien, six halls in all. Nobody ordered a Mordor, though August applies every year.",
+     "src": "https://en.wikipedia.org/wiki/California_State_University,_Bakersfield"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A pumpjack nods in a field at dusk. Beside it a roadrunner in a hard hat holds a clipboard and watches a second, smaller roadrunner jog back on defense.",
+   "caption": "\"He's slow tonight, but he's punched in. I can work with punched in.\""
+  }
+ ],
+ "design_ideas": [
+  "Print the page as a factory time card: IN and OUT columns, a row of punched holes down the ticket edge, the stamp in purple pad ink.",
+  "A pumpjack line drawing as the ornament, its head down on losses and up on wins.",
+  "Run a strip of the Icardo's blue court along the foot of the page; it sits easily on the Pyramid Press bluewash.",
+  "Set the block titles in the lettering of a Basque boarding-house menu board, family style."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "Sixteen winters downtown: why the Roadrunners left campus, and why they came back",
+   "pitch": "Cal State Bakersfield moved its home games to Centennial Garden in 1998-99 and did not return to the 3,497-seat Icardo Center full-time until 2014-15. Tell the story of the cheap seats in both buildings: who came, who stopped coming, what the downtown deal cost and what the campus gym gives a program that just went 2-18 in the league.",
+   "sources": [
+    "https://gorunners.com/facilities/icardo-center/1",
+    "https://en.wikipedia.org/wiki/Icardo_Center",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Cal_State_Bakersfield_Roadrunners_men%27s_basketball_team"
+   ],
+   "still_to_check": "Lease terms and attendance at the downtown arena; who made the call to return; current ticket prices; season-ticket holders from both eras."
+  },
+  {
+   "beat": "architecture",
+   "headline": "Rivendell, Rohan, Lorien: the oil town with Tolkien dormitories",
+   "pitch": "The six original residence halls at Cal State Bakersfield are named for places in The Lord of the Rings. Somebody on a campus that held its first classes in 1970 chose that, and the buildings are still standing. Find the person, the minutes and the students who live there now.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/California_State_University,_Bakersfield"
+   ],
+   "still_to_check": "Who named the halls and when; the architect and build dates; whether the halls are slated for replacement; all six names."
+  },
+  {
+   "beat": "local-sports",
+   "headline": "Three banners and a 2-18: the working fan's ledger",
+   "pitch": "This program won three Division II national titles in five seasons and went 33-0 in 1992-93. It went 8-24 last year and hired former assistant Todd Lee on March 26, 2026. Sit with the people who have held seats through both and ask what they are owed.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cal_State_Bakersfield_Roadrunners_men%27s_basketball",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Cal_State_Bakersfield_Roadrunners_men%27s_basketball_team"
+   ],
+   "still_to_check": "Lee's contract terms; longtime ticket holders willing to talk; this season's record to date."
+  }
+ ]
+}

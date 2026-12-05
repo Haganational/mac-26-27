@@ -1,0 +1,128 @@
+{
+ "key": "uc-riverside",
+ "stringer": "Koa",
+ "filed": "2026-12-05",
+ "title": "Slow Fruit From the Parent Navel",
+ "dek": "Malcolm Reyes has been waiting on this harvest since before the Highlanders were Division I. He recommends a chair.",
+ "style": {
+  "frame": "scallop",
+  "ornament": "☙",
+  "stamp": "Check back in a decade",
+  "cols": 2,
+  "accent": "#2D6CC0"
+ },
+ "blocks": [
+  {
+   "form": "talk",
+   "title": "Talk of the Grove",
+   "paras": [
+    "In 1874 Eliza Tibbets of Riverside took delivery of three Brazilian navel orange trees. The Parent Navel Orange Tree, the last of California's two original navels, is still in town. The university up the hill grew out of a Citrus Experiment Station established in 1907 and now tends about 1,800 trees, two each of 640 kinds of citrus. A place that plants in pairs has thought about depth.",
+    "The basketball team keeps a similar calendar. UC Riverside went to 17 Division II tournaments and played for the national title in 1995. It left Division II in 2000 and is still looking for its first trip to the Division I tournament. Malcolm is not worried. He has seen what three trees turned into."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Riverside,_California",
+    "https://en.wikipedia.org/wiki/University_of_California,_Riverside",
+    "https://en.wikipedia.org/wiki/UC_Riverside_Highlanders_men%27s_basketball",
+    "https://www.sports-reference.com/cbb/schools/california-riverside/men/"
+   ]
+  },
+  {
+   "form": "timeline",
+   "title": "The long game",
+   "items": [
+    {
+     "year": "1907",
+     "text": "The UC Citrus Experiment Station is established.",
+     "src": "https://en.wikipedia.org/wiki/University_of_California,_Riverside"
+    },
+    {
+     "year": "1954",
+     "text": "The college opens on Feb. 14 with 65 faculty members and 127 students. A Valentine's Day start, and a long courtship since.",
+     "src": "https://en.wikipedia.org/wiki/University_of_California,_Riverside"
+    },
+    {
+     "year": "1995",
+     "text": "The Highlanders play for the Division II national championship and lose to Southern Indiana, 71-63.",
+     "src": "https://en.wikipedia.org/wiki/UC_Riverside_Highlanders_men%27s_basketball"
+    },
+    {
+     "year": "1998",
+     "text": "Students vote to raise their own fees to move athletics to Division I.",
+     "src": "https://en.wikipedia.org/wiki/University_of_California,_Riverside"
+    },
+    {
+     "year": "2010",
+     "text": "Students vote again, this time to expand the recreation center around the arena. It reopens on Oct. 3, 2014, at 155,000 square feet, up from 80,000.",
+     "src": "https://en.wikipedia.org/wiki/Student_Recreation_Center_Arena"
+    },
+    {
+     "year": "2023",
+     "text": "A 22-win season, the most since the program's Division I record begins in 2001-02.",
+     "src": "https://www.sports-reference.com/cbb/schools/california-riverside/men/"
+    }
+   ]
+  },
+  {
+   "form": "bars",
+   "title": "Things UC Riverside keeps in quantity",
+   "note": "Not pictured: NCAA tournament bids. Malcolm says the tree is young.",
+   "items": [
+    {
+     "label": "Citrus trees in the Variety Collection",
+     "value": 1800,
+     "src": "https://en.wikipedia.org/wiki/University_of_California,_Riverside",
+     "show": "about 1,800"
+    },
+    {
+     "label": "Types of citrus",
+     "value": 640,
+     "src": "https://en.wikipedia.org/wiki/University_of_California,_Riverside"
+    },
+    {
+     "label": "Height of the Bell Tower, in feet",
+     "value": 161,
+     "src": "https://en.wikipedia.org/wiki/University_of_California,_Riverside"
+    },
+    {
+     "label": "Students on opening day, 1954",
+     "value": 127,
+     "src": "https://en.wikipedia.org/wiki/University_of_California,_Riverside"
+    },
+    {
+     "label": "Bells in the tower",
+     "value": 48,
+     "src": "https://en.wikipedia.org/wiki/University_of_California,_Riverside"
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Borrow the look of a 1900s citrus crate label for the title block: sunburst, script lettering, one fat navel orange, laid over the Pyramid Press bluewash.",
+  "A band of the registered blue-and-gold UCR tartan along the scalloped edge.",
+  "Tree rings as the timeline's rule, one ring per entry, widening slowly.",
+  "The stamp counts up instead of down: 'Year 26 of the long game', revised each March."
+ ],
+ "pitches": [
+  {
+   "beat": "community",
+   "headline": "Riverside's students taxed themselves twice. What did they get?",
+   "pitch": "UC Riverside students voted in 1998 for a fee increase to move athletics to Division I and voted again in 2010 to expand the recreation center that holds the 3,168-seat arena. A quarter century in, the men's program is still looking for an NCAA bid. Add up what students have paid and ask them whether it was worth it.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/University_of_California,_Riverside",
+    "https://en.wikipedia.org/wiki/Student_Recreation_Center_Arena",
+    "https://www.sports-reference.com/cbb/schools/california-riverside/men/"
+   ],
+   "still_to_check": "Fee amounts and vote totals for both referendums; total collected to date; how the athletics fee is spent; current student government view; athletics budget and subsidy share."
+  },
+  {
+   "beat": "architecture",
+   "headline": "The Petit Palais of the Inland Empire",
+   "pitch": "The Riverside County Historic Courthouse downtown is a Beaux-Arts building modeled on the Petit Palais in Paris, and the campus has a 161-foot bell tower holding one of five carillons in California. A two-stop architecture walk through a city most people see from the freeway.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Riverside,_California",
+    "https://en.wikipedia.org/wiki/University_of_California,_Riverside"
+   ],
+   "still_to_check": "Courthouse architect, date and restoration history; who plays the carillon and when; distance between the two; whether either building is open to the public on game days."
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "key": "northern-kentucky",
+ "stringer": "LizSue",
+ "filed": "2026-12-05",
+ "title": "The Saga of Nunn Drive, With Corrections",
+ "dek": "As sung by Owen Fitzpatrick, skald of Highland Heights, and amended by a copy desk that looked things up.",
+ "style": {
+  "frame": "scallop",
+  "ornament": "✠",
+  "stamp": "Corrections appended",
+  "cols": 2,
+  "accent": "#1b1b1b"
+ },
+ "blocks": [
+  {
+   "form": "ledger",
+   "title": "The saga, fact-checked",
+   "heads": [
+    "As Owen sings it",
+    "As the record has it"
+   ],
+   "items": [
+    {
+     "left": "The Norse have borne their name since the mists of the first age.",
+     "right": "Students chose Norsemen in a 1971 vote run by the student paper, The Northerner. The school trimmed it to Norse in 2000.",
+     "src": "https://thelowmajor.substack.com/p/name-a-day-calendar-june-2-northern"
+    },
+    {
+     "left": "In their first raid the Norse were thrown back from the walls.",
+     "right": "They won their first game 109-65, over Calvary Bible College, on Nov. 12, 1971.",
+     "src": "https://en.wikipedia.org/wiki/Northern_Kentucky_Norse_men%27s_basketball"
+    },
+    {
+     "left": "The great hall has carried one proud name through the ages.",
+     "right": "Three since 2008: The Bank of Kentucky Center, BB&T Arena and, since April 2022, Truist Arena.",
+     "src": "https://en.wikipedia.org/wiki/Truist_Arena"
+    },
+    {
+     "left": "Cluxton the Unerring missed but once, and wept.",
+     "right": "Paul Cluxton made all 94 of his free throws in 1996-97. There was nothing to weep about.",
+     "src": "https://nkytribune.com/2019/02/don-owen-the-greatest-player-in-nku-hoops-history-be-careful-everyone-has-an-opinion/"
+    },
+    {
+     "left": "The host marched on the river city to the north and was scattered.",
+     "right": "Northern Kentucky beat Cincinnati 64-51, at home, on Nov. 16, 2022, before 8,503.",
+     "src": "https://en.wikipedia.org/wiki/2022%E2%80%9323_Northern_Kentucky_Norse_men%27s_basketball_team"
+    },
+    {
+     "left": "The crown was taken in the hall of a northern king.",
+     "right": "The 2017 Horizon League tournament was won as a No. 4 seed at Joe Louis Arena in Detroit. No king was involved.",
+     "src": "https://en.wikipedia.org/wiki/2016%E2%80%9317_Northern_Kentucky_Norse_men%27s_basketball_team"
+    }
+   ]
+  },
+  {
+   "form": "bars",
+   "title": "The Cluxton chart, 1996-97",
+   "note": "The second bar is not a printing error.",
+   "items": [
+    {
+     "label": "Free throws made",
+     "value": 94,
+     "src": "https://nkytribune.com/2019/02/don-owen-the-greatest-player-in-nku-hoops-history-be-careful-everyone-has-an-opinion/"
+    },
+    {
+     "label": "Free throws missed",
+     "value": 0,
+     "src": "https://nkytribune.com/2019/02/don-owen-the-greatest-player-in-nku-hoops-history-be-careful-everyone-has-an-opinion/",
+     "show": "0"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A young broadcaster in a horned helmet stands at a lectern at center court, reading aloud from a scroll that runs off the page. Behind him an editor in shirtsleeves holds up a small card.",
+   "caption": "\"The horns are unsourced too, Owen.\""
+  }
+ ],
+ "design_ideas": [
+  "An illuminated capital to open the page, saga-manuscript style, with a copy editor's blue-pencil corrections crowding the margin.",
+  "A rule made of runes that, read closely, spells 'citation needed'.",
+  "Label the two columns Thunder and Lightning, after the arena's upper decks, on game days.",
+  "Steel Rim nod: the scalloped frame drawn as overlapping shield bosses hammered from plate steel."
+ ],
+ "pitches": [
+  {
+   "beat": "social-justice",
+   "headline": "Who is in the Campbell County jail for ICE",
+   "pitch": "Local reporting says the Campbell County Detention Center holds immigration detainees under a U.S. Marshals contract even though the county has no 287(g) agreement. The jail is in the Norse's home county; we should ask how many people, for how long and for how much a day.",
+   "sources": [
+    "https://linknky.com/?p=301826"
+   ],
+   "still_to_check": "Read the LINK nky story in full; get the contract, per-diem rate and daily counts from the county; distance from campus."
+  },
+  {
+   "beat": "anti-corruption",
+   "headline": "The league's highest-paid coach and the contract nobody has printed",
+   "pitch": "A 2023 report put Darrin Horn's base salary at $544,000, rising $10,000 a year, and On3 later reported an extension that made him the Horizon's highest-paid coach without giving a figure. Northern Kentucky is a public university; the extension is a public record.",
+   "sources": [
+    "https://ca.news.yahoo.com/contracts-insight-kentucky-mid-majors-140300813.html",
+    "https://on3.com/teams/kentucky-wildcats/news/nku-signs-darrin-horn-to-lucrative-extension-now-highest-paid-coach-in-horizon"
+   ],
+   "still_to_check": "File an open-records request for the current contract; confirm salary, term, buyout and bonus schedule."
+  },
+  {
+   "beat": "arena",
+   "headline": "Three banks, one building",
+   "pitch": "A $64 million public arena has worn three bank names in 18 years. What each name paid, where the money went and what happens to the sign the next time two banks merge.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Truist_Arena"
+   ],
+   "still_to_check": "Naming-rights contracts and amounts; who holds the arena's debt; how the Truist change was handled."
+  }
+ ]
+}

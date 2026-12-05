@@ -1,0 +1,113 @@
+{
+ "key": "detroit-mercy",
+ "stringer": "LizSue",
+ "filed": "2026-12-05",
+ "title": "Late City Final, McNichols and Livernois",
+ "dek": "Nadia Haddad edits the neighborhood the way she edits copy: quickly, and with no room for excuses.",
+ "style": {
+  "frame": "box",
+  "ornament": "☞",
+  "stamp": "Slug: CALIHAN. Hold for box.",
+  "cols": 2,
+  "accent": "#a5093e"
+ },
+ "blocks": [
+  {
+   "form": "list",
+   "title": "What the city desk knows",
+   "items": [
+    {
+     "text": "The building at 4001 W. McNichols Road was dedicated on May 25, 1952, as the Memorial Building. The Titans won the first game that Dec. 2, beating Kalamazoo College 75-61. Nobody filed an excuse.",
+     "src": "https://en.wikipedia.org/wiki/Calihan_Hall"
+    },
+    {
+     "text": "The Pistons used the place as a home arena between 1957 and 1961. They left. The Titans are still at the same desk.",
+     "src": "https://en.wikipedia.org/wiki/Calihan_Hall"
+    },
+    {
+     "text": "The floor became Dick Vitale Court on Dec. 5, 2011, which makes today its 15th birthday. It remains the quietest thing ever to carry his name.",
+     "src": "https://en.wikipedia.org/wiki/Calihan_Hall"
+    },
+    {
+     "text": "The teams were the Tigers until 1924, when the school switched to Titans in part to avoid confusion with the baseball club. This desk admires a correction that runs promptly.",
+     "src": "https://sites.udmercy.edu/campusconnection/mascot-origins-titan-collaboration-helped-tommy-take-off-in-1977/"
+    },
+    {
+     "text": "Before Tommy Titan made his debut on Feb. 12, 1977, the mascots were St. Bernard puppies. Standards have slipped.",
+     "src": "https://sites.udmercy.edu/campusconnection/mascot-origins-titan-collaboration-helped-tommy-take-off-in-1977/"
+    },
+    {
+     "text": "Dave DeBusschere took 39 rebounds in one game here on Jan. 30, 1960. The people who come straight from work have expected it of everyone since.",
+     "src": "https://en.wikipedia.org/wiki/Calihan_Hall"
+    },
+    {
+     "text": "Antoine Davis made 132 3-pointers as a freshman, breaking the NCAA freshman record of 122 set by Stephen Curry. See chart.",
+     "src": "https://en.wikipedia.org/wiki/Antoine_Davis"
+    },
+    {
+     "text": "Five of the top six scorers on last season's team grew up in or around Detroit, and the coach grew up about 15 minutes from the gym. The commute is not an excuse either.",
+     "src": "https://clickondetroit.com/sports/2026/03/04/detroit-mercy-basketball-completes-stunning-turnaround-with-15-wins-eyes-ncaa-tournament"
+    }
+   ]
+  },
+  {
+   "form": "bars",
+   "title": "Three points",
+   "note": "Drawn to scale. The gap is one made 3-pointer, a subject Davis knew well.",
+   "items": [
+    {
+     "label": "Pete Maravich, Division I career points",
+     "value": 3667,
+     "src": "https://en.wikipedia.org/wiki/Antoine_Davis"
+    },
+    {
+     "label": "Antoine Davis, Detroit Mercy, five seasons",
+     "value": 3664,
+     "src": "https://en.wikipedia.org/wiki/Antoine_Davis"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A city editor in a Titans scarf sits at a metal desk set up at midcourt, red pencil raised. A referee stands before her like a cub reporter, holding out one sheet of paper. Behind him waits a line of fans in work boots and hospital scrubs.",
+   "caption": "\"This is an excuse. I asked for a lede.\""
+  }
+ ],
+ "design_ideas": [
+  "Set the page as a galley proof: red-pencil marks in the margins, a 'HOLD FOR BOX' slug in the corner, the accent in Titan red.",
+  "A time-clock punch card as the stamp, punched at tipoff, for the crowd that comes straight from work.",
+  "A spot drawing of a St. Bernard puppy looking put out, to run whenever Tommy Titan is mentioned.",
+  "Steel Rim nod: the box frame drawn as riveted press-room plate, with the rule weight of an old Detroit late edition."
+ ],
+ "pitches": [
+  {
+   "beat": "community",
+   "headline": "Seventeen wins, an extension to 2031 and a postseason the Titans may not get to play",
+   "pitch": "Detroit Mercy won 17 games, its most since 2012-13, reached the league final and extended Mark Montgomery through 2030-31. Our research desk has an unconfirmed note that the program carries an academic postseason ban for 2026-27. If it holds, a largely local team pays for classroom numbers that predate it, and that is our story.",
+   "sources": [
+    "https://detroittitans.com/news/2026/5/6/mens-basketball-coach-montgomery-extended-to-2031.aspx",
+    "https://clickondetroit.com/sports/2026/03/04/detroit-mercy-basketball-completes-stunning-turnaround-with-15-wins-eyes-ncaa-tournament"
+   ],
+   "still_to_check": "Confirm the ban with the NCAA's APR release and the school; which seasons' scores triggered it; who was coach and athletic director then; what the current players were told."
+  },
+  {
+   "beat": "arena",
+   "headline": "Calihan Hall at 74: the Pistons slept here",
+   "pitch": "A 1952 memorial building that housed an NBA team, a 63-point night by Hersey Hawkins and a record crowd of 11,065 for Marquette in 1978. What shape is it in, what does a private school with a $128.8 million endowment owe it, and who are the veterans it was built to remember?",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Calihan_Hall",
+    "https://en.wikipedia.org/wiki/University_of_Detroit_Mercy"
+   ],
+   "still_to_check": "Current capacity and renovation history; the memorial dedication and whether any plaque survives; capital plans."
+  },
+  {
+   "beat": "community",
+   "headline": "Straight from work: a night with the Calihan regulars",
+   "pitch": "A crowd portrait from McNichols and Livernois: who still comes, what shift they just finished, and what a team of Detroit kids coached by a man raised 15 minutes away means on that corner.",
+   "sources": [
+    "https://clickondetroit.com/sports/2026/03/04/detroit-mercy-basketball-completes-stunning-turnaround-with-15-wins-eyes-ncaa-tournament"
+   ],
+   "still_to_check": "Attendance figures; interviews on the record with adult fans who agree to be named; neighborhood business owners near campus."
+  }
+ ]
+}

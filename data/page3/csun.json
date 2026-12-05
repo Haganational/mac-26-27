@@ -1,0 +1,116 @@
+{
+ "key": "csun",
+ "stringer": "Koa",
+ "filed": "2026-12-05",
+ "title": "The Valley Tape, Side A",
+ "dek": "Devon Brooks heard the Matadors before you did. He would like it on the record that he said so, somewhere on the 405.",
+ "style": {
+  "frame": "tape",
+  "ornament": "●",
+  "stamp": "Dubbed in Northridge",
+  "cols": 2,
+  "accent": "#CE1126"
+ },
+ "blocks": [
+  {
+   "form": "cw",
+   "title": "Valley wisdom",
+   "items": [
+    {
+     "who": "The Matadome",
+     "arrow": "up",
+     "line": "Open since Nov. 30, 1962, when it was plain Matador Gymnasium. The record crowd is 3,100. Devon calls that an intimate venue.",
+     "src": "https://en.wikipedia.org/wiki/Cal_State_Northridge_Matadors_men%27s_basketball"
+    },
+    {
+     "who": "The 405",
+     "arrow": "down",
+     "line": "It is the 405."
+    },
+    {
+     "who": "Bobby Braswell",
+     "arrow": "up",
+     "line": "Coached here 1996 to 2013, won 205 games and took the Matadors to both of their NCAA tournaments. The original pressing.",
+     "src": "https://en.wikipedia.org/wiki/Cal_State_Northridge_Matadors_men%27s_basketball"
+    },
+    {
+     "who": "Kansas, 2001",
+     "arrow": "down",
+     "line": "The first NCAA trip, as a No. 13 seed, ended 99-75. The Valley has filed it under experience.",
+     "src": "https://en.wikipedia.org/wiki/Cal_State_Northridge_Matadors_men%27s_basketball"
+    },
+    {
+     "who": "The 1958 ballot",
+     "arrow": "up",
+     "line": "Students took Matadors out of 158 nominations, over Apollos, Falcons, Rancheros and Titans. Titans lost here. Devon would like Fullerton to know.",
+     "src": "https://en.wikipedia.org/wiki/California_State_University,_Northridge"
+    },
+    {
+     "who": "Everyone over the hill",
+     "arrow": "flat",
+     "line": "Still thinks the Valley is a punch line. More for us."
+    }
+   ]
+  },
+  {
+   "form": "talk",
+   "title": "Liner notes: the quad",
+   "paras": [
+    "The earthquake of Jan. 17, 1994, did $400 million in damage to the campus and destroyed the parking structure next to the Matadome outright. The Fine Arts building, a Richard Neutra design, was judged too damaged to repair. Classes for the spring term started two weeks late, which in Los Angeles counts as on time.",
+    "The gym is still the home floor. Still there too is an orange grove from around the 1920s, thriving on the southeastern quad of a campus that in 2011 finished a performing arts center at a cost of $125 million. Devon's position is that the Valley contains multitudes and adequate parking, and that the parking had to be built twice."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/California_State_University,_Northridge"
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "Back page of the Northridge Ledger",
+   "items": [
+    {
+     "head": "For trade",
+     "text": "One mixtape, \"Matadors, Vol. 3.\" Nobody else has heard it. That is the selling point."
+    },
+    {
+     "head": "Wanted",
+     "text": "National television window, any night. Will also accept regional. Will also accept being mentioned."
+    },
+    {
+     "head": "Reward",
+     "text": "For the return of forty minutes, last seen northbound near the top of the pass. Owner has stopped hoping and is merely curious."
+    },
+    {
+     "head": "Notice",
+     "text": "The Valley is in Los Angeles. This has been checked. Please stop asking at parties. D. Brooks, sports desk."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Lay the page out as a cassette J-card: spine title, Side A and Side B track lists, block titles in ballpoint handwriting over the Pyramid Press bluewash.",
+  "The tape frame as actual splicing tape in Matador red, with one corner curling.",
+  "A freeway-sign green tab for the 405 entry whose arrow never changes, whatever the team does.",
+  "Flip the stamp to 'Side B' the night after a loss and print the wisdom arrows as rewind and fast-forward glyphs."
+ ],
+ "pitches": [
+  {
+   "beat": "architecture",
+   "headline": "The Neutra the earthquake took",
+   "pitch": "The 1994 Northridge earthquake did $400 million in damage to the campus, and a Fine Arts building designed by Richard Neutra was judged too damaged to repair. Tell the story of the building the Valley lost, what replaced it and whether anything of it was saved.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/California_State_University,_Northridge"
+   ],
+   "still_to_check": "Year the Neutra building opened and was demolished; what stands on the site; whether drawings or fragments survive; the university archivist and Neutra scholars."
+  },
+  {
+   "beat": "arena",
+   "headline": "The gym that outlived the garage next door",
+   "pitch": "The Matadome opened in 1962. In January 1994 the parking structure beside it was completely destroyed. The gym is still the home floor. A profile of the league's quietest survivor, with the people who saw the garage that morning and the teams that practiced through the rebuild.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/California_State_University,_Northridge",
+    "https://en.wikipedia.org/wiki/Cal_State_Northridge_Matadors_men%27s_basketball"
+   ],
+   "still_to_check": "What damage the Matadome itself took and when it reopened; where the 1993-94 teams finished their seasons; current capacity and any plan to replace the building."
+  }
+ ]
+}

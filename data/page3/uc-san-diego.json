@@ -1,0 +1,156 @@
+{
+ "key": "uc-san-diego",
+ "stringer": "Koa",
+ "filed": "2026-12-05",
+ "title": "The Triton Lab Report, With Surf Conditions",
+ "dek": "Natalie Lin's poster board is laminated. Her hypothesis is that the Tritons are good, and she has controlled for bias by not looking at it.",
+ "style": {
+  "frame": "box",
+  "ornament": "⁂",
+  "stamp": "Peer review pending",
+  "cols": 2,
+  "accent": "#182B49"
+ },
+ "blocks": [
+  {
+   "form": "bars",
+   "title": "Figure 1: margin of the season-ending loss, in points",
+   "note": "Method: subtraction. Finding: the higher the Tritons climb, the closer the last game tends to get. Natalie is extrapolating and cannot be stopped.",
+   "items": [
+    {
+     "label": "1991, Division III, Otterbein, 108-95",
+     "value": 13,
+     "src": "https://en.wikipedia.org/wiki/UC_San_Diego_Tritons_men%27s_basketball"
+    },
+    {
+     "label": "2008, Division II, Alaska Anchorage, 80-60",
+     "value": 20,
+     "src": "https://en.wikipedia.org/wiki/UC_San_Diego_Tritons_men%27s_basketball"
+    },
+    {
+     "label": "2016, Division II, Western Oregon, 60-55",
+     "value": 5,
+     "src": "https://en.wikipedia.org/wiki/UC_San_Diego_Tritons_men%27s_basketball"
+    },
+    {
+     "label": "2024, CBI, Chicago State, 77-75",
+     "value": 2,
+     "src": "https://en.wikipedia.org/wiki/UC_San_Diego_Tritons_men%27s_basketball"
+    },
+    {
+     "label": "2025, NCAA Division I, Michigan, 68-65",
+     "value": 3,
+     "src": "https://en.wikipedia.org/wiki/UC_San_Diego_Tritons_men%27s_basketball"
+    }
+   ]
+  },
+  {
+   "form": "cw",
+   "title": "Surf report",
+   "note": "Arrows indicate swell.",
+   "items": [
+    {
+     "who": "The 2024-25 set",
+     "arrow": "up",
+     "line": "30-5 overall and 18-2 in the Big West, with both league titles. Overhead and clean.",
+     "src": "https://en.wikipedia.org/wiki/UC_San_Diego_Tritons_men%27s_basketball"
+    },
+    {
+     "who": "The eligibility window",
+     "arrow": "up",
+     "line": "Fully eligible for the Division I postseason on July 1, 2024. Paddled straight out.",
+     "src": "https://en.wikipedia.org/wiki/UC_San_Diego_Tritons"
+    },
+    {
+     "who": "Michigan",
+     "arrow": "flat",
+     "line": "A 12 seed lost to a 5 seed by three. Natalie logs it as a closeout set and will show you the shot chart whether or not you ask.",
+     "src": "https://en.wikipedia.org/wiki/UC_San_Diego_Tritons_men%27s_basketball"
+    },
+    {
+     "who": "Eric Olen",
+     "arrow": "up",
+     "line": "Went 210-114 here, 2013 to 2025. Then he caught a different break.",
+     "src": "https://en.wikipedia.org/wiki/UC_San_Diego_Tritons_men%27s_basketball"
+    },
+    {
+     "who": "Football",
+     "arrow": "down",
+     "line": "Fielded once, in 1968. Nobody has paddled back out.",
+     "src": "https://en.wikipedia.org/wiki/University_of_California,_San_Diego"
+    },
+    {
+     "who": "The Big West",
+     "arrow": "down",
+     "line": "Tide going out. The Tritons are scheduled to leave for the West Coast Conference in 2027-28.",
+     "src": "https://en.wikipedia.org/wiki/UC_San_Diego_Tritons_men%27s_basketball"
+    }
+   ]
+  },
+  {
+   "form": "timeline",
+   "title": "Appendix: how the students bought a gym",
+   "items": [
+    {
+     "year": "1990",
+     "text": "A $70 student fee increase is proposed to build a recreation and athletics complex. The referendum passes with 51 percent of the vote.",
+     "src": "https://en.wikipedia.org/wiki/LionTree_Arena"
+    },
+    {
+     "year": "1992",
+     "text": "Construction begins in December on a $33.5 million design.",
+     "src": "https://en.wikipedia.org/wiki/LionTree_Arena"
+    },
+    {
+     "year": "1994",
+     "text": "The building is completed in December and named RIMAC, for Recreation, Intramural and Athletic Complex. It is an engineer's idea of a nickname.",
+     "src": "https://en.wikipedia.org/wiki/LionTree_Arena"
+    },
+    {
+     "year": "2012",
+     "text": "Students reject a fee increase, 11,407 to 6,470.",
+     "src": "https://en.wikipedia.org/wiki/UC_San_Diego_Tritons"
+    },
+    {
+     "year": "2016",
+     "text": "Undergraduates approve one, at $480 a year.",
+     "src": "https://en.wikipedia.org/wiki/UC_San_Diego_Tritons"
+    },
+    {
+     "year": "2022",
+     "text": "On June 16 the arena becomes LionTree Arena, in recognition of a $5 million gift for scholar-athletes.",
+     "src": "https://en.wikipedia.org/wiki/LionTree_Arena"
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Lay the page out as a tri-fold science fair board: Hypothesis, Data, Conclusion panels, with a blue ribbon that says 'Honorable Mention (Disputed)'.",
+  "Graph-paper grid showing through the Pyramid Press bluewash, axes labeled in Natalie's block capitals.",
+  "A tide-chart sine wave as the rule between blocks, cresting on game days.",
+  "Swap the wisdom arrows for small tridents, tines up for a rising swell and down for a falling one."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "The students voted the gym into being. A donor got the name.",
+   "pitch": "A 1990 student fee referendum that passed with 51 percent built the arena. Students rejected a later fee increase in 2012, approved a $480-a-year one in 2016, and in 2022 the building was renamed LionTree Arena for a $5 million gift. Add up what students have put in against what the name cost, and ask who owns a building in a case like that.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/LionTree_Arena",
+    "https://en.wikipedia.org/wiki/UC_San_Diego_Tritons"
+   ],
+   "still_to_check": "What the 2012 and 2016 votes funded (believed to be the Division I move; confirm); total student fee money in the building and in athletics; terms of the LionTree gift and naming; the 1990 fee amount per quarter or year."
+  },
+  {
+   "beat": "local-sports",
+   "headline": "In the bracket on the first try, and one foot out the door",
+   "pitch": "UC San Diego reached the NCAA tournament in its first season of eligibility and is scheduled to leave the Big West for the West Coast Conference in 2027-28, as is UC Santa Barbara. What does the league lose, what do the Tritons gain and who pays for the travel?",
+   "sources": [
+    "https://en.wikipedia.org/wiki/UC_San_Diego_Tritons_men%27s_basketball",
+    "https://en.wikipedia.org/wiki/UC_San_Diego_Tritons",
+    "https://en.wikipedia.org/wiki/UC_Santa_Barbara_Gauchos"
+   ],
+   "still_to_check": "Exit fees and dates; the WCC's terms; the athletic director and Big West commissioner on the record; travel budgets before and after."
+  }
+ ]
+}

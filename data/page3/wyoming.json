@@ -1,0 +1,159 @@
+{
+ "key": "wyoming",
+ "stringer": "Tuck",
+ "filed": "2026-12-05",
+ "title": "Chores at 7,220 Feet",
+ "dek": "Darlene Pickett on the highest court in Division I, where nobody has the time to hear about the wind.",
+ "style": {
+  "frame": "ledgerline",
+  "ornament": "§",
+  "stamp": "Gate's closed. Game's at 7.",
+  "accent": "#492F24"
+ },
+ "blocks": [
+  {
+   "form": "cw",
+   "title": "Stock report",
+   "items": [
+    {
+     "who": "The wind",
+     "arrow": "flat",
+     "line": "Present, as it has been every day Darlene has checked. She does not consider it a topic and would thank you to stop raising it."
+    },
+    {
+     "who": "Altitude",
+     "arrow": "up",
+     "line": "The Arena-Auditorium sits at 7,220 feet, the highest court in Division I. Visitors generally learn this in the second half.",
+     "src": "https://en.wikipedia.org/wiki/Arena-Auditorium"
+    },
+    {
+     "who": "Kenny Sailors",
+     "arrow": "up",
+     "line": "A farm kid from south of Hillsdale, regarded as one of the players who developed the jump shot, and the Most Outstanding Player of the 1943 NCAA tournament. Darlene notes that the farm came first.",
+     "src": "https://en.wikipedia.org/wiki/Kenny_Sailors"
+    },
+    {
+     "who": "Louisa Swain",
+     "arrow": "up",
+     "line": "On Sept. 6, 1870, in Laramie, became the first woman in the United States to cast a legal vote in a general election. The railroad had been in town two years. The town did not dawdle.",
+     "src": "https://en.wikipedia.org/wiki/Laramie,_Wyoming"
+    },
+    {
+     "who": "Sundance Wicks",
+     "arrow": "up",
+     "line": "Born in Gillette, hired May 12, 2024, and six wins better in his second season, 18-15 after 12-20. In ranch terms that is called showing up.",
+     "src": "https://en.wikipedia.org/wiki/Sundance_Wicks"
+    },
+    {
+     "who": "Air Force",
+     "arrow": "down",
+     "line": "Plays at about 7,080 feet and mentions it. Bless their hearts.",
+     "src": "https://en.wikipedia.org/wiki/Clune_Arena"
+    }
+   ]
+  },
+  {
+   "form": "bars",
+   "title": "How high is your gym?",
+   "items": [
+    {
+     "label": "Arena-Auditorium, Laramie",
+     "value": 7220,
+     "show": "7,220 ft",
+     "src": "https://en.wikipedia.org/wiki/Arena-Auditorium"
+    },
+    {
+     "label": "Clune Arena, Air Force",
+     "value": 7080,
+     "show": "7,080 ft",
+     "src": "https://en.wikipedia.org/wiki/Clune_Arena"
+    },
+    {
+     "label": "The Pit, Albuquerque (the court)",
+     "value": 5100,
+     "show": "5,100 ft",
+     "src": "https://en.wikipedia.org/wiki/The_Pit_(arena)"
+    },
+    {
+     "label": "Reno (the city)",
+     "value": 4505,
+     "show": "4,505 ft",
+     "src": "https://en.wikipedia.org/wiki/Reno,_Nevada"
+    },
+    {
+     "label": "El Paso (the city)",
+     "value": 3763,
+     "show": "3,763 ft",
+     "src": "https://en.wikipedia.org/wiki/El_Paso,_Texas"
+    },
+    {
+     "label": "Honolulu (the city)",
+     "value": 16,
+     "show": "16 ft",
+     "src": "https://en.wikipedia.org/wiki/Honolulu"
+    }
+   ],
+   "note": "Hawaii is welcome any time. Bring a coat."
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Laramie Chronicle want ads",
+   "items": [
+    {
+     "head": "For sale",
+     "text": "Hat. Last seen headed east on Interstate 80 at a good clip. Buyer collects, most likely in Nebraska."
+    },
+    {
+     "head": "Help wanted",
+     "text": "Visiting point guard. Must supply own oxygen. Shift runs 40 minutes, no breaks, lunch not provided."
+    },
+    {
+     "head": "Free",
+     "text": "Advice for any team that has not seen a Laramie winter. Inquire D. Pickett. She will not sugar it."
+    },
+    {
+     "head": "Wanted",
+     "text": "Company for one lonely banner in the rafters. It has been up there a long while. Will trade cattle."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "A brand-book page: ledger lines, a column of hand-drawn cattle brands as bullets (one of them the bucking horse and rider), brown ink on the Pit Report's aged stock, which already looks like it rode in a saddlebag.",
+  "Tilt every ornament and the stamp about four degrees to the right, as if the wind has been at the page. Never explain it.",
+  "Print the altitude bars as fence posts of different heights strung with one sagging wire, the Honolulu post barely out of the ground.",
+  "Recurring gag: a chore list in the margin with one new item checked off per win ('fix gate', 'beat Air Force'), and nothing ever crossed out after a loss, only underlined."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "The Dome of Doom gave up 3,416 seats",
+   "pitch": "The Arena-Auditorium opened in 1982 with 15,028 seats, drew 16,089 for Utah in 2002 and has seated 11,612 since 2014, in a town of about 32,000. What the university took out, what it put in and whether the highest court in Division I is still the hardest place to play is our arena piece.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Arena-Auditorium",
+    "https://censusreporter.org/profiles/16000US5645050-laramie-wy/"
+   ],
+   "still_to_check": "What the 2014 renovation cost and who paid, attendance since, and home record by era."
+  },
+  {
+   "beat": "anti-corruption",
+   "headline": "$875,000 and the phrase 'non-state funds'",
+   "pitch": "Sundance Wicks' five-year contract is reported at $875,000 in total annual compensation, built on a base that was $300,000 in 2024-25, with the rest from non-state funds. At a public university, readers should know whose money that is and what the donors get.",
+   "sources": [
+    "https://www.aol.com/much-sundance-wicks-uw-014800307.html",
+    "https://en.wikipedia.org/wiki/Sundance_Wicks"
+   ],
+   "still_to_check": "The contract and any amendments by public records request, the source of the non-state money, and the reported figures against the document itself."
+  },
+  {
+   "beat": "social-justice",
+   "headline": "The sheriff said no. The Highway Patrol said yes.",
+   "pitch": "Albany County's sheriff has said his office will not seek an immigration enforcement agreement with ICE, in the town where Louisa Swain cast her 1870 vote. With a statewide agreement reported for the Highway Patrol, the question for a college town on Interstate 80 is which badge a student actually meets.",
+   "sources": [
+    "https://laramiereporter.substack.com/p/albany-county-sheriffs-office-not",
+    "https://en.wikipedia.org/wiki/Laramie,_Wyoming"
+   ],
+   "still_to_check": "The Highway Patrol agreement's terms and date (we have only a desk note, no opened source), traffic-stop data around Laramie, and the university's guidance to international students."
+  }
+ ]
+}

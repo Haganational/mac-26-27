@@ -1,13 +1,13 @@
 {
  "key": "ball-state",
- "stringer": "Ichiro",
+ "stringer": "",
  "filed": "2026-12-05",
  "title": "The Muncie Superlatives",
- "dek": "Class of Always. Hannah Lindqvist kept the ballots in a color-coded binder, and the binder is not available for inspection.",
+ "dek": "Class of Always: a statue, a talk-show host, a painter and one layup.",
  "style": {
   "frame": "ledgerline",
   "ornament": "✦",
-  "stamp": "Binder tab 3",
+  "stamp": "Class of Always",
   "cols": 2,
   "accent": "#ba0c2f"
  },
@@ -18,98 +18,70 @@
    "items": [
     {
      "award": "Most likely to host a late show",
-     "who": "David Letterman, '69",
-     "line": "The communication and media building has worn his name since 2007.",
-     "src": "https://en.wikipedia.org/wiki/Ball_State_University"
-    },
-    {
-     "award": "Most likely to hate Mondays",
-     "who": "Jim Davis, '67",
-     "line": "Drew a cat. The cat did fine.",
-     "src": "https://en.wikipedia.org/wiki/Ball_State_University"
+     "who": "David Letterman",
+     "line": "His name is on the $21 million communication and media building the university dedicated in 2007.",
+     "src": "https://www.bsu.edu/news/press-center/archives/2007/8/ball-state-readies-welcome-for-honoree-david-letterman"
     },
     {
      "award": "Best dressed, in bronze",
      "who": "Beneficence",
-     "line": "Daniel Chester French's statue, dedicated in 1937. Friends call her Benny.",
-     "src": "https://en.wikipedia.org/wiki/Ball_State_University"
-    },
-    {
-     "award": "Most points",
-     "who": "Bonzi Wells",
-     "line": "A Muncie Central kid who left with 2,485, then the MAC career record.",
-     "src": "https://en.wikipedia.org/wiki/Bonzi_Wells"
+     "line": "Finished in 1937, the last commissioned work of Daniel Chester French, who also made the Lincoln in the Lincoln Memorial. Friends call her Benny.",
+     "src": "https://www.bsu.edu/map/landmarks/beneficence"
     },
     {
      "award": "Happiest little trees",
      "who": "WIPB, Muncie",
-     "line": "Where The Joy of Painting was filmed.",
-     "src": "https://en.wikipedia.org/wiki/Muncie,_Indiana"
+     "line": "Bob Ross filmed 30 of the 31 seasons of The Joy of Painting at the station now called Ball State PBS.",
+     "src": "https://www.bsu.edu/news/press-center/archives/2026/06/rare-bob-ross-painting-to-be-auctioned-in-support-of-ball-state-pbs"
     },
     {
-     "award": "Narrowly avoided",
-     "who": "The Hoosieroons",
-     "line": "Runner-up in the student vote that made them Cardinals.",
-     "src": "https://en.wikipedia.org/wiki/Ball_State_Cardinals"
+     "award": "Best last second",
+     "who": "Patrick Jackson",
+     "line": "His layup with eight-tenths of a second left beat No. 4 Kansas, 93-91, in Maui in 2001.",
+     "src": "https://www2.kusports.com/news/2001/nov/20/trouble_in_paradise/"
     }
    ]
   },
   {
-   "form": "bars",
-   "title": "Binder tab 1: the nickname vote",
-   "items": [
-    {
-     "label": "Cardinals",
-     "value": 234,
-     "src": "https://en.wikipedia.org/wiki/Ball_State_Cardinals"
-    },
-    {
-     "label": "Everything else on the ballot",
-     "value": 189,
-     "src": "https://en.wikipedia.org/wiki/Ball_State_Cardinals"
-    },
-    {
-     "label": "Hoosieroons",
-     "value": 77,
-     "src": "https://en.wikipedia.org/wiki/Ball_State_Cardinals"
-    }
-   ],
-   "note": "Five hundred ballots cast. Hannah has checked the arithmetic twice."
-  },
-  {
    "form": "ledger",
-   "title": "Binder tab 2: the upsets",
+   "title": "Maui, November 2001",
    "heads": [
     "What the bracket expected",
     "What Muncie got"
    ],
    "items": [
     {
-     "left": "March 1990: a 12 seed goes home on Thursday.",
-     "right": "Ball State 54, Oregon State 53. Then Ball State 62, Louisville 60.",
-     "src": "https://en.wikipedia.org/wiki/Ball_State_Cardinals_men%27s_basketball"
-    },
-    {
-     "left": "Top-seeded UNLV, the eventual champion, by plenty.",
-     "right": "UNLV 69, Ball State 67, the closest game the champion played all tournament.",
-     "src": "https://ballstatesports.com/news/2020/2/22/reliving-ball-states-special-teams"
-    },
-    {
-     "left": "Maui, 2001: No. 4 Kansas handles the MAC team.",
-     "right": "Ball State 93, Kansas 91, on a Patrick Jackson layup with eight-tenths of a second left.",
+     "left": "No. 4 Kansas handles the MAC team.",
+     "right": "Ball State 93, Kansas 91.",
      "src": "https://www2.kusports.com/news/2001/nov/20/trouble_in_paradise/"
     },
     {
      "left": "No. 3 UCLA restores order the next day.",
-     "right": "Ball State 91, UCLA 73.",
+     "right": "Ball State 91, UCLA 73, and a title game with top-ranked Duke.",
      "src": "https://archives.starbulletin.com/2001/11/21/sports/story1.html"
     }
    ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A soft-spoken painter at an easel in a small TV studio. On the canvas, a basketball player in cardinal red has just missed a dunk off the back iron.",
+   "caption": "\"We don't make mistakes. We have happy little rebounds.\""
   }
  ],
  "design_ideas": [
-  "Yearbook portrait ovals around each honoree's name, with a rhinestone border in cardinal red.",
+  "Yearbook portrait ovals around each honoree, with a rhinestone border in cardinal red.",
   "Ruled binder paper with three punched holes down the left edge.",
-  "A small Garfield-orange tab that says 'Mondays' on the nights Ball State plays on one."
+  "A tiny easel as the ornament on Bob Ross's birthday, Oct. 29."
+ ],
+ "pitches": [
+  {
+   "beat": "community",
+   "headline": "Selling a Bob Ross to keep the lights on",
+   "pitch": "Ball State PBS auctioned a rare Ross painting in 2026. How a Muncie station that made the show famous is paying its way after federal public media cuts.",
+   "sources": [
+    "https://www.bsu.edu/news/press-center/archives/2026/06/rare-bob-ross-painting-to-be-auctioned-in-support-of-ball-state-pbs"
+   ],
+   "still_to_check": "Sale price and the station's lost federal funding, from the station."
+  }
  ]
 }

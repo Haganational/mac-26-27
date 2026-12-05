@@ -1,0 +1,138 @@
+{
+ "key": "kent-state",
+ "stringer": "Ichiro",
+ "filed": "2026-12-05",
+ "title": "The Tree City Scorecard, Roughly",
+ "dek": "Nick DeLuca was in the building for all of it, fists up, and could not tell you the score. The Dispatch checked.",
+ "style": {
+  "frame": "ticket",
+  "ornament": "☙",
+  "stamp": "Final score to follow, maybe",
+  "cols": 2,
+  "accent": "#002664"
+ },
+ "blocks": [
+  {
+   "form": "ledger",
+   "title": "For the record",
+   "heads": [
+    "What Nick yelled",
+    "What the scorer wrote"
+   ],
+   "items": [
+    {
+     "left": "\"We opened this gym by running Pitt out of it.\"",
+     "right": "Kent State 51, Pittsburgh 46, on Dec. 2, 1950, before about 4,000.",
+     "src": "https://en.wikipedia.org/wiki/Memorial_Athletic_and_Convocation_Center"
+    },
+    {
+     "left": "\"Indiana never knew what hit them.\"",
+     "right": "A 13th seed beat fourth-seeded Indiana in San Diego in 2001. Indiana got even in the next year's regional final, 81-69.",
+     "src": "https://en.wikipedia.org/wiki/Kent_State_Golden_Flashes_men%27s_basketball"
+    },
+    {
+     "left": "\"Thirty wins. Could have been forty.\"",
+     "right": "30-6 in 2001-02, with 21 straight wins and a 17-1 league record.",
+     "src": "https://kentstatesports.com/news/2010/2/24/2_24_2010_2842"
+    },
+    {
+     "left": "\"Biggest crowd this place ever saw, and we gave them a show.\"",
+     "right": "7,778 on Jan. 10, 1970. St. Bonaventure won.",
+     "src": "https://en.wikipedia.org/wiki/Memorial_Athletic_and_Convocation_Center"
+    },
+    {
+     "left": "\"Nobody walks in here and beats us in front of a full house.\"",
+     "right": "Akron 66, Kent State 64, overtime, March 4, 2007, before 6,567, the largest crowd since the renovation.",
+     "src": "https://en.wikipedia.org/wiki/Memorial_Athletic_and_Convocation_Center"
+    },
+    {
+     "left": "\"We own that series!\"",
+     "right": "Akron came into this season ahead, 89-83.",
+     "src": "https://en.wikipedia.org/wiki/Kent_State_Golden_Flashes_men%27s_basketball"
+    }
+   ]
+  },
+  {
+   "form": "timeline",
+   "title": "Things that arrived unannounced",
+   "items": [
+    {
+     "year": "1923",
+     "text": "The teams are the Silver Foxes, after a silver fox ranch next door to campus. A naming contest later in the decade produces Golden Flashes.",
+     "src": "https://kentstatesports.com/sports/2022/8/3/kent-state-traditions"
+    },
+    {
+     "year": "Legend",
+     "text": "The original orange and blue basketball uniforms are said to have come back from the laundry gold and blue. The school kept the colors and, presumably, changed laundries.",
+     "src": "https://kentstatesports.com/sports/2022/8/3/kent-state-traditions"
+    },
+    {
+     "year": "1961",
+     "text": "The head groundskeeper brings black squirrels down from Canada. They have run the campus since.",
+     "src": "https://en.wikipedia.org/wiki/Kent,_Ohio"
+    },
+    {
+     "year": "1975",
+     "text": "The Eagles play the gym on May 3. General admission is $5.50.",
+     "src": "https://www.kent.edu/today/news/mac-center-celebrates-75-years-campus-memories"
+    },
+    {
+     "year": "1985",
+     "text": "Flash, the eagle mascot, climbs out of a fiberglass egg at halftime of the homecoming game.",
+     "src": "https://kentstatesports.com/sports/2022/8/3/kent-state-traditions"
+    },
+    {
+     "year": "1992",
+     "text": "A renovation finishes, and the building's swimming pool is now a three-story lobby. Nick maintains he once dove for a loose ball there.",
+     "src": "https://en.wikipedia.org/wiki/Memorial_Athletic_and_Convocation_Center"
+    },
+    {
+     "year": "2001",
+     "text": "A high schooler named LeBron James plays here in December with Akron's St. Vincent-St. Mary. Nick booed on principle.",
+     "src": "https://www.kent.edu/today/news/mac-center-celebrates-75-years-campus-memories"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "Halftime at homecoming, 1985. A fiberglass egg has split open at midfield and a golden eagle in sneakers is climbing out. A referee stands over it with his flag half out of his pocket.",
+   "caption": "\"I've got twelve men on the field, and one of them was just born.\""
+  }
+ ],
+ "design_ideas": [
+  "Print it as a boxing-night ticket in Kent blue on the Bugle's sepia, with the score box in the corner left blank and a pencil scrawl beside it: 'ask the desk.'",
+  "A black squirrel silhouette that runs along the bottom rule and sits in a different spot every visit.",
+  "Nick's column of the ledger set in a hand-lettered shout that gets bigger down the page; the scorer's column in small, level typewriter face.",
+  "On Akron week, a wagon wheel replaces the leaf ornament, stuck at an angle as if in mud."
+ ],
+ "pitches": [
+  {
+   "beat": "social-justice",
+   "headline": "The gym built after May 4",
+   "pitch": "The annex behind Kent State's arena went up between 1977 and 1979. A reporter should establish exactly where it sits in relation to the ground of the May 4, 1970, shootings and retell the fight over building it through people who were there, because the oldest arena in the MAC shares a hillside with the university's hardest memory.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Memorial_Athletic_and_Convocation_Center"
+   ],
+   "still_to_check": "Everything beyond the annex dates: the site's relation to the May 4 grounds, the protests against construction, arrests and court rulings (none of this is in our brief; use the university's May 4 archive and court records)."
+  },
+  {
+   "beat": "arena",
+   "headline": "Seventy-six winters in the same gym",
+   "pitch": "Wikipedia called the M.A.C. Center the oldest arena in the conference as of 2024, a 1950 building that has been a phys-ed hall, a concert stop for Duke Ellington and Pink Floyd and a campaign stage. Kent State is 149-23 there since 1998 by the same account. Ask whether the age is the advantage, and how long the university means to keep it.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Memorial_Athletic_and_Convocation_Center",
+    "https://www.kent.edu/today/news/mac-center-celebrates-75-years-campus-memories"
+   ],
+   "still_to_check": "Current home record, the status of the 2013 and 2016 renovation plans, deferred-maintenance costs and any talk of replacement."
+  },
+  {
+   "beat": "social-justice",
+   "headline": "What Portage County signed",
+   "pitch": "An ACLU of Ohio report lists Portage County among Ohio jurisdictions with a 287(g) agreement with ICE. Kent State is the county's largest institution and enrolls students from abroad. Report what the agreement authorizes, how it has been used and what the university tells its international students.",
+   "sources": [
+    "https://www.acluohio.org/app/uploads/2026/03/ICEinOhio260409Web.pdf"
+   ],
+   "still_to_check": "The agreement's text, type and signing date, arrest and detainer numbers, and statements from the sheriff and the university."
+  }
+ ]
+}

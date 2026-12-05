@@ -1,9 +1,9 @@
 {
  "key": "toledo",
- "stringer": "Ichiro",
+ "stringer": "",
  "filed": "2026-12-05",
  "title": "Glass City Wisdom Watch",
- "dek": "Who's up, who's down and who still isn't over 1976, as moderated by Tessa Morales.",
+ "dek": "Who's up, who's down and who still isn't over 1976.",
  "style": {
   "frame": "ticket",
   "ornament": "✶",
@@ -18,39 +18,541 @@
     {
      "who": "Savage Arena",
      "arrow": "up",
-     "line": "Three names since 1976 and a $30 million glow-up in 2008. Still 7,300 seats, still loud.",
+     "line": "Three names since 1976 and a $30 million renovation in 2008. Still 7,300 seats, still loud.",
      "src": "https://utrockets.com/news/2007/10/3/John_F_Savage_Arena"
     },
     {
      "who": "Indiana, 1976",
      "arrow": "down",
-     "line": "Arrived as defending national champs on a 33-game winning streak. Left opening night 59-57 losers. We bring it up constantly.",
+     "line": "Arrived as defending national champions on a 33-game winning streak. Left opening night 59-57 losers.",
      "src": "https://utrockets.com/news/2007/10/3/John_F_Savage_Arena"
     },
     {
      "who": "Tod Kowalczyk",
      "arrow": "up",
-     "line": "Had 451 career wins through last season and still owns the De Pere High single-game record with 53 points. Coach has range.",
+     "line": "451 career wins through last season, and he still owns the De Pere High single-game record with 53 points.",
      "src": "https://utrockets.com/coaches.aspx?rc=336"
     },
     {
      "who": "The 17-game streak",
      "arrow": "flat",
-     "line": "School record, set in 2022-23. The group chat refuses to let it go, and the group chat is right.",
+     "line": "A school record, set in 2022-23, the season Toledo also matched its record of 27 wins.",
      "src": "https://utrockets.com/coaches.aspx?rc=336"
     },
     {
-     "who": "January",
-     "arrow": "down",
-     "line": "Averages 27.5 degrees, with 37.4 inches of snow a year. Layers, people.",
-     "src": "https://en.wikipedia.org/wiki/Toledo,_Ohio"
+     "who": "The booking office",
+     "arrow": "up",
+     "line": "Elvis Presley, Frank Sinatra, Elton John and Pearl Jam have all played the building.",
+     "src": "https://utrockets.com/news/2007/10/3/John_F_Savage_Arena"
     },
     {
      "who": "Bowling Green",
      "arrow": "down",
-     "line": "It's right down the road. That is the entire review."
+     "line": "Twenty-five miles south, and that is the entire review. The drive is mapped below."
     }
    ]
+  },
+  {
+   "form": "map",
+   "title": "The rivalry commute",
+   "stops": [
+    {
+     "label": "Savage Arena",
+     "lat": 41.6601,
+     "lon": -83.61
+    },
+    {
+     "label": "Stroh Center",
+     "lat": 41.3753,
+     "lon": -83.6263
+    }
+   ],
+   "route": [
+    [
+     -83.6104,
+     41.6606
+    ],
+    [
+     -83.6112,
+     41.6602
+    ],
+    [
+     -83.6112,
+     41.6601
+    ],
+    [
+     -83.6111,
+     41.6599
+    ],
+    [
+     -83.6111,
+     41.6598
+    ],
+    [
+     -83.6122,
+     41.6595
+    ],
+    [
+     -83.6125,
+     41.6594
+    ],
+    [
+     -83.6126,
+     41.6601
+    ],
+    [
+     -83.6125,
+     41.6603
+    ],
+    [
+     -83.6112,
+     41.6607
+    ],
+    [
+     -83.611,
+     41.6609
+    ],
+    [
+     -83.6102,
+     41.6615
+    ],
+    [
+     -83.61,
+     41.6619
+    ],
+    [
+     -83.6091,
+     41.6632
+    ],
+    [
+     -83.608,
+     41.6632
+    ],
+    [
+     -83.6071,
+     41.6632
+    ],
+    [
+     -83.6054,
+     41.6632
+    ],
+    [
+     -83.6046,
+     41.6632
+    ],
+    [
+     -83.6005,
+     41.6633
+    ],
+    [
+     -83.5982,
+     41.6633
+    ],
+    [
+     -83.5948,
+     41.6633
+    ],
+    [
+     -83.5913,
+     41.6633
+    ],
+    [
+     -83.5896,
+     41.6634
+    ],
+    [
+     -83.5887,
+     41.6634
+    ],
+    [
+     -83.5881,
+     41.6634
+    ],
+    [
+     -83.5873,
+     41.6634
+    ],
+    [
+     -83.5855,
+     41.6634
+    ],
+    [
+     -83.5823,
+     41.6635
+    ],
+    [
+     -83.5806,
+     41.6635
+    ],
+    [
+     -83.5789,
+     41.6635
+    ],
+    [
+     -83.5761,
+     41.6636
+    ],
+    [
+     -83.5732,
+     41.6636
+    ],
+    [
+     -83.5716,
+     41.6636
+    ],
+    [
+     -83.5709,
+     41.6637
+    ],
+    [
+     -83.5692,
+     41.6637
+    ],
+    [
+     -83.5677,
+     41.6634
+    ],
+    [
+     -83.5658,
+     41.6625
+    ],
+    [
+     -83.5646,
+     41.6616
+    ],
+    [
+     -83.5646,
+     41.6609
+    ],
+    [
+     -83.5645,
+     41.6604
+    ],
+    [
+     -83.5644,
+     41.6602
+    ],
+    [
+     -83.5633,
+     41.6589
+    ],
+    [
+     -83.5626,
+     41.6583
+    ],
+    [
+     -83.5614,
+     41.6576
+    ],
+    [
+     -83.5573,
+     41.6559
+    ],
+    [
+     -83.5537,
+     41.6543
+    ],
+    [
+     -83.5513,
+     41.653
+    ],
+    [
+     -83.5496,
+     41.6513
+    ],
+    [
+     -83.5491,
+     41.6501
+    ],
+    [
+     -83.549,
+     41.6485
+    ],
+    [
+     -83.5492,
+     41.6432
+    ],
+    [
+     -83.5487,
+     41.6413
+    ],
+    [
+     -83.5483,
+     41.6406
+    ],
+    [
+     -83.5476,
+     41.6398
+    ],
+    [
+     -83.5446,
+     41.6371
+    ],
+    [
+     -83.5437,
+     41.6363
+    ],
+    [
+     -83.543,
+     41.6354
+    ],
+    [
+     -83.5426,
+     41.6342
+    ],
+    [
+     -83.5424,
+     41.6325
+    ],
+    [
+     -83.5424,
+     41.6311
+    ],
+    [
+     -83.5424,
+     41.6251
+    ],
+    [
+     -83.5424,
+     41.6212
+    ],
+    [
+     -83.542,
+     41.619
+    ],
+    [
+     -83.5411,
+     41.6156
+    ],
+    [
+     -83.5407,
+     41.614
+    ],
+    [
+     -83.5407,
+     41.6126
+    ],
+    [
+     -83.541,
+     41.6112
+    ],
+    [
+     -83.5419,
+     41.6098
+    ],
+    [
+     -83.5444,
+     41.6067
+    ],
+    [
+     -83.5492,
+     41.601
+    ],
+    [
+     -83.5553,
+     41.5936
+    ],
+    [
+     -83.5565,
+     41.5923
+    ],
+    [
+     -83.5591,
+     41.5899
+    ],
+    [
+     -83.5678,
+     41.5819
+    ],
+    [
+     -83.5802,
+     41.5704
+    ],
+    [
+     -83.5836,
+     41.5672
+    ],
+    [
+     -83.5916,
+     41.5599
+    ],
+    [
+     -83.595,
+     41.5567
+    ],
+    [
+     -83.5976,
+     41.5547
+    ],
+    [
+     -83.6013,
+     41.5519
+    ],
+    [
+     -83.6037,
+     41.55
+    ],
+    [
+     -83.6112,
+     41.5426
+    ],
+    [
+     -83.6194,
+     41.5343
+    ],
+    [
+     -83.6208,
+     41.5326
+    ],
+    [
+     -83.6216,
+     41.531
+    ],
+    [
+     -83.622,
+     41.5294
+    ],
+    [
+     -83.6222,
+     41.525
+    ],
+    [
+     -83.6222,
+     41.5123
+    ],
+    [
+     -83.6222,
+     41.5002
+    ],
+    [
+     -83.6224,
+     41.4711
+    ],
+    [
+     -83.6224,
+     41.4555
+    ],
+    [
+     -83.6225,
+     41.4472
+    ],
+    [
+     -83.6223,
+     41.445
+    ],
+    [
+     -83.6218,
+     41.4427
+    ],
+    [
+     -83.621,
+     41.4405
+    ],
+    [
+     -83.619,
+     41.4365
+    ],
+    [
+     -83.6169,
+     41.4321
+    ],
+    [
+     -83.6162,
+     41.4299
+    ],
+    [
+     -83.6159,
+     41.4281
+    ],
+    [
+     -83.6159,
+     41.4215
+    ],
+    [
+     -83.616,
+     41.4103
+    ],
+    [
+     -83.6161,
+     41.4033
+    ],
+    [
+     -83.6162,
+     41.3925
+    ],
+    [
+     -83.6163,
+     41.3816
+    ],
+    [
+     -83.6163,
+     41.3786
+    ],
+    [
+     -83.6166,
+     41.3762
+    ],
+    [
+     -83.6169,
+     41.3756
+    ],
+    [
+     -83.6176,
+     41.3749
+    ],
+    [
+     -83.6183,
+     41.3746
+    ],
+    [
+     -83.6194,
+     41.3745
+    ],
+    [
+     -83.623,
+     41.3746
+    ],
+    [
+     -83.6235,
+     41.3748
+    ],
+    [
+     -83.6235,
+     41.375
+    ],
+    [
+     -83.6235,
+     41.3754
+    ],
+    [
+     -83.6236,
+     41.3757
+    ],
+    [
+     -83.6238,
+     41.376
+    ],
+    [
+     -83.6241,
+     41.3761
+    ],
+    [
+     -83.6251,
+     41.3762
+    ],
+    [
+     -83.6256,
+     41.3757
+    ],
+    [
+     -83.6263,
+     41.3757
+    ]
+   ],
+   "miles": 25.2,
+   "minutes": 34,
+   "src": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=41.6601307%2C-83.6100354%3B41.3753407%2C-83.6263122",
+   "caption": "Savage Arena to the Stroh Center, one way"
   },
   {
    "form": "timeline",
@@ -58,7 +560,7 @@
    "items": [
     {
      "year": "1976",
-     "text": "Centennial Hall opens, and Toledo beats the defending champion Hoosiers on the first night.",
+     "text": "Centennial Hall opens, and Toledo beats the defending champions on the first night.",
      "src": "https://utrockets.com/news/2007/10/3/John_F_Savage_Arena"
     },
     {
@@ -84,19 +586,15 @@
    "items": [
     {
      "head": "Lost",
-     "text": "One 33-game winning streak, last seen at Centennial Hall in 1976. Answers to \"Hoosiers.\" No reward offered."
-    },
-    {
-     "head": "For sale",
-     "text": "Caps lock key, heavily used. Owner needs it back by tipoff. Inquire T. Morales, sports desk."
+     "text": "One 33-game winning streak, last seen at Centennial Hall in 1976. Answers to Hoosiers. No reward offered."
     },
     {
      "head": "Wanted",
      "text": "A fourth name for the arena. On second thought, the current one is fine. Disregard."
     },
     {
-     "head": "Free to good home",
-     "text": "Lowercase letters, sulky, available after any loss to Bowling Green."
+     "head": "Rideshare",
+     "text": "Toledo to Bowling Green, one way. Driver will not wait for the second half."
     }
    ]
   }
@@ -105,5 +603,16 @@
   "Print the page as a torn ticket stub with a perforated edge and a seat number.",
   "Set the arrows in rocket blue and gold.",
   "A glassblower's pipe as the rule between sections, for the Glass City."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "Who was John F. Savage?",
+   "pitch": "The arena has carried his name since 1988 and a $30 million renovation since 2008. A short profile of the alumnus and what the naming cost or gave.",
+   "sources": [
+    "https://utrockets.com/news/2007/10/3/John_F_Savage_Arena"
+   ],
+   "still_to_check": "Gift amount and terms from UT trustees minutes."
+  }
  ]
 }

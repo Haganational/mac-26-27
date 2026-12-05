@@ -1,0 +1,119 @@
+{
+ "key": "fairfield",
+ "stringer": "Vinny-Marie",
+ "filed": "2026-12-05",
+ "title": "Out Before the Post Road Jams",
+ "dek": "Two items and no wasted possessions. Olivia Romano has a stopwatch and a red pen and intends to use both.",
+ "style": {
+  "frame": "rule",
+  "ornament": "",
+  "stamp": "Read time: under two minutes",
+  "cols": 1,
+  "accent": "#C8102E"
+ },
+ "blocks": [
+  {
+   "form": "list",
+   "title": "House rules, enforced",
+   "items": [
+    {
+     "text": "Pay for your own arena. Mahoney cost $51 million and donors covered all of it.",
+     "src": "https://en.wikipedia.org/wiki/Leo_D._Mahoney_Arena"
+    },
+    {
+     "text": "Keep a good name. The floor was George Bisacca Court in Alumni Hall, and it is George Bisacca Court in the building that replaced it.",
+     "src": "https://en.wikipedia.org/wiki/Leo_D._Mahoney_Arena"
+    },
+    {
+     "text": "Do not leave early. Deon Perry beat Marist from 70 feet at the buzzer on Feb. 6, 2025, on ESPNU, and a number of people learned about it in the parking lot.",
+     "src": "https://en.wikipedia.org/wiki/Leo_D._Mahoney_Arena"
+    },
+    {
+     "text": "Do not leave early, part two. Fairfield trailed George Mason by 27 in the 2010 CIT and won 101-96 in overtime.",
+     "src": "https://en.wikipedia.org/wiki/Fairfield_Stags"
+    },
+    {
+     "text": "Know your etymology. A hart is a male deer, Fairfield belonged to the Diocese of Hartford, and the board chose Stags over Chanticleers. Correctly.",
+     "src": "https://en.wikipedia.org/wiki/Fairfield_Stags"
+    },
+    {
+     "text": "Lead top-seeded North Carolina by seven at halftime when the chance comes up. Fairfield did, in 1997. The final was 82-74 the other way, and this item is now over.",
+     "src": "https://en.wikipedia.org/wiki/Fairfield_Stags"
+    },
+    {
+     "text": "Take the train. Campus is about an hour and 20 minutes from New York by Metro-North, and the train has never cut anyone off.",
+     "src": "https://en.wikipedia.org/wiki/Fairfield_University"
+    }
+   ]
+  },
+  {
+   "form": "cw",
+   "title": "Conventional wisdom, trimmed",
+   "items": [
+    {
+     "who": "Mahoney Arena",
+     "arrow": "up",
+     "line": "Opened Nov. 18, 2022, with 3,500 seats, on the site of Alumni Hall. Olivia was early.",
+     "src": "https://en.wikipedia.org/wiki/Leo_D._Mahoney_Arena"
+    },
+    {
+     "who": "General Electric",
+     "arrow": "down",
+     "line": "Kept its headquarters in town for more than four decades and moved to Boston in 2017. We were fine.",
+     "src": "https://en.wikipedia.org/wiki/Fairfield,_Connecticut"
+    },
+    {
+     "who": "The 7 seed",
+     "arrow": "up",
+     "line": "Last March's Stags won two conference tournament games from there before Siena ended it. Seeding is a suggestion.",
+     "src": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Fairfield_Stags_men%27s_basketball_team"
+    },
+    {
+     "who": "Chris Casey",
+     "arrow": "up",
+     "line": "His first team went 22-12 and played for the league title. He has not wasted much since.",
+     "src": "https://en.wikipedia.org/wiki/Fairfield_Stags_men%27s_basketball"
+    },
+    {
+     "who": "Yacht-club attitude",
+     "arrow": "down",
+     "line": "The town has five beaches on about five miles of coastline. None of them will help you guard a ball screen.",
+     "src": "https://en.wikipedia.org/wiki/Fairfield,_Connecticut"
+    },
+    {
+     "who": "Sacred Heart",
+     "arrow": "flat",
+     "line": "Same town, same league, more volume. Fairfield won 92-87 on their floor last season.",
+     "src": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Fairfield_Stags_men%27s_basketball_team"
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "A small stopwatch in the corner of the sheet showing the page's read time; on game nights it counts down to tip.",
+  "Leave one red-pen strikethrough visible at the foot of the list, as if Olivia cut an eighth rule on the proof. The struck line is always blank.",
+  "Redraw the Hudson Line timetable strip as the New Haven Line, with the Fairfield stop circled in Stag red and every other stop set in gray.",
+  "The seal's hart leaping a brook, as a single unbroken pen line, standing where an ornament would go."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "The $51 million arena nobody had to finance",
+   "pitch": "Mahoney Arena was fully funded by donors, led by a gift described as the largest in school history. At a time when plenty of arenas lean on public money, a 3,500-seat building with no public money and no debt is its own kind of story: who gave, what they got, and what the old Alumni Hall crowd thinks of the trade.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Leo_D._Mahoney_Arena"
+   ],
+   "still_to_check": "The donor list and gift sizes, any town infrastructure or zoning costs, naming terms, and attendance since opening against Alumni Hall's last seasons."
+  },
+  {
+   "beat": "community",
+   "headline": "One town, two universities, an $815,000 median house",
+   "pitch": "Fairfield and Sacred Heart together enroll more than 17,000 students in a town of 65,289 where the median home is valued at $815,000. Where the students live, who rents to them and what the neighbors say at town meetings is a standing town-gown story the sports page can tell through game nights.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fairfield,_Connecticut",
+    "https://censusreporter.org/profiles/06000US0912026620-fairfield-town-greater-bridgeport-planning-region-ct"
+   ],
+   "still_to_check": "Town zoning and rental rules for student housing, complaint and enforcement records, and each university's on-campus bed count."
+  }
+ ]
+}
