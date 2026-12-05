@@ -1,0 +1,132 @@
+{# Page 3: the school's standing oddities page (mac/page3.py). The sheet wears the conference's BricksIt
+   paper stock and display face; frame, ornament, stamp and columns are the stringer's own picks. #}
+{% if page3 %}{% set p3 = page3 %}
+{% if p3.face_url %}<link rel="stylesheet" href="{{ p3.face_url }}">{% endif %}
+<style>
+.p3{--p3p:{{ p3.stock.p }};--p3p2:{{ p3.stock.p2 }};--p3i:{{ p3.stock.ink }};--p3a:{{ p3.accent }};--p3b:{{ p3.second }};--p3f:{% if p3.face %}{{ p3.face.stack }}{% else %}var(--serif, Georgia, serif){% endif %};
+  position:relative;margin:26px 0;padding:22px 24px 16px;background:var(--p3p);color:var(--p3i);font-family:var(--serif, Georgia, serif);overflow:hidden}
+.p3 a{color:inherit}
+.p3 .src{font:600 10.5px/1.2 var(--sans, system-ui, sans-serif);letter-spacing:.04em;text-transform:uppercase;text-decoration:none;opacity:.55;white-space:nowrap}
+.p3 .src:hover{opacity:1;text-decoration:underline}
+.p3-rule{border-top:3px solid var(--p3i);border-bottom:1px solid var(--p3i);padding:6px 0 5px;display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;font:700 11px/1.2 var(--sans, system-ui, sans-serif);letter-spacing:.14em;text-transform:uppercase}
+.p3-rule b{color:var(--p3a);font-size:13px;letter-spacing:.2em}
+.p3 h2.p3-t{font-family:var(--p3f);font-size:clamp(28px,5.2vw,44px);line-height:1.02;margin:14px 0 4px;color:var(--p3i);letter-spacing:-.01em;border:0;padding:0;{% if p3.face and p3.face.case != 'none' %}text-transform:uppercase{% endif %}}
+.p3-dek{font-style:italic;font-size:17px;line-height:1.4;margin:0 0 4px;max-width:62ch;opacity:.86}
+.p3-orn{text-align:center;color:var(--p3a);font-size:18px;margin:12px 0 4px;letter-spacing:.6em}
+.p3-body{display:grid;gap:22px 30px;margin-top:8px}
+.p3-c2 .p3-body{grid-template-columns:repeat(2,minmax(0,1fr))}
+.p3-c2 .p3-body>.p3-b:first-child:nth-last-child(odd){grid-column:1/-1}
+@media (max-width:760px){.p3-c2 .p3-body{grid-template-columns:1fr}.p3{padding:18px 15px 14px}}
+.p3-b h3{font:800 12px/1.2 var(--sans, system-ui, sans-serif);letter-spacing:.16em;text-transform:uppercase;margin:0 0 9px;padding-bottom:5px;border-bottom:1px solid color-mix(in srgb,var(--p3i) 45%,transparent);color:var(--p3i)}
+.p3-b h3 i{font-style:normal;color:var(--p3a)}
+.p3-note{font-size:12.5px;font-style:italic;opacity:.7;margin:8px 0 0}
+/* index */
+.p3-index{list-style:none;margin:0;padding:0}
+.p3-index li{padding:7px 0;border-bottom:1px dotted color-mix(in srgb,var(--p3i) 35%,transparent);font-size:16.5px;line-height:1.38}
+.p3-index li:last-child{border-bottom:0}
+.p3-index b{font-family:var(--p3f);color:var(--p3a);font-size:1.18em;font-weight:700;white-space:nowrap}
+/* talk */
+.p3-talk p{font-size:17px;line-height:1.56;margin:0 0 10px}
+.p3-talk p:first-of-type::first-letter{font-family:var(--p3f);float:left;font-size:3.5em;line-height:.82;padding:5px 8px 0 0;color:var(--p3a)}
+.p3-talk .p3-srcs{font-size:12px;opacity:.75;margin:0}
+/* cartoon */
+.p3-toon{border:2px solid var(--p3i);background:var(--p3p2);padding:20px 18px 14px;text-align:center;max-width:560px;margin:0 auto}
+.p3-toon .sc{font:500 13.5px/1.5 var(--sans, system-ui, sans-serif);opacity:.72;margin:0 auto 14px;max-width:44ch}
+.p3-toon .sc::before{content:"The drawing: ";font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:10.5px}
+.p3-toon .cap{font-style:italic;font-size:19px;line-height:1.35;margin:0;padding-top:12px;border-top:1px solid color-mix(in srgb,var(--p3i) 40%,transparent)}
+/* cw */
+.p3-cw{width:100%;border-collapse:collapse;font-size:15.5px;line-height:1.36}
+.p3-cw td{padding:8px 8px 8px 0;border-bottom:1px solid color-mix(in srgb,var(--p3i) 22%,transparent);vertical-align:top}
+.p3-cw .w{font:800 12.5px/1.3 var(--sans, system-ui, sans-serif);letter-spacing:.05em;text-transform:uppercase;width:20%}
+.p3-cw .g{width:34px;text-align:center;font-size:15px;white-space:nowrap}
+.p3-cw .up{color:#2f7d4f}.p3-cw .down{color:#b3302a}.p3-cw .flat{color:color-mix(in srgb,var(--p3i) 60%,transparent);font-size:10px;letter-spacing:-2px}
+/* list */
+.p3-list{margin:0;padding:0;list-style:none;counter-reset:p3n}
+.p3-list li{counter-increment:p3n;position:relative;padding:6px 0 8px 42px;font-size:16.5px;line-height:1.42}
+.p3-list li::before{content:counter(p3n);position:absolute;left:0;top:1px;font-family:var(--p3f);font-size:27px;line-height:1;color:var(--p3a);width:34px;text-align:right}
+/* superlatives */
+.p3-sup{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.p3-sup div{background:var(--p3p2);border:1px solid color-mix(in srgb,var(--p3i) 30%,transparent);padding:12px 13px;text-align:center}
+.p3-sup .aw{font:800 10.5px/1.3 var(--sans, system-ui, sans-serif);letter-spacing:.14em;text-transform:uppercase;color:var(--p3a);display:block;margin-bottom:5px}
+.p3-sup .wh{font-family:var(--p3f);font-size:20px;line-height:1.15;display:block}
+.p3-sup .ln{font-style:italic;font-size:14px;line-height:1.35;display:block;margin-top:5px;opacity:.85}
+/* ledger */
+.p3-led{width:100%;border-collapse:collapse;font-size:15.5px;line-height:1.36}
+.p3-led th{font:800 11.5px/1.2 var(--sans, system-ui, sans-serif);letter-spacing:.14em;text-transform:uppercase;text-align:left;padding:0 10px 6px 0;border-bottom:2px solid var(--p3i);width:50%}
+.p3-led th:last-child{color:var(--p3a)}
+.p3-led td{padding:8px 10px 8px 0;border-bottom:1px solid color-mix(in srgb,var(--p3i) 22%,transparent);vertical-align:top}
+/* classifieds */
+.p3-ads{columns:2 220px;column-gap:20px;column-rule:1px solid color-mix(in srgb,var(--p3i) 30%,transparent)}
+.p3-ads p{break-inside:avoid;margin:0 0 11px;font-size:14px;line-height:1.38;text-align:justify;hyphens:auto}
+.p3-ads b{font:800 11.5px/1.2 var(--sans, system-ui, sans-serif);letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:2px}
+/* quote */
+.p3-q{margin:0;padding:4px 0 4px 18px;border-left:5px solid var(--p3a)}
+.p3-q p{font-family:var(--p3f);font-size:clamp(20px,3.2vw,27px);line-height:1.22;margin:0 0 8px}
+.p3-q footer{font:600 12.5px/1.3 var(--sans, system-ui, sans-serif);letter-spacing:.04em}
+/* timeline */
+.p3-tl{list-style:none;margin:0;padding:0 0 0 2px;border-left:2px solid var(--p3a)}
+.p3-tl li{position:relative;padding:3px 0 10px 16px;font-size:15.5px;line-height:1.4}
+.p3-tl li::before{content:"";position:absolute;left:-6px;top:9px;width:10px;height:10px;border-radius:50%;background:var(--p3a)}
+.p3-tl b{font-family:var(--p3f);font-size:1.12em;margin-right:6px}
+/* bars */
+.p3-bars{display:grid;gap:9px}
+.p3-bars .r{font-size:14.5px;line-height:1.3}
+.p3-bars .t{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.p3-bars .t b{font-family:var(--p3f);color:var(--p3a);white-space:nowrap}
+.p3-bars .bar{height:9px;background:color-mix(in srgb,var(--p3i) 12%,transparent);margin-top:3px}
+.p3-bars .bar i{display:block;height:100%;background:var(--p3a)}
+.p3-bars .r:nth-child(even) .bar i{background:var(--p3b)}
+/* frames */
+.p3-f-box{border:2px solid var(--p3i)}
+.p3-f-double{border:1px solid var(--p3i);outline:1px solid var(--p3i);outline-offset:-6px;padding:28px 30px 20px}
+.p3-f-ticket{border-left:10px dotted color-mix(in srgb,var(--p3i) 55%,transparent);border-right:10px dotted color-mix(in srgb,var(--p3i) 55%,transparent)}
+.p3-f-scallop{border-top:8px double var(--p3a);border-bottom:8px double var(--p3a)}
+.p3-f-tape::before,.p3-f-tape::after{content:"";position:absolute;top:-9px;width:92px;height:26px;background:color-mix(in srgb,var(--p3a) 26%,#fff8);transform:rotate(-4deg);left:22px}
+.p3-f-tape::after{left:auto;right:22px;transform:rotate(3deg)}
+.p3-f-ledgerline{background-image:repeating-linear-gradient(transparent 0 31px,color-mix(in srgb,var(--p3a) 16%,transparent) 31px 32px);border-left:3px double var(--p3b)}
+.p3-f-postcard{border:1px solid color-mix(in srgb,var(--p3i) 50%,transparent);box-shadow:5px 6px 0 color-mix(in srgb,var(--p3i) 18%,transparent)}
+.p3-stamp{position:absolute;top:76px;right:18px;transform:rotate(7deg);border:2px solid var(--p3a);color:var(--p3a);font:800 10.5px/1.2 var(--sans, system-ui, sans-serif);letter-spacing:.16em;text-transform:uppercase;padding:5px 8px;opacity:.78;max-width:170px;text-align:center}
+@media (max-width:760px){.p3-stamp{position:static;display:inline-block;transform:rotate(-2deg);margin-top:10px}.p3-f-double{padding:22px 18px 16px}}
+.p3-foot{margin:16px 0 0;padding-top:8px;border-top:1px solid var(--p3i);font:500 11.5px/1.45 var(--sans, system-ui, sans-serif);opacity:.72}
+</style>
+<section id="page-3" class="p3 p3-f-{{ p3.frame }}{% if p3.cols == 2 %} p3-c2{% endif %}">
+  <div class="p3-rule"><b>Page 3</b><span>{% if p3.paper %}{{ p3.paper }}{% else %}{{ team.short }}{% endif %}</span><span>The {{ d.season }} yearbook · filed {{ p3.filed }}</span></div>
+  {% if p3.stamp %}<div class="p3-stamp">{{ p3.stamp }}</div>{% endif %}
+  <h2 class="p3-t">{{ p3.title }}</h2>
+  {% if p3.dek %}<p class="p3-dek">{{ p3.dek }}</p>{% endif %}
+  {% if p3.ornament %}<div class="p3-orn" aria-hidden="true">{{ p3.ornament }}</div>{% endif %}
+  <div class="p3-body">
+  {% for b in p3.blocks %}
+    <div class="p3-b p3-{{ b.form }}-b">
+      {% if b.title %}<h3>{{ b.title }}</h3>{% endif %}
+      {% macro src(i) %}{% if i.src %} <a class="src" href="{{ i.src }}" target="_blank" rel="noopener">{{ i.host }}</a>{% endif %}{% endmacro %}
+      {% if b.form == 'index' %}
+      <ul class="p3-index">{% for i in b['items'] %}<li>{{ i.label }}: <b>{{ i.value }}</b>{{ src(i) }}</li>{% endfor %}</ul>
+      {% elif b.form == 'talk' %}
+      <div class="p3-talk">{% for para in b.paras %}<p>{{ para }}</p>{% endfor %}<p class="p3-srcs">Sources: {% for s in b.sources %}<a class="src" href="{{ s.url }}" target="_blank" rel="noopener">{{ s.host }}</a>{{ ' · ' if not loop.last }}{% endfor %}</p></div>
+      {% elif b.form == 'cartoon' %}
+      <figure class="p3-toon"><p class="sc">{{ b.scene }}</p><figcaption class="cap">{{ b.caption }}</figcaption></figure>
+      {% elif b.form == 'cw' %}
+      <table class="p3-cw">{% for i in b['items'] %}<tr><td class="w">{{ i.who }}</td><td class="g {{ i.arrow }}" title="{{ i.arrow }}">{{ i.glyph }}</td><td>{{ i.line }}{{ src(i) }}</td></tr>{% endfor %}</table>
+      {% elif b.form == 'list' %}
+      <ol class="p3-list">{% for i in b['items'] %}<li>{{ i.text }}{{ src(i) }}</li>{% endfor %}</ol>
+      {% elif b.form == 'superlatives' %}
+      <div class="p3-sup">{% for i in b['items'] %}<div><span class="aw">{{ i.award }}</span><span class="wh">{{ i.who }}</span>{% if i.line %}<span class="ln">{{ i.line }}{{ src(i) }}</span>{% endif %}</div>{% endfor %}</div>
+      {% elif b.form == 'ledger' %}
+      <table class="p3-led"><tr><th>{{ b.heads[0] }}</th><th>{{ b.heads[1] }}</th></tr>{% for i in b['items'] %}<tr><td>{{ i.left }}</td><td>{{ i.right }}{{ src(i) }}</td></tr>{% endfor %}</table>
+      {% elif b.form == 'classifieds' %}
+      <div class="p3-ads">{% for i in b['items'] %}<p><b>{{ i.head }}</b>{{ i.text }}</p>{% endfor %}</div>
+      {% elif b.form == 'quote' %}
+      <blockquote class="p3-q"><p>{{ b.text }}</p><footer>{{ b.by }} <a class="src" href="{{ b.src }}" target="_blank" rel="noopener">{{ b.host }}</a></footer></blockquote>
+      {% elif b.form == 'timeline' %}
+      <ul class="p3-tl">{% for i in b['items'] %}<li><b>{{ i.year }}</b>{{ i.text }}{{ src(i) }}</li>{% endfor %}</ul>
+      {% elif b.form == 'bars' %}
+      <div class="p3-bars">{% for i in b['items'] %}<div class="r"><div class="t"><span>{{ i.label }}{{ src(i) }}</span><b>{{ i.shown }}</b></div><div class="bar"><i style="width:{{ i.pct }}%"></i></div></div>{% endfor %}</div>
+      {% endif %}
+      {% if b.note %}<p class="p3-note">{{ b.note }}</p>{% endif %}
+    </div>
+  {% endfor %}
+  </div>
+  <p class="p3-foot">Page 3 is {{ team.short }}'s page in the living yearbook{% if p3.editor %}, kept by {{ p3.editor }}{% if p3.paper %} of <i>{{ p3.paper }}</i>{% endif %}, a fictional AI anchor{% endif %}{% if p3.stringer %}, and filed overnight by {{ p3.stringer }} of the {{ LG }} desk{% endif %}. Every number links to where we found it. The want ads, drawings and arrows are jokes.</p>
+</section>
+{% endif %}

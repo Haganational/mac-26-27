@@ -12,7 +12,7 @@ from typing import Any
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-from . import shakedown, themove, bigmid, frontscore, tops, weekly, highlights, hub, nba_alumni, power, prep, preview_story, access, analysis, gamer, local, model, moments, press, player_pages, model_view, news, notes, oddsboard, ou_study, players, schedule_view, site_chrome, towns, travel, viz
+from . import page3, shakedown, themove, bigmid, frontscore, tops, weekly, highlights, hub, nba_alumni, power, prep, preview_story, access, analysis, gamer, local, model, moments, press, player_pages, model_view, news, notes, oddsboard, ou_study, players, schedule_view, site_chrome, towns, travel, viz
 from .config import BY_KEY, DATA_DIR, HOME, SEARCH, SITE_BASE, HOME_PATH, LEAGUE, LEAGUES, SEASON_LABEL, SHARED_DIR, SITE_DIR, SITE_NOINDEX, SITE_URL, TEAMS, TEMPLATES_DIR
 from .espn import load_schedule
 from .odds import load_all_rows
@@ -705,6 +705,7 @@ def render_site() -> str:
             town_page=towns.team_link(team.key), team_aka=towns.aka(team.key),
             team_ld=json.dumps(towns.team_ld(team, LEAGUE, games, SITE_URL, SITE_BASE)).replace("</", "<\\/"),
             press_desk=press.desk(team.key),
+            page3=page3.view(team.key, weekly.paper(LEAGUE.key), press.desk(team.key)),
             team_films=team_films.get(team.key, []), team_song=team_songs.get(team.key), team_honors=team_honors.get(team.key, []),
             backdrop=local.backdrop(team.key) if LEAGUE.key in local.BETA else None,
             local_ad=local.ad(team.key, press.desk(team.key), team.short) if LEAGUE.key in local.BETA else None,

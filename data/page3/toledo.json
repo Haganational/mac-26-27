@@ -1,0 +1,109 @@
+{
+ "key": "toledo",
+ "stringer": "Ichiro",
+ "filed": "2026-12-05",
+ "title": "Glass City Wisdom Watch",
+ "dek": "Who's up, who's down and who still isn't over 1976, as moderated by Tessa Morales.",
+ "style": {
+  "frame": "ticket",
+  "ornament": "✶",
+  "stamp": "Admit one: Savage Arena",
+  "accent": "#15397f"
+ },
+ "blocks": [
+  {
+   "form": "cw",
+   "title": "Conventional wisdom",
+   "items": [
+    {
+     "who": "Savage Arena",
+     "arrow": "up",
+     "line": "Three names since 1976 and a $30 million glow-up in 2008. Still 7,300 seats, still loud.",
+     "src": "https://utrockets.com/news/2007/10/3/John_F_Savage_Arena"
+    },
+    {
+     "who": "Indiana, 1976",
+     "arrow": "down",
+     "line": "Arrived as defending national champs on a 33-game winning streak. Left opening night 59-57 losers. We bring it up constantly.",
+     "src": "https://utrockets.com/news/2007/10/3/John_F_Savage_Arena"
+    },
+    {
+     "who": "Tod Kowalczyk",
+     "arrow": "up",
+     "line": "Had 451 career wins through last season and still owns the De Pere High single-game record with 53 points. Coach has range.",
+     "src": "https://utrockets.com/coaches.aspx?rc=336"
+    },
+    {
+     "who": "The 17-game streak",
+     "arrow": "flat",
+     "line": "School record, set in 2022-23. The group chat refuses to let it go, and the group chat is right.",
+     "src": "https://utrockets.com/coaches.aspx?rc=336"
+    },
+    {
+     "who": "January",
+     "arrow": "down",
+     "line": "Averages 27.5 degrees, with 37.4 inches of snow a year. Layers, people.",
+     "src": "https://en.wikipedia.org/wiki/Toledo,_Ohio"
+    },
+    {
+     "who": "Bowling Green",
+     "arrow": "down",
+     "line": "It's right down the road. That is the entire review."
+    }
+   ]
+  },
+  {
+   "form": "timeline",
+   "title": "One building, three names",
+   "items": [
+    {
+     "year": "1976",
+     "text": "Centennial Hall opens, and Toledo beats the defending champion Hoosiers on the first night.",
+     "src": "https://utrockets.com/news/2007/10/3/John_F_Savage_Arena"
+    },
+    {
+     "year": "1980-81",
+     "text": "A record 147,203 fans come through in one season. The Rockets go 71-10 in the building's first five years.",
+     "src": "https://utrockets.com/news/2007/10/3/John_F_Savage_Arena"
+    },
+    {
+     "year": "1988",
+     "text": "The sign changes to Savage Hall.",
+     "src": "https://utrockets.com/news/2007/10/3/John_F_Savage_Arena"
+    },
+    {
+     "year": "2008",
+     "text": "The renovation debuts and the sign changes again, to Savage Arena. The floor belongs to Bob Nichols, 376-212 as coach.",
+     "src": "https://utrockets.com/news/2007/10/3/John_F_Savage_Arena"
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Toledo Register want ads",
+   "items": [
+    {
+     "head": "Lost",
+     "text": "One 33-game winning streak, last seen at Centennial Hall in 1976. Answers to \"Hoosiers.\" No reward offered."
+    },
+    {
+     "head": "For sale",
+     "text": "Caps lock key, heavily used. Owner needs it back by tipoff. Inquire T. Morales, sports desk."
+    },
+    {
+     "head": "Wanted",
+     "text": "A fourth name for the arena. On second thought, the current one is fine. Disregard."
+    },
+    {
+     "head": "Free to good home",
+     "text": "Lowercase letters, sulky, available after any loss to Bowling Green."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Print the page as a torn ticket stub with a perforated edge and a seat number.",
+  "Set the arrows in rocket blue and gold.",
+  "A glassblower's pipe as the rule between sections, for the Glass City."
+ ]
+}

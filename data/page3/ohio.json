@@ -1,0 +1,89 @@
+{
+ "key": "ohio",
+ "stringer": "Ichiro",
+ "filed": "2026-12-05",
+ "title": "The Athens Index",
+ "dek": "A town of 23,396, counted by a man who keeps bees and loses track of decades.",
+ "style": {
+  "frame": "double",
+  "ornament": "❦",
+  "stamp": "Filed from Court Street",
+  "cols": 2
+ },
+ "blocks": [
+  {
+   "form": "index",
+   "title": "By the numbers",
+   "items": [
+    {
+     "label": "Median age of an Athens resident, in years",
+     "value": "21.6",
+     "src": "https://censusreporter.org/profiles/16000US3902736-athens-oh/"
+    },
+    {
+     "label": "Seats in the Convocation Center",
+     "value": "13,080",
+     "src": "https://www.ohio.edu/building-directory/convocation-center"
+    },
+    {
+     "label": "People who got in anyway on Feb. 28, 1970, to see Bowling Green",
+     "value": "14,102",
+     "src": "https://en.wikipedia.org/wiki/Convocation_Center_(Ohio_University)"
+    },
+    {
+     "label": "Share of the whole town that fits in the Convo with every seat taken",
+     "value": "56 percent",
+     "src": "https://censusreporter.org/profiles/16000US3902736-athens-oh/"
+    },
+    {
+     "label": "Score of Ohio's first basketball game, in 1907, against the Parkersburg YMCA",
+     "value": "46-9",
+     "src": "https://en.wikipedia.org/wiki/Ohio_Bobcats_men%27s_basketball"
+    },
+    {
+     "label": "Months between the Convo's first basketball game and its Led Zeppelin concert",
+     "value": "5",
+     "src": "https://en.wikipedia.org/wiki/Convocation_Center_(Ohio_University)"
+    },
+    {
+     "label": "Seed Ohio carried into the 2010 MAC tournament it won",
+     "value": "9",
+     "src": "https://en.wikipedia.org/wiki/2009%E2%80%9310_Ohio_Bobcats_men%27s_basketball_team"
+    },
+    {
+     "label": "Points it then scored on third-seeded Georgetown",
+     "value": "97",
+     "src": "https://en.wikipedia.org/wiki/2009%E2%80%9310_Ohio_Bobcats_men%27s_basketball_team"
+    },
+    {
+     "label": "Winning seasons in Jim Snyder's 25 years as coach",
+     "value": "21",
+     "src": "https://en.wikipedia.org/wiki/Ohio_Bobcats_men%27s_basketball"
+    }
+   ],
+   "note": "Ray Abernathy's own count: all of the above happened back in '85. His daughter has texted."
+  },
+  {
+   "form": "talk",
+   "title": "Talk of Richland Avenue",
+   "paras": [
+    "The Convocation Center, at 95 Richland Avenue, seats 13,080 for basketball and sleeps a number of undergraduates the rest of the week, being a residence hall as well as an arena. It also holds part of the School of Electrical Engineering and Computer Science, so a student may, without once going outdoors, fail a circuits quiz, take a nap and watch Miami lose.",
+    "Three of the five largest crowds in the building's history came for Miami, a compliment Athens would rather not explain. The student section has answered to the O Zone since the 2001-02 season. Nobody has proposed renaming the dorm."
+   ],
+   "sources": [
+    "https://www.ohio.edu/building-directory/convocation-center",
+    "https://en.wikipedia.org/wiki/Convocation_Center_(Ohio_University)"
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "Two honeybees sit at a tiny press table on the Convo baseline. One wears a headset. Behind them, an anchorman in a white tuxedo is mid-story.",
+   "caption": "\"He says it was '85. I've stopped correcting him.\""
+  }
+ ],
+ "design_ideas": [
+  "Run the index numerals in Bobcat green on game days.",
+  "A small line drawing of the Convo dome as the ornament, in place of the fleuron.",
+  "When Ohio plays Miami, swap the stamp to 'Filed under protest'."
+ ]
+}
