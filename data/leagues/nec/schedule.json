@@ -3543,8 +3543,8 @@
     "key": "fairleigh-dickinson",
     "name": "Fairleigh Dickinson Knights",
     "abbr": "FDU",
-    "score": 77,
-    "winner": null
+    "score": 78,
+    "winner": true
    },
    "away": {
     "espn_id": "322",
@@ -3552,12 +3552,12 @@
     "name": "Lafayette Leopards",
     "abbr": "LAF",
     "score": 74,
-    "winner": null
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:14 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920416",
@@ -8420,5 +8420,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T02:14:41+00:00"
+ "live_at": "2026-12-05T02:51:10+00:00"
 }

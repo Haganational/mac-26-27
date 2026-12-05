@@ -27,9 +27,9 @@ Nadia Brooks edits The Easton Register and counts the days until the next Lehigh
 
 ## Barometer
 
-**55 of 100, steady.** Record 5-5 (0-0 in conference), streak W1, last five WLWLW.
+**50 of 100, steady.** Record 5-6 (0-0 in conference), streak L1, last five LWLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Nadia editorializes: 63% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Nadia editorializes: 60% of stories right now.
 
 ## School and town
 
@@ -67,7 +67,7 @@ Nadia Brooks edits The Easton Register and counts the days until the next Lehigh
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -94,3 +94,5 @@ Nadia Brooks edits The Easton Register and counts the days until the next Lehigh
 - 2026-11-29: W 75-64 vs Le Moyne Dolphins. Barometer 55 (steady). <!-- g:401919788 -->
 - 2026-11-29: Social recap posted (W 75-64 vs Le Moyne Dolphins): https://hardwoodbricks.com/patriot/games/401919788.html <!-- post:401919788:recap -->
 - 2026-12-03: Social preview posted: https://hardwoodbricks.com/patriot/games/401919763.html <!-- post:401919763:preview -->
+- 2026-12-05: L 74-78 at Fairleigh Dickinson Knights. Barometer 50 (steady). <!-- g:401919763 -->
+- 2026-12-05: Social recap posted (L 74-78 vs Fairleigh Dickinson Knights): https://hardwoodbricks.com/patriot/games/401919763.html <!-- post:401919763:recap -->

@@ -27,9 +27,9 @@ Olivia Romano grew up in Stratford, spent a few years keeping architects on sche
 
 ## Barometer
 
-**80 of 100, giddy.** Record 6-2 (0-0 in conference), streak W5, last five WWWWW.
+**82 of 100, giddy.** Record 7-2 (1-0 in conference), streak W6, last five WWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Olivia editorializes: 79% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Olivia editorializes: 80% of stories right now.
 
 ## School and town
 
@@ -63,7 +63,7 @@ Olivia Romano grew up in Stratford, spent a few years keeping architects on sche
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -86,3 +86,5 @@ Olivia Romano grew up in Stratford, spent a few years keeping architects on sche
 - 2026-11-29: W 71-46 vs Central Connecticut Blue Devils. Barometer 80 (giddy). <!-- g:401924764 -->
 - 2026-11-29: Social recap posted (W 71-46 vs Central Connecticut Blue Devils): https://hardwoodbricks.com/metro/games/401924764.html <!-- post:401924764:recap -->
 - 2026-12-03: Social preview posted: https://hardwoodbricks.com/metro/games/401924765.html <!-- post:401924765:preview -->
+- 2026-12-05: W 81-70 vs Manhattan. Barometer 82 (giddy). <!-- g:401924765 -->
+- 2026-12-05: Social recap posted (W 81-70 vs Manhattan): https://hardwoodbricks.com/metro/games/401924765.html <!-- post:401924765:recap -->
