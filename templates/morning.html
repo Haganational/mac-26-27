@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ morning.name }} · the Hardwood Bricks morning paper</title>
+<meta name="description" content="Last night's mid-major scores, one story worth your coffee, and tonight's Big Mid. Free in your inbox {{ morning.days }}.">
+{% if noindex %}<meta name="robots" content="noindex, nofollow">
+{% endif %}<link rel="canonical" href="{{ base }}morning/">
+<base href="../">
+<meta name="theme-color" content="#2a1a10">
+<link rel="icon" href="static/og/icon-192.png" type="image/png">
+{% include "_hub_style.html" %}
+{% include "_front_style.html" %}
+{% from "_morning.html" import morning_form, morning_style %}{{ morning_style() }}
+<style>
+  .mm-page { max-width: 1160px; margin: 0 auto; padding: 34px max(16px, env(safe-area-inset-left, 0px)) 40px; }
+  .mm-top { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 24px 44px; align-items: end; padding-bottom: 34px; border-bottom: 3px double var(--ink); }
+  .mm-get { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 28px; margin-top: 30px; border-top: 3px solid var(--ink); }
+  .mm-get div { padding: 18px 0 6px; } .mm-get em { display: block; font: 900 84px/.85 var(--cond); font-style: normal; color: var(--brick); }
+  .mm-get b { display: block; font: 700 22px/1.2 var(--plaque); margin: 8px 0 4px; } .mm-get p { margin: 0; font: 16px/1.5 var(--serif); color: var(--ink-2); }
+  .mm-foot { margin-top: 30px; padding: 22px 0 0; border-top: 1px solid var(--ink); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px 44px; align-items: end; }
+  .mm-foot > p { margin: 0; font: italic 500 20px/1.4 var(--plaque); }
+  @media (max-width: 760px) { .mm-top, .mm-foot, .mm-get { grid-template-columns: 1fr; } .mm-get div { border-top: 1px solid var(--ink); } .mm-get div:first-child { border-top: 0; } }
+</style>
+</head>
+<body>
+{% from "_hub_bar.html" import hub_bar, hub_foot %}{{ hub_bar(eds, "") }}
+<main class="fp"><div class="mm-page">
+  <div class="mm-top">
+    <div><span class="lab">The morning paper</span>
+      <h1>Mid-Major <span>Mid-Mornin&rsquo;</span></h1>
+      <p class="mm-dek">Last night's scores, one story worth your coffee, and tonight's Big Mid. In your inbox by mid-morning.</p></div>
+    {{ morning_form(morning, "page") }}
+  </div>
+  <section class="mm-get" aria-label="What lands in your inbox">
+    <div><em>1</em><b>The Numbers</b><p>Three figures from last night, big enough to read before the coffee kicks in.</p></div>
+    <div><em>2</em><b>The Lede</b><p>One story with an opinion in it, from the Bricks staff.</p></div>
+    <div><em>3</em><b>The Big Mid</b><p>Tonight's most mid game, the Lock Call, and something from the stacks.</p></div>
+  </section>
+  <div class="mm-foot"><p>Keep it mid. Keep it real.</p>{{ morning_form(morning, "foot") }}</div>
+</div></main>
+{% call hub_foot(eds) %}{% endcall %}
+</body>
+</html>

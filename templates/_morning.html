@@ -1,0 +1,26 @@
+{#- Mid-Major Mid-Morning sign-up (Matthew, Dec 5 2026). A plain HTML form posted to Buttondown: no script, no cookie
+    set by us. One label, one box, one button. `where` keeps the input ids unique when a page carries two forms. -#}
+{% macro morning_form(m, where="top", root="") %}
+<form class="mm-form" action="https://buttondown.com/api/emails/embed-subscribe/{{ m.buttondown }}" method="post" target="_blank" rel="noopener">
+  <label for="mm-{{ where }}">Your email</label>
+  <div class="mm-row"><input id="mm-{{ where }}" type="email" name="email" autocomplete="email" placeholder="you@example.com" required><button type="submit">Deliver it</button></div>
+  <p class="mm-fine">Free. {{ m.days }}. No tracking cookies, and one click to quit. <a href="{{ root }}privacy.html#morning">Privacy</a></p>
+</form>
+{% endmacro %}
+{% macro morning_style() %}
+<style>
+  .mm { border-top: 3px double var(--ink); border-bottom: 3px double var(--ink); }
+  .mm .in { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 20px 40px; align-items: end; padding-top: 30px; padding-bottom: 30px; }
+  .mm h2, .mm-page h1 { margin: 6px 0 8px; font: 900 clamp(60px, 8.5vw, 108px)/.86 var(--cond); text-transform: uppercase; letter-spacing: .005em; }
+  .mm h2 a { color: inherit; text-decoration: none; } .mm h2 span, .mm-page h1 span { color: var(--brick); display: block; }
+  .mm .lab, .mm-page .lab { color: var(--brick); }
+  .mm-dek { margin: 0; font: italic 500 20px/1.35 var(--plaque); color: var(--ink-2); max-width: 30em; }
+  .mm-form label { display: block; font: 800 14px/1.2 var(--cond); letter-spacing: .16em; text-transform: uppercase; margin-bottom: 8px; }
+  .mm-row { display: flex; flex-wrap: wrap; border: 3px solid var(--ink); }
+  .mm-row input { flex: 1 1 200px; min-width: 0; height: 58px; border: 0; border-radius: 0; padding: 0 14px; font: 700 19px/1 var(--sans); background: var(--surface); color: var(--ink); outline-offset: 4px; }
+  .mm-row button { flex: 0 0 auto; height: 58px; padding: 0 26px; border: 0; border-radius: 0; background: var(--brick); color: #fff; font: 900 26px/1 var(--cond); letter-spacing: .05em; text-transform: uppercase; cursor: pointer; }
+  .mm-row button:hover, .mm-row button:focus-visible { background: var(--ink); color: var(--bg, #fff); }
+  .mm-fine { margin: 10px 0 0; font: 600 14px/1.4 var(--sans); color: var(--ink-2); } .mm-fine a { color: inherit; text-decoration: underline; }
+  @media (max-width: 760px) { .mm .in { grid-template-columns: 1fr; padding-top: 22px; padding-bottom: 22px; } .mm-row button { flex: 1 1 100%; } }
+</style>
+{% endmacro %}

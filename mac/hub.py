@@ -10,6 +10,7 @@ which is the only robots.txt search engines read, listing every edition's sitema
 from __future__ import annotations
 
 import html
+import os
 import json
 import re
 from datetime import datetime, time, timedelta, timezone
@@ -507,7 +508,19 @@ def json_ld(eds: list[dict[str, Any]], base: str = SITE_BASE, mh: dict[str, Any]
     ]}
 
 
-PRIVACY_UPDATED = "November 25, 2026"
+PRIVACY_UPDATED = "December 5, 2026"
+
+
+def morning_config() -> dict[str, Any] | None:
+    """Mid-Major Mid-Morning sign-up settings (data/morning.json), or None until Matthew switches it on.
+    MORNING_PREVIEW=1 shows it in a local build so the page can be looked at before it goes live."""
+    try:
+        m = json.loads((SHARED_DIR / "morning.json").read_text())
+    except (OSError, ValueError):
+        return None
+    if not m.get("buttondown") or not (m.get("live") or os.environ.get("MORNING_PREVIEW")):
+        return None
+    return m
 
 
 def ribbon(eds: list[dict[str, Any]], night: dict[str, Any] | None) -> dict[str, Any] | None:
@@ -691,7 +704,8 @@ def build(site_root: Path | None = None, base: str = SITE_BASE) -> Path:
     except Exception as e:  # noqa: BLE001 - search must never take the front page down
         print(f"find: skipped ({e})")
         n_find = 0
-    html = env.get_template("hub.html").render(stand_faces=weekly.face_css_url([e["key"] for e in eds]), den=den, tb=tb, weave=weave_billing(now), night=night, pin=pin,
+    morning = morning_config()
+    html = env.get_template("hub.html").render(morning=morning, stand_faces=weekly.face_css_url([e["key"] for e in eds]), den=den, tb=tb, weave=weave_billing(now), night=night, pin=pin,
         eds=eds, names=names, base=base, season=SEASON_LABEL, noindex=SITE_NOINDEX,
         rotation=rotation, ribbon=ribbon(eds, night), top100=top_hundred(), n_find=n_find,
         lead=lead, river=[x for x in ranked if not any(r["href"] == x["href"] for r in rotation[:1])][:7], n_recaps=len(recaps), home=home, tops=tops,
@@ -765,7 +779,11 @@ def build(site_root: Path | None = None, base: str = SITE_BASE) -> Path:
         ld_json=json.dumps(mld).replace("</", "<\\/")))
     # Privacy policy: the Google OAuth consent screen for the YouTube uploader links here.
     (site_root / "privacy.html").write_text(env.get_template("privacy.html").render(
-        eds=eds, base=base, noindex=SITE_NOINDEX, mh=mh, updated=PRIVACY_UPDATED))
+        eds=eds, base=base, noindex=SITE_NOINDEX, mh=mh, updated=PRIVACY_UPDATED, morning=morning))
+    if morning:
+        (site_root / "morning").mkdir(exist_ok=True)
+        (site_root / "morning" / "index.html").write_text(env.get_template("morning.html").render(
+            eds=eds, base=base, noindex=SITE_NOINDEX, morning=morning))
     return site_root / "index.html"
 
 
