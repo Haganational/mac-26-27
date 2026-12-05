@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "tick = the half-hourly snapshot; live = game-night live scores, ESPN only (both sent by heartbeat.yml); blank = full refresh"
+        description: "tick = the half-hourly snapshot; live = game-night live scores, ESPN only (both sent by heartbeat.yml); notes = a dispatch republish (dispatch_clip.yml, after it adds a video); blank = full refresh"
         required: false
         default: ""
   # A new or edited Fieldhouse Notes dispatch republishes the site right away.
@@ -28,7 +28,7 @@ concurrency:
   # A dispatch gets its own lane (Nov 27 2026): in the shared lane it waited behind 40-minute game-night runs
   # and was cancelled twice by the heartbeat's queued runs, so Matthew's Palestra notes sat unpublished ~35 min.
   # Its run re-renders only the dispatch's own edition on top of the live site, so it finishes in a few minutes.
-  group: ${{ github.event_name == 'push' && 'collect-notes' || 'collect' }}
+  group: ${{ (github.event_name == 'push' || inputs.mode == 'notes') && 'collect-notes' || 'collect' }}
   cancel-in-progress: false
 
 jobs:
@@ -51,7 +51,7 @@ jobs:
       - name: Dispatch run starts from the live site, renders only the dispatch's edition(s)
         # Download the site the last successful run published, then diff notes/ since that run's commit.
         # Anything unexpected (no artifact, a deleted dispatch, only photos changed) falls back to all editions.
-        if: github.event_name == 'push'
+        if: (github.event_name == 'push' || inputs.mode == 'notes')
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
@@ -70,7 +70,7 @@ jobs:
           echo "EDITIONS=$ED" >> "$GITHUB_ENV"
       - name: Tops and Bottoms (lock today's picks from 7:30 AM ET, grade finals)
         # Early, so the lock rides this run's deploy instead of waiting out the edition loop. Once a day; a no-op otherwise.
-        if: github.event_name != 'push'
+        if: ${{ !(github.event_name == 'push' || inputs.mode == 'notes') }}
         continue-on-error: true
         run: python -m mac.tops
       - name: Refresh schedule, snapshot lines, render site
@@ -83,7 +83,7 @@ jobs:
           SITE_URL: ${{ vars.SITE_URL }}
           SITE_NOINDEX: ${{ vars.SITE_NOINDEX }}
         run: |
-          if [ "${{ github.event_name }}" = "push" ]; then
+          if [ "${{ github.event_name == 'push' || inputs.mode == 'notes' }}" = "true" ]; then
             # Dec 5 2026: a dispatch for another edition leaves the MAC as it is on the live site (saves ~2 minutes).
             case " ${EDITIONS:-ALL} " in *" ALL "*|*" mac "*) python -m mac.collect site;; *) echo "MAC unchanged: dispatch is for $EDITIONS";; esac
           elif [ "${{ inputs.mode }}" = "live" ]; then
@@ -103,7 +103,7 @@ jobs:
           SITE_URL: ${{ vars.SITE_URL }}
           SITE_NOINDEX: ${{ vars.SITE_NOINDEX }}
         run: |
-          if [ "${{ github.event_name }}" = "push" ]; then
+          if [ "${{ github.event_name == 'push' || inputs.mode == 'notes' }}" = "true" ]; then
             CMD=site
           elif [ "${{ inputs.mode }}" = "live" ] || { { [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.mode }}" = "tick" ]; } && ! { case "$(date -u +%H)" in 12|18|23) [ "$(date -u +%M)" -lt 15 ];; *) false;; esac; }; }; then
             CMD=live
@@ -111,7 +111,7 @@ jobs:
             CMD=edition
           fi
           LIST=$(python -m mac.leagues editions)
-          if [ "${{ github.event_name }}" = "push" ] && [ "${EDITIONS:-ALL}" != "ALL" ]; then
+          if [ "${{ github.event_name == 'push' || inputs.mode == 'notes' }}" = "true" ] && [ "${EDITIONS:-ALL}" != "ALL" ]; then
             LIST=$(for L in $EDITIONS; do [ "$L" != "mac" ] && echo "$L"; done)
           fi
           failed=""
@@ -123,14 +123,14 @@ jobs:
           if [ -n "$failed" ]; then echo "Editions that failed:$failed"; exit 1; fi
       - name: NCAA NET rankings for the At-Large Watch
         # Once a day (the 12 UTC run, after the NCAA's morning update). Ignored until this season's NET is out.
-        if: github.event_name != 'push'
+        if: ${{ !(github.event_name == 'push' || inputs.mode == 'notes') }}
         continue-on-error: true
         run: |
           if [ "$(date -u +%H)" = "12" ] || [ ! -f data/atlarge/net.json ]; then python -m mac.atlarge net; fi
           python -m mac.atlarge snap  # one copy of the watch a week, so The Big Mid's Bubble Watch can say who moved
       - name: AP and coaches polls for the Rankings Room
         # One ESPN call on the 12 UTC run; a new dated snapshot only when the poll week changes.
-        if: github.event_name != 'push'
+        if: ${{ !(github.event_name == 'push' || inputs.mode == 'notes') }}
         continue-on-error: true
         run: |
           if [ "$(date -u +%H)" = "12" ] || [ ! -f data/rankings/polls.json ]; then python -m mac.polls; fi
@@ -143,7 +143,7 @@ jobs:
         run: python -m mac.collect hub
       - name: Tell Bing and friends what's new (IndexNow; last run's pages, live by now)
         # Free, no account. Google doesn't read IndexNow; it reads our sitemaps. INDEXNOW=0 (repo variable) turns it off.
-        if: github.event_name != 'push'
+        if: ${{ !(github.event_name == 'push' || inputs.mode == 'notes') }}
         continue-on-error: true
         env:
           SITE_URL: ${{ vars.SITE_URL }}
@@ -153,7 +153,7 @@ jobs:
       - name: Post new recaps and previews to Bluesky and Threads
         # Each network posts once its secrets are set (BSKY_*, THREADS_*); none set = no-op.
         # Not in a dispatch run: it runs beside the main lane now, and two posters at once could double-post.
-        if: github.event_name != 'push'
+        if: ${{ !(github.event_name == 'push' || inputs.mode == 'notes') }}
         continue-on-error: true
         env:
           SITE_URL: ${{ vars.SITE_URL }}
@@ -167,12 +167,12 @@ jobs:
           ALERT_TO: ${{ vars.ALERT_TO }}
         run: python -m mac.collect social
       - name: Anchor notebooks (data/notebooks/<key>.md, one growing file per anchor)
-        if: github.event_name != 'push'
+        if: ${{ !(github.event_name == 'push' || inputs.mode == 'notes') }}
         continue-on-error: true
         run: python -m mac.notebook
       - name: Commit new data
         # A dispatch run commits nothing: it only re-renders, and the main lane owns data/.
-        if: github.event_name != 'push'
+        if: ${{ !(github.event_name == 'push' || inputs.mode == 'notes') }}
         run: |
           git config user.name "mac-collector"
           git config user.email "mac-collector@users.noreply.github.com"
@@ -183,7 +183,7 @@ jobs:
       - name: Dispatches that landed mid-run
         # The main lane checked out main before a dispatch merged; without this its deploy would publish a site
         # without the dispatch, after the dispatch run had already put it up. Re-render just those editions.
-        if: github.event_name != 'push'
+        if: ${{ !(github.event_name == 'push' || inputs.mode == 'notes') }}
         continue-on-error: true
         env:
           ACCESS_CODE: ${{ secrets.ACCESS_CODE }}

@@ -39,6 +39,15 @@
   }
   function kindOf(v) { v = (v || '').toLowerCase(); v = ALIAS[v] || v; return KINDS[v] ? v : 'arena'; }
 
+  // A clip filmed for the dispatch: from YouTube once mac.dispatch_clip has put it there, from its branch until then.
+  function clipHtml(m, stem) {
+    var file = (m.clip || '').split('|')[0].trim(), vid = (m.video || '').split('|')[0].trim();
+    if (!/^[A-Za-z0-9][A-Za-z0-9._-]*\.(mp4|mov|m4v|webm)$/i.test(file)) return '';
+    var tall = (m.clip_shape || '') === 'vertical', fig = '<figure class="clip" style="margin:12px 0;max-width:' + (tall ? '340px' : '640px') + '">';
+    if (/^[A-Za-z0-9_-]{11}$/.test(vid)) return fig + '<iframe src="https://www.youtube-nocookie.com/embed/' + vid + '?rel=0&playsinline=1" style="width:100%;aspect-ratio:' + (tall ? '9/16' : '16/9') + ';border:0" allowfullscreen loading="lazy"></iframe></figure>';
+    return fig + '<video controls playsinline preload="metadata" style="width:100%;background:#000" src="' + esc(RAW.replace('/main/notes/', '/refs/heads/clip/' + stem + '/clips/') + encodeURIComponent(file)) + '"></video></figure>';
+  }
+
   function card(box, name, d) {
     var m = d.meta, stem = name.replace(/\.md$/, ''), lg = (m.league || 'mac').toLowerCase();
     var root = box.dataset.root || '', path = box.dataset.league === '*' ? (lg === 'mac' ? '' : lg + '/') : '';
@@ -60,6 +69,7 @@
         ' · <span class="dim">its own page goes up in a few minutes: <a href="' + esc(href) + '">link</a></span></div>' +
         '<h3>' + esc(title) + '</h3>' + (m.author ? '<div class="byline">By ' + esc(m.author) + '</div>' : '') +
         '<div class="body">' + paras(d.body) + '</div>' +
+        clipHtml(m, stem) +
         (img ? '<figure class="photo"><img src="' + esc(img) + '" alt="' + esc(title) + '" loading="lazy" style="max-width:100%"></figure>' : '');
     }
     box.insertBefore(el, box.firstChild);

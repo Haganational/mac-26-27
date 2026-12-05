@@ -155,7 +155,7 @@ def test_dispatch_runs_have_their_own_lane_and_never_post_or_commit():
     assert "'collect-notes'" in wf
     for name in ("Commit new data", "Post new recaps and previews to Bluesky and Threads"):
         step = re.search(r"- name: " + re.escape(name) + r"\n(.*?)\n      - ", wf, re.S).group(1)
-        assert "if: github.event_name != 'push'" in step
+        assert "if: ${{ !(github.event_name == 'push' || inputs.mode == 'notes') }}" in step
     assert "- name: Dispatches that landed mid-run" in wf
 
 

@@ -17,6 +17,8 @@ Each dispatch is a Markdown file in notes/dispatches/, committed to the repo:
     about: conference        optional: a note about the whole conference rather than one game or team
     filing: none             optional: show no conference tag on the front page (a letter from the editor, house news)
     video: dQw4w9WgXcQ | Title   optional: the YouTube video the dispatch is about
+    clip: <stem>.mp4 | Caption   optional: a clip filmed for the dispatch (the desk uploads it to branch clip/<stem>;
+                             mac.dispatch_clip puts it on YouTube and adds video: and clip_shape:, and the page plays it)
     format: article          optional: an original article, published on its own page (articles/<slug>.html).
                              Every other dispatch gets its own permanent page too (notes/<slug>.html, Dec 5 2026), so a
                              link shared on game night still reads right a month later.
@@ -290,6 +292,8 @@ def load(notes_dir: Path | None = None, include_drafts: bool = False,
             "edit_url": f"https://github.com/{REPO}/edit/{BRANCH}/notes/dispatches/{quote(path.name)}",
             "about": (meta.get("about") or "").lower(),
             "video": video_of(meta.get("video")),
+            # A clip filmed for the dispatch (mac.dispatch_clip puts it on YouTube): played on the page, not just linked.
+            "clip": bool(meta.get("clip")), "clip_shape": "vertical" if (meta.get("clip_shape") or "").lower() == "vertical" else "wide",
             "ref": ref_of(meta.get("ref")),
             "tags": _tags(meta, body),
             "article": (meta.get("format") or "").lower() == "article",
