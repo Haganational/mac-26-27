@@ -1,0 +1,115 @@
+{
+ "key": "mvsu",
+ "stringer": "Marigold",
+ "filed": "2026-12-05",
+ "title": "Seven Points Short of Duke, 1986",
+ "dek": "Itta Bena, population 1,967: a Delta town that came within seven of Duke and sent the world a receiver.",
+ "style": {
+  "frame": "scallop",
+  "ornament": "✽",
+  "stamp": "Leflore County, Miss.",
+  "cols": 2,
+  "accent": "#00703C"
+ },
+ "blocks": [
+  {
+   "form": "superlatives",
+   "title": "Delta Devil honors",
+   "items": [
+    {
+     "award": "Best near miss",
+     "who": "The 1986 Delta Devils",
+     "line": "Lost to Duke by seven, 85-78, in Greensboro on March 13, 1986.",
+     "src": "https://mvsusports.com/sports/mens-basketball/opponent-history/duke/317"
+    },
+    {
+     "award": "Most likely to need a second stat sheet",
+     "who": "Jerry Rice, football",
+     "line": "Caught 112 passes for 1,845 yards and 27 touchdowns in 11 games in 1984, in Archie Cooley's offense.",
+     "src": "https://www.tallahatchienews.ms/archie-cooley-college-football-coach-whose-innovative-offense-launched-jerry-rice-has-died",
+     "via": "search"
+    },
+    {
+     "award": "Best traveled",
+     "who": "Mike Davis",
+     "line": "Named the program's 13th head coach in 2026, after head jobs at Indiana, UAB and Texas Southern.",
+     "src": "https://www.wlbt.com/2026/05/01/mike-davis-named-mississippi-valley-state-mens-basketball-coach/"
+    },
+    {
+     "award": "Longest horizon, smallest payroll",
+     "who": "Itta Bena",
+     "line": "1,967 residents and a median household income of $36,033.",
+     "src": "https://censusreporter.org/profiles/16000US2835260-itta-bena-ms/"
+    }
+   ]
+  },
+  {
+   "form": "bars",
+   "title": "Median household income around the league",
+   "note": "Itta Bena does the most with the least, and it is not close.",
+   "items": [
+    {
+     "label": "Itta Bena",
+     "value": 36033,
+     "show": "$36,033",
+     "src": "https://censusreporter.org/profiles/16000US2835260-itta-bena-ms/"
+    },
+    {
+     "label": "Pine Bluff",
+     "value": 42718,
+     "show": "$42,718",
+     "src": "https://censusreporter.org/profiles/16000US0555310-pine-bluff-ar/"
+    },
+    {
+     "label": "Jackson",
+     "value": 44516,
+     "show": "$44,516",
+     "src": "https://censusreporter.org/profiles/16000US2836000-jackson-ms/"
+    },
+    {
+     "label": "Montgomery",
+     "value": 59292,
+     "show": "$59,292",
+     "src": "https://censusreporter.org/profiles/16000US0151000-montgomery-al/"
+    },
+    {
+     "label": "Huntsville",
+     "value": 83235,
+     "show": "$83,235",
+     "src": "https://censusreporter.org/profiles/16000US0137000-huntsville-al/"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A flat Delta field at dusk, one water tower on the horizon, and a scoreboard standing in the rows reading DUKE 85, VALLEY 78. A farmer leans on a fence post, studying it.",
+   "caption": "\"Seven is a short row. We've hoed longer.\""
+  }
+ ],
+ "design_ideas": [
+  "A single unbroken horizon line across the full width of the page, with the bars standing on it like grain elevators.",
+  "Forest green bars, with Itta Bena's bar in red, the school's other color.",
+  "A cotton-boll ornament set in the scallop frame's corners, on The Fifth Quarter's poster stock."
+ ],
+ "pitches": [
+  {
+   "beat": "local-sports",
+   "headline": "Forty years since Greensboro",
+   "pitch": "Valley took Duke to seven in the 1986 tournament under Lafayette Stribling. Find the players, the film and the town's memory of that afternoon, and set it against Mike Davis's first season.",
+   "sources": [
+    "https://mvsusports.com/sports/mens-basketball/opponent-history/duke/317",
+    "https://mississippitoday.org/2021/10/31/lafayette-stribling-leaves-poignant-mississippi-story/"
+   ],
+   "still_to_check": "Halftime score, seeds and foul-trouble details from the box score; Stribling's record from MVSU."
+  },
+  {
+   "beat": "community",
+   "headline": "The coach who has been everywhere picks Itta Bena",
+   "pitch": "Mike Davis has coached Indiana, UAB and Texas Southern. What brings him to a town of under 2,000 in the Delta, and what does the town expect?",
+   "sources": [
+    "https://www.wlbt.com/2026/05/01/mike-davis-named-mississippi-valley-state-mens-basketball-coach/"
+   ],
+   "still_to_check": "Contract terms; MVSU's athletic budget against SWAC peers."
+  }
+ ]
+}

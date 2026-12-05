@@ -1,0 +1,120 @@
+{
+ "key": "texas-southern",
+ "stringer": "Marigold",
+ "filed": "2026-12-05",
+ "title": "The Answer to Sweatt's Lawsuit",
+ "dek": "Houston, 1947: Texas wrote a university into law to answer one mail carrier. Third Ward kept the university.",
+ "style": {
+  "frame": "postcard",
+  "ornament": "✠",
+  "stamp": "Third Ward, Houston",
+  "cols": 2,
+  "accent": "#860038"
+ },
+ "blocks": [
+  {
+   "form": "ledger",
+   "title": "What the state planned, what Houston got",
+   "heads": [
+    "The state's move",
+    "What came of it"
+   ],
+   "items": [
+    {
+     "left": "February 1946: the University of Texas law school turns away Heman Marion Sweatt, a Houston mail carrier, because of segregation.",
+     "right": "He sues, with the NAACP behind him.",
+     "src": "https://police.tsu.edu/about/history/history.php"
+    },
+    {
+     "left": "March 3, 1947: the Legislature passes Senate Bill 140, for a Negro law school in Houston and a university around it.",
+     "right": "The university opens that September with 2,300 students.",
+     "src": "https://police.tsu.edu/about/history/history.php"
+    },
+    {
+     "left": "June 14, 1947: the state puts it on the site of Houston College for Negroes.",
+     "right": "A college that began in 1927, held classes at Jack Yates High School and moved into its first building only in 1946.",
+     "src": "https://police.tsu.edu/about/history/history.php"
+    },
+    {
+     "left": "The state names it a university for Negroes.",
+     "right": "On June 1, 1951, after student petitions, it becomes Texas Southern University.",
+     "src": "https://police.tsu.edu/about/history/history.php"
+    }
+   ]
+  },
+  {
+   "form": "index",
+   "title": "Third Ward figures",
+   "items": [
+    {
+     "label": "Members of the first graduating class, Houston College for Negroes, 1936",
+     "value": "63",
+     "src": "https://police.tsu.edu/about/history/history.php"
+    },
+    {
+     "label": "Enrollment by 1946, about",
+     "value": "1,400",
+     "src": "https://police.tsu.edu/about/history/history.php"
+    },
+    {
+     "label": "Michigan State's ranking when Texas Southern beat it 71-64 in overtime in East Lansing, Dec. 20, 2014",
+     "value": "No. 25",
+     "src": "https://www.upi.com/Sports_News/2014/12/20/Texas-Southern-stuns-No-25-Michigan-State-in-OT/8421419122654/",
+     "via": "search"
+    },
+    {
+     "label": "The coach that night, now at Mississippi Valley State",
+     "value": "Mike Davis",
+     "src": "https://tsusports.com/news/2014/12/20/MBB_1220144322.aspx",
+     "via": "search"
+    },
+    {
+     "label": "Projected in-state tuition and fees, 2027-28",
+     "value": "$9,174",
+     "src": "https://tsu.edu/admissions/financial-aid/college-costs.php"
+    },
+    {
+     "label": "Average Houston commute, in minutes",
+     "value": "28.3",
+     "src": "https://censusreporter.org/profiles/16000US4835000-houston-tx/"
+    },
+    {
+     "label": "Share of Houstonians born outside the country",
+     "value": "30.8 percent",
+     "src": "https://censusreporter.org/profiles/16000US4835000-houston-tx/"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "Gridlock on a Houston freeway under a glass skyline, every lane stopped, except one painted maroon. It is empty but for a Texas Southern band bus doing the speed limit.",
+   "caption": "\"Band lane. You need a sousaphone to use it.\""
+  }
+ ],
+ "design_ideas": [
+  "Set the ledger on a facsimile of a 1947 Texas Senate bill page, with the right column typed in maroon like a margin correction.",
+  "A tiny drawing of a mail carrier's satchel as the ornament beside the first ledger line, for Sweatt.",
+  "Maroon and gray rules on The Fifth Quarter's poster stock, with a faint freeway cloverleaf watermark behind the index."
+ ],
+ "pitches": [
+  {
+   "beat": "community",
+   "headline": "A coach hired over his players' objections",
+   "pitch": "Texas Southern introduced Corey Lowery in August 2026 amid player protests over the hire. How the season has gone, who stayed and what the protest said about who gets a voice in an HBCU athletic department.",
+   "sources": [
+    "https://www.fox26houston.com/sports/texas-southern-university-names-ashley-robinson-athletic-director",
+    "https://hbcubuzz.com/?p=107475"
+   ],
+   "still_to_check": "What the players objected to, in their own words; roster turnover; the administration's response."
+  },
+  {
+   "beat": "architecture",
+   "headline": "The first building",
+   "pitch": "Houston College for Negroes held classes at Jack Yates High School until 1946, when it moved into its first building on what became the TSU campus. What stands of it, and what the campus plan has kept.",
+   "sources": [
+    "https://police.tsu.edu/about/history/history.php"
+   ],
+   "still_to_check": "The building's name, architect and present use from TSU facilities and archives."
+  }
+ ]
+}

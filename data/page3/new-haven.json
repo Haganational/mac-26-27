@@ -1,0 +1,130 @@
+{
+ "key": "new-haven",
+ "stringer": "Gus",
+ "filed": "2026-12-05",
+ "title": "Founded at Yale, Filed From West Haven",
+ "dek": "A 1920 tenant of Yale moved down the coast and kept the bigger city's name on the letterhead.",
+ "style": {
+  "frame": "scallop",
+  "ornament": "⁂",
+  "stamp": "Wrong Haven, right address",
+  "cols": 2,
+  "accent": "#002D72"
+ },
+ "blocks": [
+  {
+   "form": "list",
+   "title": "Things a Charger will tell you, unasked",
+   "items": [
+    {
+     "text": "The University of New Haven was founded in 1920 on the campus of Yale University. Its main campus is now in West Haven, with others in Orange, Conn., and Tuscany, Italy.",
+     "src": "https://www.newhaven.edu/news/releases/2025/northeast-conference-invitation.php"
+    },
+    {
+     "text": "Its forensic science program has been ranked No. 1 in the country. Do not leave anything at the scene.",
+     "src": "https://www.newhaven.edu/news/releases/2025/northeast-conference-invitation.php"
+    },
+    {
+     "text": "The football field is blue and gold. The university's release calls it widely regarded as one of the most unique venues in Connecticut. The copy desk would like a word about \"most unique.\"",
+     "src": "https://www.newhaven.edu/news/releases/2025/northeast-conference-invitation.php"
+    },
+    {
+     "text": "Women's volleyball has made 37 NCAA Tournament appearances.",
+     "src": "https://www.newhaven.edu/news/releases/2025/northeast-conference-invitation.php"
+    },
+    {
+     "text": "West Haven has 55,351 residents and a median age of 35.8.",
+     "src": "https://censusreporter.org/profiles/16000US0982800-west-haven-ct/"
+    },
+    {
+     "text": "Under NEC rules no more than two schools in transition may have full championship access at once, and New Haven is the third in transition.",
+     "src": "https://www.newhaven.edu/news/releases/2025/northeast-conference-invitation.php"
+    }
+   ]
+  },
+  {
+   "form": "timeline",
+   "title": "The long way to Division I",
+   "items": [
+    {
+     "year": "1920",
+     "text": "Founded on the campus of Yale University.",
+     "src": "https://www.newhaven.edu/news/releases/2025/northeast-conference-invitation.php"
+    },
+    {
+     "year": "1987",
+     "text": "Women's basketball wins the national championship.",
+     "src": "https://www.newhaven.edu/news/releases/2025/northeast-conference-invitation.php"
+    },
+    {
+     "year": "2008",
+     "text": "Joins the Northeast-10 Conference.",
+     "src": "https://www.newhaven.edu/news/releases/2025/northeast-conference-invitation.php"
+    },
+    {
+     "year": "2023",
+     "text": "Men's basketball reaches the NCAA quarterfinals; the Peterson Performance Center opens.",
+     "src": "https://www.newhaven.edu/news/releases/2025/northeast-conference-invitation.php"
+    },
+    {
+     "year": "2025",
+     "text": "Joins the NEC on July 1 as its 10th full-time member.",
+     "src": "https://www.newhaven.edu/news/releases/2025/northeast-conference-invitation.php"
+    },
+    {
+     "year": "2028-29",
+     "text": "Full Division I membership and NCAA tournament eligibility, if the reclassification goes to plan.",
+     "src": "https://www.newhaven.edu/news/releases/2025/northeast-conference-invitation.php"
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "West Haven Beacon classifieds",
+   "items": [
+    {
+     "head": "WANTED",
+     "text": "Directions to the University of New Haven. Not that way. The other way, toward the water."
+    },
+    {
+     "head": "SEEKING",
+     "text": "Patient roommate for a four-year Division I transition. Must be at ease with waiting lists and the words \"reclassification period.\""
+    },
+    {
+     "head": "FOR RENT",
+     "text": "Blue-and-gold football field, slightly loud. Sunglasses suggested at noon kickoffs."
+    },
+    {
+     "head": "LOST",
+     "text": "Our ZIP code, last seen near Yale. No reward, only a sincere thank-you note."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "A street-sign gag at the top of the page: two arrows, NEW HAVEN one way and WEST HAVEN the other, with the Charger bolt pointing at the second.",
+  "An evidence-tag label, numbered and string-tied, for each item in the list, in honor of the forensic science program.",
+  "A blue-and-gold striped rule between blocks, borrowed from the football field."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "Rebuilding the Hazell Center for Division I",
+   "pitch": "The university plans a major renovation of the Jeffery P. Hazell Athletics Center: locker rooms, expanded seating, a lobby honoring Charger legends. What it costs, who pays and whether the gym will be ready when full Division I status arrives in 2028-29.",
+   "sources": [
+    "https://www.newhaven.edu/news/releases/2025/northeast-conference-invitation.php"
+   ],
+   "still_to_check": "Cost, timeline, donors and the building's namesake, from the university."
+  },
+  {
+   "beat": "community",
+   "headline": "A private university in a city with 14.1 percent poverty",
+   "pitch": "West Haven's poverty rate is 14.1 percent and its biggest campus is tax-exempt. What does the university pay or give the city, and what did its Division I move change?",
+   "sources": [
+    "https://censusreporter.org/profiles/16000US0982800-west-haven-ct/",
+    "https://www.newhaven.edu/news/releases/2025/northeast-conference-invitation.php"
+   ],
+   "still_to_check": "Any payment in lieu of taxes or service agreement, from West Haven's budget and the state PILOT program."
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "key": "mercyhurst",
+ "stringer": "Gus",
+ "filed": "2026-12-05",
+ "title": "Notre Dame on the Road, Fredonia at Home",
+ "dek": "Last spring the Lakers reached the NEC final in their first eligible year. This winter they visit the big houses and keep the small ones in Erie.",
+ "style": {
+  "frame": "tape",
+  "ornament": "▲",
+  "stamp": "Chains on, Interstate 90",
+  "cols": 2,
+  "accent": "#004236"
+ },
+ "blocks": [
+  {
+   "form": "ledger",
+   "title": "The 2026-27 bookings",
+   "heads": [
+    "The Lakers visit",
+    "The Lakers host"
+   ],
+   "items": [
+    {
+     "left": "Marquette, Nov. 2",
+     "right": "PSU Shenango, Nov. 7, the home opener",
+     "src": "https://hurstathletics.com/news/2026/7/31/mercyhurst-mens-basketball-announces-2026-27-schedule-following-historic-nec-championship-run.aspx"
+    },
+    {
+     "left": "Notre Dame, Nov. 5",
+     "right": "Fredonia State, Nov. 24",
+     "src": "https://hurstathletics.com/news/2026/7/31/mercyhurst-mens-basketball-announces-2026-27-schedule-following-historic-nec-championship-run.aspx"
+    },
+    {
+     "left": "West Virginia, Dec. 1",
+     "right": "Mount Aloysius, Dec. 14",
+     "src": "https://hurstathletics.com/news/2026/7/31/mercyhurst-mens-basketball-announces-2026-27-schedule-following-historic-nec-championship-run.aspx"
+    },
+    {
+     "left": "Syracuse, Dec. 12, then Northwestern, Dec. 16",
+     "right": "Chicago State, Jan. 30, all the way from the South Side",
+     "src": "https://hurstathletics.com/news/2026/7/31/mercyhurst-mens-basketball-announces-2026-27-schedule-following-historic-nec-championship-run.aspx"
+    }
+   ]
+  },
+  {
+   "form": "index",
+   "title": "Erie, by the numbers",
+   "items": [
+    {
+     "label": "Residents of the city of Erie",
+     "value": "92,936",
+     "src": "https://censusreporter.org/profiles/16000US4224000-erie-pa/"
+    },
+    {
+     "label": "Share of Erie living below the poverty line",
+     "value": "22.7 percent",
+     "src": "https://censusreporter.org/profiles/16000US4224000-erie-pa/"
+    },
+    {
+     "label": "Median value of an owner-occupied home",
+     "value": "$135,200",
+     "src": "https://censusreporter.org/profiles/16000US4224000-erie-pa/"
+    },
+    {
+     "label": "Average commute, in minutes, snow not included",
+     "value": "18.1",
+     "src": "https://censusreporter.org/profiles/16000US4224000-erie-pa/"
+    },
+    {
+     "label": "Year Mercyhurst joined the Northeast Conference",
+     "value": "2024",
+     "src": "https://www.newhaven.edu/news/releases/2025/northeast-conference-invitation.php"
+    },
+    {
+     "label": "Date of the centennial celebration game against Le Moyne",
+     "value": "Jan. 23",
+     "src": "https://hurstathletics.com/news/2026/7/31/mercyhurst-mens-basketball-announces-2026-27-schedule-following-historic-nec-championship-run.aspx"
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "Erie Lantern classifieds",
+   "items": [
+    {
+     "head": "FOR HIRE",
+     "text": "Charter bus with heated seats, Erie to Morgantown and back. Tire chains included; optimism costs extra."
+    },
+    {
+     "head": "LOST",
+     "text": "Our sense of scale, somewhere between South Bend and Mount Aloysius. If found, return to Erie, where it fit fine."
+    },
+    {
+     "head": "WANTED",
+     "text": "One snow shovel per scholarship player. Brushes accepted. Leave at the Athletic Center door, which you will have to dig out first."
+    },
+    {
+     "head": "FREE",
+     "text": "Box of power-conference media guides, lightly read on the bus. Pass along to the next small school with a big November."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Set each road opponent in a green highway shield, the route numbers replaced with game dates.",
+  "A wavy Lake Erie rule under the title, in Mercyhurst green, iced along the top edge in December.",
+  "Run the ledger on a torn strip of masking tape, as if taped to a dashboard."
+ ],
+ "pitches": [
+  {
+   "beat": "local-sports",
+   "headline": "The price of a November in South Bend",
+   "pitch": "Mercyhurst visits Marquette, Notre Dame, West Virginia, Syracuse and Northwestern in six weeks. How much do those guarantee games pay a young Division I program, and what do they cost in losses and travel?",
+   "sources": [
+    "https://hurstathletics.com/news/2026/7/31/mercyhurst-mens-basketball-announces-2026-27-schedule-following-historic-nec-championship-run.aspx"
+   ],
+   "still_to_check": "Game contracts; West Virginia is public and its contract should be obtainable by records request."
+  },
+  {
+   "beat": "community",
+   "headline": "Division I in a city with 22.7 percent poverty",
+   "pitch": "Erie's median home is worth $135,200 and more than one in five residents live in poverty. What has Mercyhurst's move up meant for the east side around campus: jobs, tickets, traffic, taxes?",
+   "sources": [
+    "https://censusreporter.org/profiles/16000US4224000-erie-pa/",
+    "https://hurstathletics.com/news/2026/7/31/mercyhurst-mens-basketball-announces-2026-27-schedule-following-historic-nec-championship-run.aspx"
+   ],
+   "still_to_check": "Mercyhurst's payments in lieu of taxes, if any, from the city; economic impact claims from the university."
+  }
+ ]
+}

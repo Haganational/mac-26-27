@@ -1,0 +1,106 @@
+{
+ "key": "loyola-md",
+ "stringer": "Bartholomew",
+ "filed": "2026-12-05",
+ "title": "Gentleman Jim's Two Thousand",
+ "dek": "Before anyone in college basketball had 2,000 points, a guard on Charles Street did.",
+ "style": {
+  "frame": "scallop",
+  "ornament": "✦",
+  "stamp": "Evergreen, Baltimore",
+  "cols": 2,
+  "accent": "#00694e"
+ },
+ "blocks": [
+  {
+   "form": "quote",
+   "text": "Jim Lacy was a dominant figure on the basketball court at Loyola, but he was an even more beloved person for his gentle and caring demeanor.",
+   "by": "Jim Paquette, Loyola director of athletics, February 2014",
+   "src": "https://loyolagreyhounds.com/news/2014/2/16/Jim_Lacy_Loyola_MBB_All_Time_Leading_Scorer_Passes_Away.aspx"
+  },
+  {
+   "form": "timeline",
+   "title": "The Lacy years",
+   "items": [
+    {
+     "year": "1943-44",
+     "text": "As a freshman, Jim Lacy leads the State of Maryland in scoring. Then the Navy needs him for World War II.",
+     "src": "https://loyolagreyhounds.com/news/2014/2/16/Jim_Lacy_Loyola_MBB_All_Time_Leading_Scorer_Passes_Away.aspx"
+    },
+    {
+     "year": "1946-47",
+     "text": "Back from the war, he leads the NCAA in scoring at 20.8 points a game.",
+     "src": "https://loyolagreyhounds.com/news/2014/2/16/Jim_Lacy_Loyola_MBB_All_Time_Leading_Scorer_Passes_Away.aspx"
+    },
+    {
+     "year": "1949",
+     "text": "Graduates with 2,199 points, the first player in NCAA history past 2,000 and the NCAA's career leader at the time. It is still Loyola's record.",
+     "src": "https://loyolagreyhounds.com/news/2014/2/16/Jim_Lacy_Loyola_MBB_All_Time_Leading_Scorer_Passes_Away.aspx"
+    },
+    {
+     "year": "1949",
+     "text": "Drafted by the Washington Capitals of the BAA and the Syracuse Nationals. He chooses the insurance business and, later, the job of Baltimore City fire commissioner.",
+     "src": "https://loyolagreyhounds.com/news/2014/2/16/Jim_Lacy_Loyola_MBB_All_Time_Leading_Scorer_Passes_Away.aspx"
+    },
+    {
+     "year": "1978",
+     "text": "A member of the first class of the Loyola Athletics Hall of Fame.",
+     "src": "https://loyolagreyhounds.com/news/2014/2/16/Jim_Lacy_Loyola_MBB_All_Time_Leading_Scorer_Passes_Away.aspx"
+    },
+    {
+     "year": "1984",
+     "text": "Reitz Arena opens, named for Emil \"Lefty\" Reitz, the coach whose Lacy teams went 84-39. Lacy's jersey hangs in its rafters.",
+     "src": "https://loyolagreyhounds.com/facilities/reitz-arena/1",
+     "via": "search"
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "Charles Street Spectator classifieds",
+   "items": [
+    {
+     "head": "WANTED",
+     "text": "Guard who can score 2,000 points and then run a fire department. References from 1949 accepted."
+    },
+    {
+     "head": "CRAB FEAST",
+     "text": "Saturday, picnic tables behind the gym. Mallets and paper provided. Bring your own seasoning and your own help defense."
+    },
+    {
+     "head": "FOR TRADE",
+     "text": "One NBA draft rights letter, never answered. Owner went into insurance and was very happy, thank you."
+    },
+    {
+     "head": "FOR RENT",
+     "text": "Rafter space at Reitz Arena, room for one more jersey. Applicants should bring 2,200 points and a good reason."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Set the quote on a 1949 program cover, Lacy's number in Loyola green with a hand-tinted halftone.",
+  "A 2,000-point odometer graphic beside the timeline, rolling over at 1949.",
+  "Scallop-shell edges and a crab-mallet ornament for the classifieds during the Greyhounds' spring lacrosse run."
+ ],
+ "pitches": [
+  {
+   "beat": "local-sports",
+   "headline": "The first 2,000",
+   "pitch": "Jim Lacy was the first player in NCAA history past 2,000 points, served in the Navy in World War II, turned down pro basketball and became Baltimore's fire commissioner. A full portrait of a Baltimore figure college basketball has mostly forgotten.",
+   "sources": [
+    "https://loyolagreyhounds.com/news/2014/2/16/Jim_Lacy_Loyola_MBB_All_Time_Leading_Scorer_Passes_Away.aspx"
+   ],
+   "still_to_check": "Years as fire commissioner, from Baltimore City records; Baltimore Sun archive profiles."
+  },
+  {
+   "beat": "arena",
+   "headline": "Reitz at 42",
+   "pitch": "Reitz Arena opened in 1984 and is named for Lefty Reitz, who coached Lacy. How a 2,100-seat gym on Charles Street keeps a Division I program, and what Loyola plans next.",
+   "sources": [
+    "https://loyolagreyhounds.com/facilities/reitz-arena/1"
+   ],
+   "still_to_check": "Open the Reitz Arena facility page directly; confirm capacity, opening date and any renovation plans."
+  }
+ ]
+}

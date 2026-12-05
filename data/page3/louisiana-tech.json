@@ -1,0 +1,106 @@
+{
+ "key": "louisiana-tech",
+ "stringer": "Bubba Jo",
+ "filed": "2026-12-05",
+ "title": "Sixteen Points to the Good in Ruston",
+ "dek": "Six trips to the last game of the women's season, two wins by a combined 16, and the losses kept on file too.",
+ "style": {
+  "frame": "ledgerline",
+  "ornament": "☙",
+  "stamp": "Peaches in June, banners all year",
+  "cols": 2,
+  "accent": "#002f8b"
+ },
+ "blocks": [
+  {
+   "form": "ledger",
+   "title": "The Lady Techsters' title-game account",
+   "note": "NCAA Division I women's championship games, as the NCAA lists them.",
+   "heads": [
+    "Won",
+    "Lost"
+   ],
+   "items": [
+    {
+     "left": "1982: Cheyney, 76-62, in Norfolk, Va. Sonja Hogg's team finishes 35-1.",
+     "right": "1983: Southern California, 69-67, in Norfolk again. Same city, two points short.",
+     "src": "https://www.ncaa.com/history/basketball-women/d1"
+    },
+    {
+     "left": "1988: Auburn, 56-54, in Tacoma, Wash. Leon Barmore's team finishes 32-2.",
+     "right": "1987: Tennessee, 67-44, in Austin, Texas.",
+     "src": "https://www.ncaa.com/history/basketball-women/d1"
+    },
+    {
+     "left": "Combined margin of the two wins: 16 points.",
+     "right": "1994: North Carolina, 60-59, in Richmond, Va. 1998: Tennessee, 93-75, in Kansas City, Mo.",
+     "src": "https://www.ncaa.com/history/basketball-women/d1"
+    },
+    {
+     "left": "Title games won against Tennessee: none, so far.",
+     "right": "Title games lost to Tennessee: two. Ruston has the dates memorized.",
+     "src": "https://www.ncaa.com/history/basketball-women/d1"
+    }
+   ]
+  },
+  {
+   "form": "list",
+   "title": "Standing orders for a visitor to Ruston",
+   "items": [
+    {
+     "text": "Do not mention 1987 or 1998 within earshot of a Lincoln Parish orchard. Mention 1982 and 1988 as often as you like.",
+     "src": "https://www.ncaa.com/history/basketball-women/d1"
+    },
+    {
+     "text": "Expect a young crowd. The median Rustonian is 24.3 years old.",
+     "src": "https://censusreporter.org/profiles/16000US2266655-ruston-la/"
+    },
+    {
+     "text": "Do not mistake the student budget for the town's. Median household income here is $31,120, and 39.8 percent of residents live below the poverty line, students included.",
+     "src": "https://censusreporter.org/profiles/16000US2266655-ruston-la/"
+    },
+    {
+     "text": "Budget about $11,400 a year for a resident's tuition and fees at 15 hours, by the Board of Regents' count for 2025-26.",
+     "src": "https://www.laregents.edu/wp-content/uploads/2025/08/Fall-2024-vs-Fall-2025-Tuition-and-Fees-Comparison-Revised.pdf"
+    },
+    {
+     "text": "Learn the new name on the men's bench. Talvin Hester is the head coach.",
+     "src": "https://latechsports.com/news/2026/7/30/mens-basketball-mens-basketball-adds-adam-schwartz-to-coaching-staff"
+    },
+    {
+     "text": "Never squeeze a peach to test it in front of the farmer. You will be asked to buy the whole basket, and you will."
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A roadside peach stand outside Ruston, bushel baskets in rows. A hand-lettered sign over the scale reads 'Freestones $4. Championship rings, ask inside.'",
+   "caption": "\"The '82 and '88 are not for sale. The '87 we might discuss.\""
+  }
+ ],
+ "design_ideas": [
+  "Set the ledger on green-ruled bookkeeping paper with the 'Won' column inked in Bulldog blue and the 'Lost' column in faded pencil.",
+  "A peach with a single leaf as the page's mark, drawn in the Ledger's oak-brown line.",
+  "Six small pennants along the top rule, one per title game, the two winners in full color and the four others left as outlines."
+ ],
+ "pitches": [
+  {
+   "beat": "local-sports",
+   "headline": "Norfolk, 1982, then Norfolk, 1983",
+   "pitch": "Louisiana Tech won the first NCAA women's title in Norfolk and lost the next final in the same city by two points. A reunion story with the players from both nights, and a shared piece with our Old Dominion page, since ODU's own title came two years later.",
+   "sources": [
+    "https://www.ncaa.com/history/basketball-women/d1"
+   ],
+   "still_to_check": "Rosters, the arena in Norfolk and attendance from the NCAA's championship records book; who from those teams will talk."
+  },
+  {
+   "beat": "social-justice",
+   "headline": "A 39.8 percent poverty rate, explained or not",
+   "pitch": "Ruston's Census numbers mix a large student body with a town that has its own poor. Pull the student effect out and see who in Lincoln Parish is poor, and what the university does for them as the big neighbor.",
+   "sources": [
+    "https://censusreporter.org/profiles/16000US2266655-ruston-la/"
+   ],
+   "still_to_check": "Poverty rate excluding students from ACS tables; Louisiana Tech local hiring and wage data."
+  }
+ ]
+}

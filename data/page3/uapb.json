@@ -1,0 +1,128 @@
+{
+ "key": "uapb",
+ "stringer": "Marigold",
+ "filed": "2026-12-05",
+ "title": "The Lumber Boat Sank First",
+ "dek": "Pine Bluff, 1875: a college in an old frame house, seven students, and a river with other plans.",
+ "style": {
+  "frame": "ticket",
+  "ornament": "☙",
+  "stamp": "Opened 1875, river permitting",
+  "cols": 2,
+  "accent": "#8a6d1d"
+ },
+ "blocks": [
+  {
+   "form": "bars",
+   "title": "Seven, then some",
+   "note": "Enrollment at Branch Normal, AM&N and UAPB, by the Encyclopedia of Arkansas's count.",
+   "items": [
+    {
+     "label": "First class, 1875",
+     "value": 7,
+     "src": "https://encyclopediaofarkansas.net/entries/university-of-arkansas-at-pine-bluff-4136/"
+    },
+    {
+     "label": "1881",
+     "value": 145,
+     "src": "https://encyclopediaofarkansas.net/entries/university-of-arkansas-at-pine-bluff-4136/"
+    },
+    {
+     "label": "1926",
+     "value": 411,
+     "src": "https://encyclopediaofarkansas.net/entries/university-of-arkansas-at-pine-bluff-4136/"
+    },
+    {
+     "label": "1942",
+     "value": 474,
+     "src": "https://encyclopediaofarkansas.net/entries/university-of-arkansas-at-pine-bluff-4136/"
+    },
+    {
+     "label": "Fall 2023",
+     "value": 2117,
+     "show": "2,117",
+     "src": "https://encyclopediaofarkansas.net/entries/university-of-arkansas-at-pine-bluff-4136/"
+    }
+   ]
+  },
+  {
+   "form": "timeline",
+   "title": "Branch Normal to Golden Lions",
+   "items": [
+    {
+     "year": "1875",
+     "text": "Joseph Carter Corbin is hired in July to choose a site, then elected principal at $1,000 a year. Repairs on the first building, an old frame house, run late, and a boat carrying the lumber and furniture sinks in the river.",
+     "src": "https://encyclopediaofarkansas.net/entries/university-of-arkansas-at-pine-bluff-4136/"
+    },
+    {
+     "year": "1882",
+     "text": "In January the school moves into a permanent building with four classrooms.",
+     "src": "https://encyclopediaofarkansas.net/entries/university-of-arkansas-at-pine-bluff-4136/"
+    },
+    {
+     "year": "1902",
+     "text": "Corbin, principal for about 27 years, is dismissed.",
+     "src": "https://encyclopediaofarkansas.net/entries/university-of-arkansas-at-pine-bluff-4136/"
+    },
+    {
+     "year": "1927",
+     "text": "The school becomes Agricultural, Mechanical and Normal College, AM&N to everyone in town.",
+     "src": "https://encyclopediaofarkansas.net/entries/university-of-arkansas-at-pine-bluff-4136/"
+    },
+    {
+     "year": "1972",
+     "text": "On July 1 it becomes the University of Arkansas at Pine Bluff, after the 1971 legislature orders the merger.",
+     "src": "https://encyclopediaofarkansas.net/entries/university-of-arkansas-at-pine-bluff-4136/"
+    },
+    {
+     "year": "1982",
+     "text": "Judge Henry Woods rules that the university illegally discriminated against women on its faculty. The Eighth Circuit upholds him.",
+     "src": "https://encyclopediaofarkansas.net/entries/university-of-arkansas-at-pine-bluff-4136/"
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Pine Bluff Courier want ads",
+   "items": [
+    {
+     "head": "Lost",
+     "text": "Lumber and furniture, one boatload, in the river, 1875. Finder may keep the furniture. The college would accept an apology from the river."
+    },
+    {
+     "head": "Help Wanted",
+     "text": "Principal. $1,000 a year. Must choose a site, open a school and wait patiently on a boat."
+    },
+    {
+     "head": "Notice",
+     "text": "Golden Lions practice runs late. Visitors may watch from the bleachers. Boats not required."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Run the bars as stacked lumber planks, each one longer than the last, the 1875 plank a stub.",
+  "A small sinking-rowboat ornament on the 1875 line of the timeline, and nowhere else.",
+  "Black and gold ticket stock with a river-current wave cut into the perforation, on The Fifth Quarter's poster look."
+ ],
+ "pitches": [
+  {
+   "beat": "social-justice",
+   "headline": "The 1982 ruling, 44 years on",
+   "pitch": "A federal judge found in 1982 that UAPB illegally discriminated against women on its faculty, and the Eighth Circuit agreed. What changed afterward, and where does pay for women faculty stand now?",
+   "sources": [
+    "https://encyclopediaofarkansas.net/entries/university-of-arkansas-at-pine-bluff-4136/"
+   ],
+   "still_to_check": "Case name and remedy from the court record; current salary data from UAPB or the UA System."
+  },
+  {
+   "beat": "community",
+   "headline": "Kountz, Branton and Walker",
+   "pitch": "AM&N sent out Samuel Kountz, a transplant surgeon, and the civil rights lawyers Wiley Branton Sr. and John W. Walker. A Pine Bluff alumni story about what a small Delta college produced.",
+   "sources": [
+    "https://encyclopediaofarkansas.net/entries/university-of-arkansas-at-pine-bluff-4136/"
+   ],
+   "still_to_check": "Each man's class year and career facts from primary sources."
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "key": "grambling",
+ "stringer": "Marigold",
+ "filed": "2026-12-05",
+ "title": "403 Main Street, Since 1905",
+ "dek": "A school the farmers asked for, still at the address it took in 1905.",
+ "style": {
+  "frame": "postcard",
+  "ornament": "♦",
+  "stamp": "Lincoln Parish, La.",
+  "cols": 2,
+  "accent": "#8a6d1d"
+ },
+ "blocks": [
+  {
+   "form": "timeline",
+   "title": "Five names on one schoolhouse",
+   "items": [
+    {
+     "year": "1896",
+     "text": "A group of African American farmers organizes the North Louisiana Colored Agriculture Relief Association.",
+     "src": "https://gram.edu/aboutus/history.php"
+    },
+    {
+     "year": "1901",
+     "text": "On Nov. 1 the Colored Industrial and Agricultural School opens with three teachers and 125 students. Booker T. Washington of Tuskegee has sent Charles P. Adams to help organize it. Adams becomes the first president.",
+     "src": "https://gram.edu/aboutus/history.php"
+    },
+    {
+     "year": "1905",
+     "text": "The school moves to 403 Main Street and becomes the North Louisiana Agricultural and Industrial School.",
+     "src": "https://gram.edu/aboutus/history.php"
+    },
+    {
+     "year": "1928",
+     "text": "Louisiana Negro Normal and Industrial Institute.",
+     "src": "https://gram.edu/aboutus/history.php"
+    },
+    {
+     "year": "1946",
+     "text": "Grambling College.",
+     "src": "https://gram.edu/aboutus/history.php"
+    },
+    {
+     "year": "1974",
+     "text": "Grambling State University. The sign painters have been resting since.",
+     "src": "https://gram.edu/aboutus/history.php"
+    }
+   ]
+  },
+  {
+   "form": "index",
+   "title": "Grambling, counted",
+   "items": [
+    {
+     "label": "Residents of the city of Grambling",
+     "value": "5,287",
+     "src": "https://censusreporter.org/profiles/16000US2230515-grambling-la/"
+    },
+    {
+     "label": "Their median age, in years",
+     "value": "21.2",
+     "src": "https://censusreporter.org/profiles/16000US2230515-grambling-la/"
+    },
+    {
+     "label": "Share of residents below the poverty line",
+     "value": "52.4 percent",
+     "src": "https://censusreporter.org/profiles/16000US2230515-grambling-la/"
+    },
+    {
+     "label": "Acres of campus",
+     "value": "384",
+     "src": "https://gram.edu/aboutus/history.php"
+    },
+    {
+     "label": "Graduates the university counts around the world",
+     "value": "More than 40,000",
+     "src": "https://gram.edu/aboutus/history.php"
+    },
+    {
+     "label": "A year of full-time resident tuition for a commuter, 2026-27",
+     "value": "$7,852",
+     "src": "https://gram.edu/finaid/tuition/fall26_spr27.php"
+    },
+    {
+     "label": "Mourners at the funeral of Eddie Robinson, the football coach, in the new assembly center, April 2007",
+     "value": "About 5,000",
+     "src": "https://www.spokesman.com/stories/2007/apr/12/a-final-goodbye-for-eddie-robinson"
+    },
+    {
+     "label": "Years Jo Ann Robinson of the Montgomery bus boycott taught at Grambling College after leaving Alabama State",
+     "value": "1",
+     "src": "https://kinginstitute.stanford.edu/robinson-jo-ann-gibson"
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Grambling Ledger want ads",
+   "items": [
+    {
+     "head": "For Sale",
+     "text": "Letterhead, four styles, 1901 through 1946, lightly used. Each still good for one more name. Inquire at 403 Main."
+    },
+    {
+     "head": "Notice",
+     "text": "Band rehearsal will run long. It has always run long. Residents may set their clocks by the drumline and should."
+    },
+    {
+     "head": "Rideshare",
+     "text": "Seats open south for the Southern game, football. Driver will not discuss the halftime show until the car is moving."
+    },
+    {
+     "head": "Wanted",
+     "text": "A point guard who can be heard over the band. Applicants should know that nobody has been, so far."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "A brass house-number plate reading 403 as the page's ornament, in place of the diamond.",
+  "Set the timeline as stacked hand-painted signboards, each name painted over the last with the old letters showing through.",
+  "Print the index numerals inside black-and-gold drumheads, for the band, on The Fifth Quarter's poster stock."
+ ],
+ "pitches": [
+  {
+   "beat": "community",
+   "headline": "Half of Grambling lives below the poverty line",
+   "pitch": "The Census counts 52.4 percent of Grambling residents in poverty and a median age of 21.2. How much of that is student life, and how much is the permanent town? A look at what the city and the university owe each other.",
+   "sources": [
+    "https://censusreporter.org/profiles/16000US2230515-grambling-la/",
+    "https://gram.edu/aboutus/history.php"
+   ],
+   "still_to_check": "How the ACS counts students in group quarters; city budget; who the largest local employer is."
+  },
+  {
+   "beat": "arena",
+   "headline": "The arena that opened with a funeral",
+   "pitch": "About 5,000 people said goodbye to Eddie Robinson in Grambling's new assembly center in April 2007. Who was Fred Hobdy, whose name it carries, and what has the building become since?",
+   "sources": [
+    "https://www.spokesman.com/stories/2007/apr/12/a-final-goodbye-for-eddie-robinson"
+   ],
+   "still_to_check": "Opening date, cost and capacity from GSU; Hobdy's coaching record from the GSU record book."
+  }
+ ]
+}

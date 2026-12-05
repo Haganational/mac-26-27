@@ -1,0 +1,115 @@
+{
+ "key": "southern-miss",
+ "stringer": "Bubba Jo",
+ "filed": "2026-12-05",
+ "title": "Out of State, Not Out of Pocket",
+ "dek": "Hattiesburg charges outsiders a thousand dollars a term to visit, and the rest of the league charges a good deal more.",
+ "style": {
+  "frame": "scallop",
+  "ornament": "❦",
+  "stamp": "Hub City, toll-free",
+  "accent": "#8a6d1f"
+ },
+ "blocks": [
+  {
+   "form": "bars",
+   "title": "A non-resident's year, around the Sun Belt",
+   "note": "Annual tuition and required fees for an out-of-state undergraduate, two semesters, as each school posts them. Years run 2024-25 to 2026-27 and credit loads differ, so read it as a sketch.",
+   "items": [
+    {
+     "label": "Southern Miss, Mississippi resident",
+     "value": 10794,
+     "show": "$10,794",
+     "src": "https://www.usm.edu/business-services/general-tuition-fees.php"
+    },
+    {
+     "label": "Southern Miss, from out of state",
+     "value": 12794,
+     "show": "$12,794",
+     "src": "https://www.usm.edu/business-services/general-tuition-fees.php"
+    },
+    {
+     "label": "Marshall",
+     "value": 20438,
+     "show": "$20,438",
+     "src": "https://www.marshall.edu/sfa/cost-of-attendance/undergraduate-coa-budgets/"
+    },
+    {
+     "label": "UL Monroe, 12 hours",
+     "value": 22165,
+     "show": "$22,165",
+     "src": "https://ulm.edu/controller/fallfees2025.pdf"
+    },
+    {
+     "label": "Louisiana",
+     "value": 25804,
+     "show": "$25,804",
+     "src": "https://louisiana.edu/studentcashier/tuition-fees/current-tuition-fees/current-undergraduate-tuition-fees"
+    },
+    {
+     "label": "App State",
+     "value": 26469,
+     "show": "$26,469",
+     "src": "https://finops.appstate.edu/sites/default/files/app_state_tuition_bill_statement_2026-27.pdf"
+    },
+    {
+     "label": "Old Dominion, 12 credits",
+     "value": 27630,
+     "show": "$27,630",
+     "src": "https://www.odu.edu/node/1039405"
+    },
+    {
+     "label": "James Madison",
+     "value": 32576,
+     "show": "$32,576",
+     "src": "https://research.schev.edu/iProfile/232423/James-Madison-University"
+    }
+   ]
+  },
+  {
+   "form": "talk",
+   "title": "Talk of the Hub City",
+   "paras": [
+    "Southern Miss posts a flat rate of $5,397 a term for 12 to 19 hours, and adds $1,000 if you are from somewhere else. That is the whole penalty for coming from Alabama. A family in Mobile could spend more on gas and boiled peanuts getting a freshman moved in.",
+    "The coach on the bench is Jay Ladner, confirmed by the university in July. His 2023 extension paid a $400,000 base and ran through this season, 2026-27, by SuperTalk Mississippi's account. In a city with a median household income of $46,342, that contract year is worth watching."
+   ],
+   "sources": [
+    "https://www.usm.edu/business-services/general-tuition-fees.php",
+    "https://southernmiss.com/news/2026/7/22/mens-basketball-elevates-two-graduate-assistants-to-new-roles",
+    "https://supertalk.fm/?p=232486",
+    "https://censusreporter.org/profiles/16000US2831020-hattiesburg-ms/"
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A runner in black and gold cruises down a paved rail trail through tall longleaf pines and passes a basketball player in uniform walking slowly the same way, head down.",
+   "caption": "\"On your left. Also, your man scored.\""
+  }
+ ],
+ "design_ideas": [
+  "A scalloped edge cut like pine bark, in Golden Eagle gold over the Ledger's cream.",
+  "Mile markers along the page's left margin, the bars block reading like a trail map with Southern Miss at the trailhead.",
+  "A small gold eagle feather as the ornament on nights the Eagles hold an opponent under 60."
+ ],
+ "pitches": [
+  {
+   "beat": "community",
+   "headline": "The thousand-dollar border",
+   "pitch": "Southern Miss charges non-residents only $1,000 a term more than Mississippians, far below its league peers. Is it a recruiting tool for students from Alabama and Louisiana, and what has it done to the student body and Hattiesburg's rental market?",
+   "sources": [
+    "https://www.usm.edu/business-services/general-tuition-fees.php"
+   ],
+   "still_to_check": "When the policy started, out-of-state enrollment trend from IHL and USM institutional research."
+  },
+  {
+   "beat": "local-sports",
+   "headline": "Ladner's contract year",
+   "pitch": "The 2023 extension ran through 2026-27. Is there a new deal, and what does the university pay to keep or replace a coach in a town where the median household makes $46,342?",
+   "sources": [
+    "https://supertalk.fm/?p=232486",
+    "https://censusreporter.org/profiles/16000US2831020-hattiesburg-ms/"
+   ],
+   "still_to_check": "Any newer contract or amendment via public-records request; buyout terms."
+  }
+ ]
+}

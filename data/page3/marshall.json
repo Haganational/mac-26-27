@@ -1,0 +1,125 @@
+{
+ "key": "marshall",
+ "stringer": "Bubba Jo",
+ "filed": "2026-12-05",
+ "title": "Nearly Eight Feet of Hal Greer",
+ "dek": "Huntington put one of its greatest players in bronze beside the arena, a little late and exactly right.",
+ "style": {
+  "frame": "rule",
+  "ornament": "§",
+  "stamp": "Third Avenue, under the bronze",
+  "cols": 2,
+  "accent": "#00843d"
+ },
+ "blocks": [
+  {
+   "form": "timeline",
+   "title": "A Huntington life, in order",
+   "items": [
+    {
+     "year": "1954-58",
+     "text": "Plays at Marshall, the university's first African American scholarship athlete.",
+     "src": "https://www.marshall.edu/news/?p=22872"
+    },
+    {
+     "year": "1955",
+     "text": "Becomes the first Black student-athlete to play baseball at a traditionally white public college in West Virginia.",
+     "src": "https://www.marshall.edu/news/?p=22872"
+    },
+    {
+     "year": "1958",
+     "text": "Drafted by the Syracuse Nationals, the franchise that became the Philadelphia 76ers, who later retired his No. 15.",
+     "src": "https://www.marshall.edu/news/?p=22872"
+    },
+    {
+     "year": "1982",
+     "text": "Enters the Naismith Memorial Basketball Hall of Fame. Marshall's own hall follows in 1985, and the university retires No. 16.",
+     "src": "https://www.marshall.edu/news/?p=22872"
+    },
+    {
+     "year": "1996",
+     "text": "Named to the NBA's list of its 50 greatest players.",
+     "src": "https://www.marshall.edu/news/?p=22872"
+    },
+    {
+     "year": "2021",
+     "text": "A bronze statue, nearly eight feet tall on a marble base, by the Huntington sculptor Frederick Hightower Sr., is dedicated beside the Henderson Center on Oct. 9.",
+     "src": "https://www.marshall.edu/news/?p=22872"
+    }
+   ]
+  },
+  {
+   "form": "quote",
+   "text": "Until now, we had not sufficiently recognized the athlete and the man Hal Greer, one of the greatest, if not the greatest basketball star in the history of Marshall.",
+   "by": "Jerome A. Gilbert, then Marshall's president, at the dedication, Oct. 9, 2021",
+   "src": "https://www.marshall.edu/news/?p=22872"
+  },
+  {
+   "form": "index",
+   "title": "Cabell County, counted",
+   "items": [
+    {
+     "label": "People living in Huntington",
+     "value": "45,787",
+     "src": "https://censusreporter.org/profiles/16000US5439460-huntington-wv/"
+    },
+    {
+     "label": "Median value of a Huntington home",
+     "value": "$127,200",
+     "src": "https://censusreporter.org/profiles/16000US5439460-huntington-wv/"
+    },
+    {
+     "label": "Residents born outside the United States",
+     "value": "1.9 percent",
+     "src": "https://censusreporter.org/profiles/16000US5439460-huntington-wv/"
+    },
+    {
+     "label": "A West Virginia resident's tuition and fees at Marshall, 2026-27 budget",
+     "value": "$9,618",
+     "src": "https://www.marshall.edu/sfa/cost-of-attendance/undergraduate-coa-budgets/"
+    },
+    {
+     "label": "The same line for a student from out of state, unless a metro rate applies",
+     "value": "$20,438",
+     "src": "https://www.marshall.edu/sfa/cost-of-attendance/undergraduate-coa-budgets/"
+    },
+    {
+     "label": "Years between Greer's last Marshall season and his statue",
+     "value": "63",
+     "src": "https://www.marshall.edu/news/?p=22872"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "Two Huntington retirees on a bench at the foot of the Greer statue, a paper sack of pepperoni rolls between them, both looking up at the bronze.",
+   "caption": "\"Sixteen here, fifteen in Philadelphia. The man never needed a third number.\""
+  }
+ ],
+ "design_ideas": [
+  "Run the timeline up the page, bottom to top, the way the statue reads from base to head.",
+  "A bronze-to-green gradient on the section rules, Marshall green weathered toward patina.",
+  "On Greer's birthday, a small engraved-plaque treatment for the stamp, set in raised type."
+ ],
+ "pitches": [
+  {
+   "beat": "social-justice",
+   "headline": "The color line Greer crossed, and who crossed after him",
+   "pitch": "Marshall says Greer broke the color barrier in West Virginia college sports in the 1950s. Track the Black athletes who came next at Marshall and at the state's other public colleges, and what the campus and Huntington looked like for them.",
+   "sources": [
+    "https://www.marshall.edu/news/?p=22872"
+   ],
+   "still_to_check": "Marshall Special Collections and Parthenon archives for the 1950s and 1960s; living teammates and families willing to talk."
+  },
+  {
+   "beat": "social-justice",
+   "headline": "West Virginia's new ICE agreements, seen from Cabell County",
+   "pitch": "The governor announced signed 287(g) agreements between ICE and West Virginia law enforcement. Which ones touch Huntington, and what they mean in a city where 1.9 percent of residents were born abroad and a university recruits internationally.",
+   "sources": [
+    "https://governor.wv.gov/index%2Ephp/article/governor-patrick-morrisey-announces-signed-agreements-between-ice-and-west-virginia-law",
+    "https://censusreporter.org/profiles/16000US5439460-huntington-wv/"
+   ],
+   "still_to_check": "Which agencies in Cabell and Wayne counties signed, which model, and detainer counts."
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "key": "maine",
+ "stringer": "Prudence",
+ "filed": "2026-12-05",
+ "title": "Baskets Hung From the Ceiling",
+ "dek": "Orono's old gym, the cold rink across the lot, and the schedule that runs between them.",
+ "style": {
+  "frame": "rule",
+  "ornament": "✽",
+  "stamp": "Memorial Gym, Orono",
+  "cols": 2,
+  "accent": "#003263"
+ },
+ "blocks": [
+  {
+   "form": "talk",
+   "title": "Talk of the Pit",
+   "paras": [
+    "In the Pit, the basketball floor inside Memorial Gym in Orono, the fans sit right on top of the court and the baskets hang from the ceiling. The Bangor Daily News, arguing in 2010 that the men should play there, listed the drawbacks plainly: stairs to find a restroom, and steep concrete steps down to old wooden stadium seats. It said the building isn't pretty and has character, and that even a modest crowd brings it to life.",
+    "Across the parking lot sits Alfond Arena, which the same column called cold and cavernous, a room where the acoustics swallow the cheers. The court in Memorial Gym now carries the name of Skip Chappelle, one of the old greats the column remembered thrilling crowds there."
+   ],
+   "sources": [
+    "https://www.bangordailynews.com/2010/12/13/sports/umaine-mens-team-should-stay-put-in-the-pit/",
+    "https://bangordailynews.com/2026/08/04/sports/college-basketball/umaine-mens-basketball-nonconference-schedule-2026-7-season"
+   ]
+  },
+  {
+   "form": "cw",
+   "title": "Conventional wisdom, Orono",
+   "items": [
+    {
+     "who": "The Pit",
+     "arrow": "up",
+     "line": "A Boston University coach complained about playing there in 2006, even after his team won. That is a review.",
+     "src": "https://www.bangordailynews.com/2010/12/13/sports/umaine-mens-team-should-stay-put-in-the-pit/"
+    },
+    {
+     "who": "Alfond Arena",
+     "arrow": "down",
+     "line": "Fine for hockey. For basketball, the column wrote, practically a neutral court.",
+     "src": "https://www.bangordailynews.com/2010/12/13/sports/umaine-mens-team-should-stay-put-in-the-pit/"
+    },
+    {
+     "who": "Last season",
+     "arrow": "down",
+     "line": "8-24 overall, 6-10 in America East.",
+     "src": "https://bangordailynews.com/2026/08/04/sports/college-basketball/umaine-mens-basketball-nonconference-schedule-2026-7-season"
+    },
+    {
+     "who": "The grudge list",
+     "arrow": "flat",
+     "line": "Six nonconference opponents are back from last year. Maine went 1-5 against them.",
+     "src": "https://bangordailynews.com/2026/08/04/sports/college-basketball/umaine-mens-basketball-nonconference-schedule-2026-7-season"
+    },
+    {
+     "who": "Maine at Augusta",
+     "arrow": "up",
+     "line": "Came to Orono on Dec. 1 as the reigning USCAA Division II national champion.",
+     "src": "https://bangordailynews.com/2026/08/04/sports/college-basketball/umaine-mens-basketball-nonconference-schedule-2026-7-season"
+    },
+    {
+     "who": "Stony Brook",
+     "arrow": "flat",
+     "line": "Due in Orono on Dec. 5, a year after beating Maine 71-60 on Long Island.",
+     "src": "https://bangordailynews.com/2026/08/04/sports/college-basketball/umaine-mens-basketball-nonconference-schedule-2026-7-season"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A visiting coach in a long overcoat stands beneath one of the Pit's ceiling-hung baskets, squinting up at the cables, while the pep band plays a few feet behind his bench.",
+   "caption": "\"Does it always sway like that, or only for us?\""
+  }
+ ],
+ "design_ideas": [
+  "A light snowfall of tiny ✽ marks drifting down the right margin, heavier toward the bottom of the page.",
+  "Draw the baskets in the cartoon on long steel cables that run up off the top of the frame.",
+  "Set the cw arrows in a navy that matches the old wooden seat backs."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "Whatever happened to the $14 million Pit",
+   "pitch": "In 2010 the Bangor Daily News reported a planned renovation of Memorial Gym priced at about $14 million and some $4 million short. Sixteen years later the floor has a name and a schedule. What got built, what did not, and who paid.",
+   "sources": [
+    "https://www.bangordailynews.com/2010/12/13/sports/umaine-mens-team-should-stay-put-in-the-pit/",
+    "https://bangordailynews.com/2026/08/04/sports/college-basketball/umaine-mens-basketball-nonconference-schedule-2026-7-season"
+   ],
+   "still_to_check": "UMaine capital records on the Memorial Gym and Field House project; current seat count; which home games still go to Bangor."
+  },
+  {
+   "beat": "local-sports",
+   "headline": "The national champions from Augusta",
+   "pitch": "The University of Maine at Augusta won the USCAA Division II national title last season and then came to Orono to play the flagship. A small-college program inside the same state system that won a national championship deserves its own story.",
+   "sources": [
+    "https://bangordailynews.com/2026/08/04/sports/college-basketball/umaine-mens-basketball-nonconference-schedule-2026-7-season"
+   ],
+   "still_to_check": "Dec. 1 result; UMA's roster, budget and where it plays home games."
+  }
+ ]
+}

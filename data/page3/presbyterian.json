@@ -1,0 +1,101 @@
+{
+ "key": "presbyterian",
+ "title": "Named for the Socks",
+ "dek": "Clinton's college took its nickname from a sportswriter's glance at the team's stockings and has been explaining it ever since.",
+ "style": {
+  "frame": "tape",
+  "ornament": "✽",
+  "stamp": "Small school, big room",
+  "cols": 2,
+  "accent": "#0060a9"
+ },
+ "blocks": [
+  {
+   "form": "bars",
+   "title": "A year in Clinton, priced",
+   "note": "A year at PC costs more than the median Clinton household takes in.",
+   "items": [
+    {
+     "label": "PC tuition and fees, 2026-27",
+     "value": 47560,
+     "show": "$47,560",
+     "src": "https://www.presby.edu/costs-and-aid/tuition-and-fees/"
+    },
+    {
+     "label": "Median household income, Clinton",
+     "value": 44522,
+     "show": "$44,522",
+     "src": "https://censusreporter.org/profiles/16000US4515295-clinton-sc/"
+    },
+    {
+     "label": "Per capita income, Clinton",
+     "value": 21030,
+     "show": "$21,030",
+     "src": "https://censusreporter.org/profiles/16000US4515295-clinton-sc/"
+    }
+   ]
+  },
+  {
+   "form": "list",
+   "title": "What a Blue Hose is, according to the record",
+   "items": [
+    {
+     "text": "A sock. In the early 1900s sportswriters called PC's teams the Blue Stockings, for the blue socks they wore.",
+     "src": "https://hottytoddy.com/2014/11/04/looking-to-presbyterian-what-is-a-blue-hose-anyway/"
+    },
+    {
+     "text": "A headline saving. Writers used stockings and hose interchangeably, and the shorter word fit the column.",
+     "src": "https://hottytoddy.com/2014/11/04/looking-to-presbyterian-what-is-a-blue-hose-anyway/"
+    },
+    {
+     "text": "A bit fiercer, supposedly. The college's 1982 centennial history says the name was cut to Blue Hose in 1954, presumably because it sounded fiercer.",
+     "src": "https://hottytoddy.com/2014/11/04/looking-to-presbyterian-what-is-a-blue-hose-anyway/"
+    },
+    {
+     "text": "Also, per the same history, a Presbyterian with strong puritan leanings. The athletic department does not dwell on this one.",
+     "src": "https://hottytoddy.com/2014/11/04/looking-to-presbyterian-what-is-a-blue-hose-anyway/"
+    },
+    {
+     "text": "Officially, since the student body adopted it in the 1950s, the school nickname. Today it is said to mean fierce Scottish warriors. The socks have not been consulted.",
+     "src": "https://hottytoddy.com/2014/11/04/looking-to-presbyterian-what-is-a-blue-hose-anyway/"
+    },
+    {
+     "text": "Not a garden hose. Please stop bringing that up at road games."
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A Clinton laundromat. A kilted Scottish warrior with a claymore leaning against the dryer sorts a basket of blue knee socks; a hand-lettered sign over the machines reads 'No starch on game days.'",
+   "caption": "\"Separate the fierce ones from the delicates.\""
+  }
+ ],
+ "design_ideas": [
+  "Bars drawn as blue knee socks hanging from a clothesline, longest to shortest.",
+  "Masking-tape frame with a tartan selvage along the bottom edge, in PC blue and porch sepia.",
+  "A tiny sock as the ornament between list items, the toe pointing to the next line."
+ ],
+ "pitches": [
+  {
+   "beat": "social-justice",
+   "headline": "Laurens County and ICE",
+   "pitch": "Fox Carolina's 2026 list of South Carolina agencies partnering with ICE includes the county around Clinton. How a 287(g) deal sits in a small college town of 7,676.",
+   "sources": [
+    "https://www.foxcarolina.com/2026/07/14/which-south-carolina-law-enforcement-agencies-partner-with-ice/"
+   ],
+   "still_to_check": "Which agency signed, when, and under which model; PC's international enrollment; effect on local families."
+  },
+  {
+   "beat": "community",
+   "headline": "A $47,560 Year in a $44,522 Town",
+   "pitch": "Clinton's poverty rate is 27.7 percent and its median household earns less than a year of PC tuition and fees. What the college gives back, in jobs, scholarships and tax terms, and what the town says it gets.",
+   "sources": [
+    "https://www.presby.edu/costs-and-aid/tuition-and-fees/",
+    "https://censusreporter.org/profiles/16000US4515295-clinton-sc/"
+   ],
+   "still_to_check": "PC's payroll, local scholarships, and PILOT or tax arrangements with the city."
+  }
+ ],
+ "stringer": "Lark",
+ "filed": "2026-12-05"
+}

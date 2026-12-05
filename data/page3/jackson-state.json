@@ -1,0 +1,101 @@
+{
+ "key": "jackson-state",
+ "stringer": "Marigold",
+ "filed": "2026-12-05",
+ "title": "Alexander Hall Keeps the Record",
+ "dek": "A women's dormitory, 28 seconds of gunfire and a record the university will not let go of.",
+ "style": {
+  "frame": "rule",
+  "ornament": "",
+  "stamp": "In memory: Gibbs and Green",
+  "cols": 1,
+  "accent": "#002147"
+ },
+ "blocks": [
+  {
+   "form": "ledger",
+   "title": "May 14 and 15, 1970",
+   "note": "From the Margaret Walker Center's account of the Gibbs-Green tragedy.",
+   "heads": [
+    "That night",
+    "The record"
+   ],
+   "items": [
+    {
+     "left": "Near midnight, Jackson city police and Mississippi highway patrolmen arrive with an armored carrier called the Thompson Tank.",
+     "right": "On the night of May 14, no students were protesting on campus.",
+     "src": "https://www.jsums.edu/margaretwalkercenter/gibbs-green-50th-commemoration-exhibit/the-gibbs-green-tragedy/"
+    },
+    {
+     "left": "They turn on Alexander Hall, a women's dormitory, and fire nearly 400 rounds of bullets and buckshot over 28 seconds.",
+     "right": "They later claim a sniper fired on them from the fourth floor. The claim has been fully debunked.",
+     "src": "https://www.jsums.edu/margaretwalkercenter/gibbs-green-50th-commemoration-exhibit/the-gibbs-green-tragedy/"
+    },
+    {
+     "left": "Phillip Gibbs, a junior in political science, married with two children, and James Green, a senior at nearby Jim Hill High School, are killed.",
+     "right": "No one was ever charged with their murders.",
+     "src": "https://www.jsums.edu/margaretwalkercenter/gibbs-green-50th-commemoration-exhibit/the-gibbs-green-tragedy/"
+    },
+    {
+     "left": "Twelve people are shot and survive. Dozens more are hurt by exploding glass and brick.",
+     "right": "The university keeps their story in its 50th commemoration exhibit.",
+     "src": "https://www.jsums.edu/margaretwalkercenter/gibbs-green-50th-commemoration-exhibit/the-gibbs-green-tragedy/"
+    }
+   ]
+  },
+  {
+   "form": "cw",
+   "title": "The Tigers this winter",
+   "items": [
+    {
+     "who": "Trey Johnson",
+     "arrow": "up",
+     "line": "Named head coach in April 2026. He was SWAC Player of the Year in 2006-07 and still holds the school's single-season scoring records, so the scouting report is personal.",
+     "src": "https://gojsutigers.com/news/2026/4/15/mens-basketball-trey-johnson-named-new-jackson-state-head-mens-basketball-coach.aspx"
+    },
+    {
+     "who": "Mo Williams",
+     "arrow": "flat",
+     "line": "Left for the Kentucky staff. The door was held for him politely.",
+     "src": "https://gojsutigers.com/news/2026/4/15/mens-basketball-trey-johnson-named-new-jackson-state-head-mens-basketball-coach.aspx"
+    },
+    {
+     "who": "Jackson's median home value",
+     "arrow": "down",
+     "line": "$110,200, which leaves room in the budget for a proper game-night outfit.",
+     "src": "https://censusreporter.org/profiles/16000US2836000-jackson-ms/"
+    },
+    {
+     "who": "Alcorn State",
+     "arrow": "down",
+     "line": "Purple, punctual and wrong about everything that matters, cordially."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Set the ledger on a plain white field with a single navy rule and no ornament; let the type carry it.",
+  "A pen drawing of Alexander Hall's facade across the head of the page, drawn straight on, no figures.",
+  "On May 15 each year, replace the stamp with the two names in small capitals, and drop the cw block for the day."
+ ],
+ "pitches": [
+  {
+   "beat": "social-justice",
+   "headline": "Where is the Thompson Tank?",
+   "pitch": "Jackson police brought an armored carrier called the Thompson Tank to Jackson State on May 14, 1970. Where it went afterward, who keeps it now and how the city tells its story would make a sharp, sourced piece.",
+   "sources": [
+    "https://www.jsums.edu/margaretwalkercenter/gibbs-green-50th-commemoration-exhibit/the-gibbs-green-tragedy/"
+   ],
+   "still_to_check": "The vehicle's later history from Jackson city records and the Mississippi Department of Archives and History."
+  },
+  {
+   "beat": "community",
+   "headline": "A scoring champion comes home to coach",
+   "pitch": "Trey Johnson set Jackson State's single-season scoring records and now runs the program. A profile on what returning means at an HBCU where the alumni fill the stands.",
+   "sources": [
+    "https://gojsutigers.com/news/2026/4/15/mens-basketball-trey-johnson-named-new-jackson-state-head-mens-basketball-coach.aspx"
+   ],
+   "still_to_check": "Contract terms; his record totals from the JSU record book."
+  }
+ ]
+}

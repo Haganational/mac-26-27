@@ -1,0 +1,143 @@
+{
+ "key": "abilene-christian",
+ "stringer": "Junebug",
+ "filed": "2026-12-05",
+ "title": "Gusts to 53-52, Indoors",
+ "dek": "Abilene's wind travels well. Ask Texas, which met it under a roof in Indianapolis.",
+ "style": {
+  "frame": "postcard",
+  "ornament": "✽",
+  "stamp": "Wind Advisory: Indianapolis",
+  "cols": 2,
+  "accent": "#4F2683"
+ },
+ "blocks": [
+  {
+   "form": "cw",
+   "title": "Conventional wisdom, March 20, 2021",
+   "note": "Readings taken at Lucas Oil Stadium, where the weather was said to be controlled.",
+   "items": [
+    {
+     "who": "Joe Pleasant at the line",
+     "arrow": "up",
+     "line": "A 58.8 percent foul shooter that season. Made both with 1.2 seconds left, then picked off Texas's last pass at midcourt.",
+     "src": "https://www.ksl.com/article/50130340"
+    },
+    {
+     "who": "Texas",
+     "arrow": "down",
+     "line": "Came in as Big 12 tournament champions for the first time. Left with 23 turnovers, the program's most in eight years.",
+     "src": "https://www.ksl.com/article/50130340"
+    },
+    {
+     "who": "Damien Daniels",
+     "arrow": "up",
+     "line": "Listed at 5-foot-7 and 140 pounds. Missed his first eight shots, then muscled in the three-point play that made it 50-47.",
+     "src": "https://www.ksl.com/article/50130340"
+    },
+    {
+     "who": "\"Little ol' Abilene Christian\"",
+     "arrow": "up",
+     "line": "Coach Joe Golding's phrase for his own school, offered right after it beat the flagship in their first meeting.",
+     "src": "https://www.ksl.com/article/50130340"
+    },
+    {
+     "who": "The roof at Lucas Oil Stadium",
+     "arrow": "flat",
+     "line": "Kept the weather out. Did not keep the Wildcats out."
+    }
+   ]
+  },
+  {
+   "form": "index",
+   "title": "The Abilene almanac",
+   "items": [
+    {
+     "label": "Shots fewer than Abilene Christian that Texas took that night",
+     "value": "27",
+     "src": "https://www.ksl.com/article/50130340"
+    },
+    {
+     "label": "Points Texas finished below its season scoring average",
+     "value": "23",
+     "src": "https://www.ksl.com/article/50130340"
+    },
+    {
+     "label": "Turnovers Texas committed, by coincidence the same number",
+     "value": "23",
+     "src": "https://www.ksl.com/article/50130340"
+    },
+    {
+     "label": "Abilene Christian's record after the game",
+     "value": "24-4",
+     "src": "https://www.ksl.com/article/50130340"
+    },
+    {
+     "label": "People in Abilene",
+     "value": "130,033",
+     "src": "https://censusreporter.org/profiles/16000US4801000-abilene-tx/"
+    },
+    {
+     "label": "Median age of an Abilene resident, in years",
+     "value": "32.8",
+     "src": "https://censusreporter.org/profiles/16000US4801000-abilene-tx/"
+    },
+    {
+     "label": "Veterans living in Abilene",
+     "value": "7,413",
+     "src": "https://censusreporter.org/profiles/16000US4801000-abilene-tx/"
+    },
+    {
+     "label": "Minutes in the average Abilene commute, wind permitting",
+     "value": "15.6",
+     "src": "https://censusreporter.org/profiles/16000US4801000-abilene-tx/"
+    },
+    {
+     "label": "ACU's annual tuition and student activity fee, 2027-28",
+     "value": "$49,250",
+     "src": "https://www.acu.edu/admissions-aid/undergraduate/tuition.html"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A TV weatherman in a purple blazer stands before a green-screen radar map of Indianapolis. A small purple storm spins inside a domed stadium; in the stands a Longhorn fan holds his hat on with both hands.",
+   "caption": "\"Scattered turnovers, heavy at midcourt, clearing at 1.2 seconds.\""
+  }
+ ],
+ "design_ideas": [
+  "Bend the arrows in the conventional wisdom column like a windsock, leaning east toward Indianapolis.",
+  "Faint weather-map isobars across the Silo's cream stock, with a purple H over Abilene.",
+  "A tiny anemometer as the ornament during March, spinning on hover.",
+  "Set the 1.2 in the index as a scoreboard clock face, red LED digits."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "Who was Moody, and what does the Coliseum owe him?",
+   "pitch": "ACU plays in Moody Coliseum, and the research desk could not find whom it is named for. A short arena history, with the building's cost and the family behind the name, fits the conference's arena series.",
+   "sources": [
+    "https://acusports.com/news/2026/7/17/mens-basketball-tanner-announces-2026-27-coaching-staff"
+   ],
+   "still_to_check": "Namesake, opening year and cost from ACU archives or the Abilene Reporter-News."
+  },
+  {
+   "beat": "local-sports",
+   "headline": "Five years after Indianapolis",
+   "pitch": "The 2021 upset of Texas was the program's first NCAA tournament win. Where the players and coach Joe Golding went, and what the win did for recruiting and the arena, makes a good anniversary piece in March.",
+   "sources": [
+    "https://www.ksl.com/article/50130340"
+   ],
+   "still_to_check": "Current whereabouts of the 2021 roster and staff; any attendance or donation bump ACU will put on the record."
+  },
+  {
+   "beat": "community",
+   "headline": "The base and the town",
+   "pitch": "The city's own financial report reportedly lists Dyess Air Force Base as Abilene's largest employer. A look at how a base town fills a college gym, and who drives in from Dyess on game nights.",
+   "sources": [
+    "https://censusreporter.org/profiles/16000US4801000-abilene-tx/"
+   ],
+   "still_to_check": "Employer figure from the City of Abilene ACFR (the brief only had it secondhand); base-community ticket programs from ACU."
+  }
+ ]
+}

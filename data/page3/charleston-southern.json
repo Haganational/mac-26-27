@@ -1,0 +1,127 @@
+{
+ "key": "charleston-southern",
+ "title": "Eight Rows of Chair Backs and a Ship in the Floor",
+ "dek": "A city of 126,015 and a field house of 881 seats, with a pirate ship stained into center court.",
+ "style": {
+  "frame": "box",
+  "ornament": "✠",
+  "stamp": "General admission past row eight",
+  "cols": 2,
+  "accent": "#002855"
+ },
+ "blocks": [
+  {
+   "form": "index",
+   "title": "The Bucs Dome, counted",
+   "items": [
+    {
+     "label": "Seats in the CSU Field House, known around campus as the Bucs Dome",
+     "value": "881",
+     "src": "https://www.stadiumjourney.com/stadiums/buccaneer-fieldhouse-charleston-southern-buccaneers"
+    },
+    {
+     "label": "Its place among Division I arenas, counting up from the smallest",
+     "value": "Second",
+     "src": "https://www.stadiumjourney.com/stadiums/buccaneer-fieldhouse-charleston-southern-buccaneers"
+    },
+    {
+     "label": "North Charleston residents for every seat in the building",
+     "value": "143",
+     "src": "https://censusreporter.org/profiles/16000US4550875-north-charleston-sc/"
+    },
+    {
+     "label": "Rows of chair-back seats, all of them on one side of the court",
+     "value": "8",
+     "src": "https://www.stadiumjourney.com/stadiums/buccaneer-fieldhouse-charleston-southern-buccaneers"
+    },
+    {
+     "label": "Price of a hot dog at the building's one concession stand, on Stadium Journey's visit",
+     "value": "$3",
+     "src": "https://www.stadiumjourney.com/stadiums/buccaneer-fieldhouse-charleston-southern-buccaneers"
+    },
+    {
+     "label": "NCAA Tournaments the Buccaneers have played in",
+     "value": "1",
+     "src": "https://www.stadiumjourney.com/stadiums/buccaneer-fieldhouse-charleston-southern-buccaneers"
+    },
+    {
+     "label": "Seed Charleston Southern drew for that one, in 1997, against No. 2 UCLA at the Palace of Auburn Hills",
+     "value": "15",
+     "src": "https://dailybruin.com/1997/03/12/bruins-begin-ncaa-tournament"
+    },
+    {
+     "label": "Three-pointers the 1997 Bucs had tried by then, a number UCLA's coach brought up unprompted",
+     "value": "276",
+     "src": "https://dailybruin.com/1997/03/12/bruins-begin-ncaa-tournament"
+    },
+    {
+     "label": "Score that season at South Carolina, the win the Daily Bruin called the Bucs' biggest",
+     "value": "85-81",
+     "src": "https://dailybruin.com/1997/03/12/bruins-begin-ncaa-tournament"
+    }
+   ]
+  },
+  {
+   "form": "list",
+   "title": "House rules for the Bucs Dome",
+   "items": [
+    {
+     "text": "Come early if you care where you sit. Past the eight reserved rows, every seat is general admission bleacher.",
+     "src": "https://www.stadiumjourney.com/stadiums/buccaneer-fieldhouse-charleston-southern-buccaneers"
+    },
+    {
+     "text": "When the pep band plays the spiritual \"I'm So Glad,\" sway. Visitors may hum.",
+     "src": "https://www.stadiumjourney.com/stadiums/buccaneer-fieldhouse-charleston-southern-buccaneers"
+    },
+    {
+     "text": "The pirate ship at center court is stained into the wood, with the crossed swords on its sails. Do not attempt to board.",
+     "src": "https://www.stadiumjourney.com/stadiums/buccaneer-fieldhouse-charleston-southern-buccaneers"
+    },
+    {
+     "text": "Big-conference guests and the local rivals get a bigger building nearby. The Dome is for family.",
+     "src": "https://www.stadiumjourney.com/stadiums/buccaneer-fieldhouse-charleston-southern-buccaneers"
+    },
+    {
+     "text": "Take I-26 to Exit 205. Parking is free, which is the last free thing in greater Charleston.",
+     "src": "https://www.stadiumjourney.com/stadiums/buccaneer-fieldhouse-charleston-southern-buccaneers"
+    },
+    {
+     "text": "If you can hear the coach's instructions from your seat, you are not thereby invited to add your own."
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A pirate captain in a tricorn hat, parrot on his shoulder, stands at the Field House ticket window waving a treasure map. The attendant points him toward the plastic bleachers behind the basket.",
+   "caption": "\"Sir, the plank is general admission.\""
+  }
+ ],
+ "design_ideas": [
+  "Print the index on a wood-grain field with a faint pirate-ship stain in the center, as on the real floor.",
+  "Number each index line like a bleacher row, and stop the chair-back shading at row eight.",
+  "A little sepia porch rocker on the deck of the ship, so the Front Porch stock carries over to the Lowcountry."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "Sixty Years in the Bucs Dome",
+   "pitch": "Charleston Southern still plays in an on-campus field house of 881 seats in a city of more than 126,000. A portrait of one of the smallest homes in Division I, and the case for and against building bigger.",
+   "sources": [
+    "https://www.stadiumjourney.com/stadiums/buccaneer-fieldhouse-charleston-southern-buccaneers",
+    "https://censusreporter.org/profiles/16000US4550875-north-charleston-sc/"
+   ],
+   "still_to_check": "Opening year (1965 is reported), any arena plans or fundraising from CSU, and the current rank among D-I arenas by capacity."
+  },
+  {
+   "beat": "local-sports",
+   "headline": "The Larrick Brothers, Twenty-Nine Years On",
+   "pitch": "In 1997 Brett Larrick led the Bucs in scoring and his younger brother Adam ran the point when the starter went down, and Charleston Southern made its only NCAA trip. Where the 1997 team is now and what that run meant in North Charleston.",
+   "sources": [
+    "https://dailybruin.com/1997/03/12/bruins-begin-ncaa-tournament"
+   ],
+   "still_to_check": "Final score against UCLA, the players' consent to be interviewed, and the CSU record book."
+  }
+ ],
+ "stringer": "Lark",
+ "filed": "2026-12-05"
+}

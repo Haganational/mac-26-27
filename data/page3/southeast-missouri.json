@@ -1,0 +1,119 @@
+{
+ "key": "southeast-missouri",
+ "stringer": "Skeeter",
+ "filed": "2026-12-05",
+ "title": "Gauge Reading at the Themis Street Gate",
+ "dek": "Cape Girardeau keeps its calendar in feet of Mississippi.",
+ "style": {
+  "frame": "tape",
+  "ornament": "☙",
+  "stamp": "River at 12.89 ft, 2 a.m.",
+  "cols": 1,
+  "accent": "#c8102e"
+ },
+ "blocks": [
+  {
+   "form": "bars",
+   "title": "The river's best nights at Cape Girardeau, in feet",
+   "note": "National Weather Service gauge. Minor flood stage is 32 feet; this morning the river sat well below the painted wall.",
+   "items": [
+    {
+     "label": "January 2016, the record",
+     "value": 48.86,
+     "show": "48.86",
+     "src": "https://api.water.noaa.gov/nwps/v1/gauges/CPGM7"
+    },
+    {
+     "label": "August 1993",
+     "value": 48.49,
+     "show": "48.49",
+     "src": "https://api.water.noaa.gov/nwps/v1/gauges/CPGM7"
+    },
+    {
+     "label": "May 1995",
+     "value": 47.0,
+     "show": "47.00",
+     "src": "https://api.water.noaa.gov/nwps/v1/gauges/CPGM7"
+    },
+    {
+     "label": "June 2019",
+     "value": 46.36,
+     "show": "46.36",
+     "src": "https://api.water.noaa.gov/nwps/v1/gauges/CPGM7"
+    },
+    {
+     "label": "May 2011",
+     "value": 46.28,
+     "show": "46.28",
+     "src": "https://api.water.noaa.gov/nwps/v1/gauges/CPGM7"
+    },
+    {
+     "label": "Dec. 5, 2026, 2 a.m.",
+     "value": 12.89,
+     "show": "12.89",
+     "src": "https://api.water.noaa.gov/nwps/v1/gauges/CPGM7"
+    }
+   ]
+  },
+  {
+   "form": "talk",
+   "title": "Talk of Water Street",
+   "paras": [
+    "The floodwall keeps the Mississippi out of downtown, and for years it kept some of downtown unhappy; local historians told the Southeast Missourian it was once a point of contention. Then came the Mississippi River Tales mural, a painted timeline of the town on the wall's face. One of its panels shows the late Rep. Bill Emerson, whose widow, Jo Ann Emerson, helped find the money.",
+    "The Weather Service keeps its own schedule for the wall. At 36 feet the Themis Street gate closes, at 38 the Broadway gate, at 43 North Main. The mural's 10th anniversary party was held in the lot at Water and Themis, which on a high enough day is on the river's side of the argument."
+   ],
+   "sources": [
+    "https://www.semissourian.com/news/event-to-commemorate-floodwall-murals-10th-anniversary-2212663",
+    "https://api.water.noaa.gov/nwps/v1/gauges/CPGM7"
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "Chronicle want ads",
+   "items": [
+    {
+     "head": "FOR RENT",
+     "text": "Downtown loft, river view varies by season. Landlord posts the gate schedule on the fridge."
+    },
+    {
+     "head": "WANTED",
+     "text": "Muralist for touch-ups. Must work well in front of an audience of barges."
+    },
+    {
+     "head": "SWAP",
+     "text": "Sandbags, gently used, for two seats at the Show Me Center. Will deliver either."
+    },
+    {
+     "head": "NOTICE",
+     "text": "To our friends in Edwardsville: we remember. The river remembers longer and keeps better records."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Run a thin vertical river gauge down the page's edge, marked at 32, 36, 38 and 43 feet, with today's level as a red tick.",
+  "Make the stamp a strip of masking tape with the morning's stage written on it in grease pencil, updated nightly from the gauge.",
+  "Behind the bars, a faint line drawing of the floodwall with its mural panels as blank rectangles."
+ ],
+ "pitches": [
+  {
+   "beat": "community",
+   "headline": "Who Closes the Gate",
+   "pitch": "The Weather Service lists the stages at which Cape's floodgates close. Profile the crew that closes them, the drills, the cost, and what downtown merchants do on a 36-foot day. River towns are this league's whole identity.",
+   "sources": [
+    "https://api.water.noaa.gov/nwps/v1/gauges/CPGM7",
+    "https://www.semissourian.com/news/event-to-commemorate-floodwall-murals-10th-anniversary-2212663"
+   ],
+   "still_to_check": "Who operates the gates (city or Corps of Engineers), the last time each closed, and maintenance budgets."
+  },
+  {
+   "beat": "architecture",
+   "headline": "Painting the Wall That Divided Downtown",
+   "pitch": "The mural turned a resented wall into a postcard. A look at who painted it, who paid, the 26 new interpretation boards, and how it has held up.",
+   "sources": [
+    "https://www.semissourian.com/news/event-to-commemorate-floodwall-murals-10th-anniversary-2212663"
+   ],
+   "still_to_check": "Construction year of the floodwall and the mural's upkeep budget, from city records and the Southeast Missourian archive."
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "key": "navy",
+ "stringer": "Bartholomew",
+ "filed": "2026-12-05",
+ "title": "Ten Dollars of Light on the Seawall",
+ "dek": "The Yard keeps its own almanac: a hanging in effigy, a goat, a helmet and a dairy farm closed over a quarter.",
+ "style": {
+  "frame": "rule",
+  "ornament": "⁂",
+  "stamp": "Logged at Windmill Point",
+  "cols": 2,
+  "accent": "#00205b"
+ },
+ "blocks": [
+  {
+   "form": "timeline",
+   "title": "From the Academy's own log",
+   "items": [
+    {
+     "year": "1845",
+     "text": "The school opens on Oct. 10 at Fort Severn with seven professors and about 50 midshipmen.",
+     "src": "https://www.usna.edu/USNAHistory/timeline.php"
+    },
+    {
+     "year": "1848",
+     "text": "Professor Henry Lockwood is hanged in effigy from the flagstaff for inventing midshipman parades.",
+     "src": "https://www.usna.edu/USNAHistory/timeline.php"
+    },
+    {
+     "year": "1878",
+     "text": "Albert Michelson measures the speed of light along the seawall with about $10 worth of apparatus.",
+     "src": "https://www.usna.edu/USNAHistory/timeline.php"
+    },
+    {
+     "year": "1893",
+     "text": "Bill the Goat debuts as mascot, and Midshipman Joseph Reeves invents the first football helmet.",
+     "src": "https://www.usna.edu/USNAHistory/timeline.php"
+    },
+    {
+     "year": "1998",
+     "text": "The Academy closes its dairy farm to save 25 cents a gallon on milk.",
+     "src": "https://www.usna.edu/USNAHistory/timeline.php"
+    },
+    {
+     "year": "2009",
+     "text": "David Robinson, Class of 1987, becomes the first service academy basketball alumnus in the Basketball Hall of Fame.",
+     "src": "https://www.usna.edu/USNAHistory/timeline.php"
+    }
+   ]
+  },
+  {
+   "form": "bars",
+   "title": "Seats, compared",
+   "note": "Army's figure is the most fans it has ever fit in Christl Arena.",
+   "items": [
+    {
+     "label": "Navy-Marine Corps Memorial Stadium",
+     "value": 34000,
+     "show": "34,000",
+     "src": "https://www.usna.edu/BlueAndGoldBook/athletics.php"
+    },
+    {
+     "label": "Alumni Hall, completed 1991",
+     "value": 5710,
+     "show": "5,710",
+     "src": "https://www.usna.edu/BlueAndGoldBook/athletics.php"
+    },
+    {
+     "label": "Christl Arena's record crowd, West Point",
+     "value": 5326,
+     "show": "5,326",
+     "src": "https://www.westpointaog.org/news/army-mens-basketball-sees-historic-night-hosting-duke-mike-krzyzewski-69/"
+    },
+    {
+     "label": "Naval Academy Chapel",
+     "value": 1600,
+     "show": "1,600",
+     "src": "https://www.usna.edu/USNAHistory/timeline.php"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "Bill the Goat stands at attention on the seawall in an 1893 leather football helmet, chin strap buckled, as a midshipman with a stopwatch times a flashlight beam across the Severn.",
+   "caption": "\"Speed of light, confirmed. Speed of goat, under review.\""
+  }
+ ],
+ "design_ideas": [
+  "Rule the timeline like a ship's deck log, with columns for date, entry and initials, in navy ink on cream.",
+  "Signal flags spelling BEAT ARMY across the top margin during Army-Navy week.",
+  "A small brass compass rose as the bar chart's axis mark."
+ ],
+ "pitches": [
+  {
+   "beat": "architecture",
+   "headline": "The chapel over John Paul Jones",
+   "pitch": "The Naval Academy Chapel, its cornerstone laid by Admiral Dewey in 1904, holds John Paul Jones in its crypt. A look at the building and how it anchors the Yard along the seawall.",
+   "sources": [
+    "https://www.usna.edu/USNAHistory/timeline.php"
+   ],
+   "still_to_check": "Architect and restoration history, from USNA facilities and the Maryland Historical Trust."
+  },
+  {
+   "beat": "social-justice",
+   "headline": "Wesley Brown and the Class of 1980",
+   "pitch": "Wesley A. Brown became the first African-American graduate in 1949, and 81 women entered with the Class of 1980. How the Academy's athletic programs have reflected, or lagged, those milestones.",
+   "sources": [
+    "https://www.usna.edu/USNAHistory/timeline.php"
+   ],
+   "still_to_check": "Current demographic data and any recent changes to admissions policy, from USNA and Defense Department records."
+  }
+ ]
+}

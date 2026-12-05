@@ -1,0 +1,138 @@
+{
+ "key": "colgate",
+ "stringer": "Bartholomew",
+ "filed": "2026-12-05",
+ "title": "Thirteen Things Hamilton Knows",
+ "dek": "Founded by thirteen men with thirteen dollars, and still counting in thirteens.",
+ "style": {
+  "frame": "ledgerline",
+  "ornament": "§",
+  "stamp": "13 Oak Drive, Hamilton, N.Y.",
+  "cols": 1,
+  "accent": "#821019"
+ },
+ "blocks": [
+  {
+   "form": "list",
+   "title": "Thirteen things Hamilton knows",
+   "items": [
+    {
+     "text": "In 1817, 13 men met in the frontier settlement of Hamilton and founded the Baptist Education Society of the State of New York.",
+     "src": "https://www.colgate.edu/about/who-we-are/university-history"
+    },
+    {
+     "text": "They are said to have backed it with 13 dollars and 13 prayers, which is why 13 is the lucky number here.",
+     "src": "https://www.colgate.edu/about/who-we-are/university-history"
+    },
+    {
+     "text": "The university's address is 13 Oak Drive. No one in the village calls this a coincidence.",
+     "src": "https://www.colgate.edu/about/who-we-are/university-history"
+    },
+    {
+     "text": "Tuition and the activity fee for 2026-27 come to $77,290, or about 5,945 founding treasuries.",
+     "src": "https://www.colgate.edu/node/9966"
+    },
+    {
+     "text": "Mabel Dart, the first full-time female student, enrolled in 1878, when the school was called Madison, and stayed through 1882.",
+     "src": "https://www.colgate.edu/about/who-we-are/university-history"
+    },
+    {
+     "text": "The median age in the village is 20.4.",
+     "src": "https://censusreporter.org/profiles/16000US3631709-hamilton-ny/"
+    },
+    {
+     "text": "The median household income is $66,750, and the median home is worth $264,200.",
+     "src": "https://censusreporter.org/profiles/16000US3631709-hamilton-ny/"
+    },
+    {
+     "text": "Workers average 14.5 minutes to the job, plowing included.",
+     "src": "https://censusreporter.org/profiles/16000US3631709-hamilton-ny/"
+    },
+    {
+     "text": "Matt Langel coaches the Raiders, who are expected to win. Expected is a different word from lucky.",
+     "src": "https://colgateathletics.com/news/2026/6/16/mens-basketball-mens-basketball-announces-incoming-class.aspx"
+    },
+    {
+     "text": "Thirteen prayers seemed like plenty in 1817. Ask again in March."
+    },
+    {
+     "text": "Snow in Hamilton is not news. Snow stopping is news."
+    },
+    {
+     "text": "Nobody schedules anything important on the 12th."
+    },
+    {
+     "text": "The thirteenth item on a Colgate list is the lucky one. This is it."
+    }
+   ]
+  },
+  {
+   "form": "bars",
+   "title": "Hamilton, counted",
+   "note": "Residents and veterans from the Census; the rest from the university.",
+   "items": [
+    {
+     "label": "Village residents",
+     "value": 4370,
+     "show": "4,370",
+     "src": "https://censusreporter.org/profiles/16000US3631709-hamilton-ny/"
+    },
+    {
+     "label": "Trees on campus, estimated",
+     "value": 2300,
+     "show": "2,300",
+     "src": "https://www.colgate.edu/about/who-we-are/university-history"
+    },
+    {
+     "label": "Campus acres",
+     "value": 575,
+     "show": "575",
+     "src": "https://www.colgate.edu/about/who-we-are/university-history"
+    },
+    {
+     "label": "Campus buildings",
+     "value": 88,
+     "show": "88",
+     "src": "https://www.colgate.edu/about/who-we-are/university-history"
+    },
+    {
+     "label": "Veterans in the village",
+     "value": 61,
+     "show": "61",
+     "src": "https://censusreporter.org/profiles/16000US3631709-hamilton-ny/"
+    },
+    {
+     "label": "Founders' dollars, 1817",
+     "value": 13,
+     "show": "$13",
+     "src": "https://www.colgate.edu/about/who-we-are/university-history"
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Number the list in a column of 13 maroon tally marks, the last one struck through in gold.",
+  "Border the page with 13 thin stripes, a nod to the shield the Raiders wear.",
+  "On any Friday the 13th, flip the bar chart upside down and change the stamp to 'Lucky day in Hamilton'."
+ ],
+ "pitches": [
+  {
+   "beat": "community",
+   "headline": "The village that is mostly sophomores",
+   "pitch": "Hamilton's median age is 20.4 and it has 61 veterans. How a village of 4,370 runs its fire department, its plows and its school board when most of its residents leave every May.",
+   "sources": [
+    "https://censusreporter.org/profiles/16000US3631709-hamilton-ny/"
+   ],
+   "still_to_check": "Village budget and volunteer counts, from the Village of Hamilton; how the Census counts Colgate students."
+  },
+  {
+   "beat": "architecture",
+   "headline": "Eighty-eight buildings on a hill",
+   "pitch": "Colgate counts 88 buildings and 2,300 trees on 575 acres. A walking tour of the hill's stone with the archivists, ending at Cotterell Court.",
+   "sources": [
+    "https://www.colgate.edu/about/who-we-are/university-history"
+   ],
+   "still_to_check": "Building dates and architects, from Colgate Special Collections."
+  }
+ ]
+}

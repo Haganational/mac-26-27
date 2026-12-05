@@ -1,0 +1,104 @@
+{
+ "key": "delaware-state",
+ "stringer": "Odessa",
+ "filed": "2026-12-05",
+ "title": "Ninety-Five and a Quarter Acres, North of Dover",
+ "dek": "The founding board's books, read aloud in the capital.",
+ "style": {
+  "frame": "ledgerline",
+  "ornament": "❧",
+  "stamp": "Minutes of Aug. 24, 1891",
+  "cols": 1,
+  "accent": "#C8102E"
+ },
+ "blocks": [
+  {
+   "form": "ledger",
+   "title": "The first board's books",
+   "heads": [
+    "What the board bought",
+    "What it cost"
+   ],
+   "items": [
+    {
+     "left": "A 95¼-acre farm just north of Dover, purchased Aug. 24, 1891",
+     "right": "$4,400",
+     "src": "https://www.desu.edu/news/2020/06/dsu-history-series-first-few-years-board-trustees"
+    },
+    {
+     "left": "A first president, Wesley P. Webb, hired Aug. 7, 1891",
+     "right": "$1,000 a year",
+     "src": "https://www.desu.edu/news/2020/06/dsu-history-series-first-few-years-board-trustees"
+    },
+    {
+     "left": "Textbooks for every student",
+     "right": "Free of charge",
+     "src": "https://www.desu.edu/news/2020/06/dsu-history-series-first-few-years-board-trustees"
+    },
+    {
+     "left": "Tuition for a Delawarean, until the mid-1900s",
+     "right": "Nothing. Only out-of-state students paid.",
+     "src": "https://www.desu.edu/news/2020/06/dsu-history-series-first-few-years-board-trustees"
+    },
+    {
+     "left": "Tuition and mandatory fees for a Delawarean, 2026-27",
+     "right": "$11,789",
+     "src": "https://www.desu.edu/admissions/financial-aid/tuition-fees"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "Summer, 1891. A horse and buggy carrying six trustees in frock coats is stopped at a farm gate north of Dover. One holds an open ledger; a cow watches from the fence.",
+   "caption": "\"Throw in the cow and we'll call it a college.\""
+  },
+  {
+   "form": "list",
+   "title": "Small-state rules",
+   "items": [
+    {
+     "text": "Of 22 students listed for 1892-93, only two came from outside Delaware. Recruit close to home.",
+     "src": "https://www.desu.edu/news/2020/06/dsu-history-series-first-few-years-board-trustees"
+    },
+    {
+     "text": "The school's first name was the Delaware College for Colored Students. The General Assembly changed it in January 1893 to stop people confusing it with Delaware College in Newark. Little states mind their labels.",
+     "src": "https://www.desu.edu/news/2020/06/dsu-history-series-first-few-years-board-trustees"
+    },
+    {
+     "text": "Henry Conrad kept the books for the first board. A dining hall carries his name. Feed your treasurer.",
+     "src": "https://www.desu.edu/news/2020/06/dsu-history-series-first-few-years-board-trustees"
+    },
+    {
+     "text": "Dover is a city of 39,837. Every one of them is a prospective season-ticket holder.",
+     "src": "https://censusreporter.org/profiles/16000US1021200-dover-de/"
+    },
+    {
+     "text": "The bigger the opponent, the better the sting."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Rule the whole page as a 19th-century minute book, with a red margin line and the ledger set in copperplate.",
+  "A tiny hornet as the ornament, perched on the ¼ in the title.",
+  "Print the cartoon as a sepia tintype in a brass-corner frame."
+ ],
+ "pitches": [
+  {
+   "beat": "social-justice",
+   "headline": "The bus stop in Georgia, two years on",
+   "pitch": "In April 2024 a sheriff's deputy in Georgia stopped and searched the Delaware State women's lacrosse team bus, and the university protested. Where the complaint and any review stand now, and what the players say looking back.",
+   "sources": [],
+   "still_to_check": "Everything: dates, county, the university's statement, any federal or state review and its outcome, from DSU and court or agency records."
+  },
+  {
+   "beat": "architecture",
+   "headline": "The farmhouse that became a college",
+   "pitch": "The board bought a farm in 1891 for $4,400. Which farm buildings survive, and how the first hall on the land is used now.",
+   "sources": [
+    "https://www.desu.edu/news/2020/06/dsu-history-series-first-few-years-board-trustees"
+   ],
+   "still_to_check": "Loockerman Hall's history and National Register listing, from the National Park Service and DSU archives."
+  }
+ ]
+}

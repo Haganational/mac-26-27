@@ -1,0 +1,103 @@
+{
+ "key": "ut-martin",
+ "stringer": "Skeeter",
+ "filed": "2026-12-05",
+ "title": "Room 461, Clement Hall",
+ "dek": "Martin's most famous graduate got the letter that changed her life at a dormitory address. The town kept the rest of her.",
+ "style": {
+  "frame": "box",
+  "ornament": "●",
+  "stamp": "Special delivery, spring 1974",
+  "cols": 2,
+  "accent": "#0e1c59"
+ },
+ "blocks": [
+  {
+   "form": "superlatives",
+   "title": "Class of 1974",
+   "items": [
+    {
+     "award": "Most likely to coach in Knoxville",
+     "who": "Pat Head Summitt",
+     "line": "The offer to coach Tennessee's women reached her by letter, in Room 461 of Clement Hall, in her final semester.",
+     "src": "https://campusscene.utm.edu/?p=1108"
+    },
+    {
+     "award": "Most points",
+     "who": "Pat Head Summitt, again",
+     "line": "Left as the program's all-time leading scorer with 1,405 points.",
+     "src": "https://campusscene.utm.edu/?p=1108"
+    },
+    {
+     "award": "Best record",
+     "who": "The Pacers, 1970-74",
+     "line": "64-30 under coach Nadine Gearin, before anyone called them Skyhawks.",
+     "src": "https://campusscene.utm.edu/?p=1108"
+    },
+    {
+     "award": "Most passport stamps",
+     "who": "Summitt, in Montreal",
+     "line": "Co-captain of the U.S. team that won silver at the 1976 Olympics, then coach of the 1984 team.",
+     "src": "https://campusscene.utm.edu/?p=1108"
+    },
+    {
+     "award": "Most exactly paid",
+     "who": "Jeremy Shulman",
+     "line": "The men's coach's base salary is $181,131.60 under a contract amendment effective July 1, 2025. Somebody counted the dimes.",
+     "src": "https://tennessee.edu/wp-content/uploads/2026/08/Jeremy-Shulman-Amendment-1-9500158255.pdf"
+    }
+   ]
+  },
+  {
+   "form": "talk",
+   "title": "From the archives",
+   "paras": [
+    "Martin keeps Pat Summitt in plain view. Her retired No. 55 hangs in the rafters of the Elam Center, the floor carries her name, so does the street leading to the building, and there is a statue outside the main entrance. What is left of her college career sits in a box in Special Collections, and the campus magazine calls the pieces treasured artifacts.",
+    "She coached the Lady Vols for 38 years, with 18 Final Fours and 112 NCAA Tournament wins. Martin, a town of 10,915 with a median age of 24.5, would like it noted where the letter was delivered."
+   ],
+   "sources": [
+    "https://campusscene.utm.edu/?p=1108",
+    "https://censusreporter.org/profiles/16000US4746240-martin-tn/"
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A campus mail carrier in 1974 slips an envelope under the door of Room 461. Behind him, down the dormitory hall, a line of athletic directors from other schools waits with their own envelopes.",
+   "caption": "“Knoxville beat you here. Take a number.”"
+  }
+ ],
+ "design_ideas": [
+  "Frame the superlatives as a 1974 yearbook page, with a faded halftone square for each honoree.",
+  "Use an airmail envelope border, navy and orange stripes, around the cartoon.",
+  "A small soybean sprig as a secondary ornament during Soybean Festival week, swapped back after."
+ ],
+ "pitches": [
+  {
+   "beat": "anti-corruption",
+   "headline": "The Contract With the Blank Dates",
+   "pitch": "The University of Tennessee system posts coaching contracts online, which is good. Jeremy Shulman's amendment, effective July 1, 2025, appears with signature dates left blank. A look at how the system documents and publishes coaching pay across its campuses.",
+   "sources": [
+    "https://tennessee.edu/wp-content/uploads/2026/08/Jeremy-Shulman-Amendment-1-9500158255.pdf"
+   ],
+   "still_to_check": "Whether a fully executed copy exists; what other UT campus contracts look like; incentive clauses."
+  },
+  {
+   "beat": "community",
+   "headline": "A College Town at 26 Percent",
+   "pitch": "Census figures put Martin's poverty rate at 26.3 percent with a median age of 24.5. How much is student households, and what the university does for Weakley County beyond the Soybean Festival weekend.",
+   "sources": [
+    "https://censusreporter.org/profiles/16000US4746240-martin-tn/"
+   ],
+   "still_to_check": "County-level figures and the university's economic impact study, if any."
+  },
+  {
+   "beat": "arena",
+   "headline": "Who Was Tom Elam?",
+   "pitch": "The Elam Center honors a UT trustee and his wife, and the floor inside honors Summitt. A building profile: when it opened, what it was first called, what the names mean.",
+   "sources": [
+    "https://campusscene.utm.edu/?p=1108"
+   ],
+   "still_to_check": "Opening year and original name from UTM's structural history page; Elam's trustee record."
+  }
+ ]
+}

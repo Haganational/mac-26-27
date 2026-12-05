@@ -1,0 +1,118 @@
+{
+ "key": "holy-cross",
+ "stringer": "Bartholomew",
+ "filed": "2026-12-05",
+ "title": "Worcester Went to the Garden",
+ "dek": "Three nights at Madison Square Garden in March 1947, and a hill in Worcester that never quite came down.",
+ "style": {
+  "frame": "rule",
+  "ornament": "✽",
+  "stamp": "Booth by the window, 1947",
+  "cols": 2,
+  "accent": "#602d89"
+ },
+ "blocks": [
+  {
+   "form": "timeline",
+   "title": "March 1947, and after",
+   "items": [
+    {
+     "year": "March 20, 1947",
+     "text": "Holy Cross 55, Navy 47, at Madison Square Garden. It is the college's first postseason game.",
+     "src": "https://static.goholycross.com/sports/m-basketball/archives/1947ncaa.pdf"
+    },
+    {
+     "year": "March 22, 1947",
+     "text": "Holy Cross 60, City College of New York 45. George Kaftan scores 30, then second best in NCAA tournament history.",
+     "src": "https://static.goholycross.com/sports/m-basketball/archives/1947ncaa.pdf"
+    },
+    {
+     "year": "March 25, 1947",
+     "text": "Holy Cross 58, Oklahoma 47, before a sellout of 18,445. The Crusaders are the first Eastern team to win the NCAA title.",
+     "src": "https://static.goholycross.com/sports/m-basketball/archives/1947ncaa.pdf"
+    },
+    {
+     "year": "1975-76",
+     "text": "First season in the Hart Center. Holy Cross goes 13-1 at home.",
+     "src": "https://static.goholycross.com/custompages/sports/m-basketball/2015-2016/15-16-hc-mbb-fb.pdf"
+    },
+    {
+     "year": "2014-15",
+     "text": "The Hart Center record stands at 356-146, a .709 clip, after 40 seasons.",
+     "src": "https://static.goholycross.com/custompages/sports/m-basketball/2015-2016/15-16-hc-mbb-fb.pdf"
+    }
+   ]
+  },
+  {
+   "form": "index",
+   "title": "The box score, reread",
+   "items": [
+    {
+     "label": "Points Bob Cousy scored in the 1947 title game",
+     "value": "2, both free throws",
+     "src": "https://static.goholycross.com/sports/m-basketball/archives/1947ncaa.pdf"
+    },
+    {
+     "label": "Points George Kaftan scored in the three games",
+     "value": "63",
+     "src": "https://static.goholycross.com/sports/m-basketball/archives/1947ncaa.pdf"
+    },
+    {
+     "label": "Oklahoma's halftime lead in the final",
+     "value": "31-28",
+     "src": "https://static.goholycross.com/sports/m-basketball/archives/1947ncaa.pdf"
+    },
+    {
+     "label": "Seats in the Hart Center",
+     "value": "3,600",
+     "src": "https://static.goholycross.com/custompages/sports/m-basketball/2015-2016/15-16-hc-mbb-fb.pdf"
+    },
+    {
+     "label": "Holy Cross record against Army at the Hart Center through 2014-15",
+     "value": "32-6",
+     "src": "https://static.goholycross.com/custompages/sports/m-basketball/2015-2016/15-16-hc-mbb-fb.pdf"
+    },
+    {
+     "label": "Worcester residents born outside the U.S.",
+     "value": "30.5 percent",
+     "src": "https://censusreporter.org/profiles/16000US2582000-worcester-ma/"
+    },
+    {
+     "label": "People in Worcester",
+     "value": "211,289",
+     "src": "https://censusreporter.org/profiles/16000US2582000-worcester-ma/"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A Worcester lunch-car diner at 6 a.m. Over the grill hangs a yellowed 1947 box score, a circle drawn in grease pencil around Bob Cousy's line: 0 field goals, 2 free throws, 2 points.",
+   "caption": "\"Everybody starts at the end of the bench. Two eggs?\""
+  }
+ ],
+ "design_ideas": [
+  "Set the timeline on a diner check pad, each date written in as an order with the score as the total.",
+  "Reprint the 1947 championship box score as a faint watermark under the index, Cousy's line underlined in purple.",
+  "Use a small steel lunch-car silhouette as the end mark of each block."
+ ],
+ "pitches": [
+  {
+   "beat": "local-sports",
+   "headline": "The 1947 team's Worcester",
+   "pitch": "Holy Cross won the 1947 NCAA title at Madison Square Garden before 18,445 people, with Bob Cousy scoring two points in the final. Where the team ate, lived and celebrated in Worcester, told through the city's surviving lunch-car diners.",
+   "sources": [
+    "https://static.goholycross.com/sports/m-basketball/archives/1947ncaa.pdf"
+   ],
+   "still_to_check": "Homecoming celebration accounts from the Worcester Telegram archive; which diners date to 1947."
+  },
+  {
+   "beat": "community",
+   "headline": "A third of Worcester was born somewhere else",
+   "pitch": "Worcester's foreign-born share is 30.5 percent. How the Crusaders, the Hart Center and the city's immigrant neighborhoods do and do not meet.",
+   "sources": [
+    "https://censusreporter.org/profiles/16000US2582000-worcester-ma/"
+   ],
+   "still_to_check": "Holy Cross community ticket and youth programs; neighborhood demographics from the city."
+  }
+ ]
+}

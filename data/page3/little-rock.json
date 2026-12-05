@@ -1,0 +1,89 @@
+{
+ "key": "little-rock",
+ "stringer": "Junebug",
+ "filed": "2026-12-05",
+ "title": "Thirty Feet, Off the Edge of the Logo",
+ "dek": "Denver, March 2016: a birthday, a splint and the second NCAA tournament win in Trojans history.",
+ "style": {
+  "frame": "double",
+  "ornament": "♦",
+  "stamp": "Two Overtimes, One Splint",
+  "cols": 1,
+  "accent": "#6F263D"
+ },
+ "blocks": [
+  {
+   "form": "quote",
+   "title": "Shouted toward press row",
+   "text": "Don't ever count the little guys out.",
+   "by": "Chris Beard, first-year Little Rock coach, running off the floor after an 85-83 double-overtime win over Purdue in Denver",
+   "src": "https://sunbeltsports.org/news/2016/3/17/MBB_0317164122.aspx"
+  },
+  {
+   "form": "ledger",
+   "title": "The night in Denver, scored for poise",
+   "heads": [
+    "What Purdue had",
+    "What Little Rock had"
+   ],
+   "items": [
+    {
+     "left": "A 68-64 lead with 33 seconds to play.",
+     "right": "Josh Hagins, two points at halftime, on his 22nd birthday.",
+     "src": "https://sunbeltsports.org/news/2016/3/17/MBB_0317164122.aspx"
+    },
+    {
+     "left": "Two 7-footers and a 52-45 rebounding edge.",
+     "right": "A 6-foot-1 senior who finished with 31 points, seven rebounds, six assists and five steals.",
+     "src": "https://sunbeltsports.org/news/2016/3/17/MBB_0317164122.aspx"
+    },
+    {
+     "left": "A half-court heave at the end of regulation.",
+     "right": "A 3 from the edge of the March Madness logo, about 30 feet out, with 5.1 seconds left.",
+     "src": "https://sunbeltsports.org/news/2016/3/17/MBB_0317164122.aspx"
+    },
+    {
+     "left": "A.J. Hammons: 16 points, 15 rebounds, six blocks.",
+     "right": "A coach in a splint, courtesy of a halftime punch at a greaseboard in the Sun Belt final.",
+     "src": "https://sunbeltsports.org/news/2016/3/17/MBB_0317164122.aspx"
+    },
+    {
+     "left": "Matt Painter, after: \"We got complacent with our lead.\"",
+     "right": "The program's first tournament win since 1986, when a 14 seed beat third-seeded Notre Dame in Minneapolis.",
+     "src": "https://www.nwaonline.com/news/2016/feb/06/shining-moment-20160206/"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A trophy case at the Jack Stephens Center. Behind the glass, lit like a relic, hangs a dented locker-room greaseboard with a fist-shaped crater in the middle.",
+   "caption": "\"Please do not lean on the exhibit. It has been through enough.\""
+  }
+ ],
+ "design_ideas": [
+  "Run the ledger's right column in a slightly looser italic, like a solo taking off from the melody.",
+  "Draw the March Madness logo as a faint circle behind the quote, with a small x where Hagins let it go.",
+  "A sundown gradient over the Arkansas River along the page's bottom edge, Trojan maroon into gold.",
+  "Set Beard's quote at full measure in the Silo's display face, with no ornament but the splint."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "The Stephens in the Jack Stephens Center",
+   "pitch": "The university calls its arena a gift from Jackson T. Stephens. What the gift was, what the family's money has built in Little Rock, and what strings a naming gift carries at a public university.",
+   "sources": [
+    "https://lrtrojans.com/news/2026/3/26/mens-basketball-trojans-name-veteran-travis-ford-to-lead-mens-basketball-program.aspx"
+   ],
+   "still_to_check": "Gift amount, year and terms from UA Little Rock and UA System records."
+  },
+  {
+   "beat": "local-sports",
+   "headline": "Derek Fisher's school",
+   "pitch": "The AP called Derek Fisher the Trojans' biggest star; he talked to the team in Denver. A piece on what Little Rock does, and does not do, with its most famous alumnus, a former Knicks coach, as Travis Ford starts over.",
+   "sources": [
+    "https://sunbeltsports.org/news/2016/3/17/MBB_0317164122.aspx"
+   ],
+   "still_to_check": "Fisher's current ties to the program; whether his number is retired; Ford's contract, still pending in March."
+  }
+ ]
+}

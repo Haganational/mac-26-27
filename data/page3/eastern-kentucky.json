@@ -1,0 +1,135 @@
+{
+ "key": "eastern-kentucky",
+ "stringer": "Junebug",
+ "filed": "2026-12-05",
+ "title": "Lyndon Johnson Held the Shovel",
+ "dek": "Alumni Coliseum at 63: big wooden beams, a curved roof and Louisville beaten on opening night.",
+ "style": {
+  "frame": "box",
+  "ornament": "✠",
+  "stamp": "Ground Broken 1961",
+  "cols": 2,
+  "accent": "#861F41"
+ },
+ "blocks": [
+  {
+   "form": "timeline",
+   "title": "The AC, in order",
+   "items": [
+    {
+     "year": "1961",
+     "text": "Vice President Lyndon B. Johnson joins EKU President Robert R. Martin to break ground on a new physical education and athletic building.",
+     "src": "https://www.eku.edu/news/memories-in-the-making-ekus-alumni-coliseum-renovation/"
+    },
+    {
+     "year": "1963",
+     "text": "The architect, Fred J. Hartstern, hands Martin a gold key. On Dec. 4 the Colonels open the place by beating Louisville 78-65.",
+     "src": "https://www.eku.edu/news/memories-in-the-making-ekus-alumni-coliseum-renovation/"
+    },
+    {
+     "year": "1976",
+     "text": "The women's basketball team moves in.",
+     "src": "https://www.eku.edu/news/memories-in-the-making-ekus-alumni-coliseum-renovation/"
+    },
+    {
+     "year": "1987",
+     "text": "The Ohio Valley final in Murfreesboro goes to Austin Peay, 71-68. Richmond keeps that score in a drawer.",
+     "src": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/apsugovernors.com/documents/2024/3/28/2024_Record_Book.pdf"
+    },
+    {
+     "year": "1991",
+     "text": "Volleyball moves in too.",
+     "src": "https://www.eku.edu/news/memories-in-the-making-ekus-alumni-coliseum-renovation/"
+    },
+    {
+     "year": "2025",
+     "text": "Renovation brings a courtside club, a team store and chair backs on the north and south sides of the bowl.",
+     "src": "https://www.eku.edu/news/memories-in-the-making-ekus-alumni-coliseum-renovation/"
+    }
+   ]
+  },
+  {
+   "form": "list",
+   "title": "Things Richmond knows",
+   "items": [
+    {
+     "text": "The building is Baptist Health Arena at Alumni Coliseum. The university's own news office concedes it is often called AC.",
+     "src": "https://www.eku.edu/news/memories-in-the-making-ekus-alumni-coliseum-renovation/"
+    },
+    {
+     "text": "The median Richmond resident is 28.4 years old, so the Coliseum is more than twice the age of the town's middle.",
+     "src": "https://censusreporter.org/profiles/16000US2165226-richmond-ky/"
+    },
+    {
+     "text": "In-state tuition and mandatory fees at EKU come to $12,066 for 2026-27.",
+     "src": "https://www.eku.edu/tuition-and-aid/"
+    },
+    {
+     "text": "Median household income in Richmond is $50,870, so the families in the stands do the tuition math every August.",
+     "src": "https://censusreporter.org/profiles/16000US2165226-richmond-ky/"
+    },
+    {
+     "text": "19.5 percent of Richmond lives below the poverty line. They still buy the tickets.",
+     "src": "https://censusreporter.org/profiles/16000US2165226-richmond-ky/"
+    },
+    {
+     "text": "Louisville came for the opening and lost. Richmond treats that as a standing invitation."
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Richmond Courier want ads",
+   "items": [
+    {
+     "head": "Found",
+     "text": "One gold key, architect's issue, 1963. Fits a building with a curved roof. Owner may claim it in person."
+    },
+    {
+     "head": "Wanted",
+     "text": "Shovel holder of national stature for the next groundbreaking. Vice presidents preferred. Texans considered."
+    },
+    {
+     "head": "For rent",
+     "text": "Courtside club seats, new with the renovation, backs included. Previous tenants sat on wood and complained about nothing."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Draw the timeline under a line sketch of AC's curved roof and timber beams, the rule bending with the roofline.",
+  "Maroon wood-grain behind the list, as if printed on one of the beams.",
+  "A tiny gold key as the ornament on the 1963 entry.",
+  "Give the 1987 entry a smudged pencil asterisk, the way a grudge gets kept."
+ ],
+ "pitches": [
+  {
+   "beat": "architecture",
+   "headline": "The roof that came down before it went up",
+   "pitch": "Encyclopedia accounts say part of Alumni Coliseum collapsed during construction because of a cable failure. If true, the story of the building LBJ broke ground for is also a story about how it nearly was not built.",
+   "sources": [
+    "https://www.eku.edu/news/memories-in-the-making-ekus-alumni-coliseum-renovation/"
+   ],
+   "still_to_check": "The collapse, its date and any injuries from EKU archives and the Richmond Register; Hartstern's other buildings."
+  },
+  {
+   "beat": "community",
+   "headline": "What Baptist Health bought",
+   "pitch": "The arena inside AC carries a hospital system's name. How much the naming deal pays, for how long, and what it says about health care money in Madison County.",
+   "sources": [
+    "https://www.eku.edu/news/memories-in-the-making-ekus-alumni-coliseum-renovation/"
+   ],
+   "still_to_check": "Deal amount and term from EKU records or an open-records request."
+  },
+  {
+   "beat": "social-justice",
+   "headline": "Madison County and ICE, informally",
+   "pitch": "WEKU reported in March 2025 that Madison County had no 287(g) agreement but a deputy assisted ICE informally. Where that stands now, in a county with a large university and a 19.5 percent poverty rate in its seat.",
+   "sources": [
+    "https://www.weku.org/lexington-richmond/2025-03-11/madison-county-sheriffs-office-assisting-ice-in-immigration-related-cases",
+    "https://censusreporter.org/profiles/16000US2165226-richmond-ky/"
+   ],
+   "still_to_check": "Current 287(g) status and any written arrangement, from the sheriff's office and ICE's published list."
+  }
+ ]
+}

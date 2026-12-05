@@ -1,0 +1,146 @@
+{
+ "key": "tennessee-state",
+ "stringer": "Skeeter",
+ "filed": "2026-12-05",
+ "title": "Fast Break, Then the Band",
+ "dek": "North Nashville has a basketball dynasty in the Hall of Fame and a gospel album on the mantel.",
+ "style": {
+  "frame": "ledgerline",
+  "ornament": "✦",
+  "stamp": "Halftime is not intermission",
+  "cols": 2,
+  "accent": "#00539f"
+ },
+ "blocks": [
+  {
+   "form": "index",
+   "title": "By the numbers",
+   "items": [
+    {
+     "label": "Members of the marching band that took the field in fall 1946",
+     "value": "100",
+     "src": "https://tnstate.edu/music/aristocrats.aspx"
+    },
+    {
+     "label": "Weeks of practice before that first show",
+     "value": "6",
+     "src": "https://tnstate.edu/music/aristocrats.aspx"
+    },
+    {
+     "label": "Grammy ceremony at which the Aristocrat of Bands became the first collegiate marching band to win, for Best Roots Gospel Album",
+     "value": "65th",
+     "src": "https://tnstate.edu/music/aristocrats.aspx"
+    },
+    {
+     "label": "Straight national titles won by Tennessee A&I under John McLendon, 1957-59, the first such run in any college division",
+     "value": "3",
+     "src": "https://www.nba.com/news/naismith-release-2019-hall-fame-class"
+    },
+    {
+     "label": "Year the Naismith Hall of Fame enshrined those three teams",
+     "value": "2019",
+     "src": "https://www.nba.com/news/naismith-release-2019-hall-fame-class"
+    },
+    {
+     "label": "Where Dick Barnett went in the 1959 draft",
+     "value": "4th pick",
+     "src": "https://tnstatenewsroom.com/?p=24878"
+    },
+    {
+     "label": "Median home value in Nashville-Davidson",
+     "value": "$438,800",
+     "src": "https://censusreporter.org/profiles/16000US4752006-nashville-davidson-metropolitan-government-balance-tn/"
+    },
+    {
+     "label": "Tennessee counties, of 95, enrolled in 287(g) this spring; Davidson was not among them",
+     "value": "69",
+     "src": "https://www.newschannel5.com/news/state/tennessee/davidson-county/davidson-co-sheriff-questions-new-state-law-to-sign-up-for-287g"
+    }
+   ]
+  },
+  {
+   "form": "superlatives",
+   "title": "Yearbook, North Nashville edition",
+   "items": [
+    {
+     "award": "Most likely to win a Grammy",
+     "who": "The Aristocrat of Bands",
+     "line": "The Urban Hymnal took Best Roots Gospel Album. The trophy case was not consulted.",
+     "src": "https://tnstate.edu/music/aristocrats.aspx"
+    },
+    {
+     "award": "Fastest break",
+     "who": "The 1957-59 Tigers",
+     "line": "The Hall of Fame cites their fast break and “extreme discipline,” and says they challenged segregation on the road to national tournaments.",
+     "src": "https://www.nba.com/news/naismith-release-2019-hall-fame-class"
+    },
+    {
+     "award": "Best sense of history",
+     "who": "Dick Barnett",
+     "line": "At the 2019 induction he spoke of a team that achieved great things “during the crisis of the height of segregation.”",
+     "src": "https://tnstatenewsroom.com/?p=24878"
+    },
+    {
+     "award": "Founding conductor",
+     "who": "J. D. Chavis",
+     "line": "President Walter S. Davis picked him to lead the band; he passed the baton to Frank T. Greer in 1951.",
+     "src": "https://tnstate.edu/music/aristocrats.aspx"
+    },
+    {
+     "award": "Most overdue recognition",
+     "who": "Anthony Mason and Carlos Rogers",
+     "line": "Named in 2019 by then-coach Brian Collins among the TSU greats “not many know.”",
+     "src": "https://tnstatenewsroom.com/?p=24878"
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "Beacon want ads",
+   "items": [
+    {
+     "head": "WANTED",
+     "text": "Trophy shelf, sturdy, to hold one Grammy beside three NAIA trophies without a fight."
+    },
+    {
+     "head": "FOR RENT",
+     "text": "Practice room, Jefferson Street side. Drumline included in the lease; earplugs are not."
+    },
+    {
+     "head": "PERSONALS",
+     "text": "To the man in Section C who left at halftime: you missed the main event. Call us and we'll describe it slowly."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Run a band shako as the section ornament, plumed in TSU blue.",
+  "Set the Hall of Fame line in gold leaf, with three small nets cut down beside it.",
+  "Print the index numerals as yard-line numbers on a band field diagram."
+ ],
+ "pitches": [
+  {
+   "beat": "social-justice",
+   "headline": "What the State Owes Tennessee State",
+   "pitch": "Federal officials have said Tennessee underfunded its public HBCU land-grant for decades compared with its other land-grant. Follow the money: what was promised, what moved, and what the legislature has done since.",
+   "sources": [],
+   "still_to_check": "The 2023 federal letter's figure and methodology, and every state appropriation to TSU since, from state budget documents."
+  },
+  {
+   "beat": "anti-corruption",
+   "headline": "Who Runs the Board",
+   "pitch": "The legislature reshaped TSU's governing board in recent years. Who was appointed, by whom, with what ties, and what the new board has done with budgets and contracts.",
+   "sources": [],
+   "still_to_check": "Board appointment records, the enabling legislation and board meeting minutes."
+  },
+  {
+   "beat": "community",
+   "headline": "Sixty-Nine Counties and One Sheriff",
+   "pitch": "Davidson County is the notable holdout from Tennessee's 287(g) push, with its sheriff saying Metro Legal holds the state mandate does not apply. What the fight means for TSU's neighbors in North Nashville.",
+   "sources": [
+    "https://www.newschannel5.com/news/state/tennessee/davidson-county/davidson-co-sheriff-questions-new-state-law-to-sign-up-for-287g"
+   ],
+   "still_to_check": "Current status of the state mandate and any litigation; the sheriff's latest position."
+  }
+ ]
+}

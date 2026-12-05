@@ -1,0 +1,141 @@
+{
+ "key": "lindenwood",
+ "stringer": "Skeeter",
+ "filed": "2026-12-05",
+ "title": "Founded 1832, Formerly 1827",
+ "dek": "A St. Charles university read its founders' mail and gave back five years.",
+ "style": {
+  "frame": "double",
+  "ornament": "❧",
+  "stamp": "Corrected edition",
+  "cols": 2,
+  "accent": "#7a5c12"
+ },
+ "blocks": [
+  {
+   "form": "ledger",
+   "title": "The case of the missing five years",
+   "heads": [
+    "What the 1920 book said",
+    "What the Sibleys' papers say"
+   ],
+   "note": "The 1920 book was Reminiscences of Lindenwood College. The archivist raised the question in November 2021.",
+   "items": [
+    {
+     "left": "Lindenwood began in 1827.",
+     "right": "Letters from the first half of 1827 put George Sibley on the Santa Fe Trail. One dated Oct. 27, 1827, has him at Fort Osage.",
+     "src": "https://www.lindenwood.edu/about/founding-year/"
+    },
+    {
+     "left": "The Sibleys were already settled in St. Charles.",
+     "right": "George's diary has them moving to St. Charles on May 6, 1828.",
+     "src": "https://www.lindenwood.edu/about/founding-year/"
+    },
+    {
+     "left": "The grounds were ready.",
+     "right": "Clearing at Lindenwood began in January 1829.",
+     "src": "https://www.lindenwood.edu/about/founding-year/"
+    },
+    {
+     "left": "Mary Sibley opened her school in 1827.",
+     "right": "In an August 1833 diary entry, Mary says she started it in 1832.",
+     "src": "https://www.lindenwood.edu/about/founding-year/"
+    },
+    {
+     "left": "A centennial in 1927, planned from 1926.",
+     "right": "A board vote to change the founding year on Feb. 10, 2023.",
+     "src": "https://www.lindenwood.edu/about/founding-year/"
+    }
+   ]
+  },
+  {
+   "form": "cw",
+   "title": "Conventional wisdom, revised",
+   "items": [
+    {
+     "who": "1827",
+     "arrow": "down",
+     "line": "A century on the letterhead. Retired, archived and, the university promises, preserved.",
+     "src": "https://www.lindenwood.edu/about/founding-year/"
+    },
+    {
+     "who": "1832",
+     "arrow": "up",
+     "line": "In use immediately, with every banner and brochure due for the new date by July 1, 2024.",
+     "src": "https://www.lindenwood.edu/about/founding-year/"
+    },
+    {
+     "who": "George Sibley",
+     "arrow": "up",
+     "line": "Was on the Santa Fe Trail for the first half of 1827. Best alibi in Missouri.",
+     "src": "https://www.lindenwood.edu/about/founding-year/"
+    },
+    {
+     "who": "Saint Louis University",
+     "arrow": "flat",
+     "line": "Still oldest west of the Mississippi, 1818. Lindenwood keeps third, behind Centenary College of Louisiana.",
+     "src": "https://www.lindenwood.edu/about/founding-year/"
+    },
+    {
+     "who": "The bursar",
+     "arrow": "flat",
+     "line": "$24,162 for 2026-27, Lion Fee included. The price does not change with the birthday.",
+     "src": "https://www.lindenwood.edu/about/news/details/2026-27-tuition-and-fees-announced/"
+    },
+    {
+     "who": "St. Charles",
+     "arrow": "up",
+     "line": "72,463 residents, none of whom were asked to shave five years off anything.",
+     "src": "https://censusreporter.org/profiles/16000US2964082-st-charles-mo/"
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "Register want ads",
+   "items": [
+    {
+     "head": "HELP WANTED",
+     "text": "Cake decorator to change a 199 to a 194 in buttercream before Saturday. Steady hand, discretion assured."
+    },
+    {
+     "head": "LOST",
+     "text": "Five years. Last seen in a 1920 book. Finder may keep them, with our thanks."
+    },
+    {
+     "head": "SERVICES",
+     "text": "Archivist available to audit your family Bible. Results not guaranteed to flatter Grandpa."
+    },
+    {
+     "head": "FOR SALE",
+     "text": "Commemorative mugs, dated optimistically. Make offer; collectors of errata welcome."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Print the stamp as a proofreader's correction: 1827 struck through in red, 1832 written above in black.",
+  "Use a pressed linden leaf as the section ornament, for the grove that named the school.",
+  "Set the ledger's right column in a hand-lettered diary face, as if copied from Mary Sibley's journal."
+ ],
+ "pitches": [
+  {
+   "beat": "social-justice",
+   "headline": "St. Charles County Signs On With ICE",
+   "pitch": "The County Council voted unanimously in spring 2026 to give county police a formal 287(g) partnership with ICE. What that means for Lindenwood's international students and the families who work around campus, and who spoke at the vote.",
+   "sources": [
+    "https://www.kbia.org/missouri-news/2026-04-02/st-charles-county-police-now-have-a-formal-partnership-with-ice"
+   ],
+   "still_to_check": "Which 287(g) model, any arrests under it so far, and whether Lindenwood has advised its students."
+  },
+  {
+   "beat": "architecture",
+   "headline": "The Building the Sibleys Didn't Build in 1827",
+   "pitch": "Lindenwood says the first structure went up in 1829. Trace what stands on campus now from the Sibley years and how the date change rewrote the plaques.",
+   "sources": [
+    "https://www.lindenwood.edu/about/founding-year/"
+   ],
+   "still_to_check": "Which campus buildings date to the Sibley era, and whether any markers were physically changed."
+  }
+ ]
+}

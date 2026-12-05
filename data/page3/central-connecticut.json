@@ -1,0 +1,109 @@
+{
+ "key": "central-connecticut",
+ "stringer": "Gus",
+ "filed": "2026-12-05",
+ "title": "Four Keys at Once in the Hardware City",
+ "dek": "A strike, a wind ensemble and the oldest public university in Connecticut, all on Stanley Street.",
+ "style": {
+  "frame": "box",
+  "ornament": "§",
+  "stamp": "1615 Stanley Street",
+  "cols": 2,
+  "accent": "#1B49A2"
+ },
+ "blocks": [
+  {
+   "form": "index",
+   "title": "Central, by the numbers",
+   "items": [
+    {
+     "label": "Year the New Britain Normal School opened to train teachers",
+     "value": "1849",
+     "src": "https://www.ccsu.edu/about/history"
+    },
+    {
+     "label": "Its place in line among normal schools in the United States",
+     "value": "Sixth",
+     "src": "https://www.ccsu.edu/about/history"
+    },
+    {
+     "label": "Year it began granting four-year degrees, as Teachers College of Connecticut",
+     "value": "1933",
+     "src": "https://www.ccsu.edu/about/history"
+    },
+    {
+     "label": "Year it took its present name, Central Connecticut State University",
+     "value": "1983",
+     "src": "https://www.ccsu.edu/about/history"
+    },
+    {
+     "label": "Year Central joined the Northeast Conference",
+     "value": "1997",
+     "src": "https://www.newhaven.edu/news/releases/2025/northeast-conference-invitation.php"
+    },
+    {
+     "label": "Share of New Britain residents born outside the United States",
+     "value": "18.5 percent",
+     "src": "https://censusreporter.org/profiles/16000US0950370-new-britain-ct/"
+    },
+    {
+     "label": "Length of a 24-hour factory day in the new piece \"Hardware City\"",
+     "value": "About 12 minutes",
+     "src": "https://www.ccsu.edu/article/central-wind-ensemble-premieres-new-work-celebrating-hardware-city"
+    },
+    {
+     "label": "Keys the Central Wind Ensemble plays at once in one stretch of it",
+     "value": "Four",
+     "src": "https://www.ccsu.edu/article/central-wind-ensemble-premieres-new-work-celebrating-hardware-city"
+    }
+   ]
+  },
+  {
+   "form": "talk",
+   "title": "Talk of Stanley Street",
+   "paras": [
+    "On Dec. 2, at Welte Auditorium, the Central Wind Ensemble gave the world premiere of \"Hardware City,\" a new work by Sunny Knable, who teaches composition at the university. It imagines a day in the life of a Polish factory worker in New Britain more than a century ago, borrows two Polish and two American songs, and ends back at the factory, where the day's routine gives way to a strike.",
+    "Knable asked the players for four keys at once, \"sort of like Charles Ives, another Connecticut composer,\" and gave the percussion section some very unusual things to do. Anyone who has watched a Blue Devils possession in February will know the sound. It is good to learn it can be rehearsed."
+   ],
+   "sources": [
+    "https://www.ccsu.edu/article/central-wind-ensemble-premieres-new-work-celebrating-hardware-city"
+   ],
+   "link": {
+    "text": "Hear the premiere of \"Hardware City\" on Central's media site",
+    "url": "https://mediaspace.ccsu.edu/media/World%20Premiere%20Performance%20of%20%22Hardware%20City%22/1_21pj4bwv"
+   }
+  },
+  {
+   "form": "cartoon",
+   "scene": "A wind ensemble in concert black plays among drill presses on an old factory floor. In the back row, the tuba player holds a hand-lettered picket sign.",
+   "caption": "\"Brass section's out. Woodwinds are deciding.\""
+  }
+ ],
+ "design_ideas": [
+  "Set the page on a hardware-catalog stock: engraved hammers, padlocks and hinges as spot illustrations, numbered like catalog plates.",
+  "Use a hex nut as the ornament in place of the section mark on game nights.",
+  "Run a five-line music staff under the talk block carrying four different key signatures at once.",
+  "Print the index values in die-stamp numerals, as if punched into a steel tag."
+ ],
+ "pitches": [
+  {
+   "beat": "social-justice",
+   "headline": "The strike in the song",
+   "pitch": "Knable's piece ends with a strike in a New Britain factory. Which strike, and what did the Polish workers of the Hardware City win or lose? A history piece pegged to a Central premiere, with the city's labor archive.",
+   "sources": [
+    "https://www.ccsu.edu/article/central-wind-ensemble-premieres-new-work-celebrating-hardware-city"
+   ],
+   "still_to_check": "Which historical strike the piece draws on, from the composer; dates and outcome from the New Britain Industrial Museum or local archives."
+  },
+  {
+   "beat": "community",
+   "headline": "The college that became the city's employer",
+   "pitch": "Central began as a teachers' school in a factory town and may now be New Britain's largest employer. What that means for a city where median household income is $62,152.",
+   "sources": [
+    "https://www.ccsu.edu/about/history",
+    "https://censusreporter.org/profiles/16000US0950370-new-britain-ct/"
+   ],
+   "still_to_check": "Employer ranking and head count from the city of New Britain's 2024 annual comprehensive financial report."
+  }
+ ]
+}
