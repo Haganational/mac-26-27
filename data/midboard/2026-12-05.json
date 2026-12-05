@@ -1,0 +1,211 @@
+{
+ "date": "2026-12-05",
+ "picked_at": "2026-12-05T08:07-05:00",
+ "ratings_as_of": "2026-12-05T12:34:06+00:00",
+ "base": {
+  "median_em": -2.25,
+  "sd_em": 13.355929891583962,
+  "avg_total": 149.72676837725382,
+  "teams": 365
+ },
+ "bigmid": {
+  "game_id": "401929279",
+  "tip": "2026-12-05T21:45Z",
+  "neutral": true,
+  "matchup": "Temple vs Penn",
+  "home": {
+   "name": "Penn",
+   "rank": 171,
+   "adj_em": -1.45,
+   "conf": "12"
+  },
+  "away": {
+   "name": "Temple",
+   "rank": 198,
+   "adj_em": -3.58,
+   "conf": "62"
+  },
+  "home_spread": 1.5,
+  "total": 152.5,
+  "from": "line",
+  "model": {
+   "home_margin": 1.5,
+   "total": 157.5
+  },
+  "mid": 0.42,
+  "parts": {
+   "home": 0.06,
+   "away": -0.1,
+   "spread": 0.3,
+   "total": 0.28
+  },
+  "mid_rank": 1
+ },
+ "board": [
+  {
+   "game_id": "401929279",
+   "tip": "2026-12-05T21:45Z",
+   "neutral": true,
+   "matchup": "Temple vs Penn",
+   "home": {
+    "name": "Penn",
+    "rank": 171,
+    "adj_em": -1.45,
+    "conf": "12"
+   },
+   "away": {
+    "name": "Temple",
+    "rank": 198,
+    "adj_em": -3.58,
+    "conf": "62"
+   },
+   "home_spread": 1.5,
+   "total": 152.5,
+   "from": "line",
+   "model": {
+    "home_margin": 1.5,
+    "total": 157.5
+   },
+   "mid": 0.42,
+   "parts": {
+    "home": 0.06,
+    "away": -0.1,
+    "spread": 0.3,
+    "total": 0.28
+   },
+   "mid_rank": 1
+  },
+  {
+   "game_id": "401919023",
+   "tip": "2026-12-05T22:15Z",
+   "neutral": false,
+   "matchup": "UAB at Troy",
+   "home": {
+    "name": "Troy",
+    "rank": 226,
+    "adj_em": -5.42,
+    "conf": "27"
+   },
+   "away": {
+    "name": "UAB",
+    "rank": 200,
+    "adj_em": -3.61,
+    "conf": "62"
+   },
+   "home_spread": 2.5,
+   "total": 148.5,
+   "from": "line",
+   "model": {
+    "home_margin": 2.3,
+    "total": 149.7
+   },
+   "mid": 0.58,
+   "parts": {
+    "home": -0.24,
+    "away": -0.1,
+    "spread": 0.5,
+    "total": -0.12
+   },
+   "mid_rank": 2
+  },
+  {
+   "game_id": "401911039",
+   "tip": "2026-12-05T23:00Z",
+   "neutral": false,
+   "matchup": "Kent State at Toledo",
+   "home": {
+    "name": "Toledo",
+    "rank": 154,
+    "adj_em": 0.62,
+    "conf": "14"
+   },
+   "away": {
+    "name": "Kent State",
+    "rank": 210,
+    "adj_em": -4.23,
+    "conf": "14"
+   },
+   "home_spread": -2.5,
+   "total": 152.5,
+   "from": "line",
+   "model": {
+    "home_margin": 7.2,
+    "total": 149.7
+   },
+   "mid": 0.63,
+   "parts": {
+    "home": 0.21,
+    "away": -0.15,
+    "spread": 0.5,
+    "total": 0.28
+   },
+   "mid_rank": 3
+  },
+  {
+   "game_id": "401917970",
+   "tip": "2026-12-06T00:00Z",
+   "neutral": false,
+   "matchup": "S Dakota St at Abilene Chrstn",
+   "home": {
+    "name": "Abilene Chrstn",
+    "rank": 225,
+    "adj_em": -5.38,
+    "conf": "30"
+   },
+   "away": {
+    "name": "S Dakota St",
+    "rank": 220,
+    "adj_em": -5.11,
+    "conf": "49"
+   },
+   "home_spread": -2.5,
+   "total": 146.5,
+   "from": "line",
+   "model": {
+    "home_margin": 3.3,
+    "total": 151.7
+   },
+   "mid": 0.67,
+   "parts": {
+    "home": -0.23,
+    "away": -0.21,
+    "spread": 0.5,
+    "total": -0.32
+   },
+   "mid_rank": 4
+  },
+  {
+   "game_id": "401913423",
+   "tip": "2026-12-06T02:00Z",
+   "neutral": false,
+   "matchup": "Idaho St at Utah Tech",
+   "home": {
+    "name": "Utah Tech",
+    "rank": 243,
+    "adj_em": -7.42,
+    "conf": "5"
+   },
+   "away": {
+    "name": "Idaho St",
+    "rank": 203,
+    "adj_em": -3.89,
+    "conf": "5"
+   },
+   "home_spread": -2.5,
+   "total": 153.5,
+   "from": "line",
+   "model": {
+    "home_margin": 1.2,
+    "total": 154.7
+   },
+   "mid": 0.75,
+   "parts": {
+    "home": -0.39,
+    "away": -0.12,
+    "spread": 0.5,
+    "total": 0.38
+   },
+   "mid_rank": 5
+  }
+ ]
+}
