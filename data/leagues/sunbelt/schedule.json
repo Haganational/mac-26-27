@@ -5500,7 +5500,7 @@
     "key": null,
     "name": "Kentucky Wildcats",
     "abbr": "UK",
-    "score": 40,
+    "score": 65,
     "winner": null
    },
    "away": {
@@ -5508,13 +5508,13 @@
     "key": "app-state",
     "name": "App State Mountaineers",
     "abbr": "APP",
-    "score": 30,
+    "score": 54,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "7:10 - 2nd"
   },
   {
    "game_id": "401921033",
@@ -5545,7 +5545,7 @@
     "key": "georgia-southern",
     "name": "Georgia Southern Eagles",
     "abbr": "GASO",
-    "score": 57,
+    "score": 86,
     "winner": null
    },
    "away": {
@@ -5553,13 +5553,13 @@
     "key": null,
     "name": "Johnson C. Smith Golden Bulls",
     "abbr": "JCSU",
-    "score": 22,
+    "score": 46,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "7:31 - 2nd"
   },
   {
    "game_id": "401911944",
@@ -5586,7 +5586,7 @@
     "key": "ul-monroe",
     "name": "UL Monroe Warhawks",
     "abbr": "ULM",
-    "score": null,
+    "score": 31,
     "winner": null
    },
    "away": {
@@ -5594,13 +5594,13 @@
     "key": "georgia-state",
     "name": "Georgia State Panthers",
     "abbr": "GAST",
-    "score": null,
+    "score": 33,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "2:32 - 1st"
   },
   {
    "game_id": "401911244",
@@ -5631,7 +5631,7 @@
     "key": "old-dominion",
     "name": "Old Dominion Monarchs",
     "abbr": "ODU",
-    "score": null,
+    "score": 27,
     "winner": null
    },
    "away": {
@@ -5639,13 +5639,13 @@
     "key": null,
     "name": "Richmond Spiders",
     "abbr": "RICH",
-    "score": null,
+    "score": 28,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:13 - 1st"
   },
   {
    "game_id": "401925712",
@@ -12877,5 +12877,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T18:53:43+00:00"
+ "live_at": "2026-12-05T19:37:33+00:00"
 }

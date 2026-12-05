@@ -3574,7 +3574,7 @@
     "key": "gardner-webb",
     "name": "Gardner-Webb Runnin' Bulldogs",
     "abbr": "GWEB",
-    "score": 34,
+    "score": 64,
     "winner": null
    },
    "away": {
@@ -3582,13 +3582,13 @@
     "key": null,
     "name": "Queens University Royals",
     "abbr": "QUC",
-    "score": 36,
+    "score": 78,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "5:17 - 2nd"
   },
   {
    "game_id": "401920967",
@@ -3619,7 +3619,7 @@
     "key": null,
     "name": "Morehead State Eagles",
     "abbr": "MORE",
-    "score": 2,
+    "score": 38,
     "winner": null
    },
    "away": {
@@ -3627,13 +3627,13 @@
     "key": "presbyterian",
     "name": "Presbyterian Blue Hose",
     "abbr": "PRES",
-    "score": 0,
+    "score": 28,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "17:02 - 1st"
+   "detail": "0:00 - 1st"
   },
   {
    "game_id": "401918981",
@@ -3664,7 +3664,7 @@
     "key": null,
     "name": "East Carolina Pirates",
     "abbr": "ECU",
-    "score": 7,
+    "score": 34,
     "winner": null
    },
    "away": {
@@ -3672,13 +3672,13 @@
     "key": "radford",
     "name": "Radford Highlanders",
     "abbr": "RAD",
-    "score": 2,
+    "score": 34,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "17:37 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401922286",
@@ -3709,7 +3709,7 @@
     "key": null,
     "name": "North Carolina Central Eagles",
     "abbr": "NCCU",
-    "score": 2,
+    "score": 22,
     "winner": null
    },
    "away": {
@@ -3717,13 +3717,13 @@
     "key": "usc-upstate",
     "name": "South Carolina Upstate Spartans",
     "abbr": "UPST",
-    "score": 8,
+    "score": 34,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "16:45 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401925712",
@@ -9035,5 +9035,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T19:07:13+00:00"
+ "live_at": "2026-12-05T19:48:09+00:00"
 }

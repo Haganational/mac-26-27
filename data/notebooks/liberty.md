@@ -27,9 +27,9 @@ Caleb Whitfield coached youth soccer and led summer hikes on the Blue Ridge Park
 
 ## Barometer
 
-**49 of 100, steady.** Record 5-4 (0-0 in conference), streak L1, last five WLLWL.
+**57 of 100, steady.** Record 6-4 (0-0 in conference), streak W1, last five LLWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Caleb editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Caleb editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Caleb Whitfield coached youth soccer and led summer hikes on the Blue Ridge Park
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -95,3 +95,5 @@ Caleb Whitfield coached youth soccer and led summer hikes on the Blue Ridge Park
 - 2026-11-28: L 80-83 at UNC Wilmington Seahawks. Barometer 49 (steady). <!-- g:401926796 -->
 - 2026-11-28: Social recap posted (L 80-83 vs UNC Wilmington Seahawks): https://hardwoodbricks.com/caa/games/401926796.html <!-- post:401926796:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/cusa/games/401926797.html <!-- post:401926797:preview -->
+- 2026-12-05: W 91-49 vs Christendom Crusaders. Barometer 57 (steady). <!-- g:401926797 -->
+- 2026-12-05: Social recap posted (W 91-49 vs Christendom Crusaders): https://hardwoodbricks.com/cusa/games/401926797.html <!-- post:401926797:recap -->

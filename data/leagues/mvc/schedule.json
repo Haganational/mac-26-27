@@ -4092,7 +4092,7 @@
     "key": "evansville",
     "name": "Evansville Purple Aces",
     "abbr": "EVAN",
-    "score": null,
+    "score": 18,
     "winner": null
    },
    "away": {
@@ -4100,13 +4100,13 @@
     "key": null,
     "name": "Western Kentucky Hilltoppers",
     "abbr": "WKU",
-    "score": null,
+    "score": 21,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "6:44 - 1st"
   },
   {
    "game_id": "401919739",
@@ -4137,7 +4137,7 @@
     "key": null,
     "name": "Chicago State Cougars",
     "abbr": "CHST",
-    "score": null,
+    "score": 21,
     "winner": null
    },
    "away": {
@@ -4145,13 +4145,13 @@
     "key": "illinois-state",
     "name": "Illinois State Redbirds",
     "abbr": "ILST",
-    "score": null,
+    "score": 9,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "10:25 - 1st"
   },
   {
    "game_id": "401925758",
@@ -10027,5 +10027,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-05T19:30:59+00:00"
 }

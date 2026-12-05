@@ -4320,7 +4320,7 @@
     "key": "detroit-mercy",
     "name": "Detroit Mercy Titans",
     "abbr": "DETM",
-    "score": 26,
+    "score": 46,
     "winner": null
    },
    "away": {
@@ -4328,13 +4328,13 @@
     "key": "northern-kentucky",
     "name": "Northern Kentucky Norse",
     "abbr": "NKU",
-    "score": 18,
+    "score": 39,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "5:09 - 1st"
+   "detail": "11:34 - 2nd"
   },
   {
    "game_id": "401919213",
@@ -4365,7 +4365,7 @@
     "key": "robert-morris",
     "name": "Robert Morris Colonials",
     "abbr": "RMU",
-    "score": 16,
+    "score": 26,
     "winner": null
    },
    "away": {
@@ -4373,13 +4373,13 @@
     "key": "youngstown-state",
     "name": "Youngstown State Penguins",
     "abbr": "YSU",
-    "score": 29,
+    "score": 47,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "3:52 - 1st"
+   "detail": "11:43 - 2nd"
   },
   {
    "game_id": "401919212",
@@ -4410,7 +4410,7 @@
     "key": "purdue-fort-wayne",
     "name": "Purdue Fort Wayne Mastodons",
     "abbr": "PFW",
-    "score": null,
+    "score": 15,
     "winner": null
    },
    "away": {
@@ -4418,13 +4418,13 @@
     "key": "cleveland-state",
     "name": "Cleveland State Vikings",
     "abbr": "CLE",
-    "score": null,
+    "score": 22,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "9:37 - 1st"
   },
   {
    "game_id": "401919209",
@@ -4455,7 +4455,7 @@
     "key": "green-bay",
     "name": "Green Bay Phoenix",
     "abbr": "GB",
-    "score": null,
+    "score": 21,
     "winner": null
    },
    "away": {
@@ -4463,13 +4463,13 @@
     "key": "wright-state",
     "name": "Wright State Raiders",
     "abbr": "WRST",
-    "score": null,
+    "score": 14,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:00 - 1st"
   },
   {
    "game_id": "401919211",
@@ -4500,7 +4500,7 @@
     "key": "iu-indy",
     "name": "IU Indianapolis Jaguars",
     "abbr": "IUIN",
-    "score": null,
+    "score": 19,
     "winner": null
    },
    "away": {
@@ -4508,13 +4508,13 @@
     "key": "oakland",
     "name": "Oakland Golden Grizzlies",
     "abbr": "OAK",
-    "score": null,
+    "score": 28,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "9:16 - 1st"
   },
   {
    "game_id": "401919208",
@@ -10897,5 +10897,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T18:39:13+00:00"
+ "live_at": "2026-12-05T19:26:07+00:00"
 }

@@ -3621,7 +3621,7 @@
     "key": "stonehill",
     "name": "Stonehill Skyhawks",
     "abbr": "STO",
-    "score": 33,
+    "score": 59,
     "winner": null
    },
    "away": {
@@ -3629,13 +3629,13 @@
     "key": null,
     "name": "Holy Cross Crusaders",
     "abbr": "HC",
-    "score": 29,
+    "score": 59,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "15:16 - 2nd"
+   "detail": "1:44 - 2nd"
   },
   {
    "game_id": "401919739",
@@ -3666,7 +3666,7 @@
     "key": "chicago-state",
     "name": "Chicago State Cougars",
     "abbr": "CHST",
-    "score": 9,
+    "score": 30,
     "winner": null
    },
    "away": {
@@ -3674,13 +3674,13 @@
     "key": null,
     "name": "Illinois State Redbirds",
     "abbr": "ILST",
-    "score": 4,
+    "score": 22,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "17:04 - 1st"
+   "detail": "1:41 - 1st"
   },
   {
    "game_id": "401919831",
@@ -3701,7 +3701,7 @@
     "key": null,
     "name": "Morgan State Bears",
     "abbr": "MORG",
-    "score": 4,
+    "score": 31,
     "winner": null
    },
    "away": {
@@ -3709,13 +3709,13 @@
     "key": "mercyhurst",
     "name": "Mercyhurst Lakers",
     "abbr": "MERC",
-    "score": 2,
+    "score": 30,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "16:16 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401919811",
@@ -3746,7 +3746,7 @@
     "key": null,
     "name": "George Washington Revolutionaries",
     "abbr": "GW",
-    "score": 13,
+    "score": 34,
     "winner": null
    },
    "away": {
@@ -3754,13 +3754,13 @@
     "key": "liu",
     "name": "Long Island University Sharks",
     "abbr": "LIU",
-    "score": 4,
+    "score": 20,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "15:13 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401918078",
@@ -8414,5 +8414,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T19:12:33+00:00"
+ "live_at": "2026-12-05T19:52:19+00:00"
 }

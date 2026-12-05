@@ -4224,7 +4224,7 @@
     "key": "vmi",
     "name": "VMI Keydets",
     "abbr": "VMI",
-    "score": 31,
+    "score": 66,
     "winner": null
    },
    "away": {
@@ -4232,13 +4232,13 @@
     "key": "etsu",
     "name": "East Tennessee State Buccaneers",
     "abbr": "ETSU",
-    "score": 33,
+    "score": 68,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "1:41 - 2nd"
   },
   {
    "game_id": "401911820",
@@ -4269,7 +4269,7 @@
     "key": "western-carolina",
     "name": "Western Carolina Catamounts",
     "abbr": "WCU",
-    "score": 38,
+    "score": 56,
     "winner": null
    },
    "away": {
@@ -4277,13 +4277,13 @@
     "key": "the-citadel",
     "name": "The Citadel Bulldogs",
     "abbr": "CIT",
-    "score": 22,
+    "score": 41,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "7:16 - 2nd"
   },
   {
    "game_id": "401920979",
@@ -4314,7 +4314,7 @@
     "key": "chattanooga",
     "name": "Chattanooga Mocs",
     "abbr": "UTC",
-    "score": null,
+    "score": 42,
     "winner": null
    },
    "away": {
@@ -4322,13 +4322,13 @@
     "key": null,
     "name": "Brescia Bearcats",
     "abbr": "BRES",
-    "score": null,
+    "score": 16,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:14 - 1st"
   },
   {
    "game_id": "401911822",
@@ -4359,7 +4359,7 @@
     "key": "unc-greensboro",
     "name": "UNC Greensboro Spartans",
     "abbr": "UNCG",
-    "score": null,
+    "score": 27,
     "winner": null
    },
    "away": {
@@ -4367,13 +4367,13 @@
     "key": "furman",
     "name": "Furman Paladins",
     "abbr": "FUR",
-    "score": null,
+    "score": 35,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "1:53 - 1st"
   },
   {
    "game_id": "401911823",
@@ -10076,5 +10076,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T19:00:20+00:00"
+ "live_at": "2026-12-05T19:42:43+00:00"
 }

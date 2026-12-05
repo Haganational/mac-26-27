@@ -3613,7 +3613,7 @@
     "key": "ball-state",
     "name": "Ball State Cardinals",
     "abbr": "BALL",
-    "score": 20,
+    "score": 35,
     "winner": null
    },
    "away": {
@@ -3621,13 +3621,13 @@
     "key": "eastern-michigan",
     "name": "Eastern Michigan Eagles",
     "abbr": "EMU",
-    "score": 19,
+    "score": 36,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "6:41 - 1st"
+   "detail": "16:51 - 2nd"
   },
   {
    "game_id": "401911040",
@@ -3658,7 +3658,7 @@
     "key": "bowling-green",
     "name": "Bowling Green Falcons",
     "abbr": "BGSU",
-    "score": null,
+    "score": 19,
     "winner": null
    },
    "away": {
@@ -3666,13 +3666,13 @@
     "key": "western-michigan",
     "name": "Western Michigan Broncos",
     "abbr": "WMU",
-    "score": null,
+    "score": 10,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:02 - 1st"
   },
   {
    "game_id": "401911043",
@@ -9938,5 +9938,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T18:36:04+00:00"
+ "live_at": "2026-12-05T19:23:39+00:00"
 }

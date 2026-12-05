@@ -5195,21 +5195,21 @@
     "key": null,
     "name": "Florida State Seminoles",
     "abbr": "FSU",
-    "score": 77,
-    "winner": null
+    "score": 95,
+    "winner": true
    },
    "away": {
     "espn_id": "2168",
     "key": "dayton",
     "name": "Dayton Flyers",
     "abbr": "DAY",
-    "score": 62,
-    "winner": null
+    "score": 81,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "9:46 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401909538",
@@ -5236,21 +5236,21 @@
     "key": "rhode-island",
     "name": "Rhode Island Rams",
     "abbr": "URI",
-    "score": 54,
-    "winner": null
+    "score": 75,
+    "winner": true
    },
    "away": {
     "espn_id": "2507",
     "key": null,
     "name": "Providence Friars",
     "abbr": "PROV",
-    "score": 53,
-    "winner": null
+    "score": 71,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "9:17 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911265",
@@ -5277,7 +5277,7 @@
     "key": "st-bonaventure",
     "name": "St. Bonaventure Bonnies",
     "abbr": "SBU",
-    "score": 48,
+    "score": 73,
     "winner": null
    },
    "away": {
@@ -5285,13 +5285,13 @@
     "key": null,
     "name": "Florida Atlantic Owls",
     "abbr": "FAU",
-    "score": 35,
+    "score": 64,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "17:22 - 2nd"
+   "detail": "2:52 - 2nd"
   },
   {
    "game_id": "401919811",
@@ -5322,7 +5322,7 @@
     "key": "george-washington",
     "name": "George Washington Revolutionaries",
     "abbr": "GW",
-    "score": null,
+    "score": 22,
     "winner": null
    },
    "away": {
@@ -5330,13 +5330,13 @@
     "key": null,
     "name": "Long Island University Sharks",
     "abbr": "LIU",
-    "score": null,
+    "score": 12,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "5:39 - 1st"
   },
   {
    "game_id": "401929278",
@@ -5367,7 +5367,7 @@
     "key": null,
     "name": "Drexel Dragons",
     "abbr": "DREX",
-    "score": null,
+    "score": 13,
     "winner": null
    },
    "away": {
@@ -5375,13 +5375,13 @@
     "key": "la-salle",
     "name": "La Salle Explorers",
     "abbr": "LAS",
-    "score": null,
+    "score": 25,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "9:45 - 1st"
   },
   {
    "game_id": "401911244",
@@ -5412,7 +5412,7 @@
     "key": null,
     "name": "Old Dominion Monarchs",
     "abbr": "ODU",
-    "score": null,
+    "score": 27,
     "winner": null
    },
    "away": {
@@ -5420,13 +5420,13 @@
     "key": "richmond",
     "name": "Richmond Spiders",
     "abbr": "RICH",
-    "score": null,
+    "score": 21,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "5:08 - 1st"
   },
   {
    "game_id": "401921011",
@@ -13238,5 +13238,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T18:46:54+00:00"
+ "live_at": "2026-12-05T19:32:11+00:00"
 }

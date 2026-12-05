@@ -4745,7 +4745,7 @@
     "key": null,
     "name": "Maine Black Bears",
     "abbr": "ME",
-    "score": 24,
+    "score": 48,
     "winner": null
    },
    "away": {
@@ -4753,13 +4753,13 @@
     "key": "stony-brook",
     "name": "Stony Brook Seawolves",
     "abbr": "STBK",
-    "score": 34,
+    "score": 57,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "2:59 - 2nd"
   },
   {
    "game_id": "401920744",
@@ -4786,7 +4786,7 @@
     "key": "campbell",
     "name": "Campbell Fighting Camels",
     "abbr": "CAM",
-    "score": null,
+    "score": 37,
     "winner": null
    },
    "away": {
@@ -4794,13 +4794,13 @@
     "key": null,
     "name": "Norfolk State Spartans",
     "abbr": "NORF",
-    "score": null,
+    "score": 32,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "2:09 - 1st"
   },
   {
    "game_id": "401929278",
@@ -4831,7 +4831,7 @@
     "key": "drexel",
     "name": "Drexel Dragons",
     "abbr": "DREX",
-    "score": null,
+    "score": 16,
     "winner": null
    },
    "away": {
@@ -4839,13 +4839,13 @@
     "key": null,
     "name": "La Salle Explorers",
     "abbr": "LAS",
-    "score": null,
+    "score": 28,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "6:38 - 1st"
   },
   {
    "game_id": "401921812",
@@ -4876,7 +4876,7 @@
     "key": null,
     "name": "LSU Tigers",
     "abbr": "LSU",
-    "score": null,
+    "score": 34,
     "winner": null
    },
    "away": {
@@ -4884,13 +4884,13 @@
     "key": "hofstra",
     "name": "Hofstra Pride",
     "abbr": "HOF",
-    "score": null,
+    "score": 20,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:28 - 1st"
   },
   {
    "game_id": "401926759",
@@ -4921,7 +4921,7 @@
     "key": null,
     "name": "Lehigh Mountain Hawks",
     "abbr": "LEH",
-    "score": null,
+    "score": 22,
     "winner": null
    },
    "away": {
@@ -4929,13 +4929,13 @@
     "key": "monmouth",
     "name": "Monmouth Hawks",
     "abbr": "MONM",
-    "score": null,
+    "score": 21,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "4:40 - 1st"
   },
   {
    "game_id": "401921160",
@@ -4966,7 +4966,7 @@
     "key": null,
     "name": "Maryland Eastern Shore Hawks",
     "abbr": "UMES",
-    "score": null,
+    "score": 15,
     "winner": null
    },
    "away": {
@@ -4974,13 +4974,13 @@
     "key": "nc-at",
     "name": "North Carolina A&T Aggies",
     "abbr": "NCAT",
-    "score": null,
+    "score": 32,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "4:41 - 1st"
   },
   {
    "game_id": "401926865",
@@ -12105,5 +12105,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T18:57:08+00:00"
+ "live_at": "2026-12-05T19:40:12+00:00"
 }
