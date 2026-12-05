@@ -27,9 +27,9 @@ Darnell Hughes taught middle school math and coached the chess club in Catonsvil
 
 ## Barometer
 
-**48 of 100, steady.** Record 5-6 (0-0 in conference), streak W1, last five LWLLW.
+**55 of 100, steady.** Record 6-6 (0-0 in conference), streak W2, last five WLLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Darnell editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Darnell editorializes: 63% of stories right now.
 
 ## School and town
 
@@ -66,7 +66,7 @@ Darnell Hughes taught middle school math and coached the chess club in Catonsvil
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -94,3 +94,5 @@ Darnell Hughes taught middle school math and coached the chess club in Catonsvil
 - 2026-12-02: W 72-58 at Army Black Knights. Barometer 48 (steady). <!-- g:401912233 -->
 - 2026-12-02: Social recap posted (W 72-58 vs Army Black Knights): https://hardwoodbricks.com/americaeast/games/401912233.html <!-- post:401912233:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/americaeast/games/401921089.html <!-- post:401921089:preview -->
+- 2026-12-05: W 64-60 at Delaware State Hornets. Barometer 55 (steady). <!-- g:401921089 -->
+- 2026-12-05: Social recap posted (W 64-60 vs Delaware State Hornets): https://hardwoodbricks.com/americaeast/games/401921089.html <!-- post:401921089:recap -->

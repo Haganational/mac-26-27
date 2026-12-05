@@ -27,9 +27,9 @@ Nadia Haddad grew up in Dearborn, the daughter of a Lebanese-American grocer and
 
 ## Barometer
 
-**33 of 100, testy.** Record 1-7 (1-0 in conference), streak W1, last five LLLLW.
+**31 of 100, testy.** Record 1-8 (1-1 in conference), streak L1, last five LLLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Nadia editorializes: 71% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Nadia editorializes: 72% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Nadia Haddad grew up in Dearborn, the daughter of a Lebanese-American grocer and
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -94,3 +94,5 @@ Nadia Haddad grew up in Dearborn, the daughter of a Lebanese-American grocer and
 - 2026-12-03: W 65-58 at Purdue Fort Wayne. Barometer 33 (testy). <!-- g:401919203 -->
 - 2026-12-03: Social recap posted (W 65-58 vs Purdue Fort Wayne): https://hardwoodbricks.com/horizon/games/401919203.html <!-- post:401919203:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/horizon/games/401919210.html <!-- post:401919210:preview -->
+- 2026-12-05: L 63-69 vs Northern Kentucky. Barometer 31 (testy). <!-- g:401919210 -->
+- 2026-12-05: Social recap posted (L 63-69 vs Northern Kentucky): https://hardwoodbricks.com/horizon/games/401919210.html <!-- post:401919210:recap -->

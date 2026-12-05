@@ -27,7 +27,7 @@ Owen Fitzpatrick grew up in Fort Thomas, Kentucky, the youngest son of a firefig
 
 ## Barometer
 
-**46 of 100, steady.** Record 4-5 (1-0 in conference), streak W1, last five LWLLW.
+**53 of 100, steady.** Record 5-5 (2-0 in conference), streak W2, last five WLLWW.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Owen editorializes: 62% of stories right now.
 
@@ -71,7 +71,7 @@ Owen Fitzpatrick grew up in Fort Thomas, Kentucky, the youngest son of a firefig
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -95,3 +95,5 @@ Owen Fitzpatrick grew up in Fort Thomas, Kentucky, the youngest son of a firefig
 - 2026-12-03: W 84-75 at Oakland. Barometer 46 (steady). <!-- g:401919202 -->
 - 2026-12-03: Social recap posted (W 84-75 vs Oakland): https://hardwoodbricks.com/horizon/games/401919202.html <!-- post:401919202:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/horizon/games/401919210.html <!-- post:401919210:preview -->
+- 2026-12-05: W 69-63 at Detroit Mercy. Barometer 53 (steady). <!-- g:401919210 -->
+- 2026-12-05: Social recap posted (W 69-63 vs Detroit Mercy): https://hardwoodbricks.com/horizon/games/401919210.html <!-- post:401919210:recap -->

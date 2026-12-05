@@ -27,9 +27,9 @@ Toya Barnes edits The Durham Courant and roots openly for NC Central, with a rai
 
 ## Barometer
 
-**51 of 100, steady.** Record 3-6 (0-0 in conference), streak W1, last five WLWLW.
+**45 of 100, steady.** Record 3-7 (0-0 in conference), streak L1, last five LWLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Toya editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Toya editorializes: 63% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Toya Barnes edits The Durham Courant and roots openly for NC Central, with a rai
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -93,3 +93,5 @@ Toya Barnes edits The Durham Courant and roots openly for NC Central, with a rai
 - 2026-12-02: W 85-39 vs Toccoa Falls Eagles. Barometer 51 (steady). <!-- g:401927354 -->
 - 2026-12-02: Social recap posted (W 85-39 vs Toccoa Falls Eagles): https://hardwoodbricks.com/meac/games/401927354.html <!-- post:401927354:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401922286.html <!-- post:401922286:preview -->
+- 2026-12-05: L 53-56 vs South Carolina Upstate Spartans. Barometer 45 (steady). <!-- g:401922286 -->
+- 2026-12-05: Social recap posted (L 53-56 vs South Carolina Upstate Spartans): https://hardwoodbricks.com/bigsouth/games/401922286.html <!-- post:401922286:recap -->

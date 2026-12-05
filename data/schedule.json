@@ -3613,7 +3613,7 @@
     "key": "ball-state",
     "name": "Ball State Cardinals",
     "abbr": "BALL",
-    "score": 58,
+    "score": 65,
     "winner": null
    },
    "away": {
@@ -3621,13 +3621,13 @@
     "key": "eastern-michigan",
     "name": "Eastern Michigan Eagles",
     "abbr": "EMU",
-    "score": 61,
+    "score": 67,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "4:13 - 2nd"
+   "detail": "4:10 - OT"
   },
   {
    "game_id": "401911040",
@@ -3658,7 +3658,7 @@
     "key": "bowling-green",
     "name": "Bowling Green Falcons",
     "abbr": "BGSU",
-    "score": 34,
+    "score": 62,
     "winner": null
    },
    "away": {
@@ -3666,13 +3666,13 @@
     "key": "western-michigan",
     "name": "Western Michigan Broncos",
     "abbr": "WMU",
-    "score": 22,
+    "score": 30,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "11:39 - 2nd"
   },
   {
    "game_id": "401911043",
@@ -3703,7 +3703,7 @@
     "key": "central-michigan",
     "name": "Central Michigan Chippewas",
     "abbr": "CMU",
-    "score": 0,
+    "score": 25,
     "winner": null
    },
    "away": {
@@ -3711,13 +3711,13 @@
     "key": "ohio",
     "name": "Ohio Bobcats",
     "abbr": "OHIO",
-    "score": 0,
+    "score": 32,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "19:32 - 1st"
+   "detail": "4:22 - 1st"
   },
   {
    "game_id": "401911042",
@@ -9938,5 +9938,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T20:03:03+00:00"
+ "live_at": "2026-12-05T20:32:05+00:00"
 }

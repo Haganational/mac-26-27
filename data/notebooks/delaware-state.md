@@ -27,9 +27,9 @@ Alicia Grant edits The Dover Register and brings small-state pride and a big per
 
 ## Barometer
 
-**43 of 100, testy.** Record 3-6 (0-0 in conference), streak W1, last five WLLLW.
+**39 of 100, testy.** Record 3-7 (0-0 in conference), streak L1, last five LLLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Alicia editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Alicia editorializes: 67% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Alicia Grant edits The Dover Register and brings small-state pride and a big per
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -94,3 +94,5 @@ Alicia Grant edits The Dover Register and brings small-state pride and a big per
 - 2026-12-02: W 72-68 vs New Haven Chargers. Barometer 43 (testy). <!-- g:401927343 -->
 - 2026-12-02: Social recap posted (W 72-68 vs New Haven Chargers): https://hardwoodbricks.com/nec/games/401927343.html <!-- post:401927343:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/americaeast/games/401921089.html <!-- post:401921089:preview -->
+- 2026-12-05: L 60-64 vs UMBC Retrievers. Barometer 39 (testy). <!-- g:401921089 -->
+- 2026-12-05: Social recap posted (L 60-64 vs UMBC Retrievers): https://hardwoodbricks.com/americaeast/games/401921089.html <!-- post:401921089:recap -->
