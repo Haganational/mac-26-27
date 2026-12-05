@@ -46,8 +46,9 @@ The sheet already wears your conference's BricksIt paper stock and nameplate fac
   a famous graduate, the weather, the river, the factory.
 
 ## Matthew's notes on the first samples (Dec 5, 1:40 AM): read twice
-- "Six freaking Wikipedia citations... COME ON." Wikipedia is never a printed source on Page 3. `python -m mac.page3`
-  fails any page that cites it. Follow the article's own footnote to the primary source and open that, or go
+- "Six freaking Wikipedia citations... COME ON." Later (Dec 5, 7:58 AM): "you can use wikipedia just
+  not exclusively." Wikipedia may be a source, never the main one: `python -m mac.page3` fails a page where more
+  than a quarter of its sources are Wikipedia. Follow the article's own footnote to the primary source and open that, or go
   straight to primary: the school's athletics site and media guide or record book, the university's own news and
   archives, the student paper, the local paper, NCAA records, Census (censusreporter.org is fine), NCES, city and
   county records, court and state documents. Fewer facts from real sources beat many from the encyclopedia.
@@ -67,7 +68,7 @@ The sheet already wears your conference's BricksIt paper stock and nameplate fac
 ## Facts
 - Run `python tools/page3_brief.py <league key>` for leads: checked town and campus facts, the research desk's
   notes, the paper, the anchor. Census, NCES and school-site URLs there are usable as is. Anything there that
-  cites Wikipedia is a lead only: find and open the primary source before you print it.
+  cites Wikipedia should be traced to a primary source where you can; Wikipedia may stay for the odd fact.
 - Every number, date, score, name-and-deed and record on the page must trace to a `src` (or to a talk block's
   `sources`). If you do sums (a share, a gap in years), keep them simple and correct, and cite the inputs' source.
 - No superlatives ("first", "only", "largest") unless the source says so in those words.
