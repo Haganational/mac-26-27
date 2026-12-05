@@ -1,0 +1,140 @@
+{
+ "date": "2026-12-05",
+ "locked_at": "2026-12-05T12:34+00:00",
+ "board": 100,
+ "picks": {
+  "merv": [
+   {
+    "kind": "total",
+    "game": "401917956",
+    "tip": "2026-12-05T22:30Z",
+    "matchup": "Kennesaw State Owls at Austin Peay Governors",
+    "side": "under",
+    "line": 155.0,
+    "label": "Under 155",
+    "why": "Model has it 7.7 under the total."
+   },
+   {
+    "kind": "side",
+    "game": "401925704",
+    "tip": "2026-12-05T22:30Z",
+    "matchup": "Texas State Bobcats at Houston Cougars",
+    "side": "home",
+    "team": "Houston Cougars",
+    "abbr": "HOU",
+    "line": -22.0,
+    "label": "Houston Cougars -22",
+    "why": "Third-stingiest defense on the board: 60.6 allowed a game."
+   }
+  ],
+  "leslie": [
+   {
+    "kind": "total",
+    "game": "401924956",
+    "tip": "2026-12-05T22:00Z",
+    "matchup": "Houston Christian Huskies at McNeese Cowboys",
+    "side": "over",
+    "line": 142.5,
+    "label": "Over 142.5",
+    "why": "Model has it 10.6 over the total."
+   },
+   {
+    "kind": "side",
+    "game": "401911824",
+    "tip": "2026-12-05T22:00Z",
+    "matchup": "Samford Bulldogs at Tennessee Tech Golden Eagles",
+    "side": "home",
+    "team": "Tennessee Tech Golden Eagles",
+    "abbr": "TNTC",
+    "line": -8.5,
+    "label": "Tennessee Tech Golden Eagles -8.5",
+    "why": "Second-highest scoring team on the board: 96.4 a game."
+   }
+  ],
+  "brett": [
+   {
+    "kind": "side",
+    "game": "401929280",
+    "tip": "2026-12-06T00:30Z",
+    "matchup": "Saint Joseph's Hawks at Villanova Wildcats",
+    "side": "home",
+    "team": "Villanova Wildcats",
+    "abbr": "VILL",
+    "line": 10.0,
+    "label": "Villanova Wildcats +10",
+    "why": "Model is 18.3 points off the number."
+   },
+   {
+    "kind": "side",
+    "game": "401921805",
+    "tip": "2026-12-05T18:00Z",
+    "matchup": "App State Mountaineers at Kentucky Wildcats",
+    "side": "away",
+    "team": "App State Mountaineers",
+    "abbr": "APP",
+    "line": 18.0,
+    "label": "App State Mountaineers +18",
+    "why": "Model is 9.2 points off the number."
+   }
+  ],
+  "shark": [
+   {
+    "kind": "side",
+    "game": "401911041",
+    "tip": "2026-12-05T18:00Z",
+    "matchup": "Eastern Michigan Eagles at Ball State Cardinals",
+    "side": "home",
+    "team": "Ball State Cardinals",
+    "abbr": "BALL",
+    "line": 3.5,
+    "label": "Ball State Cardinals +3.5",
+    "why": "Home dog in the window. I like a building that owes me money."
+   },
+   {
+    "kind": "total",
+    "game": "401911041",
+    "tip": "2026-12-05T18:00Z",
+    "matchup": "Eastern Michigan Eagles at Ball State Cardinals",
+    "side": "under",
+    "line": 128.0,
+    "label": "Under 128",
+    "why": "The kid who refills the mints at the hotel bar is wearing a much nicer watch than last week. Under. Don't ask."
+   }
+  ]
+ },
+ "column": {
+  "byline": "shark",
+  "by": "Edwin \u201cThe Shark\u201d Sinclair",
+  "head": "Tops: Merv. Bottoms: The Shark.",
+  "paras": [
+   "Morning. Don't use my name on the phone.",
+   "Merv took the top of the board last night at 2-0, +1.82 units.",
+   "The Shark brought up the rear at 0-2, -2.00 units. It happens. It happens to The Shark a lot.",
+   "Yes, that was me at the bottom. We move.",
+   "Merv went 2-0. A clean sweep."
+  ],
+  "lines": [
+   {
+    "key": "merv",
+    "who": "Merv",
+    "text": "Under 155. Model has it 7.7 under the total. Nobody's scoring on anybody in my world. Houston Cougars -22. Third-stingiest defense on the board: 60.6 allowed a game. I've seen that team guard a man into retirement."
+   },
+   {
+    "key": "leslie",
+    "who": "Leslie",
+    "text": "Over 142.5. Model has it 10.6 over the total. Turn the scoreboard up, honey. Tennessee Tech Golden Eagles -8.5. Second-highest scoring team on the board: 96.4 a game. Let 'em cook."
+   },
+   {
+    "key": "brett",
+    "who": "Brett",
+    "text": "Villanova Wildcats +10. Model is 18.3 points off the number. I don't make the rules. The machine does. App State Mountaineers +18. Model is 9.2 points off the number. Big number, big hair, big night."
+   },
+   {
+    "key": "shark",
+    "who": "The Shark",
+    "text": "Ball State Cardinals +3.5. Home dog in the window. I like a building that owes me money. Under 128. The kid who refills the mints at the hotel bar is wearing a much nicer watch than last week. Under. Don't ask."
+   }
+  ],
+  "close": "Season ledger: Brett leads at 19-12-1, +5.29 units."
+ }
+}
