@@ -27,9 +27,9 @@ Kaleo Kekoa grew up in Kaimuki, kept bees on his grandfather's lot in Manoa, and
 
 ## Barometer
 
-**48 of 100, steady.** Record 4-3 (0-0 in conference), streak L1, last five WLLWL.
+**54 of 100, steady.** Record 5-3 (0-0 in conference), streak W1, last five LLWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Kaleo editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Kaleo editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Kaleo Kekoa grew up in Kaimuki, kept bees on his grandfather's lot in Manoa, and
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -88,3 +88,5 @@ Kaleo Kekoa grew up in Kaimuki, kept bees on his grandfather's lot in Manoa, and
 - 2026-12-02: L 68-69 at San Diego Toreros. Barometer 48 (steady). <!-- g:401917555 -->
 - 2026-12-02: Social recap posted (L 68-69 vs San Diego Toreros): https://hardwoodbricks.com/mw/games/401917555.html <!-- post:401917555:recap -->
 - 2026-12-03: Social preview posted: https://hardwoodbricks.com/mw/games/401917557.html <!-- post:401917557:preview -->
+- 2026-12-05: W 61-56 at Loyola Marymount Lions. Barometer 54 (steady). <!-- g:401917557 -->
+- 2026-12-05: Social recap posted (W 61-56 vs Loyola Marymount Lions): https://hardwoodbricks.com/mw/games/401917557.html <!-- post:401917557:recap -->
