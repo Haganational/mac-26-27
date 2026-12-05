@@ -65,7 +65,7 @@ Tommy DiNapoli was a personal trainer in Bridgeport who posted Sacred Heart reac
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -87,3 +87,4 @@ Tommy DiNapoli was a personal trainer in Bridgeport who posted Sacred Heart reac
 - 2026-12-03: Social preview posted: https://hardwoodbricks.com/metro/games/401924797.html <!-- post:401924797:preview -->
 - 2026-12-05: W 63-54 at Marist. Barometer 52 (steady). <!-- g:401924797 -->
 - 2026-12-05: Social recap posted (W 63-54 vs Marist): https://hardwoodbricks.com/metro/games/401924797.html <!-- post:401924797:recap -->
+- 2026-12-05: Social preview posted: https://hardwoodbricks.com/metro/games/401924878.html <!-- post:401924878:preview -->

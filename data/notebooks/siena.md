@@ -64,7 +64,7 @@ Sean McDonough Jr. hosted pub trivia in Albany so long-windedly that a regular w
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -89,3 +89,4 @@ Sean McDonough Jr. hosted pub trivia in Albany so long-windedly that a regular w
 - 2026-12-03: Social preview posted: https://hardwoodbricks.com/metro/games/401924812.html <!-- post:401924812:preview -->
 - 2026-12-05: W 78-75 vs Merrimack. Barometer 59 (steady). <!-- g:401924812 -->
 - 2026-12-05: Social recap posted (W 78-75 vs Merrimack): https://hardwoodbricks.com/metro/games/401924812.html <!-- post:401924812:recap -->
+- 2026-12-05: Social preview posted: https://hardwoodbricks.com/metro/games/401924860.html <!-- post:401924860:preview -->

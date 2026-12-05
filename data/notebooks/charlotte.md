@@ -69,7 +69,7 @@ Desmond Okoye grew up in Plaza Midwood, where his stepfather Emeka ran the rec c
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -92,3 +92,4 @@ Desmond Okoye grew up in Plaza Midwood, where his stepfather Emeka ran the rec c
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/american/games/401925822.html <!-- post:401925822:preview -->
 - 2026-12-03: W 75-65 vs Charleston Cougars. Barometer 79 (buoyant). <!-- g:401925822 -->
 - 2026-12-03: Social recap posted (W 75-65 vs Charleston Cougars): https://hardwoodbricks.com/american/games/401925822.html <!-- post:401925822:recap -->
+- 2026-12-05: Social preview posted: https://hardwoodbricks.com/american/games/401925823.html <!-- post:401925823:preview -->

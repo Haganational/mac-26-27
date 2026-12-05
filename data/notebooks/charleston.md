@@ -68,7 +68,7 @@ Bea Beauregard grew up on James Island in a Gullah Geechee family and ran one of
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -93,3 +93,4 @@ Bea Beauregard grew up on James Island in a Gullah Geechee family and ran one of
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/american/games/401925822.html <!-- post:401925822:preview -->
 - 2026-12-03: L 65-75 at Charlotte 49ers. Barometer 54 (steady). <!-- g:401925822 -->
 - 2026-12-03: Social recap posted (L 65-75 vs Charlotte 49ers): https://hardwoodbricks.com/american/games/401925822.html <!-- post:401925822:recap -->
+- 2026-12-05: Social preview posted: https://hardwoodbricks.com/a10/games/401925776.html <!-- post:401925776:preview -->

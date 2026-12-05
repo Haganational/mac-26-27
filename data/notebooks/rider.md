@@ -65,7 +65,7 @@ Denise Holloway spent a long career balancing state budgets in Trenton, and she 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -93,3 +93,4 @@ Denise Holloway spent a long career balancing state budgets in Trenton, and she 
 - 2026-12-03: Social preview posted: https://hardwoodbricks.com/metro/games/401920281.html <!-- post:401920281:preview -->
 - 2026-12-05: W 70-59 at Canisius. Barometer 40 (testy). <!-- g:401920281 -->
 - 2026-12-05: Social recap posted (W 70-59 vs Canisius): https://hardwoodbricks.com/metro/games/401920281.html <!-- post:401920281:recap -->
+- 2026-12-05: Social preview posted: https://hardwoodbricks.com/metro/games/401924846.html <!-- post:401924846:preview -->
