@@ -10,7 +10,19 @@
   function open(){var now=Date.now();return els.filter(function(e){return !e._done&&Date.parse(e.dataset.t)<=now+6e5&&Date.parse(e.dataset.t)>now-18e6;});}
   function put(e,ev){var c=ev.competitions[0],st=ev.status.type,H,A;c.competitors.forEach(function(x){if(x.homeAway==='home')H=x;else A=x;});
     if(!H||!A||st.state==='pre')return; var fin=st.state==='post',det=fin?(st.shortDetail||'Final'):(st.shortDetail||'Live');
-    if(e.tagName==='A'){var sp=e.querySelectorAll('span');if(sp.length<2)return;
+    if(e.classList.contains('scorehead')){  /* a game page built before the tip: the score leads, the prediction steps back */
+      var bs=e.querySelectorAll('.big'),ss=e.querySelectorAll('.sub');if(bs.length<2)return;
+      e.classList.remove('proj');e.removeAttribute('data-stamp');
+      [A,H].forEach(function(t,i){var b=bs[i],pj=b.dataset.proj;b.textContent=t.score;b.classList.toggle('live',!fin);b.title=(fin?'Final':'Live')+' score'+(pj?' · model projected '+pj:'');
+        if(ss[i]&&pj)ss[i].textContent=(ss[i].dataset.side||'')+' · model had '+pj;});
+      var gm=document.querySelector('.gmeta'),gs=gm&&(gm.querySelector('.gstate')||gm.querySelector('.livescore small'));
+      if(gs)gs.textContent=gs.classList.contains('gstate')?det+' · ':det;
+      var lt=gm&&gm.querySelector('.livetag');if(lt&&fin)lt.remove();
+      var st0=document.getElementById('gamer');if(st0&&!document.getElementById('pregame-k')){var k=document.createElement('p');k.id='pregame-k';k.className='pregame-k';
+        k.textContent='Pregame preview, written before the tip.'+(fin?' The recap and box score post here shortly.':'');st0.insertBefore(k,st0.firstChild);}
+      var mh=document.querySelector('#model h2');if(mh)mh.textContent="Before tip: the model's call";
+      if(fin)e._done=1;return;}
+  if(e.tagName==='A'){var sp=e.querySelectorAll('span');if(sp.length<2)return;
       e.classList.toggle('is-live',!fin);e.classList.toggle('is-final',fin);
       e.querySelector('i').textContent=(e.dataset.lg?e.dataset.lg+' · ':'')+det;
       [[sp[0],A,H],[sp[1],H,A]].forEach(function(r){var b=r[0].querySelector('b');if(!b){b=document.createElement('b');r[0].appendChild(b);}b.textContent=r[1].score;
