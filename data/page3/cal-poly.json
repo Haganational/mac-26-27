@@ -1,0 +1,112 @@
+{
+ "key": "cal-poly",
+ "stringer": "Koa",
+ "filed": "2026-12-05",
+ "title": "Fog Notes From Under the P",
+ "dek": "Notes from the trail above San Luis Obispo, where the fog decides most things and the Mustangs the rest.",
+ "style": {
+  "frame": "postcard",
+  "ornament": "▲",
+  "stamp": "Marine layer: holding",
+  "cols": 1,
+  "accent": "#154734"
+ },
+ "blocks": [
+  {
+   "form": "list",
+   "title": "Trail markers: seven things San Luis Obispo knows",
+   "items": [
+    {
+     "text": "The town sits 200 miles north of Los Angeles and 220 south of San Francisco, so nobody gets here by accident.",
+     "src": "https://www.visitslo.com/about-the-city-of-san-luis-obispo/"
+    },
+    {
+     "text": "Bubblegum Alley runs off Higuera Street between Broad and Garden, and its walls grow a little every day, one chewed piece at a time. It is the one landmark in town you should not lean on.",
+     "src": "https://www.visitslo.com/about-the-city-of-san-luis-obispo/"
+    },
+    {
+     "text": "Mission San Luis Obispo de Tolosa was founded in 1772, the fifth of California's 21 Spanish missions. The parking downtown has been a problem for roughly as long.",
+     "src": "https://www.visitslo.com/about-the-city-of-san-luis-obispo/"
+    },
+    {
+     "text": "Thursday night belongs to the downtown farmers market. Schedule your tipoffs accordingly.",
+     "src": "https://www.visitslo.com/about-the-city-of-san-luis-obispo/"
+    },
+    {
+     "text": "Cal Poly keeps an open-space graveyard of former student architecture projects. Every campus has failed designs; this one put them on a hiking map.",
+     "src": "https://www.visitslo.com/about-the-city-of-san-luis-obispo/"
+    },
+    {
+     "text": "The P on the hillside grew out of a rivalry with San Luis Obispo High School and first turned up in the student paper in 1919. The high school has not conceded.",
+     "src": "https://gopoly.com/sports/2020/6/4/fanzone-tradition"
+    },
+    {
+     "text": "The students voted for Mustangs over Mules in fall 1925. The junior teams stayed Mules into the 1940s, out of stubbornness, presumably.",
+     "src": "https://magazine.calpoly.edu/spring-2022/the-musty-you-never-knew"
+    }
+   ]
+  },
+  {
+   "form": "bars",
+   "title": "One week in March 2014, by margin",
+   "note": "The first No. 7 seed to win the Big West tournament went to Dayton with 19 losses and won anyway. The next game, against top-seeded Wichita State, is not charted.",
+   "items": [
+    {
+     "label": "Over UC Santa Barbara, the No. 2 seed, 69-38",
+     "value": 31,
+     "src": "https://bigwest.org/news/2014/3/16/IMPORTED_STORY_17595_17595.aspx",
+     "show": "+31"
+    },
+    {
+     "label": "Over UC Irvine, the No. 1 seed, 61-58",
+     "value": 3,
+     "src": "https://bigwest.org/news/2014/3/16/IMPORTED_STORY_17595_17595.aspx",
+     "show": "+3"
+    },
+    {
+     "label": "Over Cal State Northridge for the title, 61-59",
+     "value": 2,
+     "src": "https://bigwest.org/news/2014/3/16/IMPORTED_STORY_17595_17595.aspx",
+     "show": "+2"
+    },
+    {
+     "label": "Over Texas Southern in Dayton, 81-69",
+     "value": 12,
+     "src": "https://www.heraldnet.com/sports/14-19-cal-poly-beats-texas-southern-advances-in-ncaa-tournament/",
+     "show": "+12"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A hiker in a green windbreaker stands on a summit above an unbroken floor of fog. Far below, one corner of a gym roof pokes through. She holds a small radio to her ear.",
+   "caption": "\"I can't see the scoreboard, but it sounds lovely down there.\""
+  }
+ ],
+ "design_ideas": [
+  "Topographic contour lines printed faintly under the bluewash stock, tightening toward the title like a summit.",
+  "A fog gradient across the top of the postcard that lifts by a few percent after each Mustang win and settles back after a loss.",
+  "Use small pink and green gum dots, Bubblegum Alley style, as the list numerals.",
+  "A hand-lettered white P in the corner where a postcard's stamp would go, with the Pyramid Press pyramid as the postmark."
+ ],
+ "pitches": [
+  {
+   "beat": "social-justice",
+   "headline": "The $935,100 college town where three in ten are poor",
+   "pitch": "Census figures put San Luis Obispo's median home value at $935,100 and its poverty rate at 30.4 percent, in a town whose median age is 26.3. Find out how much of that poverty is students, where the athletes and the arena workers actually live, and who is being priced off the Central Coast.",
+   "sources": [
+    "https://censusreporter.org/profiles/16000US0668154-san-luis-obispo-ca/"
+   ],
+   "still_to_check": "How the Census counts off-campus students in the poverty rate; Cal Poly's enrollment and housing capacity; the largest employers; rents; interviews with players, staff and city housing officials."
+  },
+  {
+   "beat": "arena",
+   "headline": "Mott Gym and the night it held 3,032",
+   "pitch": "A sellout crowd of 3,032 packed Mott Gym for the 2007 regular-season finale against Pacific, and the student paper remembers the building fondly. A portrait of one of the league's older rooms, the faculty member it is named for, and what Cal Poly plans to do with it.",
+   "sources": [
+    "https://mustangnews.net/mottspringsmemorieseternal/"
+   ],
+   "still_to_check": "Opening date and cost, the building's record crowd, current capacity, the naming, any renovation or replacement plans, and people who were in the building on the big nights."
+  }
+ ]
+}

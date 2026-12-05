@@ -1,0 +1,84 @@
+{
+ "key": "utrgv",
+ "stringer": "Rocco",
+ "filed": "2026-12-05",
+ "title": "Edinburg Retired 54 First",
+ "dek": "Before there was a UTRGV, Pan American had Luke Jackson. His number hangs over the Fieldhouse.",
+ "style": {
+  "frame": "box",
+  "ornament": "✠",
+  "stamp": "Straight from work, Edinburg",
+  "cols": 2,
+  "accent": "#c4441c"
+ },
+ "blocks": [
+  {
+   "form": "talk",
+   "title": "Talk of the Fieldhouse",
+   "paras": [
+    "Lucious Jackson came out of San Marcos to Pan American College, led it to the 1963 NAIA national championship and was named the tournament's MVP. A year later he had an Olympic gold medal from Tokyo and was the fourth overall pick in the NBA draft, by Philadelphia. In 1967 he started alongside Wilt Chamberlain on a champion.",
+    "His No. 54 was the first number retired in school history, and it hangs in the rafters of the UTRGV Fieldhouse. He died at 80. Edinburg now counts 108,746 residents, a median age of 31.4, and one number nobody else will wear."
+   ],
+   "sources": [
+    "https://www.krgv.com/news/remembering-pan-american-basketball-legend-luke-jackson/",
+    "https://censusreporter.org/profiles/16000US4822660-edinburg-tx/"
+   ]
+  },
+  {
+   "form": "timeline",
+   "title": "Luke Jackson, in four entries",
+   "items": [
+    {
+     "year": "1963",
+     "text": "Pan American wins the NAIA national title; Jackson is the tournament MVP.",
+     "src": "https://www.krgv.com/news/remembering-pan-american-basketball-legend-luke-jackson/"
+    },
+    {
+     "year": "1964",
+     "text": "Pan American reaches the NAIA title game again. Jackson wins Olympic gold in Tokyo and goes fourth overall to the 76ers.",
+     "src": "https://www.krgv.com/news/remembering-pan-american-basketball-legend-luke-jackson/"
+    },
+    {
+     "year": "1967",
+     "text": "NBA champion, starting beside Wilt Chamberlain.",
+     "src": "https://www.krgv.com/news/remembering-pan-american-basketball-legend-luke-jackson/"
+    },
+    {
+     "year": "54",
+     "text": "The first number retired in school history, still in the Fieldhouse rafters.",
+     "src": "https://www.krgv.com/news/remembering-pan-american-basketball-legend-luke-jackson/"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A man in a reflective work vest and steel-toed boots climbs the Fieldhouse bleachers with a lunch pail, still in his hard hat, and looks up at a single banner that reads 54.",
+   "caption": "\"Clocked out at six. Tip is six-thirty. He'd understand.\""
+  }
+ ],
+ "design_ideas": [
+  "A ticket-window box frame in Vaquero orange, with the 54 banner hung from the top rule.",
+  "Pan American green as a faint second color behind the timeline, a nod to the school before the merger.",
+  "A punch-clock card as the stamp, punched at 6:00 p.m."
+ ],
+ "pitches": [
+  {
+   "beat": "local-sports",
+   "headline": "The 1963 Broncs",
+   "pitch": "Pan American won an NAIA national title in 1963 with Luke Jackson. An oral history from the players and fans still living in the Valley, and what the title meant to a border college.",
+   "sources": [
+    "https://www.krgv.com/news/remembering-pan-american-basketball-legend-luke-jackson/"
+   ],
+   "still_to_check": "Surviving players and coaches; the 1963 roster from the UTRGV media guide; Valley newspaper archives."
+  },
+  {
+   "beat": "arena",
+   "headline": "The Fieldhouse's next chapter",
+   "pitch": "The Vaqueros still play under Jackson's banner in the old Fieldhouse. Is a new arena coming for a university of tens of thousands, and who would pay for it?",
+   "sources": [
+    "https://www.krgv.com/news/remembering-pan-american-basketball-legend-luke-jackson/"
+   ],
+   "still_to_check": "Fieldhouse opening year and capacity from UTRGV; any regents' capital plans for a new arena."
+  }
+ ]
+}

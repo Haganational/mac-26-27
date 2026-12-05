@@ -1,0 +1,100 @@
+{
+ "key": "delaware",
+ "stringer": "Moose",
+ "filed": "2026-12-05",
+ "title": "The Blue Hen Logbook",
+ "dek": "How far the Blue Hens drive now, measured with a straight face out of Newark, Del.",
+ "style": {
+  "frame": "postcard",
+  "ornament": "▲",
+  "stamp": "Postmarked Newark, Del.",
+  "cols": 2,
+  "accent": "#00539f"
+ },
+ "blocks": [
+  {
+   "form": "bars",
+   "title": "Road miles out of Newark, one way",
+   "note": "Driving routes traced on OpenStreetMap. Flights exist; budgets also exist.",
+   "items": [
+    {
+     "label": "Springfield, Mo. (Missouri State)",
+     "value": 1076,
+     "show": "1,076 miles",
+     "src": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=39.68372%2C-75.74966%3B37.21533%2C-93.29824"
+    },
+    {
+     "label": "Miami (FIU)",
+     "value": 1149,
+     "show": "1,149 miles",
+     "src": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=39.68372%2C-75.74966%3B25.77427%2C-80.19366"
+    },
+    {
+     "label": "Huntsville, Texas (Sam Houston)",
+     "value": 1467,
+     "show": "1,467 miles",
+     "src": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=39.68372%2C-75.74966%3B30.72353%2C-95.55078"
+    },
+    {
+     "label": "Las Cruces, N.M. (New Mexico State)",
+     "value": 2104,
+     "show": "2,104 miles, about 37 hours at the wheel",
+     "src": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=39.68372%2C-75.74966%3B32.31232%2C-106.77834"
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Newark Chronicle want ads",
+   "items": [
+    {
+     "head": "Wanted",
+     "text": "Travel companion for a bus ride to Las Cruces. Must enjoy podcasts, all of them, in order."
+    },
+    {
+     "head": "Lost",
+     "text": "One Delaware Valley accent, last heard asking for wooder at a Waffle House in Alabama."
+    },
+    {
+     "head": "Free to good home",
+     "text": "Winter parka, worn once. Owner has a game in Miami and has made peace with it."
+    },
+    {
+     "head": "Services",
+     "text": "Will explain scrapple to anyone in Huntsville, Texas. No refunds, no follow-up questions."
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A Blue Hen in a team tracksuit sits in the back of a minivan on an endless desert highway, staring at a dashboard GPS that reads 'Continue straight for 600 miles.'",
+   "caption": "\"Delaware was the first state. Nobody promised we'd be first to arrive.\""
+  }
+ ],
+ "design_ideas": [
+  "Dress the page as a picture postcard with a cancelled stamp from Newark and a second, smudged stamp from Las Cruces.",
+  "Run the bars as a strip of highway, each bar a stretch of dashed center line in Blue Hen blue and gold.",
+  "A tiny odometer in the corner that ticks up the season's total road miles as conference games pass."
+ ],
+ "pitches": [
+  {
+   "beat": "community",
+   "headline": "What 2,104 miles costs a volleyball player",
+   "pitch": "Delaware's new league stretches to Las Cruces, a 2,104-mile drive. The money story is football; the human story is the non-revenue athletes who miss class on four-day road swings. Ours because nobody else in Newark is counting the seat time.",
+   "sources": [
+    "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=39.68372%2C-75.74966%3B32.31232%2C-106.77834",
+    "https://www.udel.edu/students/student-financial-services/coa"
+   ],
+   "still_to_check": "UD athletics travel budget before and after the move; class days missed per sport, from the athletics department or faculty senate."
+  },
+  {
+   "beat": "local-sports",
+   "headline": "Ingelsby and the new map",
+   "pitch": "Martin Ingelsby has coached the Blue Hens since 2016 and now recruits for a league that plays in three time zones. How does a Philadelphia-area recruiting pitch survive trips to the desert?",
+   "sources": [
+    "https://bluehens.com/sports/mbball/coaches"
+   ],
+   "still_to_check": "Ingelsby's record by season and the 2026-27 roster's home states, from bluehens.com (blocked our fetcher)."
+  }
+ ]
+}

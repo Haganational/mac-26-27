@@ -1,0 +1,111 @@
+{
+ "key": "morgan-state",
+ "stringer": "Odessa",
+ "filed": "2026-12-05",
+ "title": "What Northwood Learned From Morgan",
+ "dek": "Conventional wisdom from the senior partner on Cold Spring Lane.",
+ "style": {
+  "frame": "double",
+  "ornament": "◆",
+  "stamp": "Box out. Then talk.",
+  "cols": 2,
+  "accent": "#0033A0"
+ },
+ "blocks": [
+  {
+   "form": "cw",
+   "title": "Conventional wisdom",
+   "items": [
+    {
+     "who": "The 1973-74 Bears",
+     "arrow": "up",
+     "line": "Beat Southwest Missouri State 67-52 for the NCAA Division II title, the only national title in school history.",
+     "src": "https://andscape.com/features/we-dont-win-the-national-title-without-marvin-webster"
+    },
+    {
+     "who": "Marvin Webster",
+     "arrow": "up",
+     "line": "21 points, 22.4 rebounds and 8 blocks a game that season. They called him the Human Eraser, and the Knicks had him in 1978-84.",
+     "src": "https://andscape.com/features/we-dont-win-the-national-title-without-marvin-webster"
+    },
+    {
+     "who": "Hurt Gymnasium",
+     "arrow": "flat",
+     "line": "Where Webster first walked in, in 1971, and his future teammates were not impressed. Fundamentals take a season to show.",
+     "src": "https://andscape.com/features/we-dont-win-the-national-title-without-marvin-webster"
+    },
+    {
+     "who": "Northwood Theatre",
+     "arrow": "down",
+     "line": "Saw more than 415 students, most of them from Morgan, arrested in 1963 while protesting to desegregate it. History has since ruled.",
+     "src": "https://www.morgan.edu/news/formerly-segregated-plaza-now-redeveloped-with-help-of-hbcu"
+    },
+    {
+     "who": "Princess Anne",
+     "arrow": "up",
+     "line": "Began as a branch of Morgan's predecessor. The state bought the campus from Morgan for $100,000 in 1935, and it grew up to be UMES.",
+     "src": "https://www.umes.edu/about/umes-history/"
+    },
+    {
+     "who": "Coppin State",
+     "arrow": "flat",
+     "line": "Across town and certain the city has room for two. The senior partner will take the meeting."
+    }
+   ]
+  },
+  {
+   "form": "talk",
+   "title": "Talk of Hillen Road",
+   "paras": [
+    "Northwood Plaza was a segregated shopping area next door to the campus. Starting in the early 1950s, the university says, hundreds of Morgan students sat in and picketed there, and in 1963 more than 415 students, most from Morgan, were arrested trying to desegregate the plaza's Northwood Theatre.",
+    "The university reports that the plaza has since been redeveloped with Morgan's help, which is the kind of follow-through a coach would call finishing the play. A Morgan player walking past it today crosses ground the 1963 protesters were arrested on."
+   ],
+   "sources": [
+    "https://www.morgan.edu/news/formerly-segregated-plaza-now-redeveloped-with-help-of-hbcu"
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Northwood Clarion want ads",
+   "items": [
+    {
+     "head": "Wanted",
+     "text": "One eraser, industrial grade, for the film room. The last one left for New York and never came back."
+    },
+    {
+     "head": "Seats available",
+     "text": "Northwood, any row, any night. Everyone welcome. Has been for some time."
+    },
+    {
+     "head": "Lost",
+     "text": "The box-out, last seen in the second half against a crosstown opponent. Finder please return to fundamentals, no questions asked."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Run the cw arrows in Morgan blue and orange, with a pencil eraser drawn in place of the down arrow on the Webster line.",
+  "A theater marquee as the header art for the talk block, letters reading NOW SHOWING TO EVERYONE.",
+  "Set the classifieds on newsprint-gray stock with a hairline double rule, to match the Clarion's look."
+ ],
+ "pitches": [
+  {
+   "beat": "architecture",
+   "headline": "Northwood, rebuilt with help from the school it once shut out",
+   "pitch": "Morgan's own news office says the formerly segregated plaza was redeveloped with the university's help. What stands where the theater stood, who built it and who owns it now.",
+   "sources": [
+    "https://www.morgan.edu/news/formerly-segregated-plaza-now-redeveloped-with-help-of-hbcu"
+   ],
+   "still_to_check": "Redevelopment cost, partners and opening dates; whether the theater building survives."
+  },
+  {
+   "beat": "arena",
+   "headline": "The one jersey on the wall",
+   "pitch": "Webster's No. 40 is said to hang alone in Hill Field House. A piece on the 1974 title team and the building where the banner lives.",
+   "sources": [
+    "https://andscape.com/features/we-dont-win-the-national-title-without-marvin-webster"
+   ],
+   "still_to_check": "That No. 40 is Morgan's only retired basketball number, from the athletics department; Hill Field House's opening year and namesake."
+  }
+ ]
+}

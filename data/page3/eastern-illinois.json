@@ -1,0 +1,111 @@
+{
+ "key": "eastern-illinois",
+ "stringer": "Skeeter",
+ "filed": "2026-12-05",
+ "title": "Lincoln Spoke Here; Lantz Stayed Longer",
+ "dek": "Charleston has hosted one Senate debate and 41 years of the same athletic director.",
+ "style": {
+  "frame": "postcard",
+  "ornament": "§",
+  "stamp": "Coles County Fairgrounds, 1858",
+  "cols": 2,
+  "accent": "#004b83"
+ },
+ "blocks": [
+  {
+   "form": "timeline",
+   "title": "Coles County, in order",
+   "items": [
+    {
+     "year": "1858",
+     "text": "Lincoln and Douglas meet at the Coles County Fairgrounds on Sept. 18, the fourth of their seven debates. The state marker puts the crowd at 12,000 to 15,000, many of them in by train and wagon from Indiana.",
+     "src": "https://www.historyillinois.org/historical-markers/lincoln-douglas-debate-at-charleston",
+     "via": "search"
+    },
+    {
+     "year": "1911",
+     "text": "Charles Lantz, a Gettysburg College man born in Harrisburg, Pa., becomes Eastern's director of athletics. He keeps the job until 1952 and coaches baseball for 41 years.",
+     "src": "https://www.dailyeasternnews.com/2021/11/03/the-history-of-lantz-arena/"
+    },
+    {
+     "year": "1912",
+     "text": "In Lantz's second year, Eastern joins the Illinois Intercollegiate Athletic Association. Three years later the league makes him its president, three years running.",
+     "src": "https://www.dailyeasternnews.com/2021/11/03/the-history-of-lantz-arena/"
+    },
+    {
+     "year": "1966",
+     "text": "The first phase of the complex that will carry his name is finished. The fieldhouse and its indoor track follow in 1967, the third phase in 1971.",
+     "src": "https://www.dailyeasternnews.com/2021/11/03/the-history-of-lantz-arena/"
+    },
+    {
+     "year": "1982",
+     "text": "Twenty years after his death, Lantz goes into the first class of Eastern's athletic hall of fame.",
+     "src": "https://www.dailyeasternnews.com/2021/11/03/the-history-of-lantz-arena/"
+    },
+    {
+     "year": "2017",
+     "text": "Kesha plays the arena, 5,400 seats. Fetty Wap follows in 2018. Lincoln and Douglas did not get a sound system.",
+     "src": "https://www.dailyeasternnews.com/2021/11/03/the-history-of-lantz-arena/"
+    }
+   ]
+  },
+  {
+   "form": "bars",
+   "title": "The Lantz record, by sport",
+   "note": "Wins, with the full record printed. Football was his best sport by percentage; basketball won and lost the most.",
+   "items": [
+    {
+     "label": "Football",
+     "value": 53,
+     "show": "53-40-8",
+     "src": "https://www.dailyeasternnews.com/2021/11/03/the-history-of-lantz-arena/"
+    },
+    {
+     "label": "Basketball",
+     "value": 113,
+     "show": "113-134",
+     "src": "https://www.dailyeasternnews.com/2021/11/03/the-history-of-lantz-arena/"
+    },
+    {
+     "label": "Baseball",
+     "value": 50,
+     "show": "50-84-2",
+     "src": "https://www.dailyeasternnews.com/2021/11/03/the-history-of-lantz-arena/"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A tall man in a stovepipe hat steps down from the debate platform at the fairgrounds, and is met at the bottom step by a mustached coach in an old Eastern sweater holding a catcher's mitt and a clipboard.",
+   "caption": "“Good reach on you. We practice at four.”"
+  }
+ ],
+ "design_ideas": [
+  "Set the page as a 1910s penny postcard: Panther blue cancellation stamp across the corner, reading 'Charleston, Ill.'",
+  "A small engraved debate platform as the section ornament, with two empty chairs on it.",
+  "Print the Lantz bars as chalk on a dugout slate, numbers in Panther blue.",
+  "On the day Eastern plays Western Illinois, swap the stamp to 'Lantz vs. Hanson, by proxy'."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "The Complex Keeps the Coach's Name",
+   "pitch": "The arena inside the Lantz complex now carries a donor's name while the complex still honors a man who ran Eastern athletics for four decades. A story on what a naming gift buys, and what the old name keeps, in a town of 17,062.",
+   "sources": [
+    "https://www.dailyeasternnews.com/2021/11/03/the-history-of-lantz-arena/",
+    "https://censusreporter.org/profiles/16000US1712567-charleston-il/"
+   ],
+   "still_to_check": "The renaming date, the gift amount and terms, and whether the Lantz name was ever discussed for removal; open EIU's own release and board minutes."
+  },
+  {
+   "beat": "community",
+   "headline": "In-State for Everybody, in a Town at 26 Percent Poverty",
+   "pitch": "EIU charges domestic out-of-state students the Illinois rate, $14,914 a year with fees, in a county seat where 26.3 percent of residents live below the poverty line. Who comes, who stays, and what the university buys locally.",
+   "sources": [
+    "https://www.eiu.edu/finaid/cost.php",
+    "https://censusreporter.org/profiles/16000US1712567-charleston-il/"
+   ],
+   "still_to_check": "Enrollment by home state over five years from EIU's institutional research office; how much of the poverty rate is student households."
+  }
+ ]
+}

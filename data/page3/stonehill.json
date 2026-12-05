@@ -1,0 +1,120 @@
+{
+ "key": "stonehill",
+ "stringer": "Gus",
+ "filed": "2026-12-05",
+ "title": "Stone House Hill House",
+ "dek": "A shovel fortune, a private airfield and 134 men in a mansion: how Easton got a Division I college.",
+ "style": {
+  "frame": "ledgerline",
+  "ornament": "❧",
+  "stamp": "From the Big House, North Easton",
+  "cols": 2,
+  "accent": "#2F2975"
+ },
+ "blocks": [
+  {
+   "form": "timeline",
+   "title": "Deeds and dates",
+   "items": [
+    {
+     "year": "1803",
+     "text": "Oliver Ames comes to Easton and establishes the Ames Shovel Company.",
+     "src": "https://www.stonehill.edu/offices-and-services/archives/about-the-archives/stonehill-college-history/"
+    },
+    {
+     "year": "1905",
+     "text": "His great-grandson Frederick Lothrop Ames finishes Stone House Hill House: a 50-room mansion, plus a gymnasium with a glass-roofed indoor clay tennis court and a marble swimming pool.",
+     "src": "https://www.stonehill.edu/offices-and-services/archives/about-the-archives/stonehill-college-history/"
+    },
+    {
+     "year": "1920s",
+     "text": "Frederick Lothrop Ames Jr. builds the Ames Flying Field, two runways and a hangar. The Navy trains there in World War II; it closes in 1955.",
+     "src": "https://www.stonehill.edu/offices-and-services/archives/about-the-archives/stonehill-college-history/"
+    },
+    {
+     "year": "1935",
+     "text": "On Oct. 17 the Holy Cross priests buy 350 acres and the mansion for their seminary.",
+     "src": "https://www.stonehill.edu/offices-and-services/archives/about-the-archives/stonehill-college-history/"
+    },
+    {
+     "year": "1948",
+     "text": "Stonehill opens with 134 men at $420 a year, in the mansion and the Ames Gym. Basketball starts the same year.",
+     "src": "https://www.stonehill.edu/offices-and-services/archives/about-the-archives/stonehill-college-history/"
+    },
+    {
+     "year": "2022",
+     "text": "Stonehill joins the Northeast Conference.",
+     "src": "https://www.newhaven.edu/news/releases/2025/northeast-conference-invitation.php"
+    }
+   ]
+  },
+  {
+   "form": "superlatives",
+   "title": "Honors, Class of 1948 and after",
+   "items": [
+    {
+     "award": "Best mascot origin story",
+     "who": "The Skyhawks",
+     "line": "Named for the early aviators who used the airfield on the old Ames estate.",
+     "src": "https://stonehill.edu/news/details/stonehill-college-from-a-to-z"
+    },
+    {
+     "award": "Nickname most likely to outlive the official one",
+     "who": "The Big House",
+     "line": "Students named the mansion right away. It became Donahue Hall in 1963, and the college says the old name stuck anyway.",
+     "src": "https://www.stonehill.edu/offices-and-services/archives/about-the-archives/stonehill-college-history/"
+    },
+    {
+     "award": "First to move in",
+     "who": "Six basketball players, 1948",
+     "line": "Housed behind the old kitchen in the Big House when everyone else at Stonehill commuted.",
+     "src": "https://www.stonehill.edu/offices-and-services/archives/about-the-archives/stonehill-college-history/"
+    },
+    {
+     "award": "Most devoted hobbyist",
+     "who": "Frederick Lothrop Ames",
+     "line": "Shovels, railroads and banking paid the bills. The college's history says his greatest interest was breeding Guernsey cows.",
+     "src": "https://www.stonehill.edu/offices-and-services/archives/about-the-archives/stonehill-college-history/"
+    },
+    {
+     "award": "Most changed since freshman year",
+     "who": "The tuition bill",
+     "line": "$420 in 1948. For 2026-27, tuition and the general service fee come to $62,110.",
+     "src": "https://www.stonehill.edu/offices-and-services/financial-aid/undergraduate-students/cost-of-attendance/"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A 1920s biplane idles on a grass runway in front of a Georgian mansion. A Holy Cross priest in a cassock stands in its path holding a basketball and a clipboard.",
+   "caption": "\"We bought a seminary, Father. Nobody said anything about an airline.\""
+  }
+ ],
+ "design_ideas": [
+  "Use a shovel blade, drawn in Stonehill purple, as the ornament on game days.",
+  "Run the timeline down the page as a grass runway, each year a numbered runway marker.",
+  "A faint architect's elevation of the 1905 mansion behind the superlatives, as if on tracing paper.",
+  "A small Guernsey-cow spot in one corner of the frame. Nobody needs to explain it."
+ ],
+ "pitches": [
+  {
+   "beat": "architecture",
+   "headline": "What's left of Stone House Hill House",
+   "pitch": "The 1905 estate came with a glass-roofed clay tennis court, a marble pool and a flying field. Which of those buildings survive on the campus, and what became of the rest? The architects were Parker, Thomas and Rice.",
+   "sources": [
+    "https://www.stonehill.edu/offices-and-services/archives/about-the-archives/stonehill-college-history/",
+    "https://stonehill.edu/news/details/stonehill-college-from-a-to-z"
+   ],
+   "still_to_check": "Current status of the Ames gym, pool and hangar, from the Stonehill archives and Easton historical commission."
+  },
+  {
+   "beat": "community",
+   "headline": "The farm that feeds 3,000 families",
+   "pitch": "The Farm at Stonehill says its produce reaches 3,000 local families a year. A visit at harvest, and what it says about a college built on a gentleman's farm.",
+   "sources": [
+    "https://stonehill.edu/news/details/stonehill-college-from-a-to-z"
+   ],
+   "still_to_check": "Current harvest numbers and partner food pantries, from the Mission Division."
+  }
+ ]
+}

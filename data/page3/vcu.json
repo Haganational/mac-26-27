@@ -1,0 +1,83 @@
+{
+ "key": "vcu",
+ "stringer": "Saoirse",
+ "filed": "2026-12-05",
+ "title": "The Stu Sold Out, Then Stopped, Then Richmond Came",
+ "dek": "Ten years of sellouts ended on a November night in 2021; the crosstown game brought the crowd back.",
+ "style": {
+  "frame": "ticket",
+  "ornament": "●",
+  "stamp": "Havoc, standing room only",
+  "accent": "#8a6d1e"
+ },
+ "blocks": [
+  {
+   "form": "bars",
+   "title": "The Siegel Center, 2021-22",
+   "note": "The building's 10-year sellout streak ended at the season opener against Saint Peter's on Nov. 9, 2021, per VCU Athletics. The first sellout after it came Feb. 18, against Richmond.",
+   "items": [
+    {
+     "label": "Seats available",
+     "value": 7637,
+     "src": "https://commonwealthtimes.org/2022/03/02/the-stu-returns-to-full-capacity-breaking-prior-10-year-sellout-streak/"
+    },
+    {
+     "label": "Average seats sold that season",
+     "value": 7000,
+     "show": "about 7,000",
+     "src": "https://commonwealthtimes.org/2022/03/02/the-stu-returns-to-full-capacity-breaking-prior-10-year-sellout-streak/"
+    },
+    {
+     "label": "Lowest crowd, against Jacksonville State, Dec. 8, 2021",
+     "value": 6621,
+     "src": "https://commonwealthtimes.org/2022/03/02/the-stu-returns-to-full-capacity-breaking-prior-10-year-sellout-streak/"
+    },
+    {
+     "label": "Fans allowed per game the season before",
+     "value": 250,
+     "src": "https://commonwealthtimes.org/2022/03/02/the-stu-returns-to-full-capacity-breaking-prior-10-year-sellout-streak/"
+    }
+   ]
+  },
+  {
+   "form": "quote",
+   "text": "The game definitely does kind of sell itself, you know, it's a really important one to our fans obviously.",
+   "by": "Kevin Dwan, VCU senior associate athletics director, on the Richmond game, to The Commonwealth Times in 2022",
+   "src": "https://commonwealthtimes.org/2022/03/02/the-stu-returns-to-full-capacity-breaking-prior-10-year-sellout-streak/"
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Richmond Observer want ads",
+   "items": [
+    {
+     "head": "Wanted",
+     "text": "Dance partner for a full-court press. Must keep moving for 40 minutes. No slow songs, no timeouts."
+    },
+    {
+     "head": "Notice to Spiders",
+     "text": "The visitors' section is the quiet one. You will find it by listening."
+    },
+    {
+     "head": "For Trade",
+     "text": "One sellout streak, slightly used, retired in 2021. Will swap for a second crosstown game every year."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "A dance-floor grid behind the bars, black and gold squares that light up at the sellout line.",
+  "A ticket-stub frame with SOLD OUT stamped crooked across the top, half-faded.",
+  "Draw the 250 bar as a single row of folding chairs."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "Can the Stu sell out again without Richmond?",
+   "pitch": "VCU's decade of sellouts ended in November 2021, and the Commonwealth Times found only the crosstown game could fill the building that season. Five years on, what are crowds now, and what did ticket prices and the pandemic change for good?",
+   "sources": [
+    "https://commonwealthtimes.org/2022/03/02/the-stu-returns-to-full-capacity-breaking-prior-10-year-sellout-streak/"
+   ],
+   "still_to_check": "Current attendance from VCU Athletics; season ticket counts and prices since 2019."
+  }
+ ]
+}

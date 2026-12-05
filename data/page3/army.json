@@ -1,0 +1,117 @@
+{
+ "key": "army",
+ "stringer": "Bartholomew",
+ "filed": "2026-12-05",
+ "title": "Five Thousand Three Hundred Twenty-Six at Christl",
+ "dek": "The night the old record fell by thirty-five and nobody looked at the score.",
+ "style": {
+  "frame": "box",
+  "ornament": "✠",
+  "stamp": "Graded on the finish",
+  "cols": 2,
+  "accent": "#2b2b2b"
+ },
+ "blocks": [
+  {
+   "form": "cw",
+   "title": "Conventional wisdom, Veterans Day edition",
+   "items": [
+    {
+     "who": "Christl Arena",
+     "arrow": "up",
+     "line": "5,326 fans on Nov. 11, 2025, the most in program history. The old mark was 5,291, for Navy on Jan. 21, 2017.",
+     "src": "https://www.westpointaog.org/news/army-mens-basketball-sees-historic-night-hosting-duke-mike-krzyzewski-69/"
+    },
+    {
+     "who": "Mike Krzyzewski '69",
+     "arrow": "up",
+     "line": "Began coaching at Army in 1975. The banner unveiled that night calls him the winningest head coach in NCAA Division I history.",
+     "src": "https://www.westpointaog.org/news/army-mens-basketball-sees-historic-night-hosting-duke-mike-krzyzewski-69/"
+    },
+    {
+     "who": "No. 4 Duke",
+     "arrow": "up",
+     "line": "Arrived 3-0 and left 114-59 winners. Polite guests, poor houseguests.",
+     "src": "https://www.westpointaog.org/news/army-mens-basketball-sees-historic-night-hosting-duke-mike-krzyzewski-69/"
+    },
+    {
+     "who": "Power Five visits",
+     "arrow": "flat",
+     "line": "Third in program history at West Point, after LSU in 1978 and Duke in 1997. Roughly one a generation, like a new uniform.",
+     "src": "https://www.westpointaog.org/news/army-mens-basketball-sees-historic-night-hosting-duke-mike-krzyzewski-69/"
+    },
+    {
+     "who": "The scoreboard",
+     "arrow": "down",
+     "line": "Read honestly, it was a lesson. Read in the stands, it was a reunion."
+    }
+   ]
+  },
+  {
+   "form": "index",
+   "title": "West Point, by the census",
+   "items": [
+    {
+     "label": "Median age of a West Point resident",
+     "value": "21.5",
+     "src": "https://censusreporter.org/profiles/16000US3680747-west-point-ny/"
+    },
+    {
+     "label": "Average commute, in minutes",
+     "value": "10.1",
+     "src": "https://censusreporter.org/profiles/16000US3680747-west-point-ny/"
+    },
+    {
+     "label": "Adults holding a bachelor's degree",
+     "value": "78.8 percent",
+     "src": "https://censusreporter.org/profiles/16000US3680747-west-point-ny/"
+    },
+    {
+     "label": "Veterans in a town that manufactures them",
+     "value": "948",
+     "src": "https://censusreporter.org/profiles/16000US3680747-west-point-ny/"
+    },
+    {
+     "label": "Median household income",
+     "value": "$135,333",
+     "src": "https://censusreporter.org/profiles/16000US3680747-west-point-ny/"
+    },
+    {
+     "label": "Poverty rate",
+     "value": "3.3 percent",
+     "src": "https://censusreporter.org/profiles/16000US3680747-west-point-ny/"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A cadet usher in dress gray stands at a Christl Arena tunnel with a hand clicker, the scoreboard behind him reading DUKE 114, ARMY 59.",
+   "caption": "\"Sir, we beat the record by thirty-five, sir.\""
+  }
+ ],
+ "design_ideas": [
+  "Set the conventional wisdom arrows as rifle-range targets, hits marked in black and gold.",
+  "A gray wool texture under the page, cut like a cadet's dress coat with a row of brass buttons down the gutter.",
+  "On Army-Navy week, swap the stamp to the score of the last meeting and leave it up until the next one."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "The banner in Christl",
+   "pitch": "Army hung a banner for its most famous basketball captain while Duke beat the Black Knights by 55. What the night meant to cadets who will never play a Power Five team again, and why it took 28 years to get one back.",
+   "sources": [
+    "https://www.westpointaog.org/news/army-mens-basketball-sees-historic-night-hosting-duke-mike-krzyzewski-69/"
+   ],
+   "still_to_check": "Army's official coaching record for Krzyzewski (the AOG story says 70-32 over five seasons; other Army releases differ) and who arranged the game."
+  },
+  {
+   "beat": "local-sports",
+   "headline": "The town of 21-year-olds",
+   "pitch": "West Point's median age is 21.5 and its commute is ten minutes. A portrait of a town that is mostly a school, and of the families who live in the 6,349 that are not cadets.",
+   "sources": [
+    "https://censusreporter.org/profiles/16000US3680747-west-point-ny/"
+   ],
+   "still_to_check": "How the Census counts cadets versus garrison families in the CDP."
+  }
+ ]
+}

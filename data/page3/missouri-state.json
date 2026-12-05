@@ -1,0 +1,122 @@
+{
+ "key": "missouri-state",
+ "stringer": "Moose",
+ "filed": "2026-12-05",
+ "title": "Actual People Not Required",
+ "dek": "Springfield, Mo., reads the fine print in its coach's turnstile clause.",
+ "style": {
+  "frame": "ticket",
+  "ornament": "§",
+  "stamp": "Admit one, as counted",
+  "cols": 2,
+  "accent": "#5e0009"
+ },
+ "blocks": [
+  {
+   "form": "quote",
+   "text": "Martin would be entitled to one of the following amounts based on the average actual attendance set forth by Missouri State's ticket system, regardless of the actual people attending the game.",
+   "by": "The Springfield News-Leader, on Cuonzo Martin's contract, March 27, 2024",
+   "src": "https://sports.yahoo.com/cuonzo-martin-contract-details-missouri-180642102.html"
+  },
+  {
+   "form": "bars",
+   "title": "The attendance bonus, by average crowd",
+   "note": "From the 2024 contract. The program has not averaged more than 8,000 since 1991-92.",
+   "items": [
+    {
+     "label": "4,000 to 4,999",
+     "value": 20000,
+     "show": "$20,000",
+     "src": "https://sports.yahoo.com/cuonzo-martin-contract-details-missouri-180642102.html"
+    },
+    {
+     "label": "5,000 to 5,999",
+     "value": 25000,
+     "show": "$25,000",
+     "src": "https://sports.yahoo.com/cuonzo-martin-contract-details-missouri-180642102.html"
+    },
+    {
+     "label": "6,000 to 6,999",
+     "value": 30000,
+     "show": "$30,000",
+     "src": "https://sports.yahoo.com/cuonzo-martin-contract-details-missouri-180642102.html"
+    },
+    {
+     "label": "7,000 to 7,999",
+     "value": 40000,
+     "show": "$40,000",
+     "src": "https://sports.yahoo.com/cuonzo-martin-contract-details-missouri-180642102.html"
+    },
+    {
+     "label": "8,000 to 8,999",
+     "value": 50000,
+     "show": "$50,000",
+     "src": "https://sports.yahoo.com/cuonzo-martin-contract-details-missouri-180642102.html"
+    },
+    {
+     "label": "9,000 to 9,999",
+     "value": 60000,
+     "show": "$60,000",
+     "src": "https://sports.yahoo.com/cuonzo-martin-contract-details-missouri-180642102.html"
+    },
+    {
+     "label": "10,000 or more",
+     "value": 75000,
+     "show": "$75,000",
+     "src": "https://sports.yahoo.com/cuonzo-martin-contract-details-missouri-180642102.html"
+    }
+   ]
+  },
+  {
+   "form": "list",
+   "title": "Other terms and conditions",
+   "items": [
+    {
+     "text": "Base salary for 2026-27: $650,000, plus university-wide raises.",
+     "src": "https://sports.yahoo.com/cuonzo-martin-contract-details-missouri-180642102.html"
+    },
+    {
+     "text": "A win over an ACC, Big Ten, Big 12, Big East or SEC team pays $1,500, which covers cashew chicken for the bench and most of the tip.",
+     "src": "https://sports.yahoo.com/cuonzo-martin-contract-details-missouri-180642102.html"
+    },
+    {
+     "text": "The title bonus is written for the Missouri Valley 'or other future conference affiliation.' Somebody in the general counsel's office saw Conference USA coming.",
+     "src": "https://sports.yahoo.com/cuonzo-martin-contract-details-missouri-180642102.html"
+    },
+    {
+     "text": "Fire him without cause after this season and the buyout is $1.3 million.",
+     "src": "https://sports.yahoo.com/cuonzo-martin-contract-details-missouri-180642102.html"
+    },
+    {
+     "text": "He started the season 289-239 as a head coach. Every one of those games had actual people at it, as far as anyone knows.",
+     "src": "https://missouristatebears.com/staff-directory/cuonzo-martin/480"
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Print the page as a ticket stub with a turnstile icon and a seat marked 'Ticketed, Not Present'.",
+  "Run the bars as stacked turnstile clicks, one notch per thousand, in Bears maroon.",
+  "A small Route 66 shield as the ornament when the Bears play on the road."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "Counting the crowd in Springfield",
+   "pitch": "Martin's attendance bonus pays on the ticket system's count, regardless of the people in the seats. Compare announced crowds at Great Southern Bank Arena with scanned tickets for a season. Ours because the contract invites it.",
+   "sources": [
+    "https://sports.yahoo.com/cuonzo-martin-contract-details-missouri-180642102.html"
+   ],
+   "still_to_check": "Scan counts by game via a records request to Missouri State; whether the bonus has been paid."
+  },
+  {
+   "beat": "anti-corruption",
+   "headline": "What the contracts database shows",
+   "pitch": "The News-Leader found Martin's deal in Missouri State's athletics contracts database. Read every coach's incentives side by side and see which ones reward numbers the school itself produces.",
+   "sources": [
+    "https://sports.yahoo.com/cuonzo-martin-contract-details-missouri-180642102.html"
+   ],
+   "still_to_check": "Access to the contracts database and current versions of each deal."
+  }
+ ]
+}

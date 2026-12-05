@@ -1,0 +1,99 @@
+{
+ "key": "new-hampshire",
+ "stringer": "Prudence",
+ "filed": "2026-12-05",
+ "title": "Forty-Two Years, Give or Take Eighteen",
+ "dek": "Durham names its buildings for the people who ran them, then argues politely about how long they ran them.",
+ "style": {
+  "frame": "double",
+  "ornament": "●",
+  "stamp": "Lundholm Gym, Durham",
+  "cols": 2,
+  "accent": "#003591"
+ },
+ "blocks": [
+  {
+   "form": "timeline",
+   "title": "The name on the gym door",
+   "items": [
+    {
+     "year": "1921",
+     "text": "Carl Lundholm graduates from New Hampshire.",
+     "src": "https://unhmagazine.unh.edu/w13/letters.html"
+    },
+    {
+     "year": "1928",
+     "text": "He starts coaching at UNH, and keeps at it through 1938.",
+     "src": "https://unhmagazine.unh.edu/w13/letters.html"
+    },
+    {
+     "year": "1939",
+     "text": "He becomes the university's first athletic director, a post he holds through 1963, according to a letter from his family to UNH Magazine.",
+     "src": "https://unhmagazine.unh.edu/w13/letters.html"
+    },
+    {
+     "year": "1964",
+     "text": "Back to coaching, through 1967.",
+     "src": "https://unhmagazine.unh.edu/w13/letters.html"
+    },
+    {
+     "year": "1968",
+     "text": "The Field House gym is renamed Lundholm Gymnasium. In 1970 Christensen Hall takes the name of Ernie Christensen, UNH's hockey coach in 1926-38.",
+     "src": "https://unhmagazine.unh.edu/w13/letters.html"
+    },
+    {
+     "year": "2026",
+     "text": "UNH Magazine, honoring his son, says Carl Lundholm was athletic director for 42 years. The family's letter in the same magazine said 1939 to 1963. The desk counts 24 and leaves the difference to Durham.",
+     "src": "https://magazine.unh.edu/issue/winter-2026/honoring-alumni-heroes/"
+    }
+   ]
+  },
+  {
+   "form": "bars",
+   "title": "Durham, as the census counts it",
+   "note": "A college town: comfortable households, and a per-person figure that is mostly a student's.",
+   "items": [
+    {
+     "label": "Median household income",
+     "value": 112070,
+     "show": "$112,070",
+     "src": "https://censusreporter.org/profiles/16000US3319620-durham-nh/"
+    },
+    {
+     "label": "Per capita income",
+     "value": 25585,
+     "show": "$25,585",
+     "src": "https://censusreporter.org/profiles/16000US3319620-durham-nh/"
+    },
+    {
+     "label": "Median home value",
+     "value": 498000,
+     "show": "$498,000",
+     "src": "https://censusreporter.org/profiles/16000US3319620-durham-nh/"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A sign painter on a ladder outside the Field House has lettered 'Carl Lundholm, Athletic Director' on a plaque and stopped, brush raised, over the dates. Below him, two retirees in Wildcats scarves each hold up a different number of fingers.",
+   "caption": "\"Leave the years blank. The magazine will fill them in.\""
+  }
+ ],
+ "design_ideas": [
+  "A double rule drawn like the boards of a rink, with a thin red line at center.",
+  "Small brass nameplates for each timeline year, as if screwed into the Field House wall.",
+  "Run the census bars in UNH blue on a faint photograph of the Field House hallway gallery."
+ ],
+ "pitches": [
+  {
+   "beat": "architecture",
+   "headline": "The gallery in the Field House halls",
+   "pitch": "Jere Lundholm and Harriet Forkey spent more than a decade raising money and gathering photographs and names for the UNH Sports Gallery that now lines the Field House halls; the old photos had come down in the 1960s. A walk through the building, its names and what a family did to put the faces back.",
+   "sources": [
+    "https://magazine.unh.edu/issue/winter-2026/honoring-alumni-heroes/",
+    "https://unhmagazine.unh.edu/w13/letters.html"
+   ],
+   "still_to_check": "Field House construction year; the gallery's opening date and size from UNH Athletics."
+  }
+ ]
+}

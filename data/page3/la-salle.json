@@ -1,0 +1,90 @@
+{
+ "key": "la-salle",
+ "stringer": "Saoirse",
+ "filed": "2026-12-05",
+ "title": "The Wrong La Salle, Kept on Purpose",
+ "dek": "A sportswriter guessed the wrong Frenchman in 1931, and the students voted to keep his mistake.",
+ "style": {
+  "frame": "ledgerline",
+  "ornament": "☙",
+  "stamp": "Philadelphia, encore",
+  "cols": 2,
+  "accent": "#00205b"
+ },
+ "blocks": [
+  {
+   "form": "ledger",
+   "title": "Two men named La Salle",
+   "heads": [
+    "Who the sportswriter assumed",
+    "Who the school is named for"
+   ],
+   "items": [
+    {
+     "left": "René-Robert Cavelier, Sieur de La Salle, the explorer",
+     "right": "Saint Jean-Baptiste de La Salle, a French priest who spent most of his life educating the poor",
+     "src": "https://thelowmajor.substack.com/p/name-a-day-calendar-march-22-la-salle"
+    },
+    {
+     "left": "Named in a football story in 1931, the school's first season of intercollegiate sports",
+     "right": "Kept by a student newspaper vote in 1932, which Explorers won handily",
+     "src": "https://thelowmajor.substack.com/p/name-a-day-calendar-march-22-la-salle"
+    },
+    {
+     "left": "A man who went west looking for a river",
+     "right": "A team that went west to Kansas City in 1954 and came home with the national title",
+     "src": "https://www.ncaa.com/history/basketball-men/d1"
+    }
+   ]
+  },
+  {
+   "form": "list",
+   "title": "Things a La Salle fan corrects at parties",
+   "items": [
+    {
+     "text": "The school is named for a saint, not a canoeist.",
+     "src": "https://thelowmajor.substack.com/p/name-a-day-calendar-march-22-la-salle"
+    },
+    {
+     "text": "La Salle won the 1954 NCAA title, 92-76 over Bradley, finishing 26-4 under Ken Loeffler.",
+     "src": "https://www.ncaa.com/history/basketball-men/d1"
+    },
+    {
+     "text": "The mascot is called, simply, The Explorer. Nobody has yet proposed The Educator.",
+     "src": "https://thelowmajor.substack.com/p/name-a-day-calendar-march-22-la-salle"
+    },
+    {
+     "text": "Tuition for 2025-26 was $38,200, with $1,800 in fees on top. The saint would have had questions.",
+     "src": "https://www.lasalle.edu/tuition-fees-2025-2026/"
+    },
+    {
+     "text": "Philadelphia has 1,573,916 residents, and on a good night most of them are at some other game.",
+     "src": "https://censusreporter.org/profiles/16000US4260000-philadelphia-pa/"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A 1931 newsroom. A sportswriter types under a wall map of the Mississippi with a canoe route inked on it, while a Christian Brother in a black robe leans in the doorway holding a schoolbook.",
+   "caption": "\"Close. Wrong vocation.\""
+  }
+ ],
+ "design_ideas": [
+  "A two-portrait cameo header: the explorer in a plumed hat and the saint in a clerical collar, both labeled La Salle.",
+  "An opera program layout for the ledger, with the saint billed as the lead and the explorer as understudy.",
+  "Navy compass rose as the ornament, with one needle pointing at a schoolhouse."
+ ],
+ "pitches": [
+  {
+   "beat": "community",
+   "headline": "A school for the poor, at $40,000 a year",
+   "pitch": "La Salle is named for a priest who devoted himself to educating the poor, in a city where median household income is $60,521. How many of its students come from the neighborhoods around the campus, and how much aid does it give?",
+   "sources": [
+    "https://www.lasalle.edu/tuition-fees-2025-2026/",
+    "https://censusreporter.org/profiles/16000US4260000-philadelphia-pa/",
+    "https://thelowmajor.substack.com/p/name-a-day-calendar-march-22-la-salle"
+   ],
+   "still_to_check": "Pell share and net price from College Scorecard; local enrollment from the admissions office."
+  }
+ ]
+}

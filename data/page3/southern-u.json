@@ -1,0 +1,83 @@
+{
+ "key": "southern-u",
+ "stringer": "Marigold",
+ "filed": "2026-12-05",
+ "title": "\"It's Just a Game,\" Said Ben Jobe",
+ "dek": "Baton Rouge keeps a coach's best understatement and two students' names, and does not confuse the two.",
+ "style": {
+  "frame": "tape",
+  "ornament": "●",
+  "stamp": "Baton Rouge, La.",
+  "cols": 2,
+  "accent": "#005DAA"
+ },
+ "blocks": [
+  {
+   "form": "quote",
+   "title": "Tucson, March 1993",
+   "text": "It's just a game.",
+   "by": "Ben Jobe, Southern's coach, after his 13th-seeded Jaguars beat No. 4 seed Georgia Tech 93-78",
+   "src": "https://www.upi.com/Archives/1993/03/19/Southern-93-Georgia-Tech-78/7520732517200/",
+   "note": "Southern trailed 44-39 at the half and outscored Georgia Tech 54-34 after it. Jervaughn Scales had 27 points and 18 rebounds."
+  },
+  {
+   "form": "talk",
+   "title": "Talk of the student union",
+   "paras": [
+    "On Nov. 16, 1972, Southern students Denver Smith and Leonard Brown were shot and killed on campus during a protest. Smith was 20, a freshman from Baton Rouge. Students had been protesting the school's lack of resources; Southern received about half as much money per pupil as LSU.",
+    "A state commission concluded that a single shotgun blast killed both men, fired from an area where sheriff's deputies were deployed. A grand jury returned no indictments, and no one has been charged. The student union bears their names."
+   ],
+   "sources": [
+    "https://www.pbs.org/wgbh/frontline/interactive/unresolved/cases/denver-smith/",
+    "https://www.subr.edu/news/southern-university-community-to-commemorate-50th-anniversary-of-deaths-of-denver-smith-and-leonard-brown"
+   ]
+  },
+  {
+   "form": "list",
+   "title": "Things the Jaguars know this winter",
+   "items": [
+    {
+     "text": "Kevin Johnson is in his fourth season and took Southern to the 2026 SWAC title game. He would like the next one to end differently.",
+     "src": "https://gojagsports.com/staff-directory/kevin-johnson/220"
+    },
+    {
+     "text": "Baton Rouge's median age is 31.6. The student section lowers it on a game night.",
+     "src": "https://censusreporter.org/profiles/16000US2205000/"
+    },
+    {
+     "text": "A 13 seed can beat a 4 seed by 15, provided it fixes things at halftime.",
+     "src": "https://www.upi.com/Archives/1993/03/19/Southern-93-Georgia-Tech-78/7520732517200/"
+    },
+    {
+     "text": "The large school across town is not mentioned on this page. This line does not count."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Set the Jobe quote enormous and small at once: four words in a big italic, the score beneath it in agate.",
+  "Columbia blue and gold rules, with the talk block alone in black on plain stock and no ornament.",
+  "A sketch of a 1993 bracket line with the 13 circled in blue pencil, on The Fifth Quarter's poster stock."
+ ],
+ "pitches": [
+  {
+   "beat": "social-justice",
+   "headline": "Smith and Brown: the open file",
+   "pitch": "A 2019 report to Congress listed the 1972 killings of Denver Smith and Leonard Brown as open under the Till Act. Where does the case stand now, and what has the state ever released?",
+   "sources": [
+    "https://www.pbs.org/wgbh/frontline/interactive/unresolved/cases/denver-smith/",
+    "https://www.subr.edu/news/southern-university-community-to-commemorate-50th-anniversary-of-deaths-of-denver-smith-and-leonard-brown"
+   ],
+   "still_to_check": "Current DOJ status; the state commission's report; family members willing to speak."
+  },
+  {
+   "beat": "local-sports",
+   "headline": "The 1993 Jaguars, reunited",
+   "pitch": "Southern's upset of Georgia Tech in Tucson is a SWAC landmark. Bring Scales, Thames and the rest back to the F. G. Clark Center and ask what Jobe really said in the locker room.",
+   "sources": [
+    "https://www.upi.com/Archives/1993/03/19/Southern-93-Georgia-Tech-78/7520732517200/"
+   ],
+   "still_to_check": "Roster and whereabouts; whether it was Southern's first NCAA tournament win, from the school record book."
+  }
+ ]
+}

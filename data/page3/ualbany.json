@@ -1,0 +1,131 @@
+{
+ "key": "ualbany",
+ "stringer": "Prudence",
+ "filed": "2026-12-05",
+ "title": "Albany, N.Y., Not Albany, Ga.",
+ "dek": "A program that had to correct its own address on the first recruiting call, and has since been entered into the record.",
+ "style": {
+  "frame": "box",
+  "ornament": "§",
+  "stamp": "Uptown campus, Albany, N.Y.",
+  "cols": 2,
+  "accent": "#46166B"
+ },
+ "blocks": [
+  {
+   "form": "cw",
+   "title": "Conventional wisdom, uptown campus",
+   "items": [
+    {
+     "who": "Will Brown's first recruiting call",
+     "arrow": "down",
+     "line": "In 2001-02 he had to tell the first recruit he phoned that the school was in Albany, N.Y., not Albany, Ga.",
+     "src": "https://www.timesunion.com/sports/article/UAlbany-reaches-20th-anniversary-in-Division-I-14302026.php"
+    },
+    {
+     "who": "The 2006 Great Danes",
+     "arrow": "up",
+     "line": "A No. 16 seed, they gave top-seeded Connecticut a scare in the first round, in prime time on CBS.",
+     "src": "https://www.timesunion.com/sports/article/UAlbany-reaches-20th-anniversary-in-Division-I-14302026.php"
+    },
+    {
+     "who": "The admissions office",
+     "arrow": "up",
+     "line": "Its largest one-year jump in applications came in fall 2006, months after that game. The university, to its credit, will not claim cause and effect.",
+     "src": "https://www.timesunion.com/sports/article/UAlbany-reaches-20th-anniversary-in-Division-I-14302026.php"
+    },
+    {
+     "who": "Day one in Division I",
+     "arrow": "down",
+     "line": "Sept. 1, 1999: three games, three losses.",
+     "src": "https://www.timesunion.com/sports/article/UAlbany-reaches-20th-anniversary-in-Division-I-14302026.php"
+    },
+    {
+     "who": "Jersey No. 31",
+     "arrow": "up",
+     "line": "Jamar Wilson's, the only one retired in UAlbany history when the university counted in 2009.",
+     "src": "https://www.albany.edu/news/release_7343.php"
+    }
+   ]
+  },
+  {
+   "form": "timeline",
+   "title": "The Great Danes, by docket number",
+   "items": [
+    {
+     "year": "1972-95",
+     "text": "Division III.",
+     "src": "https://www.albany.edu/news/release_7343.php"
+    },
+    {
+     "year": "1995-99",
+     "text": "Division II.",
+     "src": "https://www.albany.edu/news/release_7343.php"
+    },
+    {
+     "year": "1999",
+     "text": "Division I, as an independent with no conference yet.",
+     "src": "https://www.timesunion.com/sports/article/UAlbany-reaches-20th-anniversary-in-Division-I-14302026.php"
+    },
+    {
+     "year": "2001",
+     "text": "Admitted to the America East.",
+     "src": "https://www.timesunion.com/sports/article/UAlbany-reaches-20th-anniversary-in-Division-I-14302026.php"
+    },
+    {
+     "year": "2006",
+     "text": "The first SUNY school to play in the men's NCAA tournament, as a No. 16 seed against No. 1 Connecticut, in T-shirts that read 'why not us.'",
+     "src": "https://www.albany.edu/news/release_7343.php"
+    },
+    {
+     "year": "2015",
+     "text": "Peter Hooley's buzzer-beater beats Stony Brook 51-50 for the America East title.",
+     "src": "https://www.timesunion.com/sports/article/UAlbany-reaches-20th-anniversary-in-Division-I-14302026.php"
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Albany Lantern want ads",
+   "items": [
+    {
+     "head": "Correction",
+     "text": "A recruit's mother writes that she has packed for Georgia. The Lantern regrets the error and recommends a heavier coat."
+    },
+    {
+     "head": "Wanted",
+     "text": "T-shirt, 2006, the one with the question on it. Size irrelevant. Will frame and hang in committee room."
+    },
+    {
+     "head": "Public notice",
+     "text": "Should the Great Danes ever schedule a team from Albany, Ga., a hearing will be held to determine the home team. Testimony limited to three minutes. Bring a map."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Set the page as a legislative calendar, with each timeline year given a bill number and a status stamp.",
+  "A small outline of New York with a dot at Albany, and a second, smaller outline of Georgia with a dot and a red X.",
+  "Run the stamp in purple rubber-stamp ink, slightly crooked, as if pounded on at the clerk's desk."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "Whose name is on the arena this year?",
+   "pitch": "UAlbany's arena has carried a credit union's name and then a new one after a merger. A look at what the naming-rights deal pays, how long it runs, and what the money buys at a public university.",
+   "sources": [
+    "https://www.timesunion.com/sports/article/UAlbany-reaches-20th-anniversary-in-Division-I-14302026.php"
+   ],
+   "still_to_check": "Naming-rights contract terms from a SUNY records request; the arena's opening year and seat count."
+  },
+  {
+   "beat": "community",
+   "headline": "What a near-miss did for a SUNY campus",
+   "pitch": "UAlbany's spokesman told the Times Union the largest one-year jump in applications came in fall 2006, months after the Connecticut game, while declining to credit the game alone. A data story on the flagship-style bump that mid-majors chase every March.",
+   "sources": [
+    "https://www.timesunion.com/sports/article/UAlbany-reaches-20th-anniversary-in-Division-I-14302026.php"
+   ],
+   "still_to_check": "UAlbany application counts 2004-2008 from institutional research; comparable figures for other SUNY campuses."
+  }
+ ]
+}

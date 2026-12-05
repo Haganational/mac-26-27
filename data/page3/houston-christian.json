@@ -1,0 +1,126 @@
+{
+ "key": "houston-christian",
+ "stringer": "Rocco",
+ "filed": "2026-12-05",
+ "title": "Sharpstown Acreage, Audited",
+ "dek": "A developer offered 390 acres. The college took 196. The about page now says 173. No one has filed a missing-land report.",
+ "style": {
+  "frame": "ledgerline",
+  "ornament": "☞",
+  "stamp": "Filed from Fondren Road",
+  "cols": 2,
+  "accent": "#00269a"
+ },
+ "blocks": [
+  {
+   "form": "ledger",
+   "title": "The land books",
+   "heads": [
+    "Then",
+    "And then"
+   ],
+   "items": [
+    {
+     "left": "1957: Frank Sharp offers 390 acres in southwest Houston.",
+     "right": "1958: the college acquires a campus site of 196 acres.",
+     "src": "https://hc.edu/about-hcu/history/"
+    },
+    {
+     "left": "Nov. 15, 1960: the Baptist General Convention of Texas creates the college, and the board signs the charter.",
+     "right": "September 1963: classes open for a freshman class of 193, taught by 30 faculty.",
+     "src": "https://hc.edu/about-hcu/history/"
+    },
+    {
+     "left": "1964: the Frank and Lucille Sharp Gymnasium is completed.",
+     "right": "1973: Houston Baptist College becomes Houston Baptist University.",
+     "src": "https://hc.edu/about-hcu/history/"
+    },
+    {
+     "left": "Today: a 173-acre campus.",
+     "right": "Today: 5,285 students from 46 states and 50 countries.",
+     "src": "https://hc.edu/about/"
+    }
+   ]
+  },
+  {
+   "form": "cw",
+   "title": "Conventional wisdom, Fondren Road",
+   "items": [
+    {
+     "who": "Frank Sharp",
+     "arrow": "up",
+     "line": "Offered 390 acres in 1957. His name, and Lucille's, went on the gym in 1964.",
+     "src": "https://hc.edu/about-hcu/history/"
+    },
+    {
+     "who": "The other 217 acres",
+     "arrow": "flat",
+     "line": "The gap between Sharp's offer and today's 173. The history page does not explain it, and the about page does not mention it.",
+     "src": "https://hc.edu/about-hcu/history/"
+    },
+    {
+     "who": "The class of 193",
+     "arrow": "up",
+     "line": "The school now enrolls more than 27 times that many.",
+     "src": "https://hc.edu/about/"
+    },
+    {
+     "who": "The Houston commute",
+     "arrow": "down",
+     "line": "28.3 minutes to work on average, per the Census, and every one of them scouted like a zone press.",
+     "src": "https://censusreporter.org/profiles/16000US4835000-houston-tx/"
+    },
+    {
+     "who": "Husky Stadium",
+     "arrow": "up",
+     "line": "Opened in 2014 with 5,000 seats, 51 years after the first freshmen showed up.",
+     "src": "https://hc.edu/about-hcu/history/"
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Sharpstown Ledger want ads",
+   "items": [
+    {
+     "head": "Found",
+     "text": "Approximately 217 acres, last seen in a 1957 offer letter. Owner may claim at the registrar. Bring a surveyor."
+    },
+    {
+     "head": "Carpool",
+     "text": "Fondren Road to Sharp Gym for a 7 p.m. tip. Departing at 4:15, to be safe."
+    },
+    {
+     "head": "Wanted",
+     "text": "Film on the Southwest Freeway at rush hour. Will trade for anything we have on Lamar's press."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Print the ledger on a surveyor's plat, with the 390, 196 and 173 acre outlines nested inside one another in royal blue.",
+  "Highway shields as bullet points in the cw block, numbered with the item's arrow.",
+  "A tiny traffic-radar sweep as the ornament on game nights."
+ ],
+ "pitches": [
+  {
+   "beat": "anti-corruption",
+   "headline": "The man on the gym door",
+   "pitch": "Frank Sharp offered the land and his name is on the 1964 gymnasium. Sharp was later at the center of the Sharpstown stock-fraud scandal that shook Texas politics in the early 1970s. How the university tells his story now, and what the gym's name carries.",
+   "sources": [
+    "https://hc.edu/about-hcu/history/"
+   ],
+   "still_to_check": "Sharpstown scandal facts from Texas State Historical Association and court records; whether Sharp's gift was completed; university comment."
+  },
+  {
+   "beat": "architecture",
+   "headline": "Where did 217 acres go?",
+   "pitch": "The history page counts 390 acres offered and 196 acquired; the about page counts 173 now. A land-records story on what the university sold, swapped or never received in the middle of Sharpstown.",
+   "sources": [
+    "https://hc.edu/about-hcu/history/",
+    "https://hc.edu/about/"
+   ],
+   "still_to_check": "Harris County appraisal and deed records for the campus parcels since 1958."
+  }
+ ]
+}

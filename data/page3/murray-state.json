@@ -1,0 +1,142 @@
+{
+ "key": "murray-state",
+ "stringer": "Delphine",
+ "filed": "2026-12-05",
+ "title": "The Calloway County Past Performances",
+ "dek": "Magnolia Dupree handicaps a barn that has run under two names and paid out on both.",
+ "style": {
+  "frame": "ledgerline",
+  "ornament": "❧",
+  "stamp": "Official. No inquiry.",
+  "cols": 2,
+  "accent": "#002148"
+ },
+ "blocks": [
+  {
+   "form": "index",
+   "title": "The form",
+   "items": [
+    {
+     "label": "The Kentucky legislature's commitment toward the arena that opened in fall 1998 as the Regional Special Events Center",
+     "value": "$18 million",
+     "src": "https://goracers.com/facilities/cfsb-center/85",
+     "via": "search"
+    },
+    {
+     "label": "Murray State's own contribution",
+     "value": "$2 million",
+     "src": "https://goracers.com/facilities/cfsb-center/85",
+     "via": "search"
+    },
+    {
+     "label": "Share of the building's start-up money that came from the state",
+     "value": "90 percent",
+     "src": "https://goracers.com/facilities/cfsb-center/85",
+     "via": "search"
+    },
+    {
+     "label": "Year Murray State became the first Ohio Valley school to put video boards in its arena",
+     "value": "2009",
+     "src": "https://goracers.com/facilities/cfsb-center/85",
+     "via": "search"
+    },
+    {
+     "label": "Residents of Murray",
+     "value": "18,080",
+     "src": "https://censusreporter.org/profiles/16000US2154642-murray-ky/"
+    },
+    {
+     "label": "Median age of a Murray resident, in years",
+     "value": "25.8",
+     "src": "https://censusreporter.org/profiles/16000US2154642-murray-ky/"
+    },
+    {
+     "label": "Share of Murray living below the poverty line",
+     "value": "24.1 percent",
+     "src": "https://censusreporter.org/profiles/16000US2154642-murray-ky/"
+    },
+    {
+     "label": "A year of in-state tuition at Murray State, 2026-27, before fees",
+     "value": "$10,530",
+     "src": "https://www.murraystate.edu/admissions/BursarsOffice/tuition/UndergraduateTuition.aspx"
+    }
+   ]
+  },
+  {
+   "form": "cw",
+   "title": "The tote board",
+   "items": [
+    {
+     "who": "The Kentucky General Assembly",
+     "arrow": "up",
+     "line": "Put up $18 million of the first $20 million. The owners' box is theirs whenever they want it.",
+     "src": "https://goracers.com/facilities/cfsb-center/85",
+     "via": "search"
+    },
+    {
+     "who": "The Regional Special Events Center",
+     "arrow": "down",
+     "line": "The name on the program from 1998 to 2010. Scratched, and nobody claimed the horse.",
+     "src": "https://goracers.com/news/2010/9/16/GEN_0916104014",
+     "via": "search"
+    },
+    {
+     "who": "Community Financial Services Bank",
+     "arrow": "up",
+     "line": "Gave $3.3 million in 2010, the largest gift in Murray State athletics history, and got its name on the building. A sound wager.",
+     "src": "https://goracers.com/news/2010/9/16/GEN_0916104014",
+     "via": "search"
+    },
+    {
+     "who": "Northwestern State",
+     "arrow": "down",
+     "line": "First visitors to the renovated building in November 2026, on a night the athletics department headlined \"The Bank is Open!\" They left 93-71 poorer.",
+     "src": "https://goracers.com/news/2026/11/7/mens-basketball-the-bank-is-open-racers-down-demons-in-cfsb-reopening",
+     "via": "search"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A bank teller's window has been set up at center court of the CFSB Center. A Racer in full uniform slides a basketball under the glass to a teller in a green eyeshade, while a referee waits with his whistle.",
+   "caption": "\"Deposit, please. Two points, and I'll want a receipt.\""
+  }
+ ],
+ "design_ideas": [
+  "Set the index like a chart line in a racing paper: agate type, tight abbreviations, a thin rule under each entry, on the almanac stock.",
+  "Jockey silks in navy and gold as the ornament, a different pattern for each block.",
+  "A tote-board ticker along the top edge, the odds board replaced by the arena's two names and their years.",
+  "A small teller's-window grille as the frame for the cartoon, in Racer navy on the almanac stock."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "What $3.3 million bought on a $20 million door",
+   "pitch": "A public arena that opened in 1998 on $18 million from the state has carried a local bank's name since 2010 for a $3.3 million gift. Murray State is a public university; the agreement is a record. Report how long the name runs, what happens when it lapses, and what the money paid for.",
+   "sources": [
+    "https://goracers.com/facilities/cfsb-center/85",
+    "https://goracers.com/news/2010/9/16/GEN_0916104014"
+   ],
+   "still_to_check": "The gift agreement's term and conditions via a Kentucky open-records request, how the money was spent."
+  },
+  {
+   "beat": "social-justice",
+   "headline": "Who is poor in a town where the median age is 25.8",
+   "pitch": "The Census puts Murray's poverty rate at 24.1 percent, a figure college towns like to wave away as students. Separate the students from the neighbors and report what is left, and what a university of nearly 10,000 does to rents in a town of 18,080.",
+   "sources": [
+    "https://censusreporter.org/profiles/16000US2154642-murray-ky/",
+    "https://en.wikipedia.org/wiki/Murray_State_University"
+   ],
+   "still_to_check": "Poverty rate with off-campus students excluded, rent trends, local food-bank and school-lunch numbers."
+  },
+  {
+   "beat": "architecture",
+   "headline": "The old barn",
+   "pitch": "Racer Arena opened in 1954 and still stands, in use for volleyball, a 5,500-seat fieldhouse of the kind most campuses tore down. A photo essay and oral history before somebody decides it needs replacing.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Murray_State_Racers_men%27s_basketball"
+   ],
+   "still_to_check": "The building's condition, any capital plan that touches it, who played and coached there and will talk."
+  }
+ ]
+}

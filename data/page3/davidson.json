@@ -1,0 +1,124 @@
+{
+ "key": "davidson",
+ "stringer": "Saoirse",
+ "filed": "2026-12-05",
+ "title": "McKillop Court, Population 15,660",
+ "dek": "A college town that can afford its college, mostly, and a gym that folds up its seats when the crowd leaves.",
+ "style": {
+  "frame": "scallop",
+  "ornament": "✶",
+  "stamp": "Under the big top, Baker Drive",
+  "cols": 2,
+  "accent": "#b51c1c"
+ },
+ "blocks": [
+  {
+   "form": "index",
+   "title": "Davidson, by the numbers",
+   "items": [
+    {
+     "label": "Residents of the town of Davidson",
+     "value": "15,660",
+     "src": "https://censusreporter.org/profiles/16000US3716400-davidson-nc/"
+    },
+    {
+     "label": "Seats in Belk Arena with the bleachers pulled out",
+     "value": "5,295",
+     "src": "https://davidsonwildcats.com/facilities/john-m-belk-arena/2"
+    },
+    {
+     "label": "Seats left when the bleachers go back into the wall",
+     "value": "1,323",
+     "src": "https://davidsonwildcats.com/facilities/john-m-belk-arena/2"
+    },
+    {
+     "label": "Median household income in town",
+     "value": "$166,556",
+     "src": "https://censusreporter.org/profiles/16000US3716400-davidson-nc/"
+    },
+    {
+     "label": "Median value of a house in town",
+     "value": "$687,700",
+     "src": "https://censusreporter.org/profiles/16000US3716400-davidson-nc/"
+    },
+    {
+     "label": "Tuition and required fees at the college, 2026-27",
+     "value": "$73,740",
+     "src": "https://www.davidson.edu/admission-and-financial-aid/cost-attendance"
+    },
+    {
+     "label": "Share of a median household's year that one year at Davidson costs",
+     "value": "44 percent",
+     "src": "https://censusreporter.org/profiles/16000US3716400-davidson-nc/"
+    },
+    {
+     "label": "Adults in town with at least a bachelor's degree",
+     "value": "75.8 percent",
+     "src": "https://censusreporter.org/profiles/16000US3716400-davidson-nc/"
+    },
+    {
+     "label": "Year the floor inside Belk Arena became McKillop Court, for Bob McKillop",
+     "value": "2014",
+     "src": "https://davidsonwildcats.com/facilities/john-m-belk-arena/2"
+    },
+    {
+     "label": "Public offices held by John M. Belk, class of 1943 and a former Wildcats captain",
+     "value": "College trustee for 15-plus years; mayor of Charlotte",
+     "src": "https://davidsonwildcats.com/facilities/john-m-belk-arena/2"
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Davidson Spectator want ads",
+   "items": [
+    {
+     "head": "Help Wanted",
+     "text": "Usher for the lower bowl. Light duties. When the bleachers retract, so do you."
+    },
+    {
+     "head": "For Sale",
+     "text": "Cardigan, lakefront weight, monogrammed. Owner has moved on to a heavier lakefront cardigan."
+    },
+    {
+     "head": "Wanted",
+     "text": "Someone kind to tell the ringmaster the crowd went home at the under-eight timeout. He is still bowing."
+    },
+    {
+     "head": "Rooms",
+     "text": "Garage apartment near campus, utilities extra, view of a neighbor's nicer garage. Rent on request; sit down first."
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A ringmaster in a top hat and tails stands at center court with his arms flung toward the rafters. Behind him two custodians push a wall of folding bleachers shut, and the gym is empty.",
+   "caption": "\"Ladies and gentlemen, and you two with the brooms...\""
+  }
+ ],
+ "design_ideas": [
+  "Run the index on a striped big-top awning border in Wildcat red and the survey paper's newsprint cream.",
+  "A bleacher motif: rows of seats that visibly fold back as the reader scrolls the index, ending at the 1,323 line.",
+  "Set the 44 percent figure as a ticket stub torn out of a household budget."
+ ],
+ "pitches": [
+  {
+   "beat": "community",
+   "headline": "Who can afford to live where the Wildcats play?",
+   "pitch": "Davidson's median home is worth $687,700 and its median household earns $166,556. A story on where the college's staff, the arena's game-day crew and the town's teachers actually live, and how long they drive in.",
+   "sources": [
+    "https://censusreporter.org/profiles/16000US3716400-davidson-nc/"
+   ],
+   "still_to_check": "College staff housing data, town affordable-housing programs and commute figures for hourly college workers."
+  },
+  {
+   "beat": "arena",
+   "headline": "The mayor's gym",
+   "pitch": "Belk Arena carries the name of a Wildcats captain who became mayor of Charlotte. What did the Belk gift buy in 1989, and what does the building need now that it is in its fourth decade?",
+   "sources": [
+    "https://davidsonwildcats.com/facilities/john-m-belk-arena/2"
+   ],
+   "still_to_check": "Gift amount and terms from college archives; current capital plans for Baker Sports Complex."
+  }
+ ]
+}

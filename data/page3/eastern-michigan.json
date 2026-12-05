@@ -1,0 +1,116 @@
+{
+ "key": "eastern-michigan",
+ "stringer": "Ichiro",
+ "filed": "2026-12-05",
+ "title": "The Ypsi Progress Report",
+ "dek": "Eastern Michigan's arena, graded on the work it has shown.",
+ "style": {
+  "frame": "ledgerline",
+  "ornament": "§",
+  "stamp": "See me after class",
+  "accent": "#006633"
+ },
+ "blocks": [
+  {
+   "form": "ledger",
+   "title": "Marks to date",
+   "heads": [
+    "The assignment",
+    "Mark, with comment"
+   ],
+   "items": [
+    {
+     "left": "Build an arena.",
+     "right": "B-plus. $29.6 million, dedicated Dec. 9, 1998. Neat work, handed in on time.",
+     "src": "https://omeka.emich.edu/s/EMUArchives/item/89"
+    },
+    {
+     "left": "Hire an architect.",
+     "right": "A. Rossetti Associates with the Argos Group, of Birmingham, Mich. Group projects are graded together.",
+     "src": "https://omeka.emich.edu/s/EMUArchives/item/89"
+    },
+    {
+     "left": "Name the gym for the best student.",
+     "right": "A. George Gervin played here from 1970 to 1972 and led the team to the NCAA College Division Final Four. His name went on the building on Dec. 11, 2021.",
+     "src": "https://www.clickondetroit.com/all-about-ann-arbor/2021/12/11/eastern-michigan-university-renames-convocation-center-in-honor-of-basketball-legend"
+    },
+    {
+     "left": "Find a sponsor.",
+     "right": "Incomplete. GameAbove, a group of alumni and supporters, went on the door beside him. Please show your work.",
+     "src": "https://www.clickondetroit.com/all-about-ann-arbor/2021/12/11/eastern-michigan-university-renames-convocation-center-in-honor-of-basketball-legend"
+    },
+    {
+     "left": "Hire a coach with a record.",
+     "right": "Billy Donlon arrives 155-133 over nine seasons as a head coach, at Wright State and UMKC. Grading continues.",
+     "src": "https://emueagles.com/staff-directory/billy-donlon/987"
+    }
+   ]
+  },
+  {
+   "form": "bars",
+   "title": "Sums at the door",
+   "note": "The building, and the givers whose name went up beside George Gervin's.",
+   "items": [
+    {
+     "label": "Cost of the Convocation Center, 1998",
+     "value": 29600000,
+     "show": "$29.6 million",
+     "src": "https://omeka.emich.edu/s/EMUArchives/item/89"
+    },
+    {
+     "label": "Given to the university by GameAbove, by its count",
+     "value": 25000000,
+     "show": "more than $25 million",
+     "src": "https://www.clickondetroit.com/all-about-ann-arbor/2021/12/11/eastern-michigan-university-renames-convocation-center-in-honor-of-basketball-legend"
+    },
+    {
+     "label": "Committed by GameAbove to EMU athletics on top of that",
+     "value": 2700000,
+     "show": "$2.7 million",
+     "src": "https://www.clickondetroit.com/all-about-ann-arbor/2021/12/11/eastern-michigan-university-renames-convocation-center-in-honor-of-basketball-legend"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A hall pass on a lanyard hangs from the rim at the George Gervin GameAbove Center. A referee holds it up to the light while both benches wait.",
+   "caption": "\"It says he's excused until March.\""
+  }
+ ],
+ "design_ideas": [
+  "Set the whole page on ruled composition paper with a red margin line, and let the marks sit in red ink in a hand font to the right of each ledger row.",
+  "A gold foil star, slightly crooked, that the template can stick beside any block after an Eastern Michigan win. No star after a loss; a small 'see me' instead.",
+  "Draw the money bars as stacks of graded test papers, the tallest in Eastern green.",
+  "The Bugle's sepia stock with a faint chalk-dust smudge along the bottom edge, as if an eraser had been clapped over it."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "8,824 seats and 373 people",
+   "pitch": "Wikipedia's account of Eastern Michigan's arena says the school has never come close to selling it out and that a 2014 postseason game drew 373. In a school where 38 percent of undergraduates receive Pell grants, ask who pays to heat an 8,824-seat room: student fees, the general fund, or the sponsor whose name is on the door.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/George_Gervin_GameAbove_Center",
+    "https://nces.ed.gov/collegenavigator/?id=169798"
+   ],
+   "still_to_check": "Current attendance figures (the Wikipedia averages stop at 2017-18), the athletics subsidy and student-fee share from EMU budget documents, and the terms of the GameAbove naming agreement."
+  },
+  {
+   "beat": "anti-corruption",
+   "headline": "Who is GameAbove?",
+   "pitch": "The arena carries GameAbove's name beside George Gervin's. Local coverage describes GameAbove as a group of alumni and supporters who have given more than $25 million to the university and committed $2.7 million more to athletics. Report who is behind it, what the gift bought and what say donors have had over athletics decisions at a public university.",
+   "sources": [
+    "https://www.clickondetroit.com/all-about-ann-arbor/2021/12/11/eastern-michigan-university-renames-convocation-center-in-honor-of-basketball-legend"
+   ],
+   "still_to_check": "The gift agreement via public-records request, the identities and business interests of the donors, and any board minutes on the naming."
+  },
+  {
+   "beat": "architecture",
+   "headline": "The 1890 tower nobody can describe politely",
+   "pitch": "Ypsilanti's water tower has stood since 1890 and is the town's best-known structure for reasons the town has learned to enjoy. A straight architecture piece: who designed it, how it works, what it costs to keep, and how a city of 20,000 turned a punch line into a landmark.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ypsilanti,_Michigan"
+   ],
+   "still_to_check": "Designer, height, materials and landmark status from the city or utility authority, and current maintenance costs."
+  }
+ ]
+}

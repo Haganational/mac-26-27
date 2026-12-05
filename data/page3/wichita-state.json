@@ -1,0 +1,120 @@
+{
+ "key": "wichita-state",
+ "stringer": "Dolores",
+ "filed": "2026-12-05",
+ "title": "The Roundhouse, Renamed Twice",
+ "dek": "A circular building on 21st and Hillside, a department store man, a Koch gift and a pizza museum in the concourse.",
+ "style": {
+  "frame": "double",
+  "ornament": "✦",
+  "stamp": "Corner of 21st and Hillside",
+  "cols": 2,
+  "accent": "#7a5c00"
+ },
+ "blocks": [
+  {
+   "form": "index",
+   "title": "Inside the Roundhouse",
+   "items": [
+    {
+     "label": "Cost of the building in 1955",
+     "value": "$1.4 million",
+     "src": "https://goshockers.com/sports/2015/4/29/Charles_Koch_Arena_Facility.aspx"
+    },
+    {
+     "label": "Cost of the Roundhouse Renaissance rebuild",
+     "value": "$25 million",
+     "src": "https://goshockers.com/sports/2015/4/29/Charles_Koch_Arena_Facility.aspx"
+    },
+    {
+     "label": "Gift from Koch Industries, in honor of its chairman, that led the rebuild",
+     "value": "$6 million",
+     "src": "https://goshockers.com/sports/2015/4/29/Charles_Koch_Arena_Facility.aspx"
+    },
+    {
+     "label": "Rank of that gift among the company's single gifts at the time",
+     "value": "Largest",
+     "src": "https://goshockers.com/sports/2015/4/29/Charles_Koch_Arena_Facility.aspx"
+    },
+    {
+     "label": "Wichita State's record in the building as Levitt Arena",
+     "value": "502-183",
+     "src": "https://goshockers.com/sports/2015/4/29/Charles_Koch_Arena_Facility.aspx"
+    },
+    {
+     "label": "Sellout crowd at the rededication, Dec. 20, 2003, against Tulsa",
+     "value": "10,512",
+     "src": "https://goshockers.com/sports/2015/4/29/Charles_Koch_Arena_Facility.aspx"
+    },
+    {
+     "label": "Length of the concourse mural of Shocker history, in feet",
+     "value": "270",
+     "src": "https://goshockers.com/sports/2015/4/29/Charles_Koch_Arena_Facility.aspx"
+    },
+    {
+     "label": "What else is in the concourse",
+     "value": "A Pizza Hut Shocker Sports History Museum",
+     "src": "https://goshockers.com/sports/2015/4/29/Charles_Koch_Arena_Facility.aspx"
+    }
+   ]
+  },
+  {
+   "form": "ledger",
+   "title": "Three names, one circle",
+   "heads": [
+    "Then",
+    "Now"
+   ],
+   "items": [
+    {
+     "left": "Known simply as the Roundhouse for 13 years, considered futuristic for being round.",
+     "right": "Charles Koch Arena, Home of Devlin Court, since 2003.",
+     "src": "https://goshockers.com/sports/2015/4/29/Charles_Koch_Arena_Facility.aspx"
+    },
+    {
+     "left": "Rededicated Jan. 17, 1969, for Henry Levitt, a civic leader.",
+     "right": "His name moved to the whole athletic complex around it.",
+     "src": "https://goshockers.com/sports/2015/4/29/Charles_Koch_Arena_Facility.aspx"
+    },
+    {
+     "left": "Initial pledges of nearly $13 million.",
+     "right": "The Devlin and Geist families gave $2.75 million each, and a concourse is named for the Taylors.",
+     "src": "https://goshockers.com/sports/2015/4/29/Charles_Koch_Arena_Facility.aspx"
+    },
+    {
+     "left": "Tulsa came to the rededication as the guest.",
+     "right": "Tulsa left as the loser.",
+     "src": "https://goshockers.com/sports/2015/4/29/Charles_Koch_Arena_Facility.aspx"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "Two Shockers fans in black and gold stand in the arena concourse in front of a glass case holding a single slice of pizza on a pedestal, lit like a museum artifact.",
+   "caption": "\"Says here it averaged a triple-double as a rookie.\""
+  }
+ ],
+ "design_ideas": [
+  "Set the whole page inside a circle, text wrapping around a round arena seen from above.",
+  "A shock of wheat as the ornament between blocks, in a gold dark enough to read on newsprint.",
+  "Run the index labels around the rim like seat sections, with values in the middle like a scoreboard."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "Whose name is on the Roundhouse",
+   "pitch": "The arena took its name from a $6 million Koch Industries gift. What naming rights at a public university should buy, how long they last and what the gift agreement says about the name if the company's politics become a campus fight.",
+   "sources": [
+    "https://goshockers.com/sports/2015/4/29/Charles_Koch_Arena_Facility.aspx"
+   ],
+   "still_to_check": "The gift agreement and any naming-term clause, from a Kansas Open Records Act request to WSU and its foundation."
+  },
+  {
+   "beat": "social-justice",
+   "headline": "Dockum, 1958",
+   "pitch": "Young NAACP members sat in at a Wichita lunch counter in 1958, before the better-known Greensboro sit-ins. How the city marks it and what the participants who are still living want remembered.",
+   "sources": [],
+   "still_to_check": "Primary accounts from the Kansas Historical Society and Wichita State's special collections; the research desk's lead came from an encyclopedia."
+  }
+ ]
+}

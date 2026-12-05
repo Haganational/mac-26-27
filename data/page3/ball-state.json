@@ -1,0 +1,87 @@
+{
+ "key": "ball-state",
+ "stringer": "",
+ "filed": "2026-12-05",
+ "title": "The Muncie Superlatives",
+ "dek": "Class of Always: a statue, a talk-show host, a painter and one layup.",
+ "style": {
+  "frame": "ledgerline",
+  "ornament": "✦",
+  "stamp": "Class of Always",
+  "cols": 2,
+  "accent": "#ba0c2f"
+ },
+ "blocks": [
+  {
+   "form": "superlatives",
+   "title": "Yearbook honors",
+   "items": [
+    {
+     "award": "Most likely to host a late show",
+     "who": "David Letterman",
+     "line": "His name is on the $21 million communication and media building the university dedicated in 2007.",
+     "src": "https://www.bsu.edu/news/press-center/archives/2007/8/ball-state-readies-welcome-for-honoree-david-letterman"
+    },
+    {
+     "award": "Best dressed, in bronze",
+     "who": "Beneficence",
+     "line": "Finished in 1937, the last commissioned work of Daniel Chester French, who also made the Lincoln in the Lincoln Memorial. Friends call her Benny.",
+     "src": "https://www.bsu.edu/map/landmarks/beneficence"
+    },
+    {
+     "award": "Happiest little trees",
+     "who": "WIPB, Muncie",
+     "line": "Bob Ross filmed 30 of the 31 seasons of The Joy of Painting at the station now called Ball State PBS.",
+     "src": "https://www.bsu.edu/news/press-center/archives/2026/06/rare-bob-ross-painting-to-be-auctioned-in-support-of-ball-state-pbs"
+    },
+    {
+     "award": "Best last second",
+     "who": "Patrick Jackson",
+     "line": "His layup with eight-tenths of a second left beat No. 4 Kansas, 93-91, in Maui in 2001.",
+     "src": "https://www2.kusports.com/news/2001/nov/20/trouble_in_paradise/"
+    }
+   ]
+  },
+  {
+   "form": "ledger",
+   "title": "Maui, November 2001",
+   "heads": [
+    "What the bracket expected",
+    "What Muncie got"
+   ],
+   "items": [
+    {
+     "left": "No. 4 Kansas handles the MAC team.",
+     "right": "Ball State 93, Kansas 91.",
+     "src": "https://www2.kusports.com/news/2001/nov/20/trouble_in_paradise/"
+    },
+    {
+     "left": "No. 3 UCLA restores order the next day.",
+     "right": "Ball State 91, UCLA 73, and a title game with top-ranked Duke.",
+     "src": "https://archives.starbulletin.com/2001/11/21/sports/story1.html"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A soft-spoken painter at an easel in a small TV studio. On the canvas, a basketball player in cardinal red has just missed a dunk off the back iron.",
+   "caption": "\"We don't make mistakes. We have happy little rebounds.\""
+  }
+ ],
+ "design_ideas": [
+  "Yearbook portrait ovals around each honoree, with a rhinestone border in cardinal red.",
+  "Ruled binder paper with three punched holes down the left edge.",
+  "A tiny easel as the ornament on Bob Ross's birthday, Oct. 29."
+ ],
+ "pitches": [
+  {
+   "beat": "community",
+   "headline": "Selling a Bob Ross to keep the lights on",
+   "pitch": "Ball State PBS auctioned a rare Ross painting in 2026. How a Muncie station that made the show famous is paying its way after federal public media cuts.",
+   "sources": [
+    "https://www.bsu.edu/news/press-center/archives/2026/06/rare-bob-ross-painting-to-be-auctioned-in-support-of-ball-state-pbs"
+   ],
+   "still_to_check": "Sale price and the station's lost federal funding, from the station."
+  }
+ ]
+}

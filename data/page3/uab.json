@@ -1,0 +1,131 @@
+{
+ "key": "uab",
+ "stringer": "Dolores",
+ "filed": "2026-12-05",
+ "title": "Not a Single Ounce of Steel",
+ "dek": "A Birmingham steel company that never made any steel, and a basketball team that would like a word about effort.",
+ "style": {
+  "frame": "ledgerline",
+  "ornament": "☙",
+  "stamp": "Pig iron, Grade A",
+  "cols": 2,
+  "accent": "#1e6b52"
+ },
+ "blocks": [
+  {
+   "form": "superlatives",
+   "title": "Class of the Magic City",
+   "items": [
+    {
+     "award": "Most likely to change its name and not its habits",
+     "who": "Sloss Iron and Steel Company",
+     "line": "Renamed for steel twice and, in the words of the state encyclopedia, never made a single ounce of it.",
+     "src": "https://encyclopediaofalabama.org/article/sloss-furnaces/"
+    },
+    {
+     "award": "Best at one thing",
+     "who": "Sloss-Sheffield",
+     "line": "Chose in 1902 to make high-quality pig iron for cast iron and became one of the country's two main producers of foundry pig iron.",
+     "src": "https://encyclopediaofalabama.org/article/sloss-furnaces/"
+    },
+    {
+     "award": "Worst record, and it is not close",
+     "who": "The convict-lease mines",
+     "line": "Sloss worked leased prisoners in its mines after rival companies stopped. In 1890, 90 of 1,000 prisoners died in the mines.",
+     "src": "https://encyclopediaofalabama.org/article/sloss-furnaces/"
+    },
+    {
+     "award": "Best second act",
+     "who": "The old furnaces",
+     "line": "Shut down with the company's Alabama plants in 1980, saved by citizens who lobbied for them, and named a National Historic Landmark in September 1983.",
+     "src": "https://encyclopediaofalabama.org/article/sloss-furnaces/"
+    },
+    {
+     "award": "Steadiest hand",
+     "who": "Andy Kennedy",
+     "line": "Seventh season coaching the Blazers. He has made more than an ounce of something.",
+     "src": "https://uabsports.com/news/2026/6/25/mens-basketball-blazers-welcome-new-era-as-kennedy-rebuilds-roster-for-2026-27-season"
+    }
+   ]
+  },
+  {
+   "form": "index",
+   "title": "Birmingham, assayed",
+   "items": [
+    {
+     "label": "Months between the first and second Sloss blast furnaces going into production",
+     "value": "13",
+     "src": "https://encyclopediaofalabama.org/article/sloss-furnaces/"
+    },
+    {
+     "label": "When James Sloss sold control to a group of Virginia investors",
+     "value": "Winter of 1886-87",
+     "src": "https://encyclopediaofalabama.org/article/sloss-furnaces/"
+    },
+    {
+     "label": "Year both of Sloss's original furnaces were replaced with new stacks",
+     "value": "1926",
+     "src": "https://encyclopediaofalabama.org/article/sloss-furnaces/"
+    },
+    {
+     "label": "People in Birmingham today",
+     "value": "198,477",
+     "src": "https://censusreporter.org/profiles/16000US0107000-birmingham-al/"
+    },
+    {
+     "label": "Share living in poverty",
+     "value": "22.3 percent",
+     "src": "https://censusreporter.org/profiles/16000US0107000-birmingham-al/"
+    },
+    {
+     "label": "Median household income",
+     "value": "$51,355",
+     "src": "https://censusreporter.org/profiles/16000US0107000-birmingham-al/"
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Birmingham Intelligencer want ads",
+   "items": [
+    {
+     "head": "For sale",
+     "text": "Steel company letterhead, never used for its stated purpose. Pairs well with a pig iron paperweight."
+    },
+    {
+     "head": "Wanted",
+     "text": "Rebounders who can stand the heat. No furnace experience required, but it would help."
+    },
+    {
+     "head": "Personal",
+     "text": "Memphis: still thinking about you. Not in a nice way. See you in conference play. UAB."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "A cast-iron grate texture behind the superlatives, with each honoree's name stamped like a foundry mark.",
+  "The ornament as a tiny blast-furnace silhouette in Blazers green, glowing gold on game nights.",
+  "Ledger-line paper with a Sloss production-log header: date, furnace, tons, remarks."
+ ],
+ "pitches": [
+  {
+   "beat": "social-justice",
+   "headline": "The convict-lease mines and the city that grew on them",
+   "pitch": "Sloss leased prisoners for its mines and kept doing it after its rivals stopped; in 1890 nearly one in ten died. How Birmingham, and UAB, teach and marks that history today.",
+   "sources": [
+    "https://encyclopediaofalabama.org/article/sloss-furnaces/"
+   ],
+   "still_to_check": "Burial sites and records of convict laborers; current state of any memorial; UAB curriculum or research on convict leasing."
+  },
+  {
+   "beat": "architecture",
+   "headline": "A furnace saved by its neighbors",
+   "pitch": "Sloss Furnaces survived demolition because residents lobbied for it in the 1980s. What it took, what the site does now for metal artists, and whether Bartow Arena could ever earn that kind of loyalty.",
+   "sources": [
+    "https://encyclopediaofalabama.org/article/sloss-furnaces/"
+   ],
+   "still_to_check": "Preservation campaign records and current city funding for the landmark."
+  }
+ ]
+}

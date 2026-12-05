@@ -1,0 +1,121 @@
+{
+ "key": "south-dakota-state",
+ "stringer": "Penny Lane",
+ "filed": "2026-12-05",
+ "title": "Ten Thousand Acres and a Pac 12 Card",
+ "dek": "What the university's own fact sheet says about Brookings, read closely.",
+ "style": {
+  "frame": "rule",
+  "ornament": "♦",
+  "stamp": "Filed from the I-29 corridor",
+  "accent": "#0033A0"
+ },
+ "blocks": [
+  {
+   "form": "cw",
+   "title": "Conventional wisdom, by the fact sheet",
+   "items": [
+    {
+     "who": "SDSU wrestling",
+     "arrow": "up",
+     "line": "An affiliate member of the Pac 12, in Brookings. The conference map has been redrawn more strangely.",
+     "src": "https://www.sdstate.edu/about-us/university-facts"
+    },
+    {
+     "who": "The research farms",
+     "arrow": "up",
+     "line": "Six of them, part of 10,521.81 acres the university keeps beyond its 400.69-acre central campus.",
+     "src": "https://www.sdstate.edu/about-us/university-facts"
+    },
+    {
+     "who": "The buildings",
+     "arrow": "up",
+     "line": "163 of them, with a replacement value of $1,521,349,573. The fact sheet goes to the dollar.",
+     "src": "https://www.sdstate.edu/about-us/university-facts"
+    },
+    {
+     "who": "Brookings, the college town",
+     "arrow": "up",
+     "line": "Ranked No. 9 in the Midwest by RentCafe, and the university is happy to mention it.",
+     "src": "https://www.sdstate.edu/about-us/university-facts"
+    },
+    {
+     "who": "Fall enrollment",
+     "arrow": "flat",
+     "line": "11,901 students in fall 2026, 56 percent of them women.",
+     "src": "https://www.sdstate.edu/about-us/university-facts"
+    },
+    {
+     "who": "Vermillion",
+     "arrow": "down",
+     "line": "Down I-29 and to the left. No further comment from the fact sheet, or from us."
+    }
+   ]
+  },
+  {
+   "form": "bars",
+   "title": "How far Brookings is from everything else",
+   "note": "Miles, per the university.",
+   "items": [
+    {
+     "label": "Sioux Falls, straight down I-29",
+     "value": 55,
+     "src": "https://www.sdstate.edu/about-us/university-facts"
+    },
+    {
+     "label": "Minneapolis",
+     "value": 200,
+     "src": "https://www.sdstate.edu/about-us/university-facts"
+    },
+    {
+     "label": "Rapid City and the Black Hills",
+     "value": 400,
+     "src": "https://www.sdstate.edu/about-us/university-facts"
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Brookings Argus want ads",
+   "items": [
+    {
+     "head": "Wanted",
+     "text": "Travel partner for Pac 12 wrestling road trips. Must be comfortable explaining the arrangement to strangers at airports."
+    },
+    {
+     "head": "For sale",
+     "text": "One acre of research farm, gently studied. Soil has opinions. Will not sell to anyone from Clay County."
+    },
+    {
+     "head": "Lost",
+     "text": "Sense of distance. Last seen at mile 200, somewhere short of Minneapolis. Answers to 'just up the road.'"
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Draw the bars as an I-29 mile-marker strip, with Brookings at mile zero and the Black Hills off the right edge of the page.",
+  "Set the replacement value of the buildings in full, all ten digits, in Jackrabbit blue as a running gag on the fact sheet's precision.",
+  "A small jackrabbit in a wrestling singlet as the ornament on Pac 12 meet days."
+ ],
+ "pitches": [
+  {
+   "beat": "other",
+   "headline": "How Brookings ended up in the Pac 12",
+   "pitch": "SDSU's own fact sheet lists Pac 12 affiliate membership for wrestling. How a land-grant school on the prairie came to wrestle in a Pacific conference, and what it costs in travel.",
+   "sources": [
+    "https://www.sdstate.edu/about-us/university-facts"
+   ],
+   "still_to_check": "Date and terms of the affiliation, and the wrestling travel budget."
+  },
+  {
+   "beat": "community",
+   "headline": "Six farms and the town around them",
+   "pitch": "The university keeps more than 10,500 acres beyond the central campus, including six research farms. A look at what the farms grow and study, and what they mean to Brookings County growers.",
+   "sources": [
+    "https://www.sdstate.edu/about-us/university-facts"
+   ],
+   "still_to_check": "Farm names, locations and budgets from the Agricultural Experiment Station."
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "key": "canisius",
+ "stringer": "Vinny-Marie",
+ "filed": "2026-12-05",
+ "title": "Wings, Sears and Four Overtimes on Main Street",
+ "dek": "Buffalo tells its stories at the bar. The Picayune checks them against the record.",
+ "style": {
+  "frame": "scallop",
+  "ornament": "●",
+  "stamp": "Corrections run nightly",
+  "cols": 2,
+  "accent": "#002D62"
+ },
+ "blocks": [
+  {
+   "form": "ledger",
+   "title": "Main Street legends, reconciled",
+   "heads": [
+    "What they tell you on Main Street",
+    "What the record shows"
+   ],
+   "items": [
+    {
+     "left": "Canisius beat N.C. State in six overtimes at the Aud.",
+     "right": "Four overtimes, at Madison Square Garden, in the 1956 NCAA tournament. Canisius 79, No. 2 North Carolina State 78.",
+     "src": "https://gogriffs.com/news/2012/1/30/205371186"
+    },
+    {
+     "left": "The first Niagara game was a blowout.",
+     "right": "It ended 2-0, Canisius, on Dec. 1, 1904. Defense traveled well even then.",
+     "src": "https://gogriffs.com/news/2018/1/26/mens-basketball-battle-of-the-bridge-113-years-two-teams-one-rivalry"
+    },
+    {
+     "left": "Science Hall was always a college building.",
+     "right": "It was built in 1929 as a Sears, Roebuck & Co. department store and stayed one until the 1980s.",
+     "src": "https://www.canisius.edu/news/canisius-receives-44-million-hecap-grant-science-hall",
+     "via": "search"
+    },
+    {
+     "left": "The wing was born at the Anchor Bar in 1964.",
+     "right": "The Anchor Bar's own history says Teressa Bellissimo fried the first platter on March 4, 1964. The bar stands at 1047 Main St., on the same street as the campus.",
+     "src": "https://anchorbar.com/history/",
+     "via": "search"
+    },
+    {
+     "left": "Nobody in Buffalo sold wings before the Anchor Bar.",
+     "right": "The Buffalo News has a column arguing the Anchor Bar story can't be true, and notes that John Young opened Wings 'n Things on Jefferson Avenue in 1963.",
+     "src": "https://buffalonews.com/life-entertainment/local/article_ed89fe00-fd1c-431b-b5ca-091ea000113a.html",
+     "via": "search"
+    },
+    {
+     "left": "The Griffin comes off an old ship.",
+     "right": "This one holds. Charles A. Brady traced it to La Salle's ship the Griffon.",
+     "src": "https://gogriffs.com/sports/2020/11/13/all-about-petey.aspx"
+    }
+   ]
+  },
+  {
+   "form": "index",
+   "title": "Counted on Main Street",
+   "items": [
+    {
+     "label": "Seats in the Koessler Athletic Center",
+     "value": "2,196",
+     "src": "https://gogriffs.com/sports/2008/6/27/1498522"
+    },
+    {
+     "label": "What the building cost in 1968",
+     "value": "$3 million",
+     "src": "https://gogriffs.com/sports/2008/6/27/1498522"
+    },
+    {
+     "label": "Chair-back seats put in by the 2002 renovation",
+     "value": "1,100",
+     "src": "https://gogriffs.com/sports/2008/6/27/1498522"
+    },
+    {
+     "label": "People in Buffalo",
+     "value": "276,618",
+     "src": "https://censusreporter.org/profiles/16000US3611000-buffalo-ny/"
+    },
+    {
+     "label": "Share of them living below the poverty line",
+     "value": "23 percent",
+     "src": "https://censusreporter.org/profiles/16000US3611000-buffalo-ny/"
+    },
+    {
+     "label": "Miles to Niagara's campus, over the Grand Island Bridge",
+     "value": "24",
+     "src": "https://gogriffs.com/news/2018/1/26/mens-basketball-battle-of-the-bridge-113-years-two-teams-one-rivalry"
+    },
+    {
+     "label": "Number of the Canisius-Niagara meeting set for Jan. 24",
+     "value": "198",
+     "src": "https://gogriffs.com/news/2026/8/20/mens-basketball-mens-basketball-to-open-metro-conference-play-at-home-dec-4.aspx"
+    },
+    {
+     "label": "Other Division I schools that call themselves Griffins",
+     "value": "0",
+     "src": "https://gogriffs.com/sports/2020/11/13/all-about-petey.aspx"
+    },
+    {
+     "label": "Year of the most recent of the Griffs' four NCAA tournament trips",
+     "value": "1996",
+     "src": "https://www.cnhi.com/rss_feed/john-beilein-took-canisius-to-the-maac-pinnacle-30-years-ago-starting-his-run-of-march-magic/"
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Picayune want ads",
+   "items": [
+    {
+     "head": "Wanted",
+     "text": "Second witness to the 1904 Niagara game. The first witness says it was close, and it was."
+    },
+    {
+     "head": "Lost",
+     "text": "One department store, last seen on Main Street. Now answers to Science Hall. No reward; it is in good hands."
+    },
+    {
+     "head": "Dispute resolution",
+     "text": "Wing origin arguments heard Tuesdays. Bring your own napkins and your own newspaper clippings."
+    },
+    {
+     "head": "Public notice",
+     "text": "Blue cheese comes with the wings. This is not an advertisement. This is the law."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "A bar-coaster edge with one ring stain under the title; the stain shifts a little each week, as if somebody keeps setting a glass down on the Hudson Line timetable.",
+  "Set Paulie's column in a loose italic and the record's column in the timetable's tight tabular face, with a copy-desk caret in Griffin blue between them.",
+  "A yardstick snow gauge in the margin that fills toward 95.4 inches as the winter goes on.",
+  "On the timetable strip, print Buffalo as the last stop with 'weather permitting' set small beneath it."
+ ],
+ "pitches": [
+  {
+   "beat": "architecture",
+   "headline": "The Sears on Main Street that became a science hall",
+   "pitch": "Canisius' Science Hall was built in 1929 as a Sears and Roebuck store. Walk the building with someone who knows where the escalators were, and tell the story of a Jesuit school turning a department store into laboratories.",
+   "sources": [
+    "https://www.canisius.edu/news/canisius-receives-44-million-hecap-grant-science-hall"
+   ],
+   "still_to_check": "The architect, the year Canisius bought and converted it, what original store fabric survives, and how it sits beside Buffalo's Wright and Olmsted landmarks in preservation terms."
+  },
+  {
+   "beat": "arena",
+   "headline": "Saturday nights at the Aud: what the Little Three lost when the doubleheaders ended",
+   "pitch": "Canisius, Niagara and St. Bonaventure once filled Memorial Auditorium on Saturday nights. Today the Griffs play in a 2,196-seat campus gym. This is the story of what a city's college basketball looked like downtown, and what moving it back to campus cost and saved.",
+   "sources": [
+    "https://www.allsportswny.com/wny-legends/little-three-basketball/",
+    "https://gogriffs.com/sports/2008/6/27/1498522"
+   ],
+   "still_to_check": "Dates and attendance for the Aud doubleheaders, when Canisius last played there, the Aud's closing and demolition dates, and living voices who went."
+  },
+  {
+   "beat": "community",
+   "headline": "A 2,196-seat gym in a city where 23 percent live in poverty",
+   "pitch": "Buffalo's poverty rate is 23.0 percent and its median household income is $52,211. Ask what a private university's home games mean to the blocks around Main Street: who gets in free, who works the building, and whether the neighborhood shows up.",
+   "sources": [
+    "https://censusreporter.org/profiles/16000US3611000-buffalo-ny/"
+   ],
+   "still_to_check": "Canisius ticket and community programs, game-night employment numbers, and neighborhood-level census figures for the blocks around campus."
+  }
+ ]
+}

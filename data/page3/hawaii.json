@@ -1,0 +1,115 @@
+{
+ "key": "hawaii",
+ "stringer": "Tuck",
+ "filed": "2026-12-05",
+ "title": "Sheltered Harbor, Long Flight",
+ "dek": "Kaleo Kekoa keeps the mileage. He would like the mainland to know it is welcome, and that it is a long way off.",
+ "style": {
+  "frame": "postcard",
+  "ornament": "❧",
+  "stamp": "Postmarked Manoa. Allow a week.",
+  "accent": "#024731"
+ },
+ "blocks": [
+  {
+   "form": "talk",
+   "title": "Talk of the valley",
+   "paras": [
+    "The Rainbows got their name in 1923. The football team upset Oregon State, a rainbow appeared over the field, and reporters started calling the teams the Rainbows. A tradition followed that Hawaii could not lose with one in the sky. Before that the teams were the Fighting Deans, a name nobody has petitioned to restore.",
+    "The tradition has one weakness, which is that basketball is played indoors. The team moved into the 3,800-seat Klum Gym in 1958, spent 27 years at what is now the Blaisdell, and since 1994 has played in the 10,300-seat Stan Sheriff Center, where the sky is a ceiling. Visitors are advised to check the forecast anyway."
+   ],
+   "sources": [
+    "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/hawaiiathletics.com/documents/2009/3/5/UH%20Basketball%20History.pdf"
+   ]
+  },
+  {
+   "form": "list",
+   "title": "Notes for the visiting team",
+   "items": [
+    {
+     "text": "Hawaii has never won in Reno. The record there was 0-12 going into this season, which is the one statistic in this league that makes the flight look short.",
+     "src": "https://hawaiiathletics.com/sports/mens-basketball/opponent-history/nevada/34"
+    },
+    {
+     "text": "The building is Bankoh Arena at Stan Sheriff Center, under a naming deal that runs through June 30, 2037. You have time to learn it.",
+     "src": "https://www.hawaiinewsnow.com/2026/09/22/bank-hawaii-university-hawaii-extend-arena-naming-rights-through-2037/"
+    },
+    {
+     "text": "Mr. Sheriff, the athletic director, insisted on at least 10,000 seats when others thought 4,500 would do. His name is still on the building, after the bank's.",
+     "src": "https://libweb.hawaii.edu/names/sheriff.html"
+    },
+    {
+     "text": "Second-ranked Kansas lost the Rainbow Classic final to the hosts in 1997-98, 76-65, which the school's own history calls its biggest upset. Fourth-ranked Michigan State opened 2005-06 at the Stan Sheriff Center and lost 84-62. This is mentioned only as a courtesy.",
+     "src": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/hawaiiathletics.com/documents/2009/3/5/UH%20Basketball%20History.pdf"
+    },
+    {
+     "text": "The program's first game was a 14-13 win over McKinley High School on Feb. 13, 1913, at the Honolulu YMCA. The hospitality has improved. The scorekeeping has not relaxed.",
+     "src": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/hawaiiathletics.com/documents/2009/3/5/UH%20Basketball%20History.pdf"
+    },
+    {
+     "text": "Rick Pitino ran the team for the final six games of 1975-76, as interim coach after Bruce O'Neil was fired, and went 2-4. He found work elsewhere.",
+     "src": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/hawaiiathletics.com/documents/2009/3/5/UH%20Basketball%20History.pdf"
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Honolulu Courant want ads",
+   "items": [
+    {
+     "head": "Lost",
+     "text": "One body clock, set to Mountain time, last seen over the Pacific. If found, do not wake."
+    },
+    {
+     "head": "Wanted",
+     "text": "Conference rival within driving distance. Will also consider one within paddling distance. Serious inquiries only."
+    },
+    {
+     "head": "For rent",
+     "text": "Aisle seat, Honolulu to Laramie, with connections. Scenic in the first hour. Bring a book, then a second book."
+    },
+    {
+     "head": "Notice",
+     "text": "The Deans, a former nickname, are not hiring and do not expect to be. Please stop calling the athletic department."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Lay the page out as the back of a postcard: a ruled address side, a cancelled stamp with a rainbow arc, and Kaleo's notes in a slanted hand, on the Pit Report's aged stock so it looks like it took the slow boat.",
+  "A dotted flight path across the top margin where the league sheet keeps its mesa, with a small mileage counter that updates to whichever Mountain West town Hawaii plays next.",
+  "Use Manoa green for the rule and let the conference teal, #23827f, stand in as the ocean under the flight path.",
+  "Recurring gag: a second clock in the corner labeled 'your time', always wrong by a different amount."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "The man who would not build small",
+   "pitch": "Stan Sheriff held out for at least 10,000 seats when others said 4,500 would do, and the building that opened in 1994 now carries a bank's name ahead of his through 2037. The story is who was right, what the bank pays and what the family thinks of the billing.",
+   "sources": [
+    "https://libweb.hawaii.edu/names/sheriff.html",
+    "https://www.hawaiinewsnow.com/2026/09/22/bank-hawaii-university-hawaii-extend-arena-naming-rights-through-2037/",
+    "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/hawaiiathletics.com/documents/2009/3/5/UH%20Basketball%20History.pdf"
+   ],
+   "still_to_check": "The dollar value and terms of the Bank of Hawaii extension; the building's original cost; attendance figures over 30 years against the 4,500-seat alternative; the Sheriff family's view."
+  },
+  {
+   "beat": "local-sports",
+   "headline": "What does an ocean-wide league cost?",
+   "pitch": "Hawaii has traded 14 seasons in the Big West for a conference whose towns sit at altitude and several time zones east. We should price the move: charter and commercial miles, missed class days and whatever the university pays or is paid for visiting teams' travel.",
+   "sources": [
+    "https://hawaiiathletics.com/news/2026/8/13/mens-basketball-tentative-conference-schedule-for-mens-basketball-unveiled.aspx"
+   ],
+   "still_to_check": "Whether Hawaii subsidizes opponents' travel under its Mountain West agreement and by how much; the athletic department's travel budget before and after the move."
+  },
+  {
+   "beat": "community",
+   "headline": "Nineteen strangers and a rainbow",
+   "pitch": "The Rainbow Warriors opened practice with 19 newcomers, 13 of them freshmen and six of them international transfers, the season after winning a league title. How an island program introduces that many new people to the place, and to the fans who fill 10,300 seats, is a community story.",
+   "sources": [
+    "https://www.hawaiinewsnow.com/2026/09/22/throw-them-fire-uh-mens-basketball-opens-practice-with-19-new-faces/"
+   ],
+   "still_to_check": "How many players are from Hawaii; what the program does for cultural orientation; interviews, with permission, through the athletic department."
+  }
+ ]
+}

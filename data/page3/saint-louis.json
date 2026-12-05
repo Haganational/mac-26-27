@@ -1,0 +1,91 @@
+{
+ "key": "saint-louis",
+ "stringer": "Saoirse",
+ "filed": "2026-12-05",
+ "title": "Things as They Ought to Be, Rubbed for Luck",
+ "dek": "A patented good-luck doll, a law student who looked like it, and a bronze one outside Chaifetz Arena.",
+ "style": {
+  "frame": "box",
+  "ornament": "♦",
+  "stamp": "Act one: the patent office",
+  "accent": "#003da5"
+ },
+ "blocks": [
+  {
+   "form": "cw",
+   "title": "Conventional wisdom",
+   "items": [
+    {
+     "who": "Florence Pretz",
+     "arrow": "up",
+     "line": "A Missouri art teacher and illustrator, she patented the Billiken design in 1908.",
+     "src": "https://www.slu.edu/about/key-facts/what-is-a-billiken.php"
+    },
+    {
+     "who": "John Bender",
+     "arrow": "flat",
+     "line": "A law student who took over SLU football in 1910. Looked enough like the doll that the team became Bender's Billikens.",
+     "src": "https://www.slu.edu/about/key-facts/what-is-a-billiken.php"
+    },
+    {
+     "who": "William O'Connor",
+     "arrow": "up",
+     "line": "Sportswriter who was in the drugstore and took the name to print.",
+     "src": "https://www.slu.edu/about/key-facts/what-is-a-billiken.php"
+    },
+    {
+     "who": "The bronze Billiken",
+     "arrow": "up",
+     "line": "Sits outside Chaifetz Arena. Rubbing his belly is said to bring luck, which is more than most statues promise.",
+     "src": "https://www.slu.edu/about/key-facts/what-is-a-billiken.php"
+    },
+    {
+     "who": "A year at SLU",
+     "arrow": "down",
+     "line": "$58,960 in tuition and $1,000 in fees for 2026-27. The Billiken does not cover it.",
+     "src": "https://www.slu.edu/financial-aid/tuition-and-costs/cost-of-attendance.php"
+    }
+   ]
+  },
+  {
+   "form": "quote",
+   "text": "Bender, you're a real Billiken!",
+   "by": "Billy Gunn, St. Louis druggist, greeting the coach, as told in Gunn's 1946 obituary",
+   "src": "https://www.slu.edu/about/key-facts/what-is-a-billiken.php"
+  },
+  {
+   "form": "classifieds",
+   "title": "From the St. Louis Examiner want ads",
+   "items": [
+    {
+     "head": "Lost",
+     "text": "Good luck, last seen being rubbed off a bronze belly by a visiting Dayton fan. Return to the statue, no questions asked."
+    },
+    {
+     "head": "Wanted",
+     "text": "Law student with an agreeable, round face to coach football. Previous applicant set the standard."
+    },
+    {
+     "head": "Casting Call",
+     "text": "Leading man for a basketball tragedy in five acts. Must collapse in the fourth and still take a bow."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "A patent drawing of the Billiken, with numbered callouts, as the page's background watermark.",
+  "Gild the belly of the small Billiken ornament a shade brighter each time SLU wins, as if rubbed.",
+  "Theater-program typography for the cw heads, with the Billiken billed as 'Himself.'"
+ ],
+ "pitches": [
+  {
+   "beat": "other",
+   "headline": "Who invented the Billiken?",
+   "pitch": "SLU's own history credits a 1908 patent by Florence Pretz, while noting that doubts persist. A St. Louis story on the woman behind the doll, the company that bought her design, and why a Jesuit university still wears it.",
+   "sources": [
+    "https://www.slu.edu/about/key-facts/what-is-a-billiken.php"
+   ],
+   "still_to_check": "The 1908 design patent at the USPTO; the company that bought rights; Pretz biography."
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "key": "monmouth",
+ "stringer": "Wren",
+ "filed": "2026-12-05",
+ "title": "The Winter West Long Branch Ran Out of Seats",
+ "dek": "A $57 million building, 4,100 seats and a few nights in 2016 when that was not enough.",
+ "style": {
+  "frame": "tape",
+  "ornament": "●",
+  "stamp": "Exit 105, then follow the noise",
+  "cols": 2,
+  "accent": "#041e42"
+ },
+ "blocks": [
+  {
+   "form": "bars",
+   "title": "The biggest crowds the building has seen",
+   "note": "Four of the five came in the first two months of 2016. The arena has 4,100 seats.",
+   "items": [
+    {
+     "label": "Feb. 19, 2016, Iona",
+     "value": 4522,
+     "src": "https://monmouthhawks.com/facilities/hackensack-meridian-athletic-center/2"
+    },
+    {
+     "label": "Feb. 26, 2016, Rider",
+     "value": 4194,
+     "src": "https://monmouthhawks.com/facilities/hackensack-meridian-athletic-center/2"
+    },
+    {
+     "label": "Feb. 28, 2016, Niagara",
+     "value": 4172,
+     "src": "https://monmouthhawks.com/facilities/hackensack-meridian-athletic-center/2"
+    },
+    {
+     "label": "Jan. 30, 2016, Saint Peter's",
+     "value": 4105,
+     "src": "https://monmouthhawks.com/facilities/hackensack-meridian-athletic-center/2"
+    },
+    {
+     "label": "Dec. 28, 2014, Rutgers",
+     "value": 3911,
+     "src": "https://monmouthhawks.com/facilities/hackensack-meridian-athletic-center/2"
+    }
+   ]
+  },
+  {
+   "form": "list",
+   "title": "Things a Hawks fan says at the toll plaza",
+   "items": [
+    {
+     "text": "It opened in August 2009 for $57 million, with a bookstore on the ground floor and a six-lane indoor track inside.",
+     "src": "https://monmouthhawks.com/facilities/hackensack-meridian-athletic-center/2"
+    },
+    {
+     "text": "It covers 153,200 square feet, which is roomy unless Iona is in town.",
+     "src": "https://monmouthhawks.com/facilities/hackensack-meridian-athletic-center/2"
+    },
+    {
+     "text": "Miles Austin's jersey came down from nowhere and went up to the rafters on Feb. 22, 2014, before 3,899.",
+     "src": "https://monmouthhawks.com/facilities/hackensack-meridian-athletic-center/2"
+    },
+    {
+     "text": "Median household income in West Long Branch is $114,271. The poverty rate is 3.4 percent.",
+     "src": "https://censusreporter.org/profiles/16000US3479310"
+    },
+    {
+     "text": "A year of tuition and fees runs approximately $49,796.",
+     "src": "https://www.monmouth.edu/tuition/"
+    },
+    {
+     "text": "Every road trip starts on the Parkway. Every argument about which exit starts there too."
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A Hawks fan stands in a packed arena aisle holding a ticket that reads 'Seat 4,523,' while an usher consults a clipboard and a fire marshal looks the other way.",
+   "caption": "\"Think of me as a rounding error.\""
+  }
+ ],
+ "design_ideas": [
+  "Lay the bars out as Parkway mile markers, green signs with white numerals.",
+  "A boardwalk plank texture under the list, with a ring-toss ring as the ornament.",
+  "Print the stamp as a toll receipt, time-stamped at tip-off."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "Three names in 17 years",
+   "pitch": "Monmouth's arena opened in 2009 and has been renamed for a bank and now a hospital system. What the naming deals paid and what the school spent them on.",
+   "sources": [
+    "https://monmouthhawks.com/facilities/hackensack-meridian-athletic-center/2"
+   ],
+   "still_to_check": "Dates and amounts of the OceanFirst and Hackensack Meridian deals from the university; the encyclopedia dates need a primary source."
+  },
+  {
+   "beat": "local-sports",
+   "headline": "The winter of 4,522",
+   "pitch": "Four of the arena's five biggest crowds came in early 2016. Ten years later, who was in the building, and what did that season leave behind for the program?",
+   "sources": [
+    "https://monmouthhawks.com/facilities/hackensack-meridian-athletic-center/2"
+   ],
+   "still_to_check": "The 2015-16 record and results from Monmouth's record book."
+  }
+ ]
+}

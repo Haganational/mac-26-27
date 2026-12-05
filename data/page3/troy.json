@@ -1,0 +1,116 @@
+{
+ "key": "troy",
+ "stringer": "Bubba Jo",
+ "filed": "2026-12-05",
+ "title": "The Night DeVry Scored 141 and Lost by 117",
+ "dek": "A record night in a town of 17,716, and a band that never ran out of songs.",
+ "style": {
+  "frame": "ticket",
+  "ornament": "☞",
+  "stamp": "Admit one: Sartain Hall, 1992",
+  "accent": "#8a2432"
+ },
+ "blocks": [
+  {
+   "form": "index",
+   "title": "The arithmetic of one night",
+   "note": "Records as the coach, Don Maestri, recited them to the Troy Messenger at the 30th anniversary.",
+   "items": [
+    {
+     "label": "Points scored by Troy State against DeVry in 1992",
+     "value": "258",
+     "src": "https://www.troymessenger.com/?p=288724",
+     "via": "search"
+    },
+    {
+     "label": "Points scored by both teams together",
+     "value": "399",
+     "src": "https://www.troymessenger.com/?p=288724",
+     "via": "search"
+    },
+    {
+     "label": "So, by subtraction, DeVry's total",
+     "value": "141",
+     "src": "https://www.troymessenger.com/?p=288724",
+     "via": "search"
+    },
+    {
+     "label": "Margin of victory",
+     "value": "117",
+     "src": "https://www.troymessenger.com/?p=288724",
+     "via": "search"
+    },
+    {
+     "label": "Points Troy State scored in one half",
+     "value": "135",
+     "src": "https://www.troymessenger.com/?p=288724",
+     "via": "search"
+    },
+    {
+     "label": "Field goals made",
+     "value": "102",
+     "src": "https://www.troymessenger.com/?p=288724",
+     "via": "search"
+    },
+    {
+     "label": "Three-pointers made",
+     "value": "51",
+     "src": "https://www.troymessenger.com/?p=288724",
+     "via": "search"
+    },
+    {
+     "label": "People living in Troy today",
+     "value": "17,716",
+     "src": "https://censusreporter.org/profiles/16000US0176920-troy-al/"
+    },
+    {
+     "label": "Residents per Trojan point that night",
+     "value": "About 69",
+     "src": "https://censusreporter.org/profiles/16000US0176920-troy-al/"
+    }
+   ]
+  },
+  {
+   "form": "talk",
+   "title": "Talk of the Square",
+   "paras": [
+    "Thirty years on, Don Maestri told the Troy Messenger the number that still impresses him is the threes. \"We were used to shooting a lot of threes but to hit 51 threes in a game is amazing,\" he said. Troy has lived politely with the scoreboard ever since. Visitors ask about it at the gas station.",
+    "The bench now belongs to Adam Howard, named head coach on March 29, 2026, after a stint on NC State's staff. He inherits a program that once proved a basketball game has no upper limit, and a pep band that has been ready since 1992 to prove it again."
+   ],
+   "sources": [
+    "https://www.troymessenger.com/?p=288724",
+    "https://troytrojans.com/news/2026/3/29/basketball-m-troy-names-adam-howard-mens-basketball-head-coach"
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "Sartain Hall, 1992. A scorekeeper at the table has run out of paper and is writing the running score up his own forearm, while the pep band director leans over, sheet music in hand.",
+   "caption": "\"We'll play the fight song when he stops shooting. Could be a while.\""
+  }
+ ],
+ "design_ideas": [
+  "Print the index as an adding-machine tape curling off the bottom of the page, the 258 at the end in Troy cardinal.",
+  "A ticket-stub frame with the seat marked 'Anywhere, it was a long night.'",
+  "On a home night the stamp could read the live score, with a tiny '258' watermark behind it."
+ ],
+ "pitches": [
+  {
+   "beat": "local-sports",
+   "headline": "DeVry's side of the record",
+   "pitch": "Every story about 258-141 is told from Troy. Find the DeVry Atlanta players and ask what it was like to score 141 and lose by 117, and why the two schools agreed to play at all.",
+   "sources": [
+    "https://www.troymessenger.com/?p=288724"
+   ],
+   "still_to_check": "The DeVry roster and coach; the game date and box score from Troy's media guide; whether the NCAA lists it in its record book today."
+  },
+  {
+   "beat": "community",
+   "headline": "A university town of 17,716",
+   "pitch": "Troy's median resident is 25.3 and a quarter of the town lives below the poverty line, by Census figures that include students. What the university's growth has and has not done for Pike County's permanent residents.",
+   "sources": [
+    "https://censusreporter.org/profiles/16000US0176920-troy-al/"
+   ],
+   "still_to_check": "Poverty excluding students; Troy University's local payroll and Pike County wage data."
+  }
+ ]
+}

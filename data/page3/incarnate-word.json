@@ -1,0 +1,95 @@
+{
+ "key": "incarnate-word",
+ "stringer": "Rocco",
+ "filed": "2026-12-05",
+ "title": "The River Starts on Broadway",
+ "dek": "San Antonio's river has a source, and the source has a campus.",
+ "style": {
+  "frame": "postcard",
+  "ornament": "❧",
+  "stamp": "Postmarked at the Blue Hole",
+  "cols": 2,
+  "accent": "#cb2c30"
+ },
+ "blocks": [
+  {
+   "form": "talk",
+   "title": "Talk of the Headwaters",
+   "paras": [
+    "The San Antonio River does not begin at the River Walk, whatever the tour boats imply. It begins at the Blue Hole, the source spring, inside a 53-acre nature sanctuary run as an Earth care ministry of the Sisters of Charity of the Incarnate Word. The same sisters founded the university next door, whose main campus covers 154 acres on Broadway.",
+    "This gives the Cardinals a geographic claim no other team in the conference can make. Every home game is played at the top of the river. A visitor who loses here can float the whole disappointment downtown and keep going to the Gulf."
+   ],
+   "sources": [
+    "https://www.headwaters-iw.org/",
+    "https://www.uiw.edu/about/index.html"
+   ]
+  },
+  {
+   "form": "superlatives",
+   "title": "Class honors, Broadway campus",
+   "items": [
+    {
+     "award": "Most likely to start something",
+     "who": "The Blue Hole",
+     "line": "Source spring of the San Antonio River, on the Headwaters' 53 acres.",
+     "src": "https://www.headwaters-iw.org/"
+    },
+    {
+     "award": "Biggest in the state, Catholic division",
+     "who": "UIW",
+     "line": "The university calls itself the largest Catholic university in Texas and the fourth largest private university in the state.",
+     "src": "https://www.uiw.edu/about/index.html"
+    },
+    {
+     "award": "Most passport stamps",
+     "who": "The student body",
+     "line": "International students are 25 percent of enrollment, from 67 countries.",
+     "src": "https://www.uiw.edu/about/index.html"
+    },
+    {
+     "award": "Biggest locker",
+     "who": "Founders Hall",
+     "line": "380,000 square feet, by the university's count.",
+     "src": "https://www.uiw.edu/about/index.html"
+    },
+    {
+     "award": "Earliest enrollment",
+     "who": "Incarnate Word School",
+     "line": "Established in 1893, later expanded to college courses.",
+     "src": "https://www.uiw.edu/about/index.html"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A Cardinals fan in a red jersey kneels at a small limestone spring, filling a water bottle hand-labeled \"San Antonio River, first edition.\" Behind him a nun with a clipboard waits beside a sign that says Sanctuary.",
+   "caption": "\"Leave some for the River Walk, mijo. They open at ten.\""
+  }
+ ],
+ "design_ideas": [
+  "A real postcard frame: hand-tinted Blue Hole on the front, a Cardinal-red postmark reading 'Source' in the corner.",
+  "A river-blue rule (the River Walk Review look) that starts as a single dot under the nameplate and widens into a channel by the foot of the page.",
+  "Papel picado strung across the top of the superlatives, cut in the shape of a cardinal."
+ ],
+ "pitches": [
+  {
+   "beat": "community",
+   "headline": "Who keeps the spring running",
+   "pitch": "The Blue Hole sits on 53 acres kept by the Sisters of Charity of the Incarnate Word. How often it flows, what the aquifer and city pumping mean for it, and what the sisters and the university have promised the city's river.",
+   "sources": [
+    "https://www.headwaters-iw.org/",
+    "https://www.uiw.edu/about/index.html"
+   ],
+   "still_to_check": "Spring flow records from the Edwards Aquifer Authority or San Antonio River Authority; sanctuary's founding date and land agreement."
+  },
+  {
+   "beat": "arena",
+   "headline": "Who was McDermott?",
+   "pitch": "The Cardinals play in the McDermott Convocation Center a short walk from the headwaters. A namesake profile and a look at what the building hosts when there is no game.",
+   "sources": [
+    "https://www.uiw.edu/about/index.html"
+   ],
+   "still_to_check": "Namesake, opening year, capacity and cost from UIW archives or facilities office."
+  }
+ ]
+}

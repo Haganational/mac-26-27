@@ -1,0 +1,106 @@
+{
+ "key": "george-washington",
+ "stringer": "Saoirse",
+ "filed": "2026-12-05",
+ "title": "Foggy Bottom, Mind the Overhead",
+ "dek": "Where the scoreboard once came down to meet the floor, and nobody was standing under it.",
+ "style": {
+  "frame": "tape",
+  "ornament": "§",
+  "stamp": "Foggy Bottom, D.C.",
+  "accent": "#033c5a"
+ },
+ "blocks": [
+  {
+   "form": "talk",
+   "title": "Talk of the Smith Center",
+   "paras": [
+    "On a Tuesday in September 2018 the Jumbotron at the Charles E. Smith Center came down onto the basketball court. It had been lowered for maintenance and, in the university's phrase, dropped unexpectedly. Nobody was hurt, and the scene was being assessed for any damage, which is a sentence this city can produce in its sleep.",
+    "A year at GW in 2026-27 costs $72,000 in tuition and $770 in mandatory fees. Spectators at the Smith Center are reminded that the view is included and the hard hat is not."
+   ],
+   "sources": [
+    "https://wtop.com/dc/2018/09/george-washington-university-jumbotron-crashes-down-onto-court-photos",
+    "https://gwtoday.gwu.edu/node/30641"
+   ]
+  },
+  {
+   "form": "cw",
+   "title": "Conventional wisdom",
+   "items": [
+    {
+     "who": "The Tri-Corner Hat",
+     "arrow": "up",
+     "line": "GW won the first Revolutionary Rivalry with George Mason in 2013-14, 11-8. Every men's basketball win counts a point.",
+     "src": "https://gomason.com/sports/2018/9/27/revolutionary-rivalry-george-mason-vs-george-washington.aspx"
+    },
+    {
+     "who": "The Jumbotron",
+     "arrow": "down",
+     "line": "Came down in 2018. Has been asked, politely, to stay up there.",
+     "src": "https://wtop.com/dc/2018/09/george-washington-university-jumbotron-crashes-down-onto-court-photos"
+    },
+    {
+     "who": "District diplomas",
+     "arrow": "up",
+     "line": "65.5 percent of adults hold at least a bachelor's degree.",
+     "src": "https://censusreporter.org/profiles/16000US1150000-washington-dc/"
+    },
+    {
+     "who": "District houses",
+     "arrow": "down",
+     "line": "Median home value of $733,400, which explains the dorm waiting list better than any memo.",
+     "src": "https://censusreporter.org/profiles/16000US1150000-washington-dc/"
+    },
+    {
+     "who": "The commute",
+     "arrow": "flat",
+     "line": "31 minutes on average, about the length of a halftime speech, if the speaker is brief.",
+     "src": "https://censusreporter.org/profiles/16000US1150000-washington-dc/"
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Foggy Bottom Banner want ads",
+   "items": [
+    {
+     "head": "Help Wanted",
+     "text": "Structural engineer who also enjoys basketball. Seat provided, courtside, directly beneath."
+    },
+    {
+     "head": "For Sale",
+     "text": "Tri-corner hat, gently worn, smells faintly of Fairfax. Serious inquiries only."
+    },
+    {
+     "head": "Notice",
+     "text": "Halftime orations are limited to two minutes. Founders, monuments and the Federalist Papers do not get extra time."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Hazard-tape frame in GW buff and blue, with one corner peeling.",
+  "A tiny dangling scoreboard as the ornament above the talk block.",
+  "Run the cw arrows as monument silhouettes: an obelisk up, a felled column down."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "Who inspected the scoreboard?",
+   "pitch": "The Smith Center Jumbotron fell to the court during maintenance in September 2018, a day after a national team game there. What did the university's review find, who did the rigging, and what changed?",
+   "sources": [
+    "https://wtop.com/dc/2018/09/george-washington-university-jumbotron-crashes-down-onto-court-photos"
+   ],
+   "still_to_check": "GW's incident report; contractor name; D.C. inspection records; any OSHA filing."
+  },
+  {
+   "beat": "community",
+   "headline": "Foggy Bottom loses its opera house for two years",
+   "pitch": "A federal judge ruled this week to let the Kennedy Center close for two years of renovation, under a board run by Trump loyalists, per an AP item on WTOP. What happens to the neighborhood's restaurants, parking and GW's arts students who work there?",
+   "sources": [
+    "https://wtop.com/dc/2018/09/george-washington-university-jumbotron-crashes-down-onto-court-photos"
+   ],
+   "still_to_check": "Confirm the AP ruling and date; GW student employment at the Kennedy Center; neighborhood business groups."
+  }
+ ]
+}

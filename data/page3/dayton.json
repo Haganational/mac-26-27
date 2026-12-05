@@ -1,0 +1,107 @@
+{
+ "key": "dayton",
+ "stringer": "Saoirse",
+ "filed": "2026-12-05",
+ "title": "Cleared for the First Four, Again",
+ "dek": "Every March the bracket lands at University of Dayton Arena; the rest of the year the city keeps the runway lit.",
+ "style": {
+  "frame": "ticket",
+  "ornament": "▲",
+  "stamp": "Gate open, Blackburn Court",
+  "accent": "#c8102e"
+ },
+ "blocks": [
+  {
+   "form": "cw",
+   "title": "Conventional wisdom",
+   "items": [
+    {
+     "who": "UD Arena",
+     "arrow": "up",
+     "line": "Has hosted more NCAA tournament games than anywhere else, 125 by the school's own count.",
+     "src": "https://daytonflyers.com/facilities/?id=1",
+     "via": "search"
+    },
+    {
+     "who": "March 2013",
+     "arrow": "up",
+     "line": "The arena became the first to hold 10 NCAA tournament games in a single week.",
+     "src": "https://daytonflyers.com/facilities/?id=1",
+     "via": "search"
+    },
+    {
+     "who": "Tom Blackburn",
+     "arrow": "flat",
+     "line": "His name is on the court. Brackets come and go; the floor stays put.",
+     "src": "https://daytonflyers.com/facilities/?id=1",
+     "via": "search"
+    },
+    {
+     "who": "The 1967 Flyers",
+     "arrow": "down",
+     "line": "Made the national final in Louisville and met a 30-0 UCLA. Lost 79-64.",
+     "src": "https://www.ncaa.com/history/basketball-men/d1"
+    },
+    {
+     "who": "The city",
+     "arrow": "down",
+     "line": "Median home value $117,500 and a poverty rate of 25.5 percent, about one resident in four.",
+     "src": "https://censusreporter.org/profiles/16000US3921000-dayton-oh/"
+    },
+    {
+     "who": "A year at UD",
+     "arrow": "up",
+     "line": "About $51,910 in tuition for 2026-27, per the university catalog.",
+     "src": "https://catalog.udayton.edu/undergraduate/generalinformation/financialinformation/expenses/"
+    }
+   ]
+  },
+  {
+   "form": "talk",
+   "title": "Talk of the arena lot",
+   "paras": [
+    "Each March the tournament sends its least glamorous games to Dayton, and Dayton fills the building anyway. By the athletic department's count the arena has now held 125 NCAA tournament games, more than any other, and in 2013 it held 10 of them in one week. Fans of 16th seeds from distant states arrive, adopt the home crowd's habit of cheering for whoever is losing, and leave.",
+    "The city that hosts them has 136,343 residents and a median household income of $45,846. Whether any of the tournament's money stays behind is a question for another page. The arena lot is very quiet in April."
+   ],
+   "sources": [
+    "https://daytonflyers.com/facilities/?id=1",
+    "https://censusreporter.org/profiles/16000US3921000-dayton-oh/"
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Dayton Dispatch want ads",
+   "items": [
+    {
+     "head": "For Sale",
+     "text": "One bracket, filled out in ink, eliminated before the first Thursday. Seller is from Dayton and expected nothing else."
+    },
+    {
+     "head": "Help Wanted",
+     "text": "Ushers for a Tuesday night 16-seed game. Must be able to cheer sincerely for two schools you had never heard of at lunch."
+    },
+    {
+     "head": "Lost",
+     "text": "Near the visitors' tunnel: one Saint Louis fan's composure. If found, please mail to Missouri. Postage not guaranteed."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "A flight-strip layout: the cw arrows drawn as aircraft climbing, holding level or descending, in Flyers red.",
+  "Print the arena lot as a departure board for the classifieds, with each ad as a flight number.",
+  "A small countdown in the stamp to the next First Four tip in March."
+ ],
+ "pitches": [
+  {
+   "beat": "community",
+   "headline": "Who keeps the First Four money?",
+   "pitch": "Dayton has hosted the tournament's opening games almost every March, in a city with a 25.5 percent poverty rate. Hotel taxes, vendor contracts and who gets the jobs: a follow-the-money look at what a city gets for being the bracket's waiting room.",
+   "sources": [
+    "https://daytonflyers.com/facilities/?id=1",
+    "https://censusreporter.org/profiles/16000US3921000-dayton-oh/"
+   ],
+   "still_to_check": "Local economic-impact studies, hotel-tax receipts for March, and the hosting agreement with the NCAA."
+  }
+ ]
+}

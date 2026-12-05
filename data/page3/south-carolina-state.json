@@ -1,0 +1,127 @@
+{
+ "key": "south-carolina-state",
+ "stringer": "Odessa",
+ "filed": "2026-12-05",
+ "title": "Three Names Over the Arena Door",
+ "dek": "Orangeburg keeps Feb. 8 on its calendar and on its basketball building.",
+ "style": {
+  "frame": "rule",
+  "ornament": "",
+  "stamp": "Kept on Feb. 8, every year",
+  "cols": 1,
+  "accent": "#862633"
+ },
+ "blocks": [
+  {
+   "form": "timeline",
+   "title": "How the college came to Orangeburg",
+   "items": [
+    {
+     "year": "1872",
+     "text": "The General Assembly sets up the South Carolina Agricultural and Mechanical Institute under the 1862 land-grant act. It spends 24 years attached to Claflin.",
+     "src": "https://www.scencyclopedia.org/sce/entries/south-carolina-state-university/"
+    },
+    {
+     "year": "1896",
+     "text": "The state sets the school apart as the Colored Normal, Industrial, Agricultural and Mechanical College. Thomas E. Miller, a former congressman, is its first president. Ernest E. Just and Benjamin E. Mays are among its early graduates.",
+     "src": "https://www.scencyclopedia.org/sce/entries/south-carolina-state-university/"
+    },
+    {
+     "year": "1947",
+     "text": "After John Wrighten, an Army Air Corps veteran, sues with Thurgood Marshall as counsel, the legislature creates a law school at the college rather than admit Black students to the state's white schools. Matthew Perry and Ernest Finney graduate from it.",
+     "src": "https://www.scencyclopedia.org/sce/entries/south-carolina-state-university/"
+    },
+    {
+     "year": "1954",
+     "text": "The name becomes South Carolina State College. Full accreditation follows in 1960.",
+     "src": "https://www.scencyclopedia.org/sce/entries/south-carolina-state-university/"
+    },
+    {
+     "year": "1992",
+     "text": "The legislature designates South Carolina State a university.",
+     "src": "https://www.scencyclopedia.org/sce/entries/south-carolina-state-university/"
+    }
+   ]
+  },
+  {
+   "form": "talk",
+   "title": "Talk of the plaza",
+   "paras": [
+    "On the night of Feb. 8, 1968, police opened fire on some 200 unarmed Black students who had been demonstrating to integrate a bowling alley in Orangeburg. Henry Smith and Samuel Hammond, both enrolled at SC State, were killed. So was Delano Middleton, 17, a student at Wilkinson High School. Twenty-eight others were wounded.",
+    "The university's convocation center, where the Bulldogs play basketball, carries the three names. Each Feb. 8 the campus holds a commemoration, and since 2022 bronze busts of the three men by Tolulope Filani, who chairs the university's visual and performing arts department, have stood on the Smith Hammond Middleton Legacy Plaza. Visiting teams warm up under those names. They ought to learn them."
+   ],
+   "sources": [
+    "https://scsu.edu/annual_programs/orangeburg_massacre.php",
+    "https://www.scencyclopedia.org/sce/entries/south-carolina-state-university/"
+   ]
+  },
+  {
+   "form": "index",
+   "title": "Orangeburg, by the numbers",
+   "items": [
+    {
+     "label": "Acres the college bought for farming and livestock in the 1940s, about two miles off campus",
+     "value": "153",
+     "src": "https://www.scencyclopedia.org/sce/entries/south-carolina-state-university/"
+    },
+    {
+     "label": "Year the campus high school closed",
+     "value": "1933",
+     "src": "https://www.scencyclopedia.org/sce/entries/south-carolina-state-university/"
+    },
+    {
+     "label": "Year ROTC stopped being mandatory for the college's men",
+     "value": "1969",
+     "src": "https://www.scencyclopedia.org/sce/entries/south-carolina-state-university/"
+    },
+    {
+     "label": "Year the agriculture program ended and the campus farm became city golf, tennis and baseball",
+     "value": "1971",
+     "src": "https://www.scencyclopedia.org/sce/entries/south-carolina-state-university/"
+    },
+    {
+     "label": "Orangeburg Massacre commemoration held on campus in February 2024",
+     "value": "The 56th",
+     "src": "https://scsu.edu/annual_programs/orangeburg_massacre.php"
+    },
+    {
+     "label": "People living in Orangeburg",
+     "value": "13,253",
+     "src": "https://censusreporter.org/profiles/16000US4553080/"
+    },
+    {
+     "label": "Share of them below the poverty line",
+     "value": "32.7 percent",
+     "src": "https://censusreporter.org/profiles/16000US4553080/"
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Set the three names in small capitals across the top rule, in garnet, before the title, the way they sit on the building.",
+  "No cartoon on this page, and no jokes in the talk block; let the white space after the plaza paragraph do the work.",
+  "A pen drawing of the three bronze busts on the Legacy Plaza as the page's only illustration, run small at the foot.",
+  "On Feb. 8 each year, swap the stamp for the commemoration's number, set in the Crier's nameplate face."
+ ],
+ "pitches": [
+  {
+   "beat": "social-justice",
+   "headline": "Fifty-nine years, and who answered for Orangeburg",
+   "pitch": "The university counts 28 wounded and the state encyclopedia 27; the record of who fired, who was charged and who was punished deserves a careful accounting ahead of the 59th commemoration in February 2027. The arena carries the names, so the basketball page is a fair place to start.",
+   "sources": [
+    "https://scsu.edu/annual_programs/orangeburg_massacre.php",
+    "https://www.scencyclopedia.org/sce/entries/south-carolina-state-university/"
+   ],
+   "still_to_check": "Federal charges against the patrolmen and the verdicts, and any state apology, from court records and the governor's office; the reconciled count of the wounded."
+  },
+  {
+   "beat": "arena",
+   "headline": "When the convocation center took the three names",
+   "pitch": "The university says its convocation center and basketball arena are named for Smith, Hammond and Middleton. Find the year it opened, who pushed for the name and what the families said at the dedication.",
+   "sources": [
+    "https://scsu.edu/annual_programs/orangeburg_massacre.php"
+   ],
+   "still_to_check": "Opening and naming dates, trustee minutes, and dedication coverage in The Times and Democrat."
+  }
+ ]
+}

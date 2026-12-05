@@ -1,0 +1,88 @@
+{
+ "key": "unc-asheville",
+ "title": "Home Opener, Relocated to Macon",
+ "dek": "After Helene the arena stood, the water did not run, and the Bulldogs' women went looking for a gym.",
+ "style": {
+  "frame": "double",
+  "ornament": "☙",
+  "stamp": "Exhibition held over",
+  "cols": 1,
+  "accent": "#003da5"
+ },
+ "blocks": [
+  {
+   "form": "talk",
+   "title": "Talk of the Water Line",
+   "paras": [
+    "Hurricane Helene did no significant damage to Kimmel Arena, the 3,200-seat building UNC Asheville opened in 2011. It did its damage to the water. Weeks after the storm, the trouble was getting clean, running water to the arena and to everywhere else on campus, and classes were not due back until Oct. 28.",
+    "So the women's team went to Charlotte. The players lived in a hotel and rode a bus each day to borrowed gyms at UNC Charlotte, Queens, West Charlotte High School, Johnson C. Smith and the Hornets' practice facility. Their November home games moved to the other team's floor, and the season opener against Mercer went to Macon, Ga. All 15 players were accounted for."
+   ],
+   "sources": [
+    "https://www.wunc.org/sports/2024-10-17/unc-asheville-womens-basketball-helene-tynesha-lewis-charlotte"
+   ]
+  },
+  {
+   "form": "bars",
+   "title": "Asheville, appraised",
+   "note": "A year of in-state tuition here costs less than a sixtieth of the median house.",
+   "items": [
+    {
+     "label": "Median home value, Asheville",
+     "value": 500400,
+     "show": "$500,400",
+     "src": "https://censusreporter.org/profiles/16000US3702140-asheville-nc/"
+    },
+    {
+     "label": "Median household income",
+     "value": 78996,
+     "show": "$78,996",
+     "src": "https://censusreporter.org/profiles/16000US3702140-asheville-nc/"
+    },
+    {
+     "label": "UNCA tuition and fees, out of state, 2026-27",
+     "value": 24914,
+     "show": "$24,914",
+     "src": "https://www.unca.edu/admission/financial-aid/tuition/"
+    },
+    {
+     "label": "UNCA tuition and fees, in state, 2026-27",
+     "value": 7628,
+     "show": "$7,628",
+     "src": "https://www.unca.edu/admission/financial-aid/tuition/"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A River Arts District gallery opening. On the wall hangs a large framed photograph of an empty basketball court, its placard reading 'Kimmel Arena, Untitled (No Running Water), 2024.' Patrons hold wine glasses filled from plastic water jugs.",
+   "caption": "\"The absence of a home game is the whole statement.\""
+  }
+ ],
+ "design_ideas": [
+  "Print the talk block on water-stained paper with a faint tide line across the bottom third.",
+  "Bars drawn as gallery wall labels, each a different length of matted frame.",
+  "A Blue Ridge silhouette in Bulldog blue along the top of the double rule, the Front Porch looking west."
+ ],
+ "pitches": [
+  {
+   "beat": "community",
+   "headline": "Two Years After Helene, Who Came Back",
+   "pitch": "UNC Asheville's teams spent fall 2024 in Charlotte hotels and borrowed gyms while the campus waited on water. A return visit: the arena, the roster, the neighborhoods around campus and the fans who could and could not come back.",
+   "sources": [
+    "https://www.wunc.org/sports/2024-10-17/unc-asheville-womens-basketball-helene-tynesha-lewis-charlotte"
+   ],
+   "still_to_check": "Current enrollment and roster figures against 2024; university recovery costs; FEMA and state aid."
+  },
+  {
+   "beat": "social-justice",
+   "headline": "A Half-Million-Dollar Median in a Mountain Town",
+   "pitch": "Asheville's median home value is $500,400. How a public university's staff and students find housing in a city priced like a resort, made tighter by storm losses.",
+   "sources": [
+    "https://censusreporter.org/profiles/16000US3702140-asheville-nc/"
+   ],
+   "still_to_check": "UNCA housing data, rental vacancy after Helene, staff commute figures."
+  }
+ ],
+ "stringer": "Lark",
+ "filed": "2026-12-05"
+}

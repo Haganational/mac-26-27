@@ -1,0 +1,133 @@
+{
+ "key": "umass",
+ "stringer": "Ichiro",
+ "filed": "2026-12-05",
+ "title": "Corrections From the 01003",
+ "dek": "The Banner sets the record straight on Amherst, its arena and its new league.",
+ "style": {
+  "frame": "double",
+  "ornament": "⁂",
+  "stamp": "The Banner regrets the error",
+  "cols": 2,
+  "accent": "#881c1c"
+ },
+ "blocks": [
+  {
+   "form": "list",
+   "title": "Corrections and clarifications",
+   "items": [
+    {
+     "text": "An earlier edition called UMass 72, UMass Lowell 62 the biggest thing to happen in New England this week. It was the home opener, won behind a career-high 28 points from Junjie Wang.",
+     "src": "https://recorder.com/2026/11/12/umass-mens-basketball-junjie-wang-drops-28-points-minutemen-come-back-to-beat-uml-72-62/"
+    },
+    {
+     "text": "A column said the Mullins Center is nicer than anything in Boston. The Banner can confirm only that every seat is padded and maroon, and that the concession stands sell pickle pizza by the slice.",
+     "src": "https://www.stadiumjourney.com/stadiums/mullins-center-s703"
+    },
+    {
+     "text": "A caption misidentified the Mullins Center's namesake. He is William D. Mullins, the state representative from Ludlow who first proposed the arena in 1985 and died the next year. The state put his name on it.",
+     "src": "https://www.mullinscenter.com/connect/about-us"
+    },
+    {
+     "text": "No. 32 is retired twice at UMass, for Julius Erving and for George Burke. An earlier edition said once. The Banner has counted again.",
+     "src": "https://umassathletics.com/sports/2016/7/5/trads-numbers-html"
+    },
+    {
+     "text": "The 87-83 win over No. 20 Miami in last season's MAC quarterfinals was Miami's first loss of the year and UMass's first win over a ranked team since 2013. A headline called it the Tea Party with a shot clock. The Banner stands by the headline.",
+     "src": "https://umassathletics.com/news/2026/3/12/mens-basketball-umass-set-for-semifinal-showdown-with-toledo"
+    },
+    {
+     "text": "The first postseason win in UMass history came on March 17, 1973, a 78-71 NIT victory over Missouri. It did not come in 1962, when the first NCAA tournament trip ended in a 70-50 loss to NYU.",
+     "src": "https://umassathletics.com/news/2014/3/20/a_look_back_at_great_moments_in_march_madness"
+    }
+   ]
+  },
+  {
+   "form": "index",
+   "title": "Hampshire County, counted",
+   "items": [
+    {
+     "label": "Seats in the Mullins Center, a multipurpose building",
+     "value": "10,500",
+     "src": "https://www.mullinscenter.com/connect/about-us"
+    },
+    {
+     "label": "Olympic-sized hockey rinks under the basketball floor",
+     "value": "1",
+     "src": "https://www.mullinscenter.com/connect/about-us"
+    },
+    {
+     "label": "Year a Ludlow state representative first proposed the arena",
+     "value": "1985",
+     "src": "https://www.mullinscenter.com/connect/about-us"
+    },
+    {
+     "label": "When the doors opened",
+     "value": "January 1993",
+     "src": "https://www.mullinscenter.com/connect/about-us"
+    },
+    {
+     "label": "Nicknames the students voted down on Sept. 28, 1972, Bay Staters among them",
+     "value": "5",
+     "src": "https://www.westfield.ma.edu/historical-journal/wp-content/uploads/2020/06/UMass-Mascots-FINAL.pdf"
+    },
+    {
+     "label": "Working farms in a town with three colleges",
+     "value": "more than 50",
+     "src": "https://www.umass.edu/community-relations/amherst-hadley-and-pioneer-valley"
+    },
+    {
+     "label": "Base salary in Frank Martin's original 2022 contract",
+     "value": "$1 million",
+     "src": "https://www.gazettenet.com/Frank-Martin-signs-2-year-extension-after-first-UMass-20-win-season-in-a-decade-55687570"
+    },
+    {
+     "label": "His record at UMass entering this season, his fifth",
+     "value": "64-63",
+     "src": "https://umassathletics.com/staff.aspx?staff=852"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "The Militia student section, on its feet and roaring. In the third row sits a woman in a white dress with a severe center part, hands folded over a small notebook, entirely still.",
+   "caption": "\"She told us she never leaves town, so we got her season tickets.\""
+  }
+ ],
+ "design_ideas": [
+  "Run the page as a newspaper corrections column: narrow measure, small caps 'CORRECTION' slugs, and a copy editor's blue pencil striking through the adjectives in the margins.",
+  "A recurring 'Biggest Thing in New England This Week' banner in maroon across the top, with a strip of paste-up tape over it and a smaller, truer headline typed on the tape.",
+  "The Mullins Center's roofline as a long, low ornament in the gutter between the two columns, on the Bugle's sepia stock.",
+  "A Dickinson dash is the one mark this page may not use, so give her a small white-dress silhouette in the footer instead."
+ ],
+ "pitches": [
+  {
+   "beat": "community",
+   "headline": "What the MAC costs in miles",
+   "pitch": "UMass became a full MAC member on July 1, 2025, joining a league whose other campuses sit in Ohio, Michigan, Indiana and western New York. Add up a season of bus and charter legs for every UMass team, what the travel does to class time, and what the football-driven move has returned so far.",
+   "sources": [
+    "https://umassathletics.com/news/2026/8/12/mens-basketball-mens-basketball-mac-schedule-announced"
+   ],
+   "still_to_check": "Travel budgets before and after the move, missed class days by sport, MAC revenue distribution and exit terms from the Atlantic 10."
+  },
+  {
+   "beat": "arena",
+   "headline": "The legislator on the marquee",
+   "pitch": "The Mullins Center is named for William D. Mullins, the Ludlow representative who first proposed it in 1985 and died in 1986; the state put his name on it. Tell how a public arena got through Beacon Hill, what it cost, who runs it now and what the commonwealth still pays for it.",
+   "sources": [
+    "https://www.mullinscenter.com/connect/about-us"
+   ],
+   "still_to_check": "Construction cost (Wikipedia says $51 million; confirm from state records), the legislative history and appropriation, the current management contract and its fees, and annual operating subsidy."
+  },
+  {
+   "beat": "architecture",
+   "headline": "Twenty-six stories of books in a farm town",
+   "pitch": "The W.E.B. Du Bois Library rises 286 feet over a town with more than 50 working farms. A piece on why a land-grant campus built a tower, how the building has aged and what it took to put Du Bois's name on it.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/University_of_Massachusetts_Amherst",
+    "https://www.umass.edu/community-relations/amherst-hadley-and-pioneer-valley"
+   ],
+   "still_to_check": "Height and story count (sources disagree: 26 to 28 stories, 286 to 308 feet; get the university's own figure), architect and construction dates, maintenance history, and the story and date of the Du Bois naming."
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "key": "winthrop",
+ "title": "Jail, No Bail, and One Night in Spokane",
+ "dek": "Rock Hill keeps two records: one written on a lunch counter in 1961, one written on a scoreboard in 2007.",
+ "style": {
+  "frame": "box",
+  "ornament": "§",
+  "stamp": "Graded on manners",
+  "cols": 2,
+  "accent": "#872434"
+ },
+ "blocks": [
+  {
+   "form": "quote",
+   "title": "From the bench, 2015",
+   "text": "We cannot rewrite history, but we can right history.",
+   "by": "Circuit Judge John C. Hayes III, before vacating the Friendship Nine's 1961 trespassing convictions",
+   "src": "https://www.npr.org/sections/thetwo-way/2015/01/28/382136622/judge-throws-out-friendship-nines-civil-rights-era-conviction",
+   "via": "search"
+  },
+  {
+   "form": "timeline",
+   "title": "Rock Hill, on the record",
+   "items": [
+    {
+     "year": "1961",
+     "text": "On Jan. 31, nine Friendship Junior College students sit at the whites-only lunch counter at McCrory's downtown. Offered a $100 fine, they take 30 days of hard labor on the York County Prison Farm. Their choice sparks the strategy called Jail, No Bail.",
+     "src": "https://www.scstatehouse.gov/sess121_2015-2016/bills/3498.htm"
+    },
+    {
+     "year": "2007",
+     "text": "Winthrop beats Notre Dame 74-64 in Spokane, after leading 32-28 at the half, and goes to 29-4.",
+     "src": "https://fightingirish.com/winthrop-74-notre-dame-64/"
+    },
+    {
+     "year": "2015",
+     "text": "On Jan. 28, Judge John C. Hayes, whose uncle sentenced the men in 1961, vacates their convictions.",
+     "src": "https://www.scstatehouse.gov/sess121_2015-2016/bills/3498.htm"
+    },
+    {
+     "year": "2022",
+     "text": "Winthrop, two-time defending Big South champion, loses the final 79-58 to Longwood in Charlotte, a commute of 23 miles for the Eagles' fans.",
+     "src": "https://www.farmvilleherald.com/?p=118069"
+    }
+   ]
+  },
+  {
+   "form": "cw",
+   "title": "Conventional wisdom, Spokane edition",
+   "items": [
+    {
+     "who": "Craig Bradshaw",
+     "arrow": "up",
+     "line": "24 points on Notre Dame, and Rock Hill still says his name slowly.",
+     "src": "https://fightingirish.com/winthrop-74-notre-dame-64/"
+    },
+    {
+     "who": "Torrell Martin",
+     "arrow": "up",
+     "line": "20 more, so nobody had to rely on free throws alone.",
+     "src": "https://fightingirish.com/winthrop-74-notre-dame-64/"
+    },
+    {
+     "who": "Notre Dame",
+     "arrow": "down",
+     "line": "Left Spokane 24-8, after a second half of 36 points that was not enough.",
+     "src": "https://fightingirish.com/winthrop-74-notre-dame-64/"
+    },
+    {
+     "who": "Rock Hill",
+     "arrow": "up",
+     "line": "75,787 people and a median household income of $71,309. Manners included at no charge.",
+     "src": "https://censusreporter.org/profiles/16000US4561405-rock-hill-sc/"
+    },
+    {
+     "who": "Gardner-Webb",
+     "arrow": "down",
+     "line": "Asked to wait its turn in the receiving line, and it would be gracious to do so."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Set the quote on a lunch-counter menu board, black with white push-in letters, the sepia of the Front Porch stock around it.",
+  "A small counter stool as the ornament for the 1961 entry only; the rest of the timeline takes the section mark.",
+  "A free-throw lane drawn faintly under the cw block, each arrow placed at the stripe."
+ ],
+ "pitches": [
+  {
+   "beat": "social-justice",
+   "headline": "The Counter, the Prison Farm and the Courtroom",
+   "pitch": "The Friendship Nine took 30 days of hard labor in 1961 rather than pay a $100 fine, and a judge whose uncle sentenced them vacated the convictions in 2015. Where the story is told in Rock Hill today, and what Winthrop teaches about it.",
+   "sources": [
+    "https://www.scstatehouse.gov/sess121_2015-2016/bills/3498.htm"
+   ],
+   "still_to_check": "The status of the McCrory's site, any memorial or curriculum, and surviving members' wishes."
+  },
+  {
+   "beat": "social-justice",
+   "headline": "York County's ICE Agreement",
+   "pitch": "Local reporting lists York County among South Carolina agencies that signed a 287(g) agreement, dated June 9, 2020. What it has meant in Rock Hill since.",
+   "sources": [
+    "https://www.wrdw.com/2026/07/14/which-south-carolina-law-enforcement-agencies-partner-with-ice/"
+   ],
+   "still_to_check": "The agreement text and model, detainer numbers, and the sheriff's account."
+  }
+ ],
+ "stringer": "Lark",
+ "filed": "2026-12-05"
+}

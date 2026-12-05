@@ -1,0 +1,142 @@
+{
+ "key": "uc-irvine",
+ "stringer": "Koa",
+ "filed": "2026-12-05",
+ "title": "Office Hours at the Bren",
+ "dek": "Irvine runs the numbers on everything, including the night in 1965 when it elected an anteater.",
+ "style": {
+  "frame": "ledgerline",
+  "ornament": "§",
+  "stamp": "Graded on a curve",
+  "cols": 2,
+  "accent": "#0064A4"
+ },
+ "blocks": [
+  {
+   "form": "index",
+   "title": "Problem set",
+   "items": [
+    {
+     "label": "Residents of Irvine, 2024 estimate",
+     "value": "318,693",
+     "src": "https://censusreporter.org/profiles/16000US0636770-irvine-ca/"
+    },
+    {
+     "label": "Median household income",
+     "value": "$145,731",
+     "src": "https://censusreporter.org/profiles/16000US0636770-irvine-ca/"
+    },
+    {
+     "label": "Median home value",
+     "value": "$1,510,300",
+     "src": "https://censusreporter.org/profiles/16000US0636770-irvine-ca/"
+    },
+    {
+     "label": "Percent of residents 25 and older with at least a bachelor's degree, the curve visitors are graded on",
+     "value": "71.3",
+     "src": "https://censusreporter.org/profiles/16000US0636770-irvine-ca/"
+    },
+    {
+     "label": "Percent born outside the United States",
+     "value": "41.5",
+     "src": "https://censusreporter.org/profiles/16000US0636770-irvine-ca/"
+    },
+    {
+     "label": "Average commute, in minutes, in a city where the arena is a drive for most",
+     "value": "25.7",
+     "src": "https://censusreporter.org/profiles/16000US0636770-irvine-ca/"
+    },
+    {
+     "label": "Signatures a proposed mascot needed to make the 1965 ballot",
+     "value": "100",
+     "src": "https://sites.uci.edu/anteaterantics/2009/11/03/other-mascots-considered"
+    },
+    {
+     "label": "Mascots the administration had a local designer draw up before the students took over",
+     "value": "5",
+     "src": "https://sites.uci.edu/anteaterantics/2009/11/03/other-mascots-considered"
+    }
+   ],
+   "note": "Show your work."
+  },
+  {
+   "form": "bars",
+   "title": "The ballot of Nov. 29, 1965",
+   "note": "There were also 49 write-ins. The Anteater carried the day; None of These finished a respectable second.",
+   "items": [
+    {
+     "label": "Anteater",
+     "value": 559,
+     "src": "https://sites.uci.edu/anteaterantics/2009/11/03/other-mascots-considered"
+    },
+    {
+     "label": "None of these",
+     "value": 121,
+     "src": "https://sites.uci.edu/anteaterantics/2009/11/03/other-mascots-considered"
+    },
+    {
+     "label": "Sea Hawks",
+     "value": 113,
+     "src": "https://sites.uci.edu/anteaterantics/2009/11/03/other-mascots-considered"
+    },
+    {
+     "label": "Centaurs",
+     "value": 47,
+     "src": "https://sites.uci.edu/anteaterantics/2009/11/03/other-mascots-considered"
+    },
+    {
+     "label": "Roadrunners",
+     "value": 42,
+     "src": "https://sites.uci.edu/anteaterantics/2009/11/03/other-mascots-considered"
+    },
+    {
+     "label": "Toros",
+     "value": 37,
+     "src": "https://sites.uci.edu/anteaterantics/2009/11/03/other-mascots-considered"
+    },
+    {
+     "label": "Bison",
+     "value": 31,
+     "src": "https://sites.uci.edu/anteaterantics/2009/11/03/other-mascots-considered"
+    }
+   ]
+  },
+  {
+   "form": "talk",
+   "title": "Extra credit: the ballot",
+   "paras": [
+    "Before the students had their say, the UC Irvine administration had suggested mascots of its own and paid a local designer to draw five of them: Mariners, Explorers, Toros, Clippers and Dolphins. Students instead put the question on a petition ballot, with a threshold of 100 signatures to qualify.",
+    "On Monday, Nov. 29, 1965, the Anteater took 559 votes. The administration's Toros, the one of its five to reach the ballot, took 37 and finished behind None of These, which is the kind of result a new campus remembers. The Mariners, Explorers, Clippers and Dolphins remain available."
+   ],
+   "sources": [
+    "https://sites.uci.edu/anteaterantics/2009/11/03/other-mascots-considered"
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Dress the page as a blue-book exam: ruled ledger lines, a name-and-section box up top, the Pyramid Press nameplate where the university seal would go.",
+  "Red-pen marginalia beside the index ('see me', 'good', a circled 559).",
+  "A bell curve drawn as the rule between blocks, with a tiny anteater standing at the far right tail.",
+  "Use the anteater's snout as the footnote marker, pointing at each source."
+ ],
+ "pitches": [
+  {
+   "beat": "architecture",
+   "headline": "The city drawn for 50,000 and built for cars",
+   "pitch": "Irvine is a planned city, built by the Irvine Company around the new campus, and the census now counts 318,693 residents and an average commute of 25.7 minutes. Walk the villages with planners and students and ask how anyone without a car gets to a game at the Bren.",
+   "sources": [
+    "https://censusreporter.org/profiles/16000US0636770-irvine-ca/"
+   ],
+   "still_to_check": "The William Pereira plan and its target population (UCI Special Collections); transit service to campus and arena on game nights; student car ownership; the Irvine Company's current holdings around campus."
+  },
+  {
+   "beat": "anti-corruption",
+   "headline": "A name on the arena for a tenth of the price",
+   "pitch": "The Bren Events Center opened in 1987 and carries the name of Donald Bren, chairman of the Irvine Company, after a donation that a research lead puts at $1.5 million against a $14 million building. Trace who paid the rest, what the Irvine Company and the university have given each other since, and what the naming agreement says.",
+   "sources": [
+    "https://ucirvinesports.com/news/2026/5/22/mens-basketball-inks-talented-guard-josiah-johnson"
+   ],
+   "still_to_check": "Everything above at a primary source: opening date, cost, gift amount and naming year (university records and the regents' minutes); how construction was financed, including any student fees; the full record of Bren and Irvine Company gifts and land dealings with the university; comment from all parties."
+  }
+ ]
+}

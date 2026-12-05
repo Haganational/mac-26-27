@@ -1,0 +1,129 @@
+{
+ "key": "san-jose-state",
+ "stringer": "Tuck",
+ "filed": "2026-12-05",
+ "title": "Release Notes for a Downtown Arena",
+ "dek": "Priya Deshmukh reviews the Spartans like software. This build has known issues, and she has filed every one.",
+ "style": {
+  "frame": "box",
+  "ornament": "●",
+  "stamp": "Build 2026-27. Not yet stable.",
+  "accent": "#0038A8"
+ },
+ "blocks": [
+  {
+   "form": "index",
+   "title": "Changelog",
+   "items": [
+    {
+     "label": "Median household income in San Jose",
+     "value": "$148,226",
+     "src": "https://censusreporter.org/profiles/16000US0668000-san-jose-ca/"
+    },
+    {
+     "label": "Median home value",
+     "value": "$1,271,200",
+     "src": "https://censusreporter.org/profiles/16000US0668000-san-jose-ca/"
+    },
+    {
+     "label": "Share of residents born abroad",
+     "value": "42.9 percent",
+     "src": "https://censusreporter.org/profiles/16000US0668000-san-jose-ca/"
+    },
+    {
+     "label": "In-state tuition and fees at San José State, 2024-25",
+     "value": "$8,410",
+     "src": "https://nces.ed.gov/collegenavigator/?id=122755"
+    },
+    {
+     "label": "Share of undergraduates on Pell grants, 2023-24",
+     "value": "36 percent",
+     "src": "https://nces.ed.gov/collegenavigator/?id=122755"
+    },
+    {
+     "label": "Price of Provident Credit Union's name on the arena, over 20 years, announced in 2019",
+     "value": "$8.1 million",
+     "src": "https://blogs.sjsu.edu/newsroom/2019/sjsu-and-provident-credit-union-announce-partnership-agreement-for-event-center/",
+     "via": "search"
+    },
+    {
+     "label": "That, per year",
+     "value": "$405,000",
+     "src": "https://blogs.sjsu.edu/newsroom/2019/sjsu-and-provident-credit-union-announce-partnership-agreement-for-event-center/",
+     "via": "search"
+    },
+    {
+     "label": "Score of the home opener, Nov. 2, over UTSA",
+     "value": "95-74",
+     "src": "https://sjsuspartans.com/sports/mens-basketball/schedule"
+    },
+    {
+     "label": "Opponent for the first Mountain West game, Jan. 2, at home",
+     "value": "Hawaii",
+     "src": "https://sjsuspartans.com/sports/mens-basketball/schedule"
+    }
+   ],
+   "note": "Known issue: the median house in town costs a little more than three years of naming rights."
+  },
+  {
+   "form": "classifieds",
+   "title": "From the San Jose Dispatch job board",
+   "items": [
+    {
+     "head": "Seeking investor",
+     "text": "Established local basketball program seeks angel willing to do something unconventional with capital, namely buy a ticket. No pitch deck. There is a game."
+    },
+    {
+     "head": "For sale",
+     "text": "Standing desk, never stood at. Owner is at the Event Center, sitting, as Dr. Naismith intended."
+    },
+    {
+     "head": "Help wanted",
+     "text": "Growth lead for student section. Must fill an arena without a rewrite. Compensation is a T-shirt, fully vested at tipoff."
+    },
+    {
+     "head": "Lost",
+     "text": "One unicorn, last seen on North First Street carrying a term sheet. Walked past the box office without slowing. Typical."
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A half-empty row of arena seats. A woman with a sticker-covered laptop types a bug report while two men in fleece vests behind her study their phones with their backs to the court.",
+   "caption": "\"Severity: high. Steps to reproduce: fund everything in this valley except the home team.\""
+  }
+ ],
+ "design_ideas": [
+  "Set the page as release notes in a monospace face inside a dialog box: a title bar with three window buttons, version tags (v1922, v1989) in Spartan blue chips, the whole thing pasted onto the Pit Report's aged stock like a printout nobody threw away.",
+  "A commit graph down the left margin in place of a rule, with one branch labeled 'naming rights' that merges in 2019 and never closes.",
+  "Tower Hall in one-pixel line art as the ornament, with a blinking cursor where the clock should be.",
+  "Recurring gag: a status badge in the corner that reads 'passing' after a win and 'build failed' after a loss, with the box score as the stack trace."
+ ],
+ "pitches": [
+  {
+   "beat": "anti-corruption",
+   "headline": "$8.1 million for 20 years: what a name costs in the Capital of Silicon Valley",
+   "pitch": "Provident Credit Union's name went on San José State's arena in 2019 for a reported $8.1 million over 20 years, about $405,000 a year, in a city where the median household earns $148,226. Who negotiated it, what comparable deals pay and why the tech money stays home on game night is Priya's whole beat in one invoice.",
+   "sources": [
+    "https://blogs.sjsu.edu/newsroom/2019/sjsu-and-provident-credit-union-announce-partnership-agreement-for-event-center/",
+    "https://sjsuspartans.com/news/2021/09/30/san-jose-state-extends-partnership-with-provident-credit-union",
+    "https://censusreporter.org/profiles/16000US0668000-san-jose-ca/"
+   ],
+   "still_to_check": "The contract itself through a CSU public records request, the 2021 extension's terms (a 2021 release appears to describe a different term), payment schedule and escalators, and naming deals at peer arenas."
+  },
+  {
+   "beat": "social-justice",
+   "headline": "The campus that remembers 1968",
+   "pitch": "San José State's public memory is tied to athlete protest in a way few campuses can claim. A piece on how today's Spartans, in a 5,000-seat arena downtown, live with that inheritance fits our social justice beat.",
+   "sources": [],
+   "still_to_check": "All specifics: the Smith and Carlos history and the campus monument are from the reporter's general knowledge, not from anything opened tonight. Confirm dates, the statue's details and current athlete activism on campus before a word is written."
+  },
+  {
+   "beat": "architecture",
+   "headline": "Tower Hall and the arena that shrank",
+   "pitch": "Tower Hall and the downtown campus around it, and a few blocks away an arena that the university's own records may show was planned larger than it was built, make a compact architecture walk about what a commuter university chose to build and what it cut.",
+   "sources": [],
+   "still_to_check": "Tower Hall's landmark status and date, the Event Center's planned versus built capacity, its opening date and cost, the architect, and any renovation plans. Nothing here was confirmed tonight."
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "key": "saint-marys",
+ "stringer": "Beppe",
+ "filed": "2026-12-05",
+ "title": "Moraga, by Way of the Southern Hemisphere",
+ "dek": "A small, rich, quiet valley with a recruiting map that starts on the other side of the equator.",
+ "style": {
+  "frame": "rule",
+  "ornament": "✠",
+  "stamp": "Fireside edition",
+  "cols": 2,
+  "accent": "#06315b"
+ },
+ "blocks": [
+  {
+   "form": "superlatives",
+   "title": "Class of the valley",
+   "items": [
+    {
+     "award": "Longest commute",
+     "who": "The Australian pipeline",
+     "line": "Randy Bennett offered Adam Caporn a scholarship in the summer of 2001, and that began an unbroken run of Australians on the Gaels' roster, by ESPN's account.",
+     "src": "https://www.espn.com/mens-college-basketball/story/_/id/17841484/saint-mary-gaels-australian-pipeline-going-strong",
+     "via": "search"
+    },
+    {
+     "award": "Most likely to come home",
+     "who": "Mickey McConnell",
+     "line": "Played for the Gaels from 2007 to 2011, joined the staff in 2019 and was named head coach on March 23, 2026.",
+     "src": "https://www.stmarys-ca.edu/news/saint-marys-announces-mickey-mcconnell-head-mens-basketball-coach"
+    },
+    {
+     "award": "Best exit",
+     "who": "Randy Bennett",
+     "line": "Left for Arizona State in March 2026, which is how the corner office came open.",
+     "src": "https://www.stmarys-ca.edu/news/saint-marys-announces-mickey-mcconnell-head-mens-basketball-coach"
+    },
+    {
+     "award": "Best-read town",
+     "who": "Moraga",
+     "line": "81.8 percent of adults hold a bachelor's degree or more.",
+     "src": "https://censusreporter.org/profiles/16000US0649187-moraga-ca/"
+    },
+    {
+     "award": "Most comfortable",
+     "who": "Moraga households",
+     "line": "A median income of $216,193, and a median home value of $1,663,200.",
+     "src": "https://censusreporter.org/profiles/16000US0649187-moraga-ca/"
+    }
+   ]
+  },
+  {
+   "form": "bars",
+   "title": "The league table nobody keeps",
+   "note": "Adults 25 and over with a bachelor's degree or more, in each WCC home town (Census Bureau, American Community Survey).",
+   "items": [
+    {
+     "label": "Moraga",
+     "value": 81.8,
+     "show": "81.8%",
+     "src": "https://censusreporter.org/profiles/16000US0649187-moraga-ca/"
+    },
+    {
+     "label": "Seattle",
+     "value": 70.1,
+     "show": "70.1%",
+     "src": "https://censusreporter.org/profiles/16000US5363000-seattle-wa/"
+    },
+    {
+     "label": "Malibu",
+     "value": 68.6,
+     "show": "68.6%",
+     "src": "https://censusreporter.org/profiles/16000US0645246-malibu-ca/"
+    },
+    {
+     "label": "Santa Clara",
+     "value": 67.5,
+     "show": "67.5%",
+     "src": "https://censusreporter.org/profiles/16000US0669084-santa-clara-ca/"
+    },
+    {
+     "label": "San Francisco",
+     "value": 60.9,
+     "show": "60.9%",
+     "src": "https://censusreporter.org/profiles/16000US0667000/"
+    },
+    {
+     "label": "Denver",
+     "value": 58.6,
+     "show": "58.6%",
+     "src": "https://censusreporter.org/profiles/16000US0820000-denver-co/"
+    },
+    {
+     "label": "Portland",
+     "value": 54.5,
+     "show": "54.5%",
+     "src": "https://censusreporter.org/profiles/16000US4159000-portland-or/"
+    },
+    {
+     "label": "San Diego",
+     "value": 53.6,
+     "show": "53.6%",
+     "src": "https://censusreporter.org/profiles/16000US0666000-san-diego-ca/"
+    },
+    {
+     "label": "Los Angeles",
+     "value": 39.9,
+     "show": "39.9%",
+     "src": "https://censusreporter.org/profiles/16000US0644000-los-angeles-ca/"
+    },
+    {
+     "label": "Stockton",
+     "value": 22.9,
+     "show": "22.9%",
+     "src": "https://censusreporter.org/profiles/16000US0675000-stockton-ca/"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A one-man customs booth at the Moraga town line on a two-lane road through the hills. The officer, in a navy Gaels sweater, stamps the passport of a lanky teenager with a basketball under one arm.",
+   "caption": "\"Purpose of your visit?\" \"Four years, sir, and the Sweet Sixteen if it's going.\""
+  }
+ ],
+ "design_ideas": [
+  "The Southern Cross in navy as the ornament, five small stars, on nights the Gaels play.",
+  "Run the bars as rungs of a stone hearth, Moraga's on the mantel, in a nod to the paper's mission-tile look.",
+  "A passport-stamp stamp: MORAGA, ENTRY GRANTED, with the date of the next home game."
+ ],
+ "pitches": [
+  {
+   "beat": "local-sports",
+   "headline": "The pipeline after Bennett",
+   "pitch": "For a quarter century the Australian connection ran through Randy Bennett. With Mickey McConnell in charge, does the streak hold, and who keeps the relationships in Melbourne and Canberra going?",
+   "sources": [
+    "https://www.stmarys-ca.edu/news/saint-marys-announces-mickey-mcconnell-head-mens-basketball-coach",
+    "https://www.espn.com/mens-college-basketball/story/_/id/17841484/saint-mary-gaels-australian-pipeline-going-strong"
+   ],
+   "still_to_check": "Whether the 2026-27 roster includes an Australian, and who on McConnell's staff recruits there."
+  },
+  {
+   "beat": "arena",
+   "headline": "McKeon Pavilion, by any other name",
+   "pitch": "Saint Mary's gym, built as McKeon Pavilion, is said to have become University Credit Union Pavilion in 2019. What a credit union paid to name a 3,500-seat gym in one of the richest towns in the state.",
+   "sources": [],
+   "still_to_check": "Naming deal terms and year, from the college and the credit union; capacity from Saint Mary's athletics."
+  }
+ ]
+}

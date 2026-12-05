@@ -1,0 +1,99 @@
+{
+ "key": "liu",
+ "stringer": "Gus",
+ "filed": "2026-12-05",
+ "title": "The Organ Was Here First",
+ "dek": "Long Island University bought a 1928 movie palace, laid a court where the velvet seats were, and kept the Wurlitzer.",
+ "style": {
+  "frame": "ticket",
+  "ornament": "✽",
+  "stamp": "Now playing: the Blackbirds, 1963",
+  "cols": 2,
+  "accent": "#1F5F8B"
+ },
+ "blocks": [
+  {
+   "form": "ledger",
+   "title": "The Brooklyn Paramount, before and after",
+   "heads": [
+    "The movie palace",
+    "The gym"
+   ],
+   "items": [
+    {
+     "left": "Commissioned in 1928 by Paramount Pictures and billed as the first theater designed for talking pictures",
+     "right": "Bought by Long Island University in 1950",
+     "src": "https://www.6sqft.com/from-gilded-movie-house-to-university-gym-uncovering-the-past-of-the-brooklyn-paramount-theatre/"
+    },
+    {
+     "left": "4,084 burgundy velvet seats",
+     "right": "A basketball court in the auditorium, 12 years after the purchase",
+     "src": "https://www.6sqft.com/from-gilded-movie-house-to-university-gym-uncovering-the-past-of-the-brooklyn-paramount-theatre/"
+    },
+    {
+     "left": "Ella Fitzgerald, Miles Davis, Charlie Parker and Duke Ellington on the bill, then Alan Freed's rock 'n' roll show",
+     "right": "The LIU Blackbirds, who played their first game there in 1963",
+     "src": "https://www.6sqft.com/from-gilded-movie-house-to-university-gym-uncovering-the-past-of-the-brooklyn-paramount-theatre/"
+    },
+    {
+     "left": "Closed as a theater on Aug. 21, 1962",
+     "right": "Renovated again in 1975 with money from local businesses",
+     "src": "https://www.6sqft.com/from-gilded-movie-house-to-university-gym-uncovering-the-past-of-the-brooklyn-paramount-theatre/"
+    }
+   ]
+  },
+  {
+   "form": "list",
+   "title": "House rules for a gym with a pipe organ",
+   "items": [
+    {
+     "text": "The 1928 Wurlitzer, with 2,000 pipes and 257 stops, has seniority. It was kept up by the New York Theatre Organ Society and played during basketball games.",
+     "src": "https://www.6sqft.com/from-gilded-movie-house-to-university-gym-uncovering-the-past-of-the-brooklyn-paramount-theatre/"
+    },
+    {
+     "text": "Free throws are shot in silence. Fermatas are permitted."
+    },
+    {
+     "text": "No dunking on the proscenium."
+    },
+    {
+     "text": "The visiting bench may not request songs. It may request mercy, in writing, at halftime."
+    },
+    {
+     "text": "LIU and Wagner have shared the Northeast Conference since its charter. The organ is not neutral about either.",
+     "src": "https://www.newhaven.edu/news/releases/2025/northeast-conference-invitation.php"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "An organist at a gilded theater console plays fortissimo under a movie-palace proscenium while, below, a referee signals a timeout and both benches cover their ears.",
+   "caption": "\"He's been doing 'Charge' since Coolidge. You learn to call timeout on the downbeat.\""
+  }
+ ],
+ "design_ideas": [
+  "Set the title in marquee bulbs, with one bulb out, as every good Brooklyn marquee has.",
+  "Film-strip perforations down both margins of the page in LIU blue.",
+  "A row of organ pipes as the rule between blocks, tallest at center court."
+ ],
+ "pitches": [
+  {
+   "beat": "architecture",
+   "headline": "Who got the Paramount back",
+   "pitch": "For decades LIU's team played inside a 1928 movie palace. The building has since returned to concerts. What LIU kept, what it was paid and what became of the organ and the court, told as an architecture story in Downtown Brooklyn.",
+   "sources": [
+    "https://www.6sqft.com/from-gilded-movie-house-to-university-gym-uncovering-the-past-of-the-brooklyn-paramount-theatre/"
+   ],
+   "still_to_check": "Lease or sale terms, reopening date and the organ's status, from LIU and the venue operator."
+  },
+  {
+   "beat": "local-sports",
+   "headline": "A charter member's home games now",
+   "pitch": "Where LIU plays today, what crowds look like in a borough with the Nets and the Barclays Center down the street, and what the Sharks are doing to fill the seats.",
+   "sources": [
+    "https://liuathletics.com/news/2026/9/2/mens-basketball-liu-mens-basketball-announces-2026-27-schedule-tickets-available-now.aspx"
+   ],
+   "still_to_check": "Home venue, capacity and attendance figures from LIU athletics."
+  }
+ ]
+}

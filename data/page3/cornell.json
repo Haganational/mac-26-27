@@ -1,0 +1,114 @@
+{
+ "key": "cornell",
+ "stringer": "Thaddeus",
+ "filed": "2026-12-05",
+ "title": "Far Above Cayuga's Budget",
+ "dek": "What Cornell charges, what Ithaca earns, and who has spoken from the floor of Newman Arena.",
+ "style": {
+  "frame": "tape",
+  "ornament": "✽",
+  "stamp": "Ithaca, shovel ready",
+  "cols": 2,
+  "accent": "#b31b1b"
+ },
+ "blocks": [
+  {
+   "form": "bars",
+   "title": "Tuition against the town, 2026-27",
+   "items": [
+    {
+     "label": "Endowed colleges, and out-of-state students anywhere at Cornell",
+     "value": 73946,
+     "show": "$73,946",
+     "src": "https://news.cornell.edu/stories/2026/03/board-trustees-approves-2026-27-budget-parameters"
+    },
+    {
+     "label": "New York residents in the state-supported contract colleges",
+     "value": 49816,
+     "show": "$49,816",
+     "src": "https://news.cornell.edu/stories/2026/03/board-trustees-approves-2026-27-budget-parameters"
+    },
+    {
+     "label": "Median household income in Ithaca",
+     "value": 48784,
+     "show": "$48,784",
+     "src": "https://censusreporter.org/profiles/16000US3638077-ithaca-ny/"
+    }
+   ],
+   "note": "A New Yorker in a contract college pays $1,032 more in tuition than the median Ithaca household takes in all year."
+  },
+  {
+   "form": "superlatives",
+   "title": "Newman Arena yearbook",
+   "items": [
+    {
+     "award": "Most practical namesake",
+     "who": "F.R. Newman '12",
+     "line": "Called by Cornell one of the nation's foremost experts in industrial fuel-oil marketing. A sensible man to name a building after in Ithaca.",
+     "src": "https://cornellbigred.com/facilities/newman-arena-at-bartels-hall/12"
+    },
+    {
+     "award": "Most distinguished speaker",
+     "who": "Archbishop Desmond Tutu",
+     "line": "The Nobel Peace Prize winner spoke in the building where Cornell plays its home games.",
+     "src": "https://cornellbigred.com/facilities/newman-arena-at-bartels-hall/12"
+    },
+    {
+     "award": "Alumnus most likely to lead a government",
+     "who": "Lee Teng-hui '68",
+     "line": "President of Taiwan, and another speaker on the arena's guest list.",
+     "src": "https://cornellbigred.com/facilities/newman-arena-at-bartels-hall/12"
+    },
+    {
+     "award": "Best handle, visiting division",
+     "who": "The Harlem Globetrotters",
+     "line": "Have played exhibitions at Newman. The Big Red did not have to guard them.",
+     "src": "https://cornellbigred.com/facilities/newman-arena-at-bartels-hall/12"
+    },
+    {
+     "award": "Most flexible",
+     "who": "The bleachers",
+     "line": "They telescope, and 3,500 seats fold back into three practice courts.",
+     "src": "https://cornellbigred.com/facilities/newman-arena-at-bartels-hall/12"
+    },
+    {
+     "award": "Most likely to coach here",
+     "who": "Jon Jaques",
+     "line": "Class of 2010, now the Robert E. Gallagher '44 Head Coach of Men's Basketball.",
+     "src": "https://cornellbigred.com/sports/mens-basketball/coaches"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A Cornell forward in red, knees bent and elbows out, holds position against a town snowplow at the bottom of a steep Ithaca hill. The plow driver leans out of the cab, impressed.",
+   "caption": "\"Nobody gets a rebound off us. Not even February.\""
+  }
+ ],
+ "design_ideas": [
+  "Torn masking tape at the corners in Cornell red, as if the page were pinned to a dorm fridge next to a snow-day schedule.",
+  "Draw the bars as snow stakes with inch marks, the town's income stake visibly shortest.",
+  "A tiny gorge-and-bridge line drawing as the rule between blocks."
+ ],
+ "pitches": [
+  {
+   "beat": "community",
+   "headline": "The contract college math",
+   "pitch": "Cornell charges New York residents in its state-supported colleges about $24,000 less than everyone else, and that bill is still above the median income of the town around it. Who in Ithaca can afford Cornell's public half?",
+   "sources": [
+    "https://news.cornell.edu/stories/2026/03/board-trustees-approves-2026-27-budget-parameters",
+    "https://censusreporter.org/profiles/16000US3638077-ithaca-ny/"
+   ],
+   "still_to_check": "Share of Tompkins County students enrolled in the contract colleges and their aid packages."
+  },
+  {
+   "beat": "arena",
+   "headline": "Who was F.R. Newman?",
+   "pitch": "The arena and Helen Newman Hall, named for his wife of 36 years, carry the name of a Class of 1912 fuel-oil man. A profile of the gift, its terms and what heating oil built on a hill in Ithaca.",
+   "sources": [
+    "https://cornellbigred.com/facilities/newman-arena-at-bartels-hall/12"
+   ],
+   "still_to_check": "Gift amounts and dates from Cornell's archives and trustee minutes."
+  }
+ ]
+}

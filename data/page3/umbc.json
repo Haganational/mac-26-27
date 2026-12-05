@@ -1,0 +1,599 @@
+{
+ "key": "umbc",
+ "stringer": "Prudence",
+ "filed": "2026-12-05",
+ "title": "Conveniently Located Just Outside of Baltimore",
+ "dek": "Fan buses left a snowy parking lot in Catonsville and came home with a line in every bracket ever printed.",
+ "style": {
+  "frame": "ticket",
+  "ornament": "♦",
+  "stamp": "No. 16 over No. 1, Charlotte",
+  "cols": 2,
+  "accent": "#8a6d00"
+ },
+ "blocks": [
+  {
+   "form": "index",
+   "title": "March 16, 2018, by the numbers",
+   "items": [
+    {
+     "label": "Final score, No. 16 UMBC over No. 1 Virginia",
+     "value": "74-54",
+     "src": "https://umbc.edu/stories/umbc-mens-basketball-makes-history-with-victory-over-uva-heads-to-ncaa-round-two/"
+    },
+    {
+     "label": "No. 16 seeds that had beaten a No. 1 in the men's tournament before that night",
+     "value": "0",
+     "src": "https://umbc.edu/stories/umbc-mens-basketball-makes-history-with-victory-over-uva-heads-to-ncaa-round-two/"
+    },
+    {
+     "label": "Score at halftime, when the rest of the country started watching",
+     "value": "21-21",
+     "src": "https://retriever.umbc.edu/2018/03/dancing-in-the-night-time-umbc-upsets-1-virginia/"
+    },
+    {
+     "label": "UMBC's shooting from the floor, against the nation's top defense",
+     "value": "54.2 percent",
+     "src": "https://umbc.edu/stories/umbc-mens-basketball-makes-history-with-victory-over-uva-heads-to-ncaa-round-two/"
+    },
+    {
+     "label": "Points for Jairus Lyles, whose parents are Virginia alumni",
+     "value": "28",
+     "src": "https://umbc.edu/stories/umbc-mens-basketball-makes-history-with-victory-over-uva-heads-to-ncaa-round-two/"
+    },
+    {
+     "label": "Points UMBC scored in the second half, after its own account reminded viewers the school is conveniently located just outside of Baltimore",
+     "value": "53",
+     "src": "https://umbc.edu/stories/umbc-mens-basketball-makes-history-with-victory-over-uva-heads-to-ncaa-round-two/"
+    },
+    {
+     "label": "Hours for the fan buses from the Stadium Lot in falling snow to a 70-degree Charlotte",
+     "value": "About 7",
+     "src": "https://retriever.umbc.edu/2018/03/dancing-in-the-night-time-umbc-upsets-1-virginia/"
+    },
+    {
+     "label": "UMBC's rank among topics on Twitter, worldwide, by the end of the evening",
+     "value": "1",
+     "src": "https://umbc.edu/stories/umbc-mens-basketball-makes-history-with-victory-over-uva-heads-to-ncaa-round-two/"
+    }
+   ]
+  },
+  {
+   "form": "map",
+   "title": "The fan bus, as the router sees it",
+   "stops": [
+    {
+     "label": "UMBC",
+     "lat": 39.2554,
+     "lon": -76.7107
+    },
+    {
+     "label": "Spectrum Center",
+     "lat": 35.2251,
+     "lon": -80.8392
+    }
+   ],
+   "route": [
+    [
+     -76.7104,
+     39.2547
+    ],
+    [
+     -76.7158,
+     39.2491
+    ],
+    [
+     -76.7315,
+     39.2155
+    ],
+    [
+     -76.8228,
+     39.1603
+    ],
+    [
+     -76.8644,
+     39.1272
+    ],
+    [
+     -76.8959,
+     39.087
+    ],
+    [
+     -76.9334,
+     39.0457
+    ],
+    [
+     -76.9665,
+     39.0187
+    ],
+    [
+     -77.012,
+     39.0165
+    ],
+    [
+     -77.0605,
+     39.0143
+    ],
+    [
+     -77.0886,
+     39.0099
+    ],
+    [
+     -77.1103,
+     39.0171
+    ],
+    [
+     -77.1519,
+     39.0093
+    ],
+    [
+     -77.1687,
+     38.9828
+    ],
+    [
+     -77.1928,
+     38.9577
+    ],
+    [
+     -77.2135,
+     38.9317
+    ],
+    [
+     -77.2157,
+     38.9012
+    ],
+    [
+     -77.2222,
+     38.8856
+    ],
+    [
+     -77.2195,
+     38.8399
+    ],
+    [
+     -77.2216,
+     38.8162
+    ],
+    [
+     -77.1793,
+     38.7915
+    ],
+    [
+     -77.1832,
+     38.768
+    ],
+    [
+     -77.1978,
+     38.7311
+    ],
+    [
+     -77.225,
+     38.7018
+    ],
+    [
+     -77.2494,
+     38.6714
+    ],
+    [
+     -77.2796,
+     38.6573
+    ],
+    [
+     -77.3024,
+     38.6126
+    ],
+    [
+     -77.3358,
+     38.5679
+    ],
+    [
+     -77.3853,
+     38.4935
+    ],
+    [
+     -77.4088,
+     38.4501
+    ],
+    [
+     -77.4538,
+     38.3822
+    ],
+    [
+     -77.5138,
+     38.2739
+    ],
+    [
+     -77.503,
+     38.1743
+    ],
+    [
+     -77.5172,
+     38.0881
+    ],
+    [
+     -77.4724,
+     37.938
+    ],
+    [
+     -77.4521,
+     37.8326
+    ],
+    [
+     -77.4484,
+     37.708
+    ],
+    [
+     -77.4504,
+     37.6591
+    ],
+    [
+     -77.4453,
+     37.614
+    ],
+    [
+     -77.4661,
+     37.5779
+    ],
+    [
+     -77.4427,
+     37.5521
+    ],
+    [
+     -77.4277,
+     37.5384
+    ],
+    [
+     -77.4291,
+     37.4973
+    ],
+    [
+     -77.4257,
+     37.4648
+    ],
+    [
+     -77.4309,
+     37.4365
+    ],
+    [
+     -77.4237,
+     37.395
+    ],
+    [
+     -77.4036,
+     37.366
+    ],
+    [
+     -77.4007,
+     37.3168
+    ],
+    [
+     -77.3934,
+     37.2452
+    ],
+    [
+     -77.3916,
+     37.2183
+    ],
+    [
+     -77.4197,
+     37.1991
+    ],
+    [
+     -77.458,
+     37.1992
+    ],
+    [
+     -77.4901,
+     37.1882
+    ],
+    [
+     -77.5176,
+     37.1384
+    ],
+    [
+     -77.5474,
+     37.0986
+    ],
+    [
+     -77.6021,
+     37.0566
+    ],
+    [
+     -77.6469,
+     37.0234
+    ],
+    [
+     -77.6964,
+     36.9867
+    ],
+    [
+     -77.7247,
+     36.9493
+    ],
+    [
+     -77.7719,
+     36.9149
+    ],
+    [
+     -77.8321,
+     36.8691
+    ],
+    [
+     -77.8903,
+     36.8514
+    ],
+    [
+     -77.9438,
+     36.8303
+    ],
+    [
+     -77.9945,
+     36.7964
+    ],
+    [
+     -78.055,
+     36.7699
+    ],
+    [
+     -78.0972,
+     36.7464
+    ],
+    [
+     -78.1289,
+     36.6775
+    ],
+    [
+     -78.1456,
+     36.6132
+    ],
+    [
+     -78.1811,
+     36.5564
+    ],
+    [
+     -78.266,
+     36.4552
+    ],
+    [
+     -78.363,
+     36.3694
+    ],
+    [
+     -78.4294,
+     36.3389
+    ],
+    [
+     -78.5268,
+     36.3207
+    ],
+    [
+     -78.6851,
+     36.1929
+    ],
+    [
+     -78.7656,
+     36.0824
+    ],
+    [
+     -78.848,
+     36.0287
+    ],
+    [
+     -78.8886,
+     36.0144
+    ],
+    [
+     -78.9283,
+     36.0288
+    ],
+    [
+     -78.9568,
+     36.0276
+    ],
+    [
+     -78.9942,
+     36.0381
+    ],
+    [
+     -79.0836,
+     36.0591
+    ],
+    [
+     -79.13,
+     36.0595
+    ],
+    [
+     -79.1978,
+     36.0762
+    ],
+    [
+     -79.2788,
+     36.0687
+    ],
+    [
+     -79.3196,
+     36.0656
+    ],
+    [
+     -79.3787,
+     36.0666
+    ],
+    [
+     -79.4371,
+     36.0648
+    ],
+    [
+     -79.4934,
+     36.0682
+    ],
+    [
+     -79.5508,
+     36.0613
+    ],
+    [
+     -79.6329,
+     36.0581
+    ],
+    [
+     -79.7097,
+     36.0573
+    ],
+    [
+     -79.7644,
+     36.0465
+    ],
+    [
+     -79.776,
+     36.0438
+    ],
+    [
+     -79.7861,
+     36.0372
+    ],
+    [
+     -79.8086,
+     36.0293
+    ],
+    [
+     -79.859,
+     36.0018
+    ],
+    [
+     -79.9023,
+     35.9455
+    ],
+    [
+     -79.9665,
+     35.8974
+    ],
+    [
+     -80.0775,
+     35.8609
+    ],
+    [
+     -80.1302,
+     35.8419
+    ],
+    [
+     -80.1695,
+     35.8237
+    ],
+    [
+     -80.2695,
+     35.7779
+    ],
+    [
+     -80.392,
+     35.7165
+    ],
+    [
+     -80.4679,
+     35.6522
+    ],
+    [
+     -80.5646,
+     35.5642
+    ],
+    [
+     -80.5624,
+     35.5024
+    ],
+    [
+     -80.6008,
+     35.4486
+    ],
+    [
+     -80.6616,
+     35.433
+    ],
+    [
+     -80.6971,
+     35.404
+    ],
+    [
+     -80.7323,
+     35.3497
+    ],
+    [
+     -80.7593,
+     35.311
+    ],
+    [
+     -80.7895,
+     35.28
+    ],
+    [
+     -80.7948,
+     35.2675
+    ],
+    [
+     -80.799,
+     35.2559
+    ],
+    [
+     -80.813,
+     35.2507
+    ],
+    [
+     -80.8238,
+     35.243
+    ],
+    [
+     -80.8311,
+     35.236
+    ],
+    [
+     -80.8376,
+     35.2293
+    ],
+    [
+     -80.8382,
+     35.2257
+    ],
+    [
+     -80.8399,
+     35.2245
+    ]
+   ],
+   "miles": 436.8,
+   "minutes": 509,
+   "src": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=39.2554%2C-76.7107%3B35.2251%2C-80.8392",
+   "caption": "UMBC to the Spectrum Center: 437 miles and 509 minutes, says the routing engine, which was not told the buses had a 16 seed to catch."
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Catonsville Sentinel want ads",
+   "items": [
+    {
+     "head": "For sale",
+     "text": "Bracket, lightly used, Virginia to win it all. Filled out in pen. Best offer, or any offer at all."
+    },
+    {
+     "head": "Lost",
+     "text": "One aura of inevitability, last seen in Charlotte on a Friday night. Orange and navy. The owner in Charlottesville may call, but nobody here will pick up."
+    },
+    {
+     "head": "Rideshare",
+     "text": "Charlotte to Catonsville, early next week. Riders are asked to keep their voices down, as most of them no longer have one."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Print the page on a perforated bus ticket, Stadium Lot to Spectrum Center, with the seat marked 16.",
+  "A small bracket line drawing as the ornament, with one line running the wrong way.",
+  "Set the 74-54 in black and gold numerals the height of the whole index column."
+ ],
+ "pitches": [
+  {
+   "beat": "community",
+   "headline": "The tweet that sold a college",
+   "pitch": "UMBC's athletics account told the world at halftime that the school had stellar academics and was conveniently located near Baltimore. A look at what the upset did, and did not do, for applications and enrollment; a later Retriever headline said the record class size and the win were not linked, which makes the question better.",
+   "sources": [
+    "https://umbc.edu/stories/umbc-mens-basketball-makes-history-with-victory-over-uva-heads-to-ncaa-round-two/",
+    "https://retriever.umbc.edu/2018/10/historic-class-size-and-march-madness-victory-not-linked/"
+   ],
+   "still_to_check": "Open the Retriever's October 2018 piece; UMBC admissions figures 2017-2020 from the institutional research office."
+  }
+ ]
+}

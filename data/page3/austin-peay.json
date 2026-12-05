@@ -1,0 +1,108 @@
+{
+ "key": "austin-peay",
+ "stringer": "Junebug",
+ "filed": "2026-12-05",
+ "title": "Returns From the Fly Williams Precinct",
+ "dek": "Turnout figures, certified by the Austin Peay record book, with a recount pending since 1973.",
+ "style": {
+  "frame": "ticket",
+  "ornament": "◆",
+  "stamp": "Polls Close at Tipoff",
+  "cols": 2,
+  "accent": "#C41E3A"
+ },
+ "blocks": [
+  {
+   "form": "bars",
+   "title": "Turnout, certified",
+   "note": "Murray State drew the biggest home crowd in both buildings. Campaign accordingly.",
+   "items": [
+    {
+     "label": "Birmingham, 1987: 14 seed Austin Peay 68, 3 seed Illinois 67",
+     "value": 16666,
+     "show": "16,666",
+     "src": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/apsugovernors.com/documents/2024/3/28/2024_Record_Book.pdf"
+    },
+    {
+     "label": "Des Moines, 2016: Kansas, the 1 seed",
+     "value": 16628,
+     "show": "16,628",
+     "src": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/apsugovernors.com/documents/2024/3/28/2024_Record_Book.pdf"
+    },
+    {
+     "label": "Dunn Center record: Murray State, Jan. 29, 1977",
+     "value": 8911,
+     "show": "8,911",
+     "src": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/apsugovernors.com/documents/2024/3/28/2024_Record_Book.pdf"
+    },
+    {
+     "label": "F&M Bank Arena record: Murray State, Dec. 9, 2023",
+     "value": 5808,
+     "show": "5,808",
+     "src": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/apsugovernors.com/documents/2024/3/28/2024_Record_Book.pdf"
+    }
+   ]
+  },
+  {
+   "form": "talk",
+   "title": "Talk of the Precinct",
+   "paras": [
+    "In 1972-73 a Brooklyn native named James \"Fly\" Williams scored 854 points for Austin Peay, still the school's single-season record, and 51 twice that winter, against Tennessee Tech and Georgia Southern. His 28.5 career average is also still on top. The record book adds, in a footnote, that the NCAA later vacated the Governors' 1973 tournament run. Every campaign has a recount.",
+    "The 1987 team needed no recount. Seeded 14th in Birmingham, it beat third-seeded Illinois 68-67, with Darryl Bedford scoring 24, then lost to Providence in overtime two days later. In 2023-24, their first season at F&M Bank Arena, the Governors went 14-3 at home. The precinct reports strong enthusiasm."
+   ],
+   "sources": [
+    "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/apsugovernors.com/documents/2024/3/28/2024_Record_Book.pdf",
+    "https://www.clarksvilleonline.com/?p=15553"
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Clarksville Spectator want ads",
+   "items": [
+    {
+     "head": "Canvassers wanted",
+     "text": "Door-to-door work in Champaign, Ill. Script provided. Open with \"Do you remember 1987?\" and leave before they answer."
+    },
+    {
+     "head": "Poll workers needed",
+     "text": "Next Murray State home game. Experience with lines out the door preferred. Snacks for volunteers."
+    },
+    {
+     "head": "Lost",
+     "text": "One recount, filed 1973, never returned. If found, please slide under the door of the record book office."
+    },
+    {
+     "head": "For hire",
+     "text": "Downtown arena seeks a nickname. Must be as easy to chant as \"the Dunn.\" Governors preferred, given the team."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Print the bar chart as a county election-night board, with red Governors bars and the precinct name on each line.",
+  "A small 'I Voted' sticker in red and white as the stamp on game days.",
+  "Set the 1973 footnote in tiny agate type with a dagger, the way a record book does it.",
+  "A campaign button reading FLY 35 in the margin of the talk block."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "Why the Governors moved downtown",
+   "pitch": "Austin Peay left the Dunn Center on campus for F&M Bank Arena downtown and went 14-3 there in its first season. Who owns the new building, who paid for it, and what the university pays to use it are the questions.",
+   "sources": [
+    "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/apsugovernors.com/documents/2024/3/28/2024_Record_Book.pdf"
+   ],
+   "still_to_check": "Ownership, construction cost and the lease terms from Montgomery County and APSU; what happens to the Dunn Center."
+  },
+  {
+   "beat": "local-sports",
+   "headline": "Fly 35, fifty years on",
+   "pitch": "Fly Williams put Austin Peay on the map and Dave Link's book, Fly 35, follows him through addiction and prison time. A clear-eyed profile of the player and the town that still loves him.",
+   "sources": [
+    "https://www.clarksvilleonline.com/?p=15553",
+    "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/apsugovernors.com/documents/2024/3/28/2024_Record_Book.pdf"
+   ],
+   "still_to_check": "Interview access; the date of the jersey retirement; why the NCAA vacated the 1973 run."
+  }
+ ]
+}

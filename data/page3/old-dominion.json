@@ -1,0 +1,130 @@
+{
+ "key": "old-dominion",
+ "stringer": "Bubba Jo",
+ "filed": "2026-12-05",
+ "title": "The Room Has a Sponsor, the House Has a Name",
+ "dek": "A harbor town, a credit union's arena inside the Constant family's building, and a 1985 banner nobody rented.",
+ "style": {
+  "frame": "double",
+  "ornament": "⁂",
+  "stamp": "High tide at Hampton Boulevard",
+  "accent": "#003057"
+ },
+ "blocks": [
+  {
+   "form": "cw",
+   "title": "Conventional wisdom, harbor edition",
+   "items": [
+    {
+     "who": "Chartway Federal Credit Union",
+     "arrow": "up",
+     "line": "Paid $4.25 million in June 2019 for 10 years of its name on the 8,400-seat room inside the Ted Constant Convocation Center.",
+     "src": "https://odusports.com/news/2019/06/20/odu-names-chartway-arena-at-the-ted-constant-convocation-center8239"
+    },
+    {
+     "who": "The Constant name",
+     "arrow": "flat",
+     "line": "Kept the building's sign and picked up a scholarship fund from the deal, $25,000 a year. Second billing, with benefits.",
+     "src": "https://odusports.com/news/2019/06/20/odu-names-chartway-arena-at-the-ted-constant-convocation-center8239"
+    },
+    {
+     "who": "Marianne Stanley",
+     "arrow": "up",
+     "line": "Coached the 1985 NCAA champions: 31-3, then 70-65 over Georgia in Austin. That banner was paid for in full.",
+     "src": "https://www.ncaa.com/history/basketball-women/d1"
+    },
+    {
+     "who": "1997",
+     "arrow": "down",
+     "line": "The Lady Monarchs reached the title game again and lost to Tennessee, 68-59, in Cincinnati.",
+     "src": "https://www.ncaa.com/history/basketball-women/d1"
+    },
+    {
+     "who": "Norfolk, host city",
+     "arrow": "flat",
+     "line": "Held the 1982 and 1983 finals and watched Louisiana Tech win one and lose the other. Gracious every time.",
+     "src": "https://www.ncaa.com/history/basketball-women/d1"
+    },
+    {
+     "who": "Norfolk's veterans",
+     "arrow": "up",
+     "line": "Norfolk counts 22,316 veterans. Any timeout runs on a ship's clock.",
+     "src": "https://censusreporter.org/profiles/16000US5157000-norfolk-va/"
+    }
+   ]
+  },
+  {
+   "form": "ledger",
+   "title": "On the sign, and in the fine print",
+   "heads": [
+    "On the sign",
+    "In the fine print"
+   ],
+   "items": [
+    {
+     "left": "Chartway Arena",
+     "right": "At the Ted Constant Convocation Center, which kept its own name.",
+     "src": "https://odusports.com/news/2019/06/20/odu-names-chartway-arena-at-the-ted-constant-convocation-center8239"
+    },
+    {
+     "left": "$4.25 million",
+     "right": "Over 10 years, so about $425,000 a season.",
+     "src": "https://odusports.com/news/2019/06/20/odu-names-chartway-arena-at-the-ted-constant-convocation-center8239"
+    },
+    {
+     "left": "$25,000 a year for athletic scholarships",
+     "right": "Spread across about 500 ODU athletes, $50 apiece.",
+     "src": "https://odusports.com/news/2019/06/20/odu-names-chartway-arena-at-the-ted-constant-convocation-center8239"
+    },
+    {
+     "left": "About 185,000 credit union members",
+     "right": "8,400 seats. The members will have to take turns.",
+     "src": "https://odusports.com/news/2019/06/20/odu-names-chartway-arena-at-the-ted-constant-convocation-center8239"
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Norfolk Lantern want ads",
+   "items": [
+    {
+     "head": "Wanted",
+     "text": "Tide tables printed on the back of the game program, for fans parking near the water. Low tide preferred at tipoff."
+    },
+    {
+     "head": "Notice to mariners",
+     "text": "Visiting buses from the Shenandoah Valley are advised the harbor does not yield to I-81 traffic and never has."
+    },
+    {
+     "head": "For lease",
+     "text": "One arena name, slightly used, available on or about the end of the current term. Serious bidders only. Banks need not be shy."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "A nautical-chart texture under the cw arrows, with depth soundings in place of page numbers.",
+  "Set the ledger like a bank statement, the Chartway column in navy and the fine print in small gray type that the reader must lean in to read.",
+  "Signal flags spelling ODU along the top rule, for the James Madison week."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "What happens when the Chartway term runs out",
+   "pitch": "The 10-year naming deal signed in June 2019 nears its end later this decade. What renewal is worth, who is bidding, and how much of the $4.25 million actually reached athletes beyond the $25,000 a year in scholarships.",
+   "sources": [
+    "https://odusports.com/news/2019/06/20/odu-names-chartway-arena-at-the-ted-constant-convocation-center8239"
+   ],
+   "still_to_check": "Exact expiration date and renewal clauses from the contract (records request); annual payments as received."
+  },
+  {
+   "beat": "local-sports",
+   "headline": "The 1985 team, forty-one years on",
+   "pitch": "ODU won the 1985 NCAA women's title under Marianne Stanley. A where-are-they-now with the players, set in the city that also hosted the first two NCAA women's finals.",
+   "sources": [
+    "https://www.ncaa.com/history/basketball-women/d1"
+   ],
+   "still_to_check": "The 1985 roster and the team's own memories; whether the banner hangs inside Chartway Arena today."
+  }
+ ]
+}

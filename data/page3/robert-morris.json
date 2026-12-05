@@ -1,0 +1,132 @@
+{
+ "key": "robert-morris",
+ "stringer": "LizSue",
+ "filed": "2026-12-05",
+ "title": "An Audit of the Moon",
+ "dek": "A school that opened in 1921 to teach accountancy, audited at the close of business.",
+ "style": {
+  "frame": "ledgerline",
+  "ornament": "§",
+  "stamp": "Audited at close of business",
+  "accent": "#14234b"
+ },
+ "blocks": [
+  {
+   "form": "index",
+   "title": "The books",
+   "items": [
+    {
+     "label": "Year the school opened, as the Pittsburgh School of Accountancy",
+     "value": "1921",
+     "src": "https://www.rmu.edu/about/history"
+    },
+    {
+     "label": "Year it took the name of the man called the Financier of the American Revolution",
+     "value": "1935",
+     "src": "https://www.rmu.edu/about/history"
+    },
+    {
+     "label": "Acres in Pine Hill Manor, the department-store executive's summer estate that became the Moon Township campus",
+     "value": "230",
+     "src": "https://www.rmu.edu/about/history"
+    },
+    {
+     "label": "Year the last downtown building was sold and every class moved to Moon",
+     "value": "2010",
+     "src": "https://www.rmu.edu/about/history"
+    },
+    {
+     "label": "People in a packed Sewall Center to hear Bill Clinton in September 1996",
+     "value": "About 5,000",
+     "src": "https://www.rmu.edu/about/history"
+    },
+    {
+     "label": "Tickets available for the 2013 NIT game with Kentucky, all sold within hours",
+     "value": "3,500",
+     "src": "https://www.cbsnews.com/pittsburgh/news/rmu-takes-down-ncaa-champion-kentucky/"
+    },
+    {
+     "label": "Average home crowd that season",
+     "value": "Barely 1,000",
+     "src": "https://www.cbsnews.com/pittsburgh/news/rmu-takes-down-ncaa-champion-kentucky/"
+    },
+    {
+     "label": "Median household income in Moon Township",
+     "value": "$113,170",
+     "src": "https://censusreporter.org/profiles/06000US4200350784-moon-township-allegheny-county-pa/"
+    },
+    {
+     "label": "Share of the township below the poverty line",
+     "value": "3.3 percent",
+     "src": "https://censusreporter.org/profiles/06000US4200350784-moon-township-allegheny-county-pa/"
+    }
+   ]
+  },
+  {
+   "form": "list",
+   "title": "Entries the auditor let stand",
+   "items": [
+    {
+     "text": "March 19, 2013: Robert Morris 59, Kentucky 57, the defending national champion, in the first round of the NIT. Mike McFadden made two free throws with 8.7 seconds left, and the wooden bleachers swayed.",
+     "src": "https://www.cbsnews.com/pittsburgh/news/rmu-takes-down-ncaa-champion-kentucky/"
+    },
+    {
+     "text": "Kentucky's last shot, a 3-pointer by Kyle Wiltjer, hit the rim. Hundreds of students came onto the court. Nobody filed an objection.",
+     "src": "https://www.cbsnews.com/pittsburgh/news/rmu-takes-down-ncaa-champion-kentucky/"
+    },
+    {
+     "text": "March 11, 2025: Robert Morris 89, Youngstown State 78, for the Horizon League tournament title and a ninth NCAA tournament trip. The Colonials finished 26-8.",
+     "src": "https://www.foxsports.com/articles/cbk/omojafos-24-points-send-robert-morris-past-youngstown-state-to-claim-horizon-title-and-ncaa-bid"
+    },
+    {
+     "text": "The trip before that, in 2015: a First Four win over North Florida, then top-seeded Duke. One out of two is an acceptable margin.",
+     "src": "https://www.foxsports.com/articles/cbk/omojafos-24-points-send-robert-morris-past-youngstown-state-to-claim-horizon-title-and-ncaa-bid"
+    },
+    {
+     "text": "The UPMC Events Center opened in 2019 for basketball, volleyball, conventions and concerts.",
+     "src": "https://www.rmu.edu/about/history"
+    },
+    {
+     "text": "Andy Toole, in his 17th season. He was introduced on May 11, 2010, and has not required a second introduction.",
+     "src": "https://rmucolonials.com/staff.aspx?staff=136"
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Green-bar accounting paper under the ledger lines, with the index values right-aligned in a debit column.",
+  "A small moon as the running ornament whose phase follows the Colonials' record: full when they lead the league, new when they do not.",
+  "A spot drawing of a tricorn hat resting on an adding machine, tape curling out.",
+  "Steel Rim nod: the stamp as an auditor's steel embosser, pressed into the corner of the sheet."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "The hospital's name on the gym",
+   "pitch": "Robert Morris opened the UPMC Events Center in 2019 for basketball, volleyball and events, with a Pittsburgh hospital and insurance system's name on it. What UPMC paid a private university for the sign, and what each side says it bought.",
+   "sources": [
+    "https://www.rmu.edu/about/history",
+    "https://en.wikipedia.org/wiki/Robert_Morris_Colonials_men%27s_basketball"
+   ],
+   "still_to_check": "Naming-rights price and term; total construction cost and financing; what the old Sewall Center was and when it came down. None of this is in our notes."
+  },
+  {
+   "beat": "architecture",
+   "headline": "Mooncrest, the war-worker village",
+   "pitch": "In 1943 the federal government built Mooncrest in Moon Township to house defense workers from the nearby Dravo Corp.; the Air Force ran it after 1945 and the homes were sold to private investors in the 1950s. What eight decades did to a planned wartime neighborhood in the Colonials' township.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Moon_Township,_Pennsylvania"
+   ],
+   "still_to_check": "Historic-district status; current ownership patterns and conditions; distance from campus; residents willing to talk."
+  },
+  {
+   "beat": "community",
+   "headline": "The township that lost its terminal",
+   "pitch": "Moon lost traffic and tax revenue when Pittsburgh's airport terminal moved to Findlay Township in 1991, then rebuilt around air cargo and a university that, by one account, feeds much of the economy along University Boulevard. A town-and-gown balance sheet, which is the Colonials' kind of story.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Moon_Township,_Pennsylvania"
+   ],
+   "still_to_check": "Township tax figures before and after 1991; what Robert Morris pays in lieu of taxes, if anything; the university's own economic-impact claims."
+  }
+ ]
+}

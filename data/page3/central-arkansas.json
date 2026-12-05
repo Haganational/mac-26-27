@@ -1,0 +1,111 @@
+{
+ "key": "central-arkansas",
+ "stringer": "Junebug",
+ "filed": "2026-12-05",
+ "title": "The Cart Before the Bulls",
+ "dek": "Conway's most famous alumnus first crossed the Farris Center floor behind a load of laundry.",
+ "style": {
+  "frame": "ledgerline",
+  "ornament": "❧",
+  "stamp": "Laundry Day, Farris Center",
+  "cols": 1,
+  "accent": "#4F2D7F"
+ },
+ "blocks": [
+  {
+   "form": "talk",
+   "title": "Talk of Conway",
+   "paras": [
+    "In 1983 a walk-on manager came to Conway from Hamburg, in Ashley County. Monty Rowell, who covered the Bears on KCON-AM 1230, told 501 Life that the first time he saw the young man, \"he was pushing a grocery cart with dirty socks and jocks through the Farris Center.\" Injuries ahead of him got Scottie Pippen into games that first winter, and he averaged 4.3 points.",
+    "He left four inches taller and a two-time NAIA All-American. Seattle took him fifth in the 1987 draft and traded him straight to Chicago, where he won six titles. On Jan. 20, 2010, a record UCA crowd of 5,297 watched the school retire his No. 33 at halftime, and the Bears beat Nicholls State 64-50. The cart remains active."
+   ],
+   "sources": [
+    "https://501lifemag.com/pippen-returns-to-where-journey-began/",
+    "https://uca.edu/news/uca-to-retire-pippens-jersey/"
+   ]
+  },
+  {
+   "form": "index",
+   "title": "Box score, Faulkner County",
+   "items": [
+    {
+     "label": "Points per game Pippen averaged in his first season at UCA",
+     "value": "4.3",
+     "src": "https://501lifemag.com/pippen-returns-to-where-journey-began/"
+    },
+    {
+     "label": "Inches he grew while at UCA",
+     "value": "4",
+     "src": "https://501lifemag.com/pippen-returns-to-where-journey-began/"
+    },
+    {
+     "label": "Pick he went in the 1987 NBA draft",
+     "value": "No. 5",
+     "src": "https://uca.edu/news/uca-to-retire-pippens-jersey/"
+    },
+    {
+     "label": "Times he was an NAIA All-American, in 1986 and 1987",
+     "value": "2",
+     "src": "https://uca.edu/news/uca-to-retire-pippens-jersey/"
+    },
+    {
+     "label": "Fans at the jersey night, then a UCA record",
+     "value": "5,297",
+     "src": "https://501lifemag.com/pippen-returns-to-where-journey-began/"
+    },
+    {
+     "label": "People in Conway",
+     "value": "70,704",
+     "src": "https://censusreporter.org/profiles/16000US0515190-conway-ar/"
+    },
+    {
+     "label": "Median age of a Conway resident, in years",
+     "value": "30.9",
+     "src": "https://censusreporter.org/profiles/16000US0515190-conway-ar/"
+    },
+    {
+     "label": "Share of Conway adults with a bachelor's degree",
+     "value": "45.3 percent",
+     "src": "https://censusreporter.org/profiles/16000US0515190-conway-ar/"
+    },
+    {
+     "label": "In-state tuition and fees at UCA for 2026-27, 15 hours a term",
+     "value": "$11,384",
+     "src": "https://uca.edu/studentaccounts/files/2026/06/2026-2027StatementofFees.pdf"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "1983. A lanky student manager pushes a squeaky laundry cart along the baseline during practice. In the bleachers a scout has stopped writing and is staring past the starters at the kid with the cart.",
+   "caption": "\"Forget the lineup. Who taught the laundry boy to box out?\""
+  }
+ ],
+ "design_ideas": [
+  "A grocery-cart icon as the ornament on the cart line, drawn in one stroke.",
+  "Run the index as a box score on purple ledger paper, with REB circled in red pencil.",
+  "A ghosted No. 33 behind the talk block, the way it hangs in the Farris Center.",
+  "On Pippen's jersey night anniversary, Jan. 20, swap the stamp to 'Record Crowd: 5,297'."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "Who was Farris, and is the Farris Center done?",
+   "pitch": "Pippen's whole UCA story happened in the Farris Center, now home to Scottie Pippen Court. A short history of the building, its namesake and what it would take to replace it.",
+   "sources": [
+    "https://501lifemag.com/pippen-returns-to-where-journey-began/"
+   ],
+   "still_to_check": "Namesake, opening year and capacity from UCA archives; any arena plans before the Board of Trustees."
+  },
+  {
+   "beat": "community",
+   "headline": "Hamburg to Conway",
+   "pitch": "Pippen came from tiny Hamburg in Ashley County as a walk-on manager. A look at how many south Arkansas kids reach UCA now, and what the Pippen camp gives back.",
+   "sources": [
+    "https://501lifemag.com/pippen-returns-to-where-journey-began/",
+    "https://uca.edu/news/uca-to-retire-pippens-jersey/"
+   ],
+   "still_to_check": "Enrollment by county from UCA institutional research; camp attendance and costs."
+  }
+ ]
+}

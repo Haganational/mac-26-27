@@ -1,0 +1,132 @@
+{
+ "key": "elon",
+ "stringer": "Wren",
+ "filed": "2026-12-05",
+ "title": "The Town That Dropped \"College\"",
+ "dek": "A Piedmont depot stop that burned down, rebuilt, changed its name twice and filled a new arena on the first night.",
+ "style": {
+  "frame": "scallop",
+  "ornament": "✦",
+  "stamp": "Rising, as usual",
+  "cols": 2,
+  "accent": "#73000a"
+ },
+ "blocks": [
+  {
+   "form": "timeline",
+   "title": "The long comeback",
+   "items": [
+    {
+     "year": "1889",
+     "text": "The legislature charters Elon College, founded by the Christian Church at Mill Point in a grove of oak trees.",
+     "src": "https://www.elon.edu/u/about/history/"
+    },
+    {
+     "year": "1923",
+     "text": "Fire destroys the Main Building. The trustees vote right away to rebuild.",
+     "src": "https://www.elon.edu/u/about/history/"
+    },
+    {
+     "year": "2000",
+     "text": "The Phoenix becomes the athletics identity, a bird that knows the story.",
+     "src": "https://www.elon.edu/u/about/history/"
+    },
+    {
+     "year": "2001",
+     "text": "Elon College becomes Elon University, and the Town of Elon College becomes the Town of Elon.",
+     "src": "https://www.elon.edu/u/about/history/"
+    },
+    {
+     "year": "2018",
+     "text": "The Schar Center opens with a 3-0 volleyball win over North Carolina A&T on Aug. 28, before 1,465.",
+     "src": "https://elonphoenix.com/sports/2018/11/13/schar-center"
+    },
+    {
+     "year": "2018",
+     "text": "On Nov. 9, No. 7 North Carolina comes for the first men's game, and a program-record 5,245 come to watch.",
+     "src": "https://elonphoenix.com/sports/2018/11/13/schar-center"
+    }
+   ]
+  },
+  {
+   "form": "superlatives",
+   "title": "Class honors",
+   "items": [
+    {
+     "award": "Most generous parents",
+     "who": "Dwight and Martha Schar",
+     "line": "Gave $9 million toward the arena that wears their name.",
+     "src": "https://elonphoenix.com/sports/2018/11/13/schar-center"
+    },
+    {
+     "award": "Most room to grow",
+     "who": "The Schar Center",
+     "line": "5,100 seats, triple the capacity of the building it replaced.",
+     "src": "https://elonphoenix.com/sports/2018/11/13/schar-center"
+    },
+    {
+     "award": "Best road trip",
+     "who": "The 2024-25 Phoenix",
+     "line": "Won at Notre Dame, the program's fourth win over a power-conference team in its Division I years.",
+     "src": "https://elonphoenix.com/sports/mens-basketball/roster/coaches/billy-taylor/1650"
+    },
+    {
+     "award": "Most likely to still be here",
+     "who": "Billy Taylor",
+     "line": "Named the program's 19th head coach on April 15, 2022.",
+     "src": "https://elonphoenix.com/sports/mens-basketball/roster/coaches/billy-taylor/1650"
+    },
+    {
+     "award": "Youngest town in the yearbook",
+     "who": "Elon, N.C.",
+     "line": "Median age 21.2.",
+     "src": "https://censusreporter.org/profiles/16000US3721095-elon-nc/"
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Elon Spectator",
+   "items": [
+    {
+     "head": "For sale",
+     "text": "Stationery reading Town of Elon College. The town would like you to stop writing that."
+    },
+    {
+     "head": "Wanted",
+     "text": "Second-half deficits, any size. Returned by the final horn, mostly."
+    },
+    {
+     "head": "Insurance",
+     "text": "Fire policies for historic campuses. Ask about the Phoenix discount."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "A thin line of rising embers up the timeline's rule, darkest at 1923 and gold by 2018.",
+  "Oak-leaf scallops on the frame's corners, for the grove the college was founded in.",
+  "Set the 5,245 in oversized maroon numerals, the night the place filled."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "Triple the seats, eight years on",
+   "pitch": "The Schar Center tripled Elon's capacity in 2018 and drew 5,245 on night one. How full is it on a January Wednesday, and what has the building changed for a town of 11,000?",
+   "sources": [
+    "https://elonphoenix.com/sports/2018/11/13/schar-center",
+    "https://censusreporter.org/profiles/16000US3721095-elon-nc/"
+   ],
+   "still_to_check": "Season attendance averages from Elon athletics and CAA reports."
+  },
+  {
+   "beat": "community",
+   "headline": "When a college names a town",
+   "pitch": "The town took the college's name and then followed it in 2001 to plain Elon. A short history of a town whose largest neighbor is also its namesake, told through its council minutes.",
+   "sources": [
+    "https://www.elon.edu/u/about/history/"
+   ],
+   "still_to_check": "Town council minutes on the 2001 name change and any dissent."
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "key": "west-georgia",
+ "stringer": "Junebug",
+ "filed": "2026-12-05",
+ "title": "The Hill-billies Lasted About an Hour",
+ "dek": "A Carrollton startup, founded on a 275-acre farm in 1907, has pivoted more than once and is still raising.",
+ "style": {
+  "frame": "postcard",
+  "ornament": "●",
+  "stamp": "Series 1907, Still Raising",
+  "cols": 2,
+  "accent": "#0656A5"
+ },
+ "blocks": [
+  {
+   "form": "timeline",
+   "title": "Funding rounds",
+   "items": [
+    {
+     "year": "1907",
+     "text": "Seed round: the trustees buy Bluford A. Sharp's 275-acre farm west of Carrollton for $9,625. An estimated 12,000 people turn out for the cornerstone.",
+     "src": "https://libguides.westga.edu/uwghistory/centsuccess"
+    },
+    {
+     "year": "1908",
+     "text": "The Fourth District A&M School opens. Carrollton has two automobiles. The new baseball team beats Carrollton High 16-4 and picks its colors the next day: dark blue and red.",
+     "src": "https://libguides.westga.edu/uwghistory/centsuccess"
+    },
+    {
+     "year": "1929",
+     "text": "Franklin D. Roosevelt, then governor of New York, gives the commencement address.",
+     "src": "https://libguides.westga.edu/uwghistory/centsuccess"
+    },
+    {
+     "year": "1964",
+     "text": "Attorney General Robert Kennedy dedicates the Kennedy Chapel, an 1893 church moved onto campus from downtown.",
+     "src": "https://libguides.westga.edu/uwghistory/centsuccess"
+    },
+    {
+     "year": "1982",
+     "text": "Bobby Pate's football team wins the Division III national championship.",
+     "src": "https://libguides.westga.edu/uwghistory/centsuccess"
+    },
+    {
+     "year": "2005",
+     "text": "The Board of Regents votes in the current name, University of West Georgia, on Jan. 12.",
+     "src": "https://libguides.westga.edu/uwghistory/centsuccess"
+    }
+   ]
+  },
+  {
+   "form": "cw",
+   "title": "Investor sentiment",
+   "items": [
+    {
+     "who": "\"Hill-billies\"",
+     "arrow": "down",
+     "line": "Won the 1933 student vote for a school emblem. Petitions to change it were circulating within an hour.",
+     "src": "https://libguides.westga.edu/uwghistory/centsuccess"
+    },
+    {
+     "who": "\"Braves\"",
+     "arrow": "flat",
+     "line": "The replacement, chosen for the area's Native American heritage and arrowheads students found in the campus fields. Since retired; the athletic teams are the Wolves now.",
+     "src": "https://www.westga.edu/news/around-campus/we-are-one.php"
+    },
+    {
+     "who": "GENOLA",
+     "arrow": "up",
+     "line": "The college's own postal address outside city limits, named for two women. President Ingram was the postmaster.",
+     "src": "https://libguides.westga.edu/uwghistory/centsuccess"
+    },
+    {
+     "who": "Roger Kaiser's 1974 men",
+     "arrow": "up",
+     "line": "Won the national NAIA playoffs. Early traction.",
+     "src": "https://libguides.westga.edu/uwghistory/centsuccess"
+    },
+    {
+     "who": "Division I",
+     "arrow": "up",
+     "line": "The ASUN for most sports, the UAC for football, and the opener against Samford at University Stadium on Aug. 31. Every startup needs a launch party.",
+     "src": "https://www.westga.edu/news/around-campus/we-are-one.php"
+    },
+    {
+     "who": "Carrollton households",
+     "arrow": "down",
+     "line": "25.4 percent of Carrollton lives below the poverty line. The glow-up has not reached every porch.",
+     "src": "https://censusreporter.org/profiles/16000US1313492-carrollton-ga/"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "1933. A student body president stands at a podium beside a chalkboard reading MASCOT: HILL-BILLIES. The line of students holding petitions runs out the door and down the hall. The clock on the wall shows the vote was 52 minutes ago.",
+   "caption": "\"Great feedback, everyone. We're pivoting.\""
+  }
+ ],
+ "design_ideas": [
+  "Print the timeline as a pitch deck, one slide per year, with a tiny hockey-stick chart in the corner of 1982.",
+  "A 1908 Carrollton street drawn with exactly two automobiles in it, as the header art.",
+  "Use the 1908 school colors, dark blue and red, for the rule and arrows.",
+  "Stamp the cartoon with a VC-style term sheet watermark: 'Round A: Braves. Round B: Wolves.'"
+ ],
+ "pitches": [
+  {
+   "beat": "social-justice",
+   "headline": "The Rosenwald money and the governor who hated it",
+   "pitch": "In 1937 West Georgia College took almost $250,000 over ten years from the Julius Rosenwald Fund for rural education, which nearly cost President Ingram his job under segregationist Gov. Eugene Talmadge. The campus did not enroll a Black student until 1963. A history piece our readers have not seen.",
+   "sources": [
+    "https://libguides.westga.edu/uwghistory/centsuccess"
+   ],
+   "still_to_check": "Rosenwald Fund records (Fisk University archive); Talmadge-era correspondence in the UWG Ingram Library special collections."
+  },
+  {
+   "beat": "community",
+   "headline": "A Division I glow-up in a town with 25 percent poverty",
+   "pitch": "UWG moved to Division I while a quarter of Carrollton lives below the poverty line. What the move costs, who pays (student fees, the state, donors), and what the town gets back.",
+   "sources": [
+    "https://www.westga.edu/news/around-campus/we-are-one.php",
+    "https://censusreporter.org/profiles/16000US1313492-carrollton-ga/"
+   ],
+   "still_to_check": "Athletics budget and student athletic fee before and after the move, from UWG and the Board of Regents; NCAA financial reports."
+  },
+  {
+   "beat": "arena",
+   "headline": "Is The Coliseum Division I ready?",
+   "pitch": "The university said the move would need only minimal facility investment. A look at the arena the Wolves play in and what upgrades, if any, came with the jump.",
+   "sources": [
+    "https://www.westga.edu/news/around-campus/we-are-one.php"
+   ],
+   "still_to_check": "The president's 'minimal investment' quote (reported by the AJC); The Coliseum's opening year, capacity and any capital requests."
+  }
+ ]
+}

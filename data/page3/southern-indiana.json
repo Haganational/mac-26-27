@@ -1,0 +1,102 @@
+{
+ "key": "southern-indiana",
+ "stringer": "Skeeter",
+ "filed": "2026-12-05",
+ "title": "Stan Gouard, Twice Home",
+ "dek": "A national title in Louisville, a reunion night on the other bench, and the job he holds now.",
+ "style": {
+  "frame": "rule",
+  "ornament": "✽",
+  "stamp": "Louisville, 1995: down 22, won",
+  "cols": 2,
+  "accent": "#002d72"
+ },
+ "blocks": [
+  {
+   "form": "cw",
+   "title": "Conventional wisdom on the Eagles' bench",
+   "items": [
+    {
+     "who": "The 1995 Eagles",
+     "arrow": "up",
+     "line": "Spotted UC Riverside 22 points in the first half in Louisville and won the Division II national title anyway.",
+     "src": "https://usiscreamingeagles.com/news/2020/2/20/mens-basketball-1995-ncaa-championship-team-honored-february-29"
+    },
+    {
+     "who": "Stan Gouard, player",
+     "arrow": "up",
+     "line": "Two-time NABC Division II Player of the Year on that team, beside GLVC Player of the Year Chad Gilbert.",
+     "src": "https://usiscreamingeagles.com/news/2020/2/20/mens-basketball-1995-ncaa-championship-team-honored-february-29"
+    },
+    {
+     "who": "Stan Gouard, visitor",
+     "arrow": "flat",
+     "line": "On reunion night, Feb. 29, 2020, he was the head coach at Indianapolis, the opponent.",
+     "src": "https://usiscreamingeagles.com/news/2020/2/20/mens-basketball-1995-ncaa-championship-team-honored-february-29"
+    },
+    {
+     "who": "Stan Gouard, host",
+     "arrow": "up",
+     "line": "The 2026-27 staff bios list him as head coach of the Screaming Eagles. Took the long way back across the room.",
+     "src": "https://usiscreamingeagles.com/sports/mens-basketball/roster/coaches/stefan-king/1794"
+    },
+    {
+     "who": "Bruce Pearl",
+     "arrow": "flat",
+     "line": "Coached the champions; was “tentatively scheduled” for the reunion reception, which is how Evansville RSVPs.",
+     "src": "https://usiscreamingeagles.com/news/2020/2/20/mens-basketball-1995-ncaa-championship-team-honored-february-29"
+    }
+   ]
+  },
+  {
+   "form": "list",
+   "title": "Corrections the Lantern would like to run",
+   "items": [
+    {
+     "text": "Evansville is in Indiana. The Associated Press datelined the OVC final here “EVANSVILLE, Ill.” and we have been patient about it.",
+     "src": "https://www.foxsports.com/articles/cbk/siu-edwardsville-clinches-first-ncaa-tournament-berth-beats-se-missouri-6948-in-ovc-championship"
+    },
+    {
+     "text": "The 22-point hole in 1995 came in the first half. It was filled before the second half ended.",
+     "src": "https://usiscreamingeagles.com/news/2020/2/20/mens-basketball-1995-ncaa-championship-team-honored-february-29"
+    },
+    {
+     "text": "Resident tuition and fees at USI are $9,036 for 2026-27, the same as the year before, per the state's own table.",
+     "src": "https://secure.in.gov/che/files/202527-T-and-F-Enacted_062425_1.pdf"
+    },
+    {
+     "text": "The city counts 114,812 people. The student section was not tallied separately but would like to be.",
+     "src": "https://censusreporter.org/profiles/16000US1822000-evansville-in/"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "Reunion night, 2020: a coach in Indianapolis colors on the visitors' bench is handed a 1995 championship ring by a man in a USI blazer, who is holding a job application behind his back.",
+   "caption": "“Keep the ring on. You'll want it for the interview.”"
+  }
+ ],
+ "design_ideas": [
+  "A 1995 scoreboard in the corner showing the Eagles down 22, its bulbs half burnt out.",
+  "Print each Gouard line in the CW block with a small jersey icon that changes color: USI blue, Indianapolis red, USI blue.",
+  "Set the corrections list in the style of a newspaper errata box, with a ruled border and a tiny pencil."
+ ],
+ "pitches": [
+  {
+   "beat": "local-sports",
+   "headline": "One City, Two Division I Programs",
+   "pitch": "Evansville now has two Division I men's teams a few miles apart. A story on whether the city can carry both: ticket sales, sponsorships, local TV, and which games kids actually go to.",
+   "sources": [
+    "https://censusreporter.org/profiles/16000US1822000-evansville-in/"
+   ],
+   "still_to_check": "Attendance figures for both programs over three seasons; any scheduling talks between them."
+  },
+  {
+   "beat": "arena",
+   "headline": "Who Is Liberty Arena Named For?",
+   "pitch": "USI's home floor carries a sponsor-style name. Find the naming deal, its value and its term, and compare it with what the Ford Center earns downtown.",
+   "sources": [],
+   "still_to_check": "Naming agreement terms from USI public records."
+  }
+ ]
+}

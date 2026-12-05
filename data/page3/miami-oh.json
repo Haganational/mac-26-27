@@ -1,0 +1,139 @@
+{
+ "key": "miami-oh",
+ "stringer": "Ichiro",
+ "filed": "2026-12-05",
+ "title": "The Oxford Social Register",
+ "dek": "Who is received in Oxford this season and who is not, with a word on the house itself.",
+ "style": {
+  "frame": "scallop",
+  "ornament": "❧",
+  "stamp": "Regrets only",
+  "accent": "#c3142d"
+ },
+ "blocks": [
+  {
+   "form": "cw",
+   "title": "Received, tolerated, not at home",
+   "items": [
+    {
+     "who": "The 31-0 regular season",
+     "arrow": "up",
+     "line": "Miami became the fifth Division I program this century to finish one unbeaten. One does like to arrive on time and stay the whole evening.",
+     "src": "https://miamiredhawks.com/news/2026/8/20/top-moments-of-2025-26-1-mens-basketball-finishes-regular-season-31-0"
+    },
+    {
+     "who": "Ohio",
+     "arrow": "flat",
+     "line": "Hosted win No. 31, which was also the program's 1,500th, and lost it 110-108 in overtime. A proper host sees the guest out with something to remember.",
+     "src": "https://miamiredhawks.com/news/2026/8/20/top-moments-of-2025-26-1-mens-basketball-finishes-regular-season-31-0"
+    },
+    {
+     "who": "UMass",
+     "arrow": "down",
+     "line": "New to the league, and beat us 87-83 in the quarterfinals for our first loss of the season. No note has arrived.",
+     "src": "https://umassathletics.com/news/2026/3/12/mens-basketball-umass-set-for-semifinal-showdown-with-toledo"
+    },
+    {
+     "who": "Millett Hall",
+     "arrow": "down",
+     "line": "Built in 1968 for a single varsity sport. On Feb. 27 the trustees authorized up to $281 million for her successor at Cook Field, and her own lot is promised to intramural fields. In Oxford one is thanked first.",
+     "src": "https://miamioh.edu/news/2026/02/new-multipurpose-arena-approved-by-miami-board-of-trustees.html"
+    }
+   ]
+  },
+  {
+   "form": "index",
+   "title": "The price of good bones",
+   "items": [
+    {
+     "label": "Year Millett Hall was built",
+     "value": "1968",
+     "src": "https://miamioh.edu/news/2026/02/new-multipurpose-arena-approved-by-miami-board-of-trustees.html"
+    },
+    {
+     "label": "Varsity sports it was built to house",
+     "value": "1, men's basketball",
+     "src": "https://miamioh.edu/news/2026/02/new-multipurpose-arena-approved-by-miami-board-of-trustees.html"
+    },
+    {
+     "label": "Least it would cost to renovate Millett, by the university's own figure",
+     "value": "$175 million",
+     "src": "https://miamioh.edu/news/2026/02/new-multipurpose-arena-approved-by-miami-board-of-trustees.html"
+    },
+    {
+     "label": "Expected price of the arena at Cook Field",
+     "value": "$242 million",
+     "src": "https://miamioh.edu/news/2026/02/new-multipurpose-arena-approved-by-miami-board-of-trustees.html"
+    },
+    {
+     "label": "Most the trustees authorized for it, ancillary costs included",
+     "value": "$281 million",
+     "src": "https://miamioh.edu/news/2026/02/new-multipurpose-arena-approved-by-miami-board-of-trustees.html"
+    },
+    {
+     "label": "When the new arena is expected to be ready",
+     "value": "fall 2028",
+     "src": "https://miamioh.edu/news/2026/02/new-multipurpose-arena-approved-by-miami-board-of-trustees.html"
+    },
+    {
+     "label": "Out-of-state tuition and fees for 2024-25",
+     "value": "$41,221",
+     "src": "https://nces.ed.gov/collegenavigator/?id=204024"
+    },
+    {
+     "label": "Share of Miami undergraduates receiving Pell grants in 2023-24",
+     "value": "13 percent",
+     "src": "https://nces.ed.gov/collegenavigator/?id=204024"
+    }
+   ]
+  },
+  {
+   "form": "talk",
+   "title": "Talk of Cook Field",
+   "paras": [
+    "Cook Field sits where State Route 73 meets U.S. 27, at the front door of Oxford, and the trustees have chosen it for the next arena. Renovating Millett Hall in place, by the university's account, would have cost at least $175 million and taken the building offline for several years.",
+    "So Millett, which went up in 1968 to house men's basketball and nothing else, will step aside with good manners. The university plans intramural fields and a walking path on its site. Students will go on running in circles there, only now on grass and with nobody keeping score."
+   ],
+   "sources": [
+    "https://miamioh.edu/news/2026/02/new-multipurpose-arena-approved-by-miami-board-of-trustees.html"
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Set the page as an engraved at-home card on the Bugle's sepia: scalloped edge, copperplate block titles, a deckle border in Miami red.",
+  "Lay a course of Oxford brick, in running bond, along the bottom margin. Remove one brick each month until Millett Hall comes down.",
+  "Draw the Conventional Wisdom arrows as a raised fan for up, a closed fan for flat and a dropped glove for down.",
+  "A small RSVP line in the footer that the template fills with the next home opponent and the words 'the favour of a reply is not expected.'"
+ ],
+ "pitches": [
+  {
+   "beat": "architecture",
+   "headline": "The last winters of Millett Hall",
+   "pitch": "Miami's trustees authorized up to $281 million for an arena at Cook Field on Feb. 27, and the 1968 hall's site is to become intramural fields and a walking path. Write the building's obituary while it is still standing: who designed it, why it was built as it was, and what Oxford loses along with the old intramural fields.",
+   "sources": [
+    "https://miamioh.edu/news/2026/02/new-multipurpose-arena-approved-by-miami-board-of-trustees.html"
+   ],
+   "still_to_check": "The architect of record, the financing plan and debt service, the trustees' vote count, whether and when Millett will be demolished, and what residents and students said about giving up Cook Field (WCPO reported protests before the vote)."
+  },
+  {
+   "beat": "anti-corruption",
+   "headline": "Who pays for $281 million",
+   "pitch": "A university where 13 percent of undergraduates receive Pell grants and out-of-state tuition runs $41,221 has authorized up to $281 million for a basketball arena and its ancillary costs. Follow the money: bonds, student fees, donors and what was cut or deferred to make room.",
+   "sources": [
+    "https://miamioh.edu/news/2026/02/new-multipurpose-arena-approved-by-miami-board-of-trustees.html",
+    "https://nces.ed.gov/collegenavigator/?id=204024"
+   ],
+   "still_to_check": "Bond documents, any student fee attached to the project, donor commitments to date, and the alternatives the arena committee rejected."
+  },
+  {
+   "beat": "social-justice",
+   "headline": "Freedom Summer began on this campus",
+   "pitch": "The 1964 Freedom Summer campaign began with orientations at the Western College for Women in Oxford, now part of Miami, and a stone memorial near Kumler Chapel marks it. Sixty-two years on, Butler County appears on the ACLU of Ohio's list of jurisdictions with 287(g) agreements with ICE. Put the two facts in the same story and ask the town which tradition it claims.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oxford,_Ohio",
+    "https://www.acluohio.org/app/uploads/2026/03/ICEinOhio260409Web.pdf"
+   ],
+   "still_to_check": "The terms and use of Butler County's agreement, the university's position, and surviving Freedom Summer volunteers or local hosts."
+  }
+ ]
+}

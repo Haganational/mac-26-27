@@ -1,0 +1,130 @@
+{
+ "key": "norfolk-state",
+ "stringer": "Odessa",
+ "filed": "2026-12-05",
+ "title": "High Tide in Omaha",
+ "dek": "A college born in the Depression, renamed by statute, and fifth in a famous line.",
+ "style": {
+  "frame": "scallop",
+  "ornament": "☙",
+  "stamp": "Fifth in line, March 16, 2012",
+  "cols": 2,
+  "accent": "#007A53"
+ },
+ "blocks": [
+  {
+   "form": "timeline",
+   "title": "The tide chart",
+   "items": [
+    {
+     "year": "1935",
+     "text": "Founded in the Great Depression as the Norfolk Unit of Virginia Union University.",
+     "src": "https://webapps.nsu.edu/emeritifaculty/history.html"
+    },
+    {
+     "year": "1942",
+     "text": "Becomes the independent Norfolk Polytechnic College. Two years later the legislature makes it part of Virginia State College.",
+     "src": "https://webapps.nsu.edu/emeritifaculty/history.html"
+    },
+    {
+     "year": "1956",
+     "text": "Another act of the legislature lets it offer its first baccalaureate degree.",
+     "src": "https://webapps.nsu.edu/emeritifaculty/history.html"
+    },
+    {
+     "year": "1969",
+     "text": "Separates from Virginia State and stands on its own.",
+     "src": "https://webapps.nsu.edu/emeritifaculty/history.html"
+    },
+    {
+     "year": "1979",
+     "text": "Designated a university, with authority to grant graduate degrees.",
+     "src": "https://webapps.nsu.edu/emeritifaculty/history.html"
+    },
+    {
+     "year": "2012",
+     "text": "In its first NCAA tournament, the MEAC champion Spartans, 26-9, beat No. 2 Missouri 86-84 in Omaha.",
+     "src": "https://www.timesfreepress.com/news/2012/mar/16/no-15-seed-norfolk-st-stuns-no-2-missouri-86-84/"
+    }
+   ]
+  },
+  {
+   "form": "cw",
+   "title": "Conventional wisdom",
+   "items": [
+    {
+     "who": "Kyle O'Quinn",
+     "arrow": "up",
+     "line": "26 points and 14 rebounds against Missouri. Patient work in the post, as the harbor prefers.",
+     "src": "https://www.timesfreepress.com/news/2012/mar/16/no-15-seed-norfolk-st-stuns-no-2-missouri-86-84/"
+    },
+    {
+     "who": "The second free throw",
+     "arrow": "down",
+     "line": "O'Quinn, a 70 percent shooter, missed both with 3.8 seconds left. The Spartans won anyway. The tide does not check the box score.",
+     "src": "https://www.timesfreepress.com/news/2012/mar/16/no-15-seed-norfolk-st-stuns-no-2-missouri-86-84/"
+    },
+    {
+     "who": "No. 15 seeds",
+     "arrow": "up",
+     "line": "Norfolk State was the fifth ever to topple a No. 2, and the first since fellow MEAC member Hampton in 2001.",
+     "src": "https://www.timesfreepress.com/news/2012/mar/16/no-15-seed-norfolk-st-stuns-no-2-missouri-86-84/"
+    },
+    {
+     "who": "G.W.C. Brown Hall",
+     "arrow": "flat",
+     "line": "The first administration and classroom building, formerly Tidewater Hall. Still in service under its newer name.",
+     "src": "https://webapps.nsu.edu/emeritifaculty/history.html"
+    },
+    {
+     "who": "Missouri",
+     "arrow": "down",
+     "line": "Flew home early from Nebraska. A long flight, and a longer offseason."
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Norfolk Spectator want ads",
+   "items": [
+    {
+     "head": "Withdrawn",
+     "text": "Wanted: one made free throw, Omaha, 3.8 seconds left. No longer needed. Thank you for your interest."
+    },
+    {
+     "head": "For sale",
+     "text": "One 2012 bracket, Missouri in the Final Four, lightly creased from being thrown at a television."
+    },
+    {
+     "head": "Mail forwarding",
+     "text": "Letters addressed to the Norfolk Unit, Norfolk Polytechnic or Virginia State College, Norfolk will reach us. We have moved without leaving."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "A scalloped wave edge in Spartan green and gold along the top of the page, with the timeline drawn as a tide gauge.",
+  "Tiny anchor ornaments marking 1935 and 2012 on the timeline, the two high-water marks.",
+  "Run the cw arrows as buoy markers, green for up and red for down, the way the harbor channel is marked."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "Who was Joseph G. Echols?",
+   "pitch": "The Spartans play in Echols Memorial Hall. A short profile of its namesake and the building that has housed Norfolk State's best nights.",
+   "sources": [
+    "https://webapps.nsu.edu/emeritifaculty/history.html"
+   ],
+   "still_to_check": "Namesake, opening year and capacity, from NSU athletics and university archives."
+  },
+  {
+   "beat": "community",
+   "headline": "Born upstairs at the YMCA",
+   "pitch": "Norfolk State began in 1935 in borrowed rooms during the Depression. Find the first classroom site and what the neighborhood looks like now.",
+   "sources": [
+    "https://webapps.nsu.edu/emeritifaculty/history.html"
+   ],
+   "still_to_check": "The Hunton Branch YMCA location on Brambleton Avenue and the building's current use, from NSU archives and city property records."
+  }
+ ]
+}

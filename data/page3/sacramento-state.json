@@ -1,0 +1,130 @@
+{
+ "key": "sacramento-state",
+ "stringer": "Koa",
+ "filed": "2026-12-05",
+ "title": "New Seats, Old River Town",
+ "dek": "A first look at the building Sacramento State finally has, and the crowds that have tested its listed capacity.",
+ "style": {
+  "frame": "rule",
+  "ornament": "☞",
+  "stamp": "Bleachers out, game on",
+  "cols": 2,
+  "accent": "#043927"
+ },
+ "blocks": [
+  {
+   "form": "cw",
+   "title": "River-town wisdom",
+   "items": [
+    {
+     "who": "Hornet Pavilion",
+     "arrow": "up",
+     "line": "Opened Nov. 3, 2025, inside The WELL, the campus fitness center. Its 3,000 seats are telescopic bleachers that fold back into four student courts when the Hornets are done.",
+     "src": "https://hornetsports.com/facilities/hornet-pavilion/24"
+    },
+    {
+     "who": "Mike Bibby",
+     "arrow": "up",
+     "line": "His first men's game in the building was a 103-79 win over Dominican on Nov. 4, 2025, before 2,312.",
+     "src": "https://hornetsports.com/facilities/hornet-pavilion/24"
+    },
+    {
+     "who": "The listed capacity",
+     "arrow": "down",
+     "line": "Three thousand, says the school. Montana drew 3,116 on Jan. 31, 2026, and UC Davis has drawn 3,122. Somebody is standing.",
+     "src": "https://hornetsports.com/facilities/hornet-pavilion/24"
+    },
+    {
+     "who": "The WELL's board",
+     "arrow": "up",
+     "line": "Approved up to $5.2 million from reserves for the project on Nov. 15, 2023. The students' gym paid for the students' arena.",
+     "src": "https://hornetsports.com/facilities/hornet-pavilion/24"
+    },
+    {
+     "who": "Parking",
+     "arrow": "flat",
+     "line": "Lot 8 or Parking Structure III, says the school. In the City of Trees, that is as close as the trees get.",
+     "src": "https://hornetsports.com/facilities/hornet-pavilion/24"
+    }
+   ]
+  },
+  {
+   "form": "bars",
+   "title": "The pavilion's first counts",
+   "note": "The listed capacity is 3,000. The bleachers have been asked for more.",
+   "items": [
+    {
+     "label": "Men vs. UC Davis, the top crowd",
+     "value": 3122,
+     "src": "https://hornetsports.com/facilities/hornet-pavilion/24",
+     "show": "3,122"
+    },
+    {
+     "label": "Men vs. Montana, Jan. 31, 2026",
+     "value": 3116,
+     "src": "https://hornetsports.com/facilities/hornet-pavilion/24",
+     "show": "3,116"
+    },
+    {
+     "label": "Men's opener vs. Dominican, Nov. 4, 2025",
+     "value": 2312,
+     "src": "https://hornetsports.com/facilities/hornet-pavilion/24",
+     "show": "2,312"
+    },
+    {
+     "label": "Women vs. Montana, Feb. 26, 2026",
+     "value": 1525,
+     "src": "https://hornetsports.com/facilities/hornet-pavilion/24",
+     "show": "1,525"
+    },
+    {
+     "label": "Women's opener vs. Stanton, Nov. 3, 2025",
+     "value": 603,
+     "src": "https://hornetsports.com/facilities/hornet-pavilion/24",
+     "show": "603"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A student in gym shorts shoots free throws on a rec court while telescopic bleachers slide out around him, row by row. An usher in Hornet green taps his watch.",
+   "caption": "\"You can keep the far rim until tipoff. After that it's a courtside seat.\""
+  }
+ ],
+ "design_ideas": [
+  "Draw the bar chart's bars as rows of telescopic bleachers, pulled out to different lengths.",
+  "A dashed line across the chart at 3,000, labeled in small caps 'listed capacity', with the top two bars running past it.",
+  "The Guy West Bridge in silhouette as the rule between blocks, a pocket Golden Gate in Hornet green on the Pyramid Press bluewash."
+ ],
+ "pitches": [
+  {
+   "beat": "anti-corruption",
+   "headline": "The $51,000 between the offer letter and the paycheck",
+   "pitch": "Mike Bibby's five-year contract pays $521,004 a year, per Sportico reporting carried by SuperWest Sports, against an offer letter of $470,000. Pull the contract and the correspondence, find out who approved the difference at a public university, and set it beside what the rest of the department earns.",
+   "sources": [
+    "https://superwestsports.com/new-sacramento-state-basketball-hc-mike-bibby-negotiates-51k-more-per-year",
+    "https://hornetsports.com/staff-directory/mike-bibby/649"
+   ],
+   "still_to_check": "The executed contract and offer letter (CSU public records); source of the funds, state or donor; bonuses and buyout; the university's explanation; staff and assistant pay."
+  },
+  {
+   "beat": "arena",
+   "headline": "An arena inside the student rec center",
+   "pitch": "Hornet Pavilion opened in November 2025 inside The WELL, the campus fitness center, after The WELL's own board approved up to $5.2 million from reserves. Its bleachers fold back into four student courts. Ask who paid the rest, what students gave up in court time and whether 3,000 folding seats are a destination or a stopgap.",
+   "sources": [
+    "https://hornetsports.com/facilities/hornet-pavilion/24",
+    "https://comstocksmag.com/web-only/new-10-million-home-sacramento-state-basketball-game-changer-program"
+   ],
+   "still_to_check": "Total cost (Comstock's headline says $10 million) and every funding source, including student fee money; recreation hours lost to athletics; the old gym's capacity and years; any plan for a larger arena."
+  },
+  {
+   "beat": "architecture",
+   "headline": "The little Golden Gate on the American River",
+   "pitch": "The Guy West Bridge carries walkers and cyclists over the American River to the campus and was built to look like the Golden Gate. Who drew it, who Guy West was and what shape the span is in now.",
+   "sources": [
+    "https://www.hmdb.org/m.asp?m=19578"
+   ],
+   "still_to_check": "Opening year, length and designer; the reported 1987 cable failure and closure; maintenance and inspection records; who owns and pays for it, the city or the university. Nothing here has been confirmed at a primary source yet."
+  }
+ ]
+}

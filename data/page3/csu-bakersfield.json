@@ -1,0 +1,129 @@
+{
+ "key": "csu-bakersfield",
+ "stringer": "Koa",
+ "filed": "2026-12-05",
+ "title": "The Bako Time Card",
+ "dek": "A cold shooting night is weather. A lazy closeout comes out of your pay. The hours, as logged.",
+ "style": {
+  "frame": "ticket",
+  "ornament": "◆",
+  "stamp": "Punched in at the Icardo",
+  "cols": 2,
+  "accent": "#003594"
+ },
+ "blocks": [
+  {
+   "form": "index",
+   "title": "Hours logged",
+   "items": [
+    {
+     "label": "Seats in the Icardo Center",
+     "value": "3,497",
+     "src": "https://gorunners.com/facilities/icardo-center/1"
+    },
+    {
+     "label": "Square feet under its roof, shared with volleyball and wrestling",
+     "value": "44,000",
+     "src": "https://gorunners.com/facilities/icardo-center/1"
+    },
+    {
+     "label": "Dollars given by Jimmie and Marjorie Icardo, the boosters whose names went over the door",
+     "value": "More than $2.5 million",
+     "src": "https://gorunners.com/facilities/icardo-center/1"
+    },
+    {
+     "label": "Seasons the Roadrunners played downtown before coming home full-time in 2014-15",
+     "value": "16",
+     "src": "https://gorunners.com/facilities/icardo-center/1"
+    },
+    {
+     "label": "Division II national titles under Pat Douglass, in 1993, 1994 and 1997",
+     "value": "3",
+     "src": "https://gorunners.com/news/2018/8/6/mens-basketball-former-csub-coach-douglass-elected-to-scb-hall-of-fame"
+    },
+    {
+     "label": "Losses by the 1992-93 team, the first of those champions",
+     "value": "0",
+     "src": "https://gorunners.com/news/2018/8/6/mens-basketball-former-csub-coach-douglass-elected-to-scb-hall-of-fame"
+    },
+    {
+     "label": "Douglass's record at Bakersfield",
+     "value": "257-61",
+     "src": "https://gorunners.com/news/2018/8/6/mens-basketball-former-csub-coach-douglass-elected-to-scb-hall-of-fame"
+    }
+   ]
+  },
+  {
+   "form": "ledger",
+   "title": "The work orders",
+   "heads": [
+    "The order",
+    "The work"
+   ],
+   "items": [
+    {
+     "left": "Open the building. Late winter, 1989.",
+     "right": "Roadrunners 99, Cal Poly Pomona 86, in the first game.",
+     "src": "https://gorunners.com/facilities/icardo-center/1"
+    },
+    {
+     "left": "Bring home a national title. 1993.",
+     "right": "Done, at 33-0, with nobody asking for overtime pay.",
+     "src": "https://gorunners.com/news/2018/8/6/mens-basketball-former-csub-coach-douglass-elected-to-scb-hall-of-fame"
+    },
+    {
+     "left": "Do it twice more. 1994 and 1997.",
+     "right": "Three Division II titles in five seasons.",
+     "src": "https://gorunners.com/news/2018/8/6/mens-basketball-former-csub-coach-douglass-elected-to-scb-hall-of-fame"
+    },
+    {
+     "left": "Move downtown. 1998-99.",
+     "right": "To the city-owned Centennial Garden, later Rabobank Arena.",
+     "src": "https://gorunners.com/facilities/icardo-center/1"
+    },
+    {
+     "left": "Paint the floor. Fall 2011.",
+     "right": "A blue court, which the school bills as the first of its kind in college basketball.",
+     "src": "https://gorunners.com/facilities/icardo-center/1"
+    },
+    {
+     "left": "Come home. 2014-15.",
+     "right": "Back to the Icardo full-time, after three seasons of splitting the schedule between buildings.",
+     "src": "https://gorunners.com/facilities/icardo-center/1"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A pumpjack nods in a field at dusk. Beside it a roadrunner in a hard hat holds a clipboard and watches a second, smaller roadrunner jog back on defense.",
+   "caption": "\"He's slow tonight, but he's punched in. I can work with punched in.\""
+  }
+ ],
+ "design_ideas": [
+  "Print the page as a factory time card: IN and OUT columns, a row of punched holes down the ticket edge, the stamp in purple pad ink.",
+  "A pumpjack line drawing as the ornament, its head down on losses and up on wins.",
+  "Run a strip of the Icardo's blue court along the foot of the page; it sits easily on the Pyramid Press bluewash.",
+  "Set the block titles in the lettering of a Basque boarding-house menu board, family style."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "Sixteen winters downtown: why the Roadrunners left campus, and why they came back",
+   "pitch": "Cal State Bakersfield moved its home games to the city-owned Centennial Garden in 1998-99 and did not return to the 3,497-seat Icardo Center full-time until 2014-15. Tell the story of the cheap seats in both buildings: who came, who stopped coming, what the downtown deal cost and what the campus gym gives the program now.",
+   "sources": [
+    "https://gorunners.com/facilities/icardo-center/1"
+   ],
+   "still_to_check": "Lease terms and attendance at the downtown arena; who made the call to return; current ticket prices; season-ticket holders from both eras."
+  },
+  {
+   "beat": "local-sports",
+   "headline": "Three banners and a long wait: the working fan's ledger",
+   "pitch": "This program won three Division II national titles in five seasons under Pat Douglass and went 33-0 in 1992-93. It hired Todd Lee in March 2026 to start over. Sit with the people who have held seats through both eras and ask what they are owed.",
+   "sources": [
+    "https://gorunners.com/news/2018/8/6/mens-basketball-former-csub-coach-douglass-elected-to-scb-hall-of-fame",
+    "https://gorunners.com/news/2026/3/26/mens-basketball-a-familiar-leader-for-a-new-era-todd-lee-takes-the-helm-at-csub.aspx"
+   ],
+   "still_to_check": "Recent Division I records; Lee's contract terms; longtime ticket holders willing to talk; this season's record to date."
+  }
+ ]
+}

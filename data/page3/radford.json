@@ -1,0 +1,135 @@
+{
+ "key": "radford",
+ "title": "Sold Out, Mostly to Lynchburg",
+ "dek": "On March 4, 2018, the Highlanders filled their own building, watched the visitors take more than half of it, and won anyway.",
+ "style": {
+  "frame": "ticket",
+  "ornament": "✶",
+  "stamp": "Pipes on standby",
+  "cols": 2,
+  "accent": "#c2011b"
+ },
+ "blocks": [
+  {
+   "form": "superlatives",
+   "title": "Clan honors, Big South final, 2018",
+   "items": [
+    {
+     "award": "Most likely to be played on the pipes forever",
+     "who": "Carlik Jones",
+     "line": "Three-pointer at the buzzer, Radford 55, Liberty 52, and a ticket to the NCAA Tournament.",
+     "src": "https://wset.com/sports/college-sports/buzzer-beating-3-sinks-liberty-in-big-south-title-game-vs-radford-55-52"
+    },
+    {
+     "award": "Best manners in defeat",
+     "who": "Ritchie McKay, Liberty coach",
+     "line": "Called Radford \"a really good team that is terrifically well coached.\"",
+     "src": "https://wset.com/sports/college-sports/buzzer-beating-3-sinks-liberty-in-big-south-title-game-vs-radford-55-52"
+    },
+    {
+     "award": "Most gracious hat tip",
+     "who": "Lovell Cabbil, Liberty",
+     "line": "Whose three with 23 seconds left missed, and who said afterward, \"Carlik hit a tough shot.\"",
+     "src": "https://wset.com/sports/college-sports/buzzer-beating-3-sinks-liberty-in-big-south-title-game-vs-radford-55-52"
+    },
+    {
+     "award": "Most generous hosts",
+     "who": "The Highlanders' faithful",
+     "line": "Shared a sellout crowd with the visitors, who by the Lynchburg station's count made up more than half of it.",
+     "src": "https://wset.com/sports/college-sports/buzzer-beating-3-sinks-liberty-in-big-south-title-game-vs-radford-55-52"
+    }
+   ]
+  },
+  {
+   "form": "index",
+   "title": "The arithmetic of a buzzer",
+   "items": [
+    {
+     "label": "Tickets in the sellout crowd",
+     "value": "3,859",
+     "src": "https://wset.com/sports/college-sports/buzzer-beating-3-sinks-liberty-in-big-south-title-game-vs-radford-55-52"
+    },
+    {
+     "label": "Share of that crowd pulling for Liberty, per WSET",
+     "value": "More than half",
+     "src": "https://wset.com/sports/college-sports/buzzer-beating-3-sinks-liberty-in-big-south-title-game-vs-radford-55-52"
+    },
+    {
+     "label": "Seconds left when Liberty got the ball, tied 52-52",
+     "value": "49",
+     "src": "https://wset.com/sports/college-sports/buzzer-beating-3-sinks-liberty-in-big-south-title-game-vs-radford-55-52"
+    },
+    {
+     "label": "Seconds left when Liberty's three missed and Radford rebounded",
+     "value": "23",
+     "src": "https://wset.com/sports/college-sports/buzzer-beating-3-sinks-liberty-in-big-south-title-game-vs-radford-55-52"
+    },
+    {
+     "label": "Final margin, exactly the value of the last shot",
+     "value": "3",
+     "src": "https://wset.com/sports/college-sports/buzzer-beating-3-sinks-liberty-in-big-south-title-game-vs-radford-55-52"
+    },
+    {
+     "label": "Median age in the city of Radford",
+     "value": "23.3",
+     "src": "https://censusreporter.org/profiles/16000US5165392-radford-va/"
+    },
+    {
+     "label": "Radford residents below the poverty line",
+     "value": "28.7 percent",
+     "src": "https://censusreporter.org/profiles/16000US5165392-radford-va/"
+    },
+    {
+     "label": "Per-semester in-state tuition at Radford University, before fees",
+     "value": "$4,447",
+     "src": "https://www.radford.edu/bursar/tuition-fees/"
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Radford Register want ads",
+   "items": [
+    {
+     "head": "Piper available",
+     "text": "For buzzer-beaters only. Can be in full kit and playing within three seconds. Bring your own drone."
+    },
+    {
+     "head": "Wanted",
+     "text": "The half of our own building that went to Liberty fans in 2018. No questions asked. Will meet at the New River."
+    },
+    {
+     "head": "For rent",
+     "text": "Seat behind the basket, Highlanders side, plaid cushion included. Visitors need not apply."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "A red tartan band across the ticket stub, the seat line reading 'Section: More Than Half Liberty.'",
+  "Draw the last 49 seconds as a clock face in the margin, with ticks at 23 and 0.",
+  "A sprig of heather as the ornament on tournament days, in place of the star."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "The Tent on the New River",
+   "pitch": "The Dedmon Center is a multi-purpose arena whose roof, by visitors' accounts, began as fabric. An architecture piece on the building and on whether Radford's home court will ever keep more than half its own crowd on a big night.",
+   "sources": [
+    "https://wset.com/sports/college-sports/buzzer-beating-3-sinks-liberty-in-big-south-title-game-vs-radford-55-52"
+   ],
+   "still_to_check": "Construction year, roof history and capacity from Radford University facilities records."
+  },
+  {
+   "beat": "community",
+   "headline": "A Young, Poor College Town",
+   "pitch": "Radford's median age is 23.3 and 28.7 percent of residents live below the poverty line, a figure that counts many students. Who the poverty rate describes once the students are set aside.",
+   "sources": [
+    "https://censusreporter.org/profiles/16000US5165392-radford-va/"
+   ],
+   "still_to_check": "Census figures excluding students; city social services data."
+  }
+ ],
+ "stringer": "Lark",
+ "filed": "2026-12-05"
+}

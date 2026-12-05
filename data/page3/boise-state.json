@@ -1,0 +1,105 @@
+{
+ "key": "boise-state",
+ "title": "Lake Lyle, Ice-Free Since 1986",
+ "dek": "A city that painted its football field and sold its arena's name twice, and would do both again.",
+ "style": {
+  "frame": "postcard",
+  "ornament": "▲",
+  "stamp": "Greetings from the blue",
+  "cols": 2,
+  "accent": "#0033A0"
+ },
+ "blocks": [
+  {
+   "form": "ledger",
+   "title": "What the arena's name was worth",
+   "heads": [
+    "The Taco Bell deal",
+    "The ExtraMile deal"
+   ],
+   "items": [
+    {
+     "left": "$4 million.",
+     "right": "$8.4 million, more than double.",
+     "src": "https://ktvb.com/article/news/local/boise-to-change-taco-bell-arena-name-to-extramile-arena/277-c07bfada-90d3-4cf7-9b7b-f1f809d0a546"
+    },
+    {
+     "left": "Fifteen years.",
+     "right": "Fifteen years, and more than $550,000 a year to the university.",
+     "src": "https://ktvb.com/article/news/local/boise-to-change-taco-bell-arena-name-to-extramile-arena/277-c07bfada-90d3-4cf7-9b7b-f1f809d0a546"
+    },
+    {
+     "left": "A taco chain on the marquee.",
+     "right": "A joint venture of Chevron and Jacksons Food Stores on the marquee.",
+     "src": "https://ktvb.com/article/news/local/boise-to-change-taco-bell-arena-name-to-extramile-arena/277-c07bfada-90d3-4cf7-9b7b-f1f809d0a546"
+    }
+   ],
+   "note": "Same seats, same court, twice the rent for the sign out front."
+  },
+  {
+   "form": "list",
+   "title": "Things Boise knows about the blue",
+   "items": [
+    {
+     "text": "It was unveiled Sept. 13, 1986, before 17,465 people. Boise State 74, Humboldt State 0.",
+     "src": "https://www.boisestate.edu/about/boise-states-blue-turf/"
+    },
+    {
+     "text": "The university calls it the first non-green artificial turf in the world, and nobody in Boise has asked for a recount.",
+     "src": "https://www.boisestate.edu/about/boise-states-blue-turf/"
+    },
+    {
+     "text": "Coach Lyle Smith's review that night, in full: \"the scoreboard looks good tonight.\"",
+     "src": "https://www.boisestate.edu/about/boise-states-blue-turf/"
+    },
+    {
+     "text": "Its local names include Smurf Turf, Bronco Bluegrass and Lake Lyle.",
+     "src": "https://www.boisestate.edu/about/boise-states-blue-turf/"
+    },
+    {
+     "text": "No. 1 Middle Tennessee came for a 1990 quarterfinal and left on the short end of 20-13.",
+     "src": "https://www.boisestate.edu/about/boise-states-blue-turf/"
+    },
+    {
+     "text": "The university holds a federal trademark on the color blue as applied to artificial turf. Ask first.",
+     "src": "https://www.boisestate.edu/about/boise-states-blue-turf/"
+    },
+    {
+     "text": "The basketball team plays indoors on maple-colored wood, and so far nobody has filed a complaint."
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "Two Utah State fans in navy parkas stand at the edge of the blue football field holding fly rods. A hand-lettered sign on the goalpost reads \"Lake Lyle: Catch and Release.\"",
+   "caption": "\"The guide swore they start biting after halftime.\""
+  }
+ ],
+ "design_ideas": [
+  "A linen-texture postcard frame with a deckled edge and a 1986 postmark cancel stamped over the corner, in Bronco blue on the paper's timber ivory.",
+  "Run the ledger's two columns as a pair of old marquee letter boards, one reading TACO BELL ARENA, the other EXTRAMILE ARENA.",
+  "Swap the ▲ ornament for a tiny blue rectangle of turf, a running joke that only this page gets."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "Where the ExtraMile money goes",
+   "pitch": "Boise State gets more than $550,000 a year from a Chevron and Jacksons joint venture for the arena's name. A follow-the-money piece on what that buys a mid-major in a power-conference move, and what the 2004 Taco Bell money bought before it.",
+   "sources": [
+    "https://ktvb.com/article/news/local/boise-to-change-taco-bell-arena-name-to-extramile-arena/277-c07bfada-90d3-4cf7-9b7b-f1f809d0a546"
+   ],
+   "still_to_check": "Annual athletics budget lines tied to naming revenue; State Board of Education approval minutes from 2019; any renewal terms."
+  },
+  {
+   "beat": "local-sports",
+   "headline": "Lake Lyle at forty",
+   "pitch": "The blue field turns 40 in September 2026's rear-view mirror. An oral history from the 1986 crowd of 17,465, with the trademark story told by the people who licensed it out.",
+   "sources": [
+    "https://www.boisestate.edu/about/boise-states-blue-turf/"
+   ],
+   "still_to_check": "Year the trademark was granted and how many schools hold licenses; names of 1986 staff willing to talk."
+  }
+ ],
+ "stringer": "Hollis",
+ "filed": "2026-12-05"
+}

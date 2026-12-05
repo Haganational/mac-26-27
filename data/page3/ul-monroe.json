@@ -1,0 +1,129 @@
+{
+ "key": "ul-monroe",
+ "stringer": "Bubba Jo",
+ "filed": "2026-12-05",
+ "title": "Monroe Kept the Runway",
+ "dek": "The crop dusters became an airline and flew off to Atlanta. The Warhawks stayed by the Ouachita.",
+ "style": {
+  "frame": "tape",
+  "ornament": "✦",
+  "stamp": "Cleared for takeoff, 1929",
+  "cols": 2,
+  "accent": "#840029"
+ },
+ "blocks": [
+  {
+   "form": "cartoon",
+   "scene": "A 1920s biplane crop duster banks low over the Ouachita River, trailing a banner that reads 'ATLANTA OR BUST.' On the levee a Warhawk in maroon shades his eyes and holds a basketball under one arm.",
+   "caption": "\"Take the airline. We'll keep the home court.\""
+  },
+  {
+   "form": "index",
+   "title": "Monroe, cleared for departure",
+   "items": [
+    {
+     "label": "How long Huff Daland Dusters, founded in Macon, Ga., in 1925, stayed there before moving to Monroe",
+     "value": "A few months",
+     "src": "https://news.delta.com/deltas-history-dusting-crops-connecting-world"
+    },
+    {
+     "label": "Planes in its fleet, one of the country's largest privately owned",
+     "value": "18",
+     "src": "https://news.delta.com/deltas-history-dusting-crops-connecting-world"
+    },
+    {
+     "label": "Date Delta Air Service was incorporated",
+     "value": "Dec. 3, 1928",
+     "src": "https://news.delta.com/deltas-history-dusting-crops-connecting-world"
+    },
+    {
+     "label": "Stops on Delta's first passenger route in 1929, Dallas to Jackson, Miss., that were in Louisiana",
+     "value": "2: Shreveport and Monroe",
+     "src": "https://news.delta.com/deltas-history-dusting-crops-connecting-world"
+    },
+    {
+     "label": "Year Delta moved its headquarters out of Monroe, to Atlanta",
+     "value": "1941",
+     "src": "https://news.delta.com/deltas-history-dusting-crops-connecting-world"
+    },
+    {
+     "label": "Month ULM introduced Ryan Cross, formerly UAB's associate head coach, as men's basketball coach",
+     "value": "March 2026",
+     "src": "https://www.kedm.org/kedm-news/2026-03-27/watch-ulm-welcomes-ryan-cross-as-new-head-mens-basketball-coach"
+    },
+    {
+     "label": "One semester at 12 hours for a Louisiana resident, fall 2025",
+     "value": "$5,032.54",
+     "src": "https://ulm.edu/controller/fallfees2025.pdf"
+    },
+    {
+     "label": "The same semester for a non-resident, the non-resident fee included",
+     "value": "$11,082.54",
+     "src": "https://ulm.edu/controller/fallfees2025.pdf"
+    }
+   ]
+  },
+  {
+   "form": "ledger",
+   "title": "Monroe and Ruston, side by side",
+   "note": "Census, ACS 2024 five-year estimates.",
+   "heads": [
+    "Monroe",
+    "Ruston"
+   ],
+   "items": [
+    {
+     "left": "Population 47,004",
+     "right": "Population 22,284",
+     "src": "https://censusreporter.org/profiles/16000US2251410-monroe-la/"
+    },
+    {
+     "left": "Median age 35",
+     "right": "Median age 24.3",
+     "src": "https://censusreporter.org/profiles/16000US2266655-ruston-la/"
+    },
+    {
+     "left": "Median household income $40,505",
+     "right": "Median household income $31,120",
+     "src": "https://censusreporter.org/profiles/16000US2251410-monroe-la/"
+    },
+    {
+     "left": "Below the poverty line: 35.9 percent",
+     "right": "Below the poverty line: 39.8 percent",
+     "src": "https://censusreporter.org/profiles/16000US2266655-ruston-la/"
+    },
+    {
+     "left": "Average commute 18.2 minutes",
+     "right": "Average commute 15.1 minutes, when it is not rivalry night",
+     "src": "https://censusreporter.org/profiles/16000US2251410-monroe-la/"
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Masking-tape corners with a faded airmail stripe along the page edge, maroon and gold in place of red and blue.",
+  "A dotted flight path wandering across the top rule from a tiny Monroe to a tiny Atlanta, ending in a question mark.",
+  "On Louisiana Tech week, run the ledger with a river-blue center rule labeled 'Ouachita, approximately.'"
+ ],
+ "pitches": [
+  {
+   "beat": "community",
+   "headline": "What Monroe kept when Delta left",
+   "pitch": "Delta incorporated in Monroe in 1928 and moved its headquarters to Atlanta in 1941. Our Georgia State page pitched the Atlanta side; this is the Monroe side: the old hangar sites, the families who stayed, and what the city tells itself about the airline that got away.",
+   "sources": [
+    "https://news.delta.com/deltas-history-dusting-crops-connecting-world"
+   ],
+   "still_to_check": "Location and fate of the original Delta buildings in Monroe; Monroe Regional Airport history; any Delta museum material in town."
+  },
+  {
+   "beat": "social-justice",
+   "headline": "Ouachita Parish's 287(g) years",
+   "pitch": "Bolts reported Ouachita Parish joined the 287(g) program in 2019. Seven years on, what the agreement has meant for immigrants in a parish where 2.5 percent of Monroe residents were born abroad.",
+   "sources": [
+    "https://boltsmag.org/cooperation-with-ice-louisiana-sheriff-elections/",
+    "https://censusreporter.org/profiles/16000US2251410-monroe-la/"
+   ],
+   "still_to_check": "Current status and model on ICE's 287(g) list; detainer and transfer counts from the sheriff."
+  }
+ ]
+}

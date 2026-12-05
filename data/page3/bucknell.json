@@ -1,0 +1,119 @@
+{
+ "key": "bucknell",
+ "stringer": "Bartholomew",
+ "filed": "2026-12-05",
+ "title": "Eight Seconds in Oklahoma City",
+ "dek": "A river town of 5,257 and the March night it sent the preseason No. 1 home.",
+ "style": {
+  "frame": "postcard",
+  "ornament": "❧",
+  "stamp": "Greetings from the Susquehanna",
+  "cols": 2,
+  "accent": "#003865"
+ },
+ "blocks": [
+  {
+   "form": "index",
+   "title": "Bucknell 64, Kansas 63",
+   "items": [
+    {
+     "label": "Bucknell's seed at the Ford Center in Oklahoma City, March 2005",
+     "value": "14th",
+     "src": "https://patriotleague_ftp.sidearmsports.com/sports/m-baskbl/spec-rel/031905aaa.html"
+    },
+    {
+     "label": "Seed of Kansas, which had been the preseason No. 1",
+     "value": "3rd",
+     "src": "https://patriotleague_ftp.sidearmsports.com/sports/m-baskbl/spec-rel/031905aaa.html"
+    },
+    {
+     "label": "Seconds left when Chris McNaughton's lane jumper went in",
+     "value": "8",
+     "src": "https://patriotleague_ftp.sidearmsports.com/sports/m-baskbl/spec-rel/031905aaa.html"
+    },
+    {
+     "label": "Minutes Kansas played at the end without a field goal",
+     "value": "8:44",
+     "src": "https://patriotleague_ftp.sidearmsports.com/sports/m-baskbl/spec-rel/031905aaa.html"
+    },
+    {
+     "label": "Three-point attempts, Bucknell to Kansas",
+     "value": "31 to 11",
+     "src": "https://patriotleague_ftp.sidearmsports.com/sports/m-baskbl/spec-rel/031905aaa.html"
+    },
+    {
+     "label": "Assists by Abe Badmus that night, with zero turnovers",
+     "value": "11",
+     "src": "https://patriotleague_ftp.sidearmsports.com/sports/m-baskbl/spec-rel/031905aaa.html"
+    },
+    {
+     "label": "NCAA tries it took the Patriot League to win a game",
+     "value": "15",
+     "src": "https://patriotleague_ftp.sidearmsports.com/sports/m-baskbl/spec-rel/031905aaa.html"
+    },
+    {
+     "label": "Years since Bucknell's previous trip to the tournament",
+     "value": "16",
+     "src": "https://patriotleague_ftp.sidearmsports.com/sports/m-baskbl/spec-rel/031905aaa.html"
+    },
+    {
+     "label": "People in Lewisburg today",
+     "value": "5,257",
+     "src": "https://censusreporter.org/profiles/16000US4242976-lewisburg-pa/"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "Two fishermen sit in a johnboat on the Susquehanna at dawn. One holds up a tiny wet jayhawk on the end of his line; the other checks a 2005 bracket taped to the tackle box.",
+   "caption": "\"Throw it back. It was a three seed.\""
+  },
+  {
+   "form": "classifieds",
+   "title": "Lewisburg Ledger classifieds",
+   "items": [
+    {
+     "head": "LOST",
+     "text": "One preseason No. 1 ranking, last seen leaving the Ford Center in a hurry. Finder may keep it."
+    },
+    {
+     "head": "FOR SALE",
+     "text": "Winning shot. Described as a jumper, a jump-hook or a banked hook depending on whose account you read. Went in every time."
+    },
+    {
+     "head": "SUPPORT GROUP",
+     "text": "For people who had Kansas in the Final Four. Meets Thursdays by the river. Bring your own regrets."
+    },
+    {
+     "head": "NOTICE",
+     "text": "The borough's 2005 upset celebration remains technically in progress. Please keep it down after 10."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "A hand-tinted postcard of the Susquehanna at Lewisburg as the frame, with the final score postmarked across the stamp.",
+  "Draw the 8:44 field-goal drought as a river gauge falling to zero.",
+  "Every March 18, run the index numerals in orange and swap the stamp to 'Still 64-63'."
+ ],
+ "pitches": [
+  {
+   "beat": "local-sports",
+   "headline": "Twenty-one years after Kansas",
+   "pitch": "Bucknell's 64-63 win in 2005 was the Patriot League's first NCAA tournament win in 15 tries. Where the players and the borough are now, and what it would take for a league team to do it again.",
+   "sources": [
+    "https://patriotleague_ftp.sidearmsports.com/sports/m-baskbl/spec-rel/031905aaa.html"
+   ],
+   "still_to_check": "Players' current whereabouts and willingness to talk; how Bucknell marks the anniversary."
+  },
+  {
+   "beat": "community",
+   "headline": "A college town with a 20.8 percent poverty rate",
+   "pitch": "Lewisburg's median age is 26.4 and one in five residents lives below the poverty line. How a wealthy private university and a small county seat share a river and a tax base.",
+   "sources": [
+    "https://censusreporter.org/profiles/16000US4242976-lewisburg-pa/"
+   ],
+   "still_to_check": "Bucknell's payments in lieu of taxes to the borough and Union County, and how student residents shape the poverty figure."
+  }
+ ]
+}

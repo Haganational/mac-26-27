@@ -1,0 +1,121 @@
+{
+ "key": "utep",
+ "stringer": "Tuck",
+ "filed": "2026-12-05",
+ "title": "12,222, Más o Menos",
+ "dek": "Hector Villalobos counts the house at the Don the way El Paso always has, with love and with a number the announcer made up.",
+ "style": {
+  "frame": "scallop",
+  "ornament": "✽",
+  "stamp": "151 Glory Road. Pásele.",
+  "cols": 2,
+  "accent": "#c25e00"
+ },
+ "blocks": [
+  {
+   "form": "index",
+   "title": "El Paso, a la cuenta",
+   "items": [
+    {
+     "label": "Sellout figure UTEP long listed for the Don Haskins Center",
+     "value": "12,222",
+     "src": "https://krod.com/12222-busting-the-attendance-myth-of-the-don-haskins-center/"
+    },
+    {
+     "label": "Method by which it was determined at the first game in 1977",
+     "value": "The public-address announcer picked it",
+     "src": "https://krod.com/12222-busting-the-attendance-myth-of-the-don-haskins-center/"
+    },
+    {
+     "label": "Figure the school uses now",
+     "value": "11,892",
+     "src": "https://krod.com/12222-busting-the-attendance-myth-of-the-don-haskins-center/"
+    },
+    {
+     "label": "Black starters Don Haskins sent out for Texas Western in the 1966 NCAA championship game, a first",
+     "value": "5",
+     "src": "https://utepminers.com/news/2007/4/25/UTEP_s_NCAA_Tournament_Teams"
+    },
+    {
+     "label": "Final score that night, March 19, 1966, over Kentucky",
+     "value": "72-65",
+     "src": "https://history.com/this-day-in-history/texas-western-defeats-kentucky-in-ncaa-finals"
+    },
+    {
+     "label": "Free throws the Miners shot in a 1985 NCAA tournament win over Tulsa, a record for the early rounds",
+     "value": "55",
+     "src": "https://utepminers.com/news/2007/4/25/UTEP_s_NCAA_Tournament_Teams"
+    },
+    {
+     "label": "Length in feet of the Star on the Mountain, and also the number of lights on it",
+     "value": "459",
+     "src": "https://epelectric.com/about-el-paso-electric/el-pasos-star"
+    },
+    {
+     "label": "Entries in the 1974 contest that named Paydirt Pete",
+     "value": "More than 500",
+     "src": "https://www.utep.edu/student-affairs/minerwelcome/miner-traditions.html"
+    },
+    {
+     "label": "Percent of UTEP undergraduates receiving Pell grants in 2023-24",
+     "value": "62",
+     "src": "https://nces.ed.gov/collegenavigator/?id=228796"
+    }
+   ],
+   "note": "The count at the Don has always included somebody's abuela, who does not need a ticket."
+  },
+  {
+   "form": "talk",
+   "title": "Talk of Glory Road",
+   "paras": [
+    "The campus looks like Bhutan. It has since 1917, when the school adopted the style after photographs ran in the April 1914 National Geographic, which makes it the rare decision taken from a magazine that held up. A student can step out of a Himalayan fortress and be, por supuesto, in Texas.",
+    "The arena at 151 Glory Road is built into a hill on its north and west sides. Come at it from there and you see only the roof. El Paso has always kept the good stuff where you have to come looking."
+   ],
+   "sources": [
+    "https://www.utep.edu/about/bhutan.html",
+    "https://www.stadiumjourney.com/stadiums/don-haskins-center-s574"
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A kitchen. An abuela at the stove holds a wooden spoon like a pointer and diagrams a play in the steam above a pot. A prospector with a pickaxe and an enormous mustache sits at the table, taking notes.",
+   "caption": "\"Mijo, the motion offense is fine. But you are too thin, and so is your bench.\""
+  }
+ ],
+ "design_ideas": [
+  "A papel picado edge across the top in Miner orange and blue, cut with pickaxes and basketballs, standing in for the scallop frame and sitting well on the Pit Report's desert stock.",
+  "The Franklin Mountains as the horizon line where the league sheet has its mesa, with the Star on the Mountain as the ornament. It lights up (accent color) on game nights.",
+  "Bhutanese window trim, the red band and circle motif from the campus buildings, as the border of the talk block.",
+  "Recurring gag: the attendance line under every home box score always reads 12,222, with the real figure in small type beneath it and the word 'bueno'."
+ ],
+ "pitches": [
+  {
+   "beat": "architecture",
+   "headline": "Why a Texas mining school looks like a Himalayan kingdom",
+   "pitch": "UTEP has built in the Bhutanese style since 1917, after one issue of National Geographic. Who made that call, how the university has kept faith with it for more than a century and what Bhutan makes of its sister campus on the Rio Grande is the best architecture story in the league.",
+   "sources": [
+    "https://www.utep.edu/about/bhutan.html"
+   ],
+   "still_to_check": "Who proposed the style and why, the architects of the first buildings, the university's present-day ties with Bhutan, and how the Don Haskins Center does or does not follow the code."
+  },
+  {
+   "beat": "arena",
+   "headline": "The number a PA man invented, and the gym that came before it",
+   "pitch": "For decades a sellout at the Don was 12,222 because the announcer said so on opening night in 1977; the school now uses 11,892. Elsewhere on campus, Memorial Gym, the home of the 1966 champions, still stands. Two buildings and one tall tale make an arena feature only El Paso can supply.",
+   "sources": [
+    "https://krod.com/12222-busting-the-attendance-myth-of-the-don-haskins-center/",
+    "https://utepminers.com/facilities/?id=3"
+   ],
+   "still_to_check": "Memorial Gym's capacity and current use, the fire-code capacity history at the Don, family or colleagues of the announcer, and what is preserved of 1966 inside Memorial Gym."
+  },
+  {
+   "beat": "social-justice",
+   "headline": "A border county, a state mandate and a campus where 62 percent hold Pell grants",
+   "pitch": "Local reporting says a new Texas law requires county sheriffs to sign immigration enforcement agreements with ICE. On a campus that looks across the river at Ciudad Juárez, what that does to students, families and the crowd at the Don is squarely our story.",
+   "sources": [
+    "https://nces.ed.gov/collegenavigator/?id=228796"
+   ],
+   "still_to_check": "The text and effective date of the Texas law, whether the El Paso County sheriff has signed and under which model, and UTEP's guidance to students. We have a secondhand note of KVIA's January 2026 report and have not opened it."
+  }
+ ]
+}

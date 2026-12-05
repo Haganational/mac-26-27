@@ -1,0 +1,123 @@
+{
+ "key": "etsu",
+ "stringer": "Cricket",
+ "filed": "2026-12-05",
+ "title": "The Johnson City Fee Sheet",
+ "dek": "What a semester costs on either side of the Tennessee line, itemized for the Bucs faithful.",
+ "style": {
+  "frame": "ledgerline",
+  "ornament": "§",
+  "stamp": "Bursar's window, Fall 2026",
+  "cols": 1,
+  "accent": "#041e42"
+ },
+ "blocks": [
+  {
+   "form": "ledger",
+   "title": "One semester at East Tennessee State",
+   "heads": [
+    "A Tennessean pays",
+    "A neighbor from across the line pays"
+   ],
+   "items": [
+    {
+     "left": "$5,908 for a full-time fall load.",
+     "right": "$15,100 for the same classes.",
+     "src": "https://www.etsu.edu/bf/bursar/documents/fees/2026-2027/fall/undergraduate.pdf"
+    },
+    {
+     "left": "Of that, $4,380 is tuition proper.",
+     "right": "A difference of $9,192, which buys a lot of gas from Bristol.",
+     "src": "https://www.etsu.edu/bf/bursar/documents/fees/2026-2027/fall/undergraduate.pdf"
+    },
+    {
+     "left": "About $11,816 for the year.",
+     "right": "About $30,200 for the year.",
+     "src": "https://www.etsu.edu/bf/bursar/documents/fees/2026-2027/fall/undergraduate.pdf"
+    }
+   ],
+   "note": "Fall 2026 rates from the bursar's fee sheet, doubled for the year."
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Johnson City Register want ads",
+   "items": [
+    {
+     "head": "For rent",
+     "text": "One mountain-view apartment, walkable to class. Landlord asks which side of the state line your license plate is from before quoting the rent."
+    },
+    {
+     "head": "Wanted",
+     "text": "A Chattanooga fan who drove up for the game and found the hills reasonable. Reward if you exist."
+    },
+    {
+     "head": "Lost",
+     "text": "Voice, last used in the second half at Freedom Hall. If found, please return before Saturday."
+    },
+    {
+     "head": "Services",
+     "text": "Contract extension notary, reasonable rates. Recently did one through 2028-29 and can do yours."
+    }
+   ]
+  },
+  {
+   "form": "index",
+   "title": "Johnson City, by count",
+   "items": [
+    {
+     "label": "People in Johnson City, 2024 estimate",
+     "value": "74,879",
+     "src": "https://censusreporter.org/profiles/16000US4738320-johnson-city-tn/"
+    },
+    {
+     "label": "Adults holding a bachelor's degree or more",
+     "value": "44 percent",
+     "src": "https://censusreporter.org/profiles/16000US4738320-johnson-city-tn/"
+    },
+    {
+     "label": "Median age",
+     "value": "35.0",
+     "src": "https://censusreporter.org/profiles/16000US4738320-johnson-city-tn/"
+    },
+    {
+     "label": "Median value of a home",
+     "value": "$297,400",
+     "src": "https://censusreporter.org/profiles/16000US4738320-johnson-city-tn/"
+    },
+    {
+     "label": "Season that ends Brooks Savage's extended contract",
+     "value": "2028-29",
+     "src": "https://etsubucs.com/news/2026/4/20/mens-basketball-savage-signs-contract-extension-through-2029.aspx"
+    },
+    {
+     "label": "Year he was named Southern Conference coach of the year",
+     "value": "2026",
+     "src": "https://etsubucs.com/news/2026/4/20/mens-basketball-savage-signs-contract-extension-through-2029.aspx"
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Print the ledger on green-ruled bursar paper with a carbon-copy blue stamp reading PAID in the corner.",
+  "A small line drawing of Buffalo Mountain's ridgeline as the page header, in Bucs navy and gold.",
+  "Swap the stamp to 'Family business' on Chattanooga game days."
+ ],
+ "pitches": [
+  {
+   "beat": "community",
+   "headline": "Whose arena is Freedom Hall?",
+   "pitch": "The Bucs play in a civic center owned by the city, not the university. Who pays to keep it, what the lease says and what Johnson City gets back from a February night.",
+   "sources": [],
+   "still_to_check": "City ownership and the lease terms from Johnson City commission records; building's opening year and capacity from a primary source."
+  },
+  {
+   "beat": "social-justice",
+   "headline": "The $9,192 line",
+   "pitch": "East Tennessee State sits a short drive from Virginia and North Carolina, and the out-of-state bill is more than double. How many mountain kids from across the border price themselves out, and what reciprocity exists.",
+   "sources": [
+    "https://www.etsu.edu/bf/bursar/documents/fees/2026-2027/fall/undergraduate.pdf"
+   ],
+   "still_to_check": "Any border-county tuition discounts; enrollment by home state from ETSU institutional research."
+  }
+ ]
+}

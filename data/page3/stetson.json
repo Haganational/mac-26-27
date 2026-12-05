@@ -1,0 +1,129 @@
+{
+ "key": "stetson",
+ "stringer": "Odalys",
+ "filed": "2026-12-05",
+ "title": "Hats Lost and Found in Persimmon Hollow",
+ "dek": "A notice board and a long-running show from DeLand, where the hat came first and the basketball followed.",
+ "style": {
+  "frame": "ticket",
+  "ornament": "♦",
+  "stamp": "Admit one. Hold onto your hat.",
+  "accent": "#0A5640"
+ },
+ "blocks": [
+  {
+   "form": "classifieds",
+   "title": "From the DeLand Spectator want ads",
+   "items": [
+    {
+     "head": "Wanted",
+     "text": "Patient fan, able to wait 49 years between 20-win seasons. References from 1975 preferred. Must bring own hat."
+    },
+    {
+     "head": "Casting",
+     "text": "Understudy for the part of Lurch. Must be tall and must have played basketball here. The original, Ted Cassidy, majored in drama and speech and graduated in 1955.",
+     "src": "https://www2.stetson.edu/today/2023/10/ted-cassidy-55-featured-on-wucf-tvs-florida-road-trip/"
+    },
+    {
+     "head": "Notice",
+     "text": "Settlers will meet in the Rich cabin, Dec. 6, at 2 p.m., to vote on a name for the place. Persimmon Hollow is on the table. One of the visitors is said to have a suggestion.",
+     "src": "https://www.deland.org/320/History-of-DeLand"
+    },
+    {
+     "head": "Personal",
+     "text": "Class ring, never dunked in Holler Fountain. Owner has not graduated, as the lore promised. Will trade for a diploma or a towel.",
+     "src": "https://www.stetson.edu/about/traditions.php"
+    }
+   ]
+  },
+  {
+   "form": "talk",
+   "title": "Forty-nine years between twenties",
+   "paras": [
+    "The Edmunds Center opened on Dec. 5, 1974, with a 73-58 win over Marshall. Stetson went 16-0 in the building that season and won the first 20 games it played there.",
+    "Then came the long wait. After 1974-75, the Hatters did not win 20 games in a season again until 2023-24, when they finished 22-13.",
+    "That team beat Austin Peay 94-91 in the ASUN final for the program's first NCAA tournament bid, and its season ended against top-seeded Connecticut at the Barclays Center in Brooklyn. DeLand took the result well. The town had been waiting a long time to be asked."
+   ],
+   "sources": [
+    "https://gohatters.com/facilities/?id=1",
+    "https://gohatters.com/news/2024/3/22/mens-basketball-concludes-historic-season-in-brooklyn.aspx",
+    "https://www.clickorlando.com/sports/2024/03/20/whats-a-hatter-spotlight-shines-on-stetson-university-thanks-to-march-madness",
+    "https://stetson_ftp.sidearmsports.com/custompages/pdf/2016-17_MBB_Fact_Book.pdf"
+   ]
+  },
+  {
+   "form": "superlatives",
+   "title": "The company",
+   "items": [
+    {
+     "award": "Longest run",
+     "who": "Glenn Wilkes",
+     "line": "Coached the Hatters from 1957-58 through 1992-93 and went 552-435. The floor at the Edmunds Center has been Glenn Wilkes Court since Dec. 2, 2004.",
+     "src": "https://stetson_ftp.sidearmsports.com/custompages/pdf/2016-17_MBB_Fact_Book.pdf"
+    },
+    {
+     "award": "Senior member of the cast",
+     "who": "DeLand Hall",
+     "line": "Opened Oct. 13, 1884, as the first academic building on campus, and billed by the university as the oldest building in Florida in continuous use for higher education.",
+     "src": "https://www2.stetson.edu/today/2022/10/celebrate-deland-hall-day-on-campus-today/",
+     "via": "search"
+    },
+    {
+     "award": "Best costume",
+     "who": "John B., the mascot",
+     "line": "Debuted on Jan. 20, 2012, in a Stetson hat, a green bandana and alligator skin boots. Has not lost the hat.",
+     "src": "https://www.clickorlando.com/sports/2024/03/20/whats-a-hatter-spotlight-shines-on-stetson-university-thanks-to-march-madness"
+    },
+    {
+     "award": "Longest engagement",
+     "who": "Stetson and the ASUN",
+     "line": "A member since 1985, the longest active membership in the conference.",
+     "src": "https://gohatters.com/news/2026/2/24/mens-basketball-hatters-finish-regular-season-with-jacksonville-fgcu.aspx"
+    },
+    {
+     "award": "Best notice out of town",
+     "who": "The 2022 opener",
+     "line": "Stetson 83, Florida State 74, in Tallahassee. The first win over the Seminoles since March 5, 1975.",
+     "src": "https://gohatters.com/news/2022/11/8/hatter-mens-basketball-open-season-with-historic-upset-over-florida-state.aspx"
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "A playbill: the title in a fat theatrical face, the talk block's paragraphs run in as scenes, and the stamp printed as a torn ticket stub with a seat in the Edmunds Center.",
+  "A small hat-rack ornament in the upper corner, one peg per home win, filled in green as the season goes.",
+  "A hatband across the head of the page in Stetson green with a small buckle where the ornament sits, laid on the River City Rebound's cream stock.",
+  "Split the superlatives down the middle, award names in green on the left and white-on-green on the right, for the Go Green, Fight White cheer."
+ ],
+ "pitches": [
+  {
+   "beat": "architecture",
+   "headline": "What a hat fortune built in DeLand",
+   "pitch": "DeLand Hall has stood since 1884, and John B. Stetson built his winter mansion here in 1886 with Thomas Edison overseeing the wiring. A walking-tour feature on what the hat money built, what survives and who pays to keep it standing.",
+   "sources": [
+    "https://www2.stetson.edu/today/2022/10/celebrate-deland-hall-day-on-campus-today/",
+    "https://savingplaces.org/distinctive-destinations/stetson-mansion",
+    "https://stetson_ftp.sidearmsports.com/custompages/pdf/2016-17_MBB_Fact_Book.pdf",
+    "https://www.deland.org/320/History-of-DeLand"
+   ],
+   "still_to_check": "The city's own claims about early electrification, current ownership and condition of the mansion and DeLand Hall, the cost of upkeep, and preservation funding."
+  },
+  {
+   "beat": "arena",
+   "headline": "Two names on one gym: the Edmunds Center, open since 1974",
+   "pitch": "The building that opened Dec. 5, 1974, is now formally Insight Credit Union Arena at J. Ollie Edmunds Center. Ask what a credit union paid to stand in front of a university president's name, where the money went, and what a half-century-old gym needs next.",
+   "sources": [
+    "https://gohatters.com/facilities/?id=1",
+    "https://stetson_ftp.sidearmsports.com/custompages/pdf/2016-17_MBB_Fact_Book.pdf"
+   ],
+   "still_to_check": "Terms and length of the naming deal (a private university need not disclose them), renovation history and plans, and current capacity."
+  },
+  {
+   "beat": "community",
+   "headline": "Can you take the train to a Hatters game?",
+   "pitch": "Test the commuter rail on a weeknight tip: can a fan from Sanford or Orlando ride SunRail up to DeLand, see the game and get home, or does the last train leave before the second half?",
+   "sources": [],
+   "still_to_check": "Whether and since when SunRail serves DeLand, its current timetable and weekend service, distance and transit from the station to campus, and ridership numbers for the stop."
+  }
+ ]
+}

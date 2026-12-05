@@ -1,0 +1,103 @@
+{
+ "key": "umass-lowell",
+ "stringer": "Prudence",
+ "filed": "2026-12-05",
+ "title": "Court Lines on the Fourth Floor",
+ "dek": "Lowell's basketball history runs upstairs in Southwick Hall, where the old floor still shows it.",
+ "style": {
+  "frame": "tape",
+  "ornament": "⁂",
+  "stamp": "Pawtucketville, since 1902",
+  "cols": 2,
+  "accent": "#0067B1"
+ },
+ "blocks": [
+  {
+   "form": "talk",
+   "title": "Talk of Pawtucketville",
+   "paras": [
+    "In 1902 an 18-year-old Lowell native, Harry \"Bucky\" Lew, took the court for the Pawtucketville Athletic Club of the New England Basketball League and became the first Black professional basketball player in the country. That was 45 years before Jackie Robinson. Twenty years later Lew coached Lowell Textile School, now UMass Lowell, which made him the first Black coach of an integrated college basketball team.",
+    "He coached on the fourth floor of Southwick Hall. The room is a robotics laboratory now, and some of the original court lines still show in the hardwood. His grandparents' house on Mount Hope Street, two blocks from North Campus, was a stop on the Underground Railroad. When the university told his story in 2024, the Basketball Hall of Fame in Springfield had yet to induct him."
+   ],
+   "sources": [
+    "https://www.uml.edu/news/stories/2024/uml-honors-bucky-lew.aspx"
+   ]
+  },
+  {
+   "form": "index",
+   "title": "Club Costello, 2022-23",
+   "items": [
+    {
+     "label": "Wins that season, a Division I program record",
+     "value": "25",
+     "src": "https://www.uml.edu/news/stories/2023/uml-march-madness.aspx"
+    },
+    {
+     "label": "Home record",
+     "value": "16-0",
+     "src": "https://www.uml.edu/news/stories/2023/uml-march-madness.aspx"
+    },
+    {
+     "label": "Home games played in Costello Athletic Center, out of 16",
+     "value": "14",
+     "src": "https://www.uml.edu/news/stories/2023/uml-march-madness.aspx"
+    },
+    {
+     "label": "Fans at the sellout against Bryant on Jan. 22",
+     "value": "850-plus",
+     "src": "https://www.uml.edu/news/stories/2023/uml-march-madness.aspx"
+    },
+    {
+     "label": "Minutes it took to sell out the America East semifinal at Costello",
+     "value": "10",
+     "src": "https://www.uml.edu/news/stories/2023/uml-march-madness.aspx"
+    },
+    {
+     "label": "Margin over Maine in Lowell's first home America East tournament game, 85-54",
+     "value": "31",
+     "src": "https://www.uml.edu/news/stories/2023/uml-march-madness.aspx"
+    },
+    {
+     "label": "Year Pat Duquette took over, at the jump to Division I",
+     "value": "2013",
+     "src": "https://www.uml.edu/news/stories/2023/uml-march-madness.aspx"
+    },
+    {
+     "label": "Years between Bucky Lew's first pro game and Jackie Robinson's first in the majors",
+     "value": "45",
+     "src": "https://www.uml.edu/news/stories/2024/uml-honors-bucky-lew.aspx"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "In a robotics lab on the fourth floor of Southwick Hall, an industrial robot arm has stopped over a faded free-throw line in the old hardwood, holding a basketball. Two engineering students watch from behind a monitor.",
+   "caption": "\"It keeps stopping here. We think the floor is trying to tell it something.\""
+  }
+ ],
+ "design_ideas": [
+  "Strips of masking tape at the corners of each block, the kind used to mark court lines on an old gym floor.",
+  "A faint ghost of a free-throw lane drawn behind the Talk block, in mill-brick red.",
+  "Set the index numerals in a loom-card typeface, a nod to Lowell Textile."
+ ],
+ "pitches": [
+  {
+   "beat": "social-justice",
+   "headline": "Bucky Lew is still waiting on Springfield",
+   "pitch": "Lew turned pro in 1902, coached Lowell Textile in 1922, and as of UMass Lowell's 2024 story had not been inducted into the Basketball Hall of Fame in Springfield. Who is pushing, what the Hall's process requires, and why a pioneer of the integrated game is still outside.",
+   "sources": [
+    "https://www.uml.edu/news/stories/2024/uml-honors-bucky-lew.aspx"
+   ],
+   "still_to_check": "Current Hall of Fame status and any nomination on file; Lowell's Lew Family Square and YMCA plaque details."
+  },
+  {
+   "beat": "arena",
+   "headline": "What Club Costello is called now",
+   "pitch": "An alumni events listing says the 1967 building once known as Costello Athletic Center has been renamed the Kennedy Family Athletic Complex. The story of the gym where UMass Lowell went 16-0, the name change and who paid for it.",
+   "sources": [
+    "https://www.uml.edu/news/stories/2023/uml-march-madness.aspx"
+   ],
+   "still_to_check": "Open the alumni dedication page; renaming date, gift amount and renovation scope from UML."
+  }
+ ]
+}

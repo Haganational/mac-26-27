@@ -1,0 +1,131 @@
+{
+ "key": "uc-riverside",
+ "stringer": "Koa",
+ "filed": "2026-12-05",
+ "title": "Slow Fruit on Box Springs Mountain",
+ "dek": "A university grown from a citrus station has learned to wait on a harvest. Pull up a chair.",
+ "style": {
+  "frame": "scallop",
+  "ornament": "☙",
+  "stamp": "Check back in a decade",
+  "cols": 2,
+  "accent": "#2D6CC0"
+ },
+ "blocks": [
+  {
+   "form": "talk",
+   "title": "Talk of the Grove",
+   "paras": [
+    "The Riverside Citrus Experiment Station opened for business on Feb. 14, 1907, and the university grew out of it. Its Citrus Variety Collection, established in 1910, now holds about 4,500 trees of nearly 1,100 cultivars and species of citrus and their relatives, among them the oldest living orange variety in the state. A place that keeps that many kinds of orange has made its peace with waiting.",
+    "The basketball team keeps a similar calendar. Students approved the move to NCAA Division I in April 1998, and the Big West took UC Riverside in March 2000. The Highlanders are still looking for their first trip to the Division I tournament. The orchard suggests patience, and good irrigation."
+   ],
+   "sources": [
+    "https://www.ucr.edu/about/history",
+    "https://citrusvariety.ucr.edu/",
+    "https://www.sports-reference.com/cbb/schools/california-riverside/men/"
+   ]
+  },
+  {
+   "form": "timeline",
+   "title": "The long game",
+   "items": [
+    {
+     "year": "1907",
+     "text": "The Citrus Experiment Station opens for business on Feb. 14.",
+     "src": "https://www.ucr.edu/about/history"
+    },
+    {
+     "year": "1954",
+     "text": "On Feb. 15, 127 students and 65 faculty members arrive for the first day of classes. They missed Valentine's Day by one, and the station's birthday by 47 years.",
+     "src": "https://www.ucr.edu/about/history"
+    },
+    {
+     "year": "1955",
+     "text": "The campus adopts the Highlanders and builds a 132-foot concrete C on Box Springs Mountain.",
+     "src": "https://www.ucr.edu/about/history"
+    },
+    {
+     "year": "1998",
+     "text": "In April, students approve a plan to take the athletics teams to NCAA Division I.",
+     "src": "https://www.ucr.edu/about/history"
+    },
+    {
+     "year": "2000",
+     "text": "In March, UC Riverside is accepted into the Big West.",
+     "src": "https://www.ucr.edu/about/history"
+    },
+    {
+     "year": "2023",
+     "text": "A 22-win season, the most since the program's Division I record begins in 2001-02.",
+     "src": "https://www.sports-reference.com/cbb/schools/california-riverside/men/"
+    }
+   ]
+  },
+  {
+   "form": "bars",
+   "title": "Things UC Riverside keeps in quantity",
+   "note": "Not pictured: NCAA tournament bids. The orchard is patient.",
+   "items": [
+    {
+     "label": "Trees in the Citrus Variety Collection",
+     "value": 4500,
+     "src": "https://citrusvariety.ucr.edu/",
+     "show": "about 4,500"
+    },
+    {
+     "label": "Cultivars and species of citrus and relatives",
+     "value": 1100,
+     "src": "https://citrusvariety.ucr.edu/",
+     "show": "nearly 1,100"
+    },
+    {
+     "label": "Height of the concrete C on Box Springs Mountain, in feet",
+     "value": 132,
+     "src": "https://www.ucr.edu/about/history"
+    },
+    {
+     "label": "Students on the first day of classes, 1954",
+     "value": 127,
+     "src": "https://www.ucr.edu/about/history"
+    },
+    {
+     "label": "Faculty on that first day",
+     "value": 65,
+     "src": "https://www.ucr.edu/about/history"
+    },
+    {
+     "label": "Graduates in the first class, June 1955",
+     "value": 20,
+     "src": "https://www.ucr.edu/about/history"
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Borrow the look of a 1900s citrus crate label for the title block: sunburst, script lettering, one fat navel orange, laid over the Pyramid Press bluewash.",
+  "A band of the registered blue-and-gold UCR tartan along the scalloped edge.",
+  "Tree rings as the timeline's rule, one ring per entry, widening slowly.",
+  "The stamp counts up instead of down: 'Year 27 of the long game', revised each March."
+ ],
+ "pitches": [
+  {
+   "beat": "community",
+   "headline": "Riverside's students taxed themselves twice. What did they get?",
+   "pitch": "UC Riverside students approved a plan in April 1998 to move athletics to Division I, and research leads say they later voted again to expand the recreation center that holds the arena. A quarter century in, the men's program is still looking for an NCAA bid. Add up what students have paid and ask them whether it was worth it.",
+   "sources": [
+    "https://www.ucr.edu/about/history",
+    "https://www.sports-reference.com/cbb/schools/california-riverside/men/"
+   ],
+   "still_to_check": "Whether the 1998 plan carried a fee, and its amount and vote totals; the later recreation center referendum, its fee and the arena's capacity; total collected to date; how the athletics fee is spent; current student government view; athletics budget and subsidy share."
+  },
+  {
+   "beat": "architecture",
+   "headline": "The Petit Palais of the Inland Empire",
+   "pitch": "Downtown Riverside has a Beaux-Arts county courthouse said to be modeled on the Petit Palais in Paris, and the campus has a Bell Tower dedicated on Oct. 2, 1966. A two-stop architecture walk through a city most people see from the freeway.",
+   "sources": [
+    "https://www.ucr.edu/about/history"
+   ],
+   "still_to_check": "The courthouse's architect, date, model and restoration history; the Bell Tower's height, its carillon and who plays it; whether either building is open to the public on game days."
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "key": "green-bay",
+ "stringer": "LizSue",
+ "filed": "2026-12-05",
+ "title": "Tomatoes, Ruled Ineligible",
+ "dek": "Green Bay nearly named its teams for a tomato. Campus lore says the tomato won.",
+ "style": {
+  "frame": "postcard",
+  "ornament": "✽",
+  "stamp": "Wish you were warm",
+  "accent": "#006f44"
+ },
+ "blocks": [
+  {
+   "form": "index",
+   "title": "The Green Bay index",
+   "note": "The university's own news office tells the tomato story as lore, and so do we.",
+   "items": [
+    {
+     "label": "Name the teams wore before 1970, with a water-skiing Bucky Badger as the emblem",
+     "value": "Bay Badgers",
+     "src": "https://news.uwgb.edu/?p=12615"
+    },
+    {
+     "label": "Suggestions in the 1970 contest run by the student paper, the Fourth Estate, among them Eco-nauts, E-Gulls, Nicolets and Loggers",
+     "value": "More than 40",
+     "src": "https://news.uwgb.edu/?p=12615"
+    },
+    {
+     "label": "Votes by which, campus lore holds, Tomatoes won",
+     "value": "10",
+     "src": "https://news.uwgb.edu/?p=12615"
+    },
+    {
+     "label": "Reason the same lore gives for the Tomatoes being thrown out",
+     "value": "No reproducible drawing",
+     "src": "https://news.uwgb.edu/?p=12615"
+    },
+    {
+     "label": "Green Bay's lead in the Battle of I-43 with Milwaukee going into the 79th meeting, last February",
+     "value": "43-35",
+     "src": "https://mkepanthers.com/news/2026/2/13/mens-basketball-panthers-back-at-home-to-host-green-bay-in-battle-of-i-43.aspx"
+    },
+    {
+     "label": "Score in overtime when Green Bay beat Milwaukee in February 2023",
+     "value": "80-79",
+     "src": "https://mkepanthers.com/news/2026/1/2/mens-basketball-the-battle-of-i-43-heats-back-up-monday-night-in-green-bay.aspx"
+    },
+    {
+     "label": "Team grade-point average last spring, the highest in program history",
+     "value": "3.40",
+     "src": "https://greenbayphoenix.com/news/2026/6/19/mens-basketball-doug-gottlieb-signs-extension-through-2030-31-season-.aspx"
+    },
+    {
+     "label": "Horizon League schools with two players on last season's All-Academic Team",
+     "value": "1, this one",
+     "src": "https://greenbayphoenix.com/news/2026/6/19/mens-basketball-doug-gottlieb-signs-extension-through-2030-31-season-.aspx"
+    },
+    {
+     "label": "Share of Green Bay residents born outside the United States",
+     "value": "11.4 percent",
+     "src": "https://censusreporter.org/profiles/16000US5531000-green-bay-wi/"
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Green Bay Ledger want ads",
+   "items": [
+    {
+     "head": "Help wanted",
+     "text": "Artist who can draw a tomato the same way twice. Position has been open since 1970."
+    },
+    {
+     "head": "Lost",
+     "text": "Feeling in toes, somewhere between the parking lot and the north doors. Sentimental value."
+    },
+    {
+     "head": "For sale",
+     "text": "Water skis, badger-sized, barely used since 1970. Owner has moved on and is now on fire."
+    },
+    {
+     "head": "Notice",
+     "text": "The Fourth Estate regrets the tomato. The tomato does not regret anything."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "A recurring tomato, drawn slightly differently every time it appears, as the page's running gag.",
+  "Frost creeping in at the four corners of the postcard, heavier on game days in January.",
+  "A small Bucky Badger on water skis at the foot of the index, being overtaken by a phoenix.",
+  "Steel Rim nod: icicles hanging off the nameplate's rim."
+ ],
+ "pitches": [
+  {
+   "beat": "social-justice",
+   "headline": "What the Brown County sheriff signed with ICE",
+   "pitch": "Our research desk lists a 287(g) Warrant Service Officer agreement between ICE and the Brown County Sheriff's Office dated October 2020. Six years on, in a different Washington, what has the county done under it, what has it cost, and who in Green Bay was asked?",
+   "sources": [
+    "https://www.ice.gov/doclib/287gMOA/287gWSO_BrownCoWI_10-16-2020.pdf"
+   ],
+   "still_to_check": "The desk could not open the ice.gov document; read the agreement itself, confirm it is still in force, and request the jail's ICE detainer and transfer counts."
+  },
+  {
+   "beat": "arena",
+   "headline": "A Green Bay arena that is not in Green Bay",
+   "pitch": "The Resch Center has a Green Bay address and, according to reference works, sits in Ashwaubenon across from Lambeau Field. Who owns it, who taxes it, and what the Phoenix pay to play there when they also list the Kress Events Center as a home floor.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Resch_Center",
+    "https://en.wikipedia.org/wiki/Green_Bay_Phoenix_men%27s_basketball"
+   ],
+   "still_to_check": "Location and ownership from county records; lease terms; naming-rights price; how many men's dates go to each building this season."
+  },
+  {
+   "beat": "local-sports",
+   "headline": "Picked last, finished third, got a 3.40",
+   "pitch": "Green Bay was picked to finish last in the preseason poll, tied for third, and posted the best team grade-point average in program history in the same spring. A plain look at what changed in Doug Gottlieb's second year.",
+   "sources": [
+    "https://greenbayphoenix.com/news/2026/6/19/mens-basketball-doug-gottlieb-signs-extension-through-2030-31-season-.aspx",
+    "https://en.wikipedia.org/wiki/2025%E2%80%9326_Green_Bay_Phoenix_men%27s_basketball_team"
+   ],
+   "still_to_check": "Roster turnover between the two seasons; how the academic number was earned; terms of the extension, which the school did not release."
+  }
+ ]
+}

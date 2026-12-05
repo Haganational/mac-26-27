@@ -1,0 +1,133 @@
+{
+ "key": "uc-san-diego",
+ "stringer": "Koa",
+ "filed": "2026-12-05",
+ "title": "The Triton Lab Report, With Surf Conditions",
+ "dek": "Findings from La Jolla, where the athletics department keeps careful counts and the arena name comes with an expiration date.",
+ "style": {
+  "frame": "box",
+  "ornament": "⁂",
+  "stamp": "Peer review pending",
+  "cols": 2,
+  "accent": "#182B49"
+ },
+ "blocks": [
+  {
+   "form": "bars",
+   "title": "Figure 1: what Divisions II and III left on the shelf",
+   "note": "Method: counting, from the university's own tally. The Division I column is still being filled in.",
+   "items": [
+    {
+     "label": "Individual national championships",
+     "value": 150,
+     "src": "https://today.ucsd.edu/story/rimac-arena-is-named-liontree-arena-in-honor-of-scholarship-gift",
+     "show": "nearly 150"
+    },
+    {
+     "label": "Academic All-America honorees",
+     "value": 83,
+     "src": "https://today.ucsd.edu/story/rimac-arena-is-named-liontree-arena-in-honor-of-scholarship-gift"
+    },
+    {
+     "label": "NCAA Postgraduate Scholarship winners",
+     "value": 37,
+     "src": "https://today.ucsd.edu/story/rimac-arena-is-named-liontree-arena-in-honor-of-scholarship-gift"
+    },
+    {
+     "label": "Team championships",
+     "value": 30,
+     "src": "https://today.ucsd.edu/story/rimac-arena-is-named-liontree-arena-in-honor-of-scholarship-gift"
+    }
+   ]
+  },
+  {
+   "form": "cw",
+   "title": "Surf report",
+   "note": "Arrows indicate swell.",
+   "items": [
+    {
+     "who": "LionTree",
+     "arrow": "up",
+     "line": "Gave $5 million for scholar-athletes in 2022, the largest gift UC San Diego Athletics has ever received. The firm's founder is an alumnus.",
+     "src": "https://today.ucsd.edu/story/rimac-arena-is-named-liontree-arena-in-honor-of-scholarship-gift"
+    },
+    {
+     "who": "The name on the arena",
+     "arrow": "flat",
+     "line": "LionTree Arena for a period of up to seven years. Check the tide tables after that.",
+     "src": "https://today.ucsd.edu/story/rimac-arena-is-named-liontree-arena-in-honor-of-scholarship-gift"
+    },
+    {
+     "who": "Student fees",
+     "arrow": "up",
+     "line": "They help support the building, and in 2016 the students voted to take athletics to Division I. The swell was their idea.",
+     "src": "https://today.ucsd.edu/story/rimac-arena-is-named-liontree-arena-in-honor-of-scholarship-gift"
+    },
+    {
+     "who": "Clint Allard",
+     "arrow": "up",
+     "line": "In his second season as head coach, promoted in March 2025 when Eric Olen left.",
+     "src": "https://timesofsandiego.com/sports/2026/10/31/uc-san-diego-second-year-head-coach-allard/"
+    },
+    {
+     "who": "Division III nostalgia",
+     "arrow": "down",
+     "line": "Thirty team titles are on the shelf. Nobody is paddling back."
+    }
+   ]
+  },
+  {
+   "form": "timeline",
+   "title": "Appendix: how the students bought a gym",
+   "items": [
+    {
+     "year": "1995",
+     "text": "RIMAC, the Recreation, Intramural and Athletic Complex, opens. Its arena holds events for up to 5,000. It is an engineer's idea of a nickname.",
+     "src": "https://today.ucsd.edu/story/rimac-arena-is-named-liontree-arena-in-honor-of-scholarship-gift"
+    },
+    {
+     "year": "2016",
+     "text": "Students vote to move the athletics program to NCAA Division I.",
+     "src": "https://today.ucsd.edu/story/rimac-arena-is-named-liontree-arena-in-honor-of-scholarship-gift"
+    },
+    {
+     "year": "2020",
+     "text": "The Tritons begin play in the Big West.",
+     "src": "https://today.ucsd.edu/story/rimac-arena-is-named-liontree-arena-in-honor-of-scholarship-gift"
+    },
+    {
+     "year": "2022",
+     "text": "On June 16 the arena becomes LionTree Arena, in recognition of a $5 million gift for scholar-athletes.",
+     "src": "https://today.ucsd.edu/story/rimac-arena-is-named-liontree-arena-in-honor-of-scholarship-gift"
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Lay the page out as a tri-fold science fair board: Hypothesis, Data, Conclusion panels, with a blue ribbon that says 'Honorable Mention (Disputed)'.",
+  "Graph-paper grid showing through the Pyramid Press bluewash, axes labeled in a lab notebook's block capitals.",
+  "A tide-chart sine wave as the rule between blocks, cresting on game days.",
+  "Swap the wisdom arrows for small tridents, tines up for a rising swell and down for a falling one."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "The students voted the gym into being. A donor got the name.",
+   "pitch": "Student fees help support the arena, students voted in 2016 to move athletics to Division I, and in 2022 the building took the LionTree name for up to seven years in recognition of a $5 million scholarship gift. Add up what students have put in against what the name cost, and ask who owns a building in a case like that.",
+   "sources": [
+    "https://today.ucsd.edu/story/rimac-arena-is-named-liontree-arena-in-honor-of-scholarship-gift"
+   ],
+   "still_to_check": "The original construction referendum (a research lead says 1990, 51 percent, $70 fee) and cost; the 2016 vote count and fee amount, and a reported earlier rejection in 2012; total student fee money in the building and in athletics; terms of the LionTree naming and what happens when it lapses."
+  },
+  {
+   "beat": "local-sports",
+   "headline": "In the bracket on the first try, and one foot out the door",
+   "pitch": "UC San Diego joined the Big West in 2020 and, by research-desk leads, reached the NCAA tournament in its first eligible season and plans to leave for the West Coast Conference with UC Santa Barbara. What does the league lose, what do the Tritons gain and who pays for the travel?",
+   "sources": [
+    "https://today.ucsd.edu/story/rimac-arena-is-named-liontree-arena-in-honor-of-scholarship-gift",
+    "https://timesofsandiego.com/sports/2026/10/31/uc-san-diego-second-year-head-coach-allard/"
+   ],
+   "still_to_check": "The WCC move and its date, at a primary source; exit fees; the 2025 NCAA result; the athletic director and Big West commissioner on the record; travel budgets before and after."
+  }
+ ]
+}

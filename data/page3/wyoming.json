@@ -1,0 +1,138 @@
+{
+ "key": "wyoming",
+ "stringer": "Tuck",
+ "filed": "2026-12-05",
+ "title": "Chores at 7,220 Feet",
+ "dek": "Darlene Pickett on the highest court in Division I, where nobody has the time to hear about the wind.",
+ "style": {
+  "frame": "ledgerline",
+  "ornament": "§",
+  "stamp": "Gate's closed. Game's at 7.",
+  "accent": "#492F24"
+ },
+ "blocks": [
+  {
+   "form": "cw",
+   "title": "Stock report",
+   "items": [
+    {
+     "who": "The wind",
+     "arrow": "flat",
+     "line": "Present. Not a topic. Anyone raising it at the feed store will be asked to stop."
+    },
+    {
+     "who": "Altitude",
+     "arrow": "up",
+     "line": "The Arena-Auditorium sits at 7,220 feet, which the athletic department calls the highest Division I basketball venue in the country. Visitors generally learn this in the second half.",
+     "src": "https://gowyo.com/facilities/arena-auditorium/3",
+     "via": "search"
+    },
+    {
+     "who": "Louisa Swain",
+     "arrow": "up",
+     "line": "About 70 years old, she cast the first documented vote by a woman in Wyoming, in Laramie, on Sept. 6, 1870. The town did not dawdle, and neither did she.",
+     "src": "https://www.wyohistory.org/encyclopedia/who-cast-first-vote"
+    },
+    {
+     "who": "Sundance Wicks",
+     "arrow": "up",
+     "line": "Head coach, and talking in March about better retention. On a ranch that is called keeping your hands.",
+     "src": "https://gowyo.com/news/2026/3/18/mens-basketball-pokes-insider-sundance-wicks-eyes-better-retention-brighter-future.aspx"
+    },
+    {
+     "who": "Air Force",
+     "arrow": "down",
+     "line": "Lost the first men's game ever played in the building, 59-29, on Feb. 20, 1982. They keep coming back. Laramie admires that.",
+     "src": "https://gowyo.com/facilities/arena-auditorium/3",
+     "via": "search"
+    }
+   ]
+  },
+  {
+   "form": "bars",
+   "title": "The Double A against the town",
+   "items": [
+    {
+     "label": "People living in Laramie",
+     "value": 32234,
+     "show": "32,234",
+     "src": "https://censusreporter.org/profiles/16000US5645050-laramie-wy/"
+    },
+    {
+     "label": "Record basketball crowd, Wyoming 57, Utah 56, March 2, 2002",
+     "value": 16089,
+     "show": "16,089",
+     "src": "https://gowyo.com/facilities/arena-auditorium/3",
+     "via": "search"
+    },
+    {
+     "label": "Crowd for the Cowgirls' WNIT title over Wisconsin, 2007",
+     "value": 15462,
+     "show": "15,462",
+     "src": "https://gowyo.com/facilities/arena-auditorium/3",
+     "via": "search"
+    }
+   ],
+   "note": "By today's census count, about half the town came to the Utah game. The other half was doing chores."
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Laramie Chronicle want ads",
+   "items": [
+    {
+     "head": "For sale",
+     "text": "Hat. Last seen headed east on Interstate 80 at a good clip. Buyer collects, most likely in Nebraska."
+    },
+    {
+     "head": "Help wanted",
+     "text": "Visiting point guard. Must supply own oxygen. Shift runs 40 minutes, no breaks, lunch not provided."
+    },
+    {
+     "head": "Free",
+     "text": "Advice for any team that has not seen a Laramie winter. Inquire at the feed store. Nobody there will sugar it."
+    },
+    {
+     "head": "Wanted",
+     "text": "Snow fence, gently used, for a student section that faces west. Will trade a winter's worth of opinions."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "A brand-book page: ledger lines, a column of hand-drawn cattle brands as bullets (one of them the bucking horse and rider), brown ink on the Pit Report's aged stock, which already looks like it rode in a saddlebag.",
+  "Tilt every ornament and the stamp about four degrees to the right, as if the wind has been at the page. Never explain it.",
+  "Print the crowd bars as fence posts of different heights strung with one sagging wire, the town's post tallest and the two crowds leaning toward it.",
+  "Recurring gag: a chore list in the margin with one new item checked off per win ('fix gate', 'beat Air Force'), and nothing ever crossed out after a loss, only underlined."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "The Dome of Doom, 44 years on",
+   "pitch": "The Arena-Auditorium opened Feb. 20, 1982, drew 16,089 for Utah in 2002 and seats fewer people now, after renovations, in a town of about 32,000. What the university took out, what it put in and whether the highest court in Division I is still the hardest place to play is our arena piece.",
+   "sources": [
+    "https://gowyo.com/facilities/arena-auditorium/3",
+    "https://censusreporter.org/profiles/16000US5645050-laramie-wy/"
+   ],
+   "still_to_check": "Original and current capacity, what the renovations cost and who paid, attendance since, and home record by era. The athletic site would not render for the fetcher; its figures came through search and need a second look."
+  },
+  {
+   "beat": "anti-corruption",
+   "headline": "$875,000 and the phrase 'non-state funds'",
+   "pitch": "Sundance Wicks' five-year contract is reported at $875,000 in total annual compensation, built on a base that was $300,000 in 2024-25, with the rest from non-state funds. At a public university, readers should know whose money that is and what the donors get.",
+   "sources": [
+    "https://www.aol.com/much-sundance-wicks-uw-014800307.html"
+   ],
+   "still_to_check": "The contract and any amendments by public records request, the source of the non-state money, and the reported figures against the document itself."
+  },
+  {
+   "beat": "social-justice",
+   "headline": "The sheriff said no. The Highway Patrol said yes.",
+   "pitch": "Albany County's sheriff has said his office will not seek an immigration enforcement agreement with ICE, in the town where Louisa Swain cast Wyoming's first documented vote by a woman in 1870. With a statewide agreement reported for the Highway Patrol, the question for a college town on Interstate 80 is which badge a student actually meets.",
+   "sources": [
+    "https://laramiereporter.substack.com/p/albany-county-sheriffs-office-not",
+    "https://www.wyohistory.org/encyclopedia/who-cast-first-vote"
+   ],
+   "still_to_check": "The Highway Patrol agreement's terms and date (we have only a desk note, no opened source), traffic-stop data around Laramie, and the university's guidance to international students."
+  }
+ ]
+}

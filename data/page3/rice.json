@@ -1,0 +1,81 @@
+{
+ "key": "rice",
+ "stringer": "Dolores",
+ "filed": "2026-12-05",
+ "title": "Why Does Rice Play Texas?",
+ "dek": "A president asked it in 1962 and nobody at Rice has fully answered him since, though the Owls keep trying.",
+ "style": {
+  "frame": "box",
+  "ornament": "✦",
+  "stamp": "Honorary visiting professor",
+  "cols": 2,
+  "accent": "#00205b"
+ },
+ "blocks": [
+  {
+   "form": "quote",
+   "title": "The question",
+   "text": "Why does Rice play Texas?",
+   "by": "John F. Kennedy, at Rice University, Sept. 12, 1962",
+   "src": "https://www.rice.edu/jfk-speech"
+  },
+  {
+   "form": "ledger",
+   "title": "Kennedy at Rice, in two columns",
+   "heads": [
+    "What he said about space",
+    "What he said about Rice"
+   ],
+   "items": [
+    {
+     "left": "The nation would go there in this decade.",
+     "right": "He asked why Rice plays Texas.",
+     "src": "https://www.rice.edu/jfk-speech"
+    },
+    {
+     "left": "Re-entry would bring heat about half that of the sun, almost as hot as it was in Houston that day.",
+     "right": "He told the crowd to stay cool for a minute.",
+     "src": "https://www.rice.edu/jfk-speech"
+    },
+    {
+     "left": "He measured the mission's precision against this stadium's 40-yard lines.",
+     "right": "Rice's president had made him an honorary visiting professor.",
+     "src": "https://www.rice.edu/jfk-speech"
+    },
+    {
+     "left": "He addressed Houston, then Texas, then the United States, in that order.",
+     "right": "He did not mention tuition. Rice now charges first- through third-year students $71,140 for 2026-27, plus $984 in fees.",
+     "src": "https://news.rice.edu/news/2026/rice-sets-2026-27-undergraduate-tuition-while-reaffirming-commitment-full-need-loan-free"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "An astronaut plants a flag on the moon. The flag is a blue-and-gray Rice Owls pennant, and in the background, on Earth, a Longhorn looks up at it, unimpressed.",
+   "caption": "\"That's one small step. Now about the schedule.\""
+  }
+ ],
+ "design_ideas": [
+  "A thin crescent moon as the ornament, filling in a little more each time Rice beats a Texas school.",
+  "Print the quote as if typed on a 1962 press-office carbon, with a faint 'WHITE HOUSE' header.",
+  "Tie the ledger to a Mission Control readout, green type on black, for the left column only."
+ ],
+ "pitches": [
+  {
+   "beat": "local-sports",
+   "headline": "Rice still plays Texas",
+   "pitch": "Kennedy's line is the most quoted sentence ever spoken about a Rice schedule. A look at how often Rice actually beats Texas schools now, and what playing up costs and earns a small private university.",
+   "sources": [
+    "https://www.rice.edu/jfk-speech"
+   ],
+   "still_to_check": "Rice's head-to-head record against Texas-based schools by sport from the athletics record book."
+  },
+  {
+   "beat": "architecture",
+   "headline": "Tudor Fieldhouse, before and after",
+   "pitch": "Rice's gym opened in 1950 and was rebuilt and renamed in 2008. How a mid-century gym became a modern arena without leaving its footprint, and who paid.",
+   "sources": [],
+   "still_to_check": "Opening year, renovation cost and donor from Rice news archives; the research desk's lead came from an encyclopedia."
+  }
+ ]
+}

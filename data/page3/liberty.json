@@ -1,0 +1,140 @@
+{
+ "key": "liberty",
+ "stringer": "Moose",
+ "filed": "2026-12-05",
+ "title": "Forty-Seven Cents on the Lynchburg Dollar",
+ "dek": "Tuition, a champion and a midnight tip, entered in the ledger of a hill town.",
+ "style": {
+  "frame": "ledgerline",
+  "ornament": "✠",
+  "stamp": "Entered at Lynchburg, Va.",
+  "cols": 2,
+  "accent": "#002d62"
+ },
+ "blocks": [
+  {
+   "form": "index",
+   "title": "By the numbers",
+   "items": [
+    {
+     "label": "Annual residential undergraduate tuition at Liberty, 2026-27",
+     "value": "$25,390",
+     "src": "https://www.liberty.edu/student-financial-services/tuition-fees/"
+    },
+    {
+     "label": "With the activity, student center and health fees",
+     "value": "$26,650",
+     "src": "https://www.liberty.edu/student-financial-services/tuition-fees/"
+    },
+    {
+     "label": "Median household income in Lynchburg",
+     "value": "$56,983",
+     "src": "https://censusreporter.org/profiles/16000US5147672-lynchburg-va/"
+    },
+    {
+     "label": "Share of that income a year of tuition and fees would take",
+     "value": "47 percent",
+     "src": "https://www.liberty.edu/student-financial-services/tuition-fees/"
+    },
+    {
+     "label": "Median age in Lynchburg",
+     "value": "29.6",
+     "src": "https://censusreporter.org/profiles/16000US5147672-lynchburg-va/"
+    },
+    {
+     "label": "Average commute in Lynchburg, in minutes",
+     "value": "16.8",
+     "src": "https://censusreporter.org/profiles/16000US5147672-lynchburg-va/"
+    },
+    {
+     "label": "Liberty's record in 2025-26",
+     "value": "26-8",
+     "src": "https://www.liberty.edu/champion/2026/10/05/liberty-mens-basketball-embraces-new-identity-entering-2026-27-season/"
+    },
+    {
+     "label": "In Conference USA play",
+     "value": "17-3",
+     "src": "https://www.liberty.edu/champion/2026/10/05/liberty-mens-basketball-embraces-new-identity-entering-2026-27-season/"
+    },
+    {
+     "label": "Tip time of the 2026-27 opener against High Point in Rock Hill, S.C.",
+     "value": "Midnight",
+     "src": "https://www.liberty.edu/champion/2026/10/05/liberty-mens-basketball-embraces-new-identity-entering-2026-27-season/"
+    }
+   ]
+  },
+  {
+   "form": "cw",
+   "title": "Conventional wisdom",
+   "items": [
+    {
+     "who": "Ritchie McKay",
+     "arrow": "up",
+     "line": "Defending Conference USA regular-season champion for the second straight season.",
+     "src": "https://www.liberty.edu/champion/2026/10/05/liberty-mens-basketball-embraces-new-identity-entering-2026-27-season/"
+    },
+    {
+     "who": "The midnight tip",
+     "arrow": "flat",
+     "line": "Nov. 2, Rock Hill. Somewhere a residence hall director is drafting an exception.",
+     "src": "https://www.liberty.edu/champion/2026/10/05/liberty-mens-basketball-embraces-new-identity-entering-2026-27-season/"
+    },
+    {
+     "who": "Lynchburg households",
+     "arrow": "down",
+     "line": "The median one earns $56,983 a year. The school on the hill charges $26,650 in tuition and fees before a single meal.",
+     "src": "https://censusreporter.org/profiles/16000US5147672-lynchburg-va/"
+    },
+    {
+     "who": "Delaware",
+     "arrow": "flat",
+     "line": "Assigned as the rival. Has not yet been told what for."
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Lynchburg Tribune want ads",
+   "items": [
+    {
+     "head": "Wanted",
+     "text": "Alarm clock rated for a midnight tip-off. Must also be rated for a 7:50 class."
+    },
+    {
+     "head": "For rent",
+     "text": "Room near campus, quiet, mountain view. Curfew enforced by the landlord's mother."
+    },
+    {
+     "head": "Lost",
+     "text": "One hustle stat, last seen being argued into a win. Return to the box score."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Green-ruled accountant's paper behind the index, with the 47 percent circled in red pencil.",
+  "A Blue Ridge silhouette along the foot of the page in navy, faint enough to read through.",
+  "Clock hands at twelve as the cw ornament for the week of the midnight opener."
+ ],
+ "pitches": [
+  {
+   "beat": "anti-corruption",
+   "headline": "After the Clery fine: what Liberty reports now",
+   "pitch": "The Department of Education fined Liberty over Clery Act campus-safety reporting violations in 2024, reported at $14 million. Two years on, what changed in how the university reports crimes and handles complaints. Ours because the arena sits on the same campus.",
+   "sources": [
+    "https://www.ed.gov/news/press-releases/us-department-education-imposes-historic-14-million-fine-against-liberty-university-clery-act-violations"
+   ],
+   "still_to_check": "The amount, date and findings from the Education Department release (its firewall blocked our fetcher); Liberty's latest Annual Security Report."
+  },
+  {
+   "beat": "community",
+   "headline": "Lynchburg's biggest landlord question",
+   "pitch": "Lynchburg's median household income is $56,983 and its median age is 29.6. How a university this size shapes rents, wages and the city budget, told from the neighborhoods below the mountain.",
+   "sources": [
+    "https://censusreporter.org/profiles/16000US5147672-lynchburg-va/",
+    "https://www.liberty.edu/student-financial-services/tuition-fees/"
+   ],
+   "still_to_check": "Liberty's property tax exemptions and city payments in lieu of taxes, from Lynchburg assessor records."
+  }
+ ]
+}

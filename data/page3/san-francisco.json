@@ -1,0 +1,109 @@
+{
+ "key": "san-francisco",
+ "stringer": "Beppe",
+ "filed": "2026-12-05",
+ "title": "Undefeated, Untied and Staying Home",
+ "dek": "Seventy-five years ago a team from this hill turned down a bowl game rather than leave two teammates behind.",
+ "style": {
+  "frame": "ledgerline",
+  "ornament": "§",
+  "stamp": "Uninvited, 1951",
+  "cols": 2,
+  "accent": "#00543c"
+ },
+ "blocks": [
+  {
+   "form": "quote",
+   "title": "The 1951 Dons",
+   "text": "If Ollie and Burl didn't go, none of us were going.",
+   "by": "Bill Henneberry, backup quarterback, recalling the Orange Bowl's offer, in USF Magazine",
+   "src": "https://www.usfca.edu/magazine/may-2026/features/a-story-for-the-ages",
+   "note": "The condition, as coach Joe Kuharich put it: only the white players could go. The team said no."
+  },
+  {
+   "form": "timeline",
+   "title": "Six dates on the Hilltop",
+   "items": [
+    {
+     "year": "1951",
+     "text": "The Dons go 9-0, are ranked 13th and turn down an Orange Bowl bid that would have left Ollie Matson and Burl Toler at home.",
+     "src": "https://www.usfca.edu/magazine/may-2026/features/a-story-for-the-ages"
+    },
+    {
+     "year": "1951",
+     "text": "Football folds right after the season. Without bowl money the university cannot cover a budget of about $70,000 a year.",
+     "src": "https://www.usfca.edu/magazine/may-2026/features/a-story-for-the-ages"
+    },
+    {
+     "year": "1958",
+     "text": "War Memorial Gym opens on the Hilltop. It is dedicated to USF alumni who died in World War II, Korea and Vietnam.",
+     "src": "https://usfdons.com/facilities/war-memorial-at-the-sobrato-center/20"
+    },
+    {
+     "year": "1965",
+     "text": "Burl Toler begins 25 seasons as an NFL official, the league's first Black football official.",
+     "src": "https://www.usfca.edu/magazine/may-2026/features/a-story-for-the-ages"
+    },
+    {
+     "year": "1966-67",
+     "text": "The San Francisco Warriors move into the gym, briefly.",
+     "src": "https://usfdons.com/facilities/war-memorial-at-the-sobrato-center/20"
+    },
+    {
+     "year": "1982",
+     "text": "CBS airs its first national college basketball broadcast from War Memorial: USF against Georgia.",
+     "src": "https://usfdons.com/facilities/war-memorial-at-the-sobrato-center/20"
+    }
+   ]
+  },
+  {
+   "form": "list",
+   "title": "Things the Hilltop does not need explained",
+   "items": [
+    {
+     "text": "Eleven starters on that 1951 team were drafted into the NFL. Three of them, Gino Marchetti, Ollie Matson and Bob St. Clair, went to the Hall of Fame.",
+     "src": "https://www.usfca.edu/magazine/may-2026/features/a-story-for-the-ages"
+    },
+    {
+     "text": "Burl Toler also became San Francisco's first Black secondary school principal.",
+     "src": "https://www.usfca.edu/magazine/may-2026/features/a-story-for-the-ages"
+    },
+    {
+     "text": "The gym named for the dead of three wars seats 5,300 on a winter night.",
+     "src": "https://usfdons.com/facilities/war-memorial-at-the-sobrato-center/20"
+    },
+    {
+     "text": "Fog is not weather up here. It is the roof over the roof."
+    },
+    {
+     "text": "Santa Clara is down the 101, and is welcome to stay there."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Set the Henneberry line big, in green, like a bronze plaque on the gym wall, with 1951 cast in the corner.",
+  "A fog gradient across the top of the page that thins as you read down.",
+  "Football laces as the section rule, the only football this campus has fielded since 1951."
+ ],
+ "pitches": [
+  {
+   "beat": "social-justice",
+   "headline": "The bowl that says it never asked",
+   "pitch": "USF's 1951 team says the Orange Bowl offered a bid on condition that its two Black stars stay home; the bowl's organizers have called the story false. Put the documents side by side, 75 years on, and let readers see who has the paper trail.",
+   "sources": [
+    "https://www.usfca.edu/magazine/may-2026/features/a-story-for-the-ages"
+   ],
+   "still_to_check": "The Orange Bowl's 2016 denial in its own words; Jet magazine and broadcast reports cited by USF; Kuharich's statements in 1951 papers."
+  },
+  {
+   "beat": "arena",
+   "headline": "War Memorial at 70",
+   "pitch": "The gym turns 70 in 2028. It has housed an NBA team, a CBS first and the program that came back after 1982's shutdown. A building-history piece for the anniversary.",
+   "sources": [
+    "https://usfdons.com/facilities/war-memorial-at-the-sobrato-center/20"
+   ],
+   "still_to_check": "Original cost and architect from USF archives; the Sobrato renovation's scope and gift."
+  }
+ ]
+}

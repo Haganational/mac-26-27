@@ -1,0 +1,118 @@
+{
+ "key": "illinois-state",
+ "stringer": "Delphine",
+ "filed": "2026-12-05",
+ "title": "Perfectly Normal: The Judges' Protocol",
+ "dek": "Kiki Takahashi marks Normal on execution, artistry and whether anybody stuck the landing.",
+ "style": {
+  "frame": "box",
+  "ornament": "◆",
+  "stamp": "Marks are final. Bradley: 0.0",
+  "cols": 2,
+  "accent": "#ce1126"
+ },
+ "blocks": [
+  {
+   "form": "bars",
+   "title": "Required elements, by size",
+   "note": "At its biggest, the circus crowd would fill two-thirds of the arena. The panel finds this well executed.",
+   "items": [
+    {
+     "label": "Residents of Normal",
+     "value": 53569,
+     "show": "53,569",
+     "src": "https://censusreporter.org/profiles/16000US1753234-normal-il/"
+    },
+    {
+     "label": "Seats in the arena the Redbirds moved into in January 1989",
+     "value": 10500,
+     "show": "10,500",
+     "src": "https://news.illinoisstate.edu/2022/04/then-and-now-horton-field-house/"
+    },
+    {
+     "label": "Crowd the Gamma Phi Circus draws there each April, at its biggest",
+     "value": 7000,
+     "show": "Up to 7,000",
+     "src": "https://traditions.illinoisstate.edu/traditions/gamma-phi/"
+    }
+   ]
+  },
+  {
+   "form": "list",
+   "title": "Bonuses and deductions",
+   "items": [
+    {
+     "text": "Plus 1.0, difficulty. The Gamma Phi Circus dates to 1926 and is, the university says, the oldest collegiate circus in the United States and one of only two still in existence. The panel has waited a whole career to score a trapeze.",
+     "src": "https://traditions.illinoisstate.edu/traditions/gamma-phi/"
+    },
+    {
+     "text": "Plus 0.5, choreography. It began when the athletic director, Clifford \"Pop\" Horton, organized students to tumble and build pyramids at football and basketball games.",
+     "src": "https://traditions.illinoisstate.edu/traditions/gamma-phi/"
+    },
+    {
+     "text": "Plus 0.5, costume. It became the Gamma Phi fraternity in 1929 and Gamma Phi Circus in 1931, and it is Greek in name only. It is a program of the College of Applied Science and Technology.",
+     "src": "https://traditions.illinoisstate.edu/traditions/gamma-phi/"
+    },
+    {
+     "text": "Plus 0.5, degree of local difficulty. Bloomington-Normal's circus history goes back to the 1880s, and for decades the towns were the winter home of nationally known performers.",
+     "src": "https://traditions.illinoisstate.edu/traditions/gamma-phi/"
+    },
+    {
+     "text": "Plus 0.5, held landing. Basketball left Horton Field House, opened in 1963 and named for Pop Horton, when the new arena was finished in January 1989.",
+     "src": "https://news.illinoisstate.edu/2022/04/then-and-now-horton-field-house/"
+    },
+    {
+     "text": "Plus 1.0, originality. The university's news site signs off as \"Illinois' first public university.\" The panel accepts the claim as submitted.",
+     "src": "https://news.illinoisstate.edu/2022/04/then-and-now-horton-field-house/"
+    },
+    {
+     "text": "Base value, for reference. Coach Ryan Pedon's base salary under his 2025 extension is $550,000. The panel's marks are supplied free.",
+     "src": "https://www.wglt.org/local-news/2025-05-01/isu-extends-mens-basketball-coach-ryan-pedons-contract-through-2029-30-season"
+    },
+    {
+     "text": "Minus 1.0, Bradley. No element is specified. The deduction is standing."
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "Center court during a timeout. The Redbird mascot balances on one foot at the free-throw line, wings out. Far above, a circus aerialist hangs by her knees from a trapeze bar, arms out the same way, and the whole crowd is looking up.",
+   "caption": "\"The circus isn't until April. She's just keeping her hand in.\""
+  }
+ ],
+ "design_ideas": [
+  "Set the page as a skating protocol sheet: monospaced columns, the plus and minus marks pulled into a right-hand column, a boxed total at the foot in Redbird red.",
+  "Circus-poster wood type for the single word 'Normal' in the title, the one loud thing on a quiet almanac sheet.",
+  "Fill the bars with red-and-white big-top stripes, so the arena and the circus crowd read as two tents of different sizes.",
+  "On Bradley weeks the standing deduction grows by a tenth, and the sheet prints the running total since the page began."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "What ten years of a credit union's name cost",
+   "pitch": "The arena the Redbirds opened in January 1989 now carries a credit union's name. Illinois State is a public university, so the naming contract is a public record. Get it, and report the price, the escape clauses and where the money goes.",
+   "sources": [
+    "https://news.illinoisstate.edu/2022/04/then-and-now-horton-field-house/"
+   ],
+   "still_to_check": "Contract value and term via an Illinois FOIA request, how the revenue is split between athletics and the general fund."
+  },
+  {
+   "beat": "community",
+   "headline": "The plant that came back",
+   "pitch": "Normal lost its Mitsubishi plant in 2016 and saw an electric-vehicle maker buy the building the next year. Measure what the town gave to land it and what it got, and how a factory town inside a college town has changed who fills the arena.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Normal,_Illinois"
+   ],
+   "still_to_check": "Tax abatement terms and whether hiring targets were met, current employment, the company's ties to Redbird athletics."
+  },
+  {
+   "beat": "local-sports",
+   "headline": "The other team with a home date: a college circus",
+   "pitch": "The Gamma Phi Circus has been tumbling at Illinois State since 1929. Spend a week with the student performers, who train as hard as the scholarship athletes and get none of the scholarship.",
+   "sources": [
+    "https://traditions.illinoisstate.edu/traditions/gamma-phi/"
+   ],
+   "still_to_check": "Where and when it performs, its budget and funding, injury and insurance arrangements."
+  }
+ ]
+}

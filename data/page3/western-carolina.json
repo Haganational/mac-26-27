@@ -1,0 +1,107 @@
+{
+ "key": "western-carolina",
+ "stringer": "Cricket",
+ "filed": "2026-12-05",
+ "title": "The Census Taker Came to Cullowhee",
+ "dek": "Up the mountain road, past the river and into the fog, with a clipboard.",
+ "style": {
+  "frame": "tape",
+  "ornament": "☙",
+  "stamp": "Elevation: high. Visitors: winded",
+  "cols": 1,
+  "accent": "#592c88"
+ },
+ "blocks": [
+  {
+   "form": "cartoon",
+   "scene": "A Census worker in a rain jacket stands at the edge of a fog bank on a mountain road, clipboard in hand, as a single purple Catamount sign glows through the mist.",
+   "caption": "\"I counted 7,973. I believe at least four of them were clouds.\""
+  },
+  {
+   "form": "index",
+   "title": "Cullowhee, by count",
+   "items": [
+    {
+     "label": "People in the Cullowhee census-designated place",
+     "value": "7,973",
+     "src": "https://censusreporter.org/profiles/16000US3715880-cullowhee-nc/"
+    },
+    {
+     "label": "Median age",
+     "value": "21.0",
+     "src": "https://censusreporter.org/profiles/16000US3715880-cullowhee-nc/"
+    },
+    {
+     "label": "Median value of a home",
+     "value": "$382,300",
+     "src": "https://censusreporter.org/profiles/16000US3715880-cullowhee-nc/"
+    },
+    {
+     "label": "Median household income",
+     "value": "$35,929",
+     "src": "https://censusreporter.org/profiles/16000US3715880-cullowhee-nc/"
+    },
+    {
+     "label": "Share of residents below the poverty line, in a town whose median age is 21",
+     "value": "45.8 percent",
+     "src": "https://censusreporter.org/profiles/16000US3715880-cullowhee-nc/"
+    },
+    {
+     "label": "Veterans",
+     "value": "289",
+     "src": "https://censusreporter.org/profiles/16000US3715880-cullowhee-nc/"
+    },
+    {
+     "label": "Tim Craft's season as head coach, counting this one",
+     "value": "third",
+     "src": "https://catamountsports.com/news/2026/8/11/mens-basketball-mens-basketball-unveils-2026-27-schedule.aspx"
+    }
+   ],
+   "note": "Census 2024 five-year estimates. A college-age population pulls the poverty figure up. The housing figure needs no help."
+  },
+  {
+   "form": "list",
+   "title": "How to win in Cullowhee, a visitor's guide",
+   "items": [
+    {
+     "text": "Leave early. Then leave earlier than that."
+    },
+    {
+     "text": "Bring the good tires and a sweater for the fog, which does not care who has the ball."
+    },
+    {
+     "text": "Do not ask where the town is. You are standing in it."
+    },
+    {
+     "text": "Do not make eye contact with the Tuckasegee. It has seen better teams than yours go down the river."
+    },
+    {
+     "text": "Accept that the home crowd took the same road and is not tired."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "A soft gray fog gradient across the top of the page that thins as the reader scrolls down.",
+  "Topographic contour lines behind the index, with the Ramsey Center marked as the summit.",
+  "Masking tape in Catamount purple holding the cartoon to the page like a ranger-station notice."
+ ],
+ "pitches": [
+  {
+   "beat": "social-justice",
+   "headline": "$382,300 houses, $35,929 households",
+   "pitch": "Cullowhee's median home value is more than ten times its median household income. Who can afford to live near a public university in the mountains, and what that means for staff, students and the families who were there first.",
+   "sources": [
+    "https://censusreporter.org/profiles/16000US3715880-cullowhee-nc/"
+   ],
+   "still_to_check": "Jackson County housing data, WCU staff housing programs and rental market figures."
+  },
+  {
+   "beat": "arena",
+   "headline": "The Lair, in the music video",
+   "pitch": "Western Carolina's Ramsey Center is said to appear in a Bon Jovi video from the 1980s. Track down the shoot, who was there and what the building was like in its first year.",
+   "sources": [],
+   "still_to_check": "Confirm the video and the shoot date from WCU archives or the Western Carolinian student paper."
+  }
+ ]
+}

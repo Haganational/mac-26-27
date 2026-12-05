@@ -1,0 +1,104 @@
+{
+ "key": "csun",
+ "stringer": "Koa",
+ "filed": "2026-12-05",
+ "title": "The Valley Tape, Side A",
+ "dek": "The Matadors on heavy rotation, recorded in the Valley and played loud enough to reach the 405.",
+ "style": {
+  "frame": "tape",
+  "ornament": "●",
+  "stamp": "Dubbed in Northridge",
+  "cols": 2,
+  "accent": "#CE1126"
+ },
+ "blocks": [
+  {
+   "form": "cw",
+   "title": "Valley wisdom",
+   "items": [
+    {
+     "who": "The Matadome",
+     "arrow": "up",
+     "line": "Has answered to Matador Gym, Northridge Gym, SFVSC Gym and KPE100. Like any good Valley act, it kept changing the name until one stuck.",
+     "src": "https://gomatadors.com/news/2013/10/9/10_9_2013_607"
+    },
+    {
+     "who": "The 405",
+     "arrow": "down",
+     "line": "It is the 405."
+    },
+    {
+     "who": "Kansas, 2001",
+     "arrow": "down",
+     "line": "Northridge's first NCAA tournament game, in Dayton, ended 99-75 after a 17-0 Kansas run before halftime. The Valley has filed it under experience.",
+     "src": "https://www2.kusports.com/news/2001/mar/17/csn_too_tentative/"
+    },
+    {
+     "who": "Everyone over the hill",
+     "arrow": "flat",
+     "line": "Still thinks the Valley is a punch line. More for us."
+    }
+   ]
+  },
+  {
+   "form": "talk",
+   "title": "Liner notes: the quad",
+   "paras": [
+    "The earthquake of Jan. 17, 1994, cost the campus about $400 million. A parking structure was completely destroyed. The east and west wings of the Oviatt Library, the South Library and the Fine Arts building came down, and of those only the library wings were rebuilt.",
+    "Classes went on anyway, in rented bungalows and at 25 off-campus locations, among them UCLA, Pierce College and Los Angeles City College. Where no classroom was ready, professors taught on the lawn, in their homes and in their SUVs. The Valley has never been precious about where it does its work."
+   ],
+   "sources": [
+    "https://sundial.csun.edu/2014/01/former-and-current-csun-administrators-remember-the-1994-northridge-earthquake-aftermath"
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "Back page of the Northridge Ledger",
+   "items": [
+    {
+     "head": "For trade",
+     "text": "One mixtape, \"Matadors, Vol. 3.\" Nobody else has heard it. That is the selling point."
+    },
+    {
+     "head": "Wanted",
+     "text": "National television window, any night. Will also accept regional. Will also accept being mentioned."
+    },
+    {
+     "head": "Reward",
+     "text": "For the return of forty minutes, last seen northbound near the top of the pass. Owner has stopped hoping and is merely curious."
+    },
+    {
+     "head": "Notice",
+     "text": "The Valley is in Los Angeles. This has been checked. Please stop asking at parties."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Lay the page out as a cassette J-card: spine title, Side A and Side B track lists, block titles in ballpoint handwriting over the Pyramid Press bluewash.",
+  "The tape frame as actual splicing tape in Matador red, with one corner curling.",
+  "A freeway-sign green tab for the 405 entry whose arrow never changes, whatever the team does.",
+  "Flip the stamp to 'Side B' the night after a loss and print the wisdom arrows as rewind and fast-forward glyphs."
+ ],
+ "pitches": [
+  {
+   "beat": "architecture",
+   "headline": "The Fine Arts building the earthquake took",
+   "pitch": "The 1994 Northridge earthquake did about $400 million in damage to the campus, and the Fine Arts building was among those demolished and never rebuilt. Tell the story of the building the Valley lost, who designed it, what replaced it and whether anything of it was saved.",
+   "sources": [
+    "https://sundial.csun.edu/2014/01/former-and-current-csun-administrators-remember-the-1994-northridge-earthquake-aftermath"
+   ],
+   "still_to_check": "The architect (a research lead says Richard Neutra; unconfirmed); year it opened and was demolished; what stands on the site; whether drawings or fragments survive; the university archivist."
+  },
+  {
+   "beat": "arena",
+   "headline": "The gym that outlived the garage next door",
+   "pitch": "The Matadome opened in 1962 and has gone by at least four other names. In January 1994 a parking structure on campus was completely destroyed. The gym is still the home floor. A profile of the league's quietest survivor, with the people who saw the campus that morning and the teams that practiced through the rebuild.",
+   "sources": [
+    "https://gomatadors.com/news/2013/10/9/10_9_2013_607",
+    "https://sundial.csun.edu/2014/01/former-and-current-csun-administrators-remember-the-1994-northridge-earthquake-aftermath"
+   ],
+   "still_to_check": "Opening date; what damage the Matadome itself took and when it reopened; where the 1993-94 teams finished their seasons; current capacity, its new naming deal and any plan to replace the building."
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "key": "fairleigh-dickinson",
+ "stringer": "Gus",
+ "filed": "2026-12-05",
+ "title": "Three Hundred Sixty-Third of 363",
+ "dek": "The Knights were the shortest team in Division I by one measure, and Purdue still had to look up.",
+ "style": {
+  "frame": "double",
+  "ornament": "♦",
+  "stamp": "Columbus, March 17, 2023",
+  "cols": 2,
+  "accent": "#002D62"
+ },
+ "blocks": [
+  {
+   "form": "cw",
+   "title": "Conventional wisdom, March 2023",
+   "items": [
+    {
+     "who": "Fairleigh Dickinson",
+     "arrow": "up",
+     "line": "63-58 over top-seeded Purdue in Columbus. Sixteen beats one, for the first time since UMBC did it to Virginia in 2018.",
+     "src": "https://www.si.com/college/2023/03/18/fairleigh-dickinson-purdue-upset-ncaa-tournament"
+    },
+    {
+     "who": "Effective height",
+     "arrow": "down",
+     "line": "FDU ranked 363rd of 363 Division I teams. The scoreboard does not have a column for it.",
+     "src": "https://www.si.com/college/2023/03/18/fairleigh-dickinson-purdue-upset-ncaa-tournament"
+    },
+    {
+     "who": "The point spread",
+     "arrow": "down",
+     "line": "Purdue by 23.5. Teaneck took the five.",
+     "src": "https://www.si.com/college/2023/03/18/fairleigh-dickinson-purdue-upset-ncaa-tournament"
+    },
+    {
+     "who": "Purdue's big man",
+     "arrow": "flat",
+     "line": "Twenty-one points and 15 rebounds, the lone bright spot, and a long bus ride home.",
+     "src": "https://www.si.com/college/2023/03/18/fairleigh-dickinson-purdue-upset-ncaa-tournament"
+    },
+    {
+     "who": "UMBC",
+     "arrow": "flat",
+     "line": "Five years as the only answer to the trivia question. Now it shares the card."
+    }
+   ]
+  },
+  {
+   "form": "index",
+   "title": "Teaneck, measured",
+   "items": [
+    {
+     "label": "Residents of Teaneck Township",
+     "value": "41,876",
+     "src": "https://censusreporter.org/profiles/06000US3400372360-teaneck-township-bergen-county-nj/"
+    },
+    {
+     "label": "Share born outside the United States",
+     "value": "27.1 percent",
+     "src": "https://censusreporter.org/profiles/06000US3400372360-teaneck-township-bergen-county-nj/"
+    },
+    {
+     "label": "Share of adults with at least a bachelor's degree",
+     "value": "57.2 percent",
+     "src": "https://censusreporter.org/profiles/06000US3400372360-teaneck-township-bergen-county-nj/"
+    },
+    {
+     "label": "Median household income",
+     "value": "$144,075",
+     "src": "https://censusreporter.org/profiles/06000US3400372360-teaneck-township-bergen-county-nj/"
+    },
+    {
+     "label": "Average commute, in minutes, mostly toward a bridge",
+     "value": "34.4",
+     "src": "https://censusreporter.org/profiles/06000US3400372360-teaneck-township-bergen-county-nj/"
+    },
+    {
+     "label": "Points by which the books favored Purdue",
+     "value": "23.5",
+     "src": "https://www.si.com/college/2023/03/18/fairleigh-dickinson-purdue-upset-ncaa-tournament"
+    },
+    {
+     "label": "Points by which Purdue lost",
+     "value": "5",
+     "src": "https://www.si.com/college/2023/03/18/fairleigh-dickinson-purdue-upset-ncaa-tournament"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A chessboard. Every black piece is a pawn. On the white side stands a single enormous king in Purdue gold, so big he takes up three squares and cannot move.",
+   "caption": "\"Nobody mentioned the pawns could all move at once.\""
+  }
+ ],
+ "design_ideas": [
+  "A navy-and-white chessboard border, one square per point of the final margin, five in gold.",
+  "A height chart down the margin, like a doorframe in a kitchen, with a pencil mark at 363.",
+  "On March 17 each year, swap the stamp to read '16 over 1' and set the ornament in gold."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "A Teaneck gym with a Bogota name",
+   "pitch": "The Knights now play in the Bogota Savings Bank Center. How the naming deal was struck, what it pays and what happened to the old name,.",
+   "sources": [
+    "https://fduknights.com/sports/mens-basketball/coaches"
+   ],
+   "still_to_check": "Deal terms, date and the prior arena name from FDU and the bank."
+  },
+  {
+   "beat": "local-sports",
+   "headline": "Where the shortest team went",
+   "pitch": "Three seasons after Columbus, where are the Knights who beat Purdue, and what did the upset buy FDU in applications, money and schedule? Ours because the NEC upset is the league's best story.",
+   "sources": [
+    "https://www.si.com/college/2023/03/18/fairleigh-dickinson-purdue-upset-ncaa-tournament"
+   ],
+   "still_to_check": "Admissions and giving figures from FDU; roster outcomes from FDU athletics."
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "key": "georgia-southern",
+ "stringer": "Bubba Jo",
+ "filed": "2026-12-05",
+ "title": "Swatting Season in Statesboro",
+ "dek": "Notes from Bulloch County, where defense starts at the eyebrows.",
+ "style": {
+  "frame": "scallop",
+  "ornament": "✠",
+  "stamp": "Gnat line: south of here",
+  "accent": "#011e41"
+ },
+ "blocks": [
+  {
+   "form": "cartoon",
+   "scene": "A Georgia Southern guard crouches in a defensive stance, arms wide, while a cloud of gnats hovers in front of his face. On the bench an assistant diagrams the swarm on a clipboard as a 2-3 zone.",
+   "caption": "\"Finally, somebody on this team who rotates.\""
+  },
+  {
+   "form": "cw",
+   "title": "Conventional wisdom",
+   "items": [
+    {
+     "who": "Charlie Henry",
+     "arrow": "up",
+     "line": "Extended in March 2026 through the 2029-30 season. In Statesboro that counts as a long engagement.",
+     "src": "https://gseagles.com/news/2026/3/26/mens-basketball-henry-inks-extension-to-remain-with-georgia-southern-through-2030"
+    },
+    {
+     "who": "Jon Cremins",
+     "arrow": "down",
+     "line": "An Eagles assistant for two seasons, 2018-20. Now head coach at Georgia State. Statesboro has noted the forwarding address.",
+     "src": "https://sunbeltsports.org/news/2026/6/8/sun-belt-welcomes-three-new-mens-basketball-coaches-for-2026-27-campaign.aspx"
+    },
+    {
+     "who": "The 10 seed",
+     "arrow": "up",
+     "line": "Georgia Southern beat No. 11 Old Dominion 88-84 in the second round of last season's Sun Belt Tournament.",
+     "src": "https://odusports.com/staff/mike-jones-1"
+    },
+    {
+     "who": "Old Dominion's 45",
+     "arrow": "flat",
+     "line": "An ODU guard set a tournament record with 45 points in that game and went home anyway. Statesboro sends its regards.",
+     "src": "https://odusports.com/staff/mike-jones-1"
+    },
+    {
+     "who": "Jonesboro",
+     "arrow": "flat",
+     "line": "Hosts the Eagles on Dec. 19. The gnats will not make the trip. Neither will the excuses.",
+     "src": "https://astateredwolves.com/news/2026/8/21/mens-basketball-a-state-mens-basketball-announces-2026-27-non-conference-schedule.aspx"
+    }
+   ]
+  },
+  {
+   "form": "list",
+   "title": "Things a Statesboro rookie learns",
+   "items": [
+    {
+     "text": "That the median age here is 22.6, so the 30-year-old in the student section is probably somebody's adviser.",
+     "src": "https://censusreporter.org/profiles/16000US1373256-statesboro-ga/"
+    },
+    {
+     "text": "That you blow, never swat. Swatting only encourages them."
+    },
+    {
+     "text": "That the Census puts the poverty rate at 36.0 percent, which is not a joke and is not one here.",
+     "src": "https://censusreporter.org/profiles/16000US1373256-statesboro-ga/"
+    },
+    {
+     "text": "That in-state tuition ran $5,610 for 2024-25, before fees, and the fees are where the bill bites.",
+     "src": "https://www.usg.edu/fiscal_affairs/assets/fiscal_affairs/documents/tuition_and_fees/Appendix_1A_-_Undergraduate_Tuition_-_Posting.pdf"
+    },
+    {
+     "text": "That 34,149 people live in Statesboro, and in May every one of them is outnumbered.",
+     "src": "https://censusreporter.org/profiles/16000US1373256-statesboro-ga/"
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Scatter tiny gnat specks along the margins, more of them toward the bottom of the page, as if the swarm were drifting in from the cartoon.",
+  "Scalloped edges in Eagle navy, with the cartoon drawn in soft pencil on a cream panel.",
+  "On the night Georgia State visits, flip the stamp to read 'Forwarding address on file.'"
+ ],
+ "pitches": [
+  {
+   "beat": "social-justice",
+   "headline": "A 36 percent poverty rate in a university town",
+   "pitch": "Census puts Statesboro's poverty rate at 36.0 percent and its median age at 22.6. Separate the student effect from the town's own poverty and find out who the university, the town's big employer, is and is not lifting.",
+   "sources": [
+    "https://censusreporter.org/profiles/16000US1373256-statesboro-ga/"
+   ],
+   "still_to_check": "Poverty rate excluding college students; Bulloch County wage data; Georgia Southern's own local-hiring numbers."
+  },
+  {
+   "beat": "arena",
+   "headline": "The Hill's first full seasons",
+   "pitch": "Georgia Southern moved into the Hill Convocation Center, named for the late state senator Jack Hill and Ruth Ann Hill. What the building cost, who paid, and what happened to Hanner Fieldhouse.",
+   "sources": [
+    "https://gseagles.com/news/2026/3/26/mens-basketball-henry-inks-extension-to-remain-with-georgia-southern-through-2030"
+   ],
+   "still_to_check": "Opening date, cost and funding sources from Georgia Southern news releases and Board of Regents minutes; Hanner's current use."
+  }
+ ]
+}

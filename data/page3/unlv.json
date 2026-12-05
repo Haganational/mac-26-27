@@ -1,0 +1,127 @@
+{
+ "key": "unlv",
+ "stringer": "Tuck",
+ "filed": "2026-12-05",
+ "title": "Held Over at the Thomas & Mack",
+ "dek": "Vanessa Cruz has the good seats and some notes on the house, which has never once gone dark for long.",
+ "style": {
+  "frame": "ticket",
+  "ornament": "♦",
+  "stamp": "One night only. Again tomorrow.",
+  "accent": "#CF0A2C"
+ },
+ "blocks": [
+  {
+   "form": "superlatives",
+   "title": "The playbill",
+   "items": [
+    {
+     "award": "Best opening night",
+     "who": "Dec. 16, 1983",
+     "line": "The building's gala, billed as Christmas With Class, brought out Frank Sinatra, Dean Martin and Diana Ross. The building cost nearly $30 million and has been trying to live up to the guest list since.",
+     "src": "https://www.thomasandmack.com/history/"
+    },
+    {
+     "award": "Longest-running headliner",
+     "who": "Jerry Tarkanian",
+     "line": "Head coach, 1973 through 1992: 509-105, no losing seasons, 12 NCAA tournaments, nine of them in a row, and four Final Fours. In 2005 the university announced it would put his name on the floor.",
+     "src": "https://www.unlv.edu/news/release/unlv-honor-coach-jerry-tarkanian"
+    },
+    {
+     "award": "Best closing number",
+     "who": "The 1990 Rebels",
+     "line": "UNLV 103, Duke 73, which the university called the highest margin of victory in championship game history.",
+     "src": "https://www.unlv.edu/news/release/unlv-honor-coach-jerry-tarkanian"
+    },
+    {
+     "award": "Best guest appearance",
+     "who": "Kareem Abdul-Jabbar",
+     "line": "Broke the NBA's all-time scoring record in this building on April 5, 1985, against the Utah Jazz. The Rebels were not consulted and did not object.",
+     "src": "https://www.thomasandmack.com/history/"
+    },
+    {
+     "award": "Best supporting act",
+     "who": "The National Finals Rodeo",
+     "line": "First rode in on Dec. 7, 1985, and signed a 10-year extension in January 2001. The Rebels share a stage with bulls and keep their opinions to themselves.",
+     "src": "https://www.thomasandmack.com/history/"
+    }
+   ]
+  },
+  {
+   "form": "cw",
+   "title": "Who's hot on the marquee",
+   "items": [
+    {
+     "who": "Josh Pastner",
+     "arrow": "flat",
+     "line": "Working a five-year, $4.8 million deal reported as backloaded and heavy on incentives, with a $250,000 base. The rest of the salary is billed as media and appearances, which in this town is a real job.",
+     "src": "https://www.si.com/college/unlv/basketball/josh-pastner-backloaded-incentive-laden-5-year-contract-unlv"
+    },
+    {
+     "who": "NBA Summer League",
+     "arrow": "up",
+     "line": "Drew more than 100,000 in July 2017, an attendance record. The building does good business when the home team is on vacation.",
+     "src": "https://www.thomasandmack.com/history/"
+    },
+    {
+     "who": "The debate stage",
+     "arrow": "flat",
+     "line": "Hosted the final presidential debate of 2016, on Oct. 19. It was not the best show the building has put on.",
+     "src": "https://www.thomasandmack.com/history/"
+    },
+    {
+     "who": "Basketball capacity",
+     "arrow": "up",
+     "line": "18,776, by the arena's count, against 19,522 for boxing. The fights get the extra seats. The Rebels get the season.",
+     "src": "https://www.thomasandmack.com/history/"
+    },
+    {
+     "who": "Metro and ICE",
+     "arrow": "down",
+     "line": "Las Vegas police signed a formal agreement to collaborate with ICE. A town that made its name welcoming strangers has booked the one act that turns them away.",
+     "src": "https://www.reviewjournal.com/news/politics-and-government/metros-formal-agreement-to-collaborate-with-ice-signed-3387178"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "The tunnel under the Thomas & Mack in early December. A rodeo clown in full paint and a basketball team manager carrying a ball bag stand nose to nose, each holding a schedule.",
+   "caption": "\"Says here you've got the building until Christmas. Says here so do we.\""
+  }
+ ],
+ "design_ideas": [
+  "A marquee header: the title in chase-light bulbs across the top of a ticket stub, two bulbs burned out, with the Pit Report's aged stock showing through like a sun-faded playbill in a casino display case.",
+  "Print the superlatives as a cast list with dotted leaders, role on the left and name on the right, in scarlet and gray, with the opening-night gala billed at the top in marquee type.",
+  "A small towel in the corner of the page with a bite taken out of it. No caption. The town will know.",
+  "Recurring gag: a 'held over' banner that goes up across the stamp after any three-game winning streak and a 'dark tonight' card after a loss."
+ ],
+ "pitches": [
+  {
+   "beat": "social-justice",
+   "headline": "Metro signed with ICE. Who works the building on game night?",
+   "pitch": "Las Vegas police have a formal agreement to collaborate with ICE. The Thomas & Mack runs on concession, cleaning and event crews, and a careful piece on what the agreement has changed for the people who staff Rebel games and for UNLV students belongs on our social justice beat.",
+   "sources": [
+    "https://www.reviewjournal.com/news/politics-and-government/metros-formal-agreement-to-collaborate-with-ice-signed-3387178"
+   ],
+   "still_to_check": "The agreement's model and date, arrest and detainer numbers since signing, UNLV's own policy on immigration enforcement on campus, and workers willing to speak with protection."
+  },
+  {
+   "beat": "anti-corruption",
+   "headline": "A $250,000 base and the rest from somewhere: reading Pastner's contract",
+   "pitch": "Josh Pastner's five-year, $4.8 million deal is reported as backloaded and incentive-heavy, with a $250,000 base and the balance from media and appearance money, reaching $1 million this season. Where the non-base money comes from at a public university is a plain public-records story.",
+   "sources": [
+    "https://www.si.com/college/unlv/basketball/josh-pastner-backloaded-incentive-laden-5-year-contract-unlv"
+   ],
+   "still_to_check": "The contract itself, the source of the media and appearance payments, incentive triggers and buyout terms."
+  },
+  {
+   "beat": "arena",
+   "headline": "Rodeo in December, Summer League in July, Rebels in between",
+   "pitch": "The Thomas & Mack has hosted the National Finals Rodeo since December 1985 and set an NBA Summer League attendance record in 2017, and it hosts the Mountain West tournament in March. A calendar-and-ledger piece on who gets the dates, who gets the revenue and where the home team ranks among its own building's tenants is an arena story with money in it.",
+   "sources": [
+    "https://www.thomasandmack.com/history/"
+   ],
+   "still_to_check": "Rental and revenue terms for the rodeo and Summer League, how many Rebel home dates are displaced, and the building's maintenance backlog."
+  }
+ ]
+}

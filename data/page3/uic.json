@@ -1,0 +1,145 @@
+{
+ "key": "uic",
+ "stringer": "Delphine",
+ "filed": "2026-12-05",
+ "title": "What Stood at Harrison and Halsted",
+ "dek": "Enzo Moretti, raised on Taylor Street, counts the house at Harrison and Halsted and asks who was counted before it.",
+ "style": {
+  "frame": "rule",
+  "ornament": "§",
+  "stamp": "Counted on Taylor Street",
+  "cols": 2,
+  "accent": "#001e62"
+ },
+ "blocks": [
+  {
+   "form": "index",
+   "title": "The count",
+   "items": [
+    {
+     "label": "Year the University of Illinois leased Navy Pier to teach returning veterans on the G.I. Bill",
+     "value": "1946",
+     "src": "https://today.uic.edu/circle-back-uic-forward/"
+    },
+    {
+     "label": "Length of the pier school's single corridor, as one graduate measured it, in miles",
+     "value": "Five-eighths",
+     "src": "https://today.uic.edu/circle-back-uic-forward/"
+    },
+    {
+     "label": "Acres of the Circle campus along Harrison and Halsted streets",
+     "value": "100",
+     "src": "https://today.uic.edu/circle-back-uic-forward/"
+    },
+    {
+     "label": "Temperature on the day of the ribbon-cutting, Feb. 22, 1965, as one student remembers it, in degrees",
+     "value": "11",
+     "src": "https://today.uic.edu/circle-back-uic-forward/"
+    },
+    {
+     "label": "Year Circle merged with the Medical Center campus to become UIC",
+     "value": "1982",
+     "src": "https://today.uic.edu/circle-back-uic-forward/"
+    },
+    {
+     "label": "Students at UIC by the campus's 50th anniversary, in 2015",
+     "value": "More than 28,000",
+     "src": "https://today.uic.edu/circle-back-uic-forward/"
+    },
+    {
+     "label": "Residents of Chicago",
+     "value": "2,721,326",
+     "src": "https://censusreporter.org/profiles/16000US1714000-chicago-il/"
+    },
+    {
+     "label": "Share of Chicagoans below the poverty line",
+     "value": "16.6 percent",
+     "src": "https://censusreporter.org/profiles/16000US1714000-chicago-il/"
+    },
+    {
+     "label": "A year of in-state tuition and mandatory fees at UIC, 2025-26",
+     "value": "$14,652",
+     "src": "https://www.pb.uillinois.edu/what-we-do/budget-planning-and-analysis/tuition/FY27/1-Student-Costs_2026-02-10.pdf"
+    }
+   ]
+  },
+  {
+   "form": "talk",
+   "title": "Talk of the pier",
+   "paras": [
+    "The University of Illinois first came to Chicago by water, more or less. In 1946 it leased Navy Pier for a two-year Chicago Undergraduate Division, filled with veterans on the G.I. Bill, who finished their degrees downstate in Urbana. One of its graduates calls it the only school that could be sunk by a torpedo. The students called it Harvard on the rocks.",
+    "When the big doors opened in winter to unload ships, the wind came down the corridor to the lockers. Everybody saw everybody, every day. By the account of the people who were there, it was a small campus five-eighths of a mile long."
+   ],
+   "sources": [
+    "https://today.uic.edu/circle-back-uic-forward/"
+   ]
+  },
+  {
+   "form": "timeline",
+   "title": "The bill, in order",
+   "items": [
+    {
+     "year": "1946",
+     "text": "The Chicago Undergraduate Division opens on Navy Pier, a temporary school for returning veterans.",
+     "src": "https://today.uic.edu/circle-back-uic-forward/"
+    },
+    {
+     "year": "1965",
+     "text": "Feb. 22: after a push by Mayor Richard J. Daley, the city's first four-year public university opens with a ribbon-cutting on a campus by Walter Netsch, named for the Circle Interchange.",
+     "src": "https://today.uic.edu/circle-back-uic-forward/"
+    },
+    {
+     "year": "1982",
+     "text": "Chicago Circle merges with the university's Medical Center campus, and UIC takes its name.",
+     "src": "https://today.uic.edu/circle-back-uic-forward/"
+    },
+    {
+     "year": "1990s",
+     "text": "Late in the decade, Netsch's upper walkways come down. The concrete below them stays.",
+     "src": "https://today.uic.edu/circle-back-uic-forward/"
+    },
+    {
+     "year": "2015",
+     "text": "Feb. 22: the ribbon-cutting is reenacted for the 50th anniversary, with a piece of the original ribbon saved by a former ROTC cadet.",
+     "src": "https://today.uic.edu/circle-back-uic-forward/"
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Print a faint street grid of the old neighborhood as an underlayer, with the campus footprint knocked out of it in bare paper.",
+  "Board-marked concrete texture for the block headers, after Netsch, with the Valley Almanac's red held back for a single date: Feb. 22, 1965.",
+  "A thin line drawing of Navy Pier running the length of the talk block, the corridor as the column rule.",
+  "A scrap of ribbon, drawn in flat red, as the tailpiece under the timeline."
+ ],
+ "pitches": [
+  {
+   "beat": "social-justice",
+   "headline": "The five thousand",
+   "pitch": "Building the Circle campus took roughly 800 homes and 200 businesses out of Little Italy and moved about 5,000 people, over marches led by Florence Scala. Six decades after the campus opened, find the families and ask the university what, if anything, it believes it owes them.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/University_of_Illinois_Chicago",
+    "https://en.wikipedia.org/wiki/Hull_House"
+   ],
+   "still_to_check": "Surviving former residents and their descendants, UIC's official acknowledgments, relocation payments made at the time, city council records of the site vote."
+  },
+  {
+   "beat": "architecture",
+   "headline": "Netsch's Circle, half erased",
+   "pitch": "UIC removed the elevated walkways of Walter Netsch's campus in the late 1990s and has been softening the rest since. Walk what remains with people who love it and people who were glad to see it go, and report what is scheduled to come down next.",
+   "sources": [
+    "https://today.uic.edu/circle-back-uic-forward/"
+   ],
+   "still_to_check": "Current campus master plan, any landmark protections, which Netsch buildings face demolition or recladding."
+  },
+  {
+   "beat": "arena",
+   "headline": "The mayor, Madonna and the Flames",
+   "pitch": "A public university's arena has hosted a mayoral inauguration, a wrestling supercard and a pop star's first tour. Get the 15-year naming contract and the event ledger and report how much of the building's life is basketball and who profits from the rest.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Credit_Union_1_Arena"
+   ],
+   "still_to_check": "Naming-rights price and terms via Illinois FOIA, annual event counts and revenue, men's basketball attendance."
+  }
+ ]
+}

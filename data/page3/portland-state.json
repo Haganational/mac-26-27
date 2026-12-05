@@ -1,0 +1,101 @@
+{
+ "key": "portland-state",
+ "stringer": "Augie",
+ "filed": "2026-12-05",
+ "title": "Six, Eight, Eleven, Thirteen",
+ "dek": "Portland State climbed the Big Sky one league win at a time, and the streetcar noticed.",
+ "style": {
+  "frame": "rule",
+  "ornament": "●",
+  "stamp": "Next stop: PSU South",
+  "cols": 2,
+  "accent": "#154734"
+ },
+ "blocks": [
+  {
+   "form": "bars",
+   "title": "Big Sky wins under Jase Coburn",
+   "note": "Four seasons, one direction.",
+   "items": [
+    {
+     "label": "2022-23",
+     "value": 6,
+     "src": "https://hoopdirt.com/?p=1065705"
+    },
+    {
+     "label": "2023-24",
+     "value": 8,
+     "src": "https://hoopdirt.com/?p=1065705"
+    },
+    {
+     "label": "2024-25",
+     "value": 11,
+     "src": "https://hoopdirt.com/?p=1065705"
+    },
+    {
+     "label": "2025-26",
+     "value": 13,
+     "src": "https://hoopdirt.com/?p=1065705",
+     "show": "13, and the title"
+    }
+   ]
+  },
+  {
+   "form": "talk",
+   "title": "Talk of the Park Blocks",
+   "paras": [
+    "Portland State went 20-11 last season and 13-5 in the league, which was enough for its first Big Sky regular-season title in 18 seasons and its third in 30. The Vikings opened conference play 7-0, the best start in program history, and won six straight on the road, also a program record.",
+    "Jase Coburn, who spent eight seasons as an assistant before taking the chair, was named coach of the year and extended through 2030-31. In a city of 636,958, that may not stop traffic. It did slow the streetcar."
+   ],
+   "sources": [
+    "https://hoopdirt.com/?p=1065705",
+    "https://censusreporter.org/profiles/16000US4159000-portland-or/"
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Portland Ledger want ads",
+   "items": [
+    {
+     "head": "Found",
+     "text": "One umbrella, Section B, black, ordinary, identical to the hundreds of others left behind this season. Claim at will."
+    },
+    {
+     "head": "Wanted",
+     "text": "Roommate near the Park Blocks. Must tolerate a Big Sky banner and a food cart schedule taped to the fridge."
+    },
+    {
+     "head": "Rideshare",
+     "text": "Streetcar, downtown to the arena, standing room only. Lean into the curves."
+    },
+    {
+     "head": "Missed connection",
+     "text": "You: the visiting guard who asked which bridge to take. Me: the usher who said 'all of them.' Sorry."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Draw the bars as streetcar stops on a single line, each league-win total a station sign in Viking green.",
+  "Rain streaks printed lightly down the page margin, never over the type.",
+  "A small food-cart awning above the classifieds, striped green and white."
+ ],
+ "pitches": [
+  {
+   "beat": "local-sports",
+   "headline": "The coach who stayed",
+   "pitch": "Coburn spent eight seasons as an assistant at Portland State before taking over, then built a 6-8-11-13 climb in league wins. A profile on staying put in a sport that rewards leaving.",
+   "sources": [
+    "https://hoopdirt.com/?p=1065705"
+   ],
+   "still_to_check": "Interview with Coburn; his contract terms, which were not disclosed."
+  },
+  {
+   "beat": "community",
+   "headline": "The college that wouldn't die",
+   "pitch": "Portland State began as a postwar extension center for veterans at Vanport, the city that a 1948 flood erased. A piece on the school's flood-born identity, told through the Vanport survivors and their grandchildren on campus now.",
+   "sources": [],
+   "still_to_check": "PSU archives on the Vanport Extension Center; Oregon Historical Society records; Vanport survivors' groups."
+  }
+ ]
+}

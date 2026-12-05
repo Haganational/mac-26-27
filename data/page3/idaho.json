@@ -1,0 +1,121 @@
+{
+ "key": "idaho",
+ "stringer": "Augie",
+ "filed": "2026-12-05",
+ "title": "Four Hundred Truckloads to Stadium Drive",
+ "dek": "Moscow built its basketball arena out of the woods up the road, and kept the receipts.",
+ "style": {
+  "frame": "postcard",
+  "ornament": "✦",
+  "stamp": "Grown locally, glued in Moscow",
+  "cols": 2,
+  "accent": "#7a6a2e"
+ },
+ "blocks": [
+  {
+   "form": "talk",
+   "title": "Talk of Stadium Drive",
+   "paras": [
+    "The Vandals play under a roof that was a forest not long ago. The university says its arena was built mainly from locally sourced timber, some of it from the U of I Experimental Forest, and that one logging outfit moved about 2 million board feet to three mills, roughly 400 truckloads.",
+    "The undulating roof is meant to look like the Palouse hills. The trusses span 130 feet. The longest glulam beam runs 58 feet. The building cost $51 million, more than $35 million of it private, and it doubles as a living laboratory for natural resources and engineering students, who may grade the defense on load-bearing."
+   ],
+   "sources": [
+    "https://www.uidaho.edu/campus-facilities/athletic-facilities/iccu-arena"
+   ]
+  },
+  {
+   "form": "index",
+   "title": "By the board foot",
+   "items": [
+    {
+     "label": "Glulam beams in the arena",
+     "value": "854",
+     "src": "https://www.uidaho.edu/campus-facilities/athletic-facilities/iccu-arena"
+    },
+    {
+     "label": "Their combined weight, in tons",
+     "value": "442",
+     "src": "https://www.uidaho.edu/campus-facilities/athletic-facilities/iccu-arena"
+    },
+    {
+     "label": "Pounds of load each portal frame beam hands down to the legs",
+     "value": "400,000-plus",
+     "src": "https://www.uidaho.edu/campus-facilities/athletic-facilities/iccu-arena"
+    },
+    {
+     "label": "Seats",
+     "value": "4,000-plus",
+     "src": "https://www.uidaho.edu/campus-facilities/athletic-facilities/iccu-arena"
+    },
+    {
+     "label": "Month the doors opened",
+     "value": "October 2021",
+     "src": "https://www.uidaho.edu/campus-facilities/athletic-facilities/iccu-arena"
+    },
+    {
+     "label": "Men's basketball games Idaho and Montana had played before February 2026",
+     "value": "210",
+     "src": "https://govandals.com/news/2026/2/6/mens-basketball-vandals-to-renew-storied-history-with-griz-in-missoula.aspx"
+    },
+    {
+     "label": "Of those, Idaho wins",
+     "value": "112",
+     "src": "https://govandals.com/news/2026/2/6/mens-basketball-vandals-to-renew-storied-history-with-griz-in-missoula.aspx"
+    },
+    {
+     "label": "Average Moscow commute, in minutes, which leaves time to stop and admire a beam",
+     "value": "14.3",
+     "src": "https://censusreporter.org/profiles/16000US1654550-moscow-id/"
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Moscow Courant want ads",
+   "items": [
+    {
+     "head": "Found",
+     "text": "One pine cone, upper deck, Section 4. Owner may claim it with proof of origin. Forestry majors need not apply."
+    },
+    {
+     "head": "Wanted",
+     "text": "Woodpecker-proof net for practice court. Must be quiet. Must not peck back."
+    },
+    {
+     "head": "For sale",
+     "text": "Sawdust, gently used, 400 truckloads' worth of memories. Inquire at any Palouse barn."
+    },
+    {
+     "head": "Notice",
+     "text": "To the visiting coach who called the building 'a nice cabin': the cabin is 1-0 against you in our hearts."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Print the page on a faint wood-grain texture, the rings running behind the index numbers like a cross-section of a log.",
+  "Draw the ornament as a glulam beam end, five laminations thick.",
+  "A rolling Palouse-hill line as the rule between blocks, matching the roof profile.",
+  "Silver and gold for the index values, set on the Clark Fork Mercury's newsprint stock."
+ ],
+ "pitches": [
+  {
+   "beat": "architecture",
+   "headline": "The gym that came out of the forest",
+   "pitch": "ICCU Arena is a mass timber building sourced in part from the university's own Experimental Forest. A walk with a forester and an engineer, the 400 truckloads traced back to the stumps, is our kind of architecture story.",
+   "sources": [
+    "https://www.uidaho.edu/campus-facilities/athletic-facilities/iccu-arena"
+   ],
+   "still_to_check": "How much of the total timber came from the Experimental Forest specifically, and what was replanted."
+  },
+  {
+   "beat": "arena",
+   "headline": "Who paid for the wood",
+   "pitch": "More than $35 million of the $51 million came from private money, with the forest products industry among the funders and a credit union's name on the door. A follow-the-money piece on who gave, and what each got.",
+   "sources": [
+    "https://www.uidaho.edu/campus-facilities/athletic-facilities/iccu-arena"
+   ],
+   "still_to_check": "Naming-rights price and length for Idaho Central Credit Union; donor list from the U of I Foundation."
+  }
+ ]
+}

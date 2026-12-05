@@ -1,0 +1,131 @@
+{
+ "key": "chattanooga",
+ "stringer": "Cricket",
+ "filed": "2026-12-05",
+ "title": "All Aboard at McKenzie Arena, Mostly",
+ "dek": "A river town of 191,495 checks the board for arrivals, departures and one December sellout.",
+ "style": {
+  "frame": "ticket",
+  "ornament": "◆",
+  "stamp": "Track 1: McKenzie Arena",
+  "cols": 2,
+  "accent": "#00386b"
+ },
+ "blocks": [
+  {
+   "form": "cw",
+   "title": "Arrivals and departures",
+   "items": [
+    {
+     "who": "McKenzie Arena, Dec. 1, 1982",
+     "arrow": "up",
+     "line": "Tennessee came to town in the building's first winter and 11,218 people came with it. Sold out.",
+     "src": "https://gomocs.com/sports/2025/6/16/mckenzie-arena-history.aspx",
+     "via": "search"
+    },
+    {
+     "who": "The 10,000 club",
+     "arrow": "flat",
+     "line": "Chattanooga has cleared 10,000 in the building 11 times. Members are asked to arrive early.",
+     "src": "https://gomocs.com/sports/2025/6/16/mckenzie-arena-history.aspx",
+     "via": "search"
+    },
+    {
+     "who": "Dan Earl's roster",
+     "arrow": "up",
+     "line": "Eleven newcomers for 2026-27. The handshake line at the first practice ran long.",
+     "src": "https://gomocs.com/news/2026/7/22/mens-basketball-mens-basketball-finalizes-2026-27-roster-welcomes-11-newcomers.aspx"
+    },
+    {
+     "who": "The commute",
+     "arrow": "up",
+     "line": "Nineteen minutes on average for a Chattanooga worker. Close enough to make tip-off after a late shift.",
+     "src": "https://censusreporter.org/profiles/16000US4714000-chattanooga-tn/"
+    },
+    {
+     "who": "The household ledger",
+     "arrow": "down",
+     "line": "Twenty-three percent of the city lives below the poverty line. A figure the riverfront brochures leave out.",
+     "src": "https://censusreporter.org/profiles/16000US4714000-chattanooga-tn/"
+    },
+    {
+     "who": "Johnson City",
+     "arrow": "down",
+     "line": "Still up the interstate, still convinced the mountains are taller over there."
+    }
+   ]
+  },
+  {
+   "form": "index",
+   "title": "The timetable, in numbers",
+   "items": [
+    {
+     "label": "People in Chattanooga, 2024 estimate",
+     "value": "191,495",
+     "src": "https://censusreporter.org/profiles/16000US4714000-chattanooga-tn/"
+    },
+    {
+     "label": "Fans at the 1982 Tennessee game",
+     "value": "11,218",
+     "src": "https://gomocs.com/sports/2025/6/16/mckenzie-arena-history.aspx",
+     "via": "search"
+    },
+    {
+     "label": "Share of today's city that crowd would equal",
+     "value": "about 6 percent",
+     "src": "https://censusreporter.org/profiles/16000US4714000-chattanooga-tn/"
+    },
+    {
+     "label": "Median age of a Chattanoogan",
+     "value": "36.6",
+     "src": "https://censusreporter.org/profiles/16000US4714000-chattanooga-tn/"
+    },
+    {
+     "label": "Median value of a home in the city",
+     "value": "$323,700",
+     "src": "https://censusreporter.org/profiles/16000US4714000-chattanooga-tn/"
+    },
+    {
+     "label": "Enrollment fees for a full-time UTC student, 2026-27 estimate",
+     "value": "$11,084",
+     "src": "https://www.utc.edu/sites/default/files/2026-09/2026-27-estimated-cost-of-attendance.pdf"
+    },
+    {
+     "label": "Out-of-state tuition on top of that",
+     "value": "$8,306",
+     "src": "https://www.utc.edu/sites/default/files/2026-09/2026-27-estimated-cost-of-attendance.pdf"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A freight train idles on the tracks behind McKenzie Arena as fans file out after a win. The engineer leans out of the cab waving a blue foam finger.",
+   "caption": "\"I had the whistle ready in case it went to overtime.\""
+  }
+ ],
+ "design_ideas": [
+  "Set the conventional wisdom as a split-flap departures board, the arrows flipping like letters on the old station sign.",
+  "A ticket-punch hole in each block corner, punched once per home win.",
+  "Run a thin double rail line, navy on the sepia stock, as the rule between blocks, curving once where the Tennessee River bends."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "The night 11,218 came for Tennessee",
+   "pitch": "McKenzie Arena opened in 1982 and sold out for the in-state flagship that first December. An oral history of that game, the building's early years and why crowds have rarely reached that height since.",
+   "sources": [
+    "https://gomocs.com/sports/2025/6/16/mckenzie-arena-history.aspx"
+   ],
+   "still_to_check": "The athletics page could not be opened directly; confirm the date, crowd and score from the media guide or the Chattanooga Times archive."
+  },
+  {
+   "beat": "community",
+   "headline": "Twenty-three percent",
+   "pitch": "Chattanooga sells itself as a gig-speed river city while nearly a quarter of residents live in poverty. Who in the Mocs program, and in the UTC community, works on the other side of that number.",
+   "sources": [
+    "https://censusreporter.org/profiles/16000US4714000-chattanooga-tn/"
+   ],
+   "still_to_check": "Neighborhood-level poverty figures and any UTC athletics community programs."
+  }
+ ]
+}

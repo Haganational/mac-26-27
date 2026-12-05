@@ -1,0 +1,133 @@
+{
+ "key": "utah-valley",
+ "stringer": "Koa",
+ "filed": "2026-12-05",
+ "title": "A Kind Word and a Firm Fact From Orem",
+ "dek": "Something nice to say about every visitor to Orem, and the numbers to go with it.",
+ "style": {
+  "frame": "rule",
+  "ornament": "✦",
+  "stamp": "With love. Also, see column 2.",
+  "cols": 1,
+  "accent": "#275D38"
+ },
+ "blocks": [
+  {
+   "form": "ledger",
+   "title": "Two columns, both sincere",
+   "heads": [
+    "The kind word",
+    "The firm fact"
+   ],
+   "items": [
+    {
+     "left": "BYU keeps a lovely building in Provo, and so close by.",
+     "right": "Utah Valley 114, BYU 101, at the Marriott Center on Nov. 26, 2016, in the game the schools call the UCCU Crosstown Clash.",
+     "src": "https://gouvu.com/news/2016/11/26/mens-basketball-uvu-defeats-crosstown-foe-byu-in-marriott-center-114-101.aspx",
+     "via": "search"
+    },
+    {
+     "left": "Orem is such a young town, and so full of energy.",
+     "right": "Median age: 26.7.",
+     "src": "https://censusreporter.org/profiles/16000US4957300-orem-ut/"
+    },
+    {
+     "left": "Our friends on the coast have such lovely houses.",
+     "right": "Median home value in Orem: $528,700.",
+     "src": "https://censusreporter.org/profiles/16000US4957300-orem-ut/"
+    },
+    {
+     "left": "We do hope visiting families enjoy the campus.",
+     "right": "In-state tuition and fees for 2026-27: $6,873 a year.",
+     "src": "https://www.uvu.edu/financialaid/cost/"
+    },
+    {
+     "left": "Students from out of state are especially welcome.",
+     "right": "They pay $19,577.",
+     "src": "https://www.uvu.edu/financialaid/cost/"
+    },
+    {
+     "left": "Nobody here is ever late to tipoff.",
+     "right": "Average commute: 21.2 minutes.",
+     "src": "https://censusreporter.org/profiles/16000US4957300-orem-ut/"
+    }
+   ]
+  },
+  {
+   "form": "index",
+   "title": "Orem, counted carefully",
+   "items": [
+    {
+     "label": "Residents, 2024 estimate",
+     "value": "96,642",
+     "src": "https://censusreporter.org/profiles/16000US4957300-orem-ut/"
+    },
+    {
+     "label": "Median household income",
+     "value": "$85,292",
+     "src": "https://censusreporter.org/profiles/16000US4957300-orem-ut/"
+    },
+    {
+     "label": "Percent of residents 25 and older with at least a bachelor's degree",
+     "value": "44.2",
+     "src": "https://censusreporter.org/profiles/16000US4957300-orem-ut/"
+    },
+    {
+     "label": "Percent living below the poverty line",
+     "value": "10.8",
+     "src": "https://censusreporter.org/profiles/16000US4957300-orem-ut/"
+    },
+    {
+     "label": "Share of Orem residents who were born abroad, in percent",
+     "value": "13.8",
+     "src": "https://censusreporter.org/profiles/16000US4957300-orem-ut/"
+    },
+    {
+     "label": "Veterans",
+     "value": "2,146",
+     "src": "https://censusreporter.org/profiles/16000US4957300-orem-ut/"
+    },
+    {
+     "label": "Fees a Utah Valley student pays each year on top of tuition, resident or not",
+     "value": "$669.10",
+     "src": "https://www.uvu.edu/financialaid/cost/"
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "The Timpanogos ridgeline in a single pen stroke as the top rule, in Wolverine green over the Pyramid Press bluewash, a long way from the sea.",
+  "Set the ledger as a thank-you note on the left and a box score clipping pasted on the right, with a visible glue edge.",
+  "Pencil circles, never ink, around the dates of rematches."
+ ],
+ "pitches": [
+  {
+   "beat": "social-justice",
+   "headline": "The ICE agreements next door to Utah's largest campus",
+   "pitch": "The Utah County Commission approved agreements with ICE in July 2025 over what KUER's headline called a flood of opposition. Utah Valley sits in Orem, where the Census puts the foreign-born share at 13.8 percent. Report what the agreements let deputies do, and what students, international athletes and their families have changed about their days since.",
+   "sources": [
+    "https://www.kuer.org/politics-government/2025-07-17/utah-county-commission-approves-ice-agreements-despite-flood-of-opposition",
+    "https://censusreporter.org/profiles/16000US4957300-orem-ut/"
+   ],
+   "still_to_check": "Read the KUER story and the agreements themselves (which 287(g) models, effective dates, arrests to date); the university's enrollment and international student count; its policy and any campus police role; students and families willing to speak, with care for their safety."
+  },
+  {
+   "beat": "arena",
+   "headline": "David O. McKay's name, sold to a credit union",
+   "pitch": "Research leads say the arena opened in 1996 as the McKay Events Center, named for David O. McKay, and became the UCCU Center when a credit union bought the naming rights around 2010. Confirm it, then find out what the rights cost, who signed, how the McKay family and the neighbors took it, and what the building earns a commuter university.",
+   "sources": [
+    "https://gouvu.com/news/2016/11/26/mens-basketball-uvu-defeats-crosstown-foe-byu-in-marriott-center-114-101.aspx"
+   ],
+   "still_to_check": "Every fact above at a primary source: opening date, cost, capacity, naming dates; price and term of the naming deal; the arena's ownership and finances; reaction at the time."
+  },
+  {
+   "beat": "local-sports",
+   "headline": "The game Provo would rather not schedule",
+   "pitch": "Utah Valley beat BYU 114-101 in the Marriott Center in 2016, and the schools sit a short drive apart in the same valley. Ask both athletic departments why the neighbors do not play every year, and who decides.",
+   "sources": [
+    "https://gouvu.com/news/2016/11/26/mens-basketball-uvu-defeats-crosstown-foe-byu-in-marriott-center-114-101.aspx"
+   ],
+   "still_to_check": "The distance between campuses; the full series record and the last and next scheduled meetings; the attendance that night (one box score says 16,003); contract terms; both athletic directors on the record."
+  }
+ ]
+}

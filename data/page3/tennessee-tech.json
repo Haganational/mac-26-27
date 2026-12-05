@@ -1,0 +1,114 @@
+{
+ "key": "tennessee-tech",
+ "stringer": "Cricket",
+ "filed": "2026-12-05",
+ "title": "Elvis Was Due Here in September",
+ "dek": "The Hoop's booking ledger, as kept by the university archives, with a few lines it would rather forget.",
+ "style": {
+  "frame": "box",
+  "ornament": "✶",
+  "stamp": "Eblen Center box office",
+  "cols": 2,
+  "accent": "#4f2984"
+ },
+ "blocks": [
+  {
+   "form": "timeline",
+   "title": "Big names on the Highland Rim",
+   "items": [
+    {
+     "year": "1966",
+     "text": "Dottie and Bill West, former Tech students, come back for a benefit show. Faron Young, Minnie Pearl and Waylon Jennings are on the bill.",
+     "src": "https://tntecharchives.omeka.net/exhibits/show/bignameentertainment/outtakesandlessonsii"
+    },
+    {
+     "year": "1977",
+     "text": "Students pick Elvis Presley in a poll and he is booked for late September. The deal is confirmed by mailgram on Aug. 16. He is found dead that afternoon.",
+     "src": "https://tntecharchives.omeka.net/exhibits/show/bignameentertainment/outtakesandlessonsii"
+    },
+    {
+     "year": "1977",
+     "text": "The Hooper Eblen Center opens instead with Phoebe Snow. Starbuck, on the same bill, sits out after a tiff over stage space.",
+     "src": "https://tntecharchives.omeka.net/exhibits/show/bignameentertainment/outtakesandlessonsii"
+    },
+    {
+     "year": "1981",
+     "text": "The Oak Ridge Boys are booked on a Sunday night. The promoter mails their old gospel albums, with tickets, to area preachers.",
+     "src": "https://tntecharchives.omeka.net/exhibits/show/bignameentertainment/outtakesandlessonsii"
+    },
+    {
+     "year": "1982",
+     "text": "Alabama plays the first sellout in the building on Aug. 1: 11,210 people and three encores.",
+     "src": "https://tntecharchives.omeka.net/exhibits/show/bignameentertainment/alabama"
+    }
+   ]
+  },
+  {
+   "form": "quote",
+   "text": "If we don't do anything else, this is still the best college we've played to in Tennessee.",
+   "by": "Randy Owen of Alabama, on returning to Tennessee Tech in March 1983",
+   "src": "https://tntecharchives.omeka.net/exhibits/show/bignameentertainment/alabama"
+  },
+  {
+   "form": "cw",
+   "title": "Conventional wisdom, Cookeville",
+   "items": [
+    {
+     "who": "Tobin Anderson",
+     "arrow": "up",
+     "line": "New on the bench. At Fairleigh Dickinson in 2023 his 16 seed beat No. 1 Purdue, so a Tuesday in Cookeville should not rattle him.",
+     "src": "https://ttusports.com/sports/mbkb/2025-26/releases/20260313j0kn5a"
+    },
+    {
+     "who": "The Hoop",
+     "arrow": "flat",
+     "line": "Holds 9,280 now, per the archives. Alabama's crowd would not fit today.",
+     "src": "https://tntecharchives.omeka.net/exhibits/show/bignameentertainment/alabama"
+    },
+    {
+     "who": "Sneaking in through the pool",
+     "arrow": "down",
+     "line": "Students once got into Memorial Gym concerts free by walking through the pool. The archives note that they did not swim.",
+     "src": "https://tntecharchives.omeka.net/exhibits/show/bignameentertainment/outtakesandlessonsii"
+    },
+    {
+     "who": "Cookeville",
+     "arrow": "up",
+     "line": "Median age 29.8. The town is still young enough to camp out for tickets.",
+     "src": "https://censusreporter.org/profiles/16000US4716920-cookeville-tn/"
+    },
+    {
+     "who": "Sunday concerts",
+     "arrow": "down",
+     "line": "Sold to the Upper Cumberland one preacher at a time, and never easy."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Dress the timeline as a row of torn concert ticket stubs, each in a different 1970s and 1980s ink color.",
+  "Reproduce the 1977 mailgram as a yellowed slip pinned to the top corner, the King's name half-visible.",
+  "A small golden eagle on a hotel lawn as the ornament, a wink at the campus legend of the statue students carried off from a hotel lawn."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "The concert that did not happen",
+   "pitch": "Tennessee Tech booked Elvis for its new arena and got the news of his death the afternoon the deal closed. The university archives hold the mailgram and the Herald-Citizen clipping; the people who sold the tickets may still be around.",
+   "sources": [
+    "https://tntecharchives.omeka.net/exhibits/show/bignameentertainment/outtakesandlessonsii"
+   ],
+   "still_to_check": "Refund handling, the date booked and interviews with the former programming director."
+  },
+  {
+   "beat": "local-sports",
+   "headline": "Big Name Entertainment and the college arena",
+   "pitch": "Through the 1980s student committees booked Alabama, the Oak Ridge Boys and more into a 9,000-seat campus gym. Why Cookeville stopped getting those shows, and what the Hoop is for now.",
+   "sources": [
+    "https://tntecharchives.omeka.net/exhibits/show/bignameentertainment/outtakesandlessonsii",
+    "https://tntecharchives.omeka.net/exhibits/show/bignameentertainment/alabama"
+   ],
+   "still_to_check": "Recent concert bookings and arena revenue from Tennessee Tech."
+  }
+ ]
+}

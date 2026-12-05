@@ -1,0 +1,98 @@
+{
+ "key": "bradley",
+ "stringer": "Delphine",
+ "filed": "2026-12-05",
+ "title": "The Cantaloupe Manifest",
+ "dek": "Captain Clyde Hargrove keeps the books of a river port whose high-water mark is a 91-90 night in 1960.",
+ "style": {
+  "frame": "postcard",
+  "ornament": "✠",
+  "stamp": "Cleared customs, Port of Peoria",
+  "cols": 2,
+  "accent": "#a50000"
+ },
+ "blocks": [
+  {
+   "form": "ledger",
+   "title": "The ship's books",
+   "heads": [
+    "Plunder",
+    "Lost at sea"
+   ],
+   "items": [
+    {
+     "left": "Four NIT championships: 1957, 1960 and 1964 under Chuck Orsborn, and 1982 under Dick Versace.",
+     "right": "The 1949-50 Braves, who lost the championship game of the NCAA tournament and of the NIT, both to C.C.N.Y.",
+     "src": "https://static.bradleybraves.com/custompages/pdf9/958739.pdf"
+    },
+    {
+     "left": "Jan. 16, 1960: No. 4 Bradley 91, No. 1 Cincinnati 90, at Robertson Fieldhouse, which the record book lists as the program's only win over a top-ranked team.",
+     "right": "Oscar Robertson's 46 points that night, an arena record, spent in a losing cause.",
+     "src": "https://static.bradleybraves.com/custompages/pdf9/958739.pdf"
+    },
+    {
+     "left": "Hersey Hawkins, who led the nation at 36.3 points a game in 1987-88 and finished with 3,008, the only Valley player to reach 3,000.",
+     "right": "UC Irvine, which scored 119 at Carver Arena on Dec. 19, 1987, and lost by 20.",
+     "src": "https://static.bradleybraves.com/custompages/pdf9/958739.pdf"
+    },
+    {
+     "left": "Jim Les, the first Division I coach to win games in four different postseason tournaments: the 2006 NCAA, 2007 NIT, 2008 CBI and 2009 CIT.",
+     "right": "Joe Stowell, who watched 1,545 Braves games as a player, assistant, head coach, administrator and radio analyst, and had to sit through every one.",
+     "src": "https://static.bradleybraves.com/custompages/pdf9/958739.pdf"
+    }
+   ]
+  },
+  {
+   "form": "talk",
+   "title": "Talk of the Civic Center",
+   "paras": [
+    "Carver Arena belongs to the Peoria Civic Center, and the city owns the place. On March 14, 2023, the City Council voted unanimously to borrow $20 million for repairs, to be paid back from the hotel, restaurant and amusement tax. The state had already given $25 million in 2019. The needs list ran to $47 million.",
+    "The city pays only interest until 2030, when about $6.5 million a year in debt from an earlier Civic Center renovation comes off the books. Much of the talk concerned an ice plant for the Peoria Rivermen, the hockey tenant, whose lease was running out. For once in Peoria the basketball team was not the subject."
+   ],
+   "sources": [
+    "https://www.wcbu.org/local-news/2023-03-15/peoria-city-council-oks-20m-funding-plan-for-the-civic-center"
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A meeting room at the Peoria Civic Center. On the table sits a scale model of the arena; beside it a hockey player in full pads sets down a dripping bag of ice from a gas station.",
+   "caption": "\"Until the plant comes in, we'll bring our own.\""
+  }
+ ],
+ "design_ideas": [
+  "Run the Illinois River down the gutter between the two columns as a hand-drawn chart, soundings and all, with an X at the Civic Center.",
+  "Lydia Moss Bradley bought a watchmaking school before she founded the college: use a watch-movement gear as the ornament and draw Westlake Hall's clock tower as the dateline cut, hands set to tipoff.",
+  "A thin line elevation of the Johnson and Burgee complex under the nameplate, in Bradley red on the almanac stock."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "Who pays for the Philip Johnson?",
+   "pitch": "Peoria's council voted unanimously in March 2023 to take on $20 million in debt for the Civic Center, repaid from hotel, restaurant and amusement taxes and interest-only until 2030, on top of a $25 million state grant. Bradley is a private university with a $394 million endowment that plays in the city's arena. The story is what the Braves pay to be there and what the public pays to keep them and the hockey team housed.",
+   "sources": [
+    "https://www.wcbu.org/local-news/2023-03-15/peoria-city-council-oks-20m-funding-plan-for-the-civic-center"
+   ],
+   "still_to_check": "Bradley's lease terms with the Civic Center Authority, final cost of the 2024 work, what fell off the $47 million needs list, the status of the hockey lease."
+  },
+  {
+   "beat": "architecture",
+   "headline": "Peoria's Philip Johnson, renovated twice and counting",
+   "pitch": "A 1982 civic complex by Johnson and Burgee is an odd thing for a river city of 116,000 to own. Walk it with an architectural historian: what the $55 million renovation of 2005 to 2007 and the 2024 work kept, and what they erased.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Peoria_Civic_Center",
+    "https://en.wikipedia.org/wiki/Carver_Arena",
+    "https://censusreporter.org/profiles/16000US1759000-peoria-il/"
+   ],
+   "still_to_check": "Which original elements survive, any landmark or preservation status, who made the design decisions in each renovation."
+  },
+  {
+   "beat": "local-sports",
+   "headline": "March without the state finals",
+   "pitch": "For two weeks every March from 1996 until 2019 the Illinois high school boys' finals filled Carver Arena. Measure what downtown lost when they stopped coming, bar by bar and hotel by hotel.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Carver_Arena"
+   ],
+   "still_to_check": "Why and where the tournament moved, hotel-tax receipts before and after, whether Peoria is bidding to get it back."
+  }
+ ]
+}

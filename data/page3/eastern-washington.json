@@ -1,0 +1,120 @@
+{
+ "key": "eastern-washington",
+ "stringer": "Augie",
+ "filed": "2026-12-05",
+ "title": "Parallel to the Rail Line, Not the Compass",
+ "dek": "A railroad man's town, visited by the railroad man exactly once.",
+ "style": {
+  "frame": "ledgerline",
+  "ornament": "✠",
+  "stamp": "Filed from the depot end",
+  "cols": 2,
+  "accent": "#a10022"
+ },
+ "blocks": [
+  {
+   "form": "timeline",
+   "title": "Cheney, by the museum's ledger",
+   "items": [
+    {
+     "year": "1881",
+     "text": "The first post office opens on Jan. 24. The stop has already answered to Billings, Big Springs, Depot Springs and, less often, Willow Springs.",
+     "src": "https://www.cheneymuseum.org/history/cheney/"
+    },
+    {
+     "year": "1882",
+     "text": "The Benjamin P. Cheney Academy opens on April 3, built on a $10,000 gift from the Northern Pacific director whose name the town now wears.",
+     "src": "https://www.cheneymuseum.org/history/cheney/"
+    },
+    {
+     "year": "1883",
+     "text": "Cheney incorporates. Mr. Cheney and his wife, Elizabeth, make their only visit. A major fire nearly takes the town that year, and again in 1889 and 1890.",
+     "src": "https://www.cheneymuseum.org/history/cheney/"
+    },
+    {
+     "year": "1890",
+     "text": "On March 23, Cheney wins designation as Washington's first State Normal School, the school that grew into Eastern Washington.",
+     "src": "https://www.cheneymuseum.org/history/cheney/"
+    },
+    {
+     "year": "1910",
+     "text": "The Bavaria Brewery, which had shipped beer across eastern Washington and the Coeur d'Alene mining district, closes when the town votes dry.",
+     "src": "https://www.cheneymuseum.org/history/cheney/"
+    },
+    {
+     "year": "1965",
+     "text": "Interstate 90 goes around Cheney instead of through it.",
+     "src": "https://www.cheneymuseum.org/history/cheney/"
+    }
+   ]
+  },
+  {
+   "form": "list",
+   "title": "Things Cheney knows",
+   "items": [
+    {
+     "text": "The town plat was laid out parallel to the rail line, not the compass. North in Cheney is a matter of opinion.",
+     "src": "https://www.cheneymuseum.org/history/cheney/"
+    },
+    {
+     "text": "It was the highest point on the surveyed Northern Pacific route between the Idaho border and the Columbia River crossing at Ainsworth. Visiting point guards may cite the air.",
+     "src": "https://www.cheneymuseum.org/history/cheney/"
+    },
+    {
+     "text": "In 1903 the Reuter cheese factory here made one-third of Washington's cheese, by the museum's count.",
+     "src": "https://www.cheneymuseum.org/history/cheney/"
+    },
+    {
+     "text": "Clarence D. Martin was mayor of Cheney through 1936 and governor of Washington from 1933, and he rode the train to Olympia. For a few years the city and the state had the same boss.",
+     "src": "https://www.cheneymuseum.org/history/cheney/"
+    },
+    {
+     "text": "The Cheney branch of the Washington Water Power electric line ran 19.5 miles in 55 minutes, four round trips a day, until 1922. Fifty-five minutes, and nobody had to find parking.",
+     "src": "https://www.cheneymuseum.org/history/cheney/"
+    },
+    {
+     "text": "The median Cheney resident is 24.4 years old, which is about how old the town feels on a home Saturday.",
+     "src": "https://censusreporter.org/profiles/16000US5311825-cheney-wa/"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A Boston gentleman in a bowler hat steps off a Northern Pacific car onto a plank platform in 1883. Townspeople hold up a long banner on which BILLINGS, DEPOT SPRINGS, BIG SPRINGS and WILLOW SPRINGS are crossed out and CHENEY is freshly painted at the end.",
+   "caption": "\"Charming. I'll be back the first chance I get.\""
+  }
+ ],
+ "design_ideas": [
+  "Set the town plat as a faint background grid, tilted to the angle of the rail line, so the whole page sits a few degrees off true north.",
+  "Run the crossed-out former names (Billings, Depot Springs, Big Springs, Willow Springs) in small red strike-through type under the nameplate.",
+  "A wheat-head ornament between timeline entries, in Eagle red on the Clark Fork Mercury's newsprint stock.",
+  "A tiny cheese wedge marks the 1903 item, our one indulgence."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "Who was Red Reese?",
+   "pitch": "Eastern's court carries the name of William B. 'Red' Reese, who coached football, basketball and track in Cheney for decades, and a room off the floor reportedly holds his mementos. A walk through that room is a short, cheap arena feature on what a small school keeps.",
+   "sources": [],
+   "still_to_check": "Reese's tenure and the 1980 naming from EWU archives; whether the Reese room is still open and what is in it."
+  },
+  {
+   "beat": "community",
+   "headline": "The poorest-looking college town in the league, on paper",
+   "pitch": "Census Reporter puts Cheney's poverty rate at 31.3 percent and its median age at 24.4. A story on how much of that is students, and how much is the town the students leave behind, belongs to us.",
+   "sources": [
+    "https://censusreporter.org/profiles/16000US5311825-cheney-wa/"
+   ],
+   "still_to_check": "Poverty rate excluding students in group quarters; local food bank and EWU pantry numbers."
+  },
+  {
+   "beat": "other",
+   "headline": "The Grand Steal",
+   "pitch": "Local lore says armed Cheney residents carried off the Spokane County auditor's records after a disputed county seat vote, and Cheney kept the seat until 1886. A history piece with the court record would make a fine rivalry-week read against Spokane.",
+   "sources": [
+    "https://www.cheneymuseum.org/history/cheney/"
+   ],
+   "still_to_check": "Primary account of the records seizure and the court decision, from Spokane County or Washington State Archives; the museum page confirms only the 1886 loss of the seat."
+  }
+ ]
+}

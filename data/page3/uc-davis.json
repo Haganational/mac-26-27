@@ -1,0 +1,142 @@
+{
+ "key": "uc-davis",
+ "stringer": "Tuck",
+ "filed": "2026-12-05",
+ "title": "The Toad Tunnel Almanac",
+ "dek": "Walter Jennings checks the tomatoes, then the bicycle, then the score, and is cheerfully a few plays behind all three.",
+ "style": {
+  "frame": "scallop",
+  "ornament": "☙",
+  "stamp": "Crop report follows the box score",
+  "cols": 2,
+  "accent": "#002855"
+ },
+ "blocks": [
+  {
+   "form": "talk",
+   "title": "Talk of Pole Line Road",
+   "paras": [
+    "Davis once built a tunnel under Pole Line Road for toads. The project put the town on cable television, and the local paper's columnist filed a report under the headline \"You can't lead a toad to tunnels.\" Whether the toads ever agreed to use it has not been settled to the satisfaction of all parties.",
+    "The Aggies have now followed Hawaii out of the Big West and into the Mountain West, a league of altitude and desert. They arrive from a town whose public works have included amphibians. The league has been warned."
+   ],
+   "sources": [
+    "https://www.davisenterprise.com/features/then-and-now-when-quirks-toads-landed-davis-on-cable-tv/article_60c5659c-5e74-4234-bbb9-699c80651c5f.html",
+    "https://www.davisenterprise.com/news/local/dunning/bob-dunning-you-cant-lead-a-toad-to-tunnels/",
+    "https://spectrumlocalnews.com/hi/hawaii/sports/2024/12/10/hawaii-uc-davis-leaves-big-west-for-mountain-west-in-2026-"
+   ],
+   "via": "search"
+  },
+  {
+   "form": "index",
+   "title": "Crop report",
+   "items": [
+    {
+     "label": "Residents of Davis",
+     "value": "67,129",
+     "src": "https://censusreporter.org/profiles/16000US0618100-davis-ca/"
+    },
+    {
+     "label": "Median age, in years",
+     "value": "24.7",
+     "src": "https://censusreporter.org/profiles/16000US0618100-davis-ca/"
+    },
+    {
+     "label": "Adults 25 and older with a bachelor's degree",
+     "value": "78.4 percent",
+     "src": "https://censusreporter.org/profiles/16000US0618100-davis-ca/"
+    },
+    {
+     "label": "Median home value",
+     "value": "$901,500",
+     "src": "https://censusreporter.org/profiles/16000US0618100-davis-ca/"
+    },
+    {
+     "label": "Average commute, in minutes",
+     "value": "22.4",
+     "src": "https://censusreporter.org/profiles/16000US0618100-davis-ca/"
+    },
+    {
+     "label": "Years Gun Rock, the Army Thoroughbred the mascot is named for, lived on campus",
+     "value": "1921 to 1931",
+     "src": "https://theaggie.org/2019/04/14/gunrock-wins-aggie-affection-as-both-a-friendly-furry-mascot-and-favorable-cavalry-sire"
+    },
+    {
+     "label": "Mares he was bred with in that time, for the cavalry",
+     "value": "476",
+     "src": "https://theaggie.org/2019/04/14/gunrock-wins-aggie-affection-as-both-a-friendly-furry-mascot-and-favorable-cavalry-sire"
+    }
+   ],
+   "note": "Commute figures do not distinguish bicycles from toads."
+  },
+  {
+   "form": "superlatives",
+   "title": "County fair ribbons",
+   "items": [
+    {
+     "award": "Best name not on the jersey",
+     "who": "Gunrock",
+     "line": "The teams are Aggies. The mustang is named for a stud the Army's Remount Service placed at Davis, who went along to men's basketball games and rallies starting in 1924.",
+     "src": "https://theaggie.org/2019/04/14/gunrock-wins-aggie-affection-as-both-a-friendly-furry-mascot-and-favorable-cavalry-sire"
+    },
+    {
+     "award": "Most popular candidate not to take office",
+     "who": "The cow",
+     "line": "Students adopted a cow as the mascot in 1993. The administration and alumni did not agree, and the cow went back to the barn.",
+     "src": "https://theaggie.org/2019/04/14/gunrock-wins-aggie-affection-as-both-a-friendly-furry-mascot-and-favorable-cavalry-sire"
+    },
+    {
+     "award": "Best comeback",
+     "who": "The name Gunrock",
+     "line": "Restored after an online poll in 2003, when the mascot was officially identified as a mustang.",
+     "src": "https://theaggie.org/2019/04/14/gunrock-wins-aggie-affection-as-both-a-friendly-furry-mascot-and-favorable-cavalry-sire"
+    },
+    {
+     "award": "Most patient grower",
+     "who": "Jim Les",
+     "line": "Still head coach as the Aggies take on their first Mountain West season, with eight newcomers. A fair yield is forecast.",
+     "src": "https://ucdavisaggies.com/news/2026/8/3/mens-basketball-aggies-add-eight-newcomers-ahead-of-first-mountain-west-season.aspx"
+    },
+    {
+     "award": "Most likely to make friends",
+     "who": "UC Davis",
+     "line": "Left a league in which it was, Hawaii aside, the most geographically isolated school, by joining Hawaii in a new one.",
+     "src": "https://spectrumlocalnews.com/hi/hawaii/sports/2024/12/10/hawaii-uc-davis-leaves-big-west-for-mountain-west-in-2026-"
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "A seed-packet page: scalloped edge, a botanical engraving of a processing tomato where a team logo would go, 'days to maturity' printed under the title, all on the Pit Report's aged stock.",
+  "A toad, drawn about a quarter-inch tall, that crosses the foot of the page through a small tunnel under the rule. It appears on a different block each edition and is never mentioned.",
+  "Bicycle-spoke dividers between blocks, and a single tomato in the margin that ripens a shade per Aggie win.",
+  "Recurring gag: a tiny weather-and-yield line in the stamp ('Fog. Tomatoes fair. Aggies by 6') that always lists the game last."
+ ],
+ "pitches": [
+  {
+   "beat": "social-justice",
+   "headline": "What $175,000 could not erase",
+   "pitch": "On Nov. 18, 2011, a campus police officer pepper-sprayed seated student demonstrators, and reporting in 2016 based on public records said the university then paid consultants at least $175,000 to bury the search results. Fifteen years on, we should ask what the university spends on its image now and what it changed about policing protest.",
+   "sources": [
+    "https://fortune.com/2016/04/14/uc-davis-pepper",
+    "https://talkingpointsmemo.com/news/report-uc-davis-spent-thousands-clear-negative-search-results-pepper-spray"
+   ],
+   "still_to_check": "Not opened tonight: the Sacramento Bee's 2016 records story and the underlying contracts, the communications budget figures, the settlement with the students and present campus police protest policy."
+  },
+  {
+   "beat": "anti-corruption",
+   "headline": "Aggie Ascent: a $265 million climb, and who is roped in",
+   "pitch": "UC Davis is reported to have announced a phased athletics facilities plan, Aggie Ascent, as it entered the Mountain West. The last big athletics step, the move to Division I, came after a student vote to raise their own fees. We should find out how much of the new plan lands on students this time.",
+   "sources": [
+    "https://ucdavisaggies.com/news/2026/8/3/mens-basketball-aggies-add-eight-newcomers-ahead-of-first-mountain-west-season.aspx"
+   ],
+   "still_to_check": "The plan's cost and funding by phase, the 2002 fee referendum's result from the student paper's archive, current student athletics fees, the Mountain West entry terms and whether a new student vote is planned."
+  },
+  {
+   "beat": "arena",
+   "headline": "The rec hall that grew up to host a league",
+   "pitch": "The Aggies' floor is said to have opened as a recreation hall in the 1970s and now carries a credit union's name and Mountain West basketball, on a campus where the building's first job was intramurals.",
+   "sources": [],
+   "still_to_check": "Opening year, capacity, the naming deal's terms, what upgrades the Mountain West required and how students' recreation access changed; none of it confirmed tonight."
+  }
+ ]
+}

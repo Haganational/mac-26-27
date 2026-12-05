@@ -1,0 +1,112 @@
+{
+ "key": "new-mexico",
+ "stringer": "Tuck",
+ "filed": "2026-12-05",
+ "title": "Thirty-Seven Feet Down",
+ "dek": "Mateo Sandoval, in sequins, measures the Pit the only way he trusts, which is by ear.",
+ "style": {
+  "frame": "double",
+  "ornament": "✶",
+  "stamp": "37 feet down. Mind the ramp.",
+  "cols": 2,
+  "accent": "#BA0C2F"
+ },
+ "blocks": [
+  {
+   "form": "bars",
+   "title": "The Pit, by head count",
+   "items": [
+    {
+     "label": "Seats when it opened, Dec. 1, 1966",
+     "value": 14831,
+     "show": "14,831",
+     "src": "https://golobos.com/the-pit/"
+    },
+    {
+     "label": "Capacity after the 1975 expansion, reserved standing room included",
+     "value": 18018,
+     "show": "18,018",
+     "src": "https://golobos.com/the-pit/"
+    },
+    {
+     "label": "Capacity today",
+     "value": 15411,
+     "show": "15,411",
+     "src": "https://golobos.com/the-pit/"
+    }
+   ],
+   "note": "The 1975 expansion cost nearly $2.2 million and found room for about 3,200 more people, many of them standing, none of them quietly."
+  },
+  {
+   "form": "talk",
+   "title": "Talk of the ramp",
+   "paras": [
+    "The Pit was built roof first. The Behlen roof, 338 feet by 300, went up, then the hole was dug, 37 feet into Albuquerque's southeast mesa, and the arena was built inside it. The whole job cost about $1.4 million. The improvements finished in time for the 2010-11 season cost $60 million, which is the going rate for improving a hole.",
+    "On Feb. 26, 2026, the university announced a 10-year partnership with Nusenda at an average annual value of $1.74 million, and the building became The Pit, Powered by Nusenda. Over the life of the deal that comes to about $17.4 million, or roughly 12 times what it cost to dig the place."
+   ],
+   "sources": [
+    "https://golobos.com/the-pit/"
+   ]
+  },
+  {
+   "form": "list",
+   "title": "House rules",
+   "items": [
+    {
+     "text": "Arrive early. The first game here was Dec. 1, 1966, New Mexico 62, Abilene Christian 53, and people have been hurrying down the ramp ever since.",
+     "src": "https://golobos.com/the-pit/"
+    },
+    {
+     "text": "Red or green is a question about chile. On game night the answer is cherry and silver."
+    },
+    {
+     "text": "Respect 1983. The NCAA championship was played in this building that spring, and North Carolina State beat Houston. The hole has held bigger nights than most arenas with walls above ground.",
+     "src": "https://golobos.com/the-pit/"
+    },
+    {
+     "text": "Be loud at El Paso. New Mexico led the UTEP series 78-68 going into their December 2021 meeting, after years as conference foes in the Border Conference and the WAC. Family is family, and family keeps score.",
+     "src": "https://golobos.com/news/2021/12/11/lobos-and-miners-resume-series-sunday-at-the-pit"
+    },
+    {
+     "text": "Mind the stairs. You are 37 feet down, and the walk back up is the one part of the night the Lobos cannot help you with.",
+     "src": "https://golobos.com/the-pit/"
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "A cross-section drawing of the Pit as the page's spine: street level as a hairline across the sheet, the bars block sunk 37 feet (scaled) beneath it, so the reader descends the ramp to read. This is the capital page of the Pit Report and should show the hole the paper is named for.",
+  "Sequin texture, sparingly: a single row of cherry and silver dots along the double rule that catch the 'light' on hover, and nowhere else. Mateo is a lot; the page should be elegant about it.",
+  "A decibel needle beside the stamp that sits at 'ten points' by default and pins to the right after a home win.",
+  "Sandia sunset gradient, watermelon pink over green, as a thin band at the foot of the page in place of the conference mesa, keeping the teal accent for links only."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "Powered by Nusenda, paid to whom?",
+   "pitch": "The most famous hole in college basketball took a sponsor's name in February on a 10-year deal that the athletic department puts at an average annual value of $1.74 million. The public should know the split and what the university promised in return, and the Pit Report is the paper to ask.",
+   "sources": [
+    "https://golobos.com/the-pit/"
+   ],
+   "still_to_check": "The contract itself by public records request, where the revenue is budgeted, escalators, and what signage or naming limits the deal carries."
+  },
+  {
+   "beat": "architecture",
+   "headline": "Roof first: how Albuquerque built an arena by digging",
+   "pitch": "The Pit's Behlen roof was finished before the bowl under it was excavated, a $1.4 million building dug 37 feet into the mesa. Pair the engineering with the Pueblo Revival campus up the hill and there is a proper architecture feature on how this university builds.",
+   "sources": [
+    "https://golobos.com/the-pit/"
+   ],
+   "still_to_check": "The architect and engineer of record for the 1966 building, surviving drawings, the campus architect's role up the hill, and what the $60 million renovation changed structurally."
+  },
+  {
+   "beat": "local-sports",
+   "headline": "Family again: Lobos and Miners share a league",
+   "pitch": "New Mexico and UTEP were Border Conference and WAC rivals before realignment split them, and New Mexico led the series 78-68 going into their December 2021 game. UTEP's arrival in the Mountain West puts the series back on the league schedule, and a joint piece with the El Paso desk writes itself.",
+   "sources": [
+    "https://golobos.com/news/2021/12/11/lobos-and-miners-resume-series-sunday-at-the-pit"
+   ],
+   "still_to_check": "The first meeting, the current series record and this season's dates; the last time the two met as conference opponents."
+  }
+ ]
+}

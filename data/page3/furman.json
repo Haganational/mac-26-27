@@ -1,0 +1,108 @@
+{
+ "key": "furman",
+ "stringer": "Cricket",
+ "filed": "2026-12-05",
+ "title": "One Hundred Against Newberry",
+ "dek": "Greenville got cool at some point. It already had a box score people still quote.",
+ "style": {
+  "frame": "double",
+  "ornament": "✠",
+  "stamp": "Final: Furman 149, Newberry 95",
+  "cols": 2,
+  "accent": "#582c83"
+ },
+ "blocks": [
+  {
+   "form": "talk",
+   "title": "Talk of Poinsett Highway",
+   "paras": [
+    "Frank Selvy came to Furman from Corbin, Kentucky, and left it with 100 points in a 149-95 win over Newberry College. The South Carolina Encyclopedia calls the game only one highlight near the end of a record-breaking career, which is a very Greenville way to describe a hundred.",
+    "That season he averaged 41.7 points and scored 1,209 in all. The encyclopedia says he was the first college player past 40 a game and the first past 1,000 in a season. Baltimore took him first in the 1954 draft. He later worked for St. Joe Paper Company in Laurens for 25 years, and when he died in Simpsonville in August 2024, at 91, Furman's athletic director called him the school's all-time greatest athlete."
+   ],
+   "sources": [
+    "https://www.scencyclopedia.org/sce/entries/selvy-franklin-delano/",
+    "https://www.furman.edu/news/frank-selvy-furman-paladin-basketball-great-dies-at-91/"
+   ]
+  },
+  {
+   "form": "superlatives",
+   "title": "Paladin yearbook, Class of 1954",
+   "items": [
+    {
+     "award": "Most likely to make a box score look like a typo",
+     "who": "Frank Selvy",
+     "line": "His 100-point night still stood as a Division I record when the encyclopedia entry was written.",
+     "src": "https://www.scencyclopedia.org/sce/entries/selvy-franklin-delano/"
+    },
+    {
+     "award": "Best review from the student paper",
+     "who": "The 1952 Paladins",
+     "line": "A Furman student writer called their basketball \"fine art.\"",
+     "src": "https://www.scencyclopedia.org/sce/entries/selvy-franklin-delano/"
+    },
+    {
+     "award": "Most halls of fame",
+     "who": "Frank Selvy",
+     "line": "Seven by the end of his life, including the Southern Conference's in 2009.",
+     "src": "https://www.scencyclopedia.org/sce/entries/selvy-franklin-delano/"
+    },
+    {
+     "award": "Best homecoming",
+     "who": "Coach Selvy",
+     "line": "Came back to run the Furman bench in 1966 and stayed four seasons.",
+     "src": "https://www.scencyclopedia.org/sce/entries/selvy-franklin-delano/"
+    },
+    {
+     "award": "Biggest number on this page",
+     "who": "Furman University",
+     "line": "Tuition of $62,878 for 2026-27, plus a $410 student activity fee.",
+     "src": "https://www.furman.edu/tuition-and-aid/"
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Greenville Messenger want ads",
+   "items": [
+    {
+     "head": "Wanted",
+     "text": "Scorekeeper with steady hands and a spare pencil. Must be able to count past 99 without asking for a recount."
+    },
+    {
+     "head": "For sale",
+     "text": "Downtown loft, Reedy River view, exposed brick from a mill that used to pay the rent. Price on request, and you will want to sit down."
+    },
+    {
+     "head": "Notice",
+     "text": "Newberry College alumni: this publication regrets nothing, but sends its regards."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Set the dek over a reproduced 1954 newspaper box score, with the 100 circled in purple grease pencil.",
+  "A row of 100 tiny basketballs as the footer rule, printed in Furman purple.",
+  "A falls-and-footbridge line drawing of the Reedy River behind the classifieds, faint on the sepia stock."
+ ],
+ "pitches": [
+  {
+   "beat": "local-sports",
+   "headline": "The hundred, game film or no",
+   "pitch": "Frank Selvy's 100-point game is the defining night in Furman history, and few people alive saw it. Find who was in the building, what the newspapers printed the next morning and what Newberry remembers.",
+   "sources": [
+    "https://www.scencyclopedia.org/sce/entries/selvy-franklin-delano/",
+    "https://www.furman.edu/news/frank-selvy-furman-paladin-basketball-great-dies-at-91/"
+   ],
+   "still_to_check": "Date, venue and attendance from the Greenville News archive and the Furman media guide."
+  },
+  {
+   "beat": "community",
+   "headline": "Where Greenville's median home went",
+   "pitch": "The city's median home value is now $553,700. Who in the textile-mill neighborhoods around downtown has been priced out while the West End got its glass and gardens.",
+   "sources": [
+    "https://censusreporter.org/profiles/16000US4530850/"
+   ],
+   "still_to_check": "Neighborhood-level sales data and city housing reports."
+  }
+ ]
+}

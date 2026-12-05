@@ -1,0 +1,113 @@
+{
+ "key": "coastal-carolina",
+ "stringer": "Bubba Jo",
+ "filed": "2026-12-05",
+ "title": "The Chanticleer's Pay Stub",
+ "dek": "What Conway earns, what a degree costs, what the coach makes, and a rooster caught in the middle.",
+ "style": {
+  "frame": "tape",
+  "ornament": "✽",
+  "stamp": "Teal ink only",
+  "cols": 1,
+  "accent": "#006f71"
+ },
+ "blocks": [
+  {
+   "form": "bars",
+   "title": "Paydays in Conway",
+   "note": "Coach pay is total compensation in the South Carolina salary database, as reported in February 2025; tuition is two full-time semesters, 2024-25.",
+   "items": [
+    {
+     "label": "Per capita income, Conway",
+     "value": 26388,
+     "show": "$26,388",
+     "src": "https://censusreporter.org/profiles/16000US4516405-conway-sc/"
+    },
+    {
+     "label": "In-state tuition and fees, Coastal Carolina",
+     "value": 11640,
+     "show": "$11,640",
+     "src": "https://coastal.edu/studentaccounts/tuitionfees"
+    },
+    {
+     "label": "Out-of-state tuition and fees",
+     "value": 29628,
+     "show": "$29,628",
+     "src": "https://coastal.edu/studentaccounts/tuitionfees"
+    },
+    {
+     "label": "Median household income, Conway",
+     "value": 56650,
+     "show": "$56,650",
+     "src": "https://censusreporter.org/profiles/16000US4516405-conway-sc/"
+    },
+    {
+     "label": "Justin Gray, men's basketball coach",
+     "value": 383437,
+     "show": "$383,437",
+     "src": "https://www.aol.com/coastal-carolina-top-paid-employee-110000922.html"
+    }
+   ]
+  },
+  {
+   "form": "list",
+   "title": "Things Conway knows",
+   "items": [
+    {
+     "text": "That 27,263 people live here, and on a game night only some of them can tell you what a Chanticleer is.",
+     "src": "https://censusreporter.org/profiles/16000US4516405-conway-sc/"
+    },
+    {
+     "text": "That a Chanticleer is a rooster, and that the rooster was never consulted."
+    },
+    {
+     "text": "That the median resident is 32.5 years old, which makes the freshmen in the student section practically hatchlings.",
+     "src": "https://censusreporter.org/profiles/16000US4516405-conway-sc/"
+    },
+    {
+     "text": "That the average commute is 24 minutes, and that the beach is not on anybody's commute, officially.",
+     "src": "https://censusreporter.org/profiles/16000US4516405-conway-sc/"
+    },
+    {
+     "text": "That Justin Gray is in his third season as head coach, which in teal years counts as tenure.",
+     "src": "https://goccusports.com/news/2026/8/6/mens-basketball-unveils-2026-27-schedule"
+    },
+    {
+     "text": "That 19.6 percent of adults here hold a bachelor's degree, a figure the university across town is working on.",
+     "src": "https://censusreporter.org/profiles/16000US4516405-conway-sc/"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A rooster in a teal blazer sits across a desk from a payroll clerk, holding up a pay stub with one wing and pointing at a figure with the other.",
+   "caption": "\"I was told there would be corn.\""
+  }
+ ],
+ "design_ideas": [
+  "Strips of teal masking tape at each corner, as if the page were stuck to a locker.",
+  "Run the bars block as a perforated pay stub, with a tear line down the right edge and the coach's bar in bold teal.",
+  "A rooster weathervane as the header ornament, turned toward whichever way the Sun Belt standings are blowing."
+ ],
+ "pitches": [
+  {
+   "beat": "community",
+   "headline": "A $383,437 coach in a $56,650 town",
+   "pitch": "The state salary database put Coastal's men's basketball coach at $383,437 in total pay, in a city whose median household makes $56,650 and where fewer than one adult in five holds a bachelor's degree. A look at what the university pays for and what Conway gets back.",
+   "sources": [
+    "https://www.aol.com/coastal-carolina-top-paid-employee-110000922.html",
+    "https://censusreporter.org/profiles/16000US4516405-conway-sc/"
+   ],
+   "still_to_check": "Current-year compensation from the SC salary database, contract terms and buyout from a records request."
+  },
+  {
+   "beat": "social-justice",
+   "headline": "Horry County's 287(g) years",
+   "pitch": "A July 2026 Fox Carolina list shows a 287(g) agreement in Horry County dating to June 2020. What six years of local immigration enforcement have looked like in Conway, the county seat, and around the campus.",
+   "sources": [
+    "https://www.foxcarolina.com/2026/07/14/which-south-carolina-law-enforcement-agencies-partner-with-ice/?outputType=amp"
+   ],
+   "still_to_check": "Which agency signed, which model, and detainer and transfer numbers from the sheriff and ICE."
+  }
+ ]
+}

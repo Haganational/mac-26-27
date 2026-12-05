@@ -1,0 +1,105 @@
+{
+ "key": "drexel",
+ "stringer": "Wren",
+ "filed": "2026-12-05",
+ "title": "Formalized in 1919, Still on Shift",
+ "dek": "University City's wisdom, half of it on co-op this quarter.",
+ "style": {
+  "frame": "box",
+  "ornament": "◆",
+  "stamp": "Back in six months",
+  "cols": 1,
+  "accent": "#07294d"
+ },
+ "blocks": [
+  {
+   "form": "cw",
+   "title": "Powelton Wisdom",
+   "items": [
+    {
+     "who": "Anthony J. Drexel",
+     "arrow": "up",
+     "line": "Founded the place in 1891 as the Drexel Institute of Art, Science and Industry, a name with room for everybody.",
+     "src": "https://drexel.edu/about/history"
+    },
+    {
+     "who": "The word \"Institute\"",
+     "arrow": "down",
+     "line": "Promoted to Drexel Institute of Technology in 1936, then let go entirely in 1970, when the school became a university.",
+     "src": "https://drexel.edu/about/history"
+    },
+    {
+     "who": "Co-op",
+     "arrow": "up",
+     "line": "Formalized in 1919. Students leave for real jobs and come back with opinions about the copier.",
+     "src": "https://drexel.edu/about/history"
+    },
+    {
+     "who": "The first-year bill",
+     "arrow": "down",
+     "line": "$63,078 in tuition and $2,420 in fees for 2026-27. The co-op paycheck has a lot of screens to set.",
+     "src": "https://drexel.edu/undergrad/financing/overview/"
+    },
+    {
+     "who": "Philadelphia",
+     "arrow": "flat",
+     "line": "1,573,916 people at the latest count, 16.1 percent born abroad, every one of them sure of the right way to Center City.",
+     "src": "https://censusreporter.org/profiles/16000US4260000-philadelphia-pa/"
+    },
+    {
+     "who": "Towson",
+     "arrow": "down",
+     "line": "The Dragons drew up a set for them on a napkin. They are still trying to guard the napkin."
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "Want ads, the Powelton Examiner",
+   "items": [
+    {
+     "head": "Roommate wanted",
+     "text": "Opposite co-op cycle preferred. You get the apartment January through June. I get the couch the rest of the year."
+    },
+    {
+     "head": "For sale",
+     "text": "Business cards reading Drexel Institute of Technology. Lightly used, 1936 to 1970. Best offer."
+    },
+    {
+     "head": "Lost",
+     "text": "One play diagram drawn on a Market-Frankford Line map. Finder may keep the backdoor cut."
+    },
+    {
+     "head": "Help wanted",
+     "text": "Screener, six months, paid. Must set picks at a legal angle and arrive before the shot clock."
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A student still half in a dragon mascot suit sits at an office cubicle, a laminated badge reading 'CO-OP' clipped to one scaly arm, while a manager hands over a stack of spreadsheets.",
+   "caption": "\"Six months here, then back to breathing fire on the student section.\""
+  }
+ ],
+ "design_ideas": [
+  "Lay the wisdom out as an office timecard, with punch-in slots for each arrow.",
+  "A blueprint-blue grid behind the classifieds, for an engineering school's want ads.",
+  "A tiny dragon wearing a lanyard as the ornament during co-op hiring season."
+ ],
+ "pitches": [
+  {
+   "beat": "community",
+   "headline": "Who lived in University City before it had that name",
+   "pitch": "Drexel's corner of West Philadelphia was renamed by real estate men in the 1950s, and the Black neighborhood called the Bottom was largely cleared in the decades after. Ask the families and the university's archives what was lost.",
+   "sources": [],
+   "still_to_check": "Every fact here came from an encyclopedia lead; confirm with Philadelphia Redevelopment Authority records, the city archives and Drexel's own archives before writing a line."
+  },
+  {
+   "beat": "arena",
+   "headline": "The swing-down baskets",
+   "pitch": "Desk notes say Drexel kept its old swing-down baskets so the south bleachers would not move back. A short piece on the Daskalakis Athletic Center and why a small gym chose closeness over code.",
+   "sources": [],
+   "still_to_check": "The athletics facility page blocked our fetcher; get the seating, the basket story and the namesake from Drexel athletics directly."
+  }
+ ]
+}

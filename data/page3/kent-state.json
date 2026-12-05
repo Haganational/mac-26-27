@@ -1,0 +1,127 @@
+{
+ "key": "kent-state",
+ "stringer": "Ichiro",
+ "filed": "2026-12-05",
+ "title": "The Tree City Scorecard, Roughly",
+ "dek": "The town remembers the M.A.C. Center one way. The scorebook remembers it another.",
+ "style": {
+  "frame": "ticket",
+  "ornament": "☙",
+  "stamp": "Final score to follow, maybe",
+  "cols": 2,
+  "accent": "#002664"
+ },
+ "blocks": [
+  {
+   "form": "ledger",
+   "title": "For the record",
+   "heads": [
+    "What the town says",
+    "What the scorer wrote"
+   ],
+   "items": [
+    {
+     "left": "\"That gym has been here forever.\"",
+     "right": "Since Dec. 2, 1950, when it opened as the Men's Physical Education Building. It became the Memorial Athletic and Convocation Center in November 1991.",
+     "src": "https://www.kent.edu/today/news/mac-center-celebrates-75-years-campus-memories"
+    },
+    {
+     "left": "\"Thirty wins. Could have been forty.\"",
+     "right": "30-6 in 2001-02, with 21 straight wins and a 17-1 league record.",
+     "src": "https://kentstatesports.com/news/2010/2/24/2_24_2010_2842"
+    },
+    {
+     "left": "\"Best team in the country that year.\"",
+     "right": "Twelfth in the final ESPN/USA Today coaches poll.",
+     "src": "https://kentstatesports.com/news/2010/2/24/2_24_2010_2842"
+    },
+    {
+     "left": "\"Antonio Gates was a basketball player first.\"",
+     "right": "20.6 points a game and 640 points as a senior, then three first-team All-Pro seasons at tight end for the San Diego Chargers.",
+     "src": "https://kentstatesports.com/news/2010/2/24/2_24_2010_2842"
+    },
+    {
+     "left": "\"Biggest room in Ohio on a Saturday night.\"",
+     "right": "6,327 seats. It only sounds bigger.",
+     "src": "https://www.kent.edu/today/news/mac-center-celebrates-75-years-campus-memories"
+    }
+   ]
+  },
+  {
+   "form": "timeline",
+   "title": "Things that arrived unannounced",
+   "items": [
+    {
+     "year": "1923",
+     "text": "The teams are the Silver Foxes, after a silver fox ranch next door to campus. A naming contest later in the decade produces Golden Flashes.",
+     "src": "https://kentstatesports.com/sports/2022/8/3/kent-state-traditions"
+    },
+    {
+     "year": "Legend",
+     "text": "The original orange and blue basketball uniforms are said to have come back from the laundry gold and blue. The school kept the colors and, presumably, changed laundries.",
+     "src": "https://kentstatesports.com/sports/2022/8/3/kent-state-traditions"
+    },
+    {
+     "year": "1975",
+     "text": "The Eagles play the gym on May 3. General admission is $5.50, reserved seats $6.",
+     "src": "https://www.kent.edu/today/news/mac-center-celebrates-75-years-campus-memories"
+    },
+    {
+     "year": "1985",
+     "text": "Flash, the eagle mascot, climbs out of a fiberglass egg at halftime of the homecoming game.",
+     "src": "https://kentstatesports.com/sports/2022/8/3/kent-state-traditions"
+    },
+    {
+     "year": "1996",
+     "text": "The women's team starts a home winning streak that runs 43 games, into 2002.",
+     "src": "https://www.kent.edu/today/news/mac-center-celebrates-75-years-campus-memories"
+    },
+    {
+     "year": "2001",
+     "text": "A high schooler named LeBron James plays here in December with Akron's St. Vincent-St. Mary. Kent boos on principle.",
+     "src": "https://www.kent.edu/today/news/mac-center-celebrates-75-years-campus-memories"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "Halftime at homecoming, 1985. A fiberglass egg has split open at midfield and a golden eagle in sneakers is climbing out. A referee stands over it with his flag half out of his pocket.",
+   "caption": "\"I've got twelve men on the field, and one of them was just born.\""
+  }
+ ],
+ "design_ideas": [
+  "Print it as a boxing-night ticket in Kent blue on the Bugle's sepia, with the score box in the corner left blank and a pencil scrawl beside it: 'ask the desk.'",
+  "A black squirrel silhouette that runs along the bottom rule and sits in a different spot every visit.",
+  "The town's column of the ledger set in a hand-lettered shout that gets bigger down the page; the scorer's column in small, level typewriter face.",
+  "On Akron week, a wagon wheel replaces the leaf ornament, stuck at an angle as if in mud."
+ ],
+ "pitches": [
+  {
+   "beat": "social-justice",
+   "headline": "The gym built after May 4",
+   "pitch": "The annex behind Kent State's arena went up between 1977 and 1979. A reporter should establish exactly where it sits in relation to the ground of the May 4, 1970, shootings and retell the fight over building it through people who were there, because the oldest arena in the MAC shares a hillside with the university's hardest memory.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Memorial_Athletic_and_Convocation_Center"
+   ],
+   "still_to_check": "Everything beyond the annex dates: the site's relation to the May 4 grounds, the protests against construction, arrests and court rulings (none of this is in our brief; use the university's May 4 archive and court records)."
+  },
+  {
+   "beat": "arena",
+   "headline": "Seventy-six winters in the same gym",
+   "pitch": "The M.A.C. Center opened on Dec. 2, 1950, and has been a phys-ed hall, a concert stop and a campaign stage. A reporter should ask whether its age is the home advantage the town believes it is, and how long the university means to keep it.",
+   "sources": [
+    "https://www.kent.edu/today/news/mac-center-celebrates-75-years-campus-memories"
+   ],
+   "still_to_check": "Whether it is the oldest arena in the MAC (Wikipedia says so; confirm), the home record since 1998, the status of the 2013 and 2016 renovation plans, deferred-maintenance costs and any talk of replacement."
+  },
+  {
+   "beat": "social-justice",
+   "headline": "What Portage County signed",
+   "pitch": "An ACLU of Ohio report lists Portage County among Ohio jurisdictions with a 287(g) agreement with ICE. Kent State is the county's largest institution and enrolls students from abroad. Report what the agreement authorizes, how it has been used and what the university tells its international students.",
+   "sources": [
+    "https://www.acluohio.org/app/uploads/2026/03/ICEinOhio260409Web.pdf"
+   ],
+   "still_to_check": "The agreement's text, type and signing date, arrest and detainer numbers, and statements from the sheriff and the university."
+  }
+ ]
+}

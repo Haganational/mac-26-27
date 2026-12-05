@@ -1,0 +1,113 @@
+{
+ "key": "the-citadel",
+ "stringer": "Cricket",
+ "filed": "2026-12-05",
+ "title": "What a House Costs Near the Ashley",
+ "dek": "Discipline is free at the line. Everything else in Charleston has a price.",
+ "style": {
+  "frame": "rule",
+  "ornament": "⁂",
+  "stamp": "Inspected and passed",
+  "cols": 1,
+  "accent": "#3975b7"
+ },
+ "blocks": [
+  {
+   "form": "bars",
+   "title": "Median home value, six Southern Conference towns",
+   "items": [
+    {
+     "label": "Charleston",
+     "value": 600300,
+     "show": "$600,300",
+     "src": "https://censusreporter.org/profiles/16000US4513330-charleston-sc/"
+    },
+    {
+     "label": "Homewood",
+     "value": 558500,
+     "show": "$558,500",
+     "src": "https://censusreporter.org/profiles/16000US0135800-homewood-al/"
+    },
+    {
+     "label": "Greenville",
+     "value": 553700,
+     "show": "$553,700",
+     "src": "https://censusreporter.org/profiles/16000US4530850/"
+    },
+    {
+     "label": "Chattanooga",
+     "value": 323700,
+     "show": "$323,700",
+     "src": "https://censusreporter.org/profiles/16000US4714000-chattanooga-tn/"
+    },
+    {
+     "label": "Lexington, Va.",
+     "value": 275200,
+     "show": "$275,200",
+     "src": "https://censusreporter.org/profiles/16000US5145512-lexington-va/"
+    },
+    {
+     "label": "Spartanburg",
+     "value": 203700,
+     "show": "$203,700",
+     "src": "https://censusreporter.org/profiles/16000US4568290-spartanburg-sc"
+    }
+   ],
+   "note": "Census American Community Survey 2024; small towns are five-year estimates."
+  },
+  {
+   "form": "talk",
+   "title": "Talk of the Ashley",
+   "paras": [
+    "Ed Conroy grew up in Chicago, and The Citadel opens his season at Loyola Chicago, so the first road trip of the year ends at home. Somebody's aunt has already reserved a row.",
+    "Back in Charleston the median home is worth $600,300 and the average commute runs 25.5 minutes, figures that make a barracks room look like a bargain. The city also counts 9,813 veterans, which means a missed free throw at McAlister Field House is judged by people who have stood in longer formations than any timeout."
+   ],
+   "sources": [
+    "https://www.live5news.com/2026/09/17/citadel-announces-complete-2026-27-basketball-schedule/",
+    "https://censusreporter.org/profiles/16000US4513330-charleston-sc/",
+    "https://citadelsports.com/news/2026/8/11/mens-basketball-socon-announces-bulldogs-2026-27-conference-slate.aspx"
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Charleston Courant want ads",
+   "items": [
+    {
+     "head": "For sale",
+     "text": "Single house, piazza facing the harbor breeze, one bathroom, no parking, priced as if it had all three. Serious buyers only, and bring a lender with a sense of humor."
+    },
+    {
+     "head": "Wanted",
+     "text": "Rebounder with perfect posture. Must make a bed with hospital corners and box out with the same precision."
+    },
+    {
+     "head": "Notice",
+     "text": "VMI fans planning a winter visit: leave the parkas in Lexington and pack sunscreen and humility."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Set the bar chart as a row of Charleston single houses, each drawn to the height of its town's median home value.",
+  "A thin palmetto-and-crescent line drawing in Citadel blue as the page header.",
+  "Print the stamp at an angle, like an inspection stamp on a cadet's room card."
+ ],
+ "pitches": [
+  {
+   "beat": "social-justice",
+   "headline": "The arsenal and the uprising",
+   "pitch": "The Citadel's roots run back to a state arsenal built in Charleston after Denmark Vesey's planned 1822 uprising. How the college and its athletics program tell that history now, two centuries on and a few miles from Mother Emanuel.",
+   "sources": [],
+   "still_to_check": "The arsenal's founding and purpose from Citadel archives and South Carolina state records; current campus memorials and curriculum."
+  },
+  {
+   "beat": "architecture",
+   "headline": "The armory that became a gym",
+   "pitch": "McAlister Field House began life as an armory. A walk through the building's renovations and what a 1930s military structure is like as a basketball room.",
+   "sources": [
+    "https://www.live5news.com/2026/09/17/citadel-announces-complete-2026-27-basketball-schedule/"
+   ],
+   "still_to_check": "Build date, renaming and renovation costs from The Citadel's archives or the Post and Courier."
+  }
+ ]
+}

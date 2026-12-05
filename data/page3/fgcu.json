@@ -1,0 +1,114 @@
+{
+ "key": "fgcu",
+ "stringer": "Odalys",
+ "filed": "2026-12-05",
+ "title": "The Shelter With Six Suites",
+ "dek": "Fort Myers, counted by the dunk, the storm and the seat.",
+ "style": {
+  "frame": "postcard",
+  "ornament": "✽",
+  "stamp": "Wish you were at Alico",
+  "accent": "#002D72"
+ },
+ "blocks": [
+  {
+   "form": "cw",
+   "title": "Conventional wisdom, Gulf side",
+   "items": [
+    {
+     "who": "Dunk City",
+     "arrow": "up",
+     "line": "The name stuck after the 2013 run that made FGCU the first No. 15 seed to reach the Sweet 16. Nobody has called the place anything else since.",
+     "src": "https://fgcuathletics.com/news/2013/3/24/MBB_6112.aspx",
+     "via": "search"
+    },
+    {
+     "who": "Georgetown",
+     "arrow": "down",
+     "line": "A No. 2 seed, beaten 78-68 on a Friday night in the South Regional. Five dunks in the second half did most of the talking.",
+     "src": "https://fgcuathletics.com/news/2013/3/22/MBB_6099.aspx",
+     "via": "search"
+    },
+    {
+     "who": "Alico Arena",
+     "arrow": "up",
+     "line": "Holds 4,633, counting 300 who stand, with six suites over the court. Has hosted the Beach Boys and Maya Angelou, though not on one bill.",
+     "src": "https://fgcuathletics.com/facilities/alico-arena/1"
+    },
+    {
+     "who": "The shelter",
+     "arrow": "up",
+     "line": "The same building opened as a Lee County hurricane shelter on Oct. 8, 2024, ahead of Milton. The home-court advantage includes plywood.",
+     "src": "https://www.leefl.gov/publicsafety/News%20Documents/Lee%20County%20announces%20four%20additional%20shelter%20openings%20in%20advance%20of%20Hurricane%20Milton.pdf",
+     "via": "search"
+    },
+    {
+     "who": "Pat Chambers",
+     "arrow": "flat",
+     "line": "Got a contract extension in October 2025. The arrow is level, and so is the job, for now.",
+     "src": "https://fgcuathletics.com/news/2025/10/29/fgcu-athletics-announces-contract-extension-for-head-mens-basketball-coach-pat-chambers.aspx"
+    }
+   ]
+  },
+  {
+   "form": "bars",
+   "title": "How many Alicos is that?",
+   "items": [
+    {
+     "label": "Students on opening day, Aug. 25, 1997",
+     "value": 2584,
+     "src": "https://www.fgcu.edu/about/history"
+    },
+    {
+     "label": "Capacity of Alico Arena",
+     "value": 4633,
+     "src": "https://fgcuathletics.com/facilities/alico-arena/1"
+    }
+   ],
+   "note": "The first student body would have left 2,049 seats open."
+  },
+  {
+   "form": "cartoon",
+   "scene": "A lifeguard stand on a Gulf beach. The lifeguard has turned her chair away from the water to watch a small television showing a fast break. A pelican is holding the antenna.",
+   "caption": "\"Nobody's drowning. It's a two-on-one.\""
+  }
+ ],
+ "design_ideas": [
+  "Lay the page out as the back of a postcard: message on the left, address lines on the right, and a cancelled stamp of Azul the Eagle where the stamp goes. The cancel mark is a rim.",
+  "Royal palms as the column rule, for the City of Palms, drawn in cobalt with emerald fronds against the River City Rebound's cream stock.",
+  "A dunk tally in the margin, five-bar gates in pencil, reset each game. On a night with none, print a small sad beach umbrella instead.",
+  "When a storm is named in the Gulf, the frame swaps to two square hurricane-warning flags and the stamp reads 'Doors open'."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "When the gym is the shelter",
+   "pitch": "Alico Arena is a basketball building and a Lee County hurricane shelter; the county opened it ahead of Milton in October 2024. We should tell the story of the nights it was the second thing: who slept on the concourse, who ran it, what the team did, and whether a building this close to the coast is the right place to ride out a big storm.",
+   "sources": [
+    "https://www.leefl.gov/publicsafety/News%20Documents/Lee%20County%20announces%20four%20additional%20shelter%20openings%20in%20advance%20of%20Hurricane%20Milton.pdf",
+    "https://fgcuathletics.com/facilities/alico-arena/1"
+   ],
+   "still_to_check": "Every storm the arena opened for and how many people it took in (Lee County emergency management, FGCU), the university's own emergency plan and what it says about the building's storm-surge rating, who staffs it, and any damage or game postponements."
+  },
+  {
+   "beat": "anti-corruption",
+   "headline": "The name on the arena and the land around it",
+   "pitch": "FGCU's campus sits on 760 acres donated by Ben Hill Griffin III and Alico Inc., and the arena carries the company's name. A land-records story would trace what the donors and their affiliates owned around the gift and what became of it once a state university arrived next door.",
+   "sources": [
+    "https://www.fgcu.edu/about/history",
+    "https://fgcuathletics.com/facilities/alico-arena/1"
+   ],
+   "still_to_check": "Everything past the gift itself: surrounding parcels and owners in the 1990s, later sales and rezonings, naming terms. No wrongdoing is alleged; this is a follow-the-deeds assignment."
+  },
+  {
+   "beat": "social-justice",
+   "headline": "Game night in a 287(g) county",
+   "pitch": "WUSF reported that all 67 Florida sheriffs signed cooperation agreements with ICE, and Census figures put Fort Myers at 26.9 percent foreign-born. Ask what that has changed for families who fill Alico Arena and for a roster and student body with international members.",
+   "sources": [
+    "https://wusf.org/courts-law/2025-02-25/ice-florida-sheriffs-cooperation-agreements-await-streamlined-training",
+    "https://censusreporter.org/profiles/16000US1224125-fort-myers-fl/"
+   ],
+   "still_to_check": "The Lee County sheriff's current agreement and model, whether campus police have one, and on-record accounts from residents willing to speak."
+  }
+ ]
+}

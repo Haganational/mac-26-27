@@ -1,0 +1,120 @@
+{
+ "key": "towson",
+ "stringer": "Wren",
+ "filed": "2026-12-05",
+ "title": "Two Hundred More Seats on the Towson Campus",
+ "dek": "The old house went to practice, the new one took the name back, and the press never let up.",
+ "style": {
+  "frame": "scallop",
+  "ornament": "♦",
+  "stamp": "Steal of the week",
+  "cols": 2,
+  "accent": "#000000"
+ },
+ "blocks": [
+  {
+   "form": "ledger",
+   "title": "The Towson Center",
+   "heads": [
+    "Then",
+    "Now"
+   ],
+   "items": [
+    {
+     "left": "Home of men's and women's basketball, gymnastics and volleyball for more than three decades.",
+     "right": "A practice facility for several Tiger teams.",
+     "src": "https://towsontigers.com/facilities/towson-center/24"
+    },
+    {
+     "left": "Concerts, receptions, high school commencements and the Battle of Baltimore tournament.",
+     "right": "Classrooms, locker rooms, a weight room and a gymnastics practice room.",
+     "src": "https://towsontigers.com/facilities/towson-center/24"
+    }
+   ]
+  },
+  {
+   "form": "bars",
+   "title": "Seats, by the house",
+   "note": "The CAA buildings this desk counted tonight, from each school's own facility page.",
+   "items": [
+    {
+     "label": "SECU Arena, Towson",
+     "value": 5200,
+     "src": "https://towsontigers.com/facilities/secu-arena-mens-womens-basketball-gymnastics-volleyball-/23"
+    },
+    {
+     "label": "TD Arena, Charleston",
+     "value": 5100,
+     "src": "https://cofcsports.com/facilities/td-arena/1"
+    },
+    {
+     "label": "The Towson Center, in its day",
+     "value": 5000,
+     "src": "https://towsontigers.com/facilities/towson-center/24"
+    },
+    {
+     "label": "Hackensack Meridian Athletic Center, Monmouth",
+     "value": 4100,
+     "src": "https://monmouthhawks.com/facilities/hackensack-meridian-athletic-center/2"
+    },
+    {
+     "label": "Stony Brook Arena",
+     "value": 4000,
+     "src": "https://stonybrookathletics.com/facilities/stony-brook-arena/5"
+    },
+    {
+     "label": "Gore Arena, Campbell",
+     "value": 3095,
+     "src": "https://gocamels.com/facilities/gore-arena-pope-convocation-center/6"
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Towson Observer",
+   "items": [
+    {
+     "head": "Lost",
+     "text": "Two hundred seats, last seen moving across campus in the fall of 2013. Reward: one steal at midcourt."
+    },
+    {
+     "head": "Carpool",
+     "text": "York Road at rush hour. Driver presses full court and still arrives for the second half."
+    },
+    {
+     "head": "For rent",
+     "text": "Indoor arena, nights. Sorry, the Baltimore Blast already has it."
+    },
+    {
+     "head": "Naming rights",
+     "text": "Seven-year lease available on one arena. Previous tenant interested. Current tenant also previous tenant."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Run the bars as tiger stripes in black and gold, the Towson column longest and boldest.",
+  "A paw print as the ornament on every steal the Tigers make in a home game.",
+  "Lay the ledger on a cutaway drawing of the two buildings side by side."
+ ],
+ "pitches": [
+  {
+   "beat": "anti-corruption",
+   "headline": "The naming deal, read closely",
+   "pitch": "Towson announced a seven-year naming deal with SECU on May 8, 2025, for the arena that had carried SECU's name before. Who negotiated it, what the credit union pays and what it got in return at a public university.",
+   "sources": [
+    "https://towsontigers.com/facilities/secu-arena-mens-womens-basketball-gymnastics-volleyball-/23"
+   ],
+   "still_to_check": "Contract terms by Maryland Public Information Act request; the gap years under another name."
+  },
+  {
+   "beat": "local-sports",
+   "headline": "Pat Skerry's last contract year",
+   "pitch": "Skerry's extension runs through 2027 and pays $530,000 for 2026-27, per The Towerlight. What comes next for the longest-serving coach in the league's middle class.",
+   "sources": [
+    "https://thetowerlight.com/pat-skerry-signed-contract-extension-in-april-2023-now-under-contract-until-2027/"
+   ],
+   "still_to_check": "Base versus total pay and any extension talks, from Towson and the Maryland salary database."
+  }
+ ]
+}

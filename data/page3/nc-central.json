@@ -1,0 +1,109 @@
+{
+ "key": "nc-central",
+ "stringer": "Odessa",
+ "filed": "2026-12-05",
+ "title": "Eighty-Eight to Forty-Four, Off the Record",
+ "dek": "A college that opened on a cool July day, and the game it could not play in public.",
+ "style": {
+  "frame": "ticket",
+  "ornament": "✶",
+  "stamp": "Admit none: March 12, 1944",
+  "cols": 2,
+  "accent": "#880029"
+ },
+ "blocks": [
+  {
+   "form": "ledger",
+   "title": "The secret game",
+   "heads": [
+    "What Durham was told",
+    "What happened in the gym"
+   ],
+   "items": [
+    {
+     "left": "Nothing. There were no spectators, and the one reporter there, from the Carolina Times, agreed not to write about it.",
+     "right": "North Carolina College for Negroes 88, Duke Medical School 44, on March 12, 1944.",
+     "src": "https://exhibits.library.duke.edu/exhibits/show/ourduke/item/13497"
+    },
+    {
+     "left": "A game like it broke the state's segregation laws.",
+     "right": "Duke's own library calls it Duke's first integrated basketball game.",
+     "src": "https://exhibits.library.duke.edu/exhibits/show/ourduke/item/13497"
+    },
+    {
+     "left": "The participants kept quiet for decades.",
+     "right": "A 1996 New York Times story finally told it.",
+     "src": "https://today.duke.edu/2010/04/secretgame.html"
+    }
+   ],
+   "note": "The Eagles' coach was John McLendon, later a Hall of Famer."
+  },
+  {
+   "form": "superlatives",
+   "title": "Class honors, Bull City",
+   "items": [
+    {
+     "award": "Best opening-day weather",
+     "who": "James E. Shepard's school",
+     "line": "It opened July 5, 1910, as the National Religious Training School and Chautauqua for the Colored Race. NCCU's history notes the weather was unusually cool.",
+     "src": "https://www.nccu.edu/news/dream-new-horizons"
+    },
+    {
+     "award": "First in its class",
+     "who": "North Carolina College for Negroes",
+     "line": "By NCCU's account, the first state-supported liberal arts college for African Americans in the United States.",
+     "src": "https://www.nccu.edu/news/dream-new-horizons"
+    },
+    {
+     "award": "Best comeback",
+     "who": "The campus, 1925",
+     "line": "Fires on Jan. 28 and Jan. 29 destroyed the administration building. The school became the North Carolina College for Negroes that same year anyway.",
+     "src": "https://www.nccu.edu/news/dream-new-horizons"
+    },
+    {
+     "award": "Fastest break",
+     "who": "John McLendon",
+     "line": "His fast-paced style, Duke says, presaged the high-flying teams of the modern game.",
+     "src": "https://today.duke.edu/2010/04/secretgame.html"
+    },
+    {
+     "award": "Most exclusive club",
+     "who": "The college, by 1947",
+     "line": "Accredited, and one of only four African American members of the Association of American Colleges.",
+     "src": "https://www.nccu.edu/news/dream-new-horizons"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A locker room in 1944. Five young doctors in white coats sit on a bench holding ice bags to their heads; a chalkboard behind them reads 88-44.",
+   "caption": "\"Nobody tells the dean. Nobody tells anybody.\""
+  }
+ ],
+ "design_ideas": [
+  "Print the ledger on a ticket stub stamped ADMIT NONE, with the seat number left blank.",
+  "A small brass padlock as the ornament beside the ledger title.",
+  "Run the superlatives in maroon and gray with a thin pencil-drawn fast-break arrow down the margin."
+ ],
+ "pitches": [
+  {
+   "beat": "local-sports",
+   "headline": "Eighty-two years later, a rematch nobody scheduled",
+   "pitch": "Duke and NCCU sit a few miles apart and the 1944 game is now celebrated by both. Has the Duke varsity ever played NCCU in a counted game, and what would it take?",
+   "sources": [
+    "https://exhibits.library.duke.edu/exhibits/show/ourduke/item/13497",
+    "https://today.duke.edu/2010/04/secretgame.html"
+   ],
+   "still_to_check": "Series history from both schools' record books; the location of the 1944 gym."
+  },
+  {
+   "beat": "community",
+   "headline": "The founder's cool July morning",
+   "pitch": "Shepard was a Durham pharmacist who sold his home to start a school. A profile tied to the campus he built and the neighborhood around it.",
+   "sources": [
+    "https://www.nccu.edu/news/dream-new-horizons"
+   ],
+   "still_to_check": "Shepard's drugstore location and what stands there now."
+  }
+ ]
+}

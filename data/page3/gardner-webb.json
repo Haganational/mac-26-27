@@ -1,0 +1,128 @@
+{
+ "key": "gardner-webb",
+ "title": "Up Fourteen, Twice",
+ "dek": "Boiling Springs has twice led a basketball aristocrat by 14. It kept one of the leads.",
+ "style": {
+  "frame": "scallop",
+  "ornament": "♦",
+  "stamp": "Judged: effort first",
+  "cols": 2,
+  "accent": "#bf2e1a"
+ },
+ "blocks": [
+  {
+   "form": "ledger",
+   "title": "Rupp Arena, Nov. 7, 2007",
+   "heads": [
+    "The billing",
+    "The box score"
+   ],
+   "items": [
+    {
+     "left": "No. 20 Kentucky, at home in Lexington.",
+     "right": "Gardner-Webb 84, Kentucky 68.",
+     "src": "https://www.newser.com/story/11224/kentucky-embarrassed-at-rupp.html"
+    },
+    {
+     "left": "A Bulldogs team that went 9-21 the season before.",
+     "right": "Gardner-Webb opens on a 14-0 run and never gives up the lead.",
+     "src": "https://www.newser.com/story/11224/kentucky-embarrassed-at-rupp.html"
+    },
+    {
+     "left": "Kentucky trims it to seven by halftime and the building exhales.",
+     "right": "The building inhales again.",
+     "src": "https://www.newser.com/story/11224/kentucky-embarrassed-at-rupp.html"
+    },
+    {
+     "left": "Grayson Flittner, a walk-on.",
+     "right": "Leads everyone on the floor with 22.",
+     "src": "https://www.newser.com/story/11224/kentucky-embarrassed-at-rupp.html"
+    }
+   ]
+  },
+  {
+   "form": "cw",
+   "title": "Conventional wisdom, March 2019 edition",
+   "items": [
+    {
+     "who": "Gardner-Webb",
+     "arrow": "up",
+     "line": "In its first NCAA Tournament, leads No. 1 seed Virginia 30-16 with 6:42 left in the first half.",
+     "src": "https://www.staradvertiser.com/2019/03/22/sports/sports-breaking/no-1-virginia-avoids-2nd-straight-huge-ncaa-tourney-upset/"
+    },
+    {
+     "who": "Virginia",
+     "arrow": "flat",
+     "line": "One year removed from losing 74-54 to No. 16 UMBC, it trails by six at the half, then wins 71-56. Charlottesville resumes breathing.",
+     "src": "https://www.staradvertiser.com/2019/03/22/sports/sports-breaking/no-1-virginia-avoids-2nd-straight-huge-ncaa-tourney-upset/"
+    },
+    {
+     "who": "The second half",
+     "arrow": "down",
+     "line": "Two historic first halves on the books. One second half worth framing."
+    },
+    {
+     "who": "Boiling Springs",
+     "arrow": "up",
+     "line": "Population 4,757, median age 22.4. A town young enough to believe every lead holds.",
+     "src": "https://censusreporter.org/profiles/16000US3706800-boiling-springs-nc/"
+    },
+    {
+     "who": "Jeremy Luther",
+     "arrow": "flat",
+     "line": "The coach of record for 2026-27, who announced a tough non-conference schedule in July and will now be held to it.",
+     "src": "https://gwusports.com/news/2026/7/23/mens-basketball-set-to-take-on-tough-non-conference-schedule"
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Boiling Springs Sentinel want ads",
+   "items": [
+    {
+     "head": "Wanted",
+     "text": "One second half, sturdy, to go with a first half already in our possession. Will trade 14 points of equity."
+    },
+    {
+     "head": "Keepsake for sale",
+     "text": "Bus ticket to Lexington, round trip. The ride home was the best part. Not available in stores."
+    },
+    {
+     "head": "Potluck notice",
+     "text": "Judges seek a casserole that holds its lead after it cools. Last year's entry collapsed in the second half."
+    },
+    {
+     "head": "Free to a good home",
+     "text": "Blue-blood pennant, slightly used, one corner chewed by a bulldog."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "A potluck scorecard down the margin, with columns for effort and presentation, scored for each game on the page.",
+  "Print the two 14-point leads as matching scoreboard tiles, the 2007 one lit and the 2019 one dimmed after halftime.",
+  "A red gingham band across the top of the Front Porch nameplate, as if the page were the tablecloth on the porch."
+ ],
+ "pitches": [
+  {
+   "beat": "social-justice",
+   "headline": "Cleveland County and the 287(g) Deal",
+   "pitch": "WFAE's 2025 survey of North Carolina agencies working with federal immigration enforcement includes the county that holds Boiling Springs. What the agreement means for families and international students around Gardner-Webb.",
+   "sources": [
+    "https://www.wfae.org/race-equity/2025-11-14/how-does-local-law-enforcement-partner-with-federal-immigration-officials-in-nc"
+   ],
+   "still_to_check": "The agreement's model and date from ICE's 287(g) list and the sheriff's office; any campus guidance."
+  },
+  {
+   "beat": "local-sports",
+   "headline": "The Night Boiling Springs Owned Lexington",
+   "pitch": "An oral history of the 84-68 win at Rupp in 2007, from the 14-0 start to the trip that followed. A small town's best road night told by the people on the bus.",
+   "sources": [
+    "https://www.newser.com/story/11224/kentucky-embarrassed-at-rupp.html"
+   ],
+   "still_to_check": "The full AP box and gwusports recap (the site blocked our fetcher), and who will talk."
+  }
+ ],
+ "stringer": "Lark",
+ "filed": "2026-12-05"
+}

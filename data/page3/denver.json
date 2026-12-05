@@ -1,0 +1,108 @@
+{
+ "key": "denver",
+ "stringer": "Beppe",
+ "filed": "2026-12-05",
+ "title": "Three Steps Too Low",
+ "dek": "The mile is official in Denver. It has also moved, twice, on the same flight of stairs.",
+ "style": {
+  "frame": "tape",
+  "ornament": "▲",
+  "stamp": "Elevation subject to revision",
+  "cols": 2,
+  "accent": "#8b2332"
+ },
+ "blocks": [
+  {
+   "form": "timeline",
+   "title": "Where the mile sits on the Capitol stairs",
+   "note": "The building never moved. The mile did.",
+   "items": [
+    {
+     "year": "1909",
+     "text": "The first mile-high marker goes on the Capitol steps. It is later stolen, along with several other plaques.",
+     "src": "https://www.5280.com/2015/05/only-in-colorado-the-capitols-mile-high-steps/"
+    },
+    {
+     "year": "1947",
+     "text": "Someone settles the theft problem by carving ONE MILE ABOVE SEA LEVEL into the riser of the 15th step.",
+     "src": "https://www.5280.com/2015/05/only-in-colorado-the-capitols-mile-high-steps/"
+    },
+    {
+     "year": "1969",
+     "text": "Colorado State University engineering students resurvey and decide the carving sits three steps too low. A brass benchmark goes on the 18th step.",
+     "src": "https://www.5280.com/2015/05/only-in-colorado-the-capitols-mile-high-steps/"
+    },
+    {
+     "year": "2003",
+     "text": "Finer measurements find the 1969 marker 3.03 feet too high. A new brass benchmark goes on the 13th step, where the mile lives today.",
+     "src": "https://www.5280.com/2015/05/only-in-colorado-the-capitols-mile-high-steps/"
+    }
+   ]
+  },
+  {
+   "form": "cw",
+   "title": "Conventional altitude",
+   "items": [
+    {
+     "who": "The 13th step",
+     "arrow": "up",
+     "line": "Officially a mile up since 2003, after earlier stops on the 15th and 18th.",
+     "src": "https://www.5280.com/2015/05/only-in-colorado-the-capitols-mile-high-steps/"
+    },
+    {
+     "who": "Hamilton Gymnasium",
+     "arrow": "up",
+     "line": "Retractable seats and three Pioneer teams, men's and women's basketball and volleyball, under one roof. The bleachers fold. Visitors are expected to.",
+     "src": "https://denverpioneers.com/sports/2018/5/24/facilities-hamilton-gymnasium-html.aspx"
+    },
+    {
+     "who": "Tim Bergstraser",
+     "arrow": "up",
+     "line": "Came up in April 2025 from Division II Minnesota State Moorhead and was a Joe B. Hall Award finalist by March.",
+     "src": "https://denverpioneers.com/news/2026/3/4/mens-basketball-denver-head-coach-tim-bergstraser-named-finalist-for-joe-b-hall-award"
+    },
+    {
+     "who": "Denver's degree holders",
+     "arrow": "up",
+     "line": "58.6 percent of adults hold a bachelor's or better, so a good share of the crowd can check the surveyors' math.",
+     "src": "https://censusreporter.org/profiles/16000US0820000-denver-co/"
+    },
+    {
+     "who": "Visiting lungs",
+     "arrow": "down",
+     "line": "Breathing the same air as the home team's lungs, which nobody in this building is obliged to point out."
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A visiting coach, gasping, sits on the Colorado Capitol steps while a survey crew in crimson hard hats pries up the brass mile marker and carries it down one step past him.",
+   "caption": "\"Good news, Coach. You're about three feet closer to sea level than you were at halftime.\""
+  }
+ ],
+ "design_ideas": [
+  "Draw the timeline as a staircase, each entry on its own numbered step (13, 15, 18), with the brass disc sliding between them.",
+  "A faint crimson contour-line texture behind the page, one ring per 100 feet, on the Mission Bell's sepia stock.",
+  "Swap the ornament for a tiny survey benchmark disc stamped MILE HIGH on home game days."
+ ],
+ "pitches": [
+  {
+   "beat": "architecture",
+   "headline": "The mile that moves",
+   "pitch": "Denver's official mile has sat on three different Capitol steps since 1909, thanks to theft, students and better math. A short piece on who measures a city's identity, and what the next datum change could do to step 13.",
+   "sources": [
+    "https://www.5280.com/2015/05/only-in-colorado-the-capitols-mile-high-steps/"
+   ],
+   "still_to_check": "Who did the 2003 survey, and whether the newer national vertical datum (due from NOAA) would move the mile again."
+  },
+  {
+   "beat": "arena",
+   "headline": "Why the Pioneers moved into the small gym",
+   "pitch": "Denver plays in Hamilton Gymnasium, not the bigger Magness Arena next door. A look at the choice, the crowds and what WCC opponents walk into.",
+   "sources": [
+    "https://denverpioneers.com/sports/2018/5/24/facilities-hamilton-gymnasium-html.aspx"
+   ],
+   "still_to_check": "Hamilton's capacity, the year the move happened and attendance figures, from Denver athletics."
+  }
+ ]
+}

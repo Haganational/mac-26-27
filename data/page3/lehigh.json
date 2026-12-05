@@ -1,0 +1,579 @@
+{
+ "key": "lehigh",
+ "stringer": "Bartholomew",
+ "filed": "2026-12-05",
+ "title": "The Bus to College Hill, and Back Up",
+ "dek": "Bethlehem has made the Easton trip two Novembers running, and made one March trip to Greensboro it still talks about.",
+ "style": {
+  "frame": "ticket",
+  "ornament": "▲",
+  "stamp": "Round trip, South Mountain",
+  "cols": 1,
+  "accent": "#653819"
+ },
+ "blocks": [
+  {
+   "form": "map",
+   "title": "The student bus to Easton",
+   "stops": [
+    {
+     "label": "Goodman Stadium",
+     "lat": 40.589,
+     "lon": -75.3562
+    },
+    {
+     "label": "Fisher Stadium",
+     "lat": 40.7005,
+     "lon": -75.2103
+    }
+   ],
+   "route": [
+    [
+     -75.3569,
+     40.5893
+    ],
+    [
+     -75.3582,
+     40.5913
+    ],
+    [
+     -75.3569,
+     40.5915
+    ],
+    [
+     -75.3541,
+     40.5913
+    ],
+    [
+     -75.3532,
+     40.5916
+    ],
+    [
+     -75.3525,
+     40.5922
+    ],
+    [
+     -75.3522,
+     40.5926
+    ],
+    [
+     -75.3519,
+     40.5944
+    ],
+    [
+     -75.3516,
+     40.595
+    ],
+    [
+     -75.3508,
+     40.5954
+    ],
+    [
+     -75.3479,
+     40.5959
+    ],
+    [
+     -75.3469,
+     40.5961
+    ],
+    [
+     -75.3467,
+     40.5968
+    ],
+    [
+     -75.3465,
+     40.597
+    ],
+    [
+     -75.3462,
+     40.597
+    ],
+    [
+     -75.3459,
+     40.5969
+    ],
+    [
+     -75.3452,
+     40.5965
+    ],
+    [
+     -75.3445,
+     40.5964
+    ],
+    [
+     -75.3432,
+     40.5963
+    ],
+    [
+     -75.3427,
+     40.5966
+    ],
+    [
+     -75.3426,
+     40.5971
+    ],
+    [
+     -75.3423,
+     40.5973
+    ],
+    [
+     -75.3414,
+     40.5979
+    ],
+    [
+     -75.3412,
+     40.598
+    ],
+    [
+     -75.3406,
+     40.5975
+    ],
+    [
+     -75.3405,
+     40.5959
+    ],
+    [
+     -75.3403,
+     40.5942
+    ],
+    [
+     -75.3368,
+     40.594
+    ],
+    [
+     -75.3362,
+     40.5941
+    ],
+    [
+     -75.3349,
+     40.5946
+    ],
+    [
+     -75.3336,
+     40.595
+    ],
+    [
+     -75.3325,
+     40.5952
+    ],
+    [
+     -75.3291,
+     40.5953
+    ],
+    [
+     -75.3273,
+     40.5955
+    ],
+    [
+     -75.3226,
+     40.5967
+    ],
+    [
+     -75.3153,
+     40.6005
+    ],
+    [
+     -75.306,
+     40.6038
+    ],
+    [
+     -75.2988,
+     40.6074
+    ],
+    [
+     -75.2912,
+     40.6154
+    ],
+    [
+     -75.2846,
+     40.6215
+    ],
+    [
+     -75.2831,
+     40.6234
+    ],
+    [
+     -75.28,
+     40.6287
+    ],
+    [
+     -75.2775,
+     40.6331
+    ],
+    [
+     -75.2756,
+     40.6358
+    ],
+    [
+     -75.2732,
+     40.638
+    ],
+    [
+     -75.2692,
+     40.6404
+    ],
+    [
+     -75.2566,
+     40.6456
+    ],
+    [
+     -75.2437,
+     40.6522
+    ],
+    [
+     -75.2406,
+     40.6539
+    ],
+    [
+     -75.2384,
+     40.6553
+    ],
+    [
+     -75.2374,
+     40.6562
+    ],
+    [
+     -75.2364,
+     40.6574
+    ],
+    [
+     -75.2356,
+     40.6586
+    ],
+    [
+     -75.2352,
+     40.6596
+    ],
+    [
+     -75.2347,
+     40.6609
+    ],
+    [
+     -75.2341,
+     40.6627
+    ],
+    [
+     -75.2337,
+     40.6641
+    ],
+    [
+     -75.2332,
+     40.665
+    ],
+    [
+     -75.2323,
+     40.6661
+    ],
+    [
+     -75.2313,
+     40.6669
+    ],
+    [
+     -75.23,
+     40.6676
+    ],
+    [
+     -75.2287,
+     40.6681
+    ],
+    [
+     -75.2271,
+     40.6684
+    ],
+    [
+     -75.2142,
+     40.6698
+    ],
+    [
+     -75.2144,
+     40.6716
+    ],
+    [
+     -75.2149,
+     40.6728
+    ],
+    [
+     -75.2154,
+     40.6738
+    ],
+    [
+     -75.2154,
+     40.674
+    ],
+    [
+     -75.2152,
+     40.6744
+    ],
+    [
+     -75.2151,
+     40.6746
+    ],
+    [
+     -75.2148,
+     40.6748
+    ],
+    [
+     -75.2127,
+     40.676
+    ],
+    [
+     -75.2122,
+     40.6763
+    ],
+    [
+     -75.2119,
+     40.6765
+    ],
+    [
+     -75.211,
+     40.6774
+    ],
+    [
+     -75.2101,
+     40.6783
+    ],
+    [
+     -75.21,
+     40.6786
+    ],
+    [
+     -75.2101,
+     40.6797
+    ],
+    [
+     -75.2103,
+     40.6811
+    ],
+    [
+     -75.2105,
+     40.6822
+    ],
+    [
+     -75.2105,
+     40.6826
+    ],
+    [
+     -75.2105,
+     40.6827
+    ],
+    [
+     -75.2104,
+     40.6831
+    ],
+    [
+     -75.2103,
+     40.6834
+    ],
+    [
+     -75.2097,
+     40.6838
+    ],
+    [
+     -75.208,
+     40.686
+    ],
+    [
+     -75.208,
+     40.6864
+    ],
+    [
+     -75.2088,
+     40.6874
+    ],
+    [
+     -75.2088,
+     40.6875
+    ],
+    [
+     -75.2089,
+     40.6884
+    ],
+    [
+     -75.2091,
+     40.6901
+    ],
+    [
+     -75.209,
+     40.6909
+    ],
+    [
+     -75.2088,
+     40.6912
+    ],
+    [
+     -75.2089,
+     40.6914
+    ],
+    [
+     -75.2092,
+     40.6916
+    ],
+    [
+     -75.2093,
+     40.6928
+    ],
+    [
+     -75.2094,
+     40.6941
+    ],
+    [
+     -75.2099,
+     40.6942
+    ],
+    [
+     -75.2117,
+     40.6941
+    ],
+    [
+     -75.2133,
+     40.694
+    ],
+    [
+     -75.214,
+     40.694
+    ],
+    [
+     -75.2148,
+     40.6939
+    ],
+    [
+     -75.2153,
+     40.694
+    ],
+    [
+     -75.2155,
+     40.6947
+    ],
+    [
+     -75.2153,
+     40.6958
+    ],
+    [
+     -75.2138,
+     40.6969
+    ],
+    [
+     -75.213,
+     40.6987
+    ],
+    [
+     -75.2128,
+     40.7
+    ],
+    [
+     -75.2124,
+     40.7009
+    ],
+    [
+     -75.2119,
+     40.7016
+    ],
+    [
+     -75.2114,
+     40.7019
+    ],
+    [
+     -75.2113,
+     40.7017
+    ],
+    [
+     -75.2114,
+     40.7014
+    ],
+    [
+     -75.2117,
+     40.7013
+    ],
+    [
+     -75.2119,
+     40.701
+    ],
+    [
+     -75.2119,
+     40.7006
+    ],
+    [
+     -75.2117,
+     40.7004
+    ],
+    [
+     -75.2112,
+     40.7002
+    ],
+    [
+     -75.2109,
+     40.7002
+    ],
+    [
+     -75.2102,
+     40.7004
+    ]
+   ],
+   "miles": 13.7,
+   "minutes": 24,
+   "src": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=40.5890498%2C-75.3562039%3B40.7005161%2C-75.2102787",
+   "caption": "Goodman Stadium to Fisher Stadium, the ride Lehigh made two Novembers running."
+  },
+  {
+   "form": "ledger",
+   "title": "Greensboro, March 16, 2012",
+   "heads": [
+    "Duke",
+    "Lehigh"
+   ],
+   "items": [
+    {
+     "left": "No. 2 seed, playing in North Carolina, close to home.",
+     "right": "No. 15 seed, a long way from Bethlehem.",
+     "src": "https://www.cbsnews.com/news/mccollum-leads-lehigh-to-75-70-upset-win-over-duke/"
+    },
+    {
+     "left": "6 of 26 from three-point range.",
+     "right": "C.J. McCollum, 30 points.",
+     "src": "https://www.cbsnews.com/news/mccollum-leads-lehigh-to-75-70-upset-win-over-duke/"
+    },
+    {
+     "left": "Lost its first tournament game for the second time in 16 years.",
+     "right": "Won 75-70, the sixth No. 15 seed to beat a No. 2.",
+     "src": "https://www.cbsnews.com/news/mccollum-leads-lehigh-to-75-70-upset-win-over-duke/"
+    },
+    {
+     "left": "Knew a No. 15 seed, Norfolk State, had already won that afternoon.",
+     "right": "Did it again the same night.",
+     "src": "https://www.cbsnews.com/news/mccollum-leads-lehigh-to-75-70-upset-win-over-duke/"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A school bus labeled LEHIGH idles outside Stabler Arena at night. The destination sign over the windshield has been hand-lettered to read GREENSBORO, then crossed out and replaced with EASTON, then crossed out again.",
+   "caption": "\"Wherever it's going, pack a lunch and a scouting report.\""
+  }
+ ],
+ "design_ideas": [
+  "Print the map on a perforated bus-ticket stub, with the miles and minutes as the fare.",
+  "A faint line drawing of the Bethlehem Steel blast furnaces along the bottom margin, in Lehigh brown.",
+  "Set the ledger's Duke column in gray and Lehigh's in brown, with a torn edge down the middle."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "Stabler Arena after Duke",
+   "pitch": "Lehigh's 2012 win over Duke put Stabler Arena on television for a season. What a single upset did for attendance, recruiting and the building, told by the people who staff it.",
+   "sources": [
+    "https://www.cbsnews.com/news/mccollum-leads-lehigh-to-75-70-upset-win-over-duke/"
+   ],
+   "still_to_check": "Stabler Arena attendance figures before and after 2012, from Lehigh athletics."
+  },
+  {
+   "beat": "local-sports",
+   "headline": "Undefeated, then again",
+   "pitch": "Lehigh finished the 2025 regular season 12-0 with a 42-32 win in Easton before a sellout of 13,367, then won the 2026 game in overtime. How a Patriot League program built back-to-back playoff teams.",
+   "sources": [
+    "https://thebrownandwhite.com/2025/11/22/lehigh-beats-lafayette-42-32/",
+    "https://thebrownandwhite.com/2026/11/21/lehigh-wins-high-scoring-rivalry-162-defeating-lafayette-51-48/"
+   ],
+   "still_to_check": "2026 record and playoff result; coaching staff changes between seasons."
+  }
+ ]
+}

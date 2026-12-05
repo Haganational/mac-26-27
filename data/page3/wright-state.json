@@ -1,0 +1,131 @@
+{
+ "key": "wright-state",
+ "stringer": "LizSue",
+ "filed": "2026-12-05",
+ "title": "Other Nights at the Nutter Center",
+ "dek": "A Fairborn arena that has hosted hockey, a presidential campaign rally and the naming of a running mate, and still makes room for the Raiders.",
+ "style": {
+  "frame": "ticket",
+  "ornament": "✦",
+  "stamp": "Booked since Dec. 1, 1990",
+  "accent": "#007a33"
+ },
+ "blocks": [
+  {
+   "form": "list",
+   "title": "Things Fairborn knows",
+   "items": [
+    {
+     "text": "Fairborn has 44,828 people, and about 12 percent of them were born outside the United States.",
+     "src": "https://censusreporter.org/profiles/16000US3925970-fairborn-oh/"
+    },
+    {
+     "text": "Northern Kentucky is about 70 miles away. The two became Horizon League travel partners when the Norse joined in 2015.",
+     "src": "https://www.wsuguardian.com/article/2015/05/wsu-ready-for-new-conference-rival"
+    },
+    {
+     "text": "They were regular Division II opponents before Wright State moved up to Division I in 1987. Old neighbors, new letterhead.",
+     "src": "https://www.wsuguardian.com/article/2015/05/wsu-ready-for-new-conference-rival"
+    },
+    {
+     "text": "Clint Sargent's base salary for 2025-26, as the Guardian reported from his contract: $357,200, plus $30,000 for an NCAA bid and $10,000 a tournament win.",
+     "src": "https://www.wsuguardian.com/article/2026/04/wright-state-mens-basketball-coach-inside-coach-clint-sargents-contract"
+    },
+    {
+     "text": "In-state tuition and required fees for this year's entering class: $12,635.",
+     "src": "https://www.wright.edu/bursar/tuition-fees"
+    },
+    {
+     "text": "Greene County has no 287(g) agreement with ICE, according to the ACLU of Ohio's 2026 review.",
+     "src": "https://www.acluohio.org/app/uploads/2026/03/ICEinOhio260409Web.pdf"
+    }
+   ]
+  },
+  {
+   "form": "talk",
+   "title": "Talk of the tunnels",
+   "via": "search",
+   "via_note": "wright.edu refused our fetcher (rate-limited safety check); these facts stand on search results quoting the university's own pages.",
+   "paras": [
+    "Wright State began as the Dayton Campus of Ohio State and Miami universities, and its first building, Allyn Hall, opened in 1964 with 3,203 students. Independence came in 1967.",
+    "Underneath runs a tunnel system that began as a plain maintenance link between Allyn and Oelman halls. Faculty and students took to it in winter, and it now runs about two miles under 20 of the 22 academic buildings. Some Wright State students spend a good part of January underground, which is one sensible way to handle Ohio weather."
+   ],
+   "sources": [
+    "https://www.wright.edu/about/wright-state-history",
+    "http://webapp2.wright.edu/web1/newsroom/2013/02/13/digging-into-the-history-of-wright-states-tunnels/"
+   ]
+  },
+  {
+   "form": "timeline",
+   "title": "The Nutter Center, by date",
+   "items": [
+    {
+     "year": "1986",
+     "text": "Ervin J. Nutter, a local engineer and inventor, gives $1.5 million to start construction. The state and student fees add $8 million; about 400 workers take 20 months.",
+     "src": "https://www.nuttercenter.com/arena-information/history"
+    },
+    {
+     "year": "1990",
+     "text": "First event, Dec. 1. The building books 120 events in its first seven months and holds up to 11,200.",
+     "src": "https://www.nuttercenter.com/arena-information/history"
+    },
+    {
+     "year": "1996",
+     "text": "The Dayton Bombers move in from Hara Arena with an ice floor, and stay through 2009. The ice still comes out for skating shows.",
+     "src": "https://www.nuttercenter.com/arena-information/history"
+    },
+    {
+     "year": "2008",
+     "text": "Barack Obama holds his Keeping America's Promise rally on Feb. 25.",
+     "src": "https://www.nuttercenter.com/arena-information/history"
+    },
+    {
+     "year": "2008",
+     "text": "On Aug. 29, John McCain announces Sarah Palin as his running mate on the floor where the Raiders play.",
+     "src": "https://www.nuttercenter.com/arena-information/history"
+    },
+    {
+     "year": "Since 1990",
+     "text": "Every Wright State commencement, and every Raiders home game since the doors opened.",
+     "src": "https://www.nuttercenter.com/arena-information/history"
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "A booking-office ledger as the timeline's frame: dates in a rubber-stamp face, a carbon-copy blue for the political nights.",
+  "A subway-style map of the campus tunnels as the footer rule, 20 stations out of 22.",
+  "An ice-resurfacer silhouette as the ornament, for the Bombers' 13 winters.",
+  "Steel Rim nod: the ticket frame drawn as a riveted steel turnstile arm."
+ ],
+ "pitches": [
+  {
+   "beat": "architecture",
+   "headline": "The university under the university",
+   "pitch": "Tunnels built for maintenance crews in 1964 and 1965 now connect 20 of 22 buildings at Wright State. Who uses them now, who depends on them, and what it means to design a campus you can cross without going outside.",
+   "sources": [
+    "http://webapp2.wright.edu/web1/newsroom/2013/02/13/digging-into-the-history-of-wright-states-tunnels/"
+   ],
+   "still_to_check": "Open the university's tunnel history directly (we saw it only in search); accessibility history and the students who depend on the tunnels; which two buildings are left out and why."
+  },
+  {
+   "beat": "anti-corruption",
+   "headline": "Read the coach's new contract",
+   "pitch": "The student paper reported Clint Sargent's 2025-26 base at $357,200 with a $30,000 NCAA bonus and $10,000 per tournament win. He has since been extended through 2031 and the new terms have not been reported. It is a public university in a league where the money is rarely printed.",
+   "sources": [
+    "https://www.wsuguardian.com/article/2026/04/wright-state-mens-basketball-coach-inside-coach-clint-sargents-contract"
+   ],
+   "still_to_check": "Request the 2026 extension; confirm base, bonuses and buyout; compare with the university's recent budget cuts, if any."
+  },
+  {
+   "beat": "social-justice",
+   "headline": "ICE in the Raiders' corner of Ohio",
+   "pitch": "The ACLU of Ohio's 2026 report found no 287(g) agreement in Greene County and lists the Butler County Jail as a site holding ICE detainees. Twelve percent of Fairborn is foreign-born, and the campus sits beside an Air Force base; ask what enforcement looks like for those neighbors and for international students.",
+   "sources": [
+    "https://www.acluohio.org/app/uploads/2026/03/ICEinOhio260409Web.pdf",
+    "https://censusreporter.org/profiles/16000US3925970-fairborn-oh/"
+   ],
+   "still_to_check": "Read the full ACLU report; distance to Butler County Jail; university policy on campus enforcement; current international enrollment."
+  }
+ ]
+}

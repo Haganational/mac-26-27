@@ -1,0 +1,108 @@
+{
+ "key": "east-texas-am",
+ "stringer": "Rocco",
+ "filed": "2026-12-05",
+ "title": "Three Names, One Acre of Maple",
+ "dek": "The Field House has outlasted every sign anyone has hung on the university around it.",
+ "style": {
+  "frame": "tape",
+  "ornament": "§",
+  "stamp": "Read aloud at the feed store",
+  "cols": 2,
+  "accent": "#00386c"
+ },
+ "blocks": [
+  {
+   "form": "list",
+   "title": "Things Commerce knows about the Field House",
+   "items": [
+    {
+     "text": "It was built in 1950 and formally dedicated Jan. 4, 1951, at a cost of $325,000.",
+     "src": "https://lionathletics.com/facilities/the-field-house/2"
+    },
+    {
+     "text": "Crews from George L. Dahl finished it in just over a year.",
+     "src": "https://lionathletics.com/facilities/the-field-house/2"
+    },
+    {
+     "text": "It is shaped like an airplane hangar and holds five lined courts under one roof.",
+     "src": "https://lionathletics.com/facilities/the-field-house/2"
+    },
+    {
+     "text": "The athletics site says its one-acre maple floor is said to be the largest non-stop hardwood floor west of the Mississippi. Nobody east of the river has asked for a recount.",
+     "src": "https://lionathletics.com/facilities/the-field-house/2"
+    },
+    {
+     "text": "It seats 3,055 for basketball, enough for about one in three of Commerce's 9,383 residents.",
+     "src": "https://censusreporter.org/profiles/16000US4816240-commerce-tx/"
+    },
+    {
+     "text": "The athletics site's own page for the building calls the school A&M-Commerce, Texas A&M - Commerce Athletics and East Texas A&M University Athletics, all at once. The building answers to each.",
+     "src": "https://lionathletics.com/facilities/the-field-house/2"
+    }
+   ]
+  },
+  {
+   "form": "timeline",
+   "title": "The hangar, remodeled",
+   "items": [
+    {
+     "year": "1949",
+     "text": "President James Gee announces a field house and Memorial Stadium in the fall.",
+     "src": "https://lionathletics.com/facilities/the-field-house/2"
+    },
+    {
+     "year": "1951",
+     "text": "Dedication day, Jan. 4. The building covers 69,000 square feet.",
+     "src": "https://lionathletics.com/facilities/the-field-house/2"
+    },
+    {
+     "year": "1969",
+     "text": "A two-story addition brings classrooms, offices, dressing rooms and storage.",
+     "src": "https://lionathletics.com/facilities/the-field-house/2"
+    },
+    {
+     "year": "1991",
+     "text": "New bleachers, scoreboards, heating and ventilation, and the acre of maple is refinished.",
+     "src": "https://lionathletics.com/facilities/the-field-house/2"
+    },
+    {
+     "year": "2019",
+     "text": "A new playing surface arrives with a large blue Lion head, and the north end becomes a half-court practice area.",
+     "src": "https://lionathletics.com/facilities/the-field-house/2"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A sign painter on a tall ladder at the Field House doors. Beneath his wet brush, earlier university names show through in fading layers; the new line so far reads only \"East.\"",
+   "caption": "\"Leave some room at the bottom, son. Just in case.\""
+  }
+ ],
+ "design_ideas": [
+  "Tape the list to the page like a notice on a feed-store corkboard, with a thumbtack in Lion navy at each corner.",
+  "A faint maple grain behind the timeline, one board per entry, with the 2019 Lion head as a watermark.",
+  "Run the school's former names as gray strikethroughs above the title, the newest one in full ink."
+ ],
+ "pitches": [
+  {
+   "beat": "architecture",
+   "headline": "The hangar George Dahl's crews built",
+   "pitch": "The Field House went up in just over a year for $325,000 and still holds an acre of maple and five courts. A look at the building, its 1969 and 1991 remodels and the Dallas firm behind it.",
+   "sources": [
+    "https://lionathletics.com/facilities/the-field-house/2"
+   ],
+   "still_to_check": "Whether Dahl was architect, builder or both; original drawings and contracts in the university archives."
+  },
+  {
+   "beat": "community",
+   "headline": "What a new name costs a town of 9,383",
+   "pitch": "The university changed its name and its own athletics pages still carry three versions. What the switch cost in signs, uniforms and letterhead, and how Commerce businesses that wear the old name are taking it.",
+   "sources": [
+    "https://lionathletics.com/facilities/the-field-house/2",
+    "https://censusreporter.org/profiles/16000US4816240-commerce-tx/"
+   ],
+   "still_to_check": "Date of the regents' vote, rebranding budget from A&M System records, interviews with local merchants."
+  }
+ ]
+}

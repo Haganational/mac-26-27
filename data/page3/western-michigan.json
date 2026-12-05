@@ -1,0 +1,156 @@
+{
+ "key": "western-michigan",
+ "stringer": "Ichiro",
+ "filed": "2026-12-05",
+ "title": "A Gal in Kalamazoo Keeps Count",
+ "dek": "Kalamazoo keeps the count in ink, and lately the count is mostly new names.",
+ "style": {
+  "frame": "rule",
+  "ornament": "●",
+  "stamp": "Kept in pen",
+  "accent": "#6c4023"
+ },
+ "blocks": [
+  {
+   "form": "index",
+   "title": "The count",
+   "items": [
+    {
+     "label": "Players at Kahil Fennell's first summer workout",
+     "value": "14",
+     "src": "https://wmubroncos.com/news/2026/6/10/mens-basketball-begins-new-era-with-first-summer-workout.aspx"
+    },
+    {
+     "label": "Of those, returners from last season's roster",
+     "value": "0",
+     "src": "https://wmubroncos.com/news/2026/6/10/mens-basketball-begins-new-era-with-first-summer-workout.aspx"
+    },
+    {
+     "label": "Years the new coach spent in medical device sales before coaching",
+     "value": "10",
+     "src": "https://wmubroncos.com/staff-directory/kahil-fennell/1772"
+    },
+    {
+     "label": "Price of the 1994 project in which the court at Read Fieldhouse was turned to fit more chairback seats",
+     "value": "$50 million",
+     "src": "https://wmubroncos.com/sports/2016/7/25/read-fieldhouse-university-arena",
+     "via": "search"
+    },
+    {
+     "label": "Seats in University Arena today",
+     "value": "5,421",
+     "src": "https://wmubroncos.com/sports/2016/7/25/read-fieldhouse-university-arena"
+    },
+    {
+     "label": "Year the building opened for men's basketball",
+     "value": "1957",
+     "src": "https://wmubroncos.com/sports/2016/7/25/read-fieldhouse-university-arena"
+    },
+    {
+     "label": "Dollars John Gill won in 1939 for suggesting \"Broncos,\" all of which he gave to the stadium fund",
+     "value": "10",
+     "src": "https://thelowmajor.substack.com/p/name-a-day-calendar-october-25-western"
+    },
+    {
+     "label": "Points Kalamazoo College scored in Kahil Fennell's first win, 99-52 on Nov. 5",
+     "value": "52",
+     "src": "https://wmubroncos.com/sports/mens-basketball/schedule"
+    }
+   ]
+  },
+  {
+   "form": "ledger",
+   "title": "Fair to everyone",
+   "heads": [
+    "What Kalamazoo says",
+    "The count"
+   ],
+   "items": [
+    {
+     "left": "Buck Read was the coach around here.",
+     "right": "345-169 over 27 years. The fieldhouse took his name during a 1963 game against defending national champion Loyola.",
+     "src": "https://wmubroncos.com/sports/2016/7/25/read-fieldhouse-university-arena"
+    },
+    {
+     "left": "This program has been perfect before.",
+     "right": "17-0 in 1929-30.",
+     "src": "https://wmubroncos.com/sports/2016/7/25/read-fieldhouse-university-arena"
+    },
+    {
+     "left": "The 1998 team made some noise.",
+     "right": "An 11 seed, it beat sixth-seeded Clemson 75-72, with 32 from Rashod Johnson and 24 from Saddi Washington.",
+     "src": "https://wmubroncos.com/news/2022/12/20/mens-basketball-announces-25-year-anniversary-celebration-for-1998-mac-championship-team"
+    },
+    {
+     "left": "Central Michigan came to town in January with four straight in the series.",
+     "right": "Western 77, Central 65, on Jan. 24.",
+     "src": "https://cmuchippewas.com/news/2026/1/24/mens-basketball-western-michigan-wins-first-of-two-game-series-77-65"
+    },
+    {
+     "left": "Last year's team tried very hard.",
+     "right": "10-21, tied for last in the league.",
+     "src": "https://www.foxsports.com/articles/cbk/kahil-fennell-of-texasrio-grande-valley-takes-over-struggling-western-michigan-program"
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Kalamazoo Register want ads",
+   "items": [
+    {
+     "head": "Help wanted",
+     "text": "Returning letterman, any position. Experience with last season preferred but, we understand, unavailable."
+    },
+    {
+     "head": "For sale",
+     "text": "One basketball court, turned sideways some years back and never turned around. Seller has made her peace."
+    },
+    {
+     "head": "Notice",
+     "text": "The ten-dollar nickname has held up well. The contest committee wishes it known that no refund was ever requested."
+    },
+    {
+     "head": "Personal",
+     "text": "To the fellow with the song: I got your letter. I have been here the whole time. Yours, a gal in Kalamazoo."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Hand-ruled scorebook page: the index numbers in blue ballpoint over the Bugle's sepia, with one figure per page crossed out and corrected, in pen.",
+  "The court drawn as a small rectangle in the corner ornament, rotated a quarter turn on every page load.",
+  "A Gibson headstock as the ornament in Bronco brown and gold, six tuning pegs standing in for the six block bullets.",
+  "A small tally-mark counter in the corner labeled 'turnovers, season' that the template updates after every game, never erased, only added to."
+ ],
+ "pitches": [
+  {
+   "beat": "local-sports",
+   "headline": "Fourteen strangers and a salesman",
+   "pitch": "Western Michigan opened summer workouts with 14 new players and nobody back from a 10-21 team, under a coach who sold medical devices for a decade before he coached. Spend a week inside a program with no institutional memory and ask whether a roster can belong to a town it met in June.",
+   "sources": [
+    "https://wmubroncos.com/news/2026/6/10/mens-basketball-begins-new-era-with-first-summer-workout.aspx",
+    "https://www.foxsports.com/articles/cbk/kahil-fennell-of-texasrio-grande-valley-takes-over-struggling-western-michigan-program",
+    "https://wmubroncos.com/staff-directory/kahil-fennell/1772"
+   ],
+   "still_to_check": "Where last season's players went, how the new roster was paid for (NIL and revenue-sharing figures), and Fennell's contract."
+  },
+  {
+   "beat": "arena",
+   "headline": "The night they turned the court",
+   "pitch": "In 1994 Western Michigan turned its floor inside Read Fieldhouse to fit more chairback seats, as part of a $50 million recreation and athletics project, and the room now seats 5,421. Find the people who made that call and the fans who lost their old seats, and ask whether a smaller, louder room was the right trade.",
+   "sources": [
+    "https://wmubroncos.com/sports/2016/7/25/read-fieldhouse-university-arena"
+   ],
+   "still_to_check": "The capacity before 1994 (Wikipedia says more than 10,000), the degree of rotation, the renovation's cost share and rationale from university records, and any current plans for the fieldhouse. The athletics page would not load for our fetcher; read it directly."
+  },
+  {
+   "beat": "architecture",
+   "headline": "The railroad that took students to class",
+   "pitch": "For 42 years a funicular carried students and staff up the hill at Western State Normal School. Trace what is left of the line and of the old hilltop campus it served, and what the university has done with both.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Western_Michigan_University"
+   ],
+   "still_to_check": "Everything; so far only Wikipedia and secondary sites. Start dates (1907 or 1908), the route and any surviving structures, the fate of the hilltop buildings, and preservation fights on record."
+  }
+ ]
+}

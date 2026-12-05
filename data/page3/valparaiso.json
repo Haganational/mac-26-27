@@ -1,0 +1,118 @@
+{
+ "key": "valparaiso",
+ "stringer": "Delphine",
+ "filed": "2026-12-05",
+ "title": "Shields Up on the Moraine",
+ "dek": "Greta Von Berg sets the long table for a university that has closed, reopened, been sold and been renamed, and kept serving through all of it.",
+ "style": {
+  "frame": "scallop",
+  "ornament": "✦",
+  "stamp": "Seconds are mandatory",
+  "cols": 1,
+  "accent": "#613318"
+ },
+ "blocks": [
+  {
+   "form": "quote",
+   "text": "We are beacons of light and hope in our communities.",
+   "by": "José D. Padilla, president of Valparaiso University, announcing the Beacons nickname on Aug. 10, 2021",
+   "src": "https://valpo.edu/stories/?p=12453",
+   "note": "The university said it took nearly 1,000 suggestions to get there."
+  },
+  {
+   "form": "timeline",
+   "title": "What the table remembers",
+   "items": [
+    {
+     "year": "1859",
+     "text": "Methodists found the Valparaiso Male and Female College, one of the nation's first coeducational colleges.",
+     "src": "https://www.valpo.edu/about/history/"
+    },
+    {
+     "year": "1873",
+     "text": "Two years after Civil War losses closed the college, Henry Baker Brown reopens it as the Northern Indiana Normal School and Business Institute. It becomes known as the Poor Man's Harvard, and nobody at this table minds the description.",
+     "src": "https://www.valpo.edu/about/history/"
+    },
+    {
+     "year": "1925",
+     "text": "After hard times that began with World War I, the Lutheran University Association, a group of clergy and church laity, buys the university.",
+     "src": "https://www.valpo.edu/about/history/"
+    },
+    {
+     "year": "1988",
+     "text": "In Homer Drew's first season, nearly 5,000 people, then a record crowd for the Athletics-Recreation Center, watch Valpo beat Notre Dame, 71-68, in overtime. Drew calls it the Lutheran miracle.",
+     "src": "https://www.valpo.edu/about/history/"
+    },
+    {
+     "year": "2021",
+     "text": "The Crusader mascot is retired. A student-led committee leans on the motto, \"In Thy Light We See Light,\" and comes back with the Beacons.",
+     "src": "https://www.valpo.edu/about/history/"
+    },
+    {
+     "year": "2022",
+     "text": "Beacon, a golden retriever, and Blaze, a chocolate lab, are introduced as the new mascots. Both are welcome at the table, and neither is allowed on it.",
+     "src": "https://www.valpo.edu/about/history/"
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Valparaiso Ledger want ads",
+   "items": [
+    {
+     "head": "Supper",
+     "text": "Postgame, at the long table, both benches welcome. Winners carve. Losers are served first. The rule is older than you are."
+    },
+    {
+     "head": "For sale",
+     "text": "Oven mitts, chain mail, one pair. Fireproof and, it turns out, quite warm. Previous owner has retired."
+    },
+    {
+     "head": "Lost",
+     "text": "One helmet with visor, last seen in 2021. If found, please keep it."
+    },
+    {
+     "head": "Wanted",
+     "text": "Someone to sweep under the bench after the dogs have been to a game. Biscuits supplied, for the dogs."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "A checked-tablecloth border in Valpo brown and gold inside the scalloped frame, with a round shield set where the dinner plate would go at the head of each block.",
+  "A lighthouse beam sweeping down from the nameplate across the pull quote, the one bright passage on the almanac's aged stock.",
+  "Set the 1871 closing inside the 1873 entry in small italic, so the page shows the gap the school came back from.",
+  "The week's postgame menu as the folio line, with the visiting team's portion noted."
+ ],
+ "pitches": [
+  {
+   "beat": "social-justice",
+   "headline": "The sundown town and the Beacons",
+   "pitch": "Valparaiso had no Black residents from the 1890s until 1969, and the first Black family to move in faced intimidation and later left. The university at its center nearly sold itself to the Klan in 1923 and retired the Crusaders in 2021. Report what the town and the school have reckoned with and what they have not, including what Black players recruited here over the decades found off campus.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Valparaiso,_Indiana",
+    "https://en.wikipedia.org/wiki/Valparaiso_University"
+   ],
+   "still_to_check": "Primary records behind the Wikipedia account, the family's wishes before any naming, city or university acknowledgments, former players willing to talk."
+  },
+  {
+   "beat": "other",
+   "headline": "The sale that almost was",
+   "pitch": "In 1923 a debt of $375,000 nearly delivered a university to the Ku Klux Klan, and only 'legal technicalities' stopped it. Go to the archives for who negotiated, who objected and what the technicalities were. It is a story about what institutions will do for money, and it is ours because the name on the jerseys changed again in 2021.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Valparaiso_University"
+   ],
+   "still_to_check": "University archives and 1923 press coverage, the terms offered, the names and roles of the trustees involved. The university's own history page does not mention the episode."
+  },
+  {
+   "beat": "arena",
+   "headline": "The ARC at 42",
+   "pitch": "The Athletics-Recreation Center cost $7.25 million in 1984 and its record crowd is 5,444. Tuition and the general fee now run $52,280 a year. Ask whether a private school in the Valley can keep playing in a recreation center, and who would pay if it cannot.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Athletics%E2%80%93Recreation_Center",
+    "https://www.valpo.edu/aid/tuition/undergraduate/"
+   ],
+   "still_to_check": "Capital plans for athletics, current capacity, the athletics budget and how much of it comes from tuition."
+  }
+ ]
+}

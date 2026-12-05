@@ -1,0 +1,126 @@
+{
+ "key": "american-u",
+ "stringer": "Bartholomew",
+ "filed": "2026-12-05",
+ "title": "Standard Practice at the Time",
+ "dek": "Tenleytown buried its war in 1918 and spent the next century finding out where.",
+ "style": {
+  "frame": "double",
+  "ornament": "☞",
+  "stamp": "Off the record, on background",
+  "cols": 2,
+  "accent": "#c4122f"
+ },
+ "blocks": [
+  {
+   "form": "talk",
+   "title": "Talk of Glenbrook Road",
+   "paras": [
+    "In 1917 and 1918, about 1,500 chemists, scientists and soldiers worked on chemical warfare at the American University Experiment Station. When the war ended, the pits and trenches were filled with whatever was no longer wanted and covered over. The Army Corps of Engineers calls this standard practice at the time.",
+    "The neighborhood learned about it in 1993, when a developer bought spare campus acreage along Glenbrook Road. The Corps finished digging at 4825 Glenbrook in August 2021 and held a ceremony that November. In a city that runs on talking points, the phrase worth framing is the one about standard practice. It has covered a great deal of ground, some of it literally."
+   ],
+   "sources": [
+    "https://www.dvidshub.net/news/printable/410041"
+   ]
+  },
+  {
+   "form": "index",
+   "title": "The dig, itemized",
+   "items": [
+    {
+     "label": "Years between the armistice and the day a developer's crew found the pits",
+     "value": "75",
+     "src": "https://www.dvidshub.net/news/printable/410041"
+    },
+    {
+     "label": "Munition items recovered at 4825 Glenbrook Road",
+     "value": "556",
+     "src": "https://www.dvidshub.net/news/printable/410041"
+    },
+    {
+     "label": "Of those, filled with chemical agent",
+     "value": "23",
+     "src": "https://www.dvidshub.net/news/printable/410041"
+    },
+    {
+     "label": "Sealed glass containers of chemical agent, intact",
+     "value": "53",
+     "src": "https://www.dvidshub.net/news/printable/410041"
+    },
+    {
+     "label": "Pounds of laboratory debris",
+     "value": "2,139",
+     "src": "https://www.dvidshub.net/news/printable/410041"
+    },
+    {
+     "label": "Tons of contaminated soil hauled out",
+     "value": "7,500",
+     "src": "https://www.dvidshub.net/news/printable/410041"
+    },
+    {
+     "label": "AU tuition and mandatory fees, 2026-27",
+     "value": "$64,380",
+     "src": "https://www-cdn.american.edu/financialaid/cost-of-attendance/undergraduate-first-year-students.cfm"
+    },
+    {
+     "label": "Metro pass fee, billed separately",
+     "value": "$272",
+     "src": "https://www-cdn.american.edu/financialaid/cost-of-attendance/undergraduate-first-year-students.cfm"
+    },
+    {
+     "label": "Share of Washington adults with a bachelor's degree",
+     "value": "65.5 percent",
+     "src": "https://censusreporter.org/profiles/16000US1150000-washington-dc/"
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "Tenleytown Mercury classifieds",
+   "items": [
+    {
+     "head": "FOR SALE",
+     "text": "Talking points, one owner (federal), lightly used. Includes \"standard practice at the time.\" No returns."
+    },
+    {
+     "head": "ROOMMATE WANTED",
+     "text": "Northwest D.C., quiet, tidy, gardens with a trowel and keeps the shovel in the shed."
+    },
+    {
+     "head": "PUBLIC NOTICE",
+     "text": "The Eagles' film session is off the record. It is also on background. Nobody may quote the zone defense."
+    },
+    {
+     "head": "SEEKING",
+     "text": "A point guard who reaches Bender Arena without a staffer, a briefing book or a motorcade."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Set the index on a mock Corps of Engineers inventory form, with the numbers stamped in AU red.",
+  "A faint survey grid behind the talk block, one square inked in where the pits were.",
+  "Run the classifieds under a 'Corrections and Clarifications' rule, the way a Washington paper buries its admissions.",
+  "Stamp the page 'Declassified' at an angle over the dek on Veterans Day."
+ ],
+ "pitches": [
+  {
+   "beat": "anti-corruption",
+   "headline": "Spring Valley's bill",
+   "pitch": "The Corps spent decades and a large sum digging up a World War I chemical dump on land next to a university arena. Who paid, who was told what and when, and what the neighbors and the school still ask is a Washington accountability story with a basketball address.",
+   "sources": [
+    "https://www.dvidshub.net/news/printable/410041"
+   ],
+   "still_to_check": "Total project cost and any remaining Spring Valley work, from USACE Baltimore District; AU's role in the 1993 land sale."
+  },
+  {
+   "beat": "arena",
+   "headline": "Who were the Benders?",
+   "pitch": "Bender Arena carries the name of D.C. philanthropists the record barely describes. A profile of the building and the family behind the name.",
+   "sources": [
+    "https://www-cdn.american.edu/financialaid/cost-of-attendance/undergraduate-first-year-students.cfm"
+   ],
+   "still_to_check": "Naming gift amount and year, and the arena's opening date, from AU archives."
+  }
+ ]
+}

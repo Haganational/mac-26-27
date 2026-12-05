@@ -1,0 +1,144 @@
+{
+ "key": "niagara",
+ "stringer": "Vinny-Marie",
+ "filed": "2026-12-05",
+ "title": "Please Keep Your Arms Inside the Gorge",
+ "dek": "Alicia Kowalczyk gives the Lewiston tour. The Falls used to be on it.",
+ "style": {
+  "frame": "postcard",
+  "ornament": "❧",
+  "stamp": "Tour departs from Layden Court",
+  "cols": 1,
+  "accent": "#582C83"
+ },
+ "blocks": [
+  {
+   "form": "list",
+   "title": "The tour, in eight stops",
+   "items": [
+    {
+     "text": "On your left, the Niagara Gorge. The Falls were born here, near what is now Artpark, about 12,000 years ago, and have since worn their way south through seven miles of solid rock. We do not take it personally.",
+     "src": "https://historiclewiston.org/history/"
+    },
+    {
+     "text": "Before the Erie Canal opened in 1825, Lewiston was called the Gateway to the West and had more people than Buffalo. Buffalo has been informed.",
+     "src": "https://historiclewiston.org/history/"
+    },
+    {
+     "text": "The Frontier House, built in 1824-25 and once the finest hotel in the United States west of Albany. Albany has not responded.",
+     "src": "https://historiclewiston.org/history/"
+    },
+    {
+     "text": "The Lewiston Cemetery, where Catherine Hustler is buried. According to James Fenimore Cooper, she invented the cocktail. Your guide accepts tips in that form.",
+     "src": "https://historiclewiston.org/history/"
+    },
+    {
+     "text": "December 1813. The British burned Lewiston, and a band of Tuscarora men, outnumbered 30 to 1, held them off long enough for dozens of residents to escape. We lower our voices here.",
+     "src": "https://historiclewiston.org/history/"
+    },
+    {
+     "text": "The Freedom Crossing Monument, dedicated Oct. 14, 2009. Lewiston was the last stop on the Underground Railroad for people escaping slavery to Canada.",
+     "src": "https://historiclewiston.org/history/"
+    },
+    {
+     "text": "The Gallagher Center, called the Student Center when Niagara beat Lawrence Tech 62-43 in its first game on Nov. 30, 1949. It took the name of Taps Gallagher, who coached the Purple Eagles for 31 seasons, in 1982.",
+     "src": "https://purpleeagles.com/facilities/gallagher-center/1",
+     "via": "search"
+    },
+    {
+     "text": "Layden Court, so called since December 2014 for Frank and Barbara Layden. He coached his alma mater for eight seasons and took Niagara to its first NCAA tournament in 1970.",
+     "src": "https://purpleeagles.com/facilities/gallagher-center/1",
+     "via": "search"
+    }
+   ]
+  },
+  {
+   "form": "index",
+   "title": "Overlooks",
+   "items": [
+    {
+     "label": "People living in the village of Lewiston",
+     "value": "2,588",
+     "src": "https://censusreporter.org/profiles/16000US3642147-lewiston-ny/"
+    },
+    {
+     "label": "Their median age",
+     "value": "52.1",
+     "src": "https://censusreporter.org/profiles/16000US3642147-lewiston-ny/"
+    },
+    {
+     "label": "Median household income in the village",
+     "value": "$73,821",
+     "src": "https://censusreporter.org/profiles/16000US3642147-lewiston-ny/"
+    },
+    {
+     "label": "Seats in the Gallagher Center",
+     "value": "2,400",
+     "src": "https://purpleeagles.com/facilities/gallagher-center/1",
+     "via": "search"
+    },
+    {
+     "label": "Score of the first game in the building",
+     "value": "62-43",
+     "src": "https://purpleeagles.com/facilities/gallagher-center/1",
+     "via": "search"
+    },
+    {
+     "label": "Year the building took Taps Gallagher's name",
+     "value": "1982",
+     "src": "https://purpleeagles.com/facilities/gallagher-center/1",
+     "via": "search"
+    },
+    {
+     "label": "Seasons Frank Layden coached Niagara",
+     "value": "8",
+     "src": "https://purpleeagles.com/facilities/gallagher-center/1",
+     "via": "search"
+    },
+    {
+     "label": "Tuition and student fee at Niagara this year",
+     "value": "$41,180",
+     "src": "https://www.niagara.edu/tuition-aid/tuition-rates/"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A tour boat in the mist below the Falls. Every passenger wears a blue poncho and is looking up at the water, except the guide with the megaphone, who has turned the other way and is pointing at a small gymnasium far off on the bluff.",
+   "caption": "\"And if you'll look behind you, folks, a textbook backdoor cut.\""
+  }
+ ],
+ "design_ideas": [
+  "A deckle-edged postcard with a purple cancellation reading LEWISTON N.Y.; the wavy cancel lines are the river through the gorge.",
+  "A dotted line down the sheet tracing the Falls' seven-mile retreat, with a 'you were here' pin at the top where they started.",
+  "Number the tour stops as timetable stations in the Hudson Line manner, the last one reading 'Canada (transfer available)'.",
+  "A snow globe in the corner whose contents change with the opponent: a tiny bridge for Canisius, a tiny peacock for Saint Peter's."
+ ],
+ "pitches": [
+  {
+   "beat": "social-justice",
+   "headline": "The landfill at the edge of the most historic square mile",
+   "pitch": "The village's own Wikipedia entry notes, almost in passing, a former hazardous waste landfill described as the only one of its kind left in the northeastern United States. The same entry lists a state arts park on the village's southern border and a university up the road. Find out what is in the ground, who monitors it and who lives nearest.",
+   "sources": [],
+   "still_to_check": "The site's name, operator, status and exact location (the entry's wording is loose), state environmental records, any expansion or closure fights, and health studies."
+  },
+  {
+   "beat": "community",
+   "headline": "The night the Tuscarora saved Lewiston",
+   "pitch": "In December 1813 a British raid burned Lewiston, and Tuscarora defenders fought a delaying action that let residents escape. The village unveiled a monument on Dec. 19, 2013, the 200th anniversary. Ask the Tuscarora Nation what the 200-year wait meant, and what Niagara University, founded as a seminary down the road, owes its nearest neighbors.",
+   "sources": [
+    "https://historiclewiston.org/history/"
+   ],
+   "still_to_check": "Tuscarora Nation voices and their view of the monument, and Niagara University's current programs and enrollment with the nation."
+  },
+  {
+   "beat": "arena",
+   "headline": "Why Niagara left its own gym twice",
+   "pitch": "The Purple Eagles played their home games at the Niagara Falls Convention and Civic Center in two stretches, the 1970s into the 1980s and again into the mid-1990s, and came back to a 2,400-seat campus building from 1949 both times. That is a small history of what mid-major programs thought bigger rooms would do for them.",
+   "sources": [
+    "https://purpleeagles.com/facilities/gallagher-center/1"
+   ],
+   "still_to_check": "Attendance in both eras, the reasons given for each move and return, and what became of the downtown building."
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "key": "st-bonaventure",
+ "stringer": "Saoirse",
+ "filed": "2026-12-05",
+ "title": "Room for Two-Fifths of Olean",
+ "dek": "A university center built in 1966, renamed for a coach and floored for Bob Lanier.",
+ "style": {
+  "frame": "scallop",
+  "ornament": "❦",
+  "stamp": "Snow route to the RC",
+  "cols": 2,
+  "accent": "#5a3825"
+ },
+ "blocks": [
+  {
+   "form": "bars",
+   "title": "Three Olean figures, in dollars",
+   "note": "Town figures are for the city of Olean.",
+   "items": [
+    {
+     "label": "Median value of a house in Olean",
+     "value": 86100,
+     "show": "$86,100",
+     "src": "https://censusreporter.org/profiles/16000US3654716-olean-ny/"
+    },
+    {
+     "label": "Median household income in Olean",
+     "value": 51261,
+     "show": "$51,261",
+     "src": "https://censusreporter.org/profiles/16000US3654716-olean-ny/"
+    },
+    {
+     "label": "A year of St. Bonaventure tuition and fees, 2026-27",
+     "value": 45520,
+     "show": "$45,520",
+     "src": "https://www.sbu.edu/affordability/estimated-costs"
+    }
+   ]
+  },
+  {
+   "form": "ledger",
+   "title": "The building, then and now",
+   "heads": [
+    "The University Center, 1966-67",
+    "The Reilly Center"
+   ],
+   "items": [
+    {
+     "left": "First game played Dec. 2, 1966",
+     "right": "Renamed for Carroll \"Mike\" Reilly, longtime basketball and football coach",
+     "src": "http://jmc.sbu.edu/basketball/reilly_center_pictures.htm"
+    },
+    {
+     "left": "Formally opened in 1967, built to replace Butler Gym",
+     "right": "Floor dedicated as Bob Lanier Court on Oct. 12, 2007",
+     "src": "http://jmc.sbu.edu/basketball/reilly_center_pictures.htm"
+    },
+    {
+     "left": "A pool, a cafeteria, a bookstore and the ROTC program under one roof",
+     "right": "Seats 5,700, in a city of 13,738, so a full house holds about 41 percent of Olean",
+     "src": "http://jmc.sbu.edu/basketball/reilly_center_pictures.htm"
+    }
+   ],
+   "note": "Olean population from the Census Bureau's American Community Survey via Census Reporter."
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Olean Beacon want ads",
+   "items": [
+    {
+     "head": "Wanted",
+     "text": "Snow shovel wide enough for the Reilly Center lot. Ours is mostly handle now."
+    },
+    {
+     "head": "For Rent",
+     "text": "Seat in the student section, view of Bob Lanier Court, heated entirely by everyone else."
+    },
+    {
+     "head": "Lost",
+     "text": "The rest of the city, last seen going to the game. Please return it by the second half."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "A snow-globe frame around the ledger, with the Reilly Center inside and brown and white flakes.",
+  "Bars drawn as stacked cords of firewood in Bonnies brown.",
+  "A size-16 sneaker print as the ornament on Bob Lanier Court nights."
+ ],
+ "pitches": [
+  {
+   "beat": "community",
+   "headline": "A city of 13,738 and an arena of 5,700",
+   "pitch": "Olean's median house is worth $86,100 and its poverty rate is 26.7 percent. What does a Bonnies home game mean to the downtown restaurants and the families who drive in, and what does the university pay the town in kind?",
+   "sources": [
+    "https://censusreporter.org/profiles/16000US3654716-olean-ny/",
+    "http://jmc.sbu.edu/basketball/reilly_center_pictures.htm"
+   ],
+   "still_to_check": "Local business interviews; any payment-in-lieu-of-taxes arrangements with Allegany and Olean."
+  }
+ ]
+}

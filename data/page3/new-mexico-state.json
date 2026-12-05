@@ -1,0 +1,109 @@
+{
+ "key": "new-mexico-state",
+ "stringer": "Moose",
+ "filed": "2026-12-05",
+ "title": "Rifle Range Upstairs, Running Track Overhead",
+ "dek": "Before the Pan Am, the Aggies played in buildings with stranger floor plans.",
+ "style": {
+  "frame": "box",
+  "ornament": "✶",
+  "stamp": "Las Cruces: wind has right of way",
+  "cols": 2,
+  "accent": "#8c0b42"
+ },
+ "blocks": [
+  {
+   "form": "timeline",
+   "title": "Where the Aggies played",
+   "items": [
+    {
+     "year": "1911",
+     "text": "A gymnasium and armory goes up with a rifle range on the third floor and a running track hung about 12 feet over the floor. At first, no water in the building.",
+     "src": "https://lib.nmsu.edu/archives/documents/GrumetVol1.pdf"
+    },
+    {
+     "year": "1911",
+     "text": "On Nov. 10, the Round-Up warns students to stop leaving trash and food on the gym floor after lunch.",
+     "src": "https://lib.nmsu.edu/archives/documents/GrumetVol1.pdf"
+    },
+    {
+     "year": "1938",
+     "text": "Williams Gymnasium is built for $33,830.",
+     "src": "https://lib.nmsu.edu/archives/documents/GrumetVol1.pdf"
+    },
+    {
+     "year": "1956",
+     "text": "The Border Conference tells the school to improve the gym's lighting if it wants to stay in the conference.",
+     "src": "https://lib.nmsu.edu/archives/documents/GrumetVol1.pdf"
+    },
+    {
+     "year": "1968",
+     "text": "The Pan American Center is built at 1810 E. University Ave.",
+     "src": "https://lib.nmsu.edu/archives/documents/GrumetVol1.pdf"
+    },
+    {
+     "year": "1972",
+     "text": "Williams is remodeled for the art department.",
+     "src": "https://lib.nmsu.edu/archives/documents/GrumetVol1.pdf"
+    }
+   ]
+  },
+  {
+   "form": "talk",
+   "title": "Talk of the old gym",
+   "paras": [
+    "In June 2001, during a renovation of Williams Hall, a photographer documenting the work caught a hallway clock stopped at 4:37. The building had held the art department for nearly three decades by then, and Aggie basketball before that, under lights the Border Conference once found too dim to play by.",
+    "Las Cruces now counts 116,992 people. The clock, as far as the record shows, still says 4:37."
+   ],
+   "sources": [
+    "https://lib.nmsu.edu/archives/documents/GrumetVol1.pdf",
+    "https://censusreporter.org/profiles/16000US3539380"
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Las Cruces Courant want ads",
+   "items": [
+    {
+     "head": "Wanted",
+     "text": "Lightbulbs, bright, in quantity. Reply to the Border Conference, attention lighting committee."
+    },
+    {
+     "head": "Lost",
+     "text": "One sandwich, left on the gym floor after lunch, 1911. The finder may keep it."
+    },
+    {
+     "head": "For sale",
+     "text": "Running track, slightly elevated, about 12 feet. Buyer must bring ladder."
+    },
+    {
+     "head": "Notice",
+     "text": "Visitors are reminded that the green chile is a condiment, not a dare. Proceed accordingly."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "A blueprint-blue strip under the timeline, with a cutaway drawing of the 1911 gym: rifle range up top, track in the air, no plumbing.",
+  "A stopped clock at 4:37 as the talk block's ornament.",
+  "Crimson and turquoise chile ristras hung down the column rule."
+ ],
+ "pitches": [
+  {
+   "beat": "architecture",
+   "headline": "The buildings of the Aggies, in one walk",
+   "pitch": "The 1911 armory-gym, Williams Hall and the Pan Am still stand in some form. A walking piece through all three with the university's own building history in hand.",
+   "sources": [
+    "https://lib.nmsu.edu/archives/documents/GrumetVol1.pdf"
+   ],
+   "still_to_check": "Current use of each building; Pan Am cost and capacity from NMSU facilities (our Pan Am source link was dead)."
+  },
+  {
+   "beat": "social-justice",
+   "headline": "Doña Ana County and ICE, a border-county check",
+   "pitch": "No 287(g) search was run for Las Cruces. A border-county university with a large Hispanic student body deserves a clear answer on what agreements local agencies hold.",
+   "sources": [],
+   "still_to_check": "ICE 287(g) participant list for New Mexico; Doña Ana County Sheriff and Las Cruces Police statements."
+  }
+ ]
+}
