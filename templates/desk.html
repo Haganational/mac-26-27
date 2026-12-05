@@ -122,6 +122,12 @@
         <label class="btn" for="photos">🖼 From gallery</label><input type="file" id="photos" accept="image/*" multiple>
       </div>
       <div id="photolist"></div>
+      <div class="ed-only">
+        <label>Video clip</label>
+        <div class="snap"><label class="btn" for="clipin">🎥 Add a clip</label><input type="file" id="clipin" accept="video/*"></div>
+        <div id="clipbox"></div>
+        <div class="hint">One clip, up to 60 MB (about a minute of phone video). It uploads when you save, goes to our YouTube channel with a cover frame, and plays on the dispatch's page a few minutes after you publish. Keep this tab open until it says saved.</div>
+      </div>
       <div class="hint co-only">Photos are resized and their location data stripped on your phone. When you hit Send, your phone's share sheet opens with the dispatch and the photos together: pick your email app and send it to {{ editor_email }}.</div>
       <div class="hint ed-only">Each photo is resized to 1600 px and its location data stripped on your phone before it uploads. Photos you have not published yet are kept on this phone, so a dropped signal or a closed tab does not lose them. Add a caption: who, what, when.</div>
       <details class="more" id="more">
@@ -183,6 +189,9 @@
   let about = { conf: false, video: null, ref: null };  // a conference note, or one about a video or any page of the site ({url, title})
   let editing = null; // {branch, path, sha, pr} when editing a draft or a published dispatch
   let photos = [];     // [{name, caption, blob?, url}] in the order they show; blob = not uploaded yet
+  let clip = null;     // {name, caption, blob?, url?}: one video clip (Dec 5 2026); blob = not uploaded yet
+  let clipShape = '';  // kept as written by the clip workflow when a published dispatch is edited
+  const CLIP_MAX = 60 * 1024 * 1024;
 
   /* ---------- markdown: same subset as mac/notes.py */
   function inline(s) {
@@ -246,6 +255,8 @@
     // Above the fold: 12 or 24 hours from this save; "keep:<time>" re-saves an existing pin unchanged.
     if (f.pin) L.push('pin_until: ' + (f.pin.startsWith('keep:') ? f.pin.slice(5) : new Date(Date.now() + (+f.pin) * 3600e3).toISOString().slice(0, 16) + 'Z'));
     photos.forEach(ph => L.push('photo: ' + ph.name + (ph.caption ? ' | ' + ph.caption.replace(/[\n#]/g, ' ') : '')));
+    if (clip && !(clip.name.startsWith('pending.') && !clip.blob)) L.push('clip: ' + clip.name + (clip.caption ? ' | ' + clip.caption.replace(/[\n#|]/g, ' ') : ''));
+    if (clip && clipShape) L.push('clip_shape: ' + clipShape);
     L.push('date: ' + f.date, '---', '', f.body.trim(), '');
     return L.join('\n');
   }
@@ -272,6 +283,7 @@
     const p = playerById.get(meta.player || ''); $('#player').value = p ? p.label : '';
     photos = (meta.photos || []).map(v => { const [name, ...cap] = v.split('|'); return { name: name.trim(), caption: cap.join('|').trim(), url: 'photos/' + name.trim() }; }).filter(ph => ph.name);
     drawPhotos();
+    { const cm = (meta.clip || '').split('|'); clip = cm[0].trim() ? { name: cm[0].trim(), caption: cm.slice(1).join('|').trim() } : null; clipShape = meta.clip_shape || ''; drawClip(); }
     const vm = (meta.video || '').split('|'), rm = (meta.ref || '').split('|');
     setAbout(meta.about === 'conference', vm[0].trim() ? { id: vm[0].trim(), title: vm.slice(1).join('|').trim() } : null,
              rm[0].trim() ? { url: rm[0].trim().replace(/%23/g, '#'), title: rm.slice(1).join('|').trim() } : null);
@@ -298,6 +310,7 @@
     try { store.set('btb-desk-draft', JSON.stringify({ text: toFile(f) })); } catch (e) {}
   }
   function reset() {
+    clip = null; clipShape = ''; drawClip();
     editing = null; $('#formtitle').textContent = CONTRIB ? 'New dispatch from ' + CONTRIB : 'New dispatch'; $('#save').textContent = 'Save draft';
     $('#author').value = CONTRIB || ''; $('#article').checked = false; $('#pin').value = ''; setAbout(false, null);
     $$('input[name=kind]').forEach(i => i.checked = i.value === 'arena'); $('#game').value = ''; $$('input[name=team]').forEach(i => i.checked = false);
@@ -357,6 +370,38 @@
     for (let i = 0; i < buf.length; i += 0x8000) b += String.fromCharCode.apply(null, buf.subarray(i, i + 0x8000));
     return btoa(b);
   }
+  /* ---------- video clip: its own branch, clip/<stem>, never main (the repo is already several GB) */
+  function drawClip() {
+    const box = $('#clipbox'); if (!box) return;
+    box.innerHTML = !clip ? '' : `<div class="ph">${clip.url ? `<video src="${esc(clip.url)}" muted playsinline style="width:96px;max-height:96px;background:#000"></video>` : '🎥'}
+      <input type="text" id="clipcap" placeholder="Caption: who, what, when" value="${esc(clip.caption)}">
+      <button class="btn" type="button" id="cliprm" title="Remove">✕</button>${clip.blob ? '<small class="dim">uploads when you save</small>' : '<small class="dim">' + esc(clip.name) + '</small>'}</div>`;
+    if (!clip) return;
+    $('#clipcap').oninput = (e) => { clip.caption = e.target.value; render(); };
+    $('#cliprm').onclick = () => { clip = null; clipShape = ''; drawClip(); render(); };
+  }
+  $('#clipin').addEventListener('change', (e) => {
+    const file = e.target.files[0]; e.target.value = '';
+    if (!file) return;
+    if (file.size > CLIP_MAX) { say(`That clip is ${Math.round(file.size / 1048576)} MB; the limit is 60 MB. Trim it on your phone first.`, true); return; }
+    const ext = ((file.name.match(/\.(mp4|mov|m4v|webm)$/i) || [, 'mp4'])[1]).toLowerCase();
+    clip = { name: 'pending.' + ext, caption: clip ? clip.caption : '', blob: file, url: URL.createObjectURL(file) };
+    clipShape = ''; drawClip(); render();
+  });
+  async function uploadClip(stem) {
+    if (!clip || !clip.blob) return;
+    const ext = clip.name.split('.').pop();
+    clip.name = stem + '.' + ext;
+    say(`Uploading the clip (${Math.round(clip.blob.size / 1048576)} MB)… keep this tab open.`);
+    const main = await gh('/git/ref/heads/main');
+    const blob = await gh('/git/blobs', { method: 'POST', body: JSON.stringify({ content: await blobB64(clip.blob), encoding: 'base64' }) });
+    const tree = await gh('/git/trees', { method: 'POST', body: JSON.stringify({ tree: [{ path: 'clips/' + clip.name, mode: '100644', type: 'blob', sha: blob.sha }] }) });
+    const commit = await gh('/git/commits', { method: 'POST', body: JSON.stringify({ message: 'Clip: ' + clip.name, tree: tree.sha, parents: [] }) });
+    const ref = 'clip/' + stem;
+    try { await gh('/git/refs', { method: 'POST', body: JSON.stringify({ ref: 'refs/heads/' + ref, sha: commit.sha }) }); }
+    catch (e) { await gh(`/git/refs/heads/${ref}`, { method: 'PATCH', body: JSON.stringify({ sha: commit.sha, force: true }) }); }
+    clip.blob = null; drawClip();
+  }
   async function uploadPhotos(branch) {
     const todo = photos.filter(ph => ph.blob);
     for (let i = 0; i < todo.length; i++) {
@@ -404,14 +449,14 @@
     if (!f.body.trim() && !photos.length) { say('Write something or add a photo first.', true); return false; }
     const missing = photos.filter(ph => ph.need).length;
     if (missing) { say(`Add the ${missing === 1 ? 'photo' : missing + ' photos'} from the contributor's email first (🖼 From gallery), or remove ${missing === 1 ? 'it' : 'them'} with ✕.`, true); return false; }
-    const text = toFile(f);
     $('#save').disabled = $('#pubnow').disabled = true;
     let ok = false;
     try {
       if (editing && editing.branch) {
         // Update the draft in place: same branch, same pull request.
         await uploadPhotos(editing.branch);
-        const r = await gh(`/contents/${editing.path}`, { method: 'PUT', body: JSON.stringify({ message: 'Update dispatch: ' + (f.title || editing.path), content: b64(text), branch: editing.branch, sha: editing.sha }) });
+        await uploadClip(editing.path.split('/').pop().replace(/\.md$/, ''));
+        const r = await gh(`/contents/${editing.path}`, { method: 'PUT', body: JSON.stringify({ message: 'Update dispatch: ' + (f.title || editing.path), content: b64(toFile(f)), branch: editing.branch, sha: editing.sha }) });
         editing.sha = r.content.sha;
         say(`Draft updated. <a href="${editing.prUrl}" target="_blank" rel="noopener">Pull request</a>`);
       } else {
@@ -422,7 +467,8 @@
         const main = await gh('/git/ref/heads/main');
         await gh('/git/refs', { method: 'POST', body: JSON.stringify({ ref: 'refs/heads/' + branch, sha: main.object.sha }) });
         await uploadPhotos(branch);
-        const put = { message: (editing ? 'Edit dispatch: ' : 'Dispatch: ') + (f.title || stem), content: b64(text), branch };
+        await uploadClip(path.split('/').pop().replace(/\.md$/, ''));
+        const put = { message: (editing ? 'Edit dispatch: ' : 'Dispatch: ') + (f.title || stem), content: b64(toFile(f)), branch };
         if (editing && editing.sha) put.sha = editing.sha;
         const r = await gh(`/contents/${path}`, { method: 'PUT', body: JSON.stringify(put) });
         const pr = await gh('/pulls', { method: 'POST', body: JSON.stringify({ title: (editing ? 'Edit dispatch: ' : 'Dispatch: ') + (f.title || stem), head: branch, base: 'main',

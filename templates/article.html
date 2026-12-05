@@ -4,7 +4,7 @@
 <head>
 {% set dir = 'articles' if n.article else 'notes' %}
 {% set page_title %}{{ n.search_title or page_heading or n.title or 'Article' }} · Hardwood Bricks{% endset %}{% set page_desc %}{% if n.game %}{{ n.game.final or n.game.matchup }}{% if n.game.venue %} at {{ n.game.venue }}{% endif %}{% if n.game.when %}, {{ n.game.when }}{% endif %}. {% endif %}{{ n.text|truncate(155 if not n.game else 110) }}{% endset %}
-{{ L.head(page_title, page_desc, root="../", path=dir ~ "/" ~ n.slug ~ ".html", image=(n.photos[0].src if n.photos else "static/og/notes.png"), og_type="article") }}
+{{ L.head(page_title, page_desc, root="../", path=dir ~ "/" ~ n.slug ~ ".html", image=(n.photos[0].src if n.photos else ("https://i.ytimg.com/vi/" ~ n.video.id ~ "/hqdefault.jpg" if n.video and n.clip else "static/og/notes.png")), og_type="article") }}
 {% if ld_json %}<script type="application/ld+json">{{ ld_json|safe }}</script>{% endif %}
 <style>
   .article { max-width: 720px; }
@@ -35,7 +35,8 @@
       {%- for t in n.game.teams %}{% set tm = nav_teams|selectattr('key', 'equalto', t)|first %}{% if tm %} · <a href="../teams/{{ t }}.html">{{ tm.short }}</a>{% endif %}{% endfor %}</p>{% endif %}
     {% if n.author %}{{ L.byline(n, "../") }}{% endif %}
     <div class="body">{{ n.html|safe }}</div>
-    {% if n.video %}<p class="on-video"><a href="{{ n.video.url }}" target="_blank" rel="noopener">▶ On the video: {{ n.video.title }}</a></p>{% endif %}
+    {% if n.video and n.clip %}<figure class="clip clip-{{ n.clip_shape }}"><iframe src="https://www.youtube-nocookie.com/embed/{{ n.video.id }}?rel=0&amp;playsinline=1" title="{{ n.title or 'Video' }}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></figure><style>.clip{margin:12px 0;max-width:640px}.clip iframe{width:100%;aspect-ratio:16/9;border:0;display:block;background:#000}.clip-vertical{max-width:340px}.clip-vertical iframe{aspect-ratio:9/16}</style>
+  {% elif n.video %}<p class="on-video"><a href="{{ n.video.url }}" target="_blank" rel="noopener">▶ On the video: {{ n.video.title }}</a></p>{% endif %}
   {% if n.tags %}<p class="tagrow">{% for t in n.tags %}<a href="../{{ site_up }}tags/{{ t.slug }}.html" rel="tag">{{ t.name }}</a>{% endfor %}</p>{% endif %}
   {% if n.ref %}<p class="on-video"><a href="{{ n.ref.url }}">↗ About: {{ n.ref.title }}</a></p>{% endif %}
     {% for ph in n.photos %}<figure class="photo"><a href="../{{ ph.src }}"><img src="../{{ ph.src }}" alt="{{ ph.caption or n.title or 'Photo' }}" loading="lazy"></a>
