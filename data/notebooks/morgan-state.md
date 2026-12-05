@@ -27,9 +27,9 @@ Cedric Ward edits The Northwood Clarion and believes in defense, fundamentals an
 
 ## Barometer
 
-**28 of 100, despondent.** Record 4-5 (0-0 in conference), streak L4, last five WLLLL.
+**23 of 100, despondent.** Record 4-6 (0-0 in conference), streak L5, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Cedric editorializes: 74% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Cedric editorializes: 77% of stories right now.
 
 ## School and town
 
@@ -66,7 +66,7 @@ Cedric Ward edits The Northwood Clarion and believes in defense, fundamentals an
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 5
 
 ## Log
 
@@ -88,3 +88,4 @@ Cedric Ward edits The Northwood Clarion and believes in defense, fundamentals an
 - 2026-11-28: L 60-86 vs Manhattan Jaspers. Barometer 28 (despondent). <!-- g:401924779 -->
 - 2026-11-28: Social recap posted (L 60-86 vs Manhattan Jaspers): https://hardwoodbricks.com/metro/games/401924779.html <!-- post:401924779:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/nec/games/401919831.html <!-- post:401919831:preview -->
+- 2026-12-05: L 69-71 vs Mercyhurst Lakers. Barometer 23 (despondent). <!-- g:401919831 -->

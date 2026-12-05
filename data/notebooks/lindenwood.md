@@ -27,9 +27,9 @@ Mike Brandt edits The St. Charles Register and believes every Lions win deserves
 
 ## Barometer
 
-**44 of 100, testy.** Record 3-6 (0-0 in conference), streak W1, last five LLLLW.
+**39 of 100, testy.** Record 3-7 (0-0 in conference), streak L1, last five LLLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Mike editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Mike editorializes: 67% of stories right now.
 
 ## School and town
 
@@ -92,3 +92,4 @@ Mike Brandt edits The St. Charles Register and believes every Lions win deserves
 - 2026-12-01: W 84-61 at Missouri State Bears. Barometer 44 (testy). <!-- g:401928625 -->
 - 2026-12-01: Social recap posted (W 84-61 vs Missouri State Bears): https://hardwoodbricks.com/cusa/games/401928625.html <!-- post:401928625:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/summit/games/401929041.html <!-- post:401929041:preview -->
+- 2026-12-05: L 71-84 vs Omaha Mavericks. Barometer 39 (testy). <!-- g:401929041 -->

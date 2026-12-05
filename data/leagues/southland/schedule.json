@@ -3847,21 +3847,21 @@
     "key": "southeastern-louisiana",
     "name": "SE Louisiana Lions",
     "abbr": "SELA",
-    "score": 50,
-    "winner": null
+    "score": 68,
+    "winner": true
    },
    "away": {
     "espn_id": "2916",
     "key": "incarnate-word",
     "name": "Incarnate Word Cardinals",
     "abbr": "UIW",
-    "score": 47,
-    "winner": null
+    "score": 63,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "10:04 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401925069",
@@ -3892,7 +3892,7 @@
     "key": "nicholls",
     "name": "Nicholls Colonels",
     "abbr": "NICH",
-    "score": null,
+    "score": 0,
     "winner": null
    },
    "away": {
@@ -3900,13 +3900,13 @@
     "key": "texas-am-cc",
     "name": "Texas A&M-Corpus Christi Islanders",
     "abbr": "AMCC",
-    "score": null,
+    "score": 0,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_DELAYED",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Delayed"
   },
   {
    "game_id": "401924956",
@@ -10520,5 +10520,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T20:49:39+00:00"
+ "live_at": "2026-12-05T21:30:03+00:00"
 }

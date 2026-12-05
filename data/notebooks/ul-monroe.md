@@ -27,9 +27,9 @@ Celeste Broussard dispatched barges on the Ouachita River for twelve years and l
 
 ## Barometer
 
-**19 of 100, despondent.** Record 2-9 (0-0 in conference), streak L4, last five WLLLL.
+**14 of 100, despondent.** Record 2-10 (0-1 in conference), streak L5, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Celeste editorializes: 79% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Celeste editorializes: 82% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Celeste Broussard dispatched barges on the Ouachita River for twelve years and l
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -98,3 +98,5 @@ Celeste Broussard dispatched barges on the Ouachita River for twelve years and l
 - 2026-12-03: L 78-95 at Lamar Cardinals. Barometer 19 (despondent). <!-- g:401917985 -->
 - 2026-12-03: Social recap posted (L 78-95 vs Lamar Cardinals): https://hardwoodbricks.com/sunbelt/games/401917985.html <!-- post:401917985:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911944.html <!-- post:401911944:preview -->
+- 2026-12-05: L 75-80 vs Georgia State. Barometer 14 (despondent). <!-- g:401911944 -->
+- 2026-12-05: Social recap posted (L 75-80 vs Georgia State): https://hardwoodbricks.com/sunbelt/games/401911944.html <!-- post:401911944:recap -->

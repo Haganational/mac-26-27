@@ -3555,7 +3555,7 @@
     "key": "new-mexico",
     "name": "New Mexico Lobos",
     "abbr": "UNM",
-    "score": 36,
+    "score": 60,
     "winner": null
    },
    "away": {
@@ -3563,13 +3563,13 @@
     "key": null,
     "name": "New Mexico State Aggies",
     "abbr": "NMSU",
-    "score": 19,
+    "score": 46,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "17:44 - 2nd"
+   "detail": "4:45 - 2nd"
   },
   {
    "game_id": "401911536",
@@ -3600,7 +3600,7 @@
     "key": "utep",
     "name": "UTEP Miners",
     "abbr": "UTEP",
-    "score": null,
+    "score": 10,
     "winner": null
    },
    "away": {
@@ -3608,13 +3608,13 @@
     "key": null,
     "name": "North Dakota Fighting Hawks",
     "abbr": "UND",
-    "score": null,
+    "score": 10,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "16:54 - 1st"
   },
   {
    "game_id": "401917560",
@@ -3645,7 +3645,7 @@
     "key": "wyoming",
     "name": "Wyoming Cowboys",
     "abbr": "WYO",
-    "score": null,
+    "score": 0,
     "winner": null
    },
    "away": {
@@ -3653,13 +3653,13 @@
     "key": null,
     "name": "San Diego Toreros",
     "abbr": "USD",
-    "score": null,
+    "score": 5,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "17:39 - 1st"
   },
   {
    "game_id": "401924914",
@@ -9218,5 +9218,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T20:35:10+00:00"
+ "live_at": "2026-12-05T21:09:43+00:00"
 }

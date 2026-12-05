@@ -3348,8 +3348,8 @@
     "key": null,
     "name": "Colgate Raiders",
     "abbr": "COLG",
-    "score": 76,
-    "winner": null
+    "score": 82,
+    "winner": true
    },
    "away": {
     "espn_id": "172",
@@ -3357,12 +3357,12 @@
     "name": "Cornell Big Red",
     "abbr": "COR",
     "score": 74,
-    "winner": null
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "1:16 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920908",
@@ -3393,21 +3393,21 @@
     "key": null,
     "name": "Delaware Blue Hens",
     "abbr": "DEL",
-    "score": 72,
-    "winner": null
+    "score": 76,
+    "winner": true
    },
    "away": {
     "espn_id": "43",
     "key": "yale",
     "name": "Yale Bulldogs",
     "abbr": "YALE",
-    "score": 53,
-    "winner": null
+    "score": 58,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "2:14 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401929279",
@@ -7389,5 +7389,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T20:44:51+00:00"
+ "live_at": "2026-12-05T21:23:19+00:00"
 }

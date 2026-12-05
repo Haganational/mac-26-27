@@ -27,9 +27,9 @@ Tess Kowalczyk grew up in South Omaha and worked her way through college as an u
 
 ## Barometer
 
-**55 of 100, steady.** Record 5-5 (0-0 in conference), streak W2, last five LLLWW.
+**63 of 100, steady.** Record 6-5 (0-0 in conference), streak W3, last five LLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Tess editorializes: 63% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Tess editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -94,3 +94,4 @@ Tess Kowalczyk grew up in South Omaha and worked her way through college as an u
 - 2026-12-02: W 87-50 vs Mount Marty Lancers. Barometer 55 (steady). <!-- g:401929396 -->
 - 2026-12-02: Social recap posted (W 87-50 vs Mount Marty Lancers): https://hardwoodbricks.com/summit/games/401929396.html <!-- post:401929396:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/summit/games/401929041.html <!-- post:401929041:preview -->
+- 2026-12-05: W 84-71 at Lindenwood Lions. Barometer 63 (steady). <!-- g:401929041 -->

@@ -27,9 +27,9 @@ Monique Tate spent eighteen years as a Navy officer and another ten as a harbor 
 
 ## Barometer
 
-**61 of 100, steady.** Record 7-2 (0-0 in conference), streak W1, last five WLWLW.
+**64 of 100, steady.** Record 8-2 (0-0 in conference), streak W2, last five LWLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Monique editorializes: 67% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Monique editorializes: 69% of stories right now.
 
 ## School and town
 
@@ -72,7 +72,7 @@ Monique Tate spent eighteen years as a Navy officer and another ten as a harbor 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -94,3 +94,5 @@ Monique Tate spent eighteen years as a Navy officer and another ten as a harbor 
 - 2026-12-02: W 65-55 vs Drexel Dragons. Barometer 61 (steady). <!-- g:401926822 -->
 - 2026-12-02: Social recap posted (W 65-55 vs Drexel Dragons): https://hardwoodbricks.com/sunbelt/games/401926822.html <!-- post:401926822:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/a10/games/401911244.html <!-- post:401911244:preview -->
+- 2026-12-05: W 66-59 vs Richmond Spiders. Barometer 64 (steady). <!-- g:401911244 -->
+- 2026-12-05: Social recap posted (W 66-59 vs Richmond Spiders): https://hardwoodbricks.com/a10/games/401911244.html <!-- post:401911244:recap -->

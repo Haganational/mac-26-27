@@ -62,7 +62,7 @@ Victor Lam edits The Brooklyn Compass and narrates LIU basketball like a transit
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -85,3 +85,4 @@ Victor Lam edits The Brooklyn Compass and narrates LIU basketball like a transit
 - 2026-12-03: Social recap posted (L 81-92 vs Cornell Big Red): https://hardwoodbricks.com/ivy/games/401919810.html <!-- post:401919810:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/a10/games/401919811.html <!-- post:401919811:preview -->
 - 2026-12-05: L 57-88 at George Washington Revolutionaries. Barometer 23 (despondent). <!-- g:401919811 -->
+- 2026-12-05: Social recap posted (L 57-88 vs George Washington Revolutionaries): https://hardwoodbricks.com/a10/games/401919811.html <!-- post:401919811:recap -->

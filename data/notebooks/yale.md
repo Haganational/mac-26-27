@@ -27,9 +27,9 @@ Thurston Whitmore poured wine at a New Haven steakhouse for years, delivering Bu
 
 ## Barometer
 
-**65 of 100, buoyant.** Record 6-4 (0-0 in conference), streak W3, last five WLWWW.
+**51 of 100, steady.** Record 6-5 (0-0 in conference), streak L1, last five LWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Thurston editorializes: 69% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Thurston editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -95,3 +95,4 @@ Thurston Whitmore poured wine at a New Haven steakhouse for years, delivering Bu
 - 2026-11-29: W 63-56 vs Quinnipiac Bobcats. Barometer 65 (buoyant). <!-- g:401924745 -->
 - 2026-11-29: Social recap posted (W 63-56 vs Quinnipiac Bobcats): https://hardwoodbricks.com/metro/games/401924745.html <!-- post:401924745:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/ivy/games/401920908.html <!-- post:401920908:preview -->
+- 2026-12-05: L 58-76 at Delaware Blue Hens. Barometer 51 (steady). <!-- g:401920908 -->

@@ -27,9 +27,9 @@ Shanice Hall edits The Princess Anne Chronicle and is shamelessly loyal to the S
 
 ## Barometer
 
-**20 of 100, despondent.** Record 2-9 (0-0 in conference), streak L4, last five WLLLL.
+**14 of 100, despondent.** Record 2-10 (0-0 in conference), streak L5, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Shanice editorializes: 79% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Shanice editorializes: 82% of stories right now.
 
 ## School and town
 
@@ -94,3 +94,4 @@ Shanice Hall edits The Princess Anne Chronicle and is shamelessly loyal to the S
 - 2026-12-02: L 47-62 at Stony Brook Seawolves. Barometer 20 (despondent). <!-- g:401925842 -->
 - 2026-12-03: Social recap posted (L 47-62 vs Stony Brook Seawolves): https://hardwoodbricks.com/caa/games/401925842.html <!-- post:401925842:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/caa/games/401921160.html <!-- post:401921160:preview -->
+- 2026-12-05: L 41-72 vs North Carolina A&T Aggies. Barometer 14 (despondent). <!-- g:401921160 -->
