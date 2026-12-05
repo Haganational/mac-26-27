@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T12:11:10+00:00",
+ "fetched_at": "2026-12-05T18:11:20+00:00",
  "season": 2027,
  "games": [
   {
@@ -3918,11 +3918,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/loyola-marymount-lions-mens-basketball-tickets-gersten-pavilion-12-4-2026--sports-ncaa-basketball/production/7519434?wsUser=717",
-    "low": 8.0,
-    "since": "2026-11-18T23:09:25Z"
-   },
+   "tickets": null,
    "venue": "Gersten Pavilion",
    "venue_city": "Los Angeles",
    "venue_state": "CA",
@@ -4055,7 +4051,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/wyoming-cowboys-mens-basketball-tickets-arena-auditorium-12-5-2026--sports-ncaa-basketball/production/7699980?wsUser=717",
-    "low": 35.0,
+    "low": 24.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Arena-Auditorium",
@@ -4100,7 +4096,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/san-francisco-dons-mens-basketball-tickets-war-memorial-gymnasium-12-5-2026--sports-ncaa-basketball/production/7570910?wsUser=717",
-    "low": 31.0,
+    "low": 21.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "The Sobrato Center",
@@ -4186,7 +4182,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/grand-canyon-university-lopes-mens-basketball-tickets-global-credit-union-arena-12-5-2026--sports-ncaa-basketball/production/7436755?wsUser=717",
-    "low": 8.0,
+    "low": 5.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Global Credit Union Arena",
@@ -4231,7 +4227,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/san-jose-state-spartans-mens-basketball-tickets-provident-credit-union-event-center-12-5-2026--sports-ncaa-basketball/production/7785760?wsUser=717",
-    "low": 46.0,
+    "low": 43.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Provident Credit Union Event Center",
@@ -4321,7 +4317,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/loyola-marymount-lions-mens-basketball-tickets-gersten-pavilion-12-7-2026--sports-ncaa-basketball/production/7519437?wsUser=717",
-    "low": 8.0,
+    "low": 7.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Gersten Pavilion",
@@ -4631,7 +4627,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/st-marys-gaels-mens-basketball-tickets-university-credit-union-pavilion-12-9-2026--sports-ncaa-basketball/production/7686823?wsUser=717",
-    "low": 38.0,
+    "low": 34.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "University Credit Union Pavilion",
@@ -4676,7 +4672,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/portland-pilots-mens-basketball-tickets-chiles-center-12-10-2026--sports-ncaa-basketball/production/7648004?wsUser=717",
-    "low": 15.0,
+    "low": 24.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Chiles Center",
@@ -4897,7 +4893,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/new-mexico-lobos-mens-basketball-tickets-the-pit---university-arena-12-12-2026--sports-ncaa-basketball/production/7117728?wsUser=717",
-    "low": 21.0,
+    "low": 20.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "The Pit",
@@ -4933,7 +4929,13 @@
    "neutral_site": true,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "CW",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Lee's Family Forum",
    "venue_city": "Henderson",
@@ -4977,7 +4979,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/seattle-university-redhawks-mens-basketball-tickets-seattle-university-redhawk-center-12-12-2026--sports-ncaa-basketball/production/7662432?wsUser=717",
-    "low": 36.0,
+    "low": 37.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Redhawk Center",
@@ -5577,7 +5579,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/denver-pioneers-mens-basketball-tickets-hamilton-gym---denver-12-19-2026--sports-ncaa-basketball/production/7647998?wsUser=717",
-    "low": 26.0,
+    "low": 20.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Hamilton Gymnasium",
@@ -5642,8 +5644,8 @@
   {
    "game_id": "401917579",
    "date": "2026-12-20T00:30Z",
-   "name": "Seattle U Redhawks at Washington State Cougars",
-   "short_name": "SEA VS WSU",
+   "name": "Washington State Cougars at Seattle U Redhawks",
+   "short_name": "WSU VS SEA",
    "season_type": "reg",
    "neutral_site": true,
    "conference_game": false,
@@ -5664,18 +5666,18 @@
    "venue_city": "Seattle",
    "venue_state": "WA",
    "home": {
-    "espn_id": "265",
-    "key": null,
-    "name": "Washington State Cougars",
-    "abbr": "WSU",
-    "score": null,
-    "winner": null
-   },
-   "away": {
     "espn_id": "2547",
     "key": "seattle",
     "name": "Seattle U Redhawks",
     "abbr": "SEA",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "265",
+    "key": null,
+    "name": "Washington State Cougars",
+    "abbr": "WSU",
     "score": null,
     "winner": null
    },
@@ -6171,7 +6173,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/seattle-university-redhawks-mens-basketball-tickets-seattle-university-redhawk-center-12-22-2026--sports-ncaa-basketball/production/7662436?wsUser=717",
-    "low": 37.0,
+    "low": 35.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Redhawk Center",
@@ -6296,7 +6298,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/illinois-fighting-illini-mens-basketball-tickets-state-farm-center-12-29-2026--sports-ncaa-basketball/production/7466254?wsUser=717",
-    "low": 53.0,
+    "low": 57.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "State Farm Center",
@@ -6341,7 +6343,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/colorado-buffaloes-mens-basketball-tickets-cu-events-center-12-29-2026--sports-ncaa-basketball/production/7418339?wsUser=717",
-    "low": 14.0,
+    "low": 13.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "CU Events Center",
@@ -6425,7 +6427,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/utah-state-aggies-mens-basketball-tickets-dee-glen-smith-spectrum-12-29-2026--sports-ncaa-basketball/production/7382798?wsUser=717",
-    "low": 35.0,
+    "low": 28.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Dee Glen Smith Spectrum",
@@ -6515,7 +6517,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/st-marys-gaels-mens-basketball-tickets-university-credit-union-pavilion-12-29-2026--sports-ncaa-basketball/production/7686926?wsUser=717",
-    "low": 128.0,
+    "low": 136.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "University Credit Union Pavilion",
@@ -6560,7 +6562,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/san-francisco-dons-mens-basketball-tickets-war-memorial-gymnasium-12-29-2026--sports-ncaa-basketball/production/7570918?wsUser=717",
-    "low": 32.0,
+    "low": 41.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "The Sobrato Center",
@@ -6635,7 +6637,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/san-francisco-dons-mens-basketball-tickets-war-memorial-gymnasium-1-2-2027--sports-ncaa-basketball/production/7637203?wsUser=717",
     "low": 49.0,
@@ -6674,7 +6682,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/pacific-tigers-mens-basketball-tickets-alex-g-spanos-center-1-2-2027--sports-ncaa-basketball/production/7656374?wsUser=717",
     "low": 32.0,
@@ -6713,7 +6727,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/seattle-university-redhawks-mens-basketball-tickets-seattle-university-redhawk-center-2-2-2027--sports-ncaa-basketball/production/7682890?wsUser=717",
     "low": 42.0,
@@ -6784,14 +6804,20 @@
   },
   {
    "game_id": "401917601",
-   "date": "2027-01-06T05:00Z",
+   "date": "2027-01-07T02:00Z",
    "name": "Saint Mary's Gaels at Denver Pioneers",
    "short_name": "SMC @ DEN",
    "season_type": "reg",
    "neutral_site": false,
    "conference_game": true,
-   "time_tba": true,
-   "broadcasts": [],
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/denver-pioneers-mens-basketball-tickets-hamilton-gym---denver-1-5-2027--sports-ncaa-basketball/production/7656390?wsUser=717",
     "low": 26.0,
@@ -6830,7 +6856,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/loyola-marymount-lions-mens-basketball-tickets-gersten-pavilion-1-5-2027--sports-ncaa-basketball/production/7519470?wsUser=717",
     "low": 26.0,
@@ -6869,7 +6901,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/portland-pilots-mens-basketball-tickets-chiles-center-1-5-2027--sports-ncaa-basketball/production/7656394?wsUser=717",
     "low": 24.0,
@@ -6908,7 +6946,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/seattle-university-redhawks-mens-basketball-tickets-seattle-university-redhawk-center-2-6-2027--sports-ncaa-basketball/production/7682892?wsUser=717",
     "low": 42.0,
@@ -6947,7 +6991,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN2",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/santa-clara-broncos-mens-basketball-tickets-leavey-event-center-1-7-2027--sports-ncaa-basketball/production/7711547?wsUser=717",
     "low": 14.0,
@@ -6978,54 +7028,21 @@
    "detail": ""
   },
   {
-   "game_id": "401917606",
-   "date": "2027-01-09T05:00Z",
-   "name": "Seattle U Redhawks at Denver Pioneers",
-   "short_name": "SEA @ DEN",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": true,
-   "broadcasts": [],
-   "tickets": {
-    "url": "https://www.vividseats.com/denver-pioneers-mens-basketball-tickets-hamilton-gym---denver-1-9-2027--sports-ncaa-basketball/production/7662378?wsUser=717",
-    "low": 31.0,
-    "since": "2026-11-18T23:09:25Z"
-   },
-   "venue": "Hamilton Gymnasium",
-   "venue_city": "Denver",
-   "venue_state": "CO",
-   "home": {
-    "espn_id": "2172",
-    "key": "denver",
-    "name": "Denver Pioneers",
-    "abbr": "DEN",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2547",
-    "key": "seattle",
-    "name": "Seattle U Redhawks",
-    "abbr": "SEA",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401917605",
-   "date": "2027-01-09T05:00Z",
+   "date": "2027-01-09T21:00Z",
    "name": "Portland Pilots at San Diego Toreros",
    "short_name": "PORT @ USD",
    "season_type": "reg",
    "neutral_site": false,
    "conference_game": true,
-   "time_tba": true,
-   "broadcasts": [],
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/san-diego-toreros-mens-basketball-tickets-jenny-craig-pavilion-1-9-2027--sports-ncaa-basketball/production/7647892?wsUser=717",
     "low": 52.0,
@@ -7047,6 +7064,51 @@
     "key": "portland",
     "name": "Portland Pilots",
     "abbr": "PORT",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401917606",
+   "date": "2027-01-10T00:00Z",
+   "name": "Seattle U Redhawks at Denver Pioneers",
+   "short_name": "SEA @ DEN",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
+   "tickets": {
+    "url": "https://www.vividseats.com/denver-pioneers-mens-basketball-tickets-hamilton-gym---denver-1-9-2027--sports-ncaa-basketball/production/7662378?wsUser=717",
+    "low": 31.0,
+    "since": "2026-11-18T23:09:25Z"
+   },
+   "venue": "Hamilton Gymnasium",
+   "venue_city": "Denver",
+   "venue_state": "CO",
+   "home": {
+    "espn_id": "2172",
+    "key": "denver",
+    "name": "Denver Pioneers",
+    "abbr": "DEN",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2547",
+    "key": "seattle",
+    "name": "Seattle U Redhawks",
+    "abbr": "SEA",
     "score": null,
     "winner": null
    },
@@ -7099,10 +7161,16 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPNU",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/loyola-marymount-lions-mens-basketball-tickets-gersten-pavilion-1-12-2027--sports-ncaa-basketball/production/7519479?wsUser=717",
-    "low": 14.0,
+    "low": 13.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Gersten Pavilion",
@@ -7130,45 +7198,6 @@
    "detail": ""
   },
   {
-   "game_id": "401917609",
-   "date": "2027-01-13T05:00Z",
-   "name": "Santa Clara Broncos at San Diego Toreros",
-   "short_name": "SCU @ USD",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": true,
-   "broadcasts": [],
-   "tickets": {
-    "url": "https://www.vividseats.com/san-diego-toreros-mens-basketball-tickets-jenny-craig-pavilion-1-12-2027--sports-ncaa-basketball/production/7647896?wsUser=717",
-    "low": 52.0,
-    "since": "2026-11-18T23:09:25Z"
-   },
-   "venue": "Jenny Craig Pavilion",
-   "venue_city": "San Diego",
-   "venue_state": "CA",
-   "home": {
-    "espn_id": "301",
-    "key": "san-diego",
-    "name": "San Diego Toreros",
-    "abbr": "USD",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2541",
-    "key": "santa-clara",
-    "name": "Santa Clara Broncos",
-    "abbr": "SCU",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401917610",
    "date": "2027-01-14T02:30Z",
    "name": "Denver Pioneers at Pepperdine Waves",
@@ -7177,7 +7206,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/pepperdine-waves-mens-basketball-tickets-the-mountain-at-mullin-park-1-13-2027--sports-ncaa-basketball/production/7755274?wsUser=717",
     "low": 18.0,
@@ -7208,6 +7243,51 @@
    "detail": ""
   },
   {
+   "game_id": "401917609",
+   "date": "2027-01-14T02:30Z",
+   "name": "Santa Clara Broncos at San Diego Toreros",
+   "short_name": "SCU @ USD",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
+   "tickets": {
+    "url": "https://www.vividseats.com/san-diego-toreros-mens-basketball-tickets-jenny-craig-pavilion-1-12-2027--sports-ncaa-basketball/production/7647896?wsUser=717",
+    "low": 52.0,
+    "since": "2026-11-18T23:09:25Z"
+   },
+   "venue": "Jenny Craig Pavilion",
+   "venue_city": "San Diego",
+   "venue_state": "CA",
+   "home": {
+    "espn_id": "301",
+    "key": "san-diego",
+    "name": "San Diego Toreros",
+    "abbr": "USD",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2541",
+    "key": "santa-clara",
+    "name": "Santa Clara Broncos",
+    "abbr": "SCU",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
    "game_id": "401917612",
    "date": "2027-01-14T03:00Z",
    "name": "Portland Pilots at Saint Mary's Gaels",
@@ -7216,7 +7296,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/st-marys-gaels-mens-basketball-tickets-university-credit-union-pavilion-1-13-2027--sports-ncaa-basketball/production/7686839?wsUser=717",
     "low": 47.0,
@@ -7255,7 +7341,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/seattle-university-redhawks-mens-basketball-tickets-seattle-university-redhawk-center-1-13-2027--sports-ncaa-basketball/production/7682912?wsUser=717",
     "low": 42.0,
@@ -7294,7 +7386,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": true,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/san-diego-toreros-mens-basketball-tickets-jenny-craig-pavilion-1-16-2027--sports-ncaa-basketball/production/7647898?wsUser=717",
     "low": 52.0,
@@ -7316,41 +7414,6 @@
     "key": "denver",
     "name": "Denver Pioneers",
     "abbr": "DEN",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
-   "game_id": "401917616",
-   "date": "2027-01-16T05:00Z",
-   "name": "Saint Mary's Gaels at Pepperdine Waves",
-   "short_name": "SMC @ PEPP",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": true,
-   "broadcasts": [],
-   "tickets": null,
-   "venue": "Firestone Fieldhouse",
-   "venue_city": "Malibu",
-   "venue_state": "CA",
-   "home": {
-    "espn_id": "2492",
-    "key": "pepperdine",
-    "name": "Pepperdine Waves",
-    "abbr": "PEPP",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2608",
-    "key": "saint-marys",
-    "name": "Saint Mary's Gaels",
-    "abbr": "SMC",
     "score": null,
     "winner": null
    },
@@ -7399,6 +7462,47 @@
    "detail": ""
   },
   {
+   "game_id": "401917616",
+   "date": "2027-01-16T23:00Z",
+   "name": "Saint Mary's Gaels at Pepperdine Waves",
+   "short_name": "SMC @ PEPP",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
+   "tickets": null,
+   "venue": "Firestone Fieldhouse",
+   "venue_city": "Malibu",
+   "venue_state": "CA",
+   "home": {
+    "espn_id": "2492",
+    "key": "pepperdine",
+    "name": "Pepperdine Waves",
+    "abbr": "PEPP",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2608",
+    "key": "saint-marys",
+    "name": "Saint Mary's Gaels",
+    "abbr": "SMC",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
    "game_id": "401917614",
    "date": "2027-01-17T00:00Z",
    "name": "Seattle U Redhawks at Pacific Tigers",
@@ -7407,7 +7511,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/pacific-tigers-mens-basketball-tickets-alex-g-spanos-center-1-16-2027--sports-ncaa-basketball/production/7656376?wsUser=717",
     "low": 125.0,
@@ -7446,7 +7556,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/portland-pilots-mens-basketball-tickets-chiles-center-1-16-2027--sports-ncaa-basketball/production/7656396?wsUser=717",
     "low": 24.0,
@@ -7524,7 +7640,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": true,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/denver-pioneers-mens-basketball-tickets-hamilton-gym---denver-1-19-2027--sports-ncaa-basketball/production/7662380?wsUser=717",
     "low": 31.0,
@@ -7563,7 +7685,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/santa-clara-broncos-mens-basketball-tickets-leavey-event-center-1-20-2027--sports-ncaa-basketball/production/7711549?wsUser=717",
     "low": 14.0,
@@ -7602,7 +7730,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/seattle-university-redhawks-mens-basketball-tickets-seattle-university-redhawk-center-1-20-2027--sports-ncaa-basketball/production/7682916?wsUser=717",
     "low": 42.0,
@@ -7680,7 +7814,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/santa-clara-broncos-mens-basketball-tickets-leavey-event-center-1-23-2027--sports-ncaa-basketball/production/7611775?wsUser=717",
     "low": 16.0,
@@ -7719,7 +7859,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/san-francisco-dons-mens-basketball-tickets-colonial-life-arena-1-23-2027--sports-ncaa-basketball/production/7581847?wsUser=717",
     "low": 46.0,
@@ -7758,7 +7904,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/st-marys-gaels-mens-basketball-tickets-university-credit-union-pavilion-1-23-2027--sports-ncaa-basketball/production/7686805?wsUser=717",
     "low": 51.0,
@@ -7797,7 +7949,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/seattle-university-redhawks-mens-basketball-tickets-seattle-university-redhawk-center-1-23-2027--sports-ncaa-basketball/production/7682924?wsUser=717",
     "low": 42.0,
@@ -7828,45 +7986,6 @@
    "detail": ""
   },
   {
-   "game_id": "401917626",
-   "date": "2027-01-27T05:00Z",
-   "name": "Santa Clara Broncos at Portland Pilots",
-   "short_name": "SCU @ PORT",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": true,
-   "broadcasts": [],
-   "tickets": {
-    "url": "https://www.vividseats.com/portland-pilots-mens-basketball-tickets-chiles-center-1-26-2027--sports-ncaa-basketball/production/7656398?wsUser=717",
-    "low": 24.0,
-    "since": "2026-11-18T23:09:25Z"
-   },
-   "venue": "Chiles Center",
-   "venue_city": "Portland",
-   "venue_state": "OR",
-   "home": {
-    "espn_id": "2501",
-    "key": "portland",
-    "name": "Portland Pilots",
-    "abbr": "PORT",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2541",
-    "key": "santa-clara",
-    "name": "Santa Clara Broncos",
-    "abbr": "SCU",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401917627",
    "date": "2027-01-28T02:30Z",
    "name": "San Diego Toreros at Pepperdine Waves",
@@ -7875,7 +7994,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/pepperdine-waves-mens-basketball-tickets-the-mountain-at-mullin-park-1-27-2027--sports-ncaa-basketball/production/7755276?wsUser=717",
     "low": 18.0,
@@ -7914,7 +8039,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/pacific-tigers-mens-basketball-tickets-alex-g-spanos-center-1-26-2027--sports-ncaa-basketball/production/7656378?wsUser=717",
     "low": 125.0,
@@ -7953,7 +8084,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/loyola-marymount-lions-mens-basketball-tickets-gersten-pavilion-1-26-2027--sports-ncaa-basketball/production/7519494?wsUser=717",
     "low": 52.0,
@@ -7975,6 +8112,51 @@
     "key": "seattle",
     "name": "Seattle U Redhawks",
     "abbr": "SEA",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401917626",
+   "date": "2027-01-28T03:00Z",
+   "name": "Santa Clara Broncos at Portland Pilots",
+   "short_name": "SCU @ PORT",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
+   "tickets": {
+    "url": "https://www.vividseats.com/portland-pilots-mens-basketball-tickets-chiles-center-1-26-2027--sports-ncaa-basketball/production/7656398?wsUser=717",
+    "low": 24.0,
+    "since": "2026-11-18T23:09:25Z"
+   },
+   "venue": "Chiles Center",
+   "venue_city": "Portland",
+   "venue_state": "OR",
+   "home": {
+    "espn_id": "2501",
+    "key": "portland",
+    "name": "Portland Pilots",
+    "abbr": "PORT",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2541",
+    "key": "santa-clara",
+    "name": "Santa Clara Broncos",
+    "abbr": "SCU",
     "score": null,
     "winner": null
    },
@@ -8031,7 +8213,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/san-diego-toreros-mens-basketball-tickets-jenny-craig-pavilion-1-30-2027--sports-ncaa-basketball/production/7647902?wsUser=717",
     "low": 62.0,
@@ -8070,7 +8258,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/loyola-marymount-lions-mens-basketball-tickets-gersten-pavilion-1-30-2027--sports-ncaa-basketball/production/7519496?wsUser=717",
     "low": 12.0,
@@ -8109,7 +8303,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/pacific-tigers-mens-basketball-tickets-alex-g-spanos-center-1-30-2027--sports-ncaa-basketball/production/7656380?wsUser=717",
     "low": 125.0,
@@ -9691,6 +9891,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-05T05:01:21+00:00"
+ ]
 }

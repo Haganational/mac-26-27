@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T12:23:00+00:00",
+ "fetched_at": "2026-12-05T18:25:03+00:00",
  "season": 2027,
  "games": [
   {
@@ -3875,11 +3875,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/bryant-bulldogs-mens-basketball-tickets-chace-athletic-center-12-4-2026--sports-ncaa-basketball/production/7877158?wsUser=717",
-    "low": 52.0,
-    "since": "2026-11-24T23:30:49Z"
-   },
+   "tickets": null,
    "venue": "Chace Athletic Center",
    "venue_city": "Smithfield",
    "venue_state": "RI",
@@ -3922,7 +3918,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/maine-black-bears-mens-basketball-tickets-memorial-gymnasium---university-of-maine-12-5-2026--sports-ncaa-basketball/production/7593887?wsUser=717",
-    "low": 14.0,
+    "low": 20.0,
     "since": "2026-11-18T23:19:56Z"
    },
    "venue": "Skip Chappelle Court in Memorial Gymnasium",
@@ -3944,10 +3940,10 @@
     "score": null,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "10:15 - 1st"
   },
   {
    "game_id": "401921089",
@@ -4197,7 +4193,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/florida-gators-mens-basketball-tickets-stephen-c-oconnell-center---exactech-arena-12-6-2026--sports-ncaa-basketball/production/7350056?wsUser=717",
-    "low": 10.0,
+    "low": 8.0,
     "since": "2026-11-18T23:19:56Z"
    },
    "venue": "Tower Hill Arena",
@@ -4512,7 +4508,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/sacred-heart-pioneers-mens-basketball-tickets-william-pitt-center-sacred-heart-12-9-2026--sports-ncaa-basketball/production/7685646?wsUser=717",
-    "low": 27.0,
+    "low": 15.0,
     "since": "2026-11-18T23:19:56Z"
    },
    "venue": "William H. Pitt Center",
@@ -5356,7 +5352,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/robert-morris-colonials-mens-basketball-tickets-upmc-events-center-12-20-2026--sports-ncaa-basketball/production/7667090?wsUser=717",
-    "low": 37.0,
+    "low": 24.0,
     "since": "2026-11-18T23:19:56Z"
    },
    "venue": "UPMC Events Center",
@@ -6047,7 +6043,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/umbc-retrievers-mens-basketball-tickets-chesapeake-employers-insurance-arena-1-2-2027--sports-ncaa-basketball/production/7748220?wsUser=717",
     "low": 34.0,
@@ -6121,7 +6123,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/umass-lowell-river-hawks-mens-basketball-tickets-tsongas-center-1-2-2027--sports-ncaa-basketball/production/7776496?wsUser=717",
     "low": 14.0,
@@ -6160,7 +6168,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/bryant-bulldogs-mens-basketball-tickets-chace-athletic-center-1-2-2027--sports-ncaa-basketball/production/7847752?wsUser=717",
     "low": 56.0,
@@ -6199,7 +6213,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/maine-black-bears-mens-basketball-tickets-memorial-gymnasium---university-of-maine-1-7-2027--sports-ncaa-basketball/production/7593898?wsUser=717",
     "low": 26.0,
@@ -6238,7 +6258,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/new-hampshire-wildcats-mens-basketball-tickets-lundholm-gymnasium-1-7-2027--sports-ncaa-basketball/production/7510194?wsUser=717",
     "low": 45.0,
@@ -6277,7 +6303,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/albany-great-danes-mens-basketball-tickets-broadview-center-1-7-2027--sports-ncaa-basketball/production/7608645?wsUser=717",
     "low": 28.0,
@@ -6316,7 +6348,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/vermont-catamounts-mens-basketball-tickets-roy-l-patrick-memorial-gymnasium-1-7-2027--sports-ncaa-basketball/production/7626518?wsUser=717",
     "low": 17.0,
@@ -6355,7 +6393,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/new-hampshire-wildcats-mens-basketball-tickets-lundholm-gymnasium-1-9-2027--sports-ncaa-basketball/production/7510196?wsUser=717",
     "low": 109.0,
@@ -6394,7 +6438,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/maine-black-bears-mens-basketball-tickets-memorial-gymnasium---university-of-maine-1-9-2027--sports-ncaa-basketball/production/7593904?wsUser=717",
     "low": 34.0,
@@ -6433,7 +6483,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/umass-lowell-river-hawks-mens-basketball-tickets-tsongas-center-1-9-2027--sports-ncaa-basketball/production/7776502?wsUser=717",
     "low": 41.0,
@@ -6507,7 +6563,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/njit-highlanders-mens-basketball-tickets-njit-wellness-and-events-center-1-14-2027/production/7711405?wsUser=717",
     "low": 37.0,
@@ -6546,7 +6608,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/umass-lowell-river-hawks-mens-basketball-tickets-kennedy-family-athletic-complex-1-14-2027--sports-ncaa-basketball/production/7776516?wsUser=717",
     "low": 18.0,
@@ -6585,7 +6653,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/bryant-bulldogs-mens-basketball-tickets-chace-athletic-center-1-14-2027--sports-ncaa-basketball/production/7847754?wsUser=717",
     "low": 56.0,
@@ -6624,7 +6698,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/new-hampshire-wildcats-mens-basketball-tickets-lundholm-gymnasium-1-14-2027--sports-ncaa-basketball/production/7510198?wsUser=717",
     "low": 45.0,
@@ -6663,7 +6743,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": true,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/umbc-retrievers-mens-basketball-tickets-chesapeake-employers-insurance-arena-1-18-2027--sports-ncaa-basketball/production/7748224?wsUser=717",
     "low": 39.0,
@@ -6702,7 +6788,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Joel & Diane Bloom Wellness and Events Center",
    "venue_city": "Newark",
@@ -6737,7 +6829,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/vermont-catamounts-mens-basketball-tickets-roy-l-patrick-memorial-gymnasium-1-18-2027--sports-ncaa-basketball/production/7626523?wsUser=717",
     "low": 18.0,
@@ -6776,7 +6874,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Skip Chappelle Court in Memorial Gymnasium",
    "venue_city": "Orono",
@@ -6811,7 +6915,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/bryant-bulldogs-mens-basketball-tickets-chace-athletic-center-1-21-2027--sports-ncaa-basketball/production/7847762?wsUser=717",
     "low": 56.0,
@@ -6850,7 +6960,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/umbc-retrievers-mens-basketball-tickets-chesapeake-employers-insurance-arena-1-21-2027--sports-ncaa-basketball/production/7748226?wsUser=717",
     "low": 53.0,
@@ -6889,7 +7005,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Events Center (Binghamton)",
    "venue_city": "Binghamton",
@@ -6924,7 +7046,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/albany-great-danes-mens-basketball-tickets-broadview-center-1-21-2027--sports-ncaa-basketball/production/7608651?wsUser=717",
     "low": 28.0,
@@ -6963,7 +7091,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/umbc-retrievers-mens-basketball-tickets-chesapeake-employers-insurance-arena-1-23-2027--sports-ncaa-basketball/production/7748230?wsUser=717",
     "low": 34.0,
@@ -7002,7 +7136,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Events Center (Binghamton)",
    "venue_city": "Binghamton",
@@ -7037,7 +7177,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/albany-great-danes-mens-basketball-tickets-broadview-center-1-23-2027--sports-ncaa-basketball/production/7608655?wsUser=717",
     "low": 28.0,
@@ -7076,7 +7222,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/njit-highlanders-mens-basketball-tickets-njit-wellness-and-events-center-1-23-2027/production/7711413?wsUser=717",
     "low": 37.0,
@@ -7115,7 +7267,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/new-hampshire-wildcats-mens-basketball-tickets-lundholm-gymnasium-1-28-2027--sports-ncaa-basketball/production/7510200?wsUser=717",
     "low": 45.0,
@@ -7154,7 +7312,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Skip Chappelle Court in Memorial Gymnasium",
    "venue_city": "Orono",
@@ -7189,7 +7353,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/umass-lowell-river-hawks-mens-basketball-tickets-kennedy-family-athletic-complex-1-28-2027--sports-ncaa-basketball/production/7776544?wsUser=717",
     "low": 18.0,
@@ -7228,7 +7398,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Events Center (Binghamton)",
    "venue_city": "Binghamton",
@@ -7263,7 +7439,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Skip Chappelle Court in Memorial Gymnasium",
    "venue_city": "Orono",
@@ -7298,7 +7480,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/bryant-bulldogs-mens-basketball-tickets-chace-athletic-center-1-30-2027--sports-ncaa-basketball/production/7847766?wsUser=717",
     "low": 56.0,
@@ -7337,7 +7525,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/njit-highlanders-mens-basketball-tickets-njit-wellness-and-events-center-1-30-2027/production/7711411?wsUser=717",
     "low": 32.0,
@@ -8774,6 +8968,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-05T01:30:07+00:00"
+ ]
 }

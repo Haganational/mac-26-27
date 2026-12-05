@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T12:23:49+00:00",
+ "fetched_at": "2026-12-05T18:26:00+00:00",
  "season": 2027,
  "games": [
   {
@@ -4175,10 +4175,10 @@
     "score": null,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "8:48 - 1st"
   },
   {
    "game_id": "401920851",
@@ -4478,7 +4478,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/air-force-academy-falcons-mens-basketball-tickets-clune-arena-12-6-2026--sports-ncaa-basketball/production/7383946?wsUser=717",
-    "low": 22.0,
+    "low": 15.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Clune Arena",
@@ -4523,7 +4523,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/army-west-point-black-knights-mens-basketball-tickets-christl-arena-12-7-2026--sports-ncaa-basketball/production/7341587?wsUser=717",
-    "low": 21.0,
+    "low": 17.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Christl Arena",
@@ -4708,7 +4708,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/syracuse-orange-mens-basketball-tickets-jma-wireless-dome-12-8-2026--sports-ncaa-basketball/production/7517631?wsUser=717",
-    "low": 5.0,
+    "low": 4.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "JMA Wireless Dome",
@@ -4753,7 +4753,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/holy-cross-crusaders-mens-basketball-tickets-hart-center-12-8-2026--sports-ncaa-basketball/production/7584101?wsUser=717",
-    "low": 33.0,
+    "low": 26.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Hart Center Arena",
@@ -4988,7 +4988,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/iona-college-gaels-mens-basketball-tickets-hynes-athletics-center-12-12-2026--sports-ncaa-basketball/production/7470771?wsUser=717",
-    "low": 15.0,
+    "low": 12.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Hynes Athletics Center",
@@ -5219,7 +5219,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/texas-am-aggies-mens-basketball-tickets-reed-arena-12-17-2026--sports-ncaa-basketball/production/7350035?wsUser=717",
-    "low": 9.0,
+    "low": 8.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Reed Arena",
@@ -5264,7 +5264,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/bucknell-bison-mens-basketball-tickets-sojka-pavilion-12-18-2026--sports-ncaa-basketball/production/7581610?wsUser=717",
-    "low": 43.0,
+    "low": 34.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Sojka Pavilion",
@@ -5485,7 +5485,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/rutgers-scarlet-knights-mens-basketball-tickets-jersey-mikes-arena-12-20-2026--sports-ncaa-basketball/production/7463047?wsUser=717",
-    "low": 15.0,
+    "low": 14.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Jersey Mike\u2019s Arena",
@@ -5839,7 +5839,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/penn-quakers-mens-basketball-tickets-palestra-12-22-2026--sports-ncaa-basketball/production/7546517?wsUser=717",
-    "low": 29.0,
+    "low": 26.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "The Palestra",
@@ -6137,7 +6137,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/lafayette-college-leopards-mens-basketball-tickets-kirby-sports-center-1-2-2027--sports-ncaa-basketball/production/7914629?wsUser=717",
     "low": 21.0,
@@ -6176,7 +6182,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/american-university-eagles-mens-basketball-tickets-bender-arena-1-2-2027/production/7843675?wsUser=717",
     "low": 31.0,
@@ -6215,7 +6227,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/lehigh-mountain-hawks-mens-basketball-tickets-stabler-arena-1-2-2027--sports-ncaa-basketball/production/7914613?wsUser=717",
     "low": 24.0,
@@ -6254,7 +6272,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/navy-midshipmen-mens-basketball-tickets-alumni-hall---md-1-2-2027--sports-ncaa-basketball/production/7537674?wsUser=717",
     "low": 32.0,
@@ -6293,7 +6317,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Reitz Arena",
    "venue_city": "Baltimore",
@@ -6328,7 +6358,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/army-west-point-black-knights-mens-basketball-tickets-christl-arena-1-6-2027--sports-ncaa-basketball/production/7623092?wsUser=717",
     "low": 20.0,
@@ -6367,7 +6403,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/boston-university-terriers-mens-basketball-tickets-case-gymnasium-1-6-2027--sports-ncaa-basketball/production/7710497?wsUser=717",
     "low": 13.0,
@@ -6406,10 +6448,16 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/colgate-raiders-mens-basketball-tickets-cotterell-court-1-6-2027--sports-ncaa-basketball/production/7628274?wsUser=717",
-    "low": 24.0,
+    "low": 23.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Cotterell Court",
@@ -6445,7 +6493,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/holy-cross-crusaders-mens-basketball-tickets-hart-center-1-6-2027--sports-ncaa-basketball/production/7584117?wsUser=717",
     "low": 33.0,
@@ -6484,7 +6538,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/lafayette-college-leopards-mens-basketball-tickets-kirby-sports-center-1-6-2027--sports-ncaa-basketball/production/7914631?wsUser=717",
     "low": 21.0,
@@ -6601,7 +6661,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/bucknell-bison-mens-basketball-tickets-sojka-pavilion-1-9-2027--sports-ncaa-basketball/production/7581614?wsUser=717",
     "low": 43.0,
@@ -6640,7 +6706,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Reitz Arena",
    "venue_city": "Baltimore",
@@ -6675,7 +6747,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Bender Arena",
    "venue_city": "Washington",
@@ -6745,7 +6823,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/army-west-point-black-knights-mens-basketball-tickets-christl-arena-1-13-2027--sports-ncaa-basketball/production/7628301?wsUser=717",
     "low": 18.0,
@@ -6823,7 +6907,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/lehigh-mountain-hawks-mens-basketball-tickets-stabler-arena-1-13-2027--sports-ncaa-basketball/production/7914615?wsUser=717",
     "low": 24.0,
@@ -6862,7 +6952,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/lafayette-college-leopards-mens-basketball-tickets-kirby-sports-center-1-13-2027--sports-ncaa-basketball/production/7914633?wsUser=717",
     "low": 21.0,
@@ -6901,7 +6997,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/boston-university-terriers-mens-basketball-tickets-case-gymnasium-1-16-2027--sports-ncaa-basketball/production/7710504?wsUser=717",
     "low": 14.0,
@@ -6940,10 +7042,16 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/bucknell-bison-mens-basketball-tickets-sojka-pavilion-1-16-2027--sports-ncaa-basketball/production/7581616?wsUser=717",
-    "low": 43.0,
+    "low": 34.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Sojka Pavilion",
@@ -6979,7 +7087,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/holy-cross-crusaders-mens-basketball-tickets-hart-center-1-16-2027--sports-ncaa-basketball/production/7584119?wsUser=717",
     "low": 33.0,
@@ -7018,7 +7132,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Alumni Hall (Navy)",
    "venue_city": "Annapolis",
@@ -7053,7 +7173,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/army-west-point-black-knights-mens-basketball-tickets-christl-arena-1-17-2027--sports-ncaa-basketball/production/7628305?wsUser=717",
     "low": 25.0,
@@ -7131,7 +7257,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/american-university-eagles-mens-basketball-tickets-bender-arena-1-20-2027/production/7843667?wsUser=717",
     "low": 31.0,
@@ -7170,7 +7302,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/lehigh-mountain-hawks-mens-basketball-tickets-stabler-arena-1-20-2027--sports-ncaa-basketball/production/7914617?wsUser=717",
     "low": 24.0,
@@ -7209,7 +7347,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/bucknell-bison-mens-basketball-tickets-sojka-pavilion-1-20-2027--sports-ncaa-basketball/production/7581618?wsUser=717",
     "low": 43.0,
@@ -7248,7 +7392,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Reitz Arena",
    "venue_city": "Baltimore",
@@ -7283,7 +7433,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/lafayette-college-leopards-mens-basketball-tickets-kirby-sports-center-1-23-2027--sports-ncaa-basketball/production/7914635?wsUser=717",
     "low": 21.0,
@@ -7361,7 +7517,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/holy-cross-crusaders-mens-basketball-tickets-hart-center-1-23-2027--sports-ncaa-basketball/production/7584121?wsUser=717",
     "low": 33.0,
@@ -7400,7 +7562,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/colgate-raiders-mens-basketball-tickets-cotterell-court-1-23-2027--sports-ncaa-basketball/production/7628281?wsUser=717",
     "low": 24.0,
@@ -7439,7 +7607,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Reitz Arena",
    "venue_city": "Baltimore",
@@ -7474,7 +7648,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/lehigh-mountain-hawks-mens-basketball-tickets-stabler-arena-1-25-2027--sports-ncaa-basketball/production/7914619?wsUser=717",
     "low": 24.0,
@@ -7513,7 +7693,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/army-west-point-black-knights-mens-basketball-tickets-christl-arena-1-27-2027--sports-ncaa-basketball/production/7613599?wsUser=717",
     "low": 23.0,
@@ -7552,7 +7738,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/boston-university-terriers-mens-basketball-tickets-case-gymnasium-1-27-2027--sports-ncaa-basketball/production/7710508?wsUser=717",
     "low": 12.0,
@@ -7591,7 +7783,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/american-university-eagles-mens-basketball-tickets-bender-arena-1-27-2027/production/7843683?wsUser=717",
     "low": 31.0,
@@ -7630,7 +7828,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/navy-midshipmen-mens-basketball-tickets-alumni-hall---md-1-27-2027--sports-ncaa-basketball/production/7537689?wsUser=717",
     "low": 18.0,
@@ -7708,7 +7912,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/holy-cross-crusaders-mens-basketball-tickets-hart-center-1-30-2027--sports-ncaa-basketball/production/7584125?wsUser=717",
     "low": 33.0,
@@ -7747,7 +7957,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/american-university-eagles-mens-basketball-tickets-bender-arena-1-30-2027/production/7843671?wsUser=717",
     "low": 31.0,
@@ -7786,7 +8002,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/bucknell-bison-mens-basketball-tickets-sojka-pavilion-1-30-2027--sports-ncaa-basketball/production/7581620?wsUser=717",
     "low": 43.0,
@@ -7825,7 +8047,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Stabler Arena",
    "venue_city": "Bethlehem",
@@ -7980,7 +8208,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/bucknell-bison-mens-basketball-tickets-sojka-pavilion-2-3-2027--sports-ncaa-basketball/production/7581622?wsUser=717",
-    "low": 40.0,
+    "low": 34.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Sojka Pavilion",
@@ -8518,7 +8746,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/bucknell-bison-mens-basketball-tickets-sojka-pavilion-2-13-2027--sports-ncaa-basketball/production/7581624?wsUser=717",
-    "low": 43.0,
+    "low": 34.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Sojka Pavilion",
@@ -8635,7 +8863,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/bucknell-bison-mens-basketball-tickets-sojka-pavilion-2-15-2027--sports-ncaa-basketball/production/7581626?wsUser=717",
-    "low": 43.0,
+    "low": 34.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Sojka Pavilion",
@@ -9099,7 +9327,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/bucknell-bison-mens-basketball-tickets-sojka-pavilion-2-24-2027--sports-ncaa-basketball/production/7581628?wsUser=717",
-    "low": 43.0,
+    "low": 34.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Sojka Pavilion",
@@ -9399,6 +9627,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-05T02:50:14+00:00"
+ ]
 }

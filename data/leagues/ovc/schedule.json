@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T12:22:13+00:00",
+ "fetched_at": "2026-12-05T18:24:08+00:00",
  "season": 2027,
  "games": [
   {
@@ -4497,7 +4497,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/iowa-hawkeyes-mens-basketball-tickets-carver-hawkeye-arena-12-13-2026--sports-ncaa-basketball/production/7463009?wsUser=717",
-    "low": 7.0,
+    "low": 6.0,
     "since": "2026-11-18T23:19:12Z"
    },
    "venue": "Carver-Hawkeye Arena",
@@ -4669,7 +4669,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/penn-state-nittany-lions-mens-basketball-tickets-bryce-jordan-center-12-16-2026--sports-ncaa-basketball/production/7436707?wsUser=717",
-    "low": 8.0,
+    "low": 7.0,
     "since": "2026-11-18T23:19:12Z"
    },
    "venue": "Bryce Jordan Center",
@@ -4804,7 +4804,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/vanderbilt-commodores-mens-basketball-tickets-vanderbilt-memorial-gym-12-18-2026--sports-ncaa-basketball/production/7457179?wsUser=717",
-    "low": 8.0,
+    "low": 7.0,
     "since": "2026-11-18T23:19:12Z"
    },
    "venue": "Memorial Gymnasium (TN)",
@@ -5737,7 +5737,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Ellis T. Johnson Arena",
    "venue_city": "Morehead",
@@ -5772,7 +5778,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/eastern-illinois-panthers-mens-basketball-tickets-groniger-arena-1-2-2027--sports-ncaa-basketball/production/7810498?wsUser=717",
     "low": 30.0,
@@ -5811,7 +5823,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Hyland Arena",
    "venue_city": "Saint Charles",
@@ -5846,7 +5864,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/western-illinois-leathernecks-mens-basketball-tickets-western-hall-1-2-2027--sports-ncaa-basketball/production/7770217?wsUser=717",
     "low": 18.0,
@@ -5885,7 +5909,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Show Me Center",
    "venue_city": "Cape Girardeau",
@@ -5920,7 +5950,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/morehead-state-eagles-mens-basketball-tickets-ellis-t-johnson-arena-1-7-2027--sports-ncaa-basketball/production/7606300?wsUser=717",
     "low": 30.0,
@@ -5994,7 +6030,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Gentry Center",
    "venue_city": "Nashville",
@@ -6029,7 +6071,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/tennessee-martin-skyhawks-mens-basketball-parking-tickets-martin-elam-center-1-7-2027/production/7702518?wsUser=717",
     "low": 26.0,
@@ -6103,7 +6151,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/morehead-state-eagles-mens-basketball-tickets-ellis-t-johnson-arena-1-9-2027--sports-ncaa-basketball/production/7606302?wsUser=717",
     "low": 30.0,
@@ -6177,7 +6231,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Show Me Center",
    "venue_city": "Cape Girardeau",
@@ -6212,7 +6272,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/tennessee-martin-skyhawks-mens-basketball-tickets-elam-center-1-9-2027--sports-ncaa-basketball/production/7771964?wsUser=717",
     "low": 26.0,
@@ -6251,7 +6317,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/morehead-state-eagles-mens-basketball-tickets-ellis-t-johnson-arena-1-13-2027--sports-ncaa-basketball/production/7606304?wsUser=717",
     "low": 30.0,
@@ -6290,7 +6362,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/western-illinois-leathernecks-mens-basketball-tickets-western-hall-1-14-2027--sports-ncaa-basketball/production/7770235?wsUser=717",
     "low": 18.0,
@@ -6329,7 +6407,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/lindenwood-lions-mens-basketball-tickets-hyland-performance-arena-1-14-2027/production/7631815?wsUser=717",
     "low": 31.0,
@@ -6368,7 +6452,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/southern-illinois-edwardsville-cougars-mens-basketball-tickets-first-community-arena-1-14-2027--sports-ncaa-basketball/production/7854271?wsUser=717",
     "low": 32.0,
@@ -6407,7 +6497,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPNU",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Gentry Center",
    "venue_city": "Nashville",
@@ -6442,7 +6538,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/eastern-illinois-panthers-mens-basketball-tickets-groniger-arena-1-16-2027--sports-ncaa-basketball/production/7810506?wsUser=717",
     "low": 30.0,
@@ -6481,7 +6583,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/southern-illinois-edwardsville-cougars-mens-basketball-tickets-first-community-arena-1-16-2027--sports-ncaa-basketball/production/7854281?wsUser=717",
     "low": 32.0,
@@ -6520,7 +6628,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/western-illinois-leathernecks-mens-basketball-tickets-western-hall-1-16-2027--sports-ncaa-basketball/production/7770237?wsUser=717",
     "low": 18.0,
@@ -6559,7 +6673,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/morehead-state-eagles-mens-basketball-tickets-ellis-t-johnson-arena-1-21-2027--sports-ncaa-basketball/production/7606306?wsUser=717",
     "low": 30.0,
@@ -6598,7 +6718,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Show Me Center",
    "venue_city": "Cape Girardeau",
@@ -6633,7 +6759,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Hyland Arena",
    "venue_city": "Saint Charles",
@@ -6707,7 +6839,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/morehead-state-eagles-mens-basketball-tickets-ellis-t-johnson-arena-1-23-2027--sports-ncaa-basketball/production/7606308?wsUser=717",
     "low": 30.0,
@@ -6746,7 +6884,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/eastern-illinois-panthers-mens-basketball-tickets-groniger-arena-1-23-2027--sports-ncaa-basketball/production/7810528?wsUser=717",
     "low": 30.0,
@@ -6785,7 +6929,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Show Me Center",
    "venue_city": "Cape Girardeau",
@@ -6859,7 +7009,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/lindenwood-lions-mens-basketball-tickets-hyland-performance-arena-1-28-2027/production/7631809?wsUser=717",
     "low": 31.0,
@@ -6898,7 +7054,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/western-illinois-leathernecks-mens-basketball-tickets-western-hall-1-28-2027--sports-ncaa-basketball/production/7770247?wsUser=717",
     "low": 18.0,
@@ -6937,7 +7099,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Gentry Center",
    "venue_city": "Nashville",
@@ -6972,7 +7140,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/tennessee-martin-skyhawks-mens-basketball-tickets-elam-center-1-28-2027--sports-ncaa-basketball/production/7771966?wsUser=717",
     "low": 26.0,
@@ -7011,7 +7185,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/lindenwood-lions-mens-basketball-tickets-hyland-performance-arena-1-30-2027/production/7631793?wsUser=717",
     "low": 31.0,
@@ -7089,7 +7269,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/southern-illinois-edwardsville-cougars-mens-basketball-tickets-first-community-arena-1-30-2027--sports-ncaa-basketball/production/7854285?wsUser=717",
     "low": 32.0,
@@ -7128,7 +7314,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Gentry Center",
    "venue_city": "Nashville",
@@ -8362,6 +8554,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-05T01:29:17+00:00"
+ ]
 }

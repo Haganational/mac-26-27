@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T12:08:00+00:00",
+ "fetched_at": "2026-12-05T18:07:51+00:00",
  "season": 2027,
  "games": [
   {
@@ -3997,11 +3997,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/north-texas-mean-green-mens-basketball-tickets-super-pit-at-unt-coliseum-12-4-2026--sports-ncaa-basketball/production/7589646?wsUser=717",
-    "low": 13.0,
-    "since": "2026-11-18T23:06:45Z"
-   },
+   "tickets": null,
    "venue": "The Super Pit",
    "venue_city": "Denton",
    "venue_state": "TX",
@@ -4042,11 +4038,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/northern-iowa-panthers-mens-basketball-tickets-mcleod-center-12-4-2026--sports-ncaa-basketball/production/7631358?wsUser=717",
-    "low": 23.0,
-    "since": "2026-11-18T23:06:45Z"
-   },
+   "tickets": null,
    "venue": "McLeod Center",
    "venue_city": "Cedar Falls",
    "venue_state": "IA",
@@ -4089,7 +4081,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/evansville-purple-aces-mens-basketball-tickets-ford-center-evansville-12-5-2026--sports-ncaa-basketball/production/7274637?wsUser=717",
-    "low": 30.0,
+    "low": 17.0,
     "since": "2026-11-18T23:06:45Z"
    },
    "venue": "Ford Center",
@@ -4134,7 +4126,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/chicago-state-cougars-mens-basketball-tickets-jones-convocation-center-12-5-2026--sports-ncaa-basketball/production/7805302?wsUser=717",
-    "low": 11.0,
+    "low": 26.0,
     "since": "2026-11-18T23:06:45Z"
    },
    "venue": "Jones Convocation Center",
@@ -4179,7 +4171,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/michigan-state-spartans-mens-basketball-tickets-jack-breslin-student-events-center-12-5-2026--sports-ncaa-basketball/production/7603584?wsUser=717",
-    "low": 18.0,
+    "low": 12.0,
     "since": "2026-11-18T23:06:45Z"
    },
    "venue": "Breslin Center",
@@ -4224,7 +4216,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/unc-wilmington-seahawks-mens-basketball-tickets-trask-coliseum-12-5-2026--sports-ncaa-basketball/production/7309050?wsUser=717",
-    "low": 9.0,
+    "low": 10.0,
     "since": "2026-11-18T23:06:45Z"
    },
    "venue": "Trask Coliseum",
@@ -4719,7 +4711,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/illinois-state-redbirds-mens-basketball-tickets-cefcu-arena-12-10-2026--sports-ncaa-basketball/production/7683446?wsUser=717",
-    "low": 24.0,
+    "low": 22.0,
     "since": "2026-11-18T23:06:45Z"
    },
    "venue": "CEFCU Arena",
@@ -5015,7 +5007,13 @@
    "neutral_site": true,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "CW",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Lee's Family Forum",
    "venue_city": "Henderson",
@@ -5100,7 +5098,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/illinois-state-redbirds-mens-basketball-tickets-cefcu-arena-12-13-2026--sports-ncaa-basketball/production/7683454?wsUser=717",
-    "low": 29.0,
+    "low": 26.0,
     "since": "2026-11-18T23:06:45Z"
    },
    "venue": "CEFCU Arena",
@@ -5724,7 +5722,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/kansas-jayhawks-mens-basketball-tickets-allen-fieldhouse-12-22-2026--sports-ncaa-basketball/production/7109834?wsUser=717",
-    "low": 52.0,
+    "low": 50.0,
     "since": "2026-11-18T23:06:45Z"
    },
    "venue": "Allen Fieldhouse",
@@ -6114,7 +6112,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": true,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/murray-state-racers-mens-basketball-tickets-cfsb-center-1-1-2027--sports-ncaa-basketball/production/7717534?wsUser=717",
     "low": 25.0,
@@ -6153,7 +6157,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/belmont-bruins-mens-basketball-tickets-curb-event-center-1-1-2027--sports-ncaa-basketball/production/7747393?wsUser=717",
     "low": 31.0,
@@ -6192,7 +6202,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/northern-iowa-panthers-mens-basketball-tickets-mcleod-center-1-2-2027--sports-ncaa-basketball/production/7631380?wsUser=717",
     "low": 26.0,
@@ -6231,7 +6247,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/valparaiso-beacons-mens-basketball-tickets-valparaiso-athletics-recreation-center-1-2-2027--sports-ncaa-basketball/production/7914657?wsUser=717",
     "low": 29.0,
@@ -6348,7 +6370,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/northern-iowa-panthers-mens-basketball-tickets-mcleod-center-1-5-2027--sports-ncaa-basketball/production/7631398?wsUser=717",
     "low": 28.0,
@@ -6387,7 +6415,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/uic-flames-mens-basketball-tickets-credit-union-1-arena-at-uic-1-5-2027--sports-ncaa-basketball/production/7666976?wsUser=717",
     "low": 15.0,
@@ -6426,7 +6460,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/drake-bulldogs-mens-basketball-tickets-drake-knapp-center-1-5-2027--sports-ncaa-basketball/production/7601019?wsUser=717",
     "low": 27.0,
@@ -6496,45 +6536,6 @@
    "detail": ""
   },
   {
-   "game_id": "401922537",
-   "date": "2027-01-08T05:00Z",
-   "name": "UIC Flames at Valparaiso Beacons",
-   "short_name": "UIC @ VAL",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": true,
-   "broadcasts": [],
-   "tickets": {
-    "url": "https://www.vividseats.com/valparaiso-beacons-mens-basketball-tickets-valparaiso-athletics-recreation-center-1-8-2027--sports-ncaa-basketball/production/7914659?wsUser=717",
-    "low": 29.0,
-    "since": "2026-11-25T12:12:32Z"
-   },
-   "venue": "Athletics-Recreation Center",
-   "venue_city": "Valparaiso",
-   "venue_state": "IN",
-   "home": {
-    "espn_id": "2674",
-    "key": "valparaiso",
-    "name": "Valparaiso Beacons",
-    "abbr": "VAL",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "82",
-    "key": "uic",
-    "name": "UIC Flames",
-    "abbr": "UIC",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401922536",
    "date": "2027-01-09T01:00Z",
    "name": "Illinois State Redbirds at Belmont Bruins",
@@ -6543,7 +6544,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/belmont-bruins-mens-basketball-tickets-curb-event-center-1-8-2027--sports-ncaa-basketball/production/7747395?wsUser=717",
     "low": 31.0,
@@ -6574,36 +6581,42 @@
    "detail": ""
   },
   {
-   "game_id": "401922538",
-   "date": "2027-01-09T05:00Z",
-   "name": "Evansville Purple Aces at Murray State Racers",
-   "short_name": "EVAN @ MUR",
+   "game_id": "401922537",
+   "date": "2027-01-09T01:00Z",
+   "name": "UIC Flames at Valparaiso Beacons",
+   "short_name": "UIC @ VAL",
    "season_type": "reg",
    "neutral_site": false,
    "conference_game": true,
-   "time_tba": true,
-   "broadcasts": [],
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
-    "url": "https://www.vividseats.com/murray-state-racers-mens-basketball-tickets-cfsb-center-1-9-2027--sports-ncaa-basketball/production/7717536?wsUser=717",
-    "low": 25.0,
-    "since": "2026-11-18T23:06:45Z"
+    "url": "https://www.vividseats.com/valparaiso-beacons-mens-basketball-tickets-valparaiso-athletics-recreation-center-1-8-2027--sports-ncaa-basketball/production/7914659?wsUser=717",
+    "low": 29.0,
+    "since": "2026-11-25T12:12:32Z"
    },
-   "venue": "CFSB Center",
-   "venue_city": "Murray",
-   "venue_state": "KY",
+   "venue": "Athletics-Recreation Center",
+   "venue_city": "Valparaiso",
+   "venue_state": "IN",
    "home": {
-    "espn_id": "93",
-    "key": "murray-state",
-    "name": "Murray State Racers",
-    "abbr": "MUR",
+    "espn_id": "2674",
+    "key": "valparaiso",
+    "name": "Valparaiso Beacons",
+    "abbr": "VAL",
     "score": null,
     "winner": null
    },
    "away": {
-    "espn_id": "339",
-    "key": "evansville",
-    "name": "Evansville Purple Aces",
-    "abbr": "EVAN",
+    "espn_id": "82",
+    "key": "uic",
+    "name": "UIC Flames",
+    "abbr": "UIC",
     "score": null,
     "winner": null
    },
@@ -6621,7 +6634,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/indiana-state-sycamores-mens-basketball-tickets-hulman-center-1-9-2027--sports-ncaa-basketball/production/7613082?wsUser=717",
     "low": 18.0,
@@ -6660,7 +6679,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/southern-illinois-salukis-mens-basketball-tickets-banterra-center-1-9-2027--sports-ncaa-basketball/production/7919034?wsUser=717",
     "low": 26.0,
@@ -6682,6 +6707,51 @@
     "key": "bradley",
     "name": "Bradley Braves",
     "abbr": "BRAD",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401922538",
+   "date": "2027-01-10T01:00Z",
+   "name": "Evansville Purple Aces at Murray State Racers",
+   "short_name": "EVAN @ MUR",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
+   "tickets": {
+    "url": "https://www.vividseats.com/murray-state-racers-mens-basketball-tickets-cfsb-center-1-9-2027--sports-ncaa-basketball/production/7717536?wsUser=717",
+    "low": 25.0,
+    "since": "2026-11-18T23:06:45Z"
+   },
+   "venue": "CFSB Center",
+   "venue_city": "Murray",
+   "venue_state": "KY",
+   "home": {
+    "espn_id": "93",
+    "key": "murray-state",
+    "name": "Murray State Racers",
+    "abbr": "MUR",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "339",
+    "key": "evansville",
+    "name": "Evansville Purple Aces",
+    "abbr": "EVAN",
     "score": null,
     "winner": null
    },
@@ -6730,45 +6800,6 @@
    "detail": ""
   },
   {
-   "game_id": "401922542",
-   "date": "2027-01-12T05:00Z",
-   "name": "Valparaiso Beacons at Drake Bulldogs",
-   "short_name": "VAL @ DRKE",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": true,
-   "broadcasts": [],
-   "tickets": {
-    "url": "https://www.vividseats.com/drake-bulldogs-mens-basketball-tickets-drake-knapp-center-1-12-2027--sports-ncaa-basketball/production/7601023?wsUser=717",
-    "low": 27.0,
-    "since": "2026-11-18T23:06:45Z"
-   },
-   "venue": "Knapp Center",
-   "venue_city": "Des Moines",
-   "venue_state": "IA",
-   "home": {
-    "espn_id": "2181",
-    "key": "drake",
-    "name": "Drake Bulldogs",
-    "abbr": "DRKE",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2674",
-    "key": "valparaiso",
-    "name": "Valparaiso Beacons",
-    "abbr": "VAL",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401922544",
    "date": "2027-01-12T05:00Z",
    "name": "Illinois State Redbirds at Northern Iowa Panthers",
@@ -6777,7 +6808,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": true,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/northern-iowa-panthers-mens-basketball-tickets-mcleod-center-1-12-2027--sports-ncaa-basketball/production/7631400?wsUser=717",
     "low": 28.0,
@@ -6816,7 +6853,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": true,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/southern-illinois-salukis-mens-basketball-tickets-banterra-center-1-12-2027--sports-ncaa-basketball/production/7919038?wsUser=717",
     "low": 26.0,
@@ -6847,6 +6890,51 @@
    "detail": ""
   },
   {
+   "game_id": "401922542",
+   "date": "2027-01-13T00:30Z",
+   "name": "Valparaiso Beacons at Drake Bulldogs",
+   "short_name": "VAL @ DRKE",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
+   "tickets": {
+    "url": "https://www.vividseats.com/drake-bulldogs-mens-basketball-tickets-drake-knapp-center-1-12-2027--sports-ncaa-basketball/production/7601023?wsUser=717",
+    "low": 27.0,
+    "since": "2026-11-18T23:06:45Z"
+   },
+   "venue": "Knapp Center",
+   "venue_city": "Des Moines",
+   "venue_state": "IA",
+   "home": {
+    "espn_id": "2181",
+    "key": "drake",
+    "name": "Drake Bulldogs",
+    "abbr": "DRKE",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2674",
+    "key": "valparaiso",
+    "name": "Valparaiso Beacons",
+    "abbr": "VAL",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
    "game_id": "401922541",
    "date": "2027-01-13T01:00Z",
    "name": "Belmont Bruins at Evansville Purple Aces",
@@ -6855,7 +6943,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/evansville-purple-aces-mens-basketball-tickets-ford-center-evansville-1-12-2027--sports-ncaa-basketball/production/7638013?wsUser=717",
     "low": 23.0,
@@ -6894,7 +6988,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": true,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/bradley-braves-mens-basketball-tickets-peoria-civic-center---carver-arena-1-16-2027--sports-ncaa-basketball/production/7588340?wsUser=717",
     "low": 18.0,
@@ -6925,45 +7025,6 @@
    "detail": ""
   },
   {
-   "game_id": "401922549",
-   "date": "2027-01-16T05:00Z",
-   "name": "Indiana State Sycamores at Murray State Racers",
-   "short_name": "INST @ MUR",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": true,
-   "broadcasts": [],
-   "tickets": {
-    "url": "https://www.vividseats.com/murray-state-racers-mens-basketball-tickets-cfsb-center-1-25-2027--sports-ncaa-basketball/production/7717538?wsUser=717",
-    "low": 19.0,
-    "since": "2026-11-18T23:06:45Z"
-   },
-   "venue": "CFSB Center",
-   "venue_city": "Murray",
-   "venue_state": "KY",
-   "home": {
-    "espn_id": "93",
-    "key": "murray-state",
-    "name": "Murray State Racers",
-    "abbr": "MUR",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "282",
-    "key": "indiana-state",
-    "name": "Indiana State Sycamores",
-    "abbr": "INST",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401922548",
    "date": "2027-01-16T21:00Z",
    "name": "UIC Flames at Evansville Purple Aces",
@@ -6972,7 +7033,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/evansville-purple-aces-mens-basketball-tickets-ford-center-evansville-1-16-2027--sports-ncaa-basketball/production/7638015?wsUser=717",
     "low": 30.0,
@@ -7011,7 +7078,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/belmont-bruins-mens-basketball-tickets-curb-event-center-1-16-2027--sports-ncaa-basketball/production/7747397?wsUser=717",
     "low": 30.0,
@@ -7050,7 +7123,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/illinois-state-redbirds-mens-basketball-tickets-cefcu-arena-1-16-2027--sports-ncaa-basketball/production/7683492?wsUser=717",
     "low": 32.0,
@@ -7081,6 +7160,51 @@
    "detail": ""
   },
   {
+   "game_id": "401922549",
+   "date": "2027-01-17T01:00Z",
+   "name": "Indiana State Sycamores at Murray State Racers",
+   "short_name": "INST @ MUR",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
+   "tickets": {
+    "url": "https://www.vividseats.com/murray-state-racers-mens-basketball-tickets-cfsb-center-1-25-2027--sports-ncaa-basketball/production/7717538?wsUser=717",
+    "low": 19.0,
+    "since": "2026-11-18T23:06:45Z"
+   },
+   "venue": "CFSB Center",
+   "venue_city": "Murray",
+   "venue_state": "KY",
+   "home": {
+    "espn_id": "93",
+    "key": "murray-state",
+    "name": "Murray State Racers",
+    "abbr": "MUR",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "282",
+    "key": "indiana-state",
+    "name": "Indiana State Sycamores",
+    "abbr": "INST",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
    "game_id": "401922551",
    "date": "2027-01-19T00:30Z",
    "name": "Indiana State Sycamores at Belmont Bruins",
@@ -7089,7 +7213,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/belmont-bruins-mens-basketball-tickets-curb-event-center-1-18-2027--sports-ncaa-basketball/production/7747399?wsUser=717",
     "low": 31.0,
@@ -7128,7 +7258,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/illinois-state-redbirds-mens-basketball-tickets-cefcu-arena-1-18-2027--sports-ncaa-basketball/production/7683496?wsUser=717",
     "low": 32.0,
@@ -7167,7 +7303,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/southern-illinois-salukis-mens-basketball-tickets-banterra-center-1-18-2027--sports-ncaa-basketball/production/7919042?wsUser=717",
     "low": 26.0,
@@ -7206,7 +7348,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/valparaiso-beacons-mens-basketball-tickets-valparaiso-athletics-recreation-center-1-18-2027--sports-ncaa-basketball/production/7914661?wsUser=717",
     "low": 29.0,
@@ -7245,7 +7393,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/uic-flames-mens-basketball-tickets-credit-union-1-arena-at-uic-1-19-2027--sports-ncaa-basketball/production/7666986?wsUser=717",
     "low": 15.0,
@@ -7267,45 +7421,6 @@
     "key": "bradley",
     "name": "Bradley Braves",
     "abbr": "BRAD",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
-   "game_id": "401922560",
-   "date": "2027-01-21T05:00Z",
-   "name": "Belmont Bruins at Valparaiso Beacons",
-   "short_name": "BEL @ VAL",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": true,
-   "broadcasts": [],
-   "tickets": {
-    "url": "https://www.vividseats.com/valparaiso-beacons-mens-basketball-tickets-valparaiso-athletics-recreation-center-1-21-2027--sports-ncaa-basketball/production/7914663?wsUser=717",
-    "low": 29.0,
-    "since": "2026-11-25T12:12:32Z"
-   },
-   "venue": "Athletics-Recreation Center",
-   "venue_city": "Valparaiso",
-   "venue_state": "IN",
-   "home": {
-    "espn_id": "2674",
-    "key": "valparaiso",
-    "name": "Valparaiso Beacons",
-    "abbr": "VAL",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2057",
-    "key": "belmont",
-    "name": "Belmont Bruins",
-    "abbr": "BEL",
     "score": null,
     "winner": null
    },
@@ -7354,84 +7469,6 @@
    "detail": ""
   },
   {
-   "game_id": "401922557",
-   "date": "2027-01-21T05:00Z",
-   "name": "UIC Flames at Drake Bulldogs",
-   "short_name": "UIC @ DRKE",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": true,
-   "broadcasts": [],
-   "tickets": {
-    "url": "https://www.vividseats.com/drake-bulldogs-mens-basketball-tickets-drake-knapp-center-1-21-2027--sports-ncaa-basketball/production/7601025?wsUser=717",
-    "low": 27.0,
-    "since": "2026-11-18T23:06:45Z"
-   },
-   "venue": "Knapp Center",
-   "venue_city": "Des Moines",
-   "venue_state": "IA",
-   "home": {
-    "espn_id": "2181",
-    "key": "drake",
-    "name": "Drake Bulldogs",
-    "abbr": "DRKE",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "82",
-    "key": "uic",
-    "name": "UIC Flames",
-    "abbr": "UIC",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
-   "game_id": "401922559",
-   "date": "2027-01-21T05:00Z",
-   "name": "Southern Illinois Salukis at Indiana State Sycamores",
-   "short_name": "SIU @ INST",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": true,
-   "broadcasts": [],
-   "tickets": {
-    "url": "https://www.vividseats.com/indiana-state-sycamores-mens-basketball-tickets-hulman-center-1-21-2027--sports-ncaa-basketball/production/7613088?wsUser=717",
-    "low": 18.0,
-    "since": "2026-11-18T23:06:45Z"
-   },
-   "venue": "Hulman Center",
-   "venue_city": "Terre Haute",
-   "venue_state": "IN",
-   "home": {
-    "espn_id": "282",
-    "key": "indiana-state",
-    "name": "Indiana State Sycamores",
-    "abbr": "INST",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "79",
-    "key": "southern-illinois",
-    "name": "Southern Illinois Salukis",
-    "abbr": "SIU",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401922558",
    "date": "2027-01-21T05:00Z",
    "name": "Murray State Racers at Northern Iowa Panthers",
@@ -7440,7 +7477,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": true,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/northern-iowa-panthers-mens-basketball-tickets-mcleod-center-1-21-2027--sports-ncaa-basketball/production/7631404?wsUser=717",
     "low": 28.0,
@@ -7471,28 +7514,124 @@
    "detail": ""
   },
   {
-   "game_id": "401922561",
-   "date": "2027-01-24T05:00Z",
-   "name": "Belmont Bruins at UIC Flames",
-   "short_name": "BEL @ UIC",
+   "game_id": "401922559",
+   "date": "2027-01-22T00:00Z",
+   "name": "Southern Illinois Salukis at Indiana State Sycamores",
+   "short_name": "SIU @ INST",
    "season_type": "reg",
    "neutral_site": false,
    "conference_game": true,
-   "time_tba": true,
-   "broadcasts": [],
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
-    "url": "https://www.vividseats.com/uic-flames-mens-basketball-tickets-credit-union-1-arena-at-uic-1-24-2027--sports-ncaa-basketball/production/7666946?wsUser=717",
-    "low": 15.0,
+    "url": "https://www.vividseats.com/indiana-state-sycamores-mens-basketball-tickets-hulman-center-1-21-2027--sports-ncaa-basketball/production/7613088?wsUser=717",
+    "low": 18.0,
     "since": "2026-11-18T23:06:45Z"
    },
-   "venue": "Credit Union 1 Arena",
-   "venue_city": "Chicago",
-   "venue_state": "IL",
+   "venue": "Hulman Center",
+   "venue_city": "Terre Haute",
+   "venue_state": "IN",
    "home": {
+    "espn_id": "282",
+    "key": "indiana-state",
+    "name": "Indiana State Sycamores",
+    "abbr": "INST",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "79",
+    "key": "southern-illinois",
+    "name": "Southern Illinois Salukis",
+    "abbr": "SIU",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401922557",
+   "date": "2027-01-22T00:30Z",
+   "name": "UIC Flames at Drake Bulldogs",
+   "short_name": "UIC @ DRKE",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
+   "tickets": {
+    "url": "https://www.vividseats.com/drake-bulldogs-mens-basketball-tickets-drake-knapp-center-1-21-2027--sports-ncaa-basketball/production/7601025?wsUser=717",
+    "low": 27.0,
+    "since": "2026-11-18T23:06:45Z"
+   },
+   "venue": "Knapp Center",
+   "venue_city": "Des Moines",
+   "venue_state": "IA",
+   "home": {
+    "espn_id": "2181",
+    "key": "drake",
+    "name": "Drake Bulldogs",
+    "abbr": "DRKE",
+    "score": null,
+    "winner": null
+   },
+   "away": {
     "espn_id": "82",
     "key": "uic",
     "name": "UIC Flames",
     "abbr": "UIC",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401922560",
+   "date": "2027-01-22T01:00Z",
+   "name": "Belmont Bruins at Valparaiso Beacons",
+   "short_name": "BEL @ VAL",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
+   "tickets": {
+    "url": "https://www.vividseats.com/valparaiso-beacons-mens-basketball-tickets-valparaiso-athletics-recreation-center-1-21-2027--sports-ncaa-basketball/production/7914663?wsUser=717",
+    "low": 29.0,
+    "since": "2026-11-25T12:12:32Z"
+   },
+   "venue": "Athletics-Recreation Center",
+   "venue_city": "Valparaiso",
+   "venue_state": "IN",
+   "home": {
+    "espn_id": "2674",
+    "key": "valparaiso",
+    "name": "Valparaiso Beacons",
+    "abbr": "VAL",
     "score": null,
     "winner": null
    },
@@ -7557,7 +7696,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": true,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/drake-bulldogs-mens-basketball-tickets-drake-knapp-center-1-24-2027--sports-ncaa-basketball/production/7601027?wsUser=717",
     "low": 46.0,
@@ -7596,7 +7741,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": true,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/southern-illinois-salukis-mens-basketball-tickets-banterra-center-1-24-2027--sports-ncaa-basketball/production/7919044?wsUser=717",
     "low": 26.0,
@@ -7627,6 +7778,51 @@
    "detail": ""
   },
   {
+   "game_id": "401922561",
+   "date": "2027-01-24T20:00Z",
+   "name": "Belmont Bruins at UIC Flames",
+   "short_name": "BEL @ UIC",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
+   "tickets": {
+    "url": "https://www.vividseats.com/uic-flames-mens-basketball-tickets-credit-union-1-arena-at-uic-1-24-2027--sports-ncaa-basketball/production/7666946?wsUser=717",
+    "low": 15.0,
+    "since": "2026-11-18T23:06:45Z"
+   },
+   "venue": "Credit Union 1 Arena",
+   "venue_city": "Chicago",
+   "venue_state": "IL",
+   "home": {
+    "espn_id": "82",
+    "key": "uic",
+    "name": "UIC Flames",
+    "abbr": "UIC",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2057",
+    "key": "belmont",
+    "name": "Belmont Bruins",
+    "abbr": "BEL",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
    "game_id": "401922564",
    "date": "2027-01-24T21:00Z",
    "name": "Northern Iowa Panthers at Evansville Purple Aces",
@@ -7635,7 +7831,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/evansville-purple-aces-mens-basketball-tickets-ford-center-evansville-1-24-2027--sports-ncaa-basketball/production/7638009?wsUser=717",
     "low": 27.0,
@@ -7674,7 +7876,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": true,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/murray-state-racers-mens-basketball-tickets-cfsb-center-1-27-2027--sports-ncaa-basketball/production/7717540?wsUser=717",
     "low": 28.0,
@@ -7713,7 +7921,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/illinois-state-redbirds-mens-basketball-tickets-cefcu-arena-1-27-2027--sports-ncaa-basketball/production/7683498?wsUser=717",
     "low": 30.0,
@@ -7752,7 +7966,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/belmont-bruins-mens-basketball-tickets-curb-event-center-1-27-2027--sports-ncaa-basketball/production/7747401?wsUser=717",
     "low": 30.0,
@@ -7791,7 +8011,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/valparaiso-beacons-mens-basketball-tickets-valparaiso-athletics-recreation-center-1-27-2027--sports-ncaa-basketball/production/7914665?wsUser=717",
     "low": 29.0,
@@ -7830,7 +8056,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/northern-iowa-panthers-mens-basketball-tickets-mcleod-center-1-27-2027--sports-ncaa-basketball/production/7631406?wsUser=717",
     "low": 28.0,
@@ -7869,7 +8101,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": true,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/southern-illinois-salukis-mens-basketball-tickets-banterra-center-1-30-2027--sports-ncaa-basketball/production/7919046?wsUser=717",
     "low": 26.0,
@@ -7908,7 +8146,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": true,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/drake-bulldogs-mens-basketball-tickets-drake-knapp-center-1-30-2027--sports-ncaa-basketball/production/7601029?wsUser=717",
     "low": 43.0,
@@ -7978,45 +8222,6 @@
    "detail": ""
   },
   {
-   "game_id": "401922572",
-   "date": "2027-01-30T05:00Z",
-   "name": "Illinois State Redbirds at UIC Flames",
-   "short_name": "ILST @ UIC",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": true,
-   "broadcasts": [],
-   "tickets": {
-    "url": "https://www.vividseats.com/uic-flames-mens-basketball-tickets-credit-union-1-arena-at-uic-1-30-2027--sports-ncaa-basketball/production/7666960?wsUser=717",
-    "low": 15.0,
-    "since": "2026-11-18T23:06:45Z"
-   },
-   "venue": "Credit Union 1 Arena",
-   "venue_city": "Chicago",
-   "venue_state": "IL",
-   "home": {
-    "espn_id": "82",
-    "key": "uic",
-    "name": "UIC Flames",
-    "abbr": "UIC",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2287",
-    "key": "illinois-state",
-    "name": "Illinois State Redbirds",
-    "abbr": "ILST",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401922574",
    "date": "2027-01-30T05:00Z",
    "name": "Valparaiso Beacons at Murray State Racers",
@@ -8025,7 +8230,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": true,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/murray-state-racers-mens-basketball-tickets-cfsb-center-1-30-2027--sports-ncaa-basketball/production/7717542?wsUser=717",
     "low": 25.0,
@@ -8047,6 +8258,51 @@
     "key": "valparaiso",
     "name": "Valparaiso Beacons",
     "abbr": "VAL",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401922572",
+   "date": "2027-01-30T21:00Z",
+   "name": "Illinois State Redbirds at UIC Flames",
+   "short_name": "ILST @ UIC",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
+   "tickets": {
+    "url": "https://www.vividseats.com/uic-flames-mens-basketball-tickets-credit-union-1-arena-at-uic-1-30-2027--sports-ncaa-basketball/production/7666960?wsUser=717",
+    "low": 15.0,
+    "since": "2026-11-18T23:06:45Z"
+   },
+   "venue": "Credit Union 1 Arena",
+   "venue_city": "Chicago",
+   "venue_state": "IL",
+   "home": {
+    "espn_id": "82",
+    "key": "uic",
+    "name": "UIC Flames",
+    "abbr": "UIC",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2287",
+    "key": "illinois-state",
+    "name": "Illinois State Redbirds",
+    "abbr": "ILST",
     "score": null,
     "winner": null
    },
@@ -9771,6 +10027,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-05T03:07:25+00:00"
+ ]
 }

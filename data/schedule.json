@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T12:01:47+00:00",
+ "fetched_at": "2026-12-05T18:01:04+00:00",
  "season": 2027,
  "games": [
   {
@@ -3737,7 +3737,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/buffalo-bulls-mens-basketball-tickets-broadview-arena---university-at-buffalo-12-5-2026--sports-ncaa-basketball/production/7455560?wsUser=717",
-    "low": 19.0,
+    "low": 14.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "Broadview Arena",
@@ -3782,7 +3782,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/toledo-rockets-mens-basketball-tickets-savage-arena-12-5-2026--sports-ncaa-basketball/production/7429721?wsUser=717",
-    "low": 13.0,
+    "low": 11.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "Savage Arena",
@@ -3827,7 +3827,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/basketball-hall-of-fame-classic-tickets-massmutual-center-12-6-2026--sports-ncaa-basketball/production/7035281?wsUser=717",
-    "low": 46.0,
+    "low": 39.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "MassMutual Center",
@@ -3962,7 +3962,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/toledo-rockets-mens-basketball-tickets-savage-arena-12-9-2026--sports-ncaa-basketball/production/7429727?wsUser=717",
-    "low": 10.0,
+    "low": 12.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "Savage Arena",
@@ -4007,7 +4007,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/umass-minutemen-mens-basketball-tickets-mullins-center-12-9-2026--sports-ncaa-basketball/production/7456093?wsUser=717",
-    "low": 22.0,
+    "low": 19.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "Mullins Center",
@@ -4043,7 +4043,13 @@
    "neutral_site": true,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/high-point-panthers-mens-basketball-tickets-novant-health-fieldhouse-at-greensboro-complex-12-12-2026--sports-ncaa-basketball/production/7551682?wsUser=717",
     "low": 64.0,
@@ -4572,7 +4578,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/miami-redhawks-mens-basketball-tickets-millett-hall-12-19-2026--sports-ncaa-basketball/production/7424791?wsUser=717",
-    "low": 20.0,
+    "low": 18.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "Millett Hall",
@@ -4746,7 +4752,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/ohio-bobcats-mens-basketball-tickets-ohio-convocation-center-12-19-2026--sports-ncaa-basketball/production/7424982?wsUser=717",
-    "low": 19.0,
+    "low": 16.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "Convocation Center (OH)",
@@ -4961,7 +4967,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/rhode-island-rams-mens-basketball-tickets-ryan-center-12-22-2026--sports-ncaa-basketball/production/7462745?wsUser=717",
-    "low": 10.0,
+    "low": 9.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "Thomas M. Ryan Center",
@@ -5006,7 +5012,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/arkansas-razorbacks-mens-basketball-tickets-bud-walton-arena-12-22-2026--sports-ncaa-basketball/production/7575785?wsUser=717",
-    "low": 14.0,
+    "low": 12.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "Bud Walton Arena",
@@ -5051,7 +5057,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/miami-redhawks-mens-basketball-tickets-millett-hall-12-22-2026--sports-ncaa-basketball/production/7639761?wsUser=717",
-    "low": 30.0,
+    "low": 29.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "Millett Hall",
@@ -5186,7 +5192,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/ohio-bobcats-mens-basketball-tickets-ohio-convocation-center-12-29-2026--sports-ncaa-basketball/production/7580392?wsUser=717",
-    "low": 16.0,
+    "low": 14.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "Convocation Center (OH)",
@@ -5492,7 +5498,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/akron-zips-mens-basketball-tickets-rhodes-arena-1-2-2027--sports-ncaa-basketball/production/7430543?wsUser=717",
     "low": 18.0,
@@ -5531,7 +5543,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/umass-minutemen-mens-basketball-tickets-mullins-center-1-2-2027--sports-ncaa-basketball/production/7456077?wsUser=717",
     "low": 91.0,
@@ -5570,7 +5588,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/bowling-green-falcons-mens-basketball-tickets-stroh-center-1-2-2027--sports-ncaa-basketball/production/7456001?wsUser=717",
     "low": 31.0,
@@ -5609,7 +5633,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/kent-state-golden-flashes-mens-basketball-tickets-memorial-athletic-and-convocation-center-1-2-2027--sports-ncaa-basketball/production/7436282?wsUser=717",
     "low": 12.0,
@@ -5687,7 +5717,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/central-michigan-chippewas-mens-basketball-tickets-mcguirk-arena-1-2-2027--sports-ncaa-basketball/production/7425552?wsUser=717",
     "low": 30.0,
@@ -5726,7 +5762,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/buffalo-bulls-mens-basketball-tickets-broadview-arena---university-at-buffalo-1-5-2027--sports-ncaa-basketball/production/7872842?wsUser=717",
     "low": 17.0,
@@ -5765,7 +5807,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/ohio-bobcats-mens-basketball-tickets-ohio-convocation-center-1-5-2027--sports-ncaa-basketball/production/7424984?wsUser=717",
     "low": 25.0,
@@ -5804,7 +5852,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/ball-state-cardinals-mens-basketball-tickets-john-e-worthen-arena-1-5-2027--sports-ncaa-basketball/production/7456041?wsUser=717",
     "low": 30.0,
@@ -5882,7 +5936,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "University Arena (MI)",
    "venue_city": "Kalamazoo",
@@ -5917,7 +5977,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/toledo-rockets-mens-basketball-tickets-savage-arena-1-5-2027--sports-ncaa-basketball/production/7429731?wsUser=717",
     "low": 17.0,
@@ -5956,7 +6022,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN2",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/ball-state-cardinals-mens-basketball-tickets-john-e-worthen-arena-1-9-2027--sports-ncaa-basketball/production/7456071?wsUser=717",
     "low": 37.0,
@@ -6034,7 +6106,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/ball-state-cardinals-mens-basketball-tickets-john-e-worthen-arena-1-9-2027--sports-ncaa-basketball/production/7456071?wsUser=717",
     "low": 30.0,
@@ -6073,7 +6151,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "University Arena (MI)",
    "venue_city": "Kalamazoo",
@@ -6108,7 +6192,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/ohio-bobcats-mens-basketball-tickets-ohio-convocation-center-1-9-2027--sports-ncaa-basketball/production/7424990?wsUser=717",
     "low": 26.0,
@@ -6147,7 +6237,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/eastern-michigan-eagles-mens-basketball-tickets-gervin-gameabove-center-1-9-2027--sports-ncaa-basketball/production/7425494?wsUser=717",
     "low": 29.0,
@@ -6186,7 +6282,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/eastern-michigan-eagles-mens-basketball-tickets-gervin-gameabove-center-1-12-2027--sports-ncaa-basketball/production/7425496?wsUser=717",
     "low": 27.0,
@@ -6225,7 +6327,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/bowling-green-falcons-mens-basketball-tickets-stroh-center-1-12-2027--sports-ncaa-basketball/production/7456003?wsUser=717",
     "low": 28.0,
@@ -6264,7 +6372,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/central-michigan-chippewas-mens-basketball-tickets-mcguirk-arena-1-12-2027--sports-ncaa-basketball/production/7425556?wsUser=717",
     "low": 30.0,
@@ -6303,7 +6417,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/kent-state-golden-flashes-mens-basketball-tickets-memorial-athletic-and-convocation-center-1-12-2027--sports-ncaa-basketball/production/7436288?wsUser=717",
     "low": 9.0,
@@ -6342,7 +6462,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/miami-redhawks-mens-basketball-tickets-millett-hall-1-12-2027--sports-ncaa-basketball/production/7424906?wsUser=717",
     "low": 32.0,
@@ -6381,7 +6507,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/umass-minutemen-mens-basketball-tickets-mullins-center-1-12-2027--sports-ncaa-basketball/production/7456079?wsUser=717",
     "low": 26.0,
@@ -6459,7 +6591,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/ohio-bobcats-mens-basketball-tickets-ohio-convocation-center-1-16-2027--sports-ncaa-basketball/production/7424996?wsUser=717",
     "low": 27.0,
@@ -6498,7 +6636,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "University Arena (MI)",
    "venue_city": "Kalamazoo",
@@ -6533,7 +6677,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/buffalo-bulls-mens-basketball-tickets-broadview-arena---university-at-buffalo-1-16-2027--sports-ncaa-basketball/production/7872846?wsUser=717",
     "low": 17.0,
@@ -6611,7 +6761,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPNU",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/kent-state-golden-flashes-mens-basketball-tickets-memorial-athletic-and-convocation-center-1-16-2027--sports-ncaa-basketball/production/7436293?wsUser=717",
     "low": 17.0,
@@ -6650,7 +6806,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/eastern-michigan-eagles-mens-basketball-tickets-gervin-gameabove-center-1-19-2027--sports-ncaa-basketball/production/7425498?wsUser=717",
     "low": 25.0,
@@ -6689,7 +6851,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/akron-zips-mens-basketball-tickets-rhodes-arena-1-19-2027--sports-ncaa-basketball/production/7430549?wsUser=717",
     "low": 17.0,
@@ -6728,7 +6896,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/ball-state-cardinals-mens-basketball-tickets-john-e-worthen-arena-1-19-2027--sports-ncaa-basketball/production/7456043?wsUser=717",
     "low": 30.0,
@@ -6806,7 +6980,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/miami-redhawks-mens-basketball-tickets-millett-hall-1-19-2027--sports-ncaa-basketball/production/7424910?wsUser=717",
     "low": 31.0,
@@ -6845,7 +7025,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/ohio-bobcats-mens-basketball-tickets-ohio-convocation-center-1-19-2027--sports-ncaa-basketball/production/7425000?wsUser=717",
     "low": 29.0,
@@ -6923,7 +7109,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPNU",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/miami-redhawks-mens-basketball-tickets-millett-hall-1-23-2027--sports-ncaa-basketball/production/7424914?wsUser=717",
     "low": 30.0,
@@ -6962,7 +7154,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": true,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/central-michigan-chippewas-mens-basketball-tickets-mcguirk-arena-1-23-2027--sports-ncaa-basketball/production/7425558?wsUser=717",
     "low": 37.0,
@@ -7001,7 +7199,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/umass-minutemen-mens-basketball-tickets-mullins-center-1-23-2027--sports-ncaa-basketball/production/7456085?wsUser=717",
     "low": 50.0,
@@ -7040,7 +7244,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/buffalo-bulls-mens-basketball-tickets-broadview-arena---university-at-buffalo-1-23-2027--sports-ncaa-basketball/production/7872848?wsUser=717",
     "low": 17.0,
@@ -7079,7 +7289,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/eastern-michigan-eagles-mens-basketball-tickets-gervin-gameabove-center-1-23-2027--sports-ncaa-basketball/production/7425500?wsUser=717",
     "low": 27.0,
@@ -7118,7 +7334,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Mullins Center",
    "venue_city": "Amherst",
@@ -7153,7 +7375,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/buffalo-bulls-mens-basketball-tickets-broadview-arena---university-at-buffalo-1-26-2027--sports-ncaa-basketball/production/7455538?wsUser=717",
     "low": 17.0,
@@ -7192,7 +7420,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/akron-zips-mens-basketball-tickets-rhodes-arena-1-26-2027--sports-ncaa-basketball/production/7430551?wsUser=717",
     "low": 19.0,
@@ -7231,7 +7465,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/kent-state-golden-flashes-mens-basketball-tickets-memorial-athletic-and-convocation-center-1-26-2027--sports-ncaa-basketball/production/7436295?wsUser=717",
     "low": 10.0,
@@ -7270,7 +7510,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "University Arena (MI)",
    "venue_city": "Kalamazoo",
@@ -7305,7 +7551,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/toledo-rockets-mens-basketball-tickets-savage-arena-1-26-2027--sports-ncaa-basketball/production/7429763?wsUser=717",
     "low": 12.0,
@@ -7383,7 +7635,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/ball-state-cardinals-mens-basketball-tickets-john-e-worthen-arena-1-30-2027--sports-ncaa-basketball/production/7627535?wsUser=717",
     "low": 30.0,
@@ -7422,7 +7680,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/akron-zips-mens-basketball-tickets-rhodes-arena-1-30-2027--sports-ncaa-basketball/production/7430555?wsUser=717",
     "low": 19.0,
@@ -7461,7 +7725,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/kent-state-golden-flashes-mens-basketball-tickets-memorial-athletic-and-convocation-center-1-30-2027--sports-ncaa-basketball/production/7436297?wsUser=717",
     "low": 10.0,
@@ -7500,7 +7770,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/eastern-michigan-eagles-mens-basketball-tickets-gervin-gameabove-center-1-30-2027--sports-ncaa-basketball/production/7425502?wsUser=717",
     "low": 26.0,
@@ -7539,7 +7815,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/bowling-green-falcons-mens-basketball-tickets-stroh-center-1-30-2027--sports-ncaa-basketball/production/7456011?wsUser=717",
     "low": 40.0,
@@ -8041,7 +8323,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/kent-state-golden-flashes-mens-basketball-tickets-memorial-athletic-and-convocation-center-2-13-2027--sports-ncaa-basketball/production/7436301?wsUser=717",
-    "low": 35.0,
+    "low": 31.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "M.A.C. Center",
@@ -8197,7 +8479,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/ohio-bobcats-mens-basketball-tickets-ohio-convocation-center-2-13-2027--sports-ncaa-basketball/production/7425015?wsUser=717",
-    "low": 29.0,
+    "low": 28.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "Convocation Center (OH)",

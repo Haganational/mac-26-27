@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T12:25:30+00:00",
+ "fetched_at": "2026-12-05T18:27:59+00:00",
  "season": 2027,
  "games": [
   {
@@ -3070,11 +3070,7 @@
    "conference_game": false,
    "time_tba": false,
    "broadcasts": [],
-   "tickets": {
-    "url": "https://www.vividseats.com/morgan-state-bears-mens-basketball-tickets-hill-field-house-12-5-2026--sports-ncaa-basketball/production/7852731?wsUser=717",
-    "low": 18.0,
-    "since": "2026-11-18T23:22:09Z"
-   },
+   "tickets": null,
    "venue": "Hill Field House",
    "venue_city": "Baltimore",
    "venue_state": "MD",
@@ -3419,7 +3415,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/vcu-rams-mens-basketball-tickets-stuart-c-siegel-center-12-7-2026--sports-ncaa-basketball/production/7546793?wsUser=717",
-    "low": 20.0,
+    "low": 14.0,
     "since": "2026-11-18T23:22:09Z"
    },
    "venue": "Siegel Center",
@@ -4004,7 +4000,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/west-virginia-mountaineers-mens-basketball-tickets-hope-coliseum-12-13-2026--sports-ncaa-basketball/production/7355655?wsUser=717",
-    "low": 9.0,
+    "low": 12.0,
     "since": "2026-11-18T23:22:09Z"
    },
    "venue": "Hope Coliseum",
@@ -4268,7 +4264,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/saint-josephs-hawks-mens-basketball-tickets-michael-j-hagan-arena-12-16-2026--sports-ncaa-basketball/production/7581674?wsUser=717",
-    "low": 40.0,
+    "low": 39.0,
     "since": "2026-11-18T23:22:09Z"
    },
    "venue": "Michael J. Hagan '85 Arena",
@@ -4313,7 +4309,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/chattanooga-mocs-mens-basketball-tickets-utc-mckenzie-arena-12-16-2026--sports-ncaa-basketball/production/7745866?wsUser=717",
-    "low": 18.0,
+    "low": 16.0,
     "since": "2026-11-18T23:22:09Z"
    },
    "venue": "McKenzie Arena",
@@ -5210,7 +5206,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/auburn-tigers-mens-basketball-tickets-neville-arena-12-29-2026--sports-ncaa-basketball/production/7294917?wsUser=717",
-    "low": 66.0,
+    "low": 57.0,
     "since": "2026-11-18T23:22:09Z"
    },
    "venue": "Neville Arena",
@@ -5359,7 +5355,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPNU",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/norfolk-state-spartans-mens-basketball-tickets-joseph-g-echols-memorial-hall-1-2-2027--sports-ncaa-basketball/production/7864458?wsUser=717",
     "low": 44.0,
@@ -7607,6 +7609,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-05T04:05:25+00:00"
+ ]
 }

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T12:03:22+00:00",
+ "fetched_at": "2026-12-05T18:02:45+00:00",
  "season": 2027,
  "games": [
   {
@@ -3485,7 +3485,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/miami-hurricanes-mens-basketball-tickets-watsco-center-12-5-2026--sports-ncaa-basketball/production/7339385?wsUser=717",
-    "low": 7.0,
+    "low": 6.0,
     "since": "2026-11-18T23:02:30Z"
    },
    "venue": "Watsco Center",
@@ -3571,7 +3571,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/loyola-marymount-lions-mens-basketball-tickets-gersten-pavilion-12-7-2026--sports-ncaa-basketball/production/7519437?wsUser=717",
-    "low": 8.0,
+    "low": 7.0,
     "since": "2026-11-18T23:02:30Z"
    },
    "venue": "Gersten Pavilion",
@@ -3616,7 +3616,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/colorado-state-rams-mens-basketball-tickets-moby-arena-12-8-2026--sports-ncaa-basketball/production/7575841?wsUser=717",
-    "low": 7.0,
+    "low": 8.0,
     "since": "2026-11-18T23:02:30Z"
    },
    "venue": "Moby Arena",
@@ -3735,7 +3735,7 @@
   },
   {
    "game_id": "401921110",
-   "date": "2026-12-10T23:30Z",
+   "date": "2026-12-11T00:00Z",
    "name": "Spalding Pelicans at Bellarmine Knights",
    "short_name": "SPLD @ BELL",
    "season_type": "reg",
@@ -4113,7 +4113,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/florida-state-seminoles-mens-basketball-tickets-donald-tucker-center-at-leon-county-civic-center-12-16-2026--sports-ncaa-basketball/production/7398138?wsUser=717",
-    "low": 11.0,
+    "low": 10.0,
     "since": "2026-11-18T23:02:30Z"
    },
    "venue": "Donald L. Tucker Center",
@@ -5271,7 +5271,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/georgia-bulldogs-mens-basketball-tickets-stegeman-coliseum-12-29-2026--sports-ncaa-basketball/production/7402697?wsUser=717",
-    "low": 13.0,
+    "low": 9.0,
     "since": "2026-11-18T23:02:30Z"
    },
    "venue": "Stegeman Coliseum",
@@ -5651,6 +5651,51 @@
    "detail": ""
   },
   {
+   "game_id": "401917961",
+   "date": "2027-01-02T18:00Z",
+   "name": "Austin Peay Governors at West Florida Argonauts",
+   "short_name": "APSU @ UWF",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": false,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
+   "tickets": {
+    "url": "https://www.vividseats.com/west-florida-argonauts-mens-basketball-tickets-uwf-field-house-1-2-2027--sports-basketball/production/7367713?wsUser=717",
+    "low": 28.0,
+    "since": "2026-11-18T23:02:30Z"
+   },
+   "venue": "UWF Field House",
+   "venue_city": "Pensacola",
+   "venue_state": "FL",
+   "home": {
+    "espn_id": "2697",
+    "key": "west-florida",
+    "name": "West Florida Argonauts",
+    "abbr": "UWF",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2046",
+    "key": null,
+    "name": "Austin Peay Governors",
+    "abbr": "APSU",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
    "game_id": "401917912",
    "date": "2027-01-02T19:00Z",
    "name": "West Georgia Wolves at Bellarmine Knights",
@@ -5659,7 +5704,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/bellarmine-knights-mens-basketball-tickets-knights-hall---bellarmine-university-1-2-2027--sports-ncaa-basketball/production/7710635?wsUser=717",
     "low": 41.0,
@@ -5698,7 +5749,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Curry Arena",
    "venue_city": "Charlotte",
@@ -5733,7 +5790,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/stetson-hatters-mens-basketball-tickets-edmunds-center-1-2-2027--sports-ncaa-basketball/production/7877290?wsUser=717",
     "low": 27.0,
@@ -5764,45 +5827,6 @@
    "detail": ""
   },
   {
-   "game_id": "401917961",
-   "date": "2027-01-02T19:00Z",
-   "name": "Austin Peay Governors at West Florida Argonauts",
-   "short_name": "APSU @ UWF",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": false,
-   "time_tba": false,
-   "broadcasts": [],
-   "tickets": {
-    "url": "https://www.vividseats.com/west-florida-argonauts-mens-basketball-tickets-uwf-field-house-1-2-2027--sports-basketball/production/7367713?wsUser=717",
-    "low": 28.0,
-    "since": "2026-11-18T23:02:30Z"
-   },
-   "venue": "UWF Field House",
-   "venue_city": "Pensacola",
-   "venue_state": "FL",
-   "home": {
-    "espn_id": "2697",
-    "key": "west-florida",
-    "name": "West Florida Argonauts",
-    "abbr": "UWF",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2046",
-    "key": null,
-    "name": "Austin Peay Governors",
-    "abbr": "APSU",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401920715",
    "date": "2027-01-02T22:00Z",
    "name": "North Alabama Lions at Lipscomb Bisons",
@@ -5811,7 +5835,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/lipscomb-university-bison-mens-basketball-tickets-allen-arena-1-2-2027--sports-ncaa-basketball/production/7804411?wsUser=717",
     "low": 15.0,
@@ -5850,7 +5880,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/tarleton-state-texans-mens-basketball-tickets-eecu-center-1-2-2027--sports-ncaa-basketball/production/7863296?wsUser=717",
     "low": 34.0,
@@ -5889,7 +5925,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/abilene-christian-wildcats-mens-basketball-tickets-moody-coliseum---abilene-1-2-2027--sports-ncaa-basketball/production/7894391?wsUser=717",
     "low": 32.0,
@@ -5928,7 +5970,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Jack Stephens Center",
    "venue_city": "Little Rock",
@@ -5963,7 +6011,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/florida-gulf-coast-eagles-mens-basketball-tickets-alico-arena-1-5-2027--sports-ncaa-basketball/production/7603983?wsUser=717",
     "low": 30.0,
@@ -6002,7 +6056,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/north-florida-ospreys-mens-basketball-tickets-university-of-north-florida-unf-arena-1-7-2027--sports-other-sports/production/7890349?wsUser=717",
     "low": 43.0,
@@ -6041,7 +6101,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/jacksonville-dolphins-mens-basketball-tickets-historic-swisher-gym-1-7-2027--sports-ncaa-basketball/production/7595610?wsUser=717",
     "low": 26.0,
@@ -6080,7 +6146,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/stetson-hatters-mens-basketball-tickets-edmunds-center-1-9-2027--sports-ncaa-basketball/production/7600923?wsUser=717",
     "low": 27.0,
@@ -6119,7 +6191,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/north-florida-ospreys-mens-basketball-tickets-university-of-north-florida-unf-arena-1-9-2027/production/7602340?wsUser=717",
     "low": 33.0,
@@ -6158,7 +6236,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/west-florida-argonauts-mens-basketball-tickets-uwf-field-house-1-9-2027--sports-basketball/production/7367718?wsUser=717",
     "low": 28.0,
@@ -6197,7 +6281,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/jacksonville-dolphins-mens-basketball-tickets-historic-swisher-gym-1-9-2027--sports-ncaa-basketball/production/7595614?wsUser=717",
     "low": 26.0,
@@ -6236,7 +6326,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "UWF Field House",
    "venue_city": "Pensacola",
@@ -6271,7 +6367,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/bellarmine-knights-mens-basketball-tickets-knights-hall---bellarmine-university-1-14-2027--sports-ncaa-basketball/production/7444625?wsUser=717",
     "low": 41.0,
@@ -6310,7 +6412,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/queens-royals-mens-basketball-tickets-curry-arena-1-14-2027--sports-ncaa-basketball/production/7595638?wsUser=717",
     "low": 29.0,
@@ -6349,7 +6457,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/lipscomb-university-bison-mens-basketball-tickets-allen-arena-1-14-2027--sports-ncaa-basketball/production/7603863?wsUser=717",
     "low": 25.0,
@@ -6388,7 +6502,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/bellarmine-knights-mens-basketball-tickets-knights-hall---bellarmine-university-1-16-2027--sports-ncaa-basketball/production/7444627?wsUser=717",
     "low": 41.0,
@@ -6427,7 +6547,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/west-florida-argonauts-mens-basketball-tickets-uwf-field-house-1-16-2027--sports-basketball/production/7367728?wsUser=717",
     "low": 35.0,
@@ -6466,7 +6592,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/queens-royals-mens-basketball-tickets-curry-arena-1-16-2027--sports-ncaa-basketball/production/7595644?wsUser=717",
     "low": 37.0,
@@ -6505,7 +6637,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/lipscomb-university-bison-mens-basketball-tickets-allen-arena-1-16-2027--sports-ncaa-basketball/production/7603877?wsUser=717",
     "low": 25.0,
@@ -6544,7 +6682,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/florida-gulf-coast-eagles-mens-basketball-tickets-alico-arena-1-21-2027--sports-ncaa-basketball/production/7603985?wsUser=717",
     "low": 30.0,
@@ -6583,7 +6727,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/stetson-hatters-mens-basketball-tickets-edmunds-center-1-21-2027--sports-ncaa-basketball/production/7600925?wsUser=717",
     "low": 27.0,
@@ -6615,14 +6765,20 @@
   },
   {
    "game_id": "401905420",
-   "date": "2027-01-22T05:00Z",
+   "date": "2027-01-23T00:00Z",
    "name": "North Florida Ospreys at Jacksonville Dolphins",
    "short_name": "UNF @ JAX",
    "season_type": "reg",
    "neutral_site": false,
    "conference_game": true,
-   "time_tba": true,
-   "broadcasts": [],
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/jacksonville-dolphins-mens-basketball-tickets-historic-swisher-gym-1-23-2027--sports-ncaa-basketball/production/7595618?wsUser=717",
     "low": 34.0,
@@ -6653,45 +6809,6 @@
    "detail": ""
   },
   {
-   "game_id": "401905419",
-   "date": "2027-01-23T18:00Z",
-   "name": "West Florida Argonauts at Stetson Hatters",
-   "short_name": "UWF @ STET",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": false,
-   "broadcasts": [],
-   "tickets": {
-    "url": "https://www.vividseats.com/stetson-hatters-mens-basketball-tickets-edmunds-center-1-23-2027--sports-ncaa-basketball/production/7600927?wsUser=717",
-    "low": 27.0,
-    "since": "2026-11-18T23:02:30Z"
-   },
-   "venue": "Insight Credit Union Arena at Edmunds Center",
-   "venue_city": "DeLand",
-   "venue_state": "FL",
-   "home": {
-    "espn_id": "56",
-    "key": "stetson",
-    "name": "Stetson Hatters",
-    "abbr": "STET",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2697",
-    "key": "west-florida",
-    "name": "West Florida Argonauts",
-    "abbr": "UWF",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401905418",
    "date": "2027-01-23T19:00Z",
    "name": "Queens University Royals at Florida Gulf Coast Eagles",
@@ -6700,7 +6817,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/florida-gulf-coast-eagles-mens-basketball-tickets-alico-arena-1-23-2027--sports-ncaa-basketball/production/7603997?wsUser=717",
     "low": 30.0,
@@ -6731,6 +6854,51 @@
    "detail": ""
   },
   {
+   "game_id": "401905419",
+   "date": "2027-01-23T19:00Z",
+   "name": "West Florida Argonauts at Stetson Hatters",
+   "short_name": "UWF @ STET",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
+   "tickets": {
+    "url": "https://www.vividseats.com/stetson-hatters-mens-basketball-tickets-edmunds-center-1-23-2027--sports-ncaa-basketball/production/7600927?wsUser=717",
+    "low": 27.0,
+    "since": "2026-11-18T23:02:30Z"
+   },
+   "venue": "Insight Credit Union Arena at Edmunds Center",
+   "venue_city": "DeLand",
+   "venue_state": "FL",
+   "home": {
+    "espn_id": "56",
+    "key": "stetson",
+    "name": "Stetson Hatters",
+    "abbr": "STET",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2697",
+    "key": "west-florida",
+    "name": "West Florida Argonauts",
+    "abbr": "UWF",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
    "game_id": "401905417",
    "date": "2027-01-24T01:00Z",
    "name": "Bellarmine Knights at Lipscomb Bisons",
@@ -6739,7 +6907,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/lipscomb-university-bison-mens-basketball-tickets-allen-arena-1-23-2027--sports-ncaa-basketball/production/7605556?wsUser=717",
     "low": 25.0,
@@ -6778,7 +6952,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": true,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/jacksonville-dolphins-mens-basketball-tickets-historic-swisher-gym-1-28-2027--sports-ncaa-basketball/production/7595620?wsUser=717",
     "low": 26.0,
@@ -6817,7 +6997,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/west-florida-argonauts-mens-basketball-tickets-uwf-field-house-1-28-2027--sports-basketball/production/7367738?wsUser=717",
     "low": 28.0,
@@ -6856,7 +7042,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/queens-royals-mens-basketball-tickets-curry-arena-1-28-2027--sports-ncaa-basketball/production/7595728?wsUser=717",
     "low": 29.0,
@@ -6895,7 +7087,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/north-florida-ospreys-mens-basketball-tickets-university-of-north-florida-unf-arena-1-28-2027/production/7602316?wsUser=717",
     "low": 40.0,
@@ -6934,7 +7132,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/west-florida-argonauts-mens-basketball-tickets-uwf-field-house-1-30-2027--sports-basketball/production/7367743?wsUser=717",
     "low": 28.0,
@@ -6973,7 +7177,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Curry Arena",
    "venue_city": "Charlotte",
@@ -7008,7 +7218,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/north-florida-ospreys-mens-basketball-tickets-university-of-north-florida-unf-arena-1-30-2027/production/7602324?wsUser=717",
     "low": 43.0,
@@ -7047,7 +7263,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/jacksonville-dolphins-mens-basketball-tickets-historic-swisher-gym-1-30-2027--sports-ncaa-basketball/production/7595622?wsUser=717",
     "low": 26.0,

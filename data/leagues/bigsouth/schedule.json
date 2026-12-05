@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T12:21:30+00:00",
+ "fetched_at": "2026-12-05T18:23:18+00:00",
  "season": 2027,
  "games": [
   {
@@ -3520,11 +3520,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/high-point-panthers-mens-basketball-tickets-qubein-center-12-4-2026--sports-ncaa-basketball/production/7606472?wsUser=717",
-    "low": 22.0,
-    "since": "2026-11-18T23:18:36Z"
-   },
+   "tickets": null,
    "venue": "Qubein Center",
    "venue_city": "High Point",
    "venue_state": "NC",
@@ -3589,10 +3585,10 @@
     "score": null,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:53 - 1st"
   },
   {
    "game_id": "401920967",
@@ -3747,7 +3743,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/coastal-carolina-chanticleers-mens-basketball-tickets-htc-center-12-5-2026--sports-ncaa-basketball/production/7728809?wsUser=717",
-    "low": 30.0,
+    "low": 24.0,
     "since": "2026-11-18T23:18:36Z"
    },
    "venue": "The HTC Center",
@@ -3917,7 +3913,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/james-madison-dukes-mens-basketball-tickets-atlantic-union-bank-center-12-6-2026--sports-ncaa-basketball/production/7403505?wsUser=717",
-    "low": 16.0,
+    "low": 8.0,
     "since": "2026-11-18T23:18:36Z"
    },
    "venue": "Atlantic Union Bank Center",
@@ -4183,7 +4179,13 @@
    "neutral_site": true,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/high-point-panthers-mens-basketball-tickets-novant-health-fieldhouse-at-greensboro-complex-12-12-2026--sports-ncaa-basketball/production/7551682?wsUser=717",
     "low": 64.0,
@@ -4456,7 +4458,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/wyoming-cowboys-mens-basketball-tickets-arena-auditorium-12-14-2026--sports-ncaa-basketball/production/7699982?wsUser=717",
-    "low": 35.0,
+    "low": 29.0,
     "since": "2026-11-18T23:18:36Z"
    },
    "venue": "Arena-Auditorium",
@@ -5035,7 +5037,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/lsu-tigers-mens-basketball-tickets-lsu-pete-maravich-assembly-center-12-18-2026--sports-ncaa-basketball/production/7349945?wsUser=717",
-    "low": 8.0,
+    "low": 9.0,
     "since": "2026-11-18T23:18:36Z"
    },
    "venue": "Pete Maravich Assembly Center",
@@ -5254,7 +5256,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/georgia-bulldogs-mens-basketball-tickets-stegeman-coliseum-12-20-2026--sports-ncaa-basketball/production/7402695?wsUser=717",
-    "low": 12.0,
+    "low": 9.0,
     "since": "2026-11-18T23:18:36Z"
    },
    "venue": "Stegeman Coliseum",
@@ -5835,7 +5837,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/kentucky-wildcats-mens-basketball-tickets-rupp-arena-12-28-2026--sports-ncaa-basketball/production/7166241?wsUser=717",
-    "low": 17.0,
+    "low": 18.0,
     "since": "2026-11-18T23:18:36Z"
    },
    "venue": "Rupp Arena",
@@ -5880,7 +5882,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/high-point-panthers-mens-basketball-tickets-qubein-center-12-28-2026--sports-ncaa-basketball/production/7606480?wsUser=717",
-    "low": 15.0,
+    "low": 31.0,
     "since": "2026-11-18T23:18:36Z"
    },
    "venue": "Qubein Center",
@@ -6051,7 +6053,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/winthrop-eagles-mens-basketball-tickets-winthrop-coliseum-1-1-2027--sports-ncaa-basketball/production/7629893?wsUser=717",
     "low": 15.0,
@@ -6090,7 +6098,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "G.B. Hodge Center",
    "venue_city": "Spartanburg",
@@ -6125,7 +6139,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/radford-highlanders-mens-basketball-tickets-dedmon-center-1-1-2027--sports-ncaa-basketball/production/7629317?wsUser=717",
     "low": 23.0,
@@ -6164,7 +6184,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/longwood-university-lancers-mens-basketball-tickets-joan-perry-brock-center-1-1-2027--sports-ncaa-basketball/production/7629230?wsUser=717",
     "low": 26.0,
@@ -6203,10 +6229,16 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/high-point-panthers-mens-basketball-tickets-qubein-center-1-3-2027--sports-ncaa-basketball/production/7606484?wsUser=717",
-    "low": 15.0,
+    "low": 38.0,
     "since": "2026-11-18T23:18:36Z"
    },
    "venue": "Qubein Center",
@@ -6242,7 +6274,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/unc-asheville-bulldogs-mens-basketball-tickets-kimmel-arena-1-3-2027--sports-ncaa-basketball/production/7629564?wsUser=717",
     "low": 41.0,
@@ -6281,7 +6319,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/longwood-university-lancers-mens-basketball-tickets-joan-perry-brock-center-1-3-2027--sports-ncaa-basketball/production/7629234?wsUser=717",
     "low": 26.0,
@@ -6320,7 +6364,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/radford-highlanders-mens-basketball-tickets-dedmon-center-1-3-2027--sports-ncaa-basketball/production/7629319?wsUser=717",
     "low": 23.0,
@@ -6359,7 +6409,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/winthrop-eagles-mens-basketball-tickets-winthrop-coliseum-1-6-2027--sports-ncaa-basketball/production/7629901?wsUser=717",
     "low": 15.0,
@@ -6398,7 +6454,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/south-carolina-upstate-spartans-mens-basketball-tickets-gb-hodge-center-1-6-2027--sports-ncaa-basketball/production/7629797?wsUser=717",
     "low": 47.0,
@@ -6437,7 +6499,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/charleston-southern-buccaneers-mens-basketball-tickets-buccaneer-field-house-1-6-2027--sports-ncaa-basketball/production/7606524?wsUser=717",
     "low": 26.0,
@@ -6476,7 +6544,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/presbyterian-blue-hose-mens-basketball-tickets-templeton-physical-education-center-at-presbyterian-college-1-6-2027--sports-ncaa-basketball/production/7629253?wsUser=717",
     "low": 25.0,
@@ -6515,7 +6589,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/gardner-webb-bulldogs-mens-basketball-tickets-paul-porter-arena-1-9-2027--sports-ncaa-basketball/production/7629182?wsUser=717",
     "low": 30.0,
@@ -6554,7 +6634,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/unc-asheville-bulldogs-mens-basketball-tickets-kimmel-arena-1-9-2027--sports-ncaa-basketball/production/7629570?wsUser=717",
     "low": 41.0,
@@ -6593,7 +6679,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "G.B. Hodge Center",
    "venue_city": "Spartanburg",
@@ -6628,7 +6720,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "The Dedmon Center",
    "venue_city": "Radford",
@@ -6655,45 +6753,6 @@
    "detail": ""
   },
   {
-   "game_id": "401924050",
-   "date": "2027-01-13T05:00Z",
-   "name": "Radford Highlanders at Winthrop Eagles",
-   "short_name": "RAD @ WIN",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": true,
-   "broadcasts": [],
-   "tickets": {
-    "url": "https://www.vividseats.com/winthrop-eagles-mens-basketball-tickets-winthrop-coliseum-1-13-2027--sports-ncaa-basketball/production/7629917?wsUser=717",
-    "low": 30.0,
-    "since": "2026-11-18T23:18:36Z"
-   },
-   "venue": "Winthrop Coliseum",
-   "venue_city": "Rock Hill",
-   "venue_state": "SC",
-   "home": {
-    "espn_id": "2737",
-    "key": "winthrop",
-    "name": "Winthrop Eagles",
-    "abbr": "WIN",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2515",
-    "key": "radford",
-    "name": "Radford Highlanders",
-    "abbr": "RAD",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401924049",
    "date": "2027-01-13T23:30Z",
    "name": "Longwood Lancers at UNC Asheville Bulldogs",
@@ -6702,7 +6761,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/unc-asheville-bulldogs-mens-basketball-tickets-kimmel-arena-1-13-2027--sports-ncaa-basketball/production/7629576?wsUser=717",
     "low": 41.0,
@@ -6733,6 +6798,51 @@
    "detail": ""
   },
   {
+   "game_id": "401924050",
+   "date": "2027-01-13T23:30Z",
+   "name": "Radford Highlanders at Winthrop Eagles",
+   "short_name": "RAD @ WIN",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
+   "tickets": {
+    "url": "https://www.vividseats.com/winthrop-eagles-mens-basketball-tickets-winthrop-coliseum-1-13-2027--sports-ncaa-basketball/production/7629917?wsUser=717",
+    "low": 30.0,
+    "since": "2026-11-18T23:18:36Z"
+   },
+   "venue": "Winthrop Coliseum",
+   "venue_city": "Rock Hill",
+   "venue_state": "SC",
+   "home": {
+    "espn_id": "2737",
+    "key": "winthrop",
+    "name": "Winthrop Eagles",
+    "abbr": "WIN",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2515",
+    "key": "radford",
+    "name": "Radford Highlanders",
+    "abbr": "RAD",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
    "game_id": "401924047",
    "date": "2027-01-14T00:00Z",
    "name": "South Carolina Upstate Spartans at Charleston Southern Buccaneers",
@@ -6741,7 +6851,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/charleston-southern-buccaneers-mens-basketball-tickets-buccaneer-field-house-1-13-2027--sports-ncaa-basketball/production/7606526?wsUser=717",
     "low": 26.0,
@@ -6780,7 +6896,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/high-point-panthers-mens-basketball-tickets-qubein-center-1-13-2027--sports-ncaa-basketball/production/7606486?wsUser=717",
     "low": 15.0,
@@ -6858,7 +6980,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/charleston-southern-buccaneers-mens-basketball-tickets-buccaneer-field-house-1-16-2027--sports-ncaa-basketball/production/7606534?wsUser=717",
     "low": 26.0,
@@ -6897,7 +7025,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Templeton Center",
    "venue_city": "Clinton",
@@ -6932,7 +7066,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/longwood-university-lancers-mens-basketball-tickets-joan-perry-brock-center-1-16-2027--sports-ncaa-basketball/production/7629236?wsUser=717",
     "low": 26.0,
@@ -6971,7 +7111,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/winthrop-eagles-mens-basketball-tickets-winthrop-coliseum-1-20-2027--sports-ncaa-basketball/production/7629921?wsUser=717",
     "low": 15.0,
@@ -7010,7 +7156,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/longwood-university-lancers-mens-basketball-tickets-joan-perry-brock-center-1-20-2027--sports-ncaa-basketball/production/7629238?wsUser=717",
     "low": 26.0,
@@ -7049,7 +7201,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/presbyterian-blue-hose-mens-basketball-tickets-templeton-physical-education-center-at-presbyterian-college-1-20-2027--sports-ncaa-basketball/production/7629261?wsUser=717",
     "low": 25.0,
@@ -7127,7 +7285,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/winthrop-eagles-mens-basketball-tickets-winthrop-coliseum-1-23-2027--sports-ncaa-basketball/production/7629927?wsUser=717",
     "low": 15.0,
@@ -7166,7 +7330,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "G.B. Hodge Center",
    "venue_city": "Spartanburg",
@@ -7201,7 +7371,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/unc-asheville-bulldogs-mens-basketball-tickets-kimmel-arena-1-23-2027--sports-ncaa-basketball/production/7629582?wsUser=717",
     "low": 41.0,
@@ -7240,10 +7416,16 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/high-point-panthers-mens-basketball-tickets-qubein-center-1-23-2027--sports-ncaa-basketball/production/7606492?wsUser=717",
-    "low": 18.0,
+    "low": 39.0,
     "since": "2026-11-18T23:18:36Z"
    },
    "venue": "Qubein Center",
@@ -7279,7 +7461,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/charleston-southern-buccaneers-mens-basketball-tickets-buccaneer-field-house-1-28-2027--sports-ncaa-basketball/production/7606538?wsUser=717",
     "low": 26.0,
@@ -7357,7 +7545,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/high-point-panthers-mens-basketball-tickets-qubein-center-1-28-2027--sports-ncaa-basketball/production/7606498?wsUser=717",
     "low": 17.0,
@@ -7396,7 +7590,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/longwood-university-lancers-mens-basketball-tickets-joan-perry-brock-center-1-28-2027--sports-ncaa-basketball/production/7629240?wsUser=717",
     "low": 26.0,
@@ -7435,7 +7635,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/charleston-southern-buccaneers-mens-basketball-tickets-buccaneer-field-house-1-30-2027--sports-ncaa-basketball/production/7606544?wsUser=717",
     "low": 26.0,
@@ -7474,7 +7680,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Templeton Center",
    "venue_city": "Clinton",
@@ -7509,7 +7721,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "G.B. Hodge Center",
    "venue_city": "Spartanburg",
@@ -7544,7 +7762,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/radford-highlanders-mens-basketball-tickets-dedmon-center-1-30-2027--sports-ncaa-basketball/production/7629331?wsUser=717",
     "low": 23.0,
@@ -7855,7 +8079,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/high-point-panthers-mens-basketball-tickets-qubein-center-2-6-2027--sports-ncaa-basketball/production/7606500?wsUser=717",
-    "low": 39.0,
+    "low": 52.0,
     "since": "2026-11-18T23:18:36Z"
    },
    "venue": "Qubein Center",
@@ -8810,6 +9034,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-05T02:10:11+00:00"
+ ]
 }

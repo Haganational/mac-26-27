@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T12:14:32+00:00",
+ "fetched_at": "2026-12-05T18:15:13+00:00",
  "season": 2027,
  "games": [
   {
@@ -3212,11 +3212,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/bryant-bulldogs-mens-basketball-tickets-chace-athletic-center-12-4-2026--sports-ncaa-basketball/production/7877158?wsUser=717",
-    "low": 52.0,
-    "since": "2026-11-24T23:20:01Z"
-   },
+   "tickets": null,
    "venue": "Chace Athletic Center",
    "venue_city": "Smithfield",
    "venue_state": "RI",
@@ -3257,11 +3253,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/new-haven-chargers-mens-basketball-tickets-jeffery-p-hazell-athletic-center-12-4-2026/production/7788716?wsUser=717",
-    "low": 10.0,
-    "since": "2026-11-18T23:12:20Z"
-   },
+   "tickets": null,
    "venue": "Jeffery P. Hazell Athletics Center",
    "venue_city": "West Haven",
    "venue_state": "CT",
@@ -3302,11 +3294,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/duke-blue-devils-mens-basketball-tickets-cameron-indoor-stadium-12-4-2026--sports-ncaa-basketball/production/7390386?wsUser=717",
-    "low": 72.0,
-    "since": "2026-11-18T23:12:20Z"
-   },
+   "tickets": null,
    "venue": "Cameron Indoor Stadium",
    "venue_city": "Durham",
    "venue_state": "NC",
@@ -3394,7 +3382,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/delaware-blue-hens-mens-basketball-tickets-bob-carpenter-center-at-university-of-delaware-12-5-2026--sports-ncaa-basketball/production/7648570?wsUser=717",
-    "low": 15.0,
+    "low": 14.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Bob Carpenter Center",
@@ -3525,7 +3513,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/dartmouth-big-green-mens-basketball-tickets-leede-arena-at-berry-sports-center-12-6-2026--sports-ncaa-basketball/production/7766037?wsUser=717",
-    "low": 31.0,
+    "low": 30.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Leede Arena",
@@ -3570,7 +3558,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/basketball-hall-of-fame-classic-tickets-massmutual-center-12-6-2026--sports-ncaa-basketball/production/7035281?wsUser=717",
-    "low": 46.0,
+    "low": 39.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "MassMutual Center",
@@ -3831,7 +3819,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Newman Arena",
    "venue_city": "Ithaca",
@@ -4446,7 +4440,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/penn-quakers-mens-basketball-tickets-palestra-12-22-2026--sports-ncaa-basketball/production/7546517?wsUser=717",
-    "low": 29.0,
+    "low": 26.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "The Palestra",
@@ -4847,7 +4841,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/st-marys-gaels-mens-basketball-tickets-university-credit-union-pavilion-12-29-2026--sports-ncaa-basketball/production/7686926?wsUser=717",
-    "low": 128.0,
+    "low": 136.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "University Credit Union Pavilion",
@@ -4892,7 +4886,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/san-francisco-dons-mens-basketball-tickets-war-memorial-gymnasium-12-29-2026--sports-ncaa-basketball/production/7570918?wsUser=717",
-    "low": 32.0,
+    "low": 41.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "The Sobrato Center",
@@ -5006,6 +5000,51 @@
    "detail": ""
   },
   {
+   "game_id": "401911410",
+   "date": "2027-01-04T23:00Z",
+   "name": "Pennsylvania Quakers at Princeton Tigers",
+   "short_name": "PENN @ PRIN",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPNU",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
+   "tickets": {
+    "url": "https://www.vividseats.com/princeton-tigers-mens-basketball-tickets-jadwin-gymnasium-1-4-2027--sports-ncaa-basketball/production/7597832?wsUser=717",
+    "low": 21.0,
+    "since": "2026-11-18T23:12:20Z"
+   },
+   "venue": "Jadwin Gymnasium",
+   "venue_city": "Princeton",
+   "venue_state": "NJ",
+   "home": {
+    "espn_id": "163",
+    "key": "princeton",
+    "name": "Princeton Tigers",
+    "abbr": "PRIN",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "219",
+    "key": "penn",
+    "name": "Pennsylvania Quakers",
+    "abbr": "PENN",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
    "game_id": "401920244",
    "date": "2027-01-04T23:30Z",
    "name": "Harvard Crimson at Dartmouth Big Green",
@@ -5014,7 +5053,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/dartmouth-big-green-mens-basketball-tickets-leede-arena-at-berry-sports-center-1-4-2027--sports-ncaa-basketball/production/7766043?wsUser=717",
     "low": 34.0,
@@ -5053,7 +5098,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/yale-bulldogs-mens-basketball-tickets-payne-whitney-gymnasium-1-4-2027--sports-ncaa-basketball/production/7641077?wsUser=717",
     "low": 32.0,
@@ -5075,45 +5126,6 @@
     "key": "brown",
     "name": "Brown Bears",
     "abbr": "BRWN",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
-   "game_id": "401911410",
-   "date": "2027-01-05T00:00Z",
-   "name": "Pennsylvania Quakers at Princeton Tigers",
-   "short_name": "PENN @ PRIN",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": false,
-   "broadcasts": [],
-   "tickets": {
-    "url": "https://www.vividseats.com/princeton-tigers-mens-basketball-tickets-jadwin-gymnasium-1-4-2027--sports-ncaa-basketball/production/7597832?wsUser=717",
-    "low": 21.0,
-    "since": "2026-11-18T23:12:20Z"
-   },
-   "venue": "Jadwin Gymnasium",
-   "venue_city": "Princeton",
-   "venue_state": "NJ",
-   "home": {
-    "espn_id": "163",
-    "key": "princeton",
-    "name": "Princeton Tigers",
-    "abbr": "PRIN",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "219",
-    "key": "penn",
-    "name": "Pennsylvania Quakers",
-    "abbr": "PENN",
     "score": null,
     "winner": null
    },
@@ -5176,7 +5188,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/brown-university-bears-mens-basketball-tickets-pizzitola-memorial-sports-center-1-8-2027--sports-ncaa-basketball/production/7444661?wsUser=717",
     "low": 29.0,
@@ -5215,10 +5233,16 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/harvard-crimson-mens-basketball-tickets-lavietes-pavilion-1-9-2027--sports-ncaa-basketball/production/7467539?wsUser=717",
-    "low": 12.0,
+    "low": 27.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Lavietes Pavilion",
@@ -5299,7 +5323,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/yale-bulldogs-mens-basketball-tickets-payne-whitney-gymnasium-1-9-2027--sports-ncaa-basketball/production/7641079?wsUser=717",
     "low": 54.0,
@@ -5383,7 +5413,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/columbia-lions-mens-basketball-tickets-levien-gymnasium-1-15-2027--sports-ncaa-basketball/production/7574890?wsUser=717",
     "low": 19.0,
@@ -5422,7 +5458,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/princeton-tigers-mens-basketball-tickets-jadwin-gymnasium-1-16-2027--sports-ncaa-basketball/production/7597836?wsUser=717",
     "low": 26.0,
@@ -5461,7 +5503,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/penn-quakers-mens-basketball-tickets-palestra-1-16-2027--sports-ncaa-basketball/production/7546465?wsUser=717",
     "low": 26.0,
@@ -5500,7 +5548,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/columbia-lions-mens-basketball-tickets-levien-gymnasium-1-18-2027--sports-ncaa-basketball/production/7575034?wsUser=717",
     "low": 17.0,
@@ -5539,7 +5593,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/penn-quakers-mens-basketball-tickets-palestra-1-17-2027--sports-ncaa-basketball/production/7546467?wsUser=717",
     "low": 39.0,
@@ -5578,10 +5638,16 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/princeton-tigers-mens-basketball-tickets-jadwin-gymnasium-1-18-2027--sports-ncaa-basketball/production/7616998?wsUser=717",
-    "low": 36.0,
+    "low": 31.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Jadwin Gymnasium",
@@ -5618,6 +5684,11 @@
    "conference_game": true,
    "time_tba": false,
    "broadcasts": [
+    {
+     "name": "ESPNU",
+     "kind": "TV",
+     "market": "National"
+    },
     {
      "name": "ESPN+",
      "kind": "Streaming",
@@ -5662,7 +5733,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/brown-university-bears-mens-basketball-tickets-pizzitola-memorial-sports-center-1-23-2027--sports-ncaa-basketball/production/7444663?wsUser=717",
     "low": 29.0,
@@ -5701,7 +5778,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/columbia-lions-mens-basketball-tickets-levien-gymnasium-1-23-2027--sports-ncaa-basketball/production/7575100?wsUser=717",
     "low": 21.0,
@@ -5785,10 +5868,16 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/yale-bulldogs-mens-basketball-tickets-payne-whitney-gymnasium-1-23-2027--sports-ncaa-basketball/production/7641083?wsUser=717",
-    "low": 34.0,
+    "low": 46.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "John J. Lee Amphitheater",
@@ -5824,7 +5913,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/dartmouth-big-green-mens-basketball-tickets-leede-arena-at-berry-sports-center-1-29-2027--sports-ncaa-basketball/production/7766047?wsUser=717",
     "low": 34.0,
@@ -5947,10 +6042,16 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/harvard-crimson-mens-basketball-tickets-lavietes-pavilion-1-29-2027--sports-ncaa-basketball/production/7467541?wsUser=717",
-    "low": 38.0,
+    "low": 39.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Lavietes Pavilion",
@@ -5986,7 +6087,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/harvard-crimson-mens-basketball-tickets-lavietes-pavilion-1-30-2027--sports-ncaa-basketball/production/7467543?wsUser=717",
     "low": 25.0,
@@ -6008,45 +6115,6 @@
     "key": "brown",
     "name": "Brown Bears",
     "abbr": "BRWN",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
-   "game_id": "401911415",
-   "date": "2027-01-30T23:00Z",
-   "name": "Columbia Lions at Pennsylvania Quakers",
-   "short_name": "COLU @ PENN",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": false,
-   "broadcasts": [],
-   "tickets": {
-    "url": "https://www.vividseats.com/penn-quakers-mens-basketball-tickets-palestra-1-30-2027--sports-ncaa-basketball/production/7546483?wsUser=717",
-    "low": 34.0,
-    "since": "2026-11-18T23:12:20Z"
-   },
-   "venue": "The Palestra",
-   "venue_city": "Philadelphia",
-   "venue_state": "PA",
-   "home": {
-    "espn_id": "219",
-    "key": "penn",
-    "name": "Pennsylvania Quakers",
-    "abbr": "PENN",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "171",
-    "key": "columbia",
-    "name": "Columbia Lions",
-    "abbr": "COLU",
     "score": null,
     "winner": null
    },
@@ -6109,7 +6177,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/dartmouth-big-green-mens-basketball-tickets-leede-arena-at-berry-sports-center-1-30-2027--sports-ncaa-basketball/production/7766049?wsUser=717",
     "low": 34.0,
@@ -6131,6 +6205,51 @@
     "key": "yale",
     "name": "Yale Bulldogs",
     "abbr": "YALE",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401911415",
+   "date": "2027-01-31T01:00Z",
+   "name": "Columbia Lions at Pennsylvania Quakers",
+   "short_name": "COLU @ PENN",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPNU",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
+   "tickets": {
+    "url": "https://www.vividseats.com/penn-quakers-mens-basketball-tickets-palestra-1-30-2027--sports-ncaa-basketball/production/7546483?wsUser=717",
+    "low": 34.0,
+    "since": "2026-11-18T23:12:20Z"
+   },
+   "venue": "The Palestra",
+   "venue_city": "Philadelphia",
+   "venue_state": "PA",
+   "home": {
+    "espn_id": "219",
+    "key": "penn",
+    "name": "Pennsylvania Quakers",
+    "abbr": "PENN",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "171",
+    "key": "columbia",
+    "name": "Columbia Lions",
+    "abbr": "COLU",
     "score": null,
     "winner": null
    },
@@ -7242,7 +7361,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/princeton-tigers-mens-basketball-tickets-jadwin-gymnasium-3-6-2027--sports-ncaa-basketball/production/7597838?wsUser=717",
-    "low": 36.0,
+    "low": 31.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Jadwin Gymnasium",
@@ -7269,6 +7388,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-05T02:00:26+00:00"
+ ]
 }

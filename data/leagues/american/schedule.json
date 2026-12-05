@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T12:12:07+00:00",
+ "fetched_at": "2026-12-05T18:12:24+00:00",
  "season": 2027,
  "games": [
   {
@@ -4645,11 +4645,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/north-texas-mean-green-mens-basketball-tickets-super-pit-at-unt-coliseum-12-4-2026--sports-ncaa-basketball/production/7589646?wsUser=717",
-    "low": 13.0,
-    "since": "2026-11-18T23:10:13Z"
-   },
+   "tickets": null,
    "venue": "The Super Pit",
    "venue_city": "Denton",
    "venue_state": "TX",
@@ -4690,11 +4686,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/rice-owls-mens-basketball-tickets-tudor-fieldhouse-12-4-2026--sports-ncaa-basketball/production/7663531?wsUser=717",
-    "low": 16.0,
-    "since": "2026-11-18T23:10:13Z"
-   },
+   "tickets": null,
    "venue": "Tudor Fieldhouse",
    "venue_city": "Houston",
    "venue_state": "TX",
@@ -4735,11 +4727,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/baylor-bears-mens-basketball-tickets-foster-pavilion-12-5-2026--sports-ncaa-basketball/production/7324078?wsUser=717",
-    "low": 25.0,
-    "since": "2026-11-18T23:10:13Z"
-   },
+   "tickets": null,
    "venue": "Foster Pavilion",
    "venue_city": "Waco",
    "venue_state": "TX",
@@ -4748,7 +4736,7 @@
     "key": null,
     "name": "Baylor Bears",
     "abbr": "BAY",
-    "score": 17,
+    "score": 41,
     "winner": null
    },
    "away": {
@@ -4756,13 +4744,13 @@
     "key": "memphis",
     "name": "Memphis Tigers",
     "abbr": "MEM",
-    "score": 24,
+    "score": 34,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "7:42 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401911265",
@@ -4789,7 +4777,7 @@
     "key": null,
     "name": "St. Bonaventure Bonnies",
     "abbr": "SBU",
-    "score": 4,
+    "score": null,
     "winner": null
    },
    "away": {
@@ -4797,13 +4785,13 @@
     "key": "fau",
     "name": "Florida Atlantic Owls",
     "abbr": "FAU",
-    "score": 2,
+    "score": null,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "17:49 - 1st"
+   "detail": "4:01 - 1st"
   },
   {
    "game_id": "401918981",
@@ -4958,7 +4946,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/troy-trojans-mens-basketball-tickets-trojan-arena-12-5-2026--sports-ncaa-basketball/production/7851864?wsUser=717",
-    "low": 13.0,
+    "low": 9.0,
     "since": "2026-11-19T12:08:59Z"
    },
    "venue": "Trojan Arena",
@@ -5003,7 +4991,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/wichita-state-shockers-mens-basketball-tickets-charles-koch-arena-12-5-2026--sports-ncaa-basketball/production/7065864?wsUser=717",
-    "low": 46.0,
+    "low": 34.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Charles Koch Arena",
@@ -5048,7 +5036,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/unc-charlotte-49ers-mens-basketball-tickets-halton-arena-12-6-2026--sports-ncaa-basketball/production/7790806?wsUser=717",
-    "low": 35.0,
+    "low": 30.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Halton Arena",
@@ -5093,7 +5081,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/tulane-green-wave-mens-basketball-tickets-devlin-fieldhouse-12-6-2026--sports-ncaa-basketball/production/7647551?wsUser=717",
-    "low": 10.0,
+    "low": 9.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Avron B. Fogelman Arena in the Devlin Fieldhouse",
@@ -5675,7 +5663,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/kansas-state-wildcats-mens-basketball-tickets-t-mobile-center-12-11-2026--sports-ncaa-basketball/production/7097935?wsUser=717",
-    "low": 44.0,
+    "low": 34.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "T-Mobile Center",
@@ -5804,7 +5792,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/hall-of-fame-series-tickets-kia-center-12-12-2026--sports-ncaa-basketball/production/7419675?wsUser=717",
-    "low": 86.0,
+    "low": 64.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Kia Center",
@@ -6059,7 +6047,7 @@
   },
   {
    "game_id": "401921421",
-   "date": "2026-12-13T22:30Z",
+   "date": "2026-12-13T21:30Z",
    "name": "Texas State Bobcats at North Texas Mean Green",
    "short_name": "TXST VS UNT",
    "season_type": "reg",
@@ -6879,7 +6867,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/denver-pioneers-mens-basketball-tickets-hamilton-gym---denver-12-19-2026--sports-ncaa-basketball/production/7647998?wsUser=717",
-    "low": 26.0,
+    "low": 20.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Hamilton Gymnasium",
@@ -7553,7 +7541,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/florida-atlantic-owls-mens-basketball-tickets-eleanor-r-baldwin-arena-12-27-2026--sports-ncaa-basketball/production/7612571?wsUser=717",
-    "low": 13.0,
+    "low": 9.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Abessinio Court at Eleanor R. Baldwin Arena",
@@ -7598,7 +7586,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/minnesota-golden-gophers-mens-basketball-tickets-the-barn-by-blue-cross-and-blue-shield-of-minnesota-12-29-2026--sports-ncaa-basketball/production/7493009?wsUser=717",
-    "low": 20.0,
+    "low": 19.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "The Barn by Blue Cross and Blue Shield of Minnesota",
@@ -7823,7 +7811,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/florida-atlantic-owls-mens-basketball-tickets-eleanor-r-baldwin-arena-10-6-2026--sports-ncaa-basketball/production/7613232?wsUser=717",
-    "low": 37.0,
+    "low": 32.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Abessinio Court at Eleanor R. Baldwin Arena",
@@ -7904,7 +7892,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/temple-owls-mens-basketball-tickets-liacouras-center-1-2-2027--sports-ncaa-basketball/production/7631191?wsUser=717",
     "low": 39.0,
@@ -7943,7 +7937,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPNU",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/uab-blazers-mens-basketball-tickets-bartow-arena-10-9-2026--sports-ncaa-basketball/production/7405236?wsUser=717",
     "low": 21.0,
@@ -7982,7 +7982,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN2",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/south-florida-bulls-mens-basketball-tickets-yuengling-center-10-3-2026--sports-ncaa-basketball/production/7581804?wsUser=717",
     "low": 19.0,
@@ -8021,7 +8027,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/tulsa-golden-hurricane-mens-basketball-tickets-reynolds-center-1-3-2027--sports-ncaa-basketball/production/7630509?wsUser=717",
     "low": 15.0,
@@ -8138,7 +8150,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/temple-owls-mens-basketball-tickets-liacouras-center-1-5-2027--sports-ncaa-basketball/production/7631195?wsUser=717",
     "low": 27.0,
@@ -8216,7 +8234,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/memphis-tigers-mens-basketball-tickets-fedexforum-1-6-2027--sports-ncaa-basketball/production/7630278?wsUser=717",
     "low": 23.0,
@@ -8255,7 +8279,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/south-florida-bulls-mens-basketball-tickets-yuengling-center-10-1-2026--sports-ncaa-basketball/production/7581800?wsUser=717",
     "low": 15.0,
@@ -8333,7 +8363,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/utsa-roadrunners-mens-basketball-tickets-utsa-convocation-center-1-7-2027--sports-ncaa-basketball/production/7631952?wsUser=717",
     "low": 24.0,
@@ -8372,7 +8408,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN2",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/wichita-state-shockers-mens-basketball-tickets-charles-koch-arena-1-8-2027--sports-ncaa-basketball/production/7630254?wsUser=717",
     "low": 47.0,
@@ -8411,7 +8453,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN2",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/florida-atlantic-owls-mens-basketball-tickets-eleanor-r-baldwin-arena-10-3-2026--sports-ncaa-basketball/production/7613226?wsUser=717",
     "low": 56.0,
@@ -8450,7 +8498,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/east-carolina-pirates-mens-basketball-tickets-williams-arena-at-minges-coliseum-1-10-2027--sports-ncaa-basketball/production/7631835?wsUser=717",
     "low": 29.0,
@@ -8489,7 +8543,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPNU",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/tulane-green-wave-mens-basketball-tickets-devlin-fieldhouse-1-10-2027--sports-ncaa-basketball/production/7631075?wsUser=717",
     "low": 97.0,
@@ -8528,7 +8588,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/unc-charlotte-49ers-mens-basketball-tickets-halton-arena-1-10-2027--sports-ncaa-basketball/production/7630793?wsUser=717",
     "low": 32.0,
@@ -8606,7 +8672,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/unc-charlotte-49ers-mens-basketball-tickets-halton-arena-1-13-2027--sports-ncaa-basketball/production/7630795?wsUser=717",
     "low": 21.0,
@@ -8645,7 +8717,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/temple-owls-mens-basketball-tickets-liacouras-center-1-14-2027--sports-ncaa-basketball/production/7631208?wsUser=717",
     "low": 34.0,
@@ -8684,7 +8762,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN2",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/memphis-tigers-mens-basketball-tickets-fedexforum-1-14-2027--sports-ncaa-basketball/production/7630282?wsUser=717",
     "low": 32.0,
@@ -8723,7 +8807,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/tulsa-golden-hurricane-mens-basketball-tickets-reynolds-center-1-14-2027--sports-ncaa-basketball/production/7630517?wsUser=717",
     "low": 12.0,
@@ -8801,7 +8891,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPNU",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/uab-blazers-mens-basketball-tickets-bartow-arena-10-3-2026--sports-ncaa-basketball/production/7405202?wsUser=717",
     "low": 30.0,
@@ -8832,45 +8928,6 @@
    "detail": ""
   },
   {
-   "game_id": "401927666",
-   "date": "2027-01-17T17:00Z",
-   "name": "Tulane Green Wave at UTSA Roadrunners",
-   "short_name": "TULN @ UTSA",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": false,
-   "broadcasts": [],
-   "tickets": {
-    "url": "https://www.vividseats.com/utsa-roadrunners-mens-basketball-tickets-utsa-convocation-center-1-17-2027--sports-ncaa-basketball/production/7631954?wsUser=717",
-    "low": 35.0,
-    "since": "2026-11-18T23:10:13Z"
-   },
-   "venue": "UTSA Convocation Center",
-   "venue_city": "San Antonio",
-   "venue_state": "TX",
-   "home": {
-    "espn_id": "2636",
-    "key": "utsa",
-    "name": "UTSA Roadrunners",
-    "abbr": "UTSA",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2655",
-    "key": "tulane",
-    "name": "Tulane Green Wave",
-    "abbr": "TULN",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401927665",
    "date": "2027-01-17T18:00Z",
    "name": "Tulsa Golden Hurricane at South Florida Bulls",
@@ -8879,7 +8936,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/south-florida-bulls-mens-basketball-tickets-yuengling-center-10-5-2026--sports-ncaa-basketball/production/7581808?wsUser=717",
     "low": 19.0,
@@ -8918,7 +8981,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/temple-owls-mens-basketball-tickets-liacouras-center-1-17-2027--sports-ncaa-basketball/production/7631212?wsUser=717",
     "low": 39.0,
@@ -8949,6 +9018,51 @@
    "detail": ""
   },
   {
+   "game_id": "401927666",
+   "date": "2027-01-17T19:00Z",
+   "name": "Tulane Green Wave at UTSA Roadrunners",
+   "short_name": "TULN @ UTSA",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPNU",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
+   "tickets": {
+    "url": "https://www.vividseats.com/utsa-roadrunners-mens-basketball-tickets-utsa-convocation-center-1-17-2027--sports-ncaa-basketball/production/7631954?wsUser=717",
+    "low": 35.0,
+    "since": "2026-11-18T23:10:13Z"
+   },
+   "venue": "UTSA Convocation Center",
+   "venue_city": "San Antonio",
+   "venue_state": "TX",
+   "home": {
+    "espn_id": "2636",
+    "key": "utsa",
+    "name": "UTSA Roadrunners",
+    "abbr": "UTSA",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2655",
+    "key": "tulane",
+    "name": "Tulane Green Wave",
+    "abbr": "TULN",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
    "game_id": "401927661",
    "date": "2027-01-17T21:00Z",
    "name": "Charlotte 49ers at North Texas Mean Green",
@@ -8957,7 +9071,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN2",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/north-texas-mean-green-mens-basketball-tickets-super-pit-at-unt-coliseum-1-17-2027--sports-ncaa-basketball/production/7630854?wsUser=717",
     "low": 13.0,
@@ -8996,7 +9116,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/wichita-state-shockers-mens-basketball-tickets-charles-koch-arena-1-17-2027--sports-ncaa-basketball/production/7630256?wsUser=717",
     "low": 47.0,
@@ -9035,7 +9161,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN2",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/uab-blazers-mens-basketball-tickets-bartow-arena-10-2-2026--sports-ncaa-basketball/production/7405200?wsUser=717",
     "low": 38.0,
@@ -9074,7 +9206,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN2",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/florida-atlantic-owls-mens-basketball-tickets-eleanor-r-baldwin-arena-10-10-2026--sports-ncaa-basketball/production/7613240?wsUser=717",
     "low": 40.0,
@@ -9113,7 +9251,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/tulane-green-wave-mens-basketball-tickets-devlin-fieldhouse-1-20-2027--sports-ncaa-basketball/production/7631079?wsUser=717",
     "low": 13.0,
@@ -9152,7 +9296,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/north-texas-mean-green-mens-basketball-tickets-super-pit-at-unt-coliseum-1-20-2027--sports-ncaa-basketball/production/7630877?wsUser=717",
     "low": 18.0,
@@ -9191,7 +9341,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/rice-owls-mens-basketball-tickets-tudor-fieldhouse-1-20-2027--sports-ncaa-basketball/production/7631528?wsUser=717",
     "low": 29.0,
@@ -9230,7 +9386,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPNU",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/unc-charlotte-49ers-mens-basketball-tickets-halton-arena-1-20-2027--sports-ncaa-basketball/production/7630801?wsUser=717",
     "low": 26.0,
@@ -9269,7 +9431,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/tulane-green-wave-mens-basketball-tickets-devlin-fieldhouse-1-23-2027--sports-ncaa-basketball/production/7631085?wsUser=717",
     "low": 46.0,
@@ -9308,7 +9476,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/east-carolina-pirates-mens-basketball-tickets-williams-arena-at-minges-coliseum-1-23-2027--sports-ncaa-basketball/production/7631837?wsUser=717",
     "low": 31.0,
@@ -9386,7 +9560,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/utsa-roadrunners-mens-basketball-tickets-utsa-convocation-center-1-23-2027--sports-ncaa-basketball/production/7631957?wsUser=717",
     "low": 41.0,
@@ -9425,7 +9605,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/memphis-tigers-mens-basketball-tickets-fedexforum-1-23-2027--sports-ncaa-basketball/production/7630284?wsUser=717",
     "low": 24.0,
@@ -9503,7 +9689,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPNU",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/unc-charlotte-49ers-mens-basketball-tickets-halton-arena-1-26-2027--sports-ncaa-basketball/production/7630803?wsUser=717",
     "low": 22.0,
@@ -9542,7 +9734,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPNU",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/south-florida-bulls-mens-basketball-tickets-yuengling-center-10-8-2026--sports-ncaa-basketball/production/7581814?wsUser=717",
     "low": 15.0,
@@ -9581,7 +9779,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/temple-owls-mens-basketball-tickets-liacouras-center-1-28-2027--sports-ncaa-basketball/production/7631214?wsUser=717",
     "low": 34.0,
@@ -9659,7 +9863,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN2",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/wichita-state-shockers-mens-basketball-tickets-charles-koch-arena-1-28-2027--sports-ncaa-basketball/production/7630258?wsUser=717",
     "low": 50.0,
@@ -9698,7 +9908,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/utsa-roadrunners-mens-basketball-tickets-utsa-convocation-center-1-28-2027--sports-ncaa-basketball/production/7631961?wsUser=717",
     "low": 31.0,
@@ -9776,10 +9992,16 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPNU",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/florida-atlantic-owls-mens-basketball-tickets-eleanor-r-baldwin-arena-10-5-2026--sports-ncaa-basketball/production/7613230?wsUser=717",
-    "low": 73.0,
+    "low": 63.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Abessinio Court at Eleanor R. Baldwin Arena",
@@ -9815,7 +10037,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/wichita-state-shockers-mens-basketball-tickets-charles-koch-arena-1-31-2027--sports-ncaa-basketball/production/7630260?wsUser=717",
     "low": 47.0,
@@ -9854,7 +10082,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/uab-blazers-mens-basketball-tickets-bartow-arena-10-6-2026--sports-ncaa-basketball/production/7405220?wsUser=717",
     "low": 30.0,
@@ -9893,7 +10127,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPNU",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/east-carolina-pirates-mens-basketball-tickets-williams-arena-at-minges-coliseum-1-31-2027--sports-ncaa-basketball/production/7631855?wsUser=717",
     "low": 29.0,
@@ -9932,7 +10172,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/north-texas-mean-green-mens-basketball-tickets-super-pit-at-unt-coliseum-1-31-2027--sports-ncaa-basketball/production/7630911?wsUser=717",
     "low": 13.0,
@@ -10208,7 +10454,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/florida-atlantic-owls-mens-basketball-tickets-eleanor-r-baldwin-arena-10-2-2026--sports-ncaa-basketball/production/7613224?wsUser=717",
-    "low": 54.0,
+    "low": 48.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Abessinio Court at Eleanor R. Baldwin Arena",
@@ -11690,7 +11936,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/wichita-state-shockers-mens-basketball-tickets-charles-koch-arena-2-28-2027--sports-ncaa-basketball/production/7630266?wsUser=717",
-    "low": 59.0,
+    "low": 58.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Charles Koch Arena",
@@ -12119,7 +12365,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/florida-atlantic-owls-mens-basketball-tickets-eleanor-r-baldwin-arena-10-7-2026--sports-ncaa-basketball/production/7613234?wsUser=717",
-    "low": 51.0,
+    "low": 46.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Abessinio Court at Eleanor R. Baldwin Arena",
@@ -12263,6 +12509,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-05T17:35:36+00:00"
+ ]
 }
