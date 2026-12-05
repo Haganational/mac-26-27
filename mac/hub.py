@@ -784,6 +784,9 @@ def build(site_root: Path | None = None, base: str = SITE_BASE) -> Path:
         (site_root / "morning").mkdir(exist_ok=True)
         (site_root / "morning" / "index.html").write_text(env.get_template("morning.html").render(
             eds=eds, base=base, noindex=SITE_NOINDEX, morning=morning))
+        (site_root / "morning" / "welcome").mkdir(exist_ok=True)
+        (site_root / "morning" / "welcome" / "index.html").write_text(env.get_template("morning_welcome.html").render(
+            eds=eds, base=base, noindex=SITE_NOINDEX, morning=morning))
     return site_root / "index.html"
 
 
