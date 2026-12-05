@@ -5203,7 +5203,7 @@
     "key": null,
     "name": "Florida State Seminoles",
     "abbr": "FSU",
-    "score": null,
+    "score": 30,
     "winner": null
    },
    "away": {
@@ -5211,13 +5211,13 @@
     "key": "dayton",
     "name": "Dayton Flyers",
     "abbr": "DAY",
-    "score": null,
+    "score": 30,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "10:28 - 1st"
   },
   {
    "game_id": "401909538",
@@ -5248,7 +5248,7 @@
     "key": "rhode-island",
     "name": "Rhode Island Rams",
     "abbr": "URI",
-    "score": null,
+    "score": 20,
     "winner": null
    },
    "away": {
@@ -5256,13 +5256,13 @@
     "key": null,
     "name": "Providence Friars",
     "abbr": "PROV",
-    "score": null,
+    "score": 17,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "9:05 - 1st"
   },
   {
    "game_id": "401911265",
@@ -13052,5 +13052,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T03:08:43+00:00"
+ "live_at": "2026-12-05T17:31:44+00:00"
 }
