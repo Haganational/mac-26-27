@@ -1,0 +1,101 @@
+{
+ "key": "tulsa",
+ "stringer": "Dolores",
+ "filed": "2026-12-05",
+ "title": "Eighteen Hours in Greenwood",
+ "dek": "The district north of the tracks that burned in one night and one morning, and what the city still owes it.",
+ "style": {
+  "frame": "rule",
+  "ornament": "◆",
+  "stamp": "North of the Frisco tracks",
+  "accent": "#002d72"
+ },
+ "blocks": [
+  {
+   "form": "talk",
+   "title": "Talk of Greenwood Avenue",
+   "paras": [
+    "By early 1921 Tulsa had more than 100,000 people, about 10,000 of them Black, and most of those lived in the Greenwood District, which had two newspapers, several churches, a library branch and scores of Black-owned businesses.",
+    "Over eighteen hours on May 31 and June 1, 1921, white mobs burned it. More than 1,000 homes and businesses were destroyed. Credible estimates of the dead run from 50 to 300. The Oklahoma Historical Society says it is believed to be the single worst incident of racial violence in American history. Black defenders held off the mob along the Frisco tracks through the night and were outgunned by morning."
+   ],
+   "sources": [
+    "https://www.okhistory.org/publications/enc/entry?entry=TU013"
+   ]
+  },
+  {
+   "form": "cw",
+   "title": "Golden Hurricane conventional wisdom",
+   "items": [
+    {
+     "who": "Eric Konkol",
+     "arrow": "up",
+     "line": "Thirty wins last season, only the second 30-win team in program history, and a trip to the NIT finals.",
+     "src": "https://tulsahurricane.com/news/2026/6/8/mens-basketball-tulsa-announces-2026-27-roster-season-ticket-renewals-now-open"
+    },
+    {
+     "who": "Wichita State",
+     "arrow": "down",
+     "line": "Picked Tulsa as the guest to beat at its arena's dedication in December 2003, and did. Tulsa remembers.",
+     "src": "https://goshockers.com/sports/2015/4/29/Charles_Koch_Arena_Facility.aspx"
+    },
+    {
+     "who": "Tulsa commuters",
+     "arrow": "up",
+     "line": "19.7 minutes on average. In this conference, that is a luxury good.",
+     "src": "https://censusreporter.org/profiles/16000US4075000-tulsa-ok/"
+    },
+    {
+     "who": "Season tickets",
+     "arrow": "flat",
+     "line": "Renewals opened in June. A 30-win team should not need the reminder.",
+     "src": "https://tulsahurricane.com/news/2026/6/8/mens-basketball-tulsa-announces-2026-27-roster-season-ticket-renewals-now-open"
+    }
+   ]
+  },
+  {
+   "form": "list",
+   "title": "What Tulsa owes Greenwood, a short list",
+   "items": [
+    {
+     "text": "The names of the dead, as many as can still be found."
+    },
+    {
+     "text": "An honest number. The state's own historians put it somewhere between 50 and 300, and that range is the problem.",
+     "src": "https://www.okhistory.org/publications/enc/entry?entry=TU013"
+    },
+    {
+     "text": "Attention to the Frisco tracks, where the fight was, and to what was built on the ashes north of them.",
+     "src": "https://www.okhistory.org/publications/enc/entry?entry=TU013"
+    },
+    {
+     "text": "Something more than another anniversary. That part is up to the living, which includes everyone in the stands on a Saturday."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "No team colors in the talk block: set it in plain black on cream with a thin rule, so the rest of the page reads as aftermath.",
+  "A small Route 66 shield in the stamp position on game pages, kept off this one.",
+  "A line drawing of the Frisco railroad tracks running along the bottom edge of the page."
+ ],
+ "pitches": [
+  {
+   "beat": "social-justice",
+   "headline": "Greenwood and the university up the hill",
+   "pitch": "The University of Tulsa sits a few miles from Greenwood. What the university has done, or not, about the massacre in its curriculum, scholarships and land holdings, and what descendants say about it.",
+   "sources": [
+    "https://www.okhistory.org/publications/enc/entry?entry=TU013"
+   ],
+   "still_to_check": "TU's programs and statements on 1921; any university property in the historic district; interviews with descendant groups."
+  },
+  {
+   "beat": "local-sports",
+   "headline": "Thirty wins and empty seats?",
+   "pitch": "Tulsa won 30 games last season and reached the NIT finals. Did attendance at the Reynolds Center follow, and what does a 30-win team draw in a city of 400,000?",
+   "sources": [
+    "https://tulsahurricane.com/news/2026/6/8/mens-basketball-tulsa-announces-2026-27-roster-season-ticket-renewals-now-open"
+   ],
+   "still_to_check": "Home attendance by season from the Tulsa media guide or NCAA attendance reports."
+  }
+ ]
+}

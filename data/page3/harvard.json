@@ -1,0 +1,104 @@
+{
+ "key": "harvard",
+ "stringer": "Thaddeus",
+ "filed": "2026-12-05",
+ "title": "In the Matter of Cambridge v. New Haven",
+ "dek": "The Cambridge Dispatch enters its census figures into the record. Opposing counsel may examine them in Connecticut.",
+ "style": {
+  "frame": "rule",
+  "ornament": "◆",
+  "stamp": "Exhibits A through D",
+  "cols": 2,
+  "accent": "#a51c30"
+ },
+ "blocks": [
+  {
+   "form": "ledger",
+   "title": "The record",
+   "heads": [
+    "Exhibit",
+    "Argument"
+   ],
+   "items": [
+    {
+     "left": "Median value of a Cambridge home: $1,149,800.",
+     "right": "The defense notes that a dorm room comes with a meal plan and no closing costs.",
+     "src": "https://censusreporter.org/profiles/16000US2511000-cambridge-ma/"
+    },
+    {
+     "left": "Adults in Cambridge with a bachelor's degree: 81.6 percent.",
+     "right": "The remaining 18.4 percent are presumed to have left MIT to found something.",
+     "src": "https://censusreporter.org/profiles/16000US2511000-cambridge-ma/"
+    },
+    {
+     "left": "Median household income in Cambridge: $143,108.",
+     "right": "Which still does not buy a parking space in Harvard Square on a game night.",
+     "src": "https://censusreporter.org/profiles/16000US2511000-cambridge-ma/"
+    },
+    {
+     "left": "Harvard College, 2026-27: tuition $62,226, student services $4,272, health services $1,944.",
+     "right": "Total, $68,442. The court will take a check.",
+     "src": "https://registrar.fas.harvard.edu/tuition-and-fees"
+    }
+   ]
+  },
+  {
+   "form": "cw",
+   "title": "Closing arguments",
+   "items": [
+    {
+     "who": "Tommy Amaker",
+     "arrow": "up",
+     "line": "Opens his 20th season in Cambridge, home games again at Lavietes Pavilion.",
+     "src": "https://gocrimson.com/news/2026/8/21/mens-basketball-mens-basketball-reveals-2026-27-schedule.aspx"
+    },
+    {
+     "who": "Yale's bill",
+     "arrow": "down",
+     "line": "$72,500 in tuition and a $185 activity fee. Harvard's comparable charge is $4,243 lower, and Ms. Ashworth asks that it be read into the record.",
+     "src": "https://finaid.yale.edu/coa"
+    },
+    {
+     "who": "New Haven",
+     "arrow": "down",
+     "line": "Median household income $59,705, per the Census. The Dispatch rests.",
+     "src": "https://censusreporter.org/profiles/16000US0952000-new-haven-ct/"
+    },
+    {
+     "who": "Cambridge",
+     "arrow": "flat",
+     "line": "Median age 30.2. Old enough to know better, young enough to apply again.",
+     "src": "https://censusreporter.org/profiles/16000US2511000-cambridge-ma/"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A courtroom sketch: a judge in crimson robes, a bulldog in a tie on the witness stand, and a jury box of twelve people in identical Harvard sweatshirts.",
+   "caption": "\"Let the record show the witness has drooled on Exhibit B.\""
+  }
+ ],
+ "design_ideas": [
+  "Number every ledger row as a court exhibit with a small evidence tag, crimson string and all.",
+  "Set the cw block on legal-pad yellow with a red margin line, The Footnote's ivory showing at the edges.",
+  "Draw the cartoon in courtroom-sketch pastel, the only color on the page besides crimson."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "The smallest room in the Ivy",
+   "pitch": "Lavietes Pavilion opened in 1926 as an indoor track and batting cage across the river in Allston, and Harvard basketball moved in only in 1982. Why has a program with Amaker's record stayed in its oldest, tightest gym?",
+   "sources": [
+    "https://gocrimson.com/news/2026/8/21/mens-basketball-mens-basketball-reveals-2026-27-schedule.aspx"
+   ],
+   "still_to_check": "Seat count, the 2016-17 renovation and any arena plans, from Harvard athletics, Harvard Planning and the Crimson."
+  },
+  {
+   "beat": "community",
+   "headline": "Harvard in Allston, and Allston on Harvard",
+   "pitch": "Harvard's basketball gym sits in a neighborhood the university has been buying and building on for decades. A piece on what Allston residents have gained and lost, told from the sidewalk outside Lavietes.",
+   "sources": [],
+   "still_to_check": "Harvard's Allston land holdings, community benefits agreements and Boston Planning records."
+  }
+ ]
+}

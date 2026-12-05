@@ -1,0 +1,105 @@
+{
+ "key": "charleston",
+ "stringer": "Wren",
+ "filed": "2026-12-05",
+ "title": "Two Hundred Thousand Bricks, Laid for Company",
+ "dek": "A gracious house on the peninsula, a court named for the man who won 560, and one afternoon the city keeps.",
+ "style": {
+  "frame": "double",
+  "ornament": "❧",
+  "stamp": "Do come in. Wipe your feet.",
+  "cols": 1,
+  "accent": "#800000"
+ },
+ "blocks": [
+  {
+   "form": "index",
+   "title": "The house inventory",
+   "items": [
+    {
+     "label": "Bricks in TD Arena, by the college's count",
+     "value": "more than 200,000",
+     "src": "https://cofcsports.com/facilities/td-arena/1"
+    },
+    {
+     "label": "Tons of structural steel holding them up",
+     "value": "more than 1,900",
+     "src": "https://cofcsports.com/facilities/td-arena/1"
+    },
+    {
+     "label": "What the arena project cost",
+     "value": "about $45 million",
+     "src": "https://cofcsports.com/facilities/td-arena/1"
+    },
+    {
+     "label": "Seats for a Cougars game",
+     "value": "5,100",
+     "src": "https://cofcsports.com/facilities/td-arena/1"
+    },
+    {
+     "label": "Family restrooms on the concourse, which is how you know the hostess planned ahead",
+     "value": "4",
+     "src": "https://cofcsports.com/facilities/td-arena/1"
+    },
+    {
+     "label": "Career wins for John Kresse, the most in program history and the name on the court",
+     "value": "560",
+     "src": "https://cofcsports.com/facilities/td-arena/1"
+    },
+    {
+     "label": "NCAA tournament trips under Kresse, plus three NITs",
+     "value": "4",
+     "src": "https://cofcsports.com/facilities/td-arena/1"
+    },
+    {
+     "label": "Median value of a home in Charleston",
+     "value": "$600,300",
+     "src": "https://censusreporter.org/profiles/16000US4513330-charleston-sc/"
+    }
+   ]
+  },
+  {
+   "form": "quote",
+   "title": "Spoken at the College of Charleston, June 26, 2015, 2:49 p.m.",
+   "text": "For too long, we were blind to the pain that the Confederate flag stirred in too many of our citizens.",
+   "by": "President Barack Obama, delivering a eulogy at the College of Charleston",
+   "src": "https://obamawhitehouse.archives.gov/the-press-office/2015/06/26/remarks-president-eulogy-honorable-reverend-clementa-pinckney",
+   "note": "The college's guest that afternoon, in the arena this page counts by the brick."
+  }
+ ],
+ "design_ideas": [
+  "Set the index in two columns like a household silver inventory, with a fine double rule and maroon numerals.",
+  "A single brick drawn in pen as the ornament on the house inventory, the site's nameplate in miniature.",
+  "Give the quote a wide margin and no ornament at all; the page goes quiet there on purpose.",
+  "A small piazza railing along the foot of the page, in the Battery Brief's harbor-wall gray."
+ ],
+ "pitches": [
+  {
+   "beat": "social-justice",
+   "headline": "The eulogy in the gym",
+   "pitch": "A president delivered a eulogy on the college's campus on June 26, 2015, and called for the Confederate flag to come down at the State House. What that afternoon meant to the building and the students who worked it, eleven years later.",
+   "sources": [
+    "https://obamawhitehouse.archives.gov/the-press-office/2015/06/26/remarks-president-eulogy-honorable-reverend-clementa-pinckney"
+   ],
+   "still_to_check": "Confirm the venue as TD Arena from college records; who staffed the event; the college's own retrospective."
+  },
+  {
+   "beat": "community",
+   "headline": "Charleston County and 287(g)",
+   "pitch": "The county sheriff reinstated part of ICE's 287(g) program in March 2025. Who is held, how many, and what it means for the families of a city that sells hospitality.",
+   "sources": [
+    "https://www.live5news.com/video/2025/03/12/video-charleston-county-sheriffs-office-reinstates-portion-ices-287g-program/"
+   ],
+   "still_to_check": "The agreement model in force now and annual detainer counts from the sheriff's office."
+  },
+  {
+   "beat": "arena",
+   "headline": "Who paid for 200,000 bricks",
+   "pitch": "TD Arena cost about $45 million. Break down the bonds, the naming deal and what students pay in fees toward it each year.",
+   "sources": [
+    "https://cofcsports.com/facilities/td-arena/1"
+   ],
+   "still_to_check": "Bond documents and naming-rights terms from the college's board minutes."
+  }
+ ]
+}

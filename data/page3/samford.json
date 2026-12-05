@@ -1,0 +1,100 @@
+{
+ "key": "samford",
+ "stringer": "Cricket",
+ "filed": "2026-12-05",
+ "title": "Over the Mountain, Under Thirty",
+ "dek": "Homewood's yearbook, compiled by a staff still circling the block for a space.",
+ "style": {
+  "frame": "scallop",
+  "ornament": "✽",
+  "stamp": "Homewood Almanac, Class Notes",
+  "cols": 2,
+  "accent": "#002d72"
+ },
+ "blocks": [
+  {
+   "form": "superlatives",
+   "title": "Homewood superlatives",
+   "items": [
+    {
+     "award": "Most likely to get carded",
+     "who": "Homewood",
+     "line": "Median age 29.0. On paper the whole town is a junior.",
+     "src": "https://censusreporter.org/profiles/16000US0135800-homewood-al/"
+    },
+    {
+     "award": "Most likely to have read the assigned reading",
+     "who": "Homewood adults",
+     "line": "70.9 percent hold a bachelor's degree or more.",
+     "src": "https://censusreporter.org/profiles/16000US0135800-homewood-al/"
+    },
+    {
+     "award": "Best excuse for being late",
+     "who": "Homewood workers",
+     "line": "17.1 minutes on average, not counting the search for a parking spot.",
+     "src": "https://censusreporter.org/profiles/16000US0135800-homewood-al/"
+    },
+    {
+     "award": "Most likely to stay home",
+     "who": "The Samford Bulldogs",
+     "line": "Sixteen of 32 games at the Pete Hanna Center this season, Lennie Acuff's second.",
+     "src": "https://samfordsports.com/news/2026/8/10/samford-mens-basketball-sets-2026-27-schedule.aspx"
+    },
+    {
+     "award": "Best-kept lawn, assessed",
+     "who": "The Homewood house",
+     "line": "Median value $558,500.",
+     "src": "https://censusreporter.org/profiles/16000US0135800-homewood-al/"
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Homewood Almanac want ads",
+   "items": [
+    {
+     "head": "Wanted",
+     "text": "One parking space within a mile of the Pete Hanna Center on a Saturday. Will trade season tickets, a casserole dish and my firstborn's parallel-parking lessons."
+    },
+    {
+     "head": "Found",
+     "text": "A spot on Lakeshore Drive. It was gone by the time this ad went to press."
+    },
+    {
+     "head": "Lessons",
+     "text": "Brick appreciation, taught on the quad. Bring a sketchbook and an opinion about cupolas."
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A Samford fan in a blue sweater sits in a parked car on a Homewood side street, binoculars raised, watching a single empty space two blocks away. The arena glows in the distance.",
+   "caption": "\"Tip-off was at seven. I have chosen a longer game.\""
+  }
+ ],
+ "design_ideas": [
+  "A scalloped yearbook-page frame with a small Georgian cupola drawn at the top, in Samford navy and red.",
+  "A tiny P-in-a-circle parking sign as the ornament, crossed out on game days.",
+  "Set each superlative winner in a portrait oval with a mortarboard in the corner."
+ ],
+ "pitches": [
+  {
+   "beat": "community",
+   "headline": "Over the Mountain, and who is on the other side",
+   "pitch": "Homewood's median home is worth $558,500 and 70.9 percent of its adults hold degrees, a mountain away from Birmingham neighborhoods that look nothing like that. How Samford athletics, and the Bulldogs' summer camps, cross Red Mountain or don't.",
+   "sources": [
+    "https://censusreporter.org/profiles/16000US0135800-homewood-al/"
+   ],
+   "still_to_check": "Birmingham comparison figures from Census; Samford athletics community programs."
+  },
+  {
+   "beat": "architecture",
+   "headline": "Williamsburg in Alabama",
+   "pitch": "Samford built its Shades Valley campus in one Georgian Colonial style. Who chose it, what it cost and how the Pete Hanna Center was made to match.",
+   "sources": [
+    "https://www.samford.edu/departments/files/Financial_Services/FY-2027-Undergraduate-Tuition-and-Fees.pdf"
+   ],
+   "still_to_check": "That the campus was planned in a single Georgian Colonial style, plus campus design history and the Pete Hanna Center's architect, from Samford archives."
+  }
+ ]
+}

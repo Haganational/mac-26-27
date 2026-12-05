@@ -1,0 +1,598 @@
+{
+ "key": "wofford",
+ "stringer": "Cricket",
+ "filed": "2026-12-05",
+ "title": "Thirty-Seven Miles to Timmons",
+ "dek": "Two towns, one interstate and a difference of opinion about what a house is worth.",
+ "style": {
+  "frame": "postcard",
+  "ornament": "●",
+  "stamp": "Hub City, outbound",
+  "cols": 2,
+  "accent": "#886e4c"
+ },
+ "blocks": [
+  {
+   "form": "ledger",
+   "title": "Spartanburg and Greenville, side by side",
+   "heads": [
+    "Spartanburg",
+    "Greenville"
+   ],
+   "items": [
+    {
+     "left": "Median home: $203,700.",
+     "right": "Median home: $553,700.",
+     "src": "https://censusreporter.org/profiles/16000US4568290-spartanburg-sc"
+    },
+    {
+     "left": "Median household income: $51,964.",
+     "right": "Median household income: $81,573.",
+     "src": "https://censusreporter.org/profiles/16000US4568290-spartanburg-sc"
+    },
+    {
+     "left": "Population: 38,910.",
+     "right": "Population: 74,386.",
+     "src": "https://censusreporter.org/profiles/16000US4530850/"
+    },
+    {
+     "left": "Wofford tuition and fees: $60,580.",
+     "right": "Furman tuition and fees: $63,288.",
+     "src": "https://www.wofford.edu/administration/business-office/billing-tuition-and-fees"
+    },
+    {
+     "left": "Home games at the Richardson: 16 of 32.",
+     "right": "The view from the other end of I-85.",
+     "src": "https://woffordterriers.com/news/2026/8/6/mens-basketball-mens-basketball-releases-2026-27-schedule.aspx"
+    }
+   ],
+   "note": "Census 2024 estimates from each city's Census Reporter profile; Spartanburg's are five-year."
+  },
+  {
+   "form": "map",
+   "title": "Thirty-seven miles of rivalry",
+   "stops": [
+    {
+     "label": "Jerry Richardson Indoor Stadium",
+     "lat": 34.9632,
+     "lon": -81.9329
+    },
+    {
+     "label": "Timmons Arena",
+     "lat": 34.9181,
+     "lon": -82.4373
+    }
+   ],
+   "route": [
+    [
+     -81.9329,
+     34.9628
+    ],
+    [
+     -81.9337,
+     34.9637
+    ],
+    [
+     -81.9329,
+     34.9658
+    ],
+    [
+     -81.9335,
+     34.9666
+    ],
+    [
+     -81.9339,
+     34.9671
+    ],
+    [
+     -81.9337,
+     34.9677
+    ],
+    [
+     -81.9345,
+     34.9689
+    ],
+    [
+     -81.9401,
+     34.974
+    ],
+    [
+     -81.9426,
+     34.9754
+    ],
+    [
+     -81.95,
+     34.9792
+    ],
+    [
+     -81.9611,
+     34.9863
+    ],
+    [
+     -81.9659,
+     34.9899
+    ],
+    [
+     -81.9652,
+     34.9906
+    ],
+    [
+     -81.9648,
+     34.9901
+    ],
+    [
+     -81.9671,
+     34.9883
+    ],
+    [
+     -81.9733,
+     34.9836
+    ],
+    [
+     -81.9769,
+     34.9809
+    ],
+    [
+     -81.9856,
+     34.9744
+    ],
+    [
+     -81.9929,
+     34.972
+    ],
+    [
+     -82.0057,
+     34.9684
+    ],
+    [
+     -82.0169,
+     34.9653
+    ],
+    [
+     -82.0242,
+     34.9645
+    ],
+    [
+     -82.0332,
+     34.9648
+    ],
+    [
+     -82.0396,
+     34.9637
+    ],
+    [
+     -82.048,
+     34.9628
+    ],
+    [
+     -82.053,
+     34.9611
+    ],
+    [
+     -82.0577,
+     34.9592
+    ],
+    [
+     -82.066,
+     34.953
+    ],
+    [
+     -82.0675,
+     34.9517
+    ],
+    [
+     -82.07,
+     34.9486
+    ],
+    [
+     -82.0752,
+     34.9396
+    ],
+    [
+     -82.0779,
+     34.9353
+    ],
+    [
+     -82.082,
+     34.9315
+    ],
+    [
+     -82.0946,
+     34.9223
+    ],
+    [
+     -82.103,
+     34.9169
+    ],
+    [
+     -82.1143,
+     34.9097
+    ],
+    [
+     -82.1216,
+     34.905
+    ],
+    [
+     -82.1248,
+     34.9035
+    ],
+    [
+     -82.1285,
+     34.9024
+    ],
+    [
+     -82.1464,
+     34.8996
+    ],
+    [
+     -82.1495,
+     34.8988
+    ],
+    [
+     -82.1529,
+     34.8972
+    ],
+    [
+     -82.1611,
+     34.892
+    ],
+    [
+     -82.1642,
+     34.8908
+    ],
+    [
+     -82.1792,
+     34.8881
+    ],
+    [
+     -82.1945,
+     34.8852
+    ],
+    [
+     -82.209,
+     34.879
+    ],
+    [
+     -82.2274,
+     34.871
+    ],
+    [
+     -82.2336,
+     34.8685
+    ],
+    [
+     -82.25,
+     34.8625
+    ],
+    [
+     -82.2629,
+     34.8578
+    ],
+    [
+     -82.2743,
+     34.8536
+    ],
+    [
+     -82.2768,
+     34.8523
+    ],
+    [
+     -82.2786,
+     34.8505
+    ],
+    [
+     -82.2821,
+     34.8436
+    ],
+    [
+     -82.2891,
+     34.8383
+    ],
+    [
+     -82.2955,
+     34.8343
+    ],
+    [
+     -82.3005,
+     34.8346
+    ],
+    [
+     -82.3052,
+     34.8355
+    ],
+    [
+     -82.3132,
+     34.8392
+    ],
+    [
+     -82.3233,
+     34.8468
+    ],
+    [
+     -82.3313,
+     34.8529
+    ],
+    [
+     -82.3391,
+     34.8558
+    ],
+    [
+     -82.3485,
+     34.8585
+    ],
+    [
+     -82.3538,
+     34.8584
+    ],
+    [
+     -82.3559,
+     34.8595
+    ],
+    [
+     -82.3565,
+     34.8608
+    ],
+    [
+     -82.3571,
+     34.8631
+    ],
+    [
+     -82.3575,
+     34.8654
+    ],
+    [
+     -82.3578,
+     34.8666
+    ],
+    [
+     -82.358,
+     34.8678
+    ],
+    [
+     -82.3585,
+     34.8701
+    ],
+    [
+     -82.3589,
+     34.8719
+    ],
+    [
+     -82.3594,
+     34.8753
+    ],
+    [
+     -82.3594,
+     34.878
+    ],
+    [
+     -82.3607,
+     34.8783
+    ],
+    [
+     -82.3618,
+     34.8783
+    ],
+    [
+     -82.3634,
+     34.8797
+    ],
+    [
+     -82.3652,
+     34.8814
+    ],
+    [
+     -82.368,
+     34.884
+    ],
+    [
+     -82.3713,
+     34.8871
+    ],
+    [
+     -82.3724,
+     34.8879
+    ],
+    [
+     -82.3749,
+     34.8896
+    ],
+    [
+     -82.3767,
+     34.8906
+    ],
+    [
+     -82.3785,
+     34.8909
+    ],
+    [
+     -82.3805,
+     34.8904
+    ],
+    [
+     -82.384,
+     34.8891
+    ],
+    [
+     -82.3875,
+     34.8878
+    ],
+    [
+     -82.3905,
+     34.8869
+    ],
+    [
+     -82.3926,
+     34.8867
+    ],
+    [
+     -82.3941,
+     34.8869
+    ],
+    [
+     -82.3964,
+     34.8876
+    ],
+    [
+     -82.3981,
+     34.8885
+    ],
+    [
+     -82.4005,
+     34.8898
+    ],
+    [
+     -82.4033,
+     34.8913
+    ],
+    [
+     -82.4046,
+     34.8911
+    ],
+    [
+     -82.406,
+     34.8906
+    ],
+    [
+     -82.4066,
+     34.8915
+    ],
+    [
+     -82.408,
+     34.8931
+    ],
+    [
+     -82.4105,
+     34.8955
+    ],
+    [
+     -82.4134,
+     34.8985
+    ],
+    [
+     -82.4152,
+     34.9002
+    ],
+    [
+     -82.4164,
+     34.9014
+    ],
+    [
+     -82.4177,
+     34.9027
+    ],
+    [
+     -82.4201,
+     34.9051
+    ],
+    [
+     -82.4237,
+     34.9087
+    ],
+    [
+     -82.4254,
+     34.9104
+    ],
+    [
+     -82.4267,
+     34.9114
+    ],
+    [
+     -82.4274,
+     34.9118
+    ],
+    [
+     -82.4287,
+     34.9123
+    ],
+    [
+     -82.4297,
+     34.9131
+    ],
+    [
+     -82.4321,
+     34.9137
+    ],
+    [
+     -82.4362,
+     34.915
+    ],
+    [
+     -82.4384,
+     34.9168
+    ],
+    [
+     -82.438,
+     34.9182
+    ],
+    [
+     -82.4377,
+     34.9187
+    ],
+    [
+     -82.4366,
+     34.9194
+    ],
+    [
+     -82.4367,
+     34.919
+    ],
+    [
+     -82.4371,
+     34.9187
+    ],
+    [
+     -82.437,
+     34.9183
+    ]
+   ],
+   "miles": 37.1,
+   "minutes": 57,
+   "src": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=34.9632234%2C-81.9329384%3B34.9180581%2C-82.4373229",
+   "caption": "Jerry Richardson Indoor Stadium to Timmons Arena, one way"
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Spartanburg Courant want ads",
+   "items": [
+    {
+     "head": "Rideshare",
+     "text": "Spartanburg to Greenville, game nights. Driver plays one album, loudly, both ways, and you will not choose it."
+    },
+    {
+     "head": "For sale",
+     "text": "Three-bedroom bungalow near campus, priced in Spartanburg dollars. Greenville buyers, please hold your laughter until after the showing."
+    },
+    {
+     "head": "Wanted",
+     "text": "One win at Timmons Arena. Will settle for a moral victory and a clean drive home on the interstate."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "A vintage I-85 shield as the ornament over the map, with the exit numbers in Wofford old gold.",
+  "Print the ledger like a two-column real estate listing, each town's median house drawn in pencil above its figures.",
+  "A spoked railroad wheel watermark behind the page, for the Hub City."
+ ],
+ "pitches": [
+  {
+   "beat": "anti-corruption",
+   "headline": "The name on the building",
+   "pitch": "Wofford's arena carries the name of Jerry Richardson, the Panthers founder who agreed to sell the team in 2017 amid a workplace misconduct investigation. What Wofford has said about the name since, and whether the college has revisited it.",
+   "sources": [
+    "https://woffordterriers.com/news/2026/8/6/mens-basketball-mens-basketball-releases-2026-27-schedule.aspx"
+   ],
+   "still_to_check": "NFL findings and fine from league statements and contemporary reporting; any Wofford trustee statement on the naming."
+  },
+  {
+   "beat": "community",
+   "headline": "Thirty-seven miles, $350,000",
+   "pitch": "The median Greenville home is worth $350,000 more than the median Spartanburg home, a short drive apart. What the gap does to who lives where, and whether Wofford and Furman draw their crowds from the same people.",
+   "sources": [
+    "https://censusreporter.org/profiles/16000US4568290-spartanburg-sc",
+    "https://censusreporter.org/profiles/16000US4530850/"
+   ],
+   "still_to_check": "County-level housing data and season ticket holder geography from both athletic departments."
+  }
+ ]
+}

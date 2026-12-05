@@ -1,0 +1,115 @@
+{
+ "key": "north-dakota-state",
+ "stringer": "Penny Lane",
+ "filed": "2026-12-05",
+ "title": "Nine-Time Defending, Says the Dome",
+ "dek": "A football town keeps a basketball team, and the basketball team keeps winning anyway.",
+ "style": {
+  "frame": "box",
+  "ornament": "▲",
+  "stamp": "Kickoff not included",
+  "accent": "#0A5640"
+ },
+ "blocks": [
+  {
+   "form": "quote",
+   "title": "How the dome introduces itself",
+   "text": "...the nine-time defending National Champions of the NCAA Division I Football Championship Subdivision.",
+   "by": "The Fargodome's About Us page, read Dec. 5, 2026",
+   "src": "https://www.fargodome.com/about-us",
+   "note": "Basketball comes up one sentence later, at 7,000 seats."
+  },
+  {
+   "form": "bars",
+   "title": "Who fits in the Fargodome",
+   "note": "Seats by event, against the population of Fargo.",
+   "items": [
+    {
+     "label": "Concerts and family shows, at most",
+     "value": 21500,
+     "show": "21,500",
+     "src": "https://www.fargodome.com/about-us"
+    },
+    {
+     "label": "Football",
+     "value": 18500,
+     "show": "18,500",
+     "src": "https://www.fargodome.com/about-us"
+    },
+    {
+     "label": "Basketball",
+     "value": 7000,
+     "show": "7,000",
+     "src": "https://www.fargodome.com/about-us"
+    }
+   ]
+  },
+  {
+   "form": "cw",
+   "title": "Conventional wisdom, Cass County edition",
+   "items": [
+    {
+     "who": "David Richman",
+     "arrow": "up",
+     "line": "238 wins, second-most in men's program history, and a five-year extension through 2030-31.",
+     "src": "https://www.valleynewslive.com/2026/06/26/ndsu-basketball-coaches-david-richman-jory-collins-ink-contract-extensions-stay-fargo/"
+    },
+    {
+     "who": "Jory Collins",
+     "arrow": "up",
+     "line": "29-5 with a 23-game winning streak, and the same extension. The women's side is doing fine too.",
+     "src": "https://www.valleynewslive.com/2026/06/26/ndsu-basketball-coaches-david-richman-jory-collins-ink-contract-extensions-stay-fargo/"
+    },
+    {
+     "who": "The Fargodome",
+     "arrow": "flat",
+     "line": "Opened Dec. 2, 1992, with 115,000 square feet of exhibit space for when nobody is tackling anybody.",
+     "src": "https://www.fargodome.com/about-us"
+    },
+    {
+     "who": "Fargo's football share",
+     "arrow": "up",
+     "line": "A full football house is about 13 percent of the city's 138,059 people.",
+     "src": "https://censusreporter.org/profiles/16000US3825700-fargo-nd/"
+    },
+    {
+     "who": "The Fargo commute",
+     "arrow": "up",
+     "line": "15.5 minutes on average, which is how long it takes to explain the trophy case.",
+     "src": "https://censusreporter.org/profiles/16000US3825700-fargo-nd/"
+    },
+    {
+     "who": "Grand Forks",
+     "arrow": "down",
+     "line": "Up I-29 and still asking about the hockey."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Draw the bars as yard lines on green turf, with the basketball bar stopping short at the 7,000 mark like a punt that died.",
+  "Set the dome quote inside a gold trophy-case outline, with one empty shelf labeled 'basketball, pending'.",
+  "A tiny bison silhouette standing on the top bar, in Bison green on the Prairie Press ivory stock."
+ ],
+ "pitches": [
+  {
+   "beat": "local-sports",
+   "headline": "Basketball's quiet run in a football town",
+   "pitch": "Richman has 238 wins and Collins went 29-5 with a 23-game streak, both extended through 2030-31. A piece on how two winning basketball programs live in the shadow of the dome.",
+   "sources": [
+    "https://www.valleynewslive.com/2026/06/26/ndsu-basketball-coaches-david-richman-jory-collins-ink-contract-extensions-stay-fargo/"
+   ],
+   "still_to_check": "Contract terms (salary, buyouts) by open records request to NDSU."
+  },
+  {
+   "beat": "arena",
+   "headline": "Who keeps the dome's website",
+   "pitch": "The Fargodome still introduces itself with the line about nine-time defending champions. A light look at the building's 1992 opening, its city ownership and how a football title count becomes a civic mission statement.",
+   "sources": [
+    "https://www.fargodome.com/about-us",
+    "https://fargond.gov/city-government/departments/fargodome"
+   ],
+   "still_to_check": "Construction cost and funding, from Fargo city records and the Fargo Dome Authority."
+  }
+ ]
+}

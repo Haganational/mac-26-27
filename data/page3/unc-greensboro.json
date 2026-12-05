@@ -1,0 +1,124 @@
+{
+ "key": "unc-greensboro",
+ "stringer": "Cricket",
+ "filed": "2026-12-05",
+ "title": "The Greensboro Count",
+ "dek": "A city of 307,372, a coach in his first winter and a gym with a new name.",
+ "style": {
+  "frame": "tape",
+  "ornament": "▲",
+  "stamp": "Spartan count, first winter",
+  "cols": 2,
+  "accent": "#0f2044"
+ },
+ "blocks": [
+  {
+   "form": "index",
+   "title": "By the cell",
+   "items": [
+    {
+     "label": "People in Greensboro, 2024 estimate",
+     "value": "307,372",
+     "src": "https://censusreporter.org/profiles/16000US3728000-greensboro-nc/"
+    },
+    {
+     "label": "Residents born outside the United States",
+     "value": "14.0 percent",
+     "src": "https://censusreporter.org/profiles/16000US3728000-greensboro-nc/"
+    },
+    {
+     "label": "Veterans living in the city",
+     "value": "10,010",
+     "src": "https://censusreporter.org/profiles/16000US3728000-greensboro-nc/"
+    },
+    {
+     "label": "Median age",
+     "value": "34.9",
+     "src": "https://censusreporter.org/profiles/16000US3728000-greensboro-nc/"
+    },
+    {
+     "label": "Average minutes to work",
+     "value": "21.9",
+     "src": "https://censusreporter.org/profiles/16000US3728000-greensboro-nc/"
+    },
+    {
+     "label": "Full-time semester for a North Carolinian at UNCG, fees included, pending the General Assembly",
+     "value": "$3,932",
+     "src": "https://spartancentral.uncg.edu/wp-content/uploads/2026/06/2026-27-Undergraduate-Main-Campus.pdf"
+    },
+    {
+     "label": "Same semester for a student from out of state",
+     "value": "$12,673.50",
+     "src": "https://spartancentral.uncg.edu/wp-content/uploads/2026/06/2026-27-Undergraduate-Main-Campus.pdf"
+    },
+    {
+     "label": "Seasons Jerod Haase has coached the Spartans before this one",
+     "value": "0",
+     "src": "https://uncgspartans.com/news/2026/8/14/mens-basketball-mens-basketball-announces-2026-27-schedule.aspx"
+    }
+   ]
+  },
+  {
+   "form": "cw",
+   "title": "Conventional wisdom",
+   "items": [
+    {
+     "who": "Jerod Haase",
+     "arrow": "up",
+     "line": "First season, and he says he wants Bodford Arena to be an elite home court. The building has been told.",
+     "src": "https://uncgspartans.com/news/2026/8/14/mens-basketball-mens-basketball-announces-2026-27-schedule.aspx"
+    },
+    {
+     "who": "The in-state rate",
+     "arrow": "up",
+     "line": "Under four thousand a semester for a North Carolinian, if the legislature signs off. A number worth framing in the dorm room.",
+     "src": "https://spartancentral.uncg.edu/wp-content/uploads/2026/06/2026-27-Undergraduate-Main-Campus.pdf"
+    },
+    {
+     "who": "The out-of-state rate",
+     "arrow": "down",
+     "line": "More than three times as much. Virginia kids are advised to find a cousin in Guilford County.",
+     "src": "https://spartancentral.uncg.edu/wp-content/uploads/2026/06/2026-27-Undergraduate-Main-Campus.pdf"
+    },
+    {
+     "who": "Guilford County cousins",
+     "arrow": "up",
+     "line": "Suddenly in demand among families in Virginia."
+    },
+    {
+     "who": "Cullowhee",
+     "arrow": "down",
+     "line": "Beautiful in October. Less so from the visitors' bench."
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A UNCG Spartan in a tall crested helmet sits in the front row of a small, packed gym. Behind him, an entire row of fans leans left, then right, trying to see around the crest.",
+   "caption": "\"Elite home court advantage, as requested.\""
+  }
+ ],
+ "design_ideas": [
+  "A Greek key border in navy and gold around the index, for the Spartans.",
+  "Masking-tape corners holding each block to the page, as if pinned to a dorm wall in the old Woman's College buildings.",
+  "A tiny lunch-counter stool as the ornament during February, Black History Month."
+ ],
+ "pitches": [
+  {
+   "beat": "social-justice",
+   "headline": "Four stools, a mile from campus",
+   "pitch": "The 1960 Woolworth's sit-in began downtown, close to UNCG, and the building is now the International Civil Rights Center and Museum. What role students at the then-Woman's College played, and how today's Spartans engage with that history.",
+   "sources": [],
+   "still_to_check": "Woman's College student participation from UNCG University Archives and the museum; distance and dates from primary records."
+  },
+  {
+   "beat": "arena",
+   "headline": "A new name on an old gym",
+   "pitch": "UNCG renamed its campus gym Bodford Arena in 2025 after a family gift, and the new coach wants it to be a fortress. What the gift paid for and whether the Spartans will play more games on campus than at the Greensboro Coliseum.",
+   "sources": [
+    "https://uncgspartans.com/news/2026/8/14/mens-basketball-mens-basketball-announces-2026-27-schedule.aspx"
+   ],
+   "still_to_check": "Gift amount and terms from the UNCG release and board minutes; home schedule split by venue."
+  }
+ ]
+}

@@ -1,0 +1,618 @@
+{
+ "key": "penn",
+ "stringer": "Thaddeus",
+ "filed": "2026-12-05",
+ "title": "A Roof the Greeks Forgot",
+ "dek": "Penn basketball has played under the Palestra's roof since New Year's Day 1927. The building turns 100 in 27 days.",
+ "style": {
+  "frame": "box",
+  "ornament": "§",
+  "stamp": "Open for play since Jan. 1, 1927",
+  "cols": 2,
+  "accent": "#990000"
+ },
+ "blocks": [
+  {
+   "form": "quote",
+   "title": "On the naming of the Palestra",
+   "text": "We put a roof on our Palestra – the Greeks left theirs open to the weather.",
+   "by": "Ralph Morgan, Penn's undergraduate manager of basketball in 1905, recounting how the building came about",
+   "src": "https://pennathletics.com/sports/2017/1/13/_131485202877903639.aspx",
+   "note": "A professor of Greek supplied the name, from the palaestra, an enclosure for athletes. Coliseum and Arena were considered and dismissed."
+  },
+  {
+   "form": "timeline",
+   "title": "How Penn basketball got a cathedral",
+   "items": [
+    {
+     "year": "1905",
+     "text": "Weightman Hall becomes Penn's first basketball home. Movable stands, added about a year later, hold some 2,000.",
+     "src": "https://pennathletics.com/sports/2017/1/13/_131485202877903639.aspx"
+    },
+    {
+     "year": "1920",
+     "text": "A four-overtime game with Princeton. The ticket office turns away more people than Weightman Hall can seat.",
+     "src": "https://pennathletics.com/sports/2017/1/13/_131485202877903639.aspx"
+    },
+    {
+     "year": "1925",
+     "text": "Sydney E. Hutchinson backs a plan for a bigger building, a few years after the athletic council turned one down.",
+     "src": "https://pennathletics.com/sports/2017/1/13/_131485202877903639.aspx"
+    },
+    {
+     "year": "Jan. 1, 1927",
+     "text": "The Palestra opens for play, planned for 10,000 seats. About half are permanent; the rest roll under the stands to free two more practice courts.",
+     "src": "https://pennathletics.com/sports/2017/1/13/_131485202877903639.aspx"
+    },
+    {
+     "year": "Jan. 5, 2026",
+     "text": "Princeton comes back from 13 down and leads the series for the first time, 126-125 by February. The Daily Pennsylvanian calls it the third-oldest rivalry in the sport.",
+     "src": "https://www.thedp.com/article/2026/02/penn-princeton-mens-basketball-rivalry-ivy-league-college-sports"
+    },
+    {
+     "year": "March 12-13, 2027",
+     "text": "The Ivy League Tournament returns to the Palestra for the building's 100th anniversary.",
+     "src": "https://pennathletics.com/news/2026/8/4/mens-basketball-announces-ivy-league-slate-ahead-of-palestras-100th-anniversary.aspx"
+    }
+   ]
+  },
+  {
+   "form": "map",
+   "title": "The rivalry, by road",
+   "stops": [
+    {
+     "label": "The Palestra",
+     "lat": 39.9508,
+     "lon": -75.1898
+    },
+    {
+     "label": "Jadwin Gym",
+     "lat": 40.3437,
+     "lon": -74.6525
+    }
+   ],
+   "route": [
+    [
+     -75.1896,
+     39.9508
+    ],
+    [
+     -75.188,
+     39.9517
+    ],
+    [
+     -75.186,
+     39.9536
+    ],
+    [
+     -75.1819,
+     39.9531
+    ],
+    [
+     -75.1808,
+     39.9555
+    ],
+    [
+     -75.1802,
+     39.9569
+    ],
+    [
+     -75.1801,
+     39.9576
+    ],
+    [
+     -75.1802,
+     39.9585
+    ],
+    [
+     -75.1807,
+     39.9597
+    ],
+    [
+     -75.1803,
+     39.96
+    ],
+    [
+     -75.1732,
+     39.9592
+    ],
+    [
+     -75.1655,
+     39.9582
+    ],
+    [
+     -75.1549,
+     39.9569
+    ],
+    [
+     -75.1532,
+     39.9568
+    ],
+    [
+     -75.1501,
+     39.9576
+    ],
+    [
+     -75.1484,
+     39.9576
+    ],
+    [
+     -75.1431,
+     39.9567
+    ],
+    [
+     -75.1412,
+     39.9569
+    ],
+    [
+     -75.1403,
+     39.9581
+    ],
+    [
+     -75.1401,
+     39.9607
+    ],
+    [
+     -75.1392,
+     39.9626
+    ],
+    [
+     -75.1375,
+     39.9647
+    ],
+    [
+     -75.1356,
+     39.9662
+    ],
+    [
+     -75.1328,
+     39.9672
+    ],
+    [
+     -75.1271,
+     39.9689
+    ],
+    [
+     -75.1222,
+     39.9721
+    ],
+    [
+     -75.1106,
+     39.9781
+    ],
+    [
+     -75.108,
+     39.9792
+    ],
+    [
+     -75.1042,
+     39.9804
+    ],
+    [
+     -75.095,
+     39.9847
+    ],
+    [
+     -75.0889,
+     39.988
+    ],
+    [
+     -75.0869,
+     39.9901
+    ],
+    [
+     -75.0796,
+     40.0006
+    ],
+    [
+     -75.0741,
+     40.0065
+    ],
+    [
+     -75.0644,
+     40.0099
+    ],
+    [
+     -75.0529,
+     40.0156
+    ],
+    [
+     -75.0433,
+     40.0203
+    ],
+    [
+     -75.035,
+     40.0231
+    ],
+    [
+     -75.0284,
+     40.0254
+    ],
+    [
+     -75.0225,
+     40.0292
+    ],
+    [
+     -75.02,
+     40.0336
+    ],
+    [
+     -75.0172,
+     40.0355
+    ],
+    [
+     -75.0062,
+     40.0399
+    ],
+    [
+     -75.002,
+     40.045
+    ],
+    [
+     -74.9976,
+     40.0487
+    ],
+    [
+     -74.9882,
+     40.0518
+    ],
+    [
+     -74.9822,
+     40.0576
+    ],
+    [
+     -74.977,
+     40.0608
+    ],
+    [
+     -74.9685,
+     40.0648
+    ],
+    [
+     -74.9655,
+     40.0668
+    ],
+    [
+     -74.9625,
+     40.0692
+    ],
+    [
+     -74.9597,
+     40.0706
+    ],
+    [
+     -74.9558,
+     40.0715
+    ],
+    [
+     -74.9521,
+     40.0727
+    ],
+    [
+     -74.9475,
+     40.075
+    ],
+    [
+     -74.934,
+     40.0838
+    ],
+    [
+     -74.926,
+     40.0883
+    ],
+    [
+     -74.9203,
+     40.0921
+    ],
+    [
+     -74.9163,
+     40.0962
+    ],
+    [
+     -74.907,
+     40.1026
+    ],
+    [
+     -74.9043,
+     40.1037
+    ],
+    [
+     -74.8967,
+     40.1059
+    ],
+    [
+     -74.8932,
+     40.1082
+    ],
+    [
+     -74.891,
+     40.111
+    ],
+    [
+     -74.8885,
+     40.1168
+    ],
+    [
+     -74.8879,
+     40.1217
+    ],
+    [
+     -74.8883,
+     40.1254
+    ],
+    [
+     -74.8903,
+     40.1307
+    ],
+    [
+     -74.8995,
+     40.1548
+    ],
+    [
+     -74.9003,
+     40.1617
+    ],
+    [
+     -74.8992,
+     40.1689
+    ],
+    [
+     -74.894,
+     40.1812
+    ],
+    [
+     -74.8909,
+     40.184
+    ],
+    [
+     -74.8836,
+     40.1884
+    ],
+    [
+     -74.8804,
+     40.1913
+    ],
+    [
+     -74.8785,
+     40.1916
+    ],
+    [
+     -74.8768,
+     40.1929
+    ],
+    [
+     -74.8455,
+     40.1938
+    ],
+    [
+     -74.8316,
+     40.1954
+    ],
+    [
+     -74.8258,
+     40.1946
+    ],
+    [
+     -74.8214,
+     40.194
+    ],
+    [
+     -74.8176,
+     40.1943
+    ],
+    [
+     -74.8029,
+     40.1967
+    ],
+    [
+     -74.7918,
+     40.1975
+    ],
+    [
+     -74.7886,
+     40.1983
+    ],
+    [
+     -74.7795,
+     40.2023
+    ],
+    [
+     -74.7766,
+     40.2048
+    ],
+    [
+     -74.7735,
+     40.2063
+    ],
+    [
+     -74.7704,
+     40.2077
+    ],
+    [
+     -74.7639,
+     40.211
+    ],
+    [
+     -74.7599,
+     40.2139
+    ],
+    [
+     -74.7575,
+     40.2164
+    ],
+    [
+     -74.7577,
+     40.2193
+    ],
+    [
+     -74.759,
+     40.2254
+    ],
+    [
+     -74.7579,
+     40.2276
+    ],
+    [
+     -74.7501,
+     40.2329
+    ],
+    [
+     -74.7442,
+     40.237
+    ],
+    [
+     -74.7408,
+     40.2391
+    ],
+    [
+     -74.7388,
+     40.2403
+    ],
+    [
+     -74.7347,
+     40.244
+    ],
+    [
+     -74.7285,
+     40.2478
+    ],
+    [
+     -74.7227,
+     40.2516
+    ],
+    [
+     -74.7201,
+     40.2539
+    ],
+    [
+     -74.7154,
+     40.2636
+    ],
+    [
+     -74.715,
+     40.2672
+    ],
+    [
+     -74.7102,
+     40.2717
+    ],
+    [
+     -74.7055,
+     40.2756
+    ],
+    [
+     -74.6988,
+     40.2811
+    ],
+    [
+     -74.6886,
+     40.2895
+    ],
+    [
+     -74.6832,
+     40.294
+    ],
+    [
+     -74.677,
+     40.2991
+    ],
+    [
+     -74.6707,
+     40.3043
+    ],
+    [
+     -74.6565,
+     40.3161
+    ],
+    [
+     -74.6474,
+     40.3237
+    ],
+    [
+     -74.638,
+     40.3312
+    ],
+    [
+     -74.638,
+     40.3317
+    ],
+    [
+     -74.6474,
+     40.3388
+    ],
+    [
+     -74.651,
+     40.3425
+    ],
+    [
+     -74.6518,
+     40.3426
+    ],
+    [
+     -74.6523,
+     40.3438
+    ]
+   ],
+   "miles": 45.6,
+   "minutes": 68,
+   "src": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=39.9508%2C-75.1898%3B40.3437%2C-74.6525",
+   "caption": "The Palestra to Jadwin Gym, one way, as the public router draws it. Allow extra time in February."
+  },
+  {
+   "form": "classifieds",
+   "title": "From the University City Spectator want ads",
+   "items": [
+    {
+     "head": "Wanted",
+     "text": "One hundred candles and a fire marshal with a sense of occasion. Cake served at halftime, never before."
+    },
+    {
+     "head": "Tutoring",
+     "text": "Classical Greek for freshmen who ask why the building is spelled like that. One session. It is mostly about the roof."
+    },
+    {
+     "head": "Rideshare",
+     "text": "University City to Mercer County and back. Driver plays the band's greatest hits and will not discuss the series."
+    },
+    {
+     "head": "Lost",
+     "text": "Our footing in a very old argument, last seen somewhere up the road. Finder may keep it until February."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Dress the box frame as a centennial program: a Greek-key border in Penn red and blue, with a small countdown to Jan. 1, 2027 in the stamp corner.",
+  "Run the timeline down a drawn cross-section of the Palestra roof truss, each date pinned to a beam.",
+  "In The Footnote's manner, hang a dagger on the word 'roof' in the quote and set the palaestra note as a true footnote below the rule.",
+  "On Jan. 1, 2027 swap the stamp to 'One hundred years indoors'."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "The Palestra at 100: who paid, and who was turned away",
+   "pitch": "Penn's own history, written by its 1905 basketball manager, traces the building from Weightman Hall's overflow crowds to a donor's backing in 1925. A centennial piece on how a private university built the sport's most public room, and who gets in now.",
+   "sources": [
+    "https://pennathletics.com/sports/2017/1/13/_131485202877903639.aspx",
+    "https://pennathletics.com/news/2026/8/4/mens-basketball-announces-ivy-league-slate-ahead-of-palestras-100th-anniversary.aspx"
+   ],
+   "still_to_check": "Construction cost and donor terms from the University Archives; Penn's centennial plans and the 1927 Society giving program."
+  },
+  {
+   "beat": "social-justice",
+   "headline": "Black Bottom and the making of University City",
+   "pitch": "The neighborhood around Penn was renamed in the 1950s and much of the Black Bottom was cleared in the 1960s. Former residents and their children still hold reunions. The Palestra's centennial is the right moment to ask what the campus's growth cost its neighbors.",
+   "sources": [],
+   "still_to_check": "Everything from primary sources: Penn Archives, Philadelphia Redevelopment Authority records, Inquirer and Tribune coverage, oral histories."
+  },
+  {
+   "beat": "local-sports",
+   "headline": "Four overtimes in Weightman Hall, 1920",
+   "pitch": "The Princeton game that turned more people away than the gym could hold is why the Palestra exists. Rebuild the night from the Daily Pennsylvanian's archive.",
+   "sources": [
+    "https://pennathletics.com/sports/2017/1/13/_131485202877903639.aspx"
+   ],
+   "still_to_check": "Date, score and attendance from DP and Princetonian archives."
+  }
+ ]
+}

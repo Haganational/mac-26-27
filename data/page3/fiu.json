@@ -1,0 +1,89 @@
+{
+ "key": "fiu",
+ "stringer": "Moose",
+ "filed": "2026-12-05",
+ "title": "Two Hats on Eighth Street",
+ "dek": "A campus police department in Miami picks up a second employer, and the students notice.",
+ "style": {
+  "frame": "rule",
+  "ornament": "●",
+  "stamp": "Filed from the Tamiami Register",
+  "cols": 1,
+  "accent": "#081e3f"
+ },
+ "blocks": [
+  {
+   "form": "talk",
+   "title": "Talk of the campus",
+   "paras": [
+    "On Monday, June 2, 2025, students and faculty gathered on campus before an FIU Board of Trustees meeting to protest the police department's partnership with ICE. Under the 287(g) program, FIU officers can be trained and authorized to act as immigration agents on campus. The trustees then unanimously chose the interim president, Jeanette Nuñez, a former lieutenant governor, as the university's seventh. \"We have a responsibility to follow the law,\" she said.",
+    "Miami counts 487,006 people, and 56.9 percent of them were born in another country. Our film follows the students who kept showing up."
+   ],
+   "sources": [
+    "https://www.cbsnews.com/miami/news/fiu-students-faculty-protest-schools-partnership-with-ice",
+    "https://censusreporter.org/profiles/16000US1245000-miami-fl/"
+   ],
+   "link": {
+    "text": "Watch The Badge on Campus (Part II), our film on FIU police, ICE and the students who pushed back",
+    "url": "https://youtu.be/P5lvhlSbBcw"
+   }
+  },
+  {
+   "form": "ledger",
+   "title": "One morning, two accounts",
+   "heads": [
+    "Said at the podium",
+    "Said outside"
+   ],
+   "items": [
+    {
+     "left": "Police Chief Alexander Casas says the partnership will help keep students safe.",
+     "right": "Students say it will lead to more questioning of students.",
+     "src": "https://www.cbsnews.com/miami/news/fiu-students-faculty-protest-schools-partnership-with-ice"
+    },
+    {
+     "left": "Nuñez on the chief: \"He's done a phenomenal job of engaging with the community.\"",
+     "right": "The community was engaged, outside, before the trustees sat down.",
+     "src": "https://www.cbsnews.com/miami/news/fiu-students-faculty-protest-schools-partnership-with-ice"
+    },
+    {
+     "left": "The program is part of a wider Florida initiative.",
+     "right": "The officers are FIU's own, trained to act as immigration agents on campus.",
+     "src": "https://www.cbsnews.com/miami/news/fiu-students-faculty-protest-schools-partnership-with-ice"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A campus police locker room. On a coat rack hang two caps, one stitched FIU POLICE and one stitched ICE, and a young officer stands before them holding a freshman orientation schedule.",
+   "caption": "\"Which one do I wear to the welcome-week barbecue?\""
+  }
+ ],
+ "design_ideas": [
+  "A double badge outline as the page's ornament, one star inside the other, in FIU blue and gold.",
+  "Run the ledger heads as two protest placards on sticks, hand-lettered.",
+  "Give the film link a full-width ticket strip under the talk block, with a still from the film."
+ ],
+ "pitches": [
+  {
+   "beat": "social-justice",
+   "headline": "Eighteen months of 287(g) at FIU, by the records",
+   "pitch": "How many FIU officers are trained under the agreement, how many immigration holds or referrals have come from campus stops, and what the student group that sued has won in court. Ours because the film opened the door and the follow-up is the records.",
+   "sources": [
+    "https://www.cbsnews.com/miami/news/fiu-students-faculty-protest-schools-partnership-with-ice",
+    "https://youtu.be/P5lvhlSbBcw",
+    "https://caplinnews.fiu.edu/fiu-ice-icebreakers-graham-center-287g/"
+   ],
+   "still_to_check": "Officer count and agreement text from ICE's 287(g) list; any campus-originated detentions via public records; status of the student lawsuit in the Southern District of Florida (seen only in search results)."
+  },
+  {
+   "beat": "local-sports",
+   "headline": "The kid who left FIU comes back to run it",
+   "pitch": "Joey Cantens, a Miami native, played one season at FIU in 2005-06, transferred, and returns as the 10th head coach after going 120-40 at Daytona State. His uncle played for FIU in the 1980s. A family story inside a rebuild.",
+   "sources": [
+    "https://fiusports.com/news/2026/3/20/mens-basketball-joey-cantens-named-fiu-mens-basketball-head-coach.aspx"
+   ],
+   "still_to_check": "His contract terms from FIU's board documents; early-season record."
+  }
+ ]
+}

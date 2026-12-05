@@ -1,0 +1,96 @@
+{
+ "key": "mercer",
+ "stringer": "Cricket",
+ "filed": "2026-12-05",
+ "title": "Fifty-Five Feet of Macon Before the Bears",
+ "dek": "The beat in this town started a long time before the backbeat.",
+ "style": {
+  "frame": "postcard",
+  "ornament": "♦",
+  "stamp": "Greetings from the Fall Line",
+  "cols": 2,
+  "accent": "#c45500"
+ },
+ "blocks": [
+  {
+   "form": "list",
+   "title": "Things Macon knows that the scouting report does not",
+   "items": [
+    {
+     "text": "The Great Temple Mound at Ocmulgee stands 55 feet tall. No Mercer center has asked to post up on it.",
+     "src": "https://www.nps.gov/ocmu/index.htm"
+    },
+    {
+     "text": "The floor of the Earth Lodge is original, carbon-dated to the year 1015. Hawkins Arena's floor is newer and has fewer council meetings.",
+     "src": "https://www.nps.gov/ocmu/index.htm"
+    },
+    {
+     "text": "Ocmulgee was the site of the largest archaeology dig in American history, with more than 800 men turning up 3 million artifacts. That is a deep bench.",
+     "src": "https://www.nps.gov/ocmu/index.htm"
+    },
+    {
+     "text": "A Clovis point found there has been dated to 10,000 BC. Nobody has dated a Mercer lead that old.",
+     "src": "https://www.nps.gov/ocmu/index.htm"
+    },
+    {
+     "text": "The park keeps 8 miles of trails. The Bears' bench walks most of them during a timeout.",
+     "src": "https://www.nps.gov/ocmu/index.htm"
+    },
+    {
+     "text": "Ryan Ridder went 19-13 in 2025-26 and got an extension through 2030-31. Macon measures time in larger units, but it will take it.",
+     "src": "https://mercerbears.com/news/2026/6/9/mens-basketball-ridder-agrees-to-contract-extension-through-2030-31-season"
+    }
+   ]
+  },
+  {
+   "form": "bars",
+   "title": "Two ways to count a Macon household",
+   "items": [
+    {
+     "label": "Median household income, Macon-Bibb",
+     "value": 47018,
+     "show": "$47,018",
+     "src": "https://censusreporter.org/profiles/16000US1349008-macon-bibb-county-ga/"
+    },
+    {
+     "label": "A year of Mercer tuition and fees",
+     "value": 45284,
+     "show": "$45,284",
+     "src": "https://financialaid.mercer.edu/cost-of-attendance/residential-undergraduate/"
+    }
+   ],
+   "note": "Census 2024 estimate; Mercer's residential undergraduate rate for 2026-27."
+  },
+  {
+   "form": "cartoon",
+   "scene": "A park ranger leads a tour group across the top of a grassy Mississippian mound. At the bottom, a Mercer guard in orange practices a crossover dribble, keeping time with the group's footsteps.",
+   "caption": "\"He says he's working on his tempo, and the mound has had a thousand years to think about it.\""
+  }
+ ],
+ "design_ideas": [
+  "Run the page as a linen-finish 1950s postcard of the Great Temple Mound, with the stamp cancelled 'MACON GA'.",
+  "Draw the list numbers as small mound silhouettes that grow taller down the page.",
+  "Use a vinyl record groove texture behind the bar chart, a quiet nod to the town's Southern rock years."
+ ],
+ "pitches": [
+  {
+   "beat": "social-justice",
+   "headline": "Whose land the Bears play on",
+   "pitch": "Ocmulgee Mounds is a few miles from Hawkins Arena, and the Muscogee (Creek) Nation has pushed for the park to become a national park and preserve. What Mercer and Macon owe the people who built the place first.",
+   "sources": [
+    "https://www.nps.gov/ocmu/index.htm"
+   ],
+   "still_to_check": "Status of the national park and preserve proposal in Congress; Muscogee Nation statements; any Mercer land acknowledgment."
+  },
+  {
+   "beat": "community",
+   "headline": "Tuition close to a household's year",
+   "pitch": "A year at Mercer costs nearly what the median Macon household earns. How many Macon kids attend, what aid reaches Bibb County graduates and how the Bears connect with the town below the hill.",
+   "sources": [
+    "https://censusreporter.org/profiles/16000US1349008-macon-bibb-county-ga/",
+    "https://financialaid.mercer.edu/cost-of-attendance/residential-undergraduate/"
+   ],
+   "still_to_check": "Mercer enrollment from Bibb County high schools and local scholarship totals."
+  }
+ ]
+}

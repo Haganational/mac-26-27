@@ -1,0 +1,127 @@
+{
+ "key": "campbell",
+ "stringer": "Wren",
+ "filed": "2026-12-05",
+ "title": "Thirteen Overtimes in Buies Creek",
+ "dek": "Two gyms, one camel, and a high school game that would not end.",
+ "style": {
+  "frame": "ticket",
+  "ornament": "▲",
+  "stamp": "Capacity 947, standing room 0",
+  "cols": 2,
+  "accent": "#b5531a"
+ },
+ "blocks": [
+  {
+   "form": "index",
+   "title": "By the numbers, by the creek",
+   "items": [
+    {
+     "label": "Seats in Carter Gym for basketball after its 1994 refurbishment",
+     "value": "947",
+     "src": "https://gocamels.com/facilities/carter-gym/4"
+    },
+    {
+     "label": "Seats in the Charleston Southern Field House, the only Division I home court Carter could look down on",
+     "value": "790",
+     "src": "https://gocamels.com/facilities/carter-gym/4"
+    },
+    {
+     "label": "Overtimes played at Carter in the 1964 Boone Trail-Angier high school game",
+     "value": "13",
+     "src": "https://gocamels.com/facilities/carter-gym/4"
+    },
+    {
+     "label": "Final score, once somebody finally won",
+     "value": "56-54",
+     "src": "https://gocamels.com/facilities/carter-gym/4"
+    },
+    {
+     "label": "Seats in Gore Arena, every one a chair back",
+     "value": "3,095",
+     "src": "https://gocamels.com/facilities/gore-arena-pope-convocation-center/6"
+    },
+    {
+     "label": "Fans at Chris Clemons' senior day, March 2, 2019, still the building record",
+     "value": "3,351",
+     "src": "https://gocamels.com/facilities/gore-arena-pope-convocation-center/6"
+    },
+    {
+     "label": "Price of the Pope Convocation Center project",
+     "value": "$34 million",
+     "src": "https://gocamels.com/facilities/gore-arena-pope-convocation-center/6"
+    },
+    {
+     "label": "Median age of a Buies Creek resident",
+     "value": "22.3",
+     "src": "https://censusreporter.org/profiles/16000US3708760-buies-creek-nc/"
+    },
+    {
+     "label": "Share of Buies Creek living below the poverty line",
+     "value": "40.7 percent",
+     "src": "https://censusreporter.org/profiles/16000US3708760-buies-creek-nc/"
+    }
+   ]
+  },
+  {
+   "form": "list",
+   "title": "Things Buies Creek knows",
+   "items": [
+    {
+     "text": "Carter Gym was dedicated on Feb. 20, 1953, and named for the family of textile executive Howard Carter. The Camels played their last home games there on Feb. 25, 2008.",
+     "src": "https://gocamels.com/facilities/carter-gym/4"
+    },
+    {
+     "text": "Fred McCall and Horace \"Bones\" McKinney opened a basketball school in Carter in 1956. Campbell says it grew into the largest summer basketball camp in the nation.",
+     "src": "https://gocamels.com/facilities/carter-gym/4"
+    },
+    {
+     "text": "The men went 173-106 in Carter from 1977-78 on. The women went 286-115, which is the better number, and this paper will say so.",
+     "src": "https://gocamels.com/facilities/carter-gym/4"
+    },
+    {
+     "text": "The floor at Gore Arena, laid in the summer of 2020, puts a camel inside the outline of North Carolina.",
+     "src": "https://gocamels.com/facilities/gore-arena-pope-convocation-center/6"
+    },
+    {
+     "text": "Jimmie Williams took the job on April 8, 2026, after four seasons at Division II Anderson. Box out, coach.",
+     "src": "https://news.campbell.edu/articles/campbell-mens-basketball-names-jimmie-williams-head-coach/"
+    },
+    {
+     "text": "Nobody leaves a 13-overtime game early. The parking lot is the same size as the gym."
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A camel in a Campbell jersey stands just inside the door of a tiny old gym, folding chairs packed to the walls. A hand-lettered sign over the door reads 'Capacity 947.'",
+   "caption": "\"I'm the 948th. I'll stand, and I'll take the rebound.\""
+  }
+ ],
+ "design_ideas": [
+  "Print the index on a ticket stub with a torn perforation and 'Row 1 of 1' as the seat.",
+  "A small line drawing of Carter Gym's front, with a camel in silhouette in the doorway, as the header art.",
+  "Run the 13 overtimes as 13 tiny tally marks down the margin of the index.",
+  "Campbell orange only on the numerals, so the page stays newsprint quiet everywhere else."
+ ],
+ "pitches": [
+  {
+   "beat": "local-sports",
+   "headline": "The 13-overtime game, 62 years on",
+   "pitch": "Boone Trail beat Angier 56-54 after 13 overtimes in Carter Gym in 1964, which Campbell calls the longest game in national high school federation history. Find the players still living in Harnett County and the box score.",
+   "sources": [
+    "https://gocamels.com/facilities/carter-gym/4"
+   ],
+   "still_to_check": "Which team won, the date, and the national federation record book entry; the Harnett County paper's account."
+  },
+  {
+   "beat": "community",
+   "headline": "A college town at 40.7 percent poverty",
+   "pitch": "Buies Creek's median age is 22.3 and its poverty rate 40.7 percent, a figure students skew. What the number hides about the year-round residents along U.S. 421, and what Campbell does for them.",
+   "sources": [
+    "https://censusreporter.org/profiles/16000US3708760-buies-creek-nc/"
+   ],
+   "still_to_check": "Poverty rate for residents not in college, from ACS tables; Campbell's community programs."
+  }
+ ]
+}

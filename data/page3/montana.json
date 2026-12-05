@@ -1,0 +1,606 @@
+{
+ "key": "montana",
+ "stringer": "Augie",
+ "filed": "2026-12-05",
+ "title": "Two Hundred Four Miles of Grudge",
+ "dek": "Missoula keeps the Brawl of the Wild the way the Clark Fork keeps a channel: slowly, then all at once.",
+ "style": {
+  "frame": "rule",
+  "ornament": "⁂",
+  "stamp": "Eastbound on I-90",
+  "cols": 2,
+  "accent": "#70263a"
+ },
+ "blocks": [
+  {
+   "form": "cw",
+   "title": "Brawl of the Wild wisdom",
+   "items": [
+    {
+     "who": "The series",
+     "arrow": "up",
+     "line": "Dates to 1902, and was counted in 2022 as the fifth most-played rivalry in college basketball.",
+     "src": "https://gogriz.com/news/2022/1/7/mens-basketball-2-years-in-the-making-griz-cat-rivalry-set-to-make-resurgence-sunday-in-bozeman"
+    },
+    {
+     "who": "Montana State, early returns",
+     "arrow": "down",
+     "line": "Won the first nine meetings and led 45-16 into the 1930s. Then came the rest of the century.",
+     "src": "https://gogriz.com/news/2022/1/7/mens-basketball-2-years-in-the-making-griz-cat-rivalry-set-to-make-resurgence-sunday-in-bozeman"
+    },
+    {
+     "who": "The Grizzlies' series lead",
+     "arrow": "up",
+     "line": "Took it for the first time in 2018. Patience is a river skill.",
+     "src": "https://gogriz.com/news/2022/1/7/mens-basketball-2-years-in-the-making-griz-cat-rivalry-set-to-make-resurgence-sunday-in-bozeman"
+    },
+    {
+     "who": "2020-21",
+     "arrow": "flat",
+     "line": "COVID canceled the games, the first season without a meeting since 1943-44.",
+     "src": "https://gogriz.com/news/2022/1/7/mens-basketball-2-years-in-the-making-griz-cat-rivalry-set-to-make-resurgence-sunday-in-bozeman"
+    },
+    {
+     "who": "Travis DeCuire",
+     "arrow": "up",
+     "line": "About $430,000 last season by the Standard-Examiner's estimate, guarantee-game money included, on a $185,000 base.",
+     "src": "https://www.standard.net/sports/weber-state/2026/apr/15/kaleb-canales-contract-weber-state-head-coach-staff-big-sky-salaries/"
+    },
+    {
+     "who": "A house in Missoula",
+     "arrow": "down",
+     "line": "Median value $562,000. Up for whoever is selling.",
+     "src": "https://censusreporter.org/profiles/16000US3050200-missoula-mt/"
+    }
+   ]
+  },
+  {
+   "form": "map",
+   "title": "The rivalry commute, eastbound",
+   "stops": [
+    {
+     "label": "Dahlberg Arena",
+     "lat": 46.8638,
+     "lon": -113.9834
+    },
+    {
+     "label": "Worthington Arena",
+     "lat": 45.6634,
+     "lon": -111.0506
+    }
+   ],
+   "route": [
+    [
+     -113.9845,
+     46.864
+    ],
+    [
+     -113.9851,
+     46.8649
+    ],
+    [
+     -113.988,
+     46.8662
+    ],
+    [
+     -113.9863,
+     46.8698
+    ],
+    [
+     -113.9819,
+     46.8699
+    ],
+    [
+     -113.9694,
+     46.8644
+    ],
+    [
+     -113.9538,
+     46.8656
+    ],
+    [
+     -113.9131,
+     46.8771
+    ],
+    [
+     -113.9006,
+     46.879
+    ],
+    [
+     -113.8911,
+     46.8748
+    ],
+    [
+     -113.8689,
+     46.8635
+    ],
+    [
+     -113.824,
+     46.8328
+    ],
+    [
+     -113.7518,
+     46.7952
+    ],
+    [
+     -113.7229,
+     46.7877
+    ],
+    [
+     -113.7108,
+     46.7673
+    ],
+    [
+     -113.6973,
+     46.7322
+    ],
+    [
+     -113.6776,
+     46.7265
+    ],
+    [
+     -113.6466,
+     46.7277
+    ],
+    [
+     -113.6139,
+     46.7253
+    ],
+    [
+     -113.5757,
+     46.7254
+    ],
+    [
+     -113.5365,
+     46.7174
+    ],
+    [
+     -113.5132,
+     46.7118
+    ],
+    [
+     -113.5076,
+     46.7088
+    ],
+    [
+     -113.49,
+     46.698
+    ],
+    [
+     -113.4822,
+     46.6975
+    ],
+    [
+     -113.4705,
+     46.7035
+    ],
+    [
+     -113.4556,
+     46.7043
+    ],
+    [
+     -113.4487,
+     46.7009
+    ],
+    [
+     -113.4306,
+     46.6986
+    ],
+    [
+     -113.4152,
+     46.6957
+    ],
+    [
+     -113.395,
+     46.6984
+    ],
+    [
+     -113.378,
+     46.7047
+    ],
+    [
+     -113.3706,
+     46.7045
+    ],
+    [
+     -113.3577,
+     46.6975
+    ],
+    [
+     -113.3467,
+     46.7002
+    ],
+    [
+     -113.335,
+     46.7072
+    ],
+    [
+     -113.3218,
+     46.7165
+    ],
+    [
+     -113.3133,
+     46.7185
+    ],
+    [
+     -113.3048,
+     46.7158
+    ],
+    [
+     -113.2949,
+     46.7184
+    ],
+    [
+     -113.2748,
+     46.7132
+    ],
+    [
+     -113.2556,
+     46.7067
+    ],
+    [
+     -113.2303,
+     46.6971
+    ],
+    [
+     -113.2104,
+     46.6971
+    ],
+    [
+     -113.1996,
+     46.6893
+    ],
+    [
+     -113.1797,
+     46.6787
+    ],
+    [
+     -113.1576,
+     46.672
+    ],
+    [
+     -113.1471,
+     46.6711
+    ],
+    [
+     -113.1399,
+     46.666
+    ],
+    [
+     -113.1235,
+     46.6518
+    ],
+    [
+     -113.0411,
+     46.6138
+    ],
+    [
+     -112.9993,
+     46.6053
+    ],
+    [
+     -112.9401,
+     46.5981
+    ],
+    [
+     -112.9083,
+     46.5847
+    ],
+    [
+     -112.888,
+     46.565
+    ],
+    [
+     -112.8681,
+     46.5565
+    ],
+    [
+     -112.8597,
+     46.5525
+    ],
+    [
+     -112.8463,
+     46.5421
+    ],
+    [
+     -112.8222,
+     46.526
+    ],
+    [
+     -112.8106,
+     46.5229
+    ],
+    [
+     -112.7992,
+     46.5174
+    ],
+    [
+     -112.7865,
+     46.5128
+    ],
+    [
+     -112.7517,
+     46.5046
+    ],
+    [
+     -112.7251,
+     46.4879
+    ],
+    [
+     -112.7231,
+     46.4108
+    ],
+    [
+     -112.7191,
+     46.3919
+    ],
+    [
+     -112.7402,
+     46.3715
+    ],
+    [
+     -112.7475,
+     46.2765
+    ],
+    [
+     -112.7639,
+     46.2414
+    ],
+    [
+     -112.78,
+     46.2016
+    ],
+    [
+     -112.7884,
+     46.1705
+    ],
+    [
+     -112.7998,
+     46.1155
+    ],
+    [
+     -112.7793,
+     46.0686
+    ],
+    [
+     -112.7377,
+     46.039
+    ],
+    [
+     -112.6927,
+     46.0099
+    ],
+    [
+     -112.6378,
+     46.0081
+    ],
+    [
+     -112.6233,
+     46.0083
+    ],
+    [
+     -112.5747,
+     46.0049
+    ],
+    [
+     -112.5698,
+     46.0008
+    ],
+    [
+     -112.5636,
+     45.9953
+    ],
+    [
+     -112.5184,
+     45.9872
+    ],
+    [
+     -112.5024,
+     45.9803
+    ],
+    [
+     -112.4847,
+     45.9812
+    ],
+    [
+     -112.478,
+     45.9775
+    ],
+    [
+     -112.4589,
+     45.9414
+    ],
+    [
+     -112.4449,
+     45.9278
+    ],
+    [
+     -112.4281,
+     45.92
+    ],
+    [
+     -112.4103,
+     45.9187
+    ],
+    [
+     -112.3592,
+     45.9135
+    ],
+    [
+     -112.333,
+     45.9117
+    ],
+    [
+     -112.3234,
+     45.9077
+    ],
+    [
+     -112.282,
+     45.9143
+    ],
+    [
+     -112.216,
+     45.9009
+    ],
+    [
+     -112.0571,
+     45.876
+    ],
+    [
+     -112.0007,
+     45.8766
+    ],
+    [
+     -111.9315,
+     45.8743
+    ],
+    [
+     -111.9034,
+     45.882
+    ],
+    [
+     -111.8913,
+     45.8751
+    ],
+    [
+     -111.8704,
+     45.8829
+    ],
+    [
+     -111.7894,
+     45.9091
+    ],
+    [
+     -111.698,
+     45.9201
+    ],
+    [
+     -111.5544,
+     45.9161
+    ],
+    [
+     -111.5258,
+     45.8991
+    ],
+    [
+     -111.494,
+     45.8954
+    ],
+    [
+     -111.4422,
+     45.8819
+    ],
+    [
+     -111.3453,
+     45.853
+    ],
+    [
+     -111.3122,
+     45.845
+    ],
+    [
+     -111.2742,
+     45.8247
+    ],
+    [
+     -111.2052,
+     45.7888
+    ],
+    [
+     -111.1923,
+     45.7708
+    ],
+    [
+     -111.1186,
+     45.7443
+    ],
+    [
+     -111.061,
+     45.706
+    ],
+    [
+     -111.0463,
+     45.6938
+    ],
+    [
+     -111.0463,
+     45.6869
+    ],
+    [
+     -111.0462,
+     45.6807
+    ],
+    [
+     -111.0481,
+     45.6779
+    ],
+    [
+     -111.0514,
+     45.6712
+    ],
+    [
+     -111.0521,
+     45.67
+    ],
+    [
+     -111.0521,
+     45.664
+    ],
+    [
+     -111.05,
+     45.6637
+    ]
+   ],
+   "miles": 203.8,
+   "minutes": 204,
+   "src": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=46.8637995%2C-113.9834456%3B45.6633693%2C-111.0506038",
+   "caption": "Dahlberg Arena to Worthington Arena, one way, on a dry day"
+  },
+  {
+   "form": "list",
+   "title": "Rules for the drive east",
+   "items": [
+    {
+     "text": "Leave after the shootaround, not after the weather report. The weather report will only discourage you."
+    },
+    {
+     "text": "Do not stop to ask a Bozeman gas station attendant for directions to the arena. You will be directed, eventually, to a ski shop."
+    },
+    {
+     "text": "Count the hours, not the miles. The hours are the honest number."
+    },
+    {
+     "text": "If the Grizzlies win, take the long way home. If they lose, the long way home is the only way."
+    },
+    {
+     "text": "Wave at the M on the hill on the way out. It will still be there, and that is the point."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Run the map in maroon on the Clark Fork Mercury newsprint, with a small M on Mount Sentinel at the Missoula end and the Bridgers sketched at the Bozeman end.",
+  "Set the series score in the cw block as a hand-painted mile marker.",
+  "A river-current wave as the rule between blocks, for the Clark Fork."
+ ],
+ "pitches": [
+  {
+   "beat": "local-sports",
+   "headline": "How the Griz finally caught up",
+   "pitch": "Montana trailed the series for more than a century and took its first lead in 2018. A long read on how the balance turned, decade by decade, with old box scores from both schools.",
+   "sources": [
+    "https://gogriz.com/news/2022/1/7/mens-basketball-2-years-in-the-making-griz-cat-rivalry-set-to-make-resurgence-sunday-in-bozeman"
+   ],
+   "still_to_check": "Year-by-year series results from both media guides; current series record."
+  },
+  {
+   "beat": "anti-corruption",
+   "headline": "Where the guarantee-game money goes",
+   "pitch": "DeCuire's estimated pay came to about $430,000 last season once guarantee-game money was counted, against a $185,000 base. A look at how Montana pays coaches out of one-off road games, and who signs off.",
+   "sources": [
+    "https://www.standard.net/sports/weber-state/2026/apr/15/kaleb-canales-contract-weber-state-head-coach-staff-big-sky-salaries/"
+   ],
+   "still_to_check": "DeCuire's contract and the guarantee-game clauses from a public records request to UM."
+  }
+ ]
+}

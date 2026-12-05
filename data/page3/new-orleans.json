@@ -1,0 +1,126 @@
+{
+ "key": "new-orleans",
+ "stringer": "Rocco",
+ "filed": "2026-12-05",
+ "title": "The Lakefront Arena Has Seen the Pope",
+ "dek": "Opened Nov. 26, 1983, flooded out in 2005, rebuilt by 2008, and still bragging about a crowd larger than its official capacity.",
+ "style": {
+  "frame": "double",
+  "ornament": "⁂",
+  "stamp": "Second line to the Lakefront",
+  "cols": 2,
+  "accent": "#003da5"
+ },
+ "blocks": [
+  {
+   "form": "cw",
+   "title": "Conventional wisdom, Lakefront",
+   "items": [
+    {
+     "who": "Lakefront Arena",
+     "arrow": "up",
+     "line": "Major damage from Hurricane Katrina in 2005. Reopened in 2008 after more than $20 million of work, with hurricane-proof paneling and roofing.",
+     "src": "https://privateersports.com/facilities/lakefront-arena/3"
+    },
+    {
+     "who": "The official capacity",
+     "arrow": "flat",
+     "line": "8,785, counting 84 chairback seats in the Courtside Krewe.",
+     "src": "https://privateersports.com/facilities/lakefront-arena/3"
+    },
+    {
+     "who": "The Arizona game",
+     "arrow": "up",
+     "line": "Listed as the men's record crowd at 9,750, which is 965 more than today's official capacity. This page will not ask where everyone stood.",
+     "src": "https://privateersports.com/facilities/lakefront-arena/3"
+    },
+    {
+     "who": "The booking office",
+     "arrow": "up",
+     "line": "Madonna, James Taylor, Demi Lovato and Pope John Paul II have all worked the room. Disney on Ice comes every year.",
+     "src": "https://privateersports.com/facilities/lakefront-arena/3"
+    },
+    {
+     "who": "The letterhead",
+     "arrow": "flat",
+     "line": "The athletics site now says LSU New Orleans. The Privateers are still the Privateers.",
+     "src": "https://privateersports.com/facilities/lakefront-arena/3"
+    }
+   ]
+  },
+  {
+   "form": "timeline",
+   "title": "One building, five dates",
+   "items": [
+    {
+     "year": "1983",
+     "text": "Doors open Nov. 26. Construction cost: $38 million.",
+     "src": "https://privateersports.com/facilities/lakefront-arena/3"
+    },
+    {
+     "year": "2005",
+     "text": "Hurricane Katrina does major damage.",
+     "src": "https://privateersports.com/facilities/lakefront-arena/3"
+    },
+    {
+     "year": "2008",
+     "text": "Reopens with new seats, a new court, redone locker rooms and new lighting and sound.",
+     "src": "https://privateersports.com/facilities/lakefront-arena/3"
+    },
+    {
+     "year": "2013",
+     "text": "Daktronics video boards and LED ribbon boards go up.",
+     "src": "https://privateersports.com/facilities/lakefront-arena/3"
+    },
+    {
+     "year": "2014",
+     "text": "Hosts the Sun Belt Tournament; new goals and shot clocks follow.",
+     "src": "https://privateersports.com/facilities/lakefront-arena/3"
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Lakefront Observer want ads",
+   "items": [
+    {
+     "head": "Musicians wanted",
+     "text": "Brass band, nine pieces, to play over any possession that runs past 20 seconds. Tuba must hold a note for the full shot clock."
+    },
+    {
+     "head": "For rent",
+     "text": "One chairback seat in the Courtside Krewe. Beads not included. Throws at your own risk."
+    },
+    {
+     "head": "Wanted",
+     "text": "A blessing on the free-throw line. Precedent exists in this building."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Lay the timeline along a drawn seawall, with the 2005 entry sitting below a wavy waterline.",
+  "A brass bell of a sousaphone as the ornament, and the cw arrows set in Privateer blue and parade gold.",
+  "A second-line parasol spinning in the page corner on game days."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "Who owns the Lakefront now?",
+   "pitch": "The school now goes by LSU New Orleans. What the change means for the $38 million arena that came back from Katrina, its bookings and its upkeep.",
+   "sources": [
+    "https://privateersports.com/facilities/lakefront-arena/3"
+   ],
+   "still_to_check": "LSU Board of Supervisors records on the arena; operating budget; who manages events."
+  },
+  {
+   "beat": "community",
+   "headline": "The $20 million comeback",
+   "pitch": "The arena reopened in 2008 after more than $20 million in work. Where that money came from, and how long the lakefront neighborhood waited for its big room back.",
+   "sources": [
+    "https://privateersports.com/facilities/lakefront-arena/3"
+   ],
+   "still_to_check": "FEMA and state recovery funding records; reopening event coverage in The Times-Picayune."
+  }
+ ]
+}

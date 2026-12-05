@@ -1,0 +1,121 @@
+{
+ "key": "northeastern",
+ "stringer": "Wren",
+ "filed": "2026-12-05",
+ "title": "Seven Rows on World Series Way",
+ "dek": "The Huskies moved into a 1954 gym on the site of the first World Series. Bring exact change.",
+ "style": {
+  "frame": "ticket",
+  "ornament": "§",
+  "stamp": "Get off at the Green Line",
+  "cols": 2,
+  "accent": "#c8102e"
+ },
+ "blocks": [
+  {
+   "form": "index",
+   "title": "The Cabot Center, itemized",
+   "items": [
+    {
+     "label": "Year the Cabot Center was built",
+     "value": "1954",
+     "src": "https://www.stadiumjourney.com/stadiums/cabot-center-northeastern-huskies"
+    },
+    {
+     "label": "Listed capacity",
+     "value": "1,500",
+     "src": "https://www.stadiumjourney.com/stadiums/cabot-center-northeastern-huskies"
+    },
+    {
+     "label": "Rows of seats, in total",
+     "value": "7",
+     "src": "https://www.stadiumjourney.com/stadiums/cabot-center-northeastern-huskies"
+    },
+    {
+     "label": "Price of a sideline seat",
+     "value": "$16 to $19",
+     "src": "https://www.stadiumjourney.com/stadiums/cabot-center-northeastern-huskies"
+    },
+    {
+     "label": "The most any item costs at the snack table",
+     "value": "$5",
+     "src": "https://www.stadiumjourney.com/stadiums/cabot-center-northeastern-huskies"
+    },
+    {
+     "label": "Stadium Journey's food and beverage score for the place",
+     "value": "1",
+     "src": "https://www.stadiumjourney.com/stadiums/cabot-center-northeastern-huskies"
+    },
+    {
+     "label": "MBTA fare to the stop across the street",
+     "value": "$2.40",
+     "src": "https://www.stadiumjourney.com/stadiums/cabot-center-northeastern-huskies"
+    },
+    {
+     "label": "Distance to the old Matthews Arena",
+     "value": "about a quarter mile",
+     "src": "https://www.stadiumjourney.com/stadiums/cabot-center-northeastern-huskies"
+    },
+    {
+     "label": "A Northeastern year's tuition and comprehensive fee, 2026-27",
+     "value": "$72,626",
+     "src": "https://catalog.northeastern.edu/undergraduate/expenses/tuition-room-board-fees-per-semester"
+    }
+   ]
+  },
+  {
+   "form": "talk",
+   "title": "Talk of Huntington Avenue",
+   "paras": [
+    "The Cabot Center stands where the Huntington Avenue Grounds stood, the park that held the first World Series, Boston against Pittsburgh. A statue of Cy Young waits on World Series Way, on the spot of the old pitcher's mound, with a commemorative home plate nearby.",
+    "The court belongs to Bernard \"Bunny\" Solomon, the Huskies' top fan, who led the fundraising for a $2 million restoration in 2000. Matthews Arena, the old home a quarter mile off, was in one reviewer's words falling over and had to be torn down. So the men's team moved into seven rows and a snack table, and nobody has been late for a closeout since."
+   ],
+   "sources": [
+    "https://www.stadiumjourney.com/stadiums/cabot-center-northeastern-huskies"
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Fenway Almanac",
+   "items": [
+    {
+     "head": "Wanted",
+     "text": "An eighth row. Will pay sideline prices and bring my own candy bar."
+    },
+    {
+     "head": "Commuter seeks seat",
+     "text": "Arrives by Green Line, so tip-off is approximate. Please save the aisle."
+    },
+    {
+     "head": "For rent",
+     "text": "Co-op student's sublet, near campus, available while I explain spreadsheets to a hospital."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Print the index on a T fare card, with the $2.40 punched out of the corner.",
+  "A faint diamond of base paths under the talk block, home plate set where the court's center circle falls.",
+  "Use a 1903 World Series scorecard type for the block titles."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "What goes up where Matthews stood",
+   "pitch": "Matthews Arena came down and Northeastern basketball plays in a 1,500-seat gym while a new arena is built. What it costs, who pays, and what Boston loses with the old building.",
+   "sources": [
+    "https://www.stadiumjourney.com/stadiums/cabot-center-northeastern-huskies"
+   ],
+   "still_to_check": "Demolition and construction dates, cost and design from Northeastern and the Boston Planning Department; the encyclopedia dates need a primary source."
+  },
+  {
+   "beat": "local-sports",
+   "headline": "Bunny Solomon's court",
+   "pitch": "The Cabot Center court is named for Bernard Solomon, who raised money for a 2000 restoration. A portrait of a superfan and the gym he saved.",
+   "sources": [
+    "https://www.stadiumjourney.com/stadiums/cabot-center-northeastern-huskies"
+   ],
+   "still_to_check": "Solomon's biography and gift details from Northeastern archives."
+  }
+ ]
+}

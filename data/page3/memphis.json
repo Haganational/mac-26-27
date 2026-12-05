@@ -1,0 +1,112 @@
+{
+ "key": "memphis",
+ "stringer": "Dolores",
+ "filed": "2026-12-05",
+ "title": "The Check That Wasn't Written",
+ "dek": "Memphis budgeted $6.4 million for its roster. The coach wanted $9 million. The difference has a due date in June.",
+ "style": {
+  "frame": "ledgerline",
+  "ornament": "♦",
+  "stamp": "Payable by June 2027",
+  "accent": "#003087"
+ },
+ "blocks": [
+  {
+   "form": "ledger",
+   "title": "The Tigers' roster account",
+   "heads": [
+    "What the department had",
+    "What Penny Hardaway wanted"
+   ],
+   "items": [
+    {
+     "left": "A revenue-sharing budget of $6.4 million for the season.",
+     "right": "$9 million to build the roster.",
+     "src": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/10/13/memphis-coach-penny-hardaway-willing-to-spend-up-to-26-million-of-his-own-money-to-pay-for-roster"
+    },
+    {
+     "left": "A $2.6 million gap.",
+     "right": "A promise to raise $2.6 million in pledges by the end of the fiscal year.",
+     "src": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/10/13/memphis-coach-penny-hardaway-willing-to-spend-up-to-26-million-of-his-own-money-to-pay-for-roster"
+    },
+    {
+     "left": "A loan of $2.6 million, fronted by the athletic department.",
+     "right": "If the pledges fall short by June 2027, the coach covers it himself.",
+     "src": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/10/13/memphis-coach-penny-hardaway-willing-to-spend-up-to-26-million-of-his-own-money-to-pay-for-roster"
+    },
+    {
+     "left": "A head coach paid $2.9 million a year, per the Commercial Appeal.",
+     "right": "A head coach offering to put up nearly a year's salary.",
+     "src": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/10/13/memphis-coach-penny-hardaway-willing-to-spend-up-to-26-million-of-his-own-money-to-pay-for-roster"
+    }
+   ]
+  },
+  {
+   "form": "cw",
+   "title": "Beale Street conventional wisdom",
+   "items": [
+    {
+     "who": "Penny Hardaway",
+     "arrow": "up",
+     "line": "Ninth season, and now a fundraiser with a personal guarantee.",
+     "src": "https://gotigersgo.com/news/2026/3/30/hardaway-announces-new-additions-to-mens-basketball-staff"
+    },
+    {
+     "who": "The Commercial Appeal",
+     "arrow": "flat",
+     "line": "Reported a $2.6 million check. The athletic director says there was no check, only a loan. Same number, different paperwork.",
+     "src": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/10/13/memphis-coach-penny-hardaway-willing-to-spend-up-to-26-million-of-his-own-money-to-pay-for-roster"
+    },
+    {
+     "who": "Florida Atlantic",
+     "arrow": "down",
+     "line": "Lost transfer Maxim Logue to the Tigers, part of what the $2.6 million helped land.",
+     "src": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/10/13/memphis-coach-penny-hardaway-willing-to-spend-up-to-26-million-of-his-own-money-to-pay-for-roster"
+    },
+    {
+     "who": "The players",
+     "arrow": "up",
+     "line": "Paid before June either way. The AD says any money Hardaway gives will arrive after their contracts end.",
+     "src": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/10/13/memphis-coach-penny-hardaway-willing-to-spend-up-to-26-million-of-his-own-money-to-pay-for-roster"
+    },
+    {
+     "who": "Memphis, the city",
+     "arrow": "down",
+     "line": "Median household income of $52,679 and a 24 percent poverty rate. The roster gap is bigger than what 49 households earn in a year.",
+     "src": "https://censusreporter.org/profiles/16000US4748000-memphis-tn/"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A Memphis coach in a blue tracksuit stands at a bank teller's window with a basketball under one arm and a stack of pledge cards under the other. The teller is a tiger.",
+   "caption": "\"I'd like to deposit a roster and withdraw a Sweet 16.\""
+  }
+ ],
+ "design_ideas": [
+  "Print the ledger on green accounting paper with a red rubber stamp reading 'PLEDGED, NOT PAID.'",
+  "A tiny cancelled check, blank on the amount line, as the ornament between blocks.",
+  "Running total in the margin that ticks toward $2.6 million as the season goes, if the school ever reports pledges."
+ ],
+ "pitches": [
+  {
+   "beat": "anti-corruption",
+   "headline": "Who is pledging the $2.6 million?",
+   "pitch": "A public university fronted $2.6 million on its coach's promise to raise it. Which donors pledged, whether any have business before the university or the city, and what happens on the books if the coach pays it himself.",
+   "sources": [
+    "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/10/13/memphis-coach-penny-hardaway-willing-to-spend-up-to-26-million-of-his-own-money-to-pay-for-roster"
+   ],
+   "still_to_check": "Public records request for the loan agreement and pledge documentation; College Sports Commission rules on coach contributions."
+  },
+  {
+   "beat": "community",
+   "headline": "A $9 million roster in a city at 24 percent poverty",
+   "pitch": "Set the Tigers' roster budget against Memphis household numbers and the city's own budget for youth recreation. Ours because nobody else will put the two columns side by side.",
+   "sources": [
+    "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/10/13/memphis-coach-penny-hardaway-willing-to-spend-up-to-26-million-of-his-own-money-to-pay-for-roster",
+    "https://censusreporter.org/profiles/16000US4748000-memphis-tn/"
+   ],
+   "still_to_check": "City parks and recreation youth budget for FY2026-27."
+  }
+ ]
+}

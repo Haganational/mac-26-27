@@ -1,0 +1,103 @@
+{
+ "key": "south-florida",
+ "stringer": "Dolores",
+ "filed": "2026-12-05",
+ "title": "Sun Dome, Overprinted",
+ "dek": "A new coach, a brewer's name on the arena, and a city that still calls the building by its old one.",
+ "style": {
+  "frame": "double",
+  "ornament": "●",
+  "stamp": "Admit one: the Sun Dome",
+  "accent": "#006747"
+ },
+ "blocks": [
+  {
+   "form": "cw",
+   "title": "Conventional wisdom, Tampa edition",
+   "items": [
+    {
+     "who": "Chris Mack",
+     "arrow": "up",
+     "line": "The 13th head coach in program history, after stops at Xavier, Louisville and College of Charleston. Tampa has already ordered the banner.",
+     "src": "https://gousfbulls.com/news/2026/3/25/chris-mack-named-head-coach-of-usf-mens-basketball"
+    },
+    {
+     "who": "The Yuengling Center",
+     "arrow": "flat",
+     "line": "10,500 seats, and the name of a beer since July 2018. Still the Sun Dome to anyone who parked there in the '90s.",
+     "src": "https://www.tampabay.com/sports/usf-bulls/2018/06/12/yuengling-secures-usf-sun-dome-naming-rights/"
+    },
+    {
+     "who": "In-state tuition",
+     "arrow": "up",
+     "line": "$6,380 a year at USF Tampa for 30 credit hours. A bargain, and the Board of Governors would like you to say so.",
+     "src": "https://www.flbog.edu/wp-content/uploads/2026/07/2026-2027-SUS-Tuition-and-Fees-Report.pdf"
+    },
+    {
+     "who": "Tampa commuters",
+     "arrow": "down",
+     "line": "26.1 minutes each way on average, and the bridges are not getting shorter.",
+     "src": "https://censusreporter.org/profiles/16000US1271000-tampa-fl/"
+    },
+    {
+     "who": "Florida Atlantic",
+     "arrow": "down",
+     "line": "Up the coast in Boca, which is all the analysis the Tampa Argus requires."
+    }
+   ]
+  },
+  {
+   "form": "list",
+   "title": "House rules for a Tampa tip-off",
+   "items": [
+    {
+     "text": "Any win in November may be called a trend. Two may be called a dynasty."
+    },
+    {
+     "text": "The arena was the Sun Dome before it was a beer. Older fans will correct you, then buy a Yuengling.",
+     "src": "https://www.tampabay.com/sports/usf-bulls/2018/06/12/yuengling-secures-usf-sun-dome-naming-rights/"
+    },
+    {
+     "text": "Tampa's median resident is 35.8, old enough to have bought a ticket under the old name.",
+     "src": "https://censusreporter.org/profiles/16000US1271000-tampa-fl/"
+    },
+    {
+     "text": "Do not leave your umbrella in the car. It is not a forecast, it is a promise."
+    },
+    {
+     "text": "If Mack wins five straight, start the parade planning. If he loses two, blame the schedule and see rule one."
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A green-and-gold bull in a USF warmup holds an umbrella over the free-throw line while a thundercloud hovers just above the rim inside the arena.",
+   "caption": "\"Officials have called a weather timeout. It is 4:01.\""
+  }
+ ],
+ "design_ideas": [
+  "A weather-map border with a single thunderstorm icon that drifts across the page through the afternoon.",
+  "The stamp printed like a Sun Dome-era ticket stub, crossed out and overprinted with the Yuengling Center name.",
+  "Double rule in green and gold, broken by a small lightning bolt at the center of each side."
+ ],
+ "pitches": [
+  {
+   "beat": "community",
+   "headline": "The student section named for a coach",
+   "pitch": "USF renamed its student section for Amir Abdur-Rahim after he died suddenly in October 2024. What the section has become under two coaches since, and what his family and former players want it to mean.",
+   "sources": [
+    "https://gousfbulls.com/news/2024/11/2/mens-basketball-bulls-nation-pays-tribute-to-beloved-coach-amir-abdur-rahim.aspx"
+   ],
+   "still_to_check": "Date and terms of the renaming, and the family's involvement, from USF athletics; the tribute page we opened did not load its text."
+  },
+  {
+   "beat": "arena",
+   "headline": "Sold to a brewer",
+   "pitch": "USF put a beer name on its arena in 2018. What the deal is worth per year, when it ends, and how much of it goes to basketball.",
+   "sources": [
+    "https://www.tampabay.com/sports/usf-bulls/2018/06/12/yuengling-secures-usf-sun-dome-naming-rights/"
+   ],
+   "still_to_check": "Contract value and term from a USF public records request."
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "key": "northern-arizona",
+ "stringer": "Augie",
+ "filed": "2026-12-05",
+ "title": "The Muffler Man Who Enrolled",
+ "dek": "Flagstaff's mascot came off a Route 66 diner sign, by way of the movies.",
+ "style": {
+  "frame": "scallop",
+  "ornament": "✶",
+  "stamp": "Lights down, Milton Road",
+  "cols": 2,
+  "accent": "#003466"
+ },
+ "blocks": [
+  {
+   "form": "index",
+   "title": "Louie, measured",
+   "items": [
+    {
+     "label": "Height, in feet, of each of the two fiberglass Lumberjacks NAU keeps",
+     "value": "25",
+     "src": "https://library.nau.edu/speccoll/exhibits/louies_legacy/louie.html"
+    },
+    {
+     "label": "Year Prewitt Fiberglass of California made them, roughly",
+     "value": "1963",
+     "src": "https://library.nau.edu/speccoll/exhibits/louies_legacy/louie.html"
+    },
+    {
+     "label": "Original purpose",
+     "value": "Muffler Men, roadside attention-getters",
+     "src": "https://library.nau.edu/speccoll/exhibits/louies_legacy/louie.html"
+    },
+    {
+     "label": "Year they turned up outside the Lumberjack Cafe on Milton Road in the film Easy Rider",
+     "value": "1969",
+     "src": "https://library.nau.edu/speccoll/exhibits/louies_legacy/louie.html"
+    },
+    {
+     "label": "Year the cafe's new owners renamed it Granny's Closet and gave the giants to NAU",
+     "value": "1973",
+     "src": "https://library.nau.edu/speccoll/exhibits/louies_legacy/louie.html"
+    },
+    {
+     "label": "Year the statues moved to the Skydome, right after someone stole an ax",
+     "value": "1979",
+     "src": "https://library.nau.edu/speccoll/exhibits/louies_legacy/louie.html"
+    },
+    {
+     "label": "Score by which the Normal School team, newly the Lumberjacks, beat Winslow High in fall 1915",
+     "value": "26-0",
+     "src": "https://library.nau.edu/speccoll/exhibits/first100/Trivia/jacks.html"
+    },
+    {
+     "label": "Height, in feet, of the bronze Louie that stood by the bookstore from 1968, before a crane moved it in 2008",
+     "value": "8",
+     "src": "https://in.nau.edu/news/louie-finds-a-new-home/"
+    },
+    {
+     "label": "Median age in Flagstaff",
+     "value": "25.3",
+     "src": "https://censusreporter.org/profiles/16000US0423620-flagstaff-az/"
+    }
+   ]
+  },
+  {
+   "form": "list",
+   "title": "House rules for a dark-sky town",
+   "items": [
+    {
+     "text": "Flagstaff was named the world's first International Dark Sky City in 2001. Keep the gym lights pointed at the floor.",
+     "src": "https://www.flagstaffdarkskies.org/"
+    },
+    {
+     "text": "The city's three protection strategies are amber light, full shielding and limits on how much lighting goes up at all. The scoreboard has been informed.",
+     "src": "https://www.flagstaffdarkskies.org/"
+    },
+    {
+     "text": "Flagstaff's artificial sky glow is more than 90 percent fainter than similar cities without such controls. Visiting teams who say they cannot see the basket are asked to try harder.",
+     "src": "https://www.flagstaffdarkskies.org/"
+    },
+    {
+     "text": "DarkSky International named Flagstaff its Dark Sky Place of the Year for 2025. Applause is permitted. Flash photography is frowned upon.",
+     "src": "https://www.flagstaffdarkskies.org/"
+    },
+    {
+     "text": "A 25-foot fiberglass man in a plaid shirt does not count as light pollution, no matter what the opposing bench says."
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "Two 25-foot fiberglass lumberjacks stand in a college admissions office, axes on their shoulders, ducking under the ceiling tiles. A small counselor looks up at a form.",
+   "caption": "\"And under 'prior experience,' you've put 'stood next to a diner.'\""
+  }
+ ],
+ "design_ideas": [
+  "Run the page in deep navy with the index numbers in a faint starlight gold, as if read outdoors at 9 p.m. in Flagstaff.",
+  "A tiny Muffler Man silhouette as the ornament, ax up, in place of the star.",
+  "A scalloped edge cut like a roadside sign, with an arrow pointing toward the Skydome.",
+  "A small amber dot beside each dark-sky rule, the only color allowed after sundown."
+ ],
+ "pitches": [
+  {
+   "beat": "architecture",
+   "headline": "The Skydome after half a century",
+   "pitch": "The Walkup Skydome is a timber dome on a mountain campus, and by most accounts it turns 50 in 2027. A walk through its roof, its giants and its stolen-ax lore with the facilities staff who keep it standing.",
+   "sources": [
+    "https://library.nau.edu/speccoll/exhibits/louies_legacy/louie.html"
+   ],
+   "still_to_check": "Opening year, cost and renovation history from NAU facilities and Cline Library."
+  },
+  {
+   "beat": "community",
+   "headline": "Playing basketball in the darkest city",
+   "pitch": "Flagstaff limits outdoor light by law, and the arena, the parking lots and the campus have to live inside that. A piece on how a Division I game day fits a dark-sky code, and what the city enforces.",
+   "sources": [
+    "https://www.flagstaffdarkskies.org/"
+   ],
+   "still_to_check": "City lighting code sections that apply to NAU; any variances granted for athletics."
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "key": "app-state",
+ "stringer": "Bubba Jo",
+ "filed": "2026-12-05",
+ "title": "Boone Took the Long Shot Personally",
+ "dek": "A mountain town of 20,032 that still remembers being on the wrong end of 89 feet, 10 inches.",
+ "style": {
+  "frame": "postcard",
+  "ornament": "▲",
+  "stamp": "Elevation: considerable",
+  "cols": 2,
+  "accent": "#222222"
+ },
+ "blocks": [
+  {
+   "form": "talk",
+   "title": "Talk of the High Country",
+   "paras": [
+    "On Feb. 7, 1985, near halftime in Huntington, a Marshall guard named Bruce Morris let go of a basketball from 89 feet, 10 inches, and it went in. Guinness certified it as the longest recorded shot in college basketball history. Marshall later marked the spot on its floor with a pair of footprints. The team on the other bench that night was Appalachian State.",
+    "Boone has handled this the way a mountain town handles weather blowing in from the west. It waited, it shoveled, and it went back to work. The Mountaineers now pick up shooters somewhere around the parking lot, as a matter of policy."
+   ],
+   "sources": [
+    "https://theclio.com/tour/1596/158"
+   ]
+  },
+  {
+   "form": "index",
+   "title": "Watauga arithmetic",
+   "items": [
+    {
+     "label": "Median age of a Boone resident, in years",
+     "value": "21.3",
+     "src": "https://censusreporter.org/profiles/16000US3707080-boone-nc/"
+    },
+    {
+     "label": "People living in Boone",
+     "value": "20,032",
+     "src": "https://censusreporter.org/profiles/16000US3707080-boone-nc/"
+    },
+    {
+     "label": "Adults in Boone holding at least a bachelor's degree",
+     "value": "56.8 percent",
+     "src": "https://censusreporter.org/profiles/16000US3707080-boone-nc/"
+    },
+    {
+     "label": "Median household income in a town whose median resident is 21",
+     "value": "$30,065",
+     "src": "https://censusreporter.org/profiles/16000US3707080-boone-nc/"
+    },
+    {
+     "label": "Median value of a Boone home",
+     "value": "$411,100",
+     "src": "https://censusreporter.org/profiles/16000US3707080-boone-nc/"
+    },
+    {
+     "label": "In-state tuition and mandatory fees at App State, 2026-27",
+     "value": "$7,609",
+     "src": "https://finops.appstate.edu/sites/default/files/app_state_tuition_bill_statement_2026-27.pdf"
+    },
+    {
+     "label": "The same bill for a student from out of state",
+     "value": "$26,469",
+     "src": "https://finops.appstate.edu/sites/default/files/app_state_tuition_bill_statement_2026-27.pdf"
+    },
+    {
+     "label": "Average commute in Boone, in minutes, snow not included",
+     "value": "15.8",
+     "src": "https://censusreporter.org/profiles/16000US3707080-boone-nc/"
+    },
+    {
+     "label": "Length of the shot Boone would rather not discuss, in feet",
+     "value": "89 and change",
+     "src": "https://theclio.com/tour/1596/158"
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Boone Courier want ads",
+   "items": [
+    {
+     "head": "Wanted",
+     "text": "Defender willing to pick up a shooter at the far free-throw line, then a little farther. Altitude training provided."
+    },
+    {
+     "head": "Unwanted",
+     "text": "One pair of footprints, painted, located in Huntington, W.Va. We do not own them. We would like them gone anyway."
+    },
+    {
+     "head": "Lost",
+     "text": "The feeling of safety at midcourt, winter of 1985. Finder may keep it."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Run the page on a cream postcard with a hand-inked contour line of the Blue Ridge across the top; each Mountaineer win adds a peak.",
+  "A dotted arc spanning both columns, drawn to scale as 89 feet 10 inches of page width, labeled 'not to be repeated.'",
+  "On snow days, swap the stamp to read 'Classes canceled, practice not.'"
+ ],
+ "pitches": [
+  {
+   "beat": "social-justice",
+   "headline": "Poor on paper, or poor in fact?",
+   "pitch": "Census puts Boone's poverty rate at 51.2 percent and its median household income at $30,065, numbers bent by a student majority, while the median home is worth $411,100. Who outside the dorms is actually poor in Boone, and what that home price does to the people who clean and cook for the campus.",
+   "sources": [
+    "https://censusreporter.org/profiles/16000US3707080-boone-nc/"
+   ],
+   "still_to_check": "The poverty rate with college students excluded (ACS supplemental tables) and Watauga County housing waitlists."
+  },
+  {
+   "beat": "local-sports",
+   "headline": "The other end of the longest shot",
+   "pitch": "Find the Appalachian State players and coaches who were on the floor in Huntington on Feb. 7, 1985, and ask what it was like to be the answer to a trivia question for 40 years.",
+   "sources": [
+    "https://theclio.com/tour/1596/158"
+   ],
+   "still_to_check": "The 1984-85 App State roster, the final score and whether any of them have stood in the footprints."
+  }
+ ]
+}

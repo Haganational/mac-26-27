@@ -1,0 +1,116 @@
+{
+ "key": "northwestern-state",
+ "stringer": "Rocco",
+ "filed": "2026-12-05",
+ "title": "The Last 8:29 in Auburn Hills",
+ "dek": "A No. 14 seed from Natchitoches, a No. 3 seed from the Big Ten, and a corner of the floor in Michigan.",
+ "style": {
+  "frame": "rule",
+  "ornament": "✽",
+  "stamp": "Cane River clock: 0.5 left",
+  "cols": 2,
+  "accent": "#492f92"
+ },
+ "blocks": [
+  {
+   "form": "timeline",
+   "title": "Northwestern State 64, Iowa 63, by the game clock",
+   "note": "NCAA tournament, Atlanta Regional, 2006.",
+   "items": [
+    {
+     "year": "Early",
+     "text": "Iowa, the No. 3 seed and Big Ten tournament champion, goes up 18-4.",
+     "src": "https://nsudemons.com/news/2013/2/7/MBB_0207133045.aspx"
+    },
+    {
+     "year": "Half",
+     "text": "Iowa 28, Northwestern State 24.",
+     "src": "https://nsudemons.com/news/2013/2/7/MBB_0207133045.aspx"
+    },
+    {
+     "year": "8:29",
+     "text": "Iowa leads 54-37.",
+     "src": "https://nsudemons.com/news/2013/2/7/MBB_0207133045.aspx"
+    },
+    {
+     "year": "Under 2:00",
+     "text": "Clifton Lee leads a 20-6 spurt and it is 60-57.",
+     "src": "https://nsudemons.com/news/2013/2/7/MBB_0207133045.aspx"
+    },
+    {
+     "year": "0:14",
+     "text": "Iowa leads 63-61.",
+     "src": "https://nsudemons.com/news/2013/2/7/MBB_0207133045.aspx"
+    },
+    {
+     "year": "0:00.5",
+     "text": "Jermaine Wallace, falling away from the corner, makes the three. Northwestern State 64, Iowa 63.",
+     "src": "https://nsudemons.com/news/2013/2/7/MBB_0207133045.aspx"
+    }
+   ]
+  },
+  {
+   "form": "index",
+   "title": "Natchitoches, by the numbers",
+   "items": [
+    {
+     "label": "Iowa's lead with 8:29 to play",
+     "value": "17",
+     "src": "https://nsudemons.com/news/2013/2/7/MBB_0207133045.aspx"
+    },
+    {
+     "label": "General scholarship money GM and Pontiac gave the school after a 2006 fan vote",
+     "value": "$105,000",
+     "src": "https://nsudemons.com/news/2013/2/7/MBB_0207133045.aspx"
+    },
+    {
+     "label": "People in Natchitoches",
+     "value": "17,577",
+     "src": "https://censusreporter.org/profiles/16000US2253545-natchitoches-la/"
+    },
+    {
+     "label": "Median age, in years",
+     "value": "26.5",
+     "src": "https://censusreporter.org/profiles/16000US2253545-natchitoches-la/"
+    },
+    {
+     "label": "Share of residents below the poverty line",
+     "value": "35.9 percent",
+     "src": "https://censusreporter.org/profiles/16000US2253545-natchitoches-la/"
+    },
+    {
+     "label": "Per capita income",
+     "value": "$23,599",
+     "src": "https://censusreporter.org/profiles/16000US2253545-natchitoches-la/"
+    },
+    {
+     "label": "Average minutes to work, which is shorter than the comeback",
+     "value": "16.2",
+     "src": "https://censusreporter.org/profiles/16000US2253545-natchitoches-la/"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A grandmother at a meat-pie window on Front Street hands a pie to a very tall man in Iowa black and gold, who is still staring at a corner of a basketball court chalked on the sidewalk.",
+   "caption": "\"Half a second, baby? It takes longer than that to crimp the edge.\""
+  }
+ ],
+ "design_ideas": [
+  "Draw the timeline as a scoreboard clock running down the left margin, digits in Demon purple.",
+  "A Cane River bend as the rule between blocks, with the old brick of Front Street as a faint texture.",
+  "Mark March 17 each year with a small corner-three diagram in the page corner."
+ ],
+ "pitches": [
+  {
+   "beat": "local-sports",
+   "headline": "Twenty years since the corner",
+   "pitch": "March 2026 marked 20 years since Wallace's shot beat Iowa. Where the Demons of 2006 are now, and what the win did for a school in a town where more than a third of residents live in poverty.",
+   "sources": [
+    "https://nsudemons.com/news/2013/2/7/MBB_0207133045.aspx",
+    "https://censusreporter.org/profiles/16000US2253545-natchitoches-la/"
+   ],
+   "still_to_check": "Exact game date and box score from NCAA records; player contacts; the GM/Pontiac scholarship's use."
+  }
+ ]
+}

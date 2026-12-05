@@ -1,0 +1,100 @@
+{
+ "key": "charlotte",
+ "stringer": "Dolores",
+ "filed": "2026-12-05",
+ "title": "Before the Panthers Got Here",
+ "dek": "In 1977 the biggest ticket in the Queen City was a university basketball team, and Cedric Maxwell would like that remembered.",
+ "style": {
+  "frame": "postcard",
+  "ornament": "✠",
+  "stamp": "Postmarked Uptown, 1977",
+  "cols": 2,
+  "accent": "#005035"
+ },
+ "blocks": [
+  {
+   "form": "quote",
+   "title": "The 49ers, as told by their star",
+   "text": "We were the Panthers man, before the Panthers got here, we were the biggest game in town.",
+   "by": "Cedric Maxwell, to WBTV, 45 years after the Final Four",
+   "src": "https://www.wbtv.com/2022/04/04/looking-back-unc-charlottes-final-four-run-45-years-later/?outputType=amp"
+  },
+  {
+   "form": "timeline",
+   "title": "Two springs and a parade",
+   "items": [
+    {
+     "year": "1848",
+     "text": "North Carolina, home of the first documented gold find in the United States at Reed Gold Mine, stops leading the nation in gold when California's rush begins.",
+     "src": "https://historicsites.nc.gov/all-sites/reed-gold-mine"
+    },
+    {
+     "year": "1976",
+     "text": "Lee Rose takes the 49ers to New York and the final of a 16-team NIT. They lose to Kentucky, and Charlotte throws them a ticker-tape parade uptown anyway.",
+     "src": "https://www.wbtv.com/2022/04/04/looking-back-unc-charlottes-final-four-run-45-years-later/?outputType=amp"
+    },
+    {
+     "year": "1977",
+     "text": "Wins over Central Michigan, Syracuse and Michigan send Charlotte to the Final Four at the Omni in Atlanta, where Marquette ends it.",
+     "src": "https://www.wbtv.com/2022/04/04/looking-back-unc-charlottes-final-four-run-45-years-later/?outputType=amp"
+    },
+    {
+     "year": "1977",
+     "text": "Richard Vinroot, a former Dean Smith player and later Charlotte's mayor, roots for the 49ers to win so they can meet his Tar Heels in the final. It does not come to that.",
+     "src": "https://www.wbtv.com/2022/04/04/looking-back-unc-charlottes-final-four-run-45-years-later/?outputType=amp"
+    },
+    {
+     "year": "Now",
+     "text": "The city the 49ers once had to themselves counts 943,474 people, and 19.7 percent of them were born abroad.",
+     "src": "https://censusreporter.org/profiles/16000US3712000-charlotte-nc/"
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Charlotte Courant want ads",
+   "items": [
+    {
+     "head": "Wanted",
+     "text": "One more Final Four. Will accept any arena with a roof and a Michigan on the schedule."
+    },
+    {
+     "head": "For sale",
+     "text": "Ticker tape, 1976 vintage, lightly thrown. Still smells faintly of Kentucky."
+    },
+    {
+     "head": "Prospector seeks partner",
+     "text": "Panned all weekend outside town, found one bottle cap. Must bring own pan and patience."
+    },
+    {
+     "head": "Lost",
+     "text": "Status as the biggest game in town. Last seen before the NFL arrived. Owner would like it back for one weekend in March."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Set the page as a 1977 picture postcard of the Omni with a green-and-white 49ers cancellation stamp in the corner.",
+  "Run a thin vein of gold leaf down the gutter between columns, for Reed Gold Mine and the pickaxe mascot.",
+  "Print the timeline on a strip of ticker tape that unspools down the right column.",
+  "Use a Courant-style tombstone head over the quote, in the paper's Weekly American face, with a halftone of Maxwell's number."
+ ],
+ "pitches": [
+  {
+   "beat": "local-sports",
+   "headline": "The parade for a loss",
+   "pitch": "Charlotte held a ticker-tape parade uptown for a team that lost the 1976 NIT final. Who organized it, what route it ran and what it says about a city that wanted a team before the NFL and NBA arrived.",
+   "sources": [
+    "https://www.wbtv.com/2022/04/04/looking-back-unc-charlottes-final-four-run-45-years-later/?outputType=amp"
+   ],
+   "still_to_check": "Date, route and crowd size of the parade from the Charlotte Observer archive; city council minutes."
+  },
+  {
+   "beat": "architecture",
+   "headline": "Halton Arena at 30",
+   "pitch": "Charlotte's on-campus arena opened in December 1996 inside a student activity center, after years of borrowing city buildings. A look at what the move to campus did for crowds and whether the building has kept pace with the city.",
+   "sources": [],
+   "still_to_check": "Opening date, capacity and cost from the university's facilities office or athletics media guide; the research desk's lead came from an encyclopedia and is unconfirmed."
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "key": "nicholls",
+ "stringer": "Rocco",
+ "filed": "2026-12-05",
+ "title": "One Seat for Every Four in Thibodaux",
+ "dek": "Stopher Gymnasium sits in the middle of campus with 3,800 seats. The town that fills them runs about four times that.",
+ "style": {
+  "frame": "postcard",
+  "ornament": "☙",
+  "stamp": "Courant, Lafourche edition",
+  "cols": 2,
+  "accent": "#c41230"
+ },
+ "blocks": [
+  {
+   "form": "classifieds",
+   "title": "From the Thibodaux Courant want ads",
+   "items": [
+    {
+     "head": "Wanted",
+     "text": "A quiet place to watch a Colonels game in Lafourche Parish. Applicant has clearly never been to Thibodaux."
+    },
+    {
+     "head": "For sale",
+     "text": "One jumbo video scoreboard, gently used since 2015. Kidding. It stays."
+    },
+    {
+     "head": "Carpool",
+     "text": "Thibodaux to Hammond for the Southeastern game. Bring a cooler and an old grudge. Both will be needed."
+    },
+    {
+     "head": "Found",
+     "text": "The best seat on Broussard Court. Finder declines to say where. Finder will be there Saturday."
+    }
+   ]
+  },
+  {
+   "form": "index",
+   "title": "Stopher, counted",
+   "items": [
+    {
+     "label": "Seats in David R. Stopher Gymnasium",
+     "value": "3,800",
+     "src": "https://geauxcolonels.com/facilities/david-r-stopher-gymnasium/6"
+    },
+    {
+     "label": "People in Thibodaux",
+     "value": "15,732",
+     "src": "https://censusreporter.org/profiles/16000US2275425-thibodaux-la/"
+    },
+    {
+     "label": "Thibodaux residents per Stopher seat, roughly",
+     "value": "4",
+     "src": "https://censusreporter.org/profiles/16000US2275425-thibodaux-la/"
+    },
+    {
+     "label": "Day the Colonels first played on Broussard Court, named for their Hall of Fame coach Rickey Broussard",
+     "value": "Jan. 27, 2018",
+     "src": "https://geauxcolonels.com/facilities/david-r-stopher-gymnasium/6"
+    },
+    {
+     "label": "Year the jumbo video scoreboard went up",
+     "value": "2015",
+     "src": "https://geauxcolonels.com/facilities/david-r-stopher-gymnasium/6"
+    },
+    {
+     "label": "Median age in Thibodaux, in years",
+     "value": "39",
+     "src": "https://censusreporter.org/profiles/16000US2275425-thibodaux-la/"
+    },
+    {
+     "label": "Share of Thibodaux residents born outside the country",
+     "value": "2.2 percent",
+     "src": "https://censusreporter.org/profiles/16000US2275425-thibodaux-la/"
+    },
+    {
+     "label": "Average minutes to work in Thibodaux",
+     "value": "20.9",
+     "src": "https://censusreporter.org/profiles/16000US2275425-thibodaux-la/"
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "A postcard of Bayou Lafourche on the left half, the want ads written on the message side in a hurried hand.",
+  "Colonel red numerals in the index, with a tiny pirogue as the ornament beside the seat count.",
+  "On the Southeastern rivalry week, run a mile-marker strip along the foot of the page counting down the road to Hammond."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "Who was David R. Stopher?",
+   "pitch": "The gym in the middle of campus carries his name and the floor carries Rickey Broussard's. A short history of both names and the building's years.",
+   "sources": [
+    "https://geauxcolonels.com/facilities/david-r-stopher-gymnasium/6"
+   ],
+   "still_to_check": "Stopher biography and building's opening year from Nicholls archives; Broussard's record from the Nicholls media guide."
+  }
+ ]
+}

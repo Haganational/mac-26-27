@@ -1,0 +1,142 @@
+{
+ "key": "northern-colorado",
+ "stringer": "Augie",
+ "filed": "2026-12-05",
+ "title": "First in Time, First in Right",
+ "dek": "Greeley was dug before it was built, and it still argues about the water.",
+ "style": {
+  "frame": "tape",
+  "ornament": "§",
+  "stamp": "Ditch No. 1, Weld County",
+  "accent": "#013c65"
+ },
+ "blocks": [
+  {
+   "form": "cw",
+   "title": "Union Colony wisdom",
+   "items": [
+    {
+     "who": "The ditches",
+     "arrow": "up",
+     "line": "Dug on arrival. By 1888 the colonists had three major ditches able to water 90,000 acres.",
+     "src": "https://coloradoencyclopedia.org/article/greeley"
+    },
+    {
+     "who": "Prior appropriation",
+     "arrow": "up",
+     "line": "The 1874 drought on the Cache la Poudre started the talks. The legislature made it law in 1879. Greeley's motto in all but name.",
+     "src": "https://coloradoencyclopedia.org/article/greeley"
+    },
+    {
+     "who": "JBS",
+     "arrow": "up",
+     "line": "U.S. headquarters in Greeley since 2007, and Weld County's largest employer after growing from 2,000 workers to 5,000.",
+     "src": "https://coloradoencyclopedia.org/article/greeley"
+    },
+    {
+     "who": "The 1985 drilling ban",
+     "arrow": "down",
+     "line": "Greeley voters passed it. The Colorado Supreme Court threw it out in 1992.",
+     "src": "https://coloradoencyclopedia.org/article/greeley"
+    },
+    {
+     "who": "The round city hall",
+     "arrow": "down",
+     "line": "Replaced by a new City Center on Sept. 4, 2018. Some of us miss the corners it didn't have.",
+     "src": "https://coloradoencyclopedia.org/article/greeley"
+    },
+    {
+     "who": "Steve Smiley",
+     "arrow": "flat",
+     "line": "About $185,000 a year, per the Standard-Examiner's league list, tied for second-lowest in the Big Sky.",
+     "src": "https://www.standard.net/sports/weber-state/2026/apr/15/kaleb-canales-contract-weber-state-head-coach-staff-big-sky-salaries/"
+    }
+   ]
+  },
+  {
+   "form": "timeline",
+   "title": "Greeley, in the record",
+   "items": [
+    {
+     "year": "1870",
+     "text": "The Union Colony starts with 480 prospective farmers, each with a year's money, on land bought by Tribune man Nathan Meeker. Founding ideals: irrigation, faith, family and temperance.",
+     "src": "https://coloradoencyclopedia.org/article/greeley"
+    },
+    {
+     "year": "1987",
+     "text": "Kenneth Monfort sells Monfort of Colorado, the family beef business whose boxed beef became an industry standard, to ConAgra for $365 million.",
+     "src": "https://coloradoencyclopedia.org/article/greeley"
+    },
+    {
+     "year": "2006",
+     "text": "On Dec. 12, a federal raid on Swift & Co. plants arrests 1,297 workers nationwide, 273 of them in Greeley, then the largest immigration raid in U.S. history. More than 200 children come home to a missing parent.",
+     "src": "https://coloradoencyclopedia.org/article/greeley"
+    },
+    {
+     "year": "2010",
+     "text": "JBS estimates refugees make up 15 percent of its workforce. The union handbook comes in English, Spanish, Burmese and Somali.",
+     "src": "https://coloradoencyclopedia.org/article/greeley"
+    },
+    {
+     "year": "2013",
+     "text": "Weld County joins a push to secede from Colorado. Sixty-six percent of Greeley votes no.",
+     "src": "https://coloradoencyclopedia.org/article/greeley"
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Greeley Argus want ads",
+   "items": [
+    {
+     "head": "Wanted",
+     "text": "Senior water right, any decree before 1880, will trade a 1990s pickup and a season ticket. Junior rights need not call."
+    },
+    {
+     "head": "Lost",
+     "text": "One argument about whose ditch it is. Last seen in 1874. Still going."
+    },
+    {
+     "head": "Diner",
+     "text": "Two eggs, hash browns, coffee and a firm opinion on the Bears' zone defense, $11. The opinion is free."
+    },
+    {
+     "head": "Notice",
+     "text": "Visitors who mention the air on game day will be seated nearest the door, for their comfort."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Draw the page's rules as irrigation ditches, with tiny headgates at each block break.",
+  "A water-court docket stamp, 'Priority 1870', in the corner in Bears navy and gold.",
+  "Set the cw arrows as headgate wheels turned open, shut or half."
+ ],
+ "pitches": [
+  {
+   "beat": "social-justice",
+   "headline": "Twenty years after the Swift raid",
+   "pitch": "On Dec. 12, 2006, federal agents took 273 workers from the Greeley plant in what was then the largest immigration raid in U.S. history, and more than 200 children came home to a missing parent. The 20th anniversary is a week away; the families, the plant and the town have a story to tell.",
+   "sources": [
+    "https://coloradoencyclopedia.org/article/greeley"
+   ],
+   "still_to_check": "Current status of those deported and their families; local organizations that formed after the raid; JBS and ICE comment."
+  },
+  {
+   "beat": "community",
+   "headline": "The refugees who keep the plant running",
+   "pitch": "JBS estimated in 2010 that refugees made up 15 percent of its Greeley workforce, and some of their children now sit in Bank of Colorado Arena. A piece on the Somali and Burmese families who made Greeley theirs.",
+   "sources": [
+    "https://coloradoencyclopedia.org/article/greeley"
+   ],
+   "still_to_check": "Current workforce share; UNC enrollment of refugee families' children; community leaders willing to talk."
+  },
+  {
+   "beat": "arena",
+   "headline": "Why the arena shrank",
+   "pitch": "Northern Colorado's floor reportedly seats a third fewer than it did in 1975 and has carried a bank's name since 2014. Who decided, and what did the naming rights bring?",
+   "sources": [],
+   "still_to_check": "Capacity history and the Bank of Colorado deal terms from UNC athletics and trustees minutes."
+  }
+ ]
+}

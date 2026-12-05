@@ -1,0 +1,87 @@
+{
+ "key": "hampton",
+ "stringer": "Wren",
+ "filed": "2026-12-05",
+ "title": "Class Under the Oak",
+ "dek": "The ship's log of a school that began outdoors and kept its bearings.",
+ "style": {
+  "frame": "ledgerline",
+  "ornament": "⁂",
+  "stamp": "Log kept at Point Comfort",
+  "cols": 2,
+  "accent": "#0067ac"
+ },
+ "blocks": [
+  {
+   "form": "talk",
+   "title": "Talk of the waterfront",
+   "paras": [
+    "In September 1861, by the university's own account, Mary Peake held the first class for the children of the contraband camp under an oak tree. The Grand Contraband Camp, Hampton says, was the first self-contained African American community in the country. Two years later the same oak was the site of the first Southern reading of the Emancipation Proclamation.",
+    "Samuel Armstrong opened Hampton Normal and Agricultural Institute on April 1, 1868. Booker T. Washington got in four years later by passing a white-glove inspection of a room he had swept. On Feb. 11, 1960, Hampton students staged the first lunch counter sit-in in Virginia. The log records a school that has never needed a gym to make history."
+   ],
+   "sources": [
+    "https://home.hamptonu.edu/about/history/"
+   ]
+  },
+  {
+   "form": "list",
+   "title": "Ship's log, Convocation Center",
+   "items": [
+    {
+     "text": "Capacity for a concert or a convention: 8,200.",
+     "src": "https://hamptonpirates.com/sports/2006/8/8/convocationcenter"
+    },
+    {
+     "text": "The floor is a removable Final Four floor. It has packed for the trip. It is waiting for the invitation.",
+     "src": "https://hamptonpirates.com/sports/2006/8/8/convocationcenter"
+    },
+    {
+     "text": "Veterans living in the city: 15,307. Nobody here has to be told what ball security means.",
+     "src": "https://censusreporter.org/profiles/16000US5135000-hampton-va/"
+    },
+    {
+     "text": "Tuition for 2026-27: $29,722, with a $3,364 comprehensive fee on top.",
+     "src": "https://home.hamptonu.edu/orientation/wp-content/uploads/sites/126/2026/07/schedule-of-fees-26-27-2.pdf"
+    },
+    {
+     "text": "Ivan Thomas has the conn for 2026-27.",
+     "src": "https://hamptonpirates.com/news/2026/8/31/mens-basketball-releases-2026-27-non-conference-slate"
+    },
+    {
+     "text": "Standing order: two hands on the ball in traffic. Repeat as needed."
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A pirate ship is tied up at a dock beside a basketball arena. On the deck, a captain with a spyglass watches a player dribble one-handed down the gangplank.",
+   "caption": "\"Mister, that is how we lost the last ship.\""
+  }
+ ],
+ "design_ideas": [
+  "Rule the page like a ship's logbook, with a narrow date column and faded blue lines.",
+  "A pen drawing of a broad oak's canopy across the top of the talk block, no caption needed.",
+  "Number the list entries as log bells, one bell through six bells.",
+  "Run the whole page in a single Hampton blue with harbor-gray rules from the Battery Brief."
+ ],
+ "pitches": [
+  {
+   "beat": "social-justice",
+   "headline": "Feb. 11, 1960: Virginia's first sit-in",
+   "pitch": "Hampton says its students staged Virginia's first lunch counter sit-in, ten days after the Greensboro sit-in that A&T students began. Find the surviving participants and the store's site; tie it to the Aggies rivalry on the schedule.",
+   "sources": [
+    "https://home.hamptonu.edu/about/history/"
+   ],
+   "still_to_check": "Names of participants, the store, and the outcome, from Hampton's archives and the Daily Press archive; the Greensboro date from A&T's own records."
+  },
+  {
+   "beat": "arena",
+   "headline": "The floor that came to stay",
+   "pitch": "Hampton's Convocation Center has a removable Final Four floor. Where did it come from, which tournament did it serve, and why does Hampton have it?",
+   "sources": [
+    "https://hamptonpirates.com/sports/2006/8/8/convocationcenter"
+   ],
+   "still_to_check": "Provenance and purchase records from Hampton athletics."
+  }
+ ]
+}

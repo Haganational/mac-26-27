@@ -1,0 +1,100 @@
+{
+ "key": "tulane",
+ "stringer": "Dolores",
+ "filed": "2026-12-05",
+ "title": "Full by 9:15 on Willow Street",
+ "dek": "The morning a 3,500-seat gym on the Uptown campus could not hold the line outside it.",
+ "style": {
+  "frame": "box",
+  "ornament": "❧",
+  "stamp": "Line forms at Calhoun",
+  "cols": 2,
+  "accent": "#285c4d"
+ },
+ "blocks": [
+  {
+   "form": "quote",
+   "title": "Said in Fogelman Arena",
+   "text": "No more Brownie, no more heads of the Arabian horses association in charge of FEMA.",
+   "by": "Barack Obama, campaigning for the Democratic nomination, Tulane University, February 2008",
+   "src": "https://www.nola.com/news/obama-packs-house-at-tulane/article_40663eac-619f-5d51-9e49-4eb4d1017b66.html"
+  },
+  {
+   "form": "index",
+   "title": "One morning Uptown",
+   "items": [
+    {
+     "label": "Seats in the arena that morning",
+     "value": "3,500",
+     "src": "https://www.nola.com/news/obama-packs-house-at-tulane/article_40663eac-619f-5d51-9e49-4eb4d1017b66.html"
+    },
+    {
+     "label": "Time it was full",
+     "value": "9:15 a.m.",
+     "src": "https://www.nola.com/news/obama-packs-house-at-tulane/article_40663eac-619f-5d51-9e49-4eb4d1017b66.html"
+    },
+    {
+     "label": "Where the line ended at 8 a.m., after crossing the campus",
+     "value": "Willow to Calhoun",
+     "src": "https://www.nola.com/news/obama-packs-house-at-tulane/article_40663eac-619f-5d51-9e49-4eb4d1017b66.html"
+    },
+    {
+     "label": "Supporters left outside, who got a speech of their own",
+     "value": "About 500",
+     "src": "https://www.nola.com/news/obama-packs-house-at-tulane/article_40663eac-619f-5d51-9e49-4eb4d1017b66.html"
+    },
+    {
+     "label": "Seats reserved within two hours of Tulane's e-mail to faculty and staff",
+     "value": "2,000",
+     "src": "https://www.nola.com/news/obama-packs-house-at-tulane/article_40663eac-619f-5d51-9e49-4eb4d1017b66.html"
+    },
+    {
+     "label": "Phrase he used for the president's flyover of the Katrina damage",
+     "value": "A metaphor for his entire presidency",
+     "src": "https://www.nola.com/news/obama-packs-house-at-tulane/article_40663eac-619f-5d51-9e49-4eb4d1017b66.html"
+    },
+    {
+     "label": "Tulane tuition for a full-time Newcomb-Tulane College student, 2026-27",
+     "value": "$70,622",
+     "src": "https://studentaccounts.tulane.edu/sites/default/files/2026-03/2026-2027_NTC_COSTS_20260319.pdf"
+    },
+    {
+     "label": "With the required fees",
+     "value": "$75,136",
+     "src": "https://studentaccounts.tulane.edu/sites/default/files/2026-03/2026-2027_NTC_COSTS_20260319.pdf"
+    },
+    {
+     "label": "Median age in New Orleans",
+     "value": "39.8",
+     "src": "https://censusreporter.org/profiles/16000US2255000-new-orleans-la/"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A Tulane basketball game is underway in a small, packed gym. In the stands, a fan in a green wave hat leans over to a stranger holding a 2008 campaign sign.",
+   "caption": "\"You're a few seasons late, but there's a seat by the band.\""
+  }
+ ],
+ "design_ideas": [
+  "A box frame drawn as a St. Charles streetcar window, olive green with brass corners.",
+  "Set the index values in a hand-lettered parade-float style, the way a Mardi Gras krewe would paint them.",
+  "A wavy green rule under the title, shaped like the river's crescent at Uptown."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "The Rose Bowl Gym",
+   "pitch": "Tulane's fieldhouse was built in the early 1930s and, by campus legend, paid for with a Rose Bowl trip. Confirm the money trail and tell the story of a small gym that has outlived most of its era.",
+   "sources": [],
+   "still_to_check": "Construction dates and financing from Tulane's University Archives and the Hullabaloo; the research desk's leads came from an encyclopedia."
+  },
+  {
+   "beat": "anti-corruption",
+   "headline": "1985, the year Tulane turned off the lights",
+   "pitch": "Tulane shut down men's basketball after a point-shaving scandal in 1985 and brought it back later. What the court records say, who went to prison, and what reforms stuck.",
+   "sources": [],
+   "still_to_check": "Orleans Parish court records, Times-Picayune archive coverage, and the president's statements; unconfirmed leads only."
+  }
+ ]
+}

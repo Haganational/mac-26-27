@@ -1,0 +1,107 @@
+{
+ "key": "georgia-state",
+ "stringer": "Bubba Jo",
+ "filed": "2026-12-05",
+ "title": "A Native Son on the Downtown Bench",
+ "dek": "Atlanta hands its Panthers to a coach who grew up here, and the city keeps moving around him.",
+ "style": {
+  "frame": "rule",
+  "ornament": "●",
+  "stamp": "Doors closing, Panthers",
+  "cols": 2,
+  "accent": "#0039a6"
+ },
+ "blocks": [
+  {
+   "form": "talk",
+   "title": "Talk of Downtown",
+   "paras": [
+    "Jon Cremins is an Atlanta native, which in a city of 520,066 is a claim fewer people can make than you would think at a Braves game. He is also a first-time Division I head coach. He spent eight seasons on Mark Byington's staffs at Georgia Southern, James Madison and Vanderbilt, and was on the bench for three straight NCAA Tournament teams.",
+    "His only previous head job was at Spartanburg Methodist, a junior college, where he went 55-11 and reached two straight NJCAA Division I championships. Georgia State has asked him to do it again with an average commute of 26.5 minutes between him and every recruit in town."
+   ],
+   "sources": [
+    "https://sunbeltsports.org/news/2026/6/8/sun-belt-welcomes-three-new-mens-basketball-coaches-for-2026-27-campaign.aspx",
+    "https://censusreporter.org/profiles/16000US1304000-atlanta-ga/"
+   ]
+  },
+  {
+   "form": "timeline",
+   "title": "The long way home",
+   "items": [
+    {
+     "year": "2010-12",
+     "text": "Assistant at College of Charleston, with a Southern Conference regular-season title in his first year.",
+     "src": "https://sunbeltsports.org/news/2026/6/8/sun-belt-welcomes-three-new-mens-basketball-coaches-for-2026-27-campaign.aspx"
+    },
+    {
+     "year": "2015-17",
+     "text": "Head coach at Spartanburg Methodist: 55-11, Region X Coach of the Year in 2016.",
+     "src": "https://sunbeltsports.org/news/2026/6/8/sun-belt-welcomes-three-new-mens-basketball-coaches-for-2026-27-campaign.aspx"
+    },
+    {
+     "year": "2018-20",
+     "text": "Assistant at Georgia Southern, the rival, which Statesboro would like noted.",
+     "src": "https://sunbeltsports.org/news/2026/6/8/sun-belt-welcomes-three-new-mens-basketball-coaches-for-2026-27-campaign.aspx"
+    },
+    {
+     "year": "2020-24",
+     "text": "Assistant at James Madison, ending with the 2023-24 NCAA Tournament team.",
+     "src": "https://sunbeltsports.org/news/2026/6/8/sun-belt-welcomes-three-new-mens-basketball-coaches-for-2026-27-campaign.aspx"
+    },
+    {
+     "year": "2024-26",
+     "text": "Assistant at Vanderbilt.",
+     "src": "https://sunbeltsports.org/news/2026/6/8/sun-belt-welcomes-three-new-mens-basketball-coaches-for-2026-27-campaign.aspx"
+    },
+    {
+     "year": "2026",
+     "text": "Head coach at Georgia State, in his hometown.",
+     "src": "https://sunbeltsports.org/news/2026/6/8/sun-belt-welcomes-three-new-mens-basketball-coaches-for-2026-27-campaign.aspx"
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Atlanta Spectator want ads",
+   "items": [
+    {
+     "head": "Commuter seeks",
+     "text": "Seat on the train to a weeknight tip. Will stand. Will not stand for a lazy closeout."
+    },
+    {
+     "head": "Personal",
+     "text": "To Statesboro: your old assistant is doing fine, thank you. No need to call."
+    },
+    {
+     "head": "For rent",
+     "text": "Downtown parking space, available after the under-eight timeout of the second half. Price negotiable, gate is not."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Draw the timeline as a transit line, each stop a station dot in Panther blue, the last one marked 'Home.'",
+  "A thin skyline silhouette as the top rule, with the arena lit.",
+  "Use the ● ornament as a stop marker between sections, like a station map."
+ ],
+ "pitches": [
+  {
+   "beat": "social-justice",
+   "headline": "Fulton County's holdout",
+   "pitch": "As of July 2025, none of metro Atlanta's five core counties had an active 287(g) agreement and Fulton's sheriff said it had not been asked. How that has held under federal pressure, and what it means for Georgia State's immigrant and international students.",
+   "sources": [
+    "https://www.ajc.com/news/2025/07/more-sheriffs-partnering-with-ice-while-metro-atlanta-holds-out"
+   ],
+   "still_to_check": "Fulton and DeKalb status in 2026; any state law changes forcing participation."
+  },
+  {
+   "beat": "community",
+   "headline": "Atlanta's biggest airline began as a Monroe crop duster",
+   "pitch": "Delta began as Huff Daland Dusters in Macon and Monroe and moved its headquarters to Atlanta in 1941. A two-campus story with UL Monroe: what the company owes the town it left and the city it chose.",
+   "sources": [
+    "https://news.delta.com/deltas-history-dusting-crops-connecting-world"
+   ],
+   "still_to_check": "Delta's current Atlanta headcount and any Monroe presence today."
+  }
+ ]
+}

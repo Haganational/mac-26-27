@@ -1,0 +1,115 @@
+{
+ "key": "sam-houston",
+ "stringer": "Moose",
+ "filed": "2026-12-05",
+ "title": "Est. 1849, Capacity 1,090",
+ "dek": "The other institution in Huntsville, Texas, by its own directory entry.",
+ "style": {
+  "frame": "double",
+  "ornament": "⁂",
+  "stamp": "Huntsville, Walker County",
+  "cols": 2,
+  "accent": "#c45200"
+ },
+ "blocks": [
+  {
+   "form": "index",
+   "title": "The Huntsville Index",
+   "items": [
+    {
+     "label": "Year the state's Huntsville Unit was established",
+     "value": "1849",
+     "src": "https://www.tdcj.texas.gov/unit_directory/hv.html"
+    },
+    {
+     "label": "Its capacity, in men",
+     "value": "1,090",
+     "src": "https://www.tdcj.texas.gov/unit_directory/hv.html"
+    },
+    {
+     "label": "Its approximate acreage",
+     "value": "54",
+     "src": "https://www.tdcj.texas.gov/unit_directory/hv.html"
+    },
+    {
+     "label": "Its total employees",
+     "value": "446",
+     "src": "https://www.tdcj.texas.gov/unit_directory/hv.html"
+    },
+    {
+     "label": "Manufacturing on the grounds",
+     "value": "A textile mill and garment production",
+     "src": "https://www.tdcj.texas.gov/unit_directory/hv.html"
+    },
+    {
+     "label": "What the directory lists under additional operations",
+     "value": "Regional release site",
+     "src": "https://www.tdcj.texas.gov/unit_directory/hv.html"
+    },
+    {
+     "label": "In-state tuition and fees, a year at Sam Houston State, 2026-27",
+     "value": "$11,370",
+     "src": "https://www.shsu.edu/cost-aid/cost-attendance"
+    },
+    {
+     "label": "Per capita income in Huntsville",
+     "value": "$22,918",
+     "src": "https://censusreporter.org/profiles/16000US4835528"
+    },
+    {
+     "label": "Share of Huntsville residents below the poverty line",
+     "value": "23.9 percent",
+     "src": "https://censusreporter.org/profiles/16000US4835528"
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Huntsville Observer want ads",
+   "items": [
+    {
+     "head": "For sale",
+     "text": "Orange blazer, worn to every home game since the last good one. Smells faintly of popcorn and humidity."
+    },
+    {
+     "head": "Wanted",
+     "text": "An opponent willing to play in Huntsville in August. Shade provided, at a premium."
+    },
+    {
+     "head": "Lost",
+     "text": "One Bearkat paw-print decal, last seen on a pickup headed north on the interstate. Answers to Kat."
+    },
+    {
+     "head": "Notice",
+     "text": "The pep band will rehearse with the windows shut through September. The neighbors have asked twice."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "A state directory card as the index frame, typed on a manual typewriter, Bearkat orange tab at the top.",
+  "A faint pine-forest silhouette along the foot of the page for the Piney Woods.",
+  "Swap the ornament to a small paw print on game days."
+ ],
+ "pitches": [
+  {
+   "beat": "community",
+   "headline": "Company town: the prison, the university and the paycheck",
+   "pitch": "Huntsville's per capita income is $22,918 and its poverty rate is 23.9 percent, in a town where the state prison system and the university are the big employers. How the two institutions shape wages, housing and who stays.",
+   "sources": [
+    "https://www.tdcj.texas.gov/unit_directory/hv.html",
+    "https://censusreporter.org/profiles/16000US4835528"
+   ],
+   "still_to_check": "Current TDCJ and SHSU headcounts in Walker County from the city's economic development office (its major employers page has moved)."
+  },
+  {
+   "beat": "social-justice",
+   "headline": "Release day at the Huntsville Unit",
+   "pitch": "The Unit is a regional release site. Where people walk out to, what reentry help Huntsville offers, and what the university's criminal justice college does with its neighbor. Told with care for the people released.",
+   "sources": [
+    "https://www.tdcj.texas.gov/unit_directory/hv.html"
+   ],
+   "still_to_check": "Release numbers by month from TDCJ; local reentry nonprofits; SHSU's partnerships."
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "key": "dartmouth",
+ "stringer": "Thaddeus",
+ "filed": "2026-12-05",
+ "title": "Two Tuitions and Change in Hanover",
+ "dek": "A college town of 8,479 where the median resident is 21.8 and the median household could cover a pair of Dartmouth bills.",
+ "style": {
+  "frame": "postcard",
+  "ornament": "▲",
+  "stamp": "Greetings from the Upper Valley",
+  "accent": "#00693e"
+ },
+ "blocks": [
+  {
+   "form": "cartoon",
+   "scene": "A chairlift climbs a snowy slope at dusk. On every chair sits a Dartmouth player in green, holding a basketball; at the top station a wooden sign points down a trail marked 'Tip-off, 7 p.m.'",
+   "caption": "\"New coach says we start at the top and work down.\""
+  },
+  {
+   "form": "cw",
+   "title": "Conventional wisdom, Grafton County edition",
+   "items": [
+    {
+     "who": "Brett MacConnell",
+     "arrow": "up",
+     "line": "Hired this year after a season as an assistant at Stanford. Has been told where the snowshoes are kept.",
+     "src": "https://dartmouthsports.com/sports/mens-basketball/roster/coaches/brett-macconnell/10639"
+    },
+    {
+     "who": "The Hanover household",
+     "arrow": "up",
+     "line": "Median income $153,281, enough for two years of Dartmouth tuition and fees with $5,573 left for wax.",
+     "src": "https://censusreporter.org/profiles/16000US3333780-hanover-nh/"
+    },
+    {
+     "who": "The 2026-27 bill",
+     "arrow": "flat",
+     "line": "$71,697 in tuition and $2,157 in fees, $73,854 together. Weather is free.",
+     "src": "https://financialaid.dartmouth.edu/cost-attendance/cost-attendance-2026-2027"
+    },
+    {
+     "who": "The town's diplomas",
+     "arrow": "up",
+     "line": "89.3 percent of adults hold a bachelor's degree. The other 10.7 percent run the ski shop and know more.",
+     "src": "https://censusreporter.org/profiles/16000US3333780-hanover-nh/"
+    },
+    {
+     "who": "The starter home",
+     "arrow": "down",
+     "line": "Median value $842,600. First-years have stopped asking.",
+     "src": "https://censusreporter.org/profiles/16000US3333780-hanover-nh/"
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Hanover Lantern want ads",
+   "items": [
+    {
+     "head": "For sale",
+     "text": "Cross-country skis, lightly used, mostly to reach a 7 o'clock tip. Will throw in the headlamp."
+    },
+    {
+     "head": "Roommate wanted",
+     "text": "Winter term. Must own a parka, a thermos and firm views on the 1-3-1."
+    },
+    {
+     "head": "Found",
+     "text": "One green mitten, left hand, under the bleachers. Owner may claim it at the thaw."
+    },
+    {
+     "head": "Help wanted",
+     "text": "Someone to clear the walk to the gym before the visitors arrive. Or after. We are flexible about Brown."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Set the page as a vintage ski-resort postcard: a deckled edge, a pine-green border and a two-cent stamp printed with a pine tree.",
+  "Give the cw arrows a trail-map treatment: green circle for up, black diamond for down, blue square for flat.",
+  "A faint contour-line texture behind the classifieds, as on a topo map of the Upper Valley."
+ ],
+ "pitches": [
+  {
+   "beat": "community",
+   "headline": "Grafton County leaves 287(g)",
+   "pitch": "The Valley News reported in May 2026 that Grafton County withdrew from the federal 287(g) immigration agreement. What changed in the county that holds Dartmouth, and who pushed?",
+   "sources": [
+    "https://vnews.com/2026/05/19/grafton-county-withdraws-287g/"
+   ],
+   "still_to_check": "Open and read the Valley News story; the county commission vote and the sheriff's account."
+  },
+  {
+   "beat": "local-sports",
+   "headline": "A new coach in a town that grades in inches",
+   "pitch": "Brett MacConnell came from a Stanford bench to Hanover this spring after Dartmouth let David McLaughlin go. A season-long look at a rebuild in the league's most remote gym.",
+   "sources": [
+    "https://dartmouthsports.com/sports/mens-basketball/roster/coaches/brett-macconnell/10639"
+   ],
+   "still_to_check": "Terms of the coaching change and the program's recruiting budget from Dartmouth."
+  }
+ ]
+}

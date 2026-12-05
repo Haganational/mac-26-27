@@ -1,0 +1,126 @@
+{
+ "key": "yale",
+ "stringer": "Thaddeus",
+ "filed": "2026-12-05",
+ "title": "Minutes of the Elm City Club",
+ "dek": "The club has met in New Haven, reviewed the census and reached its usual conclusion about Cambridge.",
+ "style": {
+  "frame": "double",
+  "ornament": "❧",
+  "stamp": "Members and guests of members",
+  "cols": 2,
+  "accent": "#00356b"
+ },
+ "blocks": [
+  {
+   "form": "list",
+   "title": "Resolutions adopted this season",
+   "items": [
+    {
+     "text": "That James Jones, already the winningest coach in Yale history, be served first.",
+     "src": "https://yalebulldogs.com/news/2026/9/4/mens-basketball-mens-basketball-releases-2026-27-slate.aspx"
+    },
+    {
+     "text": "That he be addressed at dinner as the Joel E. Smilow '54 Head Coach of Men's Basketball, and as 'Coach' only after dessert.",
+     "src": "https://yalebulldogs.com/news/2026/9/4/mens-basketball-mens-basketball-releases-2026-27-slate.aspx"
+    },
+    {
+     "text": "That any member found wearing crimson on the Green be fined one round."
+    },
+    {
+     "text": "That the Cambridge Dispatch's census exhibits be received, acknowledged and misplaced."
+    },
+    {
+     "text": "That apizza be ordered the way the waiter says it, and never corrected."
+    }
+   ]
+  },
+  {
+   "form": "index",
+   "title": "New Haven, entered into the minutes",
+   "items": [
+    {
+     "label": "Residents of New Haven",
+     "value": "137,556",
+     "src": "https://censusreporter.org/profiles/16000US0952000-new-haven-ct/"
+    },
+    {
+     "label": "Median age",
+     "value": "31.8",
+     "src": "https://censusreporter.org/profiles/16000US0952000-new-haven-ct/"
+    },
+    {
+     "label": "Median household income",
+     "value": "$59,705",
+     "src": "https://censusreporter.org/profiles/16000US0952000-new-haven-ct/"
+    },
+    {
+     "label": "Per capita income",
+     "value": "$40,024",
+     "src": "https://censusreporter.org/profiles/16000US0952000-new-haven-ct/"
+    },
+    {
+     "label": "Share of residents living in poverty",
+     "value": "25.1 percent",
+     "src": "https://censusreporter.org/profiles/16000US0952000-new-haven-ct/"
+    },
+    {
+     "label": "Yale College tuition, 2026-27",
+     "value": "$72,500",
+     "src": "https://finaid.yale.edu/coa"
+    },
+    {
+     "label": "Student activity fee, the bargain on the bill",
+     "value": "$185",
+     "src": "https://finaid.yale.edu/coa"
+    },
+    {
+     "label": "How far tuition and that fee together run past the city's median household income",
+     "value": "$12,980",
+     "src": "https://censusreporter.org/profiles/16000US0952000-new-haven-ct/"
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the New Haven Mercury",
+   "items": [
+    {
+     "head": "Lost",
+     "text": "One bulldog's composure, last seen chasing a squirrel across the Green during the anthem. Reward in biscuits."
+    },
+    {
+     "head": "Services",
+     "text": "Patient tutor for visiting Harvard fans. Will read the scoreboard aloud, slowly, twice."
+    },
+    {
+     "head": "Notice",
+     "text": "The club regrets it cannot accept new members from Massachusetts this season, or any season."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Set the list as club minutes on cream letterhead with a blue wax seal and a secretary's flourish at the foot.",
+  "A bulldog silhouette in the index's value column on the poverty line, the one figure the club should not misplace.",
+  "Hairline double rules in Yale blue, like a members' ledger."
+ ],
+ "pitches": [
+  {
+   "beat": "community",
+   "headline": "What Yale pays New Haven",
+   "pitch": "A quarter of New Haven lives in poverty next to one of the richest universities on earth, which pays the city a voluntary sum in place of taxes. What the latest agreement is worth, and what the city says it needs.",
+   "sources": [
+    "https://censusreporter.org/profiles/16000US0952000-new-haven-ct/"
+   ],
+   "still_to_check": "Current voluntary payment amount and term from Yale and the city budget office."
+  },
+  {
+   "beat": "architecture",
+   "headline": "The cathedral of sweat",
+   "pitch": "Payne Whitney Gymnasium, a Gothic tower of a gym opened in 1932, holds Yale basketball in an amphitheater inside it. A tour of the strangest building in the league.",
+   "sources": [],
+   "still_to_check": "Opening, architect, floor count and the amphitheater's naming from Yale archives."
+  }
+ ]
+}

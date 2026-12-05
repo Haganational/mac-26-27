@@ -1,0 +1,108 @@
+{
+ "key": "st-thomas",
+ "stringer": "Penny Lane",
+ "filed": "2026-12-05",
+ "title": "Removed for Parity, Summit Avenue",
+ "dek": "The Tommies were asked to leave a league they helped found, and went to Division I instead.",
+ "style": {
+  "frame": "ledgerline",
+  "ornament": "§",
+  "stamp": "Involuntarily removed, kindly",
+  "accent": "#510C76"
+ },
+ "blocks": [
+  {
+   "form": "ledger",
+   "title": "The MIAC's reasoning, set against the record",
+   "heads": [
+    "The conference's case",
+    "The Tommies' record"
+   ],
+   "items": [
+    {
+     "left": "\"Athletic competitive parity in the conference\" was a primary concern.",
+     "right": "League football wins of 60-0, 68-0, 84-0 and 97-0 in the two seasons before.",
+     "src": "https://footballscoop.com/news/report-st-thomas-involuntarily-leave-miac/"
+    },
+    {
+     "left": "St. Thomas would be \"involuntarily removed from membership.\"",
+     "right": "St. Thomas was one of the conference's seven founding members.",
+     "src": "https://www.mprnews.org/story/2019/05/22/miac-cant-beat-em-so-it-throws-st-thomas-out"
+    },
+    {
+     "left": "The Tommies could stay a full member through spring 2021.",
+     "right": "78-10 in league play under Glenn Caruso, with six titles.",
+     "src": "https://footballscoop.com/news/report-st-thomas-involuntarily-leave-miac/"
+    },
+    {
+     "left": "Nine of 13 presidents' votes were needed to remove a member.",
+     "right": "About 6,200 undergraduates, more than double the next-largest school in the league.",
+     "src": "https://footballscoop.com/news/report-st-thomas-involuntarily-leave-miac/"
+    }
+   ]
+  },
+  {
+   "form": "timeline",
+   "title": "A polite exit, in five dates",
+   "items": [
+    {
+     "year": "1901",
+     "text": "The Tommie-Johnnie series with St. John's begins.",
+     "src": "https://footballscoop.com/news/report-st-thomas-involuntarily-leave-miac/"
+    },
+    {
+     "year": "2017-18",
+     "text": "St. Thomas wins the Learfield Directors Cup by more than 250 points.",
+     "src": "https://footballscoop.com/news/report-st-thomas-involuntarily-leave-miac/"
+    },
+    {
+     "year": "2019",
+     "text": "On May 22, the MIAC presidents announce the removal. The university calls it the end of \"extensive membership discussions.\"",
+     "src": "https://footballscoop.com/news/report-st-thomas-involuntarily-leave-miac/"
+    },
+    {
+     "year": "2021",
+     "text": "Spring ends the Tommies' MIAC membership.",
+     "src": "https://www.mprnews.org/story/2019/05/22/miac-cant-beat-em-so-it-throws-st-thomas-out"
+    },
+    {
+     "year": "2026-27",
+     "text": "Johnny Tauer enters his 16th season as men's basketball coach, now in the Summit League.",
+     "src": "https://tommiesports.com/news/2026/7/30/mens-basketball-summit-league-releases-2026-27-conference-schedule"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A tidy St. Paul front porch. Twelve neighbors in winter coats hand a purple-clad family a casserole dish and a moving box labeled DIVISION I.",
+   "caption": "\"We'll miss you terribly. Here is the address of the new place.\""
+  }
+ ],
+ "design_ideas": [
+  "Set the ledger on a minutes-of-the-meeting sheet, with the left column typed and the right column in a purple scoreboard numeral face.",
+  "A small purple casserole dish as the ornament, the Minnesota apology.",
+  "Run the 97-0 score as a faint watermark behind the ledger, in Tommie purple at five percent."
+ ],
+ "pitches": [
+  {
+   "beat": "local-sports",
+   "headline": "The Tommie-Johnnie series, after the breakup",
+   "pitch": "The rivalry with St. John's dates to 1901 and its future was uncertain when the MIAC removed St. Thomas in 2019. What happened to the series, and to the towns that built Saturdays around it.",
+   "sources": [
+    "https://footballscoop.com/news/report-st-thomas-involuntarily-leave-miac/",
+    "https://www.mprnews.org/story/2019/05/22/miac-cant-beat-em-so-it-throws-st-thomas-out"
+   ],
+   "still_to_check": "Whether the schools have played since 2019 in any sport, from both athletics sites."
+  },
+  {
+   "beat": "other",
+   "headline": "Who voted the Tommies out",
+   "pitch": "Nine of 13 presidents had to vote yes, and the MIAC never said which ones did. A records and interview piece on the vote, seven years on, with the presidents who are now free to talk.",
+   "sources": [
+    "https://footballscoop.com/news/report-st-thomas-involuntarily-leave-miac/",
+    "https://www.mprnews.org/story/2019/05/22/miac-cant-beat-em-so-it-throws-st-thomas-out"
+   ],
+   "still_to_check": "The vote count and who cast which vote; most MIAC schools are private, so this rests on interviews."
+  }
+ ]
+}

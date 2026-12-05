@@ -1,0 +1,114 @@
+{
+ "key": "stony-brook",
+ "stringer": "Wren",
+ "filed": "2026-12-05",
+ "title": "Fair Winds Over a $21.1 Million Arena",
+ "dek": "Tide tables, sticker prices and the neighbors 35 miles west.",
+ "style": {
+  "frame": "box",
+  "ornament": "☙",
+  "stamp": "High water at tip-off",
+  "cols": 1,
+  "accent": "#990000"
+ },
+ "blocks": [
+  {
+   "form": "cw",
+   "title": "Wind and current",
+   "items": [
+    {
+     "who": "Stony Brook Arena",
+     "arrow": "up",
+     "line": "Two years and $21.1 million of work, with a ribbon cut Oct. 3, 2014, on a building first opened in 1990.",
+     "src": "https://stonybrookathletics.com/facilities/stony-brook-arena/5"
+    },
+    {
+     "who": "The drawings",
+     "arrow": "up",
+     "line": "NK Architects and Populous set 4,000 seats around a new court, with four luxury suites aboard.",
+     "src": "https://stonybrookathletics.com/facilities/stony-brook-arena/5"
+    },
+    {
+     "who": "The sign",
+     "arrow": "flat",
+     "line": "Island Federal Credit Union Arena on one line of the athletics site, Island Federal Arena on the next. Both correct at low tide.",
+     "src": "https://stonybrookathletics.com/facilities/stony-brook-arena/5"
+    },
+    {
+     "who": "Geno Ford",
+     "arrow": "up",
+     "line": "First to hold an endowed coaching position paid for by an anonymous donor in August 2026.",
+     "src": "https://stonybrookathletics.com/news/2026/8/31/mens-basketball-anonymous-donor-makes-significant-contribution-to-student-athlete-success-and-coaching-excellence-at-stony-brook.aspx"
+    },
+    {
+     "who": "The hamlet",
+     "arrow": "up",
+     "line": "Median household income $174,872 and a median age of 44.9. Steady seas.",
+     "src": "https://censusreporter.org/profiles/16000US3671608-stony-brook-ny/"
+    },
+    {
+     "who": "Hofstra",
+     "arrow": "down",
+     "line": "35.6 miles west by road. A fair wind to them, eventually.",
+     "src": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=40.723%2C-73.596%3B40.9177%2C-73.1247"
+    }
+   ]
+  },
+  {
+   "form": "bars",
+   "title": "What a year costs, 2026-27",
+   "note": "Stony Brook figures are the university's estimates of tuition and fees.",
+   "items": [
+    {
+     "label": "Stony Brook, New York resident",
+     "value": 10930,
+     "show": "$10,930",
+     "src": "https://www.stonybrook.edu/cost"
+    },
+    {
+     "label": "Stony Brook, out of state",
+     "value": 34910,
+     "show": "$34,910",
+     "src": "https://www.stonybrook.edu/cost"
+    },
+    {
+     "label": "Hofstra, everybody",
+     "value": 62110,
+     "show": "$62,110",
+     "src": "https://www.hofstra.edu/tuition"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "Two Seawolves in yellow foul-weather gear stand at the arena box office, one holding a basketball schedule and the other a tide chart.",
+   "caption": "\"Tip at seven, high water at 7:12. Either way we're in by the second half.\""
+  }
+ ],
+ "design_ideas": [
+  "Print the wind-and-current arrows as small weathervanes.",
+  "A tide-chart curve running faintly behind the bars, peaking at the Hofstra line.",
+  "A nautical chart border around the box frame, soundings in Seawolf red."
+ ],
+ "pitches": [
+  {
+   "beat": "anti-corruption",
+   "headline": "Who is the anonymous donor?",
+   "pitch": "An anonymous gift endowed Stony Brook's head coaching position in August 2026 at a public SUNY school. What the gift agreement requires, and whether a public university should take a coaching gift with no name on it.",
+   "sources": [
+    "https://stonybrookathletics.com/news/2026/8/31/mens-basketball-anonymous-donor-makes-significant-contribution-to-student-athlete-success-and-coaching-excellence-at-stony-brook.aspx"
+   ],
+   "still_to_check": "Gift amount and terms via a New York FOIL request to the Stony Brook Foundation and SUNY."
+  },
+  {
+   "beat": "community",
+   "headline": "The richest hamlet in the league",
+   "pitch": "Stony Brook's median household income is $174,872. A look at who lives around the campus, who commutes in to work it, and what an in-state year at $10,930 means to them.",
+   "sources": [
+    "https://censusreporter.org/profiles/16000US3671608-stony-brook-ny/",
+    "https://www.stonybrook.edu/cost"
+   ],
+   "still_to_check": "Employee commuting data from SUNY and the county."
+  }
+ ]
+}

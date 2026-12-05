@@ -1,0 +1,94 @@
+{
+ "key": "brown",
+ "stringer": "Thaddeus",
+ "filed": "2026-12-05",
+ "title": "A Footnote on the $110 Recreation Fee",
+ "dek": "Brown's bill for 2026-27, read slowly on College Hill, with a short detour into Providence.",
+ "style": {
+  "frame": "ledgerline",
+  "ornament": "⁂",
+  "stamp": "See note 4, below",
+  "accent": "#4e3629"
+ },
+ "blocks": [
+  {
+   "form": "talk",
+   "title": "Talk of College Hill",
+   "paras": [
+    "Brown has set its bill for 2026-27, and the line most deserving of a seminar is the last one. Tuition is $74,568. Under it sit a student resources fee of $1,136, a health services fee of $1,296, a student activities fee of $442 and a recreation fee of $110. The total is $77,552.",
+    "The recreation fee is the smallest charge on the page and the one most plainly connected to a jump shot. Across the city, the median Providence household took in $61,797, and a third of the city's residents were born abroad. The Bears play this winter for Eric Reveno, who did not set the fees."
+   ],
+   "sources": [
+    "https://www.brown.edu/news/2026-02-09/fy27-tuition-fees-salaries",
+    "https://censusreporter.org/profiles/16000US4459000-providence-ri/",
+    "https://brownbears.com/news/2026/8/4/mens-basketball-mens-basketball-unveils-2026-27-schedule"
+   ]
+  },
+  {
+   "form": "bars",
+   "title": "Where $77,552 goes, drawn to scale",
+   "note": "Squint for recreation.",
+   "items": [
+    {
+     "label": "Tuition",
+     "value": 74568,
+     "show": "$74,568",
+     "src": "https://www.brown.edu/news/2026-02-09/fy27-tuition-fees-salaries"
+    },
+    {
+     "label": "Health services fee",
+     "value": 1296,
+     "show": "$1,296",
+     "src": "https://www.brown.edu/news/2026-02-09/fy27-tuition-fees-salaries"
+    },
+    {
+     "label": "Student resources fee",
+     "value": 1136,
+     "show": "$1,136",
+     "src": "https://www.brown.edu/news/2026-02-09/fy27-tuition-fees-salaries"
+    },
+    {
+     "label": "Student activities fee",
+     "value": 442,
+     "show": "$442",
+     "src": "https://www.brown.edu/news/2026-02-09/fy27-tuition-fees-salaries"
+    },
+    {
+     "label": "Recreation fee",
+     "value": 110,
+     "show": "$110",
+     "src": "https://www.brown.edu/news/2026-02-09/fy27-tuition-fees-salaries"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A professor at a chalkboard diagrams a pick-and-roll. Footnotes run off the board, down the wall and out the classroom door; in the back row a student is asleep on a basketball.",
+   "caption": "\"Footnote 14 explains the zone. Footnote 15 explains footnote 14.\""
+  }
+ ],
+ "design_ideas": [
+  "Lean into The Footnote: set the talk with superscript numerals and gather real footnotes at the foot of the page, ivory stock, brown ink.",
+  "Make the recreation bar a single hairline with a magnifying-glass ornament beside it.",
+  "A small drawing of the Van Wickle Gates as the head ornament, swung inward in fall and outward in spring."
+ ],
+ "pitches": [
+  {
+   "beat": "community",
+   "headline": "What Brown pays Providence",
+   "pitch": "A city where a quarter of residents live in poverty hosts a wealthy, tax-exempt university that makes voluntary payments to City Hall. What the current agreement is worth to Providence schools, and whether it keeps pace with Brown's own bill.",
+   "sources": [
+    "https://censusreporter.org/profiles/16000US4459000-providence-ri/",
+    "https://www.brown.edu/news/2026-02-09/fy27-tuition-fees-salaries"
+   ],
+   "still_to_check": "Terms and annual amounts of Brown's agreement with the city, from Providence and Brown."
+  },
+  {
+   "beat": "arena",
+   "headline": "Behind the TICKETS sign at the Pitz",
+   "pitch": "The Pizzitola Sports Center replaced old Marvel Gymnasium in 1989 and is said to keep Marvel's ticket-window sign. An arena story about what a small Ivy gym saves of its past.",
+   "sources": [],
+   "still_to_check": "Opening date, cost, the Pizzitola gift and the sign's provenance from Brown archives and Brown athletics."
+  }
+ ]
+}

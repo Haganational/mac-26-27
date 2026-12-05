@@ -1,0 +1,107 @@
+{
+ "key": "southeastern-louisiana",
+ "stringer": "Rocco",
+ "filed": "2026-12-05",
+ "title": "Strawberry Stadium Wears the Superdome's Old Carpet",
+ "dek": "Hammond's two big rooms, by the seat, with honors for each.",
+ "style": {
+  "frame": "tape",
+  "ornament": "◆",
+  "stamp": "Picked fresh in Tangipahoa",
+  "cols": 2,
+  "accent": "#006341"
+ },
+ "blocks": [
+  {
+   "form": "superlatives",
+   "title": "Class honors, General Pershing Drive",
+   "items": [
+    {
+     "award": "Best hand-me-down",
+     "who": "The turf at Strawberry Stadium",
+     "line": "Installed for the 2012 season, after previous use at the Mercedes-Benz Louisiana Superdome.",
+     "src": "https://lionsports.net/facilities/strawberry-stadium/1"
+    },
+    {
+     "award": "Oldest in the class",
+     "who": "Strawberry Stadium",
+     "line": "Built in 1937 under Franklin D. Roosevelt's WPA, project #3014.",
+     "src": "https://lionsports.net/facilities/strawberry-stadium/1"
+    },
+    {
+     "award": "Best comeback",
+     "who": "Lions football",
+     "line": "Took the field at Strawberry Stadium Aug. 30, 2003, for the first time in 18 years.",
+     "src": "https://lionsports.net/facilities/strawberry-stadium/1"
+    },
+    {
+     "award": "Most likely to host a circus",
+     "who": "The University Center",
+     "line": "Built in 1982 for $16.3 million. Its own athletics page lists commencement, concerts and the circus among its other jobs.",
+     "src": "https://lionsports.net/facilities/university-center/2"
+    },
+    {
+     "award": "Best nickname",
+     "who": "The Jungle",
+     "line": "What the athletics site calls a home basketball night in the University Center.",
+     "src": "https://lionsports.net/facilities/university-center/2"
+    }
+   ]
+  },
+  {
+   "form": "bars",
+   "title": "Hammond, seated",
+   "note": "Fill both buildings at once and about 69 percent of Hammond has a seat.",
+   "items": [
+    {
+     "label": "People in Hammond",
+     "value": 21539,
+     "show": "21,539",
+     "src": "https://censusreporter.org/profiles/16000US2232755-hammond-la/"
+    },
+    {
+     "label": "Seats in the University Center",
+     "value": 7500,
+     "show": "7,500",
+     "src": "https://lionsports.net/facilities/university-center/2"
+    },
+    {
+     "label": "Seats in Strawberry Stadium",
+     "value": 7408,
+     "show": "7,408",
+     "src": "https://lionsports.net/facilities/strawberry-stadium/1"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A strawberry farmer on a tractor drags a long roll of green turf down Interstate 55 toward Hammond, the New Orleans skyline and the Superdome receding behind him.",
+   "caption": "\"Previously owned. Mostly Sundays.\""
+  }
+ ],
+ "design_ideas": [
+  "Strawberry red and Lion green gingham along the tape frame, like a farm-stand tablecloth.",
+  "Draw the bars as stacked flats of strawberries, one flat per thousand people or seats.",
+  "A tiny WPA eagle stamp next to the 1937 superlative."
+ ],
+ "pitches": [
+  {
+   "beat": "architecture",
+   "headline": "WPA project #3014",
+   "pitch": "Strawberry Stadium went up in 1937 as a New Deal work project and still holds 7,408. Who built it, what they were paid and how much of the original survives under the renovations.",
+   "sources": [
+    "https://lionsports.net/facilities/strawberry-stadium/1"
+   ],
+   "still_to_check": "WPA project records at the National Archives; Southeastern archives on the 1937 construction and the name."
+  },
+  {
+   "beat": "local-sports",
+   "headline": "Eighteen dark years",
+   "pitch": "Football returned to Strawberry Stadium in 2003 after 18 years away. Why it left, who brought it back and what Hammond did with fall Saturdays in between.",
+   "sources": [
+    "https://lionsports.net/facilities/strawberry-stadium/1"
+   ],
+   "still_to_check": "Dates and reasons for the program's suspension and revival from university records and the Hammond Daily Star."
+  }
+ ]
+}

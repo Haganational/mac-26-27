@@ -1,0 +1,108 @@
+{
+ "key": "texas-am-cc",
+ "stringer": "Rocco",
+ "filed": "2026-12-05",
+ "title": "Island Rules, Ocean Drive",
+ "dek": "The school says it is the only university in the nation on its own island. It also has one NCAA tournament win, and it was a good one.",
+ "style": {
+  "frame": "scallop",
+  "ornament": "●",
+  "stamp": "Filed from 6300 Ocean Drive",
+  "cols": 2,
+  "accent": "#0067c5"
+ },
+ "blocks": [
+  {
+   "form": "list",
+   "title": "Things the Island University knows",
+   "items": [
+    {
+     "text": "It calls itself the only university in the nation located on its own island, at the heart of the Texas Gulf Coast.",
+     "src": "https://www.tamucc.edu/"
+    },
+    {
+     "text": "It turned 75 in April 2022.",
+     "src": "https://www.tamucc.edu/about-us/history.php"
+    },
+    {
+     "text": "Its first NCAA tournament win came March 14, 2023, in Dayton: 75-71 over Southeast Missouri State.",
+     "src": "https://abc13.com/amp/college-basketball-scores-texas-a-and-m-corpus-christi-first-four-where-is-semo/12954577"
+    },
+    {
+     "text": "Jalen Jackson scored 22 that night, 14 of them on 18 free throws.",
+     "src": "https://abc13.com/amp/college-basketball-scores-texas-a-and-m-corpus-christi-first-four-where-is-semo/12954577"
+    },
+    {
+     "text": "A year earlier the Islanders had lost their First Four game to Texas Southern.",
+     "src": "https://abc13.com/amp/college-basketball-scores-texas-a-and-m-corpus-christi-first-four-where-is-semo/12954577"
+    },
+    {
+     "text": "The prize for winning was Alabama, the No. 1 overall team in the field, in Birmingham.",
+     "src": "https://abc13.com/amp/college-basketball-scores-texas-a-and-m-corpus-christi-first-four-where-is-semo/12954577"
+    },
+    {
+     "text": "The wind off the bay is not listed in the box score. It should be."
+    }
+   ]
+  },
+  {
+   "form": "cw",
+   "title": "Conventional wisdom, Ward Island",
+   "items": [
+    {
+     "who": "The island",
+     "arrow": "up",
+     "line": "Undefeated against the mainland in campus geography."
+    },
+    {
+     "who": "Steve Lutz",
+     "arrow": "up",
+     "line": "Coached the first NCAA tournament win in school history.",
+     "src": "https://abc13.com/amp/college-basketball-scores-texas-a-and-m-corpus-christi-first-four-where-is-semo/12954577"
+    },
+    {
+     "who": "Texas Southern",
+     "arrow": "down",
+     "line": "Ended the 2022 trip in one game. The Islanders came back the next March and won one.",
+     "src": "https://abc13.com/amp/college-basketball-scores-texas-a-and-m-corpus-christi-first-four-where-is-semo/12954577"
+    },
+    {
+     "who": "Corpus Christi",
+     "arrow": "flat",
+     "line": "317,314 residents, a median age of 37.3 and 21,290 veterans, per the Census.",
+     "src": "https://censusreporter.org/profiles/16000US4817000-corpus-christi-tx/"
+    },
+    {
+     "who": "The bay breeze",
+     "arrow": "up",
+     "line": "Still not counted as a sixth man. Still playing like one."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Scalloped frame drawn as low surf, Islander blue on the wave tops.",
+  "A small tide table in place of the stamp, with game times listed as high water.",
+  "Palm-frond ornaments that lean in whichever direction the wind is blowing on game day."
+ ],
+ "pitches": [
+  {
+   "beat": "community",
+   "headline": "The island and the rising Gulf",
+   "pitch": "The school sells itself as the only university on its own island. What a campus on the water plans for storms and sea level, and what it would take to keep the Islanders playing at home after the next big one.",
+   "sources": [
+    "https://www.tamucc.edu/"
+   ],
+   "still_to_check": "Campus storm and flood plans, past hurricane damage and repair spending, from the A&M System and the university."
+  },
+  {
+   "beat": "arena",
+   "headline": "Which arena is home?",
+   "pitch": "The Islanders split home dates between an on-campus gym and a downtown arena. Who decides which games go where, and what the downtown lease costs.",
+   "sources": [
+    "https://www.tamucc.edu/"
+   ],
+   "still_to_check": "Lease terms with the city for the downtown arena; attendance by building; current names of both venues."
+  }
+ ]
+}

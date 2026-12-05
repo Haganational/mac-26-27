@@ -1,0 +1,105 @@
+{
+ "key": "southern-utah",
+ "stringer": "Augie",
+ "filed": "2026-12-05",
+ "title": "Freeway Bait, Est. 1961",
+ "dek": "Cedar City put on Shakespeare to get people off the interstate. Then it got a basketball league to match.",
+ "style": {
+  "frame": "postcard",
+  "ornament": "❧",
+  "stamp": "Exit here for Henry V",
+  "accent": "#b0102a"
+ },
+ "blocks": [
+  {
+   "form": "list",
+   "title": "Things Cedar City knows",
+   "items": [
+    {
+     "text": "The Utah Shakespeare Festival was founded in 1961 partly because city leaders wanted to lure travelers off the newly planned I-15. Nobody has asked for the travelers back.",
+     "src": "https://www.bard.org/about/about-the-festival/"
+    },
+    {
+     "text": "Founder Fred C. Adams arrived in 1959 as an assistant professor of theatre arts at what was then the College of Southern Utah. The festival and the university have been partners for more than 60 years.",
+     "src": "https://www.bard.org/about/about-the-festival/"
+    },
+    {
+     "text": "The founders were chasing an estimated quarter of a million summer tourists headed for the national parks. The Thunderbirds would settle for 5 percent of them in December.",
+     "src": "https://www.bard.org/about/about-the-festival/"
+    },
+    {
+     "text": "The 2027 season includes a show called William Shakespeare's Land of the Dead. The athletic department has not ruled out a theme night.",
+     "src": "https://www.bard.org/about/about-the-festival/"
+    },
+    {
+     "text": "The first Battle of the Ax contest was a basketball game, and the Cedar City school, then Branch Agricultural College, won it.",
+     "src": "https://bulletin.utahtech.edu/2023/06/13/a-history-of-the-battle-of-the-ax/"
+    },
+    {
+     "text": "Southern Utah played its last WAC season in 2025-26. This winter the T-Birds open a Big Sky ledger with no history in it at all.",
+     "src": "https://suutbirds.com/news/2026/3/23/mens-basketball-the-final-season-in-the-wac-is-a-wrap.aspx"
+    },
+    {
+     "text": "The median Cedar City resident is 26.8, young enough to play Romeo and old enough to know better.",
+     "src": "https://censusreporter.org/profiles/16000US4911320-cedar-city-ut/"
+    }
+   ]
+  },
+  {
+   "form": "bars",
+   "title": "Seats, by stage",
+   "note": "The festival's three houses on the Southern Utah campus.",
+   "items": [
+    {
+     "label": "Engelstad Shakespeare Theatre, open air, opened 2016",
+     "value": 921,
+     "src": "https://www.bard.org/about/about-the-festival/",
+     "show": "about 921"
+    },
+    {
+     "label": "Randall L. Jones Theatre, opened 1989",
+     "value": 770,
+     "src": "https://www.bard.org/about/about-the-festival/",
+     "show": "about 770"
+    },
+    {
+     "label": "Anes Studio Theatre, opened 2016",
+     "value": 200,
+     "src": "https://www.bard.org/about/about-the-festival/",
+     "show": "up to 200"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "An open-air Elizabethan stage at night. An actor in a crown, mid-soliloquy, holds a basketball in place of a skull while a referee in stripes stands in the wings with a whistle.",
+   "caption": "\"Alas, poor shot clock. I knew it well, all thirty seconds.\""
+  }
+ ],
+ "design_ideas": [
+  "Dress the page as a festival playbill: a tasseled border, a 'Tonight's Cast' strip across the top, the list numbered in Roman numerals.",
+  "Draw the bars as theater curtains of varying width, in Thunderbird red.",
+  "A tiny quill as the ornament between list items, on the Clark Fork Mercury's newsprint stock.",
+  "An I-15 exit sign in the upper corner reading 'Cedar City, Shakespeare, Basketball, Next Right'."
+ ],
+ "pitches": [
+  {
+   "beat": "community",
+   "headline": "The town that Shakespeare built off the interstate",
+   "pitch": "The festival was founded to pull travelers off a new freeway and has partnered with the university for more than 60 years. A piece on what the festival means to Cedar City's economy, and to the arena that hosts summer crowds of its own.",
+   "sources": [
+    "https://www.bard.org/about/about-the-festival/"
+   ],
+   "still_to_check": "Current annual attendance and economic-impact figures from the festival and Iron County."
+  },
+  {
+   "beat": "local-sports",
+   "headline": "Year zero in the Big Sky",
+   "pitch": "Southern Utah moved to the Big Sky this season after its last WAC year. A season-long diary of a program learning a league, from road trips to Moscow to the first visit from Montana.",
+   "sources": [
+    "https://suutbirds.com/news/2026/3/23/mens-basketball-the-final-season-in-the-wac-is-a-wrap.aspx"
+   ],
+   "still_to_check": "Travel budget changes and new conference revenue from SUU athletics."
+  }
+ ]
+}

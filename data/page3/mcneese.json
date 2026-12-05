@@ -1,0 +1,89 @@
+{
+ "key": "mcneese",
+ "stringer": "Rocco",
+ "filed": "2026-12-05",
+ "title": "A Law Firm Moves Into the Legacy Center",
+ "dek": "The Cowboys' arena took a new name in October 2025. Here is what $4.5 million buys, broken down until it fits in a crawfish sack.",
+ "style": {
+  "frame": "box",
+  "ornament": "✦",
+  "stamp": "Lakefront, under new letterhead",
+  "cols": 1,
+  "accent": "#00529b"
+ },
+ "blocks": [
+  {
+   "form": "bars",
+   "title": "The naming deal, divided",
+   "note": "The last two bars are drawn to scale. Squint.",
+   "items": [
+    {
+     "label": "Cost to build the complex",
+     "value": 41000000,
+     "show": "$41 million",
+     "src": "https://mcneesesports.com/facilities/?id=407"
+    },
+    {
+     "label": "Naming rights, 15 years",
+     "value": 4500000,
+     "show": "$4.5 million",
+     "src": "https://mcneesesports.com/facilities/?id=407"
+    },
+    {
+     "label": "Naming rights, per year",
+     "value": 300000,
+     "show": "$300,000",
+     "src": "https://mcneesesports.com/facilities/?id=407"
+    },
+    {
+     "label": "Per basketball seat (4,242), per year",
+     "value": 70.72,
+     "show": "$70.72",
+     "src": "https://mcneesesports.com/facilities/?id=407"
+    }
+   ]
+  },
+  {
+   "form": "talk",
+   "title": "Talk of the lakefront",
+   "paras": [
+    "The building opened for men's basketball Nov. 16, 2018, against Loyola-New Orleans, and the women followed Dec. 19 against Louisiana College. It cost $41 million, seats 4,242 for basketball and 500 more for volleyball, and sits across the street from the football complex. In October 2025 the Legacy Center became Townsley Law Arena, under a 15-year deal McNeese believes is the largest basketball arena naming-rights agreement in Southland history.",
+    "Lake Charles has 81,166 residents, about 19 for every seat. The Census does not say how many of them have the firm's number on the refrigerator."
+   ],
+   "sources": [
+    "https://mcneesesports.com/facilities/?id=407",
+    "https://censusreporter.org/profiles/16000US2241155-lake-charles-la/"
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A crawfish boil on folding tables outside the arena. A man in a Cowboys cap reads a thick legal contract while the pot steams; the newspaper spread under the crawfish is the sports page.",
+   "caption": "\"Paragraph nine. The corn and potatoes are not covered by the naming rights.\""
+  }
+ ],
+ "design_ideas": [
+  "Set the bar chart as stacked crawfish sacks, the $70.72 sack about the size of a single crawfish.",
+  "Cowboys blue box frame with a brass nameplate at the top that reads like a law-office door.",
+  "On rivalry week with Lamar, flip the stamp to 'Sixty miles east of Beaumont.'"
+ ],
+ "pitches": [
+  {
+   "beat": "anti-corruption",
+   "headline": "Read the naming contract",
+   "pitch": "McNeese is a public university and sold its arena name for $4.5 million over 15 years. A public-records request for the contract would show what the firm gets, where the money goes and who negotiated it.",
+   "sources": [
+    "https://mcneesesports.com/facilities/?id=407"
+   ],
+   "still_to_check": "The contract itself under Louisiana public records law; board approval minutes; payment schedule."
+  },
+  {
+   "beat": "community",
+   "headline": "Who the Legacy was",
+   "pitch": "The building carried the Legacy Center name for years before the law firm arrived. What happened to that name, the gift behind it and the people who gave it.",
+   "sources": [
+    "https://mcneesesports.com/facilities/?id=407"
+   ],
+   "still_to_check": "Original naming gift and its terms from the McNeese Foundation; whether donors were consulted on the change."
+  }
+ ]
+}

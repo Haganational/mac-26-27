@@ -1,0 +1,106 @@
+{
+ "key": "utsa",
+ "stringer": "Dolores",
+ "filed": "2026-12-05",
+ "title": "Acting, Then Interim, Then Hold the Confetti",
+ "dek": "A November coaching change in San Antonio, and a city of veterans that knows what an acting commander looks like.",
+ "style": {
+  "frame": "scallop",
+  "ornament": "✶",
+  "stamp": "Interim. For now.",
+  "accent": "#c4501b"
+ },
+ "blocks": [
+  {
+   "form": "cw",
+   "title": "Roadrunner conventional wisdom",
+   "items": [
+    {
+     "who": "Nick Bowman",
+     "arrow": "up",
+     "line": "Went 2-1 as acting head coach, then got the interim title for the rest of the season. Promotions in San Antonio come with a field test.",
+     "src": "https://fieldlevelmedia.com/ncaab/utsa-parts-ways-with-head-coach-in-wake-of-dwi-arrest/"
+    },
+    {
+     "who": "Austin Claunch",
+     "arrow": "down",
+     "line": "Suspended Oct. 28, a day after a DWI arrest in Corpus Christi, and gone by mutual agreement two weeks later.",
+     "src": "https://fieldlevelmedia.com/ncaab/utsa-parts-ways-with-head-coach-in-wake-of-dwi-arrest/"
+    },
+    {
+     "who": "The last two seasons",
+     "arrow": "down",
+     "line": "17-44 in all, 5-25 in 2025-26. The confetti stayed in the box.",
+     "src": "https://fieldlevelmedia.com/ncaab/utsa-parts-ways-with-head-coach-in-wake-of-dwi-arrest/"
+    },
+    {
+     "who": "Lisa Campos",
+     "arrow": "flat",
+     "line": "The athletic director called it the right time for a transition. It usually is, once it has happened.",
+     "src": "https://fieldlevelmedia.com/ncaab/utsa-parts-ways-with-head-coach-in-wake-of-dwi-arrest/"
+    },
+    {
+     "who": "San Antonio",
+     "arrow": "up",
+     "line": "Home to 96,163 veterans, which makes it a hard town to impress with the word 'interim.'",
+     "src": "https://censusreporter.org/profiles/16000US4865000-san-antonio-tx/"
+    }
+   ]
+  },
+  {
+   "form": "bars",
+   "title": "UTSA wins by season, under the last coach and the next",
+   "note": "2024-25 is the two-season total less 2025-26. 2026-27 is through the acting stint.",
+   "items": [
+    {
+     "label": "2024-25",
+     "value": 12,
+     "show": "12-19",
+     "src": "https://fieldlevelmedia.com/ncaab/utsa-parts-ways-with-head-coach-in-wake-of-dwi-arrest/"
+    },
+    {
+     "label": "2025-26",
+     "value": 5,
+     "show": "5-25",
+     "src": "https://fieldlevelmedia.com/ncaab/utsa-parts-ways-with-head-coach-in-wake-of-dwi-arrest/"
+    },
+    {
+     "label": "2026-27, Bowman",
+     "value": 2,
+     "show": "2-1",
+     "src": "https://fieldlevelmedia.com/ncaab/utsa-parts-ways-with-head-coach-in-wake-of-dwi-arrest/"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A roadrunner in a UTSA polo stands at a whiteboard labeled 'Head Coach' and erases the word 'Acting,' then writes 'Interim' in the same spot, leaving room underneath.",
+   "caption": "\"Leave space. We may be back in March.\""
+  }
+ ],
+ "design_ideas": [
+  "A papel picado border cut in UTSA orange and navy, with one panel left blank until a permanent coach is named.",
+  "Scalloped frame with a running roadrunner track of footprints across the bottom.",
+  "A whiteboard texture behind the bars, with the coach's name written in dry-erase blue that looks easy to wipe."
+ ],
+ "pitches": [
+  {
+   "beat": "local-sports",
+   "headline": "Interim in a city of colonels",
+   "pitch": "Nick Bowman inherited a program that went 5-25 last season, mid-November. A season-long look at how an interim coach builds a staff, a rotation and a case for the job.",
+   "sources": [
+    "https://fieldlevelmedia.com/ncaab/utsa-parts-ways-with-head-coach-in-wake-of-dwi-arrest/"
+   ],
+   "still_to_check": "Bowman's contract terms and the search timeline from UTSA."
+  },
+  {
+   "beat": "anti-corruption",
+   "headline": "What UTSA paid to part ways",
+   "pitch": "Claunch left with years remaining on his contract. A records request for the separation agreement will show whether a mutual parting after a DWI arrest cost the university money, and how much.",
+   "sources": [
+    "https://fieldlevelmedia.com/ncaab/utsa-parts-ways-with-head-coach-in-wake-of-dwi-arrest/"
+   ],
+   "still_to_check": "Separation agreement and original contract from a Texas Public Information Act request."
+  }
+ ]
+}

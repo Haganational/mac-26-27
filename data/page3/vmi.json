@@ -1,0 +1,116 @@
+{
+ "key": "vmi",
+ "stringer": "Cricket",
+ "filed": "2026-12-05",
+ "title": "Every Cadet Buys a Ticket",
+ "dek": "The athletic fee, the town that pays it and the rules of the long climb back up the hill.",
+ "style": {
+  "frame": "ticket",
+  "ornament": "✦",
+  "stamp": "Fee schedule, 2026-27",
+  "cols": 2,
+  "accent": "#ae122a"
+ },
+ "blocks": [
+  {
+   "form": "index",
+   "title": "The Lexington index",
+   "items": [
+    {
+     "label": "Annual athletic fee for every VMI cadet, 2026-27",
+     "value": "$4,312",
+     "src": "https://www.vmi.edu/about/offices-a-z/financial-aid/tuition-and-fees/"
+    },
+    {
+     "label": "In-state tuition proper, before fees",
+     "value": "$10,680",
+     "src": "https://www.vmi.edu/about/offices-a-z/financial-aid/tuition-and-fees/"
+    },
+    {
+     "label": "Athletic fee as a share of that tuition",
+     "value": "about 40 percent",
+     "src": "https://www.vmi.edu/about/offices-a-z/financial-aid/tuition-and-fees/"
+    },
+    {
+     "label": "Tuition for a cadet from out of state",
+     "value": "$43,220",
+     "src": "https://www.vmi.edu/about/offices-a-z/financial-aid/tuition-and-fees/"
+    },
+    {
+     "label": "People in Lexington",
+     "value": "7,525",
+     "src": "https://censusreporter.org/profiles/16000US5145512-lexington-va/"
+    },
+    {
+     "label": "Median age in town",
+     "value": "22.6",
+     "src": "https://censusreporter.org/profiles/16000US5145512-lexington-va/"
+    },
+    {
+     "label": "Veterans counted in the city of a military college",
+     "value": "196",
+     "src": "https://censusreporter.org/profiles/16000US5145512-lexington-va/"
+    },
+    {
+     "label": "Average minutes to work",
+     "value": "12.7",
+     "src": "https://censusreporter.org/profiles/16000US5145512-lexington-va/"
+    },
+    {
+     "label": "Non-conference games Andrew Wilson scheduled at home, of 12",
+     "value": "7",
+     "src": "https://vmikeydets.com/news/2026/8/12/mens-basketball-vmi-basketball-announces-2026-27-schedule.aspx"
+    }
+   ]
+  },
+  {
+   "form": "list",
+   "title": "Standing orders for a Lexington winter",
+   "items": [
+    {
+     "text": "The athletic fee is not a ticket. It is a promise that you will be in the stands, in uniform, on time."
+    },
+    {
+     "text": "A 12-minute commute is not an excuse. It is a dare."
+    },
+    {
+     "text": "Every walk back to barracks after a loss is uphill. Every walk after a win is also uphill, but you notice less."
+    },
+    {
+     "text": "Citadel fans will be greeted with full military courtesy and no rebounds."
+    },
+    {
+     "text": "When the valley fog sits on the parade ground, the scoreboard is still assumed to be correct."
+    },
+    {
+     "text": "Seven home dates before January means seven chances to get the cheer right before anyone is watching."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Draw the page as a cadet's fee receipt with a perforated tear-off stub reading ADMIT ONE CADET.",
+  "A small line drawing of the barracks archway as the header, in VMI red and yellow on the sepia stock.",
+  "Number the standing orders in the style of a general order, G.O. 1 through G.O. 6."
+ ],
+ "pitches": [
+  {
+   "beat": "anti-corruption",
+   "headline": "Where the $4,312 goes",
+   "pitch": "Every VMI cadet pays an athletic fee of $4,312 a year, about 40 percent on top of in-state tuition. Follow the money through the athletic department budget, and ask cadets whether they think they are getting what they pay for.",
+   "sources": [
+    "https://www.vmi.edu/about/offices-a-z/financial-aid/tuition-and-fees/"
+   ],
+   "still_to_check": "VMI athletics budget and fee revenue from Virginia state higher education filings and the NCAA financial report."
+  },
+  {
+   "beat": "local-sports",
+   "headline": "A town of 7,525 and a corps of cadets",
+   "pitch": "Lexington is small enough that the Institute and Washington and Lee shape its whole calendar. What a Keydets home game means to the downtown on a winter night.",
+   "sources": [
+    "https://censusreporter.org/profiles/16000US5145512-lexington-va/"
+   ],
+   "still_to_check": "Downtown business interviews; attendance figures from VMI."
+  }
+ ]
+}

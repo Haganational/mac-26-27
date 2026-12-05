@@ -1,0 +1,102 @@
+{
+ "key": "north-texas",
+ "stringer": "Dolores",
+ "filed": "2026-12-05",
+ "title": "Twenty-Four Minutes on I-35, Allegedly",
+ "dek": "Denton's official commute and Denton's actual commute have never been introduced.",
+ "style": {
+  "frame": "rule",
+  "ornament": "▲",
+  "stamp": "Merge left, Mean Green",
+  "accent": "#00853e"
+ },
+ "blocks": [
+  {
+   "form": "list",
+   "title": "Things everyone in Denton knows",
+   "items": [
+    {
+     "text": "The average commute here is 24 minutes, according to the Census Bureau, which has never driven I-35 at 5:15 on a Friday.",
+     "src": "https://censusreporter.org/profiles/16000US4819972-denton-tx/"
+    },
+    {
+     "text": "The city has 165,986 people and roughly the same number of opinions about the courthouse square.",
+     "src": "https://censusreporter.org/profiles/16000US4819972-denton-tx/"
+    },
+    {
+     "text": "The median resident is 30.9 years old, which is old enough to remember when the construction on I-35 started and young enough to hope to see it end.",
+     "src": "https://censusreporter.org/profiles/16000US4819972-denton-tx/"
+    },
+    {
+     "text": "Daniyal Robinson coaches the Mean Green, and the I-35 merge is the only press in Denton nobody can break.",
+     "src": "https://meangreensports.com/staff-directory/daniyal-robinson/657"
+    },
+    {
+     "text": "Anything south of the Dallas County line is 'down there.'"
+    },
+    {
+     "text": "Forty-one percent of adults here hold a bachelor's degree, and all of them have a theory about the merge at the split.",
+     "src": "https://censusreporter.org/profiles/16000US4819972-denton-tx/"
+    }
+   ]
+  },
+  {
+   "form": "bars",
+   "title": "A year of UNT tuition, 30 credit hours",
+   "note": "Tuition only, at the per-hour rates the university posts. Fees are extra.",
+   "items": [
+    {
+     "label": "Texas resident",
+     "value": 8403,
+     "show": "$8,403",
+     "src": "https://studentaccounting.unt.edu/tuition-and-fees.html"
+    },
+    {
+     "label": "Out of state",
+     "value": 21243,
+     "show": "$21,243",
+     "src": "https://studentaccounting.unt.edu/tuition-and-fees.html"
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Denton Courier want ads",
+   "items": [
+    {
+     "head": "Carpool",
+     "text": "Denton to anywhere, leaving 7 a.m., arriving eventually. Driver brings podcast, passenger brings patience."
+    },
+    {
+     "head": "Lost",
+     "text": "One lane, northbound, last seen on the south side of town. If found, please do not close it again."
+    },
+    {
+     "head": "Wanted",
+     "text": "Roadrunner fan to explain what a 'Birds Up' is. Will listen politely, then leave."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "An orange construction-barrel stripe as the rule between blocks, swapped for a green one the week UNT beats UTSA.",
+  "Small highway shields (I-35E, I-35W) as list numerals in place of 1, 2, 3.",
+  "The bars drawn as two lanes of traffic, the out-of-state lane visibly longer."
+ ],
+ "pitches": [
+  {
+   "beat": "social-justice",
+   "headline": "Quakertown, under the park",
+   "pitch": "Around 1920 Denton removed a Black freedmen's settlement called Quakertown to build a park. What the city has done since to mark it, what descendants want, and how the story is taught on the campuses a mile away.",
+   "sources": [],
+   "still_to_check": "Primary documents: city council minutes and the 1921 bond vote; Denton County Office of History and Culture; the research desk's lead came from an encyclopedia."
+  },
+  {
+   "beat": "arena",
+   "headline": "The Super Pit at 53",
+   "pitch": "UNT's coliseum opened in 1973 and was built to hold in noise. Whether the program can keep winning postseason games in a building that old, and what a renovation would cost.",
+   "sources": [],
+   "still_to_check": "Opening date, cost and capacity from the UNT media guide or digital library; renovation plans from regents agendas."
+  }
+ ]
+}

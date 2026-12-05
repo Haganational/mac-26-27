@@ -1,0 +1,116 @@
+{
+ "key": "jacksonville-state",
+ "stringer": "Moose",
+ "filed": "2026-12-05",
+ "title": "Twenty-Five Point Six",
+ "dek": "The median age in Jacksonville, Ala., and the yearbook that goes with it.",
+ "style": {
+  "frame": "scallop",
+  "ornament": "✽",
+  "stamp": "Yearbook staff, Jacksonville, Ala.",
+  "cols": 2,
+  "accent": "#cc0000"
+ },
+ "blocks": [
+  {
+   "form": "superlatives",
+   "title": "Town yearbook honors",
+   "items": [
+    {
+     "award": "Youngest in the class",
+     "who": "Jacksonville, Ala.",
+     "line": "Median age 25.6. The town still gets carded at the hardware store.",
+     "src": "https://censusreporter.org/profiles/16000US0138272-jacksonville-al/"
+    },
+    {
+     "award": "Shortest drive to work",
+     "who": "The Jacksonville commuter",
+     "line": "Twenty minutes on average, which is two songs and a red light.",
+     "src": "https://censusreporter.org/profiles/16000US0138272-jacksonville-al/"
+    },
+    {
+     "award": "Most likely to own the porch",
+     "who": "The median Jacksonville house",
+     "line": "Valued at $185,500, porch swing presumably included.",
+     "src": "https://censusreporter.org/profiles/16000US0138272-jacksonville-al/"
+    },
+    {
+     "award": "Most likely to be in the stands",
+     "who": "Jacksonville's 878 veterans",
+     "line": "Standing for the anthem, sitting for nothing else.",
+     "src": "https://censusreporter.org/profiles/16000US0138272-jacksonville-al/"
+    },
+    {
+     "award": "Most familiar face on the bench",
+     "who": "Ray Harper",
+     "line": "Listed again as head coach on the 2026-27 staff page. The front row knows his sideline walk by heart.",
+     "src": "https://jaxstatesports.com/sports/mens-basketball/coaches"
+    }
+   ]
+  },
+  {
+   "form": "list",
+   "title": "Things a Gamecock knows",
+   "items": [
+    {
+     "text": "A gamecock is a fighting rooster, and the mascot has never once apologized for it."
+    },
+    {
+     "text": "The town is 14,437 people, which means the student section is a measurable share of the census.",
+     "src": "https://censusreporter.org/profiles/16000US0138272-jacksonville-al/"
+    },
+    {
+     "text": "Per capita income runs $24,089, so the concession stand prices are a civic issue.",
+     "src": "https://censusreporter.org/profiles/16000US0138272-jacksonville-al/"
+    },
+    {
+     "text": "Kennesaw is the rival. Kennesaw would like you to know that it has a museum."
+    },
+    {
+     "text": "Anything worth celebrating gets celebrated twice: once at the game and once the next morning over biscuits."
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Jacksonville Sentinel want ads",
+   "items": [
+    {
+     "head": "For sale",
+     "text": "One rooster, red, loud before dawn. Not a mascot, just a rooster. Price negotiable."
+    },
+    {
+     "head": "Wanted",
+     "text": "Seat cushion that survives forty minutes of standing up. Will pay in casserole."
+    },
+    {
+     "head": "Notice",
+     "text": "The Saturday breakfast rush will be extended after any home win by twenty points or more."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Scalloped yearbook frame with a red rooster silhouette crowing at each corner.",
+  "Print the superlatives as Polaroid snapshots pinned to cork, captions handwritten.",
+  "A diner order ticket as the classifieds box, with a coffee ring stain in the corner."
+ ],
+ "pitches": [
+  {
+   "beat": "community",
+   "headline": "A college town where a quarter live below the line",
+   "pitch": "Jacksonville's poverty rate is 23.1 percent and per capita income is $24,089, much of it shaped by student households. What the FBS move has and has not changed for the town around the stadium and the arena.",
+   "sources": [
+    "https://censusreporter.org/profiles/16000US0138272-jacksonville-al/"
+   ],
+   "still_to_check": "City sales tax receipts on game weekends; how much of the poverty rate is student-driven, from Census tables by age."
+  },
+  {
+   "beat": "social-justice",
+   "headline": "The 287(g) deal that Anniston signed and dropped",
+   "pitch": "Our research desk has a lead that the Anniston Police Department, next door in Calhoun County, signed a 287(g) task force agreement in July 2026 and then withdrew. Why it reversed, and whether the county sheriff has one, matters for every international student at JSU.",
+   "sources": [],
+   "still_to_check": "Confirm the signing and withdrawal through ICE's 287(g) list and Anniston city council minutes; the sheriff's status."
+  }
+ ]
+}

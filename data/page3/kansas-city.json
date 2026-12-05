@@ -1,0 +1,119 @@
+{
+ "key": "kansas-city",
+ "stringer": "Penny Lane",
+ "filed": "2026-12-05",
+ "title": "Nine Title Games and a Free Lease",
+ "dek": "The Roos move back into the Art Deco barn downtown, and the city waives the rent for a year.",
+ "style": {
+  "frame": "ticket",
+  "ornament": "◆",
+  "stamp": "Smoked low and slow since 1935",
+  "cols": 2,
+  "accent": "#0067B1"
+ },
+ "blocks": [
+  {
+   "form": "timeline",
+   "title": "The long cook at Municipal Auditorium",
+   "items": [
+    {
+     "year": "1935",
+     "text": "The Art Deco arena opens downtown. It is now on the National Register of Historic Places.",
+     "src": "https://www.umkc.edu/news/posts/2026/may/umkc-roos-basketball-returns-to-historic-municipal-auditorium-in-downtown-kansas-city.html"
+    },
+    {
+     "year": "1940-64",
+     "text": "The building hosts the NCAA semifinals and championship nine times.",
+     "src": "https://www.kshb.com/news/local-news/missouri/jackson-county/kansas-city-roos-mens-basketball-returns-to-historic-municipal-auditorium-for-2026-27-season"
+    },
+    {
+     "year": "1987",
+     "text": "The Roos play their first game in the building on Nov. 30, against Rice.",
+     "src": "https://www.umkc.edu/news/posts/2026/may/umkc-roos-basketball-returns-to-historic-municipal-auditorium-in-downtown-kansas-city.html"
+    },
+    {
+     "year": "2013-19",
+     "text": "Full-time tenants for six seasons, then back to the Swinney Center on the Volker campus.",
+     "src": "https://www.umkc.edu/news/posts/2026/may/umkc-roos-basketball-returns-to-historic-municipal-auditorium-in-downtown-kansas-city.html"
+    },
+    {
+     "year": "2026",
+     "text": "Home again on Nov. 6 against Southern Illinois. Mark Turgeon tells recruits that Wilt Chamberlain played his national championship game on this floor.",
+     "src": "https://www.kshb.com/news/local-news/missouri/jackson-county/kansas-city-roos-mens-basketball-returns-to-historic-municipal-auditorium-for-2026-27-season"
+    }
+   ]
+  },
+  {
+   "form": "ledger",
+   "title": "Two contracts on one cutting board",
+   "note": "Graded the way a judge grades a brisket: look at what went into it, then at what came out.",
+   "heads": [
+    "The coach going out",
+    "The coach coming in"
+   ],
+   "items": [
+    {
+     "left": "Marvin Menzies: $350,000 base salary a year, on a deal that runs to April 2027.",
+     "right": "Mark Turgeon: $200,000 base, per a memo of understanding signed Jan. 30.",
+     "src": "https://www.kcur.org/sports/2026-02-06/umkc-may-have-to-pay-hundreds-of-thousands-to-its-exiting-basketball-coach"
+    },
+    {
+     "left": "State records show Menzies was paid $389,000 last year.",
+     "right": "A $55,000 signing bonus, due when the full contract is done.",
+     "src": "https://www.kcur.org/sports/2026-02-06/umkc-may-have-to-pay-hundreds-of-thousands-to-its-exiting-basketball-coach"
+    },
+    {
+     "left": "Went 13-20 the season before, and may still be owed liquidated damages.",
+     "right": "Was paid $2.5 million at Maryland and left in 2021 with a $5 million buyout.",
+     "src": "https://www.kcur.org/sports/2026-02-06/umkc-may-have-to-pay-hundreds-of-thousands-to-its-exiting-basketball-coach"
+    },
+    {
+     "left": "The rent at Municipal for 2026-27: nothing. The city is waiving the base rental.",
+     "right": "What UMKC still pays: staffing, security, the box office and the rest of game day.",
+     "src": "https://www.umkc.edu/news/posts/2026/may/umkc-roos-basketball-returns-to-historic-municipal-auditorium-in-downtown-kansas-city.html"
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "An usher in a 1940s wool uniform, cobwebs on his cap, stands at a Municipal Auditorium tunnel and squints at a fan holding a phone with a streetcar ticket on the screen.",
+   "caption": "\"Last time anybody came in here this excited, I still had hair.\""
+  }
+ ],
+ "design_ideas": [
+  "Set the timeline down the page like a smoke ring chart: darker bands for the NCAA years, pale ones for the Swinney seasons.",
+  "Draw the ledger on butcher paper, with a grease-spot halo behind the dollar figures and the Prairie Press rule along the top.",
+  "Run a thin streetcar line under the nameplate, with stops marked Volker Campus and Municipal Auditorium.",
+  "Borrow the Art Deco facade's chevrons for the frame corners, in Roo blue."
+ ],
+ "pitches": [
+  {
+   "beat": "anti-corruption",
+   "headline": "What UMKC owes the coach it let go",
+   "pitch": "Menzies had a $350,000 base through April 2027 and a liquidated damages clause, and the UM System was still negotiating in February. A Sunshine Law request for the final settlement tells taxpayers what the coaching change cost.",
+   "sources": [
+    "https://www.kcur.org/sports/2026-02-06/umkc-may-have-to-pay-hundreds-of-thousands-to-its-exiting-basketball-coach"
+   ],
+   "still_to_check": "The final settlement amount and who signed it, by records request to the UM System."
+  },
+  {
+   "beat": "arena",
+   "headline": "Free rent at a city treasure: who pays for the upgrades?",
+   "pitch": "Kansas City waived the base rental for 2026-27 and is paying for a renovated coach's suite and basketball upgrades at Municipal Auditorium. The council budget lines would show what the Roos' return costs the city and what it expects back.",
+   "sources": [
+    "https://www.umkc.edu/news/posts/2026/may/umkc-roos-basketball-returns-to-historic-municipal-auditorium-in-downtown-kansas-city.html",
+    "https://www.kctv5.com/2026/11/06/umkc-basketball-returns-municipal-auditorium-city-plans-facility-upgrades/"
+   ],
+   "still_to_check": "Upgrade dollar figures and any lease beyond 2026-27, from city council records."
+  },
+  {
+   "beat": "architecture",
+   "headline": "The planks under the floor",
+   "pitch": "Turgeon sells recruits on the wood under the wood at Municipal Auditorium. An architecture piece on the 1935 building, its Final Four years and what survives inside it now.",
+   "sources": [
+    "https://www.kshb.com/news/local-news/missouri/jackson-county/kansas-city-roos-mens-basketball-returns-to-historic-municipal-auditorium-for-2026-27-season"
+   ],
+   "still_to_check": "Architect, original cost and the nine tournament years, from the National Register nomination."
+  }
+ ]
+}

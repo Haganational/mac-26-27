@@ -1,0 +1,119 @@
+{
+ "key": "uncw",
+ "stringer": "Wren",
+ "filed": "2026-12-05",
+ "title": "A Million Dollars, Surf Permitting",
+ "dek": "Wilmington paid to keep its coach until 2031. The swell report is extra.",
+ "style": {
+  "frame": "postcard",
+  "ornament": "✶",
+  "stamp": "Paddle out at tip-off",
+  "cols": 1,
+  "accent": "#006666"
+ },
+ "blocks": [
+  {
+   "form": "bars",
+   "title": "What a coach costs, next to what a house costs",
+   "note": "Takayo Siddle's extension runs through 2031; the base and supplemental split is as FOX Wilmington reported it.",
+   "items": [
+    {
+     "label": "Siddle's total annual pay under the extension",
+     "value": 1000000,
+     "show": "$1,000,000",
+     "src": "https://foxwilmington.com/uncw-mens-basketball-coach-takayo-siddles-contract-extended-with-1-million-annual-salary/"
+    },
+    {
+     "label": "The supplemental part of it",
+     "value": 700000,
+     "show": "$700,000",
+     "src": "https://foxwilmington.com/uncw-mens-basketball-coach-takayo-siddles-contract-extended-with-1-million-annual-salary/"
+    },
+    {
+     "label": "Median value of a Wilmington home",
+     "value": 428900,
+     "show": "$428,900",
+     "src": "https://censusreporter.org/profiles/16000US3774440-wilmington-nc/"
+    },
+    {
+     "label": "The base salary part of it",
+     "value": 300000,
+     "show": "$300,000",
+     "src": "https://foxwilmington.com/uncw-mens-basketball-coach-takayo-siddles-contract-extended-with-1-million-annual-salary/"
+    },
+    {
+     "label": "Median Wilmington household income",
+     "value": 63165,
+     "show": "$63,165",
+     "src": "https://censusreporter.org/profiles/16000US3774440-wilmington-nc/"
+    },
+    {
+     "label": "A year of in-state tuition and fees at UNCW",
+     "value": 7520,
+     "show": "$7,520",
+     "src": "https://uncw.edu/seahawk-life/money-matters/student-accounts-cashiers-office/tuition-fees/undergraduate-tuition"
+    }
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Wilmington Lantern",
+   "items": [
+    {
+     "head": "Surf report",
+     "text": "Trask Coliseum: glassy, chest high, offshore breeze from the student section. Paddle out at tip-off."
+    },
+    {
+     "head": "Wanted",
+     "text": "A head coach through 2031. Found one. Ad left up out of habit."
+    },
+    {
+     "head": "Commute",
+     "text": "18.5 minutes, the city's average. Add ten if the swell is up and you have a board on the roof."
+    },
+    {
+     "head": "For sale",
+     "text": "Longboard, teal, never once ridden during a home game. Owner has the receipts."
+    }
+   ]
+  },
+  {
+   "form": "cartoon",
+   "scene": "A surfer sits on his board beyond the breakers with a transistor radio to his ear. On the beach behind him, three scoreboards show three different scores.",
+   "caption": "\"Wait. We were up six?\""
+  }
+ ],
+ "design_ideas": [
+  "Lay the bars out as surfboards on a rack, longest board on top.",
+  "A wave-crest scallop along the postcard's bottom edge in Seahawk teal.",
+  "Stamp the postcard with a tide time and the day's swell height instead of a postmark."
+ ],
+ "pitches": [
+  {
+   "beat": "anti-corruption",
+   "headline": "Who pays the $700,000",
+   "pitch": "Most of Siddle's $1 million a year is supplemental pay, not state salary. Where does the supplemental money come from, and who sits on the foundation that writes those checks at a public university?",
+   "sources": [
+    "https://foxwilmington.com/uncw-mens-basketball-coach-takayo-siddles-contract-extended-with-1-million-annual-salary/",
+    "https://uncwsports.com/news/2026/3/12/mens-basketball-uncw-siddle-agree-on-extension-through-2031.aspx"
+   ],
+   "still_to_check": "Contract text and the source of supplemental pay, by public records request to UNCW."
+  },
+  {
+   "beat": "social-justice",
+   "headline": "1898 and the arena on the hill",
+   "pitch": "Wilmington was the site of the 1898 coup and massacre. How UNCW teaches it now, and whether the city's teams and fans know the history of the town they play for.",
+   "sources": [],
+   "still_to_check": "The state's 1898 Wilmington Race Riot Commission report (our fetch hit a dead link); UNCW's curriculum and public history programs."
+  },
+  {
+   "beat": "community",
+   "headline": "New Hanover County and ICE",
+   "pitch": "As of July 2025, WHQR reported the county sheriff had not applied for a 287(g) contract. Has that changed, and what do Wilmington's immigrant families say about it?",
+   "sources": [
+    "https://www.whqr.org/local/2025-07-16/deep-dive-a-look-at-the-287g-program-and-its-implications-for-local-nc-law-enforcement"
+   ],
+   "still_to_check": "Current status from the sheriff and ICE's published agreement list."
+  }
+ ]
+}

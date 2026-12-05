@@ -1,0 +1,111 @@
+{
+ "key": "omaha",
+ "stringer": "Penny Lane",
+ "filed": "2026-12-05",
+ "title": "Ninety Million Raised, Curling Included",
+ "dek": "A 7,500-seat arena, and a second sheet of ice the rest of the city can skate on.",
+ "style": {
+  "frame": "tape",
+  "ornament": "✦",
+  "stamp": "Mavs on ice, Mavs on hardwood",
+  "accent": "#D71920"
+ },
+ "blocks": [
+  {
+   "form": "index",
+   "title": "The Baxter index",
+   "items": [
+    {
+     "label": "Seats in Baxter Arena, give or take",
+     "value": "7,500",
+     "src": "https://www.baxterarena.com/history/"
+    },
+    {
+     "label": "Dollars raised by Heritage Services for the arena and the roads around it",
+     "value": "$90 million",
+     "src": "https://www.baxterarena.com/history/"
+    },
+    {
+     "label": "Month the building opened to the public",
+     "value": "October 2015",
+     "src": "https://www.baxterarena.com/history/"
+    },
+    {
+     "label": "Share of Omaha that fits inside at once",
+     "value": "About 1.5 percent",
+     "src": "https://censusreporter.org/profiles/16000US3137000-omaha-ne/"
+    },
+    {
+     "label": "Median age of an Omahan, in years",
+     "value": "34.9",
+     "src": "https://censusreporter.org/profiles/16000US3137000-omaha-ne/"
+    },
+    {
+     "label": "Omaha residents born outside the United States",
+     "value": "12.6 percent",
+     "src": "https://censusreporter.org/profiles/16000US3137000-omaha-ne/"
+    },
+    {
+     "label": "Date of the next Guns & Hoses Hockey Challenge on the arena calendar",
+     "value": "March 14, 2027",
+     "src": "https://www.baxterarena.com/"
+    }
+   ]
+  },
+  {
+   "form": "talk",
+   "title": "Talk of the concourse",
+   "paras": [
+    "Baxter Arena keeps two rinks. The big one belongs to Maverick hockey and, with a floor laid down, to Maverick basketball and volleyball. The small one, the Holland Community Ice Rink, is named for the late Dick Holland, an Omaha resident and the lead donor to the project.",
+    "The arena's own history page lists what happens in the building: hockey, basketball, volleyball, concerts, civic events, campus recreation, youth hockey, figure skating and curling. The regulars at the rail will tell you the curling crowd is the most composed in the building. They will also tell you it is the only crowd that sweeps up after itself."
+   ],
+   "sources": [
+    "https://www.baxterarena.com/history/"
+   ]
+  },
+  {
+   "form": "classifieds",
+   "title": "From the Omaha Mercury want ads",
+   "items": [
+    {
+     "head": "Wanted",
+     "text": "Curling partner, any age, steady hands. Must not shout during free throws next door."
+    },
+    {
+     "head": "For rent",
+     "text": "One Old Market loft, exposed brick, freight elevator, view of a parking garage. Mavericks fans preferred. Kansas City fans by appeal only."
+    },
+    {
+     "head": "Found",
+     "text": "Mitten, left hand, red, under Section 104 after the hockey game. Owner can claim it at the basketball game, same seat, different floor."
+    }
+   ]
+  }
+ ],
+ "design_ideas": [
+  "Lay a pale ice texture under the index, with the numerals scraped in like skate marks.",
+  "Use red Old Market brick as the tape frame's backing, so the page looks taped to a warehouse wall.",
+  "A curling stone as the ornament on curling nights, the usual star the rest of the season."
+ ],
+ "pitches": [
+  {
+   "beat": "arena",
+   "headline": "Who paid for Baxter, and who is Baxter",
+   "pitch": "Heritage Services raised $90 million for the arena and the roads around it in a community and university partnership. Whose money it was, what the naming rights cost and what the university owes on the building is a public-money story in a private-money wrapper.",
+   "sources": [
+    "https://www.baxterarena.com/history/"
+   ],
+   "still_to_check": "Naming-rights terms and the operating agreement, from University of Nebraska regents minutes."
+  },
+  {
+   "beat": "community",
+   "headline": "The rink the city uses",
+   "pitch": "The Holland Community Ice Rink carries youth hockey, figure skating and public skates under the same roof as the Mavericks. A day on the small sheet, and who gets ice time and who does not.",
+   "sources": [
+    "https://www.baxterarena.com/history/",
+    "https://www.baxterarena.com/"
+   ],
+   "still_to_check": "Ice-time fees, scholarship programs and the youth hockey waitlist."
+  }
+ ]
+}
