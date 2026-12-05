@@ -1688,3 +1688,4 @@ section h2 a { color: inherit; }
 .wall-town { position: absolute; top: 0; bottom: 0; right: 0; width: 68%; background: 50% 40% / cover no-repeat; filter: sepia(.55) contrast(1.05); opacity: .62; mix-blend-mode: multiply; -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 45%); mask-image: linear-gradient(90deg, transparent 0, #000 45%); }
 .wall.has-town { background-color: #c9a184; background-blend-mode: luminosity; }
 .wall-cred { position: absolute; right: 10px; bottom: 9px; z-index: 2; font: 700 10px/1 var(--cond); letter-spacing: .1em; text-transform: uppercase; color: #fff; text-shadow: 0 1px 2px rgba(0,0,0,.8); opacity: .85; }
+.pregame-k { margin: 0 0 8px; font: 800 13px/1.2 var(--cond); letter-spacing: .14em; text-transform: uppercase; color: var(--brick); }
