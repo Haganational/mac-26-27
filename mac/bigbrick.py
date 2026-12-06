@@ -311,7 +311,18 @@ def write_svg(root: Path | None = None) -> Path:
     d.mkdir(parents=True, exist_ok=True)
     p = d / "brick.svg"
     p.write_text(brick_svg())
+    (d / "lines.svg").write_text(lines_svg())
     return p
+
+
+def lines_svg(opacity: float = 0.11) -> str:
+    """The same brick lay as brick.svg, drawn as faint mortar lines for behind the text (Matthew, Dec 6: option B)."""
+    import re
+    s = brick_svg()
+    head = re.match(r"<svg[^>]*>", s).group(0)
+    rects = re.findall(r'<rect x="[^"]+" y="[^"]+" width="[^"]+" height="[^"]+" rx="[^"]+" fill="[^"]+"/>', s)
+    body = "".join(re.sub(r'fill="[^"]+"', 'fill="none"', r) for r in rects)
+    return f'{head}<g stroke="#7a3a26" stroke-opacity="{opacity}" stroke-width="1">{body}</g></svg>'
 
 
 def main() -> None:
