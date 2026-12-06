@@ -19,12 +19,15 @@
 {% include "_analytics.html" %}
 </head><body>
 <div class="gbar noprint"><a class="brand" href="../{{ front }}">{{ site_name }}</a><span><a href="{{ g.game_id }}.html">Game preview</a> · <a href="{{ g.game_id }}-notes.html">One-page notes</a> · <a href="#paper">PDF</a></span></div>
+{% set ph = G.photo %}<div class="hero{{ ' has-photo' if ph }}">{% if ph %}<div class="underlay" style="background-image:url('../{{ ph.src }}')" role="img" aria-label="{{ ph.title }}"></div>{% endif %}
 <header class="band top first">
   <h1>The Daily Gamer</h1>
   <p class="tag" style="font-size:clamp(19px,2vw,24px);color:var(--ink);font-style:normal;font-weight:600">Build your prep. Own your voice.</p>
   <div class="match" id="match"></div>
   <p class="lede" style="margin-top:16px">The ever-changing landscape of college basketball can be hard on a play-by-play or color broadcaster, or a TV, print or web-rag reporter trying to file a story. This is the resource that puts the pulse back into your beat, featuring game summaries that go deeper than the wire. Dig deeper into the stats. Customize your look-backs. Add more local color to your story. See where the money's been.</p>
-</header>
+</header>{% if ph %}
+<p class="credit band noprint">Behind the masthead: <a href="../{{ ph.href }}">{{ ph.town }}</a>, {{ ph.title }}{% if ph.year %} ({{ ph.year }}){% endif %}. {% if ph.source %}<a href="{{ ph.source }}" rel="noopener">{{ ph.credit }}</a>{% else %}{{ ph.credit }}{% endif %}.</p>{% endif %}
+</div>
 <nav class="dials noprint" aria-label="Filters">
   <div class="dial" data-k="team"><span>Team</span><button data-v="both">Both</button><button data-v="a">{{ A.name }}</button><button data-v="h">{{ H.name }}</button></div>
   <div class="dial" data-k="n"><span>Games</span><button data-v="0">All</button><button data-v="5">Last 5</button><button data-v="3">Last 3</button></div>
@@ -56,7 +59,8 @@
 </section>
 <section class="band">
   <h2 id="sheet">The score sheet</h2>
-  <p class="lede">Classic scorebook: fouls, points by half, team fouls, timeouts and the running score to 120. Print it blank for the table.</p>
+  <p class="lede">Classic scorebook: fouls, field goals, threes and free throws, points by half, team fouls with the bonus, timeouts and the running score with each shooter's number. From tip it fills itself from the live play-by-play; print it blank for the table or mid-game for a halftime copy.</p>
+  <div class="ctl"><p class="live" id="liveSt" aria-live="polite"></p><button class="ghost" id="replay" hidden>Replay the game</button></div>
   <div class="sheet" id="sheetG"></div>
 </section>
 <section class="band">

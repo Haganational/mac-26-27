@@ -135,11 +135,27 @@ def side(t: dict[str, Any], before: str) -> dict[str, Any]:
             "games": games, "logs": logs, "roster": roster, "attendance": att}
 
 
+def town_photo(espn_id: str | None) -> dict[str, Any] | None:
+    """The home team's town photo from the newsstand covers (public domain or free-licensed, credited), for a faint underlay."""
+    from . import covers, towns
+    team = _index()["teams"].get(espn_id)
+    tl = towns.team_link(team.key) if team else None
+    if not tl:
+        return None
+    slug = tl["href"].rsplit("/", 1)[-1][:-5]
+    ph = covers.load().get(slug)
+    if not ph or not ph.get("file"):
+        return None
+    return {"src": f"static/covers/{ph['file']}", "title": ph.get("title"), "year": ph.get("year"), "credit": ph.get("credit"),
+            "source": ph.get("source"), "town": tl["label"], "href": tl["href"]}
+
+
 def context(g: dict[str, Any], league_short: str) -> dict[str, Any]:
     """What games/<id>-gamer.html needs: the game, and both sides' seasons up to tip."""
     before = g.get("date") or "9999"
     away, home = side(g["away"], before), side(g["home"], before)
-    data = {"game": {"id": g["game_id"], "date": g.get("date"), "venue": g.get("venue"), "city": g.get("venue_city"),
+    photo = town_photo(g["home"].get("espn_id"))
+    data = {"photo": photo, "game": {"id": g["game_id"], "date": g.get("date"), "venue": g.get("venue"), "city": g.get("venue_city"),
                      "state": g.get("venue_state"), "neutral": bool(g.get("neutral_site")), "conf": bool(g.get("conference_game")),
                      "tv": ", ".join(b["name"] for b in (g.get("broadcasts") or [])[:3]), "league": league_short},
             "away": away, "home": home}

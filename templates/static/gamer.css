@@ -101,3 +101,12 @@ tr.pl:hover td.sk,tr.pl:hover td.sk2{background:var(--hi)}
 #print .sheet{border:0;padding:0}#print .sheet .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}#print .sheet table{font-size:7.5pt}#print .sheet h3{font-size:11pt}
 #print .run span{min-height:17px;font-size:7pt}#print .fb{width:10px;height:10px}#print .sheet .note{font-size:7pt}#print .scroll{overflow:visible}
 @media print{body{background:#fff}body>*:not(#print){display:none!important}#print{display:block}}
+.live{margin:0;font-weight:600;flex:1 1 320px}.live .note{font-weight:400}
+.live .dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#d4372a;margin-inline-end:7px;vertical-align:1px;animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.25}}@media(prefers-reduced-motion:reduce){.live .dot{animation:none}}
+.sheet tr.trouble td{background:#f3d9c9}
+.hero{position:relative;isolation:isolate;overflow:hidden;border-bottom:3px double var(--rule)}.hero .top{border-bottom:0}
+.underlay{position:absolute;inset:0;z-index:-1;background-size:cover;background-position:center 40%;opacity:.16;filter:grayscale(1) sepia(.35) contrast(1.1);
+  -webkit-mask-image:linear-gradient(180deg,#000 0%,#000 55%,transparent 100%);mask-image:linear-gradient(180deg,#000 0%,#000 55%,transparent 100%)}
+:root[data-theme=dark] .underlay{opacity:.22}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .underlay{opacity:.22}}
+.credit{font-size:12px;color:var(--mute);padding-top:0!important;padding-bottom:12px!important;margin:0}.credit a{color:var(--mute)}
