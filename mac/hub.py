@@ -705,7 +705,18 @@ def build(site_root: Path | None = None, base: str = SITE_BASE) -> Path:
         print(f"find: skipped ({e})")
         n_find = 0
     morning = morning_config()
-    html = env.get_template("hub.html").render(morning=morning, stand_faces=weekly.face_css_url([e["key"] for e in eds]), den=den, tb=tb, weave=weave_billing(now), night=night, pin=pin,
+    from . import bigbrick
+    bb = None
+    try:  # The Big Brick, the national weekly (Matthew, Dec 6 2026): its page, and its cover first on the newsstand
+        bbc = bigbrick.page_context(site_root)
+        if bbc:
+            (site_root / "bigbrick.html").write_text(env.get_template("bigbrick.html").render(
+                eds=eds, names=names, base=base, season=SEASON_LABEL, noindex=SITE_NOINDEX,
+                built=datetime.now(timezone.utc).isoformat(timespec="minutes"), **bbc))
+            bb = bigbrick.cover(bbc["issue"])
+    except Exception as exc:  # noqa: BLE001 - the front page must still publish
+        print(f"big brick: skipped ({exc!r})")
+    html = env.get_template("hub.html").render(bigbrick=bb, morning=morning, stand_faces=weekly.face_css_url([e["key"] for e in eds]), den=den, tb=tb, weave=weave_billing(now), night=night, pin=pin,
         eds=eds, names=names, base=base, season=SEASON_LABEL, noindex=SITE_NOINDEX,
         rotation=rotation, ribbon=ribbon(eds, night), top100=top_hundred(), n_find=n_find,
         lead=lead, river=[x for x in ranked if not any(r["href"] == x["href"] for r in rotation[:1])][:7], n_recaps=len(recaps), home=home, tops=tops,
