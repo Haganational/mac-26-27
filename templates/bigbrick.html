@@ -131,6 +131,7 @@
   .bb-conf h3 { font: 800 11.5px/1.2 var(--agate); letter-spacing: .1em; }
   .bb-key { font: 400 13px/1.4 var(--pathway); letter-spacing: .03em; }
   /* Matthew's lead feature: his words, set long, in Bodoni heads over Libre Caslon, one wide column */
+  .bb-prev { color: var(--acc); font-weight: 700; }
   .bb-feat { padding: 36px 0 28px; border-bottom: 1px solid var(--ink); }
   .bb-feat .ft { margin: 0; font: 400 clamp(60px, 10vw, 128px)/.96 var(--league); letter-spacing: 0; text-wrap: balance; max-width: 18ch; }
   @media (min-width: 900px) { /* desktop: deck and byline sit beside the headline, no dead space to its right */
@@ -182,7 +183,7 @@
 {% from "_hub_bar.html" import hub_bar, hub_foot %}{{ hub_bar(eds, "bigbrick.html") }}
 <div class="bb-page">
 <article class="bb">
-  <div class="bb-top"><span>Vol. {{ volume }} · No. {{ no }}</span><span>The national weekly of Hardwood Bricks</span><span>{{ dated }}</span></div>
+  <div class="bb-top"><span>Vol. {{ volume }} · No. {{ no }}</span><span>The national weekly of Hardwood Bricks</span><span>{% if preview %}<b class="bb-prev">Preview edition</b> · {% endif %}{{ dated }}</span></div>
   <h1 class="bb-name" aria-label="The Big Brick">The <i>Big</i> Brick</h1>
   <div class="bb-rule"></div><div class="bb-rule"></div>
   <p class="bb-sub"><b>All 27 conferences</b><span>The week of {{ week_label }}</span><span>Keep it mid. Keep it real.</span></p>

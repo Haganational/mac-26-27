@@ -50,6 +50,8 @@ def latest(root: Path = DIR, today: date | None = None) -> dict[str, Any] | None
         d = json.loads(f.read_text())
         if date.fromisoformat(d["date"]) <= today:
             return d
+        if d.get("preview_from") and date.fromisoformat(d["preview_from"]) <= today:
+            return {**d, "preview": True}  # Matthew, Dec 6 2026: a preview edition can go up before the issue's date
     return None
 
 
@@ -140,7 +142,7 @@ def page_context(site_root: Path) -> dict[str, Any] | None:
     for part in [issue.get("cover") or {}, *issue.get("upsets", []), *issue.get("comebacks", [])]:
         part["href"] = _game_href(site_root, part.get("game_id", ""))
     d = date.fromisoformat(issue["date"])
-    return {"issue": issue, "no": int(issue["issue"]), "volume": 1, "dated": d.strftime("%A, %B %-d, %Y"),
+    return {"issue": issue, "no": int(issue["issue"]), "volume": 1, "dated": d.strftime("%A, %B %-d, %Y"), "preview": bool(issue.get("preview")),
             "week_label": _dates(issue["week"]), "tables": standings(list(ALL.values()), site_root), "fonts": FONTS,
             "feature": feature(int(issue["issue"]))}
 
@@ -150,7 +152,20 @@ def cover(issue: dict[str, Any] | None) -> dict[str, Any] | None:
     if not issue:
         return None
     f = feature(int(issue["issue"]))
-    return {"headline": (f or {}).get("title") or (issue.get("cover") or {}).get("headline", ""), "week": _dates(issue["week"]), "no": int(issue["issue"])}
+    return {"headline": (f or {}).get("title") or (issue.get("cover") or {}).get("headline", ""), "week": _dates(issue["week"]),
+            "no": int(issue["issue"]), "preview": bool(issue.get("preview")), "date": issue["date"],
+            "dek": (f or {}).get("deck", ""), "photo": next((i["src"] for i in ((f or {}).get("tease") or {}).get("images") or [] if i.get("src")),
+                                                          next((i["src"] for i in (f or {}).get("images") or []), ""))}
+
+
+LEAD_DAYS = 1  # a new issue leads the front page from its preview through the day after its date
+
+
+def front_lead(c: dict[str, Any] | None, today: date) -> dict[str, Any] | None:
+    """The front page's big picture while the issue is new: preview day, issue day and the day after."""
+    if not c or today > date.fromisoformat(c["date"]) + timedelta(days=LEAD_DAYS):
+        return None
+    return {"title": c["headline"], "href": "bigbrick.html", "photo": c["photo"], "dek": c["dek"]}
 
 
 # ---------------------------------------------------------------- the facts sheet (weekly)
