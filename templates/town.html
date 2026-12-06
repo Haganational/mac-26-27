@@ -78,6 +78,9 @@
     <ol class="tw-notes">{% for n in s.notes %}<li><span class="k">{{ n.label }}</span>{{ n.text }}{% if n.source %} <a class="src" href="{{ n.source }}" rel="noopener">{{ n.host }}</a>{% endif %}</li>{% endfor %}</ol>
     {% endif %}
 
+    {% if s.page3 %}{% set page3 = s.page3 %}{% set team = {'short': s.short} %}{% set LG = s.conf %}{% set d = {'season': season} %}
+    <div class="tw-p3">{% include "_page3.html" %}</div>{% endif %}
+
     <p class="tw-go"><a href="{{ s.team_href }}">{{ s.short }} team page</a><a href="{{ s.weekly_href }}">{{ s.weekly_paper }}</a>{% if s.anchor_href %}<a href="{{ s.anchor_href }}">{{ s.paper or 'Hometown paper' }}</a>{% endif %}</p>
   </section>
   {% endfor %}

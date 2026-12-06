@@ -23,7 +23,7 @@ from zoneinfo import ZoneInfo
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-from . import gamer, press, weekly
+from . import gamer, page3, press, weekly
 from .config import LEAGUES, SEARCH, SEASON_LABEL, SHARED_DIR, SITE_BASE, SITE_NOINDEX, SITE_ROOT, TEMPLATES_DIR
 
 ET = ZoneInfo("America/New_York")
@@ -165,6 +165,7 @@ def collect(site_root: Path | None = None, now: datetime | None = None) -> list[
                 "anchor_href": f"anchors/{t.key}.html" if pd.get("name") else "",
                 "enrollment": _val(f.get("enrollment")),
                 "notes": (notes or {}).get("notes", []),
+                "page3": page3.view(t.key, paper, press.desk(t.key)),
             })
     for town in towns.values():
         town["schools"].sort(key=lambda s: s["short"])
