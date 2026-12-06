@@ -3619,7 +3619,7 @@
     "key": null,
     "name": "UCLA Bruins",
     "abbr": "UCLA",
-    "score": 39,
+    "score": 65,
     "winner": null
    },
    "away": {
@@ -3627,13 +3627,13 @@
     "key": "gonzaga",
     "name": "Gonzaga Bulldogs",
     "abbr": "GONZ",
-    "score": 25,
+    "score": 62,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "5:40 - 2nd"
   },
   {
    "game_id": "401929364",
@@ -8508,5 +8508,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-06T05:43:48+00:00"
+ "live_at": "2026-12-06T06:32:35+00:00"
 }
