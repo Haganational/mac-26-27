@@ -546,7 +546,7 @@ FRESH_NOTE_HOURS = 36  # a Fieldhouse Note with a photo leads over a photo-less 
 
 
 def front_rotation(pin: dict[str, Any] | None, lead: dict[str, Any] | None, home: list[dict[str, Any]],
-                   dispatches: list[dict[str, Any]], now: datetime) -> list[dict[str, Any]]:
+                   dispatches: list[dict[str, Any]], now: datetime, brick: dict[str, Any] | None = None) -> list[dict[str, Any]]:
     """What can lead the front page, best first (Matthew, Dec 4 2026: "the biggest upset, a local, or current
     article or fieldhouse note"). The first is the big picture; the rest sit in the strip under it.
     Order: his pin; the night's top recap when it has a photo or a highlight; a fresh Fieldhouse Note with a
@@ -569,6 +569,8 @@ def front_rotation(pin: dict[str, Any] | None, lead: dict[str, Any] | None, home
     if pin:
         add(pin["label"], pin["title"], pin["href"], league=pin["league"], photo=pin["photo"], dek=pin["dek"] if pin["photo"] else "",
             author=pin["author"], until_ms=pin["until_ms"], go="Read the article" if pin["article"] else "Read the dispatch")
+    if brick:  # a new Big Brick leads the front page while it is fresh (Matthew, Dec 6 2026: old article off the cover)
+        add("The Big Brick", brick["title"], brick["href"], photo=brick.get("photo", ""), dek=brick.get("dek", ""), go="Read the issue")
     if lead and (lead["photo"] or lead["clip"]):
         recap()
     for d in dispatches[:1]:
@@ -698,7 +700,6 @@ def build(site_root: Path | None = None, base: str = SITE_BASE) -> Path:
     from . import notes as notes_mod
     known_dispatches = sorted(p.stem for p in notes_mod.NOTES_DIR.glob("*.md")) if notes_mod.NOTES_DIR.exists() else []
     # The big picture and the strip under it: his pin, the top recap, a fresh Fieldhouse Note, the home desk.
-    rotation = front_rotation(pin, lead, home, dispatches, now)
     try:
         n_find = find_index(site_root, eds)
     except Exception as e:  # noqa: BLE001 - search must never take the front page down
@@ -716,6 +717,7 @@ def build(site_root: Path | None = None, base: str = SITE_BASE) -> Path:
             bb = bigbrick.cover(bbc["issue"])
     except Exception as exc:  # noqa: BLE001 - the front page must still publish
         print(f"big brick: skipped ({exc!r})")
+    rotation = front_rotation(pin, lead, home, dispatches, now, brick=bigbrick.front_lead(bb, now.astimezone(ET).date()))
     html = env.get_template("hub.html").render(bigbrick=bb, morning=morning, stand_faces=weekly.face_css_url([e["key"] for e in eds]), den=den, tb=tb, weave=weave_billing(now), night=night, pin=pin,
         eds=eds, names=names, base=base, season=SEASON_LABEL, noindex=SITE_NOINDEX,
         rotation=rotation, ribbon=ribbon(eds, night), top100=top_hundred(), n_find=n_find,

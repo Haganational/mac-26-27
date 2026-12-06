@@ -8,6 +8,13 @@ from mac.leagues import ALL
 
 
 @pytest.fixture(autouse=True)
+def _no_big_brick_lead(monkeypatch):
+    """The Big Brick leads the real front page around an issue's date; these tests build the lead from recaps."""
+    from mac import bigbrick
+    monkeypatch.setattr(bigbrick, "front_lead", lambda *a, **k: None)
+
+
+@pytest.fixture(autouse=True)
 def _no_live_dispatches(tmp_path_factory, monkeypatch):
     """Keep the repo's real notes/dispatches out of these builds: a live pin (say Matthew's arena
     article) would take the lead slot and every front-page test would read it instead of its fixture.
@@ -322,3 +329,10 @@ def test_note_without_league_files_with_its_teams_conference():
     assert notes.parse("---\nteam: akron\n---\n\nb")[0]["league"] == "mac"
     assert "league" not in notes.parse("---\ntitle: x\n---\n\nb")[0]
     assert notes.parse("---\nleague: mac\nteam: st-thomas\n---\n\nb")[0]["league"] == "mac"
+
+
+def test_front_rotation_big_brick_leads_while_fresh():
+    from datetime import datetime, timezone
+    rot = hub.front_rotation(None, None, [], [], datetime(2026, 12, 6, tzinfo=timezone.utc),
+                             brick={"title": "Nobody's Home", "href": "bigbrick.html", "photo": "p.jpg", "dek": ""})
+    assert rot[0]["label"] == "The Big Brick" and rot[0]["href"] == "bigbrick.html"
