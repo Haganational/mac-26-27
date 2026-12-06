@@ -1,0 +1,1716 @@
+{
+ "_about": "2025-26 average announced home attendance per school (ESPN team schedules, completed non-neutral home games with a figure). Built Dec 4 2026; used by mac/report.py for the crowd line.",
+ "season": "2025-26",
+ "teams": {
+  "abilene-christian": {
+   "arena": "Moody Coliseum (Abilene)",
+   "avg": 1105,
+   "games": 14,
+   "school": "Abilene Christian"
+  },
+  "air-force": {
+   "arena": "Clune Arena",
+   "avg": 1383,
+   "games": 18,
+   "school": "Air Force"
+  },
+  "akron": {
+   "arena": "James A. Rhodes Arena",
+   "avg": 2160,
+   "games": 14,
+   "school": "Akron"
+  },
+  "alabama-am": {
+   "arena": "Event Center",
+   "avg": 2233,
+   "games": 16,
+   "school": "Alabama A&M"
+  },
+  "alabama-state": {
+   "arena": "Dunn-Oliver Acadome",
+   "avg": 1110,
+   "games": 9,
+   "school": "Alabama State"
+  },
+  "alcorn": {
+   "arena": "Davey L. Whitney Complex",
+   "avg": 748,
+   "games": 8,
+   "school": "Alcorn State"
+  },
+  "american-u": {
+   "arena": "Bender Arena",
+   "avg": 1078,
+   "games": 17,
+   "school": "American"
+  },
+  "app-state": {
+   "arena": "Holmes Convocation Center",
+   "avg": 1956,
+   "games": 15,
+   "school": "App State"
+  },
+  "arkansas-state": {
+   "arena": "First National Bank Arena",
+   "avg": 3865,
+   "games": 15,
+   "school": "Arkansas State"
+  },
+  "army": {
+   "arena": "Christl Arena",
+   "avg": 1256,
+   "games": 16,
+   "school": "Army"
+  },
+  "austin-peay": {
+   "arena": "F&M Bank Arena",
+   "avg": 2172,
+   "games": 13,
+   "school": "Austin Peay"
+  },
+  "ball-state": {
+   "arena": "Worthen Arena",
+   "avg": 2797,
+   "games": 14,
+   "school": "Ball State"
+  },
+  "bellarmine": {
+   "arena": "Knights Hall",
+   "avg": 1366,
+   "games": 15,
+   "school": "Bellarmine"
+  },
+  "belmont": {
+   "arena": "Curb Event Center Arena",
+   "avg": 2013,
+   "games": 15,
+   "school": "Belmont"
+  },
+  "bethune-cookman": {
+   "arena": "Moore Gymnasium (FL)",
+   "avg": 802,
+   "games": 10,
+   "school": "Bethune-Cookman"
+  },
+  "binghamton": {
+   "arena": "Events Center (Binghamton)",
+   "avg": 1606,
+   "games": 15,
+   "school": "Binghamton"
+  },
+  "boise-state": {
+   "arena": "ExtraMile Arena",
+   "avg": 9999,
+   "games": 16,
+   "school": "Boise State"
+  },
+  "boston-u": {
+   "arena": "Case Gym",
+   "avg": 882,
+   "games": 14,
+   "school": "Boston University"
+  },
+  "bowling-green": {
+   "arena": "Stroh Center",
+   "avg": 2291,
+   "games": 17,
+   "school": "Bowling Green"
+  },
+  "bradley": {
+   "arena": "Carver Arena",
+   "avg": 5803,
+   "games": 16,
+   "school": "Bradley"
+  },
+  "brown": {
+   "arena": "Pizzitola Sports Center",
+   "avg": 524,
+   "games": 14,
+   "school": "Brown"
+  },
+  "bryant": {
+   "arena": "Chace Athletic Center",
+   "avg": 525,
+   "games": 12,
+   "school": "Bryant"
+  },
+  "bucknell": {
+   "arena": "Sojka Pavilion",
+   "avg": 1081,
+   "games": 14,
+   "school": "Bucknell"
+  },
+  "buffalo": {
+   "arena": "Broadview Arena",
+   "avg": 2058,
+   "games": 15,
+   "school": "Buffalo"
+  },
+  "cal-baptist": {
+   "arena": "Dale E. and Sarah Ann Fowler Events Center",
+   "avg": 3432,
+   "games": 15,
+   "school": "Cal Baptist"
+  },
+  "cal-poly": {
+   "arena": "Mott Athletics Center",
+   "avg": 1886,
+   "games": 14,
+   "school": "Cal Poly"
+  },
+  "cal-state-fullerton": {
+   "arena": "Titan Gym",
+   "avg": 726,
+   "games": 14,
+   "school": "CS Fullerton"
+  },
+  "campbell": {
+   "arena": "John W. Pope Jr. Convocation Center",
+   "avg": 1528,
+   "games": 14,
+   "school": "Campbell"
+  },
+  "canisius": {
+   "arena": "Koessler Athletic Center",
+   "avg": 744,
+   "games": 15,
+   "school": "Canisius"
+  },
+  "central-arkansas": {
+   "arena": "Farris Center",
+   "avg": 1103,
+   "games": 15,
+   "school": "Central Arkansas"
+  },
+  "central-connecticut": {
+   "arena": "Detrick Gymnasium",
+   "avg": 1126,
+   "games": 14,
+   "school": "Central Connecticut"
+  },
+  "central-michigan": {
+   "arena": "McGuirk Arena",
+   "avg": 1977,
+   "games": 13,
+   "school": "Central Michigan"
+  },
+  "charleston": {
+   "arena": "TD Arena",
+   "avg": 4944,
+   "games": 15,
+   "school": "Charleston"
+  },
+  "charleston-southern": {
+   "arena": "Buccaneer Fieldhouse",
+   "avg": 763,
+   "games": 14,
+   "school": "Charleston Southern"
+  },
+  "charlotte": {
+   "arena": "Halton Arena",
+   "avg": 2668,
+   "games": 17,
+   "school": "Charlotte"
+  },
+  "chattanooga": {
+   "arena": "McKenzie Arena",
+   "avg": 3518,
+   "games": 15,
+   "school": "Chattanooga"
+  },
+  "chicago-state": {
+   "arena": "Jones Convocation Center",
+   "avg": 237,
+   "games": 10,
+   "school": "Chicago State"
+  },
+  "cleveland-state": {
+   "arena": "Wolstein Center",
+   "avg": 1753,
+   "games": 15,
+   "school": "Cleveland State"
+  },
+  "coastal-carolina": {
+   "arena": "The HTC Center",
+   "avg": 1931,
+   "games": 13,
+   "school": "Coastal Carolina"
+  },
+  "colgate": {
+   "arena": "Cotterell Court",
+   "avg": 683,
+   "games": 12,
+   "school": "Colgate"
+  },
+  "colorado-state": {
+   "arena": "Moby Arena",
+   "avg": 5631,
+   "games": 17,
+   "school": "Colorado St"
+  },
+  "columbia": {
+   "arena": "Levien Gymnasium",
+   "avg": 1244,
+   "games": 14,
+   "school": "Columbia"
+  },
+  "coppin-state": {
+   "arena": "Physical Education Complex",
+   "avg": 960,
+   "games": 9,
+   "school": "Coppin State"
+  },
+  "cornell": {
+   "arena": "Newman Arena",
+   "avg": 1256,
+   "games": 8,
+   "school": "Cornell"
+  },
+  "csu-bakersfield": {
+   "arena": "Icardo Center",
+   "avg": 430,
+   "games": 17,
+   "school": "CSU Bakersfield"
+  },
+  "csun": {
+   "arena": "Premier America Credit Union Arena",
+   "avg": 806,
+   "games": 15,
+   "school": "CSUN"
+  },
+  "dartmouth": {
+   "arena": "Leede Arena",
+   "avg": 1018,
+   "games": 12,
+   "school": "Dartmouth"
+  },
+  "davidson": {
+   "arena": "John M. Belk Arena",
+   "avg": 2774,
+   "games": 18,
+   "school": "Davidson"
+  },
+  "dayton": {
+   "arena": "UD Arena",
+   "avg": 13407,
+   "games": 17,
+   "school": "Dayton"
+  },
+  "delaware": {
+   "arena": "Bob Carpenter Center",
+   "avg": 1890,
+   "games": 15,
+   "school": "Delaware"
+  },
+  "delaware-state": {
+   "arena": "Memorial Hall (DE)",
+   "avg": 392,
+   "games": 12,
+   "school": "Delaware State"
+  },
+  "denver": {
+   "arena": "Hamilton Gymnasium",
+   "avg": 1020,
+   "games": 14,
+   "school": "Denver"
+  },
+  "detroit-mercy": {
+   "arena": "Calihan Hall",
+   "avg": 1477,
+   "games": 14,
+   "school": "Detroit Mercy"
+  },
+  "drake": {
+   "arena": "Knapp Center",
+   "avg": 3429,
+   "games": 17,
+   "school": "Drake"
+  },
+  "drexel": {
+   "arena": "Daskalakis Athletic Center",
+   "avg": 1172,
+   "games": 16,
+   "school": "Drexel"
+  },
+  "duquesne": {
+   "arena": "UPMC Cooper Fieldhouse",
+   "avg": 2260,
+   "games": 18,
+   "school": "Duquesne"
+  },
+  "east-carolina": {
+   "arena": "Williams Arena at Minges Coliseum",
+   "avg": 3365,
+   "games": 17,
+   "school": "East Carolina"
+  },
+  "east-texas-am": {
+   "arena": "The Field House",
+   "avg": 552,
+   "games": 14,
+   "school": "East Texas A&M"
+  },
+  "eastern-illinois": {
+   "arena": "Groniger Arena",
+   "avg": 1127,
+   "games": 15,
+   "school": "Eastern Illinois"
+  },
+  "eastern-kentucky": {
+   "arena": "Baptist Health Arena",
+   "avg": 1434,
+   "games": 15,
+   "school": "Eastern Kentucky"
+  },
+  "eastern-michigan": {
+   "arena": "Gervin GameAbove Center",
+   "avg": 2058,
+   "games": 14,
+   "school": "Eastern Michigan"
+  },
+  "eastern-washington": {
+   "arena": "Reese Court",
+   "avg": 1689,
+   "games": 12,
+   "school": "Eastern Washington"
+  },
+  "elon": {
+   "arena": "Schar Center",
+   "avg": 1526,
+   "games": 15,
+   "school": "Elon"
+  },
+  "etsu": {
+   "arena": "Freedom Hall (TN)",
+   "avg": 3334,
+   "games": 15,
+   "school": "ETSU"
+  },
+  "evansville": {
+   "arena": "Ford Center",
+   "avg": 4089,
+   "games": 15,
+   "school": "Evansville"
+  },
+  "fairfield": {
+   "arena": "Leo D. Mahoney Arena",
+   "avg": 2016,
+   "games": 16,
+   "school": "Fairfield"
+  },
+  "fairleigh-dickinson": {
+   "arena": "Bogota Savings Bank Center",
+   "avg": 505,
+   "games": 13,
+   "school": "Fairleigh Dickinson"
+  },
+  "fau": {
+   "arena": "Abessinio Court at Eleanor R. Baldwin Arena",
+   "avg": 3161,
+   "games": 15,
+   "school": "FAU"
+  },
+  "fgcu": {
+   "arena": "Alico Arena",
+   "avg": 1790,
+   "games": 16,
+   "school": "FGCU"
+  },
+  "fiu": {
+   "arena": "Ocean Bank Convocation Center",
+   "avg": 688,
+   "games": 16,
+   "school": "FIU"
+  },
+  "florida-am": {
+   "arena": "Al Lawson Center",
+   "avg": 1158,
+   "games": 12,
+   "school": "Florida A&M"
+  },
+  "fordham": {
+   "arena": "Rose Hill Gym",
+   "avg": 1257,
+   "games": 18,
+   "school": "Fordham"
+  },
+  "fresno-state": {
+   "arena": "Save Mart Center",
+   "avg": 4225,
+   "games": 16,
+   "school": "Fresno St"
+  },
+  "furman": {
+   "arena": "Timmons Arena",
+   "avg": 2125,
+   "games": 16,
+   "school": "Furman"
+  },
+  "gardner-webb": {
+   "arena": "Paul Porter Arena",
+   "avg": 611,
+   "games": 13,
+   "school": "Gardner-Webb"
+  },
+  "george-mason": {
+   "arena": "EagleBank Arena",
+   "avg": 4191,
+   "games": 19,
+   "school": "George Mason"
+  },
+  "george-washington": {
+   "arena": "Charles E. Smith Center",
+   "avg": 2272,
+   "games": 16,
+   "school": "George Washington"
+  },
+  "georgia-southern": {
+   "arena": "Jack and Ruth Ann Hill Convocation Center",
+   "avg": 1802,
+   "games": 14,
+   "school": "Georgia Southern"
+  },
+  "georgia-state": {
+   "arena": "GSU Convocation Center",
+   "avg": 1926,
+   "games": 14,
+   "school": "Georgia State"
+  },
+  "gonzaga": {
+   "arena": "McCarthey Athletic Center",
+   "avg": 6339,
+   "games": 15,
+   "school": "Gonzaga"
+  },
+  "grambling": {
+   "arena": "Fredrick C. Hobdy Assembly Center",
+   "avg": 1606,
+   "games": 12,
+   "school": "Grambling"
+  },
+  "grand-canyon": {
+   "arena": "Global Credit Union Arena",
+   "avg": 7096,
+   "games": 17,
+   "school": "Grand Canyon"
+  },
+  "green-bay": {
+   "arena": "Resch Center",
+   "avg": 2052,
+   "games": 14,
+   "school": "Green Bay"
+  },
+  "hampton": {
+   "arena": "Convocation Center (VA)",
+   "avg": 1425,
+   "games": 12,
+   "school": "Hampton"
+  },
+  "harvard": {
+   "arena": "Lavietes Pavilion",
+   "avg": 1249,
+   "games": 12,
+   "school": "Harvard"
+  },
+  "hawaii": {
+   "arena": "Stan Sheriff Center",
+   "avg": 5045,
+   "games": 19,
+   "school": "Hawai'i"
+  },
+  "high-point": {
+   "arena": "Qubein Center",
+   "avg": 3381,
+   "games": 18,
+   "school": "High Point"
+  },
+  "hofstra": {
+   "arena": "David S. Mack Sports and Exhibition Complex",
+   "avg": 1988,
+   "games": 12,
+   "school": "Hofstra"
+  },
+  "holy-cross": {
+   "arena": "Hart Center Arena",
+   "avg": 1203,
+   "games": 14,
+   "school": "Holy Cross"
+  },
+  "houston-christian": {
+   "arena": "Sharp Gymnasium",
+   "avg": 674,
+   "games": 14,
+   "school": "Houston Christian"
+  },
+  "howard": {
+   "arena": "Burr Gymnasium",
+   "avg": 1628,
+   "games": 13,
+   "school": "Howard"
+  },
+  "idaho": {
+   "arena": "ICCU Arena",
+   "avg": 2021,
+   "games": 13,
+   "school": "Idaho"
+  },
+  "idaho-state": {
+   "arena": "Reed Gym",
+   "avg": 1360,
+   "games": 11,
+   "school": "Idaho State"
+  },
+  "illinois-state": {
+   "arena": "CEFCU Arena",
+   "avg": 4617,
+   "games": 15,
+   "school": "Illinois State"
+  },
+  "incarnate-word": {
+   "arena": "McDermott Center",
+   "avg": 270,
+   "games": 12,
+   "school": "Incarnate Word"
+  },
+  "indiana-state": {
+   "arena": "Hulman Center",
+   "avg": 4569,
+   "games": 15,
+   "school": "Indiana State"
+  },
+  "iona": {
+   "arena": "Hynes Athletics Center",
+   "avg": 1929,
+   "games": 14,
+   "school": "Iona"
+  },
+  "iu-indy": {
+   "arena": "The Jungle",
+   "avg": 1059,
+   "games": 14,
+   "school": "IU Indy"
+  },
+  "jackson-state": {
+   "arena": "Lee E. Williams Athletics and Assembly Center",
+   "avg": 1069,
+   "games": 10,
+   "school": "Jackson State"
+  },
+  "jacksonville": {
+   "arena": "Swisher Gymnasium",
+   "avg": 709,
+   "games": 12,
+   "school": "Jacksonville"
+  },
+  "jacksonville-state": {
+   "arena": "Pete Mathews Coliseum",
+   "avg": 1468,
+   "games": 15,
+   "school": "Jacksonville State"
+  },
+  "james-madison": {
+   "arena": "Atlantic Union Bank Center",
+   "avg": 3412,
+   "games": 15,
+   "school": "James Madison"
+  },
+  "kansas-city": {
+   "arena": "Swinney Center",
+   "avg": 702,
+   "games": 14,
+   "school": "Kansas City"
+  },
+  "kennesaw-state": {
+   "arena": "VyStar Arena",
+   "avg": 2900,
+   "games": 16,
+   "school": "Kennesaw State"
+  },
+  "kent-state": {
+   "arena": "M.A.C. Center",
+   "avg": 2498,
+   "games": 17,
+   "school": "Kent State"
+  },
+  "la-salle": {
+   "arena": "John Glaser Arena",
+   "avg": 1562,
+   "games": 13,
+   "school": "La Salle"
+  },
+  "lafayette": {
+   "arena": "Kirby Sports Center",
+   "avg": 1197,
+   "games": 16,
+   "school": "Lafayette"
+  },
+  "lamar": {
+   "arena": "Montagne Center",
+   "avg": 1658,
+   "games": 15,
+   "school": "Lamar"
+  },
+  "le-moyne": {
+   "arena": "Ted Grant Court",
+   "avg": 560,
+   "games": 13,
+   "school": "Le Moyne"
+  },
+  "lehigh": {
+   "arena": "Stabler Arena",
+   "avg": 1073,
+   "games": 17,
+   "school": "Lehigh"
+  },
+  "liberty": {
+   "arena": "Liberty Arena (VA)",
+   "avg": 3347,
+   "games": 16,
+   "school": "Liberty"
+  },
+  "lindenwood": {
+   "arena": "Hyland Arena",
+   "avg": 995,
+   "games": 14,
+   "school": "Lindenwood"
+  },
+  "lipscomb": {
+   "arena": "Allen Arena",
+   "avg": 1187,
+   "games": 14,
+   "school": "Lipscomb"
+  },
+  "little-rock": {
+   "arena": "Jack Stephens Center",
+   "avg": 3332,
+   "games": 12,
+   "school": "Little Rock"
+  },
+  "liu": {
+   "arena": "Brooklyn Athletic Center",
+   "avg": 601,
+   "games": 14,
+   "school": "LIU"
+  },
+  "long-beach-state": {
+   "arena": "LBS Financial Credit Union Pyramid",
+   "avg": 1419,
+   "games": 16,
+   "school": "Long Beach St"
+  },
+  "longwood": {
+   "arena": "Joan Perry Brock Center",
+   "avg": 1897,
+   "games": 14,
+   "school": "Longwood"
+  },
+  "louisiana": {
+   "arena": "Cajundome",
+   "avg": 2592,
+   "games": 15,
+   "school": "Louisiana"
+  },
+  "louisiana-tech": {
+   "arena": "Thomas Assembly Center",
+   "avg": 2098,
+   "games": 17,
+   "school": "Louisiana Tech"
+  },
+  "loyola-chicago": {
+   "arena": "Gentile Arena",
+   "avg": 2628,
+   "games": 16,
+   "school": "Loyola Chicago"
+  },
+  "loyola-marymount": {
+   "arena": "Gersten Pavilion",
+   "avg": 961,
+   "games": 17,
+   "school": "LMU"
+  },
+  "loyola-md": {
+   "arena": "Reitz Arena",
+   "avg": 788,
+   "games": 14,
+   "school": "Loyola Maryland"
+  },
+  "maine": {
+   "arena": "Skip Chappelle Court in Memorial Gymnasium",
+   "avg": 1178,
+   "games": 12,
+   "school": "Maine"
+  },
+  "manhattan": {
+   "arena": "Draddy Gymnasium",
+   "avg": 866,
+   "games": 14,
+   "school": "Manhattan"
+  },
+  "marist": {
+   "arena": "McCann Arena",
+   "avg": 1626,
+   "games": 15,
+   "school": "Marist"
+  },
+  "marshall": {
+   "arena": "Cam Henderson Center",
+   "avg": 3994,
+   "games": 17,
+   "school": "Marshall"
+  },
+  "mcneese": {
+   "arena": "Townsley Law Arena",
+   "avg": 3266,
+   "games": 14,
+   "school": "McNeese"
+  },
+  "memphis": {
+   "arena": "FedExForum",
+   "avg": 9608,
+   "games": 16,
+   "school": "Memphis"
+  },
+  "mercer": {
+   "arena": "Hawkins Arena",
+   "avg": 1085,
+   "games": 14,
+   "school": "Mercer"
+  },
+  "mercyhurst": {
+   "arena": "Mercyhurst Athletic Center",
+   "avg": 555,
+   "games": 15,
+   "school": "Mercyhurst"
+  },
+  "merrimack": {
+   "arena": "Lawler Arena",
+   "avg": 1673,
+   "games": 11,
+   "school": "Merrimack"
+  },
+  "miami-oh": {
+   "arena": "Millett Hall",
+   "avg": 4685,
+   "games": 16,
+   "school": "Miami (OH)"
+  },
+  "middle-tennessee": {
+   "arena": "Murphy Center",
+   "avg": 3682,
+   "games": 15,
+   "school": "Middle Tennessee"
+  },
+  "milwaukee": {
+   "arena": "UW-Milwaukee Panther Arena",
+   "avg": 2390,
+   "games": 15,
+   "school": "Milwaukee"
+  },
+  "missouri-state": {
+   "arena": "Great Southern Bank Arena",
+   "avg": 1988,
+   "games": 18,
+   "school": "Missouri State"
+  },
+  "monmouth": {
+   "arena": "Hackensack Meridian Athletic Center",
+   "avg": 1732,
+   "games": 14,
+   "school": "Monmouth"
+  },
+  "montana": {
+   "arena": "Dahlberg Arena",
+   "avg": 2974,
+   "games": 17,
+   "school": "Montana"
+  },
+  "montana-state": {
+   "arena": "Worthington Arena",
+   "avg": 3187,
+   "games": 13,
+   "school": "Montana State"
+  },
+  "morehead-state": {
+   "arena": "Ellis T. Johnson Arena",
+   "avg": 1293,
+   "games": 13,
+   "school": "Morehead State"
+  },
+  "morgan-state": {
+   "arena": "Hill Field House",
+   "avg": 1303,
+   "games": 14,
+   "school": "Morgan State"
+  },
+  "mount-st-marys": {
+   "arena": "Knott Arena",
+   "avg": 2092,
+   "games": 13,
+   "school": "Mount St. Mary's"
+  },
+  "murray-state": {
+   "arena": "CFSB Center",
+   "avg": 5244,
+   "games": 14,
+   "school": "Murray State"
+  },
+  "mvsu": {
+   "arena": "R.W. Harrison HPER Complex",
+   "avg": 446,
+   "games": 10,
+   "school": "Mississippi Valley State"
+  },
+  "navy": {
+   "arena": "Alumni Hall (Navy)",
+   "avg": 1643,
+   "games": 17,
+   "school": "Navy"
+  },
+  "nc-at": {
+   "arena": "Ellis Corbett Sports Center",
+   "avg": 1925,
+   "games": 12,
+   "school": "NC A&T"
+  },
+  "nc-central": {
+   "arena": "McDougald-McLendon Arena",
+   "avg": 1429,
+   "games": 13,
+   "school": "NC Central"
+  },
+  "nevada": {
+   "arena": "Lawlor Events Center",
+   "avg": 8489,
+   "games": 17,
+   "school": "Nevada"
+  },
+  "new-hampshire": {
+   "arena": "Lundholm Gymnasium",
+   "avg": 404,
+   "games": 13,
+   "school": "New Hampshire"
+  },
+  "new-haven": {
+   "arena": "Jeffery P. Hazell Athletics Center",
+   "avg": 584,
+   "games": 15,
+   "school": "New Haven"
+  },
+  "new-mexico": {
+   "arena": "The Pit",
+   "avg": 12830,
+   "games": 17,
+   "school": "New Mexico"
+  },
+  "new-mexico-state": {
+   "arena": "Pan American Center",
+   "avg": 5081,
+   "games": 15,
+   "school": "New Mexico State"
+  },
+  "new-orleans": {
+   "arena": "Lakefront Arena",
+   "avg": 722,
+   "games": 11,
+   "school": "New Orleans"
+  },
+  "niagara": {
+   "arena": "Gallagher Center",
+   "avg": 880,
+   "games": 12,
+   "school": "Niagara"
+  },
+  "nicholls": {
+   "arena": "David R. Stopher Gymnasium",
+   "avg": 671,
+   "games": 12,
+   "school": "Nicholls"
+  },
+  "njit": {
+   "arena": "Joel & Diane Bloom Wellness and Events Center",
+   "avg": 630,
+   "games": 13,
+   "school": "NJIT"
+  },
+  "norfolk-state": {
+   "arena": "Joseph G. Echols Hall",
+   "avg": 2203,
+   "games": 13,
+   "school": "Norfolk State"
+  },
+  "north-alabama": {
+   "arena": "CB&S Bank Arena at Flowers Hall",
+   "avg": 2346,
+   "games": 13,
+   "school": "North Alabama"
+  },
+  "north-dakota": {
+   "arena": "Betty Engelstad Sioux Center",
+   "avg": 1754,
+   "games": 16,
+   "school": "North Dakota"
+  },
+  "north-dakota-state": {
+   "arena": "Scheels Center",
+   "avg": 1981,
+   "games": 14,
+   "school": "North Dakota State"
+  },
+  "north-florida": {
+   "arena": "UNF Arena",
+   "avg": 1520,
+   "games": 13,
+   "school": "North Florida"
+  },
+  "north-texas": {
+   "arena": "The Super Pit",
+   "avg": 3038,
+   "games": 16,
+   "school": "North Texas"
+  },
+  "northeastern": {
+   "arena": "Cabot Center",
+   "avg": 1079,
+   "games": 12,
+   "school": "Northeastern"
+  },
+  "northern-arizona": {
+   "arena": "J. Lawrence Walkup Skydome",
+   "avg": 589,
+   "games": 16,
+   "school": "Northern Arizona"
+  },
+  "northern-colorado": {
+   "arena": "Bank of Colorado Arena",
+   "avg": 1516,
+   "games": 14,
+   "school": "Northern Colorado"
+  },
+  "northern-illinois": {
+   "arena": "NIU Convocation Center",
+   "avg": 1129,
+   "games": 13,
+   "school": "Northern Illinois"
+  },
+  "northern-iowa": {
+   "arena": "McLeod Center",
+   "avg": 3780,
+   "games": 17,
+   "school": "Northern Iowa"
+  },
+  "northern-kentucky": {
+   "arena": "Truist Arena",
+   "avg": 2136,
+   "games": 16,
+   "school": "Northern Kentucky"
+  },
+  "northwestern-state": {
+   "arena": "Prather Coliseum",
+   "avg": 546,
+   "games": 14,
+   "school": "Northwestern State"
+  },
+  "oakland": {
+   "arena": "OU Credit Union O'rena",
+   "avg": 2274,
+   "games": 13,
+   "school": "Oakland"
+  },
+  "ohio": {
+   "arena": "Convocation Center (OH)",
+   "avg": 4169,
+   "games": 16,
+   "school": "Ohio"
+  },
+  "old-dominion": {
+   "arena": "Chartway Arena",
+   "avg": 5202,
+   "games": 13,
+   "school": "Old Dominion"
+  },
+  "omaha": {
+   "arena": "Baxter Arena",
+   "avg": 2872,
+   "games": 14,
+   "school": "Omaha"
+  },
+  "oral-roberts": {
+   "arena": "Mabee Center",
+   "avg": 3294,
+   "games": 15,
+   "school": "Oral Roberts"
+  },
+  "oregon-state": {
+   "arena": "Gill Coliseum",
+   "avg": 3024,
+   "games": 17,
+   "school": "Oregon St"
+  },
+  "pacific": {
+   "arena": "Alex G. Spanos Center",
+   "avg": 1461,
+   "games": 14,
+   "school": "Pacific"
+  },
+  "penn": {
+   "arena": "The Palestra",
+   "avg": 1860,
+   "games": 14,
+   "school": "Penn"
+  },
+  "pepperdine": {
+   "arena": "Firestone Fieldhouse",
+   "avg": 648,
+   "games": 17,
+   "school": "Pepperdine"
+  },
+  "portland": {
+   "arena": "Chiles Center",
+   "avg": 1337,
+   "games": 18,
+   "school": "Portland"
+  },
+  "portland-state": {
+   "arena": "Viking Pavilion",
+   "avg": 1116,
+   "games": 14,
+   "school": "Portland State"
+  },
+  "prairie-view": {
+   "arena": "William J. Nicks Building",
+   "avg": 791,
+   "games": 13,
+   "school": "Prairie View"
+  },
+  "presbyterian": {
+   "arena": "Templeton Center",
+   "avg": 499,
+   "games": 14,
+   "school": "Presbyterian"
+  },
+  "princeton": {
+   "arena": "Jadwin Gymnasium",
+   "avg": 2308,
+   "games": 11,
+   "school": "Princeton"
+  },
+  "purdue-fort-wayne": {
+   "arena": "Memorial Coliseum (IN)",
+   "avg": 1674,
+   "games": 14,
+   "school": "Purdue Fort Wayne"
+  },
+  "queens": {
+   "arena": "Curry Arena",
+   "avg": 543,
+   "games": 13,
+   "school": "Queens"
+  },
+  "quinnipiac": {
+   "arena": "M&T Bank Arena",
+   "avg": 1424,
+   "games": 15,
+   "school": "Quinnipiac"
+  },
+  "radford": {
+   "arena": "The Dedmon Center",
+   "avg": 1210,
+   "games": 17,
+   "school": "Radford"
+  },
+  "rhode-island": {
+   "arena": "Thomas M. Ryan Center",
+   "avg": 3849,
+   "games": 16,
+   "school": "Rhode Island"
+  },
+  "rice": {
+   "arena": "Tudor Fieldhouse",
+   "avg": 1264,
+   "games": 16,
+   "school": "Rice"
+  },
+  "richmond": {
+   "arena": "Robins Center",
+   "avg": 4724,
+   "games": 18,
+   "school": "Richmond"
+  },
+  "rider": {
+   "arena": "Canastra Hammer Arena",
+   "avg": 1091,
+   "games": 13,
+   "school": "Rider"
+  },
+  "robert-morris": {
+   "arena": "UPMC Events Center",
+   "avg": 1500,
+   "games": 16,
+   "school": "Robert Morris"
+  },
+  "sacramento-state": {
+   "arena": "Hornet Pavilion",
+   "avg": 2685,
+   "games": 14,
+   "school": "Sacramento St"
+  },
+  "sacred-heart": {
+   "arena": "William H. Pitt Center",
+   "avg": 1021,
+   "games": 12,
+   "school": "Sacred Heart"
+  },
+  "saint-josephs": {
+   "arena": "Michael J. Hagan '85 Arena",
+   "avg": 2143,
+   "games": 16,
+   "school": "Saint Joseph's"
+  },
+  "saint-louis": {
+   "arena": "Chaifetz Arena",
+   "avg": 6750,
+   "games": 18,
+   "school": "Saint Louis"
+  },
+  "saint-marys": {
+   "arena": "University Credit Union Pavilion",
+   "avg": 3341,
+   "games": 17,
+   "school": "Saint Mary's"
+  },
+  "saint-peters": {
+   "arena": "Yanitelli Center",
+   "avg": 595,
+   "games": 14,
+   "school": "Saint Peter's"
+  },
+  "sam-houston": {
+   "arena": "Bernard G. Johnson Coliseum",
+   "avg": 1240,
+   "games": 14,
+   "school": "Sam Houston"
+  },
+  "samford": {
+   "arena": "Pete Hanna Center",
+   "avg": 1474,
+   "games": 14,
+   "school": "Samford"
+  },
+  "san-diego": {
+   "arena": "Jenny Craig Pavilion",
+   "avg": 1281,
+   "games": 17,
+   "school": "San Diego"
+  },
+  "san-diego-state": {
+   "arena": "Viejas Arena",
+   "avg": 11567,
+   "games": 16,
+   "school": "San Diego St"
+  },
+  "san-francisco": {
+   "arena": "The Sobrato Center",
+   "avg": 1990,
+   "games": 16,
+   "school": "San Francisco"
+  },
+  "san-jose-state": {
+   "arena": "Provident Credit Union Event Center",
+   "avg": 2143,
+   "games": 16,
+   "school": "San Jos\u00e9 St"
+  },
+  "santa-clara": {
+   "arena": "Leavey Center",
+   "avg": 1837,
+   "games": 15,
+   "school": "Santa Clara"
+  },
+  "seattle": {
+   "arena": "Redhawk Center",
+   "avg": 1832,
+   "games": 17,
+   "school": "Seattle U"
+  },
+  "siena": {
+   "arena": "MVP Arena",
+   "avg": 5149,
+   "games": 13,
+   "school": "Siena"
+  },
+  "siue": {
+   "arena": "First Community Arena",
+   "avg": 1771,
+   "games": 15,
+   "school": "SIUE"
+  },
+  "south-alabama": {
+   "arena": "Mitchell Center",
+   "avg": 2507,
+   "games": 11,
+   "school": "South Alabama"
+  },
+  "south-carolina-state": {
+   "arena": "Smith-Hammond-Middleton Memorial Center",
+   "avg": 357,
+   "games": 10,
+   "school": "South Carolina State"
+  },
+  "south-dakota": {
+   "arena": "Sanford Coyote Sports Center",
+   "avg": 1537,
+   "games": 17,
+   "school": "South Dakota"
+  },
+  "south-dakota-state": {
+   "arena": "First Bank & Trust Arena",
+   "avg": 2808,
+   "games": 13,
+   "school": "South Dakota State"
+  },
+  "south-florida": {
+   "arena": "Yuengling Center",
+   "avg": 4662,
+   "games": 15,
+   "school": "South Florida"
+  },
+  "southeast-missouri": {
+   "arena": "Show Me Center",
+   "avg": 2132,
+   "games": 15,
+   "school": "SEMO"
+  },
+  "southeastern-louisiana": {
+   "arena": "University Center",
+   "avg": 418,
+   "games": 12,
+   "school": "SE Louisiana"
+  },
+  "southern-illinois": {
+   "arena": "Banterra Center",
+   "avg": 3983,
+   "games": 14,
+   "school": "Southern Illinois"
+  },
+  "southern-indiana": {
+   "arena": "Liberty Arena (IN)",
+   "avg": 1263,
+   "games": 13,
+   "school": "Southern Indiana"
+  },
+  "southern-miss": {
+   "arena": "Reed Green Coliseum",
+   "avg": 2770,
+   "games": 13,
+   "school": "Southern Miss"
+  },
+  "southern-u": {
+   "arena": "F.G. Clark Activity Center",
+   "avg": 4269,
+   "games": 12,
+   "school": "Southern"
+  },
+  "southern-utah": {
+   "arena": "America First Event Center",
+   "avg": 1021,
+   "games": 13,
+   "school": "Southern Utah"
+  },
+  "st-bonaventure": {
+   "arena": "Reilly Center",
+   "avg": 3540,
+   "games": 16,
+   "school": "St. Bonaventure"
+  },
+  "st-thomas": {
+   "arena": "Lee & Penny Anderson Arena",
+   "avg": 2884,
+   "games": 14,
+   "school": "St. Thomas"
+  },
+  "stephen-f-austin": {
+   "arena": "William R. Johnson Coliseum",
+   "avg": 2662,
+   "games": 15,
+   "school": "Stephen F. Austin"
+  },
+  "stetson": {
+   "arena": "Insight Credit Union Arena at Edmunds Center",
+   "avg": 738,
+   "games": 14,
+   "school": "Stetson"
+  },
+  "stonehill": {
+   "arena": "Merkert Gymnasium",
+   "avg": 324,
+   "games": 13,
+   "school": "Stonehill"
+  },
+  "stony-brook": {
+   "arena": "Stony Brook Arena",
+   "avg": 1800,
+   "games": 16,
+   "school": "Stony Brook"
+  },
+  "tarleton-state": {
+   "arena": "Wisdom Gym",
+   "avg": 1615,
+   "games": 16,
+   "school": "Tarleton State"
+  },
+  "temple": {
+   "arena": "Liacouras Center",
+   "avg": 2873,
+   "games": 16,
+   "school": "Temple"
+  },
+  "tennessee-state": {
+   "arena": "Gentry Center",
+   "avg": 536,
+   "games": 11,
+   "school": "Tennessee State"
+  },
+  "tennessee-tech": {
+   "arena": "Hooper Eblen Center",
+   "avg": 980,
+   "games": 14,
+   "school": "Tennessee Tech"
+  },
+  "texas-am-cc": {
+   "arena": "Hilliard Center",
+   "avg": 1397,
+   "games": 15,
+   "school": "Texas A&M-CC"
+  },
+  "texas-southern": {
+   "arena": "H&PE Arena",
+   "avg": 1207,
+   "games": 14,
+   "school": "Texas Southern"
+  },
+  "texas-state": {
+   "arena": "Strahan Arena at the University Events Center",
+   "avg": 1796,
+   "games": 16,
+   "school": "Texas State"
+  },
+  "the-citadel": {
+   "arena": "McAlister Field House",
+   "avg": 1328,
+   "games": 15,
+   "school": "The Citadel"
+  },
+  "toledo": {
+   "arena": "Savage Arena",
+   "avg": 4430,
+   "games": 15,
+   "school": "Toledo"
+  },
+  "towson": {
+   "arena": "SECU Arena",
+   "avg": 2447,
+   "games": 14,
+   "school": "Towson"
+  },
+  "troy": {
+   "arena": "Trojan Arena",
+   "avg": 2918,
+   "games": 13,
+   "school": "Troy"
+  },
+  "tulane": {
+   "arena": "Avron B. Fogelman Arena in the Devlin Fieldhouse",
+   "avg": 1310,
+   "games": 18,
+   "school": "Tulane"
+  },
+  "tulsa": {
+   "arena": "Reynolds Center",
+   "avg": 3457,
+   "games": 15,
+   "school": "Tulsa"
+  },
+  "uab": {
+   "arena": "Bartow Arena",
+   "avg": 3660,
+   "games": 17,
+   "school": "UAB"
+  },
+  "ualbany": {
+   "arena": "Broadview Center",
+   "avg": 1990,
+   "games": 11,
+   "school": "UAlbany"
+  },
+  "uapb": {
+   "arena": "H.O. Clemmons Arena",
+   "avg": 1742,
+   "games": 11,
+   "school": "Arkansas-Pine Bluff"
+  },
+  "uc-davis": {
+   "arena": "University Credit Union Center",
+   "avg": 1455,
+   "games": 15,
+   "school": "UC Davis"
+  },
+  "uc-irvine": {
+   "arena": "Bren Events Center",
+   "avg": 2281,
+   "games": 16,
+   "school": "UC Irvine"
+  },
+  "uc-riverside": {
+   "arena": "SRC Arena",
+   "avg": 390,
+   "games": 14,
+   "school": "UC Riverside"
+  },
+  "uc-san-diego": {
+   "arena": "LionTree Arena",
+   "avg": 2501,
+   "games": 15,
+   "school": "UC San Diego"
+  },
+  "uc-santa-barbara": {
+   "arena": "The Thunderdome",
+   "avg": 2653,
+   "games": 15,
+   "school": "UCSB"
+  },
+  "uic": {
+   "arena": "Credit Union 1 Arena",
+   "avg": 1641,
+   "games": 13,
+   "school": "UIC"
+  },
+  "ul-monroe": {
+   "arena": "b1Bank Fant Coliseum",
+   "avg": 1744,
+   "games": 13,
+   "school": "UL Monroe"
+  },
+  "umass": {
+   "arena": "Mullins Center",
+   "avg": 3164,
+   "games": 16,
+   "school": "UMass"
+  },
+  "umass-lowell": {
+   "arena": "Kennedy Family Athletic Complex",
+   "avg": 640,
+   "games": 14,
+   "school": "UMass Lowell"
+  },
+  "umbc": {
+   "arena": "Chesapeake Employers Insurance Arena",
+   "avg": 1589,
+   "games": 16,
+   "school": "UMBC"
+  },
+  "umes": {
+   "arena": "Hytche Center",
+   "avg": 1384,
+   "games": 10,
+   "school": "Maryland Eastern Shore"
+  },
+  "unc-asheville": {
+   "arena": "Kimmel Arena",
+   "avg": 984,
+   "games": 15,
+   "school": "UNC Asheville"
+  },
+  "unc-greensboro": {
+   "arena": "Bodford Arena",
+   "avg": 1003,
+   "games": 14,
+   "school": "UNC Greensboro"
+  },
+  "uncw": {
+   "arena": "Trask Coliseum",
+   "avg": 5079,
+   "games": 18,
+   "school": "UNC Wilmington"
+  },
+  "unlv": {
+   "arena": "Thomas & Mack Center",
+   "avg": 5588,
+   "games": 14,
+   "school": "UNLV"
+  },
+  "usc-upstate": {
+   "arena": "G.B. Hodge Center",
+   "avg": 426,
+   "games": 13,
+   "school": "USC Upstate"
+  },
+  "ut-arlington": {
+   "arena": "College Park Center",
+   "avg": 1364,
+   "games": 13,
+   "school": "UT Arlington"
+  },
+  "ut-martin": {
+   "arena": "Kathleen and Tom Elam Center",
+   "avg": 1570,
+   "games": 15,
+   "school": "UT Martin"
+  },
+  "utah-state": {
+   "arena": "Dee Glen Smith Spectrum",
+   "avg": 9682,
+   "games": 15,
+   "school": "Utah State"
+  },
+  "utah-tech": {
+   "arena": "Burns Arena",
+   "avg": 2016,
+   "games": 14,
+   "school": "Utah Tech"
+  },
+  "utah-valley": {
+   "arena": "UCCU Center",
+   "avg": 1930,
+   "games": 15,
+   "school": "Utah Valley"
+  },
+  "utep": {
+   "arena": "Don Haskins Center",
+   "avg": 3943,
+   "games": 16,
+   "school": "UTEP"
+  },
+  "utrgv": {
+   "arena": "UTRGV Fieldhouse",
+   "avg": 1266,
+   "games": 15,
+   "school": "UTRGV"
+  },
+  "utsa": {
+   "arena": "UTSA Convocation Center",
+   "avg": 902,
+   "games": 14,
+   "school": "UTSA"
+  },
+  "valparaiso": {
+   "arena": "Athletics-Recreation Center",
+   "avg": 1440,
+   "games": 17,
+   "school": "Valparaiso"
+  },
+  "vcu": {
+   "arena": "Siegel Center",
+   "avg": 7614,
+   "games": 17,
+   "school": "VCU"
+  },
+  "vermont": {
+   "arena": "Patrick Gymnasium",
+   "avg": 2114,
+   "games": 16,
+   "school": "Vermont"
+  },
+  "vmi": {
+   "arena": "Cameron Hall",
+   "avg": 1837,
+   "games": 14,
+   "school": "VMI"
+  },
+  "wagner": {
+   "arena": "Spiro Sports Center",
+   "avg": 606,
+   "games": 13,
+   "school": "Wagner"
+  },
+  "washington-state": {
+   "arena": "Beasley Coliseum",
+   "avg": 3332,
+   "games": 15,
+   "school": "Washington St"
+  },
+  "weber-state": {
+   "arena": "Dee Events Center",
+   "avg": 2619,
+   "games": 16,
+   "school": "Weber State"
+  },
+  "west-georgia": {
+   "arena": "The Coliseum",
+   "avg": 789,
+   "games": 15,
+   "school": "West Georgia"
+  },
+  "western-carolina": {
+   "arena": "Ramsey Center",
+   "avg": 1774,
+   "games": 13,
+   "school": "Western Carolina"
+  },
+  "western-illinois": {
+   "arena": "Western Hall",
+   "avg": 556,
+   "games": 15,
+   "school": "Western Illinois"
+  },
+  "western-kentucky": {
+   "arena": "E.A. Diddle Arena",
+   "avg": 3376,
+   "games": 16,
+   "school": "Western Kentucky"
+  },
+  "western-michigan": {
+   "arena": "University Arena (MI)",
+   "avg": 1684,
+   "games": 14,
+   "school": "Western Michigan"
+  },
+  "wichita-state": {
+   "arena": "Charles Koch Arena",
+   "avg": 6019,
+   "games": 17,
+   "school": "Wichita State"
+  },
+  "william-mary": {
+   "arena": "Kaplan Arena",
+   "avg": 3723,
+   "games": 13,
+   "school": "William & Mary"
+  },
+  "winthrop": {
+   "arena": "Winthrop Coliseum",
+   "avg": 1572,
+   "games": 14,
+   "school": "Winthrop"
+  },
+  "wofford": {
+   "arena": "Jerry Richardson Indoor Stadium",
+   "avg": 1465,
+   "games": 15,
+   "school": "Wofford"
+  },
+  "wright-state": {
+   "arena": "Nutter Center",
+   "avg": 3562,
+   "games": 16,
+   "school": "Wright State"
+  },
+  "wyoming": {
+   "arena": "Arena-Auditorium",
+   "avg": 3749,
+   "games": 18,
+   "school": "Wyoming"
+  },
+  "yale": {
+   "arena": "John J. Lee Amphitheater",
+   "avg": 1267,
+   "games": 11,
+   "school": "Yale"
+  },
+  "youngstown-state": {
+   "arena": "Zidian Family Arena at Beeghly Center",
+   "avg": 2035,
+   "games": 15,
+   "school": "Youngstown State"
+  }
+ }
+}

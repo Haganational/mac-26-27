@@ -63,3 +63,12 @@ def test_shipped_files_are_clean():
                     assert set(ok.findall(s)) <= set(press.PLACEHOLDERS), (k, s)
                     assert s.count("{") == s.count("}") == len(ok.findall(s)), (k, s)
                     assert "—" not in s, (k, s)
+
+
+def test_rival_line_names_tonights_opponent_not_the_anchors_listed_rival():
+    # Eastern Michigan lists Ball State as its rival, Ball State lists Miami: a Ball State win over EMU is a
+    # rivalry game for the page, and any {rival} line must name EMU, never Miami (Dec 5 2026 recap bug).
+    names = {"home": "Ball State", "away": "Eastern Michigan"}
+    for seed in range(60):
+        for a in press.game_asides("ball-state", "eastern-michigan", True, 2.5, names, {}, 4, f"g{seed}"):
+            assert "Miami" not in a["text"]

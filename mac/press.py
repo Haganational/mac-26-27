@@ -173,7 +173,9 @@ def game_asides(home_key: str | None, away_key: str | None, home_won: bool, home
             continue
         sit = game_situation(won, at_home, rv, dog)
         fill = {"us": names.get(us, ""), "them": names.get(them, ""), "town": towns.get(k, ""),
-                "margin": margin, "rival": _school(rival(k))}
+                # in a rivalry game the rival is whoever is across the floor tonight, even when this anchor's
+                # own listed rival is someone else (Ball State's is Miami, but Eastern Michigan counts Ball State)
+                "margin": margin, "rival": names.get(them, "") if rv else _school(rival(k))}
         a = None
         if moment:  # the play-by-play found a finish, a comeback or a run: sometimes that is what the anchor talks about
             from .moments import anchor_moment
