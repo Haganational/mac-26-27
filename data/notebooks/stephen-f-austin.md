@@ -70,7 +70,7 @@ Hollis Pruett taught Texas history at the junior high in Nacogdoches for thirty 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -92,3 +92,4 @@ Hollis Pruett taught Texas history at the junior high in Nacogdoches for thirty 
 - 2026-12-02: Social recap posted (L 92-98 vs SMU Mustangs): https://hardwoodbricks.com/southland/games/401918973.html <!-- post:401918973:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/southland/games/401920985.html <!-- post:401920985:preview -->
 - 2026-12-06: W 73-66 vs East Texas A&M. Barometer 63 (steady). <!-- g:401920985 -->
+- 2026-12-06: Social recap posted (W 73-66 vs East Texas A&M): https://hardwoodbricks.com/southland/games/401920985.html <!-- post:401920985:recap -->

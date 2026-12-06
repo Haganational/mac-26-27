@@ -27,7 +27,7 @@ Elena Navarro grew up in Cape Coral, the daughter of a Cuban-American charter bo
 
 ## Barometer
 
-**53 of 100, steady.** Record 4-5 (0-0 in conference), streak W2, last five WLLWW.
+**47 of 100, steady.** Record 4-6 (0-0 in conference), streak L1, last five LLWWL.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Elena editorializes: 62% of stories right now.
 
@@ -95,3 +95,4 @@ Elena Navarro grew up in Cape Coral, the daughter of a Cuban-American charter bo
 - 2026-11-29: W 95-86 at LSU New Orleans Privateers. Barometer 53 (steady). <!-- g:401922213 -->
 - 2026-11-30: Social recap posted (W 95-86 vs LSU New Orleans Privateers): https://hardwoodbricks.com/asun/games/401922213.html <!-- post:401922213:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/asun/games/401917559.html <!-- post:401917559:preview -->
+- 2026-12-06: L 67-75 at Pepperdine Waves. Barometer 47 (steady). <!-- g:401917559 -->

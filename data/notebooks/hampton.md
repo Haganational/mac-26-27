@@ -27,7 +27,7 @@ Capt. Kendra Shaw earned her title on the water, working as a merchant deck offi
 
 ## Barometer
 
-**15 of 100, despondent.** Record 1-7 (0-0 in conference), streak L5, last five LLLLL.
+**15 of 100, despondent.** Record 1-8 (0-0 in conference), streak L6, last five LLLLL.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Capt. editorializes: 82% of stories right now.
 
@@ -89,3 +89,4 @@ Capt. Kendra Shaw earned her title on the water, working as a merchant deck offi
 - 2026-11-29: L 61-78 at American University Eagles. Barometer 15 (despondent). <!-- g:401912215 -->
 - 2026-11-29: Social recap posted (L 61-78 vs American University Eagles): https://hardwoodbricks.com/caa/games/401912215.html <!-- post:401912215:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/caa/games/401929290.html <!-- post:401929290:preview -->
+- 2026-12-06: L 60-64 vs (neutral) Howard Bison. Barometer 15 (despondent). <!-- g:401929290 -->

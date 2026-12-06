@@ -3331,21 +3331,21 @@
     "key": "howard",
     "name": "Howard Bison",
     "abbr": "HOW",
-    "score": 55,
-    "winner": null
+    "score": 64,
+    "winner": true
    },
    "away": {
     "espn_id": "2261",
     "key": null,
     "name": "Hampton Pirates",
     "abbr": "HAMP",
-    "score": 59,
-    "winner": null
+    "score": 60,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "1:18 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401919832",
@@ -7610,5 +7610,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-06T03:35:59+00:00"
+ "live_at": "2026-12-06T04:16:28+00:00"
 }

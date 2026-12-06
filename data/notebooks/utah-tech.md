@@ -27,9 +27,9 @@ Kenzie Larsen grew up in St. George watching the college move up a level at a ti
 
 ## Barometer
 
-**45 of 100, steady.** Record 3-6 (1-0 in conference), streak W1, last five LLWLW.
+**53 of 100, steady.** Record 4-6 (2-0 in conference), streak W2, last five LWLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Kenzie editorializes: 63% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Kenzie editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -96,3 +96,4 @@ Kenzie Larsen grew up in St. George watching the college move up a level at a ti
 - 2026-12-04: W 82-77 vs Weber State. Barometer 45 (steady). <!-- g:401913420 -->
 - 2026-12-04: Social recap posted (W 82-77 vs Weber State): https://hardwoodbricks.com/bigsky/games/401913420.html <!-- post:401913420:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/bigsky/games/401913423.html <!-- post:401913423:preview -->
+- 2026-12-06: W 84-74 vs Idaho State. Barometer 53 (steady). <!-- g:401913423 -->

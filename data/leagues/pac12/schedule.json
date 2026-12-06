@@ -3529,7 +3529,7 @@
     "key": "oregon-state",
     "name": "Oregon State Beavers",
     "abbr": "ORST",
-    "score": 49,
+    "score": 88,
     "winner": null
    },
    "away": {
@@ -3537,13 +3537,13 @@
     "key": null,
     "name": "Southern Miss Golden Eagles",
     "abbr": "USM",
-    "score": 61,
+    "score": 79,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "15:35 - 2nd"
+   "detail": "3:36 - 2nd"
   },
   {
    "game_id": "401909765",
@@ -3574,7 +3574,7 @@
     "key": null,
     "name": "Colorado Buffaloes",
     "abbr": "COLO",
-    "score": 12,
+    "score": 35,
     "winner": null
    },
    "away": {
@@ -3582,13 +3582,13 @@
     "key": "colorado-state",
     "name": "Colorado State Rams",
     "abbr": "CSU",
-    "score": 5,
+    "score": 25,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "14:09 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401926138",
@@ -8508,5 +8508,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-06T03:13:09+00:00"
+ "live_at": "2026-12-06T03:56:25+00:00"
 }

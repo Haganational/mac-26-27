@@ -4148,8 +4148,8 @@
     "key": "pepperdine",
     "name": "Pepperdine Waves",
     "abbr": "PEPP",
-    "score": 73,
-    "winner": null
+    "score": 75,
+    "winner": true
    },
    "away": {
     "espn_id": "526",
@@ -4157,12 +4157,12 @@
     "name": "Florida Gulf Coast Eagles",
     "abbr": "FGCU",
     "score": 67,
-    "winner": null
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:03 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911350",
@@ -4193,21 +4193,21 @@
     "key": null,
     "name": "Grand Canyon Lopes",
     "abbr": "GCU",
-    "score": 75,
-    "winner": null
+    "score": 83,
+    "winner": true
    },
    "away": {
     "espn_id": "2541",
     "key": "santa-clara",
     "name": "Santa Clara Broncos",
     "abbr": "SCU",
-    "score": 70,
-    "winner": null
+    "score": 78,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "3:43 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911474",
@@ -4238,7 +4238,7 @@
     "key": null,
     "name": "San Jos\u00e9 State Spartans",
     "abbr": "SJSU",
-    "score": 35,
+    "score": 59,
     "winner": null
    },
    "away": {
@@ -4246,13 +4246,13 @@
     "key": "seattle",
     "name": "Seattle U Redhawks",
     "abbr": "SEA",
-    "score": 39,
+    "score": 66,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "16:34 - 2nd"
+   "detail": "1:16 - 2nd"
   },
   {
    "game_id": "401917561",
@@ -9892,5 +9892,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-06T03:14:20+00:00"
+ "live_at": "2026-12-06T03:57:28+00:00"
 }

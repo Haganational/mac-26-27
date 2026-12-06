@@ -27,9 +27,9 @@ Tanner Holt sold RVs in Cedar City for a decade before taking over The Cedar Cit
 
 ## Barometer
 
-**19 of 100, despondent.** Record 3-7 (0-1 in conference), streak L7, last five LLLLL.
+**17 of 100, despondent.** Record 3-8 (0-2 in conference), streak L8, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Tanner editorializes: 79% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Tanner editorializes: 81% of stories right now.
 
 ## School and town
 
@@ -97,3 +97,4 @@ Tanner Holt sold RVs in Cedar City for a decade before taking over The Cedar Cit
 - 2026-12-04: L 70-86 vs Idaho State. Barometer 19 (despondent). <!-- g:401913418 -->
 - 2026-12-04: Social recap posted (L 70-86 vs Idaho State): https://hardwoodbricks.com/bigsky/games/401913418.html <!-- post:401913418:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/bigsky/games/401913425.html <!-- post:401913425:preview -->
+- 2026-12-06: L 77-78 vs Weber State. Barometer 17 (despondent). <!-- g:401913425 -->
