@@ -387,6 +387,18 @@ def _lead_first(x: Any, home: str, away: str) -> Any:
     return out
 
 
+def _run_story(r: dict[str, Any], home: str, away: str) -> str:
+    """The run in words, from the running team's side, so nobody has to work out who led."""
+    me, them = (home, away) if r["team"] == "home" else (away, home)
+    (h0, a0), (h1, a1) = (map(int, r[k].split("-")) for k in ("score_before_home_away", "score_after_home_away"))
+    u0, o0, u1, o1 = (h0, a0, h1, a1) if r["team"] == "home" else (a0, h0, a1, h1)
+    was = f"a {o0}-{u0} deficit" if u0 < o0 else (f"a {u0}-{o0} lead" if u0 > o0 else f"a {u0}-{o0} tie")
+    if u1 < o1:
+        return f"{me}'s {r['run']} run cut {was} to {o1}-{u1} against {them}"
+    now = f"a {u1}-{o1} lead" if u1 > o1 else f"a {u1}-{o1} tie"
+    return f"{me}'s {r['run']} run turned {was} into {now} over {them}"
+
+
 def _say(hs: Any, home: str, away: str) -> Any:
     m = re.fullmatch(r"(\d+)-(\d+)", str(hs or ""))
     if not m:
@@ -456,6 +468,11 @@ def fact_sheet(gc: dict[str, Any], bg: dict[str, Any] | None, book_games: list[d
     fl = _flow(bg, names, side_of) if bg else None
     if fl:
         sheet["halftime_home_away"] = (fl.get("score_by_checkpoint_home_away") or {}).get("halftime")
+        for r in fl.get("runs") or []:
+            r["what_it_did"] = _run_story(r, hn, an)
+        for d in (fl.get("field_goal_droughts_4min_plus") or {}).values():
+            m_, s_ = divmod(round(d.pop("minutes") * 60), 60)
+            d["length"] = f"{m_} minutes, {s_} seconds without a field goal"
         sheet["flow"] = _lead_first(fl, hn, an)
     return sheet
 
@@ -571,7 +588,9 @@ toward the game, neutral toward the teams.
 You get one game's fact sheet as JSON. Use ONLY facts in it. Every number you write must come from the sheet
 (simple differences and percentages of numbers in it are fine). Never invent anything that isn't there: no
 injuries, quotes, coaches' thoughts, crowd noise or mood, history, rankings, or reasons the sheet doesn't show.
-Only say one thing caused another when the sheet shows both, in that order.
+Only say one thing caused another when the sheet shows both, in that order. Copy facts, don't compute
+them: a run's "what_it_did", a drought's "length", a player's points against his "season_avg_pts_coming_in" are already
+worked out. A player's points tonight minus his average is not a stat; don't write it.
 "final_home_away" and "halftime_home_away" are home-away (for example "45-38" means home 45, away 38). Every
 other score in the sheet is written the way a story says it, leader first and named ("71-67 Providence",
 "71-71 tied"); "team" fields say "home" or "away". In your story, ALWAYS write a score with the higher number
@@ -580,8 +599,8 @@ first: "trailed 71-67", "led 45-38", "lost 84-66". Never put a trailing team's s
 How the story goes:
 - Headline, 6 to 12 words: the deciding player or stretch, the winner, the final score winner first.
   e.g. "Parks' late dunk lifts Toledo past Ohio, 85-82".
-- Lede: a dateline in capitals (venue city, then the state as AP abbreviates it: "ATHENS, Ohio —"; skip it
-  at a neutral site you can't place), then one or two sentences that put the reader at the moment that
+- Lede: a dateline in capitals (venue city, then the state as AP abbreviates it: "ATHENS, Ohio —"; big
+  cities stand alone: "PHILADELPHIA —", "CHICAGO —"; skip it at a neutral site you can't place), then one or two sentences that put the reader at the moment that
   decided the game and say who won and by what score.
 - Then tell the game as a story, start to finish. How it opened, who took control and how, the run that
   turned it, the answer, the stretch that settled it. Move through time with the clock and the score as
