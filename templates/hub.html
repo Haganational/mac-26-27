@@ -93,13 +93,18 @@
     {% endif %}
     {% if home %}
     {#- Home Desk on cream green (Matthew, Dec 4 2026: "homage to OU and CSU"). Two teams on a phone, the rest behind one tap. -#}
-    <aside class="desk" aria-labelledby="h-home">
-      <span class="lab">Home desk</span>
+    <aside class="desk" id="desk" aria-labelledby="h-home">
+      <script>try{var d=JSON.parse(localStorage.getItem('btb-desk')||'null');if(d){document.documentElement.classList.add('my-desk');if(d.tone){var a=document.getElementById('desk');a.dataset.tone=d.tone;if(d.tc)a.style.setProperty('--tc',d.tc);}}}catch(e){}</script>
+      <div class="desk-hd"><span class="lab">Home desk</span><button class="knob" type="button" aria-expanded="false" aria-controls="desk-make">Make your home desk</button></div>
       <h2 id="h-home">MAC · Horizon</h2>
       {% macro row(t) %}<div class="dr"><a class="dn" href="{{ t.href }}">{{ t.short }}</a>{% if t.last %}{% if t.last_href %}<a class="dl" href="{{ t.last_href }}">{{ t.last|nobreak }}</a>{% else %}<span class="dl">{{ t.last|nobreak }}</span>{% endif %}{% endif %}{% if t.next %}<i{% if t.next_gid %} data-gid="{{ t.next_gid }}" data-t="{{ t.next_date }}"{% endif %}>Next: {{ t.next }}</i>{% endif %}</div>{% endmacro %}
+      <div class="desk-rows">
       {% for t in home[:2] %}{{ row(t) }}{% endfor %}
       {% if home|length > 2 %}<details class="desk-more"><summary>{{ home|length - 2 }} more team{{ '' if home|length == 3 else 's' }}</summary>{% for t in home[2:] %}{{ row(t) }}{% endfor %}</details>{% endif %}
+      </div>
+      <div class="mk" id="desk-make" hidden></div>
     </aside>
+    <script src="static/desk.js?v={{ desk_v }}" defer></script>
     {% endif %}
   </section>
   {% if rotation|length > 1 %}
@@ -223,8 +228,9 @@
   /* Live scores (Matthew, Dec 4 2026): while a game on this page is being played, the reader's browser asks ESPN's public
      scoreboard for the current score about once a minute and updates the ribbon and the Home Desk in place. No back end;
      if the feed fails the page simply keeps the scores it was built with. Stops when every game is final or the tab is hidden. */
-  (function(){
-    var els=[].slice.call(document.querySelectorAll('[data-gid][data-t]')).filter(function(e){return e.dataset.gid&&e.dataset.t&&!e.classList.contains('is-final');});
+  /* window.btbLive(scope) so the reader's own Home Desk (static/desk.js) can hand over the rows it draws. */
+  (window.btbLive=function(scope){
+    var els=[].slice.call((scope||document).querySelectorAll('[data-gid][data-t]')).filter(function(e){return e.dataset.gid&&e.dataset.t&&!e.classList.contains('is-final');});
     if(!els.length||!window.fetch)return;
     var API='https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?groups=50&limit=500&dates=';
     var fmt=new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'});

@@ -233,37 +233,95 @@ def _when(iso: str, today: str) -> str:
     return f"{day} {t.strftime('%-I:%M %p')} ET"
 
 
+def _desk_item(row: dict[str, Any], today: str, site_root: Path) -> dict[str, Any] | None:
+    """One Home Desk row: the team, its latest result (last three days) and its next game."""
+    tl = next(((t, lg) for lg in LEAGUES.values() for t in lg.teams if t.key == row["key"]), None)
+    if not tl:
+        return None
+    t, lg = tl
+    item = {"key": t.key, "short": t.short, "league": lg.short, "color": CONF_COLORS.get(lg.key, "#a8441c"),
+            "href": f"{lg.path}teams/{t.key}.html", "pin": t.key in frontscore.TOP3, "last": "", "last_href": "", "next": "", "next_gid": "", "next_date": ""}
+    g = row["last"]
+    if g:
+        us, them = (g["home"], g["away"]) if g["home"].get("key") == t.key else (g["away"], g["home"])
+        won = (us.get("score") or 0) > (them.get("score") or 0)
+        where = "vs." if g["home"] is us or g.get("neutral_site") else "at"
+        ot = " (OT)" if "OT" in (g.get("detail") or "") else ""
+        item["last"] = f"{'W' if won else 'L'} {us.get('score')}-{them.get('score')}{ot} {where} {frontscore._name(them)}"
+        owner = game_owner(g["home"].get("espn_id"), g["away"].get("espn_id")) or lg
+        if (site_root / owner.path / "games" / f"{g['game_id']}.html").exists():
+            item["last_href"] = f"{owner.path}games/{g['game_id']}.html"
+    g = row["next"]
+    if g:
+        them = g["away"] if g["home"].get("key") == t.key else g["home"]
+        where = "vs." if g["home"].get("key") == t.key or g.get("neutral_site") else "at"
+        tv = ", ".join(b["name"] for b in (g.get("broadcasts") or [])[:1])
+        item["next_gid"], item["next_date"] = str(g.get("game_id") or ""), g.get("date") or ""  # for live scores in the browser
+        item["next"] = f"{where} {frontscore._name(them)} · {_when(g['date'], today)}{' · ' + tv if tv else ''}"
+    return item
+
+
 def home_desk(scorer: frontscore.Scorer, today: str, site_root: Path) -> list[dict[str, Any]]:
     """The cover's MAC and Horizon box: Ohio pinned first, then Akron, Kent State and Cleveland State,
     each with its latest result (last three days) and next game."""
     out = []
     for row in frontscore.home_desk(scorer, today):
-        tl = next(((t, lg) for lg in LEAGUES.values() for t in lg.teams if t.key == row["key"]), None)
-        if not tl:
-            continue
-        t, lg = tl
-        item = {"key": t.key, "short": t.short, "league": lg.short, "color": CONF_COLORS.get(lg.key, "#a8441c"),
-                "href": f"{lg.path}teams/{t.key}.html", "pin": t.key in frontscore.TOP3, "last": "", "last_href": "", "next": "", "next_gid": "", "next_date": ""}
-        g = row["last"]
-        if g:
-            us, them = (g["home"], g["away"]) if g["home"].get("key") == t.key else (g["away"], g["home"])
-            won = (us.get("score") or 0) > (them.get("score") or 0)
-            where = "vs." if g["home"] is us or g.get("neutral_site") else "at"
-            ot = " (OT)" if "OT" in (g.get("detail") or "") else ""
-            item["last"] = f"{'W' if won else 'L'} {us.get('score')}-{them.get('score')}{ot} {where} {frontscore._name(them)}"
-            owner = game_owner(g["home"].get("espn_id"), g["away"].get("espn_id")) or lg
-            if (site_root / owner.path / "games" / f"{g['game_id']}.html").exists():
-                item["last_href"] = f"{owner.path}games/{g['game_id']}.html"
-        g = row["next"]
-        if g:
-            them = g["away"] if g["home"].get("key") == t.key else g["home"]
-            where = "vs." if g["home"].get("key") == t.key or g.get("neutral_site") else "at"
-            tv = ", ".join(b["name"] for b in (g.get("broadcasts") or [])[:1])
-            item["next_gid"], item["next_date"] = str(g.get("game_id") or ""), g.get("date") or ""  # for live scores in the browser
-            item["next"] = f"{where} {frontscore._name(them)} · {_when(g['date'], today)}{' · ' + tv if tv else ''}"
-        if item["last"] or item["next"]:
+        item = _desk_item(row, today, site_root)
+        if item and (item["last"] or item["next"]):
             out.append(item)
     return out
+
+
+# Campus spots the venue list (data/venues.json) doesn't name, for "teams near my team" on the reader's desk.
+DESK_PLACES = {
+    "manhattan": (40.889, -73.902), "fordham": (40.861, -73.885), "columbia": (40.808, -73.962),
+    "niagara": (43.137, -79.037), "northern-illinois": (41.934, -88.769), "oakland": (42.672, -83.215),
+    "siena": (42.719, -73.752), "wright-state": (39.782, -84.064), "loyola-marymount": (33.970, -118.418),
+    "san-diego": (32.772, -117.188), "st-bonaventure": (42.080, -78.475), "uc-san-diego": (32.880, -117.234),
+    "san-francisco": (37.776, -122.451), "seattle": (47.610, -122.318), "utah-tech": (37.104, -113.584),
+    "charleston-southern": (32.979, -80.071), "lindenwood": (38.788, -90.497), "st-thomas": (44.942, -93.190),
+    "umbc": (39.255, -76.711), "alcorn": (31.873, -91.143), "fairleigh-dickinson": (40.890, -74.016),
+    "stonehill": (42.058, -71.080),
+}
+
+
+def team_places() -> dict[str, tuple[float, float]]:
+    """Each school's town on the map (school_facts town + data/venues.json, then DESK_PLACES)."""
+    from .towns import STATE_ABBR, _facts
+    try:
+        venues = json.loads((SHARED_DIR / "venues.json").read_text())
+    except (OSError, ValueError):
+        venues = {}
+    out = {}
+    for k, f in _facts().items():
+        v = venues.get(f"{f.get('town')}|{STATE_ABBR.get(f.get('state', ''), f.get('state'))}")
+        if v:
+            out[k] = (round(v["lat"], 3), round(v["lon"], 3))
+    out.update(DESK_PLACES)
+    return out
+
+
+def desk_data(scorer: frontscore.Scorer | None, today: str, site_root: Path, watch: list[dict[str, Any]] | None) -> int:
+    """site/desk.json: every team's desk row, town and At-Large Watch rank, for "Make your home desk"
+    (Matthew, Dec 6 2026). The browser only asks for it when a reader has built their own desk."""
+    if not scorer:
+        return 0
+    keys = [t.key for lg in LEAGUES.values() for t in lg.teams]
+    places, ranks = team_places(), {r["key"]: r["rank"] for r in (watch or [])}
+    teams = []
+    for row in frontscore.home_desk(scorer, today, keys):
+        it = _desk_item(row, today, site_root)
+        if not it:
+            continue
+        lg = next(lg for lg in LEAGUES.values() if any(t.key == it["key"] for t in lg.teams))
+        t = next(t for t in lg.teams if t.key == it["key"])
+        ll = places.get(t.key)
+        teams.append({"k": t.key, "s": t.short, "c": lg.key, "cs": lg.short, "h": it["href"], "col": t.color,
+                      **({"ll": list(ll)} if ll else {}), **({"w": ranks[t.key]} if t.key in ranks else {}),
+                      **{k2: it[k1] for k1, k2 in (("last", "l"), ("last_href", "lh"), ("next", "n"), ("next_gid", "g"), ("next_date", "t")) if it[k1]}})
+    confs = sorted(({"k": lg.key, "s": lg.short, "n": lg.name} for lg in LEAGUES.values()), key=lambda c: c["s"].lower())
+    (site_root / "desk.json").write_text(json.dumps({"built": today, "confs": confs, "teams": teams}, separators=(",", ":")))
+    return len(teams)
 
 
 def edition_tops(ranked: list[dict[str, Any]], eds: list[dict[str, Any]]) -> dict[str, dict[str, Any]]:
@@ -663,6 +721,7 @@ def build(site_root: Path | None = None, base: str = SITE_BASE) -> Path:
     env.filters["splitscore"] = splitscore
     import hashlib
     env.globals["specs_v"] = hashlib.sha1((TEMPLATES_DIR / "static" / "specs.js").read_bytes()).hexdigest()[:8]
+    env.globals["desk_v"] = hashlib.sha1((TEMPLATES_DIR / "static" / "desk.js").read_bytes()).hexdigest()[:8]
     env.globals["game_link"] = game_links(site_root)  # every game name on a hub page links its game page
     env.globals.update(n_conf=len(eds), n_schools=sum(len(LEAGUES[e["key"]].teams) for e in eds if e["key"] in LEAGUES))
     now = datetime.now(timezone.utc)
@@ -751,6 +810,10 @@ def build(site_root: Path | None = None, base: str = SITE_BASE) -> Path:
     desk_links(site_root, ppl)
     from . import atlarge
     al = atlarge.page_context()
+    try:  # the reader's own Home Desk reads this (templates/static/desk.js); never takes the front page down
+        desk_data(scorer, today_et, site_root, (al or {}).get("rows"))
+    except Exception as e:  # noqa: BLE001
+        print(f"desk: skipped ({e!r})")
     if al:
         (site_root / "at-large.html").write_text(env.get_template("atlarge.html").render(
             eds=eds, names=names, base=base, season=SEASON_LABEL, noindex=SITE_NOINDEX,

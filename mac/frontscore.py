@@ -204,16 +204,24 @@ def _home_counts(s: dict[str, Any], edition: str | None) -> bool:
     return edition is None or s["fs"]["home"] > 0
 
 
-def home_desk(scorer: Scorer, today: str) -> list[dict[str, Any]]:
+def home_desk(scorer: Scorer, today: str, keys: list[str] | None = None) -> list[dict[str, Any]]:
     """The cover's home desk, Ohio first, then Akron, Kent State and Cleveland State: each team's
-    result from the last three days (or None) and its next game (or None)."""
+    result from the last three days (or None) and its next game (or None). `keys` asks for other teams
+    (every team, for the reader's own desk in site/desk.json); the games are indexed by team once."""
+    keys = list(TOP3) + list(TOP6) if keys is None else keys
+    want, by_team = set(keys), {}
+    for g in scorer.games.values():
+        for side in ("home", "away"):
+            k = g[side].get("key")
+            if k in want:
+                by_team.setdefault(k, []).append(g)
+    since = (Date.fromisoformat(today) - timedelta(days=3)).isoformat()
     rows = []
-    for key in list(TOP3) + list(TOP6):
-        mine = sorted((g for g in scorer.games.values() if key in (g["home"].get("key"), g["away"].get("key"))),
-                      key=lambda g: g["date"])
+    for key in keys:
+        mine = sorted(by_team.get(key, []), key=lambda g: g["date"])
         past = [g for g in mine if g.get("completed")]
         nxt = next((g for g in mine if not g.get("completed") and g.get("status") not in ("STATUS_POSTPONED", "STATUS_CANCELED")), None)
-        last = past[-1] if past and cards.et_day(past[-1]["date"]) >= (Date.fromisoformat(today) - timedelta(days=3)).isoformat() else None
+        last = past[-1] if past and cards.et_day(past[-1]["date"]) >= since else None
         rows.append({"key": key, "last": last, "next": nxt})
     return rows
 

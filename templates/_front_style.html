@@ -73,6 +73,55 @@
   .desk-more > summary::-webkit-details-marker { display: none; }
   .desk-more > summary::after { content: " +"; }
   .desk-more[open] > summary { display: none; }
+  /* Make your home desk (Matthew, Dec 6 2026): the reader's own desk, its weights and its color (static/desk.js). */
+  .desk-hd { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+  .knob { background: none; border: 0; padding: 0; cursor: pointer; font: 800 13px/1 var(--cond); letter-spacing: .14em; text-transform: uppercase; color: var(--desk-ink); text-decoration: underline; text-decoration-color: var(--brick); text-decoration-thickness: 2px; text-underline-offset: 5px; }
+  .knob::after { content: " \2192"; color: var(--brick); }
+  .desk.making .knob::after { content: ""; }
+  .my-desk .desk-rows, .my-desk #h-home { visibility: hidden; }
+  .mk { border-top: 3px solid var(--desk-rule); margin-top: 6px; padding-top: 10px; }
+  .mk-h { font: 900 22px/1 var(--cond); text-transform: uppercase; color: var(--desk-ink); margin: 0 0 4px; }
+  .mk-r { display: grid; grid-template-columns: minmax(0, 1fr) 120px 66px; gap: 4px 12px; align-items: center; border-top: 1px solid var(--desk-rule); padding: 9px 0; }
+  .mk-r label { display: grid; gap: 3px; min-width: 0; }
+  .mk-r b { font: 800 13px/1 var(--cond); letter-spacing: .12em; text-transform: uppercase; color: var(--desk-ink); }
+  .mk-r small { font: 600 13px/1.2 var(--serif); color: var(--ink-2); }
+  .mk-r select { width: 100%; font: 700 16px/1.2 var(--serif); color: var(--ink); background: transparent; border: 0; border-bottom: 1px solid var(--desk-rule); padding: 2px 0; max-width: 100%; }
+  .mk-r input[type=range] { width: 100%; accent-color: var(--desk-rule); margin: 0; }
+  .mk-r output { font: 900 15px/1 var(--cond); text-transform: uppercase; text-align: right; color: var(--desk-ink); white-space: nowrap; }
+  .mk-seats, .mk-tones { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .mk-seats b, .mk-tones b { margin-right: 6px; min-width: 64px; }
+  .mk-seats button { background: none; border: 0; border-bottom: 2px solid transparent; cursor: pointer; font: 900 20px/1 var(--cond); color: var(--ink-2); padding: 2px 6px; }
+  .mk-seats button[aria-pressed=true] { color: var(--desk-ink); border-bottom-color: var(--brick); }
+  .sw { width: 26px; height: 26px; border-radius: 50%; border: 1px solid rgba(0,0,0,.25); cursor: pointer; padding: 0; background: var(--sw); }
+  .sw[aria-pressed=true] { outline: 2px solid var(--ink); outline-offset: 3px; }
+  .sw-green { --sw: #00694e; } .sw-brick { --sw: #b23a1e; } .sw-brass { --sw: #a8842c; } .sw-walnut { --sw: #6b4426; } .sw-press { --sw: #2e5a8a; } .sw-paper { --sw: #f4efe3; }
+  .sw-team { background: conic-gradient(#b23a1e 0 25%, #041e42 0 50%, #a8842c 0 75%, #00694e 0); }
+  .mk-act { display: flex; gap: 22px; align-items: baseline; border-top: 1px solid var(--desk-rule); padding: 12px 0 4px; }
+  .mk-act button { background: none; border: 0; padding: 0; cursor: pointer; font: 800 14px/1 var(--cond); letter-spacing: .14em; text-transform: uppercase; color: var(--desk-ink); }
+  .mk-done { text-decoration: underline; text-decoration-color: var(--brick); text-decoration-thickness: 2px; text-underline-offset: 5px; }
+  .mk-reset { color: var(--ink-2) !important; }
+  .mk-note { font: 600 13px/1.35 var(--serif); color: var(--ink-2); margin: 8px 0 0; }
+  .mk-none { font: 600 16px/1.35 var(--serif); margin: 10px 0; }
+  .desk[data-tone=brick] { --desk: #f1e0d6; --desk-ink: #7a2412; --desk-rule: #b23a1e; }
+  .desk[data-tone=brass] { --desk: #efe6cd; --desk-ink: #5e470e; --desk-rule: #a8842c; }
+  .desk[data-tone=walnut] { --desk: #e9ddd1; --desk-ink: #4a2f1d; --desk-rule: #6b4426; }
+  .desk[data-tone=press] { --desk: #dfe6ee; --desk-ink: #1d3a5c; --desk-rule: #2e5a8a; }
+  .desk[data-tone=paper] { --desk: #f6f1e5; --desk-ink: #2b2620; --desk-rule: #2b2620; }
+  .desk[data-tone=team] { --desk: color-mix(in srgb, var(--tc, #00694e) 13%, #f7f3ea); --desk-ink: color-mix(in srgb, var(--tc, #00694e) 80%, #000); --desk-rule: var(--tc, #00694e); }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .desk[data-tone=brick] { --desk: #2a1712; --desk-ink: #f0a68a; --desk-rule: #e3673f; }
+    :root:not([data-theme="light"]) .desk[data-tone=brass] { --desk: #241f12; --desk-ink: #e2c97f; --desk-rule: #c19a3a; }
+    :root:not([data-theme="light"]) .desk[data-tone=walnut] { --desk: #1f1712; --desk-ink: #d9b99a; --desk-rule: #a0704a; }
+    :root:not([data-theme="light"]) .desk[data-tone=press] { --desk: #121b26; --desk-ink: #a9c4e4; --desk-rule: #4f7fb5; }
+    :root:not([data-theme="light"]) .desk[data-tone=paper] { --desk: #1d1915; --desk-ink: #f2ede7; --desk-rule: #cdc2b6; }
+    :root:not([data-theme="light"]) .desk[data-tone=team] { --desk: color-mix(in srgb, var(--tc, #00694e) 20%, #14110e); --desk-ink: color-mix(in srgb, var(--tc, #00694e) 45%, #fff); --desk-rule: color-mix(in srgb, var(--tc, #00694e) 70%, #fff); } }
+  :root[data-theme="dark"] .desk[data-tone=brick] { --desk: #2a1712; --desk-ink: #f0a68a; --desk-rule: #e3673f; }
+  :root[data-theme="dark"] .desk[data-tone=brass] { --desk: #241f12; --desk-ink: #e2c97f; --desk-rule: #c19a3a; }
+  :root[data-theme="dark"] .desk[data-tone=walnut] { --desk: #1f1712; --desk-ink: #d9b99a; --desk-rule: #a0704a; }
+  :root[data-theme="dark"] .desk[data-tone=press] { --desk: #121b26; --desk-ink: #a9c4e4; --desk-rule: #4f7fb5; }
+  :root[data-theme="dark"] .desk[data-tone=paper] { --desk: #1d1915; --desk-ink: #f2ede7; --desk-rule: #cdc2b6; }
+  :root[data-theme="dark"] .desk[data-tone=team] { --desk: color-mix(in srgb, var(--tc, #00694e) 20%, #14110e); --desk-ink: color-mix(in srgb, var(--tc, #00694e) 45%, #fff); --desk-rule: color-mix(in srgb, var(--tc, #00694e) 70%, #fff); }
+  .mk-r select option, .mk-r select optgroup { color: #1a1410; background: #fff; }
+  @media (max-width: 560px) { .mk-r { grid-template-columns: minmax(0, 1fr) 64px; } .mk-r input[type=range] { grid-column: 1 / -1; grid-row: 2; } .mk-r output { grid-row: 1; grid-column: 2; } }
   @media (max-width: 860px) { .top { grid-template-columns: 1fr; } .lead { min-height: 480px; } .lead:not(.has-photo) { min-height: 0; } .lead-txt, .desk { padding-left: 16px; padding-right: 16px; } }
 
   /* What else could lead */
