@@ -12,11 +12,13 @@ from __future__ import annotations
 import json
 from datetime import datetime, timezone
 from typing import Any
+from pathlib import Path
 
 import requests
 
 from .config import DATA_DIR, ESPN_BASE, SEASON, TEAMS
 from .espn import load_schedule
+from . import rotation
 
 ROSTERS_PATH = DATA_DIR / "rosters.json"
 BOX_DIR = DATA_DIR / "boxscores"
@@ -144,6 +146,10 @@ def parse_summary(game_id: str, summary: dict[str, Any]) -> dict[str, Any]:
         "teams": teams_out,
         "players": players_out,
         "espn_line": line,
+        # The Daily Gamer (Dec 2026): halves and substitution-built rotations.
+        "linescores": rotation.linescores(summary),
+        "rotation": rotation.from_summary(summary, {t: [p["espn_id"] for p in players_out if p["team_espn_id"] == t and p["starter"]]
+                                                    for t in {p["team_espn_id"] for p in players_out}}),
     }
 
 
@@ -156,20 +162,33 @@ def fetch_summary(game_id: str) -> dict[str, Any]:
 def refresh_boxscores(force: bool = False) -> dict[str, int]:
     """Fetch box scores for completed games we have not stored yet."""
     BOX_DIR.mkdir(parents=True, exist_ok=True)
-    fetched = skipped = 0
+    fetched = skipped = refetched = 0
     for g in load_schedule()["games"]:
         if not g["completed"]:
             continue
         path = BOX_DIR / f"{g['game_id']}.json"
         if path.exists() and not force:
-            skipped += 1
-            continue
+            # Box scores stored before Dec 2026 lack rotations; refetch a batch per run until all have them.
+            if refetched >= REFETCH_CAP or _has_rotation(path):
+                skipped += 1
+                continue
+            refetched += 1
         try:
             path.write_text(json.dumps(fetch_summary(g["game_id"]), separators=(",", ":")))
             fetched += 1
         except requests.RequestException as exc:  # keep going; retry next run
             print(f"boxscore {g['game_id']}: {exc}")
-    return {"fetched": fetched, "already_had": skipped}
+    return {"fetched": fetched, "already_had": skipped, "rotation_backfill": refetched}
+
+
+REFETCH_CAP = 25  # per edition per run, so the backfill never slows a collect run much
+
+
+def _has_rotation(path: Path) -> bool:
+    try:
+        return "rotation" in json.loads(path.read_text())
+    except (OSError, ValueError):
+        return True
 
 
 def load_boxscores() -> list[dict[str, Any]]:
