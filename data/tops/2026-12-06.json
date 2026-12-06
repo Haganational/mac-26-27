@@ -1,0 +1,139 @@
+{
+ "date": "2026-12-06",
+ "locked_at": "2026-12-06T12:47+00:00",
+ "board": 29,
+ "picks": {
+  "merv": [
+   {
+    "kind": "total",
+    "game": "401925776",
+    "tip": "2026-12-06T19:00Z",
+    "matchup": "Davidson Wildcats at Charleston Cougars",
+    "side": "under",
+    "line": 149.0,
+    "label": "Under 149",
+    "why": "Model has it 7.1 under the total."
+   },
+   {
+    "kind": "side",
+    "game": "401917561",
+    "tip": "2026-12-06T21:00Z",
+    "matchup": "Pacific Tigers at Stanford Cardinal",
+    "side": "away",
+    "team": "Pacific Tigers",
+    "abbr": "PAC",
+    "line": 11.0,
+    "label": "Pacific Tigers +11",
+    "why": "Third-stingiest defense on the board: 61.8 allowed a game."
+   }
+  ],
+  "leslie": [
+   {
+    "kind": "total",
+    "game": "401906776",
+    "tip": "2026-12-06T17:00Z",
+    "matchup": "Vermont Catamounts at Florida Gators",
+    "side": "over",
+    "line": 139.5,
+    "label": "Over 139.5",
+    "why": "Model has it 13.1 over the total."
+   },
+   {
+    "kind": "side",
+    "game": "401920812",
+    "tip": "2026-12-06T21:00Z",
+    "matchup": "Arkansas-Pine Bluff Golden Lions at Texas A&M Aggies",
+    "side": "home",
+    "team": "Texas A&M Aggies",
+    "abbr": "TA&M",
+    "line": -47.5,
+    "label": "Texas A&M Aggies -47.5",
+    "why": "Second-highest scoring team on the board: 92.3 a game."
+   }
+  ],
+  "brett": [
+   {
+    "kind": "side",
+    "game": "401918078",
+    "tip": "2026-12-06T18:00Z",
+    "matchup": "Le Moyne Dolphins at Clemson Tigers",
+    "side": "away",
+    "team": "Le Moyne Dolphins",
+    "abbr": "LEM",
+    "line": 26.5,
+    "label": "Le Moyne Dolphins +26.5",
+    "why": "Model is 9.9 points off the number."
+   },
+   {
+    "kind": "side",
+    "game": "401906776",
+    "tip": "2026-12-06T17:00Z",
+    "matchup": "Vermont Catamounts at Florida Gators",
+    "side": "away",
+    "team": "Vermont Catamounts",
+    "abbr": "UVM",
+    "line": 32.5,
+    "label": "Vermont Catamounts +32.5",
+    "why": "Model is 7.2 points off the number."
+   }
+  ],
+  "shark": [
+   {
+    "kind": "side",
+    "game": "401924860",
+    "tip": "2026-12-06T19:00Z",
+    "matchup": "Siena Saints at Quinnipiac Bobcats",
+    "side": "home",
+    "team": "Quinnipiac Bobcats",
+    "abbr": "QUIN",
+    "line": 3.0,
+    "label": "Quinnipiac Bobcats +3",
+    "why": "Home dog in the window. I like a building that owes me money."
+   },
+   {
+    "kind": "total",
+    "game": "401924860",
+    "tip": "2026-12-06T19:00Z",
+    "matchup": "Siena Saints at Quinnipiac Bobcats",
+    "side": "under",
+    "line": 164.0,
+    "label": "Under 164",
+    "why": "There's a tuxedo rental that's been closed six years and still does a lot of business. I'm on the under. You didn't hear it from me."
+   }
+  ]
+ },
+ "column": {
+  "byline": "merv",
+  "by": "Merv Crutch",
+  "head": "Tops: Brett. Bottoms: The Shark.",
+  "paras": [
+   "Sixty-one years at this and I still read the board with a pencil.",
+   "Top of the night: Brett, 2-0, +1.82 units. Somebody frame it.",
+   "The Shark brought up the rear at 1-1, -0.09 units. It happens. It happens to The Shark a lot.",
+   "Brett went 2-0. A clean sweep."
+  ],
+  "lines": [
+   {
+    "key": "merv",
+    "who": "Merv",
+    "text": "Under 149. Model has it 7.1 under the total. Nobody's scoring on anybody in my world. Pacific Tigers +11. Third-stingiest defense on the board: 61.8 allowed a game. Defense travels."
+   },
+   {
+    "key": "leslie",
+    "who": "Leslie",
+    "text": "Over 139.5. Model has it 13.1 over the total. Turn the scoreboard up, honey. Texas A&M Aggies -47.5. Second-highest scoring team on the board: 92.3 a game. I want the team that brings the buckets."
+   },
+   {
+    "key": "brett",
+    "who": "Brett",
+    "text": "Le Moyne Dolphins +26.5. Model is 9.9 points off the number. Big number, big hair, big night. Vermont Catamounts +32.5. Model is 7.2 points off the number. Big number, big hair, big night."
+   },
+   {
+    "key": "shark",
+    "who": "The Shark",
+    "text": "Quinnipiac Bobcats +3. Home dog in the window. I like a building that owes me money. Under 164. There's a tuxedo rental that's been closed six years and still does a lot of business. I'm on the under. You didn't hear it from me."
+   }
+  ],
+  "close": "Season ledger: Brett leads at 21-12-1, +7.11 units."
+ }
+}

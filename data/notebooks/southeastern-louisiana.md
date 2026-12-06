@@ -66,7 +66,7 @@ Bryce Guidry grew up on his family's strawberry farm outside Ponchatoula and sti
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -91,3 +91,4 @@ Bryce Guidry grew up on his family's strawberry farm outside Ponchatoula and sti
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/southland/games/401920820.html <!-- post:401920820:preview -->
 - 2026-12-05: W 68-63 vs Incarnate Word. Barometer 48 (steady). <!-- g:401920820 -->
 - 2026-12-05: Social recap posted (W 68-63 vs Incarnate Word): https://hardwoodbricks.com/southland/games/401920820.html <!-- post:401920820:recap -->
+- 2026-12-06: Social preview posted: https://hardwoodbricks.com/southland/games/401920821.html <!-- post:401920821:preview -->

@@ -89,3 +89,4 @@ Alina Petrova edits The Teaneck Mercury and watches basketball like a chess matc
 - 2026-12-03: Social preview posted: https://hardwoodbricks.com/patriot/games/401919763.html <!-- post:401919763:preview -->
 - 2026-12-05: W 78-74 vs Lafayette Leopards. Barometer 78 (buoyant). <!-- g:401919763 -->
 - 2026-12-05: Social recap posted (W 78-74 vs Lafayette Leopards): https://hardwoodbricks.com/patriot/games/401919763.html <!-- post:401919763:recap -->
+- 2026-12-06: Social preview posted: https://hardwoodbricks.com/a10/games/401911205.html <!-- post:401911205:preview -->

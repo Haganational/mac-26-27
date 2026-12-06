@@ -95,3 +95,4 @@ Toya Barnes edits The Durham Courant and roots openly for NC Central, with a rai
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401922286.html <!-- post:401922286:preview -->
 - 2026-12-05: L 53-56 vs South Carolina Upstate Spartans. Barometer 45 (steady). <!-- g:401922286 -->
 - 2026-12-05: Social recap posted (L 53-56 vs South Carolina Upstate Spartans): https://hardwoodbricks.com/bigsouth/games/401922286.html <!-- post:401922286:recap -->
+- 2026-12-06: Social preview posted: https://hardwoodbricks.com/a10/games/401920204.html <!-- post:401920204:preview -->
