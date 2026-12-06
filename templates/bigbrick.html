@@ -152,8 +152,9 @@
   .bb-cover.second .ch { font-size: clamp(36px, 5vw, 58px); }
   /* The tease: a story to come, under the feature, two photos and a few lines */
   .bb-tease { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 16px 32px; padding: 26px 0 24px; border-bottom: 1px solid var(--ink); }
-  .bb-tease .pics { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .bb-tease .pics { display: grid; grid-template-columns: 16fr 9fr; gap: 10px; align-items: start; }
   .bb-tease figure { margin: 0; } .bb-tease img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; filter: saturate(.85); }
+  .bb-tease figure:nth-child(2) img { aspect-ratio: 3 / 4; }
   .bb-tease figcaption { margin-top: 5px; font: italic 400 13.5px/1.35 var(--text); color: var(--ink-2); }
   .bb-tease h2 { margin: 0 0 10px; font: 400 clamp(28px, 3.4vw, 40px)/1.02 var(--fat); }
   .bb-tease h2 a { text-decoration: none; } .bb-tease h2 a:hover { text-decoration: underline; text-decoration-color: var(--acc); }
