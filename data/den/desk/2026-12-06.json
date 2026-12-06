@@ -13,7 +13,7 @@
    "school": "UMass",
    "tag": "AI anchor"
   },
-  "max": 250,
+  "max": 247,
   "picks": [
    {
     "abbr": "MASS",
@@ -27,17 +27,6 @@
     "worth": 84
    },
    {
-    "abbr": "CCSU",
-    "game_id": "401911315",
-    "kind": "ratings",
-    "short": "Central Connecticut",
-    "side": "home",
-    "team_id": "2115",
-    "tip": "2026-12-06T20:30Z",
-    "why": "Our ratings 53%, pregame win chance 34%.",
-    "worth": 66
-   },
-   {
     "abbr": "CAN",
     "game_id": "401920282",
     "kind": "ratings",
@@ -47,6 +36,17 @@
     "tip": "2026-12-06T18:00Z",
     "why": "Our ratings 51%, pregame win chance 35%.",
     "worth": 65
+   },
+   {
+    "abbr": "CCSU",
+    "game_id": "401911315",
+    "kind": "ratings",
+    "short": "Central Connecticut",
+    "side": "home",
+    "team_id": "2115",
+    "tip": "2026-12-06T20:30Z",
+    "why": "Our ratings 53%, pregame win chance 38%.",
+    "worth": 63
    },
    {
     "abbr": "TULN",
@@ -169,7 +169,7 @@
    "team_id": "314",
    "tip": "2026-12-06T18:00Z",
    "why": "Homer pick.",
-   "worth": 35
+   "worth": 34
   },
   {
    "abbr": "MRST",
@@ -217,7 +217,7 @@
    "team_id": "2771",
    "tip": "2026-12-06T18:00Z",
    "why": "Homer pick.",
-   "worth": 28
+   "worth": 29
   },
   {
    "abbr": "FAIR",
@@ -313,7 +313,7 @@
    "team_id": "315",
    "tip": "2026-12-06T19:00Z",
    "why": "Homer pick.",
-   "worth": 32
+   "worth": 31
   },
   {
    "abbr": "RID",
@@ -325,7 +325,7 @@
    "team_id": "2520",
    "tip": "2026-12-06T19:00Z",
    "why": "Homer pick.",
-   "worth": 68
+   "worth": 69
   },
   {
    "abbr": "QUIN",
@@ -337,7 +337,7 @@
    "team_id": "2514",
    "tip": "2026-12-06T19:00Z",
    "why": "Homer pick.",
-   "worth": 61
+   "worth": 64
   },
   {
    "abbr": "SIE",
@@ -349,7 +349,7 @@
    "team_id": "2561",
    "tip": "2026-12-06T19:00Z",
    "why": "Homer pick.",
-   "worth": 40
+   "worth": 36
   },
   {
    "abbr": "SPU",
@@ -361,7 +361,7 @@
    "team_id": "2612",
    "tip": "2026-12-06T19:00Z",
    "why": "Homer pick.",
-   "worth": 51
+   "worth": 50
   },
   {
    "abbr": "SHU",
@@ -373,7 +373,7 @@
    "team_id": "2529",
    "tip": "2026-12-06T19:00Z",
    "why": "Homer pick.",
-   "worth": 49
+   "worth": 50
   },
   {
    "abbr": "COFC",
@@ -397,7 +397,7 @@
    "team_id": "2166",
    "tip": "2026-12-06T19:00Z",
    "why": "Homer pick.",
-   "worth": 47
+   "worth": 48
   },
   {
    "abbr": "CLT",
@@ -445,7 +445,7 @@
    "team_id": "2031",
    "tip": "2026-12-06T20:00Z",
    "why": "Homer pick.",
-   "worth": 83
+   "worth": 82
   },
   {
    "abbr": "CCSU",
@@ -457,7 +457,7 @@
    "team_id": "2115",
    "tip": "2026-12-06T20:30Z",
    "why": "Homer pick.",
-   "worth": 66
+   "worth": 63
   },
   {
    "abbr": "BRWN",
@@ -469,7 +469,7 @@
    "team_id": "225",
    "tip": "2026-12-06T20:30Z",
    "why": "Homer pick.",
-   "worth": 34
+   "worth": 38
   },
   {
    "abbr": "PAC",
@@ -553,7 +553,7 @@
    "team_id": "55",
    "tip": "2026-12-06T21:00Z",
    "why": "Homer pick.",
-   "worth": 45
+   "worth": 44
   },
   {
    "abbr": "LT",
@@ -565,7 +565,7 @@
    "team_id": "2348",
    "tip": "2026-12-06T21:00Z",
    "why": "Homer pick.",
-   "worth": 55
+   "worth": 56
   },
   {
    "abbr": "WSU",
@@ -577,7 +577,7 @@
    "team_id": "265",
    "tip": "2026-12-06T21:00Z",
    "why": "Homer pick.",
-   "worth": 17
+   "worth": 18
   },
   {
    "abbr": "NDSU",
@@ -589,7 +589,7 @@
    "team_id": "2449",
    "tip": "2026-12-06T21:00Z",
    "why": "Homer pick.",
-   "worth": 83
+   "worth": 82
   },
   {
    "abbr": "MOST",
@@ -601,7 +601,7 @@
    "team_id": "2623",
    "tip": "2026-12-07T00:00Z",
    "why": "Homer pick.",
-   "worth": 83
+   "worth": 84
   },
   {
    "abbr": "TLSA",
