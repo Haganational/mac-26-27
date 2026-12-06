@@ -133,6 +133,13 @@
   /* Matthew's lead feature: his words, set long, in Bodoni heads over Libre Caslon, one wide column */
   .bb-feat { padding: 36px 0 28px; border-bottom: 1px solid var(--ink); }
   .bb-feat .ft { margin: 0; font: 400 clamp(60px, 10vw, 128px)/.96 var(--league); letter-spacing: 0; text-wrap: balance; max-width: 18ch; }
+  @media (min-width: 900px) { /* desktop: deck and byline sit beside the headline, no dead space to its right */
+    .bb-feat .fhead { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 40px; align-items: end; margin-bottom: 26px; }
+    .bb-feat .ft { font-size: clamp(110px, 12vw, 168px); line-height: .86; max-width: 6.5ch; }
+    .bb-feat .fside { border-left: 1px solid var(--hair); padding-left: 28px; }
+    .bb-feat .fside .deck { margin-top: 0; font-size: 22px; }
+    .bb-feat .fside .by { margin-bottom: 4px; }
+  }
   .bb-feat .deck { margin: 16px 0 0; max-width: 46ch; font: italic 400 23px/1.4 var(--text); color: var(--ink-2); text-wrap: pretty; }
   .bb-feat .by { margin: 18px 0 22px; font: 700 12px/1 var(--agate); letter-spacing: .18em; text-transform: uppercase; }
   .bb-feat figure { margin: 0 0 22px; } .bb-feat figure img { width: 100%; height: auto; display: block; }
@@ -184,9 +191,11 @@
   {% if feature %}{% set f = feature %}
   <section class="bb-feat" aria-labelledby="h-feat">
     <p class="bb-kick">{{ f.kicker }}</p>
-    <h2 class="ft" id="h-feat">{{ f.title }}</h2>
-    {% if f.deck %}<p class="deck">{{ f.deck }}</p>{% endif %}
-    <p class="by">By {{ f.byline }}</p>
+    <div class="fhead">
+      <h2 class="ft" id="h-feat">{{ f.title }}</h2>
+      <div class="fside">{% if f.deck %}<p class="deck">{{ f.deck }}</p>{% endif %}
+      <p class="by">By {{ f.byline }}</p></div>
+    </div>
     {% for im in f.images %}<figure><img src="{{ im.src }}" alt="{{ im.caption }}" loading="lazy"><figcaption>{{ im.caption }}{% if im.credit %} <span>{{ im.credit }}</span>{% endif %}</figcaption></figure>{% endfor %}
     <div class="copy">{% for p in f.paras %}<p>{{ p|safe }}</p>{% endfor %}</div>
   </section>
