@@ -97,3 +97,19 @@ def test_a_final_waits_for_its_play_by_play(monkeypatch, tmp_path):
     gc = {"g": {"game_id": "9", "date": "2026-12-05T23:00Z"}}
     assert report.for_game(gc, [], {}, now=datetime(2026, 12, 6, 18, tzinfo=timezone.utc), budget=report.Budget(5)) is None
     assert called == []
+
+
+def test_a_writer_failure_is_noted_without_the_key(monkeypatch, tmp_path):
+    import json
+    monkeypatch.setattr(report, "REPORTS_DIR", tmp_path)
+    monkeypatch.setattr(report, "STATUS_PATH", tmp_path / "_status.json")
+    monkeypatch.setenv("REPORT_WRITER", "haiku")
+    monkeypatch.setenv("ANTHROPIC_API_KEY", "sk-secret")
+
+    def boom(s, u, m):
+        raise RuntimeError("bad key sk-secret")
+
+    monkeypatch.setattr(report, "_anthropic", boom)
+    assert report.draft(SHEET) is None
+    st = json.loads((tmp_path / "_status.json").read_text())
+    assert "RuntimeError" in st["last_problem"] and "sk-secret" not in st["last_problem"]
