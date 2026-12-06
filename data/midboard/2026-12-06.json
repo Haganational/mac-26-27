@@ -1,0 +1,211 @@
+{
+ "date": "2026-12-06",
+ "picked_at": "2026-12-06T08:07-05:00",
+ "ratings_as_of": "2026-12-06T12:20:40+00:00",
+ "base": {
+  "median_em": -2.21,
+  "sd_em": 13.374072236688276,
+  "avg_total": 149.56301369863013,
+  "teams": 365
+ },
+ "bigmid": {
+  "game_id": "401920749",
+  "tip": "2026-12-06T18:00Z",
+  "neutral": false,
+  "matchup": "Princeton at Northeastern",
+  "home": {
+   "name": "Northeastern",
+   "rank": 215,
+   "adj_em": -4.82,
+   "conf": "10"
+  },
+  "away": {
+   "name": "Princeton",
+   "rank": 146,
+   "adj_em": 1.41,
+   "conf": "12"
+  },
+  "home_spread": 1.5,
+  "total": 147.5,
+  "from": "line",
+  "model": {
+   "home_margin": -0.7,
+   "total": 148.6
+  },
+  "mid": 0.49,
+  "parts": {
+   "home": -0.2,
+   "away": 0.27,
+   "spread": 0.3,
+   "total": -0.21
+  },
+  "mid_rank": 1
+ },
+ "board": [
+  {
+   "game_id": "401920749",
+   "tip": "2026-12-06T18:00Z",
+   "neutral": false,
+   "matchup": "Princeton at Northeastern",
+   "home": {
+    "name": "Northeastern",
+    "rank": 215,
+    "adj_em": -4.82,
+    "conf": "10"
+   },
+   "away": {
+    "name": "Princeton",
+    "rank": 146,
+    "adj_em": 1.41,
+    "conf": "12"
+   },
+   "home_spread": 1.5,
+   "total": 147.5,
+   "from": "line",
+   "model": {
+    "home_margin": -0.7,
+    "total": 148.6
+   },
+   "mid": 0.49,
+   "parts": {
+    "home": -0.2,
+    "away": 0.27,
+    "spread": 0.3,
+    "total": -0.21
+   },
+   "mid_rank": 1
+  },
+  {
+   "game_id": "401925776",
+   "tip": "2026-12-06T19:00Z",
+   "neutral": false,
+   "matchup": "Davidson at Charleston",
+   "home": {
+    "name": "Charleston",
+    "rank": 150,
+    "adj_em": 0.83,
+    "conf": "10"
+   },
+   "away": {
+    "name": "Davidson",
+    "rank": 81,
+    "adj_em": 12.03,
+    "conf": "3"
+   },
+   "home_spread": 1.5,
+   "total": 148.5,
+   "from": "line",
+   "model": {
+    "home_margin": -4.2,
+    "total": 141.9
+   },
+   "mid": 1.13,
+   "parts": {
+    "home": 0.23,
+    "away": 1.06,
+    "spread": 0.3,
+    "total": -0.11
+   },
+   "mid_rank": 2
+  },
+  {
+   "game_id": "401926785",
+   "tip": "2026-12-06T21:00Z",
+   "neutral": false,
+   "matchup": "Louisiana Tech at Jax State",
+   "home": {
+    "name": "Jax State",
+    "rank": 221,
+    "adj_em": -5.16,
+    "conf": "11"
+   },
+   "away": {
+    "name": "Louisiana Tech",
+    "rank": 189,
+    "adj_em": -2.84,
+    "conf": "27"
+   },
+   "home_spread": -2.5,
+   "total": 133.5,
+   "from": "line",
+   "model": {
+    "home_margin": 1.9,
+    "total": 134.0
+   },
+   "mid": 1.7,
+   "parts": {
+    "home": -0.22,
+    "away": -0.05,
+    "spread": 0.5,
+    "total": -1.61
+   },
+   "mid_rank": 3
+  },
+  {
+   "game_id": "401924860",
+   "tip": "2026-12-06T19:00Z",
+   "neutral": false,
+   "matchup": "Siena at Quinnipiac",
+   "home": {
+    "name": "Quinnipiac",
+    "rank": 269,
+    "adj_em": -9.34,
+    "conf": "13"
+   },
+   "away": {
+    "name": "Siena",
+    "rank": 148,
+    "adj_em": 1.21,
+    "conf": "13"
+   },
+   "home_spread": 3.5,
+   "total": 164.5,
+   "from": "line",
+   "model": {
+    "home_margin": -4.0,
+    "total": 165.0
+   },
+   "mid": 1.75,
+   "parts": {
+    "home": -0.53,
+    "away": 0.26,
+    "spread": 0.7,
+    "total": 1.49
+   },
+   "mid_rank": 4
+  },
+  {
+   "game_id": "401911340",
+   "tip": "2026-12-06T19:00Z",
+   "neutral": false,
+   "matchup": "Navy at Air Force",
+   "home": {
+    "name": "Air Force",
+    "rank": 318,
+    "adj_em": -14.36,
+    "conf": "44"
+   },
+   "away": {
+    "name": "Navy",
+    "rank": 333,
+    "adj_em": -15.75,
+    "conf": "22"
+   },
+   "home_spread": -5.5,
+   "total": 148.5,
+   "from": "line",
+   "model": {
+    "home_margin": 4.7,
+    "total": 150.7
+   },
+   "mid": 1.75,
+   "parts": {
+    "home": -0.91,
+    "away": -1.01,
+    "spread": 1.1,
+    "total": -0.11
+   },
+   "mid_rank": 5
+  }
+ ]
+}
