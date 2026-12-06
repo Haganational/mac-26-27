@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T18:16:04+00:00",
+ "fetched_at": "2026-12-06T18:24:58+00:00",
  "season": 2027,
  "games": [
   {
@@ -4732,11 +4732,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/maine-black-bears-mens-basketball-tickets-memorial-gymnasium---university-of-maine-12-5-2026--sports-ncaa-basketball/production/7593887?wsUser=717",
-    "low": 20.0,
-    "since": "2026-11-18T23:13:01Z"
-   },
+   "tickets": null,
    "venue": "Skip Chappelle Court in Memorial Gymnasium",
    "venue_city": "Orono",
    "venue_state": "ME",
@@ -4818,11 +4814,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/philadelphia-big-5-classic-tickets-xfinity-mobile-arena-12-5-2026--sports-basketball/production/7495310?wsUser=717",
-    "low": 52.0,
-    "since": "2026-12-02T18:28:56Z"
-   },
+   "tickets": null,
    "venue": "Xfinity Mobile Arena",
    "venue_city": "Philadelphia",
    "venue_state": "PA",
@@ -4863,11 +4855,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/lsu-tigers-mens-basketball-tickets-lsu-pete-maravich-assembly-center-12-5-2026--sports-ncaa-basketball/production/7349943?wsUser=717",
-    "low": 8.0,
-    "since": "2026-11-18T23:13:01Z"
-   },
+   "tickets": null,
    "venue": "Pete Maravich Assembly Center",
    "venue_city": "Baton Rouge",
    "venue_state": "LA",
@@ -4908,11 +4896,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/lehigh-mountain-hawks-mens-basketball-tickets-stabler-arena-12-5-2026--sports-ncaa-basketball/production/7914611?wsUser=717",
-    "low": 24.0,
-    "since": "2026-11-25T12:19:46Z"
-   },
+   "tickets": null,
    "venue": "Stabler Arena",
    "venue_city": "Bethlehem",
    "venue_state": "PA",
@@ -4953,11 +4937,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/maryland-eastern-shore-hawks-mens-basketball-tickets-hytche-athletic-center-12-5-2026--sports-ncaa-basketball/production/7854758?wsUser=717",
-    "low": 30.0,
-    "since": "2026-11-18T23:13:01Z"
-   },
+   "tickets": null,
    "venue": "Hytche Center",
    "venue_city": "Princess Anne",
    "venue_state": "MD",
@@ -4998,11 +4978,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/unc-wilmington-seahawks-mens-basketball-tickets-trask-coliseum-12-5-2026--sports-ncaa-basketball/production/7309050?wsUser=717",
-    "low": 10.0,
-    "since": "2026-11-18T23:13:01Z"
-   },
+   "tickets": null,
    "venue": "Trask Coliseum",
    "venue_city": "Wilmington",
    "venue_state": "NC",
@@ -5104,10 +5080,10 @@
     "score": null,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "9:46 - 1st"
   },
   {
    "game_id": "401925776",
@@ -5217,7 +5193,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/ole-miss-rebels-mens-basketball-tickets-the-sandy-and-john-black-pavilion-at-ole-miss-12-7-2026--sports-ncaa-basketball/production/7600224?wsUser=717",
-    "low": 9.0,
+    "low": 8.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "The Sandy and John Black Pavilion at Ole Miss",
@@ -5622,7 +5598,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/delaware-blue-hens-mens-basketball-tickets-bob-carpenter-center-at-university-of-delaware-12-10-2026--sports-ncaa-basketball/production/7651894?wsUser=717",
-    "low": 19.0,
+    "low": 17.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Bob Carpenter Center",
@@ -5937,7 +5913,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/richmond-spiders-mens-basketball-tickets-robins-center-12-12-2026--sports-ncaa-basketball/production/7290633?wsUser=717",
-    "low": 14.0,
+    "low": 12.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Robins Center",
@@ -6101,13 +6077,13 @@
   },
   {
    "game_id": "401926860",
-   "date": "2026-12-14T05:00Z",
+   "date": "2026-12-15T00:00Z",
    "name": "Towson Tigers at Howard Bison",
    "short_name": "TOW @ HOW",
    "season_type": "reg",
    "neutral_site": false,
    "conference_game": false,
-   "time_tba": true,
+   "time_tba": false,
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/howard-university-bison-mens-basketball-tickets-burr-gymnasium-12-14-2026--sports-ncaa-basketball/production/7849038?wsUser=717",
@@ -6291,7 +6267,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/duke-blue-devils-mens-basketball-tickets-cameron-indoor-stadium-12-15-2026--sports-ncaa-basketball/production/7401253?wsUser=717",
-    "low": 60.0,
+    "low": 65.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Cameron Indoor Stadium",
@@ -6336,7 +6312,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/pittsburgh-panthers-baseball-tickets-petersen-events-center-12-15-2026--sports-college-baseball/production/7323567?wsUser=717",
-    "low": 11.0,
+    "low": 13.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Petersen Events Center",
@@ -6650,13 +6626,13 @@
   },
   {
    "game_id": "401921189",
-   "date": "2026-12-19T05:00Z",
+   "date": "2026-12-19T18:00Z",
    "name": "Monmouth Hawks at Pennsylvania Quakers",
    "short_name": "MONM @ PENN",
    "season_type": "reg",
    "neutral_site": false,
    "conference_game": false,
-   "time_tba": true,
+   "time_tba": false,
    "broadcasts": [
     {
      "name": "ESPN+",
@@ -12104,6 +12080,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-06T04:02:55+00:00"
+ ]
 }

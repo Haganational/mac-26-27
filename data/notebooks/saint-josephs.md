@@ -27,9 +27,9 @@ Paco Mendoza grew up in North Philadelphia, the son of a Puerto Rican barber and
 
 ## Barometer
 
-**74 of 100, buoyant.** Record 8-1 (0-0 in conference), streak W3, last five WLWWW.
+**60 of 100, steady.** Record 7-2 (0-0 in conference), streak L1, last five WLWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Paco editorializes: 75% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Paco editorializes: 66% of stories right now.
 
 ## School and town
 

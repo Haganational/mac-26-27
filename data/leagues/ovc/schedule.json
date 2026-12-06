@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T18:24:08+00:00",
+ "fetched_at": "2026-12-06T18:37:39+00:00",
  "season": 2027,
  "games": [
   {
@@ -3609,11 +3609,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/bellarmine-knights-mens-basketball-tickets-knights-hall---bellarmine-university-12-5-2026--sports-ncaa-basketball/production/7710576?wsUser=717",
-    "low": 40.0,
-    "since": "2026-11-18T23:19:12Z"
-   },
+   "tickets": null,
    "venue": "Knights Hall",
    "venue_city": "Louisville",
    "venue_state": "KY",
@@ -3659,11 +3655,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/lindenwood-lions-mens-basketball-tickets-hyland-performance-arena-12-5-2026/production/7631813?wsUser=717",
-    "low": 31.0,
-    "since": "2026-11-18T23:19:12Z"
-   },
+   "tickets": null,
    "venue": "Hyland Arena",
    "venue_city": "Saint Charles",
    "venue_state": "MO",
@@ -3704,11 +3696,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/morehead-state-eagles-mens-basketball-tickets-ellis-t-johnson-arena-12-5-2026--sports-ncaa-basketball/production/7606330?wsUser=717",
-    "low": 30.0,
-    "since": "2026-11-18T23:19:12Z"
-   },
+   "tickets": null,
    "venue": "Ellis T. Johnson Arena",
    "venue_city": "Morehead",
    "venue_state": "KY",
@@ -3749,11 +3737,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/southern-illinois-edwardsville-cougars-mens-basketball-tickets-first-community-arena-12-5-2026--sports-ncaa-basketball/production/7854355?wsUser=717",
-    "low": 32.0,
-    "since": "2026-11-18T23:19:12Z"
-   },
+   "tickets": null,
    "venue": "First Community Arena",
    "venue_city": "Edwardsville",
    "venue_state": "IL",
@@ -3837,7 +3821,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/south-carolina-gamecocks-mens-basketball-tickets-colonial-life-arena-12-6-2026--sports-ncaa-basketball/production/7570916?wsUser=717",
-    "low": 7.0,
+    "low": 8.0,
     "since": "2026-11-18T23:19:12Z"
    },
    "venue": "Colonial Life Arena",
@@ -3848,7 +3832,7 @@
     "key": null,
     "name": "South Carolina Gamecocks",
     "abbr": "SC",
-    "score": 31,
+    "score": null,
     "winner": null
    },
    "away": {
@@ -3856,13 +3840,13 @@
     "key": "ut-martin",
     "name": "UT Martin Skyhawks",
     "abbr": "UTM",
-    "score": 30,
+    "score": null,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "7:25 - 2nd"
   },
   {
    "game_id": "401923396",
@@ -3882,7 +3866,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/indiana-state-sycamores-mens-basketball-tickets-hulman-center-12-6-2026--sports-ncaa-basketball/production/7613074?wsUser=717",
-    "low": 16.0,
+    "low": 8.0,
     "since": "2026-11-18T23:19:12Z"
    },
    "venue": "Hulman Center",
@@ -3904,10 +3888,10 @@
     "score": null,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "5:49 - 1st"
   },
   {
    "game_id": "401911257",
@@ -5088,13 +5072,7 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [
-    {
-     "name": "ESPN+",
-     "kind": "Streaming",
-     "market": "National"
-    }
-   ],
+   "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/lipscomb-university-bison-mens-basketball-tickets-allen-arena-12-19-2026--sports-ncaa-basketball/production/7804439?wsUser=717",
     "low": 15.0,
@@ -8554,6 +8532,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-06T17:48:45+00:00"
+ ]
 }

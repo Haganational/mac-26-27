@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T18:04:41+00:00",
+ "fetched_at": "2026-12-06T18:06:20+00:00",
  "season": 2027,
  "games": [
   {
@@ -3542,11 +3542,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/new-mexico-lobos-mens-basketball-tickets-the-pit---university-arena-12-5-2026--sports-ncaa-basketball/production/7422240?wsUser=717",
-    "low": 38.0,
-    "since": "2026-11-18T23:04:04Z"
-   },
+   "tickets": null,
    "venue": "The Pit",
    "venue_city": "Albuquerque",
    "venue_state": "NM",
@@ -3587,11 +3583,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/utep-miners-mens-basketball-tickets-don-haskins-center-12-5-2026--sports-ncaa-basketball/production/7660722?wsUser=717",
-    "low": 13.0,
-    "since": "2026-11-18T23:04:04Z"
-   },
+   "tickets": null,
    "venue": "Don Haskins Center",
    "venue_city": "El Paso",
    "venue_state": "TX",
@@ -3632,11 +3624,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/wyoming-cowboys-mens-basketball-tickets-arena-auditorium-12-5-2026--sports-ncaa-basketball/production/7699980?wsUser=717",
-    "low": 24.0,
-    "since": "2026-11-18T23:04:04Z"
-   },
+   "tickets": null,
    "venue": "Arena-Auditorium",
    "venue_city": "Laramie",
    "venue_state": "WY",
@@ -3677,11 +3665,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/san-diego-state-aztecs-mens-basketball-tickets-viejas-arena-12-5-2026--sports-ncaa-basketball/production/7563288?wsUser=717",
-    "low": 14.0,
-    "since": "2026-11-18T23:04:04Z"
-   },
+   "tickets": null,
    "venue": "Viejas Arena",
    "venue_city": "San Diego",
    "venue_state": "CA",
@@ -3722,11 +3706,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/grand-canyon-university-lopes-mens-basketball-tickets-global-credit-union-arena-12-5-2026--sports-ncaa-basketball/production/7436755?wsUser=717",
-    "low": 5.0,
-    "since": "2026-11-18T23:04:04Z"
-   },
+   "tickets": null,
    "venue": "Global Credit Union Arena",
    "venue_city": "Phoenix",
    "venue_state": "AZ",
@@ -3767,11 +3747,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/san-jose-state-spartans-mens-basketball-tickets-provident-credit-union-event-center-12-5-2026--sports-ncaa-basketball/production/7785760?wsUser=717",
-    "low": 43.0,
-    "since": "2026-11-18T23:04:04Z"
-   },
+   "tickets": null,
    "venue": "Provident Credit Union Event Center",
    "venue_city": "San Jose",
    "venue_state": "CA",
@@ -3814,7 +3790,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/air-force-academy-falcons-mens-basketball-tickets-clune-arena-12-6-2026--sports-ncaa-basketball/production/7383946?wsUser=717",
-    "low": 15.0,
+    "low": 18.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Clune Arena",
@@ -4084,7 +4060,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/memphis-tigers-mens-basketball-tickets-fedexforum-12-11-2026--sports-ncaa-basketball/production/7413993?wsUser=717",
-    "low": 22.0,
+    "low": 23.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "FedExForum",
@@ -4485,7 +4461,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/new-mexico-lobos-mens-basketball-tickets-the-pit---university-arena-12-15-2026--sports-ncaa-basketball/production/7655487?wsUser=717",
-    "low": 15.0,
+    "low": 14.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "The Pit",
@@ -5001,41 +4977,6 @@
    "detail": ""
   },
   {
-   "game_id": "401929194",
-   "date": "2026-12-21T05:00Z",
-   "name": "New Mexico Lobos at Oregon State Beavers",
-   "short_name": "UNM VS ORST",
-   "season_type": "reg",
-   "neutral_site": true,
-   "conference_game": false,
-   "time_tba": true,
-   "broadcasts": [],
-   "tickets": null,
-   "venue": "Pavilion (CA)",
-   "venue_city": "San Juan Capistrano",
-   "venue_state": "CA",
-   "home": {
-    "espn_id": "204",
-    "key": null,
-    "name": "Oregon State Beavers",
-    "abbr": "ORST",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "167",
-    "key": "new-mexico",
-    "name": "New Mexico Lobos",
-    "abbr": "UNM",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401911343",
    "date": "2026-12-21T20:00Z",
    "name": "Eastern Kentucky Colonels at Air Force Falcons",
@@ -5066,6 +5007,41 @@
     "key": null,
     "name": "Eastern Kentucky Colonels",
     "abbr": "EKU",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401929194",
+   "date": "2026-12-22T01:00Z",
+   "name": "New Mexico Lobos at Oregon State Beavers",
+   "short_name": "UNM VS ORST",
+   "season_type": "reg",
+   "neutral_site": true,
+   "conference_game": false,
+   "time_tba": false,
+   "broadcasts": [],
+   "tickets": null,
+   "venue": "Pavilion (CA)",
+   "venue_city": "San Juan Capistrano",
+   "venue_state": "CA",
+   "home": {
+    "espn_id": "204",
+    "key": null,
+    "name": "Oregon State Beavers",
+    "abbr": "ORST",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "167",
+    "key": "new-mexico",
+    "name": "New Mexico Lobos",
+    "abbr": "UNM",
     "score": null,
     "winner": null
    },
@@ -9217,6 +9193,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-06T04:28:18+00:00"
+ ]
 }

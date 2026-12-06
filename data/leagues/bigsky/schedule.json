@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T18:19:25+00:00",
+ "fetched_at": "2026-12-06T18:30:16+00:00",
  "season": 2027,
  "games": [
   {
@@ -3822,11 +3822,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/northern-colorado-bears-mens-basketball-tickets-bank-of-colorado-arena-at-butler-hancock-athletic-center-12-5-2026--sports-ncaa-basketball/production/7877452?wsUser=717",
-    "low": 10.0,
-    "since": "2026-11-18T23:15:35Z"
-   },
+   "tickets": null,
    "venue": "Bank of Colorado Arena",
    "venue_city": "Greeley",
    "venue_state": "CO",
@@ -3913,11 +3909,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/utah-state-aggies-mens-basketball-tickets-dee-glen-smith-spectrum-12-5-2026--sports-ncaa-basketball/production/7382786?wsUser=717",
-    "low": 41.0,
-    "since": "2026-11-18T23:15:35Z"
-   },
+   "tickets": null,
    "venue": "Dee Glen Smith Spectrum",
    "venue_city": "Logan",
    "venue_state": "UT",
@@ -3999,11 +3991,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/southern-utah-thunderbirds-mens-basketball-tickets-america-first-event-center-12-5-2026--sports-ncaa-basketball/production/7667237?wsUser=717",
-    "low": 29.0,
-    "since": "2026-11-18T23:15:35Z"
-   },
+   "tickets": null,
    "venue": "America First Event Center",
    "venue_city": "Cedar City",
    "venue_state": "UT",
@@ -4044,11 +4032,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/utah-tech-trailblazers-mens-basketball-tickets-burns-arena-12-5-2026--sports-ncaa-basketball/production/7919403?wsUser=717",
-    "low": 22.0,
-    "since": "2026-11-25T12:22:44Z"
-   },
+   "tickets": null,
    "venue": "Burns Arena",
    "venue_city": "St. George",
    "venue_state": "UT",
@@ -4312,7 +4296,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/washington-huskies-mens-basketball-tickets-alaska-airlines-arena-12-8-2026--sports-ncaa-basketball/production/7540600?wsUser=717",
-    "low": 7.0,
+    "low": 6.0,
     "since": "2026-11-18T23:15:35Z"
    },
    "venue": "Alaska Airlines Arena",
@@ -5453,7 +5437,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/oregon-ducks-mens-basketball-tickets-matthew-knight-arena-12-20-2026--sports-ncaa-basketball/production/7636972?wsUser=717",
-    "low": 9.0,
+    "low": 11.0,
     "since": "2026-11-18T23:15:35Z"
    },
    "venue": "Matthew Knight Arena",
@@ -5661,41 +5645,6 @@
    "detail": ""
   },
   {
-   "game_id": "401920725",
-   "date": "2026-12-22T05:00Z",
-   "name": "Washington State Cougars at Eastern Washington Eagles",
-   "short_name": "WSU VS EWU",
-   "season_type": "reg",
-   "neutral_site": true,
-   "conference_game": false,
-   "time_tba": true,
-   "broadcasts": [],
-   "tickets": null,
-   "venue": "Spokane Numerica Veterans Arena",
-   "venue_city": "Spokane",
-   "venue_state": "WA",
-   "home": {
-    "espn_id": "331",
-    "key": "eastern-washington",
-    "name": "Eastern Washington Eagles",
-    "abbr": "EWU",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "265",
-    "key": null,
-    "name": "Washington State Cougars",
-    "abbr": "WSU",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401925885",
    "date": "2026-12-22T20:00Z",
    "name": "Northwest University Eagles at Montana State Bobcats",
@@ -5777,6 +5726,41 @@
     "key": "southern-utah",
     "name": "Southern Utah Thunderbirds",
     "abbr": "SUU",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401920725",
+   "date": "2026-12-23T03:00Z",
+   "name": "Washington State Cougars at Eastern Washington Eagles",
+   "short_name": "WSU VS EWU",
+   "season_type": "reg",
+   "neutral_site": true,
+   "conference_game": false,
+   "time_tba": false,
+   "broadcasts": [],
+   "tickets": null,
+   "venue": "Spokane Numerica Veterans Arena",
+   "venue_city": "Spokane",
+   "venue_state": "WA",
+   "home": {
+    "espn_id": "331",
+    "key": "eastern-washington",
+    "name": "Eastern Washington Eagles",
+    "abbr": "EWU",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "265",
+    "key": null,
+    "name": "Washington State Cougars",
+    "abbr": "WSU",
     "score": null,
     "winner": null
    },
@@ -10034,6 +10018,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-06T04:06:45+00:00"
+ ]
 }

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T18:26:00+00:00",
+ "fetched_at": "2026-12-06T18:40:39+00:00",
  "season": 2027,
  "games": [
   {
@@ -4196,11 +4196,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/bucknell-bison-mens-basketball-tickets-sojka-pavilion-12-5-2026--sports-ncaa-basketball/production/7581608?wsUser=717",
-    "low": 42.0,
-    "since": "2026-11-18T23:20:39Z"
-   },
+   "tickets": null,
    "venue": "Sojka Pavilion",
    "venue_city": "Lewisburg",
    "venue_state": "PA",
@@ -4241,11 +4237,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/colgate-raiders-mens-basketball-tickets-cotterell-court-12-5-2026--sports-ncaa-basketball/production/7628270?wsUser=717",
-    "low": 23.0,
-    "since": "2026-11-18T23:20:39Z"
-   },
+   "tickets": null,
    "venue": "Cotterell Court",
    "venue_city": "Hamilton",
    "venue_state": "NY",
@@ -4286,11 +4278,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/lehigh-mountain-hawks-mens-basketball-tickets-stabler-arena-12-5-2026--sports-ncaa-basketball/production/7914611?wsUser=717",
-    "low": 24.0,
-    "since": "2026-11-25T12:28:31Z"
-   },
+   "tickets": null,
    "venue": "Stabler Arena",
    "venue_city": "Bethlehem",
    "venue_state": "PA",
@@ -4336,11 +4324,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/boston-university-terriers-mens-basketball-tickets-case-gymnasium-12-5-2026--sports-ncaa-basketball/production/7710490?wsUser=717",
-    "low": 10.0,
-    "since": "2026-11-18T23:20:39Z"
-   },
+   "tickets": null,
    "venue": "Case Gym",
    "venue_city": "Boston",
    "venue_state": "MA",
@@ -4381,11 +4365,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/albany-great-danes-mens-basketball-tickets-broadview-center-12-5-2026--sports-ncaa-basketball/production/7608747?wsUser=717",
-    "low": 18.0,
-    "since": "2026-11-18T23:20:39Z"
-   },
+   "tickets": null,
    "venue": "Broadview Center",
    "venue_city": "Albany",
    "venue_state": "NY",
@@ -4455,10 +4435,10 @@
     "score": null,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "2:30 - 1st"
   },
   {
    "game_id": "401911340",
@@ -4478,7 +4458,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/air-force-academy-falcons-mens-basketball-tickets-clune-arena-12-6-2026--sports-ncaa-basketball/production/7383946?wsUser=717",
-    "low": 15.0,
+    "low": 18.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Clune Arena",
@@ -5485,7 +5465,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/rutgers-scarlet-knights-mens-basketball-tickets-jersey-mikes-arena-12-20-2026--sports-ncaa-basketball/production/7463047?wsUser=717",
-    "low": 14.0,
+    "low": 15.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Jersey Mike\u2019s Arena",
@@ -5884,7 +5864,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/auburn-tigers-mens-basketball-tickets-neville-arena-12-22-2026--sports-ncaa-basketball/production/7294910?wsUser=717",
-    "low": 44.0,
+    "low": 46.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Neville Arena",
@@ -6101,7 +6081,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/bucknell-bison-mens-basketball-tickets-sojka-pavilion-12-30-2026--sports-ncaa-basketball/production/7581612?wsUser=717",
-    "low": 43.0,
+    "low": 34.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Sojka Pavilion",
@@ -6625,7 +6605,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/colgate-raiders-mens-basketball-tickets-cotterell-court-1-9-2027--sports-ncaa-basketball/production/7628276?wsUser=717",
-    "low": 24.0,
+    "low": 23.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Cotterell Court",
@@ -7356,7 +7336,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/bucknell-bison-mens-basketball-tickets-sojka-pavilion-1-20-2027--sports-ncaa-basketball/production/7581618?wsUser=717",
-    "low": 43.0,
+    "low": 37.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Sojka Pavilion",
@@ -7966,7 +7946,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/american-university-eagles-mens-basketball-tickets-bender-arena-1-30-2027/production/7843671?wsUser=717",
-    "low": 31.0,
+    "low": 33.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Bender Arena",
@@ -8011,7 +7991,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/bucknell-bison-mens-basketball-tickets-sojka-pavilion-1-30-2027--sports-ncaa-basketball/production/7581620?wsUser=717",
-    "low": 43.0,
+    "low": 34.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Sojka Pavilion",
@@ -9627,6 +9607,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-06T03:33:24+00:00"
+ ]
 }

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T18:02:45+00:00",
+ "fetched_at": "2026-12-06T18:03:10+00:00",
  "season": 2027,
  "games": [
   {
@@ -3221,11 +3221,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/gardner-webb-bulldogs-mens-basketball-tickets-paul-porter-arena-12-5-2026--sports-ncaa-basketball/production/7341840?wsUser=717",
-    "low": 48.0,
-    "since": "2026-11-18T23:02:30Z"
-   },
+   "tickets": null,
    "venue": "Paul Porter Arena",
    "venue_city": "Boiling Springs",
    "venue_state": "NC",
@@ -3266,11 +3262,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/bellarmine-knights-mens-basketball-tickets-knights-hall---bellarmine-university-12-5-2026--sports-ncaa-basketball/production/7710576?wsUser=717",
-    "low": 40.0,
-    "since": "2026-11-18T23:02:30Z"
-   },
+   "tickets": null,
    "venue": "Knights Hall",
    "venue_city": "Louisville",
    "venue_state": "KY",
@@ -3352,11 +3344,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/west-florida-argonauts-mens-basketball-tickets-uwf-field-house-12-5-2026--sports-basketball/production/7367647?wsUser=717",
-    "low": 28.0,
-    "since": "2026-11-18T23:02:30Z"
-   },
+   "tickets": null,
    "venue": "UWF Field House",
    "venue_city": "Pensacola",
    "venue_state": "FL",
@@ -3438,11 +3426,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/lipscomb-university-bison-mens-basketball-tickets-allen-arena-12-5-2026--sports-ncaa-basketball/production/7804433?wsUser=717",
-    "low": 10.0,
-    "since": "2026-11-18T23:02:30Z"
-   },
+   "tickets": null,
    "venue": "Allen Arena",
    "venue_city": "Nashville",
    "venue_state": "TN",
@@ -3483,11 +3467,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/miami-hurricanes-mens-basketball-tickets-watsco-center-12-5-2026--sports-ncaa-basketball/production/7339385?wsUser=717",
-    "low": 6.0,
-    "since": "2026-11-18T23:02:30Z"
-   },
+   "tickets": null,
    "venue": "Watsco Center",
    "venue_city": "Coral Gables",
    "venue_state": "FL",
@@ -3529,7 +3509,7 @@
     }
    ],
    "tickets": null,
-   "venue": "Firestone Fieldhouse",
+   "venue": "The Mountain at Mullin Park",
    "venue_city": "Malibu",
    "venue_state": "CA",
    "home": {
@@ -3571,7 +3551,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/loyola-marymount-lions-mens-basketball-tickets-gersten-pavilion-12-7-2026--sports-ncaa-basketball/production/7519437?wsUser=717",
-    "low": 7.0,
+    "low": 6.0,
     "since": "2026-11-18T23:02:30Z"
    },
    "venue": "Gersten Pavilion",
@@ -4113,7 +4093,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/florida-state-seminoles-mens-basketball-tickets-donald-tucker-center-at-leon-county-civic-center-12-16-2026--sports-ncaa-basketball/production/7398138?wsUser=717",
-    "low": 10.0,
+    "low": 9.0,
     "since": "2026-11-18T23:02:30Z"
    },
    "venue": "Donald L. Tucker Center",
@@ -4685,13 +4665,7 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [
-    {
-     "name": "ESPN+",
-     "kind": "Streaming",
-     "market": "National"
-    }
-   ],
+   "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/lipscomb-university-bison-mens-basketball-tickets-allen-arena-12-19-2026--sports-ncaa-basketball/production/7804439?wsUser=717",
     "low": 15.0,
@@ -8426,6 +8400,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-06T03:47:26+00:00"
+ ]
 }

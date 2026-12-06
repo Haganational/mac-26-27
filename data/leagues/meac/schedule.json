@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T18:27:59+00:00",
+ "fetched_at": "2026-12-06T18:43:47+00:00",
  "season": 2027,
  "games": [
   {
@@ -3152,11 +3152,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/delaware-state-hornets-mens-basketball-tickets-memorial-hall---de-12-5-2026--sports-ncaa-basketball/production/7905543?wsUser=717",
-    "low": 50.0,
-    "since": "2026-11-20T12:18:38Z"
-   },
+   "tickets": null,
    "venue": "Memorial Hall (DE)",
    "venue_city": "Dover",
    "venue_state": "DE",
@@ -3197,11 +3193,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/maryland-eastern-shore-hawks-mens-basketball-tickets-hytche-athletic-center-12-5-2026--sports-ncaa-basketball/production/7854758?wsUser=717",
-    "low": 30.0,
-    "since": "2026-11-18T23:22:09Z"
-   },
+   "tickets": null,
    "venue": "Hytche Center",
    "venue_city": "Princess Anne",
    "venue_state": "MD",
@@ -3242,11 +3234,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/north-carolina-central-eagles-mens-basketball-tickets-mcdougald-mclendon-gymnasium-12-5-2026--sports-ncaa-basketball/production/7905523?wsUser=717",
-    "low": 29.0,
-    "since": "2026-11-20T12:18:38Z"
-   },
+   "tickets": null,
    "venue": "McDougald-McLendon Arena",
    "venue_city": "Durham",
    "venue_state": "NC",
@@ -4029,13 +4017,13 @@
   },
   {
    "game_id": "401926860",
-   "date": "2026-12-14T05:00Z",
+   "date": "2026-12-15T00:00Z",
    "name": "Towson Tigers at Howard Bison",
    "short_name": "TOW @ HOW",
    "season_type": "reg",
    "neutral_site": false,
    "conference_game": false,
-   "time_tba": true,
+   "time_tba": false,
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/howard-university-bison-mens-basketball-tickets-burr-gymnasium-12-14-2026--sports-ncaa-basketball/production/7849038?wsUser=717",
@@ -7609,6 +7597,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-06T04:16:28+00:00"
+ ]
 }

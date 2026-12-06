@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T18:08:56+00:00",
+ "fetched_at": "2026-12-06T18:13:18+00:00",
  "season": 2027,
  "games": [
   {
@@ -5309,11 +5309,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/george-washington-revolutionaries-mens-basketball-tickets-charles-e-smith-center-12-5-2026--sports-ncaa-basketball/production/7625618?wsUser=717",
-    "low": 6.0,
-    "since": "2026-11-18T23:07:36Z"
-   },
+   "tickets": null,
    "venue": "Charles E. Smith Center",
    "venue_city": "Washington",
    "venue_state": "DC",
@@ -5354,11 +5350,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/philadelphia-big-5-classic-tickets-xfinity-mobile-arena-12-5-2026--sports-basketball/production/7495310?wsUser=717",
-    "low": 53.0,
-    "since": "2026-12-02T18:20:50Z"
-   },
+   "tickets": null,
    "venue": "Xfinity Mobile Arena",
    "venue_city": "Philadelphia",
    "venue_state": "PA",
@@ -5399,11 +5391,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/old-dominion-monarchs-mens-basketball-tickets-chartway-arena-12-5-2026--sports-ncaa-basketball/production/7399884?wsUser=717",
-    "low": 85.0,
-    "since": "2026-11-18T23:07:36Z"
-   },
+   "tickets": null,
    "venue": "Chartway Arena",
    "venue_city": "Norfolk",
    "venue_state": "VA",
@@ -5466,10 +5454,10 @@
   {
    "game_id": "401929280",
    "date": "2026-12-06T00:30Z",
-   "name": "Saint Joseph's Hawks at Villanova Wildcats",
-   "short_name": "JOES @ VILL",
+   "name": "Villanova Wildcats at Saint Joseph's Hawks",
+   "short_name": "VILL VS JOES",
    "season_type": "reg",
-   "neutral_site": false,
+   "neutral_site": true,
    "conference_game": false,
    "time_tba": false,
    "broadcasts": [
@@ -5479,27 +5467,23 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/philadelphia-big-5-classic-tickets-xfinity-mobile-arena-12-5-2026--sports-basketball/production/7495310?wsUser=717",
-    "low": 53.0,
-    "since": "2026-12-02T18:20:50Z"
-   },
+   "tickets": null,
    "venue": "Xfinity Mobile Arena",
    "venue_city": "Philadelphia",
    "venue_state": "PA",
    "home": {
-    "espn_id": "222",
-    "key": null,
-    "name": "Villanova Wildcats",
-    "abbr": "VILL",
-    "score": 68,
-    "winner": false
-   },
-   "away": {
     "espn_id": "2603",
     "key": "saint-josephs",
     "name": "Saint Joseph's Hawks",
     "abbr": "JOES",
+    "score": 68,
+    "winner": false
+   },
+   "away": {
+    "espn_id": "222",
+    "key": null,
+    "name": "Villanova Wildcats",
+    "abbr": "VILL",
     "score": 74,
     "winner": true
    },
@@ -6160,7 +6144,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/george-mason-patriots-mens-basketball-tickets-eaglebank-arena-12-12-2026--sports-ncaa-basketball/production/7627385?wsUser=717",
-    "low": 20.0,
+    "low": 21.0,
     "since": "2026-11-18T23:07:36Z"
    },
    "venue": "EagleBank Arena",
@@ -6424,7 +6408,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/richmond-spiders-mens-basketball-tickets-robins-center-12-12-2026--sports-ncaa-basketball/production/7290633?wsUser=717",
-    "low": 14.0,
+    "low": 12.0,
     "since": "2026-11-18T23:07:36Z"
    },
    "venue": "Robins Center",
@@ -6469,7 +6453,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/st-louis-billikens-mens-basketball-tickets-chaifetz-arena-12-12-2026--sports-ncaa-basketball/production/7092333?wsUser=717",
-    "low": 18.0,
+    "low": 25.0,
     "since": "2026-11-18T23:07:36Z"
    },
    "venue": "Chaifetz Arena",
@@ -6609,7 +6593,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/loyola-ramblers-mens-basketball-tickets-joseph-j-gentile-arena-12-12-2026--sports-ncaa-basketball/production/7617740?wsUser=717",
-    "low": 23.0,
+    "low": 21.0,
     "since": "2026-11-18T23:07:36Z"
    },
    "venue": "Gentile Arena",
@@ -7431,7 +7415,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/fordham-rams-mens-basketball-tickets-rose-hill-gym-12-20-2026--sports-ncaa-basketball/production/7609127?wsUser=717",
-    "low": 31.0,
+    "low": 27.0,
     "since": "2026-11-18T23:07:36Z"
    },
    "venue": "Rose Hill Gym",
@@ -8215,7 +8199,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/fordham-rams-mens-basketball-tickets-rose-hill-gym-10-8-2026--sports-ncaa-basketball/production/7187946?wsUser=717",
-    "low": 39.0,
+    "low": 37.0,
     "since": "2026-11-18T23:07:36Z"
    },
    "venue": "Rose Hill Gym",
@@ -9499,7 +9483,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/rhode-island-rams-mens-basketball-tickets-ryan-center-10-8-2026--sports-ncaa-basketball/production/7188054?wsUser=717",
-    "low": 18.0,
+    "low": 17.0,
     "since": "2026-11-18T23:07:36Z"
    },
    "venue": "Thomas M. Ryan Center",
@@ -10042,7 +10026,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/rhode-island-rams-mens-basketball-tickets-ryan-center-10-1-2026--sports-ncaa-basketball/production/7188040?wsUser=717",
-    "low": 13.0,
+    "low": 14.0,
     "since": "2026-11-18T23:07:36Z"
    },
    "venue": "Thomas M. Ryan Center",
@@ -11297,7 +11281,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/loyola-ramblers-mens-basketball-tickets-joseph-j-gentile-arena-10-5-2026--sports-ncaa-basketball/production/7188012?wsUser=717",
-    "low": 67.0,
+    "low": 68.0,
     "since": "2026-11-18T23:07:36Z"
    },
    "venue": "Gentile Arena",
@@ -12122,7 +12106,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/fordham-rams-mens-basketball-tickets-rose-hill-gym-2-20-2027--sports-ncaa-basketball/production/7830129?wsUser=717",
-    "low": 100.0,
+    "low": 94.0,
     "since": "2026-11-18T23:07:36Z"
    },
    "venue": "Rose Hill Gym",
@@ -13054,7 +13038,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/davidson-college-wildcats-mens-basketball-tickets-belk-arena-10-1-2026--sports-ncaa-basketball/production/7187896?wsUser=717",
-    "low": 20.0,
+    "low": 21.0,
     "since": "2026-11-18T23:07:36Z"
    },
    "venue": "John M. Belk Arena",
@@ -13237,6 +13221,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-06T03:11:10+00:00"
+ ]
 }

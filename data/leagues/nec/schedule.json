@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T18:27:03+00:00",
+ "fetched_at": "2026-12-06T18:42:17+00:00",
  "season": 2027,
  "games": [
   {
@@ -3653,11 +3653,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/chicago-state-cougars-mens-basketball-tickets-jones-convocation-center-12-5-2026--sports-ncaa-basketball/production/7805302?wsUser=717",
-    "low": 26.0,
-    "since": "2026-11-18T23:21:25Z"
-   },
+   "tickets": null,
    "venue": "Jones Convocation Center",
    "venue_city": "Chicago",
    "venue_state": "IL",
@@ -3733,11 +3729,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/george-washington-revolutionaries-mens-basketball-tickets-charles-e-smith-center-12-5-2026--sports-ncaa-basketball/production/7625618?wsUser=717",
-    "low": 29.0,
-    "since": "2026-11-18T23:21:25Z"
-   },
+   "tickets": null,
    "venue": "Charles E. Smith Center",
    "venue_city": "Washington",
    "venue_state": "DC",
@@ -3780,7 +3772,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/clemson-tigers-mens-basketball-tickets-littlejohn-coliseum-12-6-2026--sports-ncaa-basketball/production/7156718?wsUser=717",
-    "low": 6.0,
+    "low": 5.0,
     "since": "2026-11-18T23:21:25Z"
    },
    "venue": "Littlejohn Coliseum",
@@ -3802,10 +3794,10 @@
     "score": null,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:39 - 1st"
   },
   {
    "game_id": "401911315",
@@ -3825,7 +3817,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/basketball-hall-of-fame-classic-tickets-massmutual-center-12-6-2026--sports-ncaa-basketball/production/7035281?wsUser=717",
-    "low": 39.0,
+    "low": 30.0,
     "since": "2026-11-18T23:21:25Z"
    },
    "venue": "MassMutual Center",
@@ -4995,7 +4987,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/fordham-rams-mens-basketball-tickets-rose-hill-gym-12-20-2026--sports-ncaa-basketball/production/7609127?wsUser=717",
-    "low": 31.0,
+    "low": 27.0,
     "since": "2026-11-18T23:21:25Z"
    },
    "venue": "Rose Hill Gym",
@@ -5423,7 +5415,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/florida-gators-mens-basketball-tickets-stephen-c-oconnell-center---exactech-arena-12-29-2026--sports-ncaa-basketball/production/7350066?wsUser=717",
-    "low": 24.0,
+    "low": 18.0,
     "since": "2026-11-18T23:21:25Z"
    },
    "venue": "Tower Hill Arena",
@@ -5587,7 +5579,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/northwestern-wildcats-mens-basketball-tickets-welsh-ryan-arena-12-29-2026--sports-ncaa-basketball/production/7484441?wsUser=717",
-    "low": 6.0,
+    "low": 7.0,
     "since": "2026-11-18T23:21:25Z"
    },
    "venue": "Welsh-Ryan Arena",
@@ -6893,7 +6885,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/stonehill-skyhawks-mens-basketball-tickets-merkert-gymnasium-1-27-2027--sports-ncaa-basketball/production/7580697?wsUser=717",
-    "low": 34.0,
+    "low": 33.0,
     "since": "2026-11-18T23:21:25Z"
    },
    "venue": "Merkert Gymnasium",
@@ -7513,7 +7505,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/liu-sharks-mens-basketball-tickets-steinberg-wellness-center-2-11-2027--sports-ncaa-basketball/production/7662099?wsUser=717",
-    "low": 29.0,
+    "low": 28.0,
     "since": "2026-11-18T23:21:25Z"
    },
    "venue": "Brooklyn Athletic Center",
@@ -8413,6 +8405,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-05T21:38:30+00:00"
+ ]
 }

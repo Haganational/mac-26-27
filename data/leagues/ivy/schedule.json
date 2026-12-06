@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T18:15:13+00:00",
+ "fetched_at": "2026-12-06T18:23:36+00:00",
  "season": 2027,
  "games": [
   {
@@ -3335,11 +3335,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/colgate-raiders-mens-basketball-tickets-cotterell-court-12-5-2026--sports-ncaa-basketball/production/7628270?wsUser=717",
-    "low": 23.0,
-    "since": "2026-11-18T23:12:20Z"
-   },
+   "tickets": null,
    "venue": "Cotterell Court",
    "venue_city": "Hamilton",
    "venue_state": "NY",
@@ -3380,11 +3376,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/delaware-blue-hens-mens-basketball-tickets-bob-carpenter-center-at-university-of-delaware-12-5-2026--sports-ncaa-basketball/production/7648570?wsUser=717",
-    "low": 14.0,
-    "since": "2026-11-18T23:12:20Z"
-   },
+   "tickets": null,
    "venue": "Bob Carpenter Center",
    "venue_city": "Newark",
    "venue_state": "DE",
@@ -3425,11 +3417,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/philadelphia-big-5-classic-tickets-xfinity-mobile-arena-12-5-2026--sports-basketball/production/7495310?wsUser=717",
-    "low": 52.0,
-    "since": "2026-12-02T18:27:57Z"
-   },
+   "tickets": null,
    "venue": "Xfinity Mobile Arena",
    "venue_city": "Philadelphia",
    "venue_state": "PA",
@@ -3490,10 +3478,10 @@
     "score": null,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "9:46 - 1st"
   },
   {
    "game_id": "401920240",
@@ -3558,7 +3546,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/basketball-hall-of-fame-classic-tickets-massmutual-center-12-6-2026--sports-ncaa-basketball/production/7035281?wsUser=717",
-    "low": 39.0,
+    "low": 30.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "MassMutual Center",
@@ -3738,7 +3726,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/princeton-tigers-mens-basketball-tickets-jadwin-gymnasium-12-8-2026--sports-ncaa-basketball/production/7616994?wsUser=717",
-    "low": 8.0,
+    "low": 7.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Jadwin Gymnasium",
@@ -4154,13 +4142,13 @@
   },
   {
    "game_id": "401921189",
-   "date": "2026-12-19T05:00Z",
+   "date": "2026-12-19T18:00Z",
    "name": "Monmouth Hawks at Pennsylvania Quakers",
    "short_name": "MONM @ PENN",
    "season_type": "reg",
    "neutral_site": false,
    "conference_game": false,
-   "time_tba": true,
+   "time_tba": false,
    "broadcasts": [
     {
      "name": "ESPN+",
@@ -4841,7 +4829,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/st-marys-gaels-mens-basketball-tickets-university-credit-union-pavilion-12-29-2026--sports-ncaa-basketball/production/7686926?wsUser=717",
-    "low": 136.0,
+    "low": 127.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "University Credit Union Pavilion",
@@ -7154,7 +7142,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/harvard-crimson-mens-basketball-tickets-lavietes-pavilion-2-27-2027--sports-ncaa-basketball/production/7467551?wsUser=717",
-    "low": 35.0,
+    "low": 41.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Lavietes Pavilion",
@@ -7388,6 +7376,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-06T00:25:59+00:00"
+ ]
 }

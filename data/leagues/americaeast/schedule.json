@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T18:25:03+00:00",
+ "fetched_at": "2026-12-06T18:39:07+00:00",
  "season": 2027,
  "games": [
   {
@@ -3916,11 +3916,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/maine-black-bears-mens-basketball-tickets-memorial-gymnasium---university-of-maine-12-5-2026--sports-ncaa-basketball/production/7593887?wsUser=717",
-    "low": 20.0,
-    "since": "2026-11-18T23:19:56Z"
-   },
+   "tickets": null,
    "venue": "Skip Chappelle Court in Memorial Gymnasium",
    "venue_city": "Orono",
    "venue_state": "ME",
@@ -3961,11 +3957,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/delaware-state-hornets-mens-basketball-tickets-memorial-hall---de-12-5-2026--sports-ncaa-basketball/production/7905543?wsUser=717",
-    "low": 50.0,
-    "since": "2026-11-20T18:17:46Z"
-   },
+   "tickets": null,
    "venue": "Memorial Hall (DE)",
    "venue_city": "Dover",
    "venue_state": "DE",
@@ -4006,11 +3998,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/binghamton-bearcats-mens-basketball-tickets-visions-veterans-memorial-arena-12-5-2026--sports-ncaa-basketball/production/7752180?wsUser=717",
-    "low": 33.0,
-    "since": "2026-11-18T23:19:56Z"
-   },
+   "tickets": null,
    "venue": "Events Center (Binghamton)",
    "venue_city": "Binghamton",
    "venue_state": "NY",
@@ -4056,11 +4044,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/boston-university-terriers-mens-basketball-tickets-case-gymnasium-12-5-2026--sports-ncaa-basketball/production/7710490?wsUser=717",
-    "low": 10.0,
-    "since": "2026-11-18T23:19:56Z"
-   },
+   "tickets": null,
    "venue": "Case Gym",
    "venue_city": "Boston",
    "venue_state": "MA",
@@ -4101,11 +4085,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/albany-great-danes-mens-basketball-tickets-broadview-center-12-5-2026--sports-ncaa-basketball/production/7608747?wsUser=717",
-    "low": 18.0,
-    "since": "2026-11-18T23:19:56Z"
-   },
+   "tickets": null,
    "venue": "Broadview Center",
    "venue_city": "Albany",
    "venue_state": "NY",
@@ -4146,11 +4126,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/boston-college-eagles-mens-hockey-tickets-conte-forum-12-5-2026/production/7348383?wsUser=717",
-    "low": 5.0,
-    "since": "2026-11-18T23:19:56Z"
-   },
+   "tickets": null,
    "venue": "Conte Forum",
    "venue_city": "Chestnut Hill",
    "venue_state": "MA",
@@ -4204,7 +4180,7 @@
     "key": null,
     "name": "Florida Gators",
     "abbr": "FLA",
-    "score": 47,
+    "score": null,
     "winner": null
    },
    "away": {
@@ -4212,13 +4188,13 @@
     "key": "vermont",
     "name": "Vermont Catamounts",
     "abbr": "UVM",
-    "score": 20,
+    "score": null,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "3:33 - 2nd"
   },
   {
    "game_id": "401920871",
@@ -4238,7 +4214,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/seton-hall-pirates-mens-basketball-tickets-prudential-center-12-7-2026--sports-ncaa-basketball/production/7465797?wsUser=717",
-    "low": 12.0,
+    "low": 11.0,
     "since": "2026-11-18T23:19:56Z"
    },
    "venue": "Prudential Center",
@@ -4418,7 +4394,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/kentucky-wildcats-mens-basketball-tickets-rupp-arena-12-8-2026--sports-ncaa-basketball/production/7166220?wsUser=717",
-    "low": 7.0,
+    "low": 8.0,
     "since": "2026-11-18T23:19:56Z"
    },
    "venue": "Rupp Arena",
@@ -5962,7 +5938,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/vermont-catamounts-mens-basketball-tickets-roy-l-patrick-memorial-gymnasium-12-29-2026--sports-ncaa-basketball/production/7626623?wsUser=717",
-    "low": 18.0,
+    "low": 22.0,
     "since": "2026-11-18T23:19:56Z"
    },
    "venue": "Patrick Gymnasium",
@@ -6007,7 +5983,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/iowa-state-cyclones-mens-basketball-tickets-hilton-coliseum-12-29-2026--sports-ncaa-basketball/production/7264756?wsUser=717",
-    "low": 8.0,
+    "low": 7.0,
     "since": "2026-11-18T23:19:56Z"
    },
    "venue": "Hilton Coliseum",
@@ -6881,7 +6857,11 @@
      "market": "National"
     }
    ],
-   "tickets": null,
+   "tickets": {
+    "url": "https://www.vividseats.com/maine-black-bears-mens-basketball-tickets-memorial-gymnasium---university-of-maine-1-18-2027--sports-ncaa-basketball/production/7593910?wsUser=717",
+    "low": 32.0,
+    "since": "2026-12-06T18:39:07Z"
+   },
    "venue": "Skip Chappelle Court in Memorial Gymnasium",
    "venue_city": "Orono",
    "venue_state": "ME",
@@ -8968,6 +8948,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-06T17:49:37+00:00"
+ ]
 }
