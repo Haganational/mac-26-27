@@ -205,7 +205,7 @@
 
   {% if edition_editor %}{% set ed = edition_editor %}
   <aside class="ed-card" aria-label="{{ LG }} editor">
-    {% if ed.photo %}<a href="{{ site_up }}masthead.html#{{ ed.slug }}" class="ed-pic"><img src="{{ site_up }}{{ ed.photo }}" alt="{{ ed.name }}" width="84" height="105"{% if ed.photo_fx %} class="specs" data-fx="{{ ed.photo_fx }}"{% endif %}></a>{% endif %}
+    {% if ed.photo %}<a href="{{ site_up }}masthead.html#{{ ed.slug }}" class="ed-pic"><img src="{{ site_up }}{{ ed.photo }}" alt="{{ ed.name }}" width="84" height="105"{% if ed.photo_fx == "glasses" %} class="specs" data-fx="{{ ed.photo_fx }}"{% endif %}></a>{% endif %}
     <div class="ed-txt">
       <span class="ed-role">{{ ed.role }}</span>
       <a class="ed-name" href="{{ site_up }}masthead.html#{{ ed.slug }}">{{ ed.name }}</a>

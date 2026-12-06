@@ -186,7 +186,7 @@
 
 {#- A byline: masthead staff get their face (glasses_fx = color-cycling specs) and a masthead link. -#}
 {% macro byline(n, root="") -%}
-{% set bl = bylines.get(n.author) %}<div class="byline{{ ' by-face' if bl and bl.photo }}">{% if bl and bl.photo %}<img src="{{ root }}{{ site_up }}{{ bl.photo }}" alt="" width="28" height="28" loading="lazy"{% if bl.photo_fx %} class="specs" data-fx="{{ bl.photo_fx }}"{% endif %}>{% endif %}<span>By {% if bl %}<a href="{{ root }}{{ site_up }}masthead.html#{{ bl.slug }}">{{ n.author }}</a>{% if bl.title %}<span class="by-title">, {{ bl.title }}</span>{% endif %}{% else %}{{ n.author }}{% endif %}</span></div>
+{% set bl = bylines.get(n.author) %}<div class="byline{{ ' by-face' if bl and bl.photo }}">{% if bl and bl.photo %}<img src="{{ root }}{{ site_up }}{{ bl.photo }}" alt="" width="28" height="28" loading="lazy"{% if bl.photo_fx == "glasses" %} class="specs" data-fx="{{ bl.photo_fx }}"{% endif %}>{% endif %}<span>By {% if bl %}<a href="{{ root }}{{ site_up }}masthead.html#{{ bl.slug }}">{{ n.author }}</a>{% if bl.title %}<span class="by-title">, {{ bl.title }}</span>{% endif %}{% else %}{{ n.author }}{% endif %}</span></div>
 {%- endmacro %}
 
 {% macro dispatches(items, root="", game_links={}, player_links={}) -%}
