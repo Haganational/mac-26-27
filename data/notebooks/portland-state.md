@@ -1,6 +1,6 @@
 # Juniper Tran, The Portland Ledger
 
-_Portland State (Big Sky). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-05._
+_Portland State (Big Sky). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-06._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Juniper Tran rode the streetcar to every Vikings home game as a student and neve
 
 ## Barometer
 
-**65 of 100, buoyant.** Record 6-4 (1-0 in conference), streak W3, last five WLWWW.
+**71 of 100, buoyant.** Record 7-4 (2-0 in conference), streak W4, last five LWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Juniper editorializes: 69% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Juniper editorializes: 73% of stories right now.
 
 ## School and town
 
@@ -101,3 +101,4 @@ Juniper Tran rode the streetcar to every Vikings home game as a student and neve
 - 2026-12-04: W 86-71 vs Eastern Washington. Barometer 65 (buoyant). <!-- g:401913416 -->
 - 2026-12-04: Social recap posted (W 86-71 vs Eastern Washington): https://hardwoodbricks.com/bigsky/games/401913416.html <!-- post:401913416:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/bigsky/games/401913422.html <!-- post:401913422:preview -->
+- 2026-12-05: W 78-71 vs Idaho. Barometer 71 (buoyant). <!-- g:401913422 -->

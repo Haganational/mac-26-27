@@ -1,6 +1,6 @@
 # Marisol Vega, The Tamiami Register
 
-_FIU (CUSA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-05._
+_FIU (CUSA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-06._
 
 ## Who they are
 
@@ -68,7 +68,7 @@ Marisol Vega kept the books at her aunt's Cuban cafeteria in Westchester and wor
 ## What we've made about them
 
 - Film: *The Badge on Campus (Part II)* (https://youtu.be/P5lvhlSbBcw). Our film on FIU campus police joining ICE's 287(g) program and the students who pushed back. Part two of two.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -95,3 +95,4 @@ Marisol Vega kept the books at her aunt's Cuban cafeteria in Westchester and wor
 - 2026-12-03: Social recap posted (L 83-97 vs Florida Atlantic Owls): https://hardwoodbricks.com/american/games/401923264.html <!-- post:401923264:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/asun/games/401920881.html <!-- post:401920881:preview -->
 - 2026-12-05: W 79-77 at Jacksonville Dolphins. Barometer 54 (steady). <!-- g:401920881 -->
+- 2026-12-06: Social recap posted (W 79-77 vs Jacksonville Dolphins): https://hardwoodbricks.com/asun/games/401920881.html <!-- post:401920881:recap -->

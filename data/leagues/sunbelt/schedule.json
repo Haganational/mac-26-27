@@ -5766,7 +5766,7 @@
     "key": "troy",
     "name": "Troy Trojans",
     "abbr": "TROY",
-    "score": 32,
+    "score": 57,
     "winner": null
    },
    "away": {
@@ -5774,13 +5774,13 @@
     "key": null,
     "name": "UAB Blazers",
     "abbr": "UAB",
-    "score": 43,
+    "score": 67,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "5:41 - 2nd"
   },
   {
    "game_id": "401920861",
@@ -5811,7 +5811,7 @@
     "key": "marshall",
     "name": "Marshall Thundering Herd",
     "abbr": "MRSH",
-    "score": null,
+    "score": 15,
     "winner": null
    },
    "away": {
@@ -5819,13 +5819,13 @@
     "key": null,
     "name": "Bethune-Cookman Wildcats",
     "abbr": "BCU",
-    "score": null,
+    "score": 14,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "10:26 - 1st"
   },
   {
    "game_id": "401929193",
@@ -12877,5 +12877,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T23:34:45+00:00"
+ "live_at": "2026-12-06T00:23:47+00:00"
 }

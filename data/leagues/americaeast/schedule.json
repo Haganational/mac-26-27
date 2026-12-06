@@ -4114,7 +4114,7 @@
     "key": "ualbany",
     "name": "UAlbany Great Danes",
     "abbr": "UALB",
-    "score": null,
+    "score": 23,
     "winner": null
    },
    "away": {
@@ -4122,13 +4122,13 @@
     "key": null,
     "name": "Army Black Knights",
     "abbr": "ARMY",
-    "score": null,
+    "score": 27,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "2:21 - 1st"
   },
   {
    "game_id": "401909557",
@@ -4159,7 +4159,7 @@
     "key": null,
     "name": "Boston College Eagles",
     "abbr": "BC",
-    "score": null,
+    "score": 26,
     "winner": null
    },
    "away": {
@@ -4167,13 +4167,13 @@
     "key": "umass-lowell",
     "name": "UMass Lowell River Hawks",
     "abbr": "UML",
-    "score": null,
+    "score": 16,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "4:50 - 1st"
   },
   {
    "game_id": "401906776",
@@ -8969,5 +8969,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T23:51:11+00:00"
+ "live_at": "2026-12-06T00:40:10+00:00"
 }

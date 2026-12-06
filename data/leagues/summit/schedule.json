@@ -3820,7 +3820,7 @@
     "key": null,
     "name": "Duquesne Dukes",
     "abbr": "DUQ",
-    "score": null,
+    "score": 27,
     "winner": null
    },
    "away": {
@@ -3828,13 +3828,13 @@
     "key": "kansas-city",
     "name": "Kansas City Roos",
     "abbr": "KC",
-    "score": null,
+    "score": 22,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "2:27 - 1st"
   },
   {
    "game_id": "401921067",
@@ -3865,7 +3865,7 @@
     "key": null,
     "name": "San Francisco Dons",
     "abbr": "SF",
-    "score": null,
+    "score": 18,
     "winner": null
    },
    "away": {
@@ -3873,13 +3873,13 @@
     "key": "south-dakota",
     "name": "South Dakota Coyotes",
     "abbr": "SDAK",
-    "score": null,
+    "score": 15,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:34 - 1st"
   },
   {
    "game_id": "401917970",
@@ -3910,7 +3910,7 @@
     "key": null,
     "name": "Abilene Christian Wildcats",
     "abbr": "ACU",
-    "score": null,
+    "score": 26,
     "winner": null
    },
    "away": {
@@ -3918,13 +3918,13 @@
     "key": "south-dakota-state",
     "name": "South Dakota State Jackrabbits",
     "abbr": "SDST",
-    "score": null,
+    "score": 28,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:49 - 1st"
   },
   {
    "game_id": "401929364",
@@ -8106,5 +8106,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T23:46:07+00:00"
+ "live_at": "2026-12-06T00:35:08+00:00"
 }

@@ -3937,21 +3937,21 @@
     "key": "mcneese",
     "name": "McNeese Cowboys",
     "abbr": "MCN",
-    "score": 76,
-    "winner": null
+    "score": 92,
+    "winner": true
    },
    "away": {
     "espn_id": "2277",
     "key": "houston-christian",
     "name": "Houston Christian Huskies",
     "abbr": "HCU",
-    "score": 61,
-    "winner": null
+    "score": 72,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "7:31 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401925051",
@@ -3982,7 +3982,7 @@
     "key": "new-orleans",
     "name": "LSU New Orleans Privateers",
     "abbr": "NOLA",
-    "score": 32,
+    "score": 55,
     "winner": null
    },
    "away": {
@@ -3990,13 +3990,13 @@
     "key": "utrgv",
     "name": "UT Rio Grande Valley Vaqueros",
     "abbr": "RGV",
-    "score": 36,
+    "score": 62,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "1:47 - 1st"
+   "detail": "8:58 - 2nd"
   },
   {
    "game_id": "401925015",
@@ -4027,7 +4027,7 @@
     "key": "lamar",
     "name": "Lamar Cardinals",
     "abbr": "LAM",
-    "score": null,
+    "score": 13,
     "winner": null
    },
    "away": {
@@ -4035,13 +4035,13 @@
     "key": "northwestern-state",
     "name": "Northwestern State Demons",
     "abbr": "NWST",
-    "score": null,
+    "score": 20,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "8:08 - 1st"
   },
   {
    "game_id": "401920985",
@@ -10520,5 +10520,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T23:44:38+00:00"
+ "live_at": "2026-12-06T00:33:37+00:00"
 }

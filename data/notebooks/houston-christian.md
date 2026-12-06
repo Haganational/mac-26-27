@@ -1,6 +1,6 @@
 # Grace Okafor, The Sharpstown Ledger
 
-_Houston Christian (Southland). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-05._
+_Houston Christian (Southland). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-06._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Grace Okafor spent twelve years as an air-traffic controller at Hobby Airport, w
 
 ## Barometer
 
-**75 of 100, buoyant.** Record 7-1 (0-0 in conference), streak W3, last five WLWWW.
+**60 of 100, steady.** Record 7-2 (0-1 in conference), streak L1, last five LWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Grace editorializes: 76% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Grace editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -90,3 +90,4 @@ Grace Okafor spent twelve years as an air-traffic controller at Hobby Airport, w
 - 2026-12-03: W 68-63 at Louisiana Ragin' Cajuns. Barometer 75 (buoyant). <!-- g:401924955 -->
 - 2026-12-03: Social recap posted (W 68-63 vs Louisiana Ragin' Cajuns): https://hardwoodbricks.com/sunbelt/games/401924955.html <!-- post:401924955:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/southland/games/401924956.html <!-- post:401924956:preview -->
+- 2026-12-05: L 72-92 at McNeese. Barometer 60 (steady). <!-- g:401924956 -->

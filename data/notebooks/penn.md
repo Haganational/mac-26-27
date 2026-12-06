@@ -1,6 +1,6 @@
 # Benjamin Quill, The University City Spectator
 
-_Penn (Ivy). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-05._
+_Penn (Ivy). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-06._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Benjamin Quill spent years as a historical reenactor and tour guide in Old City,
 
 ## Barometer
 
-**66 of 100, buoyant.** Record 6-4 (0-0 in conference), streak W2, last five WWLWW.
+**72 of 100, buoyant.** Record 7-4 (0-0 in conference), streak W3, last five WLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Benjamin editorializes: 70% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Benjamin editorializes: 74% of stories right now.
 
 ## School and town
 
@@ -99,3 +99,4 @@ Benjamin Quill spent years as a historical reenactor and tour guide in Old City,
 - 2026-12-02: W 107-67 vs Kutztown Golden Bears. Barometer 66 (buoyant). <!-- g:401921187 -->
 - 2026-12-02: Social recap posted (W 107-67 vs Kutztown Golden Bears): https://hardwoodbricks.com/ivy/games/401921187.html <!-- post:401921187:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/american/games/401929279.html <!-- post:401929279:preview -->
+- 2026-12-05: W 94-88 vs (neutral) Temple Owls. Barometer 72 (buoyant). <!-- g:401929279 -->

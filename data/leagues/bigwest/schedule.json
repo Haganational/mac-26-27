@@ -3570,7 +3570,7 @@
     "key": "csu-bakersfield",
     "name": "Cal State Bakersfield Roadrunners",
     "abbr": "CSUB",
-    "score": 32,
+    "score": 72,
     "winner": null
    },
    "away": {
@@ -3578,13 +3578,13 @@
     "key": "csun",
     "name": "Cal State Northridge Matadors",
     "abbr": "CSUN",
-    "score": 43,
+    "score": 73,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "4:30 - 2nd"
   },
   {
    "game_id": "401917381",
@@ -3615,7 +3615,7 @@
     "key": "cal-state-fullerton",
     "name": "Cal State Fullerton Titans",
     "abbr": "CSUF",
-    "score": null,
+    "score": 9,
     "winner": null
    },
    "away": {
@@ -3623,13 +3623,13 @@
     "key": "long-beach-state",
     "name": "Long Beach State Beach",
     "abbr": "LBSU",
-    "score": null,
+    "score": 13,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "14:26 - 1st"
   },
   {
    "game_id": "401917383",
@@ -10558,5 +10558,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T23:24:47+00:00"
+ "live_at": "2026-12-06T00:13:41+00:00"
 }

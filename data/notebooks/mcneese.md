@@ -1,6 +1,6 @@
 # Jean-Luc Fontenot, The Lake Charles Clarion
 
-_McNeese (Southland). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-05._
+_McNeese (Southland). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-06._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Jean-Luc Fontenot has measured every season of his life in crawfish boils. He ra
 
 ## Barometer
 
-**62 of 100, steady.** Record 4-2 (0-0 in conference), streak W2, last five LWLWW.
+**71 of 100, buoyant.** Record 5-2 (1-0 in conference), streak W3, last five WLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Jean-Luc editorializes: 68% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Jean-Luc editorializes: 73% of stories right now.
 
 ## School and town
 
@@ -85,3 +85,4 @@ Jean-Luc Fontenot has measured every season of his life in crawfish boils. He ra
 - 2026-12-01: W 86-64 vs Champion Christian Tigers. Barometer 62 (steady). <!-- g:401929596 -->
 - 2026-12-01: Social recap posted (W 86-64 vs Champion Christian Tigers): https://hardwoodbricks.com/southland/games/401929596.html <!-- post:401929596:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/southland/games/401924956.html <!-- post:401924956:preview -->
+- 2026-12-05: W 92-72 vs Houston Christian. Barometer 71 (buoyant). <!-- g:401924956 -->

@@ -1,6 +1,6 @@
 # Josie Carver, The Moscow Courant
 
-_Idaho (Big Sky). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-05._
+_Idaho (Big Sky). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-06._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Josie Carver grew up in Moscow, worked summers on Forest Service trail crews and
 
 ## Barometer
 
-**45 of 100, steady.** Record 4-5 (0-1 in conference), streak L2, last five LWWLL.
+**37 of 100, testy.** Record 4-6 (0-2 in conference), streak L3, last five WWLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Josie editorializes: 63% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Josie editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -98,3 +98,4 @@ Josie Carver grew up in Moscow, worked summers on Forest Service trail crews and
 - 2026-12-04: L 74-76 at Northern Colorado. Barometer 45 (steady). <!-- g:401913417 -->
 - 2026-12-04: Social recap posted (L 74-76 vs Northern Colorado): https://hardwoodbricks.com/bigsky/games/401913417.html <!-- post:401913417:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/bigsky/games/401913422.html <!-- post:401913422:preview -->
+- 2026-12-05: L 71-78 at Portland State. Barometer 37 (testy). <!-- g:401913422 -->

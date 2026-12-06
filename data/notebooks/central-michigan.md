@@ -1,6 +1,6 @@
 # Trevor Holloway, The Mount Pleasant Sentinel
 
-_Central Michigan (MAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-05._
+_Central Michigan (MAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-06._
 
 ## Who they are
 
@@ -68,7 +68,7 @@ Trevor Holloway grew up in Midland, walked on at Central Michigan, and spent fou
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -92,3 +92,4 @@ Trevor Holloway grew up in Midland, walked on at Central Michigan, and spent fou
 - 2026-12-03: Social recap posted (L 83-93 vs Miami (OH)): https://hardwoodbricks.com/games/401911034.html <!-- post:401911034:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/games/401911043.html <!-- post:401911043:preview -->
 - 2026-12-05: L 77-91 vs Ohio. Barometer 23 (despondent). <!-- g:401911043 -->
+- 2026-12-06: Social recap posted (L 77-91 vs Ohio): https://hardwoodbricks.com/games/401911043.html <!-- post:401911043:recap -->

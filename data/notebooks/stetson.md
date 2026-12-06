@@ -1,6 +1,6 @@
 # Frankie Castellano, The DeLand Spectator
 
-_Stetson (ASUN). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-05._
+_Stetson (ASUN). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-06._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Frankie Castellano grew up in Sanford, Florida, the son of a citrus grower and a
 
 ## Barometer
 
-**52 of 100, steady.** Record 3-6 (0-0 in conference), streak W2, last five WLLWW.
+**44 of 100, testy.** Record 3-7 (0-0 in conference), streak L1, last five LLWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Frankie editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Frankie editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -93,3 +93,4 @@ Frankie Castellano grew up in Sanford, Florida, the son of a citrus grower and a
 - 2026-12-03: W 105-53 vs Trinity College of Jacksonville Eagles. Barometer 52 (steady). <!-- g:401922242 -->
 - 2026-12-03: Social recap posted (W 105-53 vs Trinity College of Jacksonville Eagles): https://hardwoodbricks.com/asun/games/401922242.html <!-- post:401922242:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/asun/games/401921724.html <!-- post:401921724:preview -->
+- 2026-12-05: L 61-102 at Miami Hurricanes. Barometer 44 (testy). <!-- g:401921724 -->

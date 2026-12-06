@@ -1,6 +1,6 @@
 # Royce Bynum, The Rock Hill Courant
 
-_Winthrop (Big South). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-05._
+_Winthrop (Big South). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-06._
 
 ## Who they are
 
@@ -94,3 +94,4 @@ Royce Bynum edits The Rock Hill Courant and treats every Winthrop game like Sund
 - 2026-12-03: Social recap posted (W 81-80 vs South Carolina State Bulldogs): https://hardwoodbricks.com/bigsouth/games/401925711.html <!-- post:401925711:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401925712.html <!-- post:401925712:preview -->
 - 2026-12-05: L 80-88 at Coastal Carolina Chanticleers. Barometer 40 (testy). <!-- g:401925712 -->
+- 2026-12-06: Social recap posted (L 80-88 vs Coastal Carolina Chanticleers): https://hardwoodbricks.com/sunbelt/games/401925712.html <!-- post:401925712:recap -->

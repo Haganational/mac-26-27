@@ -1,6 +1,6 @@
 # Carlos Varga, The San Diego Pilot
 
-_San Diego St (Pac-12). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-05._
+_San Diego St (Pac-12). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-06._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Carlos Varga grew up in Chula Vista and spent twenty-five years as an interpreti
 
 ## Barometer
 
-**57 of 100, steady.** Record 6-2 (0-0 in conference), streak L1, last five WWLWL.
+**64 of 100, steady.** Record 7-2 (0-0 in conference), streak W1, last five WLWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Carlos editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Carlos editorializes: 69% of stories right now.
 
 ## School and town
 
@@ -93,3 +93,4 @@ Carlos Varga grew up in Chula Vista and spent twenty-five years as an interpreti
 - 2026-11-28: L 75-78 vs (neutral) Texas Tech Red Raiders. Barometer 57 (steady). <!-- g:401920535 -->
 - 2026-11-28: Social recap posted (L 75-78 vs Texas Tech Red Raiders): https://hardwoodbricks.com/pac12/games/401920535.html <!-- post:401920535:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/mw/games/401924914.html <!-- post:401924914:preview -->
+- 2026-12-05: W 87-62 vs UNLV Rebels. Barometer 64 (steady). <!-- g:401924914 -->

@@ -3438,21 +3438,21 @@
     "key": "penn",
     "name": "Pennsylvania Quakers",
     "abbr": "PENN",
-    "score": 73,
-    "winner": null
+    "score": 94,
+    "winner": true
    },
    "away": {
     "espn_id": "218",
     "key": null,
     "name": "Temple Owls",
     "abbr": "TEM",
-    "score": 80,
-    "winner": null
+    "score": 88,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "7:07 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920749",
@@ -7389,5 +7389,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T23:36:58+00:00"
+ "live_at": "2026-12-06T00:25:59+00:00"
 }

@@ -4256,7 +4256,7 @@
     "key": "florida-am",
     "name": "Florida A&M Rattlers",
     "abbr": "FAMU",
-    "score": 29,
+    "score": 47,
     "winner": null
    },
    "away": {
@@ -4264,13 +4264,13 @@
     "key": null,
     "name": "Tennessee State Tigers",
     "abbr": "TNST",
-    "score": 48,
+    "score": 82,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "3:57 - 2nd"
   },
   {
    "game_id": "401920861",
@@ -4301,7 +4301,7 @@
     "key": null,
     "name": "Marshall Thundering Herd",
     "abbr": "MRSH",
-    "score": null,
+    "score": 39,
     "winner": null
    },
    "away": {
@@ -4309,13 +4309,13 @@
     "key": "bethune-cookman",
     "name": "Bethune-Cookman Wildcats",
     "abbr": "BCU",
-    "score": null,
+    "score": 33,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "1:29 - 1st"
   },
   {
    "game_id": "401925833",
@@ -10937,5 +10937,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T23:56:40+00:00"
+ "live_at": "2026-12-06T00:45:41+00:00"
 }

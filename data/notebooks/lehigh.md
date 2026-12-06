@@ -1,6 +1,6 @@
 # Carl Brenner, The Bethlehem Mercury
 
-_Lehigh (Patriot). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-05._
+_Lehigh (Patriot). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-06._
 
 ## Who they are
 
@@ -65,7 +65,7 @@ Carl Brenner edits The Bethlehem Mercury and compares every Mountain Hawks team 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -95,3 +95,4 @@ Carl Brenner edits The Bethlehem Mercury and compares every Mountain Hawks team 
 - 2026-12-03: Social recap posted (W 128-51 vs Penn State Scranton Nittany Lions): https://hardwoodbricks.com/patriot/games/401926758.html <!-- post:401926758:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/caa/games/401926759.html <!-- post:401926759:preview -->
 - 2026-12-05: W 74-71 vs Monmouth Hawks. Barometer 57 (steady). <!-- g:401926759 -->
+- 2026-12-06: Social recap posted (W 74-71 vs Monmouth Hawks): https://hardwoodbricks.com/caa/games/401926759.html <!-- post:401926759:recap -->

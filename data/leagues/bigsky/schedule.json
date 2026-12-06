@@ -3881,8 +3881,8 @@
     "key": "portland-state",
     "name": "Portland State Vikings",
     "abbr": "PRST",
-    "score": 76,
-    "winner": null
+    "score": 78,
+    "winner": true
    },
    "away": {
     "espn_id": "70",
@@ -3890,12 +3890,12 @@
     "name": "Idaho Vandals",
     "abbr": "IDHO",
     "score": 71,
-    "winner": null
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "1:22 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401922033",
@@ -3926,7 +3926,7 @@
     "key": null,
     "name": "Utah State Aggies",
     "abbr": "USU",
-    "score": 12,
+    "score": 47,
     "winner": null
    },
    "away": {
@@ -3934,13 +3934,13 @@
     "key": "montana",
     "name": "Montana Grizzlies",
     "abbr": "MONT",
-    "score": 3,
+    "score": 21,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "15:35 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401913424",
@@ -10035,5 +10035,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T23:43:10+00:00"
+ "live_at": "2026-12-06T00:32:09+00:00"
 }

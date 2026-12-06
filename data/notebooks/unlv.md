@@ -1,6 +1,6 @@
 # Vanessa Cruz, The Las Vegas Ledger
 
-_UNLV (Mountain West). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-05._
+_UNLV (Mountain West). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-06._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Vanessa Cruz grew up in North Las Vegas, the daughter of a showroom stagehand, a
 
 ## Barometer
 
-**66 of 100, buoyant.** Record 6-3 (0-0 in conference), streak W3, last five LLWWW.
+**53 of 100, steady.** Record 6-4 (0-0 in conference), streak L1, last five LWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Vanessa editorializes: 70% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Vanessa editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -97,3 +97,4 @@ Vanessa Cruz grew up in North Las Vegas, the daughter of a showroom stagehand, a
 - 2026-12-03: W 75-58 at San Francisco Dons. Barometer 66 (buoyant). <!-- g:401921066 -->
 - 2026-12-03: Social recap posted (W 75-58 vs San Francisco Dons): https://hardwoodbricks.com/mw/games/401921066.html <!-- post:401921066:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/mw/games/401924914.html <!-- post:401924914:preview -->
+- 2026-12-05: L 62-87 at San Diego State Aztecs. Barometer 53 (steady). <!-- g:401924914 -->

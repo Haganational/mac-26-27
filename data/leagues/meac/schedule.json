@@ -3290,7 +3290,7 @@
     "key": "south-carolina-state",
     "name": "South Carolina State Bulldogs",
     "abbr": "SCST",
-    "score": null,
+    "score": 19,
     "winner": null
    },
    "away": {
@@ -3298,13 +3298,13 @@
     "key": null,
     "name": "Charleston Southern Buccaneers",
     "abbr": "CHSO",
-    "score": null,
+    "score": 15,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "4:10 - 1st"
   },
   {
    "game_id": "401929290",
@@ -7610,5 +7610,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T21:39:44+00:00"
+ "live_at": "2026-12-06T00:44:27+00:00"
 }

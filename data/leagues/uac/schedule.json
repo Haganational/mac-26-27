@@ -3388,7 +3388,7 @@
     "key": "austin-peay",
     "name": "Austin Peay Governors",
     "abbr": "APSU",
-    "score": 32,
+    "score": 63,
     "winner": null
    },
    "away": {
@@ -3396,13 +3396,13 @@
     "key": null,
     "name": "Kennesaw State Owls",
     "abbr": "KENN",
-    "score": 41,
+    "score": 72,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "3:40 - 2nd"
   },
   {
    "game_id": "401917970",
@@ -3433,7 +3433,7 @@
     "key": "abilene-christian",
     "name": "Abilene Christian Wildcats",
     "abbr": "ACU",
-    "score": null,
+    "score": 26,
     "winner": null
    },
    "away": {
@@ -3441,13 +3441,13 @@
     "key": null,
     "name": "South Dakota State Jackrabbits",
     "abbr": "SDST",
-    "score": null,
+    "score": 29,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:37 - 1st"
   },
   {
    "game_id": "401925823",
@@ -9141,5 +9141,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-05T23:47:23+00:00"
+ "live_at": "2026-12-06T00:36:23+00:00"
 }

@@ -1,6 +1,6 @@
 # Dana Kessler, The Binghamton Clarion
 
-_Binghamton (America East). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-05._
+_Binghamton (America East). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-06._
 
 ## Who they are
 
@@ -69,7 +69,7 @@ Dana Kessler dispatched school buses in the Southern Tier for most of her career
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -97,3 +97,4 @@ Dana Kessler dispatched school buses in the Southern Tier for most of her career
 - 2026-12-04: Social recap posted (W 60-59 vs Le Moyne Dolphins): https://hardwoodbricks.com/americaeast/games/401911281.html <!-- post:401911281:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/americaeast/games/401911282.html <!-- post:401911282:preview -->
 - 2026-12-05: W 81-76 vs Alfred State Pioneers. Barometer 61 (steady). <!-- g:401911282 -->
+- 2026-12-06: Social recap posted (W 81-76 vs Alfred State Pioneers): https://hardwoodbricks.com/americaeast/games/401911282.html <!-- post:401911282:recap -->
