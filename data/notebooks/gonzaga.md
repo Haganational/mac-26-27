@@ -27,9 +27,9 @@ Stan Crosswell taught high school biology in Spokane for twenty years and guided
 
 ## Barometer
 
-**66 of 100, buoyant.** Record 6-2 (0-0 in conference), streak W1, last five WWWLW.
+**56 of 100, steady.** Record 6-3 (0-0 in conference), streak L1, last five WWLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Stan editorializes: 70% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Stan editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Stan Crosswell taught high school biology in Spokane for twenty years and guided
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -94,3 +94,5 @@ Stan Crosswell taught high school biology in Spokane for twenty years and guided
 - 2026-12-03: W 113-70 vs Eastern Oregon Mountaineers. Barometer 66 (buoyant). <!-- g:401929187 -->
 - 2026-12-03: Social recap posted (W 113-70 vs Eastern Oregon Mountaineers): https://hardwoodbricks.com/pac12/games/401929187.html <!-- post:401929187:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/pac12/games/401926138.html <!-- post:401926138:preview -->
+- 2026-12-06: L 81-89 vs (neutral) UCLA Bruins. Barometer 56 (steady). <!-- g:401926138 -->
+- 2026-12-06: Social recap posted (L 81-89 vs UCLA Bruins): https://hardwoodbricks.com/pac12/games/401926138.html <!-- post:401926138:recap -->
