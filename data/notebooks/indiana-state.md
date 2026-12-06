@@ -27,9 +27,9 @@ Boone Callahan sang lounge standards at a supper club on Wabash Avenue for ten y
 
 ## Barometer
 
-**65 of 100, buoyant.** Record 5-4 (0-0 in conference), streak W3, last five LLWWW.
+**54 of 100, steady.** Record 5-5 (0-0 in conference), streak L1, last five LWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Boone editorializes: 69% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Boone editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -95,3 +95,4 @@ Boone Callahan sang lounge standards at a supper club on Wabash Avenue for ten y
 - 2026-12-03: W 69-55 vs SIU Edwardsville Cougars. Barometer 65 (buoyant). <!-- g:401926146 -->
 - 2026-12-03: Social recap posted (W 69-55 vs SIU Edwardsville Cougars): https://hardwoodbricks.com/mvc/games/401926146.html <!-- post:401926146:recap -->
 - 2026-12-05: Social preview posted: https://hardwoodbricks.com/mvc/games/401923396.html <!-- post:401923396:preview -->
+- 2026-12-06: L 64-65 vs Southern Indiana Screaming Eagles. Barometer 54 (steady). <!-- g:401923396 -->

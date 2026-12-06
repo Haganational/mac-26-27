@@ -5027,21 +5027,21 @@
     "key": "charlotte",
     "name": "Charlotte 49ers",
     "abbr": "CLT",
-    "score": 40,
-    "winner": null
+    "score": 89,
+    "winner": true
    },
    "away": {
     "espn_id": "2453",
     "key": null,
     "name": "North Alabama Lions",
     "abbr": "UNA",
-    "score": 38,
-    "winner": null
+    "score": 78,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401919009",
@@ -5072,21 +5072,21 @@
     "key": "tulane",
     "name": "Tulane Green Wave",
     "abbr": "TULN",
-    "score": 36,
-    "winner": null
+    "score": 73,
+    "winner": false
    },
    "away": {
     "espn_id": "309",
     "key": null,
     "name": "Louisiana Ragin' Cajuns",
     "abbr": "UL",
-    "score": 44,
-    "winner": null
+    "score": 78,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "18:04 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401925833",
@@ -5117,7 +5117,7 @@
     "key": "north-texas",
     "name": "North Texas Mean Green",
     "abbr": "UNT",
-    "score": null,
+    "score": 31,
     "winner": null
    },
    "away": {
@@ -5125,13 +5125,13 @@
     "key": null,
     "name": "Mississippi Valley State Delta Devils",
     "abbr": "MVSU",
-    "score": null,
+    "score": 19,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:51 - 1st"
   },
   {
    "game_id": "401925868",
@@ -12490,5 +12490,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-06T20:14:04+00:00"
+ "live_at": "2026-12-06T21:36:43+00:00"
 }

@@ -27,9 +27,9 @@ Jamal Pierce edits The Annapolis Ledger and reads a basketball game the way a sa
 
 ## Barometer
 
-**46 of 100, steady.** Record 6-5 (0-0 in conference), streak L1, last five LWLWL.
+**39 of 100, testy.** Record 6-6 (0-0 in conference), streak L2, last five WLWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Jamal editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Jamal editorializes: 67% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Jamal Pierce edits The Annapolis Ledger and reads a basketball game the way a sa
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -96,3 +96,5 @@ Jamal Pierce edits The Annapolis Ledger and reads a basketball game the way a sa
 - 2026-12-03: L 58-74 at NJIT Highlanders. Barometer 46 (steady). <!-- g:401920870 -->
 - 2026-12-03: Social recap posted (L 58-74 vs NJIT Highlanders): https://hardwoodbricks.com/americaeast/games/401920870.html <!-- post:401920870:recap -->
 - 2026-12-05: Social preview posted: https://hardwoodbricks.com/mw/games/401911340.html <!-- post:401911340:preview -->
+- 2026-12-06: L 74-88 at Air Force Falcons. Barometer 39 (testy). <!-- g:401911340 -->
+- 2026-12-06: Social recap posted (L 74-88 vs Air Force Falcons): https://hardwoodbricks.com/mw/games/401911340.html <!-- post:401911340:recap -->

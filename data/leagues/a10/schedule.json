@@ -5521,21 +5521,21 @@
     "key": null,
     "name": "Charleston Cougars",
     "abbr": "COFC",
-    "score": 45,
-    "winner": null
+    "score": 79,
+    "winner": false
    },
    "away": {
     "espn_id": "2166",
     "key": "davidson",
     "name": "Davidson Wildcats",
     "abbr": "DAV",
-    "score": 51,
-    "winner": null
+    "score": 98,
+    "winner": true
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911257",
@@ -5566,21 +5566,21 @@
     "key": "saint-louis",
     "name": "Saint Louis Billikens",
     "abbr": "SLU",
-    "score": 48,
-    "winner": null
+    "score": 98,
+    "winner": true
    },
    "away": {
     "espn_id": "2546",
     "key": null,
     "name": "Southeast Missouri State Redhawks",
     "abbr": "SEMO",
-    "score": 41,
-    "winner": null
+    "score": 73,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911205",
@@ -13222,5 +13222,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-06T20:00:37+00:00"
+ "live_at": "2026-12-06T21:29:57+00:00"
 }

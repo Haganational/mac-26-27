@@ -27,9 +27,9 @@ Col. Hank Sterling spent thirty years in uniform, most of them fixing schedules 
 
 ## Barometer
 
-**49 of 100, steady.** Record 5-4 (0-0 in conference), streak L1, last five LLWWL.
+**56 of 100, steady.** Record 6-4 (0-0 in conference), streak W1, last five LWWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Col. editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Col. editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Col. Hank Sterling spent thirty years in uniform, most of them fixing schedules 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -96,3 +96,5 @@ Col. Hank Sterling spent thirty years in uniform, most of them fixing schedules 
 - 2026-12-02: L 75-87 vs Denver Pioneers. Barometer 49 (steady). <!-- g:401911339 -->
 - 2026-12-02: Social recap posted (L 75-87 vs Denver Pioneers): https://hardwoodbricks.com/mw/games/401911339.html <!-- post:401911339:recap -->
 - 2026-12-05: Social preview posted: https://hardwoodbricks.com/mw/games/401911340.html <!-- post:401911340:preview -->
+- 2026-12-06: W 88-74 vs Navy Midshipmen. Barometer 56 (steady). <!-- g:401911340 -->
+- 2026-12-06: Social recap posted (W 88-74 vs Navy Midshipmen): https://hardwoodbricks.com/mw/games/401911340.html <!-- post:401911340:recap -->

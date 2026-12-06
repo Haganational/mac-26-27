@@ -27,9 +27,9 @@ Callie Mae Hester grew up in Muscle Shoals, worked twenty years as a recording-s
 
 ## Barometer
 
-**52 of 100, steady.** Record 5-3 (0-0 in conference), streak L1, last five LWWWL.
+**45 of 100, steady.** Record 5-4 (0-0 in conference), streak L2, last five WWWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Callie editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Callie editorializes: 63% of stories right now.
 
 ## School and town
 
@@ -90,3 +90,4 @@ Callie Mae Hester grew up in Muscle Shoals, worked twenty years as a recording-s
 - 2026-12-02: L 75-102 at DePaul Blue Demons. Barometer 52 (steady). <!-- g:401909507 -->
 - 2026-12-02: Social recap posted (L 75-102 vs DePaul Blue Demons): https://hardwoodbricks.com/uac/games/401909507.html <!-- post:401909507:recap -->
 - 2026-12-05: Social preview posted: https://hardwoodbricks.com/american/games/401925823.html <!-- post:401925823:preview -->
+- 2026-12-06: L 78-89 at Charlotte 49ers. Barometer 45 (steady). <!-- g:401925823 -->

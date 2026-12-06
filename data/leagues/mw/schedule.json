@@ -3801,21 +3801,21 @@
     "key": "air-force",
     "name": "Air Force Falcons",
     "abbr": "AF",
-    "score": 31,
-    "winner": null
+    "score": 88,
+    "winner": true
    },
    "away": {
     "espn_id": "2426",
     "key": null,
     "name": "Navy Midshipmen",
     "abbr": "NAVY",
-    "score": 22,
-    "winner": null
+    "score": 74,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "7:07 - 1st"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911351",
@@ -9194,5 +9194,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-06T19:39:36+00:00"
+ "live_at": "2026-12-06T21:20:43+00:00"
 }

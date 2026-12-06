@@ -27,9 +27,9 @@ Beau Thibodeaux worked the fryer at a Magazine Street po'boy shop for fifteen ye
 
 ## Barometer
 
-**52 of 100, steady.** Record 4-5 (0-0 in conference), streak W2, last five LLLWW.
+**46 of 100, steady.** Record 4-6 (0-0 in conference), streak L1, last five LLWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Beau editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Beau editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -92,3 +92,4 @@ Beau Thibodeaux worked the fryer at a Magazine Street po'boy shop for fifteen ye
 - 2026-12-03: W 94-84 at Southern Miss Golden Eagles. Barometer 52 (steady). <!-- g:401919008 -->
 - 2026-12-03: Social recap posted (W 94-84 vs Southern Miss Golden Eagles): https://hardwoodbricks.com/american/games/401919008.html <!-- post:401919008:recap -->
 - 2026-12-05: Social preview posted: https://hardwoodbricks.com/american/games/401919009.html <!-- post:401919009:preview -->
+- 2026-12-06: L 73-78 vs Louisiana Ragin' Cajuns. Barometer 46 (steady). <!-- g:401919009 -->

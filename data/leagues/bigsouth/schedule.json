@@ -3904,7 +3904,7 @@
     "key": null,
     "name": "James Madison Dukes",
     "abbr": "JMU",
-    "score": null,
+    "score": 48,
     "winner": null
    },
    "away": {
@@ -3912,13 +3912,13 @@
     "key": "longwood",
     "name": "Longwood Lancers",
     "abbr": "LONG",
-    "score": null,
+    "score": 43,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401911384",
@@ -9009,5 +9009,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-06T20:54:13+00:00"
+ "live_at": "2026-12-06T21:54:25+00:00"
 }
