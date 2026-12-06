@@ -2,29 +2,40 @@
  "date": "2026-12-06",
  "desk": {
   "anchor": {
-   "alt": "Kevin Donahue, the UMass AI anchor",
-   "color": "#881C1C",
-   "color2": "#FFFFFF",
-   "initials": "KD",
+   "alt": "Reggie Barnes, the Little Rock AI anchor",
+   "color": "#6F263D",
+   "color2": "#A2AAAD",
+   "initials": "RB",
    "ink": "#ffffff",
-   "key": "umass",
-   "name": "Kevin Donahue",
-   "portrait": "den/anchors/umass.webp",
-   "school": "UMass",
+   "key": "little-rock",
+   "name": "Reggie Barnes",
+   "portrait": "den/anchors/little-rock.webp",
+   "school": "Little Rock",
    "tag": "AI anchor"
   },
-  "max": 247,
+  "max": 227,
   "picks": [
    {
-    "abbr": "MASS",
-    "game_id": "401909732",
+    "abbr": "UALR",
+    "game_id": "401929382",
     "kind": "homer",
-    "short": "UMass",
-    "side": "home",
-    "team_id": "113",
-    "tip": "2026-12-06T18:00Z",
+    "short": "Little Rock",
+    "side": "away",
+    "team_id": "2031",
+    "tip": "2026-12-06T20:00Z",
     "why": "Homer pick: the anchor's own school, always.",
-    "worth": 84
+    "worth": 83
+   },
+   {
+    "abbr": "WAKE",
+    "game_id": "401909732",
+    "kind": "ratings",
+    "short": "Wake Forest",
+    "side": "away",
+    "team_id": "154",
+    "tip": "2026-12-06T18:00Z",
+    "why": "Our ratings 68%, pregame win chance 84%.",
+    "worth": 17
    },
    {
     "abbr": "CAN",
@@ -46,23 +57,24 @@
     "team_id": "2115",
     "tip": "2026-12-06T20:30Z",
     "why": "Our ratings 53%, pregame win chance 38%.",
-    "worth": 63
-   },
-   {
-    "abbr": "TULN",
-    "game_id": "401919009",
-    "kind": "ratings",
-    "short": "Tulane",
-    "side": "home",
-    "team_id": "2655",
-    "tip": "2026-12-06T19:00Z",
-    "why": "Our ratings 76%, pregame win chance 65%.",
-    "worth": 35
+    "worth": 62
    }
   ],
   "rule": "Pick 1 is the anchor's own school. Picks 2 to 4 are where our ratings disagree most with the pregame win chance, on our ratings' side."
  },
  "homer": [
+  {
+   "abbr": "UVM",
+   "game_id": "401906776",
+   "key": "vermont",
+   "kind": "homer",
+   "short": "Vermont",
+   "side": "away",
+   "team_id": "261",
+   "tip": "2026-12-06T17:00Z",
+   "why": "Homer pick.",
+   "worth": 97
+  },
   {
    "abbr": "UTM",
    "game_id": "401921822",
@@ -169,7 +181,7 @@
    "team_id": "314",
    "tip": "2026-12-06T18:00Z",
    "why": "Homer pick.",
-   "worth": 34
+   "worth": 35
   },
   {
    "abbr": "MRST",
@@ -193,7 +205,7 @@
    "team_id": "282",
    "tip": "2026-12-06T18:00Z",
    "why": "Homer pick.",
-   "worth": 17
+   "worth": 16
   },
   {
    "abbr": "USI",
@@ -205,7 +217,7 @@
    "team_id": "88",
    "tip": "2026-12-06T18:00Z",
    "why": "Homer pick.",
-   "worth": 83
+   "worth": 84
   },
   {
    "abbr": "MRMK",
@@ -265,7 +277,7 @@
    "team_id": "2005",
    "tip": "2026-12-06T19:00Z",
    "why": "Homer pick.",
-   "worth": 31
+   "worth": 26
   },
   {
    "abbr": "NAVY",
@@ -277,7 +289,7 @@
    "team_id": "2426",
    "tip": "2026-12-06T19:00Z",
    "why": "Homer pick.",
-   "worth": 69
+   "worth": 74
   },
   {
    "abbr": "TULN",
@@ -289,7 +301,7 @@
    "team_id": "2655",
    "tip": "2026-12-06T19:00Z",
    "why": "Homer pick.",
-   "worth": 35
+   "worth": 36
   },
   {
    "abbr": "UL",
@@ -301,7 +313,7 @@
    "team_id": "309",
    "tip": "2026-12-06T19:00Z",
    "why": "Homer pick.",
-   "worth": 65
+   "worth": 64
   },
   {
    "abbr": "NIA",
@@ -361,7 +373,7 @@
    "team_id": "2612",
    "tip": "2026-12-06T19:00Z",
    "why": "Homer pick.",
-   "worth": 50
+   "worth": 51
   },
   {
    "abbr": "SHU",
@@ -385,7 +397,7 @@
    "team_id": "232",
    "tip": "2026-12-06T19:00Z",
    "why": "Homer pick.",
-   "worth": 53
+   "worth": 52
   },
   {
    "abbr": "DAV",
@@ -445,7 +457,7 @@
    "team_id": "2031",
    "tip": "2026-12-06T20:00Z",
    "why": "Homer pick.",
-   "worth": 82
+   "worth": 83
   },
   {
    "abbr": "CCSU",
@@ -457,7 +469,7 @@
    "team_id": "2115",
    "tip": "2026-12-06T20:30Z",
    "why": "Homer pick.",
-   "worth": 63
+   "worth": 62
   },
   {
    "abbr": "BRWN",
@@ -613,7 +625,7 @@
    "team_id": "202",
    "tip": "2026-12-07T00:00Z",
    "why": "Homer pick.",
-   "worth": 17
+   "worth": 16
   }
  ]
 }
