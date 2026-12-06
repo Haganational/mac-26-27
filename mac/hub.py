@@ -508,7 +508,7 @@ def json_ld(eds: list[dict[str, Any]], base: str = SITE_BASE, mh: dict[str, Any]
     ]}
 
 
-PRIVACY_UPDATED = "December 5, 2026"
+PRIVACY_UPDATED = "December 6, 2026"
 
 
 def morning_config() -> dict[str, Any] | None:
