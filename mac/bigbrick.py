@@ -104,8 +104,13 @@ def feature(no: int, root: Path = DIR) -> dict[str, Any] | None:
         return None
     b = json.loads(f.read_text())
     from .weekly import _inline
+    import re
+
+    def para(t: str) -> str:  # **bold**, *italic*, and [words](site-relative link) for team pages and stories
+        h = _inline(t)
+        return re.sub(r"\[([^\]]+)\]\(([a-z0-9][a-z0-9/._#-]*)\)", r'<a href="\2">\1</a>', h)
     out = {"kicker": b.get("kicker", "The feature"), "title": b.get("title", ""), "deck": b.get("deck", ""),
-           "byline": b.get("byline") or "Matthew Hagan", "paras": [_inline(x) for x in b.get("body") or []],
+           "byline": b.get("byline") or "Matthew Hagan", "paras": [para(x) for x in b.get("body") or []],
            "images": [{"src": f"static/bigbrick/{i['file']}", "caption": i.get("caption", ""), "credit": i.get("credit", "")}
                       for i in b.get("images") or [] if i.get("file")], "table": None}
     name = b.get("table")
