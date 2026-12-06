@@ -639,10 +639,12 @@ def _anthropic(system: str, user: str, model: str) -> str:
     import anthropic
 
     client = anthropic.Anthropic()
-    r = client.with_options(timeout=60.0, max_retries=1).messages.create(model=model, max_tokens=4000, system=system,
+    # Haiku 5.5 thinks before it writes; 4,000 tokens went entirely to thinking and left no story.
+    r = client.with_options(timeout=90.0, max_retries=1).messages.create(model=model, max_tokens=16000, system=system,
                                output_config={"effort": "medium"},
                                messages=[{"role": "user", "content": user}])
-    if r.stop_reason == "refusal":
+    if r.stop_reason in ("refusal", "max_tokens"):
+        print(f"report writer stopped: {r.stop_reason}")
         return ""
     return "".join(b.text for b in r.content if b.type == "text")
 
