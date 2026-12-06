@@ -68,7 +68,7 @@ Sam Prentice graduated from VMI, became a land surveyor in the Shenandoah, and n
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -95,3 +95,4 @@ Sam Prentice graduated from VMI, became a land surveyor in the Shenandoah, and n
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/socon/games/401911821.html <!-- post:401911821:preview -->
 - 2026-12-05: L 68-70 vs ETSU. Barometer 50 (steady). <!-- g:401911821 -->
 - 2026-12-05: Social recap posted (L 68-70 vs ETSU): https://hardwoodbricks.com/socon/games/401911821.html <!-- post:401911821:recap -->
+- 2026-12-06: Social preview posted: https://hardwoodbricks.com/socon/games/401926204.html <!-- post:401926204:preview -->
