@@ -649,7 +649,9 @@ def render_site() -> str:
                     news_items.append((f"games/{g['game_id']}.html", story["headline"], story["published"]))
         (SITE_DIR / "games" / f"{g['game_id']}.html").write_text(preview_tpl.render(
             d=data, g=g, teamlinks=teamlinks, fmt_spread=fmt_spread, game_notes=notes_by_game.get(g["game_id"], []),
-            story=story, ld_json=ld))
+            story=story, ld_json=ld, watch_line=schedule_view.watch_line(g, school(g["away"]["name"]), school(g["home"]["name"])),
+            event_ld=json.dumps(schedule_view.event_ld(g, school(g["away"]["name"]), school(g["home"]["name"]),
+                                                       site_chrome.SITE_URL + f"games/{g['game_id']}.html")).replace("</", "<\\/")))
         (SITE_DIR / "games" / f"{g['game_id']}-notes.html").write_text(prep_tpl.render(
             d=data, g=g, p=prep.context(g, games, standings, profiles, coach_for, (m or {}).get("opp_form") or {})))
         # The Daily Gamer (Dec 2026): the broadcaster's prep kit for the same game.

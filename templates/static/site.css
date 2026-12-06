@@ -1689,3 +1689,8 @@ section h2 a { color: inherit; }
 .wall.has-town { background-color: #c9a184; background-blend-mode: luminosity; }
 .wall-cred { position: absolute; right: 10px; bottom: 9px; z-index: 2; font: 700 10px/1 var(--cond); letter-spacing: .1em; text-transform: uppercase; color: #fff; text-shadow: 0 1px 2px rgba(0,0,0,.8); opacity: .85; }
 .pregame-k { margin: 0 0 8px; font: 800 13px/1.2 var(--cond); letter-spacing: .14em; text-transform: uppercase; color: var(--brick); }
+/* How to watch (game pages): one plain sentence for TV and streaming searches. */
+.howwatch { margin: 14px 0 22px; padding: 14px 16px; background: var(--band, rgba(0,0,0,.05)); border-left: 5px solid var(--brick); }
+.howwatch h2 { margin: 0 0 6px; font: 800 17px/1.2 var(--cond); letter-spacing: .08em; text-transform: uppercase; }
+.howwatch p { margin: 0; font: 600 17px/1.4 var(--serif); }
+.howwatch .hw-more { margin-top: 8px; font: 800 13px/1 var(--cond); letter-spacing: .12em; text-transform: uppercase; }
