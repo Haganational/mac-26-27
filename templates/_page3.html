@@ -106,7 +106,7 @@
 @media (max-width:760px){.p3-stamp{position:static;display:inline-block;transform:rotate(-2deg);margin-top:10px}.p3-f-double{padding:22px 18px 16px}}
 .p3-foot{margin:16px 0 0;padding-top:8px;border-top:1px solid var(--p3i);font:500 11.5px/1.45 var(--sans, system-ui, sans-serif);opacity:.72}
 </style>
-<section id="page-3" class="p3 p3-f-{{ p3.frame }}{% if p3.cols == 2 %} p3-c2{% endif %}">
+<article id="page-3" class="p3 p3-f-{{ p3.frame }}{% if p3.cols == 2 %} p3-c2{% endif %}">
   <div class="p3-rule"><b>Page 3</b><span>{% if p3.paper %}{{ p3.paper }}{% else %}{{ team.short }}{% endif %}</span><span>The {{ d.season }} yearbook · filed {{ p3.filed }}</span></div>
   {% if p3.stamp %}<div class="p3-stamp">{{ p3.stamp }}</div>{% endif %}
   <h2 class="p3-t">{{ p3.title }}</h2>
@@ -155,5 +155,5 @@
   {% endfor %}
   </div>
   <p class="p3-foot">Page 3 is {{ team.short }}'s page in the living yearbook{% if p3.editor %}, kept by {{ p3.editor }}{% if p3.paper %} of <i>{{ p3.paper }}</i>{% endif %}, a fictional AI anchor{% endif %}{% if p3.stringer %}, and filed overnight by {{ p3.stringer }} of the {{ LG }} desk{% endif %}. With editing and additional writing by Matthew Hagan. Every number links to where we found it. The want ads, drawings and arrows are jokes.</p>
-</section>
+</article>
 {% endif %}
