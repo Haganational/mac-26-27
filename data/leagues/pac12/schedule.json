@@ -3439,21 +3439,21 @@
     "key": "utah-state",
     "name": "Utah State Aggies",
     "abbr": "USU",
-    "score": 68,
-    "winner": null
+    "score": 97,
+    "winner": true
    },
    "away": {
     "espn_id": "149",
     "key": null,
     "name": "Montana Grizzlies",
     "abbr": "MONT",
-    "score": 30,
-    "winner": null
+    "score": 47,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "10:56 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401919035",
@@ -3484,7 +3484,7 @@
     "key": null,
     "name": "Wichita State Shockers",
     "abbr": "WICH",
-    "score": 44,
+    "score": 69,
     "winner": null
    },
    "away": {
@@ -3492,13 +3492,13 @@
     "key": "boise-state",
     "name": "Boise State Broncos",
     "abbr": "BOIS",
-    "score": 31,
+    "score": 54,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "8:29 - 2nd"
   },
   {
    "game_id": "401929193",
@@ -3529,7 +3529,7 @@
     "key": "oregon-state",
     "name": "Oregon State Beavers",
     "abbr": "ORST",
-    "score": null,
+    "score": 0,
     "winner": null
    },
    "away": {
@@ -3537,13 +3537,13 @@
     "key": null,
     "name": "Southern Miss Golden Eagles",
     "abbr": "USM",
-    "score": null,
+    "score": 1,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "19:33 - 1st"
   },
   {
    "game_id": "401909765",
@@ -8508,5 +8508,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-06T01:05:29+00:00"
+ "live_at": "2026-12-06T01:42:59+00:00"
 }

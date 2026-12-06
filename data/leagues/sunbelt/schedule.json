@@ -5811,7 +5811,7 @@
     "key": "marshall",
     "name": "Marshall Thundering Herd",
     "abbr": "MRSH",
-    "score": 47,
+    "score": 69,
     "winner": null
    },
    "away": {
@@ -5819,13 +5819,13 @@
     "key": null,
     "name": "Bethune-Cookman Wildcats",
     "abbr": "BCU",
-    "score": 37,
+    "score": 58,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "19:10 - 2nd"
+   "detail": "7:52 - 2nd"
   },
   {
    "game_id": "401929193",
@@ -5856,7 +5856,7 @@
     "key": null,
     "name": "Oregon State Beavers",
     "abbr": "ORST",
-    "score": null,
+    "score": 3,
     "winner": null
    },
    "away": {
@@ -5864,13 +5864,13 @@
     "key": "southern-miss",
     "name": "Southern Miss Golden Eagles",
     "abbr": "USM",
-    "score": null,
+    "score": 5,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "17:12 - 1st"
   },
   {
    "game_id": "401919009",
@@ -12877,5 +12877,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-06T01:08:30+00:00"
+ "live_at": "2026-12-06T01:47:48+00:00"
 }

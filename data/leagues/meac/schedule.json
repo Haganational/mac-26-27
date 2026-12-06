@@ -3290,7 +3290,7 @@
     "key": "south-carolina-state",
     "name": "South Carolina State Bulldogs",
     "abbr": "SCST",
-    "score": 30,
+    "score": 55,
     "winner": null
    },
    "away": {
@@ -3298,13 +3298,13 @@
     "key": null,
     "name": "Charleston Southern Buccaneers",
     "abbr": "CHSO",
-    "score": 29,
+    "score": 50,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "17:11 - 2nd"
+   "detail": "1:16 - 2nd"
   },
   {
    "game_id": "401929290",
@@ -3331,7 +3331,7 @@
     "key": "howard",
     "name": "Howard Bison",
     "abbr": "HOW",
-    "score": null,
+    "score": 11,
     "winner": null
    },
    "away": {
@@ -3339,13 +3339,13 @@
     "key": null,
     "name": "Hampton Pirates",
     "abbr": "HAMP",
-    "score": null,
+    "score": 8,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:18 - 1st"
   },
   {
    "game_id": "401919832",
@@ -7610,5 +7610,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-06T01:21:48+00:00"
+ "live_at": "2026-12-06T02:08:21+00:00"
 }

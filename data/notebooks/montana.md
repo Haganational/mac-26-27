@@ -27,9 +27,9 @@ Wren Halvorsen grew up fishing the Clark Fork with her father and spent fifteen 
 
 ## Barometer
 
-**54 of 100, steady.** Record 4-4 (1-0 in conference), streak W1, last five WLWLW.
+**45 of 100, steady.** Record 4-5 (1-0 in conference), streak L1, last five LWLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Wren editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Wren editorializes: 63% of stories right now.
 
 ## School and town
 
@@ -92,3 +92,4 @@ Wren Halvorsen grew up fishing the Clark Fork with her father and spent fifteen 
 - 2026-12-04: W 80-62 at Northern Arizona. Barometer 54 (steady). <!-- g:401913419 -->
 - 2026-12-04: Social recap posted (W 80-62 vs Northern Arizona): https://hardwoodbricks.com/bigsky/games/401913419.html <!-- post:401913419:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/pac12/games/401922033.html <!-- post:401922033:preview -->
+- 2026-12-05: L 47-97 at Utah State Aggies. Barometer 45 (steady). <!-- g:401922033 -->

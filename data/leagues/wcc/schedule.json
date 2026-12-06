@@ -4107,7 +4107,7 @@
     "key": "san-francisco",
     "name": "San Francisco Dons",
     "abbr": "SF",
-    "score": 31,
+    "score": 57,
     "winner": null
    },
    "away": {
@@ -4115,13 +4115,13 @@
     "key": null,
     "name": "South Dakota Coyotes",
     "abbr": "SDAK",
-    "score": 32,
+    "score": 44,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "7:19 - 2nd"
   },
   {
    "game_id": "401917559",
@@ -4148,7 +4148,7 @@
     "key": "pepperdine",
     "name": "Pepperdine Waves",
     "abbr": "PEPP",
-    "score": 0,
+    "score": 30,
     "winner": null
    },
    "away": {
@@ -4156,13 +4156,13 @@
     "key": null,
     "name": "Florida Gulf Coast Eagles",
     "abbr": "FGCU",
-    "score": 0,
+    "score": 28,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "19:37 - 1st"
+   "detail": "3:22 - 1st"
   },
   {
    "game_id": "401911350",
@@ -4193,7 +4193,7 @@
     "key": null,
     "name": "Grand Canyon Lopes",
     "abbr": "GCU",
-    "score": 0,
+    "score": 25,
     "winner": null
    },
    "away": {
@@ -4201,13 +4201,13 @@
     "key": "santa-clara",
     "name": "Santa Clara Broncos",
     "abbr": "SCU",
-    "score": 0,
+    "score": 30,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "18:59 - 1st"
+   "detail": "6:49 - 1st"
   },
   {
    "game_id": "401911474",
@@ -9892,5 +9892,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-06T01:06:18+00:00"
+ "live_at": "2026-12-06T01:44:19+00:00"
 }

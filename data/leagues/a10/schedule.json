@@ -5447,7 +5447,7 @@
     "key": "duquesne",
     "name": "Duquesne Dukes",
     "abbr": "DUQ",
-    "score": 35,
+    "score": 59,
     "winner": null
    },
    "away": {
@@ -5455,13 +5455,13 @@
     "key": null,
     "name": "Kansas City Roos",
     "abbr": "KC",
-    "score": 31,
+    "score": 65,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "17:27 - 2nd"
+   "detail": "5:00 - 2nd"
   },
   {
    "game_id": "401929280",
@@ -5492,7 +5492,7 @@
     "key": null,
     "name": "Villanova Wildcats",
     "abbr": "VILL",
-    "score": 17,
+    "score": 30,
     "winner": null
    },
    "away": {
@@ -5500,13 +5500,13 @@
     "key": "saint-josephs",
     "name": "Saint Joseph's Hawks",
     "abbr": "JOES",
-    "score": 12,
+    "score": 35,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "12:00 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401925776",
@@ -13238,5 +13238,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-06T01:04:10+00:00"
+ "live_at": "2026-12-06T01:40:42+00:00"
 }

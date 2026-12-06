@@ -27,9 +27,9 @@ Nick DeLuca grew up in Ravenna, played D-III ball, and sold cars in Cuyahoga Fal
 
 ## Barometer
 
-**70 of 100, buoyant.** Record 5-3 (1-0 in conference), streak W4, last five LWWWW.
+**78 of 100, buoyant.** Record 6-3 (2-0 in conference), streak W5, last five WWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Nick editorializes: 72% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Nick editorializes: 78% of stories right now.
 
 ## School and town
 
@@ -92,3 +92,4 @@ Nick DeLuca grew up in Ravenna, played D-III ball, and sold cars in Cuyahoga Fal
 - 2026-12-03: W 82-74 vs Bowling Green. Barometer 70 (buoyant). <!-- g:401911035 -->
 - 2026-12-03: Social recap posted (W 82-74 vs Bowling Green): https://hardwoodbricks.com/games/401911035.html <!-- post:401911035:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/games/401911039.html <!-- post:401911039:preview -->
+- 2026-12-05: W 72-56 at Toledo. Barometer 78 (buoyant). <!-- g:401911039 -->

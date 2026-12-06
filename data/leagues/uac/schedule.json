@@ -3433,7 +3433,7 @@
     "key": "abilene-christian",
     "name": "Abilene Christian Wildcats",
     "abbr": "ACU",
-    "score": 38,
+    "score": 58,
     "winner": null
    },
    "away": {
@@ -3441,13 +3441,13 @@
     "key": null,
     "name": "South Dakota State Jackrabbits",
     "abbr": "SDST",
-    "score": 50,
+    "score": 75,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_END_PERIOD",
    "completed": false,
    "live": true,
-   "detail": "14:23 - 2nd"
+   "detail": "End of 2nd"
   },
   {
    "game_id": "401925823",
@@ -9141,5 +9141,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-06T01:16:33+00:00"
+ "live_at": "2026-12-06T02:00:23+00:00"
 }

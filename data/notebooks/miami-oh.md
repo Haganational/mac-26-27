@@ -68,7 +68,7 @@ Claire Beaumont is old Cincinnati money, a third-generation Miami legacy, Phi Be
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -91,3 +91,4 @@ Claire Beaumont is old Cincinnati money, a third-generation Miami legacy, Phi Be
 - 2026-12-03: Social recap posted (W 93-83 vs Central Michigan): https://hardwoodbricks.com/games/401911034.html <!-- post:401911034:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/games/401911042.html <!-- post:401911042:preview -->
 - 2026-12-05: L 72-75 at Buffalo. Barometer 66 (buoyant). <!-- g:401911042 -->
+- 2026-12-06: Social recap posted (L 72-75 vs Buffalo): https://hardwoodbricks.com/games/401911042.html <!-- post:401911042:recap -->

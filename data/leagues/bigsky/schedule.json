@@ -3926,21 +3926,21 @@
     "key": null,
     "name": "Utah State Aggies",
     "abbr": "USU",
-    "score": 74,
-    "winner": null
+    "score": 97,
+    "winner": true
    },
    "away": {
     "espn_id": "149",
     "key": "montana",
     "name": "Montana Grizzlies",
     "abbr": "MONT",
-    "score": 34,
-    "winner": null
+    "score": 47,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "7:46 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401913424",
@@ -3967,7 +3967,7 @@
     "key": "northern-arizona",
     "name": "Northern Arizona Lumberjacks",
     "abbr": "NAU",
-    "score": 11,
+    "score": 42,
     "winner": null
    },
    "away": {
@@ -3975,13 +3975,13 @@
     "key": "montana-state",
     "name": "Montana State Bobcats",
     "abbr": "MTST",
-    "score": 8,
+    "score": 33,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "13:40 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401913425",
@@ -4012,7 +4012,7 @@
     "key": "southern-utah",
     "name": "Southern Utah Thunderbirds",
     "abbr": "SUU",
-    "score": null,
+    "score": 10,
     "winner": null
    },
    "away": {
@@ -4020,13 +4020,13 @@
     "key": "weber-state",
     "name": "Weber State Wildcats",
     "abbr": "WEB",
-    "score": null,
+    "score": 18,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "9:27 - 1st"
   },
   {
    "game_id": "401913423",
@@ -10035,5 +10035,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-06T01:13:49+00:00"
+ "live_at": "2026-12-06T01:56:09+00:00"
 }

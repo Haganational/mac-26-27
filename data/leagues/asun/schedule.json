@@ -3537,7 +3537,7 @@
     "key": null,
     "name": "Pepperdine Waves",
     "abbr": "PEPP",
-    "score": null,
+    "score": 25,
     "winner": null
    },
    "away": {
@@ -3545,13 +3545,13 @@
     "key": "fgcu",
     "name": "Florida Gulf Coast Eagles",
     "abbr": "FGCU",
-    "score": null,
+    "score": 21,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:28 - 1st"
   },
   {
    "game_id": "401917562",
@@ -8427,5 +8427,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-06T00:07:28+00:00"
+ "live_at": "2026-12-06T01:31:37+00:00"
 }

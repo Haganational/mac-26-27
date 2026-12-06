@@ -72,7 +72,7 @@ Josie Carver grew up in Moscow, worked summers on Forest Service trail crews and
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -99,3 +99,4 @@ Josie Carver grew up in Moscow, worked summers on Forest Service trail crews and
 - 2026-12-04: Social recap posted (L 74-76 vs Northern Colorado): https://hardwoodbricks.com/bigsky/games/401913417.html <!-- post:401913417:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/bigsky/games/401913422.html <!-- post:401913422:preview -->
 - 2026-12-05: L 71-78 at Portland State. Barometer 37 (testy). <!-- g:401913422 -->
+- 2026-12-06: Social recap posted (L 71-78 vs Portland State): https://hardwoodbricks.com/bigsky/games/401913422.html <!-- post:401913422:recap -->

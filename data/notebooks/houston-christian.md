@@ -69,7 +69,7 @@ Grace Okafor spent twelve years as an air-traffic controller at Hobby Airport, w
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -91,3 +91,4 @@ Grace Okafor spent twelve years as an air-traffic controller at Hobby Airport, w
 - 2026-12-03: Social recap posted (W 68-63 vs Louisiana Ragin' Cajuns): https://hardwoodbricks.com/sunbelt/games/401924955.html <!-- post:401924955:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/southland/games/401924956.html <!-- post:401924956:preview -->
 - 2026-12-05: L 72-92 at McNeese. Barometer 60 (steady). <!-- g:401924956 -->
+- 2026-12-06: Social recap posted (L 72-92 vs McNeese): https://hardwoodbricks.com/southland/games/401924956.html <!-- post:401924956:recap -->
