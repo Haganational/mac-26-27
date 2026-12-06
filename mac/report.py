@@ -35,7 +35,7 @@ ET = ZoneInfo("America/New_York")
 REPORTS_DIR = SHARED_DIR / "reports"
 CROWDS_PATH = SHARED_DIR / "attendance" / "2025-26.json"
 CROWD_FLAG = 0.70  # a crowd under 70% of last season's average gets a line
-VERSION = 1  # bump when the fact sheet changes shape enough that old reports should be rewritten
+VERSION = 2  # bump when the fact sheet changes shape enough that old reports should be rewritten
 MAX_AGE_DAYS = 3  # never backfill the season: only finals this recent get a report
 WAIT_FOR_PBP_DAYS = 1.5  # until then a final without the book's play-by-play waits rather than run without its flow
 DEFAULT_MAX_PER_RUN = 12
@@ -252,6 +252,31 @@ def _halves(bg: dict[str, Any] | None) -> dict[str, list[int]]:
     return out
 
 
+_D1: dict[str, str] | None = None
+
+
+def _d1_short(espn_id: Any) -> str:
+    """School name for any D-I team (the book only carries ESPN's abbreviation): 'Arizona', 'Ohio State'."""
+    global _D1
+    if _D1 is None:
+        from .ncaa import load_d1_teams
+        from .config import LEAGUES
+        _D1 = {k: re.sub(r" St$", " State", v.get("short") or "") for k, v in load_d1_teams().items()}
+        _D1.update({str(t.espn_id): t.short for lg in LEAGUES.values() for t in lg.teams})
+    return _D1.get(str(espn_id), "")
+
+
+def _abbrs() -> set[str]:
+    """ESPN abbreviations that aren't how anyone writes the school (ARIZ, PROV; not UCLA, BYU, VCU)."""
+    from .ncaa import load_d1_teams
+    _d1_short("")
+    return {v["abbr"] for k, v in load_d1_teams().items()
+            if v.get("abbr") and v["abbr"].lower() != (_D1 or {}).get(k, "").lower()
+            and v["abbr"] not in ("UCLA", "USC", "BYU", "VCU", "UAB", "UNLV", "SMU", "LSU", "TCU", "UCF", "UTEP",
+                                  "UTSA", "UIC", "UMBC", "NJIT", "FIU", "FAU", "ETSU", "SIUE", "VMI", "MTSU", "FDU",
+                                  "UNCW", "UNCG", "UNCA", "UNC", "NC", "SC", "IU", "ME", "MD", "OU", "UK", "UT")}
+
+
 def _form(espn_id: str, before: str, games: list[dict[str, Any]], abbr_name: dict[str, str],
           sched: dict[str, dict[str, Any]] | None = None) -> tuple[list[str], dict[str, dict[str, Any]]]:
     """Last five results (from the book: D-I games) and each player's scoring coming in."""
@@ -272,14 +297,15 @@ def _form(espn_id: str, before: str, games: list[dict[str, Any]], abbr_name: dic
         except ValueError:
             day = ""
         sg = (sched or {}).get(str(g.get("game_id"))) or {}
-        opp = abbr_name.get(op["abbr"], op["abbr"])
+        opp = abbr_name.get(op["abbr"]) or _d1_short(op["espn_id"]) or op["abbr"]
         for side in ("home", "away"):
             t = sg.get(side) or {}
             if str(t.get("espn_id")) == str(op["espn_id"]) and t.get("name"):
                 opp = abbr_name.get(t["name"], t["name"])
-        line = f"{day}: {'W' if us > them else 'L'} {us}-{them} {'vs.' if me['home_away'] == 'home' else 'at'} {opp}"
+        sc = f"{max(us, them)}-{min(us, them)}"  # winner's score first, the way a story writes it
+        line = f"{day}: {'W' if us > them else 'L'} {sc} {'vs.' if me['home_away'] == 'home' else 'at'} {opp}"
         if g.get("neutral_site"):
-            line = f"{day}: {'W' if us > them else 'L'} {us}-{them} vs. {opp}, neutral site" + (
+            line = f"{day}: {'W' if us > them else 'L'} {sc} vs. {opp}, neutral site" + (
                 f" in {sg['venue_city']}" if sg.get("venue_city") else "")
         form.append(line)
     pts: dict[str, list[int]] = {}
@@ -342,6 +368,33 @@ def _next(key: str | None, after: str, schedule: list[dict[str, Any]], names: di
     return f"{names.get(opp.get('name') or '', opp.get('name'))} {where}, {day}"
 
 
+def _lead_first(x: Any, home: str, away: str) -> Any:
+    """Turn the flow's home-away scores ("67-71") into how a story says them, leader first and named
+    ("71-67 Providence", "71-71 tied"): Haiku copied home-away order straight into its stories."""
+    if isinstance(x, list):
+        return [_lead_first(v, home, away) for v in x]
+    if not isinstance(x, dict):
+        return x
+    out = {}
+    for k, v in x.items():
+        if k.endswith("_home_away"):
+            k = k[: -len("_home_away")]
+            if isinstance(v, dict):
+                v = {kk: _say(vv, home, away) for kk, vv in v.items()}
+            else:
+                v = _say(v, home, away)
+        out[k] = _lead_first(v, home, away)
+    return out
+
+
+def _say(hs: Any, home: str, away: str) -> Any:
+    m = re.fullmatch(r"(\d+)-(\d+)", str(hs or ""))
+    if not m:
+        return hs
+    h, a = int(m.group(1)), int(m.group(2))
+    return f"{h}-{a} tied" if h == a else f"{max(h, a)}-{min(h, a)} {home if h > a else away}"
+
+
 def fact_sheet(gc: dict[str, Any], bg: dict[str, Any] | None, book_games: list[dict[str, Any]],
                schedule: list[dict[str, Any]], short: dict[str, str],
                crowd_table: dict[str, dict[str, Any]] | None = None) -> dict[str, Any]:
@@ -398,8 +451,12 @@ def fact_sheet(gc: dict[str, Any], bg: dict[str, Any] | None, book_games: list[d
         "final_home_away": f"{g['home']['score']}-{g['away']['score']}",
         "home": teams["home"], "away": teams["away"],
         "crowd": crowd(box.get("attendance"), g["home"].get("key"), hn, bool(g.get("neutral_site")), crowd_table),
-        "flow": _flow(bg, names, side_of) if bg else None,
+        "flow": None,
     }
+    fl = _flow(bg, names, side_of) if bg else None
+    if fl:
+        sheet["halftime_home_away"] = (fl.get("score_by_checkpoint_home_away") or {}).get("halftime")
+        sheet["flow"] = _lead_first(fl, hn, an)
     return sheet
 
 
@@ -451,7 +508,7 @@ def allowed_numbers(sheet: dict[str, Any]) -> set[float]:
         if b and a <= b:
             out.add(float(round(100 * a / b)))
     fl = sheet.get("flow") or {}
-    half = (fl.get("score_by_checkpoint_home_away") or {}).get("halftime")
+    half = sheet.get("halftime_home_away") or (fl.get("score_by_checkpoint_home_away") or {}).get("halftime")
     fin = sheet.get("final_home_away")
     if half and fin:
         (h1, a1), (h2, a2) = (map(int, half.split("-")), map(int, fin.split("-")))
@@ -485,6 +542,12 @@ def check(headline: str, paragraphs: list[str], sheet: dict[str, Any]) -> list[s
         last = full.split()[-1] if full.split()[-1] not in ("Jr.", "II", "III", "IV") else full.split()[-2]
         if last in surnames and full not in known and not any(full in k for k in known):
             bad.append(f"name '{full}' doesn't match tonight's box score")
+    # a game score reads high-low ("led 71-67", "lost 84-66"); both sides 20+ can't be a W-L record
+    for a, b in re.findall(r"(?<![\w.-])(\d{2,3})-(\d{2,3})(?![\w-])", text):
+        if int(a) >= 20 and int(b) >= 20 and int(a) < int(b):
+            bad.append(f"score {a}-{b} is backwards; write the higher score first")
+    for ab in set(re.findall(r"\b([A-Z][A-Z&-]{1,4})\b", text)) & _abbrs():
+        bad.append(f"'{ab}' is a team abbreviation; use the school name")
     n = len(paragraphs)
     if not 4 <= n <= 11:
         bad.append(f"{n} paragraphs; write six to nine")
@@ -507,8 +570,11 @@ want to know how the game was won, who did it, and where both teams stand.
 You get one game's fact sheet as JSON. Use ONLY facts in it. Every number you write must come from the sheet
 (simple differences and percentages of numbers in it are fine). Never guess at anything that isn't there:
 no injuries, no quotes, no coaches' thoughts, no crowd mood, no history, no rankings.
-Scores in the sheet are written home-away (for example "45-38" means home 45, away 38). In your story, write
-a score with the leading team's points first, the usual way ("led 45-38").
+"final_home_away" and "halftime_home_away" are home-away (for example "45-38" means home 45, away 38). Every
+other score in the sheet is written the way a story says it, leader first and named ("71-67 Providence",
+"71-71 tied"); "team" fields say "home" or "away". In your story, ALWAYS
+write a score with the higher number first, the usual way: "trailed 71-67", "led 45-38", "lost 84-66",
+"a 17-3 run put Providence ahead 30-21". Never write a trailing team's score first.
 
 Shape:
 - A headline of 6 to 12 words that names the deciding player or stretch and carries the final score,
