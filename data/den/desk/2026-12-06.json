@@ -13,7 +13,7 @@
    "school": "Little Rock",
    "tag": "AI anchor"
   },
-  "max": 226,
+  "max": 228,
   "picks": [
    {
     "abbr": "UALR",
@@ -25,6 +25,17 @@
     "tip": "2026-12-06T20:00Z",
     "why": "Homer pick: the anchor's own school, always.",
     "worth": 82
+   },
+   {
+    "abbr": "CCSU",
+    "game_id": "401911315",
+    "kind": "ratings",
+    "short": "Central Connecticut",
+    "side": "home",
+    "team_id": "2115",
+    "tip": "2026-12-06T20:30Z",
+    "why": "Our ratings 53%, pregame win chance 36%.",
+    "worth": 64
    },
    {
     "abbr": "CAN",
@@ -47,17 +58,6 @@
     "tip": "2026-12-06T18:00Z",
     "why": "Our ratings 68%, pregame win chance 83%.",
     "worth": 17
-   },
-   {
-    "abbr": "CCSU",
-    "game_id": "401911315",
-    "kind": "ratings",
-    "short": "Central Connecticut",
-    "side": "home",
-    "team_id": "2115",
-    "tip": "2026-12-06T20:30Z",
-    "why": "Our ratings 53%, pregame win chance 38%.",
-    "worth": 62
    }
   ],
   "rule": "Pick 1 is the anchor's own school. Picks 2 to 4 are where our ratings disagree most with the pregame win chance, on our ratings' side."
@@ -193,7 +193,7 @@
    "team_id": "2368",
    "tip": "2026-12-06T18:00Z",
    "why": "Homer pick.",
-   "worth": 66
+   "worth": 65
   },
   {
    "abbr": "INST",
@@ -349,7 +349,7 @@
    "team_id": "2514",
    "tip": "2026-12-06T19:00Z",
    "why": "Homer pick.",
-   "worth": 64
+   "worth": 66
   },
   {
    "abbr": "SIE",
@@ -361,7 +361,7 @@
    "team_id": "2561",
    "tip": "2026-12-06T19:00Z",
    "why": "Homer pick.",
-   "worth": 36
+   "worth": 34
   },
   {
    "abbr": "SPU",
@@ -373,7 +373,7 @@
    "team_id": "2612",
    "tip": "2026-12-06T19:00Z",
    "why": "Homer pick.",
-   "worth": 50
+   "worth": 51
   },
   {
    "abbr": "SHU",
@@ -469,7 +469,7 @@
    "team_id": "2115",
    "tip": "2026-12-06T20:30Z",
    "why": "Homer pick.",
-   "worth": 62
+   "worth": 64
   },
   {
    "abbr": "BRWN",
@@ -481,7 +481,7 @@
    "team_id": "225",
    "tip": "2026-12-06T20:30Z",
    "why": "Homer pick.",
-   "worth": 38
+   "worth": 36
   },
   {
    "abbr": "PAC",
@@ -505,7 +505,7 @@
    "team_id": "93",
    "tip": "2026-12-06T21:00Z",
    "why": "Homer pick.",
-   "worth": 23
+   "worth": 21
   },
   {
    "abbr": "JMU",
@@ -541,7 +541,7 @@
    "team_id": "249",
    "tip": "2026-12-06T21:00Z",
    "why": "Homer pick.",
-   "worth": 3
+   "worth": 4
   },
   {
    "abbr": "MVSU",
@@ -553,7 +553,7 @@
    "team_id": "2400",
    "tip": "2026-12-06T21:00Z",
    "why": "Homer pick.",
-   "worth": 97
+   "worth": 96
   },
   {
    "abbr": "JVST",
@@ -625,7 +625,7 @@
    "team_id": "202",
    "tip": "2026-12-07T00:00Z",
    "why": "Homer pick.",
-   "worth": 16
+   "worth": 17
   }
  ]
 }
