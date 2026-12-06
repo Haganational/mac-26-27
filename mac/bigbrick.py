@@ -30,9 +30,11 @@ from .config import SHARED_DIR
 
 DIR = SHARED_DIR / "bigbrick"
 NAME = "The Big Brick"
-# The face is its own (Matthew: "new font and feel"): Bodoni Moda on the nameplate and heads, Newsreader for
-# reading, Archivo Narrow for the agate. None of the three is used anywhere else on the site.
-FONTS = "https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500..900;1,6..96,500..700&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400&family=Archivo+Narrow:wght@400;600;700&display=swap"
+# Its own faces (Matthew, Dec 6 2026: "new font and feel", then "alter typeface in the middle of the copy and all over",
+# newspaper and magazine era faces): Bodoni Moda nameplate; Libre Franklin gothic for kickers and lines; the cover in
+# Abril Fatface over Libre Caslon; the Upsets in Oswald tabloid heads over Libre Baskerville; the Comebacks in Playfair
+# over EB Garamond; the Stories in DM Serif Display over Old Standard; For the Record in Pathway Gothic agate.
+FONTS = "https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500..900;1,6..96,500..700&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Libre+Franklin:wght@500;600;700;800;900&family=Abril+Fatface&family=Oswald:wght@500;600;700&family=Libre+Baskerville:ital@0;1&family=Playfair+Display:ital,wght@0,700;0,900;1,900&family=EB+Garamond:ital@0;1&family=DM+Serif+Display:ital@0;1&family=Old+Standard+TT:ital@0;1&family=Pathway+Gothic+One&display=swap"
 
 
 def issues(root: Path = DIR) -> list[Path]:
