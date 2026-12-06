@@ -150,10 +150,21 @@
   .bb-gate-cols .cf { display: none; } .bb-gate-cols .av { flex: none; }
   .bb-cover.second { padding-top: 26px; }
   .bb-cover.second .ch { font-size: clamp(36px, 5vw, 58px); }
+  /* The tease: a story to come, under the feature, two photos and a few lines */
+  .bb-tease { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 16px 32px; padding: 26px 0 24px; border-bottom: 1px solid var(--ink); }
+  .bb-tease .pics { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .bb-tease figure { margin: 0; } .bb-tease img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; filter: saturate(.85); }
+  .bb-tease figcaption { margin-top: 5px; font: italic 400 13.5px/1.35 var(--text); color: var(--ink-2); }
+  .bb-tease h2 { margin: 0 0 10px; font: 400 clamp(28px, 3.4vw, 40px)/1.02 var(--fat); }
+  .bb-tease h2 a { text-decoration: none; } .bb-tease h2 a:hover { text-decoration: underline; text-decoration-color: var(--acc); }
+  .bb-tease .txt p { margin: 0; font: 400 16.5px/1.55 var(--text); }
+  .bb-tease .txt .bb-kick { margin-bottom: 8px; }
+  .bb-tease .txt .cr { margin-top: 10px; font: 600 11px/1.3 var(--agate); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
   @media (max-width: 760px) {
     .bb-page { padding: 14px 8px 28px; background-size: 360px 180px; }
     .bb { font-size: 17px; padding-top: 18px; }
     .bb-cover { grid-template-columns: minmax(0, 1fr); padding-top: 24px; }
+    .bb-tease { grid-template-columns: minmax(0, 1fr); }
     .bb-cols { columns: 2 150px; }
     .bb-top span:nth-child(2) { display: none; }
   }
@@ -178,6 +189,12 @@
     {% for im in f.images %}<figure><img src="{{ im.src }}" alt="{{ im.caption }}" loading="lazy"><figcaption>{{ im.caption }}{% if im.credit %} <span>{{ im.credit }}</span>{% endif %}</figcaption></figure>{% endfor %}
     <div class="copy">{% for p in f.paras %}<p>{{ p|safe }}</p>{% endfor %}</div>
   </section>
+  {% if f.tease %}{% set z = f.tease %}
+  <aside class="bb-tease" aria-labelledby="h-tease">
+    <div class="pics">{% for im in z.images %}<figure><img src="{{ im.src }}" alt="{{ im.caption }}" loading="lazy"><figcaption>{{ im.caption }}</figcaption></figure>{% endfor %}</div>
+    <div class="txt"><p class="bb-kick">{{ z.kicker }}</p><h2 id="h-tease"><a href="{{ z.href }}">{{ z.title }}</a></h2><p>{{ z.text|safe }}</p>{% if z.credit %}<p class="cr">{{ z.credit }}</p>{% endif %}</div>
+  </aside>
+  {% endif %}
   {% if f.table %}{% set t = f.table %}
   <section class="bb-gate" aria-labelledby="h-gate">
     <header><h2 id="h-gate">{{ t.title }}</h2><p>{{ t.sub }}</p></header>
