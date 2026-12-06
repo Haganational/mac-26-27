@@ -3848,7 +3848,7 @@
     "key": null,
     "name": "South Carolina Gamecocks",
     "abbr": "SC",
-    "score": 10,
+    "score": 31,
     "winner": null
    },
    "away": {
@@ -3856,13 +3856,13 @@
     "key": "ut-martin",
     "name": "UT Martin Skyhawks",
     "abbr": "UTM",
-    "score": 10,
+    "score": 30,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "13:04 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401923396",
@@ -8555,5 +8555,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-06T17:15:07+00:00"
+ "live_at": "2026-12-06T17:48:45+00:00"
 }
