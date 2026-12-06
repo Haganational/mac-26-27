@@ -113,3 +113,24 @@ def test_a_writer_failure_is_noted_without_the_key(monkeypatch, tmp_path):
     assert report.draft(SHEET) is None
     st = json.loads((tmp_path / "_status.json").read_text())
     assert "RuntimeError" in st["last_problem"] and "sk-secret" not in st["last_problem"]
+
+
+def test_backwards_scores_and_abbreviations_are_caught():
+    head, paras = GOOD
+    bad = report.check(head, paras[:-1] + ["Ohio trailed 82-85 late. Toledo lost to ARIZ 66-84 last month."],
+                       {**SHEET, "extra": [66, 84]})
+    assert any("82-85 is backwards" in b for b in bad)
+    assert any("'ARIZ'" in b for b in bad)
+    assert not any("backwards" in b for b in report.check(head, paras[:-1] + ["Toledo is 9-12 overall."], SHEET))
+
+
+def test_form_names_teams_outside_our_editions():
+    assert report._d1_short("12") == "Arizona"
+    assert report._d1_short("9") == "Arizona State"
+
+
+def test_flow_scores_read_leader_first():
+    fl = report._lead_first({"runs": [{"score_before_home_away": "67-71", "run": "8-0"}],
+                             "score_by_checkpoint_home_away": {"halftime": "33-38", "end": "75-75"}}, "Rhode Island", "Providence")
+    assert fl["runs"][0]["score_before"] == "71-67 Providence" and fl["runs"][0]["run"] == "8-0"
+    assert fl["score_by_checkpoint"] == {"halftime": "38-33 Providence", "end": "75-75 tied"}
