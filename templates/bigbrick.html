@@ -130,6 +130,26 @@
   .bb-cols { font: 400 14.5px/1.22 var(--pathway); letter-spacing: .02em; }
   .bb-conf h3 { font: 800 11.5px/1.2 var(--agate); letter-spacing: .1em; }
   .bb-key { font: 400 13px/1.4 var(--pathway); letter-spacing: .03em; }
+  /* Matthew's lead feature: his words, set long, in Bodoni heads over Libre Caslon, one wide column */
+  .bb-feat { padding: 36px 0 28px; border-bottom: 1px solid var(--ink); }
+  .bb-feat .ft { margin: 0; font: 900 clamp(46px, 7.4vw, 92px)/.94 var(--display); letter-spacing: -.035em; text-wrap: balance; max-width: 15ch; }
+  .bb-feat .deck { margin: 16px 0 0; max-width: 46ch; font: italic 400 23px/1.4 var(--text); color: var(--ink-2); text-wrap: pretty; }
+  .bb-feat .by { margin: 18px 0 22px; font: 700 12px/1 var(--agate); letter-spacing: .18em; text-transform: uppercase; }
+  .bb-feat figure { margin: 0 0 22px; } .bb-feat figure img { width: 100%; height: auto; display: block; }
+  .bb-feat figcaption { margin-top: 6px; font: italic 400 14px/1.4 var(--text); color: var(--ink-2); } .bb-feat figcaption span { font-style: normal; color: var(--muted); }
+  .bb-feat .copy { columns: 2 320px; column-gap: 40px; column-rule: 1px solid var(--hair); font: 400 18px/1.62 var(--text); }
+  .bb-feat .copy p { margin: 0 0 14px; } .bb-feat .copy p:first-child::first-letter { float: left; font: 900 84px/.8 var(--display); color: var(--acc); padding: 4px 10px 0 0; }
+  .bb-gate { padding: 22px 0 18px; border-bottom: 1px solid var(--ink); }
+  .bb-gate header { text-align: center; border-top: 5px solid var(--ink); border-bottom: 1px solid var(--ink); padding: 8px 0 7px; margin-bottom: 10px; }
+  .bb-gate h2 { margin: 0; font: 900 clamp(24px, 3.2vw, 34px)/1 var(--agate); letter-spacing: .26em; text-transform: uppercase; padding-left: .26em; }
+  .bb-gate header p { margin: 5px 0 0; font: italic 400 15px/1.3 var(--text); color: var(--ink-2); }
+  .bb-gate-cols { list-style: none; margin: 0; padding: 0; columns: 5 170px; column-gap: 22px; column-rule: 1px solid var(--hair); font: 400 14.5px/1.22 var(--pathway); letter-spacing: .02em; font-variant-numeric: tabular-nums; }
+  .bb-gate-cols li { display: flex; gap: 6px; break-inside: avoid; }
+  .bb-gate-cols .rk { width: 2.2em; text-align: right; color: var(--muted); flex: none; }
+  .bb-gate-cols a { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-decoration: none; }
+  .bb-gate-cols .cf { display: none; } .bb-gate-cols .av { flex: none; }
+  .bb-cover.second { padding-top: 26px; }
+  .bb-cover.second .ch { font-size: clamp(36px, 5vw, 58px); }
   @media (max-width: 760px) {
     .bb-page { padding: 14px 8px 28px; background-size: 360px 180px; }
     .bb { font-size: 17px; padding-top: 18px; }
@@ -149,8 +169,25 @@
   <p class="bb-sub"><b>All 27 conferences</b><span>The week of {{ week_label }}</span><span>Keep it mid. Keep it real.</span></p>
   <nav class="bb-index" aria-label="In this issue"><a href="#upsets">Upsets</a><a href="#comebacks">Comebacks</a><a href="#stories">Stories</a><a href="#record">For the Record</a></nav>
 
+  {% if feature %}{% set f = feature %}
+  <section class="bb-feat" aria-labelledby="h-feat">
+    <p class="bb-kick">{{ f.kicker }}</p>
+    <h2 class="ft" id="h-feat">{{ f.title }}</h2>
+    {% if f.deck %}<p class="deck">{{ f.deck }}</p>{% endif %}
+    <p class="by">By {{ f.byline }}</p>
+    {% for im in f.images %}<figure><img src="{{ im.src }}" alt="{{ im.caption }}" loading="lazy"><figcaption>{{ im.caption }}{% if im.credit %} <span>{{ im.credit }}</span>{% endif %}</figcaption></figure>{% endfor %}
+    <div class="copy">{% for p in f.paras %}<p>{{ p|safe }}</p>{% endfor %}</div>
+  </section>
+  {% if f.table %}{% set t = f.table %}
+  <section class="bb-gate" aria-labelledby="h-gate">
+    <header><h2 id="h-gate">{{ t.title }}</h2><p>{{ t.sub }}</p></header>
+    <ol class="bb-gate-cols">{% for r in t.rows %}<li><span class="rk">{{ r.rank }}</span><a href="{{ r.href }}">{{ r.school }}</a><span class="cf">{{ r.conf }}</span><span class="av">{{ r.avg }}</span></li>{% endfor %}</ol>
+    <p class="bb-key">{{ t.source }}</p>
+  </section>
+  {% endif %}
+  {% endif %}
   {% set c = iss.cover %}
-  <section class="bb-cover">
+  <section class="bb-cover{% if feature %} second{% endif %}">
     <div>
       <p class="bb-kick">{{ c.kicker }}</p>
       <h2 class="ch">{{ c.headline }}</h2>

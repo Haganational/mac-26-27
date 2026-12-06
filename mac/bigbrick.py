@@ -41,9 +41,16 @@ def issues(root: Path = DIR) -> list[Path]:
     return sorted(root.glob("[0-9][0-9][0-9].json")) if root.exists() else []
 
 
-def latest(root: Path = DIR) -> dict[str, Any] | None:
-    files = issues(root)
-    return json.loads(files[-1].read_text()) if files else None
+def latest(root: Path = DIR, today: date | None = None) -> dict[str, Any] | None:
+    """The newest issue whose date has come (Eastern). An issue dated tomorrow stays off the site until then."""
+    if today is None:
+        from .schedule_view import ET
+        today = datetime.now(timezone.utc).astimezone(ET).date()
+    for f in reversed(issues(root)):
+        d = json.loads(f.read_text())
+        if date.fromisoformat(d["date"]) <= today:
+            return d
+    return None
 
 
 # ---------------------------------------------------------------- the standings page (daily)
@@ -82,6 +89,36 @@ def _dates(week: list[str]) -> str:
     return f"{fmt(a)} – {fmt(b)}" if a.month != b.month else f"{fmt(a)} – {b.day}"
 
 
+# Matthew's own lead feature (Dec 6 2026: "I will write"), kept apart from the issue file so the weekly run never
+# writes or edits it: data/bigbrick/feature/NNN.json shows with issue NNN, in his words, as he files it.
+#   {"kicker", "title", "deck", "byline" (default Matthew Hagan), "body": [paragraphs],
+#    "images": [{"file" (in templates/static/bigbrick/), "caption", "credit"}],
+#    "table": "attendance-2025-26"}   # optional agate table from data/bigbrick/tables/<name>.csv
+TABLES = {"attendance-2025-26": {"title": "The Gate", "sub": "Average home attendance, 2025-26, all 286 of our schools",
+                                 "source": "ESPN game records, completed home games with a reported crowd. Neutral sites left out."}}
+
+
+def feature(no: int, root: Path = DIR) -> dict[str, Any] | None:
+    f = root / "feature" / f"{int(no):03d}.json"
+    if not f.exists():
+        return None
+    b = json.loads(f.read_text())
+    from .weekly import _inline
+    out = {"kicker": b.get("kicker", "The feature"), "title": b.get("title", ""), "deck": b.get("deck", ""),
+           "byline": b.get("byline") or "Matthew Hagan", "paras": [_inline(x) for x in b.get("body") or []],
+           "images": [{"src": f"static/bigbrick/{i['file']}", "caption": i.get("caption", ""), "credit": i.get("credit", "")}
+                      for i in b.get("images") or [] if i.get("file")], "table": None}
+    name = b.get("table")
+    if name and name in TABLES and (root / "tables" / f"{name}.csv").exists():
+        import csv
+        with open(root / "tables" / f"{name}.csv", newline="") as fh:
+            rows = [r for r in csv.DictReader(fh)]
+        out["table"] = {**TABLES[name], "rows": [{"rank": r["rank"], "school": r["school"], "conf": r["conference"],
+                                                   "avg": f"{int(r['avg_home_attendance']):,}" if r.get("avg_home_attendance") else "n/a",
+                                                   "href": r.get("team_page", "").replace("https://hardwoodbricks.com/", "")} for r in rows]}
+    return out
+
+
 def page_context(site_root: Path) -> dict[str, Any] | None:
     """The newest issue with its links resolved, plus today's standings."""
     from .leagues import ALL
@@ -92,14 +129,16 @@ def page_context(site_root: Path) -> dict[str, Any] | None:
         part["href"] = _game_href(site_root, part.get("game_id", ""))
     d = date.fromisoformat(issue["date"])
     return {"issue": issue, "no": int(issue["issue"]), "volume": 1, "dated": d.strftime("%A, %B %-d, %Y"),
-            "week_label": _dates(issue["week"]), "tables": standings(list(ALL.values()), site_root), "fonts": FONTS}
+            "week_label": _dates(issue["week"]), "tables": standings(list(ALL.values()), site_root), "fonts": FONTS,
+            "feature": feature(int(issue["issue"]))}
 
 
 def cover(issue: dict[str, Any] | None) -> dict[str, Any] | None:
     """What the newsstand needs: the cover line and the week."""
     if not issue:
         return None
-    return {"headline": (issue.get("cover") or {}).get("headline", ""), "week": _dates(issue["week"]), "no": int(issue["issue"])}
+    f = feature(int(issue["issue"]))
+    return {"headline": (f or {}).get("title") or (issue.get("cover") or {}).get("headline", ""), "week": _dates(issue["week"]), "no": int(issue["issue"])}
 
 
 # ---------------------------------------------------------------- the facts sheet (weekly)
