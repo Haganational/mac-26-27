@@ -112,7 +112,12 @@ def feature(no: int, root: Path = DIR) -> dict[str, Any] | None:
     out = {"kicker": b.get("kicker", "The feature"), "title": b.get("title", ""), "deck": b.get("deck", ""),
            "byline": b.get("byline") or "Matthew Hagan", "paras": [para(x) for x in b.get("body") or []],
            "images": [{"src": f"static/bigbrick/{i['file']}", "caption": i.get("caption", ""), "credit": i.get("credit", "")}
-                      for i in b.get("images") or [] if i.get("file")], "table": None}
+                      for i in b.get("images") or [] if i.get("file")], "table": None, "tease": None}
+    t = b.get("tease")
+    if t:  # a teaser for a story to come, set under the feature
+        out["tease"] = {"kicker": t.get("kicker", "Coming next"), "title": t.get("title", ""), "text": para(t.get("text", "")),
+                        "href": t.get("href") or "index.html", "credit": t.get("credit", ""),
+                        "images": [{"src": f"static/bigbrick/{i['file']}", "caption": i.get("caption", "")} for i in t.get("images") or [] if i.get("file")]}
     name = b.get("table")
     if name and name in TABLES and (root / "tables" / f"{name}.csv").exists():
         import csv
