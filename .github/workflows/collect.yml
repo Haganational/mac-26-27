@@ -180,6 +180,15 @@ jobs:
         if: ${{ !(github.event_name == 'push' || inputs.mode == 'notes') }}
         continue-on-error: true
         run: python -m mac.notebook
+      - name: Game reports (drafts the finals the render queued; they show on the next render)
+        if: ${{ !(github.event_name == 'push' || inputs.mode == 'notes') }}
+        continue-on-error: true
+        timeout-minutes: 9
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          REPORT_WRITER: ${{ vars.REPORT_WRITER || 'haiku' }}
+        run: python -m mac.report write
       - name: Commit new data
         # A dispatch run commits nothing: it only re-renders, and the main lane owns data/.
         if: ${{ !(github.event_name == 'push' || inputs.mode == 'notes') }}
