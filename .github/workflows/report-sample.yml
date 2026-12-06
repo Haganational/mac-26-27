@@ -1,0 +1,24 @@
+name: report sample
+on:
+  push:
+    branches: ["claude/report-sample-*"]
+    paths: ["samples/sheets.json", "mac/report.py", ".github/workflows/report-sample.yml"]
+permissions:
+  contents: write
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q -r requirements.txt
+      - run: python samples/run.py
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          REPORT_WRITER: haiku
+      - run: |
+          git config user.name "report sample"; git config user.email "actions@users.noreply.github.com"
+          git add samples/out.md data/reports/_status.json 2>/dev/null || git add samples/out.md
+          git commit -m "Report samples" && git push

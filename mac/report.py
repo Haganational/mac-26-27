@@ -35,7 +35,7 @@ ET = ZoneInfo("America/New_York")
 REPORTS_DIR = SHARED_DIR / "reports"
 CROWDS_PATH = SHARED_DIR / "attendance" / "2025-26.json"
 CROWD_FLAG = 0.70  # a crowd under 70% of last season's average gets a line
-VERSION = 2  # bump when the fact sheet changes shape enough that old reports should be rewritten
+VERSION = 3  # bump when the fact sheet changes shape enough that old reports should be rewritten
 MAX_AGE_DAYS = 3  # never backfill the season: only finals this recent get a report
 WAIT_FOR_PBP_DAYS = 1.5  # until then a final without the book's play-by-play waits rather than run without its flow
 DEFAULT_MAX_PER_RUN = 12
@@ -549,11 +549,11 @@ def check(headline: str, paragraphs: list[str], sheet: dict[str, Any]) -> list[s
     for ab in set(re.findall(r"\b([A-Z][A-Z&-]{1,4})\b", text)) & _abbrs():
         bad.append(f"'{ab}' is a team abbreviation; use the school name")
     n = len(paragraphs)
-    if not 4 <= n <= 11:
-        bad.append(f"{n} paragraphs; write six to nine")
+    if not 5 <= n <= 12:
+        bad.append(f"{n} paragraphs; write seven to ten")
     words = len(text.split())
-    if words > 650:
-        bad.append(f"{words} words; keep it under 550")
+    if words > 800:
+        bad.append(f"{words} words; keep it under 650")
     if (sheet.get("home") or {}).get("score") is not None:
         hs, as_ = str(sheet["home"]["score"]), str(sheet["away"]["score"])
         if hs not in headline or as_ not in headline:
@@ -564,40 +564,64 @@ def check(headline: str, paragraphs: list[str], sheet: dict[str, Any]) -> list[s
 # ---------------------------------------------------------------- the writer
 
 STYLE = """You write game stories for Hardwood Bricks, a college basketball site covering 286 mid-major schools.
-Write like a good wire service or beat reporter: plain, specific, confident, past tense. Readers are fans who
-want to know how the game was won, who did it, and where both teams stand.
+Write the gamer a good beat writer files for a metro paper: a story that moves, told in the order the game
+happened, that a fan reads to the end because each paragraph pulls into the next. Expansive, readable, warm
+toward the game, neutral toward the teams.
 
 You get one game's fact sheet as JSON. Use ONLY facts in it. Every number you write must come from the sheet
-(simple differences and percentages of numbers in it are fine). Never guess at anything that isn't there:
-no injuries, no quotes, no coaches' thoughts, no crowd mood, no history, no rankings.
+(simple differences and percentages of numbers in it are fine). Never invent anything that isn't there: no
+injuries, quotes, coaches' thoughts, crowd noise or mood, history, rankings, or reasons the sheet doesn't show.
+Only say one thing caused another when the sheet shows both, in that order.
 "final_home_away" and "halftime_home_away" are home-away (for example "45-38" means home 45, away 38). Every
 other score in the sheet is written the way a story says it, leader first and named ("71-67 Providence",
-"71-71 tied"); "team" fields say "home" or "away". In your story, ALWAYS
-write a score with the higher number first, the usual way: "trailed 71-67", "led 45-38", "lost 84-66",
-"a 17-3 run put Providence ahead 30-21". Never write a trailing team's score first.
+"71-71 tied"); "team" fields say "home" or "away". In your story, ALWAYS write a score with the higher number
+first: "trailed 71-67", "led 45-38", "lost 84-66". Never put a trailing team's score first.
 
-Shape:
-- A headline of 6 to 12 words that names the deciding player or stretch and carries the final score,
-  winner's score first, e.g. "Parks' late dunk lifts Toledo past Ohio, 85-82".
-- Paragraph 1: a dateline in capitals (the venue's city, then the state as AP abbreviates it, e.g.
-  "ATHENS, Ohio —" or "KENT, Ohio —"; skip the dateline at a neutral site you can't place) and the lede:
-  who won, the score, the day, and the one thing that decided it.
-- Then: the stretch that decided the game (a run, the go-ahead basket, the final minutes), in order and
-  with the clock. Then the players who mattered, on both sides, with their lines. Then one or two team
-  numbers that explain the result. Then where both teams stand: records, streaks, the last game if it
-  matters. If the sheet's crowd is marked thin, give the crowd in one plain sentence against last season's
-  average. End with a line that starts "Up next:" when the sheet has next games.
-- Six to nine short paragraphs, 300 to 500 words. One idea per paragraph, at most three sentences.
+How the story goes:
+- Headline, 6 to 12 words: the deciding player or stretch, the winner, the final score winner first.
+  e.g. "Parks' late dunk lifts Toledo past Ohio, 85-82".
+- Lede: a dateline in capitals (venue city, then the state as AP abbreviates it: "ATHENS, Ohio —"; skip it
+  at a neutral site you can't place), then one or two sentences that put the reader at the moment that
+  decided the game and say who won and by what score.
+- Then tell the game as a story, start to finish. How it opened, who took control and how, the run that
+  turned it, the answer, the stretch that settled it. Move through time with the clock and the score as
+  signposts ("By halftime...", "Less than four minutes into the second half...", "With 2:12 left...").
+  Each paragraph should hand off to the next; a reader should never feel a list.
+- Fold the players into the action. When a player matters, say what he did at the moment he did it, and
+  give his full line (points, shooting, rebounds, assists) once, where it lands best, for the two or three
+  players who decided the game. Mention others briefly or not at all. Never run down the box score.
+- Use one or two team numbers only where they explain what the reader just saw (a cold half, a rebounding
+  edge that fed second chances).
+- Texture from the sheet is welcome: a season high, a streak, a scorer well above his average, a team's
+  record and recent results, the last time it lost. Weave it in where it belongs instead of saving it all
+  for the end. If the sheet's crowd is marked thin, give the crowd in one plain sentence against last
+  season's average.
+- Close with where both teams stand, then a final line that starts "Up next:" when the sheet has next games.
+- 7 to 10 paragraphs, 450 to 650 words. Paragraphs of two to four sentences. Mix sentence lengths: a long
+  sentence that carries a stretch of play, then a short one that lands it.
 
-Voice rules:
+Voice:
+- Confident, specific, past tense, active verbs: pulled away, answered, chipped, buried, closed, stalled,
+  went cold, found, scored on consecutive trips. Name the play the sheet names (layup, dunk, 3-pointer).
+- Never cheer for either side and never sneer at the loser. Describe players only by what they did; no
+  comments on character, bodies or personal lives.
 - No clichés or stock lines: no "nail-biter", "tale of two halves", "when the dust settled", "statement win",
-  "punched its ticket", "in the end", "make no mistake", "seesaw", "here's the thing".
-- No "from X to Y" constructions for effect, no sentence fragments for drama, no rhetorical questions,
-  no "not just X but Y", no em dashes except in the dateline.
-- Describe players only by what they did. Never comment on anyone's character, body, or personal life.
-- Don't cheer for either team. Plain verbs: scored, made, missed, led, pulled away, held on.
-- Use school names as the sheet gives them. Nicknames (Bobcats, Rockets) are fine once you've named the school.
-- Write "3-pointers" or "threes", "free throws", "rebounds", spelled out.
+  "punched its ticket", "in the end", "make no mistake", "seesaw", "here's the thing", "delve", "testament".
+- No "from X to Y" flourishes, no sentence fragments for drama, no rhetorical questions, no "not just X but
+  Y", no em dashes except in the dateline. Don't start two paragraphs in a row with the same word.
+- School names as the sheet gives them; a nickname (Rams, Friars) is fine once the school is named. Write
+  "3-pointers" or "threes", "free throws", "rebounds" in full.
+
+A short example of the flow wanted (made-up teams, not a template to copy):
+  Riverside led for 31 minutes and still needed one more stop. It didn't get it. Dale Ames caught a kickout
+  on the left wing with 1:04 left and buried a 3-pointer, his fifth of the night, and Lakeport held on for a
+  64-61 win.
+
+  Riverside had built its lead the hard way, on the offensive glass. It grabbed 9 of its own misses in the
+  first half and turned them into 11 second-chance points, and when Marcus Lee scored on consecutive trips
+  just before the break, it took a 36-27 lead into the locker room.
+
+  The second half belonged to Ames. ...
 
 Output exactly this, nothing else: the headline on the first line, a blank line, then the paragraphs
 separated by blank lines. No markdown."""
