@@ -27,9 +27,9 @@ Dale Kinnaird carried mail in Huntington for thirty-three years and knows which 
 
 ## Barometer
 
-**49 of 100, steady.** Record 4-5 (0-0 in conference), streak L1, last five WLWWL.
+**56 of 100, steady.** Record 5-5 (0-0 in conference), streak W1, last five LWWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Dale editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Dale editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -99,3 +99,4 @@ Dale Kinnaird carried mail in Huntington for thirty-three years and knows which 
 - 2026-12-03: L 75-86 vs UNC Wilmington Seahawks. Barometer 49 (steady). <!-- g:401920860 -->
 - 2026-12-03: Social recap posted (L 75-86 vs UNC Wilmington Seahawks): https://hardwoodbricks.com/sunbelt/games/401920860.html <!-- post:401920860:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401920861.html <!-- post:401920861:preview -->
+- 2026-12-06: W 86-74 vs Bethune-Cookman Wildcats. Barometer 56 (steady). <!-- g:401920861 -->

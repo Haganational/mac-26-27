@@ -27,9 +27,9 @@ Wade Crockett ran a TV repair shop in Abilene for twenty-five years and taught h
 
 ## Barometer
 
-**79 of 100, buoyant.** Record 6-3 (0-0 in conference), streak W5, last five WWWWW.
+**58 of 100, steady.** Record 6-4 (0-0 in conference), streak L1, last five WWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Wade editorializes: 78% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Wade editorializes: 65% of stories right now.
 
 ## School and town
 
@@ -95,3 +95,4 @@ Wade Crockett ran a TV repair shop in Abilene for twenty-five years and taught h
 - 2026-12-02: W 71-62 vs Pepperdine Waves. Barometer 79 (buoyant). <!-- g:401917969 -->
 - 2026-12-02: Social recap posted (W 71-62 vs Pepperdine Waves): https://hardwoodbricks.com/wcc/games/401917969.html <!-- post:401917969:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/summit/games/401917970.html <!-- post:401917970:preview -->
+- 2026-12-06: L 58-75 vs South Dakota State Jackrabbits. Barometer 58 (steady). <!-- g:401917970 -->

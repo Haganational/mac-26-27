@@ -27,9 +27,9 @@ Hollis Wexford spent thirty years as maître d' at a grand Nob Hill hotel dining
 
 ## Barometer
 
-**44 of 100, testy.** Record 5-4 (0-0 in conference), streak L1, last five WLLWL.
+**53 of 100, steady.** Record 6-4 (0-0 in conference), streak W1, last five LLWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Hollis editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Hollis editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -93,3 +93,4 @@ Hollis Wexford spent thirty years as maître d' at a grand Nob Hill hotel dining
 - 2026-12-03: L 58-75 vs UNLV Rebels. Barometer 44 (testy). <!-- g:401921066 -->
 - 2026-12-03: Social recap posted (L 58-75 vs UNLV Rebels): https://hardwoodbricks.com/mw/games/401921066.html <!-- post:401921066:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/wcc/games/401921067.html <!-- post:401921067:preview -->
+- 2026-12-06: W 79-58 vs South Dakota Coyotes. Barometer 53 (steady). <!-- g:401921067 -->

@@ -27,9 +27,9 @@ Lowell Grimes edits The North Charleston Compass and covers Charleston Southern 
 
 ## Barometer
 
-**60 of 100, steady.** Record 5-5 (0-0 in conference), streak W3, last five LLWWW.
+**51 of 100, steady.** Record 5-6 (0-0 in conference), streak L1, last five LWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Lowell editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Lowell editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -64,7 +64,7 @@ Lowell Grimes edits The North Charleston Compass and covers Charleston Southern 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 10
+- Social posts on their games: 9
 
 ## Log
 
@@ -91,3 +91,4 @@ Lowell Grimes edits The North Charleston Compass and covers Charleston Southern 
 - 2026-12-02: W 83-75 vs The Citadel Bulldogs. Barometer 60 (steady). <!-- g:401911382 -->
 - 2026-12-02: Social recap posted (W 83-75 vs The Citadel Bulldogs): https://hardwoodbricks.com/socon/games/401911382.html <!-- post:401911382:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401911383.html <!-- post:401911383:preview -->
+- 2026-12-06: L 54-59 at South Carolina State Bulldogs. Barometer 51 (steady). <!-- g:401911383 -->

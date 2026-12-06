@@ -3735,7 +3735,7 @@
     "key": "grand-canyon",
     "name": "Grand Canyon Lopes",
     "abbr": "GCU",
-    "score": 21,
+    "score": 41,
     "winner": null
    },
    "away": {
@@ -3743,13 +3743,13 @@
     "key": null,
     "name": "Santa Clara Broncos",
     "abbr": "SCU",
-    "score": 21,
+    "score": 40,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "9:13 - 1st"
+   "detail": "18:33 - 2nd"
   },
   {
    "game_id": "401911474",
@@ -3780,7 +3780,7 @@
     "key": "san-jose-state",
     "name": "San Jos\u00e9 State Spartans",
     "abbr": "SJSU",
-    "score": null,
+    "score": 13,
     "winner": null
    },
    "away": {
@@ -3788,13 +3788,13 @@
     "key": null,
     "name": "Seattle U Redhawks",
     "abbr": "SEA",
-    "score": null,
+    "score": 7,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:17 - 1st"
   },
   {
    "game_id": "401911340",
@@ -9218,5 +9218,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-06T01:34:27+00:00"
+ "live_at": "2026-12-06T02:22:31+00:00"
 }

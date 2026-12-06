@@ -5011,21 +5011,21 @@
     "key": "uncw",
     "name": "UNC Wilmington Seahawks",
     "abbr": "UNCW",
-    "score": 65,
-    "winner": null
+    "score": 87,
+    "winner": true
    },
    "away": {
     "espn_id": "2674",
     "key": null,
     "name": "Valparaiso Beacons",
     "abbr": "VAL",
-    "score": 60,
-    "winner": null
+    "score": 77,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "7:20 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final/OT"
   },
   {
    "game_id": "401929290",
@@ -5052,7 +5052,7 @@
     "key": null,
     "name": "Howard Bison",
     "abbr": "HOW",
-    "score": 6,
+    "score": 28,
     "winner": null
    },
    "away": {
@@ -5060,13 +5060,13 @@
     "key": "hampton",
     "name": "Hampton Pirates",
     "abbr": "HAMP",
-    "score": 2,
+    "score": 28,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "13:46 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401920749",
@@ -12105,5 +12105,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-06T01:51:16+00:00"
+ "live_at": "2026-12-06T02:35:56+00:00"
 }

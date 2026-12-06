@@ -27,9 +27,9 @@ Cassie Boudreaux grew up in Port Arthur, worked six years as a refinery process 
 
 ## Barometer
 
-**69 of 100, buoyant.** Record 5-2 (0-0 in conference), streak W2, last five WWLWW.
+**60 of 100, steady.** Record 5-3 (0-1 in conference), streak L1, last five WLWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Cassie editorializes: 72% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Cassie editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -90,3 +90,4 @@ Cassie Boudreaux grew up in Port Arthur, worked six years as a refinery process 
 - 2026-12-03: W 95-78 vs UL Monroe Warhawks. Barometer 69 (buoyant). <!-- g:401917985 -->
 - 2026-12-03: Social recap posted (W 95-78 vs UL Monroe Warhawks): https://hardwoodbricks.com/sunbelt/games/401917985.html <!-- post:401917985:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/southland/games/401925015.html <!-- post:401925015:preview -->
+- 2026-12-06: L 69-70 vs Northwestern State. Barometer 60 (steady). <!-- g:401925015 -->

@@ -4107,21 +4107,21 @@
     "key": "san-francisco",
     "name": "San Francisco Dons",
     "abbr": "SF",
-    "score": 57,
-    "winner": null
+    "score": 79,
+    "winner": true
    },
    "away": {
     "espn_id": "233",
     "key": null,
     "name": "South Dakota Coyotes",
     "abbr": "SDAK",
-    "score": 44,
-    "winner": null
+    "score": 58,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "7:19 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917559",
@@ -4148,7 +4148,7 @@
     "key": "pepperdine",
     "name": "Pepperdine Waves",
     "abbr": "PEPP",
-    "score": 30,
+    "score": 51,
     "winner": null
    },
    "away": {
@@ -4156,13 +4156,13 @@
     "key": null,
     "name": "Florida Gulf Coast Eagles",
     "abbr": "FGCU",
-    "score": 28,
+    "score": 48,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "3:22 - 1st"
+   "detail": "12:00 - 2nd"
   },
   {
    "game_id": "401911350",
@@ -4193,7 +4193,7 @@
     "key": null,
     "name": "Grand Canyon Lopes",
     "abbr": "GCU",
-    "score": 25,
+    "score": 46,
     "winner": null
    },
    "away": {
@@ -4201,13 +4201,13 @@
     "key": "santa-clara",
     "name": "Santa Clara Broncos",
     "abbr": "SCU",
-    "score": 30,
+    "score": 42,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "6:49 - 1st"
+   "detail": "16:21 - 2nd"
   },
   {
    "game_id": "401911474",
@@ -4238,7 +4238,7 @@
     "key": null,
     "name": "San Jos\u00e9 State Spartans",
     "abbr": "SJSU",
-    "score": null,
+    "score": 14,
     "winner": null
    },
    "away": {
@@ -4246,13 +4246,13 @@
     "key": "seattle",
     "name": "Seattle U Redhawks",
     "abbr": "SEA",
-    "score": null,
+    "score": 12,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "8:03 - 1st"
   },
   {
    "game_id": "401917561",
@@ -9892,5 +9892,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-06T01:44:19+00:00"
+ "live_at": "2026-12-06T02:30:19+00:00"
 }
