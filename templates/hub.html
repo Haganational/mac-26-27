@@ -26,6 +26,7 @@
 <script type="application/ld+json">{{ ld_json|safe }}</script>
 {% include "_hub_style.html" %}
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Krona+One&text=FINALEWSTD&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shrikhand&text=4&display=swap">
 {% if stand_faces %}<link rel="stylesheet" href="{{ stand_faces }}">{% endif %}
 {% include "_front_style.html" %}
 <link rel="preload" as="image" href="static/art/floor.webp" type="image/webp">
@@ -107,7 +108,7 @@
   <div class="band"><section class="in tiles" aria-label="Tonight in three numbers">
     {% if den %}<a class="t" href="den.html"><em>{{ den.eligible }}</em><b>Bricksanity</b><span class="lab">The Den · team{{ '' if den.eligible == 1 else 's' }} eligible tonight</span><span class="go">Make your picks →</span></a>
     {% else %}<a class="t" href="den.html"><em>0</em><b>Bricksanity</b><span class="lab">The Den · no slate tonight</span><span class="go">Open the Den →</span></a>{% endif %}
-    <a class="t" href="tops.html"><em>4</em><b>{{ tb.text if tb else 'Tops and Bottoms' }}</b><span class="lab">Tops and Bottoms · four handicappers, every unit kept</span><span class="go">See the card →</span></a>
+    <a class="t jb" href="tops.html"><em>4</em><b>{{ tb.text if tb else 'Tops and Bottoms' }}</b><span class="lab">Tops and Bottoms · four handicappers, every unit kept</span><span class="go">See the card →</span></a>
     {% if top100 is not none %}<a class="t" href="rankings.html"><em>{{ top100 }}</em><b>Of ours in the top 100</b><span class="lab">The Bricks Index · ranked against all of D-I</span><span class="go">Open the board →</span></a>
     {% else %}<a class="t" href="#h-confs"><em>{{ n_schools }}</em><b>Schools, every one a page</b><span class="lab">{{ n_conf }} conferences · {{ season }}</span><span class="go">Find yours →</span></a>{% endif %}
   </section></div>
