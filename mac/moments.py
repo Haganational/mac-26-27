@@ -550,6 +550,17 @@ class Book:
                 self._highs = {}
         return self._highs
 
+    def all_games(self) -> list[dict[str, Any]]:
+        """Every decoded game this season, read once per process (game reports want each team's form)."""
+        if getattr(self, "_all", None) is None:
+            from . import book
+
+            try:
+                self._all = book.load_games(self.season)
+            except (OSError, ValueError):
+                self._all = []
+        return self._all
+
     def _day(self, day: str) -> dict[str, Any]:
         if day not in self._days:
             from . import book

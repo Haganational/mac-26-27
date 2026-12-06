@@ -1,0 +1,81 @@
+from mac import report
+
+SHEET = {
+    "game_id": "1", "final_home_away": "82-85", "when": "Wednesday, Dec. 2",
+    "home": {"name": "Ohio", "score": 82, "players": [{"name": "Kolton Mitchell", "pts": 23}, {"name": "Siebe Ledegen", "pts": 14}]},
+    "away": {"name": "Toledo", "score": 85, "players": [{"name": "Austin Parks", "pts": 11}, {"name": "Will James Jr.", "pts": 17}]},
+    "crowd": {"attendance": 2186, "last_season_avg": 4169},
+    "flow": {"score_by_checkpoint_home_away": {"halftime": "35-35"}, "lead_changes": 18, "ties": 15,
+             "ahead_for_good": {"time": "0:13 left in the second half"}},
+}
+GOOD = ("Parks' late dunk lifts Toledo past Ohio, 85-82",
+        ["ATHENS, Ohio — Austin Parks dunked with 13 seconds left, and Toledo beat Ohio 85-82 on Wednesday.",
+         "The game had 18 lead changes and 15 ties, and it was 35-35 at halftime.",
+         "Kolton Mitchell scored 23 for Ohio. Will James Jr. had 17 for Toledo.",
+         "The announced crowd of 2,186 was about half of Ohio's average last season, 4,169.",
+         "Toledo outscored Ohio by three after the break."])
+
+
+def test_a_clean_draft_passes():
+    assert report.check(*GOOD, SHEET) == []
+
+
+def test_a_made_up_number_is_caught():
+    head, paras = GOOD
+    bad = report.check(head, paras[:-1] + ["Parks had 9 rebounds."], SHEET)
+    assert any("number 9" in b for b in bad)
+
+
+def test_spelled_out_numbers_are_checked_too():
+    head, paras = GOOD
+    assert any("'nine'" in b for b in report.check(head, paras[:-1] + ["Parks had nine rebounds."], SHEET))
+
+
+def test_banned_phrases_and_stray_dashes():
+    head, paras = GOOD
+    bad = report.check(head, paras[:-1] + ["It was a tale of two halves — and a nail-biter."], SHEET)
+    assert any("tale of two halves" in b for b in bad) and any("—" in b for b in bad)
+    assert report.check(*GOOD, SHEET) == []  # the dateline's dash is fine
+
+
+def test_wrong_player_name_and_missing_score_in_headline():
+    head, paras = GOOD
+    bad = report.check("Toledo edges Ohio", paras[:-1] + ["Ryan Parks scored late."], SHEET)
+    assert any("Ryan Parks" in b for b in bad) and any("headline" in b for b in bad)
+
+
+def test_draft_retries_once_with_the_reasons_then_gives_up():
+    calls = []
+
+    def fake(system, user):
+        calls.append(user)
+        return "Toledo edges Ohio\n\nParks had 9 rebounds."
+
+    assert report.draft(SHEET, call=fake) is None
+    assert len(calls) == 2 and "rejected" in calls[1]
+
+
+def test_draft_returns_a_clean_report():
+    out = report.draft(SHEET, call=lambda s, u: GOOD[0] + "\n\n" + "\n\n".join(GOOD[1]))
+    assert out["headline"] == GOOD[0] and len(out["paragraphs"]) == 5
+
+
+def test_crowd_line_only_for_thin_crowds():
+    table = {"ohio": {"avg": 4169}}
+    thin = report.crowd(2186, "ohio", "Ohio", table=table)
+    assert thin["pct_of_avg"] == 52 and thin["thin"]
+    assert report.crowd_line(thin) == ("The announced crowd of 2,186 was about half of Ohio's average home crowd "
+                                       "last season, 4,169.")
+    assert report.crowd_line(report.crowd(3900, "ohio", "Ohio", table=table)) is None
+    assert report.crowd(2186, "ohio", "Ohio", neutral=True, table=table) is None
+    assert report.crowd(None, "ohio", "Ohio", table=table) is None
+
+
+def test_writer_is_off_without_the_switch_or_a_key(monkeypatch):
+    monkeypatch.delenv("REPORT_WRITER", raising=False)
+    monkeypatch.setenv("ANTHROPIC_API_KEY", "x")
+    assert report.writer() is None
+    monkeypatch.setenv("REPORT_WRITER", "haiku")
+    assert report.writer() == ("anthropic", "claude-haiku-5-5")
+    monkeypatch.delenv("ANTHROPIC_API_KEY")
+    assert report.writer() is None

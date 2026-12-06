@@ -352,6 +352,8 @@ def write(c: dict[str, Any], mp: dict[str, Any] | None = None, flavor: dict[str,
     turn = moments.recap_lines(mo, {"home": hn, "away": an}, seed=str(g.get("game_id")))
     if turn:
         paras.append(" ".join(turn))
+    if c.get("crowd_line"):  # a thin crowd against last season's average (mac/report.py, Matthew Dec 6 2026)
+        paras.append(c["crowd_line"])
     edge = _edge_sentence(w, l, wn, ln)
     res = c.get("result") or {}
     tail = []
@@ -367,6 +369,7 @@ def write(c: dict[str, Any], mp: dict[str, Any] | None = None, flavor: dict[str,
         tail.append(f"Our model missed the final margin by {mp['model_err']:.1f} points.")
     if tail:
         paras.append(" ".join(tail))
+    nba_para = None
     if nba:  # (nights, colleges) from nba_alumni: former players of either school who played in the NBA that night or the night before
         from . import nba_alumni
         try:
@@ -376,6 +379,7 @@ def write(c: dict[str, Any], mp: dict[str, Any] | None = None, flavor: dict[str,
             para = None
         if para:
             paras.append(para)
+            nba_para = para
 
     staff = flavor.get("settings", {}).get("byline") or "Hardwood Bricks staff"
     hk, ak = home.get("key"), away.get("key")
@@ -403,7 +407,9 @@ def write(c: dict[str, Any], mp: dict[str, Any] | None = None, flavor: dict[str,
         notes = bench_notes(us, them, un, tn, (other == hk2) == home_won, us_spread, margin, " ".join(paras))
     if not notes:
         second = None
-    return {"headline": headline, "title": title, "paragraphs": paras, "flavor": flavor_lines(g, flavor, names),
+    return {"headline": headline, "title": title, "paragraphs": paras,
+            # the parts a game report (mac/report.py) keeps under its own story
+            "tail": " ".join(tail) if tail else None, "nba_para": nba_para, "flavor": flavor_lines(g, flavor, names),
             "scoring": scoring_line([(wn, w.get("players", [])), (ln, l.get("players", []))]),
             "byline": press.byline(press.lead_key(hk, ak)) or staff, "staff": staff, "lead": press.desk(press.lead_key(hk, ak)), "asides": asides,
             "second": second, "notes": notes, "second_color": _color(other) if second else None}

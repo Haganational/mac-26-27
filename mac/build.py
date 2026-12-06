@@ -12,7 +12,7 @@ from typing import Any
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-from . import page3, shakedown, themove, bigmid, frontscore, tops, weekly, highlights, hub, nba_alumni, power, prep, preview_story, access, analysis, gamer, local, model, moments, press, player_pages, model_view, news, notes, oddsboard, ou_study, players, schedule_view, site_chrome, towns, travel, viz
+from . import report, page3, shakedown, themove, bigmid, frontscore, tops, weekly, highlights, hub, nba_alumni, power, prep, preview_story, access, analysis, gamer, local, model, moments, press, player_pages, model_view, news, notes, oddsboard, ou_study, players, schedule_view, site_chrome, towns, travel, viz
 from .config import BY_KEY, DATA_DIR, HOME, SEARCH, SITE_BASE, HOME_PATH, LEAGUE, LEAGUES, SEASON_LABEL, SHARED_DIR, SITE_DIR, SITE_NOINDEX, SITE_URL, TEAMS, TEMPLATES_DIR
 from .espn import load_schedule
 from .odds import load_all_rows
@@ -490,6 +490,9 @@ def render_site() -> str:
     news_items = []  # (path, headline, published) for the news sitemap
     desk = []  # our own recaps and previews, for the front page's lead stories
     CANON.clear(); CANON.update(canon_games(games))
+    from .today import school as _short
+    short_names = {g[s_]["name"]: _short(g[s_]["name"], g[s_].get("key")) for g in games for s_ in ("home", "away")
+                   if g.get(s_, {}).get("name")}
     env.globals["canon_game"] = CANON
     for gid, box in boxes.items():
         g = by_id.get(gid)
@@ -500,7 +503,15 @@ def render_site() -> str:
         gc = game_page_context(g, box, snap, ctx)
         gc["moments"] = moments.shared().moments(gid, g["date"], gc["result"]["line"], gc["result"]["total"])
         gc["highs"] = moments.shared().highs() if gc["moments"] is not None else None
+        gc["crowd_line"] = report.crowd_line(report.crowd(box.get("attendance"), g["home"].get("key"),
+                                                          short_names.get(g["home"]["name"], g["home"]["name"]),
+                                                          bool(g.get("neutral_site"))))
         gm = gamer.write(gc, mp, flavor, bios, nba=nba)
+        rep = report.for_game(gc, games, short_names)  # the written game report, when there is one (Dec 6 2026)
+        if rep:
+            gm["headline"] = rep["headline"]
+            gm["paragraphs"] = rep["paragraphs"] + [p_ for p_ in (gm.get("tail"), gm.get("nba_para")) if p_]
+            gm["report"] = rep
         pre = previews_saved.get(gid)  # the preview we ran before tip, kept under the recap
         up = "../" + "../" * LEAGUE.path.count("/")
         links = {pl["name"]: ("../" + phref[pid] if pid in phref else up + XPLAYER[pid])

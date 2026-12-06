@@ -1,0 +1,681 @@
+"""Game reports: a real wire-style story for every final (Matthew, Dec 6 2026).
+
+"Can we beef up our game summaries without being too heavy? ... A real game report, runs, etc."
+
+Three parts, and only the middle one is a language model:
+
+  1. fact_sheet()  everything the story may say, worked out here from data we already hold: the
+                   box score, ESPN's scoring plays in the book (key "e", see mac/moments.py), each
+                   team's earlier games, the schedule (records, what's next) and last season's crowds.
+  2. a writer      reads only the fact sheet and writes a headline and six to nine short paragraphs
+                   in a beat writer's voice (STYLE below). Claude through the Anthropic API, or the
+                   free Gemini key, picked by REPORT_WRITER; "off" (the default) writes nothing.
+  3. check()       every number in the draft must be in the fact sheet, and the stock phrases Matthew
+                   bans never get through. A draft that fails twice is thrown away, and the page keeps
+                   the box-score recap from mac/gamer.py, so a wrong number never goes live.
+
+Reports are written once, right after the final, and kept in data/reports/<game id>.json, so a page
+build never waits on a writer and a game is never paid for twice. The crowd line (attendance well
+under the arena's average last season) is plain arithmetic and runs with or without a writer.
+"""
+from __future__ import annotations
+
+import json
+import os
+import re
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any
+from zoneinfo import ZoneInfo
+
+from . import moments
+from .config import SHARED_DIR
+
+ET = ZoneInfo("America/New_York")
+REPORTS_DIR = SHARED_DIR / "reports"
+CROWDS_PATH = SHARED_DIR / "attendance" / "2025-26.json"
+CROWD_FLAG = 0.70  # a crowd under 70% of last season's average gets a line
+VERSION = 1  # bump when the fact sheet changes shape enough that old reports should be rewritten
+MAX_AGE_DAYS = 3  # never backfill the season: only finals this recent get a report
+DEFAULT_MAX_PER_RUN = 40
+
+# ---------------------------------------------------------------- the crowd line
+
+_crowds: dict[str, Any] | None = None
+
+
+def crowds(path: Path = CROWDS_PATH) -> dict[str, dict[str, Any]]:
+    global _crowds
+    if _crowds is None:
+        try:
+            _crowds = json.loads(path.read_text()).get("teams", {})
+        except (OSError, ValueError):
+            _crowds = {}
+    return _crowds
+
+
+def crowd(attendance: Any, home_key: str | None, home_name: str, neutral: bool = False,
+          table: dict[str, dict[str, Any]] | None = None) -> dict[str, Any] | None:
+    """Tonight's announced crowd against the home team's average home crowd last season."""
+    if neutral or not home_key:
+        return None
+    try:
+        att = int(attendance)
+    except (TypeError, ValueError):
+        return None
+    avg = ((table if table is not None else crowds()).get(home_key) or {}).get("avg")
+    if not avg or att <= 0:
+        return None
+    pct = round(100 * att / avg)
+    return {"attendance": att, "last_season_avg": avg, "pct_of_avg": pct, "team": home_name,
+            "thin": att < CROWD_FLAG * avg}
+
+
+def crowd_line(c: dict[str, Any] | None) -> str | None:
+    """One plain sentence when the crowd was thin, else None."""
+    if not c or not c.get("thin"):
+        return None
+    pct = c["pct_of_avg"]
+    if pct <= 40:
+        share = "well under half of"
+    elif pct <= 55:
+        share = "about half of"
+    elif pct <= 62:
+        share = "under two-thirds of"
+    else:
+        share = "about two-thirds of"
+    return (f"The announced crowd of {c['attendance']:,} was {share} {c['team']}'s average home crowd last season, "
+            f"{c['last_season_avg']:,}.")
+
+
+# ---------------------------------------------------------------- the fact sheet
+
+
+def _clock(t: float, per: int) -> str:
+    left = max(0.0, moments.period_end(per) - t)
+    name = {1: "first half", 2: "second half"}.get(per, "overtime" if per == 3 else f"overtime {per - 2}")
+    return f"{int(left // 60)}:{int(left % 60):02d} left in the {name}"
+
+
+def _left(t: float, end: float) -> str:
+    left = max(0.0, end - t)
+    return f"{int(left // 60)}:{int(left % 60):02d}" if left >= 60 else f"{int(round(left))} seconds"
+
+
+def _runs(ev: list[dict[str, Any]], names: dict[str, str], side_of: dict[str, str]) -> list[dict[str, Any]]:
+    """Every spurt where one side outscored the other by 8 or more while giving up 3 or fewer."""
+    pts = []
+    prev = (0, 0)
+    for e in ev:
+        pts.append((e, e["h"] - prev[0], e["a"] - prev[1]))
+        prev = (e["h"], e["a"])
+    out = []
+    for s in ("home", "away"):
+        i = 0
+        while i < len(pts):
+            first = pts[i][1] if s == "home" else pts[i][2]
+            best = None
+            us = them = 0
+            if first > 0:
+                for j in range(i, len(pts)):
+                    _, dh, da = pts[j]
+                    u, o = (dh, da) if s == "home" else (da, dh)
+                    us, them = us + u, them + o
+                    if them > 3:
+                        break
+                    if us - them >= 8 and (best is None or us - them >= best[2] - best[3]):
+                        best = (i, j, us, them)
+            if best:
+                i0, j0, u, o = best
+                e0, e1 = pts[i0][0], pts[j0][0]
+                before = (ev[i0 - 1]["h"], ev[i0 - 1]["a"]) if i0 else (0, 0)
+                who = []
+                for k in range(i0, j0 + 1):
+                    pid = pts[k][0].get("pid")
+                    n = names.get(str(pid)) if pid else None
+                    if n and side_of.get(str(pid)) == s and n not in who:
+                        who.append(n)
+                out.append({"_i": i0, "team": s, "run": f"{u}-{o}", "started": _clock(e0["t"], e0["per"]),
+                            "ended": _clock(e1["t"], e1["per"]),
+                            "score_before_home_away": f"{before[0]}-{before[1]}",
+                            "score_after_home_away": f"{e1['h']}-{e1['a']}", "scorers": who})
+                i = j0 + 1
+            else:
+                i += 1
+    out.sort(key=lambda r: r.pop("_i"))
+    return out
+
+
+def _flow(bg: dict[str, Any], names: dict[str, str], side_of: dict[str, str]) -> dict[str, Any] | None:
+    ev = bg.get("events") or []
+    if len(ev) < 10:
+        return None
+    last_per = max(e["per"] for e in ev)
+    end = moments.period_end(last_per)
+
+    def at(t: float) -> str:
+        h = a = 0
+        for e in ev:
+            if e["t"] <= t:
+                h, a = e["h"], e["a"]
+        return f"{h}-{a}"
+
+    marks = {"halftime": at(1200)}
+    for m in (4, 8, 12, 16):
+        marks[f"{20 - m}:00 left in the first half"] = at(m * 60)
+        marks[f"{20 - m}:00 left in the second half"] = at(1200 + m * 60)
+    for s in (300, 180, 120, 60, 30):
+        if end - s > 1200:
+            marks[f"{_left(end - s, end)} left in regulation" if last_per == 2 else f"{_left(end - s, end)} left in the last overtime"] = at(end - s)
+    if last_per > 2:
+        marks["end of regulation"] = at(2400)
+    m = moments.analyze(bg) or {}
+    closing = []
+    for e in ev:
+        if end - e["t"] <= 300 or (last_per > 2 and e["per"] > 2):
+            pid = str(e.get("pid") or "")
+            prev_i = ev.index(e) - 1
+            p = ev[prev_i] if prev_i >= 0 else {"h": 0, "a": 0}
+            team = "home" if e["h"] > p["h"] else "away"
+            closing.append({"time": _clock(e["t"], e["per"]), "team": team, "player": names.get(pid),
+                            "play": moments.KINDS.get(e["kind"], "basket"), "score_home_away": f"{e['h']}-{e['a']}"})
+    # The loser's last lead, the winner's go-ahead for good, longest scoreless-from-the-field stretches.
+    win = m.get("winner")
+    last_lead = None
+    if win:
+        for e in ev:
+            d = e["h"] - e["a"]
+            if (d < 0 if win == "home" else d > 0):
+                last_lead = {"time": _clock(e["t"], e["per"]), "score_home_away": f"{e['h']}-{e['a']}",
+                             "player": names.get(str(e.get("pid") or ""))}
+    fg = m.get("for_good") or {}
+    drought = {s: {"minutes": round(d["secs"] / 60, 1), "where": d["where"]}
+               for s, d in (m.get("drought") or {}).items() if d.get("secs", 0) >= 240}
+    return {
+        "score_by_checkpoint_home_away": marks,
+        "lead_changes": m.get("lead_changes"), "ties": m.get("ties"),
+        "largest_lead": m.get("max_lead"),
+        "ahead_for_good": ({"team": fg.get("side"), "player": fg.get("who"), "play": fg.get("shot"),
+                            "time": _clock(fg["t"], fg["per"]), "score_home_away": f"{fg['h']}-{fg['a']}",
+                            "was": fg.get("was")} if fg else None),
+        "losers_last_lead": last_lead,
+        "runs": _runs(ev, names, side_of),
+        "field_goal_droughts_4min_plus": drought or None,
+        "last_five_minutes": closing,
+    }
+
+
+def _player_rows(players: list[dict[str, Any]], halves: dict[str, list[int]], before: dict[str, dict[str, Any]]) -> list[dict[str, Any]]:
+    rows = []
+    for p in players:
+        if p.get("dnp") or not p.get("min"):
+            continue
+        pid = str(p.get("espn_id"))
+        r = {"name": p["name"], "min": p.get("min"), "pts": p.get("pts"),
+             "fg": f"{p.get('fgm')}-{p.get('fga')}", "3pt": f"{p.get('tpm')}-{p.get('tpa')}",
+             "ft": f"{p.get('ftm')}-{p.get('fta')}", "reb": p.get("reb"), "oreb": p.get("oreb"),
+             "ast": p.get("ast"), "stl": p.get("stl"), "blk": p.get("blk"), "to": p.get("to"), "fouls": p.get("pf"),
+             "starter": bool(p.get("starter"))}
+        h = halves.get(pid)
+        if h:
+            r["pts_first_half"], r["pts_second_half_and_ot"], r["pts_last_5_min"] = h
+        b = before.get(pid)
+        if b and b["games"] >= 3:
+            r["season_avg_pts_coming_in"] = b["avg"]
+            r["season_high_coming_in"] = b["high"]
+            if (p.get("pts") or 0) > b["high"]:
+                r["season_high_tonight"] = True
+        rows.append(r)
+    rows.sort(key=lambda r: -(r["pts"] or 0))
+    return rows
+
+
+def _halves(bg: dict[str, Any] | None) -> dict[str, list[int]]:
+    out: dict[str, list[int]] = {}
+    ev = (bg or {}).get("events") or []
+    if not ev:
+        return out
+    end = moments.period_end(max(e["per"] for e in ev))
+    prev = {"h": 0, "a": 0}
+    for e in ev:
+        pts = (e["h"] - prev["h"]) + (e["a"] - prev["a"])
+        prev = e
+        pid = e.get("pid")
+        if not pid:
+            continue
+        row = out.setdefault(str(pid), [0, 0, 0])
+        row[0 if e["per"] == 1 else 1] += pts
+        if end - e["t"] <= 300:
+            row[2] += pts
+    return out
+
+
+def _form(espn_id: str, before: str, games: list[dict[str, Any]], abbr_name: dict[str, str],
+          sched: dict[str, dict[str, Any]] | None = None) -> tuple[list[str], dict[str, dict[str, Any]]]:
+    """Last five results (from the book: D-I games) and each player's scoring coming in."""
+    mine = sorted((g for g in games if g["date"] < before and any(str(t["espn_id"]) == espn_id for t in g["teams"])),
+                  key=lambda g: g["date"])
+    form = []
+    for g in mine[-5:]:
+        ev = g.get("events") or []
+        me = next(t for t in g["teams"] if str(t["espn_id"]) == espn_id)
+        op = next((t for t in g["teams"] if str(t["espn_id"]) != espn_id), None)
+        if not ev or not op:
+            continue
+        f = ev[-1]
+        us, them = (f["h"], f["a"]) if me["home_away"] == "home" else (f["a"], f["h"])
+        try:
+            d = datetime.fromisoformat(g["date"].replace("Z", "+00:00")).astimezone(ET)
+            day = f"{d.strftime('%b')}. {d.day}" if d.month != 5 else f"May {d.day}"
+        except ValueError:
+            day = ""
+        sg = (sched or {}).get(str(g.get("game_id"))) or {}
+        opp = abbr_name.get(op["abbr"], op["abbr"])
+        for side in ("home", "away"):
+            t = sg.get(side) or {}
+            if str(t.get("espn_id")) == str(op["espn_id"]) and t.get("name"):
+                opp = abbr_name.get(t["name"], t["name"])
+        line = f"{day}: {'W' if us > them else 'L'} {us}-{them} {'vs.' if me['home_away'] == 'home' else 'at'} {opp}"
+        if g.get("neutral_site"):
+            line = f"{day}: {'W' if us > them else 'L'} {us}-{them} vs. {opp}, neutral site" + (
+                f" in {sg['venue_city']}" if sg.get("venue_city") else "")
+        form.append(line)
+    pts: dict[str, list[int]] = {}
+    for g in mine:
+        for p in g["players"]:
+            if str(p.get("team_espn_id")) == espn_id and not p.get("dnp") and p.get("pts") is not None and p.get("min"):
+                pts.setdefault(str(p["espn_id"]), []).append(p["pts"])
+    before_ = {pid: {"games": len(v), "avg": round(sum(v) / len(v), 1), "high": max(v)} for pid, v in pts.items()}
+    return form, before_
+
+
+def _record(key: str | None, upto: str, gid: str, schedule: list[dict[str, Any]]) -> dict[str, Any] | None:
+    """W-L and conference W-L through this game, from the edition's own schedule (only teams in it)."""
+    if not key:
+        return None
+    w = l = cw = cl = 0
+    streak = []
+    for g in sorted(schedule, key=lambda x: x.get("date") or ""):
+        if not g.get("completed") or (g.get("date") or "") > upto:
+            continue
+        side = "home" if g["home"].get("key") == key else "away" if g["away"].get("key") == key else None
+        if not side:
+            continue
+        other = "away" if side == "home" else "home"
+        us, them = g[side].get("score"), g[other].get("score")
+        if us is None or them is None:
+            continue
+        won = us > them
+        w, l = w + won, l + (not won)
+        if g.get("conference_game"):
+            cw, cl = cw + won, cl + (not won)
+        streak.append("W" if won else "L")
+        if str(g.get("game_id")) == gid:
+            break
+    if not streak:
+        return None
+    n = 1
+    while n < len(streak) and streak[-1 - n] == streak[-1]:
+        n += 1
+    return {"overall": f"{w}-{l}", "conference": f"{cw}-{cl}" if cw or cl else None,
+            "streak": f"{'won' if streak[-1] == 'W' else 'lost'} {n} straight" if n >= 2 else None}
+
+
+def _next(key: str | None, after: str, schedule: list[dict[str, Any]], names: dict[str, str]) -> str | None:
+    if not key:
+        return None
+    later = sorted((g for g in schedule if (g.get("date") or "") > after and key in (g["home"].get("key"), g["away"].get("key"))),
+                   key=lambda g: g["date"])
+    if not later:
+        return None
+    g = later[0]
+    home = g["home"].get("key") == key
+    opp = g["away"] if home else g["home"]
+    try:
+        d = datetime.fromisoformat(g["date"].replace("Z", "+00:00")).astimezone(ET)
+        day = d.strftime("%A, %b. ") + str(d.day)
+    except ValueError:
+        day = ""
+    where = "at a neutral site" if g.get("neutral_site") else ("at home" if home else "on the road")
+    return f"{names.get(opp.get('name') or '', opp.get('name'))} {where}, {day}"
+
+
+def fact_sheet(gc: dict[str, Any], bg: dict[str, Any] | None, book_games: list[dict[str, Any]],
+               schedule: list[dict[str, Any]], short: dict[str, str],
+               crowd_table: dict[str, dict[str, Any]] | None = None) -> dict[str, Any]:
+    """Everything a report may say about one final. gc = build.game_page_context(...); bg = the decoded
+    book game (or None: no play-by-play, so no flow section); short = full ESPN name -> our short name."""
+    g, box = gc["g"], gc.get("box") or {}
+    gid = str(g["game_id"])
+    hn = short.get(g["home"]["name"], g["home"]["name"])
+    an = short.get(g["away"]["name"], g["away"]["name"])
+    try:
+        d = datetime.fromisoformat(g["date"].replace("Z", "+00:00")).astimezone(ET)
+        day = f"{d.strftime('%A')}, {d.strftime('%b')}. {d.day}"
+        night = d.hour >= 17
+    except (KeyError, ValueError):
+        day, night = "", True
+    names: dict[str, str] = {}
+    side_of: dict[str, str] = {}
+    for s in ("home", "away"):
+        for p in gc[s]["players"]:
+            names[str(p.get("espn_id"))] = p["name"]
+            side_of[str(p.get("espn_id"))] = s
+    abbr_name = {g["home"].get("abbr"): hn, g["away"].get("abbr"): an}
+    by_id = {str(x.get("game_id")): x for x in schedule}
+    halves = _halves(bg)
+    teams = {}
+    for s, n in (("home", hn), ("away", an)):
+        t = gc[s]
+        form, before = _form(str(t["espn_id"]), g["date"], book_games, {**short, **abbr_name}, by_id)
+        st = t.get("stats") or {}
+        teams[s] = {
+            "name": n, "score": t.get("score"),
+            "record_after_this_game": _record(t.get("key"), g["date"], gid, schedule),
+            "last_five_before_this_game": form or None,
+            "next_game": _next(t.get("key"), g["date"], schedule, short),
+            "team_stats": {k: st.get(v) for k, v in (
+                ("fg", "fieldGoalsMade-fieldGoalsAttempted"), ("fg_pct", "fieldGoalPct"),
+                ("3pt", "threePointFieldGoalsMade-threePointFieldGoalsAttempted"), ("3pt_pct", "threePointFieldGoalPct"),
+                ("ft", "freeThrowsMade-freeThrowsAttempted"), ("rebounds", "totalRebounds"),
+                ("off_rebounds", "offensiveRebounds"), ("assists", "assists"), ("turnovers", "turnovers"),
+                ("points_off_turnovers", "turnoverPoints"), ("paint_points", "pointsInPaint"),
+                ("fast_break_points", "fastBreakPoints"), ("steals", "steals"), ("blocks", "blocks"))
+                if st.get(v) not in (None, "")},
+            "players": _player_rows(t["players"], halves, before),
+        }
+    ot = (g.get("ot") or 0) or box.get("ot") or (bg and any(e["per"] > 2 for e in bg.get("events") or []))
+    sheet = {
+        "version": VERSION,
+        "game_id": gid,
+        "when": day, "night_game": night,
+        "where": {"venue": g.get("venue"), "city": g.get("venue_city"), "state": g.get("venue_state"),
+                  "neutral_site": bool(g.get("neutral_site"))},
+        "conference_game": bool(g.get("conference_game")),
+        "overtime": bool(ot),
+        "final_home_away": f"{g['home']['score']}-{g['away']['score']}",
+        "home": teams["home"], "away": teams["away"],
+        "crowd": crowd(box.get("attendance"), g["home"].get("key"), hn, bool(g.get("neutral_site")), crowd_table),
+        "flow": _flow(bg, names, side_of) if bg else None,
+    }
+    return sheet
+
+
+# ---------------------------------------------------------------- the checker
+
+BANNED = [
+    r"here'?s the (?:thing|rub|deal|kicker)", r"tale of two halves", r"when the dust settled",
+    r"\bin a game that\b", r"\bnail-?biter\b", r"\bpunched (?:its|their) ticket\b", r"\bstatement win\b",
+    r"\bin the end\b", r"\bat the end of the day\b", r"\bmake no mistake\b",
+    r"\bto say the least\b", r"\bseesaw\b", r"\bback-and-forth affair\b", r"\bthe rest is history\b",
+    r"\bnot just\b[^.]*\bbut\b", r"\bdelve\b", r"\btestament\b", r"\btapestry\b", r"—",
+]
+WORDS = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9,
+         "ten": 10, "eleven": 11, "twelve": 12, "thirteen": 13, "fourteen": 14, "fifteen": 15, "sixteen": 16,
+         "seventeen": 17, "eighteen": 18, "nineteen": 19, "twenty": 20}
+FREE = {0, 1, 2, 3}  # "two free throws", "one more", "1 of 2": small counts need no source
+
+
+def _numbers_in(obj: Any, out: set[float]) -> None:
+    if isinstance(obj, bool) or obj is None:
+        return
+    if isinstance(obj, (int, float)):
+        out.add(float(obj))
+        out.add(float(round(obj)))
+        return
+    if isinstance(obj, str):
+        for m in re.findall(r"\d+(?:\.\d+)?", obj.replace(",", "")):
+            out.add(float(m))
+        return
+    if isinstance(obj, dict):
+        for v in obj.values():
+            _numbers_in(v, out)
+        return
+    if isinstance(obj, (list, tuple)):
+        for v in obj:
+            _numbers_in(v, out)
+
+
+def allowed_numbers(sheet: dict[str, Any]) -> set[float]:
+    """Every number the sheet holds, plus the ones a writer fairly derives: margins of any two scores in
+    it, percentages of any made-attempted pair, and both teams' halftime and second-half points."""
+    out: set[float] = set()
+    _numbers_in(sheet, out)
+    pairs = []
+    for s in re.findall(r"(\d+)-(\d+)", json.dumps(sheet)):
+        a, b = int(s[0]), int(s[1])
+        pairs.append((a, b))
+        out.add(float(abs(a - b)))
+        if b and a <= b:
+            out.add(float(round(100 * a / b)))
+    fl = sheet.get("flow") or {}
+    half = (fl.get("score_by_checkpoint_home_away") or {}).get("halftime")
+    fin = sheet.get("final_home_away")
+    if half and fin:
+        (h1, a1), (h2, a2) = (map(int, half.split("-")), map(int, fin.split("-")))
+        out.update({float(h2 - h1), float(a2 - a1), float(abs((h2 - h1) - (a2 - a1)))})
+    out.update(float(x) for x in FREE)
+    return out
+
+
+def check(headline: str, paragraphs: list[str], sheet: dict[str, Any]) -> list[str]:
+    """What's wrong with a draft, or [] if it may run."""
+    bad = []
+    body = list(paragraphs)
+    if body:  # the dateline's dash is the one dash allowed
+        body[0] = re.sub(r"^[A-Z][A-Z .'-]+, [A-Za-z. ]+ — ", "", body[0])
+    text = headline + "\n" + "\n".join(body)
+    ok = allowed_numbers(sheet)
+    for m in re.finditer(r"(?<![\w.])(\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?)", text):
+        v = float(m.group(1).replace(",", ""))
+        if v not in ok:
+            bad.append(f"number {m.group(1)} is not in the fact sheet")
+    for w, v in WORDS.items():
+        if re.search(rf"\b{w}\b", text, re.I) and float(v) not in ok:
+            bad.append(f"'{w}' is not in the fact sheet")
+    for pat in BANNED:
+        if re.search(pat, text, re.I):
+            bad.append(f"banned phrasing: /{pat}/")
+    # every player named must be in tonight's box score
+    known = {p["name"] for s in ("home", "away") for p in sheet[s]["players"]}
+    surnames = {n.split()[-1] if not n.split()[-1].rstrip(".") in ("Jr", "II", "III", "IV") else n.split()[-2] for n in known}
+    for full in re.findall(r"\b([A-Z][a-z'’]+(?:-[A-Z][a-z]+)? [A-Z][A-Za-z'’-]+(?: (?:Jr\.|II|III|IV))?)\b", text):
+        last = full.split()[-1] if full.split()[-1] not in ("Jr.", "II", "III", "IV") else full.split()[-2]
+        if last in surnames and full not in known and not any(full in k for k in known):
+            bad.append(f"name '{full}' doesn't match tonight's box score")
+    n = len(paragraphs)
+    if not 4 <= n <= 11:
+        bad.append(f"{n} paragraphs; write six to nine")
+    words = len(text.split())
+    if words > 650:
+        bad.append(f"{words} words; keep it under 550")
+    if (sheet.get("home") or {}).get("score") is not None:
+        hs, as_ = str(sheet["home"]["score"]), str(sheet["away"]["score"])
+        if hs not in headline or as_ not in headline:
+            bad.append("the headline must carry the final score")
+    return list(dict.fromkeys(bad))
+
+
+# ---------------------------------------------------------------- the writer
+
+STYLE = """You write game stories for Hardwood Bricks, a college basketball site covering 286 mid-major schools.
+Write like a good wire service or beat reporter: plain, specific, confident, past tense. Readers are fans who
+want to know how the game was won, who did it, and where both teams stand.
+
+You get one game's fact sheet as JSON. Use ONLY facts in it. Every number you write must come from the sheet
+(simple differences and percentages of numbers in it are fine). Never guess at anything that isn't there:
+no injuries, no quotes, no coaches' thoughts, no crowd mood, no history, no rankings.
+Scores in the sheet are written home-away (for example "45-38" means home 45, away 38). In your story, write
+a score with the leading team's points first, the usual way ("led 45-38").
+
+Shape:
+- A headline of 6 to 12 words that names the deciding player or stretch and carries the final score,
+  winner's score first, e.g. "Parks' late dunk lifts Toledo past Ohio, 85-82".
+- Paragraph 1: a dateline in capitals (the venue's city, then the state as AP abbreviates it, e.g.
+  "ATHENS, Ohio —" or "KENT, Ohio —"; skip the dateline at a neutral site you can't place) and the lede:
+  who won, the score, the day, and the one thing that decided it.
+- Then: the stretch that decided the game (a run, the go-ahead basket, the final minutes), in order and
+  with the clock. Then the players who mattered, on both sides, with their lines. Then one or two team
+  numbers that explain the result. Then where both teams stand: records, streaks, the last game if it
+  matters. If the sheet's crowd is marked thin, give the crowd in one plain sentence against last season's
+  average. End with a line that starts "Up next:" when the sheet has next games.
+- Six to nine short paragraphs, 300 to 500 words. One idea per paragraph, at most three sentences.
+
+Voice rules:
+- No clichés or stock lines: no "nail-biter", "tale of two halves", "when the dust settled", "statement win",
+  "punched its ticket", "in the end", "make no mistake", "seesaw", "here's the thing".
+- No "from X to Y" constructions for effect, no sentence fragments for drama, no rhetorical questions,
+  no "not just X but Y", no em dashes except in the dateline.
+- Describe players only by what they did. Never comment on anyone's character, body, or personal life.
+- Don't cheer for either team. Plain verbs: scored, made, missed, led, pulled away, held on.
+- Use school names as the sheet gives them. Nicknames (Bobcats, Rockets) are fine once you've named the school.
+- Write "3-pointers" or "threes", "free throws", "rebounds", spelled out.
+
+Output exactly this, nothing else: the headline on the first line, a blank line, then the paragraphs
+separated by blank lines. No markdown."""
+
+
+def _parse(text: str) -> tuple[str, list[str]]:
+    blocks = [b.strip() for b in re.split(r"\n\s*\n", text.strip()) if b.strip()]
+    if not blocks:
+        return "", []
+    head = blocks[0].strip("#* ").strip()
+    return head, [re.sub(r"\s+", " ", b.replace("**", "")) for b in blocks[1:]]
+
+
+def _anthropic(system: str, user: str, model: str) -> str:
+    import anthropic
+
+    client = anthropic.Anthropic()
+    r = client.messages.create(model=model, max_tokens=4000, system=system,
+                               output_config={"effort": "medium"},
+                               messages=[{"role": "user", "content": user}])
+    if r.stop_reason == "refusal":
+        return ""
+    return "".join(b.text for b in r.content if b.type == "text")
+
+
+_gemini_model: str | None = None
+
+
+def _gemini(system: str, user: str, model: str | None) -> str:
+    import requests
+
+    key = os.environ.get("GEMINI_API_KEY", "").strip()
+    base = "https://generativelanguage.googleapis.com/v1beta"
+    global _gemini_model
+    if not model:
+        if _gemini_model is None:  # the free tier's model names change often: take the newest plain Flash it lists
+            r = requests.get(f"{base}/models", params={"key": key, "pageSize": 200}, timeout=30)
+            r.raise_for_status()
+            ids = [m["name"].split("/", 1)[1] for m in r.json().get("models", [])
+                   if "generateContent" in m.get("supportedGenerationMethods", [])]
+            flash = [i for i in ids if "flash" in i and not re.search(r"tts|image|lite|live|audio|exp|preview|thinking", i)]
+            _gemini_model = sorted(flash or ids)[-1] if (flash or ids) else ""
+        model = _gemini_model
+    if not model:
+        return ""
+    r = requests.post(f"{base}/models/{model}:generateContent", params={"key": key}, timeout=120, json={
+        "systemInstruction": {"parts": [{"text": system}]},
+        "contents": [{"role": "user", "parts": [{"text": user}]}],
+    })
+    r.raise_for_status()
+    cands = r.json().get("candidates") or []
+    return "".join(p.get("text", "") for p in ((cands[0].get("content") or {}).get("parts") or [])) if cands else ""
+
+
+def writer() -> tuple[str, str | None] | None:
+    """(provider, model) from REPORT_WRITER, or None when reports are off or there's no key."""
+    w = os.environ.get("REPORT_WRITER", "off").strip().lower()
+    model = os.environ.get("REPORT_MODEL", "").strip() or None
+    if w in ("claude", "anthropic", "haiku", "sonnet") and os.environ.get("ANTHROPIC_API_KEY", "").strip():
+        default = "claude-sonnet-5-5" if w == "sonnet" else "claude-haiku-5-5"
+        return "anthropic", model or default
+    if w == "gemini" and os.environ.get("GEMINI_API_KEY", "").strip():
+        return "gemini", model
+    return None
+
+
+def draft(sheet: dict[str, Any], call=None, tries: int = 2) -> dict[str, Any] | None:
+    """Write and check a report. call(system, user) -> text lets tests (and a dry run) stand in for a model."""
+    if call is None:
+        w = writer()
+        if not w:
+            return None
+        provider, model = w
+        call = (lambda s, u: _anthropic(s, u, model)) if provider == "anthropic" else (lambda s, u: _gemini(s, u, model))
+        label = f"{provider}:{model or 'auto'}"
+    else:
+        label = "test"
+    user = "Fact sheet:\n" + json.dumps(sheet, indent=1, ensure_ascii=False)
+    notes: list[str] = []
+    for _ in range(tries):
+        msg = user if not notes else user + "\n\nYour last draft was rejected for these reasons. Fix every one:\n- " + "\n- ".join(notes)
+        try:
+            text = call(STYLE, msg)
+        except Exception as e:  # a writer outage must never break a page build
+            print(f"report {sheet.get('game_id')}: writer failed: {e}")
+            return None
+        head, paras = _parse(text or "")
+        notes = check(head, paras, sheet) if head else ["empty draft"]
+        if not notes:
+            return {"headline": head, "paragraphs": paras, "writer": label, "version": VERSION,
+                    "written_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
+    print(f"report {sheet.get('game_id')}: rejected: {notes[:4]}")
+    return None
+
+
+# ---------------------------------------------------------------- storage and the page
+
+
+def path_for(gid: str) -> Path:
+    return REPORTS_DIR / f"{gid}.json"
+
+
+def load(gid: str) -> dict[str, Any] | None:
+    try:
+        r = json.loads(path_for(str(gid)).read_text())
+    except (OSError, ValueError):
+        return None
+    return r if r.get("version") == VERSION and r.get("paragraphs") else None
+
+
+def save(gid: str, report: dict[str, Any]) -> None:
+    REPORTS_DIR.mkdir(parents=True, exist_ok=True)
+    path_for(str(gid)).write_text(json.dumps(report, indent=1, ensure_ascii=False) + "\n")
+
+
+class Budget:
+    def __init__(self, n: int | None = None):
+        self.left = n if n is not None else int(os.environ.get("REPORTS_MAX_PER_RUN", DEFAULT_MAX_PER_RUN))
+
+
+BUDGET = Budget()
+
+
+def for_game(gc: dict[str, Any], schedule: list[dict[str, Any]], short: dict[str, str],
+             now: datetime | None = None, budget: Budget = BUDGET) -> dict[str, Any] | None:
+    """The stored report for this final, writing it first if a writer is on, the game is recent and
+    this run still has budget. None means: keep the box-score recap."""
+    g = gc["g"]
+    gid = str(g["game_id"])
+    have = load(gid)
+    if have:
+        return have
+    if budget.left <= 0 or writer() is None:
+        return None
+    now = now or datetime.now(timezone.utc)
+    try:
+        age = (now - datetime.fromisoformat(g["date"].replace("Z", "+00:00"))).total_seconds() / 86400
+    except (KeyError, ValueError):
+        return None
+    if age > MAX_AGE_DAYS:
+        return None
+    bk = moments.shared()
+    bg = bk.game(gid, g.get("date"))
+    sheet = fact_sheet(gc, bg, bk.all_games(), schedule, short)
+    budget.left -= 1
+    rep = draft(sheet)
+    if rep:
+        save(gid, rep)
+    return rep

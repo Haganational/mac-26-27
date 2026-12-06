@@ -76,6 +76,11 @@ jobs:
       - name: Refresh schedule, snapshot lines, render site
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+          # Game reports (mac/report.py, Dec 6 2026): Matthew picked Claude Haiku. Nothing is written until the
+          # ANTHROPIC_API_KEY repo secret exists; REPORT_WRITER=off (a repo variable) turns it off again.
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          REPORT_WRITER: ${{ vars.REPORT_WRITER || 'haiku' }}
           # ACCESS_CODE locks the Bettor's Desk screens (odds, data viz, best number). One code per line; any opens all.
           ACCESS_CODE: ${{ secrets.ACCESS_CODE }}
           # Optional repo variables (Settings > Secrets and variables > Actions > Variables):
@@ -102,6 +107,9 @@ jobs:
           ACCESS_CODE: ${{ secrets.ACCESS_CODE }}
           SITE_URL: ${{ vars.SITE_URL }}
           SITE_NOINDEX: ${{ vars.SITE_NOINDEX }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          REPORT_WRITER: ${{ vars.REPORT_WRITER || 'haiku' }}
         run: |
           if [ "${{ github.event_name == 'push' || inputs.mode == 'notes' }}" = "true" ]; then
             CMD=site
