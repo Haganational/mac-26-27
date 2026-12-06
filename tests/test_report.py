@@ -147,3 +147,35 @@ def test_flow_names_sides_and_crowd_in_words():
     fl = report._lead_first({"largest_lead": {"home": 11, "away": 13}, "runs": [{"team": "away"}]}, "Duquesne", "Kansas City")
     assert fl == {"largest_lead": {"Duquesne": 11, "Kansas City": 13}, "runs": [{"team": "Kansas City"}]}
     assert report.crowd(7420, "uri", "Rhode Island", False, {"uri": {"avg": 3849}})["in_words"] == "nearly twice last season's average"
+
+
+def test_render_queues_and_the_writer_drains_the_queue(monkeypatch, tmp_path):
+    from datetime import datetime, timezone
+    monkeypatch.setattr(report, "REPORTS_DIR", tmp_path)
+    monkeypatch.setattr(report, "QUEUE_DIR", tmp_path / "queue")
+    monkeypatch.setenv("REPORT_WRITER", "haiku")
+    monkeypatch.setenv("ANTHROPIC_API_KEY", "x")
+
+    class Book:
+        def game(self, gid, date):
+            return {"events": []}
+
+        def all_games(self):
+            return []
+
+    monkeypatch.setattr(report.moments, "shared", lambda: Book())
+    monkeypatch.setattr(report, "fact_sheet", lambda *a, **k: {"version": report.VERSION, "game_id": "7"})
+    drafted = []
+    monkeypatch.setattr(report, "draft", lambda sheet: drafted.append(sheet) or None)
+    gc = {"g": {"game_id": "7", "date": "2026-12-05T23:00Z"}}
+    now = datetime(2026, 12, 6, 18, tzinfo=timezone.utc)
+    assert report.for_game(gc, [], {}, now=now) is None and drafted == []  # render never calls the writer
+    assert (tmp_path / "queue" / "7.json").exists()
+    for _ in range(report.MAX_TRIES):
+        report.write_queue(workers=2, seconds=5)
+    assert len(drafted) == report.MAX_TRIES and not (tmp_path / "queue" / "7.json").exists()
+    assert report.for_game(gc, [], {}, now=now) is None and not (tmp_path / "queue" / "7.json").exists()  # gave up
+    monkeypatch.setattr(report, "draft", lambda sheet: {"headline": "h", "paragraphs": ["p"], "version": report.VERSION})
+    (tmp_path / "7.json").unlink()
+    report.for_game(gc, [], {}, now=now)
+    assert report.write_queue(workers=2, seconds=5) == (1, 0) and report.load("7")

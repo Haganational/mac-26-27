@@ -807,10 +807,16 @@ class Budget:
 BUDGET = Budget()
 
 
+QUEUE_DIR = REPORTS_DIR / "queue"
+MAX_TRIES = 3  # a sheet the writer can't get past the checker after this many runs keeps the box-score recap
+
+
 def for_game(gc: dict[str, Any], schedule: list[dict[str, Any]], short: dict[str, str],
              now: datetime | None = None, budget: Budget = BUDGET) -> dict[str, Any] | None:
-    """The stored report for this final, writing it first if a writer is on, the game is recent and
-    this run still has budget. None means: keep the box-score recap."""
+    """The stored report for this final, or None (keep the box-score recap). Never calls the writer: a recent
+    final without a report has its fact sheet queued in data/reports/queue/, and `python -m mac.report write`
+    drafts the queue in parallel later in the run, so a slow model can't hold the site build (Dec 6: it did,
+    twice). The report shows up on the next render."""
     g = gc["g"]
     gid = str(g["game_id"])
     have = load(gid)
@@ -827,15 +833,78 @@ def for_game(gc: dict[str, Any], schedule: list[dict[str, Any]], short: dict[str
         age = (now - datetime.fromisoformat(g["date"].replace("Z", "+00:00"))).total_seconds() / 86400
     except (KeyError, ValueError):
         return None
-    if age > MAX_AGE_DAYS or budget.spent():
+    if age > MAX_AGE_DAYS or _gave_up(gid):
         return None
+    q = QUEUE_DIR / f"{gid}.json"
+    try:
+        if json.loads(q.read_text()).get("sheet", {}).get("version") == VERSION:
+            return None  # already waiting
+    except (OSError, ValueError):
+        pass
     bk = moments.shared()
     bg = bk.game(gid, g.get("date"))
     if bg is None and age < WAIT_FOR_PBP_DAYS:  # the book's play-by-play can land a day late: wait for it, the story needs the runs
         return None
     sheet = fact_sheet(gc, bg, bk.all_games(), schedule, short)
-    budget.left -= 1
-    rep = draft(sheet)
-    if rep:
-        save(gid, rep)
-    return rep
+    QUEUE_DIR.mkdir(parents=True, exist_ok=True)
+    q.write_text(json.dumps({"sheet": sheet, "tries": 0, "queued_at": now.strftime("%Y-%m-%dT%H:%M:%SZ")},
+                            ensure_ascii=False) + "\n")
+    return None
+
+
+def _gave_up(gid: str) -> bool:
+    try:
+        r = json.loads(path_for(gid).read_text())
+    except (OSError, ValueError):
+        return False
+    return bool(r.get("gave_up")) and r.get("version") == VERSION
+
+
+def write_queue(workers: int = 8, seconds: float = 360.0) -> tuple[int, int]:
+    """Draft every queued sheet, several at a time, for at most `seconds`. Returns (written, still queued)."""
+    import time
+    from concurrent.futures import ThreadPoolExecutor, wait
+
+    if writer() is None:
+        return 0, 0
+    jobs = []
+    for q in sorted(QUEUE_DIR.glob("*.json")) if QUEUE_DIR.exists() else []:
+        try:
+            item = json.loads(q.read_text())
+        except (OSError, ValueError):
+            q.unlink(missing_ok=True)
+            continue
+        if item.get("sheet", {}).get("version") != VERSION or load(q.stem):
+            q.unlink(missing_ok=True)
+            continue
+        jobs.append((q, item))
+    written = 0
+    pool = ThreadPoolExecutor(max_workers=workers)
+    futs = {pool.submit(draft, item["sheet"]): (q, item) for q, item in jobs}
+    done, _ = wait(futs, timeout=seconds)
+    for f in done:
+        q, item = futs[f]
+        rep = f.result() if not f.exception() else None
+        if rep:
+            save(q.stem, rep)
+            q.unlink(missing_ok=True)
+            written += 1
+        elif item.get("tries", 0) + 1 >= MAX_TRIES:
+            save(q.stem, {"version": VERSION, "gave_up": True, "at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")})
+            q.unlink(missing_ok=True)
+        else:
+            item["tries"] = item.get("tries", 0) + 1
+            q.write_text(json.dumps(item, ensure_ascii=False) + "\n")
+    left = len(list(QUEUE_DIR.glob("*.json"))) if QUEUE_DIR.exists() else 0
+    print(f"reports: {written} written, {left} still queued ({len(jobs)} tried)")
+    pool.shutdown(wait=False, cancel_futures=True)
+    return written, left
+
+
+if __name__ == "__main__":
+    import sys
+
+    if sys.argv[1:2] == ["write"]:
+        write_queue()
+        sys.stdout.flush()
+        os._exit(0)  # don't wait on drafts still in flight past the deadline; they're queued for next run
