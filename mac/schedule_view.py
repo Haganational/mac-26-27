@@ -39,6 +39,38 @@ def watch(game: dict[str, Any]) -> dict[str, Any]:
     return {"nets": nets, "tier": nets[0]["tier"] if nets else "none"}
 
 
+def watch_line(game: dict[str, Any], away: str, home: str) -> str:
+    """One plain sentence for "X Y tv" / "what channel" / "streaming" searches (Matthew, Dec 6 2026).
+    Says only what the listing says: the networks, whether each is TV or a streaming service, and the tip time."""
+    nets = (game.get("watch") or watch(game))["nets"]
+    et = game.get("et") or {}
+    when = f"{et.get('day_label', '')}{'' if et.get('tba') else ' at ' + et.get('time', '') + ' ET'}".strip()
+    vs = f"{away} {'vs.' if game.get('neutral_site') else 'at'} {home}"
+    if not nets:
+        return f"No TV channel or live stream is listed yet for {vs}{', ' + when if when else ''}. This page updates when one is announced."
+    tv = [n["name"] for n in nets if n["tier"] != "stream"]
+    st = [n["name"] for n in nets if n["tier"] == "stream"]
+    bits = []
+    if tv:
+        bits.append("on TV on " + " and ".join(tv))
+    if st:
+        bits.append(("streaming live on " if not tv else "and streams on ") + " and ".join(st))
+    return f"{vs} is {' '.join(bits)}{', ' + when if when else ''}."
+
+
+def event_ld(game: dict[str, Any], away: str, home: str, url: str) -> dict[str, Any]:
+    """schema.org SportsEvent for an upcoming game: teams, tip time, arena."""
+    ld: dict[str, Any] = {"@context": "https://schema.org", "@type": "SportsEvent", "name": f"{away} {'vs.' if game.get('neutral_site') else 'at'} {home}",
+                          "sport": "Basketball", "startDate": game.get("date"), "url": url, "eventStatus": "https://schema.org/EventScheduled",
+                          "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+                          "homeTeam": {"@type": "SportsTeam", "name": game["home"]["name"]}, "awayTeam": {"@type": "SportsTeam", "name": game["away"]["name"]},
+                          "description": watch_line(game, away, home)}
+    if game.get("venue"):
+        addr = {k: v for k, v in (("addressLocality", game.get("venue_city")), ("addressRegion", game.get("venue_state")), ("addressCountry", "US")) if v}
+        ld["location"] = {"@type": "Place", "name": game["venue"], "address": {"@type": "PostalAddress", **addr}}
+    return ld
+
+
 def to_et(iso: str) -> datetime:
     return datetime.fromisoformat(iso.replace("Z", "+00:00")).astimezone(ET)
 

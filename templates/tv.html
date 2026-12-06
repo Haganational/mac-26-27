@@ -2,7 +2,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-{% set page_title %}{{ LG }} Schedule & TV{% endset %}{% set page_desc %}This week's grid and every {{ LG }} men's basketball game in 2026-27: tip time (Eastern), where to watch, lines, model, rest and travel.{% endset %}
+{% set page_title %}{{ LG }} basketball on TV: channels, times and streaming, {{ d.season }}{% endset %}{% set page_desc %}This week's grid and every {{ LG }} men's basketball game in 2026-27: tip time (Eastern), TV channel or live stream, lines, model, rest and travel.{% endset %}
 {{ L.head(page_title, page_desc, root="", path="tv.html", image="static/og/tv.png") }}
 </head>
 <body>
@@ -11,7 +11,7 @@
   <nav class="crumbs"><a href="{{ home }}">{{ LG }} {{ d.season }}</a> <span class="dim">/</span> Schedule &amp; TV
   </nav>
   <header>
-    <h1>Schedule &amp; TV</h1>
+    <h1>{{ LG }} on TV: channels, times and streaming</h1>
     <span class="sub">This week at a glance, then every game this season with tip time (Eastern), where to watch, and for the next 8 days the current line, the model's number, rest and travel. Networks are what ESPN lists; national TV picks can still be added during the season. Updated {{ d.generated_et }}.</span>
   </header>
 
