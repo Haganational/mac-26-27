@@ -39,6 +39,7 @@
     {% if g.tickets and g.tickets.url %}<a href="{{ g.tickets.url }}" rel="nofollow sponsored noopener" target="_blank">Tickets{% if g.tickets.low %} from ${{ '%.0f'|format(g.tickets.low) }}{% endif %}</a>{% endif %}
     <a href="https://www.espn.com/mens-college-basketball/game/_/gameId/{{ g.game_id }}" target="_blank" rel="noopener">Gamecast</a>
     <a href="{{ g.game_id }}-notes.html">Game notes</a>
+    <a href="{{ g.game_id }}-gamer.html">The Daily Gamer</a>
     <a href="#" data-share data-share-title="{{ away.abbr }} at {{ home.abbr }}: the model says {{ mv.fav_line }}">Share</a>
   </p>
 

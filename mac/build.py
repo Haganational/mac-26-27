@@ -12,7 +12,7 @@ from typing import Any
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-from . import report, page3, shakedown, themove, bigmid, frontscore, tops, weekly, highlights, hub, nba_alumni, power, prep, preview_story, access, analysis, gamer, local, model, moments, press, player_pages, model_view, news, notes, oddsboard, ou_study, players, schedule_view, site_chrome, towns, travel, viz
+from . import report, page3, shakedown, themove, bigmid, frontscore, tops, weekly, highlights, hub, nba_alumni, power, prep, preview_story, dailygamer, access, analysis, gamer, local, model, moments, press, player_pages, model_view, news, notes, oddsboard, ou_study, players, schedule_view, site_chrome, towns, travel, viz
 from .config import BY_KEY, DATA_DIR, HOME, SEARCH, SITE_BASE, HOME_PATH, LEAGUE, LEAGUES, SEASON_LABEL, SHARED_DIR, SITE_DIR, SITE_NOINDEX, SITE_URL, TEAMS, TEMPLATES_DIR
 from .espn import load_schedule
 from .odds import load_all_rows
@@ -631,6 +631,7 @@ def render_site() -> str:
     # Inside WINDOW_HOURS of tip a preview also gets a written story, saved so it can sit under the recap later.
     preview_tpl = env.get_template("preview.html")
     prep_tpl = env.get_template("prep.html")
+    gamer_tpl = env.get_template("gamer.html")
 
     def coach_for(key: str) -> dict[str, Any]:
         return players.team_context(key).get("coach") or {}
@@ -651,6 +652,13 @@ def render_site() -> str:
             story=story, ld_json=ld))
         (SITE_DIR / "games" / f"{g['game_id']}-notes.html").write_text(prep_tpl.render(
             d=data, g=g, p=prep.context(g, games, standings, profiles, coach_for, (m or {}).get("opp_form") or {})))
+        # The Daily Gamer (Dec 2026): the broadcaster's prep kit for the same game.
+        try:
+            gx = dailygamer.context(g, LEAGUE.short)
+            if gx["has_any"]:
+                (SITE_DIR / "games" / f"{g['game_id']}-gamer.html").write_text(gamer_tpl.render(d=data, g=g, gx=gx))
+        except Exception as exc:  # noqa: BLE001 - the site must still publish
+            print(f"gamer {g['game_id']}: skipped ({exc!r})")
     preview_story.save(previews_saved)
     # Every dispatch is news (Dec 5 2026, Matthew: "Would love all of these dispatches to be formatted to land on
     # Google News"; "Post everything to Bluesky until we get pushback"). The news sitemap tells Google News, and

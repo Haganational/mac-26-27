@@ -1,0 +1,103 @@
+/* The Daily Gamer (mac/dailygamer.py, templates/gamer.html). Scorebook cream and walnut; brick red home, steel blue visitors. */
+:root{color-scheme:light dark;--bg:light-dark(#f6f1e7,#15110d);--card:light-dark(#fffdf8,#1d1915);--ink:light-dark(#231a12,#efe6d6);--mute:light-dark(#6f6253,#a39887);--rule:light-dark(#dcd1bf,#3a3129);--home:light-dark(#a8392a,#e06a4e);--away:light-dark(#2f5d7c,#7fb0d4);--gold:light-dark(#9a6b12,#e6b54a);--good:light-dark(#2e6b45,#7fcf9c);--bad:light-dark(#a8392a,#e06a4e);--hi:light-dark(#f3e6c8,#2c241b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Sofia Sans",system-ui,sans-serif;overflow-x:clip;font-variant-numeric:tabular-nums}
+h1,h2,h3{font-family:"Zilla Slab",Georgia,serif;line-height:1.08;text-wrap:balance;margin:0}
+h1{font-size:clamp(30px,4.4vw,48px)}h2{font-size:clamp(24px,2.6vw,32px);margin-bottom:6px}h3{font-size:19px;margin:0 0 8px}
+.band{padding:clamp(22px,3.4vw,48px) max(4vw,14px);max-width:1320px;margin:0 auto}
+.lede{color:var(--mute);max-width:70ch;margin:4px 0 16px}
+.top{border-bottom:3px double var(--rule)}
+.tag{font-family:"Zilla Slab",serif;font-style:italic;color:var(--mute);font-size:17px;margin:8px 0 0}
+.match{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:16px;align-items:center;margin-top:18px}
+.tm{display:flex;flex-direction:column;gap:2px}.tm.h{text-align:end}
+.tm b{font-family:"Zilla Slab",serif;font-size:clamp(26px,3.6vw,40px);line-height:1}
+.tm.a b{color:var(--away)}.tm.h b{color:var(--home)}
+.tm span{color:var(--mute);font-size:15px}
+.at{text-align:center;font-size:14px;color:var(--mute);line-height:1.35}.at strong{display:block;color:var(--ink);font-size:17px}
+.dials{position:sticky;top:0;z-index:5;background:var(--card);border-block:1px solid var(--rule);padding:10px max(4vw,14px);display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+.dial{display:flex;gap:4px;align-items:center;flex-wrap:wrap}.dial>span{font-size:13px;color:var(--mute);margin-inline-end:4px}
+.dial button{font:600 14px "Sofia Sans",sans-serif;min-height:36px;padding:4px 11px;border:1px solid var(--rule);background:transparent;color:var(--ink);border-radius:18px;cursor:pointer}
+.dial button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.note{font-size:13px;color:var(--mute)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+@media(max-width:980px){.two{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:14px}
+.card.a{border-top:4px solid var(--away)}.card.h{border-top:4px solid var(--home)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{font-weight:600;font-size:12px;color:var(--mute);text-align:right;padding:4px 6px;border-bottom:1px solid var(--rule);white-space:nowrap}
+td{padding:5px 6px;border-bottom:1px solid var(--rule);text-align:right;white-space:nowrap}
+th.l,td.l{text-align:left}
+td.no{font:700 22px "Zilla Slab",serif;text-align:center;width:44px}
+.a td.no{color:var(--away)}.h td.no{color:var(--home)}
+td.nm b{font-weight:700}td.nm small{display:block;color:var(--mute);font-size:12px;white-space:normal}
+tr.pl{cursor:pointer}tr.pl:hover td{background:var(--hi)}
+tr.log td{background:var(--hi);padding:6px}tr.log table{font-size:13px}
+.w{color:var(--good);font-weight:700}.lo{color:var(--bad);font-weight:700}
+.stint{position:relative;height:16px;background:repeating-linear-gradient(90deg,transparent 0 calc(12.5% - 1px),var(--rule) calc(12.5% - 1px) 12.5%);border-radius:2px}
+.stint i{position:absolute;top:2px;bottom:2px;border-radius:2px}.a .stint i{background:var(--away)}.h .stint i{background:var(--home)}
+.stint:after{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;border-left:2px solid var(--ink)}
+.bar{height:10px;background:var(--hi);border-radius:5px;overflow:hidden}.bar i{display:block;height:100%}
+.a .bar i{background:var(--away)}.h .bar i{background:var(--home)}
+.sum{display:flex;flex-wrap:wrap;gap:8px 22px;margin:4px 0 10px}.sum div{font-size:13px;color:var(--mute)}.sum b{display:block;font:700 24px "Zilla Slab",serif;color:var(--ink)}
+.gate{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:22px}
+@media(max-width:860px){.gate{grid-template-columns:minmax(0,1fr)}}
+.srow{display:grid;grid-template-columns:7.5em minmax(0,1fr) 4.5em;gap:10px;align-items:center;margin:7px 0;font-size:14px}
+.srow .bar{height:18px;border-radius:3px}.srow .bar i{background:var(--home)}.srow.now .bar i{background:var(--gold)}
+.dots{position:relative;height:190px;border-left:1px solid var(--rule);border-bottom:1px solid var(--rule);margin:8px 0 40px 34px}
+.dots i{position:absolute;width:12px;height:12px;border-radius:50%;background:var(--gold);transform:translate(-50%,50%)}
+.dots .ln{position:absolute;left:0;right:0;border-top:1px dashed var(--home)}
+.dots .ln span,.dots .ax{position:absolute;font-size:12px;color:var(--mute)}
+.dots .ln span{right:0;top:-18px}.dots .ax{left:-34px;transform:translateY(50%)}
+.dots .lb{position:absolute;bottom:-34px;text-align:center;line-height:1.2;font-size:11px;color:var(--mute);transform:translateX(-50%);white-space:nowrap}
+/* score sheet */
+.sheet{background:#fffdf8;color:#1b140d;border:1px solid #cbbfa9;padding:14px;border-radius:4px}
+.sheet h3{color:#1b140d}
+.sheet table{font-size:13px}.sheet th,.sheet td{border:1px solid #cbbfa9;color:#1b140d;padding:3px 5px}
+.sheet td.no{font-size:16px;color:#1b140d}
+.fb{display:inline-block;width:15px;height:15px;border:1px solid #8a7b66;margin-inline-end:2px;vertical-align:middle}
+.fb.x{background:#1b140d}
+.run{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));border-top:1px solid #cbbfa9;border-left:1px solid #cbbfa9;margin:6px 0 4px}
+.run span{border-right:1px solid #cbbfa9;border-bottom:1px solid #cbbfa9;font-size:11px;text-align:center;line-height:1.1;padding:2px 0;min-height:30px}
+.run span small{display:block;font-size:10px;color:#8a7b66;min-height:11px}
+.run span.h1{background:#f1e2c5}.run span.h2{background:#d9c39a}.run span.ot{background:#c7a874}
+.run span.h1 small,.run span.h2 small,.run span.ot small{color:#1b140d;font-weight:700}
+.ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:8px 0 12px}
+.ctl button{font:600 15px "Sofia Sans",sans-serif;min-height:44px;padding:6px 16px;border-radius:22px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer}
+.ctl button.ghost{background:transparent;color:var(--ink)}
+.clock{font:700 22px "Zilla Slab",serif}
+.plan ol{padding-inline-start:1.2em;max-width:80ch}.plan li{margin:8px 0}
+.foot{font-size:13px;color:var(--mute);border-top:3px double var(--rule)}
+html{scroll-padding-top:70px}
+.gbar{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:space-between;padding:10px max(4vw,14px);border-bottom:1px solid var(--rule);font-size:14px}.gbar a{color:var(--ink)}.gbar .brand{font:700 17px "Zilla Slab",serif;text-decoration:none}
+.empty{color:var(--mute);font-style:italic}
+.jump{display:flex;gap:6px 18px;overflow-x:auto;padding:8px max(4vw,14px);border-bottom:1px solid var(--rule);font-size:15px;white-space:nowrap}
+.jump a{color:var(--ink);text-decoration:none;font-weight:600;padding:8px 0;flex:none}.jump a:hover{color:var(--home)}
+body[data-team=a] .card.h,body[data-team=h] .card.a{display:none}
+body[data-team=a] .two,body[data-team=h] .two{grid-template-columns:minmax(0,1fr)}
+#sheetG .two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.pages{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.pages figure{margin:0;flex:0 0 min(80vw,560px);scroll-snap-align:start}
+.pages img{width:100%;display:block;border:1px solid var(--rule);box-shadow:0 2px 10px rgb(0 0 0/.12);background:#fff}
+.pages figcaption{font-size:13px;color:var(--mute);margin-top:6px}
+td.sk{position:sticky;left:0;background:var(--card);z-index:1}td.sk2{position:sticky;left:44px;background:var(--card);z-index:1}
+tr.pl:hover td.sk,tr.pl:hover td.sk2{background:var(--hi)}
+#print{display:none}
+@media(max-width:980px){.dials{flex-wrap:nowrap;overflow-x:auto}.dial{flex:none;flex-wrap:nowrap}#sheetG .two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){td.nm small{display:none}td.nm{white-space:normal;min-width:7.5em}.band{padding-inline:12px}.card{padding:10px}.sum b{font-size:20px}.match{grid-template-columns:minmax(0,1fr)}.tm.h,.at{text-align:start}.run{grid-template-columns:repeat(10,minmax(0,1fr))}.srow{grid-template-columns:6.5em minmax(0,1fr) 4em}}
+@page{size:letter landscape;margin:.35in}
+#print{font:8.5pt/1.25 "Sofia Sans",sans-serif;color:#000;background:#fff}
+#print .pp{break-after:page;page-break-after:always}#print .pp:last-child{break-after:auto}
+#print .mh{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid #000;padding-bottom:3px;margin-bottom:6px;gap:12px}
+#print .mh b{font:700 15pt "Zilla Slab",serif}#print .mh span{font-size:8.5pt}
+#print h4{font:700 10.5pt "Zilla Slab",serif;margin:6px 0 3px}#print h4.a{color:#2f5d7c}#print h4.h{color:#a8392a}
+#print table{width:100%;border-collapse:collapse;font-size:8pt}#print th,#print td{border:1px solid #999;padding:1.5px 4px;text-align:right;white-space:nowrap;color:#000}
+#print th{font-size:7pt;font-weight:700;background:#eee}#print .l{text-align:left}#print td.n{font:700 10pt "Zilla Slab",serif;text-align:center;width:24px}
+#print td.nt{width:28%}#print .g2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+#print .k{display:flex;gap:14px;flex-wrap:wrap;margin:2px 0 4px;font-size:8pt}#print .k b{font:700 11pt "Zilla Slab",serif}
+#print .ft{font-size:7pt;color:#444;margin-top:4px}
+#print .sheet{border:0;padding:0}#print .sheet .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}#print .sheet table{font-size:7.5pt}#print .sheet h3{font-size:11pt}
+#print .run span{min-height:17px;font-size:7pt}#print .fb{width:10px;height:10px}#print .sheet .note{font-size:7pt}#print .scroll{overflow:visible}
+@media print{body{background:#fff}body>*:not(#print){display:none!important}#print{display:block}}

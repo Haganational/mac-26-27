@@ -1,0 +1,71 @@
+{#- The Daily Gamer (mac/dailygamer.py): one prep kit per upcoming game. The page is data plus static/gamer.js. -#}
+{% set G = gx.data %}{% set A, H = G.away, G.home %}
+{% set page_title %}{{ A.name }} at {{ H.name }}: The Daily Gamer · {{ g.et.weekday }} {{ g.et.md }}{% endset %}
+{% set page_desc %}Broadcaster and beat-writer prep for {{ A.name }} at {{ H.name }}, {{ g.et.weekday }} {{ g.et.md }}: spotting board with filters, rotations from the play-by-play, game logs, ATS and totals, crowds, a score sheet and a printable PDF.{% endset %}
+{% set canon = site_url ~ "games/" ~ g.game_id ~ "-gamer.html" %}
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ page_title }}</title>
+<meta name="description" content="{{ page_desc }}">
+{% if noindex %}<meta name="robots" content="noindex, nofollow">{% endif %}
+<link rel="canonical" href="{{ canon }}">
+<meta property="og:type" content="website"><meta property="og:site_name" content="{{ site_name }}">
+<meta property="og:title" content="{{ page_title }}"><meta property="og:description" content="{{ page_desc }}"><meta property="og:url" content="{{ canon }}">
+<meta property="og:image" content="{{ site_url }}static/og/site.png">
+<link rel="icon" href="../static/og/icon-192.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@400;500;600;700&family=Zilla+Slab:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../static/gamer.css?v={{ asset_v }}">
+{% include "_analytics.html" %}
+</head><body>
+<div class="gbar noprint"><a class="brand" href="../{{ front }}">{{ site_name }}</a><span><a href="{{ g.game_id }}.html">Game preview</a> · <a href="{{ g.game_id }}-notes.html">One-page notes</a> · <a href="#paper">PDF</a></span></div>
+<header class="band top first">
+  <h1>The Daily Gamer</h1>
+  <p class="tag" style="font-size:clamp(19px,2vw,24px);color:var(--ink);font-style:normal;font-weight:600">Build your prep. Own your voice.</p>
+  <div class="match" id="match"></div>
+  <p class="lede" style="margin-top:16px">The ever-changing landscape of college basketball can be hard on a play-by-play or color broadcaster, or a TV, print or web-rag reporter trying to file a story. This is the resource that puts the pulse back into your beat, featuring game summaries that go deeper than the wire. Dig deeper into the stats. Customize your look-backs. Add more local color to your story. See where the money's been.</p>
+</header>
+<nav class="dials noprint" aria-label="Filters">
+  <div class="dial" data-k="team"><span>Team</span><button data-v="both">Both</button><button data-v="a">{{ A.name }}</button><button data-v="h">{{ H.name }}</button></div>
+  <div class="dial" data-k="n"><span>Games</span><button data-v="0">All</button><button data-v="5">Last 5</button><button data-v="3">Last 3</button></div>
+  <div class="dial" data-k="site"><span>Site</span><button data-v="all">All</button><button data-v="H">Home</button><button data-v="A">Away</button></div>
+  <div class="dial" data-k="opp"><span>Opponents</span><button data-v="all">All</button><button data-v="d1">D-I only</button><button data-v="conf">League only</button></div>
+  <div class="dial" data-k="rate"><span>Show</span><button data-v="pg">Per game</button><button data-v="p40">Per 40</button><button data-v="tot">Totals</button></div>
+</nav>
+<nav class="jump noprint" aria-label="Sections"><a href="#board">Board</a><a href="#rotations">Rotations</a><a href="#number">The number</a><a href="#gate">The gate</a><a href="#sheet">Score sheet</a><a href="#paper">PDF</a></nav>
+
+<section class="band first">
+  <h2 id="board">The spotting board</h2>
+  <p class="lede" id="boardNote"></p>
+  <div class="two" id="boardG"></div>
+</section>
+<section class="band">
+  <h2 id="rotations">Rotations</h2>
+  <p class="lede">Built from every substitution in the play-by-play. Bars show who was on the floor in each team's latest game, halftime marked. Habits and units follow the dials.</p>
+  <div class="two" id="rot"></div>
+</section>
+<section class="band">
+  <h2 id="number">Trends and the number</h2>
+  <p class="lede">Closing spread and total as posted on ESPN. Games without a line drop out of the betting records.</p>
+  <div class="two" id="trend"></div>
+</section>
+<section class="band" id="gateS">
+  <h2 id="gate">The gate</h2>
+  <p class="lede" id="gateNote"></p>
+  <div class="gate" id="gateG"></div>
+</section>
+<section class="band">
+  <h2 id="sheet">The score sheet</h2>
+  <p class="lede">Classic scorebook: fouls, points by half, team fouls, timeouts and the running score to 120. Print it blank for the table.</p>
+  <div class="sheet" id="sheetG"></div>
+</section>
+<section class="band">
+  <h2 id="paper">The PDF edition</h2>
+  <p class="lede">Four landscape pages for the old-school heads, built from whatever the dials say: spotting board with a notes column, rotations and the number, form and the gate, and a blank score sheet. Choose "Save as PDF" in the print window.</p>
+  <div class="ctl"><button id="printBtn">Print or save as PDF</button></div>
+</section>
+<footer class="band foot">The Daily Gamer, from {{ site_name }}. Beyond the program. Beyond the SID notes. Beyond the "world leader's" game notes. Data: ESPN box scores, play-by-play, schedules and rosters; lines as posted on ESPN. Keep it mid. Keep it real.</footer>
+<div id="print" aria-hidden="true"></div>
+<script id="gamer-data" type="application/json">{{ gx.json|safe }}</script>
+<script src="../static/gamer.js?v={{ asset_v }}"></script>
+</body></html>
