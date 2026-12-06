@@ -105,14 +105,8 @@
   {% endif %}
 
   {% if morning %}
-  {#- The morning paper's front door (Matthew, Dec 5 2026): one line, one box, one button, right under the lead. -#}
-  {% from "_morning.html" import morning_form, morning_style %}{{ morning_style() }}
-  <section class="mm" aria-labelledby="h-mm"><div class="in">
-    <div><span class="lab">The morning paper</span>
-      <h2 id="h-mm"><a href="morning/">Mid-Major <span>Mid-Mornin&rsquo;</span></a></h2>
-      <p class="mm-dek">Last night's scores, one story worth your coffee, and tonight's Big Mid. In your inbox by mid-morning.</p></div>
-    {{ morning_form(morning, "front") }}
-  </div></section>
+  {#- The morning paper waits its turn as a pop-up now (Matthew, Dec 5 2026); the full sign-up page is morning/. -#}
+  {% from "_morning.html" import morning_form, morning_style, morning_popup %}{{ morning_style() }}{{ morning_popup(morning) }}
   {% endif %}
 
   <div class="band"><section class="in tiles" aria-label="Tonight in three numbers">
