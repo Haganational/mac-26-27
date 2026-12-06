@@ -28,7 +28,7 @@
     --play: "Playfair Display", Didot, Georgia, serif; --gara: "EB Garamond", Garamond, Georgia, serif; --dm: "DM Serif Display", Georgia, serif;
     --oldst: "Old Standard TT", Georgia, serif; --pathway: "Pathway Gothic One", "Arial Narrow", sans-serif; --league: "League Gothic", "Franklin Gothic Condensed", "Arial Narrow", sans-serif;
     color-scheme: light; background: #b77a60 url("static/bigbrick/brick.svg") 0 0 / 480px 240px; padding: 34px 14px 46px; }
-  .bb { max-width: 1080px; margin: 0 auto; background: var(--paper); color: var(--ink); font: 400 17px/1.6 var(--text); padding: 26px clamp(18px, 4.5vw, 58px) 40px; }
+  .bb { max-width: 1080px; margin: 0 auto; background: var(--paper) url("static/bigbrick/lines.svg") 0 0 / 360px 180px; color: var(--ink); font: 400 17px/1.6 var(--text); padding: 26px clamp(18px, 4.5vw, 58px) 40px; }
   .bb a { color: inherit; text-decoration: underline; text-decoration-color: var(--hair); text-underline-offset: 3px; }
   .bb a:hover { text-decoration-color: var(--acc); }
 
@@ -83,7 +83,7 @@
   .bb-st p { margin: 8px 0 0; font-size: 17px; }
 
   /* For the Record: every conference in agate, like a metro daily's back page */
-  .bb-rec { margin: 34px calc(-1 * clamp(18px, 4.5vw, 58px)) 0; padding: 22px clamp(18px, 4.5vw, 58px) 10px; background: var(--paper-2); }
+  .bb-rec { margin: 34px calc(-1 * clamp(18px, 4.5vw, 58px)) 0; padding: 22px clamp(18px, 4.5vw, 58px) 10px; background: var(--paper-2) url("static/bigbrick/lines.svg") 0 0 / 360px 180px; }
   .bb-rec > header { text-align: center; border-top: 5px solid var(--ink); border-bottom: 1px solid var(--ink); padding: 8px 0 7px; margin-bottom: 4px; }
   .bb-rec h2 { margin: 0; font: 700 clamp(26px, 3.6vw, 36px)/1 var(--agate); letter-spacing: .32em; text-transform: uppercase; padding-left: .32em; }
   .bb-rec header p { margin: 5px 0 0; font: italic 400 15px/1.3 var(--text); color: var(--ink-2); }
@@ -133,6 +133,13 @@
   /* Matthew's lead feature: his words, set long, in Bodoni heads over Libre Caslon, one wide column */
   .bb-feat { padding: 36px 0 28px; border-bottom: 1px solid var(--ink); }
   .bb-feat .ft { margin: 0; font: 400 clamp(60px, 10vw, 128px)/.96 var(--league); letter-spacing: 0; text-wrap: balance; max-width: 18ch; }
+  @media (min-width: 900px) { /* desktop: deck and byline sit beside the headline, no dead space to its right */
+    .bb-feat .fhead { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 40px; align-items: end; margin-bottom: 26px; }
+    .bb-feat .ft { font-size: clamp(110px, 12vw, 168px); line-height: .86; max-width: 6.5ch; }
+    .bb-feat .fside { border-left: 1px solid var(--hair); padding-left: 28px; }
+    .bb-feat .fside .deck { margin-top: 0; font-size: 22px; }
+    .bb-feat .fside .by { margin-bottom: 4px; }
+  }
   .bb-feat .deck { margin: 16px 0 0; max-width: 46ch; font: italic 400 23px/1.4 var(--text); color: var(--ink-2); text-wrap: pretty; }
   .bb-feat .by { margin: 18px 0 22px; font: 700 12px/1 var(--agate); letter-spacing: .18em; text-transform: uppercase; }
   .bb-feat figure { margin: 0 0 22px; } .bb-feat figure img { width: 100%; height: auto; display: block; }
@@ -184,9 +191,11 @@
   {% if feature %}{% set f = feature %}
   <section class="bb-feat" aria-labelledby="h-feat">
     <p class="bb-kick">{{ f.kicker }}</p>
-    <h2 class="ft" id="h-feat">{{ f.title }}</h2>
-    {% if f.deck %}<p class="deck">{{ f.deck }}</p>{% endif %}
-    <p class="by">By {{ f.byline }}</p>
+    <div class="fhead">
+      <h2 class="ft" id="h-feat">{{ f.title }}</h2>
+      <div class="fside">{% if f.deck %}<p class="deck">{{ f.deck }}</p>{% endif %}
+      <p class="by">By {{ f.byline }}</p></div>
+    </div>
     {% for im in f.images %}<figure><img src="{{ im.src }}" alt="{{ im.caption }}" loading="lazy"><figcaption>{{ im.caption }}{% if im.credit %} <span>{{ im.credit }}</span>{% endif %}</figcaption></figure>{% endfor %}
     <div class="copy">{% for p in f.paras %}<p>{{ p|safe }}</p>{% endfor %}</div>
   </section>
