@@ -616,6 +616,7 @@ def draft(sheet: dict[str, Any], call=None, tries: int = 2) -> dict[str, Any] | 
             text = call(STYLE, msg)
         except Exception as e:  # a writer outage must never break a page build
             print(f"report {sheet.get('game_id')}: writer failed: {e}")
+            note_status(label, f"writer failed: {type(e).__name__}: {str(e)[:300]}")
             return None
         head, paras = _parse(text or "")
         notes = check(head, paras, sheet) if head else ["empty draft"]
@@ -623,7 +624,28 @@ def draft(sheet: dict[str, Any], call=None, tries: int = 2) -> dict[str, Any] | 
             return {"headline": head, "paragraphs": paras, "writer": label, "version": VERSION,
                     "written_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
     print(f"report {sheet.get('game_id')}: rejected: {notes[:4]}")
+    note_status(label, f"rejected {sheet.get('game_id')}: {'; '.join(notes[:4])}")
     return None
+
+
+STATUS_PATH = REPORTS_DIR / "_status.json"
+
+
+def note_status(writer_label: str, last: str) -> None:
+    """The last thing that went wrong, committed with the data so a failing key or model shows up without
+    the Actions log. Never holds the key itself."""
+    if writer_label == "test":
+        return
+    for k in ("ANTHROPIC_API_KEY", "GEMINI_API_KEY"):
+        v = os.environ.get(k, "")
+        if v:
+            last = last.replace(v, "[key]")
+    try:
+        REPORTS_DIR.mkdir(parents=True, exist_ok=True)
+        STATUS_PATH.write_text(json.dumps({"writer": writer_label, "at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                                           "last_problem": last}, indent=1) + "\n")
+    except OSError:
+        pass
 
 
 # ---------------------------------------------------------------- storage and the page
@@ -663,7 +685,13 @@ def for_game(gc: dict[str, Any], schedule: list[dict[str, Any]], short: dict[str
     have = load(gid)
     if have:
         return have
-    if budget.left <= 0 or writer() is None:
+    if budget.left <= 0:
+        return None
+    if writer() is None:
+        w = os.environ.get("REPORT_WRITER", "off").strip().lower()
+        if w != "off" and not getattr(budget, "noted", False):
+            budget.noted = True
+            note_status(w, "no API key reached this run (check the repo secret's name)")
         return None
     now = now or datetime.now(timezone.utc)
     try:
