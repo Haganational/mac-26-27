@@ -69,8 +69,13 @@ def crowd(attendance: Any, home_key: str | None, home_name: str, neutral: bool =
     if not avg or att <= 0:
         return None
     pct = round(100 * att / avg)
+    r = att / avg
+    words = ("well under half of" if r < 0.45 else "about half of" if r < 0.55 else "under two-thirds of" if r < 0.64
+             else "about two-thirds of" if r < 0.72 else "below" if r < 0.93 else "about the same as" if r < 1.08
+             else "above" if r < 1.4 else "about half again" if r < 1.65 else "nearly twice" if r < 1.95
+             else "about twice" if r < 2.2 else "more than twice")
     return {"attendance": att, "last_season_avg": avg, "pct_of_avg": pct, "team": home_name,
-            "thin": att < CROWD_FLAG * avg}
+            "in_words": f"{words} last season's average", "thin": att < CROWD_FLAG * avg}
 
 
 def crowd_line(c: dict[str, Any] | None) -> str | None:
@@ -297,7 +302,7 @@ def _form(espn_id: str, before: str, games: list[dict[str, Any]], abbr_name: dic
         except ValueError:
             day = ""
         sg = (sched or {}).get(str(g.get("game_id"))) or {}
-        opp = abbr_name.get(op["abbr"]) or _d1_short(op["espn_id"]) or op["abbr"]
+        opp = abbr_name.get(op["abbr"]) or _d1_short(op["espn_id"]) or "a non-Division I opponent"
         for side in ("home", "away"):
             t = sg.get(side) or {}
             if str(t.get("espn_id")) == str(op["espn_id"]) and t.get("name"):
@@ -376,7 +381,14 @@ def _lead_first(x: Any, home: str, away: str) -> Any:
     if not isinstance(x, dict):
         return x
     out = {}
+    side = {"home": home, "away": away}
     for k, v in x.items():
+        if k in ("team", "side") and v in side:  # the model mixed up which side "home" was
+            out[k] = side[v]
+            continue
+        if k in side and len(x) <= 2 and set(x) <= {"home", "away"}:  # {"home": 11, "away": 13}
+            out[side[k]] = _lead_first(v, home, away)
+            continue
         if k.endswith("_home_away"):
             k = k[: -len("_home_away")]
             if isinstance(v, dict):
@@ -593,7 +605,8 @@ them: a run's "what_it_did", a drought's "length", a player's points against his
 worked out. A player's points tonight minus his average is not a stat; don't write it.
 "final_home_away" and "halftime_home_away" are home-away (for example "45-38" means home 45, away 38). Every
 other score in the sheet is written the way a story says it, leader first and named ("71-67 Providence",
-"71-71 tied"); "team" fields say "home" or "away". In your story, ALWAYS write a score with the higher number
+"71-71 tied"); "team" fields name the school. A crowd is compared in its "in_words", never as a percent.
+In your story, ALWAYS write a score with the higher number
 first: "trailed 71-67", "led 45-38", "lost 84-66". Never put a trailing team's score first.
 
 How the story goes:

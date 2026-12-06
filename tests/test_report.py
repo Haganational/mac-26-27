@@ -141,3 +141,9 @@ def test_big_city_dateline_and_run_story():
     assert report.check(head, ["PHILADELPHIA — " + paras[0].split("— ", 1)[1]] + paras[1:], SHEET) == []
     r = {"team": "away", "run": "12-0", "score_before_home_away": "37-23", "score_after_home_away": "37-35"}
     assert report._run_story(r, "La Salle", "Drexel") == "Drexel's 12-0 run cut a 37-23 deficit to 37-35 against La Salle"
+
+
+def test_flow_names_sides_and_crowd_in_words():
+    fl = report._lead_first({"largest_lead": {"home": 11, "away": 13}, "runs": [{"team": "away"}]}, "Duquesne", "Kansas City")
+    assert fl == {"largest_lead": {"Duquesne": 11, "Kansas City": 13}, "runs": [{"team": "Kansas City"}]}
+    assert report.crowd(7420, "uri", "Rhode Island", False, {"uri": {"avg": 3849}})["in_words"] == "nearly twice last season's average"
