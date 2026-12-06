@@ -5856,21 +5856,21 @@
     "key": null,
     "name": "Oregon State Beavers",
     "abbr": "ORST",
-    "score": 91,
-    "winner": null
+    "score": 99,
+    "winner": true
    },
    "away": {
     "espn_id": "2572",
     "key": "southern-miss",
     "name": "Southern Miss Golden Eagles",
     "abbr": "USM",
-    "score": 80,
-    "winner": null
+    "score": 85,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "2:45 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401919009",
@@ -12877,5 +12877,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-06T04:00:12+00:00"
+ "live_at": "2026-12-06T04:37:23+00:00"
 }

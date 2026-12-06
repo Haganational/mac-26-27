@@ -27,9 +27,9 @@ Priya Deshmukh spent eight years as a release engineer in Sunnyvale before decid
 
 ## Barometer
 
-**62 of 100, steady.** Record 5-3 (0-0 in conference), streak W2, last five WWLWW.
+**53 of 100, steady.** Record 5-4 (0-0 in conference), streak L1, last five WLWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Priya editorializes: 68% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Priya editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -94,3 +94,4 @@ Priya Deshmukh spent eight years as a release engineer in Sunnyvale before decid
 - 2026-11-28: W 81-66 at Utah Valley Wolverines. Barometer 62 (steady). <!-- g:401920436 -->
 - 2026-11-28: Social recap posted (W 81-66 vs Utah Valley Wolverines): https://hardwoodbricks.com/mw/games/401920436.html <!-- post:401920436:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/mw/games/401911474.html <!-- post:401911474:preview -->
+- 2026-12-06: L 62-73 vs Seattle U Redhawks. Barometer 53 (steady). <!-- g:401911474 -->

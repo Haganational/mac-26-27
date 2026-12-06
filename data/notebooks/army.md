@@ -65,7 +65,7 @@ Grant Holloway edits The West Point Dispatch and grades every Black Knights game
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -93,3 +93,4 @@ Grant Holloway edits The West Point Dispatch and grades every Black Knights game
 - 2026-12-02: Social recap posted (L 58-72 vs UMBC Retrievers): https://hardwoodbricks.com/americaeast/games/401912233.html <!-- post:401912233:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/americaeast/games/401912234.html <!-- post:401912234:preview -->
 - 2026-12-06: W 93-86 at UAlbany Great Danes. Barometer 52 (steady). <!-- g:401912234 -->
+- 2026-12-06: Social recap posted (W 93-86 vs UAlbany Great Danes): https://hardwoodbricks.com/americaeast/games/401912234.html <!-- post:401912234:recap -->

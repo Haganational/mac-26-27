@@ -27,9 +27,9 @@ Savannah Rowe is a physical therapy assistant in Hattiesburg who runs the Longle
 
 ## Barometer
 
-**45 of 100, steady.** Record 5-5 (0-0 in conference), streak L2, last five WWWLL.
+**35 of 100, testy.** Record 5-6 (0-0 in conference), streak L3, last five WWLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Savannah editorializes: 63% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Savannah editorializes: 69% of stories right now.
 
 ## School and town
 
@@ -97,3 +97,4 @@ Savannah Rowe is a physical therapy assistant in Hattiesburg who runs the Longle
 - 2026-12-03: L 84-94 vs Tulane Green Wave. Barometer 45 (steady). <!-- g:401919008 -->
 - 2026-12-03: Social recap posted (L 84-94 vs Tulane Green Wave): https://hardwoodbricks.com/american/games/401919008.html <!-- post:401919008:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/pac12/games/401929193.html <!-- post:401929193:preview -->
+- 2026-12-06: L 85-99 at Oregon State Beavers. Barometer 35 (testy). <!-- g:401929193 -->

@@ -27,9 +27,9 @@ Jace Harmon spent fifteen years hosting a Seattle morning radio show, talking fa
 
 ## Barometer
 
-**66 of 100, buoyant.** Record 6-3 (0-0 in conference), streak W1, last five WWWLW.
+**69 of 100, buoyant.** Record 7-3 (0-0 in conference), streak W2, last five WWLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Jace editorializes: 70% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Jace editorializes: 72% of stories right now.
 
 ## School and town
 
@@ -95,3 +95,4 @@ Jace Harmon spent fifteen years hosting a Seattle morning radio show, talking fa
 - 2026-12-02: W 89-38 vs Norfolk State Spartans. Barometer 66 (buoyant). <!-- g:401917553 -->
 - 2026-12-02: Social recap posted (W 89-38 vs Norfolk State Spartans): https://hardwoodbricks.com/wcc/games/401917553.html <!-- post:401917553:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/mw/games/401911474.html <!-- post:401911474:preview -->
+- 2026-12-06: W 73-62 at San José State Spartans. Barometer 69 (buoyant). <!-- g:401911474 -->

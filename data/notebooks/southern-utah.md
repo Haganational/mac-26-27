@@ -72,7 +72,7 @@ Tanner Holt sold RVs in Cedar City for a decade before taking over The Cedar Cit
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -98,3 +98,4 @@ Tanner Holt sold RVs in Cedar City for a decade before taking over The Cedar Cit
 - 2026-12-04: Social recap posted (L 70-86 vs Idaho State): https://hardwoodbricks.com/bigsky/games/401913418.html <!-- post:401913418:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/bigsky/games/401913425.html <!-- post:401913425:preview -->
 - 2026-12-06: L 77-78 vs Weber State. Barometer 17 (despondent). <!-- g:401913425 -->
+- 2026-12-06: Social recap posted (L 77-78 vs Weber State): https://hardwoodbricks.com/bigsky/games/401913425.html <!-- post:401913425:recap -->

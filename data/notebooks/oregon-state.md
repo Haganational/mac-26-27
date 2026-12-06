@@ -27,7 +27,7 @@ Jasper Hale spent fifteen years crunching numbers for a Willamette Valley grass-
 
 ## Barometer
 
-**88 of 100, giddy.** Record 9-0 (0-0 in conference), streak W9, last five WWWWW.
+**89 of 100, giddy.** Record 10-0 (0-0 in conference), streak W10, last five WWWWW.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Jasper editorializes: 84% of stories right now.
 
@@ -96,3 +96,4 @@ Jasper Hale spent fifteen years crunching numbers for a Willamette Valley grass-
 - 2026-11-29: W 85-76 vs Milwaukee Panthers. Barometer 88 (giddy). <!-- g:401926869 -->
 - 2026-11-29: Social recap posted (W 85-76 vs Milwaukee Panthers): https://hardwoodbricks.com/horizon/games/401926869.html <!-- post:401926869:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/pac12/games/401929193.html <!-- post:401929193:preview -->
+- 2026-12-06: W 99-85 vs Southern Miss Golden Eagles. Barometer 89 (giddy). <!-- g:401929193 -->

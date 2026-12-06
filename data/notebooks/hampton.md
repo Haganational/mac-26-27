@@ -68,7 +68,7 @@ Capt. Kendra Shaw earned her title on the water, working as a merchant deck offi
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -90,3 +90,4 @@ Capt. Kendra Shaw earned her title on the water, working as a merchant deck offi
 - 2026-11-29: Social recap posted (L 61-78 vs American University Eagles): https://hardwoodbricks.com/caa/games/401912215.html <!-- post:401912215:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/caa/games/401929290.html <!-- post:401929290:preview -->
 - 2026-12-06: L 60-64 vs (neutral) Howard Bison. Barometer 15 (despondent). <!-- g:401929290 -->
+- 2026-12-06: Social recap posted (L 60-64 vs Howard Bison): https://hardwoodbricks.com/caa/games/401929290.html <!-- post:401929290:recap -->
