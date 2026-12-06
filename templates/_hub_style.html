@@ -132,6 +132,15 @@
   .fh .who { display: flex; flex-direction: column; gap: 8px; }
   .fh .who img { width: 96px; aspect-ratio: 4 / 5; object-fit: cover; filter: grayscale(1) contrast(1.05); border-radius: 3px; box-shadow: 0 0 0 3px rgba(227,194,122,.5); }
   .fh .who b { font: 700 22px/1.1 var(--serif); }
+  /* Jacket shimmer (masthead photo_fx "jacket"): the portrait stays black and white; a mask cut to the jacket
+     (<photo>-jacket.png) lets the house colors (brick, brass, cream, Desk green) drift through it, with a cream sheen now and then. */
+  .fh .who .jacket { position: relative; align-self: flex-start; width: 96px; line-height: 0; isolation: isolate; }
+  .fh .who .jacket::before, .fh .who .jacket::after { content: ""; position: absolute; inset: 0; pointer-events: none; -webkit-mask: var(--jacket) center / 100% 100% no-repeat; mask: var(--jacket) center / 100% 100% no-repeat; }
+  .fh .who .jacket::before { z-index: 1; mix-blend-mode: color; background: linear-gradient(115deg, #b23a1e, #e3673f 16%, #e3c27a 30%, #f3e9d8 40%, #2f8f6c 55%, #00694e 66%, #e3673f 84%, #b23a1e) 0 0 / 300% 100%; animation: jacket-hue 10s linear infinite alternate; }
+  .fh .who .jacket::after { z-index: 2; mix-blend-mode: screen; background: linear-gradient(105deg, transparent 42%, rgba(243,233,216,.55) 50%, transparent 58%) 150% 0 / 300% 100% no-repeat; animation: jacket-sheen 5s ease-in-out infinite; }
+  @keyframes jacket-hue { to { background-position: 100% 0; } }
+  @keyframes jacket-sheen { 0%, 55% { background-position: 150% 0; } 100% { background-position: -50% 0; } }
+  @media (prefers-reduced-motion: reduce) { .fh .who .jacket::before { animation: none; background-position: 25% 0; } .fh .who .jacket::after { display: none; } }
   .fh .who span { font-size: 13px; color: #d8c7aa; }
   .fh .who a.more { color: var(--gold); font-size: 13px; font-weight: 600; }
   .fh .notes { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; }

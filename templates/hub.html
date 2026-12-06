@@ -179,7 +179,8 @@
   {% if dispatches %}
   <section class="fh" aria-labelledby="h-fh">
     <div class="who">
-      {% if editor.photo %}<img src="{{ editor.photo }}" alt="{{ editor.name }}" width="96" height="120" loading="lazy">{% endif %}
+      {% if editor.photo and editor.photo_fx == "jacket" %}<span class="jacket" style="--jacket:url('{{ editor.photo|replace('.jpg', '-jacket.png') }}')"><img src="{{ editor.photo }}" alt="{{ editor.name }}" width="96" height="120" loading="lazy"></span>
+      {% elif editor.photo %}<img src="{{ editor.photo }}" alt="{{ editor.name }}" width="96" height="120" loading="lazy">{% endif %}
       <span class="kick" style="color:var(--gold)">Fieldhouse Notes</span>
       <b id="h-fh">From the baseline</b>
       {% if editor.name %}<span>Reporting and photos by {{ editor.name }}, from the arenas and the couch.</span>{% endif %}
