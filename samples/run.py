@@ -8,7 +8,7 @@ notes = []
 _ns = report.note_status
 report.note_status = lambda label, msg: (notes.append(msg), _ns(label, msg))
 import os
-for w in ("haiku", "sonnet"):
+for w in ("haiku",):
   os.environ["REPORT_WRITER"] = w
   for sh in json.load(open("samples/sheets.json")):
     r = report.draft(sh)

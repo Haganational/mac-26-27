@@ -475,6 +475,7 @@
    "last_season_avg": 3849,
    "pct_of_avg": 193,
    "team": "Rhode Island",
+   "in_words": "nearly twice last season's average",
    "thin": false
   },
   "flow": {
@@ -497,11 +498,11 @@
    "lead_changes": 8,
    "ties": 4,
    "largest_lead": {
-    "home": 7,
-    "away": 9
+    "Rhode Island": 7,
+    "Providence": 9
    },
    "ahead_for_good": {
-    "team": "home",
+    "team": "Rhode Island",
     "player": "Dylan Williamson",
     "play": "layup",
     "time": "0:09 left in the second half",
@@ -515,7 +516,7 @@
    },
    "runs": [
     {
-     "team": "away",
+     "team": "Providence",
      "run": "17-3",
      "started": "11:48 left in the first half",
      "ended": "4:42 left in the first half",
@@ -532,7 +533,7 @@
      "what_it_did": "Providence's 17-3 run turned a 18-13 deficit into a 30-21 lead over Rhode Island"
     },
     {
-     "team": "home",
+     "team": "Rhode Island",
      "run": "8-0",
      "started": "1:57 left in the second half",
      "ended": "0:05 left in the second half",
@@ -546,11 +547,11 @@
     }
    ],
    "field_goal_droughts_4min_plus": {
-    "home": {
+    "Rhode Island": {
      "where": "midway through the first half",
      "length": "8 minutes, 18 seconds without a field goal"
     },
-    "away": {
+    "Providence": {
      "where": "midway through the second half",
      "length": "4 minutes, 6 seconds without a field goal"
     }
@@ -558,77 +559,77 @@
    "last_five_minutes": [
     {
      "time": "4:03 left in the second half",
-     "team": "away",
+     "team": "Providence",
      "player": "Malik Mack",
      "play": "free throw",
      "score": "65-62 Providence"
     },
     {
      "time": "4:03 left in the second half",
-     "team": "away",
+     "team": "Providence",
      "player": "Malik Mack",
      "play": "free throw",
      "score": "66-62 Providence"
     },
     {
      "time": "3:37 left in the second half",
-     "team": "home",
+     "team": "Rhode Island",
      "player": "Matas Deniusas",
      "play": "three-pointer",
      "score": "66-65 Providence"
     },
     {
      "time": "3:00 left in the second half",
-     "team": "home",
+     "team": "Rhode Island",
      "player": "Dylan Williamson",
      "play": "jumper",
      "score": "67-66 Rhode Island"
     },
     {
      "time": "2:29 left in the second half",
-     "team": "away",
+     "team": "Providence",
      "player": "Arrinten Page",
      "play": "three-pointer",
      "score": "69-67 Providence"
     },
     {
      "time": "2:12 left in the second half",
-     "team": "away",
+     "team": "Providence",
      "player": "Miles Byrd",
      "play": "dunk",
      "score": "71-67 Providence"
     },
     {
      "time": "1:57 left in the second half",
-     "team": "home",
+     "team": "Rhode Island",
      "player": "Matas Deniusas",
      "play": "layup",
      "score": "71-69 Providence"
     },
     {
      "time": "0:48 left in the second half",
-     "team": "home",
+     "team": "Rhode Island",
      "player": "Dylan Williamson",
      "play": "layup",
      "score": "71-71 tied"
     },
     {
      "time": "0:09 left in the second half",
-     "team": "home",
+     "team": "Rhode Island",
      "player": "Dylan Williamson",
      "play": "layup",
      "score": "73-71 Rhode Island"
     },
     {
      "time": "0:05 left in the second half",
-     "team": "home",
+     "team": "Rhode Island",
      "player": "Matas Deniusas",
      "play": "free throw",
      "score": "74-71 Rhode Island"
     },
     {
      "time": "0:05 left in the second half",
-     "team": "home",
+     "team": "Rhode Island",
      "player": "Matas Deniusas",
      "play": "free throw",
      "score": "75-71 Rhode Island"
@@ -901,11 +902,11 @@
    "score": 76,
    "record_after_this_game": null,
    "last_five_before_this_game": [
-    "Nov. 17: W 68-64 vs. NWM",
+    "Nov. 17: W 68-64 vs. a non-Division I opponent",
     "Nov. 20: L 62-61 at Iona",
     "Nov. 24: L 77-72 vs. Green Bay",
     "Nov. 28: W 91-83 vs. SEMO",
-    "Nov. 30: W 102-57 vs. PSC"
+    "Nov. 30: W 102-57 vs. a non-Division I opponent"
    ],
    "next_game": null,
    "team_stats": {
@@ -1134,11 +1135,11 @@
    "lead_changes": 4,
    "ties": 3,
    "largest_lead": {
-    "home": 8,
-    "away": 9
+    "Duquesne": 8,
+    "Kansas City": 9
    },
    "ahead_for_good": {
-    "team": "away",
+    "team": "Kansas City",
     "player": "Jibbe Sicking",
     "play": "layup",
     "time": "7:30 left in the second half",
@@ -1152,7 +1153,7 @@
    },
    "runs": [
     {
-     "team": "away",
+     "team": "Kansas City",
      "run": "11-2",
      "started": "18:27 left in the first half",
      "ended": "13:52 left in the first half",
@@ -1167,7 +1168,7 @@
      "what_it_did": "Kansas City's 11-2 run turned a 0-0 tie into a 11-2 lead over Duquesne"
     },
     {
-     "team": "home",
+     "team": "Duquesne",
      "run": "16-3",
      "started": "8:43 left in the first half",
      "ended": "3:24 left in the first half",
@@ -1183,7 +1184,7 @@
      "what_it_did": "Duquesne's 16-3 run turned a 17-11 deficit into a 27-20 lead over Kansas City"
     },
     {
-     "team": "away",
+     "team": "Kansas City",
      "run": "13-3",
      "started": "10:05 left in the second half",
      "ended": "6:10 left in the second half",
@@ -1200,11 +1201,11 @@
     }
    ],
    "field_goal_droughts_4min_plus": {
-    "home": {
+    "Duquesne": {
      "where": "late in the first half",
      "length": "5 minutes, 12 seconds without a field goal"
     },
-    "away": {
+    "Kansas City": {
      "where": "late in the first half",
      "length": "4 minutes, 12 seconds without a field goal"
     }
@@ -1212,154 +1213,154 @@
    "last_five_minutes": [
     {
      "time": "5:00 left in the second half",
-     "team": "away",
+     "team": "Kansas City",
      "player": "Lincoln Goodwin",
      "play": "free throw",
      "score": "64-59 Kansas City"
     },
     {
      "time": "5:00 left in the second half",
-     "team": "away",
+     "team": "Kansas City",
      "player": "Lincoln Goodwin",
      "play": "free throw",
      "score": "65-59 Kansas City"
     },
     {
      "time": "4:44 left in the second half",
-     "team": "home",
+     "team": "Duquesne",
      "player": "Jake DiMichele",
      "play": "free throw",
      "score": "65-60 Kansas City"
     },
     {
      "time": "4:10 left in the second half",
-     "team": "away",
+     "team": "Kansas City",
      "player": "Atuka Bakhtadze",
      "play": "layup",
      "score": "67-60 Kansas City"
     },
     {
      "time": "3:54 left in the second half",
-     "team": "home",
+     "team": "Duquesne",
      "player": "Jake DiMichele",
      "play": "free throw",
      "score": "67-61 Kansas City"
     },
     {
      "time": "3:54 left in the second half",
-     "team": "home",
+     "team": "Duquesne",
      "player": "Jake DiMichele",
      "play": "free throw",
      "score": "67-62 Kansas City"
     },
     {
      "time": "3:41 left in the second half",
-     "team": "home",
+     "team": "Duquesne",
      "player": "Brandon Hall",
      "play": "free throw",
      "score": "67-63 Kansas City"
     },
     {
      "time": "3:20 left in the second half",
-     "team": "away",
+     "team": "Kansas City",
      "player": "Atuka Bakhtadze",
      "play": "free throw",
      "score": "68-63 Kansas City"
     },
     {
      "time": "3:07 left in the second half",
-     "team": "away",
+     "team": "Kansas City",
      "player": "Lincoln Goodwin",
      "play": "free throw",
      "score": "69-63 Kansas City"
     },
     {
      "time": "3:07 left in the second half",
-     "team": "away",
+     "team": "Kansas City",
      "player": "Lincoln Goodwin",
      "play": "free throw",
      "score": "70-63 Kansas City"
     },
     {
      "time": "2:44 left in the second half",
-     "team": "home",
+     "team": "Duquesne",
      "player": "Kerem Konan",
      "play": "free throw",
      "score": "70-64 Kansas City"
     },
     {
      "time": "2:12 left in the second half",
-     "team": "away",
+     "team": "Kansas City",
      "player": "Jibbe Sicking",
      "play": "free throw",
      "score": "71-64 Kansas City"
     },
     {
      "time": "2:12 left in the second half",
-     "team": "away",
+     "team": "Kansas City",
      "player": "Jibbe Sicking",
      "play": "free throw",
      "score": "72-64 Kansas City"
     },
     {
      "time": "1:56 left in the second half",
-     "team": "home",
+     "team": "Duquesne",
      "player": "Kerem Konan",
      "play": "free throw",
      "score": "72-65 Kansas City"
     },
     {
      "time": "1:56 left in the second half",
-     "team": "home",
+     "team": "Duquesne",
      "player": "Kerem Konan",
      "play": "free throw",
      "score": "72-66 Kansas City"
     },
     {
      "time": "0:29 left in the second half",
-     "team": "home",
+     "team": "Duquesne",
      "player": "Yoav Berman",
      "play": "three-pointer",
      "score": "72-69 Kansas City"
     },
     {
      "time": "0:19 left in the second half",
-     "team": "away",
+     "team": "Kansas City",
      "player": "Lincoln Goodwin",
      "play": "free throw",
      "score": "73-69 Kansas City"
     },
     {
      "time": "0:19 left in the second half",
-     "team": "away",
+     "team": "Kansas City",
      "player": "Lincoln Goodwin",
      "play": "free throw",
      "score": "74-69 Kansas City"
     },
     {
      "time": "0:14 left in the second half",
-     "team": "home",
+     "team": "Duquesne",
      "player": "Yoav Berman",
      "play": "free throw",
      "score": "74-70 Kansas City"
     },
     {
      "time": "0:14 left in the second half",
-     "team": "home",
+     "team": "Duquesne",
      "player": "Yoav Berman",
      "play": "free throw",
      "score": "74-71 Kansas City"
     },
     {
      "time": "0:12 left in the second half",
-     "team": "away",
+     "team": "Kansas City",
      "player": "Lincoln Goodwin",
      "play": "free throw",
      "score": "75-71 Kansas City"
     },
     {
      "time": "0:00 left in the second half",
-     "team": "away",
+     "team": "Kansas City",
      "player": "Assane Diop",
      "play": "free throw",
      "score": "76-71 Kansas City"
@@ -1901,11 +1902,11 @@
    "lead_changes": 0,
    "ties": 1,
    "largest_lead": {
-    "home": 0,
-    "away": 15
+    "Drexel": 0,
+    "La Salle": 15
    },
    "ahead_for_good": {
-    "team": "away",
+    "team": "La Salle",
     "player": "Rob Dockery",
     "play": "jumper",
     "time": "17:47 left in the first half",
@@ -1915,7 +1916,7 @@
    "losers_last_lead": null,
    "runs": [
     {
-     "team": "away",
+     "team": "La Salle",
      "run": "15-2",
      "started": "17:47 left in the first half",
      "ended": "11:18 left in the first half",
@@ -1930,7 +1931,7 @@
      "what_it_did": "La Salle's 15-2 run turned a 5-5 tie into a 20-7 lead over Drexel"
     },
     {
-     "team": "home",
+     "team": "Drexel",
      "run": "12-0",
      "started": "18:47 left in the second half",
      "ended": "15:41 left in the second half",
@@ -1941,15 +1942,15 @@
       "Clem Edomwonyin",
       "Amaree Abram"
      ],
-     "what_it_did": "Drexel's 12-0 run cut a 37-23 deficit to 37-35 over La Salle"
+     "what_it_did": "Drexel's 12-0 run cut a 37-23 deficit to 37-35 against La Salle"
     }
    ],
    "field_goal_droughts_4min_plus": {
-    "home": {
+    "Drexel": {
      "where": "early in the first half",
      "length": "4 minutes, 36 seconds without a field goal"
     },
-    "away": {
+    "La Salle": {
      "where": "late in the first half",
      "length": "7 minutes, 48 seconds without a field goal"
     }
@@ -1957,63 +1958,63 @@
    "last_five_minutes": [
     {
      "time": "3:13 left in the second half",
-     "team": "home",
+     "team": "Drexel",
      "player": "Latief Lorenzano-White",
      "play": "three-pointer",
      "score": "65-58 La Salle"
     },
     {
      "time": "2:46 left in the second half",
-     "team": "away",
+     "team": "La Salle",
      "player": "Anthony Finkley",
      "play": "three-pointer",
      "score": "68-58 La Salle"
     },
     {
      "time": "2:26 left in the second half",
-     "team": "home",
+     "team": "Drexel",
      "player": "Latief Lorenzano-White",
      "play": "three-pointer",
      "score": "68-61 La Salle"
     },
     {
      "time": "1:28 left in the second half",
-     "team": "away",
+     "team": "La Salle",
      "player": "Rob Dockery",
      "play": "free throw",
      "score": "69-61 La Salle"
     },
     {
      "time": "1:28 left in the second half",
-     "team": "away",
+     "team": "La Salle",
      "player": "Rob Dockery",
      "play": "free throw",
      "score": "70-61 La Salle"
     },
     {
      "time": "0:40 left in the second half",
-     "team": "away",
+     "team": "La Salle",
      "player": "Devin Booker",
      "play": "jumper",
      "score": "72-61 La Salle"
     },
     {
      "time": "0:31 left in the second half",
-     "team": "home",
+     "team": "Drexel",
      "player": "Dillon Tingler",
      "play": "three-pointer",
      "score": "72-64 La Salle"
     },
     {
      "time": "0:22 left in the second half",
-     "team": "away",
+     "team": "La Salle",
      "player": "Anthony Finkley",
      "play": "free throw",
      "score": "73-64 La Salle"
     },
     {
      "time": "0:10 left in the second half",
-     "team": "away",
+     "team": "La Salle",
      "player": "RJ Smith",
      "play": "free throw",
      "score": "74-64 La Salle"
