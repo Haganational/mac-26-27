@@ -134,3 +134,10 @@ def test_flow_scores_read_leader_first():
                              "score_by_checkpoint_home_away": {"halftime": "33-38", "end": "75-75"}}, "Rhode Island", "Providence")
     assert fl["runs"][0]["score_before"] == "71-67 Providence" and fl["runs"][0]["run"] == "8-0"
     assert fl["score_by_checkpoint"] == {"halftime": "38-33 Providence", "end": "75-75 tied"}
+
+
+def test_big_city_dateline_and_run_story():
+    head, paras = GOOD
+    assert report.check(head, ["PHILADELPHIA — " + paras[0].split("— ", 1)[1]] + paras[1:], SHEET) == []
+    r = {"team": "away", "run": "12-0", "score_before_home_away": "37-23", "score_after_home_away": "37-35"}
+    assert report._run_story(r, "La Salle", "Drexel") == "Drexel's 12-0 run cut a 37-23 deficit to 37-35 against La Salle"
