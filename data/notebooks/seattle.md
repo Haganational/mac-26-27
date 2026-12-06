@@ -69,7 +69,7 @@ Jace Harmon spent fifteen years hosting a Seattle morning radio show, talking fa
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -96,3 +96,4 @@ Jace Harmon spent fifteen years hosting a Seattle morning radio show, talking fa
 - 2026-12-02: Social recap posted (W 89-38 vs Norfolk State Spartans): https://hardwoodbricks.com/wcc/games/401917553.html <!-- post:401917553:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/mw/games/401911474.html <!-- post:401911474:preview -->
 - 2026-12-06: W 73-62 at San José State Spartans. Barometer 69 (buoyant). <!-- g:401911474 -->
+- 2026-12-06: Social recap posted (W 73-62 vs San José State Spartans): https://hardwoodbricks.com/mw/games/401911474.html <!-- post:401911474:recap -->

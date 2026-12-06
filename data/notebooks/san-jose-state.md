@@ -70,7 +70,7 @@ Priya Deshmukh spent eight years as a release engineer in Sunnyvale before decid
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -95,3 +95,4 @@ Priya Deshmukh spent eight years as a release engineer in Sunnyvale before decid
 - 2026-11-28: Social recap posted (W 81-66 vs Utah Valley Wolverines): https://hardwoodbricks.com/mw/games/401920436.html <!-- post:401920436:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/mw/games/401911474.html <!-- post:401911474:preview -->
 - 2026-12-06: L 62-73 vs Seattle U Redhawks. Barometer 53 (steady). <!-- g:401911474 -->
+- 2026-12-06: Social recap posted (L 62-73 vs Seattle U Redhawks): https://hardwoodbricks.com/mw/games/401911474.html <!-- post:401911474:recap -->

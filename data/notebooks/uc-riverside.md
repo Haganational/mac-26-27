@@ -68,7 +68,7 @@ Malcolm Reyes grew up in Riverside's Casa Blanca neighborhood, the son of a citr
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -93,3 +93,4 @@ Malcolm Reyes grew up in Riverside's Casa Blanca neighborhood, the son of a citr
 - 2026-12-04: Social recap posted (L 78-87 vs UC Irvine): https://hardwoodbricks.com/bigwest/games/401917376.html <!-- post:401917376:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/bigwest/games/401917383.html <!-- post:401917383:preview -->
 - 2026-12-06: L 62-73 vs Cal Baptist. Barometer 40 (testy). <!-- g:401917383 -->
+- 2026-12-06: Social recap posted (L 62-73 vs Cal Baptist): https://hardwoodbricks.com/bigwest/games/401917383.html <!-- post:401917383:recap -->

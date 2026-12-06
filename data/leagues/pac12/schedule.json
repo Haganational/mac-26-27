@@ -3574,7 +3574,7 @@
     "key": null,
     "name": "Colorado Buffaloes",
     "abbr": "COLO",
-    "score": 53,
+    "score": 74,
     "winner": null
    },
    "away": {
@@ -3582,13 +3582,13 @@
     "key": "colorado-state",
     "name": "Colorado State Rams",
     "abbr": "CSU",
-    "score": 37,
+    "score": 56,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "9:40 - 2nd"
+   "detail": "0:40 - 2nd"
   },
   {
    "game_id": "401926138",
@@ -3619,7 +3619,7 @@
     "key": null,
     "name": "UCLA Bruins",
     "abbr": "UCLA",
-    "score": null,
+    "score": 20,
     "winner": null
    },
    "away": {
@@ -3627,13 +3627,13 @@
     "key": "gonzaga",
     "name": "Gonzaga Bulldogs",
     "abbr": "GONZ",
-    "score": null,
+    "score": 10,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "10:23 - 1st"
   },
   {
    "game_id": "401929364",
@@ -8508,5 +8508,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-06T04:34:07+00:00"
+ "live_at": "2026-12-06T05:07:21+00:00"
 }
