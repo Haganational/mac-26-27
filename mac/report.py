@@ -37,6 +37,7 @@ CROWDS_PATH = SHARED_DIR / "attendance" / "2025-26.json"
 CROWD_FLAG = 0.70  # a crowd under 70% of last season's average gets a line
 VERSION = 1  # bump when the fact sheet changes shape enough that old reports should be rewritten
 MAX_AGE_DAYS = 3  # never backfill the season: only finals this recent get a report
+WAIT_FOR_PBP_DAYS = 1.5  # until then a final without the book's play-by-play waits rather than run without its flow
 DEFAULT_MAX_PER_RUN = 40
 
 # ---------------------------------------------------------------- the crowd line
@@ -673,6 +674,8 @@ def for_game(gc: dict[str, Any], schedule: list[dict[str, Any]], short: dict[str
         return None
     bk = moments.shared()
     bg = bk.game(gid, g.get("date"))
+    if bg is None and age < WAIT_FOR_PBP_DAYS:  # the book's play-by-play can land a day late: wait for it, the story needs the runs
+        return None
     sheet = fact_sheet(gc, bg, bk.all_games(), schedule, short)
     budget.left -= 1
     rep = draft(sheet)

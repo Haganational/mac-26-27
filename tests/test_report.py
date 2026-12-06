@@ -79,3 +79,21 @@ def test_writer_is_off_without_the_switch_or_a_key(monkeypatch):
     assert report.writer() == ("anthropic", "claude-haiku-5-5")
     monkeypatch.delenv("ANTHROPIC_API_KEY")
     assert report.writer() is None
+
+
+def test_a_final_waits_for_its_play_by_play(monkeypatch, tmp_path):
+    from datetime import datetime, timezone
+    monkeypatch.setattr(report, "REPORTS_DIR", tmp_path)
+    monkeypatch.setenv("REPORT_WRITER", "haiku")
+    monkeypatch.setenv("ANTHROPIC_API_KEY", "x")
+
+    class NoBook:
+        def game(self, gid, date):
+            return None
+
+    monkeypatch.setattr(report.moments, "shared", lambda: NoBook())
+    called = []
+    monkeypatch.setattr(report, "draft", lambda sheet: called.append(sheet))
+    gc = {"g": {"game_id": "9", "date": "2026-12-05T23:00Z"}}
+    assert report.for_game(gc, [], {}, now=datetime(2026, 12, 6, 18, tzinfo=timezone.utc), budget=report.Budget(5)) is None
+    assert called == []
