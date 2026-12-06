@@ -27,9 +27,9 @@ Will Ashford is an insurance claims adjuster in Homewood who has spent more of h
 
 ## Barometer
 
-**78 of 100, buoyant.** Record 6-2 (0-0 in conference), streak W5, last five WWWWW.
+**59 of 100, steady.** Record 6-3 (0-1 in conference), streak L1, last five WWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Will editorializes: 78% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Will editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -91,3 +91,4 @@ Will Ashford is an insurance claims adjuster in Homewood who has spent more of h
 - 2026-12-03: W 85-83 at UAB Blazers. Barometer 78 (buoyant). <!-- g:401919022 -->
 - 2026-12-03: Social recap posted (W 85-83 vs UAB Blazers): https://hardwoodbricks.com/american/games/401919022.html <!-- post:401919022:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/socon/games/401911824.html <!-- post:401911824:preview -->
+- 2026-12-05: L 101-108 at Tennessee Tech. Barometer 59 (steady). <!-- g:401911824 -->

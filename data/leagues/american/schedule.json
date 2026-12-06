@@ -4957,21 +4957,21 @@
     "key": null,
     "name": "Troy Trojans",
     "abbr": "TROY",
-    "score": 56,
-    "winner": null
+    "score": 75,
+    "winner": false
    },
    "away": {
     "espn_id": "5",
     "key": "uab",
     "name": "UAB Blazers",
     "abbr": "UAB",
-    "score": 65,
-    "winner": null
+    "score": 84,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "6:14 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401919035",
@@ -5002,7 +5002,7 @@
     "key": "wichita-state",
     "name": "Wichita State Shockers",
     "abbr": "WICH",
-    "score": 19,
+    "score": 44,
     "winner": null
    },
    "away": {
@@ -5010,13 +5010,13 @@
     "key": null,
     "name": "Boise State Broncos",
     "abbr": "BOIS",
-    "score": 15,
+    "score": 31,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "10:13 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401925823",
@@ -12510,5 +12510,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-06T00:21:53+00:00"
+ "live_at": "2026-12-06T01:07:16+00:00"
 }

@@ -27,9 +27,9 @@ Tamika Batiste played trumpet in a high school marching band, taught music in Ge
 
 ## Barometer
 
-**33 of 100, testy.** Record 3-5 (0-0 in conference), streak L3, last five LWLLL.
+**28 of 100, despondent.** Record 3-6 (0-1 in conference), streak L4, last five WLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Tamika editorializes: 71% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Tamika editorializes: 74% of stories right now.
 
 ## School and town
 
@@ -90,3 +90,4 @@ Tamika Batiste played trumpet in a high school marching band, taught music in Ge
 - 2026-12-02: L 63-97 at Arizona Wildcats. Barometer 33 (testy). <!-- g:401909744 -->
 - 2026-12-02: Social recap posted (L 63-97 vs Arizona Wildcats): https://hardwoodbricks.com/southland/games/401909744.html <!-- post:401909744:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/southland/games/401925051.html <!-- post:401925051:preview -->
+- 2026-12-05: L 73-78 vs UTRGV. Barometer 28 (despondent). <!-- g:401925051 -->

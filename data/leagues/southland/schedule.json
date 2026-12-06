@@ -3982,21 +3982,21 @@
     "key": "new-orleans",
     "name": "LSU New Orleans Privateers",
     "abbr": "NOLA",
-    "score": 55,
-    "winner": null
+    "score": 73,
+    "winner": false
    },
    "away": {
     "espn_id": "292",
     "key": "utrgv",
     "name": "UT Rio Grande Valley Vaqueros",
     "abbr": "RGV",
-    "score": 62,
-    "winner": null
+    "score": 78,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "8:58 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401925015",
@@ -4027,7 +4027,7 @@
     "key": "lamar",
     "name": "Lamar Cardinals",
     "abbr": "LAM",
-    "score": 13,
+    "score": 32,
     "winner": null
    },
    "away": {
@@ -4035,13 +4035,13 @@
     "key": "northwestern-state",
     "name": "Northwestern State Demons",
     "abbr": "NWST",
-    "score": 20,
+    "score": 32,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "8:08 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401920985",
@@ -4072,7 +4072,7 @@
     "key": "stephen-f-austin",
     "name": "Stephen F. Austin Lumberjacks",
     "abbr": "SFA",
-    "score": null,
+    "score": 9,
     "winner": null
    },
    "away": {
@@ -4080,13 +4080,13 @@
     "key": "east-texas-am",
     "name": "East Texas A&M Lions",
     "abbr": "ETAM",
-    "score": null,
+    "score": 8,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "12:53 - 1st"
   },
   {
    "game_id": "401920986",
@@ -10520,5 +10520,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-06T00:33:37+00:00"
+ "live_at": "2026-12-06T01:14:45+00:00"
 }

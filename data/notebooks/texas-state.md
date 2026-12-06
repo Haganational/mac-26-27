@@ -27,9 +27,9 @@ Dusty Kincaid has rented inner tubes on the San Marcos River for thirty summers 
 
 ## Barometer
 
-**93 of 100, giddy.** Record 11-0 (0-0 in conference), streak W11, last five WWWWW.
+**69 of 100, buoyant.** Record 11-1 (0-0 in conference), streak L1, last five WWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Dusty editorializes: 87% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Dusty editorializes: 72% of stories right now.
 
 ## School and town
 
@@ -102,3 +102,4 @@ Dusty Kincaid has rented inner tubes on the San Marcos River for thirty summers 
 - 2026-12-03: W 82-54 vs Louisiana Tech Bulldogs. Barometer 93 (giddy). <!-- g:401928469 -->
 - 2026-12-03: Social recap posted (W 82-54 vs Louisiana Tech Bulldogs): https://hardwoodbricks.com/pac12/games/401928469.html <!-- post:401928469:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/pac12/games/401925704.html <!-- post:401925704:preview -->
+- 2026-12-05: L 51-73 at Houston Cougars. Barometer 69 (buoyant). <!-- g:401925704 -->

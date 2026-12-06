@@ -3926,7 +3926,7 @@
     "key": null,
     "name": "Utah State Aggies",
     "abbr": "USU",
-    "score": 47,
+    "score": 74,
     "winner": null
    },
    "away": {
@@ -3934,13 +3934,13 @@
     "key": "montana",
     "name": "Montana Grizzlies",
     "abbr": "MONT",
-    "score": 21,
+    "score": 34,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "7:46 - 2nd"
   },
   {
    "game_id": "401913424",
@@ -3967,7 +3967,7 @@
     "key": "northern-arizona",
     "name": "Northern Arizona Lumberjacks",
     "abbr": "NAU",
-    "score": null,
+    "score": 11,
     "winner": null
    },
    "away": {
@@ -3975,13 +3975,13 @@
     "key": "montana-state",
     "name": "Montana State Bobcats",
     "abbr": "MTST",
-    "score": null,
+    "score": 8,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "13:40 - 1st"
   },
   {
    "game_id": "401913425",
@@ -10035,5 +10035,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-06T00:32:09+00:00"
+ "live_at": "2026-12-06T01:13:49+00:00"
 }

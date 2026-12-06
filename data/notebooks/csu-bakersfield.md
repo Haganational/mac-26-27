@@ -27,7 +27,7 @@ Ramon Cisneros grew up in East Bakersfield, the son of farmworkers, and spent tw
 
 ## Barometer
 
-**53 of 100, steady.** Record 5-3 (1-0 in conference), streak W1, last five WLLLW.
+**46 of 100, steady.** Record 5-4 (1-1 in conference), streak L1, last five LLLWL.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Ramon editorializes: 62% of stories right now.
 
@@ -91,3 +91,4 @@ Ramon Cisneros grew up in East Bakersfield, the son of farmworkers, and spent tw
 - 2026-12-04: W 72-67 vs UCSB. Barometer 53 (steady). <!-- g:401917378 -->
 - 2026-12-04: Social recap posted (W 72-67 vs UCSB): https://hardwoodbricks.com/bigwest/games/401917378.html <!-- post:401917378:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/bigwest/games/401917385.html <!-- post:401917385:preview -->
+- 2026-12-05: L 84-90 vs CSUN. Barometer 46 (steady). <!-- g:401917385 -->

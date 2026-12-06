@@ -27,9 +27,9 @@ Simone Baptiste grew up on Buffalo's East Side, where her Haitian mother ran a b
 
 ## Barometer
 
-**43 of 100, testy.** Record 3-5 (0-1 in conference), streak L2, last five WLWLL.
+**50 of 100, steady.** Record 4-5 (1-1 in conference), streak W1, last five LWLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Simone editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Simone editorializes: 60% of stories right now.
 
 ## School and town
 
@@ -93,3 +93,4 @@ Simone Baptiste grew up on Buffalo's East Side, where her Haitian mother ran a b
 - 2026-12-03: L 64-75 at Western Michigan. Barometer 43 (testy). <!-- g:401911036 -->
 - 2026-12-03: Social recap posted (L 64-75 vs Western Michigan): https://hardwoodbricks.com/games/401911036.html <!-- post:401911036:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/games/401911042.html <!-- post:401911042:preview -->
+- 2026-12-05: W 75-72 vs Miami (OH). Barometer 50 (steady). <!-- g:401911042 -->

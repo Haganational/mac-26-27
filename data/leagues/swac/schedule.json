@@ -4256,21 +4256,21 @@
     "key": "florida-am",
     "name": "Florida A&M Rattlers",
     "abbr": "FAMU",
-    "score": 47,
-    "winner": null
+    "score": 56,
+    "winner": false
    },
    "away": {
     "espn_id": "2634",
     "key": null,
     "name": "Tennessee State Tigers",
     "abbr": "TNST",
-    "score": 82,
-    "winner": null
+    "score": 93,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "3:57 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920861",
@@ -4301,7 +4301,7 @@
     "key": null,
     "name": "Marshall Thundering Herd",
     "abbr": "MRSH",
-    "score": 39,
+    "score": 53,
     "winner": null
    },
    "away": {
@@ -4309,13 +4309,13 @@
     "key": "bethune-cookman",
     "name": "Bethune-Cookman Wildcats",
     "abbr": "BCU",
-    "score": 33,
+    "score": 45,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "1:29 - 1st"
+   "detail": "14:55 - 2nd"
   },
   {
    "game_id": "401925833",
@@ -10937,5 +10937,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-06T00:45:41+00:00"
+ "live_at": "2026-12-06T01:22:35+00:00"
 }

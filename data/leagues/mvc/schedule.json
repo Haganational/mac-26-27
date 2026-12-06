@@ -4227,7 +4227,7 @@
     "key": null,
     "name": "UNC Wilmington Seahawks",
     "abbr": "UNCW",
-    "score": 13,
+    "score": 50,
     "winner": null
    },
    "away": {
@@ -4235,13 +4235,13 @@
     "key": "valparaiso",
     "name": "Valparaiso Beacons",
     "abbr": "VAL",
-    "score": 7,
+    "score": 26,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "15:43 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401920763",
@@ -10028,5 +10028,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-06T00:15:09+00:00"
+ "live_at": "2026-12-06T01:03:12+00:00"
 }

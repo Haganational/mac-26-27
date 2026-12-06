@@ -12,7 +12,9 @@
     "side": "under",
     "line": 155.0,
     "label": "Under 155",
-    "why": "Model has it 7.7 under the total."
+    "why": "Model has it 7.7 under the total.",
+    "result": "win",
+    "final": "84-66"
    },
    {
     "kind": "side",
@@ -24,7 +26,9 @@
     "abbr": "HOU",
     "line": -22.0,
     "label": "Houston Cougars -22",
-    "why": "Third-stingiest defense on the board: 60.6 allowed a game."
+    "why": "Third-stingiest defense on the board: 60.6 allowed a game.",
+    "result": "push",
+    "final": "51-73"
    }
   ],
   "leslie": [
@@ -50,7 +54,9 @@
     "abbr": "TNTC",
     "line": -8.5,
     "label": "Tennessee Tech Golden Eagles -8.5",
-    "why": "Second-highest scoring team on the board: 96.4 a game."
+    "why": "Second-highest scoring team on the board: 96.4 a game.",
+    "result": "loss",
+    "final": "101-108"
    }
   ],
   "brett": [

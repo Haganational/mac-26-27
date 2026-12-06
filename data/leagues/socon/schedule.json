@@ -4449,21 +4449,21 @@
     "key": "tennessee-tech",
     "name": "Tennessee Tech Golden Eagles",
     "abbr": "TNTC",
-    "score": 99,
-    "winner": null
+    "score": 108,
+    "winner": true
    },
    "away": {
     "espn_id": "2535",
     "key": "samford",
     "name": "Samford Bulldogs",
     "abbr": "SAM",
-    "score": 97,
-    "winner": null
+    "score": 101,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "3:34 - 2OT"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final/2OT"
   },
   {
    "game_id": "401926209",
@@ -10076,5 +10076,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-06T00:30:36+00:00"
+ "live_at": "2026-12-06T01:12:51+00:00"
 }
