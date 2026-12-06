@@ -126,12 +126,88 @@ function gate() {
   $("gateG").innerHTML = `<div class="card h"><h3>Average home crowd</h3>${rows.map(r => `<div class="srow ${r[3] ? "now" : ""}"><span>${r[0]}</span><div class="bar"><i style="width:${100 * r[1] / mx}%"></i></div><b style="text-align:right">${Math.round(r[1]).toLocaleString()}</b></div>`).join("")}<p class="note">${rows.map(r => `${r[0]}: ${r[2]} dates`).join(" · ")}</p></div>
   <div class="card h"><h3>This season, night by night</h3>${a.this.length ? `<div class="dots">${[0, top / 2, top].map(v => `<span class="ax" style="bottom:${y(v)}%">${v >= 1000 ? (v / 1000) + "k" : v}</span>`).join("")}${a.last_avg ? `<div class="ln" style="bottom:${y(a.last_avg)}%"><span>last season's avg</span></div>` : ""}${a.this.map((x, i) => { const l = (i + .5) * 100 / a.this.length; return `<i style="left:${l}%;bottom:${y(x.att)}%" title="${esc(x.opp)} ${x.att}"></i><span class="lb" style="left:${l}%">${a.this.length > 8 ? md(x.date) : esc(x.opp)}<br>${x.att.toLocaleString()}</span>`; }).join("")}</div>` : `<p class="empty">No home dates yet.</p>`}</div>`;
 }
-function sheetFor(away, home) {
-  const block = t => `<h3>${esc(t.name)}</h3><div class="scroll"><table><thead><tr><th>No</th><th class="l">Player</th><th class="l">Fouls</th><th>FG</th><th>FT</th><th>1st</th><th>2nd</th><th>Pts</th></tr></thead><tbody>${t.players.map(p => `<tr><td class="no">${esc(p.no ?? "")}</td><td class="l">${esc(p.name)}</td><td class="l">${"<span class=\"fb\"></span>".repeat(5)}</td><td></td><td></td><td></td><td></td><td></td></tr>`).join("")}</tbody></table></div>
-    <p class="note" style="color:#5c4f3f">Team fouls 1st ${"<span class=\"fb\"></span>".repeat(10)} &nbsp; 2nd ${"<span class=\"fb\"></span>".repeat(10)} &nbsp; Timeouts ${"<span class=\"fb\"></span>".repeat(4)}</p>
-    <div class="run">${[...Array(120)].map((_, i) => `<span>${i + 1}<small></small></span>`).join("")}</div>`;
-  return `<div class="two"><div>${block(away)}</div><div>${block(home)}</div></div>`;
+// The score sheet. Blank before tip; from tip it fills itself from ESPN's play-by-play, polled from the reader's
+// browser (the feed allows it, like static/live.js), so it costs us nothing. ?replay=<ESPN event id> replays any game.
+const FEED = "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=";
+const SHOTS = new Set(["JumpShot", "LayUpShot", "DunkShot", "TipShot", "MadeFreeThrow"]);
+const box5 = (n, on) => [...Array(n)].map((_, i) => `<span class="fb${i < on ? " x" : ""}"></span>`).join("");
+function tally(t, ev) {
+  const pl = {}, tf = [0, 0], run = []; let to = 0;
+  for (const p of t.players) pl[p.id] = {f: 0, fgm: 0, fga: 0, tpm: 0, tpa: 0, ftm: 0, fta: 0, h: [0, 0]};
+  const byId = Object.fromEntries(t.players.map(p => [p.id, p]));
+  for (const e of ev) {
+    if (e.tid != t.id) continue;
+    const h = e.per >= 2 ? 1 : 0, s = e.pid && (pl[e.pid] || (pl[e.pid] = {f: 0, fgm: 0, fga: 0, tpm: 0, tpa: 0, ftm: 0, fta: 0, h: [0, 0]}));
+    if (e.k == "shot" && s) {
+      if (e.att == 1) { s.fta++; if (e.made) s.ftm++; } else { s.fga++; if (e.att == 3) s.tpa++; if (e.made) { s.fgm++; if (e.att == 3) s.tpm++; } }
+      if (e.made) { s.h[h] += e.val; for (let i = 0; i < e.val; i++) run.push({last: i == e.val - 1, no: (byId[e.pid] || {}).no, per: e.per}); }
+    }
+    if (e.k == "foul") { tf[h]++; if (s) s.f++; }
+    if (e.k == "to") to++;
+  }
+  return {pl, tf, run, to};
 }
+function sheetFor(away, home, ev) {
+  ev = ev || [];
+  const block = (t, opp) => { const x = tally(t, ev), ox = tally(opp, ev), pts = x.run.length;
+    const bonus = n => n >= 10 ? ` · ${esc(opp.name)} in the double bonus` : n >= 7 ? ` · ${esc(opp.name)} in the bonus` : "";
+    return `<h3>${esc(t.name)}${ev.length ? ` <span style="float:right">${pts}</span>` : ""}</h3><div class="scroll"><table><thead><tr><th>No</th><th class="l">Player</th><th class="l">Fouls</th><th>FG</th><th>3P</th><th>FT</th><th>1st</th><th>2nd</th><th>Pts</th></tr></thead><tbody>${t.players.map(p => { const s = x.pl[p.id] || {f: 0, h: [0, 0]}, tot = s.h[0] + s.h[1];
+      return `<tr${s.f >= 4 ? ' class="trouble"' : ""}><td class="no">${esc(p.no ?? "")}</td><td class="l">${esc(p.name)}${p.gs ? " *" : ""}</td><td class="l">${box5(5, s.f)}</td><td>${s.fga ? s.fgm + "-" + s.fga : ""}</td><td>${s.tpa ? s.tpm + "-" + s.tpa : ""}</td><td>${s.fta ? s.ftm + "-" + s.fta : ""}</td><td>${s.h[0] || ""}</td><td>${s.h[1] || ""}</td><td><b>${tot || ""}</b></td></tr>`; }).join("")}</tbody></table></div>
+    <p class="note" style="color:#5c4f3f">Team fouls 1st ${box5(10, x.tf[0])} &nbsp; 2nd ${box5(10, x.tf[1])}${ev.length ? `<b>${bonus(x.tf[ev.some(e => e.per >= 2) ? 1 : 0])}</b>` : ""} &nbsp; Timeouts ${box5(4, x.to)}</p>
+    <div class="run">${[...Array(Math.max(120, Math.ceil((pts + 1) / 20) * 20))].map((_, i) => { const c = x.run[i]; return `<span class="${c ? (c.per == 1 ? "h1" : c.per == 2 ? "h2" : "ot") : ""}">${i + 1}<small>${c && c.last ? esc(c.no ?? "") : ""}</small></span>`; }).join("")}</div>`; };
+  return `<div class="two"><div>${block(away, home)}</div><div>${block(home, away)}</div></div>${ev.length ? `<p class="note" style="color:#5c4f3f">Light squares 1st half, dark 2nd half, darkest overtime; the number under a square is the shooter who reached it. * started. Shaded rows are in foul trouble.</p>` : ""}`;
+}
+function parseFeed(j) {
+  const comp = ((j.header || {}).competitions || [{}])[0], st = (comp.status || {}), ty = st.type || {};
+  const side = {}; for (const c of comp.competitors || []) side[c.homeAway] = c;
+  const team = c => { const tp = ((j.boxscore || {}).players || []).find(x => x.team.id == c.id), ath = tp ? ((tp.statistics || [])[0] || {}).athletes || [] : [];
+    const players = ath.map(a => ({id: a.athlete.id, name: a.athlete.displayName, no: a.athlete.jersey, gs: a.starter})).sort((a, b) => jn({jersey: a.no}) - jn({jersey: b.no}));
+    return {id: c.id, name: (c.team || {}).location || (c.team || {}).displayName, abbr: (c.team || {}).abbreviation, score: c.score, players}; };
+  const ev = [];
+  for (const p of j.plays || []) { const ty2 = (p.type || {}).text || "", tid = (p.team || {}).id, pid = (((p.participants || [])[0] || {}).athlete || {}).id, per = (p.period || {}).number || 1;
+    if (SHOTS.has(ty2) || p.shootingPlay) ev.push({k: "shot", per, tid, pid, made: !!p.scoringPlay, val: p.scoreValue || 0, att: p.pointsAttempted || (ty2 == "MadeFreeThrow" ? 1 : /three point/i.test(p.text || "") ? 3 : 2), clock: (p.clock || {}).displayValue, txt: p.text, hs: p.homeScore, as: p.awayScore});
+    else if (/Foul/.test(ty2) && !/Technical/.test(ty2)) ev.push({k: "foul", per, tid, pid});
+    else if (/TimeOut/.test(ty2) && !/Official/.test(ty2) && tid) ev.push({k: "to", per, tid}); }
+  return {away: side.away && team(side.away), home: side.home && team(side.home), ev, state: ty.state, detail: ty.shortDetail || ty.detail || "",
+    lastTxt: ((j.plays || []).slice(-1)[0] || {}).text || ""};
+}
+let LIVE = null, poll = null, replayT = null;
+const sheetTeams = () => LIVE && LIVE.away && LIVE.away.players.length ? [LIVE.away, LIVE.home] : [sheetTeam("a"), sheetTeam("h")];
+function paintSheet(L, n) {
+  const ev = L ? L.ev.slice(0, n ?? L.ev.length) : [];
+  const [a, h] = sheetTeams();
+  $("sheetG").innerHTML = sheetFor(a, h, ev);
+}
+function status(msg, live) { $("liveSt").innerHTML = (live ? '<span class="dot"></span>' : "") + msg; }
+async function fetchFeed() {
+  const id = REPLAY || GM.id;
+  try {
+    const r = await fetch(FEED + encodeURIComponent(id), {cache: "no-store"}); if (!r.ok) throw new Error(r.status);
+    LIVE = parseFeed(await r.json());
+    if (!LIVE.away || !LIVE.home) throw new Error("no teams");
+    const sc = `${esc(LIVE.away.name)} ${esc(LIVE.away.score ?? "")}, ${esc(LIVE.home.name)} ${esc(LIVE.home.score ?? "")}`;
+    if (LIVE.state == "in") status(`Live · ${esc(LIVE.detail)} · ${sc}<br><span class="note">${esc(LIVE.lastTxt)} · updated ${new Date().toLocaleTimeString([], {hour: "numeric", minute: "2-digit", second: "2-digit"})}</span>`, true);
+    else if (LIVE.state == "post") status(`Final · ${sc}`);
+    else status(`Before tip · the sheet starts filling at ${esc(when)}. Leave this page open.`);
+    if (!replayT) paintSheet(LIVE);
+    $("replay").hidden = LIVE.state != "post"; printView();
+    return LIVE.state;
+  } catch (e) { status("The live feed didn't answer; trying again shortly."); return "err"; }
+}
+function schedule(ms) { clearTimeout(poll); poll = setTimeout(tick, ms); }
+async function tick() {
+  if (document.hidden) return schedule(5000);
+  const tip = Date.parse(GM.date), now = Date.now();
+  if (!REPLAY && now < tip - 30 * 60000) { status(`Blank until tip. From 30 minutes before ${esc(when)} it fills itself from the live play-by-play; leave this page open.`); return schedule(Math.min(tip - 30 * 60000 - now, 30 * 60000)); }
+  const s = await fetchFeed();
+  if (s == "post") return; schedule(s == "in" ? 20000 : s == "err" ? 30000 : 60000);
+}
+document.addEventListener("visibilitychange", () => { if (!document.hidden && (!LIVE || LIVE.state != "post")) schedule(100); });
+$("replay").addEventListener("click", () => { if (!LIVE) return; clearInterval(replayT); let n = 0;
+  replayT = setInterval(() => { n = Math.min(LIVE.ev.length, n + 3); paintSheet(LIVE, n); const e = [...LIVE.ev.slice(0, n)].reverse().find(x => x.k == "shot");
+    if (e) status(`Replay · ${e.per == 1 ? "1st half" : e.per == 2 ? "2nd half" : "OT"} ${esc(e.clock || "")} · ${esc(LIVE.away.abbr)} ${e.as}, ${esc(LIVE.home.abbr)} ${e.hs}`);
+    if (n >= LIVE.ev.length) { clearInterval(replayT); replayT = null; fetchFeed(); } }, 120); });
+const REPLAY = new URLSearchParams(location.search).get("replay");
 const sheetTeam = k => { const t = T[k], ids = Object.keys(t.roster).filter(p => t.logs[p] || t.ours).sort((a, b) => jn(t.roster[a]) - jn(t.roster[b]));
   return {name: t.name, players: ids.map(p => ({name: nm(t, p), no: t.roster[p].jersey}))}; };
 
@@ -154,12 +230,12 @@ function printView() {
   $("print").innerHTML = `<div class="pp">${mh("Spotting board")}${brd("a")}${brd("h")}${ft}</div>
   <div class="pp">${mh("Rotations and the number")}<div class="g2"><div>${rotp("a")}${num("a")}</div><div>${rotp("h")}${num("h")}</div></div>${ft}</div>
   <div class="pp">${mh("Form and the gate")}<div class="g2"><div>${l3("a")}</div><div>${l3("h")}</div></div><div class="g2"><div>${gateT}</div><div><h4>Storylines and notes</h4><table><tbody>${"<tr><td style=\"height:20px\"></td></tr>".repeat(9)}</tbody></table></div></div>${ft}</div>
-  <div class="pp">${mh("Score sheet")}<div class="sheet">${sheetFor(sheetTeam("a"), sheetTeam("h"))}</div></div>`;
+  <div class="pp">${mh("Score sheet")}<div class="sheet">${sheetFor(...sheetTeams(), LIVE && !replayT ? LIVE.ev : [])}</div></div>`;
 }
 function sync() { for (const d of document.querySelectorAll(".dial")) for (const b of d.querySelectorAll("button")) b.setAttribute("aria-pressed", String(String(st[d.dataset.k]) == b.dataset.v)); document.body.dataset.team = st.team; }
 function all() { sync(); board(); rot(); trend(); printView(); }
 document.querySelector(".dials").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; const k = b.parentElement.dataset.k;
   st[k] = k == "n" ? +b.dataset.v : b.dataset.v; try { localStorage.setItem("gamerDials", JSON.stringify(st)); } catch (_) {} all(); });
 $("printBtn").addEventListener("click", () => { printView(); window.print(); });
-header(); gate(); $("sheetG").innerHTML = sheetFor(sheetTeam("a"), sheetTeam("h")); all();
+header(); gate(); paintSheet(null); all(); tick();
 }
