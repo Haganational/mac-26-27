@@ -1,0 +1,279 @@
+"""The Big Brick: the national weekly on the front-page newsstand (Matthew, Dec 6 2026).
+
+One magazine across all 27 conferences: the previous week's biggest upsets, biggest comebacks and most
+compelling stories, leaning local and toward the at-large contenders, with every conference's standings
+in fine print on one page, like the FOR THE RECORD page of a metro daily.
+
+The issue is a hand-edited file, data/bigbrick/NNN.json (newest shows), written from the facts sheet:
+
+    python -m mac.bigbrick brief [YYYY-MM-DD]     # facts for the week ending the Saturday on or before that day
+
+    {"issue": 1, "date": "2026-12-06", "week": "Nov. 29 - Dec. 5",
+     "cover": {"kicker", "headline", "deck"},
+     "upsets":    [{"headline", "score", "body", "conf"}],
+     "comebacks": [{"headline", "score", "body", "conf"}],
+     "stories":   [{"kicker", "headline", "body": [paragraphs], "lean": "local" | "at-large"}],
+     "byline": "Hardwood Bricks staff"}
+
+The issue stays put for the week. The standings page does not: it is read from every edition's data.json
+at each build, so it is current every day (Matthew, Dec 6 2026).
+"""
+from __future__ import annotations
+
+import json
+import sys
+from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
+from typing import Any
+
+from .config import SHARED_DIR
+
+DIR = SHARED_DIR / "bigbrick"
+NAME = "The Big Brick"
+# Its own faces (Matthew, Dec 6 2026: "new font and feel", then "alter typeface in the middle of the copy and all over",
+# newspaper and magazine era faces): Bodoni Moda nameplate; Libre Franklin gothic for kickers and lines; the cover in
+# Abril Fatface over Libre Caslon; the Upsets in Oswald tabloid heads over Libre Baskerville; the Comebacks in Playfair
+# over EB Garamond; the Stories in DM Serif Display over Old Standard; For the Record in Pathway Gothic agate.
+FONTS = "https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500..900;1,6..96,500..700&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Libre+Franklin:wght@500;600;700;800;900&family=Abril+Fatface&family=Oswald:wght@500;600;700&family=Libre+Baskerville:ital@0;1&family=Playfair+Display:ital,wght@0,700;0,900;1,900&family=EB+Garamond:ital@0;1&family=DM+Serif+Display:ital@0;1&family=Old+Standard+TT:ital@0;1&family=Pathway+Gothic+One&display=swap"
+
+
+def issues(root: Path = DIR) -> list[Path]:
+    return sorted(root.glob("[0-9][0-9][0-9].json")) if root.exists() else []
+
+
+def latest(root: Path = DIR) -> dict[str, Any] | None:
+    files = issues(root)
+    return json.loads(files[-1].read_text()) if files else None
+
+
+# ---------------------------------------------------------------- the standings page (daily)
+
+
+def standings(eds: list[Any], site_root: Path) -> list[dict[str, Any]]:
+    """Every conference's table from the data.json its edition wrote on this build, ordered by short name.
+    Rows: team, conference W-L, overall W-L, streak; the leader is marked."""
+    out = []
+    for lg in sorted(eds, key=lambda lg: lg.short.lower()):
+        f = (site_root / lg.path if lg.path else site_root) / "data.json"
+        try:
+            d = json.loads(f.read_text())
+        except (OSError, ValueError):
+            continue
+        rows = [{"team": r["team"], "key": r["key"], "cw": r.get("cw", 0), "cl": r.get("cl", 0), "w": r["w"], "l": r["l"],
+                 "streak": r.get("streak", "-"), "href": f"{lg.path}teams/{r['key']}.html"} for r in d.get("standings") or []]
+        if rows:
+            out.append({"key": lg.key, "short": lg.short, "name": lg.name, "rows": rows, "updated": d.get("generated_et", "")})
+    return out
+
+
+def _game_href(site_root: Path, game_id: str) -> str | None:
+    from .leagues import ALL
+    if not game_id:
+        return None
+    for lg in ALL.values():
+        if (site_root / lg.path / "games" / f"{game_id}.html").exists():
+            return f"{lg.path}games/{game_id}.html"
+    return None
+
+
+def _dates(week: list[str]) -> str:
+    a, b = (date.fromisoformat(x) for x in week)
+    fmt = lambda d: d.strftime("%b. %-d").replace("May.", "May").replace("Jun.", "June").replace("Jul.", "July").replace("Sep.", "Sept.")
+    return f"{fmt(a)} – {fmt(b)}" if a.month != b.month else f"{fmt(a)} – {b.day}"
+
+
+def page_context(site_root: Path) -> dict[str, Any] | None:
+    """The newest issue with its links resolved, plus today's standings."""
+    from .leagues import ALL
+    issue = latest()
+    if not issue:
+        return None
+    for part in [issue.get("cover") or {}, *issue.get("upsets", []), *issue.get("comebacks", [])]:
+        part["href"] = _game_href(site_root, part.get("game_id", ""))
+    d = date.fromisoformat(issue["date"])
+    return {"issue": issue, "no": int(issue["issue"]), "volume": 1, "dated": d.strftime("%A, %B %-d, %Y"),
+            "week_label": _dates(issue["week"]), "tables": standings(list(ALL.values()), site_root), "fonts": FONTS}
+
+
+def cover(issue: dict[str, Any] | None) -> dict[str, Any] | None:
+    """What the newsstand needs: the cover line and the week."""
+    if not issue:
+        return None
+    return {"headline": (issue.get("cover") or {}).get("headline", ""), "week": _dates(issue["week"]), "no": int(issue["issue"])}
+
+
+# ---------------------------------------------------------------- the facts sheet (weekly)
+
+
+def _week(day: date) -> tuple[date, date]:
+    """Sunday to Saturday, ending on the Saturday on or before `day`."""
+    end = day - timedelta(days=(day.weekday() - 5) % 7)
+    return end - timedelta(days=6), end
+
+
+def _results(start: date, end: date) -> list[dict[str, Any]]:
+    from .leagues import ALL
+    from .schedule_view import ET
+
+    seen, out = set(), []
+    files = [SHARED_DIR / "schedule.json", *sorted((SHARED_DIR / "leagues").glob("*/schedule.json"))]
+    for f in files:
+        for g in json.loads(f.read_text()).get("games", []):
+            if not g.get("completed") or g["game_id"] in seen or g["home"].get("score") is None:
+                continue
+            d = datetime.fromisoformat(g["date"].replace("Z", "+00:00")).astimezone(ET).date()
+            if start <= d <= end:
+                seen.add(g["game_id"])
+                out.append({**g, "day_et": d.isoformat()})
+    return out
+
+
+def _comeback(events: list[dict[str, Any]]) -> dict[str, Any] | None:
+    """The winner's biggest deficit at any point, and its lowest win probability (ESPN's, when the book has it)."""
+    if not events:
+        return None
+    fh, fa = events[-1]["h"], events[-1]["a"]
+    if fh == fa:
+        return None
+    home = fh > fa
+    worst, at, low = 0, None, None
+    for e in events:
+        d = (e["a"] - e["h"]) if home else (e["h"] - e["a"])
+        if d > worst:
+            worst, at = d, e
+        wp = e.get("wb")
+        if wp is not None and 0 <= wp <= 1000:
+            p = wp if home else 1000 - wp
+            low = p if low is None else min(low, p)
+    if not at:
+        return None
+    from .clutch import period_end
+    return {"deficit": worst, "score_then": [at["h"], at["a"]], "half": at["per"], "secs_left_in_period": int(round(max(0.0, period_end(at["per"]) - at["t"]))),
+            "winner_low_win_prob_pct": round(low / 10, 1) if low is not None else None}
+
+
+def brief(day: date | None = None) -> dict[str, Any]:
+    from . import atlarge as A
+    from . import book, polls as P
+    from .leagues import ALL
+
+    day = day or datetime.now(timezone.utc).date()
+    start, end = _week(day)
+    rt = A.load_ratings(SHARED_DIR) or {"teams": [], "hca": 0}
+    by_id = {t["id"]: t for t in rt["teams"]}
+    ours = {t.espn_id: (t, lg) for lg in ALL.values() for t in lg.teams}
+    snap = P.load(SHARED_DIR / "rankings" / "polls.json")
+    ap = P.ranks(snap, "ap")
+
+    def side(s: dict[str, Any]) -> dict[str, Any]:
+        r = by_id.get(s.get("espn_id")) or {}
+        t, lg = ours.get(s.get("espn_id"), (None, None))
+        return {"team": t.short if t else s.get("name"), "ours": bool(t), "conf": lg.short if lg else None,
+                "score": s.get("score"), "rank_di": r.get("rk_poll") or r.get("rk_adj_em"), "adj_em": r.get("adj_em"),
+                "ap": (ap.get(t.key) or {}).get("rank") if t else None}
+
+    # The book's play-by-play, for comebacks
+    events: dict[str, list[dict[str, Any]]] = {}
+    gd = book.games_dir(2027)
+    d = start - timedelta(days=1)
+    while d <= end + timedelta(days=1):
+        p = gd / f"{d.isoformat()}.json.gz"
+        if p.exists():
+            for gid, g in book.read_gz(p).items():
+                events[gid] = [{"t": e[0], "per": e[1], "h": e[2], "a": e[3], "wb": e[6]} for e in g.get("e") or []]
+        d += timedelta(days=1)
+
+    games = []
+    for g in _results(start, end):
+        h, a = side(g["home"]), side(g["away"])
+        exp = None
+        if h["adj_em"] is not None and a["adj_em"] is not None:
+            exp = round((h["adj_em"] - a["adj_em"]) * 0.68 + (0 if g.get("neutral_site") else rt.get("hca", 0)), 1)
+        home_won = g["home"]["score"] > g["away"]["score"]
+        row = {"game_id": g["game_id"], "day_et": g["day_et"], "home": h, "away": a, "neutral": bool(g.get("neutral_site")),
+               "venue": g.get("venue"), "city": ", ".join(x for x in (g.get("venue_city"), g.get("venue_state")) if x),
+               "conference_game": bool(g.get("conference_game")), "detail": g.get("detail"),
+               "model_home_margin": exp, "winner": "home" if home_won else "away"}
+        if exp is not None:
+            row["upset_by"] = round(-exp if home_won else exp, 1)  # points the winner was expected to lose by
+        cb = _comeback(events.get(g["game_id"], []))
+        if cb:
+            row["comeback"] = cb
+        games.append(row)
+
+    upsets = sorted((g for g in games if (g.get("upset_by") or 0) > 0), key=lambda g: -g["upset_by"])[:20]
+    comebacks = sorted((g for g in games if g.get("comeback") and g["comeback"]["deficit"] >= 8), key=lambda g: -g["comeback"]["deficit"])[:20]
+    contenders = sorted(({"team": t.short, "conf": lg.short, "rank_di": (by_id.get(t.espn_id) or {}).get("rk_poll") or (by_id.get(t.espn_id) or {}).get("rk_adj_em"),
+                          "ap": (ap.get(t.key) or {}).get("rank"), "games": (by_id.get(t.espn_id) or {}).get("games")}
+                         for t, lg in ours.values() if by_id.get(t.espn_id)), key=lambda r: r["rank_di"] or 999)[:30]
+    for c in contenders:
+        c["week"] = []
+        for g in games:
+            if c["team"] not in (g["home"]["team"], g["away"]["team"]):
+                continue
+            me, op = ("home", "away") if g["home"]["team"] == c["team"] else ("away", "home")
+            c["week"].append(f"{'W' if g['winner'] == me else 'L'} {g[me]['score']}-{g[op]['score']} {'vs' if me == 'home' else 'at'} {g[op]['team']}")
+    return {"week": [start.isoformat(), end.isoformat()], "built_utc": datetime.now(timezone.utc).isoformat(timespec="minutes"),
+            "ratings_as_of": rt.get("as_of"), "games": len(games), "upsets": upsets, "comebacks": comebacks,
+            "at_large_contenders_top30_of_ours": contenders,
+            "note": "upset_by = how many points our rating expected the winner to lose by (rating gap x 0.68 + home court). "
+                    "Comebacks need the book's play-by-play; games it lacks are missing. Check any line against the ratings before using it."}
+
+
+# ---------------------------------------------------------------- the brick print
+
+
+def brick_svg(seed: int = 1927, width: int = 480, course: int = 20, rows: int = 12) -> str:
+    """The backdrop: an irregular running bond in creamy red-browns. Each course has its own brick lengths and
+    its own offset, and wraps at the tile edge so the joints never line up into a seam. Written once to
+    templates/static/bigbrick/brick.svg (python -m mac.bigbrick svg)."""
+    import random
+    rnd = random.Random(seed)
+    fills = ("#b97c63", "#b3765d", "#bf866b", "#ad735b", "#bb8166", "#b57a60", "#c38c71", "#b0775f", "#b77d62", "#a96f58")
+    mortar, gap = "#e3cdb4", 2.5
+    h = course * rows
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{h}" viewBox="0 0 {width} {h}">',
+           f'<rect width="{width}" height="{h}" fill="{mortar}"/>']
+    for r in range(rows):
+        widths, total = [], 0
+        while total < width:
+            w = rnd.choice((42, 50, 56, 60, 64, 68, 72, 78, 86, 94))
+            if width - total - w < 36 and width - total - w != 0:
+                w = width - total
+            widths.append(w)
+            total += w
+        x = rnd.randint(0, 70)
+        for w in widths:
+            fill, y = rnd.choice(fills), r * course + rnd.choice((0, 0, .5, 1))
+            hh = course - gap - rnd.choice((0, 0, .5, 1))
+            for bx in (x % width, x % width - width):
+                if bx + w > 0 and bx < width:
+                    out.append(f'<rect x="{bx:g}" y="{y:g}" width="{w - gap:g}" height="{hh:g}" rx="1.5" fill="{fill}"/>')
+            x += w
+    out.append("</svg>")
+    return "".join(out)
+
+
+def write_svg(root: Path | None = None) -> Path:
+    from .config import TEMPLATES_DIR
+    d = root or (TEMPLATES_DIR / "static" / "bigbrick")
+    d.mkdir(parents=True, exist_ok=True)
+    p = d / "brick.svg"
+    p.write_text(brick_svg())
+    return p
+
+
+def main() -> None:
+    args = sys.argv[1:]
+    if args and args[0] == "brief":
+        day = date.fromisoformat(args[1]) if len(args) > 1 else None
+        json.dump(brief(day), sys.stdout, indent=1, default=str)
+        print()
+    elif args and args[0] == "svg":
+        print(write_svg())
+    else:
+        print(__doc__)
+
+
+if __name__ == "__main__":
+    main()

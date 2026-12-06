@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% set iss = issue %}
+<title>The Big Brick, No. {{ no }}: {{ iss.cover.headline }} · Hardwood Bricks</title>
+<meta name="description" content="The Big Brick, the national weekly of Hardwood Bricks: the week's biggest upsets and comebacks across all 27 mid-major conferences, and every standings table in one place.">
+{% if noindex %}<meta name="robots" content="noindex, nofollow">
+{% else %}<meta name="robots" content="max-image-preview:large">
+{% endif %}<link rel="canonical" href="{{ base }}bigbrick.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Hardwood Bricks">
+<meta property="og:title" content="The Big Brick: {{ iss.cover.headline }}">
+<meta property="og:description" content="{{ iss.cover.deck }}">
+<meta property="og:url" content="{{ base }}bigbrick.html">
+<meta property="og:image" content="{{ base }}static/og/site.png">
+<meta name="theme-color" content="#7a3a26">
+<link rel="icon" href="static/og/icon-192.png" type="image/png">
+{% include "_hub_style.html" %}
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="{{ fonts }}">
+<style>
+  /* The Big Brick (Matthew, Dec 6 2026): a cream sheet laid on brick print, its own faces, nothing boxed. */
+  .bb-page { --brick: #7a3a26; --brick-2: #a2553a; --acc: #23508f; --paper: #f7eee0; --paper-2: #efe3cf; --ink: #241812; --ink-2: #4e3d33; --muted: #85705f; --hair: rgba(36,24,18,.22);
+    --display: "Bodoni Moda", Didot, "Bodoni 72", Georgia, serif; --text: "Libre Caslon Text", Georgia, serif; --agate: "Libre Franklin", "Franklin Gothic Medium", Arial, sans-serif;
+    --fat: "Abril Fatface", "Bodoni 72", Georgia, serif; --tab: "Oswald", "Arial Narrow", sans-serif; --bask: "Libre Baskerville", Baskerville, Georgia, serif;
+    --play: "Playfair Display", Didot, Georgia, serif; --gara: "EB Garamond", Garamond, Georgia, serif; --dm: "DM Serif Display", Georgia, serif;
+    --oldst: "Old Standard TT", Georgia, serif; --pathway: "Pathway Gothic One", "Arial Narrow", sans-serif;
+    color-scheme: light; background: #b77a60 url("static/bigbrick/brick.svg") 0 0 / 480px 240px; padding: 34px 14px 46px; }
+  .bb { max-width: 1080px; margin: 0 auto; background: var(--paper); color: var(--ink); font: 400 17px/1.6 var(--text); padding: 26px clamp(18px, 4.5vw, 58px) 40px; }
+  .bb a { color: inherit; text-decoration: underline; text-decoration-color: var(--hair); text-underline-offset: 3px; }
+  .bb a:hover { text-decoration-color: var(--acc); }
+
+  /* Nameplate */
+  .bb-top { display: flex; justify-content: space-between; gap: 4px 18px; flex-wrap: wrap; font: 600 12px/1.3 var(--agate); letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
+  .bb-name { margin: 10px 0 0; text-align: center; font: 900 clamp(58px, 12.5vw, 148px)/.9 var(--display); letter-spacing: -.035em; color: var(--brick); font-optical-sizing: auto; }
+  .bb-name i { font-weight: 700; font-style: italic; color: var(--ink); letter-spacing: -.02em; }
+  .bb-rule { height: 0; border-top: 5px solid var(--ink); margin: 16px 0 0; }
+  .bb-rule + .bb-rule { border-top-width: 1px; margin-top: 3px; }
+  .bb-sub { display: flex; justify-content: center; gap: 6px 22px; flex-wrap: wrap; padding: 9px 0 10px; border-bottom: 1px solid var(--ink); font: italic 400 16px/1.3 var(--text); color: var(--ink-2); }
+  .bb-sub b { font: 600 12px/1.6 var(--agate); font-style: normal; letter-spacing: .16em; text-transform: uppercase; color: var(--ink); }
+  .bb-index { display: flex; justify-content: center; gap: 4px 26px; flex-wrap: wrap; padding: 9px 0 0; font: 600 13px/1.3 var(--agate); letter-spacing: .14em; text-transform: uppercase; }
+  .bb-index a { text-decoration: none; } .bb-index a:hover { color: var(--acc); }
+
+  /* Cover story */
+  .bb-cover { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 10px 44px; padding: 34px 0 30px; border-bottom: 1px solid var(--ink); }
+  .bb-kick { font: 600 12px/1.3 var(--agate); letter-spacing: .18em; text-transform: uppercase; color: var(--acc); margin: 0 0 10px; }
+  .bb-cover .ch { margin: 0; font: 800 clamp(40px, 6.2vw, 74px)/.98 var(--display); letter-spacing: -.03em; text-wrap: balance; }
+  .bb-cover .deck { margin: 16px 0 0; font: italic 400 22px/1.35 var(--text); color: var(--ink-2); text-wrap: pretty; }
+  .bb-cover .body p { margin: 0 0 14px; } .bb-cover .body p:first-child::first-letter { float: left; font: 800 66px/.82 var(--display); color: var(--acc); padding: 4px 8px 0 0; }
+  .bb-cover .body .box { font: 600 13px/1.3 var(--agate); letter-spacing: .12em; text-transform: uppercase; }
+
+  /* Section heads: a big italic word and a hairline */
+  .bb-sec { padding: 30px 0 6px; border-bottom: 1px solid var(--ink); }
+  .bb-sec > header { display: flex; align-items: baseline; justify-content: space-between; gap: 4px 18px; flex-wrap: wrap; margin: 0 0 14px; }
+  .bb-sec h2 { margin: 0; font: italic 700 clamp(34px, 4.6vw, 50px)/1 var(--display); letter-spacing: -.02em; }
+  .bb-sec h2 span { font-style: normal; font-weight: 900; color: var(--acc); }
+  .bb-sec header p { margin: 0; font: italic 400 16px/1.35 var(--text); color: var(--muted); }
+
+  /* The upsets: ranked, numbered in the display face */
+  .bb-ups { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 0 40px; }
+  .bb-ups li { display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 0 12px; padding: 14px 0 16px; border-top: 1px solid var(--hair); }
+  .bb-ups .n { font: italic 700 54px/.8 var(--display); color: var(--acc); }
+  .bb-ups h3, .bb-cbs h3, .bb-st h3 { margin: 0; font: 700 23px/1.15 var(--display); letter-spacing: -.01em; }
+  .bb-line { margin: 5px 0 6px; font: 600 13px/1.35 var(--agate); letter-spacing: .1em; text-transform: uppercase; color: var(--ink-2); }
+  .bb-line s { text-decoration: none; color: var(--muted); }
+  .bb-ups p:not(.bb-line), .bb-cbs p:not(.bb-line) { margin: 0; font-size: 17px; }
+  .bb-also { margin: 6px 0 14px; padding-top: 12px; border-top: 1px solid var(--hair); font: 400 16px/1.5 var(--text); color: var(--ink-2); }
+  .bb-also b { font: 600 12px/1 var(--agate); letter-spacing: .16em; text-transform: uppercase; color: var(--ink); margin-right: 8px; }
+
+  /* The comebacks: the hole, set big */
+  .bb-cbs { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0 28px; padding-bottom: 14px; }
+  .bb-cbs article { padding: 12px 0 0; border-top: 3px solid var(--ink); }
+  .bb-cbs .hole { display: flex; align-items: baseline; gap: 8px; margin: 0 0 6px; font: 600 12px/1 var(--agate); letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
+  .bb-cbs .hole b { font: 900 64px/.85 var(--display); letter-spacing: -.04em; color: var(--acc); }
+
+  /* Stories */
+  .bb-st { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 0 40px; padding-bottom: 18px; }
+  .bb-st article { padding-top: 4px; }
+  .bb-st .bb-kick { margin-bottom: 6px; }
+  .bb-st .bb-kick.local { color: var(--ink-2); }
+  .bb-st p { margin: 8px 0 0; font-size: 17px; }
+
+  /* For the Record: every conference in agate, like a metro daily's back page */
+  .bb-rec { margin: 34px calc(-1 * clamp(18px, 4.5vw, 58px)) 0; padding: 22px clamp(18px, 4.5vw, 58px) 10px; background: var(--paper-2); }
+  .bb-rec > header { text-align: center; border-top: 5px solid var(--ink); border-bottom: 1px solid var(--ink); padding: 8px 0 7px; margin-bottom: 4px; }
+  .bb-rec h2 { margin: 0; font: 700 clamp(26px, 3.6vw, 36px)/1 var(--agate); letter-spacing: .32em; text-transform: uppercase; padding-left: .32em; }
+  .bb-rec header p { margin: 5px 0 0; font: italic 400 15px/1.3 var(--text); color: var(--ink-2); }
+  .bb-cols { columns: 5 170px; column-gap: 22px; column-rule: 1px solid var(--hair); padding-top: 10px; font: 400 12.5px/1.32 var(--agate); font-variant-numeric: tabular-nums; }
+  .bb-conf { break-inside: avoid; margin: 0 0 12px; }
+  .bb-conf h3 { margin: 0 0 2px; padding-bottom: 2px; border-bottom: 1px solid var(--ink); font: 700 12.5px/1.2 var(--agate); letter-spacing: .12em; text-transform: uppercase; display: flex; justify-content: space-between; }
+  .bb-conf h3 span { white-space: nowrap; padding-left: 6px; font-weight: 600; letter-spacing: .06em; color: var(--muted); }
+  .bb-conf table { width: 100%; border-collapse: collapse; }
+  .bb-conf td { padding: 0; white-space: nowrap; }
+  .bb-conf td:first-child { width: 100%; overflow: hidden; text-overflow: ellipsis; max-width: 0; }
+  .bb-conf td + td { padding-left: 7px; text-align: right; }
+  .bb-conf td.o { color: var(--ink-2); } .bb-conf td.s { color: var(--muted); }
+  .bb-conf tr.top td:first-child { font-weight: 700; }
+  .bb-conf a { text-decoration: none; } .bb-conf a:hover { text-decoration: underline; }
+  .bb-key { margin: 4px 0 0; font: 400 12px/1.4 var(--agate); color: var(--muted); }
+
+  .bb-foot { margin-top: 26px; font: italic 400 15px/1.5 var(--text); color: var(--ink-2); }
+  .bb-foot b { font: 600 12px/1 var(--agate); font-style: normal; letter-spacing: .16em; text-transform: uppercase; color: var(--ink); }
+
+  /* Typefaces change from section to section, like a paper set by different desks (Matthew, Dec 6 2026: "alter typeface
+     in the middle of the copy and all over", newspaper and magazine era faces, nothing that reads like the house or Claude). */
+  .bb-cover .ch { font: 400 clamp(44px, 6.6vw, 80px)/.96 var(--fat); letter-spacing: -.01em; }
+  .bb-cover .deck { font: italic 400 21px/1.4 var(--text); }
+  .bb-cover .body p:first-child::first-letter { font: 400 70px/.8 var(--fat); }
+  #upsets h2 { font: 700 clamp(36px, 5vw, 54px)/1 var(--tab); font-style: normal; text-transform: uppercase; letter-spacing: .01em; }
+  #upsets h2 span { font-weight: 700; }
+  #upsets header p { font: italic 400 15px/1.35 var(--bask); }
+  .bb-ups .n { font: 400 58px/.8 var(--fat); font-style: normal; }
+  .bb-ups h3 { font: 600 23px/1.1 var(--tab); text-transform: uppercase; letter-spacing: .01em; }
+  .bb-ups p:not(.bb-line) { font: 400 15.5px/1.6 var(--bask); }
+  .bb-also { font: 400 15.5px/1.55 var(--bask); }
+  #comebacks h2 { font: italic 900 clamp(36px, 5vw, 56px)/1 var(--play); }
+  #comebacks header p { font: italic 400 17px/1.35 var(--gara); }
+  .bb-cbs .hole b { font: 900 68px/.85 var(--play); }
+  .bb-cbs h3 { font: 700 22px/1.15 var(--play); }
+  .bb-cbs p:not(.bb-line) { font: 400 18px/1.5 var(--gara); }
+  #stories h2 { font: italic 400 clamp(36px, 5vw, 56px)/1 var(--dm); }
+  #stories h2 span { font-style: normal; font-weight: 400; }
+  #stories header p { font: italic 400 16px/1.35 var(--oldst); }
+  .bb-st h3 { font: 400 27px/1.08 var(--dm); letter-spacing: -.005em; }
+  .bb-st p { font: 400 16.5px/1.6 var(--oldst); }
+  .bb-rec h2 { font: 900 clamp(26px, 3.6vw, 38px)/1 var(--agate); letter-spacing: .26em; }
+  .bb-rec header p { font: italic 400 15px/1.3 var(--text); }
+  .bb-cols { font: 400 14.5px/1.22 var(--pathway); letter-spacing: .02em; }
+  .bb-conf h3 { font: 800 11.5px/1.2 var(--agate); letter-spacing: .1em; }
+  .bb-key { font: 400 13px/1.4 var(--pathway); letter-spacing: .03em; }
+  @media (max-width: 760px) {
+    .bb-page { padding: 14px 8px 28px; background-size: 360px 180px; }
+    .bb { font-size: 17px; padding-top: 18px; }
+    .bb-cover { grid-template-columns: minmax(0, 1fr); padding-top: 24px; }
+    .bb-cols { columns: 2 150px; }
+    .bb-top span:nth-child(2) { display: none; }
+  }
+</style>
+</head>
+<body>
+{% from "_hub_bar.html" import hub_bar, hub_foot %}{{ hub_bar(eds, "bigbrick.html") }}
+<div class="bb-page">
+<article class="bb">
+  <div class="bb-top"><span>Vol. {{ volume }} · No. {{ no }}</span><span>The national weekly of Hardwood Bricks</span><span>{{ dated }}</span></div>
+  <h1 class="bb-name" aria-label="The Big Brick">The <i>Big</i> Brick</h1>
+  <div class="bb-rule"></div><div class="bb-rule"></div>
+  <p class="bb-sub"><b>All 27 conferences</b><span>The week of {{ week_label }}</span><span>Keep it mid. Keep it real.</span></p>
+  <nav class="bb-index" aria-label="In this issue"><a href="#upsets">Upsets</a><a href="#comebacks">Comebacks</a><a href="#stories">Stories</a><a href="#record">For the Record</a></nav>
+
+  {% set c = iss.cover %}
+  <section class="bb-cover">
+    <div>
+      <p class="bb-kick">{{ c.kicker }}</p>
+      <h2 class="ch">{{ c.headline }}</h2>
+      <p class="deck">{{ c.deck }}</p>
+    </div>
+    <div class="body">{% for p in c.body %}<p>{{ p }}</p>{% endfor %}{% if c.href %}<p class="box"><a href="{{ c.href }}">The box score →</a></p>{% endif %}</div>
+  </section>
+
+  <section class="bb-sec" id="upsets" aria-labelledby="h-up">
+    <header><h2 id="h-up">The <span>Upsets</span></h2><p>Ranked by how far our numbers had the winner losing.</p></header>
+    <ol class="bb-ups">{% for u in iss.upsets %}
+      <li><span class="n">{{ loop.index }}</span><div><h3>{% if u.href %}<a href="{{ u.href }}">{{ u.headline }}</a>{% else %}{{ u.headline }}{% endif %}</h3>
+        <p class="bb-line">{{ u.score }} · {{ u.where }} <s>· Expected: {{ u.expected }}</s></p><p>{{ u.body }}</p></div></li>{% endfor %}
+    </ol>
+    {% if iss.also %}<p class="bb-also"><b>Also</b>{{ iss.also }}</p>{% endif %}
+  </section>
+
+  <section class="bb-sec" id="comebacks" aria-labelledby="h-cb">
+    <header><h2 id="h-cb">The <span>Comebacks</span></h2><p>The deepest holes climbed out of, at any point in the game.</p></header>
+    <div class="bb-cbs">{% for b in iss.comebacks %}
+      <article><p class="hole"><b>{{ b.deficit }}</b>down</p><h3>{% if b.href %}<a href="{{ b.href }}">{{ b.headline }}</a>{% else %}{{ b.headline }}{% endif %}</h3>
+        <p class="bb-line">{{ b.when }} · {{ b.where }}</p><p>{{ b.body }}</p></article>{% endfor %}
+    </div>
+  </section>
+
+  <section class="bb-sec" id="stories" aria-labelledby="h-st" style="border-bottom:0">
+    <header><h2 id="h-st">The <span>Stories</span></h2><p>The at-large hopefuls, and the towns.</p></header>
+    <div class="bb-st">{% for s in iss.stories %}
+      <article><p class="bb-kick {{ s.lean }}">{{ s.kicker }}</p><h3>{{ s.headline }}</h3>{% for p in s.body %}<p>{{ p }}</p>{% endfor %}</article>{% endfor %}
+    </div>
+  </section>
+
+  <section class="bb-rec" id="record" aria-labelledby="h-rec">
+    <header><h2 id="h-rec">For the Record</h2><p>Every conference, through last night's games. This page updates every day.</p></header>
+    <div class="bb-cols">{% for t in tables %}
+      <div class="bb-conf"><h3>{{ t.short }}<span>Conf · All</span></h3>
+        <table>{% for r in t.rows %}<tr{% if loop.first %} class="top"{% endif %}><td><a href="{{ r.href }}">{{ r.team }}</a></td><td>{{ r.cw }}-{{ r.cl }}</td><td class="o">{{ r.w }}-{{ r.l }}</td><td class="s">{{ r.streak }}</td></tr>{% endfor %}</table>
+      </div>{% endfor %}
+    </div>
+    <p class="bb-key">Conference record, overall record, current streak. Order follows each conference's own table on its edition.</p>
+  </section>
+
+  <p class="bb-foot"><b>Hardwood Bricks staff</b> · Ratings are the Bricks Index. Scores from ESPN; play-by-play and win chances from ESPN's game feeds. The conference weeklies are on the <a href="index.html#h-stand">newsstand</a>.</p>
+</article>
+</div>
+{% call hub_foot(eds) %}The Big Brick, No. {{ no }}. Standings built {{ built }} UTC.{% endcall %}
+</body>
+</html>
