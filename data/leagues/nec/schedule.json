@@ -3783,7 +3783,7 @@
     "key": null,
     "name": "Clemson Tigers",
     "abbr": "CLEM",
-    "score": null,
+    "score": 36,
     "winner": null
    },
    "away": {
@@ -3791,13 +3791,13 @@
     "key": "le-moyne",
     "name": "Le Moyne Dolphins",
     "abbr": "LEM",
-    "score": null,
+    "score": 28,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "3:39 - 1st"
+   "detail": "14:55 - 2nd"
   },
   {
    "game_id": "401911315",
@@ -8405,5 +8405,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-06T19:17:28+00:00"
 }

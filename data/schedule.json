@@ -3818,7 +3818,7 @@
     "key": "umass",
     "name": "Massachusetts Minutemen",
     "abbr": "MASS",
-    "score": null,
+    "score": 28,
     "winner": null
    },
    "away": {
@@ -3826,13 +3826,13 @@
     "key": null,
     "name": "Wake Forest Demon Deacons",
     "abbr": "WAKE",
-    "score": null,
+    "score": 53,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "0:01 - 1st"
   },
   {
    "game_id": "401927371",
@@ -9917,5 +9917,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-06T18:54:14+00:00"
 }

@@ -5069,7 +5069,7 @@
     "key": "northeastern",
     "name": "Northeastern Huskies",
     "abbr": "NE",
-    "score": null,
+    "score": 45,
     "winner": null
    },
    "away": {
@@ -5077,13 +5077,13 @@
     "key": null,
     "name": "Princeton Tigers",
     "abbr": "PRIN",
-    "score": null,
+    "score": 40,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "9:46 - 1st"
+   "detail": "15:45 - 2nd"
   },
   {
    "game_id": "401925776",
@@ -5114,7 +5114,7 @@
     "key": "charleston",
     "name": "Charleston Cougars",
     "abbr": "COFC",
-    "score": null,
+    "score": 4,
     "winner": null
    },
    "away": {
@@ -5122,13 +5122,13 @@
     "key": null,
     "name": "Davidson Wildcats",
     "abbr": "DAV",
-    "score": null,
+    "score": 1,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "16:48 - 1st"
   },
   {
    "game_id": "401921144",
@@ -5159,7 +5159,7 @@
     "key": "elon",
     "name": "Elon Phoenix",
     "abbr": "ELON",
-    "score": null,
+    "score": 7,
     "winner": null
    },
    "away": {
@@ -5167,13 +5167,13 @@
     "key": null,
     "name": "North Carolina Wesleyan Battling Bishops",
     "abbr": "NCW",
-    "score": null,
+    "score": 4,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "17:06 - 1st"
   },
   {
    "game_id": "401918458",
@@ -12080,5 +12080,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-06T19:07:41+00:00"
 }

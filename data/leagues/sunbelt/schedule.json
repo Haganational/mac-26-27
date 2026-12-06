@@ -5869,7 +5869,7 @@
     "key": null,
     "name": "Tulane Green Wave",
     "abbr": "TULN",
-    "score": null,
+    "score": 2,
     "winner": null
    },
    "away": {
@@ -5877,13 +5877,13 @@
     "key": "louisiana",
     "name": "Louisiana Ragin' Cajuns",
     "abbr": "UL",
-    "score": null,
+    "score": 4,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "18:10 - 1st"
   },
   {
    "game_id": "401929382",
@@ -12844,5 +12844,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-06T19:05:32+00:00"
 }

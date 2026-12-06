@@ -4297,7 +4297,7 @@
     "key": "indiana-state",
     "name": "Indiana State Sycamores",
     "abbr": "INST",
-    "score": null,
+    "score": 33,
     "winner": null
    },
    "away": {
@@ -4305,13 +4305,13 @@
     "key": null,
     "name": "Southern Indiana Screaming Eagles",
     "abbr": "USI",
-    "score": null,
+    "score": 30,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "15:10 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401928860",
@@ -10007,5 +10007,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-06T19:00:11+00:00"
 }

@@ -4424,7 +4424,7 @@
     "key": null,
     "name": "UCF Knights",
     "abbr": "UCF",
-    "score": null,
+    "score": 54,
     "winner": null
    },
    "away": {
@@ -4432,13 +4432,13 @@
     "key": "american-u",
     "name": "American University Eagles",
     "abbr": "AMER",
-    "score": null,
+    "score": 40,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "2:30 - 1st"
+   "detail": "14:12 - 2nd"
   },
   {
    "game_id": "401911340",
@@ -4469,7 +4469,7 @@
     "key": null,
     "name": "Air Force Falcons",
     "abbr": "AF",
-    "score": null,
+    "score": 15,
     "winner": null
    },
    "away": {
@@ -4477,13 +4477,13 @@
     "key": "navy",
     "name": "Navy Midshipmen",
     "abbr": "NAVY",
-    "score": null,
+    "score": 9,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:21 - 1st"
   },
   {
    "game_id": "401912235",
@@ -9607,5 +9607,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-06T19:16:32+00:00"
 }

@@ -3467,7 +3467,7 @@
     "key": null,
     "name": "Northeastern Huskies",
     "abbr": "NE",
-    "score": null,
+    "score": 45,
     "winner": null
    },
    "away": {
@@ -3475,13 +3475,13 @@
     "key": "princeton",
     "name": "Princeton Tigers",
     "abbr": "PRIN",
-    "score": null,
+    "score": 38,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "9:46 - 1st"
+   "detail": "16:16 - 2nd"
   },
   {
    "game_id": "401920240",
@@ -3512,7 +3512,7 @@
     "key": "dartmouth",
     "name": "Dartmouth Big Green",
     "abbr": "DART",
-    "score": null,
+    "score": 2,
     "winner": null
    },
    "away": {
@@ -3520,13 +3520,13 @@
     "key": null,
     "name": "Maine Maritime Mariners",
     "abbr": "UMMA",
-    "score": null,
+    "score": 0,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "18:27 - 1st"
   },
   {
    "game_id": "401911315",
@@ -7376,5 +7376,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-06T19:06:52+00:00"
 }

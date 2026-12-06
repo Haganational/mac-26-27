@@ -5027,7 +5027,7 @@
     "key": "charlotte",
     "name": "Charlotte 49ers",
     "abbr": "CLT",
-    "score": null,
+    "score": 0,
     "winner": null
    },
    "away": {
@@ -5035,13 +5035,13 @@
     "key": null,
     "name": "North Alabama Lions",
     "abbr": "UNA",
-    "score": null,
+    "score": 2,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "19:14 - 1st"
   },
   {
    "game_id": "401919009",
@@ -5072,7 +5072,7 @@
     "key": "tulane",
     "name": "Tulane Green Wave",
     "abbr": "TULN",
-    "score": null,
+    "score": 2,
     "winner": null
    },
    "away": {
@@ -5080,13 +5080,13 @@
     "key": null,
     "name": "Louisiana Ragin' Cajuns",
     "abbr": "UL",
-    "score": null,
+    "score": 2,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "19:15 - 1st"
   },
   {
    "game_id": "401925833",
@@ -12489,5 +12489,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-06T19:04:21+00:00"
 }
