@@ -106,8 +106,10 @@ def feature(no: int, root: Path = DIR) -> dict[str, Any] | None:
     from .weekly import _inline
     import re
 
-    def para(t: str) -> str:  # **bold**, *italic*, and [words](site-relative link) for team pages and stories
+    def para(t: str) -> str:  # **bold**, *italic*, [words](site-relative link) for team pages and stories, [words](https://...) outside
         h = _inline(t)
+        h = re.sub(r"\[([^\]]+)\]\((https://[A-Za-z0-9/._~#%-]+)\)",
+                   r'<a href="\2" target="_blank" rel="noopener">\1</a>', h)  # outside links (videos) open in a new tab
         return re.sub(r"\[([^\]]+)\]\(([a-z0-9][a-z0-9/._#-]*)\)", r'<a href="\2">\1</a>', h)
     out = {"kicker": b.get("kicker", "The feature"), "title": b.get("title", ""), "deck": b.get("deck", ""),
            "byline": b.get("byline") or "Matthew Hagan", "paras": [para(x) for x in b.get("body") or []],
