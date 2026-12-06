@@ -38,7 +38,8 @@ CROWD_FLAG = 0.70  # a crowd under 70% of last season's average gets a line
 VERSION = 1  # bump when the fact sheet changes shape enough that old reports should be rewritten
 MAX_AGE_DAYS = 3  # never backfill the season: only finals this recent get a report
 WAIT_FOR_PBP_DAYS = 1.5  # until then a final without the book's play-by-play waits rather than run without its flow
-DEFAULT_MAX_PER_RUN = 40
+DEFAULT_MAX_PER_RUN = 12
+DEFAULT_MAX_SECONDS = 150  # per process: a run renders 28 editions, so the writer gets a slice of each, not the whole hour
 
 # ---------------------------------------------------------------- the crowd line
 
@@ -548,7 +549,7 @@ def _anthropic(system: str, user: str, model: str) -> str:
     import anthropic
 
     client = anthropic.Anthropic()
-    r = client.messages.create(model=model, max_tokens=4000, system=system,
+    r = client.with_options(timeout=60.0, max_retries=1).messages.create(model=model, max_tokens=4000, system=system,
                                output_config={"effort": "medium"},
                                messages=[{"role": "user", "content": user}])
     if r.stop_reason == "refusal":
@@ -669,8 +670,14 @@ def save(gid: str, report: dict[str, Any]) -> None:
 
 
 class Budget:
-    def __init__(self, n: int | None = None):
+    def __init__(self, n: int | None = None, seconds: float | None = None):
+        import time
         self.left = n if n is not None else int(os.environ.get("REPORTS_MAX_PER_RUN", DEFAULT_MAX_PER_RUN))
+        self.until = time.monotonic() + (seconds if seconds is not None else float(os.environ.get("REPORTS_MAX_SECONDS", DEFAULT_MAX_SECONDS)))
+
+    def spent(self) -> bool:
+        import time
+        return self.left <= 0 or time.monotonic() > self.until
 
 
 BUDGET = Budget()
@@ -685,8 +692,6 @@ def for_game(gc: dict[str, Any], schedule: list[dict[str, Any]], short: dict[str
     have = load(gid)
     if have:
         return have
-    if budget.left <= 0:
-        return None
     if writer() is None:
         w = os.environ.get("REPORT_WRITER", "off").strip().lower()
         if w != "off" and not getattr(budget, "noted", False):
@@ -698,7 +703,7 @@ def for_game(gc: dict[str, Any], schedule: list[dict[str, Any]], short: dict[str
         age = (now - datetime.fromisoformat(g["date"].replace("Z", "+00:00"))).total_seconds() / 86400
     except (KeyError, ValueError):
         return None
-    if age > MAX_AGE_DAYS:
+    if age > MAX_AGE_DAYS or budget.spent():
         return None
     bk = moments.shared()
     bg = bk.game(gid, g.get("date"))
