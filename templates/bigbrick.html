@@ -26,7 +26,7 @@
     --display: "Bodoni Moda", Didot, "Bodoni 72", Georgia, serif; --text: "Libre Caslon Text", Georgia, serif; --agate: "Libre Franklin", "Franklin Gothic Medium", Arial, sans-serif;
     --fat: "Abril Fatface", "Bodoni 72", Georgia, serif; --tab: "Oswald", "Arial Narrow", sans-serif; --bask: "Libre Baskerville", Baskerville, Georgia, serif;
     --play: "Playfair Display", Didot, Georgia, serif; --gara: "EB Garamond", Garamond, Georgia, serif; --dm: "DM Serif Display", Georgia, serif;
-    --oldst: "Old Standard TT", Georgia, serif; --pathway: "Pathway Gothic One", "Arial Narrow", sans-serif;
+    --oldst: "Old Standard TT", Georgia, serif; --pathway: "Pathway Gothic One", "Arial Narrow", sans-serif; --league: "League Gothic", "Franklin Gothic Condensed", "Arial Narrow", sans-serif;
     color-scheme: light; background: #b77a60 url("static/bigbrick/brick.svg") 0 0 / 480px 240px; padding: 34px 14px 46px; }
   .bb { max-width: 1080px; margin: 0 auto; background: var(--paper); color: var(--ink); font: 400 17px/1.6 var(--text); padding: 26px clamp(18px, 4.5vw, 58px) 40px; }
   .bb a { color: inherit; text-decoration: underline; text-decoration-color: var(--hair); text-underline-offset: 3px; }
@@ -132,13 +132,13 @@
   .bb-key { font: 400 13px/1.4 var(--pathway); letter-spacing: .03em; }
   /* Matthew's lead feature: his words, set long, in Bodoni heads over Libre Caslon, one wide column */
   .bb-feat { padding: 36px 0 28px; border-bottom: 1px solid var(--ink); }
-  .bb-feat .ft { margin: 0; font: 900 clamp(46px, 7.4vw, 92px)/.94 var(--display); letter-spacing: -.035em; text-wrap: balance; max-width: 15ch; }
+  .bb-feat .ft { margin: 0; font: 400 clamp(60px, 10vw, 128px)/.96 var(--league); letter-spacing: 0; text-wrap: balance; max-width: 18ch; }
   .bb-feat .deck { margin: 16px 0 0; max-width: 46ch; font: italic 400 23px/1.4 var(--text); color: var(--ink-2); text-wrap: pretty; }
   .bb-feat .by { margin: 18px 0 22px; font: 700 12px/1 var(--agate); letter-spacing: .18em; text-transform: uppercase; }
   .bb-feat figure { margin: 0 0 22px; } .bb-feat figure img { width: 100%; height: auto; display: block; }
   .bb-feat figcaption { margin-top: 6px; font: italic 400 14px/1.4 var(--text); color: var(--ink-2); } .bb-feat figcaption span { font-style: normal; color: var(--muted); }
   .bb-feat .copy { columns: 2 320px; column-gap: 40px; column-rule: 1px solid var(--hair); font: 400 18px/1.62 var(--text); }
-  .bb-feat .copy p { margin: 0 0 14px; } .bb-feat .copy p:first-child::first-letter { float: left; font: 900 84px/.8 var(--display); color: var(--acc); padding: 4px 10px 0 0; }
+  .bb-feat .copy p { margin: 0 0 14px; } .bb-feat .copy p:first-child::first-letter { float: left; font: 400 92px/.8 var(--league); color: var(--acc); padding: 4px 10px 0 0; }
   .bb-gate { padding: 22px 0 18px; border-bottom: 1px solid var(--ink); }
   .bb-gate header { text-align: center; border-top: 5px solid var(--ink); border-bottom: 1px solid var(--ink); padding: 8px 0 7px; margin-bottom: 10px; }
   .bb-gate h2 { margin: 0; font: 900 clamp(24px, 3.2vw, 34px)/1 var(--agate); letter-spacing: .26em; text-transform: uppercase; padding-left: .26em; }
