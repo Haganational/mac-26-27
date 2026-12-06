@@ -450,6 +450,18 @@ def render_site() -> str:
     flavor = gamer.load_flavor()
     on = str(data.get("generated_at") or "")[:10]
     index = env.get_template("index.html")
+    # This conference's BricksIt magazine on its own front page (Matthew, Dec 6 2026: "Not being there at all is a big miss").
+    try:
+        from . import covers
+        _iss = weekly.latest(LEAGUE.key)
+        _pap = weekly.paper(LEAGUE.key)
+        _cov = covers.pick(LEAGUE, _iss) if _iss else None
+        env.globals["mag"] = {"paper": _pap, "issue": _iss, "cover": _cov,
+                              "date": datetime.fromisoformat(_iss["date"]).strftime("%B %-d") if _iss else "",
+                              "headline": ((_iss or {}).get("lead") or {}).get("headline", "")} if _pap else None
+    except Exception as exc:  # noqa: BLE001  (the front page must build even if the magazine can't)
+        print(f"mag: skipped ({exc})")
+        env.globals["mag"] = None
     scene = scene_setters(data.get("tonight") or [], flavor, on)
     window_rows = tops.window()  # The Window (Nov 21 2026): Tops and Bottoms picks by game, for Tonight cards and recaps
     house = tops.standings(tops.load_cards())  # the four cappers' ledger, for the front's Window corner
