@@ -4601,7 +4601,7 @@
     "key": "canisius",
     "name": "Canisius Golden Griffins",
     "abbr": "CAN",
-    "score": 25,
+    "score": 54,
     "winner": null
    },
    "away": {
@@ -4609,13 +4609,13 @@
     "key": "mount-st-marys",
     "name": "Mount St. Mary's Mountaineers",
     "abbr": "MSM",
-    "score": 31,
+    "score": 47,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "7:28 - 2nd"
   },
   {
    "game_id": "401924766",
@@ -4646,7 +4646,7 @@
     "key": "merrimack",
     "name": "Merrimack Warriors",
     "abbr": "MRMK",
-    "score": 36,
+    "score": 60,
     "winner": null
    },
    "away": {
@@ -4654,13 +4654,13 @@
     "key": "fairfield",
     "name": "Fairfield Stags",
     "abbr": "FAIR",
-    "score": 22,
+    "score": 53,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "3:26 - 2nd"
   },
   {
    "game_id": "401921194",
@@ -4696,7 +4696,7 @@
     "key": "iona",
     "name": "Iona Gaels",
     "abbr": "IONA",
-    "score": 22,
+    "score": 45,
     "winner": null
    },
    "away": {
@@ -4704,13 +4704,13 @@
     "key": "marist",
     "name": "Marist Red Foxes",
     "abbr": "MRST",
-    "score": 19,
+    "score": 42,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "5:54 - 2nd"
   },
   {
    "game_id": "401924846",
@@ -4741,7 +4741,7 @@
     "key": "niagara",
     "name": "Niagara Purple Eagles",
     "abbr": "NIA",
-    "score": null,
+    "score": 35,
     "winner": null
    },
    "away": {
@@ -4749,13 +4749,13 @@
     "key": "rider",
     "name": "Rider Broncs",
     "abbr": "RID",
-    "score": null,
+    "score": 29,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "0:36 - 1st"
   },
   {
    "game_id": "401924860",
@@ -4786,7 +4786,7 @@
     "key": "quinnipiac",
     "name": "Quinnipiac Bobcats",
     "abbr": "QUIN",
-    "score": null,
+    "score": 20,
     "winner": null
    },
    "away": {
@@ -4794,13 +4794,13 @@
     "key": "siena",
     "name": "Siena Saints",
     "abbr": "SIE",
-    "score": null,
+    "score": 39,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:26 - 1st"
   },
   {
    "game_id": "401924878",
@@ -4831,7 +4831,7 @@
     "key": "saint-peters",
     "name": "Saint Peter's Peacocks",
     "abbr": "SPU",
-    "score": null,
+    "score": 30,
     "winner": null
    },
    "away": {
@@ -4839,13 +4839,13 @@
     "key": "sacred-heart",
     "name": "Sacred Heart Pioneers",
     "abbr": "SHU",
-    "score": null,
+    "score": 32,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "2:29 - 1st"
   },
   {
    "game_id": "401909539",
@@ -11642,5 +11642,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-06T18:58:14+00:00"
+ "live_at": "2026-12-06T19:44:16+00:00"
 }

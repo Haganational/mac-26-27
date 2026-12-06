@@ -5869,7 +5869,7 @@
     "key": null,
     "name": "Tulane Green Wave",
     "abbr": "TULN",
-    "score": 2,
+    "score": 41,
     "winner": null
    },
    "away": {
@@ -5877,13 +5877,13 @@
     "key": "louisiana",
     "name": "Louisiana Ragin' Cajuns",
     "abbr": "UL",
-    "score": 4,
+    "score": 44,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "18:10 - 1st"
+   "detail": "16:02 - 2nd"
   },
   {
    "game_id": "401929382",
@@ -5914,7 +5914,7 @@
     "key": "arkansas-state",
     "name": "Arkansas State Red Wolves",
     "abbr": "ARST",
-    "score": null,
+    "score": 12,
     "winner": null
    },
    "away": {
@@ -5922,13 +5922,13 @@
     "key": null,
     "name": "Little Rock Trojans",
     "abbr": "LR",
-    "score": null,
+    "score": 11,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "12:54 - 1st"
   },
   {
    "game_id": "401922050",
@@ -12845,5 +12845,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-06T19:05:32+00:00"
+ "live_at": "2026-12-06T20:19:01+00:00"
 }

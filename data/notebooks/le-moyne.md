@@ -27,9 +27,9 @@ Gina Russo edits The Syracuse Courant and believes the most important part of an
 
 ## Barometer
 
-**41 of 100, testy.** Record 4-7 (0-0 in conference), streak L2, last five WLWLL.
+**32 of 100, testy.** Record 4-8 (0-0 in conference), streak L3, last five LWLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Gina editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Gina editorializes: 71% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Gina Russo edits The Syracuse Courant and believes the most important part of an
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 10
+- Social posts on their games: 11
 
 ## Log
 
@@ -100,3 +100,5 @@ Gina Russo edits The Syracuse Courant and believes the most important part of an
 - 2026-12-04: L 59-60 vs Binghamton Bearcats. Barometer 41 (testy). <!-- g:401911281 -->
 - 2026-12-04: Social recap posted (L 59-60 vs Binghamton Bearcats): https://hardwoodbricks.com/americaeast/games/401911281.html <!-- post:401911281:recap -->
 - 2026-12-05: Social preview posted: https://hardwoodbricks.com/nec/games/401918078.html <!-- post:401918078:preview -->
+- 2026-12-06: L 40-64 at Clemson Tigers. Barometer 32 (testy). <!-- g:401918078 -->
+- 2026-12-06: Social recap posted (L 40-64 vs Clemson Tigers): https://hardwoodbricks.com/nec/games/401918078.html <!-- post:401918078:recap -->

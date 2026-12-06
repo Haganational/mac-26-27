@@ -4338,7 +4338,7 @@
     "key": null,
     "name": "North Texas Mean Green",
     "abbr": "UNT",
-    "score": null,
+    "score": 9,
     "winner": null
    },
    "away": {
@@ -4346,13 +4346,13 @@
     "key": "mvsu",
     "name": "Mississippi Valley State Delta Devils",
     "abbr": "MVSU",
-    "score": null,
+    "score": 8,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:12 - 1st"
   },
   {
    "game_id": "401920812",
@@ -4383,7 +4383,7 @@
     "key": null,
     "name": "Texas A&M Aggies",
     "abbr": "TA&M",
-    "score": null,
+    "score": 10,
     "winner": null
    },
    "away": {
@@ -4391,13 +4391,13 @@
     "key": "uapb",
     "name": "Arkansas-Pine Bluff Golden Lions",
     "abbr": "UAPB",
-    "score": null,
+    "score": 5,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "16:28 - 1st"
   },
   {
    "game_id": "401906796",
@@ -10926,5 +10926,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-06T21:11:40+00:00"
 }

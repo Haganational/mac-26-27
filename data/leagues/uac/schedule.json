@@ -3462,7 +3462,7 @@
     "key": null,
     "name": "Charlotte 49ers",
     "abbr": "CLT",
-    "score": 8,
+    "score": 70,
     "winner": null
    },
    "away": {
@@ -3470,13 +3470,13 @@
     "key": "north-alabama",
     "name": "North Alabama Lions",
     "abbr": "UNA",
-    "score": 6,
+    "score": 59,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "15:45 - 1st"
+   "detail": "8:15 - 2nd"
   },
   {
    "game_id": "401929382",
@@ -3507,7 +3507,7 @@
     "key": null,
     "name": "Arkansas State Red Wolves",
     "abbr": "ARST",
-    "score": null,
+    "score": 39,
     "winner": null
    },
    "away": {
@@ -3515,13 +3515,13 @@
     "key": "little-rock",
     "name": "Little Rock Trojans",
     "abbr": "LR",
-    "score": null,
+    "score": 41,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "1:10 - 1st"
   },
   {
    "game_id": "401920800",
@@ -9125,5 +9125,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-06T19:13:19+00:00"
+ "live_at": "2026-12-06T20:51:48+00:00"
 }
