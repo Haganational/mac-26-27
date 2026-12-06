@@ -27,9 +27,9 @@ Darlene Pruitt spent twenty-five years as a deputy clerk at the county courthous
 
 ## Barometer
 
-**59 of 100, steady.** Record 7-3 (0-0 in conference), streak L1, last five LWWWL.
+**50 of 100, steady.** Record 7-4 (0-0 in conference), streak L2, last five WWWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Darlene editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Darlene editorializes: 60% of stories right now.
 
 ## School and town
 
@@ -98,3 +98,4 @@ Darlene Pruitt spent twenty-five years as a deputy clerk at the county courthous
 - 2026-12-02: L 73-81 vs Tennessee Tech Golden Eagles. Barometer 59 (steady). <!-- g:401926219 -->
 - 2026-12-02: Social recap posted (L 73-81 vs Tennessee Tech Golden Eagles): https://hardwoodbricks.com/cusa/games/401926219.html <!-- post:401926219:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/mvc/games/401920763.html <!-- post:401920763:preview -->
+- 2026-12-06: L 65-71 at Belmont Bruins. Barometer 50 (steady). <!-- g:401920763 -->

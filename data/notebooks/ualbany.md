@@ -27,9 +27,9 @@ Renee Castillo worked as a legislative aide in Albany, counting votes in the hal
 
 ## Barometer
 
-**26 of 100, despondent.** Record 4-6 (0-0 in conference), streak L4, last five WLLLL.
+**20 of 100, despondent.** Record 4-7 (0-0 in conference), streak L5, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Renee editorializes: 75% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Renee editorializes: 79% of stories right now.
 
 ## School and town
 
@@ -97,3 +97,4 @@ Renee Castillo worked as a legislative aide in Albany, counting votes in the hal
 - 2026-12-02: L 64-97 at Penn State Nittany Lions. Barometer 26 (despondent). <!-- g:401917178 -->
 - 2026-12-02: Social recap posted (L 64-97 vs Penn State Nittany Lions): https://hardwoodbricks.com/americaeast/games/401917178.html <!-- post:401917178:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/americaeast/games/401912234.html <!-- post:401912234:preview -->
+- 2026-12-06: L 86-93 vs Army Black Knights. Barometer 20 (despondent). <!-- g:401912234 -->

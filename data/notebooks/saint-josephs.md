@@ -27,9 +27,9 @@ Paco Mendoza grew up in North Philadelphia, the son of a Puerto Rican barber and
 
 ## Barometer
 
-**70 of 100, buoyant.** Record 7-1 (0-0 in conference), streak W2, last five WWLWW.
+**74 of 100, buoyant.** Record 8-1 (0-0 in conference), streak W3, last five WLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Paco editorializes: 72% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Paco editorializes: 75% of stories right now.
 
 ## School and town
 
@@ -91,3 +91,4 @@ Paco Mendoza grew up in North Philadelphia, the son of a Puerto Rican barber and
 - 2026-11-29: W 79-68 at Monmouth Hawks. Barometer 70 (buoyant). <!-- g:401920197 -->
 - 2026-11-29: Social recap posted (W 79-68 vs Monmouth Hawks): https://hardwoodbricks.com/a10/games/401920197.html <!-- post:401920197:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/a10/games/401929280.html <!-- post:401929280:preview -->
+- 2026-12-06: W 74-68 at Villanova Wildcats. Barometer 74 (buoyant). <!-- g:401929280 -->

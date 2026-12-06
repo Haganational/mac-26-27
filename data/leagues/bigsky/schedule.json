@@ -3967,21 +3967,21 @@
     "key": "northern-arizona",
     "name": "Northern Arizona Lumberjacks",
     "abbr": "NAU",
-    "score": 77,
-    "winner": null
+    "score": 80,
+    "winner": true
    },
    "away": {
     "espn_id": "147",
     "key": "montana-state",
     "name": "Montana State Bobcats",
     "abbr": "MTST",
-    "score": 60,
-    "winner": null
+    "score": 61,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "2:23 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401913425",
@@ -4012,7 +4012,7 @@
     "key": "southern-utah",
     "name": "Southern Utah Thunderbirds",
     "abbr": "SUU",
-    "score": 41,
+    "score": 74,
     "winner": null
    },
    "away": {
@@ -4020,13 +4020,13 @@
     "key": "weber-state",
     "name": "Weber State Wildcats",
     "abbr": "WEB",
-    "score": 50,
+    "score": 78,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "16:02 - 2nd"
+   "detail": "1:24 - 2nd"
   },
   {
    "game_id": "401913423",
@@ -4057,7 +4057,7 @@
     "key": "utah-tech",
     "name": "Utah Tech Trailblazers",
     "abbr": "UTU",
-    "score": 41,
+    "score": 61,
     "winner": null
    },
    "away": {
@@ -4065,13 +4065,13 @@
     "key": "idaho-state",
     "name": "Idaho State Bengals",
     "abbr": "IDST",
-    "score": 39,
+    "score": 62,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "1:26 - 1st"
+   "detail": "9:44 - 2nd"
   },
   {
    "game_id": "401925882",
@@ -10035,5 +10035,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-06T02:39:55+00:00"
+ "live_at": "2026-12-06T03:24:53+00:00"
 }

@@ -3660,7 +3660,7 @@
     "key": "uc-riverside",
     "name": "UC Riverside Highlanders",
     "abbr": "UCR",
-    "score": 12,
+    "score": 34,
     "winner": null
    },
    "away": {
@@ -3668,13 +3668,13 @@
     "key": "cal-baptist",
     "name": "California Baptist Lancers",
     "abbr": "CBU",
-    "score": 12,
+    "score": 24,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "11:14 - 1st"
+   "detail": "19:44 - 2nd"
   },
   {
    "game_id": "401917380",
@@ -3705,7 +3705,7 @@
     "key": "uc-santa-barbara",
     "name": "UC Santa Barbara Gauchos",
     "abbr": "UCSB",
-    "score": 20,
+    "score": 49,
     "winner": null
    },
    "away": {
@@ -3713,13 +3713,13 @@
     "key": "cal-poly",
     "name": "Cal Poly Mustangs",
     "abbr": "CP",
-    "score": 13,
+    "score": 30,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "7:43 - 1st"
+   "detail": "15:36 - 2nd"
   },
   {
    "game_id": "401917384",
@@ -3750,7 +3750,7 @@
     "key": "uc-irvine",
     "name": "UC Irvine Anteaters",
     "abbr": "UCI",
-    "score": null,
+    "score": 4,
     "winner": null
    },
    "away": {
@@ -3758,13 +3758,13 @@
     "key": "uc-san-diego",
     "name": "UC San Diego Tritons",
     "abbr": "UCSD",
-    "score": null,
+    "score": 5,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "17:37 - 1st"
   },
   {
    "game_id": "401911475",
@@ -10558,5 +10558,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-06T02:25:04+00:00"
+ "live_at": "2026-12-06T03:08:25+00:00"
 }

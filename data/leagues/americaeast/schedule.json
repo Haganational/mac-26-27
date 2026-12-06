@@ -4114,21 +4114,21 @@
     "key": "ualbany",
     "name": "UAlbany Great Danes",
     "abbr": "UALB",
-    "score": 82,
-    "winner": null
+    "score": 86,
+    "winner": false
    },
    "away": {
     "espn_id": "349",
     "key": null,
     "name": "Army Black Knights",
     "abbr": "ARMY",
-    "score": 87,
-    "winner": null
+    "score": 93,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "1:18 - 3OT"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final/3OT"
   },
   {
    "game_id": "401909557",
@@ -8969,5 +8969,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-06T02:46:32+00:00"
+ "live_at": "2026-12-06T03:32:08+00:00"
 }

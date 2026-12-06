@@ -27,9 +27,9 @@ Hollis Pruett taught Texas history at the junior high in Nacogdoches for thirty 
 
 ## Barometer
 
-**59 of 100, steady.** Record 6-2 (0-0 in conference), streak L1, last five LWWWL.
+**63 of 100, steady.** Record 7-2 (1-0 in conference), streak W1, last five WWWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Hollis editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Hollis editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -91,3 +91,4 @@ Hollis Pruett taught Texas history at the junior high in Nacogdoches for thirty 
 - 2026-12-02: L 92-98 at SMU Mustangs. Barometer 59 (steady). <!-- g:401918973 -->
 - 2026-12-02: Social recap posted (L 92-98 vs SMU Mustangs): https://hardwoodbricks.com/southland/games/401918973.html <!-- post:401918973:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/southland/games/401920985.html <!-- post:401920985:preview -->
+- 2026-12-06: W 73-66 vs East Texas A&M. Barometer 63 (steady). <!-- g:401920985 -->

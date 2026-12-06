@@ -27,9 +27,9 @@ Greta Von Berg grew up on a dairy farm outside Valparaiso and spent thirty years
 
 ## Barometer
 
-**52 of 100, steady.** Record 5-3 (0-1 in conference), streak L1, last five WWLWL.
+**45 of 100, steady.** Record 5-4 (0-1 in conference), streak L2, last five WLWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Greta editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Greta editorializes: 63% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Greta Von Berg grew up on a dairy farm outside Valparaiso and spent thirty years
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 6
 
 ## Log
 
@@ -92,3 +92,4 @@ Greta Von Berg grew up on a dairy farm outside Valparaiso and spent thirty years
 - 2026-12-03: L 70-79 at UIC. Barometer 52 (steady). <!-- g:401922510 -->
 - 2026-12-03: Social recap posted (L 70-79 vs UIC): https://hardwoodbricks.com/mvc/games/401922510.html <!-- post:401922510:recap -->
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/mvc/games/401926865.html <!-- post:401926865:preview -->
+- 2026-12-06: L 77-87 at UNC Wilmington Seahawks. Barometer 45 (steady). <!-- g:401926865 -->
