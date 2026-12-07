@@ -102,7 +102,8 @@ def simulate(teams: list[str], games: list[dict[str, Any]], ratings: dict[str, A
     for k, i in idx.items():
         w = float(total[:, i].mean())
         out[k] = {"w": int(done[i]), "l": int(played[i] - done[i]), "proj_w": round(w), "proj_l": round(sched[i] - w),
-                  "title": float(title[i]), "top4": float(top4[i]), "games_left": int(sched[i] - played[i])}
+                  "title": float(title[i]), "top4": float(top4[i]), "games_left": int(sched[i] - played[i]),
+                  "exp_w": w}
     return out
 
 

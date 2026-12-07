@@ -21,6 +21,8 @@ Each dispatch is a Markdown file in notes/dispatches/, committed to the repo:
     video: dQw4w9WgXcQ | Title   optional: the YouTube video the dispatch is about
     clip: <stem>.mp4 | Caption   optional: a clip filmed for the dispatch (the desk uploads it to branch clip/<stem>;
                              mac.dispatch_clip puts it on YouTube and adds video: and clip_shape:, and the page plays it)
+    box: elevators/2026-12-11   optional: draw an All-Conference Watch or Elevators box (data/boxes/<kind>/<date>.json,
+                             mac/boxes.py) above the words
     format: article          optional: an original article, published on its own page (articles/<slug>.html).
                              Every other dispatch gets its own permanent page too (notes/<slug>.html, Dec 5 2026), so a
                              link shared on game night still reads right a month later.
@@ -319,9 +321,18 @@ def load(notes_dir: Path | None = None, include_drafts: bool = False,
             "article": (meta.get("format") or "").lower() == "article",
             "href": href_of(meta, path.stem),
             "front": front_flag(meta),
+            "box": _box(meta.get("box")),
         })
     out.sort(key=lambda d: (d["published"], d["file"]), reverse=True)
     return out
+
+
+def _box(ref: str | None) -> dict[str, Any] | None:
+    """`box: elevators/2026-12-11` or `box: watch/2026-12-14`: Matthew's data boxes (mac/boxes.py), drawn above the words."""
+    if not ref:
+        return None
+    from . import boxes
+    return boxes.load(ref)
 
 
 def href_of(meta: dict[str, str], stem: str) -> str:

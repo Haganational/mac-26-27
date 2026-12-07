@@ -1,4 +1,4 @@
-{% import "_layout.html" as L %}
+{% import "_layout.html" as L %}{% import "_box.html" as BX %}
 <!doctype html>
 <html lang="en">
 <head>
@@ -35,6 +35,7 @@
       {%- if n.game.href %} · <a href="../{{ n.game.href }}">{{ 'Box score' if n.game.final else 'The game' }}</a>{% endif %}
       {%- for t in n.game.teams %}{% set tm = nav_teams|selectattr('key', 'equalto', t)|first %}{% if tm %} · <a href="../teams/{{ t }}.html">{{ tm.short }}</a>{% endif %}{% endfor %}</p>{% endif %}
     {% if n.author %}{{ L.byline(n, "../") }}{% endif %}
+    {% if n.box %}{{ BX.box(n.box, "../") }}{% endif %}
     <div class="body">{{ n.html|safe }}</div>
     {% if n.video and n.clip %}<figure class="clip clip-{{ n.clip_shape }}"><iframe src="https://www.youtube-nocookie.com/embed/{{ n.video.id }}?rel=0&amp;playsinline=1" title="{{ n.title or 'Video' }}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></figure><style>.clip{margin:12px 0;max-width:640px}.clip iframe{width:100%;aspect-ratio:16/9;border:0;display:block;background:#000}.clip-vertical{max-width:340px}.clip-vertical iframe{aspect-ratio:9/16}</style>
   {% elif n.video %}<p class="on-video"><a href="{{ n.video.url }}" target="_blank" rel="noopener">▶ On the video: {{ n.video.title }}</a></p>{% endif %}
