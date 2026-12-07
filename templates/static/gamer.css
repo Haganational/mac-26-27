@@ -110,3 +110,21 @@ tr.pl:hover td.sk,tr.pl:hover td.sk2{background:var(--hi)}
   -webkit-mask-image:linear-gradient(180deg,#000 0%,#000 55%,transparent 100%);mask-image:linear-gradient(180deg,#000 0%,#000 55%,transparent 100%)}
 :root[data-theme=dark] .underlay{opacity:.22}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .underlay{opacity:.22}}
 .credit{font-size:12px;color:var(--mute);padding-top:0!important;padding-bottom:12px!important;margin:0}.credit a{color:var(--mute)}
+/* the door: The Daily Gamer sits behind the Desk key (mac/access.gamer_gate); nav.js opens it */
+.gamer-gate{display:flex;flex-wrap:wrap;gap:32px;align-items:flex-start;padding:28px max(4vw,14px) 56px}
+.gamer-gate .hb-gate-rooms{flex:999 1 420px;min-width:0}
+.gamer-gate h3{margin:0 0 4px;padding-top:10px;border-top:3px solid var(--ink);font:700 24px/1.15 "Zilla Slab",Georgia,serif}
+.gamer-gate ul{list-style:none;margin:0;padding:0}
+.gamer-gate li{display:flex;flex-direction:column;gap:3px;padding:14px 0 14px 16px;border-bottom:1px solid var(--rule);border-left:4px solid var(--home)}
+.gamer-gate li b{font:700 17px/1.1 "Sofia Sans",sans-serif;letter-spacing:.06em;text-transform:uppercase}
+.gamer-gate li span{color:var(--mute)}
+.gamer-gate .hb-gate-in{flex:1 1 320px;max-width:440px;background:var(--card);border:2px solid var(--ink);box-shadow:6px 6px 0 rgba(29,26,22,.16);padding:20px 22px}
+.gamer-gate .hb-gate-k{color:var(--home);font:700 13px/1 "Sofia Sans",sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.gamer-gate h1{font:700 30px/1.1 "Zilla Slab",Georgia,serif;margin:8px 0 6px}
+.gamer-gate .hb-gate-form{display:flex;gap:8px;margin:14px 0 6px}
+.gamer-gate .hb-gate-form input{flex:1;min-width:0;min-height:44px;padding:0 12px;border:1px solid var(--ink);background:var(--bg);color:var(--ink);font:16px "Sofia Sans",sans-serif}
+.gamer-gate .hb-gate-form button{min-height:44px;padding:0 16px;border:0;background:var(--home);color:#fff;font:700 16px/1 "Sofia Sans",sans-serif;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.gamer-gate .hb-gate-err{color:var(--bad);font-size:14px;margin:4px 0}
+.gamer-gate .hb-gate-ask,.gamer-gate .hb-gate-fine{font-size:14px;color:var(--mute)}
+.gamer-gate a{color:inherit}
+@media (max-width:760px){.gamer-gate .hb-gate-in{order:-1;max-width:none}.gamer-gate{gap:24px}}

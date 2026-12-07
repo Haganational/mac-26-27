@@ -23,11 +23,12 @@
 <header class="band top first">
   <h1>The Daily Gamer</h1>
   <p class="tag" style="font-size:clamp(19px,2vw,24px);color:var(--ink);font-style:normal;font-weight:600">Build your prep. Own your voice.</p>
-  <div class="match" id="match"></div>
+  <div class="match" id="match"><b>{{ A.name }} at {{ H.name }}</b></div>
   <p class="lede" style="margin-top:16px">The ever-changing landscape of college basketball can be hard on a play-by-play or color broadcaster, or a TV, print or web-rag reporter trying to file a story. This is the resource that puts the pulse back into your beat, featuring game summaries that go deeper than the wire. Dig deeper into the stats. Customize your look-backs. Add more local color to your story. See where the money's been.</p>
 </header>{% if ph %}
 <p class="credit band noprint">Behind the masthead: <a href="../{{ ph.href }}">{{ ph.town }}</a>, {{ ph.title }}{% if ph.year %} ({{ ph.year }}){% endif %}. {% if ph.source %}<a href="{{ ph.source }}" rel="noopener">{{ ph.credit }}</a>{% else %}{{ ph.credit }}{% endif %}.</p>{% endif %}
 </div>
+<main id="main">
 <nav class="dials noprint" aria-label="Filters">
   <div class="dial" data-k="team"><span>Team</span><button data-v="both">Both</button><button data-v="a">{{ A.name }}</button><button data-v="h">{{ H.name }}</button></div>
   <div class="dial" data-k="n"><span>Games</span><button data-v="0">All</button><button data-v="5">Last 5</button><button data-v="3">Last 3</button></div>
@@ -70,6 +71,9 @@
 </section>
 <footer class="band foot">The Daily Gamer, from {{ site_name }}. Beyond the program. Beyond the SID notes. Beyond the "world leader's" game notes. Data: ESPN box scores, play-by-play, schedules and rosters; lines as posted on ESPN. Keep it mid. Keep it real.</footer>
 <div id="print" aria-hidden="true"></div>
+</main>
 <script id="gamer-data" type="application/json">{{ gx.json|safe }}</script>
 <script src="../static/gamer.js?v={{ asset_v }}"></script>
+<script>gamerStart();</script>
+<script src="../static/nav.js?v={{ asset_v }}" defer data-root="../"></script>
 </body></html>

@@ -1,6 +1,6 @@
 /* The Daily Gamer (mac/dailygamer.py): renders the board, rotations, the number, the gate, the score sheet
    and the print edition from the JSON in #gamer-data. Dials are remembered per browser. */
-{
+window.gamerStart = function () {  // called by the page, or after the Desk key opens it (mac/access.py)
 const DATA = JSON.parse(document.getElementById("gamer-data").textContent);
 const T = {a: DATA.away, h: DATA.home}, GM = DATA.game, LG = GM.league || "League";
 const st = {team: "both", n: 0, site: "all", opp: "all", rate: "pg"};
@@ -238,4 +238,4 @@ document.querySelector(".dials").addEventListener("click", e => { const b = e.ta
   st[k] = k == "n" ? +b.dataset.v : b.dataset.v; try { localStorage.setItem("gamerDials", JSON.stringify(st)); } catch (_) {} all(); });
 $("printBtn").addEventListener("click", () => { printView(); window.print(); });
 header(); gate(); paintSheet(null); all(); tick();
-}
+};
