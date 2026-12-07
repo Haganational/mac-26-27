@@ -355,7 +355,7 @@
   /* Mateo peek-a-boo (front page, every load): he rises from the foot of the bar behind Watch (0.4-1 s), shimmies, blows a kiss
      (a pink heart floats off), and sinks back under it by about 4 s. Watch stays on top of him and clickable. */
   .bar { position: relative; }
-  .bar .hb-watch, .bar .hb-al > summary { position: relative; z-index: 2; }  /* the summary, not the menu, so the phone panel spans the bar */
+  .bar .hb-watch, .bar .hb-al > summary, .bar .hb-conf > summary { position: relative; z-index: 2; }  /* the summary, not the menu, so the phone panel spans the bar */
   .hb-peek { position: absolute; z-index: 1; overflow: hidden; pointer-events: none; display: none; }
   .hb-peek.on { display: block; }
   .hb-peek i { position: absolute; left: 50%; bottom: 0; width: var(--mw, 67px); height: var(--mh, 60px); margin-left: calc(var(--mw, 67px) / -2); transform: translateY(102%); transform-origin: 50% 100%; }  /* --y: the shared eye line (set by the bar script) */
@@ -392,6 +392,20 @@
     40% { transform: translateY(var(--y, 0px)) rotate(2deg); } 45% { transform: translateY(var(--y, 0px)) rotate(0); }
     53% { transform: translateY(calc(var(--y, 0px) + 8%)); } 61% { transform: translateY(var(--y, 0px)); }
     78% { transform: translateY(var(--y, 0px)); animation-timing-function: ease-in; } 100% { transform: translateY(102%); } }
+  /* Matthew (Dec 7 2026, "use my photo as a pop up next to Tiff and Mateo"): the editor rises behind Conferences first (0.2 s),
+     the Fieldhouse Notes portrait cut out, black and white with the brick jacket; a cream sheen runs down the jacket (the same
+     mask as the Fieldhouse Notes shimmer), he gives a slow editor's nod and a brass glint catches the cap, then he sinks back. */
+  .hb-matt img { filter: none; -webkit-mask-image: linear-gradient(90deg, transparent, #000 16%), linear-gradient(#000 86%, transparent); -webkit-mask-composite: source-in; mask-image: linear-gradient(90deg, transparent, #000 16%), linear-gradient(#000 86%, transparent); mask-composite: intersect; }  /* the jacket runs off the photo: soften that edge and the hem */
+  .hb-matt i::before { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; mix-blend-mode: screen; -webkit-mask: var(--jk) center / 100% 100% no-repeat; mask: var(--jk) center / 100% 100% no-repeat; background: linear-gradient(105deg, transparent 40%, rgba(243,233,216,.6) 50%, transparent 60%) 150% 0 / 300% 100% no-repeat; }
+  .hb-matt i::after { content: "\2726"; position: absolute; left: 74%; top: 10%; z-index: 2; font: 10px/1 var(--sans); color: #ffe9a8; text-shadow: 0 0 4px #fff, 0 0 9px #e3c27a; opacity: 0; transform: scale(.3); }
+  .hb-matt.on i { animation: hb-matt 3.6s ease-in-out .2s both; }
+  .hb-matt.on i::before { animation: hb-sheen 3.6s ease-in-out .2s both; }
+  .hb-matt.on i::after { animation: hb-glint 3.6s ease-in-out .5s both; }
+  @keyframes hb-matt {
+    0% { transform: translateY(102%); } 15% { transform: translateY(calc(var(--y, 0px) - 4px)) scale(1.04); animation-timing-function: ease-out; } 20% { transform: translateY(var(--y, 0px)) scale(1); }
+    30% { transform: translateY(var(--y, 0px)) rotate(-3deg); } 40% { transform: translateY(calc(var(--y, 0px) + 5%)) rotate(-3deg); } 48% { transform: translateY(var(--y, 0px)) rotate(0); }
+    78% { transform: translateY(var(--y, 0px)); animation-timing-function: ease-in; } 100% { transform: translateY(102%); } }
+  @keyframes hb-sheen { 0%, 22% { background-position: 150% 0; } 62%, 100% { background-position: -50% 0; } }
   .bar .brand { position: relative; z-index: 2; }
   @media (prefers-reduced-motion: reduce) { .hb-peek { display: none !important; } }
   /* The lead with an ESPN clip: headline first, the clip under it in a captioned frame tied to the story. */
