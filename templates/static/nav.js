@@ -55,8 +55,9 @@
       <button type="button" data-act="copy">Copy link</button>
       <a href="sms:?&body=${t}%20${u}">Text message</a>
       <a href="mailto:?subject=${t}&body=${u}">Email</a>
-      <a href="https://x.com/intent/post?text=${t}&url=${u}" target="_blank" rel="noopener">Post on X</a>
-      <a href="https://bsky.app/intent/compose?text=${t}%20${u}" target="_blank" rel="noopener">Post on Bluesky</a>`;
+      <a href="https://bsky.app/intent/compose?text=${t}%20${u}" target="_blank" rel="noopener">Bluesky</a>
+      <a href="https://www.facebook.com/sharer/sharer.php?u=${u}" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.threads.com/intent/post?text=${t}%20${u}" target="_blank" rel="noopener">Threads</a>`;
     pop.querySelector('[data-act=copy]').onclick = async () => { if (await copy(url)) toast('Link copied'); pop.hidden = true; };
     const r = btn.getBoundingClientRect();
     pop.hidden = false;

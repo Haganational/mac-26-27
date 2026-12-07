@@ -8,13 +8,18 @@
 <meta name="description" content="The Big Brick, the national weekly of Hardwood Bricks: the week's biggest upsets and comebacks across all 27 mid-major conferences, and every standings table in one place.">
 {% if noindex %}<meta name="robots" content="noindex, nofollow">
 {% else %}<meta name="robots" content="max-image-preview:large">
-{% endif %}<link rel="canonical" href="{{ base }}bigbrick.html">
+{% endif %}<link rel="canonical" href="{{ base }}{{ permalink }}">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Hardwood Bricks">
-<meta property="og:title" content="The Big Brick: {{ iss.cover.headline }}">
-<meta property="og:description" content="{{ iss.cover.deck }}">
-<meta property="og:url" content="{{ base }}bigbrick.html">
-<meta property="og:image" content="{{ base }}static/og/site.png">
+<meta property="og:title" content="The Big Brick, No. {{ no }}: {{ (feature.title if feature else iss.cover.headline) }}">
+{% set lead_title = feature.title if feature else iss.cover.headline %}{% set lead_deck = feature.deck if feature and feature.deck else iss.cover.deck %}
+<meta property="og:description" content="{{ lead_deck }}">
+<meta property="og:url" content="{{ base }}{{ permalink }}">
+<meta property="og:image" content="{{ base }}{{ card or 'static/og/site.png' }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Big Brick, No. {{ no }}: {{ lead_title }}">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#7a3a26">
 <link rel="icon" href="static/og/icon-192.png" type="image/png">
 {% include "_hub_style.html" %}
@@ -186,6 +191,19 @@
     .bb-cols { columns: 2 150px; }
     .bb-top span:nth-child(2) { display: none; }
   }
+  /* Pass it on (Dec 7 2026): the send row set in the issue's own gothic, brick on the button */
+  .bb .send { --send-font: var(--agate); --send-ink: var(--ink); --send-acc: var(--brick); --send-hair: var(--hair); margin: 28px 0 4px; border-bottom: 0; padding-bottom: 4px; }
+  .bb-print-url { display: none; }
+  @media print {
+    @page { margin: 14mm 12mm; }
+    .bb-page { background: none; padding: 0; }
+    .bb { background: #fff; max-width: none; padding: 0; font-size: 11.5pt; }
+    header.bar, footer.hf, .td-jump, .td-top, .fab-dispatch, .send, #toast { display: none !important; }
+    .bb a { text-decoration: none; }
+    .bb-feat .copy p, .bb-ups li, .bb-cbs article, .bb-st article, .bb-conf { break-inside: avoid; }
+    .bb-rec { break-before: page; }
+    .bb-print-url { display: block; margin: 18px 0 0; font: 600 9pt/1.3 var(--agate); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+  }
 </style>
 </head>
 <body>
@@ -196,10 +214,11 @@
   <h1 class="bb-name" aria-label="The Big Brick">The <i>Big</i> Brick</h1>
   <div class="bb-rule"></div><div class="bb-rule"></div>
   <p class="bb-sub"><b>All 27 conferences</b><span>The week of {{ week_label }}</span><span>Keep it mid. Keep it real.</span></p>
+  {% from "_send.html" import send %}{% set issue_url = base ~ permalink %}
   <nav class="bb-index" aria-label="In this issue"><a href="#upsets">Upsets</a><a href="#comebacks">Comebacks</a><a href="#stories">Stories</a><a href="#record">For the Record</a></nav>
 
   {% if feature %}{% set f = feature %}
-  <section class="bb-feat" aria-labelledby="h-feat">
+  <section class="bb-feat" id="{{ f.id }}" aria-labelledby="h-feat">
     <p class="bb-kick">{{ f.kicker }}</p>
     <div class="fhead">
       <h2 class="ft" id="h-feat">{{ f.title }}</h2>
@@ -209,6 +228,7 @@
     </div>
     {% for im in f.images %}<figure><img src="{{ im.src }}" alt="{{ im.caption }}" loading="lazy"><figcaption>{{ im.caption }}{% if im.credit %} <span>{{ im.credit }}</span>{% endif %}</figcaption></figure>{% endfor %}
     <div class="copy">{% for p in f.paras %}<p>{{ p|safe }}</p>{% endfor %}</div>
+    {{ send(issue_url ~ "#" ~ f.id, f.title ~ " · The Big Brick", f.deck, label="Pass this one on", by=f.byline) }}
   </section>
   {% if f.tease %}{% set z = f.tease %}
   <aside class="bb-tease" aria-labelledby="h-tease">
@@ -268,6 +288,8 @@
     <p class="bb-key">Conference record, overall record, current streak. Order follows each conference's own table on its edition.</p>
   </section>
 
+  {{ send(issue_url, "The Big Brick, No. " ~ no ~ ": " ~ lead_title, "The national weekly of Hardwood Bricks. The week of " ~ week_label ~ ", all 27 conferences.", label="Send the whole issue") }}
+  <p class="bb-print-url">The Big Brick, No. {{ no }} · {{ issue_url | replace("https://", "") }}</p>
   <p class="bb-foot"><b>Hardwood Bricks staff</b> · Ratings are the Bricks Index. Scores from ESPN; play-by-play and win chances from ESPN's game feeds. The conference weeklies are on the <a href="index.html#h-stand">newsstand</a>.</p>
 </article>
 </div>

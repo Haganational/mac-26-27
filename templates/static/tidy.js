@@ -128,3 +128,37 @@
     });
   });
 })();
+
+/* Pass it on (Dec 7 2026): the send rows from templates/_send.html. The links work on their own; this adds the phone's
+   share sheet (a phone shows Send, Copy link and Print only), copy-to-clipboard and print. */
+(function () {
+  'use strict';
+  var rows = document.querySelectorAll('[data-send]');
+  if (!rows.length) return;
+  var sheet = !!navigator.share && window.matchMedia && matchMedia('(pointer: coarse)').matches;
+  function done(b, msg) { var was = b.textContent; b.textContent = msg; b.classList.add('is-done'); setTimeout(function () { b.textContent = was; b.classList.remove('is-done'); }, 1800); }
+  function copy(text) {
+    if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(text).then(function () { return true; }, function () { return false; });
+    var ta = document.createElement('textarea'); ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} ta.remove();
+    return Promise.resolve(ok);
+  }
+  [].forEach.call(rows, function (row) {
+    var url = row.getAttribute('data-send-url') || location.href, title = row.getAttribute('data-send-title') || document.title,
+        text = row.getAttribute('data-send-text') || '';
+    var go = row.querySelector('[data-act=share]');
+    if (sheet && go) { go.hidden = false; row.classList.add('has-sheet'); var pr = row.querySelector('[data-act=print]'); if (pr) pr.textContent = 'Save as PDF'; }
+    row.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-act]');
+      if (!b) return;
+      var act = b.getAttribute('data-act');
+      if (act === 'share') {
+        navigator.share({ title: title, text: text ? title + ': ' + text : title, url: url }).catch(function () {});
+      } else if (act === 'copy') {
+        copy(url).then(function (ok) { done(b, ok ? 'Link copied' : 'Copy failed'); });
+      } else if (act === 'print') {
+        window.print();
+      }
+    });
+  });
+})();

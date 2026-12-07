@@ -1,0 +1,24 @@
+{#- Pass it on (Dec 7 2026): one quiet send row for stories and issues, the same on every publication.
+    Each publication dresses it in its own face through --send-font, --send-ink, --send-acc and --send-hair.
+    Every link works without script; tidy.js adds the phone's own share sheet, copy-to-clipboard and print.
+    On a phone with a share sheet the row is just Send, Copy link and Print, because the sheet already holds
+    Messages, Mail and every app. No X (Matthew, Dec 4 2026).
+    Import with: {% from "_send.html" import send %} and call send(url, title, text, label=..., by=...). -#}
+{% macro send(url, title, text="", label="Pass it on", by="", print=True) -%}
+{%- set t = title|striptags|trim -%}
+{%- set mail_body = t ~ (" by " ~ by if by else "") ~ "\n" ~ ((text|striptags|trim ~ "\n") if text else "") ~ "\n" ~ url ~ "\n\nFrom Hardwood Bricks. Keep it mid. Keep it real." -%}
+<div class="send" data-send data-send-url="{{ url }}" data-send-title="{{ t }}" data-send-text="{{ text|striptags|trim }}">
+  <p class="send-k">{{ label }}</p>
+  <div class="send-row">
+    <button type="button" class="send-go" data-act="share" hidden>Send</button>
+    <button type="button" data-act="copy">Copy link</button>
+    <a class="send-web" href="sms:?&amp;body={{ (t ~ ' ' ~ url)|urlencode }}">Text</a>
+    <a class="send-web" href="mailto:?subject={{ t|urlencode }}&amp;body={{ mail_body|urlencode }}">Email</a>
+    <a class="send-web" href="https://bsky.app/intent/compose?text={{ (t|truncate(220, True, '…') ~ ' ' ~ url)|urlencode }}" target="_blank" rel="noopener">Bluesky</a>
+    <a class="send-web" href="https://www.facebook.com/sharer/sharer.php?u={{ url|urlencode }}" target="_blank" rel="noopener">Facebook</a>
+    <a class="send-web" href="https://www.threads.com/intent/post?text={{ (t ~ ' ' ~ url)|urlencode }}" target="_blank" rel="noopener">Threads</a>
+    {%- if print %}
+    <button type="button" data-act="print">Print or save as PDF</button>{% endif %}
+  </div>
+</div>
+{%- endmacro %}
