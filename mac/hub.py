@@ -651,10 +651,11 @@ def front_rotation(pin: dict[str, Any] | None, lead: dict[str, Any] | None, home
     return out[:5]
 
 
-def find_index(site_root: Path, eds: list[dict[str, Any]]) -> int:
+def find_index(site_root: Path, eds: list[dict[str, Any]]) -> tuple[int, int]:
     """site/find.json: the front page's "Find anything" (Matthew, Dec 4 2026: "player, coach, team, nickname,
     conference, city"). Joins what each edition's own search already lists (teams, coaches, players) and adds
-    the conferences, nicknames and college towns. The page fetches it on the first tap in the box."""
+    the conferences, nicknames and college towns. The page fetches it on the first tap in the box.
+    Returns (everything listed, players listed): the player count goes under the box (Matthew, Dec 7 2026)."""
     from . import towns
     from .site_chrome import search_entry
     items: list[dict[str, str]] = []
@@ -686,7 +687,12 @@ def find_index(site_root: Path, eds: list[dict[str, Any]]) -> int:
     except Exception as e:  # noqa: BLE001 - the towns file must not take the search down
         print(f"find: towns skipped ({e})")
     (site_root / "find.json").write_text(json.dumps({"items": items}, separators=(",", ":")))
-    return len(items)
+    return len(items), len({(x["t"], x["u"]) for x in items if x.get("k") == "Player"})
+
+
+def players_line(n: int) -> str:
+    """ "4,200+ players": rounded down to the hundred so it stays true as rosters move. Empty under 100."""
+    return f"{n // 100 * 100:,}+ players" if n >= 100 else ""
 
 
 def top_hundred() -> int | None:
@@ -760,10 +766,10 @@ def build(site_root: Path | None = None, base: str = SITE_BASE) -> Path:
     known_dispatches = sorted(p.stem for p in notes_mod.NOTES_DIR.glob("*.md")) if notes_mod.NOTES_DIR.exists() else []
     # The big picture and the strip under it: his pin, the top recap, a fresh Fieldhouse Note, the home desk.
     try:
-        n_find = find_index(site_root, eds)
+        n_find, n_players = find_index(site_root, eds)
     except Exception as e:  # noqa: BLE001 - search must never take the front page down
         print(f"find: skipped ({e})")
-        n_find = 0
+        n_find, n_players = 0, 0
     morning = morning_config()
     from . import bigbrick
     bb = None
@@ -779,7 +785,7 @@ def build(site_root: Path | None = None, base: str = SITE_BASE) -> Path:
     rotation = front_rotation(pin, lead, home, dispatches, now, brick=bigbrick.front_lead(bb, now.astimezone(ET).date()))
     html = env.get_template("hub.html").render(bigbrick=bb, morning=morning, stand_faces=weekly.face_css_url([e["key"] for e in eds]), den=den, tb=tb, weave=weave_billing(now), night=night, pin=pin,
         eds=eds, names=names, base=base, season=SEASON_LABEL, noindex=SITE_NOINDEX,
-        rotation=rotation, ribbon=ribbon(eds, night), top100=top_hundred(), n_find=n_find,
+        rotation=rotation, ribbon=ribbon(eds, night), top100=top_hundred(), n_find=n_find, find_players=players_line(n_players),
         lead=lead, river=[x for x in ranked if not any(r["href"] == x["href"] for r in rotation[:1])][:7], n_recaps=len(recaps), home=home, tops=tops,
         tonight=tonight_across(eds), dispatches=dispatches, known_dispatches=known_dispatches, editor=editor,
         today=now.astimezone(ET).strftime("%A, %B %-d, %Y"), weekday=now.astimezone(ET).strftime("%A"),
