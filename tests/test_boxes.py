@@ -26,18 +26,18 @@ def _write(root, kind, day, box):
     (root / kind / f"{day}.json").write_text(json.dumps(box))
 
 
-def test_no_repeats_across_both_boxes(tmp_path):
-    _write(tmp_path, "watch", "2026-12-14", {"kind": "watch", "leagues": [{"watch": {"key": "ohio"}, "hot": {"key": "kent-state"}, "cold": {"key": "toledo"}}]})
-    prev = boxes.previous("elevators", date(2026, 12, 18), tmp_path)
-    assert boxes.highlighted(prev) == {"ohio", "kent-state"}  # cold streaks aren't a highlight
-    _write(tmp_path, "elevators", "2026-12-18", {"kind": "elevators", "teams": [{"key": "akron", "conf_key": "mac"}]})
-    assert boxes.highlighted(boxes.previous("watch", date(2026, 12, 21), tmp_path)) == {"akron"}
+def test_no_repeat_is_for_teams_only(tmp_path):
+    # Matthew, Dec 7 2026: "No repeat only reply to team stuff. Players stay."
+    _write(tmp_path, "elevators", "2026-12-11", {"kind": "elevators", "teams": [{"key": "akron", "conf_key": "mac"}]})
+    _write(tmp_path, "watch", "2026-12-14", {"kind": "watch", "leagues": [{"watch": {"key": "ohio", "name": "A. Player"}}]})
+    assert boxes.highlighted(boxes.previous("elevators", date(2026, 12, 18), tmp_path)) == {"akron"}  # last Friday, not Monday
+    assert boxes.previous("watch", date(2026, 12, 21), tmp_path) is None  # players may repeat
 
 
 def test_check_catches_repeats_strays_and_banned_phrases(tmp_path):
     notes = tmp_path / "notes"
     notes.mkdir()
-    _write(tmp_path, "watch", "2026-12-14", {"kind": "watch", "leagues": [{"watch": {"key": "ohio"}}]})
+    _write(tmp_path, "elevators", "2026-12-11", {"kind": "elevators", "teams": [{"key": "ohio", "conf_key": "mac"}]})
     teams = [{"key": k, "conf_key": c, "floor": 40 + i, "move": "11 straight wins"} for i, (k, c) in
              enumerate([("ohio", "mac"), ("akron", "mac"), ("drake", "mvc"), ("vcu", "a10"), ("utep", "cusa")])]
     _write(tmp_path, "elevators", "2026-12-18", {"kind": "elevators", "teams": teams})
@@ -53,3 +53,8 @@ def test_load_adds_the_dial(tmp_path):
     box = boxes.load("elevators/2026-12-18", tmp_path)
     assert box["teams"][0]["dial"]["now"]["x"] > box["teams"][0]["dial"]["then"]["x"]
     assert boxes.load("elevators/2026-13-99", tmp_path) is None and boxes.load("nonsense") is None
+
+
+def test_game_score():
+    line = {"pts": 20, "fgm": 8, "fga": 15, "ftm": 4, "fta": 5, "oreb": 2, "dreb": 5, "stl": 1, "ast": 3, "blk": 1, "pf": 2, "to": 2}
+    assert round(boxes._gmsc(line), 1) == 16.2

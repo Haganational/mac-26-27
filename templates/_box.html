@@ -26,12 +26,16 @@
   .acw td { padding: 2px 0; border-bottom: 1px dotted #d8cab3; } .acw td.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; padding-left: 8px; }
   .acw dl { margin: 0; font-size: 13.5px; line-height: 1.4; display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 3px 10px; }
   .acw dt { font-weight: 800; color: #8c2311; } .acw dd { margin: 0; }
-  .acw .wt { font-weight: 800; }
+  .acw .cap { font: 700 11px/1.2 "Sofia Sans", Arial, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #6b5a45; margin-bottom: 2px; }
+  .acw .rk { display: inline-block; width: 16px; font-weight: 800; color: #8c2311; } .acw .tm { color: #6b5a45; font-size: 12.5px; }
+  .acw .gs { font-weight: 800; } .acw .up { color: #2f6b3a; font-size: 11px; font-weight: 800; } .acw .dn { color: #9a3b2a; font-size: 11px; font-weight: 800; }
+  .acw .knock { font-size: 13px; color: #6b5a45; margin-bottom: 6px; }
+  .acw .wp { font-size: 13.5px; line-height: 1.4; border-left: 3px solid #8c2311; padding-left: 8px; } .acw .wp b { color: #8c2311; text-transform: uppercase; font-size: 11.5px; letter-spacing: .06em; }
   @media (max-width: 640px) { .elev .panel { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   @media (max-width: 600px) { .acw .grid { grid-template-columns: minmax(0, 1fr); } .acw .card:nth-child(odd) { border-right: 0; } }
   @media (prefers-color-scheme: dark) {
     .hbbox { background: #1f1812; color: #f1e8da; border-color: #5a4632; } .hbbox .hd small, .hbbox .foot, .elev .was, .elev .cf { color: #bfae97; }
-    .elev .car { background: #2a2119; } .elev .lane, .acw dt { color: #e58a6f; border-color: #e58a6f; } .acw td { border-color: #4a3a2a; } .acw .card { border-color: #4a3a2a; }
+    .elev .car { background: #2a2119; } .elev .lane, .acw dt { color: #e58a6f; border-color: #e58a6f; } .acw td { border-color: #4a3a2a; } .acw .tm, .acw .knock, .acw .cap { color: #b8a78f; } .acw .wp b, .acw .rk { color: #e58a6f; } .acw .wp { border-color: #e58a6f; } .acw .card { border-color: #4a3a2a; }
     .elev .dialface { fill: #3a2e22; } .elev .dialtick { stroke: #bfae97; } .elev .diallbl { fill: #bfae97; }
   }
 </style>
@@ -68,7 +72,7 @@
     </div>
   {% endfor %}
   </div>
-  <div class="foot">Ways up: a win streak of 4 or more, beating our model's projected margins, a better projected league finish, or a jump in The National Poll. A team in one edition sits out the next.</div>
+  <div class="foot">Ways up: a win streak of 4 or more, beating our model's projected margins, a better projected league finish, or a jump in The National Poll. A team named here sits out next Friday.</div>
 </section>
 {% else %}
 <section class="hbbox acw" aria-label="All-Conference Watch">
@@ -77,17 +81,14 @@
   {% for c in b.leagues %}
     <div class="card">
       <h3><a href="{{ root }}{{ c.href }}">{{ c.name }}</a></h3>
-      <table>{% for t in c.top3 %}<tr><td><a href="{{ root }}{{ t.href }}">{{ t.team }}</a></td><td class="n">{{ t.conf_record }} league</td><td class="n">{{ t.record }}</td></tr>{% endfor %}</table>
-      <dl>
-        {% if c.result %}<dt>Result</dt><dd>{{ c.result.text }}{% if c.result.winner_was_underdog_by %}, an upset by our numbers{% endif %} ({{ c.result.date_et }})</dd>{% endif %}
-        {% if c.hot or c.cold %}<dt>Streaks</dt><dd>{% if c.hot %}{{ c.hot.team }} {{ c.hot.streak }}{% endif %}{% if c.hot and c.cold %} · {% endif %}{% if c.cold %}{{ c.cold.team }} {{ c.cold.streak }}{% endif %}</dd>{% endif %}
-        {% if c.watch %}<dt>Watch</dt><dd class="wt"><a href="{{ root }}{{ c.watch.href }}">{{ c.watch.team }}</a> ({{ c.watch.record }})</dd>{% endif %}
-        {% if c.circle %}<dt>Circle it</dt><dd>{{ c.circle.text }}, {{ c.circle.when_et }}{% if c.circle.tv %}, {{ c.circle.tv }}{% endif %}</dd>{% endif %}
-      </dl>
+      <div class="cap">First team if the vote were today</div>
+      <table>{% for r in c.first_team %}<tr><td><span class="rk">{{ r.rank }}</span><a href="{{ root }}{{ r.href }}">{{ r.name }}</a> <span class="tm">{{ r.team }}</span>{% if r.move and r.move > 0 %} <span class="up" title="up {{ r.move }} from last week">&#9650;{{ r.move }}</span>{% elif r.move and r.move < 0 %} <span class="dn" title="down {{ -r.move }} from last week">&#9660;{{ -r.move }}</span>{% elif r.rank_last_week is none %} <span class="up">new</span>{% endif %}</td><td class="n">{{ r.ppg }}-{{ r.rpg }}-{{ r.apg }}</td><td class="n gs">{{ r.gmsc }}</td></tr>{% endfor %}</table>
+      {% if c.knocking %}<div class="knock">Knocking: {% for r in c.knocking %}{{ r.name }} ({{ r.team }}){% if not loop.last %}, {% endif %}{% endfor %}</div>{% endif %}
+      {% if c.watch %}<div class="wp"><b>Watch</b> <a href="{{ root }}{{ c.watch.href }}">{{ c.watch.name }}</a>, {{ c.watch.team }}: {{ c.watch.ppg }} points, {{ c.watch.rpg }} rebounds, {{ c.watch.apg }} assists a game{% if c.watch.move and c.watch.move > 0 %}, up {{ c.watch.move }} spot{{ "s" if c.watch.move > 1 }} this week{% endif %}.{% if c.watch.next %} Next: {{ c.watch.next.text }}, {{ c.watch.next.when_et }}{% if c.watch.next.tv %}, {{ c.watch.next.tv }}{% endif %}.{% endif %}</div>{% endif %}
     </div>
   {% endfor %}
   </div>
-  <div class="foot">League records first, then overall. Upsets and projections are from our ratings. A Watch team or hot streak named here sits out the next edition.</div>
+  <div class="foot">Points-rebounds-assists a game, then average Game Score (a one-number box score). Regulars only: 60% of team games, 20 minutes a night. Arrows: places moved since last week.</div>
 </section>
 {% endif %}{% endif %}
 {% endmacro %}

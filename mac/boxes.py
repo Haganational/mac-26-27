@@ -17,8 +17,8 @@ Each edition is two files that land together, on a dispatch/ draft branch his de
 
 How a run drafts them: data/boxes/WRITING.md.
 
-No repeats: every team an edition highlights (an Elevator, a league card's Watch team or hot streak) sits out the
-next edition, whichever box that is. The previous edition is the newest box file dated before this one.
+No repeats, for teams only: an Elevator sits out the next Elevators box. The player watch has no repeat rule
+(Matthew, Dec 7 2026: "No repeat only reply to team stuff. Players stay.").
 
 The floor is a team's rank among all D-I teams in The National Poll (our ratings, rk_poll), as on the site.
 """
@@ -152,9 +152,12 @@ def _sim_places(lg: Any, games: list[dict[str, Any]], table: dict[str, dict[str,
 
 
 def previous(kind: str, day: date, root: Path = DIR) -> dict[str, Any] | None:
-    """The newest box of either kind dated before `day`."""
+    """The newest Elevators box dated before `day`. The no-repeat rule is for teams only (Matthew, Dec 7 2026:
+    "No repeat only reply to team stuff. Players stay."), so the player watch neither sits anyone out nor is barred."""
+    if kind != "elevators":
+        return None
     best = None
-    for k in KINDS:
+    for k in ("elevators",):
         for f in (root / k).glob("*.json") if (root / k).exists() else []:
             try:
                 d = date.fromisoformat(f.stem)
@@ -170,12 +173,7 @@ def highlighted(box: dict[str, Any] | None) -> set[str]:
         return set()
     if box.get("kind") == "elevators":
         return {t["key"] for t in box.get("teams", [])}
-    out = set()
-    for c in box.get("leagues", []):
-        for part in ("watch", "hot"):
-            if (c.get(part) or {}).get("key"):
-                out.add(c[part]["key"])
-    return out
+    return set()  # player watch: players may repeat
 
 
 # ---------------------------------------------------------------- the sheet
@@ -312,64 +310,97 @@ def _tv(g: dict[str, Any]) -> str:
     return b[0].get("name", "") if b else ""
 
 
+def _gmsc(p: dict[str, Any]) -> float:
+    """Hollinger's Game Score for one box-score line."""
+    g = lambda k: p.get(k) or 0  # noqa: E731
+    return (g("pts") + 0.4 * g("fgm") - 0.7 * g("fga") - 0.4 * (g("fta") - g("ftm")) + 0.7 * g("oreb") + 0.3 * g("dreb")
+            + g("stl") + 0.7 * g("ast") + 0.7 * g("blk") - 0.4 * g("pf") - g("to"))
+
+
+def _players(lg: Any, before: datetime) -> list[dict[str, Any]]:
+    """Every regular in a league, ranked by average Game Score in games before `before`.
+    A regular has played at least 60% of his team's games and 20 minutes a game."""
+    ours = {t.espn_id: t for t in lg.teams}
+    team_games: dict[str, int] = {}
+    acc: dict[str, dict[str, Any]] = {}
+    d = lg.data_dir / "boxscores"
+    for f in sorted(d.glob("*.json")) if d.exists() else []:
+        try:
+            box = json.loads(f.read_text())
+        except ValueError:
+            continue
+        when = box.get("date")
+        if not when or datetime.fromisoformat(when.replace("Z", "+00:00")) >= before:
+            continue
+        for tid in {p["team_espn_id"] for p in box.get("players", [])} & set(ours):
+            team_games[tid] = team_games.get(tid, 0) + 1
+        for p in box.get("players", []):
+            t = ours.get(p.get("team_espn_id"))
+            if not t or p.get("dnp") or not p.get("min"):
+                continue
+            a = acc.setdefault(p["espn_id"], {"id": p["espn_id"], "name": p["name"], "pos": p.get("position"), "team": t.short,
+                                               "key": t.key, "tid": t.espn_id, "color": t.color, "href": f"{lg.path}teams/{t.key}.html",
+                                               "gp": 0, "min": 0, "pts": 0, "reb": 0, "ast": 0, "gs": 0.0})
+            a["gp"] += 1
+            for k in ("min", "pts", "reb", "ast"):
+                a[k] += p.get(k) or 0
+            a["gs"] += _gmsc(p)
+    out = []
+    for a in acc.values():
+        tg = team_games.get(a["tid"], 0)
+        if not tg or a["gp"] < 0.6 * tg or a["min"] / a["gp"] < 20:
+            continue
+        n = a["gp"]
+        out.append({k: a[k] for k in ("id", "name", "pos", "team", "key", "color", "href", "gp")} |
+                   {"mpg": round(a["min"] / n, 1), "ppg": round(a["pts"] / n, 1), "rpg": round(a["reb"] / n, 1),
+                    "apg": round(a["ast"] / n, 1), "gmsc": round(a["gs"] / n, 1)})
+    out.sort(key=lambda r: (-r["gmsc"], -r["ppg"]))
+    for i, r in enumerate(out, 1):
+        r["rank"] = i
+    return out
+
+
 def watch(day: date) -> dict[str, Any]:
-    ctx = _context(day)
+    """All-Conference Watch: who would make each league's first team today (Matthew, Dec 6 2026: "all conference
+    i meant a player watch"). Six leagues a week, all 27 in turn."""
     from .leagues import ALL
-    keys = watch_leagues(day)
-    lgs = [ALL[k] for k in keys if k in ALL]
-    teams = _team_rows(ctx, lgs)
-    barred = highlighted(previous("watch", day))
-    now = ctx["now"]
-    proj = {g["id"]: g for g in ctx["proj"]}
+    now = _cutoff(day)
+    then = now - timedelta(days=7)
+    lgs = [ALL[k] for k in watch_leagues(day) if k in ALL]
     cards = []
     for lg in lgs:
-        mine = [teams[t.key] for t in lg.teams if t.key in teams]
-        table = sorted(mine, key=lambda r: (-(r["cw"] - r["cl"]), -r["cw"], -(r["w"] - r["l"]), r["floor"] or 999))
-        games = _schedule(lg)
-        week = [g for g in games if g.get("completed") and now - timedelta(days=7) <= _when(g) < now and g["home"].get("score") is not None]
-        best = None
-        for g in week:
-            p = proj.get(g["game_id"])
-            if not p:
-                continue
-            hm = g["home"]["score"] - g["away"]["score"]
-            upset = -p["proj"]["margin"] if hm > 0 else p["proj"]["margin"]  # points the winner was expected to lose by
-            score = upset + (3 if g.get("conference_game") else 0)
-            if best is None or score > best[0]:
-                best = (score, g, round(upset, 1))
-        result = None
-        if best:
-            g = best[1]
-            result = {"text": _line_game(g), "conf_game": bool(g.get("conference_game")), "winner_was_underdog_by": best[2] if best[2] > 0 else None,
-                      "date_et": _when(g).astimezone(_et()).strftime("%a %b %-d"), "game_id": g["game_id"]}
-        hot = next((r for r in sorted(mine, key=lambda r: -r["streak_n"]) if r["streak_w"] and r["streak_n"] >= 2 and r["key"] not in barred), None)
-        cold = next((r for r in sorted(mine, key=lambda r: -r["streak_n"]) if not r["streak_w"] and r["streak_n"] >= 2), None)
-        cand = [r for r in mine if r["key"] not in barred and (not hot or r["key"] != hot["key"])]
-        pick = max(cand, key=lambda r: ((r["proj_place_last_week"] or 0) - (r["proj_place"] or 0), r["beat_total"] or 0), default=None)
-        ahead = [g for g in games if not g.get("completed") and now <= _when(g) < now + timedelta(days=7)]
-        def quality(g: dict[str, Any]) -> tuple:
-            fl = [(ctx["tn"].get(g[s].get("espn_id")) or {}).get("rk_poll") or 400 for s in ("home", "away")]
-            return (0 if g.get("conference_game") else 1, sum(fl))
-        circle = min(ahead, key=quality, default=None)
-        cards.append({
-            "key": lg.key, "short": lg.short, "name": lg.name, "href": f"{lg.path}index.html",
-            "top3": [{"team": r["team"], "key": r["key"], "href": r["href"], "conf_record": r["conf_record"], "record": r["record"]} for r in table[:3]],
-            "result": result,
-            "hot": {"team": hot["team"], "key": hot["key"], "streak": hot["streak"]} if hot else None,
-            "cold": {"team": cold["team"], "key": cold["key"], "streak": cold["streak"]} if cold else None,
-            "watch": {"team": pick["team"], "key": pick["key"], "href": pick["href"], "record": pick["record"], "floor": pick["floor"],
-                      "why_facts": {"proj_place": pick["proj_place"], "proj_place_last_week": pick["proj_place_last_week"],
-                                    "beat_total": pick["beat_total"], "streak": pick["streak"], "last4": pick["last4"]}} if pick else None,
-            "circle": {"text": f"{_short(circle['away'])} at {_short(circle['home'])}" if not circle.get("neutral_site") else f"{_short(circle['away'])} vs. {_short(circle['home'])}",
-                       "when_et": _when(circle).astimezone(_et()).strftime("%a %b %-d, %-I:%M %p ET"), "tv": _tv(circle),
-                       "conf_game": bool(circle.get("conference_game")), "game_id": circle["game_id"]} if circle else None,
-            "teams": {r["key"]: {k: r[k] for k in ("team", "record", "conf_record", "streak", "floor", "floor_last_week", "proj_place",
-                                                   "proj_place_last_week", "beat_total")} for r in mine},
-        })
+        cur = _players(lg, now)
+        old = {r["id"]: r["rank"] for r in _players(lg, then)}
+        try:
+            net = {p["id"]: p.get("net") for p in json.loads((lg.data_dir / "model" / "players.json").read_text()).get("players", [])}
+        except (OSError, ValueError):
+            net = {}
+        for r in cur:
+            r["rank_last_week"] = old.get(r["id"])
+            r["move"] = (r["rank_last_week"] - r["rank"]) if r["rank_last_week"] else None
+            r["box_rating"] = net.get(r["id"])
+        top = cur[:7]
+        pool = top
+        pick = max(pool, key=lambda r: (r["move"] if r["move"] is not None else 99 if r["rank"] <= 7 else -99, -r["rank"]), default=None)
+        nxt = None
+        if pick:
+            for g in sorted(_schedule(lg), key=_when):
+                if not g.get("completed") and _when(g) >= now and pick["key"] in (g["home"].get("key"), g["away"].get("key")):
+                    home = g["home"].get("key") == pick["key"]
+                    opp = _short(g["away"] if home else g["home"]) or (g["away"] if home else g["home"]).get("name")
+                    nxt = {"text": f"{'vs.' if home or g.get('neutral_site') else 'at'} {opp}",
+                           "when_et": _when(g).astimezone(_et()).strftime("%a %b %-d, %-I:%M %p ET"), "tv": _tv(g)}
+                    break
+        cards.append({"key": lg.key, "short": lg.short, "name": lg.name, "href": f"{lg.path}index.html",
+                      "first_team": top[:5], "knocking": top[5:7],
+                      "watch": ({k: pick[k] for k in ("id", "name", "team", "key", "href", "ppg", "rpg", "apg", "gmsc", "rank",
+                                                       "rank_last_week", "move", "box_rating", "gp")} | {"next": nxt}) if pick else None})
     return {"kind": "watch", "date": day.isoformat(), "through": _through(day),
-            "built_utc": datetime.now(timezone.utc).isoformat(timespec="minutes"), "sat_out": sorted(barred), "leagues": cards,
-            "note": "Watch team = the writer may swap it for another team on the card, never one in sat_out. floor = D-I rank "
-                    "in The National Poll. Result of the week = the biggest upset by our model, league games preferred."}
+            "built_utc": datetime.now(timezone.utc).isoformat(timespec="minutes"), "leagues": cards,
+            "note": "First team = the five regulars (60% of team games, 20+ minutes) with the best average Game Score "
+                    "(Hollinger). rank_last_week = same ranking a week ago; move > 0 = climbing. box_rating = our player "
+                    "rating, points per 100 better than an average D-I player (+5 is all-conference). The Watch player "
+                    "may be swapped for another of the seven. Players may repeat week to week."}
 
 
 # ---------------------------------------------------------------- the page
