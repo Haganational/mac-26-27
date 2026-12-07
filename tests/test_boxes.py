@@ -27,9 +27,9 @@ def _write(root, kind, day, box):
 
 
 def test_no_repeats_across_both_boxes(tmp_path):
-    _write(tmp_path, "watch", "2026-12-14", {"kind": "watch", "leagues": [{"watch": {"key": "ohio"}, "hot": {"key": "kent-state"}, "cold": {"key": "toledo"}}]})
+    _write(tmp_path, "watch", "2026-12-14", {"kind": "watch", "leagues": [{"watch": {"key": "ohio", "name": "A. Player"}, "first_team": [{"key": "kent-state"}]}]})
     prev = boxes.previous("elevators", date(2026, 12, 18), tmp_path)
-    assert boxes.highlighted(prev) == {"ohio", "kent-state"}  # cold streaks aren't a highlight
+    assert boxes.highlighted(prev) == {"ohio"}  # only the Watch player's team, not the whole first team
     _write(tmp_path, "elevators", "2026-12-18", {"kind": "elevators", "teams": [{"key": "akron", "conf_key": "mac"}]})
     assert boxes.highlighted(boxes.previous("watch", date(2026, 12, 21), tmp_path)) == {"akron"}
 
@@ -53,3 +53,8 @@ def test_load_adds_the_dial(tmp_path):
     box = boxes.load("elevators/2026-12-18", tmp_path)
     assert box["teams"][0]["dial"]["now"]["x"] > box["teams"][0]["dial"]["then"]["x"]
     assert boxes.load("elevators/2026-13-99", tmp_path) is None and boxes.load("nonsense") is None
+
+
+def test_game_score():
+    line = {"pts": 20, "fgm": 8, "fga": 15, "ftm": 4, "fta": 5, "oreb": 2, "dreb": 5, "stl": 1, "ast": 3, "blk": 1, "pf": 2, "to": 2}
+    assert round(boxes._gmsc(line), 1) == 16.2

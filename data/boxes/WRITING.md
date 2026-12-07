@@ -36,7 +36,7 @@ date: 2026-12-11
 ```
 
    Elevators: one line per elevator, in box order. All-Conference Watch: one line per league card, about its
-   Watch team. About 150 words in all; 260 is the hard ceiling. No byline line: Matthew's goes on by default.
+   Watch player (name, team, why he is climbing; numbers only from the sheet). About 150 words in all; 260 is the hard ceiling. No byline line: Matthew's goes on by default.
    Leave the last line as `*Last word: Matthew's.*` so he sees where his sauce goes.
 4. `python -m mac.boxes check <kind> <date>` must print `ok`.
 5. Push both files on a branch named `claude/box-<kind>-<date>` and open a pull request titled
