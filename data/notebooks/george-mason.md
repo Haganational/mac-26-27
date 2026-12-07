@@ -70,7 +70,7 @@ Zelda Vance grew up in Fairfax, the daughter of a federal accountant and a dance
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -95,3 +95,4 @@ Zelda Vance grew up in Fairfax, the daughter of a federal accountant and a dance
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/a10/games/401920078.html <!-- post:401920078:preview -->
 - 2026-12-03: L 49-72 at High Point Panthers. Barometer 63 (steady). <!-- g:401920078 -->
 - 2026-12-03: Social recap posted (L 49-72 vs High Point Panthers): https://hardwoodbricks.com/a10/games/401920078.html <!-- post:401920078:recap -->
+- 2026-12-07: Social preview posted: https://hardwoodbricks.com/a10/games/401920079.html <!-- post:401920079:preview -->

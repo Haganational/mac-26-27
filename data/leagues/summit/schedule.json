@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-06T18:33:37+00:00",
+ "fetched_at": "2026-12-07T12:34:47+00:00",
  "season": 2027,
  "games": [
   {
@@ -3918,11 +3918,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/washington-state-cougars-mens-basketball-tickets-beasley-coliseum-12-6-2026--sports-ncaa-basketball/production/7633999?wsUser=717",
-    "low": 6.0,
-    "since": "2026-11-18T23:17:16Z"
-   },
+   "tickets": null,
    "venue": "Beasley Coliseum",
    "venue_city": "Pullman",
    "venue_state": "WA",
@@ -4324,56 +4320,6 @@
    "detail": ""
   },
   {
-   "game_id": "401922266",
-   "date": "2026-12-12T05:00Z",
-   "name": "Idaho Vandals at South Dakota State Jackrabbits",
-   "short_name": "IDHO @ SDST",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": false,
-   "time_tba": true,
-   "broadcasts": [
-    {
-     "name": "Summit League Network",
-     "kind": "Streaming",
-     "market": "Home"
-    },
-    {
-     "name": "Midco Sports Plus",
-     "kind": "Streaming",
-     "market": "Home"
-    }
-   ],
-   "tickets": {
-    "url": "https://www.vividseats.com/south-dakota-state-jackrabbits-mens-basketball-tickets-first-bank-and-trust-arena-12-12-2026--sports-ncaa-basketball/production/7749741?wsUser=717",
-    "low": 58.0,
-    "since": "2026-11-18T23:17:16Z"
-   },
-   "venue": "First Bank & Trust Arena",
-   "venue_city": "Brookings",
-   "venue_state": "SD",
-   "home": {
-    "espn_id": "2571",
-    "key": "south-dakota-state",
-    "name": "South Dakota State Jackrabbits",
-    "abbr": "SDST",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "70",
-    "key": null,
-    "name": "Idaho Vandals",
-    "abbr": "IDHO",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401922227",
    "date": "2026-12-12T19:00Z",
    "name": "North Florida Ospreys at South Dakota Coyotes",
@@ -4552,6 +4498,56 @@
     "key": "kansas-city",
     "name": "Kansas City Roos",
     "abbr": "KC",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401922266",
+   "date": "2026-12-12T22:30Z",
+   "name": "Idaho Vandals at South Dakota State Jackrabbits",
+   "short_name": "IDHO @ SDST",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": false,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "Summit League Network",
+     "kind": "Streaming",
+     "market": "Home"
+    },
+    {
+     "name": "Midco Sports Plus",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
+   "tickets": {
+    "url": "https://www.vividseats.com/south-dakota-state-jackrabbits-mens-basketball-tickets-first-bank-and-trust-arena-12-12-2026--sports-ncaa-basketball/production/7749741?wsUser=717",
+    "low": 58.0,
+    "since": "2026-11-18T23:17:16Z"
+   },
+   "venue": "First Bank & Trust Arena",
+   "venue_city": "Brookings",
+   "venue_state": "SD",
+   "home": {
+    "espn_id": "2571",
+    "key": "south-dakota-state",
+    "name": "South Dakota State Jackrabbits",
+    "abbr": "SDST",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "70",
+    "key": null,
+    "name": "Idaho Vandals",
+    "abbr": "IDHO",
     "score": null,
     "winner": null
    },
@@ -5204,7 +5200,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/south-dakota-state-jackrabbits-mens-basketball-tickets-sanford-pentagon-12-21-2026--sports-ncaa-basketball/production/7585591?wsUser=717",
-    "low": 27.0,
+    "low": 26.0,
     "since": "2026-11-18T23:17:16Z"
    },
    "venue": "First Bank & Trust Arena",
@@ -5249,7 +5245,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/colorado-buffaloes-mens-basketball-tickets-cu-events-center-12-22-2026--sports-ncaa-basketball/production/7418325?wsUser=717",
-    "low": 14.0,
+    "low": 12.0,
     "since": "2026-11-18T23:17:16Z"
    },
    "venue": "CU Events Center",
@@ -5548,7 +5544,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/nevada-wolf-pack-mens-basketball-tickets-lawlor-events-center-12-29-2026--sports-ncaa-basketball/production/7459092?wsUser=717",
-    "low": 13.0,
+    "low": 14.0,
     "since": "2026-11-18T23:17:16Z"
    },
    "venue": "Lawlor Events Center",
@@ -8081,6 +8077,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-07T00:00:13+00:00"
+ ]
 }

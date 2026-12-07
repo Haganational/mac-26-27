@@ -1,0 +1,140 @@
+{
+ "date": "2026-12-07",
+ "locked_at": "2026-12-07T12:45+00:00",
+ "board": 13,
+ "picks": {
+  "merv": [
+   {
+    "kind": "total",
+    "game": "401918458",
+    "tip": "2026-12-08T01:00Z",
+    "matchup": "William & Mary Tribe at Ole Miss Rebels",
+    "side": "under",
+    "line": 158.0,
+    "label": "Under 158",
+    "why": "Model has it 6.3 under the total."
+   },
+   {
+    "kind": "side",
+    "game": "401911205",
+    "tip": "2026-12-08T00:00Z",
+    "matchup": "Fairleigh Dickinson Knights at Fordham Rams",
+    "side": "home",
+    "team": "Fordham Rams",
+    "abbr": "FOR",
+    "line": -15.5,
+    "label": "Fordham Rams -15.5",
+    "why": "Third-stingiest defense on the board: 64.7 allowed a game."
+   }
+  ],
+  "leslie": [
+   {
+    "kind": "total",
+    "game": "401924994",
+    "tip": "2026-12-08T00:30Z",
+    "matchup": "Incarnate Word Cardinals at McNeese Cowboys",
+    "side": "over",
+    "line": 141.5,
+    "label": "Over 141.5",
+    "why": "Model has it 10.1 over the total."
+   },
+   {
+    "kind": "side",
+    "game": "401924994",
+    "tip": "2026-12-08T00:30Z",
+    "matchup": "Incarnate Word Cardinals at McNeese Cowboys",
+    "side": "home",
+    "team": "McNeese Cowboys",
+    "abbr": "MCN",
+    "line": -18.5,
+    "label": "McNeese Cowboys -18.5",
+    "why": "Second-highest scoring team on the board: 86.0 a game."
+   }
+  ],
+  "brett": [
+   {
+    "kind": "side",
+    "game": "401906796",
+    "tip": "2026-12-08T00:00Z",
+    "matchup": "Alabama A&M Bulldogs at Mississippi State Bulldogs",
+    "side": "away",
+    "team": "Alabama A&M Bulldogs",
+    "abbr": "AAMU",
+    "line": 26.5,
+    "label": "Alabama A&M Bulldogs +26.5",
+    "why": "Model is 8.9 points off the number."
+   },
+   {
+    "kind": "side",
+    "game": "401920204",
+    "tip": "2026-12-08T00:00Z",
+    "matchup": "North Carolina Central Eagles at VCU Rams",
+    "side": "away",
+    "team": "North Carolina Central Eagles",
+    "abbr": "NCCU",
+    "line": 31.5,
+    "label": "North Carolina Central Eagles +31.5",
+    "why": "Model is 8.6 points off the number."
+   }
+  ],
+  "shark": [
+   {
+    "kind": "side",
+    "game": "401925052",
+    "tip": "2026-12-08T00:30Z",
+    "matchup": "Texas A&M-Corpus Christi Islanders at LSU New Orleans Privateers",
+    "side": "home",
+    "team": "LSU New Orleans Privateers",
+    "abbr": "NOLA",
+    "line": 3.5,
+    "label": "LSU New Orleans Privateers +3.5",
+    "why": "Home dog in the window. I like a building that owes me money."
+   },
+   {
+    "kind": "total",
+    "game": "401925052",
+    "tip": "2026-12-08T00:30Z",
+    "matchup": "Texas A&M-Corpus Christi Islanders at LSU New Orleans Privateers",
+    "side": "over",
+    "line": 146.5,
+    "label": "Over 146.5",
+    "why": "The night manager at a motel I won't name just bought a jet ski. In November. Over. Don't ask."
+   }
+  ]
+ },
+ "column": {
+  "byline": "leslie",
+  "by": "Leslie Phyllis",
+  "head": "Tops: Brett. Bottoms: The Shark.",
+  "paras": [
+   "Tunica taught me two things: never fear a fast team, and always tip the shuttle driver.",
+   "Top of the night: Brett, 1-1, -0.09 units. Somebody frame it.",
+   "Bottom of the barrel: The Shark, 0-2, -2.00 units.",
+   "Merv's Pacific Tigers +11 died with 38 seconds left, on Austin Maurer's dunk.",
+   "The Shark had Under 164 in the bag until with 2:57 left. Then Braylan Ritvo hit a layup."
+  ],
+  "lines": [
+   {
+    "key": "merv",
+    "who": "Merv",
+    "text": "Under 158. Model has it 6.3 under the total. Nobody's scoring on anybody in my world. Fordham Rams -15.5. Third-stingiest defense on the board: 64.7 allowed a game. I've seen that team guard a man into retirement."
+   },
+   {
+    "key": "leslie",
+    "who": "Leslie",
+    "text": "Over 141.5. Model has it 10.1 over the total. Turn the scoreboard up, honey. McNeese Cowboys -18.5. Second-highest scoring team on the board: 86.0 a game. Let 'em cook."
+   },
+   {
+    "key": "brett",
+    "who": "Brett",
+    "text": "Alabama A&M Bulldogs +26.5. Model is 8.9 points off the number. Big number, big hair, big night. North Carolina Central Eagles +31.5. Model is 8.6 points off the number. The spreadsheet has spoken."
+   },
+   {
+    "key": "shark",
+    "who": "The Shark",
+    "text": "LSU New Orleans Privateers +3.5. Home dog in the window. I like a building that owes me money. Over 146.5. The night manager at a motel I won't name just bought a jet ski. In November. Over. Don't ask."
+   }
+  ],
+  "close": "Season ledger: Brett leads at 22-13-1, +7.02 units."
+ }
+}

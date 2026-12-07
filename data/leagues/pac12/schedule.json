@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-06T18:15:47+00:00",
+ "fetched_at": "2026-12-07T12:21:16+00:00",
  "season": 2027,
  "games": [
   {
@@ -3619,11 +3619,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/washington-state-cougars-mens-basketball-tickets-beasley-coliseum-12-6-2026--sports-ncaa-basketball/production/7633999?wsUser=717",
-    "low": 6.0,
-    "since": "2026-11-18T23:08:43Z"
-   },
+   "tickets": null,
    "venue": "Beasley Coliseum",
    "venue_city": "Pullman",
    "venue_state": "WA",
@@ -3754,7 +3750,11 @@
      "market": "National"
     }
    ],
-   "tickets": null,
+   "tickets": {
+    "url": "https://www.vividseats.com/weber-state-wildcats-mens-basketball-tickets-dee-events-center-12-9-2026--sports-ncaa-basketball/production/7763380?wsUser=717",
+    "low": 29.0,
+    "since": "2026-12-07T12:21:16Z"
+   },
    "venue": "Dee Events Center",
    "venue_city": "Ogden",
    "venue_state": "UT",
@@ -3883,7 +3883,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/byu-cougars-mens-basketball-tickets-marriott-center-12-9-2026--sports-ncaa-basketball/production/6994980?wsUser=717",
-    "low": 78.0,
+    "low": 89.0,
     "since": "2026-11-18T23:08:43Z"
    },
    "venue": "Marriott Center",
@@ -5382,7 +5382,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/san-diego-state-aztecs-mens-basketball-tickets-viejas-arena-12-31-2026--sports-ncaa-basketball/production/7563294?wsUser=717",
-    "low": 9.0,
+    "low": 7.0,
     "since": "2026-11-18T23:08:43Z"
    },
    "venue": "Viejas Arena",
@@ -6498,7 +6498,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/oregon-state-beavers-mens-basketball-tickets-gill-coliseum-1-24-2027--sports-ncaa-basketball/production/7631689?wsUser=717",
-    "low": 40.0,
+    "low": 41.0,
     "since": "2026-11-18T23:08:43Z"
    },
    "venue": "Gill Coliseum",
@@ -7093,7 +7093,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/san-diego-state-aztecs-mens-basketball-tickets-viejas-arena-2-6-2027--sports-ncaa-basketball/production/7631883?wsUser=717",
-    "low": 65.0,
+    "low": 67.0,
     "since": "2026-11-18T23:08:43Z"
    },
    "venue": "Viejas Arena",
@@ -8475,6 +8475,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-06T23:44:25+00:00"
+ ]
 }

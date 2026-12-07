@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-06T18:09:55+00:00",
+ "fetched_at": "2026-12-07T12:16:50+00:00",
  "season": 2027,
  "games": [
   {
@@ -4116,7 +4116,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/byu-cougars-mens-basketball-tickets-marriott-center-12-12-2026--sports-ncaa-basketball/production/7601287?wsUser=717",
-    "low": 19.0,
+    "low": 17.0,
     "since": "2026-11-18T23:05:53Z"
    },
    "venue": "Marriott Center",
@@ -4225,6 +4225,41 @@
     "key": null,
     "name": "Montana Grizzlies",
     "abbr": "MONT",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401924747",
+   "date": "2026-12-13T01:00Z",
+   "name": "Yale Bulldogs at UC Santa Barbara Gauchos",
+   "short_name": "YALE VS UCSB",
+   "season_type": "reg",
+   "neutral_site": true,
+   "conference_game": false,
+   "time_tba": false,
+   "broadcasts": [],
+   "tickets": null,
+   "venue": "Lee's Family Forum",
+   "venue_city": "Henderson",
+   "venue_state": "NV",
+   "home": {
+    "espn_id": "2540",
+    "key": "uc-santa-barbara",
+    "name": "UC Santa Barbara Gauchos",
+    "abbr": "UCSB",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "43",
+    "key": null,
+    "name": "Yale Bulldogs",
+    "abbr": "YALE",
     "score": null,
     "winner": null
    },
@@ -4360,41 +4395,6 @@
     "key": null,
     "name": "North Dakota Fighting Hawks",
     "abbr": "UND",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
-   "game_id": "401924747",
-   "date": "2026-12-13T03:00Z",
-   "name": "Yale Bulldogs at UC Santa Barbara Gauchos",
-   "short_name": "YALE VS UCSB",
-   "season_type": "reg",
-   "neutral_site": true,
-   "conference_game": false,
-   "time_tba": false,
-   "broadcasts": [],
-   "tickets": null,
-   "venue": "Lee's Family Forum",
-   "venue_city": "Henderson",
-   "venue_state": "NV",
-   "home": {
-    "espn_id": "2540",
-    "key": "uc-santa-barbara",
-    "name": "UC Santa Barbara Gauchos",
-    "abbr": "UCSB",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "43",
-    "key": null,
-    "name": "Yale Bulldogs",
-    "abbr": "YALE",
     "score": null,
     "winner": null
    },
@@ -5128,7 +5128,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/san-diego-toreros-mens-basketball-tickets-jenny-craig-pavilion-12-22-2026--sports-ncaa-basketball/production/7647890?wsUser=717",
-    "low": 32.0,
+    "low": 28.0,
     "since": "2026-11-18T23:05:53Z"
    },
    "venue": "Jenny Craig Pavilion",
@@ -5173,7 +5173,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/ucla-bruins-mens-basketball-tickets-pauley-pavilion---ucla-12-22-2026--sports-ncaa-basketball/production/7569882?wsUser=717",
-    "low": 9.0,
+    "low": 10.0,
     "since": "2026-11-18T23:05:53Z"
    },
    "venue": "Pauley Pavilion",

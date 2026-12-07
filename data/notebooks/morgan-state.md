@@ -90,3 +90,4 @@ Cedric Ward edits The Northwood Clarion and believes in defense, fundamentals an
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/nec/games/401919831.html <!-- post:401919831:preview -->
 - 2026-12-05: L 69-71 vs Mercyhurst Lakers. Barometer 23 (despondent). <!-- g:401919831 -->
 - 2026-12-05: Social recap posted (L 69-71 vs Mercyhurst Lakers): https://hardwoodbricks.com/nec/games/401919831.html <!-- post:401919831:recap -->
+- 2026-12-07: Social preview posted: https://hardwoodbricks.com/a10/games/401920079.html <!-- post:401920079:preview -->

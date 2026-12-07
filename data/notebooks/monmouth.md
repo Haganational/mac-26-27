@@ -68,7 +68,7 @@ Jersey Jo Romano ran a boardwalk ring-toss stand every summer and drove a school
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -95,3 +95,4 @@ Jersey Jo Romano ran a boardwalk ring-toss stand every summer and drove a school
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/caa/games/401926759.html <!-- post:401926759:preview -->
 - 2026-12-05: L 71-74 at Lehigh Mountain Hawks. Barometer 15 (despondent). <!-- g:401926759 -->
 - 2026-12-06: Social recap posted (L 71-74 vs Lehigh Mountain Hawks): https://hardwoodbricks.com/caa/games/401926759.html <!-- post:401926759:recap -->
+- 2026-12-07: Social preview posted: https://hardwoodbricks.com/a10/games/401925815.html <!-- post:401925815:preview -->

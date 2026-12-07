@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-06T18:30:16+00:00",
+ "fetched_at": "2026-12-07T12:32:15+00:00",
  "season": 2027,
  "games": [
   {
@@ -4075,7 +4075,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/montana-state-bobcats-mens-basketball-tickets-brick-breeden-fieldhouse-12-7-2026--sports-ncaa-basketball/production/7588797?wsUser=717",
-    "low": 28.0,
+    "low": 22.0,
     "since": "2026-11-18T23:15:35Z"
    },
    "venue": "Worthington Arena",
@@ -4296,7 +4296,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/washington-huskies-mens-basketball-tickets-alaska-airlines-arena-12-8-2026--sports-ncaa-basketball/production/7540600?wsUser=717",
-    "low": 6.0,
+    "low": 7.0,
     "since": "2026-11-18T23:15:35Z"
    },
    "venue": "Alaska Airlines Arena",
@@ -4339,7 +4339,11 @@
      "market": "National"
     }
    ],
-   "tickets": null,
+   "tickets": {
+    "url": "https://www.vividseats.com/weber-state-wildcats-mens-basketball-tickets-dee-events-center-12-9-2026--sports-ncaa-basketball/production/7763380?wsUser=717",
+    "low": 29.0,
+    "since": "2026-12-07T12:32:15Z"
+   },
    "venue": "Dee Events Center",
    "venue_city": "Ogden",
    "venue_state": "UT",
@@ -4541,14 +4545,55 @@
    "detail": ""
   },
   {
+   "game_id": "401925919",
+   "date": "2026-12-12T22:00Z",
+   "name": "George Fox Bruins at Portland State Vikings",
+   "short_name": "GFU @ PRST",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": false,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
+   "tickets": null,
+   "venue": "Viking Pavilion",
+   "venue_city": "Portland",
+   "venue_state": "OR",
+   "home": {
+    "espn_id": "2502",
+    "key": "portland-state",
+    "name": "Portland State Vikings",
+    "abbr": "PRST",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "415",
+    "key": null,
+    "name": "George Fox Bruins",
+    "abbr": "GFU",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
    "game_id": "401922266",
-   "date": "2026-12-12T05:00Z",
+   "date": "2026-12-12T22:30Z",
    "name": "Idaho Vandals at South Dakota State Jackrabbits",
    "short_name": "IDHO @ SDST",
    "season_type": "reg",
    "neutral_site": false,
    "conference_game": false,
-   "time_tba": true,
+   "time_tba": false,
    "broadcasts": [
     {
      "name": "Summit League Network",
@@ -4582,47 +4627,6 @@
     "key": "idaho",
     "name": "Idaho Vandals",
     "abbr": "IDHO",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
-   "game_id": "401925919",
-   "date": "2026-12-12T22:00Z",
-   "name": "George Fox Bruins at Portland State Vikings",
-   "short_name": "GFU @ PRST",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": false,
-   "time_tba": false,
-   "broadcasts": [
-    {
-     "name": "ESPN+",
-     "kind": "Streaming",
-     "market": "National"
-    }
-   ],
-   "tickets": null,
-   "venue": "Viking Pavilion",
-   "venue_city": "Portland",
-   "venue_state": "OR",
-   "home": {
-    "espn_id": "2502",
-    "key": "portland-state",
-    "name": "Portland State Vikings",
-    "abbr": "PRST",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "415",
-    "key": null,
-    "name": "George Fox Bruins",
-    "abbr": "GFU",
     "score": null,
     "winner": null
    },
@@ -4915,7 +4919,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/stanford-cardinal-mens-basketball-tickets-maples-pavilion-12-14-2026--sports-ncaa-basketball/production/7457246?wsUser=717",
-    "low": 8.0,
+    "low": 10.0,
     "since": "2026-11-18T23:15:35Z"
    },
    "venue": "Maples Pavilion",
@@ -5005,7 +5009,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/west-virginia-mountaineers-mens-basketball-tickets-hope-coliseum-12-16-2026--sports-ncaa-basketball/production/7533750?wsUser=717",
-    "low": 13.0,
+    "low": 12.0,
     "since": "2026-11-18T23:15:35Z"
    },
    "venue": "Hope Coliseum",
@@ -5916,7 +5920,11 @@
      "market": "National"
     }
    ],
-   "tickets": null,
+   "tickets": {
+    "url": "https://www.vividseats.com/weber-state-wildcats-mens-basketball-tickets-dee-events-center-12-31-2026--sports-ncaa-basketball/production/7763382?wsUser=717",
+    "low": 29.0,
+    "since": "2026-12-07T12:32:15Z"
+   },
    "venue": "Dee Events Center",
    "venue_city": "Ogden",
    "venue_state": "UT",
@@ -6362,7 +6370,11 @@
      "market": "National"
     }
    ],
-   "tickets": null,
+   "tickets": {
+    "url": "https://www.vividseats.com/weber-state-wildcats-mens-basketball-tickets-dee-events-center-1-7-2027--sports-ncaa-basketball/production/7763384?wsUser=717",
+    "low": 29.0,
+    "since": "2026-12-07T12:32:15Z"
+   },
    "venue": "Dee Events Center",
    "venue_city": "Ogden",
    "venue_state": "UT",
@@ -9837,7 +9849,11 @@
    "conference_game": true,
    "time_tba": false,
    "broadcasts": [],
-   "tickets": null,
+   "tickets": {
+    "url": "https://www.vividseats.com/weber-state-wildcats-mens-basketball-tickets-dee-events-center-3-1-2027--sports-ncaa-basketball/production/7763400?wsUser=717",
+    "low": 29.0,
+    "since": "2026-12-07T12:32:15Z"
+   },
    "venue": "Dee Events Center",
    "venue_city": "Ogden",
    "venue_state": "UT",

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-06T18:21:11+00:00",
+ "fetched_at": "2026-12-07T12:25:26+00:00",
  "season": 2027,
  "games": [
   {
@@ -5856,11 +5856,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/tulane-green-wave-mens-basketball-tickets-devlin-fieldhouse-12-6-2026--sports-ncaa-basketball/production/7647551?wsUser=717",
-    "low": 9.0,
-    "since": "2026-11-18T23:11:12Z"
-   },
+   "tickets": null,
    "venue": "Avron B. Fogelman Arena in the Devlin Fieldhouse",
    "venue_city": "New Orleans",
    "venue_state": "LA",
@@ -5901,11 +5897,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/arkansas-state-red-wolves-mens-basketball-tickets-first-national-bank-arena-12-6-2026--sports-ncaa-basketball/production/7469644?wsUser=717",
-    "low": 10.0,
-    "since": "2026-11-18T23:11:12Z"
-   },
+   "tickets": null,
    "venue": "First National Bank Arena",
    "venue_city": "Jonesboro",
    "venue_state": "AR",
@@ -5946,11 +5938,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/james-madison-dukes-mens-basketball-tickets-atlantic-union-bank-center-12-6-2026--sports-ncaa-basketball/production/7403505?wsUser=717",
-    "low": 13.0,
-    "since": "2026-11-18T23:11:12Z"
-   },
+   "tickets": null,
    "venue": "Atlantic Union Bank Center",
    "venue_city": "Harrisonburg",
    "venue_state": "VA",
@@ -6572,51 +6560,6 @@
    "detail": ""
   },
   {
-   "game_id": "401920862",
-   "date": "2026-12-12T21:00Z",
-   "name": "Kentucky Christian Knights at Marshall Thundering Herd",
-   "short_name": "KCU @ MRSH",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": false,
-   "time_tba": false,
-   "broadcasts": [
-    {
-     "name": "ESPN+",
-     "kind": "Streaming",
-     "market": "National"
-    }
-   ],
-   "tickets": {
-    "url": "https://www.vividseats.com/marshall-thundering-herd-mens-basketball-tickets-cam-henderson-center-12-12-2026--sports-ncaa-basketball/production/7420274?wsUser=717",
-    "low": 16.0,
-    "since": "2026-11-18T23:11:12Z"
-   },
-   "venue": "Cam Henderson Center",
-   "venue_city": "Huntington",
-   "venue_state": "WV",
-   "home": {
-    "espn_id": "276",
-    "key": "marshall",
-    "name": "Marshall Thundering Herd",
-    "abbr": "MRSH",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "3077",
-    "key": null,
-    "name": "Kentucky Christian Knights",
-    "abbr": "KCU",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401929437",
    "date": "2026-12-12T21:30Z",
    "name": "Mississippi U for Women Owls at Troy Trojans",
@@ -6688,6 +6631,51 @@
     "key": null,
     "name": "UNC Wilmington Seahawks",
     "abbr": "UNCW",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401920862",
+   "date": "2026-12-13T00:00Z",
+   "name": "Kentucky Christian Knights at Marshall Thundering Herd",
+   "short_name": "KCU @ MRSH",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": false,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
+   "tickets": {
+    "url": "https://www.vividseats.com/marshall-thundering-herd-mens-basketball-tickets-cam-henderson-center-12-12-2026--sports-ncaa-basketball/production/7420274?wsUser=717",
+    "low": 16.0,
+    "since": "2026-11-18T23:11:12Z"
+   },
+   "venue": "Cam Henderson Center",
+   "venue_city": "Huntington",
+   "venue_state": "WV",
+   "home": {
+    "espn_id": "276",
+    "key": "marshall",
+    "name": "Marshall Thundering Herd",
+    "abbr": "MRSH",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "3077",
+    "key": null,
+    "name": "Kentucky Christian Knights",
+    "abbr": "KCU",
     "score": null,
     "winner": null
    },
@@ -8044,7 +8032,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/oklahoma-sooners-mens-basketball-tickets-lloyd-noble-center-12-28-2026--sports-ncaa-basketball/production/7350107?wsUser=717",
-    "low": 9.0,
+    "low": 8.0,
     "since": "2026-11-18T23:11:12Z"
    },
    "venue": "Lloyd Noble Center",
@@ -12844,6 +12832,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-06T23:49:17+00:00"
+ ]
 }
