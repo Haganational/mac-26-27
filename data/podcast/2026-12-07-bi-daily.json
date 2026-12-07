@@ -1,0 +1,223 @@
+{
+ "id": "2026-12-07-bi-daily",
+ "date": "2026-12-07",
+ "title": "JuiceBox Bi-Daily: Changing of the Guard",
+ "blurb": "Schumer's exit, Eisenkot's bid to replace Netanyahu, DHS buys Delaney Hall, Toledo's wrong winner, Nevada's first Gen Z legislator, and Matthew on moving past the institutional Dems.",
+ "explicit": false,
+ "kind": "bonus: the JuiceBox Bi-Daily, Mon/Wed/Fri morning news show. Crew lines voiced with ElevenLabs (eleven_v3); Matthew's segment is his own recording, never synthesized (raw recording kept out of the repo). Not made by the daily render.",
+ "disclosure": "Brett, Merv and Leslie are fictional AI personas. Matthew Hagan is real, and his segment is his own recording.",
+ "cover": "static/podcast/bi-daily/2026-12-07-square.jpg",
+ "plate": "static/podcast/bi-daily/2026-12-07-plate.jpg",
+ "clip": [
+  288.0,
+  327.0
+ ],
+ "notes": {
+  "voices": {
+   "brett": "TX3LPaxmHKxFdv7VOQHJ",
+   "merv": "bew5PORIqWCGEshwlj2t (Bi-Daily news voice)",
+   "leslie": "EXAVITQu4vr4xnSDxMaL",
+   "matthew": "the real Matthew, recorded Dec 6 2026"
+  },
+  "transcript": "Matthew's lines are a machine transcript of his recording (ElevenLabs scribe_v1).",
+  "music": "original sine pad (A minor, F, C, G), made with ffmpeg",
+  "news": {
+   "item": "Stories: Chuck Schumer won't seek re-election in 2028 (BBC); Gadi Eisenkot moves to form a government to replace Netanyahu (BBC); DHS agrees to buy Delaney Hall from GEO Group (Mother Jones, first reported by Project Salt Box); California Assembly member Maggy Krell's amendment on AI and lawmaking (NPR); Jensen Huang's House Intelligence hearing (NPR, BBC); Browns repair reimbursement and the Rocket Arena scoreboard (Signal Cleveland); Lucas County certified the wrong winner in Ohio House District 44 (Ohio Capital Journal); Natalia Jordan, Nevada's first Gen Z legislator (Nevada Independent); Miami MoCAAD's plan for the former Overtown detention center (Miami New Times); Ohio 91, Central Michigan 77 (Hardwood Bricks data); Metro West's illegal-dumping cleanup (Signal Cleveland). The crew's lines are opinion.",
+   "sources": [
+    "https://www.bbc.co.uk/news/articles/c804w3w6el56o",
+    "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno",
+    "https://www.motherjones.com/politics/2026/12/dhs-agrees-to-buy-controversial-geo-group-immigrant-detention-center-delaney-hall/",
+    "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban",
+    "https://www.npr.org/2026/12/07/nx-s1-6065244/nvidia-ceo-faces-hearing-with-house-intelligence-committee",
+    "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno",
+    "https://signalcleveland.org/browns-stadium-rocket-arena-repairs-public-financing-cleveland-cuyahoga/",
+    "https://ohiocapitaljournal.com/2026/12/07/scandal-statehouse-leaders-defending-ohio-elections-after-lucas-county-certifies-wrong-candidate/",
+    "https://thenevadaindependent.com/article/on-the-agenda-for-nevadas-first-gen-z-legislator-affordability/",
+    "https://www.miaminewtimes.com/podcasts/could-a-former-miami-detention-center-become-an-art-museum-40601639/",
+    "https://signalcleveland.org/illegal-dumping-stockyards-storer-avenue-redevelopment/"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "part": "hook",
+   "who": "brett",
+   "text": "Good morning, and welcome to the JuiceBox Bi-Daily. I'm Brett Busberger, with Merv and Leslie. Quick housekeeping. Edwin is still suspended, and somehow he got his own trailer. So the boss and I are sharing one this week. It's tight in there. The theme this Monday. The changing of the guard."
+  },
+  {
+   "part": "talk",
+   "who": "leslie",
+   "text": "[laughs] Starting with your trailer."
+  },
+  {
+   "part": "talk",
+   "who": "brett",
+   "text": "Starting in the Senate. Chuck Schumer says he won't run again in 2028. Two more years as majority leader, then he's done. He says he'll stay until the president is out of office."
+  },
+  {
+   "part": "talk",
+   "who": "merv",
+   "text": "And his line on the way out. We've opened the door, and we're pushing MAGA out for good."
+  },
+  {
+   "part": "talk",
+   "who": "leslie",
+   "text": "That's his New York seat open, and the top Democratic job open. Honey, the line forms on the left."
+  },
+  {
+   "part": "talk",
+   "who": "brett",
+   "text": "Overseas, a guard may change in Israel. Gadi Eisenkot, the former army chief, says he's ready to form a government to replace Benjamin Netanyahu. He needs a vote in parliament by next Sunday."
+  },
+  {
+   "part": "talk",
+   "who": "merv",
+   "text": "[dry] A minority government, for now. He says his hand is extended to every faction. We'll see who shakes it."
+  },
+  {
+   "part": "talk",
+   "who": "brett",
+   "text": "Leslie. Who Paid For It."
+  },
+  {
+   "part": "talk",
+   "who": "leslie",
+   "text": "[bright] Homeland Security has agreed to buy Delaney Hall, the big immigrant detention center in New Jersey, from GEO Group. GEO already holds a fifteen-year, billion-dollar contract to run it."
+  },
+  {
+   "part": "talk",
+   "who": "merv",
+   "text": "And last Tuesday seven people detained there filed a class action. Dangerous, unsanitary conditions, they say, and no real medical care."
+  },
+  {
+   "part": "talk",
+   "who": "leslie",
+   "text": "So the government is buying the building it was already renting from a private prison company. Who paid for it? You did. Twice."
+  },
+  {
+   "part": "talk",
+   "who": "brett",
+   "text": "Merv, the A I desk."
+  },
+  {
+   "part": "talk",
+   "who": "merv",
+   "text": "A California Assembly member, Maggy Krell, is introducing a constitutional amendment today. It would bar artificial intelligence from replacing human decisions in writing the state's laws. Krell's line. A I is not the fourth branch of government."
+  },
+  {
+   "part": "talk",
+   "who": "leslie",
+   "text": "Lawmakers in other states have already disclosed using chatbots to help draft bills. So yes. Somebody had to say it out loud."
+  },
+  {
+   "part": "talk",
+   "who": "brett",
+   "text": "And the old guard of tech is still in the hot seat. Jensen Huang goes back before the House Intelligence Committee this week, after saying I do not recall one hundred thirty-eight times in the last one."
+  },
+  {
+   "part": "talk",
+   "who": "merv",
+   "text": "[dry] He'll be fresh. He won't remember the first one."
+  },
+  {
+   "part": "talk",
+   "who": "brett",
+   "text": "Let's come home. Merv."
+  },
+  {
+   "part": "talk",
+   "who": "merv",
+   "text": "Cleveland City Council takes another look today at paying the Browns one point one million dollars for repairs to the stadium the team is leaving. And the landlord for the arena approved a thirty-seven million dollar scoreboard and sound overhaul. The new board weighs three times the old one."
+  },
+  {
+   "part": "talk",
+   "who": "leslie",
+   "text": "The old one was called the Humongotron. Honey, what's bigger than humongo?"
+  },
+  {
+   "part": "talk",
+   "who": "brett",
+   "text": "And the follow-up in Toledo. The county board now admits it certified the wrong winner in a state House race. Twenty-five hundred early ballots never got counted. The Democrat, David Fournier, now leads by about three hundred."
+  },
+  {
+   "part": "talk",
+   "who": "merv",
+   "text": "The board director says everybody doing the counting was new to the job. A changing of the guard nobody asked for."
+  },
+  {
+   "part": "talk",
+   "who": "brett",
+   "text": "Spin around the towns. In Las Vegas, Natalia Jordan, twenty-six, was just appointed to the Assembly. Nevada's first Gen Z legislator. The first priority is affordability."
+  },
+  {
+   "part": "talk",
+   "who": "leslie",
+   "text": "Wrote a first bill at seventeen. Met the lawmaker at a Starbucks. Now there's a seat at the table."
+  },
+  {
+   "part": "talk",
+   "who": "brett",
+   "text": "In Miami, the Museum of Contemporary Art of the African Diaspora wants a permanent home in a former women's detention center in Overtown, right across from Booker T. Washington High."
+  },
+  {
+   "part": "talk",
+   "who": "merv",
+   "text": "From a jail to a museum. That's the kind of guard change I like."
+  },
+  {
+   "part": "talk",
+   "who": "brett",
+   "text": "And in Athens, the Bobcats went to Central Michigan Saturday and won, ninety-one to seventy-seven."
+  },
+  {
+   "part": "talk",
+   "who": "leslie",
+   "text": "Go Cats."
+  },
+  {
+   "part": "talk",
+   "who": "brett",
+   "text": "One good thing. On Cleveland's west side, Jeff Goforth and Mike Ferguson of Metro West cleared more than five hundred twenty-three thousand pounds of illegal dumping in a year. Couches, tires, mattresses. Again and again."
+  },
+  {
+   "part": "talk",
+   "who": "merv",
+   "text": "That's the guard I'd keep. Forever."
+  },
+  {
+   "part": "talk",
+   "who": "brett",
+   "text": "Okay. The boss came in late last night, and he looked at my hair funny."
+  },
+  {
+   "part": "talk",
+   "who": "leslie",
+   "text": "[laughs] It's a small trailer."
+  },
+  {
+   "part": "talk",
+   "who": "brett",
+   "text": "Matthew, you've heard all of it. What stuck?"
+  },
+  {
+   "part": "talk",
+   "who": "matthew",
+   "text": "What stuck with me, Brett, um, other than your hair when I brushed against you a little bit too close in the Juicebox trailer that we share this week, which I wasn't very happy about. Um, yeah, I don't know why we... I mean, we're two of the longest tenured people here, and Edwin gets his own trailer. He's suspended. We're in the same... Okay, well, you asked me what stuck with me. Um, yeah, uh, Schumer. Hey, he's not gonna run again. The move to get him out as leader of the Democratic side as they take over the majority here in January, it stalled. It looked like it really never got off the ground. I'm ready to move on. I wanna move on from the institutional Dems who have been milquetoast and ineffective in so many ways, and we have not moved when we've needed to move. When we've had levers of power, we've not pulled those levers. Um, so it's time for a new day with some more aggression. With that said, dude's run a long career. Hopefully, he can be good keeping our caucus together and building upon the majority and getting the executive branch in 2028, as well as cleaning some house over the next couple of years. Um, so yeah, rinse out that hair, Brett, and, uh, I'll see you all soon. I've got some writing to do. Big things happening at hardwoodbricks.com. Big things. Take care, everyone. Keep it real. Keep it mid."
+  },
+  {
+   "part": "talk",
+   "who": "brett",
+   "text": "[laughs] I'll rinse it. That's the Bi-Daily. Leslie, Merv, thank you. Edwin, enjoy the trailer."
+  },
+  {
+   "part": "talk",
+   "who": "leslie",
+   "text": "[laughs] Scan your files, Edwin."
+  },
+  {
+   "part": "talk",
+   "who": "brett",
+   "text": "Growth. See you Wednesday."
+  }
+ ]
+}
