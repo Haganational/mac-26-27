@@ -70,7 +70,7 @@ Frank Moriarty edits The Worcester Clarion and believes every Crusaders win dese
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -97,3 +97,4 @@ Frank Moriarty edits The Worcester Clarion and believes every Crusaders win dese
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/patriot/games/401919852.html <!-- post:401919852:preview -->
 - 2026-12-05: L 68-70 at Stonehill Skyhawks. Barometer 25 (despondent). <!-- g:401919852 -->
 - 2026-12-05: Social recap posted (L 68-70 vs Stonehill Skyhawks): https://hardwoodbricks.com/patriot/games/401919852.html <!-- post:401919852:recap -->
+- 2026-12-07: Social preview posted: https://hardwoodbricks.com/patriot/games/401921289.html <!-- post:401921289:preview -->

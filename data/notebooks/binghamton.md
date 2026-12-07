@@ -69,7 +69,7 @@ Dana Kessler dispatched school buses in the Southern Tier for most of her career
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -98,3 +98,4 @@ Dana Kessler dispatched school buses in the Southern Tier for most of her career
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/americaeast/games/401911282.html <!-- post:401911282:preview -->
 - 2026-12-05: W 81-76 vs Alfred State Pioneers. Barometer 61 (steady). <!-- g:401911282 -->
 - 2026-12-06: Social recap posted (W 81-76 vs Alfred State Pioneers): https://hardwoodbricks.com/americaeast/games/401911282.html <!-- post:401911282:recap -->
+- 2026-12-07: Social preview posted: https://hardwoodbricks.com/americaeast/games/401911283.html <!-- post:401911283:preview -->

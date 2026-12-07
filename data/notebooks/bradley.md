@@ -70,7 +70,7 @@ Clyde Hargrove ran a riverboat gift shop on the Peoria waterfront for twenty yea
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -96,3 +96,4 @@ Clyde Hargrove ran a riverboat gift shop on the Peoria waterfront for twenty yea
 - 2026-12-03: Social preview posted: https://hardwoodbricks.com/mvc/games/401925832.html <!-- post:401925832:preview -->
 - 2026-12-05: L 49-76 at North Texas Mean Green. Barometer 41 (testy). <!-- g:401925832 -->
 - 2026-12-05: Social recap posted (L 49-76 vs North Texas Mean Green): https://hardwoodbricks.com/mvc/games/401925832.html <!-- post:401925832:recap -->
+- 2026-12-07: Social preview posted: https://hardwoodbricks.com/horizon/games/401927359.html <!-- post:401927359:preview -->
