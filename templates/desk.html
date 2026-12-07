@@ -189,6 +189,9 @@
   const teamName = Object.fromEntries(D.teams.map(t => [t.key, t.short]));
   let about = { conf: false, video: null, ref: null };  // a conference note, or one about a video or any page of the site ({url, title})
   let editing = null; // {branch, path, sha, pr} when editing a draft or a published dispatch
+  // Lines the form has no field for (box:, front:, filing:, another conference's team keys) ride along unchanged when a
+  // draft is opened and saved again: Matthew's All-Conference Watch and Elevators drafts carry their box this way.
+  let carry = [], carryTeams = [];
   let photos = [];     // [{name, caption, blob?, url}] in the order they show; blob = not uploaded yet
   let clip = null;     // {name, caption, blob?, url?}: one video clip (Dec 5 2026); blob = not uploaded yet
   let clipShape = '';  // kept as written by the clip workflow when a published dispatch is edited
@@ -242,7 +245,7 @@
   function toFile(f) {
     const L = ['---', 'kind: ' + f.kind];
     if (f.game) L.push('game: ' + f.game);
-    if (f.teams.length) L.push('team: ' + f.teams.join(', '));
+    { const tm = [...f.teams, ...carryTeams.filter(k => !f.teams.includes(k))]; if (tm.length) L.push('team: ' + tm.join(', ')); }
     if (f.player) L.push('player: ' + f.player + (f.playerName ? '   # ' + f.playerName : ''));
     if (f.title) L.push('title: ' + f.title.replace(/\n/g, ' '));
     if (f.stitle) L.push('search_title: ' + f.stitle.replace(/[\n#]/g, ' '));
@@ -254,6 +257,7 @@
     if (about.video) L.push('video: ' + about.video.id + (about.video.title ? ' | ' + about.video.title.replace(/[\n#]/g, ' ') : ''));
     if (about.ref) L.push('ref: ' + about.ref.url.replace(/#/g, '%23') + (about.ref.title ? ' | ' + about.ref.title.replace(/[\n#|]/g, ' ') : ''));
     if (f.article) L.push('format: article');
+    carry.forEach(l => L.push(l));
     // Above the fold: 12 or 24 hours from this save; "keep:<time>" re-saves an existing pin unchanged.
     if (f.pin) L.push('pin_until: ' + (f.pin.startsWith('keep:') ? f.pin.slice(5) : new Date(Date.now() + (+f.pin) * 3600e3).toISOString().slice(0, 16) + 'Z'));
     photos.forEach(ph => L.push('photo: ' + ph.name + (ph.caption ? ' | ' + ph.caption.replace(/[\n#]/g, ' ') : '')));
@@ -283,6 +287,8 @@
     const g = gameById.get(meta.game || ''); $('#game').value = g ? g.label : '';
     const teams = (meta.team || '').split(',').map(s => s.trim());
     $$('input[name=team]').forEach(i => i.checked = teams.includes(i.value));
+    { const boxes = new Set($$('input[name=team]').map(i => i.value)); carryTeams = teams.filter(k => k && !boxes.has(k));
+      carry = ['box', 'front', 'filing'].filter(k => meta[k]).map(k => k + ': ' + meta[k]); }
     const p = playerById.get(meta.player || ''); $('#player').value = p ? p.label : '';
     photos = (meta.photos || []).map(v => { const [name, ...cap] = v.split('|'); return { name: name.trim(), caption: cap.join('|').trim(), url: 'photos/' + name.trim() }; }).filter(ph => ph.name);
     drawPhotos();
@@ -313,7 +319,7 @@
     try { store.set('btb-desk-draft', JSON.stringify({ text: toFile(f) })); } catch (e) {}
   }
   function reset() {
-    clip = null; clipShape = ''; drawClip();
+    clip = null; clipShape = ''; drawClip(); carry = []; carryTeams = [];
     editing = null; $('#formtitle').textContent = CONTRIB ? 'New dispatch from ' + CONTRIB : 'New dispatch'; $('#save').textContent = 'Save draft';
     $('#author').value = CONTRIB || ''; $('#bylineon').checked = true; $('#article').checked = false; $('#pin').value = ''; setAbout(false, null);
     $$('input[name=kind]').forEach(i => i.checked = i.value === 'arena'); $('#game').value = ''; $$('input[name=team]').forEach(i => i.checked = false);
@@ -539,7 +545,7 @@
   async function loadDrafts() {
     const box = $('#drafts');
     try {
-      const prs = (await gh('/pulls?state=open&per_page=50')).filter(p => p.head.ref.startsWith('dispatch/'));
+      const prs = (await gh('/pulls?state=open&per_page=50')).filter(p => p.head.ref.startsWith('dispatch/') || (p.head.ref.startsWith('claude/') && /^Dispatch: /.test(p.title)));
       if (!prs.length) { box.innerHTML = '<p class="dim">No drafts. Everything you have saved is published.</p>'; return; }
       box.innerHTML = prs.map(p => `<div class="row" data-pr="${p.number}" data-branch="${esc(p.head.ref)}"><span class="t">${esc(p.title.replace(/^(Edit )?[Dd]ispatch: /, ''))}<small>saved ${esc(new Date(p.updated_at).toLocaleString())} · <a href="${p.html_url}" target="_blank" rel="noopener">#${p.number}</a></small></span>
         <button class="btn" data-act="open" type="button">Open</button><button class="btn go" data-act="publish" type="button">Publish</button><button class="btn" data-act="discard" type="button">Discard</button></div>`).join('');

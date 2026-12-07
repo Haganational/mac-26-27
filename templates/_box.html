@@ -1,0 +1,93 @@
+{# All-Conference Watch (Mondays) and Elevators (Fridays): the data box drawn above Matthew's column (mac/boxes.py). #}
+{% macro style() %}
+<style>
+  .hbbox { margin: 14px 0 20px; border: 1px solid #c9b79c; background: #fbf7ef; color: #1a1410; font-family: "Sofia Sans", system-ui, sans-serif; }
+  .hbbox h2 { font-family: "Zilla Slab", Georgia, serif; font-weight: 700; font-size: 22px; line-height: 1.1; margin: 0; }
+  .hbbox .hd { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; padding: 10px 14px 8px; border-bottom: 3px double #8c2311; }
+  .hbbox .hd small { font-size: 13px; color: #6b5a48; }
+  .hbbox .foot { font-size: 12.5px; color: #6b5a48; padding: 8px 14px 10px; border-top: 1px solid #e2d6c2; line-height: 1.45; }
+  .hbbox a { color: inherit; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: #c9b79c; }
+  /* Elevators: a walnut panel of brass floor dials */
+  .elev .panel { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; padding: 12px; background: #33200f; }
+  .elev .car { background: #fbf7ef; border-top: 5px solid var(--tc, #8c2311); padding: 8px 6px 10px; text-align: center; min-width: 0; }
+  .elev svg { width: 100%; max-width: 150px; height: auto; display: block; margin: 0 auto; }
+  .elev .fl { font-family: "Zilla Slab", Georgia, serif; font-weight: 700; font-size: 30px; line-height: 1; font-variant-numeric: tabular-nums; }
+  .elev .was { font-size: 12.5px; color: #6b5a48; white-space: nowrap; }
+  .elev .tm { font-weight: 800; font-size: 15.5px; margin-top: 6px; line-height: 1.15; }
+  .elev .cf { font-size: 12.5px; color: #6b5a48; }
+  .elev .lane { display: inline-block; margin-top: 6px; font-size: 12px; font-weight: 700; padding: 2px 7px; border: 1px solid #8c2311; color: #8c2311; }
+  .elev .mv { font-size: 13px; line-height: 1.35; margin-top: 6px; }
+  /* All-Conference Watch: league cards */
+  .acw .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0; }
+  .acw .card { padding: 10px 14px 12px; border-bottom: 1px solid #e2d6c2; min-width: 0; }
+  .acw .card:nth-child(odd) { border-right: 1px solid #e2d6c2; }
+  .acw h3 { font-family: "Zilla Slab", Georgia, serif; font-size: 18px; margin: 0 0 6px; }
+  .acw table { width: 100%; border-collapse: collapse; font-size: 14px; margin-bottom: 6px; }
+  .acw td { padding: 2px 0; border-bottom: 1px dotted #d8cab3; } .acw td.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; padding-left: 8px; }
+  .acw dl { margin: 0; font-size: 13.5px; line-height: 1.4; display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 3px 10px; }
+  .acw dt { font-weight: 800; color: #8c2311; } .acw dd { margin: 0; }
+  .acw .wt { font-weight: 800; }
+  @media (max-width: 640px) { .elev .panel { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 600px) { .acw .grid { grid-template-columns: minmax(0, 1fr); } .acw .card:nth-child(odd) { border-right: 0; } }
+  @media (prefers-color-scheme: dark) {
+    .hbbox { background: #1f1812; color: #f1e8da; border-color: #5a4632; } .hbbox .hd small, .hbbox .foot, .elev .was, .elev .cf { color: #bfae97; }
+    .elev .car { background: #2a2119; } .elev .lane, .acw dt { color: #e58a6f; border-color: #e58a6f; } .acw td { border-color: #4a3a2a; } .acw .card { border-color: #4a3a2a; }
+    .elev .dialface { fill: #3a2e22; } .elev .dialtick { stroke: #bfae97; } .elev .diallbl { fill: #bfae97; }
+  }
+</style>
+{% endmacro %}
+
+{% macro dial(t) %}{% set g = t.dial %}
+<svg viewBox="0 0 150 84" role="img" aria-label="Floor {{ t.floor }}{% if t.floor_last_week %}, last week {{ t.floor_last_week }}{% endif %}">
+  <path class="dialface" d="{{ g.face }}" fill="#efe4cf" stroke="#b08a4a" stroke-width="2"/>
+  {%- for k in g.ticks %}
+  <line class="dialtick" x1="{{ k.x1 }}" y1="{{ k.y1 }}" x2="{{ k.x2 }}" y2="{{ k.y2 }}" stroke="#6b5a48" stroke-width="1.5"/>
+  <text class="diallbl" x="{{ k.lx }}" y="{{ k.ly }}" font-size="9" text-anchor="middle" fill="#6b5a48" font-family="Sofia Sans, sans-serif">{{ k.label }}</text>
+  {%- endfor %}
+  {%- if g.then %}<line x1="{{ g.cx }}" y1="{{ g.cy }}" x2="{{ g.then.x }}" y2="{{ g.then.y }}" stroke="#b08a4a" stroke-width="2" stroke-dasharray="3 3"/>{% endif %}
+  {%- if g.now %}<line x1="{{ g.cx }}" y1="{{ g.cy }}" x2="{{ g.now.x }}" y2="{{ g.now.y }}" stroke="{{ t.color or '#8c2311' }}" stroke-width="3.5" stroke-linecap="round"/>{% endif %}
+  <circle cx="{{ g.cx }}" cy="{{ g.cy }}" r="6" fill="#b08a4a" stroke="#33200f" stroke-width="1.5"/>
+</svg>
+{%- endmacro %}
+
+{% macro box(b, root="../") %}
+{% if b %}{{ style() }}
+{% if b.kind == "elevators" %}
+<section class="hbbox elev" aria-label="Elevators">
+  <div class="hd"><h2>Elevators</h2><small>Going up, through {{ b.through }}. The floor is our D-I rank; the dashed needle is last week.</small></div>
+  <div class="panel">
+  {% for t in b.teams %}
+    <div class="car" style="--tc: {{ t.color or '#8c2311' }}">
+      {{ dial(t) }}
+      <div class="fl">{{ t.floor or '–' }}</div>
+      <div class="was">{% if t.floor_last_week %}last week {{ t.floor_last_week }}{% else %}&nbsp;{% endif %}</div>
+      <div class="tm"><a href="{{ root }}{{ t.href }}">{{ t.team }}</a></div>
+      <div class="cf">{{ t.conf }} · {{ t.record }}</div>
+      <span class="lane">{{ t.lane_label }}</span>
+      <div class="mv">{{ t.move[:1]|upper }}{{ t.move[1:] }}</div>
+    </div>
+  {% endfor %}
+  </div>
+  <div class="foot">Ways up: a win streak of 4 or more, beating our model's projected margins, a better projected league finish, or a jump in The National Poll. A team in one edition sits out the next.</div>
+</section>
+{% else %}
+<section class="hbbox acw" aria-label="All-Conference Watch">
+  <div class="hd"><h2>All-Conference Watch</h2><small>Through {{ b.through }}. Six leagues a week, all 27 in turn.</small></div>
+  <div class="grid">
+  {% for c in b.leagues %}
+    <div class="card">
+      <h3><a href="{{ root }}{{ c.href }}">{{ c.name }}</a></h3>
+      <table>{% for t in c.top3 %}<tr><td><a href="{{ root }}{{ t.href }}">{{ t.team }}</a></td><td class="n">{{ t.conf_record }} league</td><td class="n">{{ t.record }}</td></tr>{% endfor %}</table>
+      <dl>
+        {% if c.result %}<dt>Result</dt><dd>{{ c.result.text }}{% if c.result.winner_was_underdog_by %}, an upset by our numbers{% endif %} ({{ c.result.date_et }})</dd>{% endif %}
+        {% if c.hot or c.cold %}<dt>Streaks</dt><dd>{% if c.hot %}{{ c.hot.team }} {{ c.hot.streak }}{% endif %}{% if c.hot and c.cold %} · {% endif %}{% if c.cold %}{{ c.cold.team }} {{ c.cold.streak }}{% endif %}</dd>{% endif %}
+        {% if c.watch %}<dt>Watch</dt><dd class="wt"><a href="{{ root }}{{ c.watch.href }}">{{ c.watch.team }}</a> ({{ c.watch.record }})</dd>{% endif %}
+        {% if c.circle %}<dt>Circle it</dt><dd>{{ c.circle.text }}, {{ c.circle.when_et }}{% if c.circle.tv %}, {{ c.circle.tv }}{% endif %}</dd>{% endif %}
+      </dl>
+    </div>
+  {% endfor %}
+  </div>
+  <div class="foot">League records first, then overall. Upsets and projections are from our ratings. A Watch team or hot streak named here sits out the next edition.</div>
+</section>
+{% endif %}{% endif %}
+{% endmacro %}
