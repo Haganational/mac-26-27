@@ -176,7 +176,7 @@
       <input id="fq" type="search" placeholder="Player, coach, team, nickname, town" aria-label="Find a player, coach, team, nickname, conference or town" autocomplete="off" spellcheck="false">
       <div class="hits" id="fhits" hidden aria-live="polite"></div>
       <div id="fchips" hidden></div>
-      <p>{{ n_schools }} schools · {{ n_conf }} conferences · <a href="#h-confs">all listed below</a></p>
+      <p>{{ n_schools }} schools · {{ n_conf }} conferences · {% if find_players %}{{ find_players }}{% else %}<a href="#h-confs">all listed below</a>{% endif %}</p>
     </div>
   </section>
 
