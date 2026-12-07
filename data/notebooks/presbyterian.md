@@ -92,3 +92,4 @@ Calvin Rhodes edits The Clinton Beacon and believes, with his whole chest, that 
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401920967.html <!-- post:401920967:preview -->
 - 2026-12-05: L 60-69 at Morehead State Eagles. Barometer 41 (testy). <!-- g:401920967 -->
 - 2026-12-05: Social recap posted (L 60-69 vs Morehead State Eagles): https://hardwoodbricks.com/bigsouth/games/401920967.html <!-- post:401920967:recap -->
+- 2026-12-07: Social preview posted: https://hardwoodbricks.com/socon/games/401926108.html <!-- post:401926108:preview -->

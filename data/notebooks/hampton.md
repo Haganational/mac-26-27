@@ -91,3 +91,4 @@ Capt. Kendra Shaw earned her title on the water, working as a merchant deck offi
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/caa/games/401929290.html <!-- post:401929290:preview -->
 - 2026-12-06: L 60-64 vs (neutral) Howard Bison. Barometer 15 (despondent). <!-- g:401929290 -->
 - 2026-12-06: Social recap posted (L 60-64 vs Howard Bison): https://hardwoodbricks.com/caa/games/401929290.html <!-- post:401929290:recap -->
+- 2026-12-07: Social preview posted: https://hardwoodbricks.com/caa/games/401909733.html <!-- post:401909733:preview -->

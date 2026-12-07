@@ -95,3 +95,4 @@ Rhett Caldwell spent eighteen years as a conductor on a vintage excursion railro
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/socon/games/401920979.html <!-- post:401920979:preview -->
 - 2026-12-05: W 98-39 vs Brescia Bearcats. Barometer 62 (steady). <!-- g:401920979 -->
 - 2026-12-05: Social recap posted (W 98-39 vs Brescia Bearcats): https://hardwoodbricks.com/socon/games/401920979.html <!-- post:401920979:recap -->
+- 2026-12-07: Social preview posted: https://hardwoodbricks.com/socon/games/401920980.html <!-- post:401920980:preview -->
