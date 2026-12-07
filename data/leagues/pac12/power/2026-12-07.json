@@ -1,0 +1,783 @@
+{
+ "week": "2026-12-07",
+ "frozen_at": "2026-12-07T06:35-05:00",
+ "method": {
+  "half_life_days": 21.0,
+  "road_bonus_pts": 1.38,
+  "neutral_share": 0.5
+ },
+ "teams": [
+  {
+   "key": "utah-state",
+   "short": "Utah State",
+   "rank": 1,
+   "score": 22.3,
+   "form": 20.4,
+   "road": 1.9,
+   "road_wins": [
+    {
+     "opp": "SMU Mustangs",
+     "site": "neutral",
+     "score": "93-59",
+     "date": "Nov 25",
+     "bonus": 0.89
+    },
+    {
+     "opp": "USC Trojans",
+     "site": "neutral",
+     "score": "78-74",
+     "date": "Nov 26",
+     "bonus": 0.97
+    }
+   ],
+   "prev_rank": 1,
+   "record": "8-1",
+   "conf_record": "0-0",
+   "streak": "W1",
+   "last_week": [
+    {
+     "date": "Sat Dec 5",
+     "opp": "Montana Grizzlies",
+     "site": "home",
+     "conf": false,
+     "result": "W 97-47"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Wed Dec 9",
+     "opp": "BYU Cougars",
+     "site": "road",
+     "conf": false
+    },
+    {
+     "date": "Sat Dec 12",
+     "opp": "Winthrop Eagles",
+     "site": "home",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Mason Falslev",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 20.8,
+     "rpg": 6.2,
+     "apg": 4.4,
+     "gp": 9
+    },
+    {
+     "name": "Dallin Hall",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 13.0,
+     "rpg": 3.9,
+     "apg": 6.1,
+     "gp": 9
+    },
+    {
+     "name": "Karson Templin",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 13.0,
+     "rpg": 5.0,
+     "apg": 1.2,
+     "gp": 9
+    }
+   ]
+  },
+  {
+   "key": "gonzaga",
+   "short": "Gonzaga",
+   "rank": 2,
+   "score": 15.7,
+   "form": 13.9,
+   "road": 1.8,
+   "road_wins": [
+    {
+     "opp": "Purdue Boilermakers",
+     "site": "neutral",
+     "score": "78-72",
+     "date": "Nov 2",
+     "bonus": 0.41
+    },
+    {
+     "opp": "Kansas State Wildcats",
+     "site": "neutral",
+     "score": "101-61",
+     "date": "Nov 25",
+     "bonus": 0.44
+    },
+    {
+     "opp": "Baylor Bears",
+     "site": "neutral",
+     "score": "72-64",
+     "date": "Nov 26",
+     "bonus": 0.98
+    }
+   ],
+   "prev_rank": 2,
+   "record": "6-3",
+   "conf_record": "0-0",
+   "streak": "L1",
+   "last_week": [
+    {
+     "date": "Wed Dec 2",
+     "opp": "Eastern Oregon Mountaineers",
+     "site": "home",
+     "conf": false,
+     "result": "W 113-70"
+    },
+    {
+     "date": "Sat Dec 5",
+     "opp": "UCLA Bruins",
+     "site": "neutral",
+     "conf": false,
+     "result": "L 81-89"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Wed Dec 9",
+     "opp": "Incarnate Word Cardinals",
+     "site": "home",
+     "conf": false
+    },
+    {
+     "date": "Sat Dec 12",
+     "opp": "Creighton Bluejays",
+     "site": "road",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Davis Fogle",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 15.3,
+     "rpg": 6.1,
+     "apg": 3.8,
+     "gp": 9
+    },
+    {
+     "name": "Braden Huff",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 14.6,
+     "rpg": 5.6,
+     "apg": 2.2,
+     "gp": 9
+    },
+    {
+     "name": "Xaivian Lee",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 10.8,
+     "rpg": 4.0,
+     "apg": 6.3,
+     "gp": 9
+    }
+   ]
+  },
+  {
+   "key": "san-diego-state",
+   "short": "San Diego St",
+   "rank": 3,
+   "score": 13.8,
+   "form": 12.4,
+   "road": 1.4,
+   "road_wins": [
+    {
+     "opp": "Colorado Buffaloes",
+     "site": "neutral",
+     "score": "77-66",
+     "date": "Nov 7",
+     "bonus": 0.46
+    },
+    {
+     "opp": "New Mexico State Aggies",
+     "site": "neutral",
+     "score": "73-61",
+     "date": "Nov 15",
+     "bonus": 0.17
+    },
+    {
+     "opp": "Maryland Terrapins",
+     "site": "neutral",
+     "score": "75-71",
+     "date": "Nov 26",
+     "bonus": 0.75
+    }
+   ],
+   "prev_rank": 3,
+   "record": "7-2",
+   "conf_record": "0-0",
+   "streak": "W1",
+   "last_week": [
+    {
+     "date": "Sat Dec 5",
+     "opp": "UNLV Rebels",
+     "site": "home",
+     "conf": false,
+     "result": "W 87-62"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Fri Dec 11",
+     "opp": "Montana State Bobcats",
+     "site": "home",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Latrell Davis",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 18.1,
+     "rpg": 3.7,
+     "apg": 2.3,
+     "gp": 9
+    },
+    {
+     "name": "Tae Simmons",
+     "class": "Sophomore",
+     "pos": "F",
+     "ppg": 12.8,
+     "rpg": 5.6,
+     "apg": 0.9,
+     "gp": 9
+    },
+    {
+     "name": "Bear Cherry",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 12.2,
+     "rpg": 5.7,
+     "apg": 1.1,
+     "gp": 9
+    }
+   ]
+  },
+  {
+   "key": "texas-state",
+   "short": "Texas State",
+   "rank": 4,
+   "score": 11.7,
+   "form": 10.1,
+   "road": 1.6,
+   "road_wins": [
+    {
+     "opp": "UT Rio Grande Valley Vaqueros",
+     "site": "road",
+     "score": "72-65",
+     "date": "Nov 10",
+     "bonus": 0.46
+    },
+    {
+     "opp": "UTSA Roadrunners",
+     "site": "road",
+     "score": "87-67",
+     "date": "Nov 15",
+     "bonus": 0.2
+    },
+    {
+     "opp": "Alcorn State Braves",
+     "site": "neutral",
+     "score": "97-70",
+     "date": "Nov 25",
+     "bonus": 0.14
+    },
+    {
+     "opp": "Louisiana Tech Bulldogs",
+     "site": "road",
+     "score": "78-70",
+     "date": "Nov 27",
+     "bonus": 0.83
+    }
+   ],
+   "prev_rank": 4,
+   "record": "11-1",
+   "conf_record": "0-0",
+   "streak": "L1",
+   "last_week": [
+    {
+     "date": "Wed Dec 2",
+     "opp": "Louisiana Tech Bulldogs",
+     "site": "home",
+     "conf": false,
+     "result": "W 82-54"
+    },
+    {
+     "date": "Sat Dec 5",
+     "opp": "Houston Cougars",
+     "site": "road",
+     "conf": false,
+     "result": "L 51-73"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Tue Dec 8",
+     "opp": "UT Rio Grande Valley Vaqueros",
+     "site": "home",
+     "conf": false
+    },
+    {
+     "date": "Sun Dec 13",
+     "opp": "North Texas Mean Green",
+     "site": "neutral",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "DJ Hall",
+     "class": "Sophomore",
+     "pos": "F",
+     "ppg": 14.0,
+     "rpg": 5.6,
+     "apg": 2.2,
+     "gp": 12
+    },
+    {
+     "name": "Paul Djobet",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 11.2,
+     "rpg": 5.2,
+     "apg": 1.7,
+     "gp": 12
+    },
+    {
+     "name": "Dimp Pernell",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 9.8,
+     "rpg": 1.7,
+     "apg": 1.2,
+     "gp": 12
+    }
+   ]
+  },
+  {
+   "key": "boise-state",
+   "short": "Boise State",
+   "rank": 5,
+   "score": 8.8,
+   "form": 7.5,
+   "road": 1.3,
+   "road_wins": [
+    {
+     "opp": "Drake Bulldogs",
+     "site": "neutral",
+     "score": "88-71",
+     "date": "Nov 27",
+     "bonus": 0.42
+    },
+    {
+     "opp": "North Texas Mean Green",
+     "site": "neutral",
+     "score": "84-71",
+     "date": "Nov 28",
+     "bonus": 0.69
+    },
+    {
+     "opp": "North Dakota State Bison",
+     "site": "neutral",
+     "score": "97-73",
+     "date": "Nov 29",
+     "bonus": 0.18
+    }
+   ],
+   "prev_rank": 6,
+   "record": "7-3",
+   "conf_record": "0-0",
+   "streak": "L1",
+   "last_week": [
+    {
+     "date": "Sat Dec 5",
+     "opp": "Wichita State Shockers",
+     "site": "road",
+     "conf": false,
+     "result": "L 75-93"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Sat Dec 12",
+     "opp": "Texas A&M-Corpus Christi Islanders",
+     "site": "home",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Dovydas Butka",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 17.6,
+     "rpg": 8.9,
+     "apg": 2.1,
+     "gp": 10
+    },
+    {
+     "name": "Spencer Ahrens",
+     "class": "Sophomore",
+     "pos": "F",
+     "ppg": 16.6,
+     "rpg": 5.4,
+     "apg": 1.8,
+     "gp": 10
+    },
+    {
+     "name": "Damari Wheeler-Thomas",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 14.3,
+     "rpg": 2.5,
+     "apg": 4.7,
+     "gp": 10
+    }
+   ]
+  },
+  {
+   "key": "oregon-state",
+   "short": "Oregon St",
+   "rank": 6,
+   "score": 8.3,
+   "form": 6.5,
+   "road": 1.9,
+   "road_wins": [
+    {
+     "opp": "Oregon Ducks",
+     "site": "neutral",
+     "score": "82-71",
+     "date": "Nov 19",
+     "bonus": 0.71
+    },
+    {
+     "opp": "Tulsa Golden Hurricane",
+     "site": "neutral",
+     "score": "69-66",
+     "date": "Nov 23",
+     "bonus": 0.75
+    },
+    {
+     "opp": "San Francisco Dons",
+     "site": "neutral",
+     "score": "87-73",
+     "date": "Nov 24",
+     "bonus": 0.39
+    }
+   ],
+   "prev_rank": 5,
+   "record": "10-0",
+   "conf_record": "0-0",
+   "streak": "W10",
+   "last_week": [
+    {
+     "date": "Sat Dec 5",
+     "opp": "Southern Miss Golden Eagles",
+     "site": "home",
+     "conf": false,
+     "result": "W 99-85"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Fri Dec 11",
+     "opp": "Lamar Cardinals",
+     "site": "home",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Daniel Freitag",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 19.7,
+     "rpg": 3.3,
+     "apg": 2.4,
+     "gp": 9
+    },
+    {
+     "name": "Josiah Lake II",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 14.7,
+     "rpg": 3.7,
+     "apg": 5.0,
+     "gp": 10
+    },
+    {
+     "name": "Legend Smiley",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 13.5,
+     "rpg": 2.8,
+     "apg": 1.5,
+     "gp": 10
+    }
+   ]
+  },
+  {
+   "key": "colorado-state",
+   "short": "Colorado St",
+   "rank": 7,
+   "score": 4.6,
+   "form": 4.0,
+   "road": 0.6,
+   "road_wins": [
+    {
+     "opp": "Clemson Tigers",
+     "site": "neutral",
+     "score": "77-75",
+     "date": "Nov 26",
+     "bonus": 0.62
+    }
+   ],
+   "prev_rank": 7,
+   "record": "6-4",
+   "conf_record": "0-0",
+   "streak": "L1",
+   "last_week": [
+    {
+     "date": "Tue Dec 1",
+     "opp": "UT Arlington Mavericks",
+     "site": "home",
+     "conf": false,
+     "result": "W 95-74"
+    },
+    {
+     "date": "Sat Dec 5",
+     "opp": "Colorado Buffaloes",
+     "site": "road",
+     "conf": false,
+     "result": "L 60-75"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Tue Dec 8",
+     "opp": "Queens University Royals",
+     "site": "home",
+     "conf": false
+    },
+    {
+     "date": "Fri Dec 11",
+     "opp": "Wyoming Cowboys",
+     "site": "home",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Carey Booth",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 12.9,
+     "rpg": 7.0,
+     "apg": 0.8,
+     "gp": 10
+    },
+    {
+     "name": "Jase Butler",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 12.8,
+     "rpg": 4.9,
+     "apg": 5.4,
+     "gp": 10
+    },
+    {
+     "name": "Kyle Jorgensen",
+     "class": "Junior",
+     "pos": "F",
+     "ppg": 11.2,
+     "rpg": 4.0,
+     "apg": 1.7,
+     "gp": 10
+    }
+   ]
+  },
+  {
+   "key": "washington-state",
+   "short": "Washington St",
+   "rank": 8,
+   "score": 2.5,
+   "form": 2.2,
+   "road": 0.3,
+   "road_wins": [
+    {
+     "opp": "Hawai'i Rainbow Warriors",
+     "site": "neutral",
+     "score": "79-63",
+     "date": "Nov 18",
+     "bonus": 0.35
+    }
+   ],
+   "prev_rank": 8,
+   "record": "4-7",
+   "conf_record": "0-0",
+   "streak": "L3",
+   "last_week": [
+    {
+     "date": "Mon Nov 30",
+     "opp": "Murray State Racers",
+     "site": "road",
+     "conf": false,
+     "result": "L 72-76"
+    },
+    {
+     "date": "Thu Dec 3",
+     "opp": "Southern Illinois Salukis",
+     "site": "road",
+     "conf": false,
+     "result": "L 69-84"
+    },
+    {
+     "date": "Sun Dec 6",
+     "opp": "North Dakota State Bison",
+     "site": "home",
+     "conf": false,
+     "result": "L 86-95"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Wed Dec 9",
+     "opp": "Weber State Wildcats",
+     "site": "road",
+     "conf": false
+    },
+    {
+     "date": "Sat Dec 12",
+     "opp": "UNLV Rebels",
+     "site": "neutral",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Jaylen Harrell",
+     "class": "Freshman",
+     "pos": "G",
+     "ppg": 12.2,
+     "rpg": 3.2,
+     "apg": 1.9,
+     "gp": 11
+    },
+    {
+     "name": "Ronnie Harrison",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 11.6,
+     "rpg": 6.0,
+     "apg": 2.0,
+     "gp": 8
+    },
+    {
+     "name": "Lazerek Houston",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 11.2,
+     "rpg": 2.9,
+     "apg": 4.2,
+     "gp": 11
+    }
+   ]
+  },
+  {
+   "key": "fresno-state",
+   "short": "Fresno St",
+   "rank": 9,
+   "score": -0.1,
+   "form": -0.8,
+   "road": 0.8,
+   "road_wins": [
+    {
+     "opp": "South Alabama Jaguars",
+     "site": "neutral",
+     "score": "81-61",
+     "date": "Nov 27",
+     "bonus": 0.33
+    },
+    {
+     "opp": "South Dakota State Jackrabbits",
+     "site": "neutral",
+     "score": "81-79",
+     "date": "Nov 29",
+     "bonus": 0.45
+    }
+   ],
+   "prev_rank": 9,
+   "record": "7-3",
+   "conf_record": "0-0",
+   "streak": "W1",
+   "last_week": [
+    {
+     "date": "Wed Dec 2",
+     "opp": "Santa Clara Broncos",
+     "site": "road",
+     "conf": false,
+     "result": "L 76-101"
+    },
+    {
+     "date": "Sat Dec 5",
+     "opp": "Southern Jaguars",
+     "site": "home",
+     "conf": false,
+     "result": "W 87-69"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Wed Dec 9",
+     "opp": "Cal State Northridge Matadors",
+     "site": "home",
+     "conf": false
+    },
+    {
+     "date": "Sat Dec 12",
+     "opp": "San Francisco Dons",
+     "site": "home",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Ross Candelino",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 17.9,
+     "rpg": 4.0,
+     "apg": 1.5,
+     "gp": 8
+    },
+    {
+     "name": "Brian Amuneke",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 16.4,
+     "rpg": 3.4,
+     "apg": 1.1,
+     "gp": 8
+    },
+    {
+     "name": "Dragos Lungu",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 16.0,
+     "rpg": 5.8,
+     "apg": 3.4,
+     "gp": 8
+    }
+   ]
+  }
+ ]
+}
