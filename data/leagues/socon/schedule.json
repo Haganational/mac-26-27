@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T12:30:58+00:00",
+ "fetched_at": "2026-12-07T18:31:58+00:00",
  "season": 2027,
  "games": [
   {
@@ -4466,21 +4466,21 @@
     "key": "western-carolina",
     "name": "Western Carolina Catamounts",
     "abbr": "WCU",
-    "score": 84,
-    "winner": null
+    "score": 87,
+    "winner": true
    },
    "away": {
     "espn_id": "2896",
     "key": null,
     "name": "Southern Virginia Knights",
     "abbr": "SOVA",
-    "score": 43,
-    "winner": null
+    "score": 45,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "2:58 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401926204",
@@ -4500,7 +4500,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/vmi-keydets-mens-basketball-tickets-cameron-hall-12-7-2026--sports-ncaa-basketball/production/7767087?wsUser=717",
-    "low": 45.0,
+    "low": 25.0,
     "since": "2026-11-18T23:14:44Z"
    },
    "venue": "Cameron Hall",
@@ -4635,7 +4635,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/east-tennessee-state-buccaneers-mens-basketball-tickets-freedom-hall-civic-center-tn-12-8-2026--sports-ncaa-basketball/production/7745421?wsUser=717",
-    "low": 27.0,
+    "low": 59.0,
     "since": "2026-11-18T23:14:44Z"
    },
    "venue": "Freedom Hall (TN)",
@@ -4815,7 +4815,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/vmi-keydets-mens-basketball-tickets-cameron-hall-12-10-2026--sports-ncaa-basketball/production/7767089?wsUser=717",
-    "low": 45.0,
+    "low": 25.0,
     "since": "2026-11-18T23:14:44Z"
    },
    "venue": "Cameron Hall",
@@ -5212,7 +5212,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/east-tennessee-state-buccaneers-mens-basketball-tickets-freedom-hall-civic-center-tn-12-15-2026--sports-ncaa-basketball/production/7745423?wsUser=717",
-    "low": 27.0,
+    "low": 59.0,
     "since": "2026-11-18T23:14:44Z"
    },
    "venue": "Freedom Hall (TN)",
@@ -5560,7 +5560,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/east-tennessee-state-buccaneers-mens-basketball-tickets-freedom-hall-civic-center-tn-12-19-2026--sports-ncaa-basketball/production/7745425?wsUser=717",
-    "low": 27.0,
+    "low": 39.0,
     "since": "2026-11-18T23:14:44Z"
    },
    "venue": "Freedom Hall (TN)",
@@ -6145,7 +6145,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/vmi-keydets-mens-basketball-tickets-cameron-hall-12-30-2026--sports-ncaa-basketball/production/7767091?wsUser=717",
-    "low": 45.0,
+    "low": 26.0,
     "since": "2026-11-18T23:14:44Z"
    },
    "venue": "Cameron Hall",
@@ -6853,7 +6853,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/east-tennessee-state-buccaneers-mens-basketball-tickets-freedom-hall-civic-center-tn-1-9-2027--sports-ncaa-basketball/production/7745429?wsUser=717",
-    "low": 27.0,
+    "low": 45.0,
     "since": "2026-11-18T23:14:44Z"
    },
    "venue": "Freedom Hall (TN)",
@@ -6982,7 +6982,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/vmi-keydets-mens-basketball-tickets-cameron-hall-1-13-2027--sports-ncaa-basketball/production/7767097?wsUser=717",
-    "low": 31.0,
+    "low": 25.0,
     "since": "2026-11-18T23:14:44Z"
    },
    "venue": "Cameron Hall",
@@ -7197,7 +7197,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/vmi-keydets-mens-basketball-tickets-cameron-hall-1-16-2027--sports-ncaa-basketball/production/7767099?wsUser=717",
-    "low": 31.0,
+    "low": 25.0,
     "since": "2026-11-18T23:14:44Z"
    },
    "venue": "Cameron Hall",
@@ -8175,7 +8175,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/east-tennessee-state-buccaneers-mens-basketball-tickets-freedom-hall-civic-center-tn-1-27-2027--sports-ncaa-basketball/production/7745435?wsUser=717",
-    "low": 27.0,
+    "low": 59.0,
     "since": "2026-11-18T23:14:44Z"
    },
    "venue": "Freedom Hall (TN)",
@@ -8214,7 +8214,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/vmi-keydets-mens-basketball-tickets-cameron-hall-1-28-2027--sports-ncaa-basketball/production/7767101?wsUser=717",
-    "low": 31.0,
+    "low": 25.0,
     "since": "2026-11-18T23:14:44Z"
    },
    "venue": "Cameron Hall",
@@ -8298,7 +8298,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/vmi-keydets-mens-basketball-tickets-cameron-hall-1-30-2027--sports-ncaa-basketball/production/7767103?wsUser=717",
-    "low": 31.0,
+    "low": 26.0,
     "since": "2026-11-18T23:14:44Z"
    },
    "venue": "Cameron Hall",
@@ -8706,7 +8706,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/east-tennessee-state-buccaneers-mens-basketball-tickets-freedom-hall-civic-center-tn-2-6-2027--sports-ncaa-basketball/production/7745437?wsUser=717",
-    "low": 27.0,
+    "low": 45.0,
     "since": "2026-11-18T23:14:44Z"
    },
    "venue": "Freedom Hall (TN)",
@@ -9014,7 +9014,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/vmi-keydets-mens-basketball-tickets-cameron-hall-2-11-2027--sports-ncaa-basketball/production/7767105?wsUser=717",
-    "low": 31.0,
+    "low": 25.0,
     "since": "2026-11-18T23:14:44Z"
    },
    "venue": "Cameron Hall",
@@ -9170,7 +9170,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/vmi-keydets-mens-basketball-tickets-cameron-hall-2-13-2027--sports-ncaa-basketball/production/7767109?wsUser=717",
-    "low": 31.0,
+    "low": 25.0,
     "since": "2026-11-18T23:14:44Z"
    },
    "venue": "Cameron Hall",
@@ -9716,7 +9716,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/east-tennessee-state-buccaneers-mens-basketball-tickets-freedom-hall-civic-center-tn-2-24-2027--sports-ncaa-basketball/production/7745441?wsUser=717",
-    "low": 27.0,
+    "low": 59.0,
     "since": "2026-11-18T23:14:44Z"
    },
    "venue": "Freedom Hall (TN)",
@@ -9950,7 +9950,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/vmi-keydets-mens-basketball-tickets-cameron-hall-2-27-2027--sports-ncaa-basketball/production/7767115?wsUser=717",
-    "low": 31.0,
+    "low": 26.0,
     "since": "2026-11-18T23:14:44Z"
    },
    "venue": "Cameron Hall",
@@ -10055,6 +10055,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-07T17:38:49+00:00"
+ ]
 }

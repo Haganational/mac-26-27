@@ -27,9 +27,9 @@ Laurel Queen was a county librarian in Jackson County for fifteen years and stil
 
 ## Barometer
 
-**59 of 100, steady.** Record 5-5 (1-0 in conference), streak W2, last five LWLWW.
+**69 of 100, buoyant.** Record 6-5 (1-0 in conference), streak W3, last five WLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Laurel editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Laurel editorializes: 72% of stories right now.
 
 ## School and town
 
@@ -65,7 +65,7 @@ Laurel Queen was a county librarian in Jackson County for fifteen years and stil
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -94,3 +94,5 @@ Laurel Queen was a county librarian in Jackson County for fifteen years and stil
 - 2026-12-05: W 69-48 vs The Citadel. Barometer 59 (steady). <!-- g:401911820 -->
 - 2026-12-05: Social recap posted (W 69-48 vs The Citadel): https://hardwoodbricks.com/socon/games/401911820.html <!-- post:401911820:recap -->
 - 2026-12-06: Social preview posted: https://hardwoodbricks.com/socon/games/401926209.html <!-- post:401926209:preview -->
+- 2026-12-07: W 87-45 vs Southern Virginia Knights. Barometer 69 (buoyant). <!-- g:401926209 -->
+- 2026-12-07: Social recap posted (W 87-45 vs Southern Virginia Knights): https://hardwoodbricks.com/socon/games/401926209.html <!-- post:401926209:recap -->
