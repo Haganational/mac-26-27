@@ -133,9 +133,9 @@ DESK_TABS = (
 )
 
 
-def key_form(err_id: str = "", compact: bool = False) -> str:
+def key_form(err_id: str = "", compact: bool = False, label: str = "") -> str:
     """The key slot: one code opens the whole Desk on this device. Used at the front door and in place on teases."""
-    label = "Open" if compact else "Open the Desk"
+    label = label or ("Open" if compact else "Open the Desk")
     return (f'<form class="hb-gate-form{" sm" if compact else ""}" autocomplete="off">'
             f'<input type="password" name="code" placeholder="Access code" aria-label="Access code" required autocapitalize="off" spellcheck="false">'
             f'<button type="submit">{label}</button></form>'
@@ -162,6 +162,27 @@ def gate_card(page: str = "") -> str:
 </div>"""
 
 
+def gamer_gate() -> str:
+    """The Daily Gamer's door (Dec 7 2026): for now it sits behind the same key as the Desk."""
+    return f"""<div class="hb-gate gamer-gate" role="region" aria-label="Access code required">
+  <div class="hb-gate-rooms">
+    <h3>Inside the kit</h3>
+    <ul><li><b>Spotting board</b><span>Every player, with dials for last 3 or 5, home or road, D-I or league only, per game, per 40 or totals. Tap a name for the game log.</span></li>
+    <li><b>Rotations</b><span>Who starts, who comes in first and the five-man units that play, built from the play-by-play.</span></li>
+    <li><b>The number and the gate</b><span>Against the spread, over/under, halves and home crowds against past seasons.</span></li>
+    <li><b>Score sheet</b><span>The classic sheet, filled in live from tip, plus a printable PDF edition.</span></li></ul>
+  </div>
+  <div class="hb-gate-in">
+    <span class="hb-gate-k">Your key</span>
+    <h1>Open The Daily Gamer</h1>
+    <p>The same code that opens the Desk opens every Daily Gamer. This device remembers it.</p>
+    {key_form(label="Open the kit")}
+    <p class="hb-gate-ask">No code yet? Email {ask_links()} and we'll send one.</p>
+    <p class="hb-gate-fine"><b>21 and over.</b> {ELIGIBILITY}</p>
+  </div>
+</div>"""
+
+
 _MAIN = re.compile(r'(<main id="main"[^>]*>)(.*?)(</main>)', re.S)
 _INLINE_SCRIPT = re.compile(r"<script>(.*?)</script>", re.S)
 _JSON_TAG = re.compile(r'<script id="[^"]+" type="application/json">.*?</script>', re.S)
@@ -169,7 +190,7 @@ _BP_BODY = re.compile(r'(<details class="bestplay">.*?)<div class="bp-body">(.*?
 _DATA_JSON = re.compile(r'(<script id="data" type="application/json">)(.*?)(</script>)', re.S)
 
 
-def lock_page(page: str, sealer: Sealer, rel: str = "") -> str:
+def lock_page(page: str, sealer: Sealer, rel: str = "", card: str | None = None) -> str:
     """Replace <main> with the gate and seal the original body plus the inline scripts that follow it."""
     m = _MAIN.search(page)
     if not m:
@@ -181,7 +202,7 @@ def lock_page(page: str, sealer: Sealer, rel: str = "") -> str:
     body = _INLINE_SCRIPT.sub("", body) + "".join(data_tags)
     tail = _INLINE_SCRIPT.sub("", tail)
     payload = json.dumps({"html": body, "scripts": scripts})
-    return f'{head}{m.group(1)}{gate_card(rel)}{_blob_tag(sealer.seal(payload))}{m.group(3)}{tail}'
+    return f'{head}{m.group(1)}{gate_card(rel) if card is None else card}{_blob_tag(sealer.seal(payload))}{m.group(3)}{tail}'
 
 
 def lock_best_play(page: str, sealer: Sealer, root: str = "") -> str:
@@ -244,7 +265,10 @@ def lock_site(site_dir: Path) -> int:
             continue
         page = f.read_text()
         root = "../" * rel.count("/")
-        new = lock_page(page, sealer, rel) if rel in LOCKED_PAGES else lock_regions(lock_best_play(page, sealer, root), sealer, root)
+        if rel.endswith("-gamer.html"):
+            new = lock_page(page, sealer, rel, gamer_gate())
+        else:
+            new = lock_page(page, sealer, rel) if rel in LOCKED_PAGES else lock_regions(lock_best_play(page, sealer, root), sealer, root)
         new = _strip_embedded(new)
         if new != page:
             f.write_text(new)

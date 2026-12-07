@@ -70,3 +70,21 @@ def test_region_locked_with_tease(monkeypatch):
 
 def test_strip_history():
     assert access.strip_best_play({"history": [{"x": 1}]})["history"] == []
+
+
+def test_daily_gamer_pages_are_locked(tmp_path, monkeypatch):
+    monkeypatch.setenv("ACCESS_CODE", "k1")
+    from mac import access
+    d = tmp_path / "a10" / "games"
+    d.mkdir(parents=True)
+    page = ('<html><body><header>The Daily Gamer</header><main id="main"><section id="board">BOARD</section></main>'
+            '<script id="gamer-data" type="application/json">{"x":1}</script><script src="g.js"></script>'
+            '<script>gamerStart();</script></body></html>')
+    (d / "1-gamer.html").write_text(page)
+    access.lock_site(tmp_path)
+    out = (d / "1-gamer.html").read_text()
+    assert "BOARD" not in out and "gamer-data" not in out and "gamerStart" not in out
+    assert "Open The Daily Gamer" in out and "hb-sealed" in out and "The Daily Gamer</header>" in out
+    blob = out.split('class="hb-sealed">')[1].split("</script>")[0]
+    opened = __import__("json").loads(access.open_blob(blob, "k1"))
+    assert "BOARD" in opened["html"] and "gamer-data" in opened["html"] and opened["scripts"] == ["gamerStart();"]
