@@ -4466,7 +4466,7 @@
     "key": "western-carolina",
     "name": "Western Carolina Catamounts",
     "abbr": "WCU",
-    "score": null,
+    "score": 51,
     "winner": null
    },
    "away": {
@@ -4474,13 +4474,13 @@
     "key": null,
     "name": "Southern Virginia Knights",
     "abbr": "SOVA",
-    "score": null,
+    "score": 24,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401926204",
@@ -10055,5 +10055,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-07T16:45:25+00:00"
 }
