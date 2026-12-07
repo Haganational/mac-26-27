@@ -95,3 +95,4 @@ Chloe Alverez grew up in Maryvale, danced on every competition team that would t
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/mw/games/401911350.html <!-- post:401911350:preview -->
 - 2026-12-06: W 83-78 vs Santa Clara Broncos. Barometer 67 (buoyant). <!-- g:401911350 -->
 - 2026-12-06: Social recap posted (W 83-78 vs Santa Clara Broncos): https://hardwoodbricks.com/mw/games/401911350.html <!-- post:401911350:recap -->
+- 2026-12-07: Social preview posted: https://hardwoodbricks.com/mw/games/401911351.html <!-- post:401911351:preview -->
