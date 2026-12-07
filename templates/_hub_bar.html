@@ -2,11 +2,11 @@
     Conferences sit behind one menu so the bar stays four items long at 6 editions or 27:
     Conferences, The Window, Watch, About.
     Import with: {% from "_hub_bar.html" import hub_bar %} and call hub_bar(eds, "den.html"). -#}
-{% macro hub_bar(eds, active="", socials=False, mateo=False) -%}{#- mateo=True puts the front-page peek-a-boo (Mateo over Watch, Tiffany over The Window) in the bar. -#}
+{% macro hub_bar(eds, active="", socials=False, mateo=False) -%}{#- mateo=True puts the front-page peek-a-boo (Matthew over Conferences, Tiffany over The Window, Mateo over Watch) in the bar. -#}
 <header class="bar"><div class="bar-in">
   <a class="brand" href="./">Hardwood Bricks</a>
   <nav aria-label="Site">
-    <details class="hb-eds">
+    <details class="hb-eds hb-conf">
       <summary>Conferences</summary>
       <div class="hb-panel">
         <p class="hb-k">Editions <span>{{ eds|length }}</span></p>
@@ -47,7 +47,7 @@
     </details>
   </nav>
   {% if socials %}<div class="soc"><a href="https://www.youtube.com/@hardwoodbricks">YouTube</a><a href="https://open.spotify.com/show/6BaVf8OcQ7o9DolUwjXzFG">Spotify</a><a href="https://www.instagram.com/hardwoodbricks/">Instagram</a><a href="https://www.threads.com/@hardwoodbricks">Threads</a><a href="https://bsky.app/profile/hardwoodbricks.bsky.social">Bluesky</a></div>{% endif %}
-</div>{% if mateo %}<span class="hb-peek hb-tiff" data-at=".hb-al" data-ar=".909" data-eyes=".40" data-chin=".585" aria-hidden="true"><i><img data-src="static/art/tiff-peek.webp" alt="" width="55" height="60"></i></span><span class="hb-peek hb-mateo" data-at=".hb-watch" data-ar="1.1167" data-eyes=".34" data-chin=".655" data-pad="48" aria-hidden="true"><i><img data-src="static/art/mateo-peek.webp" alt="" width="67" height="60"><b></b></i></span>{% endif %}</header>
+</div>{% if mateo %}<span class="hb-peek hb-matt" data-at=".hb-conf" data-ar=".8276" data-eyes=".29" data-chin=".66" data-pad="24" aria-hidden="true"><i style="--jk:url('static/art/matthew-peek-jacket.webp')"><img data-src="static/art/matthew-peek.webp" alt="" width="50" height="60"></i></span><span class="hb-peek hb-tiff" data-at=".hb-al" data-ar=".909" data-eyes=".40" data-chin=".585" aria-hidden="true"><i><img data-src="static/art/tiff-peek.webp" alt="" width="55" height="60"></i></span><span class="hb-peek hb-mateo" data-at=".hb-watch" data-ar="1.1167" data-eyes=".34" data-chin=".655" data-pad="48" aria-hidden="true"><i><img data-src="static/art/mateo-peek.webp" alt="" width="67" height="60"><b></b></i></span>{% endif %}</header>
 <script>(function(){var ds=[].slice.call(document.currentScript.previousElementSibling.querySelectorAll('details.hb-eds')),d=ds[0];if(!d)return;
 /* One menu open at a time; a tap outside or Escape closes it. */
 ds.forEach(function(x){x.addEventListener('toggle',function(){if(x.open)ds.forEach(function(o){if(o!==x)o.open=false})})});
@@ -56,7 +56,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')ds.forEach(f
 /* Landing hello (Matthew, Nov 16 2026, a trial): The Window swells once, then Watch's eyes blink twice. About 1.5 s,
    on the first page of a visit only, and never for readers who ask for reduced motion. */
 try{var bar=d.closest('.bar');if(!sessionStorage.getItem('hb-hello')&&!matchMedia('(prefers-reduced-motion: reduce)').matches){sessionStorage.setItem('hb-hello','1');bar.classList.add('hello');setTimeout(function(){bar.classList.remove('hello')},1700)}}catch(e){}
-/* Peek-a-boo (Matthew, Nov 18-19 2026): on the front page, every load and refresh, Mateo Sandoval rises from the foot of the
+/* Peek-a-boo (Matthew, Nov 18-19 2026; the editor himself joined over Conferences Dec 7): on the front page, every load and refresh, Mateo Sandoval rises from the foot of the
    bar behind Watch (shimmy, blown kiss) and Tiffany Park rises behind The Window (wig wobble, a curtsy dip), then both sink back.
    About 4.5 s, never for reduced motion, and clicks go straight through them. Each span names its tab (data-at), art ratio (data-ar),
    where the eyes and chin sit in the art (data-eyes, data-chin) and extra width for effects (data-pad).
