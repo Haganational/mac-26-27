@@ -336,3 +336,18 @@ def test_front_rotation_big_brick_leads_while_fresh():
     rot = hub.front_rotation(None, None, [], [], datetime(2026, 12, 6, tzinfo=timezone.utc),
                              brick={"title": "Nobody's Home", "href": "bigbrick.html", "photo": "p.jpg", "dek": ""})
     assert rot[0]["label"] == "The Big Brick" and rot[0]["href"] == "bigbrick.html"
+
+
+def test_reader_desk_data_has_every_team_with_town_and_watch_rank(tmp_path):
+    """Make your home desk (Dec 6 2026): site/desk.json carries each team's desk row, its town and its watch rank."""
+    from mac import frontscore
+    from mac.config import LEAGUES
+    g = {"game_id": "1", "date": "2026-12-05T23:00Z", "completed": True, "status": "STATUS_FINAL",
+         "home": {"key": "toledo", "score": 80, "name": "Toledo"}, "away": {"key": "akron", "score": 70, "name": "Akron"}}
+    scorer = frontscore.Scorer(games={"1": g}, ratings={"teams": []}, spreads=lambda d: [])
+    n = hub.desk_data(scorer, "2026-12-06", tmp_path, [{"key": "toledo", "rank": 12}])
+    d = json.loads((tmp_path / "desk.json").read_text())
+    assert n == sum(len(lg.teams) for lg in LEAGUES.values()) == len(d["teams"])
+    tol = next(t for t in d["teams"] if t["k"] == "toledo")
+    assert tol["w"] == 12 and tol["l"].startswith("W 80-70") and len(tol["ll"]) == 2
+    assert all("ll" in t for t in d["teams"]), "every school has a spot on the map for 'teams near mine'"
