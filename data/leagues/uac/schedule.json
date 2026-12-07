@@ -3553,7 +3553,7 @@
     "name": "Auburn Tigers",
     "abbr": "AUB",
     "score": 95,
-    "winner": null
+    "winner": true
    },
    "away": {
     "espn_id": "2198",
@@ -3561,12 +3561,12 @@
     "name": "Eastern Kentucky Colonels",
     "abbr": "EKU",
     "score": 60,
-    "winner": null
+    "winner": false
    },
-   "status": "STATUS_DELAYED",
-   "completed": false,
-   "live": true,
-   "detail": "Delayed"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917907",
@@ -3593,21 +3593,21 @@
     "key": "west-georgia",
     "name": "West Georgia Wolves",
     "abbr": "WGA",
-    "score": 48,
-    "winner": null
+    "score": 92,
+    "winner": true
    },
    "away": {
     "espn_id": "124721",
     "key": null,
     "name": "Life University Running Eagles",
     "abbr": "LIFE",
-    "score": 29,
-    "winner": null
+    "score": 56,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401929369",
@@ -9125,5 +9125,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-07T00:02:07+00:00"
+ "live_at": "2026-12-07T00:58:35+00:00"
 }

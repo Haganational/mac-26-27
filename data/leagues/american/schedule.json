@@ -5162,7 +5162,7 @@
     "key": null,
     "name": "Missouri State Bears",
     "abbr": "MOST",
-    "score": null,
+    "score": 14,
     "winner": null
    },
    "away": {
@@ -5170,13 +5170,13 @@
     "key": "tulsa",
     "name": "Tulsa Golden Hurricane",
     "abbr": "TLSA",
-    "score": null,
+    "score": 22,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "2:17 - 1st"
   },
   {
    "game_id": "401919024",
@@ -12490,5 +12490,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-06T23:47:21+00:00"
+ "live_at": "2026-12-07T00:42:58+00:00"
 }
