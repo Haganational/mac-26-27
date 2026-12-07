@@ -113,7 +113,7 @@ def feature(no: int, root: Path = DIR) -> dict[str, Any] | None:
         h = re.sub(r"\[([^\]]+)\]\((https://[A-Za-z0-9/._~#%-]+)\)",
                    r'<a href="\2" target="_blank" rel="noopener">\1</a>', h)  # outside links (videos) open in a new tab
         return re.sub(r"\[([^\]]+)\]\(([a-z0-9][a-z0-9/._#-]*)\)", r'<a href="\2">\1</a>', h)
-    out = {"kicker": b.get("kicker", "The feature"), "title": b.get("title", ""), "deck": b.get("deck", ""),
+    out = {"kicker": b.get("kicker", "The feature"), "title": b.get("title", ""), "deck": b.get("deck", ""), "id": slug(b.get("title", "")),
            "byline": b.get("byline") or "Matthew Hagan", "paras": [para(x) for x in b.get("body") or []],
            "images": [{"src": f"static/bigbrick/{i['file']}", "caption": i.get("caption", ""), "credit": i.get("credit", "")}
                       for i in b.get("images") or [] if i.get("file")], "table": None, "tease": None}
@@ -140,10 +140,37 @@ def feature(no: int, root: Path = DIR) -> dict[str, Any] | None:
     return out
 
 
-def page_context(site_root: Path) -> dict[str, Any] | None:
-    """The newest issue with its links resolved, plus today's standings."""
+def published(root: Path = DIR, today: date | None = None) -> list[dict[str, Any]]:
+    """Every issue whose date (or preview day) has come, oldest first. Each keeps a page of its own forever,
+    bigbrick-N.html, so a story sent this week still opens the same issue next month (Dec 7 2026)."""
+    if today is None:
+        from .schedule_view import ET
+        today = datetime.now(timezone.utc).astimezone(ET).date()
+    out = []
+    for f in issues(root):
+        d = json.loads(f.read_text())
+        if date.fromisoformat(d["date"]) <= today:
+            out.append(d)
+        elif d.get("preview_from") and date.fromisoformat(d["preview_from"]) <= today:
+            out.append({**d, "preview": True})
+    return out
+
+
+def permalink(no: int) -> str:
+    return f"bigbrick-{int(no)}.html"
+
+
+def slug(s: str) -> str:
+    import re
+    import unicodedata
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", "-", s).strip("-")[:60] or "feature"
+
+
+def page_context(site_root: Path, issue: dict[str, Any] | None = None) -> dict[str, Any] | None:
+    """An issue (the newest by default) with its links resolved, plus today's standings."""
     from .leagues import ALL
-    issue = latest()
+    issue = issue or latest()
     if not issue:
         return None
     for part in [issue.get("cover") or {}, *issue.get("upsets", []), *issue.get("comebacks", [])]:
@@ -151,7 +178,7 @@ def page_context(site_root: Path) -> dict[str, Any] | None:
     d = date.fromisoformat(issue["date"])
     return {"issue": issue, "no": int(issue["issue"]), "volume": 1, "dated": d.strftime("%A, %B %-d, %Y"), "preview": bool(issue.get("preview")),
             "week_label": _dates(issue["week"]), "tables": standings(list(ALL.values()), site_root), "fonts": FONTS,
-            "feature": feature(int(issue["issue"]))}
+            "feature": feature(int(issue["issue"])), "permalink": permalink(issue["issue"])}
 
 
 def cover(issue: dict[str, Any] | None) -> dict[str, Any] | None:
@@ -163,6 +190,67 @@ def cover(issue: dict[str, Any] | None) -> dict[str, Any] | None:
             "no": int(issue["issue"]), "preview": bool(issue.get("preview")), "date": issue["date"],
             "dek": (f or {}).get("deck", ""), "photo": next((i["src"] for i in ((f or {}).get("tease") or {}).get("images") or [] if i.get("src")),
                                                           next((i["src"] for i in (f or {}).get("images") or []), ""))}
+
+
+def issue_card(path: Path, ctx: dict[str, Any]) -> None:
+    """1200x630 link preview for an issue, set like the issue: a cream sheet on brick, the nameplate in a fat Didone,
+    a double rule, then the lead (his feature when there is one, else the cover story) and its deck."""
+    from PIL import Image, ImageDraw
+    from . import site_chrome as sc
+    W, H, m = 1200, 630, 26
+    img = Image.new("RGB", (W, H), sc.MORTAR)
+    d = ImageDraw.Draw(img)
+    sc._bricks(d, 0, 0, W, H, brick=60, course=22, gap=3)
+    paper, ink, ink2, brick, blue = "#f7eee0", "#241812", "#4e3d33", "#7a3a26", "#23508f"
+    d.rectangle([m, m, W - m, H - m], fill=paper)
+    x0, x1 = m + 48, W - m - 48
+    fd = sc.FONT_DIR
+
+    def face(name: str, size: int):
+        from PIL import ImageFont
+        try:
+            return ImageFont.truetype(str(fd / name), size)
+        except OSError:
+            return sc._font(size)
+    top = face("SofiaSansExtraCondensed-SemiBold.ttf", 26)
+    no = f"VOL. {ctx.get('volume', 1)} · NO. {ctx['no']}"
+    sc._spaced(d, (x0, m + 30), no, top, "#85705f", 0.16)
+    right = (ctx.get("dated") or "").upper()
+    sc._spaced(d, (x1 - sc._spaced_len(d, right, top, 0.16), m + 30), right, top, "#85705f", 0.16)
+    plate = face("AbrilFatface-Regular.ttf", 92)
+    words = [("The ", brick), ("Big ", ink), ("Brick", brick)]
+    tw = sum(d.textlength(w, font=plate) for w, _ in words)
+    x = (W - tw) / 2
+    for w, c in words:
+        d.text((x, m + 58), w, font=plate, fill=c)
+        x += d.textlength(w, font=plate)
+    y = m + 178
+    d.rectangle([x0, y, x1, y + 6], fill=ink)
+    d.rectangle([x0, y + 11, x1, y + 12], fill=ink)
+    f = ctx.get("feature") or {}
+    c = (ctx.get("issue") or {}).get("cover") or {}
+    kicker = (f.get("kicker") or c.get("kicker") or "This week").upper()
+    head = f.get("title") or c.get("headline") or ""
+    deck = f.get("deck") or c.get("deck") or ""
+    y += 40
+    sc._spaced(d, (x0, y), kicker, face("SofiaSansExtraCondensed-SemiBold.ttf", 28), blue, 0.18)
+    y += 42
+    hf = sc._fit(d, head, x1 - x0, 96, face="serif")
+    hf = face("AbrilFatface-Regular.ttf", hf.size)
+    while d.textlength(head, font=hf) > x1 - x0 and hf.size > 40:
+        hf = face("AbrilFatface-Regular.ttf", hf.size - 4)
+    d.text((x0 - 3, y), head, font=hf, fill=ink)
+    y += int(hf.size * 1.28) + 6
+    df = face("OldStandard-Italic.ttf", 34)
+    for line in sc._wrap(d, deck, df, x1 - x0)[:2]:
+        d.text((x0, y), line, font=df, fill=ink2)
+        y += 44
+    foot = f"BY {f['byline'].upper()}  ·  " if f.get("byline") else ""
+    foot += f"ALL 27 CONFERENCES  ·  {sc.SITE_URL.split('//', 1)[-1].rstrip('/').upper()}"
+    ff = face("SofiaSansExtraCondensed-SemiBold.ttf", 24)
+    sc._spaced(d, (x0, H - m - 52), foot, ff, "#85705f", 0.14)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    img.save(path, optimize=True)
 
 
 LEAD_DAYS = 1  # a new issue leads the front page from its preview through the day after its date

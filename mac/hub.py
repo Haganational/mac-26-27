@@ -776,9 +776,22 @@ def build(site_root: Path | None = None, base: str = SITE_BASE) -> Path:
     try:  # The Big Brick, the national weekly (Matthew, Dec 6 2026): its page, and its cover first on the newsstand
         bbc = bigbrick.page_context(site_root)
         if bbc:
-            (site_root / "bigbrick.html").write_text(env.get_template("bigbrick.html").render(
-                eds=eds, names=names, base=base, season=SEASON_LABEL, noindex=SITE_NOINDEX,
-                built=datetime.now(timezone.utc).isoformat(timespec="minutes"), **bbc))
+            built = datetime.now(timezone.utc).isoformat(timespec="minutes")
+            # Every issue keeps a page of its own (bigbrick-N.html) and its own link preview, so a story sent this
+            # week opens the same issue next month; bigbrick.html is always the newest (Dec 7 2026).
+            for iss in bigbrick.published():
+                ctx = bigbrick.page_context(site_root, iss)
+                card = f"static/og/bigbrick-{ctx['no']}.png"
+                try:
+                    bigbrick.issue_card(site_root / card, ctx)
+                except Exception as exc:  # noqa: BLE001 - a preview image must never stop the page
+                    print(f"big brick card: skipped ({exc!r})")
+                    card = "static/og/site.png"
+                page = env.get_template("bigbrick.html").render(
+                    eds=eds, names=names, base=base, season=SEASON_LABEL, noindex=SITE_NOINDEX, built=built, card=card, **ctx)
+                (site_root / ctx["permalink"]).write_text(page)
+                if ctx["no"] == bbc["no"]:
+                    (site_root / "bigbrick.html").write_text(page)
             bb = bigbrick.cover(bbc["issue"])
     except Exception as exc:  # noqa: BLE001 - the front page must still publish
         print(f"big brick: skipped ({exc!r})")

@@ -909,6 +909,19 @@ def render_notes(env: Environment, data: dict[str, Any], season: list[dict[str, 
         n["game"] = dispatch_game(by_id.get(str(n.get("game_id") or "")), links)
         n["same_game"] = [x for x in notes_by_game.get(str(n.get("game_id") or ""), []) if x["slug"] != n["slug"]][:6]
     art_tpl = env.get_template("article.html")
+    # A story with no photo gets a link preview of its own, set like the page it came from (Dec 7 2026), so a note
+    # sent by text or posted to Bluesky shows its headline instead of the generic Fieldhouse Notes card.
+    for n in dispatches:
+        n["card"] = None
+        if n.get("photos") or (n.get("video") and n.get("clip")):
+            continue
+        kick = {"elevators": "Elevators", "watch": "All-Conference Watch"}.get((n.get("box") or {}).get("kind", ""), "Fieldhouse Notes")
+        try:
+            site_chrome.story_card(SITE_DIR / "static" / "og" / f"note-{n['slug']}.png", f"{kick} · {LEAGUE.short}",
+                                   n.get("title") or dispatch_title(n) or "Fieldhouse Notes", (n.get("text") or "")[:220], n.get("author") or "")
+            n["card"] = f"static/og/note-{n['slug']}.png"
+        except Exception as exc:  # noqa: BLE001 - a preview image must never stop the page
+            print(f"story card {n['slug']}: skipped ({exc!r})")
     for n in dispatches:
         if not n.get("article"):
             (SITE_DIR / "notes").mkdir(parents=True, exist_ok=True)

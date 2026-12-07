@@ -45,6 +45,7 @@
     {% endfor %}{{ press_notes(gm) }}{% if gm.scoring %}<p class="scoring"><b>Scoring</b> · {{ gm.scoring_html }}</p>
     {% endif %}{% for f in gm.flavor %}<p class="flavor">{{ f }}</p>
     {% endfor %}{{ press_asides(gm) }}
+    {% from "_send.html" import send %}{{ send(site_url ~ "games/" ~ g.game_id ~ ".html", gm.headline, away.abbr ~ " " ~ away.score ~ ", " ~ home.abbr ~ " " ~ home.score ~ " (final)", label="Pass it on", print=False) }}
   </article>
 
   {% if pre %}

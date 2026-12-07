@@ -342,6 +342,45 @@ def share_card(path: Path, title: str, subtitle: str, *, bg: str = BRAND, accent
     img.save(path, optimize=True)
 
 
+def story_card(path: Path, kicker: str, title: str, deck: str = "", by: str = "") -> None:
+    """1200x630 link preview for a story with no photo (Fieldhouse Notes, All-Conference Watch, Elevators): the page of
+    the paper it came from. Kicker in brick over a heavy rule, the headline wrapped up to three lines, a line of the
+    story, the byline, a course of brick at the foot (Dec 7 2026)."""
+    from PIL import Image, ImageDraw
+    W, H, left, right = 1200, 630, 72, 72
+    img = Image.new("RGB", (W, H), PAPER)
+    d = ImageDraw.Draw(img)
+    d.rectangle([left, 52, W - right, 59], fill=INK)
+    _spaced(d, (left, 80), kicker.upper(), _font(28, face="cond"), BRICK, 0.14)
+    width = W - left - right
+    for size in (84, 76, 68, 60, 54, 48):
+        tf = _font(size, face="serif")
+        lines = _wrap(d, title, tf, width)
+        if len(lines) <= 3:
+            break
+    lines = lines[:3]
+    y = 128
+    for ln in lines:
+        d.text((left - 3, y), ln, font=tf, fill=INK)
+        y += int(tf.size * 1.12)
+    room = (H - 140) - (y + 16)
+    df = _font(32, False, face="serif-reg")
+    if deck and room >= 44:
+        y += 16
+        dl = _wrap(d, deck, df, width - 40)
+        keep = dl[:max(1, min(2, room // 44))]
+        if len(dl) > len(keep):
+            keep[-1] = keep[-1].rstrip(" ,;:.") + "…"
+        for ln in keep:
+            d.text((left, y), ln, font=df, fill=INK2)
+            y += 44
+    if by:
+        _spaced(d, (left, H - 120), f"BY {by.upper()}", _font(26, face="cond-bold"), INK, 0.12)
+    _footer(d, W, H)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    img.save(path, optimize=True)
+
+
 def top_performer(box: dict[str, Any] | None, espn_id: Any) -> dict[str, Any] | None:
     """The side's leading scorer from the box (rebounds plus assists break a tie), with up to two other lines
     worth printing beside his points: 5+ rebounds, 4+ assists, 3+ blocks or steals, best first."""

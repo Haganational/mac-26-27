@@ -93,3 +93,27 @@ a.oddslink.desktag::before, a.desklink::before { content: ""; display: inline-bl
 html.hb-has-key a.oddslink.desktag::before, html.hb-has-key a.desklink::before { display: none; }
 html.hb-has-key a.oddslink.desktag { background: var(--desk-dark); color: var(--desk-cream); border-color: var(--desk-dark); }
 @media (max-width: 760px) { .hb-gate .hb-gate-in { order: -1; max-width: none; } .hb-gate { gap: 24px; } }
+
+/* Pass it on (Dec 7 2026): the send row under a story or an issue (templates/_send.html). Hairlines, letter-spaced caps,
+   one filled button. Each publication dresses it through --send-font, --send-ink, --send-acc and --send-hair. */
+.send { --sf: var(--send-font, var(--cond, "Sofia Sans Extra Condensed", "Arial Narrow", sans-serif)); --si: var(--send-ink, currentColor);
+  --sa: var(--send-acc, #9e3b26); --sh: var(--send-hair, color-mix(in srgb, currentColor 24%, transparent));
+  margin: 26px 0 8px; padding: 12px 0 13px; border-top: 1px solid var(--sh); border-bottom: 1px solid var(--sh); color: var(--si); }
+.send-k { margin: 0 0 9px; font: 600 12px/1.2 var(--sf); letter-spacing: .18em; text-transform: uppercase; opacity: .72; }
+.send-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 0; }
+.send-row > a, .send-row > button { font: 600 14px/1 var(--sf); letter-spacing: .12em; text-transform: uppercase; color: inherit; background: none; border: 0;
+  border-radius: 0; padding: 6px 14px; margin: 0; cursor: pointer; text-decoration: none; box-shadow: none; white-space: nowrap; }
+.send-row > :not(.send-go):not(:last-child) { border-right: 1px solid var(--sh); }
+.send-row > :not(.send-go):first-child, .send-row > .send-go + * { padding-left: 0; }
+.send-row > .send-go[hidden] + * { padding-left: 0; }
+.send-row > a:hover, .send-row > button:not(.send-go):hover { color: var(--sa); text-decoration: none; }
+.send-row > .send-go { background: var(--sa); color: #fff; padding: 9px 20px; margin-right: 14px; }
+.send-row > .send-go:hover { filter: brightness(1.08); }
+.send-row > .send-go[hidden] { display: none; }
+.send-row > :focus-visible { outline: 2px solid var(--sa); outline-offset: 2px; }
+.send.has-sheet .send-web { display: none; }
+.send-row > button.is-done { color: var(--sa); }
+@media print { .send { display: none !important; } }
+.send.has-sheet .send-row { gap: 8px 22px; }
+.send.has-sheet .send-row > * { border-right: 0 !important; padding-left: 0; padding-right: 0; }
+.send.has-sheet .send-row > .send-go { padding: 9px 20px; margin-right: 0; }
