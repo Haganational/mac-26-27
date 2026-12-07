@@ -17,8 +17,8 @@ Each edition is two files that land together, on a dispatch/ draft branch his de
 
 How a run drafts them: data/boxes/WRITING.md.
 
-No repeats: every team an edition highlights (an Elevator, or the team of a league card's Watch player) sits out the
-next edition, whichever box that is. The previous edition is the newest box file dated before this one.
+No repeats, for teams only: an Elevator sits out the next Elevators box. The player watch has no repeat rule
+(Matthew, Dec 7 2026: "No repeat only reply to team stuff. Players stay.").
 
 The floor is a team's rank among all D-I teams in The National Poll (our ratings, rk_poll), as on the site.
 """
@@ -152,9 +152,12 @@ def _sim_places(lg: Any, games: list[dict[str, Any]], table: dict[str, dict[str,
 
 
 def previous(kind: str, day: date, root: Path = DIR) -> dict[str, Any] | None:
-    """The newest box of either kind dated before `day`."""
+    """The newest Elevators box dated before `day`. The no-repeat rule is for teams only (Matthew, Dec 7 2026:
+    "No repeat only reply to team stuff. Players stay."), so the player watch neither sits anyone out nor is barred."""
+    if kind != "elevators":
+        return None
     best = None
-    for k in KINDS:
+    for k in ("elevators",):
         for f in (root / k).glob("*.json") if (root / k).exists() else []:
             try:
                 d = date.fromisoformat(f.stem)
@@ -170,7 +173,7 @@ def highlighted(box: dict[str, Any] | None) -> set[str]:
         return set()
     if box.get("kind") == "elevators":
         return {t["key"] for t in box.get("teams", [])}
-    return {c["watch"]["key"] for c in box.get("leagues", []) if (c.get("watch") or {}).get("key")}
+    return set()  # player watch: players may repeat
 
 
 # ---------------------------------------------------------------- the sheet
@@ -364,7 +367,6 @@ def watch(day: date) -> dict[str, Any]:
     now = _cutoff(day)
     then = now - timedelta(days=7)
     lgs = [ALL[k] for k in watch_leagues(day) if k in ALL]
-    barred = highlighted(previous("watch", day))
     cards = []
     for lg in lgs:
         cur = _players(lg, now)
@@ -378,7 +380,7 @@ def watch(day: date) -> dict[str, Any]:
             r["move"] = (r["rank_last_week"] - r["rank"]) if r["rank_last_week"] else None
             r["box_rating"] = net.get(r["id"])
         top = cur[:7]
-        pool = [r for r in top if r["key"] not in barred]
+        pool = top
         pick = max(pool, key=lambda r: (r["move"] if r["move"] is not None else 99 if r["rank"] <= 7 else -99, -r["rank"]), default=None)
         nxt = None
         if pick:
@@ -394,11 +396,11 @@ def watch(day: date) -> dict[str, Any]:
                       "watch": ({k: pick[k] for k in ("id", "name", "team", "key", "href", "ppg", "rpg", "apg", "gmsc", "rank",
                                                        "rank_last_week", "move", "box_rating", "gp")} | {"next": nxt}) if pick else None})
     return {"kind": "watch", "date": day.isoformat(), "through": _through(day),
-            "built_utc": datetime.now(timezone.utc).isoformat(timespec="minutes"), "sat_out": sorted(barred), "leagues": cards,
+            "built_utc": datetime.now(timezone.utc).isoformat(timespec="minutes"), "leagues": cards,
             "note": "First team = the five regulars (60% of team games, 20+ minutes) with the best average Game Score "
                     "(Hollinger). rank_last_week = same ranking a week ago; move > 0 = climbing. box_rating = our player "
                     "rating, points per 100 better than an average D-I player (+5 is all-conference). The Watch player "
-                    "may be swapped for another of the seven, never one whose team is in sat_out."}
+                    "may be swapped for another of the seven. Players may repeat week to week."}
 
 
 # ---------------------------------------------------------------- the page

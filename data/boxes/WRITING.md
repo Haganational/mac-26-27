@@ -11,9 +11,10 @@ Matthew's twice-weekly data boxes (Dec 6 2026). His byline, his edit, his Publis
 ## Steps
 
 1. `python -m mac.boxes sheet watch YYYY-MM-DD` (or `elevators`), dated the publish day. It writes
-   `data/boxes/<kind>/<date>.json`: the box and the facts sheet in one. Read `sat_out` (teams from the last
-   edition, never named again) and, for Elevators, `also_qualified` (the bench).
-2. You may swap a pick for a bench team or another team on the same league card. Edit the box file by hand only
+   `data/boxes/<kind>/<date>.json`: the box and the facts sheet in one. For Elevators, read `sat_out` (teams
+   from last Friday's box, never named again) and `also_qualified` (the bench). The player watch has no
+   repeat rule: a player may be the Watch player week after week (Matthew, Dec 7 2026).
+2. You may swap an Elevator for a bench team, or a Watch player for another of that league's seven. Edit the box file by hand only
    to swap whole entries copied from the sheet; never type a number into it.
 3. Write `notes/dispatches/<date>-all-conference-watch.md` or `notes/dispatches/<date>-elevators.md`:
 
