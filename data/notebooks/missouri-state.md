@@ -27,9 +27,9 @@ Wes Ozark runs a tackle shop on the edge of Springfield and guides bass anglers 
 
 ## Barometer
 
-**40 of 100, testy.** Record 5-3 (0-0 in conference), streak L3, last five WWLLL.
+**31 of 100, testy.** Record 5-4 (0-0 in conference), streak L4, last five WLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Wes editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Wes editorializes: 72% of stories right now.
 
 ## School and town
 
@@ -72,7 +72,7 @@ Wes Ozark runs a tackle shop on the edge of Springfield and guides bass anglers 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -95,3 +95,5 @@ Wes Ozark runs a tackle shop on the edge of Springfield and guides bass anglers 
 - 2026-12-04: L 69-89 at Arkansas State Red Wolves. Barometer 40 (testy). <!-- g:401928626 -->
 - 2026-12-04: Social recap posted (L 69-89 vs Arkansas State Red Wolves): https://hardwoodbricks.com/sunbelt/games/401928626.html <!-- post:401928626:recap -->
 - 2026-12-05: Social preview posted: https://hardwoodbricks.com/american/games/401925868.html <!-- post:401925868:preview -->
+- 2026-12-07: L 50-75 vs Tulsa Golden Hurricane. Barometer 31 (testy). <!-- g:401925868 -->
+- 2026-12-07: Social recap posted (L 50-75 vs Tulsa Golden Hurricane): https://hardwoodbricks.com/american/games/401925868.html <!-- post:401925868:recap -->

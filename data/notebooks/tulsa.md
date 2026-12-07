@@ -27,9 +27,9 @@ Darla Pruitt spent thirty-four years as an aircraft mechanic at the American Air
 
 ## Barometer
 
-**61 of 100, steady.** Record 6-3 (0-0 in conference), streak W2, last five LLLWW.
+**70 of 100, buoyant.** Record 7-3 (0-0 in conference), streak W3, last five LLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Darla editorializes: 67% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Darla editorializes: 72% of stories right now.
 
 ## School and town
 
@@ -72,7 +72,7 @@ Darla Pruitt spent thirty-four years as an aircraft mechanic at the American Air
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -98,3 +98,5 @@ Darla Pruitt spent thirty-four years as an aircraft mechanic at the American Air
 - 2026-12-03: W 134-40 vs Haskell Jayhawks. Barometer 61 (steady). <!-- g:401925867 -->
 - 2026-12-03: Social recap posted (W 134-40 vs Haskell Jayhawks): https://hardwoodbricks.com/american/games/401925867.html <!-- post:401925867:recap -->
 - 2026-12-05: Social preview posted: https://hardwoodbricks.com/american/games/401925868.html <!-- post:401925868:preview -->
+- 2026-12-07: W 75-50 at Missouri State Bears. Barometer 70 (buoyant). <!-- g:401925868 -->
+- 2026-12-07: Social recap posted (W 75-50 vs Missouri State Bears): https://hardwoodbricks.com/american/games/401925868.html <!-- post:401925868:recap -->
