@@ -117,6 +117,13 @@ def feature(no: int, root: Path = DIR) -> dict[str, Any] | None:
            "byline": b.get("byline") or "Matthew Hagan", "paras": [para(x) for x in b.get("body") or []],
            "images": [{"src": f"static/bigbrick/{i['file']}", "caption": i.get("caption", ""), "credit": i.get("credit", "")}
                       for i in b.get("images") or [] if i.get("file")], "table": None, "tease": None}
+    try:  # Matthew, Dec 6 2026: his picture runs with a feature or column under his byline (masthead staff photo)
+        mh = json.loads((SHARED_DIR / "masthead.json").read_text())
+        out["by_photo"] = next((f"static/{p['photo'].removeprefix('static/')}" for p in mh.get("staff") or []
+                                if p.get("name") == out["byline"] and p.get("photo")), "")
+        out["by_title"] = next((p.get("title", "") for p in mh.get("staff") or [] if p.get("name") == out["byline"]), "")
+    except (OSError, ValueError):
+        out["by_photo"] = out["by_title"] = ""
     t = b.get("tease")
     if t:  # a teaser for a story to come, set under the feature
         out["tease"] = {"kicker": t.get("kicker", "Coming next"), "title": t.get("title", ""), "text": para(t.get("text", "")),
