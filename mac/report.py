@@ -496,6 +496,7 @@ BANNED = [
     r"\bin a game that\b", r"\bnail-?biter\b", r"\bpunched (?:its|their) ticket\b", r"\bstatement win\b",
     r"\bin the end\b", r"\bat the end of the day\b", r"\bmake no mistake\b",
     r"\bto say the least\b", r"\bseesaw\b", r"\bback-and-forth affair\b", r"\bthe rest is history\b",
+    r"\b(?:fact )?sheet\b", r"\bnot (?:listed|list|given|available)\b", r"\bdata\b",
     r"\bnot just\b[^.]*\bbut\b", r"\bdelve\b", r"\btestament\b", r"\btapestry\b", r"—",
 ]
 WORDS = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9,
@@ -598,7 +599,7 @@ happened, that a fan reads to the end because each paragraph pulls into the next
 toward the game, neutral toward the teams.
 
 You get one game's fact sheet as JSON. Use ONLY facts in it. Every number you write must come from the sheet
-(simple differences and percentages of numbers in it are fine). Never invent anything that isn't there: no
+(simple differences and percentages of numbers in it are fine). Never mention the sheet or what it lacks; leave out what you don't have. Never invent anything that isn't there: no
 injuries, quotes, coaches' thoughts, crowd noise or mood, history, rankings, or reasons the sheet doesn't show.
 Only say one thing caused another when the sheet shows both, in that order. Copy facts, don't compute
 them: a run's "what_it_did", a drought's "length", a player's points against his "season_avg_pts_coming_in" are already
@@ -740,6 +741,8 @@ def draft(sheet: dict[str, Any], call=None, tries: int = 2) -> dict[str, Any] | 
         try:
             text = call(STYLE, msg)
         except Exception as e:  # a writer outage must never break a page build
+            if "RateLimit" in type(e).__name__ or "Overloaded" in type(e).__name__:
+                raise  # write_queue leaves it queued for the next run without counting a try
             print(f"report {sheet.get('game_id')}: writer failed: {e}")
             note_status(label, f"writer failed: {type(e).__name__}: {str(e)[:300]}")
             return None
@@ -860,7 +863,7 @@ def _gave_up(gid: str) -> bool:
     return bool(r.get("gave_up")) and r.get("version") == VERSION
 
 
-def write_queue(workers: int = 8, seconds: float = 360.0) -> tuple[int, int]:
+def write_queue(workers: int = 5, seconds: float = 360.0) -> tuple[int, int]:
     """Draft every queued sheet, several at a time, for at most `seconds`. Returns (written, still queued)."""
     import time
     from concurrent.futures import ThreadPoolExecutor, wait
@@ -884,7 +887,9 @@ def write_queue(workers: int = 8, seconds: float = 360.0) -> tuple[int, int]:
     done, _ = wait(futs, timeout=seconds)
     for f in done:
         q, item = futs[f]
-        rep = f.result() if not f.exception() else None
+        if f.exception():  # rate limit or overload: try again next run, no strike
+            continue
+        rep = f.result()
         if rep:
             save(q.stem, rep)
             q.unlink(missing_ok=True)
