@@ -35,7 +35,7 @@ ET = ZoneInfo("America/New_York")
 REPORTS_DIR = SHARED_DIR / "reports"
 CROWDS_PATH = SHARED_DIR / "attendance" / "2025-26.json"
 CROWD_FLAG = 0.70  # a crowd under 70% of last season's average gets a line
-VERSION = 3  # bump when the fact sheet changes shape enough that old reports should be rewritten
+VERSION = 4  # bump when the fact sheet changes shape enough that old reports should be rewritten
 MAX_AGE_DAYS = 3  # never backfill the season: only finals this recent get a report
 WAIT_FOR_PBP_DAYS = 1.5  # until then a final without the book's play-by-play waits rather than run without its flow
 DEFAULT_MAX_PER_RUN = 12
@@ -260,6 +260,23 @@ def _halves(bg: dict[str, Any] | None) -> dict[str, list[int]]:
 _D1: dict[str, str] | None = None
 
 
+_NUM = {2: "two", 3: "three", 4: "four", 5: "five"}
+
+
+def _coming_in(form: list[str]) -> str | None:
+    """The streak a team carried into tonight, in words, so the model doesn't have to read it off the list."""
+    res = [re.search(r": ([WL]) ", f).group(1) for f in form if re.search(r": ([WL]) ", f)]
+    if not res:
+        return None
+    last, n = res[-1], 1
+    while n < len(res) and res[-1 - n] == last:
+        n += 1
+    word = "won" if last == "W" else "lost"
+    if n == 1:
+        return f"had {word} its last game"
+    return f"had {word} {_NUM.get(n, n)} straight" + (" (all five listed)" if n == 5 else "")
+
+
 def _d1_short(espn_id: Any) -> str:
     """School name for any D-I team (the book only carries ESPN's abbreviation): 'Arizona', 'Ohio State'."""
     global _D1
@@ -452,8 +469,9 @@ def fact_sheet(gc: dict[str, Any], bg: dict[str, Any] | None, book_games: list[d
             "name": n, "score": t.get("score"),
             "record_after_this_game": _record(t.get("key"), g["date"], gid, schedule),
             "last_five_before_this_game": form or None,
+            "coming_in": _coming_in(form),
             "next_game": _next(t.get("key"), g["date"], schedule, short),
-            "team_stats": {k: st.get(v) for k, v in (
+            "team_stats_full_game": {k: st.get(v) for k, v in (
                 ("fg", "fieldGoalsMade-fieldGoalsAttempted"), ("fg_pct", "fieldGoalPct"),
                 ("3pt", "threePointFieldGoalsMade-threePointFieldGoalsAttempted"), ("3pt_pct", "threePointFieldGoalPct"),
                 ("ft", "freeThrowsMade-freeThrowsAttempted"), ("rebounds", "totalRebounds"),
@@ -496,6 +514,7 @@ BANNED = [
     r"\bin a game that\b", r"\bnail-?biter\b", r"\bpunched (?:its|their) ticket\b", r"\bstatement win\b",
     r"\bin the end\b", r"\bat the end of the day\b", r"\bmake no mistake\b",
     r"\bto say the least\b", r"\bseesaw\b", r"\bback-and-forth affair\b", r"\bthe rest is history\b",
+    r"\b(?:fact )?sheet\b", r"\bnot (?:listed|list|given|available)\b", r"\bdata\b",
     r"\bnot just\b[^.]*\bbut\b", r"\bdelve\b", r"\btestament\b", r"\btapestry\b", r"—",
 ]
 WORDS = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9,
@@ -577,6 +596,10 @@ def check(headline: str, paragraphs: list[str], sheet: dict[str, Any]) -> list[s
             bad.append(f"score {a}-{b} is backwards; write the higher score first")
     for ab in set(re.findall(r"\b([A-Z][A-Z&-]{1,4})\b", text)) & _abbrs():
         bad.append(f"'{ab}' is a team abbreviation; use the school name")
+    for w in ("stretch", "answered", "finished with", "carried"):
+        k = len(re.findall(rf"\b{w}", text, re.I))
+        if k > 2:
+            bad.append(f"'{w}' {k} times; use it once")
     n = len(paragraphs)
     if not 5 <= n <= 12:
         bad.append(f"{n} paragraphs; write seven to ten")
@@ -598,7 +621,7 @@ happened, that a fan reads to the end because each paragraph pulls into the next
 toward the game, neutral toward the teams.
 
 You get one game's fact sheet as JSON. Use ONLY facts in it. Every number you write must come from the sheet
-(simple differences and percentages of numbers in it are fine). Never invent anything that isn't there: no
+(simple differences and percentages of numbers in it are fine). Never mention the sheet or what it lacks; leave out what you don't have. Never invent anything that isn't there: no
 injuries, quotes, coaches' thoughts, crowd noise or mood, history, rankings, or reasons the sheet doesn't show.
 Only say one thing caused another when the sheet shows both, in that order. Copy facts, don't compute
 them: a run's "what_it_did", a drought's "length", a player's points against his "season_avg_pts_coming_in" are already
@@ -619,6 +642,9 @@ How the story goes:
   turned it, the answer, the stretch that settled it. Move through time with the clock and the score as
   signposts ("By halftime...", "Less than four minutes into the second half...", "With 2:12 left...").
   Each paragraph should hand off to the next; a reader should never feel a list.
+- Halves vs. game: "team_stats_full_game" and players' fg/3pt/ft are full-game numbers; only fields that
+  say first half or second half (points by half, checkpoints) belong to a half. For streaks and form, use
+  "coming_in" as written.
 - Fold the players into the action. When a player matters, say what he did at the moment he did it, and
   give his full line (points, shooting, rebounds, assists) once, where it lands best, for the two or three
   players who decided the game. Mention others briefly or not at all. Never run down the box score.
@@ -635,6 +661,10 @@ How the story goes:
 Voice:
 - Confident, specific, past tense, active verbs: pulled away, answered, chipped, buried, closed, stalled,
   went cold, found, scored on consecutive trips. Name the play the sheet names (layup, dunk, 3-pointer).
+- Vary your words. Use each of "stretch", "answered", "finished with", "carried", "season high" at most
+  once in a story, and don't open more than two paragraphs with "The". No figurative flourishes ("feel
+  real", "kept swinging", "a formality"); say what happened.
+- Full shooting lines (made-attempted) for at most three players in the whole story.
 - Never cheer for either side and never sneer at the loser. Describe players only by what they did; no
   comments on character, bodies or personal lives.
 - No clichés or stock lines: no "nail-biter", "tale of two halves", "when the dust settled", "statement win",
@@ -740,6 +770,8 @@ def draft(sheet: dict[str, Any], call=None, tries: int = 2) -> dict[str, Any] | 
         try:
             text = call(STYLE, msg)
         except Exception as e:  # a writer outage must never break a page build
+            if "RateLimit" in type(e).__name__ or "Overloaded" in type(e).__name__:
+                raise  # write_queue leaves it queued for the next run without counting a try
             print(f"report {sheet.get('game_id')}: writer failed: {e}")
             note_status(label, f"writer failed: {type(e).__name__}: {str(e)[:300]}")
             return None
@@ -807,10 +839,16 @@ class Budget:
 BUDGET = Budget()
 
 
+QUEUE_DIR = REPORTS_DIR / "queue"
+MAX_TRIES = 3  # a sheet the writer can't get past the checker after this many runs keeps the box-score recap
+
+
 def for_game(gc: dict[str, Any], schedule: list[dict[str, Any]], short: dict[str, str],
              now: datetime | None = None, budget: Budget = BUDGET) -> dict[str, Any] | None:
-    """The stored report for this final, writing it first if a writer is on, the game is recent and
-    this run still has budget. None means: keep the box-score recap."""
+    """The stored report for this final, or None (keep the box-score recap). Never calls the writer: a recent
+    final without a report has its fact sheet queued in data/reports/queue/, and `python -m mac.report write`
+    drafts the queue in parallel later in the run, so a slow model can't hold the site build (Dec 6: it did,
+    twice). The report shows up on the next render."""
     g = gc["g"]
     gid = str(g["game_id"])
     have = load(gid)
@@ -827,15 +865,80 @@ def for_game(gc: dict[str, Any], schedule: list[dict[str, Any]], short: dict[str
         age = (now - datetime.fromisoformat(g["date"].replace("Z", "+00:00"))).total_seconds() / 86400
     except (KeyError, ValueError):
         return None
-    if age > MAX_AGE_DAYS or budget.spent():
+    if age > MAX_AGE_DAYS or _gave_up(gid):
         return None
+    q = QUEUE_DIR / f"{gid}.json"
+    try:
+        if json.loads(q.read_text()).get("sheet", {}).get("version") == VERSION:
+            return None  # already waiting
+    except (OSError, ValueError):
+        pass
     bk = moments.shared()
     bg = bk.game(gid, g.get("date"))
     if bg is None and age < WAIT_FOR_PBP_DAYS:  # the book's play-by-play can land a day late: wait for it, the story needs the runs
         return None
     sheet = fact_sheet(gc, bg, bk.all_games(), schedule, short)
-    budget.left -= 1
-    rep = draft(sheet)
-    if rep:
-        save(gid, rep)
-    return rep
+    QUEUE_DIR.mkdir(parents=True, exist_ok=True)
+    q.write_text(json.dumps({"sheet": sheet, "tries": 0, "queued_at": now.strftime("%Y-%m-%dT%H:%M:%SZ")},
+                            ensure_ascii=False) + "\n")
+    return None
+
+
+def _gave_up(gid: str) -> bool:
+    try:
+        r = json.loads(path_for(gid).read_text())
+    except (OSError, ValueError):
+        return False
+    return bool(r.get("gave_up")) and r.get("version") == VERSION
+
+
+def write_queue(workers: int = 5, seconds: float = 360.0) -> tuple[int, int]:
+    """Draft every queued sheet, several at a time, for at most `seconds`. Returns (written, still queued)."""
+    import time
+    from concurrent.futures import ThreadPoolExecutor, wait
+
+    if writer() is None:
+        return 0, 0
+    jobs = []
+    for q in sorted(QUEUE_DIR.glob("*.json")) if QUEUE_DIR.exists() else []:
+        try:
+            item = json.loads(q.read_text())
+        except (OSError, ValueError):
+            q.unlink(missing_ok=True)
+            continue
+        if item.get("sheet", {}).get("version") != VERSION or load(q.stem):
+            q.unlink(missing_ok=True)
+            continue
+        jobs.append((q, item))
+    written = 0
+    pool = ThreadPoolExecutor(max_workers=workers)
+    futs = {pool.submit(draft, item["sheet"]): (q, item) for q, item in jobs}
+    done, _ = wait(futs, timeout=seconds)
+    for f in done:
+        q, item = futs[f]
+        if f.exception():  # rate limit or overload: try again next run, no strike
+            continue
+        rep = f.result()
+        if rep:
+            save(q.stem, rep)
+            q.unlink(missing_ok=True)
+            written += 1
+        elif item.get("tries", 0) + 1 >= MAX_TRIES:
+            save(q.stem, {"version": VERSION, "gave_up": True, "at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")})
+            q.unlink(missing_ok=True)
+        else:
+            item["tries"] = item.get("tries", 0) + 1
+            q.write_text(json.dumps(item, ensure_ascii=False) + "\n")
+    left = len(list(QUEUE_DIR.glob("*.json"))) if QUEUE_DIR.exists() else 0
+    print(f"reports: {written} written, {left} still queued ({len(jobs)} tried)")
+    pool.shutdown(wait=False, cancel_futures=True)
+    return written, left
+
+
+if __name__ == "__main__":
+    import sys
+
+    if sys.argv[1:2] == ["write"]:
+        write_queue()
+        sys.stdout.flush()
+        os._exit(0)  # don't wait on drafts still in flight past the deadline; they're queued for next run
