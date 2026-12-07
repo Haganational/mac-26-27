@@ -35,7 +35,7 @@ ET = ZoneInfo("America/New_York")
 REPORTS_DIR = SHARED_DIR / "reports"
 CROWDS_PATH = SHARED_DIR / "attendance" / "2025-26.json"
 CROWD_FLAG = 0.70  # a crowd under 70% of last season's average gets a line
-VERSION = 3  # bump when the fact sheet changes shape enough that old reports should be rewritten
+VERSION = 4  # bump when the fact sheet changes shape enough that old reports should be rewritten
 MAX_AGE_DAYS = 3  # never backfill the season: only finals this recent get a report
 WAIT_FOR_PBP_DAYS = 1.5  # until then a final without the book's play-by-play waits rather than run without its flow
 DEFAULT_MAX_PER_RUN = 12
@@ -260,6 +260,23 @@ def _halves(bg: dict[str, Any] | None) -> dict[str, list[int]]:
 _D1: dict[str, str] | None = None
 
 
+_NUM = {2: "two", 3: "three", 4: "four", 5: "five"}
+
+
+def _coming_in(form: list[str]) -> str | None:
+    """The streak a team carried into tonight, in words, so the model doesn't have to read it off the list."""
+    res = [re.search(r": ([WL]) ", f).group(1) for f in form if re.search(r": ([WL]) ", f)]
+    if not res:
+        return None
+    last, n = res[-1], 1
+    while n < len(res) and res[-1 - n] == last:
+        n += 1
+    word = "won" if last == "W" else "lost"
+    if n == 1:
+        return f"had {word} its last game"
+    return f"had {word} {_NUM.get(n, n)} straight"
+
+
 def _d1_short(espn_id: Any) -> str:
     """School name for any D-I team (the book only carries ESPN's abbreviation): 'Arizona', 'Ohio State'."""
     global _D1
@@ -347,11 +364,13 @@ def _record(key: str | None, upto: str, gid: str, schedule: list[dict[str, Any]]
             break
     if not streak:
         return None
+    before = _coming_in([f": {x} " for x in streak[:-1]]) if len(streak) > 1 else None
     n = 1
     while n < len(streak) and streak[-1 - n] == streak[-1]:
         n += 1
     return {"overall": f"{w}-{l}", "conference": f"{cw}-{cl}" if cw or cl else None,
-            "streak": f"{'won' if streak[-1] == 'W' else 'lost'} {n} straight" if n >= 2 else None}
+            "streak": f"{'won' if streak[-1] == 'W' else 'lost'} {n} straight" if n >= 2 else None,
+            "coming_in": before}
 
 
 def _next(key: str | None, after: str, schedule: list[dict[str, Any]], names: dict[str, str]) -> str | None:
@@ -448,12 +467,14 @@ def fact_sheet(gc: dict[str, Any], bg: dict[str, Any] | None, book_games: list[d
         t = gc[s]
         form, before = _form(str(t["espn_id"]), g["date"], book_games, {**short, **abbr_name}, by_id)
         st = t.get("stats") or {}
+        rec = _record(t.get("key"), g["date"], gid, schedule)
         teams[s] = {
             "name": n, "score": t.get("score"),
-            "record_after_this_game": _record(t.get("key"), g["date"], gid, schedule),
+            "record_after_this_game": rec,
             "last_five_before_this_game": form or None,
+            "coming_in": (rec or {}).pop("coming_in", None) or _coming_in(form),
             "next_game": _next(t.get("key"), g["date"], schedule, short),
-            "team_stats": {k: st.get(v) for k, v in (
+            "team_stats_full_game": {k: st.get(v) for k, v in (
                 ("fg", "fieldGoalsMade-fieldGoalsAttempted"), ("fg_pct", "fieldGoalPct"),
                 ("3pt", "threePointFieldGoalsMade-threePointFieldGoalsAttempted"), ("3pt_pct", "threePointFieldGoalPct"),
                 ("ft", "freeThrowsMade-freeThrowsAttempted"), ("rebounds", "totalRebounds"),
@@ -578,12 +599,18 @@ def check(headline: str, paragraphs: list[str], sheet: dict[str, Any]) -> list[s
             bad.append(f"score {a}-{b} is backwards; write the higher score first")
     for ab in set(re.findall(r"\b([A-Z][A-Z&-]{1,4})\b", text)) & _abbrs():
         bad.append(f"'{ab}' is a team abbreviation; use the school name")
+    for w in ("stretch", "answered", "finished with", "carried"):
+        k = len(re.findall(rf"\b{w}", text, re.I))
+        if k > 2:
+            bad.append(f"'{w}' {k} times; use it once")
     n = len(paragraphs)
     if not 5 <= n <= 12:
         bad.append(f"{n} paragraphs; write seven to ten")
     words = len(text.split())
     if words > 800:
         bad.append(f"{words} words; keep it under 650")
+    if len(headline.split()) > 16 or "—" in headline:
+        bad.append("the first line must be a headline of 6 to 12 words, then a blank line")
     if (sheet.get("home") or {}).get("score") is not None:
         hs, as_ = str(sheet["home"]["score"]), str(sheet["away"]["score"])
         if hs not in headline or as_ not in headline:
@@ -620,9 +647,14 @@ How the story goes:
   turned it, the answer, the stretch that settled it. Move through time with the clock and the score as
   signposts ("By halftime...", "Less than four minutes into the second half...", "With 2:12 left...").
   Each paragraph should hand off to the next; a reader should never feel a list.
+- Halves vs. game: "team_stats_full_game" and players' fg/3pt/ft are full-game numbers; only fields that
+  say first half or second half (points by half, checkpoints) belong to a half. For streaks and form, use
+  "coming_in" as written.
 - Fold the players into the action. When a player matters, say what he did at the moment he did it, and
   give his full line (points, shooting, rebounds, assists) once, where it lands best, for the two or three
   players who decided the game. Mention others briefly or not at all. Never run down the box score.
+- In the last minutes, name only the two or three baskets that swung or sealed it; never log every
+  possession or free throw. Errors live in long play logs.
 - Use one or two team numbers only where they explain what the reader just saw (a cold half, a rebounding
   edge that fed second chances).
 - Texture from the sheet is welcome: a season high, a streak, a scorer well above his average, a team's
@@ -636,6 +668,12 @@ How the story goes:
 Voice:
 - Confident, specific, past tense, active verbs: pulled away, answered, chipped, buried, closed, stalled,
   went cold, found, scored on consecutive trips. Name the play the sheet names (layup, dunk, 3-pointer).
+- Vary your words. Use each of "stretch", "answered", "finished with", "carried", "season high" at most
+  once in a story, and don't open more than two paragraphs with "The". No figurative flourishes ("feel
+  real", "kept swinging", "a formality"); say what happened.
+- Full shooting lines (made-attempted) for at most three players in the whole story.
+- Don't claim a stat was "the reason" or "the difference" for something else; set numbers side by side
+  and let the reader see it. Give a team's record once.
 - Never cheer for either side and never sneer at the loser. Describe players only by what they did; no
   comments on character, bodies or personal lives.
 - No clichés or stock lines: no "nail-biter", "tale of two halves", "when the dust settled", "statement win",
