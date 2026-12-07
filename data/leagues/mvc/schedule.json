@@ -4342,21 +4342,21 @@
     "key": "uic",
     "name": "UIC Flames",
     "abbr": "UIC",
-    "score": 116,
-    "winner": null
+    "score": 131,
+    "winner": true
    },
    "away": {
     "espn_id": "502",
     "key": null,
     "name": "Calumet St. Joseph Crimson Wave",
     "abbr": "CSJ",
-    "score": 39,
-    "winner": null
+    "score": 47,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "5:36 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920311",
@@ -4387,21 +4387,21 @@
     "key": null,
     "name": "Georgia Tech Yellow Jackets",
     "abbr": "GT",
-    "score": 9,
-    "winner": null
+    "score": 77,
+    "winner": false
    },
    "away": {
     "espn_id": "93",
     "key": "murray-state",
     "name": "Murray State Racers",
     "abbr": "MUR",
-    "score": 25,
-    "winner": null
+    "score": 88,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "9:17 - 1st"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401919024",
@@ -10008,5 +10008,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-06T21:27:52+00:00"
+ "live_at": "2026-12-06T23:40:44+00:00"
 }

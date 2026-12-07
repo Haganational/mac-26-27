@@ -1,6 +1,6 @@
 # Theo Whitlock, The Pullman Courier
 
-_Washington St (Pac-12). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-06._
+_Washington St (Pac-12). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-07._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Theo Whitlock grew up on a wheat farm outside Pullman and still manages the grai
 
 ## Barometer
 
-**45 of 100, steady.** Record 4-6 (0-0 in conference), streak L2, last five LWWLL.
+**37 of 100, testy.** Record 4-7 (0-0 in conference), streak L3, last five WWLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Theo editorializes: 63% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Theo editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -100,3 +100,4 @@ Theo Whitlock grew up on a wheat farm outside Pullman and still manages the grai
 - 2026-12-04: L 69-84 at Southern Illinois Salukis. Barometer 45 (steady). <!-- g:401920955 -->
 - 2026-12-04: Social recap posted (L 69-84 vs Southern Illinois Salukis): https://hardwoodbricks.com/mvc/games/401920955.html <!-- post:401920955:recap -->
 - 2026-12-05: Social preview posted: https://hardwoodbricks.com/pac12/games/401929364.html <!-- post:401929364:preview -->
+- 2026-12-06: L 86-95 vs North Dakota State Bison. Barometer 37 (testy). <!-- g:401929364 -->

@@ -3507,21 +3507,21 @@
     "key": null,
     "name": "Arkansas State Red Wolves",
     "abbr": "ARST",
-    "score": 73,
-    "winner": null
+    "score": 88,
+    "winner": true
    },
    "away": {
     "espn_id": "2031",
     "key": "little-rock",
     "name": "Little Rock Trojans",
     "abbr": "LR",
-    "score": 65,
-    "winner": null
+    "score": 77,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "6:54 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920800",
@@ -3552,7 +3552,7 @@
     "key": null,
     "name": "Auburn Tigers",
     "abbr": "AUB",
-    "score": 9,
+    "score": 95,
     "winner": null
    },
    "away": {
@@ -3560,7 +3560,7 @@
     "key": "eastern-kentucky",
     "name": "Eastern Kentucky Colonels",
     "abbr": "EKU",
-    "score": 6,
+    "score": 60,
     "winner": null
    },
    "status": "STATUS_DELAYED",
@@ -3593,7 +3593,7 @@
     "key": "west-georgia",
     "name": "West Georgia Wolves",
     "abbr": "WGA",
-    "score": null,
+    "score": 48,
     "winner": null
    },
    "away": {
@@ -3601,13 +3601,13 @@
     "key": null,
     "name": "Life University Running Eagles",
     "abbr": "LIFE",
-    "score": null,
+    "score": 29,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401929369",
@@ -9125,5 +9125,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-06T21:53:13+00:00"
+ "live_at": "2026-12-07T00:02:07+00:00"
 }

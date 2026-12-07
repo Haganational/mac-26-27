@@ -1,6 +1,6 @@
 # Winnie Hollis, The Hanover Lantern
 
-_Dartmouth (Ivy). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-06._
+_Dartmouth (Ivy). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-07._
 
 ## Who they are
 
@@ -69,7 +69,7 @@ Winnie Hollis taught skiing and led trail crews around Hanover before she ever p
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -94,3 +94,4 @@ Winnie Hollis taught skiing and led trail crews around Hanover before she ever p
 - 2026-12-03: Social recap posted (L 59-74 vs Davidson Wildcats): https://hardwoodbricks.com/a10/games/401920239.html <!-- post:401920239:recap -->
 - 2026-12-05: Social preview posted: https://hardwoodbricks.com/ivy/games/401920240.html <!-- post:401920240:preview -->
 - 2026-12-06: W 98-61 vs Maine Maritime Mariners. Barometer 50 (steady). <!-- g:401920240 -->
+- 2026-12-07: Social recap posted (W 98-61 vs Maine Maritime Mariners): https://hardwoodbricks.com/ivy/games/401920240.html <!-- post:401920240:recap -->

@@ -3557,21 +3557,21 @@
     "key": null,
     "name": "Central Connecticut Blue Devils",
     "abbr": "CCSU",
-    "score": 39,
-    "winner": null
+    "score": 76,
+    "winner": true
    },
    "away": {
     "espn_id": "225",
     "key": "brown",
     "name": "Brown Bears",
     "abbr": "BRWN",
-    "score": 29,
-    "winner": null
+    "score": 65,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "15:57 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401921188",
@@ -7377,5 +7377,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-06T21:41:20+00:00"
+ "live_at": "2026-12-06T23:51:33+00:00"
 }

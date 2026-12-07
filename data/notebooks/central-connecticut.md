@@ -1,6 +1,6 @@
 # Joe Pawlowski, The New Britain Gazette
 
-_Central Connecticut (NEC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-06._
+_Central Connecticut (NEC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-07._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Joe Pawlowski edits The New Britain Gazette and believes Central Connecticut is 
 
 ## Barometer
 
-**55 of 100, steady.** Record 5-4 (0-0 in conference), streak W1, last five WWLLW.
+**61 of 100, steady.** Record 6-4 (0-0 in conference), streak W2, last five WLLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Joe editorializes: 63% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Joe editorializes: 67% of stories right now.
 
 ## School and town
 
@@ -93,3 +93,4 @@ Joe Pawlowski edits The New Britain Gazette and believes Central Connecticut is 
 - 2026-12-04: W 91-47 vs Mitchell Mariners. Barometer 55 (steady). <!-- g:401925752 -->
 - 2026-12-04: Social recap posted (W 91-47 vs Mitchell Mariners): https://hardwoodbricks.com/nec/games/401925752.html <!-- post:401925752:recap -->
 - 2026-12-05: Social preview posted: https://hardwoodbricks.com/ivy/games/401911315.html <!-- post:401911315:preview -->
+- 2026-12-06: W 76-65 vs (neutral) Brown Bears. Barometer 61 (steady). <!-- g:401911315 -->

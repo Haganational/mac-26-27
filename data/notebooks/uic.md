@@ -1,6 +1,6 @@
 # Enzo Moretti, The Near West Lantern
 
-_UIC (Missouri Valley). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-06._
+_UIC (Missouri Valley). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-07._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Enzo Moretti grew up on Taylor Street in Chicago's Little Italy, a few blocks fr
 
 ## Barometer
 
-**60 of 100, steady.** Record 6-3 (1-0 in conference), streak W2, last five WLLWW.
+**69 of 100, buoyant.** Record 7-3 (1-0 in conference), streak W3, last five LLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Enzo editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Enzo editorializes: 72% of stories right now.
 
 ## School and town
 
@@ -93,3 +93,4 @@ Enzo Moretti grew up on Taylor Street in Chicago's Little Italy, a few blocks fr
 - 2026-12-03: W 79-70 vs Valparaiso. Barometer 60 (steady). <!-- g:401922510 -->
 - 2026-12-03: Social recap posted (W 79-70 vs Valparaiso): https://hardwoodbricks.com/mvc/games/401922510.html <!-- post:401922510:recap -->
 - 2026-12-05: Social preview posted: https://hardwoodbricks.com/mvc/games/401928860.html <!-- post:401928860:preview -->
+- 2026-12-06: W 131-47 vs Calumet St. Joseph Crimson Wave. Barometer 69 (buoyant). <!-- g:401928860 -->

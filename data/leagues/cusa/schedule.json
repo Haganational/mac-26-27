@@ -3943,21 +3943,21 @@
     "key": "jacksonville-state",
     "name": "Jacksonville State Gamecocks",
     "abbr": "JXST",
-    "score": 22,
-    "winner": null
+    "score": 55,
+    "winner": false
    },
    "away": {
     "espn_id": "2348",
     "key": null,
     "name": "Louisiana Tech Bulldogs",
     "abbr": "LT",
-    "score": 27,
-    "winner": null
+    "score": 74,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "1:33 - 1st"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401925868",
@@ -9235,5 +9235,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-06T21:44:57+00:00"
+ "live_at": "2026-12-06T23:54:37+00:00"
 }

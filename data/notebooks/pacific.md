@@ -1,6 +1,6 @@
 # Rex Stockwell, The Stockton Clarion
 
-_Pacific (WCC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-06._
+_Pacific (WCC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-07._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Rex Stockwell sold used cars on a Stockton lot for twenty-five years, filmed his
 
 ## Barometer
 
-**57 of 100, steady.** Record 7-3 (0-0 in conference), streak L1, last five WLWWL.
+**48 of 100, steady.** Record 7-4 (0-0 in conference), streak L2, last five LWWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Rex editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Rex editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -102,3 +102,4 @@ Rex Stockwell sold used cars on a Stockton lot for twenty-five years, filmed his
 - 2026-12-03: L 64-79 at Nevada Wolf Pack. Barometer 57 (steady). <!-- g:401911460 -->
 - 2026-12-03: Social recap posted (L 64-79 vs Nevada Wolf Pack): https://hardwoodbricks.com/mw/games/401911460.html <!-- post:401911460:recap -->
 - 2026-12-05: Social preview posted: https://hardwoodbricks.com/wcc/games/401917561.html <!-- post:401917561:preview -->
+- 2026-12-06: L 49-62 at Stanford Cardinal. Barometer 48 (steady). <!-- g:401917561 -->

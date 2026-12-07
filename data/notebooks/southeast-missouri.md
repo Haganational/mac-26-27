@@ -1,6 +1,6 @@
 # Bonnie Kasten, The Cape Girardeau Chronicle
 
-_SEMO (OVC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-06._
+_SEMO (OVC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-07._
 
 ## Who they are
 
@@ -69,7 +69,7 @@ Bonnie Kasten edits The Cape Girardeau Chronicle and checks the Mississippi Rive
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -97,3 +97,4 @@ Bonnie Kasten edits The Cape Girardeau Chronicle and checks the Mississippi Rive
 - 2026-12-04: Social recap posted (W 97-70 vs Mission Patriots): https://hardwoodbricks.com/ovc/games/401926155.html <!-- post:401926155:recap -->
 - 2026-12-05: Social preview posted: https://hardwoodbricks.com/a10/games/401911257.html <!-- post:401911257:preview -->
 - 2026-12-06: L 73-98 at Saint Louis Billikens. Barometer 36 (testy). <!-- g:401911257 -->
+- 2026-12-07: Social recap posted (L 73-98 vs Saint Louis Billikens): https://hardwoodbricks.com/a10/games/401911257.html <!-- post:401911257:recap -->

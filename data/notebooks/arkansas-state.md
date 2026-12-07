@@ -1,6 +1,6 @@
 # Boyd Henley, The Jonesboro Clarion
 
-_Arkansas State (Sun Belt). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-06._
+_Arkansas State (Sun Belt). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-07._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Boyd Henley farms rice in the Delta outside Jonesboro and guides duck hunters be
 
 ## Barometer
 
-**83 of 100, giddy.** Record 8-2 (0-0 in conference), streak W7, last five WWWWW.
+**85 of 100, giddy.** Record 9-2 (0-0 in conference), streak W8, last five WWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Boyd editorializes: 81% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Boyd editorializes: 82% of stories right now.
 
 ## School and town
 
@@ -98,3 +98,4 @@ Boyd Henley farms rice in the Delta outside Jonesboro and guides duck hunters be
 - 2026-12-04: W 89-69 vs Missouri State Bears. Barometer 83 (giddy). <!-- g:401928626 -->
 - 2026-12-04: Social recap posted (W 89-69 vs Missouri State Bears): https://hardwoodbricks.com/sunbelt/games/401928626.html <!-- post:401928626:recap -->
 - 2026-12-05: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401929382.html <!-- post:401929382:preview -->
+- 2026-12-06: W 88-77 vs Little Rock Trojans. Barometer 85 (giddy). <!-- g:401929382 -->

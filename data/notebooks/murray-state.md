@@ -1,6 +1,6 @@
 # Magnolia Dupree, The Murray Messenger
 
-_Murray State (Missouri Valley). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-06._
+_Murray State (Missouri Valley). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-07._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Magnolia Dupree grew up in Murray, spent her teens walking hot horses on a Kentu
 
 ## Barometer
 
-**77 of 100, buoyant.** Record 8-1 (0-0 in conference), streak W3, last five WLWWW.
+**82 of 100, giddy.** Record 9-1 (0-0 in conference), streak W4, last five LWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Magnolia editorializes: 77% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Magnolia editorializes: 80% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Magnolia Dupree grew up in Murray, spent her teens walking hot horses on a Kentu
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -93,3 +93,5 @@ Magnolia Dupree grew up in Murray, spent her teens walking hot horses on a Kentu
 - 2026-12-03: W 89-53 vs Chicago State Cougars. Barometer 77 (buoyant). <!-- g:401919738 -->
 - 2026-12-03: Social recap posted (W 89-53 vs Chicago State Cougars): https://hardwoodbricks.com/mvc/games/401919738.html <!-- post:401919738:recap -->
 - 2026-12-05: Social preview posted: https://hardwoodbricks.com/mvc/games/401920311.html <!-- post:401920311:preview -->
+- 2026-12-06: W 88-77 vs (neutral) Georgia Tech Yellow Jackets. Barometer 82 (giddy). <!-- g:401920311 -->
+- 2026-12-07: Social recap posted (W 88-77 vs Georgia Tech Yellow Jackets): https://hardwoodbricks.com/mvc/games/401920311.html <!-- post:401920311:recap -->

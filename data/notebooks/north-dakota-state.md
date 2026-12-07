@@ -1,6 +1,6 @@
 # Lars Haugen, The Fargo Gazette
 
-_North Dakota State (Summit). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-06._
+_North Dakota State (Summit). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-07._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Lars Haugen has had football season tickets since he was eight and still measure
 
 ## Barometer
 
-**24 of 100, despondent.** Record 3-9 (0-0 in conference), streak L4, last five WLLLL.
+**41 of 100, testy.** Record 4-9 (0-0 in conference), streak W1, last five LLLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Lars editorializes: 76% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Lars editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -99,3 +99,4 @@ Lars Haugen has had football season tickets since he was eight and still measure
 - 2026-12-04: L 95-98 vs UC Davis Aggies. Barometer 24 (despondent). <!-- g:401911526 -->
 - 2026-12-04: Social recap posted (L 95-98 vs UC Davis Aggies): https://hardwoodbricks.com/mw/games/401911526.html <!-- post:401911526:recap -->
 - 2026-12-05: Social preview posted: https://hardwoodbricks.com/pac12/games/401929364.html <!-- post:401929364:preview -->
+- 2026-12-06: W 95-86 at Washington State Cougars. Barometer 41 (testy). <!-- g:401929364 -->

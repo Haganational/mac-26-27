@@ -1,6 +1,6 @@
 # Tamika Jordan, The Pine Bluff Courier
 
-_Arkansas-Pine Bluff (SWAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-06._
+_Arkansas-Pine Bluff (SWAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-07._
 
 ## Who they are
 
@@ -27,7 +27,7 @@ Tamika Jordan grew up in Pine Bluff fishing the Arkansas River with her grandmot
 
 ## Barometer
 
-**7 of 100, despondent.** Record 0-9 (0-0 in conference), streak L9, last five LLLLL.
+**6 of 100, despondent.** Record 0-10 (0-0 in conference), streak L10, last five LLLLL.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Tamika editorializes: 87% of stories right now.
 
@@ -93,3 +93,4 @@ Tamika Jordan grew up in Pine Bluff fishing the Arkansas River with her grandmot
 - 2026-12-03: L 65-110 at Saint Louis Billikens. Barometer 7 (despondent). <!-- g:401911256 -->
 - 2026-12-03: Social recap posted (L 65-110 vs Saint Louis Billikens): https://hardwoodbricks.com/a10/games/401911256.html <!-- post:401911256:recap -->
 - 2026-12-05: Social preview posted: https://hardwoodbricks.com/swac/games/401920812.html <!-- post:401920812:preview -->
+- 2026-12-06: L 42-120 at Texas A&M Aggies. Barometer 6 (despondent). <!-- g:401920812 -->

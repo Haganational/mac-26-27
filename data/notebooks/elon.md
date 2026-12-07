@@ -1,6 +1,6 @@
 # Phoenix Fontaine, The Elon Spectator
 
-_Elon (CAA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-06._
+_Elon (CAA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-07._
 
 ## Who they are
 
@@ -66,7 +66,7 @@ Phoenix Fontaine taught high school drama in Burlington, North Carolina, and she
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -91,3 +91,4 @@ Phoenix Fontaine taught high school drama in Burlington, North Carolina, and she
 - 2026-12-04: Social recap posted (W 78-70 vs James Madison Dukes): https://hardwoodbricks.com/sunbelt/games/401921143.html <!-- post:401921143:recap -->
 - 2026-12-05: Social preview posted: https://hardwoodbricks.com/caa/games/401921144.html <!-- post:401921144:preview -->
 - 2026-12-06: W 102-68 vs North Carolina Wesleyan Battling Bishops. Barometer 54 (steady). <!-- g:401921144 -->
+- 2026-12-07: Social recap posted (W 102-68 vs North Carolina Wesleyan Battling Bishops): https://hardwoodbricks.com/caa/games/401921144.html <!-- post:401921144:recap -->

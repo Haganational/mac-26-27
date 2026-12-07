@@ -4338,21 +4338,21 @@
     "key": null,
     "name": "North Texas Mean Green",
     "abbr": "UNT",
-    "score": 41,
-    "winner": null
+    "score": 67,
+    "winner": true
    },
    "away": {
     "espn_id": "2400",
     "key": "mvsu",
     "name": "Mississippi Valley State Delta Devils",
     "abbr": "MVSU",
-    "score": 30,
-    "winner": null
+    "score": 60,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920812",
@@ -4383,21 +4383,21 @@
     "key": null,
     "name": "Texas A&M Aggies",
     "abbr": "TA&M",
-    "score": 57,
-    "winner": null
+    "score": 120,
+    "winner": true
    },
    "away": {
     "espn_id": "2029",
     "key": "uapb",
     "name": "Arkansas-Pine Bluff Golden Lions",
     "abbr": "UAPB",
-    "score": 23,
-    "winner": null
+    "score": 42,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:33 - 1st"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401906796",
@@ -10927,5 +10927,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-06T22:03:20+00:00"
+ "live_at": "2026-12-07T00:11:06+00:00"
 }

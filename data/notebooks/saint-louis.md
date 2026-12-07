@@ -1,6 +1,6 @@
 # Anastasia Volkov, The St. Louis Examiner
 
-_Saint Louis (A-10). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-06._
+_Saint Louis (A-10). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-07._
 
 ## Who they are
 
@@ -68,7 +68,7 @@ Anastasia Volkov grew up in St. Louis's Tower Grove, the daughter of a Russian-b
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -95,3 +95,4 @@ Anastasia Volkov grew up in St. Louis's Tower Grove, the daughter of a Russian-b
 - 2026-12-03: Social recap posted (W 110-65 vs Arkansas-Pine Bluff Golden Lions): https://hardwoodbricks.com/a10/games/401911256.html <!-- post:401911256:recap -->
 - 2026-12-05: Social preview posted: https://hardwoodbricks.com/a10/games/401911257.html <!-- post:401911257:preview -->
 - 2026-12-06: W 98-73 vs Southeast Missouri State Redhawks. Barometer 61 (steady). <!-- g:401911257 -->
+- 2026-12-07: Social recap posted (W 98-73 vs Southeast Missouri State Redhawks): https://hardwoodbricks.com/a10/games/401911257.html <!-- post:401911257:recap -->

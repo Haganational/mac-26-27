@@ -4259,21 +4259,21 @@
     "key": null,
     "name": "Stanford Cardinal",
     "abbr": "STAN",
-    "score": 22,
-    "winner": null
+    "score": 62,
+    "winner": true
    },
    "away": {
     "espn_id": "279",
     "key": "pacific",
     "name": "Pacific Tigers",
     "abbr": "PAC",
-    "score": 16,
-    "winner": null
+    "score": 49,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "3:53 - 1st"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917562",
@@ -9862,5 +9862,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-06T21:35:17+00:00"
+ "live_at": "2026-12-06T23:45:49+00:00"
 }

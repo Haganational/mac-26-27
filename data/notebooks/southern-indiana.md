@@ -1,6 +1,6 @@
 # Clint Mattingly, The Evansville Lantern
 
-_Southern Indiana (OVC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-06._
+_Southern Indiana (OVC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-07._
 
 ## Who they are
 
@@ -97,3 +97,4 @@ Clint Mattingly edits The Evansville Lantern and is as proud of the Screaming Ea
 - 2026-12-01: Social recap posted (L 68-84 vs West Georgia Wolves): https://hardwoodbricks.com/uac/games/401917906.html <!-- post:401917906:recap -->
 - 2026-12-05: Social preview posted: https://hardwoodbricks.com/mvc/games/401923396.html <!-- post:401923396:preview -->
 - 2026-12-06: W 65-64 at Indiana State Sycamores. Barometer 39 (testy). <!-- g:401923396 -->
+- 2026-12-07: Social recap posted (W 65-64 vs Indiana State Sycamores): https://hardwoodbricks.com/mvc/games/401923396.html <!-- post:401923396:recap -->

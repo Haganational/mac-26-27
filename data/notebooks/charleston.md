@@ -1,6 +1,6 @@
 # Bea Beauregard, The Charleston Ledger
 
-_Charleston (CAA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-06._
+_Charleston (CAA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-07._
 
 ## Who they are
 
@@ -68,7 +68,7 @@ Bea Beauregard grew up on James Island in a Gullah Geechee family and ran one of
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -95,3 +95,4 @@ Bea Beauregard grew up on James Island in a Gullah Geechee family and ran one of
 - 2026-12-03: Social recap posted (L 65-75 vs Charlotte 49ers): https://hardwoodbricks.com/american/games/401925822.html <!-- post:401925822:recap -->
 - 2026-12-05: Social preview posted: https://hardwoodbricks.com/a10/games/401925776.html <!-- post:401925776:preview -->
 - 2026-12-06: L 79-98 vs Davidson Wildcats. Barometer 45 (steady). <!-- g:401925776 -->
+- 2026-12-07: Social recap posted (L 79-98 vs Davidson Wildcats): https://hardwoodbricks.com/a10/games/401925776.html <!-- post:401925776:recap -->

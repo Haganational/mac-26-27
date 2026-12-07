@@ -1,6 +1,6 @@
 # Hattie Farmer, The Farmville Lantern
 
-_Longwood (Big South). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-06._
+_Longwood (Big South). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-07._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Hattie Farmer taught fourth grade in Prince Edward County for most of her life a
 
 ## Barometer
 
-**57 of 100, steady.** Record 6-4 (0-0 in conference), streak W2, last five WLLWW.
+**63 of 100, steady.** Record 7-4 (0-0 in conference), streak W3, last five LLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Hattie editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Hattie editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -93,3 +93,4 @@ Hattie Farmer taught fourth grade in Prince Edward County for most of her life a
 - 2026-12-03: W 79-76 vs Campbell Fighting Camels. Barometer 57 (steady). <!-- g:401920743 -->
 - 2026-12-03: Social recap posted (W 79-76 vs Campbell Fighting Camels): https://hardwoodbricks.com/caa/games/401920743.html <!-- post:401920743:recap -->
 - 2026-12-05: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401922050.html <!-- post:401922050:preview -->
+- 2026-12-06: W 81-79 at James Madison Dukes. Barometer 63 (steady). <!-- g:401922050 -->

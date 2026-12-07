@@ -3632,21 +3632,21 @@
     "key": "washington-state",
     "name": "Washington State Cougars",
     "abbr": "WSU",
-    "score": 15,
-    "winner": null
+    "score": 86,
+    "winner": false
    },
    "away": {
     "espn_id": "2449",
     "key": null,
     "name": "North Dakota State Bison",
     "abbr": "NDSU",
-    "score": 20,
-    "winner": null
+    "score": 95,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "11:12 - 1st"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401925110",
@@ -8476,5 +8476,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-06T21:33:23+00:00"
+ "live_at": "2026-12-06T23:44:25+00:00"
 }

@@ -1,6 +1,6 @@
 # Grant Lockhart, The Harrisonburg Chronicle
 
-_James Madison (Sun Belt). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-06._
+_James Madison (Sun Belt). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-07._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Grant Lockhart led cavern tours in the Shenandoah Valley for eighteen years and 
 
 ## Barometer
 
-**62 of 100, steady.** Record 6-3 (0-0 in conference), streak L1, last five WWWWL.
+**54 of 100, steady.** Record 6-4 (0-0 in conference), streak L2, last five WWWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Grant editorializes: 68% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Grant editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -94,3 +94,4 @@ Grant Lockhart led cavern tours in the Shenandoah Valley for eighteen years and 
 - 2026-12-04: L 70-78 at Elon Phoenix. Barometer 62 (steady). <!-- g:401921143 -->
 - 2026-12-04: Social recap posted (L 70-78 vs Elon Phoenix): https://hardwoodbricks.com/sunbelt/games/401921143.html <!-- post:401921143:recap -->
 - 2026-12-05: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401922050.html <!-- post:401922050:preview -->
+- 2026-12-06: L 79-81 vs Longwood Lancers. Barometer 54 (steady). <!-- g:401922050 -->
