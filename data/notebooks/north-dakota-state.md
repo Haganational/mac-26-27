@@ -68,7 +68,7 @@ Lars Haugen has had football season tickets since he was eight and still measure
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 11
+- Social posts on their games: 12
 
 ## Log
 
@@ -101,3 +101,4 @@ Lars Haugen has had football season tickets since he was eight and still measure
 - 2026-12-05: Social preview posted: https://hardwoodbricks.com/pac12/games/401929364.html <!-- post:401929364:preview -->
 - 2026-12-06: W 95-86 at Washington State Cougars. Barometer 41 (testy). <!-- g:401929364 -->
 - 2026-12-07: Social recap posted (W 95-86 vs Washington State Cougars): https://hardwoodbricks.com/pac12/games/401929364.html <!-- post:401929364:recap -->
+- 2026-12-07: Social preview posted: https://hardwoodbricks.com/bigsky/games/401922265.html <!-- post:401922265:preview -->
