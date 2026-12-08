@@ -3594,7 +3594,7 @@
     "key": null,
     "name": "Lafayette Leopards",
     "abbr": "LAF",
-    "score": null,
+    "score": 26,
     "winner": null
    },
    "away": {
@@ -3602,13 +3602,13 @@
     "key": "penn",
     "name": "Pennsylvania Quakers",
     "abbr": "PENN",
-    "score": null,
+    "score": 25,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "6:20 - 1st"
   },
   {
    "game_id": "401924707",
@@ -7368,5 +7368,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-08T00:29:37+00:00"
 }

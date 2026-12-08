@@ -3937,7 +3937,7 @@
     "key": "charleston-southern",
     "name": "Charleston Southern Buccaneers",
     "abbr": "CHSO",
-    "score": null,
+    "score": 49,
     "winner": null
    },
    "away": {
@@ -3945,13 +3945,13 @@
     "key": null,
     "name": "Warren Wilson Owls",
     "abbr": "WNWL",
-    "score": null,
+    "score": 29,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "1:05 - 1st"
   },
   {
    "game_id": "401925713",
@@ -8996,5 +8996,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-08T00:38:51+00:00"
 }

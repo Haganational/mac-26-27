@@ -3900,7 +3900,7 @@
     "key": null,
     "name": "Fordham Rams",
     "abbr": "FOR",
-    "score": null,
+    "score": 34,
     "winner": null
    },
    "away": {
@@ -3908,13 +3908,13 @@
     "key": "fairleigh-dickinson",
     "name": "Fairleigh Dickinson Knights",
     "abbr": "FDU",
-    "score": null,
+    "score": 29,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:35 - 1st"
   },
   {
    "game_id": "401919832",
@@ -3945,7 +3945,7 @@
     "key": null,
     "name": "Coppin State Eagles",
     "abbr": "COPP",
-    "score": null,
+    "score": 30,
     "winner": null
    },
    "away": {
@@ -3953,13 +3953,13 @@
     "key": "mercyhurst",
     "name": "Mercyhurst Lakers",
     "abbr": "MERC",
-    "score": null,
+    "score": 27,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "0:25 - 1st"
   },
   {
    "game_id": "401920684",
@@ -8417,5 +8417,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-08T00:42:48+00:00"
 }

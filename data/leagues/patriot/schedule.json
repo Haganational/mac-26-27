@@ -4502,7 +4502,7 @@
     "key": "army",
     "name": "Army Black Knights",
     "abbr": "ARMY",
-    "score": 48,
+    "score": 83,
     "winner": null
    },
    "away": {
@@ -4510,13 +4510,13 @@
     "key": null,
     "name": "York (NY) Cardinals",
     "abbr": "YUNY",
-    "score": 20,
+    "score": 36,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "3:39 - 2nd"
   },
   {
    "game_id": "401921188",
@@ -4547,7 +4547,7 @@
     "key": "lafayette",
     "name": "Lafayette Leopards",
     "abbr": "LAF",
-    "score": null,
+    "score": 40,
     "winner": null
    },
    "away": {
@@ -4555,13 +4555,13 @@
     "key": null,
     "name": "Pennsylvania Quakers",
     "abbr": "PENN",
-    "score": null,
+    "score": 43,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "1:08 - 1st"
   },
   {
    "game_id": "401921090",
@@ -9595,5 +9595,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-08T00:41:39+00:00"
 }

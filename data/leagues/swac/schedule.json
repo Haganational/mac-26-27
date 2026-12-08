@@ -4420,7 +4420,7 @@
     "key": null,
     "name": "Mississippi State Bulldogs",
     "abbr": "MSST",
-    "score": null,
+    "score": 35,
     "winner": null
    },
    "away": {
@@ -4428,13 +4428,13 @@
     "key": "alabama-am",
     "name": "Alabama A&M Bulldogs",
     "abbr": "AAMU",
-    "score": null,
+    "score": 25,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "2:05 - 1st"
   },
   {
    "game_id": "401906810",
@@ -10918,5 +10918,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-08T00:44:47+00:00"
 }
