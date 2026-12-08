@@ -5197,20 +5197,20 @@
     "name": "Ole Miss Rebels",
     "abbr": "MISS",
     "score": 93,
-    "winner": null
+    "winner": true
    },
    "away": {
     "espn_id": "2729",
     "key": "william-mary",
     "name": "William & Mary Tribe",
     "abbr": "W&M",
-    "score": 69,
-    "winner": null
+    "score": 72,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "1:45 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401926836",
@@ -12073,5 +12073,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-08T03:13:23+00:00"
+ "live_at": "2026-12-08T04:00:03+00:00"
 }
