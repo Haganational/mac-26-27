@@ -69,7 +69,7 @@ Magnolia Dupree grew up in Murray, spent her teens walking hot horses on a Kentu
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -95,3 +95,4 @@ Magnolia Dupree grew up in Murray, spent her teens walking hot horses on a Kentu
 - 2026-12-05: Social preview posted: https://hardwoodbricks.com/mvc/games/401920311.html <!-- post:401920311:preview -->
 - 2026-12-06: W 88-77 vs (neutral) Georgia Tech Yellow Jackets. Barometer 82 (giddy). <!-- g:401920311 -->
 - 2026-12-07: Social recap posted (W 88-77 vs Georgia Tech Yellow Jackets): https://hardwoodbricks.com/mvc/games/401920311.html <!-- post:401920311:recap -->
+- 2026-12-08: Social preview posted: https://hardwoodbricks.com/mvc/games/401927384.html <!-- post:401927384:preview -->
