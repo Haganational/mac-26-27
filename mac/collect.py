@@ -54,6 +54,18 @@ def refresh_ncaa() -> dict:
     return out
 
 
+def refresh_book_quick() -> None:
+    """Every quick run: pull tonight's new D-I finals into the book (incremental scoreboard + one summary call
+    per new final) so game reports, which need the play-by-play, don't wait for the 7 AM full run. Dec 7 2026:
+    Matthew saw three-line recaps on Monday night's games for exactly that reason. Never fails the run."""
+    try:
+        out = ncaa.refresh_season(SEASON)
+        out["enrich"] = ncaa.enrich_season(SEASON, limit=120)
+        print("book (quick):", {k: v for k, v in out.items() if not isinstance(v, (list, dict)) or k == "enrich"})
+    except Exception as exc:  # noqa: BLE001
+        print(f"book (quick): skipped ({exc})", file=sys.stderr)
+
+
 def refresh_live() -> None:
     """In-progress scores from ESPN's scoreboard; box scores for games that just went final. Never fails the run."""
     try:
@@ -98,6 +110,7 @@ def main(argv: list[str]) -> int:
     elif cmd == "quick":
         # Every-30-minute run: one odds snapshot (3 requests), live scores and a re-render. No news or ratings refresh.
         refresh_live()
+        refresh_book_quick()
         try:
             print(json.dumps(odds.snapshot_lines(), indent=1))
         except odds.OddsApiError as exc:
@@ -108,6 +121,7 @@ def main(argv: list[str]) -> int:
     elif cmd == "live":
         # Every-15-minute game-night run: ESPN scores only (no Odds API credits), then a re-render.
         refresh_live()
+        refresh_book_quick()
         refresh_highlights()
         print("site:", build.render_site())
     elif cmd == "highlights":
