@@ -13,7 +13,7 @@
    "school": "Maine",
    "tag": "AI anchor"
   },
-  "max": 209,
+  "max": 207,
   "picks": [
    {
     "abbr": "ME",
@@ -38,6 +38,17 @@
     "worth": 35
    },
    {
+    "abbr": "UAB",
+    "game_id": "401919024",
+    "kind": "ratings",
+    "short": "UAB",
+    "side": "home",
+    "team_id": "5",
+    "tip": "2026-12-09T00:00Z",
+    "why": "Our ratings 60%, pregame win chance 74%.",
+    "worth": 26
+   },
+   {
     "abbr": "IDHO",
     "game_id": "401922265",
     "kind": "ratings",
@@ -47,17 +58,6 @@
     "tip": "2026-12-09T02:00Z",
     "why": "Our ratings 64%, pregame win chance 52%.",
     "worth": 48
-   },
-   {
-    "abbr": "UAB",
-    "game_id": "401919024",
-    "kind": "ratings",
-    "short": "UAB",
-    "side": "home",
-    "team_id": "5",
-    "tip": "2026-12-09T00:00Z",
-    "why": "Our ratings 60%, pregame win chance 72%.",
-    "worth": 28
    }
   ],
   "rule": "Pick 1 is the anchor's own school. Picks 2 to 4 are where our ratings disagree most with the pregame win chance, on our ratings' side."
@@ -157,7 +157,7 @@
    "team_id": "5",
    "tip": "2026-12-09T00:00Z",
    "why": "Homer pick.",
-   "worth": 28
+   "worth": 26
   },
   {
    "abbr": "BEL",
@@ -169,7 +169,7 @@
    "team_id": "2057",
    "tip": "2026-12-09T00:00Z",
    "why": "Homer pick.",
-   "worth": 72
+   "worth": 74
   },
   {
    "abbr": "LIU",
@@ -349,7 +349,7 @@
    "team_id": "2193",
    "tip": "2026-12-09T00:00Z",
    "why": "Homer pick.",
-   "worth": 29
+   "worth": 30
   },
   {
    "abbr": "PRE",
@@ -361,7 +361,7 @@
    "team_id": "2506",
    "tip": "2026-12-09T00:00Z",
    "why": "Homer pick.",
-   "worth": 71
+   "worth": 70
   },
   {
    "abbr": "BALL",

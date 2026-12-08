@@ -90,3 +90,4 @@ Kaleo Kekoa grew up in Kaimuki, kept bees on his grandfather's lot in Manoa, and
 - 2026-12-03: Social preview posted: https://hardwoodbricks.com/mw/games/401917557.html <!-- post:401917557:preview -->
 - 2026-12-05: W 61-56 at Loyola Marymount Lions. Barometer 54 (steady). <!-- g:401917557 -->
 - 2026-12-05: Social recap posted (W 61-56 vs Loyola Marymount Lions): https://hardwoodbricks.com/mw/games/401917557.html <!-- post:401917557:recap -->
+- 2026-12-08: Social preview posted: https://hardwoodbricks.com/mw/games/401929006.html <!-- post:401929006:preview -->
