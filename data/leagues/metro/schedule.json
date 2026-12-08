@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T23:18:52+00:00",
+ "fetched_at": "2026-12-08T18:05:00+00:00",
  "season": 2027,
  "games": [
   {
@@ -4841,7 +4841,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/providence-college-friars-mens-basketball-tickets-amica-mutual-pavilion-12-8-2026--sports-ncaa-basketball/production/7326168?wsUser=717",
-    "low": 8.0,
+    "low": 6.0,
     "since": "2026-11-18T23:04:51Z"
    },
    "venue": "Amica Mutual Pavilion",
@@ -5202,7 +5202,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/michigan-state-spartans-mens-basketball-tickets-jack-breslin-student-events-center-12-12-2026--sports-ncaa-basketball/production/7603592?wsUser=717",
-    "low": 18.0,
+    "low": 20.0,
     "since": "2026-11-18T23:04:51Z"
    },
    "venue": "Breslin Center",
@@ -5864,7 +5864,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "NEC Front Row",
+     "kind": "TV",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/wagner-college-seahawks-mens-basketball-tickets-spiro-sports-center-12-17-2026--sports-ncaa-basketball/production/7751073?wsUser=717",
     "low": 34.0,
@@ -9718,7 +9724,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/quinnipiac-bobcats-mens-basketball-tickets-mt-bank-arena-1-31-2027--sports-ncaa-basketball/production/7608703?wsUser=717",
-    "low": 20.0,
+    "low": 21.0,
     "since": "2026-11-18T23:04:51Z"
    },
    "venue": "M&T Bank Arena",
@@ -11122,7 +11128,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/quinnipiac-bobcats-mens-basketball-tickets-mt-bank-arena-2-21-2027--sports-ncaa-basketball/production/7608741?wsUser=717",
-    "low": 20.0,
+    "low": 21.0,
     "since": "2026-11-18T23:04:51Z"
    },
    "venue": "M&T Bank Arena",

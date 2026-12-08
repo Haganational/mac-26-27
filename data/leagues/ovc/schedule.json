@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T23:53:01+00:00",
+ "fetched_at": "2026-12-08T18:30:08+00:00",
  "season": 2027,
  "games": [
   {
@@ -4906,7 +4906,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "Summit League Network",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/kansas-city-roos-mens-basketball-tickets-municipal-auditorium---mo-12-19-2026--sports-ncaa-basketball/production/7987168?wsUser=717",
     "low": 28.0,
@@ -5156,7 +5162,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "Summit League Network",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/kansas-city-roos-mens-basketball-tickets-municipal-auditorium---mo-12-21-2026--sports-ncaa-basketball/production/7987172?wsUser=717",
     "low": 28.0,

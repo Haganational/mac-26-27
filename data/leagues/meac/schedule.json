@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T23:59:55+00:00",
+ "fetched_at": "2026-12-08T18:35:02+00:00",
  "season": 2027,
  "games": [
   {
@@ -3351,11 +3351,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/coppin-state-eagles-mens-basketball-tickets-physical-education-complex-at-coppin-state-university-12-7-2026--sports-ncaa-basketball/production/7804914?wsUser=717",
-    "low": 30.0,
-    "since": "2026-11-18T23:22:09Z"
-   },
+   "tickets": null,
    "venue": "Physical Education Complex",
    "venue_city": "Baltimore",
    "venue_state": "MD",
@@ -3401,11 +3397,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/vcu-rams-mens-basketball-tickets-stuart-c-siegel-center-12-7-2026--sports-ncaa-basketball/production/7546793?wsUser=717",
-    "low": 15.0,
-    "since": "2026-11-18T23:22:09Z"
-   },
+   "tickets": null,
    "venue": "Siegel Center",
    "venue_city": "Richmond",
    "venue_state": "VA",
@@ -4027,7 +4019,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/howard-university-bison-mens-basketball-tickets-burr-gymnasium-12-14-2026--sports-ncaa-basketball/production/7849038?wsUser=717",
-    "low": 61.0,
+    "low": 63.0,
     "since": "2026-11-18T23:22:09Z"
    },
    "venue": "Burr Gymnasium",
@@ -4162,7 +4154,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/maryland-terrapins-mens-basketball-tickets-xfinity-center---md-12-15-2026--sports-ncaa-basketball/production/7382617?wsUser=717",
-    "low": 7.0,
+    "low": 6.0,
     "since": "2026-11-18T23:22:09Z"
    },
    "venue": "XFINITY Center",
@@ -4378,7 +4370,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "BET",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/howard-university-bison-mens-basketball-tickets-burr-gymnasium-12-17-2026--sports-ncaa-basketball/production/7849044?wsUser=717",
     "low": 61.0,
@@ -4417,7 +4415,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "MEAC Network",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/norfolk-state-spartans-mens-basketball-tickets-joseph-g-echols-memorial-hall-12-18-2026--sports-ncaa-basketball/production/7864436?wsUser=717",
     "low": 44.0,
@@ -4501,7 +4505,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "MEAC Network",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/delaware-state-hornets-mens-basketball-tickets-memorial-hall---de-12-19-2026--sports-ncaa-basketball/production/7905549?wsUser=717",
     "low": 50.0,
@@ -4540,7 +4550,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "FloSports",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/hampton-pirates-mens-basketball-tickets-hampton-convocation-center-12-19-2026--sports-ncaa-basketball/production/7877386?wsUser=717",
     "low": 36.0,
@@ -4669,7 +4685,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "YouTube",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/utep-miners-mens-basketball-tickets-don-haskins-center-12-20-2026--sports-ncaa-basketball/production/7660728?wsUser=717",
     "low": 33.0,
@@ -4882,7 +4904,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "FloSports",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/drexel-dragons-mens-basketball-tickets-daskalakis-athletic-center-12-22-2026--sports-ncaa-basketball/production/7668559?wsUser=717",
     "low": 38.0,
@@ -5307,7 +5335,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/howard-university-bison-mens-basketball-tickets-burr-gymnasium-1-2-2027--sports-ncaa-basketball/production/7849062?wsUser=717",
-    "low": 61.0,
+    "low": 63.0,
     "since": "2026-11-18T23:22:09Z"
    },
    "venue": "Burr Gymnasium",
@@ -5465,7 +5493,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/howard-university-bison-mens-basketball-tickets-burr-gymnasium-1-9-2027--sports-ncaa-basketball/production/7849068?wsUser=717",
-    "low": 61.0,
+    "low": 63.0,
     "since": "2026-11-18T23:22:09Z"
    },
    "venue": "Burr Gymnasium",
@@ -5769,7 +5797,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/howard-university-bison-mens-basketball-tickets-burr-gymnasium-1-16-2027--sports-ncaa-basketball/production/7849096?wsUser=717",
-    "low": 61.0,
+    "low": 63.0,
     "since": "2026-11-18T23:22:09Z"
    },
    "venue": "Burr Gymnasium",
@@ -7597,6 +7625,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-08T03:33:45+00:00"
+ ]
 }

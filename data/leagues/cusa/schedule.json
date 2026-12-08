@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T23:40:51+00:00",
+ "fetched_at": "2026-12-08T18:20:59+00:00",
  "season": 2027,
  "games": [
   {
@@ -4009,7 +4009,13 @@
    "neutral_site": true,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "YouTube",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Swinney Center",
    "venue_city": "Kansas City",
@@ -4216,49 +4222,8 @@
    "detail": ""
   },
   {
-   "game_id": "401926109",
-   "date": "2026-12-12T22:00Z",
-   "name": "East Tennessee State Buccaneers at Jacksonville State Gamecocks",
-   "short_name": "ETSU @ JXST",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": false,
-   "time_tba": false,
-   "broadcasts": [
-    {
-     "name": "ESPN+",
-     "kind": "Streaming",
-     "market": "National"
-    }
-   ],
-   "tickets": null,
-   "venue": "Pete Mathews Coliseum",
-   "venue_city": "Jacksonville",
-   "venue_state": "AL",
-   "home": {
-    "espn_id": "55",
-    "key": "jacksonville-state",
-    "name": "Jacksonville State Gamecocks",
-    "abbr": "JXST",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2193",
-    "key": null,
-    "name": "East Tennessee State Buccaneers",
-    "abbr": "ETSU",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401928627",
-   "date": "2026-12-12T22:00Z",
+   "date": "2026-12-12T18:00Z",
    "name": "Missouri State Bears at Tarleton State Texans",
    "short_name": "MOST @ TAR",
    "season_type": "reg",
@@ -4302,6 +4267,47 @@
    "detail": ""
   },
   {
+   "game_id": "401926109",
+   "date": "2026-12-12T22:00Z",
+   "name": "East Tennessee State Buccaneers at Jacksonville State Gamecocks",
+   "short_name": "ETSU @ JXST",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": false,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
+   "tickets": null,
+   "venue": "Pete Mathews Coliseum",
+   "venue_city": "Jacksonville",
+   "venue_state": "AL",
+   "home": {
+    "espn_id": "55",
+    "key": "jacksonville-state",
+    "name": "Jacksonville State Gamecocks",
+    "abbr": "JXST",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2193",
+    "key": null,
+    "name": "East Tennessee State Buccaneers",
+    "abbr": "ETSU",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
    "game_id": "401909549",
    "date": "2026-12-12T23:00Z",
    "name": "Florida International Panthers at Xavier Musketeers",
@@ -4319,7 +4325,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/xavier-musketeers-mens-basketball-tickets-cintas-center-12-12-2026--sports-ncaa-basketball/production/7339606?wsUser=717",
-    "low": 13.0,
+    "low": 12.0,
     "since": "2026-11-18T23:13:59Z"
    },
    "venue": "Cintas Center",
@@ -4897,7 +4903,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/basketball-hall-of-fame-classic-tickets-t-mobile-center-12-18-2026--sports-ncaa-basketball/production/6944841?wsUser=717",
-    "low": 24.0,
+    "low": 23.0,
     "since": "2026-11-18T23:13:59Z"
    },
    "venue": "T-Mobile Center",
@@ -4942,7 +4948,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/south-florida-bulls-mens-basketball-tickets-yuengling-center-12-19-2026--sports-ncaa-basketball/production/7413183?wsUser=717",
-    "low": 19.0,
+    "low": 18.0,
     "since": "2026-11-18T23:13:59Z"
    },
    "venue": "Yuengling Center",
@@ -5338,7 +5344,13 @@
    "neutral_site": true,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "Spiideo",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": null,
    "venue": "Amerant Bank Arena",
    "venue_city": "Sunrise",

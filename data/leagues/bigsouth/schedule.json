@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T23:51:27+00:00",
+ "fetched_at": "2026-12-08T18:29:06+00:00",
  "season": 2027,
  "games": [
   {
@@ -3924,11 +3924,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/charleston-southern-buccaneers-mens-basketball-tickets-buccaneer-field-house-12-7-2026--sports-ncaa-basketball/production/7811361?wsUser=717",
-    "low": 26.0,
-    "since": "2026-11-18T23:18:36Z"
-   },
+   "tickets": null,
    "venue": "Buccaneer Fieldhouse",
    "venue_city": "Charleston",
    "venue_state": "SC",
@@ -3971,7 +3967,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/winthrop-eagles-mens-basketball-tickets-winthrop-coliseum-12-8-2026--sports-ncaa-basketball/production/7629883?wsUser=717",
-    "low": 15.0,
+    "low": 14.0,
     "since": "2026-11-18T23:18:36Z"
    },
    "venue": "Winthrop Coliseum",
@@ -4111,7 +4107,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/gardner-webb-bulldogs-mens-basketball-tickets-paul-porter-arena-12-12-2026--sports-ncaa-basketball/production/7341867?wsUser=717",
-    "low": 30.0,
+    "low": 29.0,
     "since": "2026-11-18T23:18:36Z"
    },
    "venue": "Paul Porter Arena",
@@ -4687,7 +4683,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "FloSports",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/elon-university-phoenix-mens-basketball-tickets-schar-center-12-16-2026--sports-ncaa-basketball/production/7883622?wsUser=717",
     "low": 36.0,
@@ -4999,7 +5001,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/lsu-tigers-mens-basketball-tickets-lsu-pete-maravich-assembly-center-12-18-2026--sports-ncaa-basketball/production/7349945?wsUser=717",
-    "low": 6.0,
+    "low": 9.0,
     "since": "2026-11-18T23:18:36Z"
    },
    "venue": "Pete Maravich Assembly Center",
@@ -5080,7 +5082,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "FloSports",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/unc-wilmington-seahawks-mens-basketball-tickets-trask-coliseum-12-19-2026--sports-ncaa-basketball/production/7309052?wsUser=717",
     "low": 10.0,
@@ -5308,7 +5316,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/miami-hurricanes-mens-basketball-tickets-watsco-center-12-21-2026--sports-ncaa-basketball/production/7339393?wsUser=717",
-    "low": 8.0,
+    "low": 7.0,
     "since": "2026-11-18T23:18:36Z"
    },
    "venue": "Watsco Center",
@@ -5488,7 +5496,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/wake-forest-demon-deacons-mens-basketball-tickets-lawrence-joel-veterans-memorial-coliseum-12-22-2026--sports-ncaa-basketball/production/7260431?wsUser=717",
-    "low": 7.0,
+    "low": 6.0,
     "since": "2026-11-18T23:18:36Z"
    },
    "venue": "LJVM Coliseum",
@@ -8996,6 +9004,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-08T02:26:59+00:00"
+ ]
 }

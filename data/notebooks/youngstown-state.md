@@ -27,7 +27,7 @@ Brett Callahan grew up in Struthers, Ohio, the son of a steelworker and a lunch 
 
 ## Barometer
 
-**69 of 100, buoyant.** Record 6-4 (2-0 in conference), streak W4, last five LWWWW.
+**70 of 100, buoyant.** Record 6-4 (2-0 in conference), streak W4, last five LWWWW.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Brett editorializes: 72% of stories right now.
 

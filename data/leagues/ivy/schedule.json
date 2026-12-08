@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T23:36:53+00:00",
+ "fetched_at": "2026-12-08T18:17:46+00:00",
  "season": 2027,
  "games": [
   {
@@ -3581,11 +3581,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/lafayette-college-leopards-mens-basketball-tickets-kirby-sports-center-12-7-2026--sports-ncaa-basketball/production/7914627?wsUser=717",
-    "low": 21.0,
-    "since": "2026-11-25T12:19:01Z"
-   },
+   "tickets": null,
    "venue": "Kirby Sports Center",
    "venue_city": "Easton",
    "venue_state": "PA",
@@ -3628,7 +3624,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/columbia-lions-mens-basketball-tickets-levien-gymnasium-12-8-2026--sports-ncaa-basketball/production/7490026?wsUser=717",
-    "low": 9.0,
+    "low": 8.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Levien Gymnasium",
@@ -3894,7 +3890,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/columbia-lions-mens-basketball-tickets-levien-gymnasium-12-11-2026--sports-ncaa-basketball/production/7490028?wsUser=717",
-    "low": 25.0,
+    "low": 24.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Levien Gymnasium",
@@ -4016,7 +4012,13 @@
    "neutral_site": true,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "BallerTV",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": null,
    "venue": "Lee's Family Forum",
    "venue_city": "Henderson",
@@ -4323,9 +4325,14 @@
    "time_tba": false,
    "broadcasts": [
     {
-     "name": "ESPN+",
+     "name": "SNY",
+     "kind": "TV",
+     "market": "Home"
+    },
+    {
+     "name": "FloSports",
      "kind": "Streaming",
-     "market": "National"
+     "market": "Home"
     }
    ],
    "tickets": {
@@ -4600,7 +4607,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/dartmouth-big-green-mens-basketball-tickets-leede-arena-at-berry-sports-center-12-29-2026--sports-ncaa-basketball/production/7766041?wsUser=717",
-    "low": 35.0,
+    "low": 34.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Leede Arena",
@@ -5132,7 +5139,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/columbia-lions-mens-basketball-tickets-levien-gymnasium-1-5-2027--sports-ncaa-basketball/production/7574864?wsUser=717",
-    "low": 18.0,
+    "low": 19.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Levien Gymnasium",
@@ -7368,6 +7375,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-08T02:12:29+00:00"
+ ]
 }

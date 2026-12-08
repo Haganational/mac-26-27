@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T23:14:59+00:00",
+ "fetched_at": "2026-12-08T18:01:57+00:00",
  "season": 2027,
  "games": [
   {
@@ -4361,7 +4361,7 @@
     "key": "robert-morris",
     "name": "Robert Morris Colonials",
     "abbr": "RMU",
-    "score": 59,
+    "score": 57,
     "winner": false
    },
    "away": {
@@ -4559,7 +4559,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/northern-kentucky-norse-mens-basketball-tickets-truist-arena-12-8-2026--sports-ncaa-basketball/production/7762878?wsUser=717",
-    "low": 30.0,
+    "low": 34.0,
     "since": "2026-11-18T23:03:11Z"
    },
    "venue": "Truist Arena",
@@ -4604,7 +4604,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/bradley-braves-mens-basketball-tickets-peoria-civic-center---carver-arena-12-8-2026--sports-ncaa-basketball/production/7588382?wsUser=717",
-    "low": 15.0,
+    "low": 18.0,
     "since": "2026-11-18T23:03:11Z"
    },
    "venue": "Carver Arena",
@@ -4654,7 +4654,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/south-dakota-state-jackrabbits-mens-basketball-tickets-first-bank-and-trust-arena-12-8-2026--sports-ncaa-basketball/production/7589454?wsUser=717",
-    "low": 46.0,
+    "low": 14.0,
     "since": "2026-11-18T23:03:11Z"
    },
    "venue": "First Bank & Trust Arena",
@@ -4699,7 +4699,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/kansas-state-wildcats-mens-basketball-tickets-bramlage-coliseum-12-8-2026--sports-ncaa-basketball/production/7355612?wsUser=717",
-    "low": 7.0,
+    "low": 6.0,
     "since": "2026-11-18T23:03:11Z"
    },
    "venue": "Bramlage Coliseum",
@@ -4873,7 +4873,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/pittsburgh-panthers-mens-basketball-tickets-ppg-paints-arena-12-9-2026--sports-ncaa-basketball/production/7187064?wsUser=717",
-    "low": 74.0,
+    "low": 68.0,
     "since": "2026-11-18T23:03:11Z"
    },
    "venue": "PPG Paints Arena",
@@ -5572,10 +5572,16 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "Summit League Network",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/north-dakota-fighting-hawks-mens-basketball-tickets-betty-engelstad-sioux-center-12-17-2026--sports-ncaa-basketball/production/7710692?wsUser=717",
-    "low": 25.0,
+    "low": 21.0,
     "since": "2026-11-18T23:03:11Z"
    },
    "venue": "Betty Engelstad Sioux Center",
@@ -5611,7 +5617,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "YouTube",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/oregon-state-beavers-mens-basketball-tickets-gill-coliseum-12-17-2026--sports-ncaa-basketball/production/7631681?wsUser=717",
     "low": 10.0,
@@ -5827,7 +5839,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/robert-morris-colonials-mens-basketball-tickets-upmc-events-center-12-20-2026--sports-ncaa-basketball/production/7667090?wsUser=717",
-    "low": 24.0,
+    "low": 37.0,
     "since": "2026-11-18T23:03:11Z"
    },
    "venue": "UPMC Events Center",
@@ -6136,7 +6148,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/arizona-wildcats-mens-basketball-tickets-mckale-center-12-21-2026--sports-ncaa-basketball/production/7363515?wsUser=717",
-    "low": 9.0,
+    "low": 10.0,
     "since": "2026-11-18T23:03:11Z"
    },
    "venue": "McKale Center at ALKEME Arena",
