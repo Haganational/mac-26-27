@@ -1,0 +1,211 @@
+{
+ "date": "2026-12-08",
+ "picked_at": "2026-12-08T08:07-05:00",
+ "ratings_as_of": "2026-12-08T11:51:05+00:00",
+ "base": {
+  "median_em": -2.23,
+  "sd_em": 13.468676343538299,
+  "avg_total": 149.29426280074028,
+  "teams": 365
+ },
+ "bigmid": {
+  "game_id": "401925815",
+  "tip": "2026-12-09T00:00Z",
+  "neutral": false,
+  "matchup": "La Salle at Monmouth",
+  "home": {
+   "name": "Monmouth",
+   "rank": 222,
+   "adj_em": -5.55,
+   "conf": "10"
+  },
+  "away": {
+   "name": "La Salle",
+   "rank": 219,
+   "adj_em": -5.32,
+   "conf": "3"
+  },
+  "home_spread": 1.5,
+  "total": 147.5,
+  "from": "line",
+  "model": {
+   "home_margin": 3.4,
+   "total": 144.6
+  },
+  "mid": 0.49,
+  "parts": {
+   "home": -0.25,
+   "away": -0.23,
+   "spread": 0.3,
+   "total": -0.18
+  },
+  "mid_rank": 1
+ },
+ "board": [
+  {
+   "game_id": "401925815",
+   "tip": "2026-12-09T00:00Z",
+   "neutral": false,
+   "matchup": "La Salle at Monmouth",
+   "home": {
+    "name": "Monmouth",
+    "rank": 222,
+    "adj_em": -5.55,
+    "conf": "10"
+   },
+   "away": {
+    "name": "La Salle",
+    "rank": 219,
+    "adj_em": -5.32,
+    "conf": "3"
+   },
+   "home_spread": 1.5,
+   "total": 147.5,
+   "from": "line",
+   "model": {
+    "home_margin": 3.4,
+    "total": 144.6
+   },
+   "mid": 0.49,
+   "parts": {
+    "home": -0.25,
+    "away": -0.23,
+    "spread": 0.3,
+    "total": -0.18
+   },
+   "mid_rank": 1
+  },
+  {
+   "game_id": "401922265",
+   "tip": "2026-12-09T02:00Z",
+   "neutral": false,
+   "matchup": "N Dakota St at Idaho",
+   "home": {
+    "name": "Idaho",
+    "rank": 227,
+    "adj_em": -6.25,
+    "conf": "5"
+   },
+   "away": {
+    "name": "N Dakota St",
+    "rank": 252,
+    "adj_em": -7.72,
+    "conf": "49"
+   },
+   "home_spread": -1.5,
+   "total": 150.5,
+   "from": "line",
+   "model": {
+    "home_margin": 4.4,
+    "total": 155.2
+   },
+   "mid": 0.6,
+   "parts": {
+    "home": -0.3,
+    "away": -0.41,
+    "spread": 0.3,
+    "total": 0.12
+   },
+   "mid_rank": 2
+  },
+  {
+   "game_id": "401921012",
+   "tip": "2026-12-08T23:30Z",
+   "neutral": false,
+   "matchup": "Denver at Kansas City",
+   "home": {
+    "name": "Kansas City",
+    "rank": 278,
+    "adj_em": -10.75,
+    "conf": "49"
+   },
+   "away": {
+    "name": "Denver",
+    "rank": 211,
+    "adj_em": -4.57,
+    "conf": "29"
+   },
+   "home_spread": -2.5,
+   "total": 142.5,
+   "from": "line",
+   "model": {
+    "home_margin": -0.7,
+    "total": 146.0
+   },
+   "mid": 1.07,
+   "parts": {
+    "home": -0.63,
+    "away": -0.17,
+    "spread": 0.5,
+    "total": -0.68
+   },
+   "mid_rank": 3
+  },
+  {
+   "game_id": "401922034",
+   "tip": "2026-12-09T02:00Z",
+   "neutral": false,
+   "matchup": "South Dakota at Montana",
+   "home": {
+    "name": "Montana",
+    "rank": 238,
+    "adj_em": -6.88,
+    "conf": "5"
+   },
+   "away": {
+    "name": "South Dakota",
+    "rank": 279,
+    "adj_em": -10.77,
+    "conf": "49"
+   },
+   "home_spread": -3.5,
+   "total": 144.5,
+   "from": "line",
+   "model": {
+    "home_margin": 6.1,
+    "total": 139.8
+   },
+   "mid": 1.11,
+   "parts": {
+    "home": -0.35,
+    "away": -0.63,
+    "spread": 0.7,
+    "total": -0.48
+   },
+   "mid_rank": 4
+  },
+  {
+   "game_id": "401919024",
+   "tip": "2026-12-09T00:00Z",
+   "neutral": false,
+   "matchup": "Belmont at UAB",
+   "home": {
+    "name": "UAB",
+    "rank": 182,
+    "adj_em": -2.21,
+    "conf": "62"
+   },
+   "away": {
+    "name": "Belmont",
+    "rank": 173,
+    "adj_em": -1.36,
+    "conf": "18"
+   },
+   "home_spread": -5.5,
+   "total": 147.5,
+   "from": "line",
+   "model": {
+    "home_margin": 2.9,
+    "total": 150.1
+   },
+   "mid": 1.12,
+   "parts": {
+    "home": 0.0,
+    "away": 0.06,
+    "spread": 1.1,
+    "total": -0.18
+   },
+   "mid_rank": 5
+  }
+ ]
+}
