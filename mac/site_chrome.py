@@ -27,6 +27,19 @@ TWITCH_CHANNEL = "juiceboxtv"  # kept for live streams; Home now leads with the 
 TIP = {"venmo": "hardwoodbricks", "url": "https://venmo.com/u/hardwoodbricks",
        "line": "Hardwood Bricks is free and independent. Tips cover the data feeds, gas and arena trips."}
 AD = {"name": "JuiceBox Nation", "url": "https://juiceboxnation.com/", "line": "Free games, no sign-in, plus fresh takes and live streams from the JuiceBox crew.", "cta": "Play free at juiceboxnation.com"}
+# House slips (Matthew, Dec 8 2026): small labeled ads for his own shops, tucked at the very foot of pages, under our own
+# stories and above the footer. Never above our stories. Colors are each shop's own (ohiomolecular.com site.css,
+# juiceboxnation.com theme). The front page always shows Ohio Molecular; every other page shows one at random.
+# Keys: bg (slip), accent (name + button), ink (button text), sub (small copy), s1/s2 (the two-stripe foot), mark (svg in _house.html).
+SPONSOR = {"key": "om", "name": "Ohio Molecular", "who": "the editor's day job", "head": "Belzona where you need it.",
+           "line": "Cold-applied repair for metal, concrete, rubber, roofs and floors. Spec'd and delivered across Northeast Ohio, on call 24/7.",
+           "cta": "Get a product quote", "url": "https://ohiomolecular.com/quote.html?utm_source=hardwoodbricks&utm_medium=house_ad&utm_campaign=foot",
+           "bg": "#0A2A4A", "accent": "#FF6A13", "ink": "#0A2A4A", "sub": "#D5E0EA", "s1": "#FF6A13", "s2": "#1E4D36", "mark": "om"}
+JUICEBOX_SLIP = {"key": "jb", "name": "JuiceBox Nation", "who": "our sister shop", "head": "Free games. No sign-in. No juice.",
+                 "line": "Fresh takes and live streams from the JuiceBox crew. Play a round between halves.",
+                 "cta": "Play free", "url": "https://juiceboxnation.com/?utm_source=hardwoodbricks&utm_medium=house_ad&utm_campaign=foot",
+                 "bg": "#0b0716", "accent": "#f43f5e", "ink": "#ffffff", "sub": "#d9cfe6", "s1": "#14b8a6", "s2": "#c084fc", "mark": "jb"}
+HOUSE_SLIPS = (SPONSOR, JUICEBOX_SLIP)
 BRAND = "#2a1a10"  # dark hickory: share cards, app icon and the phone address-bar tint (was green)
 GOLD = "#f0c75e"
 MORTAR = "#cdb99a"

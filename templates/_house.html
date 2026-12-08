@@ -1,0 +1,45 @@
+{#- House slips (Dec 8 2026): one small labeled ad for one of the editor's own shops, at the very foot of a page,
+    under our stories and above the footer. Self-contained styles so it reads the same on hub and edition pages.
+    house_slip(s)         one fixed slip (the front page: Ohio Molecular)
+    house_rotate(slips)   every slip rendered, one shown at random per visit (no script: the first) -#}
+{% macro _style() -%}
+<style>
+.hs{margin:10px auto 26px;max-width:860px}
+.hs[hidden]{display:none}
+.hs-tag{display:block;margin:0 0 5px;font:11px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted,#857a70)}
+a.hs-slip{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 16px;align-items:center;padding:12px 18px 13px 14px;background:var(--hs-bg);color:#fff;text-decoration:none;border-radius:3px;box-shadow:inset 0 -3px 0 var(--hs-s2),inset 0 -5px 0 var(--hs-s1)}
+a.hs-slip:hover{text-decoration:none}
+.hs-copy{display:flex;flex-direction:column;gap:1px;min-width:0}
+.hs-name{font:800 12px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--hs-accent)}
+.hs-head{font:600 18px/1.2 var(--serif,Georgia,"Times New Roman",serif);color:#fff}
+.hs-copy small{color:var(--hs-sub);font:13px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif}
+.hs-cta{justify-self:end;white-space:nowrap;padding:8px 13px;background:var(--hs-accent);color:var(--hs-ink);font:700 14px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;border-radius:2px}
+a.hs-slip:hover .hs-cta,a.hs-slip:focus-visible .hs-cta{background:#fff;color:var(--hs-bg)}
+@media (max-width:600px){a.hs-slip{grid-template-columns:auto minmax(0,1fr);padding:12px 14px 14px 12px}.hs-mark{align-self:start;width:36px;height:36px}.hs-cta{grid-column:1/-1;justify-self:start;margin-top:6px}.hs-head{font-size:17px}}
+</style>
+{%- endmacro %}
+
+{% macro _mark(s) -%}
+{% if s.mark == "om" %}<svg class="hs-mark" viewBox="0 0 48 48" width="44" height="44" aria-hidden="true"><path d="M14 31L24 14L35 30" fill="none" stroke="#9FB4C6" stroke-width="2.2" stroke-linecap="round"/><circle cx="24" cy="14" r="7" fill="#fff"/><circle cx="14" cy="32" r="6.5" fill="{{ s.s1 }}"/><circle cx="35" cy="31" r="6.5" fill="{{ s.s2 }}" stroke="#fff" stroke-width="1.6"/></svg>
+{%- else %}<svg class="hs-mark" viewBox="0 0 48 48" width="44" height="44" aria-hidden="true"><path d="M27 15L31 4.5L36 4.5" fill="none" stroke="{{ s.s1 }}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="12" y="15" width="22" height="28" rx="2.5" fill="{{ s.accent }}"/><path d="M12 22h22" stroke="#fff" stroke-opacity=".55" stroke-width="1.6"/><circle cx="23" cy="32" r="5" fill="none" stroke="#fff" stroke-width="1.8"/><path d="M23 27v10M18 32h10" stroke="#fff" stroke-width="1.2"/></svg>{% endif %}
+{%- endmacro %}
+
+{% macro _slip(s, hidden=False) -%}
+<aside class="hs hs-{{ s.key }}" aria-label="Advertisement"{% if hidden %} hidden{% endif %} style="--hs-bg:{{ s.bg }};--hs-accent:{{ s.accent }};--hs-ink:{{ s.ink }};--hs-sub:{{ s.sub }};--hs-s1:{{ s.s1 }};--hs-s2:{{ s.s2 }}">
+  <span class="hs-tag">From our sponsor · {{ s.who }}</span>
+  <a class="hs-slip" href="{{ s.url }}" target="_blank" rel="sponsored noopener">
+    {{ _mark(s) }}
+    <span class="hs-copy"><b class="hs-name">{{ s.name }}</b><span class="hs-head">{{ s.head }}</span><small>{{ s.line }}</small></span>
+    <span class="hs-cta">{{ s.cta }} <span aria-hidden="true">→</span></span>
+  </a>
+</aside>
+{%- endmacro %}
+
+{% macro house_slip(s) -%}
+{% if s %}{{ _style() }}{{ _slip(s) }}{% endif %}
+{%- endmacro %}
+
+{% macro house_rotate(slips) -%}
+{% if slips %}{{ _style() }}<div class="hs-rot">{% for s in slips %}{{ _slip(s, hidden=not loop.first) }}{% endfor %}</div>
+<script>(function(){var r=document.currentScript.previousElementSibling,a=r?r.querySelectorAll('.hs'):[];if(a.length<2)return;var k=Math.floor(Math.random()*a.length);for(var i=0;i<a.length;i++)a[i].hidden=i!==k;})();</script>{% endif %}
+{%- endmacro %}
