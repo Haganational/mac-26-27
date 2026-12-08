@@ -721,8 +721,8 @@ def build(site_root: Path | None = None, base: str = SITE_BASE) -> Path:
     eds = [e for lg in LEAGUES.values() if (e := edition(lg, site_root))]
     env = Environment(loader=FileSystemLoader(TEMPLATES_DIR), autoescape=select_autoescape(["html"]))
     env.globals["search"] = SEARCH
-    from .site_chrome import SPONSOR
-    env.globals["sponsor"] = SPONSOR  # the front-page foot slip (Ohio Molecular house ad)
+    from .site_chrome import HOUSE_SLIPS, SPONSOR
+    env.globals.update(sponsor=SPONSOR, house_slips=HOUSE_SLIPS)  # foot-of-page house ads (templates/_house.html)
     names = ", ".join(e["short"] for e in eds[:-1]) + (f" and {eds[-1]['short']}" if len(eds) > 1 else (eds[0]["short"] if eds else ""))
     # Counts for page titles and the dateline: a list of every conference's name stops reading well past a handful.
     env.filters["nobreak"] = nobreak
