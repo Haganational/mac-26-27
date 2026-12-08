@@ -217,8 +217,10 @@ def _side(s: dict[str, Any]) -> dict[str, Any]:
     return {"id": str(s.get("espn_id")), "key": s.get("key"), "name": name, "abbr": s.get("abbr") or name[:4].upper()}
 
 
-def board(day: str, now: datetime, dirs: list[Path] | None = None, scoring: dict[str, dict[str, float]] | None = None) -> list[dict[str, Any]]:
-    """The night's board: games tipping on `day`, not yet tipped at `now`, with a pre-game spread and total."""
+def board(day: str, now: datetime, dirs: list[Path] | None = None, scoring: dict[str, dict[str, float]] | None = None,
+          replay: bool = False) -> list[dict[str, Any]]:
+    """The night's board: games tipping on `day`, not yet tipped at `now`, with a pre-game spread and total.
+    replay=True rebuilds a past board as it stood at `now`, keeping games that have since gone final."""
     dirs = dirs if dirs is not None else data_dirs()
     games = load_games(dirs, day)
     if not games:
@@ -229,7 +231,7 @@ def board(day: str, now: datetime, dirs: list[Path] | None = None, scoring: dict
     out = []
     for gid, g in games.items():
         p = proj.get(gid)
-        if not p or g.get("completed") or g.get("status") in OFF or p.get("non_d1"):
+        if not p or (g.get("completed") and not replay) or g.get("status") in OFF or p.get("non_d1"):
             continue
         tip = _iso(g["date"])
         if tip <= now or p.get("mkt_spread") is None or p.get("mkt_total") is None:
