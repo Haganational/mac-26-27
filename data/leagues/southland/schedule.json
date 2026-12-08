@@ -4093,7 +4093,7 @@
     "key": "lamar",
     "name": "Lamar Cardinals",
     "abbr": "LAM",
-    "score": 31,
+    "score": 62,
     "winner": null
    },
    "away": {
@@ -4101,13 +4101,13 @@
     "key": "east-texas-am",
     "name": "East Texas A&M Lions",
     "abbr": "ETAM",
-    "score": 23,
+    "score": 48,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "5:12 - 1st"
+   "detail": "12:37 - 2nd"
   },
   {
    "game_id": "401920821",
@@ -4138,7 +4138,7 @@
     "key": "southeastern-louisiana",
     "name": "SE Louisiana Lions",
     "abbr": "SELA",
-    "score": 42,
+    "score": 65,
     "winner": null
    },
    "away": {
@@ -4146,13 +4146,13 @@
     "key": "houston-christian",
     "name": "Houston Christian Huskies",
     "abbr": "HCU",
-    "score": 27,
+    "score": 58,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "2:57 - 1st"
+   "detail": "8:16 - 2nd"
   },
   {
    "game_id": "401924994",
@@ -4183,7 +4183,7 @@
     "key": "mcneese",
     "name": "McNeese Cowboys",
     "abbr": "MCN",
-    "score": 2,
+    "score": 26,
     "winner": null
    },
    "away": {
@@ -4191,13 +4191,13 @@
     "key": "incarnate-word",
     "name": "Incarnate Word Cardinals",
     "abbr": "UIW",
-    "score": 5,
+    "score": 29,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "18:17 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401925052",
@@ -4228,7 +4228,7 @@
     "key": "new-orleans",
     "name": "LSU New Orleans Privateers",
     "abbr": "NOLA",
-    "score": 4,
+    "score": 37,
     "winner": null
    },
    "away": {
@@ -4236,13 +4236,13 @@
     "key": "texas-am-cc",
     "name": "Texas A&M-Corpus Christi Islanders",
     "abbr": "AMCC",
-    "score": 6,
+    "score": 34,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "17:00 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401925110",
@@ -10490,5 +10490,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-08T00:35:54+00:00"
+ "live_at": "2026-12-08T01:24:18+00:00"
 }

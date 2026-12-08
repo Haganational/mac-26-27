@@ -5603,7 +5603,7 @@
     "key": "fordham",
     "name": "Fordham Rams",
     "abbr": "FOR",
-    "score": 14,
+    "score": 38,
     "winner": null
    },
    "away": {
@@ -5611,13 +5611,13 @@
     "key": null,
     "name": "Fairleigh Dickinson Knights",
     "abbr": "FDU",
-    "score": 16,
+    "score": 35,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "11:55 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401920204",
@@ -5653,7 +5653,7 @@
     "key": "vcu",
     "name": "VCU Rams",
     "abbr": "VCU",
-    "score": 9,
+    "score": 46,
     "winner": null
    },
    "away": {
@@ -5661,13 +5661,13 @@
     "key": null,
     "name": "North Carolina Central Eagles",
     "abbr": "NCCU",
-    "score": 9,
+    "score": 31,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "13:46 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401920079",
@@ -13214,5 +13214,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-08T00:21:29+00:00"
+ "live_at": "2026-12-08T01:04:55+00:00"
 }

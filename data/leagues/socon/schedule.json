@@ -4511,21 +4511,21 @@
     "key": "vmi",
     "name": "VMI Keydets",
     "abbr": "VMI",
-    "score": 76,
-    "winner": null
+    "score": 90,
+    "winner": true
    },
    "away": {
     "espn_id": "111180",
     "key": null,
     "name": "Christendom Crusaders",
     "abbr": "CTDM",
-    "score": 38,
-    "winner": null
+    "score": 41,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "8:02 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401926220",
@@ -4556,7 +4556,7 @@
     "key": "tennessee-tech",
     "name": "Tennessee Tech Golden Eagles",
     "abbr": "TNTC",
-    "score": 0,
+    "score": 55,
     "winner": null
    },
    "away": {
@@ -4564,13 +4564,13 @@
     "key": null,
     "name": "Welch Flames",
     "abbr": "WLCH",
-    "score": 0,
+    "score": 33,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "19:42 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401920980",
@@ -10056,5 +10056,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-08T00:33:32+00:00"
+ "live_at": "2026-12-08T01:20:46+00:00"
 }

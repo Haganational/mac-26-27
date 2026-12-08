@@ -3364,7 +3364,7 @@
     "key": "coppin-state",
     "name": "Coppin State Eagles",
     "abbr": "COPP",
-    "score": 32,
+    "score": 55,
     "winner": null
    },
    "away": {
@@ -3372,13 +3372,13 @@
     "key": null,
     "name": "Mercyhurst Lakers",
     "abbr": "MERC",
-    "score": 27,
+    "score": 56,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "4:13 - 2nd"
   },
   {
    "game_id": "401920204",
@@ -3414,7 +3414,7 @@
     "key": null,
     "name": "VCU Rams",
     "abbr": "VCU",
-    "score": 33,
+    "score": 78,
     "winner": null
    },
    "away": {
@@ -3422,13 +3422,13 @@
     "key": "nc-central",
     "name": "North Carolina Central Eagles",
     "abbr": "NCCU",
-    "score": 24,
+    "score": 48,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "4:00 - 1st"
+   "detail": "7:27 - 2nd"
   },
   {
    "game_id": "401920079",
@@ -7598,5 +7598,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-08T00:43:55+00:00"
+ "live_at": "2026-12-08T01:36:35+00:00"
 }
