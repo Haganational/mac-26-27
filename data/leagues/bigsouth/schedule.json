@@ -3937,21 +3937,21 @@
     "key": "charleston-southern",
     "name": "Charleston Southern Buccaneers",
     "abbr": "CHSO",
-    "score": 101,
-    "winner": null
+    "score": 112,
+    "winner": true
    },
    "away": {
     "espn_id": "2684",
     "key": null,
     "name": "Warren Wilson Owls",
     "abbr": "WNWL",
-    "score": 69,
-    "winner": null
+    "score": 76,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "3:53 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401925713",
@@ -8997,5 +8997,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-08T01:28:51+00:00"
+ "live_at": "2026-12-08T02:26:59+00:00"
 }

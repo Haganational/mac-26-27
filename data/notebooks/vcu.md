@@ -27,9 +27,9 @@ Diamond Brooks grew up in Richmond's Jackson Ward, the daughter of a gospel orga
 
 ## Barometer
 
-**71 of 100, buoyant.** Record 6-2 (0-0 in conference), streak W3, last five WLWWW.
+**78 of 100, buoyant.** Record 7-2 (0-0 in conference), streak W4, last five LWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Diamond editorializes: 73% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Diamond editorializes: 78% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Diamond Brooks grew up in Richmond's Jackson Ward, the daughter of a gospel orga
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -91,3 +91,5 @@ Diamond Brooks grew up in Richmond's Jackson Ward, the daughter of a gospel orga
 - 2026-12-04: W 93-55 vs Coppin State Eagles. Barometer 71 (buoyant). <!-- g:401920203 -->
 - 2026-12-04: Social recap posted (W 93-55 vs Coppin State Eagles): https://hardwoodbricks.com/a10/games/401920203.html <!-- post:401920203:recap -->
 - 2026-12-06: Social preview posted: https://hardwoodbricks.com/a10/games/401920204.html <!-- post:401920204:preview -->
+- 2026-12-08: W 93-63 vs North Carolina Central Eagles. Barometer 78 (buoyant). <!-- g:401920204 -->
+- 2026-12-08: Social recap posted (W 93-63 vs North Carolina Central Eagles): https://hardwoodbricks.com/a10/games/401920204.html <!-- post:401920204:recap -->

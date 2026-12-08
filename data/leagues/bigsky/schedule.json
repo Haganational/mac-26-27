@@ -4086,7 +4086,7 @@
     "key": "montana-state",
     "name": "Montana State Bobcats",
     "abbr": "MTST",
-    "score": null,
+    "score": 28,
     "winner": null
    },
    "away": {
@@ -4094,13 +4094,13 @@
     "key": null,
     "name": "West Coast Baptist Eagles",
     "abbr": "WCBC",
-    "score": null,
+    "score": 8,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "10:37 - 1st"
   },
   {
    "game_id": "401920723",
@@ -10030,5 +10030,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-08T02:20:10+00:00"
 }

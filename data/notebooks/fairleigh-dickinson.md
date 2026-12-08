@@ -27,9 +27,9 @@ Alina Petrova edits The Teaneck Mercury and watches basketball like a chess matc
 
 ## Barometer
 
-**78 of 100, buoyant.** Record 7-3 (0-0 in conference), streak W5, last five WWWWW.
+**61 of 100, steady.** Record 7-4 (0-0 in conference), streak L1, last five WWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Alina editorializes: 78% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Alina editorializes: 67% of stories right now.
 
 ## School and town
 
@@ -65,7 +65,7 @@ Alina Petrova edits The Teaneck Mercury and watches basketball like a chess matc
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 7
 
 ## Log
 
@@ -90,3 +90,4 @@ Alina Petrova edits The Teaneck Mercury and watches basketball like a chess matc
 - 2026-12-05: W 78-74 vs Lafayette Leopards. Barometer 78 (buoyant). <!-- g:401919763 -->
 - 2026-12-05: Social recap posted (W 78-74 vs Lafayette Leopards): https://hardwoodbricks.com/patriot/games/401919763.html <!-- post:401919763:recap -->
 - 2026-12-06: Social preview posted: https://hardwoodbricks.com/a10/games/401911205.html <!-- post:401911205:preview -->
+- 2026-12-08: L 88-89 at Fordham Rams. Barometer 61 (steady). <!-- g:401911205 -->

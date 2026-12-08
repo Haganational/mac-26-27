@@ -27,9 +27,9 @@ Grace Okafor spent twelve years as an air-traffic controller at Hobby Airport, w
 
 ## Barometer
 
-**60 of 100, steady.** Record 7-2 (0-1 in conference), streak L1, last five LWWWL.
+**52 of 100, steady.** Record 7-3 (0-2 in conference), streak L2, last five WWWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Grace editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Grace editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Grace Okafor spent twelve years as an air-traffic controller at Hobby Airport, w
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -93,3 +93,5 @@ Grace Okafor spent twelve years as an air-traffic controller at Hobby Airport, w
 - 2026-12-05: L 72-92 at McNeese. Barometer 60 (steady). <!-- g:401924956 -->
 - 2026-12-06: Social recap posted (L 72-92 vs McNeese): https://hardwoodbricks.com/southland/games/401924956.html <!-- post:401924956:recap -->
 - 2026-12-06: Social preview posted: https://hardwoodbricks.com/southland/games/401920821.html <!-- post:401920821:preview -->
+- 2026-12-08: L 77-84 at SE Louisiana. Barometer 52 (steady). <!-- g:401920821 -->
+- 2026-12-08: Social recap posted (L 77-84 vs SE Louisiana): https://hardwoodbricks.com/southland/games/401920821.html <!-- post:401920821:recap -->

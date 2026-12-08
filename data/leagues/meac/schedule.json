@@ -3364,7 +3364,7 @@
     "key": "coppin-state",
     "name": "Coppin State Eagles",
     "abbr": "COPP",
-    "score": 55,
+    "score": 86,
     "winner": null
    },
    "away": {
@@ -3372,13 +3372,13 @@
     "key": null,
     "name": "Mercyhurst Lakers",
     "abbr": "MERC",
-    "score": 56,
+    "score": 86,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "4:13 - 2nd"
+   "detail": "0:32 - 3OT"
   },
   {
    "game_id": "401920204",
@@ -3414,21 +3414,21 @@
     "key": null,
     "name": "VCU Rams",
     "abbr": "VCU",
-    "score": 78,
-    "winner": null
+    "score": 93,
+    "winner": true
    },
    "away": {
     "espn_id": "2428",
     "key": "nc-central",
     "name": "North Carolina Central Eagles",
     "abbr": "NCCU",
-    "score": 48,
-    "winner": null
+    "score": 63,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "7:27 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920079",
@@ -7598,5 +7598,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-08T01:36:35+00:00"
+ "live_at": "2026-12-08T02:34:53+00:00"
 }
