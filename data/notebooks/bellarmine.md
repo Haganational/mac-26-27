@@ -1,6 +1,6 @@
 # Craig Halvorsen, The Louisville Clarion
 
-_Bellarmine (ASUN). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-07._
+_Bellarmine (ASUN). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
 
 ## Who they are
 

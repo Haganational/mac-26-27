@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T18:14:46+00:00",
+ "fetched_at": "2026-12-07T23:13:29+00:00",
  "season": 2027,
  "games": [
   {
@@ -3779,7 +3779,11 @@
      "market": "Home"
     }
    ],
-   "tickets": null,
+   "tickets": {
+    "url": "https://www.vividseats.com/south-dakota-coyotes-mens-basketball-tickets-sanford-coyote-sports-center-12-12-2026--sports-ncaa-basketball/production/7986747?wsUser=717",
+    "low": 37.0,
+    "since": "2026-12-07T23:13:29Z"
+   },
    "venue": "Sanford Coyote Sports Center",
    "venue_city": "Vermillion",
    "venue_state": "SD",
@@ -4539,7 +4543,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/austin-peay-governors-mens-basketball-tickets-fm-bank-arena-12-19-2026--sports-ncaa-basketball/production/7667548?wsUser=717",
-    "low": 15.0,
+    "low": 12.0,
     "since": "2026-11-18T23:02:30Z"
    },
    "venue": "F&M Bank Arena",
@@ -5024,7 +5028,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/austin-peay-governors-mens-basketball-tickets-fm-bank-arena-12-21-2026--sports-ncaa-basketball/production/7667255?wsUser=717",
-    "low": 19.0,
+    "low": 14.0,
     "since": "2026-11-18T23:02:30Z"
    },
    "venue": "F&M Bank Arena",

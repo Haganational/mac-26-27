@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T18:40:00+00:00",
+ "fetched_at": "2026-12-07T23:56:18+00:00",
  "season": 2027,
  "games": [
   {
@@ -4493,11 +4493,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/army-west-point-black-knights-mens-basketball-tickets-christl-arena-12-7-2026--sports-ncaa-basketball/production/7341587?wsUser=717",
-    "low": 17.0,
-    "since": "2026-11-18T23:20:39Z"
-   },
+   "tickets": null,
    "venue": "Christl Arena",
    "venue_city": "West Point",
    "venue_state": "NY",
@@ -4506,7 +4502,7 @@
     "key": "army",
     "name": "Army Black Knights",
     "abbr": "ARMY",
-    "score": null,
+    "score": 48,
     "winner": null
    },
    "away": {
@@ -4514,13 +4510,13 @@
     "key": null,
     "name": "York (NY) Cardinals",
     "abbr": "YUNY",
-    "score": null,
+    "score": 20,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401921188",
@@ -5856,7 +5852,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/auburn-tigers-mens-basketball-tickets-neville-arena-12-22-2026--sports-ncaa-basketball/production/7294910?wsUser=717",
-    "low": 46.0,
+    "low": 42.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Neville Arena",

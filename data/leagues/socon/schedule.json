@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T18:31:58+00:00",
+ "fetched_at": "2026-12-07T23:42:39+00:00",
  "season": 2027,
  "games": [
   {
@@ -4522,10 +4522,10 @@
     "score": null,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:18 - 1st"
   },
   {
    "game_id": "401926220",
@@ -4950,7 +4950,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/arizona-wildcats-mens-basketball-tickets-mckale-center-12-12-2026--sports-ncaa-basketball/production/7363513?wsUser=717",
-    "low": 17.0,
+    "low": 13.0,
     "since": "2026-11-18T23:14:44Z"
    },
    "venue": "McKale Center at ALKEME Arena",

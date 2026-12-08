@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T18:16:56+00:00",
+ "fetched_at": "2026-12-07T23:17:05+00:00",
  "season": 2027,
  "games": [
   {
@@ -4829,7 +4829,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/portland-pilots-mens-basketball-tickets-chiles-center-12-19-2026--sports-ncaa-basketball/production/7648008?wsUser=717",
     "low": 24.0,
@@ -5142,7 +5148,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/grand-canyon-university-lopes-mens-basketball-tickets-global-credit-union-arena-12-22-2026--sports-ncaa-basketball/production/7436821?wsUser=717",
-    "low": 7.0,
+    "low": 6.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Global Credit Union Arena",
@@ -5456,7 +5462,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/grand-canyon-university-lopes-mens-basketball-tickets-global-credit-union-arena-12-29-2026--sports-ncaa-basketball/production/7436861?wsUser=717",
-    "low": 8.0,
+    "low": 7.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Global Credit Union Arena",
@@ -5975,7 +5981,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/grand-canyon-university-lopes-mens-basketball-tickets-global-credit-union-arena-1-5-2027--sports-ncaa-basketball/production/7436865?wsUser=717",
-    "low": 17.0,
+    "low": 13.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Global Credit Union Arena",
