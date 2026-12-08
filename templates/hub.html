@@ -210,6 +210,16 @@
   </section>
 
   <div class="follow"><b>Follow Hardwood Bricks</b><a href="https://www.youtube.com/@hardwoodbricks">YouTube</a><a href="https://open.spotify.com/show/6BaVf8OcQ7o9DolUwjXzFG">Spotify</a><a href="https://www.instagram.com/hardwoodbricks/">Instagram</a><a href="https://www.threads.com/@hardwoodbricks">Threads</a><a href="https://bsky.app/profile/hardwoodbricks.bsky.social">Bluesky</a></div>
+
+  {#- House ad, last thing on the page: partner slips never sit above our own stories. -#}
+  {% if sponsor %}<aside class="om" aria-label="Advertisement" style="--om-navy:{{ sponsor.navy }};--om-orange:{{ sponsor.orange }};--om-green:{{ sponsor.green }}">
+    <span class="om-tag">From our sponsor <i>·</i> {{ sponsor.who }}</span>
+    <a class="om-slip" href="{{ sponsor.url }}" target="_blank" rel="sponsored noopener">
+      <svg class="om-mark" viewBox="0 0 48 48" width="44" height="44" aria-hidden="true"><path d="M14 31L24 14L35 30" fill="none" stroke="#9FB4C6" stroke-width="2.2" stroke-linecap="round"/><circle cx="24" cy="14" r="7" fill="#fff"/><circle cx="14" cy="32" r="6.5" fill="var(--om-orange)"/><circle cx="35" cy="31" r="6.5" fill="var(--om-green)" stroke="#fff" stroke-width="1.6"/></svg>
+      <span class="om-copy"><b class="om-name">{{ sponsor.name }}</b><span class="om-head">{{ sponsor.head }}</span><small>{{ sponsor.line }}</small></span>
+      <span class="om-cta">{{ sponsor.cta }} <span aria-hidden="true">→</span></span>
+    </a>
+  </aside>{% endif %}
 </div>
 </main>
 {% call hub_foot(eds) %}Stats from ESPN. Built {{ built }} UTC.{% endcall %}

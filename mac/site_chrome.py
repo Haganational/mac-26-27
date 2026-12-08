@@ -27,6 +27,12 @@ TWITCH_CHANNEL = "juiceboxtv"  # kept for live streams; Home now leads with the 
 TIP = {"venmo": "hardwoodbricks", "url": "https://venmo.com/u/hardwoodbricks",
        "line": "Hardwood Bricks is free and independent. Tips cover the data feeds, gas and arena trips."}
 AD = {"name": "JuiceBox Nation", "url": "https://juiceboxnation.com/", "line": "Free games, no sign-in, plus fresh takes and live streams from the JuiceBox crew.", "cta": "Play free at juiceboxnation.com"}
+# Front-page house slip for Ohio Molecular, the editor's own business (Matthew, Dec 8 2026). It sits at the very foot of the
+# front page, under our own stories, labeled as an ad, rel="sponsored". Colors are ohiomolecular.com's own (site.css). None hides it.
+SPONSOR = {"name": "Ohio Molecular", "who": "the editor's day job", "head": "Belzona where you need it.",
+           "line": "Cold-applied repair for metal, concrete, rubber, roofs and floors. Spec'd and delivered across Northeast Ohio, on call 24/7.",
+           "cta": "Get a product quote", "url": "https://ohiomolecular.com/quote.html?utm_source=hardwoodbricks&utm_medium=house_ad&utm_campaign=front_foot",
+           "navy": "#0A2A4A", "orange": "#FF6A13", "green": "#1E4D36"}
 BRAND = "#2a1a10"  # dark hickory: share cards, app icon and the phone address-bar tint (was green)
 GOLD = "#f0c75e"
 MORTAR = "#cdb99a"
