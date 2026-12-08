@@ -57,7 +57,12 @@ def refresh_ncaa() -> dict:
 def refresh_book_quick() -> None:
     """Every quick run: pull tonight's new D-I finals into the book (incremental scoreboard + one summary call
     per new final) so game reports, which need the play-by-play, don't wait for the 7 AM full run. Dec 7 2026:
-    Matthew saw three-line recaps on Monday night's games for exactly that reason. Never fails the run."""
+    Matthew saw three-line recaps on Monday night's games for exactly that reason. Never fails the run.
+    The book is shared, so only the MAC run (first in every collect run) does it, not each of 28 editions."""
+    from .config import LEAGUE
+
+    if LEAGUE.key != "mac":
+        return
     try:
         out = ncaa.refresh_season(SEASON)
         out["enrich"] = ncaa.enrich_season(SEASON, limit=120)
