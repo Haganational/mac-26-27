@@ -38,7 +38,9 @@
     "side": "over",
     "line": 141.5,
     "label": "Over 141.5",
-    "why": "Model has it 10.1 over the total."
+    "why": "Model has it 10.1 over the total.",
+    "result": "loss",
+    "final": "64-70"
    },
    {
     "kind": "side",
@@ -50,7 +52,9 @@
     "abbr": "MCN",
     "line": -18.5,
     "label": "McNeese Cowboys -18.5",
-    "why": "Second-highest scoring team on the board: 86.0 a game."
+    "why": "Second-highest scoring team on the board: 86.0 a game.",
+    "result": "loss",
+    "final": "64-70"
    }
   ],
   "brett": [
@@ -94,7 +98,9 @@
     "abbr": "NOLA",
     "line": 3.5,
     "label": "LSU New Orleans Privateers +3.5",
-    "why": "Home dog in the window. I like a building that owes me money."
+    "why": "Home dog in the window. I like a building that owes me money.",
+    "result": "loss",
+    "final": "86-77"
    },
    {
     "kind": "total",
@@ -104,7 +110,9 @@
     "side": "over",
     "line": 146.5,
     "label": "Over 146.5",
-    "why": "The night manager at a motel I won't name just bought a jet ski. In November. Over. Don't ask."
+    "why": "The night manager at a motel I won't name just bought a jet ski. In November. Over. Don't ask.",
+    "result": "win",
+    "final": "86-77"
    }
   ]
  },

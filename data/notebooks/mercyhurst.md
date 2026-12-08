@@ -27,9 +27,9 @@ Brian Kowalczyk edits The Erie Lantern and is still pinching himself that Mercyh
 
 ## Barometer
 
-**54 of 100, steady.** Record 5-6 (0-0 in conference), streak W1, last five WWWLW.
+**59 of 100, steady.** Record 6-6 (0-0 in conference), streak W2, last five WWLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Brian editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Brian editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -66,7 +66,7 @@ Brian Kowalczyk edits The Erie Lantern and is still pinching himself that Mercyh
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -96,3 +96,5 @@ Brian Kowalczyk edits The Erie Lantern and is still pinching himself that Mercyh
 - 2026-12-05: W 71-69 at Morgan State Bears. Barometer 54 (steady). <!-- g:401919831 -->
 - 2026-12-05: Social recap posted (W 71-69 vs Morgan State Bears): https://hardwoodbricks.com/nec/games/401919831.html <!-- post:401919831:recap -->
 - 2026-12-06: Social preview posted: https://hardwoodbricks.com/nec/games/401919832.html <!-- post:401919832:preview -->
+- 2026-12-08: W 89-87 at Coppin State Eagles. Barometer 59 (steady). <!-- g:401919832 -->
+- 2026-12-08: Social recap posted (W 89-87 vs Coppin State Eagles): https://hardwoodbricks.com/nec/games/401919832.html <!-- post:401919832:recap -->

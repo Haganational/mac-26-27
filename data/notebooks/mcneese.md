@@ -27,9 +27,9 @@ Jean-Luc Fontenot has measured every season of his life in crawfish boils. He ra
 
 ## Barometer
 
-**71 of 100, buoyant.** Record 5-2 (1-0 in conference), streak W3, last five WLWWW.
+**76 of 100, buoyant.** Record 6-2 (2-0 in conference), streak W4, last five LWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Jean-Luc editorializes: 73% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Jean-Luc editorializes: 76% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Jean-Luc Fontenot has measured every season of his life in crawfish boils. He ra
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -88,3 +88,5 @@ Jean-Luc Fontenot has measured every season of his life in crawfish boils. He ra
 - 2026-12-05: W 92-72 vs Houston Christian. Barometer 71 (buoyant). <!-- g:401924956 -->
 - 2026-12-06: Social recap posted (W 92-72 vs Houston Christian): https://hardwoodbricks.com/southland/games/401924956.html <!-- post:401924956:recap -->
 - 2026-12-06: Social preview posted: https://hardwoodbricks.com/southland/games/401924994.html <!-- post:401924994:preview -->
+- 2026-12-08: W 70-64 vs Incarnate Word. Barometer 76 (buoyant). <!-- g:401924994 -->
+- 2026-12-08: Social recap posted (W 70-64 vs Incarnate Word): https://hardwoodbricks.com/southland/games/401924994.html <!-- post:401924994:recap -->

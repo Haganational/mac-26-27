@@ -27,9 +27,9 @@ Ronnie Maddox taught shop class in Cookeville for thirty years and now spends ev
 
 ## Barometer
 
-**87 of 100, giddy.** Record 9-2 (1-0 in conference), streak W7, last five WWWWW.
+**89 of 100, giddy.** Record 10-2 (1-0 in conference), streak W8, last five WWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Ronnie editorializes: 83% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Ronnie editorializes: 84% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Ronnie Maddox taught shop class in Cookeville for thirty years and now spends ev
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -100,3 +100,5 @@ Ronnie Maddox taught shop class in Cookeville for thirty years and now spends ev
 - 2026-12-05: W 108-101 vs Samford. Barometer 87 (giddy). <!-- g:401911824 -->
 - 2026-12-06: Social recap posted (W 108-101 vs Samford): https://hardwoodbricks.com/socon/games/401911824.html <!-- post:401911824:recap -->
 - 2026-12-06: Social preview posted: https://hardwoodbricks.com/socon/games/401926220.html <!-- post:401926220:preview -->
+- 2026-12-08: W 120-65 vs Welch Flames. Barometer 89 (giddy). <!-- g:401926220 -->
+- 2026-12-08: Social recap posted (W 120-65 vs Welch Flames): https://hardwoodbricks.com/socon/games/401926220.html <!-- post:401926220:recap -->

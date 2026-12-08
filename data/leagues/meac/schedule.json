@@ -3364,21 +3364,21 @@
     "key": "coppin-state",
     "name": "Coppin State Eagles",
     "abbr": "COPP",
-    "score": 86,
-    "winner": null
+    "score": 87,
+    "winner": false
    },
    "away": {
     "espn_id": "2385",
     "key": null,
     "name": "Mercyhurst Lakers",
     "abbr": "MERC",
-    "score": 86,
-    "winner": null
+    "score": 89,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:32 - 3OT"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final/3OT"
   },
   {
    "game_id": "401920204",
@@ -7598,5 +7598,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-08T02:34:53+00:00"
+ "live_at": "2026-12-08T03:33:45+00:00"
 }

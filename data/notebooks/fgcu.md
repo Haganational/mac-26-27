@@ -27,9 +27,9 @@ Elena Navarro grew up in Cape Coral, the daughter of a Cuban-American charter bo
 
 ## Barometer
 
-**47 of 100, steady.** Record 4-6 (0-0 in conference), streak L1, last five LLWWL.
+**43 of 100, testy.** Record 4-7 (0-0 in conference), streak L2, last five LWWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Elena editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Elena editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Elena Navarro grew up in Cape Coral, the daughter of a Cuban-American charter bo
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -98,3 +98,5 @@ Elena Navarro grew up in Cape Coral, the daughter of a Cuban-American charter bo
 - 2026-12-06: L 67-75 at Pepperdine Waves. Barometer 47 (steady). <!-- g:401917559 -->
 - 2026-12-06: Social recap posted (L 67-75 vs Pepperdine Waves): https://hardwoodbricks.com/asun/games/401917559.html <!-- post:401917559:recap -->
 - 2026-12-06: Social preview posted: https://hardwoodbricks.com/asun/games/401917562.html <!-- post:401917562:preview -->
+- 2026-12-08: L 69-73 at Loyola Marymount Lions. Barometer 43 (testy). <!-- g:401917562 -->
+- 2026-12-08: Social recap posted (L 69-73 vs Loyola Marymount Lions): https://hardwoodbricks.com/asun/games/401917562.html <!-- post:401917562:recap -->

@@ -4300,21 +4300,21 @@
     "key": "loyola-marymount",
     "name": "Loyola Marymount Lions",
     "abbr": "LMU",
-    "score": 54,
-    "winner": null
+    "score": 73,
+    "winner": true
    },
    "away": {
     "espn_id": "526",
     "key": null,
     "name": "Florida Gulf Coast Eagles",
     "abbr": "FGCU",
-    "score": 61,
-    "winner": null
+    "score": 69,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "8:03 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401921012",
@@ -9864,5 +9864,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-08T02:05:09+00:00"
+ "live_at": "2026-12-08T03:05:09+00:00"
 }
