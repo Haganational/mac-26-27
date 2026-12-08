@@ -95,3 +95,4 @@ Col. Avery Lang spent twenty-six years in the Army as a logistics officer and re
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/socon/games/401911820.html <!-- post:401911820:preview -->
 - 2026-12-05: L 48-69 at Western Carolina. Barometer 38 (testy). <!-- g:401911820 -->
 - 2026-12-05: Social recap posted (L 48-69 vs Western Carolina): https://hardwoodbricks.com/socon/games/401911820.html <!-- post:401911820:recap -->
+- 2026-12-08: Social preview posted: https://hardwoodbricks.com/socon/games/401920312.html <!-- post:401920312:preview -->
