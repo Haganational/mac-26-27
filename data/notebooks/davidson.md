@@ -66,7 +66,7 @@ Sterling Prescott grew up in Mooresville, North Carolina, the son of a racetrack
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -94,3 +94,4 @@ Sterling Prescott grew up in Mooresville, North Carolina, the son of a racetrack
 - 2026-12-05: Social preview posted: https://hardwoodbricks.com/a10/games/401925776.html <!-- post:401925776:preview -->
 - 2026-12-06: W 98-79 at Charleston Cougars. Barometer 83 (giddy). <!-- g:401925776 -->
 - 2026-12-07: Social recap posted (W 98-79 vs Charleston Cougars): https://hardwoodbricks.com/a10/games/401925776.html <!-- post:401925776:recap -->
+- 2026-12-08: Social preview posted: https://hardwoodbricks.com/a10/games/401920745.html <!-- post:401920745:preview -->

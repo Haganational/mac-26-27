@@ -73,7 +73,7 @@ Maya Delgado grew up in Fairborn, right outside the base, the daughter of an Air
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -101,3 +101,4 @@ Maya Delgado grew up in Fairborn, right outside the base, the daughter of an Air
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/horizon/games/401919209.html <!-- post:401919209:preview -->
 - 2026-12-05: L 75-83 at Green Bay. Barometer 55 (steady). <!-- g:401919209 -->
 - 2026-12-05: Social recap posted (L 75-83 vs Green Bay): https://hardwoodbricks.com/horizon/games/401919209.html <!-- post:401919209:recap -->
+- 2026-12-08: Social preview posted: https://hardwoodbricks.com/horizon/games/401928832.html <!-- post:401928832:preview -->
