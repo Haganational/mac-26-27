@@ -1,0 +1,211 @@
+{
+ "date": "2026-12-09",
+ "picked_at": "2026-12-09T08:07-05:00",
+ "ratings_as_of": "2026-12-09T11:45:42+00:00",
+ "base": {
+  "median_em": -2.2,
+  "sd_em": 13.588617335692783,
+  "avg_total": 149.06971153846155,
+  "teams": 365
+ },
+ "bigmid": {
+  "game_id": "401926790",
+  "tip": "2026-12-10T00:00Z",
+  "neutral": false,
+  "matchup": "Kennesaw St at Georgia St",
+  "home": {
+   "name": "Georgia St",
+   "rank": 209,
+   "adj_em": -4.26,
+   "conf": "27"
+  },
+  "away": {
+   "name": "Kennesaw St",
+   "rank": 151,
+   "adj_em": 0.53,
+   "conf": "11"
+  },
+  "home_spread": 1.5,
+  "total": 153.5,
+  "from": "line",
+  "model": {
+   "home_margin": 0.2,
+   "total": 151.6
+  },
+  "mid": 0.59,
+  "parts": {
+   "home": -0.15,
+   "away": 0.2,
+   "spread": 0.3,
+   "total": 0.44
+  },
+  "mid_rank": 1
+ },
+ "board": [
+  {
+   "game_id": "401926790",
+   "tip": "2026-12-10T00:00Z",
+   "neutral": false,
+   "matchup": "Kennesaw St at Georgia St",
+   "home": {
+    "name": "Georgia St",
+    "rank": 209,
+    "adj_em": -4.26,
+    "conf": "27"
+   },
+   "away": {
+    "name": "Kennesaw St",
+    "rank": 151,
+    "adj_em": 0.53,
+    "conf": "11"
+   },
+   "home_spread": 1.5,
+   "total": 153.5,
+   "from": "line",
+   "model": {
+    "home_margin": 0.2,
+    "total": 151.6
+   },
+   "mid": 0.59,
+   "parts": {
+    "home": -0.15,
+    "away": 0.2,
+    "spread": 0.3,
+    "total": 0.44
+   },
+   "mid_rank": 1
+  },
+  {
+   "game_id": "401911044",
+   "tip": "2026-12-10T00:00Z",
+   "neutral": false,
+   "matchup": "W Michigan at UMass",
+   "home": {
+    "name": "UMass",
+    "rank": 184,
+    "adj_em": -2.24,
+    "conf": "14"
+   },
+   "away": {
+    "name": "W Michigan",
+    "rank": 140,
+    "adj_em": 1.39,
+    "conf": "14"
+   },
+   "home_spread": -1.5,
+   "total": 143.5,
+   "from": "line",
+   "model": {
+    "home_margin": 1.0,
+    "total": 137.7
+   },
+   "mid": 0.69,
+   "parts": {
+    "home": -0.0,
+    "away": 0.26,
+    "spread": 0.3,
+    "total": -0.56
+   },
+   "mid_rank": 2
+  },
+  {
+   "game_id": "401923326",
+   "tip": "2026-12-09T16:00Z",
+   "neutral": false,
+   "matchup": "UMass Lowell at Sacred Heart",
+   "home": {
+    "name": "Sacred Heart",
+    "rank": 308,
+    "adj_em": -13.27,
+    "conf": "13"
+   },
+   "away": {
+    "name": "UMass Lowell",
+    "rank": 173,
+    "adj_em": -1.3,
+    "conf": "1"
+   },
+   "home_spread": 2.5,
+   "total": 149.5,
+   "from": "line",
+   "model": {
+    "home_margin": -4.7,
+    "total": 158.1
+   },
+   "mid": 0.96,
+   "parts": {
+    "home": -0.81,
+    "away": 0.07,
+    "spread": 0.5,
+    "total": 0.04
+   },
+   "mid_rank": 3
+  },
+  {
+   "game_id": "401911045",
+   "tip": "2026-12-10T00:00Z",
+   "neutral": false,
+   "matchup": "E Michigan at Toledo",
+   "home": {
+    "name": "Toledo",
+    "rank": 193,
+    "adj_em": -2.86,
+    "conf": "14"
+   },
+   "away": {
+    "name": "E Michigan",
+    "rank": 204,
+    "adj_em": -3.79,
+    "conf": "14"
+   },
+   "home_spread": -3.5,
+   "total": 142.5,
+   "from": "line",
+   "model": {
+    "home_margin": 4.1,
+    "total": 140.6
+   },
+   "mid": 0.97,
+   "parts": {
+    "home": -0.05,
+    "away": -0.12,
+    "spread": 0.7,
+    "total": -0.66
+   },
+   "mid_rank": 4
+  },
+  {
+   "game_id": "401911047",
+   "tip": "2026-12-10T00:00Z",
+   "neutral": false,
+   "matchup": "Kent State at C Michigan",
+   "home": {
+    "name": "C Michigan",
+    "rank": 230,
+    "adj_em": -6.23,
+    "conf": "14"
+   },
+   "away": {
+    "name": "Kent State",
+    "rank": 166,
+    "adj_em": -0.55,
+    "conf": "14"
+   },
+   "home_spread": 4.5,
+   "total": 151.5,
+   "from": "line",
+   "model": {
+    "home_margin": -0.4,
+    "total": 153.2
+   },
+   "mid": 0.99,
+   "parts": {
+    "home": -0.3,
+    "away": 0.12,
+    "spread": 0.9,
+    "total": 0.24
+   },
+   "mid_rank": 5
+  }
+ ]
+}
