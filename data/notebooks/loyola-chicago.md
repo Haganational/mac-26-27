@@ -68,7 +68,7 @@ Father Dante Russo grew up in Chicago's Taylor Street neighborhood, the son of a
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -94,3 +94,4 @@ Father Dante Russo grew up in Chicago's Taylor Street neighborhood, the son of a
 - 2026-12-03: Social preview posted: https://hardwoodbricks.com/a10/games/401927393.html <!-- post:401927393:preview -->
 - 2026-12-05: W 86-46 vs Augustana (IL) Vikings. Barometer 54 (steady). <!-- g:401927393 -->
 - 2026-12-05: Social recap posted (W 86-46 vs Augustana (IL) Vikings): https://hardwoodbricks.com/a10/games/401927393.html <!-- post:401927393:recap -->
+- 2026-12-09: Social preview posted: https://hardwoodbricks.com/a10/games/401927394.html <!-- post:401927394:preview -->
