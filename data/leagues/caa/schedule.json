@@ -5237,7 +5237,7 @@
     "key": "stony-brook",
     "name": "Stony Brook Seawolves",
     "abbr": "STBK",
-    "score": null,
+    "score": 27,
     "winner": null
    },
    "away": {
@@ -5245,13 +5245,13 @@
     "key": null,
     "name": "SUNY Canton Roos",
     "abbr": "NYCA",
-    "score": null,
+    "score": 19,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "6:34 - 1st"
   },
   {
    "game_id": "401909733",
@@ -12157,5 +12157,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-08T23:58:40+00:00"
 }

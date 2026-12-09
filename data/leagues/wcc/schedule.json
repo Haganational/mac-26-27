@@ -4346,7 +4346,7 @@
     "key": null,
     "name": "Kansas City Roos",
     "abbr": "KC",
-    "score": null,
+    "score": 6,
     "winner": null
    },
    "away": {
@@ -4354,13 +4354,13 @@
     "key": "denver",
     "name": "Denver Pioneers",
     "abbr": "DEN",
-    "score": null,
+    "score": 10,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "14:58 - 1st"
   },
   {
    "game_id": "401917563",
@@ -9889,5 +9889,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-08T23:49:39+00:00"
 }

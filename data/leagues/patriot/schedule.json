@@ -4588,7 +4588,7 @@
     "key": null,
     "name": "UMBC Retrievers",
     "abbr": "UMBC",
-    "score": 2,
+    "score": 27,
     "winner": null
    },
    "away": {
@@ -4596,13 +4596,13 @@
     "key": "bucknell",
     "name": "Bucknell Bison",
     "abbr": "BUCK",
-    "score": 8,
+    "score": 39,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "16:08 - 1st"
+   "detail": "12:03 - 2nd"
   },
   {
    "game_id": "401920198",
@@ -4638,7 +4638,7 @@
     "key": null,
     "name": "Saint Joseph's Hawks",
     "abbr": "JOES",
-    "score": null,
+    "score": 12,
     "winner": null
    },
    "away": {
@@ -4646,13 +4646,13 @@
     "key": "boston-u",
     "name": "Boston University Terriers",
     "abbr": "BU",
-    "score": null,
+    "score": 8,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "13:48 - 1st"
   },
   {
    "game_id": "401909721",
@@ -4683,7 +4683,7 @@
     "key": null,
     "name": "Syracuse Orange",
     "abbr": "SYR",
-    "score": null,
+    "score": 17,
     "winner": null
    },
    "away": {
@@ -4691,13 +4691,13 @@
     "key": "colgate",
     "name": "Colgate Raiders",
     "abbr": "COLG",
-    "score": null,
+    "score": 15,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:45 - 1st"
   },
   {
    "game_id": "401921289",
@@ -4728,7 +4728,7 @@
     "key": "holy-cross",
     "name": "Holy Cross Crusaders",
     "abbr": "HC",
-    "score": null,
+    "score": 24,
     "winner": null
    },
    "away": {
@@ -4736,13 +4736,13 @@
     "key": null,
     "name": "Johnson & Wales Griffins",
     "abbr": "JWU",
-    "score": null,
+    "score": 15,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "10:47 - 1st"
   },
   {
    "game_id": "401921269",
@@ -4778,7 +4778,7 @@
     "key": null,
     "name": "Manhattan Jaspers",
     "abbr": "MAN",
-    "score": null,
+    "score": 5,
     "winner": null
    },
    "away": {
@@ -4786,13 +4786,13 @@
     "key": "loyola-md",
     "name": "Loyola Maryland Greyhounds",
     "abbr": "L-MD",
-    "score": null,
+    "score": 10,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "13:50 - 1st"
   },
   {
    "game_id": "401911214",
@@ -9598,5 +9598,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-08T23:08:56+00:00"
+ "live_at": "2026-12-09T00:17:11+00:00"
 }

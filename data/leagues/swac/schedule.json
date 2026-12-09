@@ -4502,7 +4502,7 @@
     "key": null,
     "name": "UConn Huskies",
     "abbr": "CONN",
-    "score": null,
+    "score": 22,
     "winner": null
    },
    "away": {
@@ -4510,13 +4510,13 @@
     "key": "mvsu",
     "name": "Mississippi Valley State Delta Devils",
     "abbr": "MVSU",
-    "score": null,
+    "score": 10,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "10:18 - 1st"
   },
   {
    "game_id": "401920431",
@@ -4547,7 +4547,7 @@
     "key": null,
     "name": "Virginia Cavaliers",
     "abbr": "UVA",
-    "score": null,
+    "score": 15,
     "winner": null
    },
    "away": {
@@ -4555,13 +4555,13 @@
     "key": "bethune-cookman",
     "name": "Bethune-Cookman Wildcats",
     "abbr": "BCU",
-    "score": null,
+    "score": 5,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:49 - 1st"
   },
   {
    "game_id": "401906871",
@@ -10922,5 +10922,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-09T00:22:19+00:00"
 }

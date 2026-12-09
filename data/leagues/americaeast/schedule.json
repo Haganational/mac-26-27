@@ -4262,7 +4262,7 @@
     "key": "umbc",
     "name": "UMBC Retrievers",
     "abbr": "UMBC",
-    "score": 2,
+    "score": 25,
     "winner": null
    },
    "away": {
@@ -4270,13 +4270,13 @@
     "key": null,
     "name": "Bucknell Bison",
     "abbr": "BUCK",
-    "score": 5,
+    "score": 36,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "17:22 - 1st"
+   "detail": "13:47 - 2nd"
   },
   {
    "game_id": "401923318",
@@ -4307,7 +4307,7 @@
     "key": null,
     "name": "Cornell Big Red",
     "abbr": "COR",
-    "score": null,
+    "score": 12,
     "winner": null
    },
    "away": {
@@ -4315,13 +4315,13 @@
     "key": "ualbany",
     "name": "UAlbany Great Danes",
     "abbr": "UALB",
-    "score": null,
+    "score": 17,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "13:44 - 1st"
   },
   {
    "game_id": "401911283",
@@ -8959,5 +8959,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-08T23:07:35+00:00"
+ "live_at": "2026-12-09T00:15:32+00:00"
 }
