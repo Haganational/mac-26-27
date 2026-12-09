@@ -4420,7 +4420,7 @@
     "key": null,
     "name": "UAB Blazers",
     "abbr": "UAB",
-    "score": 28,
+    "score": 51,
     "winner": null
    },
    "away": {
@@ -4428,13 +4428,13 @@
     "key": "belmont",
     "name": "Belmont Bruins",
     "abbr": "BEL",
-    "score": 27,
+    "score": 50,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "4:03 - 1st"
+   "detail": "9:53 - 2nd"
   },
   {
    "game_id": "401927371",
@@ -4465,7 +4465,7 @@
     "key": null,
     "name": "Ball State Cardinals",
     "abbr": "BALL",
-    "score": 30,
+    "score": 48,
     "winner": null
    },
    "away": {
@@ -4473,13 +4473,13 @@
     "key": "evansville",
     "name": "Evansville Purple Aces",
     "abbr": "EVAN",
-    "score": 28,
+    "score": 54,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "3:21 - 1st"
+   "detail": "8:25 - 2nd"
   },
   {
    "game_id": "401927359",
@@ -4510,7 +4510,7 @@
     "key": "bradley",
     "name": "Bradley Braves",
     "abbr": "BRAD",
-    "score": null,
+    "score": 13,
     "winner": null
    },
    "away": {
@@ -4518,13 +4518,13 @@
     "key": null,
     "name": "Green Bay Phoenix",
     "abbr": "GB",
-    "score": null,
+    "score": 15,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:07 - 1st"
   },
   {
    "game_id": "401929000",
@@ -4555,7 +4555,7 @@
     "key": "valparaiso",
     "name": "Valparaiso Beacons",
     "abbr": "VAL",
-    "score": null,
+    "score": 35,
     "winner": null
    },
    "away": {
@@ -4563,13 +4563,13 @@
     "key": null,
     "name": "Saint Xavier Cougars",
     "abbr": "STX",
-    "score": null,
+    "score": 16,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:30 - 1st"
   },
   {
    "game_id": "401927384",
@@ -10002,5 +10002,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-09T00:40:48+00:00"
+ "live_at": "2026-12-09T01:31:54+00:00"
 }

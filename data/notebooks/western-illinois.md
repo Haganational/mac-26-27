@@ -27,9 +27,9 @@ Jess Rademacher edits The Macomb Examiner and will tell you, correctly, that Mac
 
 ## Barometer
 
-**27 of 100, despondent.** Record 2-9 (0-0 in conference), streak L3, last five LWLLL.
+**43 of 100, testy.** Record 3-9 (0-0 in conference), streak W1, last five WLLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Jess editorializes: 74% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Jess editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Jess Rademacher edits The Macomb Examiner and will tell you, correctly, that Mac
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -100,3 +100,5 @@ Jess Rademacher edits The Macomb Examiner and will tell you, correctly, that Mac
 - 2026-12-03: L 57-88 at Indiana Hoosiers. Barometer 27 (despondent). <!-- g:401916292 -->
 - 2026-12-04: Social recap posted (L 57-88 vs Indiana Hoosiers): https://hardwoodbricks.com/ovc/games/401916292.html <!-- post:401916292:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/ovc/games/401929050.html <!-- post:401929050:preview -->
+- 2026-12-09: W 96-61 vs St. Ambrose Fighting Bees. Barometer 43 (testy). <!-- g:401929050 -->
+- 2026-12-09: Social recap posted (W 96-61 vs St. Ambrose Fighting Bees): https://hardwoodbricks.com/ovc/games/401929050.html <!-- post:401929050:recap -->

@@ -3951,21 +3951,21 @@
     "key": "lindenwood",
     "name": "Lindenwood Lions",
     "abbr": "LIN",
-    "score": 68,
-    "winner": null
+    "score": 109,
+    "winner": true
    },
    "away": {
     "espn_id": "405",
     "key": null,
     "name": "Mission Patriots",
     "abbr": "MIS",
-    "score": 28,
-    "winner": null
+    "score": 60,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "16:53 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401929050",
@@ -3996,21 +3996,21 @@
     "key": "western-illinois",
     "name": "Western Illinois Leathernecks",
     "abbr": "WIU",
-    "score": 43,
-    "winner": null
+    "score": 96,
+    "winner": true
    },
    "away": {
     "espn_id": "2591",
     "key": null,
     "name": "St. Ambrose Fighting Bees",
     "abbr": "STAM",
-    "score": 37,
-    "winner": null
+    "score": 61,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401921013",
@@ -8585,5 +8585,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-09T00:59:46+00:00"
+ "live_at": "2026-12-09T01:58:59+00:00"
 }

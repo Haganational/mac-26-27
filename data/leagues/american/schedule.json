@@ -5191,7 +5191,7 @@
     "key": "uab",
     "name": "UAB Blazers",
     "abbr": "UAB",
-    "score": 33,
+    "score": 54,
     "winner": null
    },
    "away": {
@@ -5199,13 +5199,13 @@
     "key": null,
     "name": "Belmont Bruins",
     "abbr": "BEL",
-    "score": 29,
+    "score": 54,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "2:22 - 1st"
+   "detail": "7:29 - 2nd"
   },
   {
    "game_id": "401918974",
@@ -5236,7 +5236,7 @@
     "key": null,
     "name": "SMU Mustangs",
     "abbr": "SMU",
-    "score": null,
+    "score": 34,
     "winner": null
    },
    "away": {
@@ -5244,13 +5244,13 @@
     "key": "utsa",
     "name": "UTSA Roadrunners",
     "abbr": "UTSA",
-    "score": null,
+    "score": 19,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:40 - 1st"
   },
   {
    "game_id": "401919010",
@@ -12516,5 +12516,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-09T00:46:14+00:00"
+ "live_at": "2026-12-09T01:39:40+00:00"
 }

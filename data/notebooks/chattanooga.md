@@ -27,9 +27,9 @@ Rhett Caldwell spent eighteen years as a conductor on a vintage excursion railro
 
 ## Barometer
 
-**62 of 100, steady.** Record 6-4 (0-0 in conference), streak W1, last five LWWLW.
+**68 of 100, buoyant.** Record 7-4 (0-0 in conference), streak W2, last five WWLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Rhett editorializes: 68% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Rhett editorializes: 71% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Rhett Caldwell spent eighteen years as a conductor on a vintage excursion railro
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -96,3 +96,5 @@ Rhett Caldwell spent eighteen years as a conductor on a vintage excursion railro
 - 2026-12-05: W 98-39 vs Brescia Bearcats. Barometer 62 (steady). <!-- g:401920979 -->
 - 2026-12-05: Social recap posted (W 98-39 vs Brescia Bearcats): https://hardwoodbricks.com/socon/games/401920979.html <!-- post:401920979:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/socon/games/401920980.html <!-- post:401920980:preview -->
+- 2026-12-09: W 108-53 vs Point Skyhawks. Barometer 68 (buoyant). <!-- g:401920980 -->
+- 2026-12-09: Social recap posted (W 108-53 vs Point Skyhawks): https://hardwoodbricks.com/socon/games/401920980.html <!-- post:401920980:recap -->

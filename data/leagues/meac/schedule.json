@@ -3451,21 +3451,21 @@
     "key": null,
     "name": "George Mason Patriots",
     "abbr": "GMU",
-    "score": 35,
-    "winner": null
+    "score": 93,
+    "winner": true
    },
    "away": {
     "espn_id": "2415",
     "key": "morgan-state",
     "name": "Morgan State Bears",
     "abbr": "MORG",
-    "score": 26,
-    "winner": null
+    "score": 64,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911283",
@@ -3496,7 +3496,7 @@
     "key": "delaware-state",
     "name": "Delaware State Hornets",
     "abbr": "DSU",
-    "score": 22,
+    "score": 55,
     "winner": null
    },
    "away": {
@@ -3504,13 +3504,13 @@
     "key": null,
     "name": "Binghamton Bearcats",
     "abbr": "BING",
-    "score": 15,
+    "score": 41,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "7:13 - 1st"
+   "detail": "9:50 - 2nd"
   },
   {
    "game_id": "401925900",
@@ -7626,5 +7626,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-09T01:04:01+00:00"
+ "live_at": "2026-12-09T02:05:17+00:00"
 }

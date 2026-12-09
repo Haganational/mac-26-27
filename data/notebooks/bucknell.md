@@ -27,9 +27,9 @@ Pete Lindqvist edits The Lewisburg Ledger and follows the Bison as closely as th
 
 ## Barometer
 
-**35 of 100, testy.** Record 2-9 (0-0 in conference), streak W1, last five LLLLW.
+**44 of 100, testy.** Record 3-9 (0-0 in conference), streak W2, last five LLLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Pete editorializes: 69% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Pete editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -66,7 +66,7 @@ Pete Lindqvist edits The Lewisburg Ledger and follows the Bison as closely as th
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 10
+- Social posts on their games: 11
 
 ## Log
 
@@ -96,3 +96,5 @@ Pete Lindqvist edits The Lewisburg Ledger and follows the Bison as closely as th
 - 2026-12-05: W 79-69 vs St. Thomas Tommies. Barometer 35 (testy). <!-- g:401920851 -->
 - 2026-12-05: Social recap posted (W 79-69 vs St. Thomas Tommies): https://hardwoodbricks.com/summit/games/401920851.html <!-- post:401920851:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/americaeast/games/401921090.html <!-- post:401921090:preview -->
+- 2026-12-08: W 51-49 at UMBC Retrievers. Barometer 44 (testy). <!-- g:401921090 -->
+- 2026-12-09: Social recap posted (W 51-49 vs UMBC Retrievers): https://hardwoodbricks.com/americaeast/games/401921090.html <!-- post:401921090:recap -->

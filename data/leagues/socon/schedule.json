@@ -4593,21 +4593,21 @@
     "key": "chattanooga",
     "name": "Chattanooga Mocs",
     "abbr": "UTC",
-    "score": 66,
-    "winner": null
+    "score": 108,
+    "winner": true
    },
    "away": {
     "espn_id": "2932",
     "key": null,
     "name": "Point Skyhawks",
     "abbr": "PONT",
-    "score": 29,
-    "winner": null
+    "score": 53,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401926108",
@@ -4638,7 +4638,7 @@
     "key": "etsu",
     "name": "East Tennessee State Buccaneers",
     "abbr": "ETSU",
-    "score": 38,
+    "score": 64,
     "winner": null
    },
    "away": {
@@ -4646,13 +4646,13 @@
     "key": null,
     "name": "Presbyterian Blue Hose",
     "abbr": "PRES",
-    "score": 38,
+    "score": 59,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "0:53 - 1st"
+   "detail": "8:59 - 2nd"
   },
   {
    "game_id": "401921736",
@@ -10048,5 +10048,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-09T00:53:11+00:00"
+ "live_at": "2026-12-09T01:49:32+00:00"
 }

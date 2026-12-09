@@ -3626,7 +3626,7 @@
     "key": "tarleton-state",
     "name": "Tarleton State Texans",
     "abbr": "TAR",
-    "score": null,
+    "score": 35,
     "winner": null
    },
    "away": {
@@ -3634,13 +3634,13 @@
     "key": null,
     "name": "UNT Dallas Trailblazers",
     "abbr": "UNTD",
-    "score": null,
+    "score": 41,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401926736",
@@ -9124,5 +9124,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-09T01:56:13+00:00"
 }

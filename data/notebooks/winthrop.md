@@ -27,9 +27,9 @@ Royce Bynum edits The Rock Hill Courant and treats every Winthrop game like Sund
 
 ## Barometer
 
-**40 of 100, testy.** Record 2-8 (0-0 in conference), streak L1, last five LLWWL.
+**51 of 100, steady.** Record 3-8 (0-0 in conference), streak W1, last five LWWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Royce editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Royce editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Royce Bynum edits The Rock Hill Courant and treats every Winthrop game like Sund
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -96,3 +96,5 @@ Royce Bynum edits The Rock Hill Courant and treats every Winthrop game like Sund
 - 2026-12-05: L 80-88 at Coastal Carolina Chanticleers. Barometer 40 (testy). <!-- g:401925712 -->
 - 2026-12-06: Social recap posted (L 80-88 vs Coastal Carolina Chanticleers): https://hardwoodbricks.com/sunbelt/games/401925712.html <!-- post:401925712:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401925713.html <!-- post:401925713:preview -->
+- 2026-12-08: W 118-66 vs Bob Jones Bruins. Barometer 51 (steady). <!-- g:401925713 -->
+- 2026-12-09: Social recap posted (W 118-66 vs Bob Jones Bruins): https://hardwoodbricks.com/bigsouth/games/401925713.html <!-- post:401925713:recap -->
