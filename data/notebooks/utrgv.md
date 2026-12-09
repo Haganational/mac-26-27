@@ -66,7 +66,7 @@ Diego Cantu grew up in Edinburg, worked twelve years as a high school counselor 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -91,3 +91,4 @@ Diego Cantu grew up in Edinburg, worked twelve years as a high school counselor 
 - 2026-12-06: Social recap posted (W 78-73 vs New Orleans): https://hardwoodbricks.com/southland/games/401925051.html <!-- post:401925051:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/pac12/games/401925110.html <!-- post:401925110:preview -->
 - 2026-12-09: L 51-57 at Texas State Bobcats. Barometer 52 (steady). <!-- g:401925110 -->
+- 2026-12-09: Social recap posted (L 51-57 vs Texas State Bobcats): https://hardwoodbricks.com/pac12/games/401925110.html <!-- post:401925110:recap -->

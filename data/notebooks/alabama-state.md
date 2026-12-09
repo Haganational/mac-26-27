@@ -70,7 +70,7 @@ Curtis Mayes spent thirty years as an aircraft mechanic at the Air Force base in
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -97,3 +97,4 @@ Curtis Mayes spent thirty years as an aircraft mechanic at the Air Force base in
 - 2026-12-08: L 45-86 at Oklahoma Sooners. Barometer 38 (testy). <!-- g:401906810 -->
 - 2026-12-08: Social recap posted (L 45-86 vs Oklahoma Sooners): https://hardwoodbricks.com/swac/games/401906810.html <!-- post:401906810:recap -->
 - 2026-12-09: L 51-88 at TCU Horned Frogs. Barometer 33 (testy). <!-- g:401919052 -->
+- 2026-12-09: Social recap posted (L 51-88 vs TCU Horned Frogs): https://hardwoodbricks.com/swac/games/401919052.html <!-- post:401919052:recap -->
