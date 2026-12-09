@@ -70,7 +70,7 @@ Rafa Ibarra grew up in Linda Vista, a few blocks below Alcala Park, and paid for
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -98,3 +98,4 @@ Rafa Ibarra grew up in Linda Vista, a few blocks below Alcala Park, and paid for
 - 2026-12-06: Social recap posted (L 62-65 vs Wyoming Cowboys): https://hardwoodbricks.com/mw/games/401917560.html <!-- post:401917560:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/wcc/games/401917563.html <!-- post:401917563:preview -->
 - 2026-12-09: L 59-66 vs USC Trojans. Barometer 55 (steady). <!-- g:401917563 -->
+- 2026-12-09: Social recap posted (L 59-66 vs USC Trojans): https://hardwoodbricks.com/wcc/games/401917563.html <!-- post:401917563:recap -->

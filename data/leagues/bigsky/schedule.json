@@ -4303,21 +4303,21 @@
     "key": null,
     "name": "Washington Huskies",
     "abbr": "WASH",
-    "score": 85,
-    "winner": null
+    "score": 87,
+    "winner": true
    },
    "away": {
     "espn_id": "253",
     "key": "southern-utah",
     "name": "Southern Utah Thunderbirds",
     "abbr": "SUU",
-    "score": 59,
-    "winner": null
+    "score": 63,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:55 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401925951",
@@ -10045,5 +10045,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-09T04:59:23+00:00"
+ "live_at": "2026-12-09T05:37:12+00:00"
 }

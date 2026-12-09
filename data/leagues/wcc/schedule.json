@@ -4436,21 +4436,21 @@
     "key": "san-francisco",
     "name": "San Francisco Dons",
     "abbr": "SF",
-    "score": 108,
-    "winner": null
+    "score": 111,
+    "winner": true
    },
    "away": {
     "espn_id": "134743",
     "key": null,
     "name": "Grace (CA) Talons",
     "abbr": "GRCU",
-    "score": 47,
-    "winner": null
+    "score": 50,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "1:05 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401926230",
@@ -9890,5 +9890,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-09T04:49:21+00:00"
+ "live_at": "2026-12-09T05:28:28+00:00"
 }

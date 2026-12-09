@@ -69,7 +69,7 @@ Kendra Brooks grew up in Indianapolis's Irvington neighborhood, the daughter of 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -100,3 +100,4 @@ Kendra Brooks grew up in Indianapolis's Irvington neighborhood, the daughter of 
 - 2026-12-05: Social recap posted (W 104-101 vs Oakland): https://hardwoodbricks.com/horizon/games/401919211.html <!-- post:401919211:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/horizon/games/401909802.html <!-- post:401909802:preview -->
 - 2026-12-09: L 66-81 at Kansas State Wildcats. Barometer 46 (steady). <!-- g:401909802 -->
+- 2026-12-09: Social recap posted (L 66-81 vs Kansas State Wildcats): https://hardwoodbricks.com/horizon/games/401909802.html <!-- post:401909802:recap -->
