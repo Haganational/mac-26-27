@@ -3603,7 +3603,7 @@
     "key": null,
     "name": "Colorado State Rams",
     "abbr": "CSU",
-    "score": null,
+    "score": 16,
     "winner": null
    },
    "away": {
@@ -3611,13 +3611,13 @@
     "key": "queens",
     "name": "Queens University Royals",
     "abbr": "QUC",
-    "score": null,
+    "score": 10,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:52 - 1st"
   },
   {
    "game_id": "401918998",
@@ -8400,5 +8400,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-09T02:19:01+00:00"
 }

@@ -4257,7 +4257,7 @@
     "key": null,
     "name": "Texas State Bobcats",
     "abbr": "TXST",
-    "score": 26,
+    "score": 50,
     "winner": null
    },
    "away": {
@@ -4265,13 +4265,13 @@
     "key": "utrgv",
     "name": "UT Rio Grande Valley Vaqueros",
     "abbr": "RGV",
-    "score": 26,
+    "score": 49,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "4:01 - 2nd"
   },
   {
    "game_id": "401911351",
@@ -4302,7 +4302,7 @@
     "key": null,
     "name": "Grand Canyon Lopes",
     "abbr": "GCU",
-    "score": null,
+    "score": 26,
     "winner": null
    },
    "away": {
@@ -4310,13 +4310,13 @@
     "key": "northwestern-state",
     "name": "Northwestern State Demons",
     "abbr": "NWST",
-    "score": null,
+    "score": 19,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:40 - 1st"
   },
   {
    "game_id": "401925090",
@@ -10474,5 +10474,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-09T01:53:03+00:00"
+ "live_at": "2026-12-09T02:43:37+00:00"
 }

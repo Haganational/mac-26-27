@@ -4022,21 +4022,21 @@
     "key": null,
     "name": "Texas Tech Red Raiders",
     "abbr": "TTU",
-    "score": 37,
-    "winner": null
+    "score": 79,
+    "winner": true
    },
    "away": {
     "espn_id": "2437",
     "key": "omaha",
     "name": "Omaha Mavericks",
     "abbr": "OMA",
-    "score": 19,
-    "winner": null
+    "score": 38,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "15:54 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401926870",
@@ -4072,7 +4072,7 @@
     "key": "south-dakota-state",
     "name": "South Dakota State Jackrabbits",
     "abbr": "SDST",
-    "score": 30,
+    "score": 67,
     "winner": null
    },
    "away": {
@@ -4080,13 +4080,13 @@
     "key": null,
     "name": "Milwaukee Panthers",
     "abbr": "MILW",
-    "score": 38,
+    "score": 61,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "5:20 - 2nd"
   },
   {
    "game_id": "401922265",
@@ -4117,7 +4117,7 @@
     "key": null,
     "name": "Idaho Vandals",
     "abbr": "IDHO",
-    "score": null,
+    "score": 38,
     "winner": null
    },
    "away": {
@@ -4125,13 +4125,13 @@
     "key": "north-dakota-state",
     "name": "North Dakota State Bison",
     "abbr": "NDSU",
-    "score": null,
+    "score": 31,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "2:32 - 1st"
   },
   {
    "game_id": "401922034",
@@ -4162,7 +4162,7 @@
     "key": null,
     "name": "Montana Grizzlies",
     "abbr": "MONT",
-    "score": null,
+    "score": 28,
     "winner": null
    },
    "away": {
@@ -4170,13 +4170,13 @@
     "key": "south-dakota",
     "name": "South Dakota Coyotes",
     "abbr": "SDAK",
-    "score": null,
+    "score": 26,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "0:45 - 1st"
   },
   {
    "game_id": "401921013",
@@ -8210,5 +8210,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-09T01:54:51+00:00"
+ "live_at": "2026-12-09T02:45:03+00:00"
 }

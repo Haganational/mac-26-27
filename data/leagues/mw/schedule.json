@@ -3842,7 +3842,7 @@
     "key": "grand-canyon",
     "name": "Grand Canyon Lopes",
     "abbr": "GCU",
-    "score": null,
+    "score": 10,
     "winner": null
    },
    "away": {
@@ -3850,13 +3850,13 @@
     "key": null,
     "name": "Northwestern State Demons",
     "abbr": "NWST",
-    "score": null,
+    "score": 5,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:49 - 1st"
   },
   {
    "game_id": "401911475",
@@ -9267,5 +9267,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-09T02:21:41+00:00"
 }

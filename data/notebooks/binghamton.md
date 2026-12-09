@@ -27,9 +27,9 @@ Dana Kessler dispatched school buses in the Southern Tier for most of her career
 
 ## Barometer
 
-**61 of 100, steady.** Record 7-4 (0-0 in conference), streak W2, last five WWLWW.
+**51 of 100, steady.** Record 7-5 (0-0 in conference), streak L1, last five WLWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Dana editorializes: 67% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Dana editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Dana Kessler dispatched school buses in the Southern Tier for most of her career
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 7
 
 ## Log
 
@@ -99,3 +99,4 @@ Dana Kessler dispatched school buses in the Southern Tier for most of her career
 - 2026-12-05: W 81-76 vs Alfred State Pioneers. Barometer 61 (steady). <!-- g:401911282 -->
 - 2026-12-06: Social recap posted (W 81-76 vs Alfred State Pioneers): https://hardwoodbricks.com/americaeast/games/401911282.html <!-- post:401911282:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/americaeast/games/401911283.html <!-- post:401911283:preview -->
+- 2026-12-09: L 57-74 at Delaware State Hornets. Barometer 51 (steady). <!-- g:401911283 -->

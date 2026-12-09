@@ -93,3 +93,4 @@ Tessa Quinn edits The Charles Street Spectator and covers the Greyhounds with cr
 - 2026-12-03: Social recap posted (L 43-87 vs Dayton Flyers): https://hardwoodbricks.com/a10/games/401921268.html <!-- post:401921268:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/metro/games/401921269.html <!-- post:401921269:preview -->
 - 2026-12-09: L 63-74 at Manhattan Jaspers. Barometer 37 (testy). <!-- g:401921269 -->
+- 2026-12-09: Social recap posted (L 63-74 vs Manhattan Jaspers): https://hardwoodbricks.com/metro/games/401921269.html <!-- post:401921269:recap -->

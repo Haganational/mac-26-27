@@ -3496,21 +3496,21 @@
     "key": "delaware-state",
     "name": "Delaware State Hornets",
     "abbr": "DSU",
-    "score": 55,
-    "winner": null
+    "score": 74,
+    "winner": true
    },
    "away": {
     "espn_id": "2066",
     "key": null,
     "name": "Binghamton Bearcats",
     "abbr": "BING",
-    "score": 41,
-    "winner": null
+    "score": 57,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "9:50 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401925900",
@@ -7626,5 +7626,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-09T02:05:17+00:00"
+ "live_at": "2026-12-09T02:53:31+00:00"
 }

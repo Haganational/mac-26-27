@@ -4127,7 +4127,7 @@
     "key": "eastern-washington",
     "name": "Eastern Washington Eagles",
     "abbr": "EWU",
-    "score": null,
+    "score": 49,
     "winner": null
    },
    "away": {
@@ -4135,13 +4135,13 @@
     "key": null,
     "name": "Northwest University Eagles",
     "abbr": "NWWA",
-    "score": null,
+    "score": 35,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:01 - 1st"
   },
   {
    "game_id": "401922265",
@@ -4172,7 +4172,7 @@
     "key": "idaho",
     "name": "Idaho Vandals",
     "abbr": "IDHO",
-    "score": null,
+    "score": 35,
     "winner": null
    },
    "away": {
@@ -4180,13 +4180,13 @@
     "key": null,
     "name": "North Dakota State Bison",
     "abbr": "NDSU",
-    "score": null,
+    "score": 29,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:55 - 1st"
   },
   {
    "game_id": "401922034",
@@ -4217,7 +4217,7 @@
     "key": "montana",
     "name": "Montana Grizzlies",
     "abbr": "MONT",
-    "score": null,
+    "score": 26,
     "winner": null
    },
    "away": {
@@ -4225,13 +4225,13 @@
     "key": null,
     "name": "South Dakota Coyotes",
     "abbr": "SDAK",
-    "score": null,
+    "score": 22,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "2:39 - 1st"
   },
   {
    "game_id": "401925918",
@@ -10044,5 +10044,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-09T02:42:16+00:00"
 }
