@@ -68,7 +68,7 @@ Imani Brooks worked as a recording engineer at a Macon studio, where she learned
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -97,3 +97,4 @@ Imani Brooks worked as a recording engineer at a Macon studio, where she learned
 - 2026-12-06: Social recap posted (W 74-70 vs Wofford): https://hardwoodbricks.com/socon/games/401911823.html <!-- post:401911823:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/socon/games/401921736.html <!-- post:401921736:preview -->
 - 2026-12-09: L 63-88 at Arizona State Sun Devils. Barometer 50 (steady). <!-- g:401921736 -->
+- 2026-12-09: Social recap posted (L 63-88 vs Arizona State Sun Devils): https://hardwoodbricks.com/socon/games/401921736.html <!-- post:401921736:recap -->
