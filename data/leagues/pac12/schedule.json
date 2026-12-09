@@ -3763,21 +3763,21 @@
     "key": null,
     "name": "Weber State Wildcats",
     "abbr": "WEB",
-    "score": 61,
-    "winner": null
+    "score": 76,
+    "winner": true
    },
    "away": {
     "espn_id": "265",
     "key": "washington-state",
     "name": "Washington State Cougars",
     "abbr": "WSU",
-    "score": 56,
-    "winner": null
+    "score": 75,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "6:48 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920300",
@@ -8560,5 +8560,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-09T20:43:12+00:00"
+ "live_at": "2026-12-09T21:44:22+00:00"
 }

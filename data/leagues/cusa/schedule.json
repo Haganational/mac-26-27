@@ -4025,7 +4025,7 @@
     "key": null,
     "name": "Denver Pioneers",
     "abbr": "DEN",
-    "score": null,
+    "score": 33,
     "winner": null
    },
    "away": {
@@ -4033,13 +4033,13 @@
     "key": "sam-houston",
     "name": "Sam Houston Bearkats",
     "abbr": "SHSU",
-    "score": null,
+    "score": 34,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "0:02 - 1st"
   },
   {
    "game_id": "401926790",
@@ -9242,5 +9242,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-09T21:52:42+00:00"
 }
