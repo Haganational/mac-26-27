@@ -4487,7 +4487,7 @@
     "key": null,
     "name": "Sacred Heart Pioneers",
     "abbr": "SHU",
-    "score": null,
+    "score": 21,
     "winner": null
    },
    "away": {
@@ -4495,13 +4495,13 @@
     "key": "umass-lowell",
     "name": "UMass Lowell River Hawks",
     "abbr": "UML",
-    "score": null,
+    "score": 16,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "4:20 - 1st"
   },
   {
    "game_id": "401920872",
@@ -8959,5 +8959,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-09T04:26:24+00:00"
+ "live_at": "2026-12-09T16:41:04+00:00"
 }
