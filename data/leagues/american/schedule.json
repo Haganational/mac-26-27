@@ -5277,7 +5277,7 @@
     "key": "tulane",
     "name": "Tulane Green Wave",
     "abbr": "TULN",
-    "score": null,
+    "score": 35,
     "winner": null
    },
    "away": {
@@ -5285,13 +5285,13 @@
     "key": null,
     "name": "Dillard Blue Devils",
     "abbr": "DLRD",
-    "score": null,
+    "score": 18,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "5:17 - 1st"
   },
   {
    "game_id": "401925859",
@@ -12516,5 +12516,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-09T03:20:19+00:00"
+ "live_at": "2026-12-09T22:32:37+00:00"
 }
