@@ -3842,7 +3842,7 @@
     "key": "grand-canyon",
     "name": "Grand Canyon Lopes",
     "abbr": "GCU",
-    "score": 10,
+    "score": 29,
     "winner": null
    },
    "away": {
@@ -3850,13 +3850,13 @@
     "key": null,
     "name": "Northwestern State Demons",
     "abbr": "NWST",
-    "score": 5,
+    "score": 25,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "11:49 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401911475",
@@ -3887,7 +3887,7 @@
     "key": "san-jose-state",
     "name": "San Jos\u00e9 State Spartans",
     "abbr": "SJSU",
-    "score": null,
+    "score": 0,
     "winner": null
    },
    "away": {
@@ -3895,13 +3895,13 @@
     "key": null,
     "name": "Long Beach State Beach",
     "abbr": "LBSU",
-    "score": null,
+    "score": 2,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "18:14 - 1st"
   },
   {
    "game_id": "401911461",
@@ -9268,5 +9268,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-09T02:21:41+00:00"
+ "live_at": "2026-12-09T03:07:57+00:00"
 }

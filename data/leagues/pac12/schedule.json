@@ -3673,21 +3673,21 @@
     "key": "texas-state",
     "name": "Texas State Bobcats",
     "abbr": "TXST",
-    "score": 45,
-    "winner": null
+    "score": 57,
+    "winner": true
    },
    "away": {
     "espn_id": "292",
     "key": null,
     "name": "UT Rio Grande Valley Vaqueros",
     "abbr": "RGV",
-    "score": 45,
-    "winner": null
+    "score": 51,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "8:29 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401922234",
@@ -3718,7 +3718,7 @@
     "key": "colorado-state",
     "name": "Colorado State Rams",
     "abbr": "CSU",
-    "score": 30,
+    "score": 61,
     "winner": null
    },
    "away": {
@@ -3726,13 +3726,13 @@
     "key": null,
     "name": "Queens University Royals",
     "abbr": "QUC",
-    "score": 24,
+    "score": 46,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "6:56 - 1st"
+   "detail": "12:46 - 2nd"
   },
   {
    "game_id": "401925951",
@@ -8560,5 +8560,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-09T02:30:02+00:00"
+ "live_at": "2026-12-09T03:17:21+00:00"
 }

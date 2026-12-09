@@ -70,7 +70,7 @@ Dolly McAllister grew up above her father's guitar-repair shop in East Nashville
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -100,3 +100,4 @@ Dolly McAllister grew up above her father's guitar-repair shop in East Nashville
 - 2026-12-06: Social recap posted (W 71-65 vs Middle Tennessee Blue Raiders): https://hardwoodbricks.com/mvc/games/401920763.html <!-- post:401920763:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/mvc/games/401919024.html <!-- post:401919024:preview -->
 - 2026-12-09: W 68-62 at UAB Blazers. Barometer 55 (steady). <!-- g:401919024 -->
+- 2026-12-09: Social recap posted (W 68-62 vs UAB Blazers): https://hardwoodbricks.com/mvc/games/401919024.html <!-- post:401919024:recap -->

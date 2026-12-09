@@ -92,3 +92,4 @@ Cedric Ward edits The Northwood Clarion and believes in defense, fundamentals an
 - 2026-12-05: Social recap posted (L 69-71 vs Mercyhurst Lakers): https://hardwoodbricks.com/nec/games/401919831.html <!-- post:401919831:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/a10/games/401920079.html <!-- post:401920079:preview -->
 - 2026-12-09: L 64-93 at George Mason Patriots. Barometer 18 (despondent). <!-- g:401920079 -->
+- 2026-12-09: Social recap posted (L 64-93 vs George Mason Patriots): https://hardwoodbricks.com/a10/games/401920079.html <!-- post:401920079:recap -->

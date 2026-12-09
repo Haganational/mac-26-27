@@ -4510,21 +4510,21 @@
     "key": "bradley",
     "name": "Bradley Braves",
     "abbr": "BRAD",
-    "score": 41,
-    "winner": null
+    "score": 60,
+    "winner": false
    },
    "away": {
     "espn_id": "2739",
     "key": null,
     "name": "Green Bay Phoenix",
     "abbr": "GB",
-    "score": 46,
-    "winner": null
+    "score": 70,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "11:18 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401929000",
@@ -4555,21 +4555,21 @@
     "key": "valparaiso",
     "name": "Valparaiso Beacons",
     "abbr": "VAL",
-    "score": 76,
-    "winner": null
+    "score": 96,
+    "winner": true
    },
    "away": {
     "espn_id": "2615",
     "key": null,
     "name": "Saint Xavier Cougars",
     "abbr": "STX",
-    "score": 47,
-    "winner": null
+    "score": 53,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "9:07 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401927384",
@@ -10002,5 +10002,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-09T02:26:11+00:00"
+ "live_at": "2026-12-09T03:13:04+00:00"
 }

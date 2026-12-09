@@ -27,9 +27,9 @@ Diego Cantu grew up in Edinburg, worked twelve years as a high school counselor 
 
 ## Barometer
 
-**60 of 100, steady.** Record 6-3 (2-0 in conference), streak W2, last five WWLWW.
+**52 of 100, steady.** Record 6-4 (2-0 in conference), streak L1, last five WLWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Diego editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Diego editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -90,3 +90,4 @@ Diego Cantu grew up in Edinburg, worked twelve years as a high school counselor 
 - 2026-12-05: W 78-73 at New Orleans. Barometer 60 (steady). <!-- g:401925051 -->
 - 2026-12-06: Social recap posted (W 78-73 vs New Orleans): https://hardwoodbricks.com/southland/games/401925051.html <!-- post:401925051:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/pac12/games/401925110.html <!-- post:401925110:preview -->
+- 2026-12-09: L 51-57 at Texas State Bobcats. Barometer 52 (steady). <!-- g:401925110 -->

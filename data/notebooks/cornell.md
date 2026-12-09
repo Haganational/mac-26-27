@@ -69,7 +69,7 @@ Libby Hartwell grew up on a dairy farm outside Ithaca and spent years planning s
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -98,3 +98,4 @@ Libby Hartwell grew up on a dairy farm outside Ithaca and spent years planning s
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/ivy/games/401923318.html <!-- post:401923318:preview -->
 - 2026-12-08: Social preview posted: https://hardwoodbricks.com/ivy/games/401937694.html <!-- post:401937694:preview -->
 - 2026-12-09: W 89-70 vs UAlbany Great Danes. Barometer 64 (steady). <!-- g:401923318 -->
+- 2026-12-09: Social recap posted (W 89-70 vs UAlbany Great Danes): https://hardwoodbricks.com/ivy/games/401923318.html <!-- post:401923318:recap -->

@@ -4127,7 +4127,7 @@
     "key": "eastern-washington",
     "name": "Eastern Washington Eagles",
     "abbr": "EWU",
-    "score": 49,
+    "score": 79,
     "winner": null
    },
    "away": {
@@ -4135,13 +4135,13 @@
     "key": null,
     "name": "Northwest University Eagles",
     "abbr": "NWWA",
-    "score": 35,
+    "score": 67,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "3:01 - 1st"
+   "detail": "10:24 - 2nd"
   },
   {
    "game_id": "401922265",
@@ -4172,7 +4172,7 @@
     "key": "idaho",
     "name": "Idaho Vandals",
     "abbr": "IDHO",
-    "score": 35,
+    "score": 76,
     "winner": null
    },
    "away": {
@@ -4180,13 +4180,13 @@
     "key": null,
     "name": "North Dakota State Bison",
     "abbr": "NDSU",
-    "score": 29,
+    "score": 59,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "3:55 - 1st"
+   "detail": "8:33 - 2nd"
   },
   {
    "game_id": "401922034",
@@ -4217,7 +4217,7 @@
     "key": "montana",
     "name": "Montana Grizzlies",
     "abbr": "MONT",
-    "score": 26,
+    "score": 49,
     "winner": null
    },
    "away": {
@@ -4225,13 +4225,13 @@
     "key": null,
     "name": "South Dakota Coyotes",
     "abbr": "SDAK",
-    "score": 22,
+    "score": 44,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "2:39 - 1st"
+   "detail": "7:52 - 2nd"
   },
   {
    "game_id": "401925918",
@@ -4258,7 +4258,7 @@
     "key": "portland-state",
     "name": "Portland State Vikings",
     "abbr": "PRST",
-    "score": null,
+    "score": 43,
     "winner": null
    },
    "away": {
@@ -4266,13 +4266,13 @@
     "key": null,
     "name": "Evergreen State Geoducks",
     "abbr": "ESC",
-    "score": null,
+    "score": 18,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "4:04 - 1st"
   },
   {
    "game_id": "401925924",
@@ -4303,7 +4303,7 @@
     "key": null,
     "name": "Washington Huskies",
     "abbr": "WASH",
-    "score": null,
+    "score": 26,
     "winner": null
    },
    "away": {
@@ -4311,13 +4311,13 @@
     "key": "southern-utah",
     "name": "Southern Utah Thunderbirds",
     "abbr": "SUU",
-    "score": null,
+    "score": 17,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "8:16 - 1st"
   },
   {
    "game_id": "401925951",
@@ -10045,5 +10045,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-09T02:42:16+00:00"
+ "live_at": "2026-12-09T03:31:42+00:00"
 }
