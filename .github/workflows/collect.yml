@@ -220,6 +220,12 @@ jobs:
             if [ "$L" = "mac" ]; then python -m mac.collect site; else LEAGUE=$L python -m mac.collect site; fi || echo "::warning::$L re-render failed"
           done
           python -m mac.collect hub
+      - name: Keep the Pages upload lean
+        # Dec 8 2026: a dispatch run starts from the last live site, which still carried a copy of the podcast audio
+        # in every edition's static/ (~4 GB). Only the root copy is used; drop the rest and report the size.
+        run: |
+          find site -mindepth 3 -type d -path '*/static/podcast' -prune -exec rm -rf {} +
+          du -sh site
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site

@@ -775,7 +775,11 @@ def render_site() -> str:
 
     static = TEMPLATES_DIR / "static"
     if static.exists():
-        shutil.copytree(static, SITE_DIR / "static", dirs_exist_ok=True)
+        # Dec 8 2026: the podcast audio (~150 MB) is only played from the site root (tops.html, podcast/feed.xml).
+        # Copying it into all 27 editions made the Pages upload ~4.7 GB (limit 1 GB); deploys timed out and the
+        # live site crawled. Editions get the rest of static/ only.
+        skip = shutil.ignore_patterns("podcast") if LEAGUE.path else None
+        shutil.copytree(static, SITE_DIR / "static", dirs_exist_ok=True, ignore=skip)
     finish_site(games, have_box, profiles, standings, m)
     return str(SITE_DIR / HOME)
 
