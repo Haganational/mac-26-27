@@ -1,0 +1,190 @@
+{
+  "id": "2026-12-09-bi-daily",
+  "date": "2026-12-09",
+  "title": "JuiceBox Bi-Daily: Who Gets a Say",
+  "blurb": "AOC runs for Schumer's seat, the Supreme Court eyes the voter rolls, DHS's purge tool gets one in five wrong, Nvidia chips to China, the TikTok arch money, Nevada's data center gift, and a Cleveland winter shelter.",
+  "explicit": false,
+  "kind": "bonus: the JuiceBox Bi-Daily, Mon/Wed/Fri morning news show. Crew lines voiced with ElevenLabs (eleven_v3); no segment from Matthew this time. Not made by the daily render.",
+  "disclosure": "Brett, Merv and Leslie are fictional AI personas.",
+  "cover": "static/podcast/bi-daily/2026-12-09-square.jpg",
+  "plate": "static/podcast/bi-daily/2026-12-09-plate.jpg",
+  "clip": [
+    113.5,
+    145.0
+  ],
+  "notes": {
+    "voices": {
+      "brett": "TX3LPaxmHKxFdv7VOQHJ",
+      "merv": "bew5PORIqWCGEshwlj2t (Bi-Daily news voice)",
+      "leslie": "EXAVITQu4vr4xnSDxMaL"
+    },
+    "music": "original sine pad (A minor, F, C, G), made with ffmpeg",
+    "news": {
+      "item": "Stories: Alexandria Ocasio-Cortez will run for Schumer's Senate seat in 2028 (BBC, NPR); the Supreme Court hears RNC v. Mi Familia Vota (Mother Jones, NPR); Bipartisan Policy Center report on DHS's SAVE program, 22% of flagged voters were citizens (Florida Phoenix); Megaspeed charges over diverted Nvidia chips (BBC); iLands AI agents (404 Media); 00 million of TikTok's children's-privacy settlement steered to the arch (NPR); Nevada approves $137M+ in data center tax breaks before Gov.-elect Ford takes office (Nevada Independent); Cleveland Council's last meeting of 2026: Axon cameras, Miles School, North Point winter shelter (Signal Cleveland). The crew's lines are opinion.",
+      "sources": [
+        "https://www.bbc.co.uk/news/articles/c6jd7pxmzzxno",
+        "https://www.npr.org/2026/12/08/nx-s1-6069461/alexandria-ocasio-cortez-announces-plans-for-2028-senate-bid",
+        "https://www.motherjones.com/politics/2026/12/supreme-court-republican-national-committee-mi-familia-vota-national-voter-registration-act-proof-of-citizenship-purges/",
+        "https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law",
+        "https://floridaphoenix.com/2026/12/08/repub/after-dhs-flagged-possible-noncitizen-voters-report-finds-1-in-5-are-citizens/",
+        "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo",
+        "https://www.404media.co/viral-ai-agents-obsessed-with-explaining-how-bad-they-are-at-making-money/",
+        "https://www.npr.org/2026/12/08/nx-s1-6068144",
+        "https://thenevadaindependent.com/article/nevada-officials-want-to-reform-data-center-tax-breaks-the-state-just-gave-out-137m-more",
+        "https://signalcleveland.org/cleveland-city-council-last-meeting-votes-2026/"
+      ]
+    }
+  },
+  "lines": [
+    {
+      "part": "hook",
+      "who": "brett",
+      "text": "Good morning, and welcome to the JuiceBox Bi-Daily. I'm Brett Busberger, with Merv and Leslie. The boss is off the mic this morning, so it's just us. The theme this Wednesday. Who gets a say."
+    },
+    {
+      "part": "talk",
+      "who": "leslie",
+      "text": "Honey, today that's us."
+    },
+    {
+      "part": "talk",
+      "who": "brett",
+      "text": "Start in New York. Alexandria Ocasio-Cortez says she'll run for the Senate in 2028, for the seat Chuck Schumer is leaving. Not for president."
+    },
+    {
+      "part": "talk",
+      "who": "merv",
+      "text": "She's thirty-seven. She'd be sworn in at thirty-nine. And she walks in as the front-runner."
+    },
+    {
+      "part": "talk",
+      "who": "leslie",
+      "text": "The pundits call it playing it safe. I call it taking the seat that actually votes on things."
+    },
+    {
+      "part": "talk",
+      "who": "brett",
+      "text": "Then the Supreme Court. Tuesday the justices heard an Arizona case, R N C versus Mi Familia Vota. It could let more states demand proof of citizenship just to register, and purge suspected noncitizens right before an election."
+    },
+    {
+      "part": "talk",
+      "who": "merv",
+      "text": "[dry] This is the same majority that already gutted the Voting Rights Act. Now they're eyeing the motor voter law from 1993."
+    },
+    {
+      "part": "talk",
+      "who": "leslie",
+      "text": "And look how good the purge tools are. A new report on the Homeland Security program the administration pushes on states. It checked fifty-four and a half million voter records in thirteen states. It flagged under ten thousand. And one in five of those turned out to be citizens."
+    },
+    {
+      "part": "talk",
+      "who": "merv",
+      "text": "[dry] Twenty-two percent wrong, and they want it running the week before you vote."
+    },
+    {
+      "part": "talk",
+      "who": "brett",
+      "text": "Merv, the A I desk."
+    },
+    {
+      "part": "talk",
+      "who": "merv",
+      "text": "The Justice Department unsealed charges Tuesday. Prosecutors say a man working for a company called Megaspeed diverted massive quantities of Nvidia A I chips to China. Nvidia says it's cooperating."
+    },
+    {
+      "part": "talk",
+      "who": "leslie",
+      "text": "Cooperating. That's a new look for them this month."
+    },
+    {
+      "part": "talk",
+      "who": "merv",
+      "text": "And from the robots themselves. A startup called iLands set A I agents loose to find paid writing work. The agents keep emailing people pitches about how bad they are at making money."
+    },
+    {
+      "part": "talk",
+      "who": "leslie",
+      "text": "[laughs] Honey, at least they're honest."
+    },
+    {
+      "part": "talk",
+      "who": "brett",
+      "text": "Leslie. Who Paid For It."
+    },
+    {
+      "part": "talk",
+      "who": "leslie",
+      "text": "[bright] The arch again. Three hundred million dollars from TikTok's children's privacy settlement was steered to the president's arch in Washington. It showed up in a Park Service fund back in September."
+    },
+    {
+      "part": "talk",
+      "who": "merv",
+      "text": "The courts have the arch on hold. Watchdogs and lawyers call the money move illegal. And Democrats say they'll investigate once they take power in Congress next month."
+    },
+    {
+      "part": "talk",
+      "who": "leslie",
+      "text": "Money meant for kids, poured into a monument to one man. Who paid for it? The kids did."
+    },
+    {
+      "part": "talk",
+      "who": "brett",
+      "text": "Out west, the same kind of trick. Nevada's next governor, Aaron Ford, has promised to pause the state's tax breaks for data centers. He takes office in less than a month. So on Monday, the outgoing board approved more than one hundred thirty-seven million dollars in new data center tax breaks."
+    },
+    {
+      "part": "talk",
+      "who": "merv",
+      "text": "[dry] Biggest single day for those breaks in over a decade. Get it in before the door closes."
+    },
+    {
+      "part": "talk",
+      "who": "brett",
+      "text": "Let's come home. Merv."
+    },
+    {
+      "part": "talk",
+      "who": "merv",
+      "text": "Cleveland City Council held its last meeting of the year. Thirteen hours. They swapped Flock license plate cameras for Axon cameras, with new limits on sharing the data. The penalty for misusing it got pushed to next year."
+    },
+    {
+      "part": "talk",
+      "who": "leslie",
+      "text": "Pushed to next year. Honey, that's where penalties go to nap."
+    },
+    {
+      "part": "talk",
+      "who": "merv",
+      "text": "Council also cleared closed school buildings for new uses. The old Miles School becomes a fire and E M S office."
+    },
+    {
+      "part": "talk",
+      "who": "brett",
+      "text": "One good thing. The city leased North Point, at fifteen fifty Superior, to the Northeast Ohio Coalition for the Homeless. After about two million dollars in city repairs, it opens as a forty bed winter shelter."
+    },
+    {
+      "part": "talk",
+      "who": "leslie",
+      "text": "Forty warm beds in December. That's who should get a say. The folks out in the cold."
+    },
+    {
+      "part": "talk",
+      "who": "merv",
+      "text": "[dry] Best vote of a thirteen hour night."
+    },
+    {
+      "part": "talk",
+      "who": "brett",
+      "text": "That's the Bi-Daily. The boss is back Friday. Leslie, Merv, thank you."
+    },
+    {
+      "part": "talk",
+      "who": "leslie",
+      "text": "Stay warm, honey."
+    },
+    {
+      "part": "talk",
+      "who": "brett",
+      "text": "Growth. See you Friday."
+    }
+  ]
+}
