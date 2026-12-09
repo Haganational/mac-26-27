@@ -13,7 +13,7 @@
    "school": "New Hampshire",
    "tag": "AI anchor"
   },
-  "max": 226,
+  "max": 228,
   "picks": [
    {
     "abbr": "UNH",
@@ -34,8 +34,19 @@
     "side": "away",
     "team_id": "328",
     "tip": "2026-12-10T03:00Z",
-    "why": "Our ratings 53%, pregame win chance 32%.",
-    "worth": 68
+    "why": "Our ratings 53%, pregame win chance 33%.",
+    "worth": 67
+   },
+   {
+    "abbr": "NHVN",
+    "game_id": "401920872",
+    "kind": "ratings",
+    "short": "New Haven",
+    "side": "home",
+    "team_id": "2441",
+    "tip": "2026-12-10T00:00Z",
+    "why": "Our ratings 75%, pregame win chance 55%.",
+    "worth": 45
    },
    {
     "abbr": "DUQ",
@@ -47,17 +58,6 @@
     "tip": "2026-12-10T01:30Z",
     "why": "Our ratings 63%, pregame win chance 81%.",
     "worth": 19
-   },
-   {
-    "abbr": "NHVN",
-    "game_id": "401920872",
-    "kind": "ratings",
-    "short": "New Haven",
-    "side": "home",
-    "team_id": "2441",
-    "tip": "2026-12-10T00:00Z",
-    "why": "Our ratings 75%, pregame win chance 58%.",
-    "worth": 42
    }
   ],
   "rule": "Pick 1 is the anchor's own school. Picks 2 to 4 are where our ratings disagree most with the pregame win chance, on our ratings' side."
@@ -73,7 +73,7 @@
    "team_id": "2529",
    "tip": "2026-12-09T16:00Z",
    "why": "Homer pick.",
-   "worth": 60
+   "worth": 63
   },
   {
    "abbr": "UML",
@@ -85,7 +85,7 @@
    "team_id": "2349",
    "tip": "2026-12-09T16:00Z",
    "why": "Homer pick.",
-   "worth": 40
+   "worth": 37
   },
   {
    "abbr": "WEB",
@@ -181,7 +181,7 @@
    "team_id": "140",
    "tip": "2026-12-09T23:30Z",
    "why": "Homer pick.",
-   "worth": 18
+   "worth": 17
   },
   {
    "abbr": "EIU",
@@ -193,7 +193,7 @@
    "team_id": "2197",
    "tip": "2026-12-09T23:30Z",
    "why": "Homer pick.",
-   "worth": 82
+   "worth": 83
   },
   {
    "abbr": "PFW",
@@ -289,7 +289,7 @@
    "team_id": "45",
    "tip": "2026-12-10T00:00Z",
    "why": "Homer pick.",
-   "worth": 10
+   "worth": 11
   },
   {
    "abbr": "AMER",
@@ -301,7 +301,7 @@
    "team_id": "44",
    "tip": "2026-12-10T00:00Z",
    "why": "Homer pick.",
-   "worth": 90
+   "worth": 89
   },
   {
    "abbr": "SIE",
@@ -397,7 +397,7 @@
    "team_id": "2441",
    "tip": "2026-12-10T00:00Z",
    "why": "Homer pick.",
-   "worth": 42
+   "worth": 45
   },
   {
    "abbr": "NJIT",
@@ -409,7 +409,7 @@
    "team_id": "2885",
    "tip": "2026-12-10T00:00Z",
    "why": "Homer pick.",
-   "worth": 58
+   "worth": 55
   },
   {
    "abbr": "NCAT",
@@ -421,7 +421,7 @@
    "team_id": "2448",
    "tip": "2026-12-10T00:00Z",
    "why": "Homer pick.",
-   "worth": 68
+   "worth": 67
   },
   {
    "abbr": "JMU",
@@ -433,7 +433,7 @@
    "team_id": "256",
    "tip": "2026-12-10T00:00Z",
    "why": "Homer pick.",
-   "worth": 32
+   "worth": 33
   },
   {
    "abbr": "SIUE",
@@ -529,7 +529,7 @@
    "team_id": "2617",
    "tip": "2026-12-10T00:30Z",
    "why": "Homer pick.",
-   "worth": 26
+   "worth": 27
   },
   {
    "abbr": "UTA",
@@ -541,7 +541,7 @@
    "team_id": "250",
    "tip": "2026-12-10T00:30Z",
    "why": "Homer pick.",
-   "worth": 74
+   "worth": 73
   },
   {
    "abbr": "UNA",
@@ -589,7 +589,7 @@
    "team_id": "79",
    "tip": "2026-12-10T01:00Z",
    "why": "Homer pick.",
-   "worth": 17
+   "worth": 18
   },
   {
    "abbr": "SEMO",
@@ -601,7 +601,7 @@
    "team_id": "2546",
    "tip": "2026-12-10T01:00Z",
    "why": "Homer pick.",
-   "worth": 84
+   "worth": 82
   },
   {
    "abbr": "RMU",
@@ -673,7 +673,7 @@
    "team_id": "2856",
    "tip": "2026-12-10T02:00Z",
    "why": "Homer pick.",
-   "worth": 86
+   "worth": 87
   },
   {
    "abbr": "PEPP",
@@ -757,7 +757,7 @@
    "team_id": "328",
    "tip": "2026-12-10T03:00Z",
    "why": "Homer pick.",
-   "worth": 68
+   "worth": 67
   }
  ]
 }
