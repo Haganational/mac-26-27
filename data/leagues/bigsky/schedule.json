@@ -4348,7 +4348,7 @@
     "key": "weber-state",
     "name": "Weber State Wildcats",
     "abbr": "WEB",
-    "score": null,
+    "score": 8,
     "winner": null
    },
    "away": {
@@ -4356,13 +4356,13 @@
     "key": null,
     "name": "Washington State Cougars",
     "abbr": "WSU",
-    "score": null,
+    "score": 6,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:00 - 1st"
   },
   {
    "game_id": "401927868",
@@ -10045,5 +10045,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-09T05:37:12+00:00"
+ "live_at": "2026-12-09T19:13:33+00:00"
 }
