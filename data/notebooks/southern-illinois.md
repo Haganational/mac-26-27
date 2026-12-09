@@ -1,6 +1,6 @@
 # Cleo Haddad, The Carbondale Argus
 
-_Southern Illinois (Missouri Valley). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Southern Illinois (Missouri Valley). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -69,7 +69,7 @@ Cleo Haddad grew up in Carbondale, where her Lebanese-American family runs a bak
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -94,3 +94,4 @@ Cleo Haddad grew up in Carbondale, where her Lebanese-American family runs a bak
 - 2026-12-02: Social preview posted: https://hardwoodbricks.com/mvc/games/401920955.html <!-- post:401920955:preview -->
 - 2026-12-04: W 84-69 vs Washington State Cougars. Barometer 51 (steady). <!-- g:401920955 -->
 - 2026-12-04: Social recap posted (W 84-69 vs Washington State Cougars): https://hardwoodbricks.com/mvc/games/401920955.html <!-- post:401920955:recap -->
+- 2026-12-08: Social preview posted: https://hardwoodbricks.com/mvc/games/401920956.html <!-- post:401920956:preview -->

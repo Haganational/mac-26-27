@@ -1,6 +1,6 @@
 # Josie Blevins, The Johnson City Register
 
-_ETSU (SoCon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_ETSU (SoCon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Josie Blevins played point guard for her high school in Johnson City and then sp
 
 ## Barometer
 
-**67 of 100, buoyant.** Record 6-4 (1-0 in conference), streak W3, last five WLWWW.
+**74 of 100, buoyant.** Record 7-4 (1-0 in conference), streak W4, last five LWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Josie editorializes: 71% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Josie editorializes: 75% of stories right now.
 
 ## School and town
 
@@ -67,7 +67,7 @@ Josie Blevins played point guard for her high school in Johnson City and then sp
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -96,3 +96,5 @@ Josie Blevins played point guard for her high school in Johnson City and then sp
 - 2026-12-05: W 70-68 at VMI. Barometer 67 (buoyant). <!-- g:401911821 -->
 - 2026-12-05: Social recap posted (W 70-68 vs VMI): https://hardwoodbricks.com/socon/games/401911821.html <!-- post:401911821:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/socon/games/401926108.html <!-- post:401926108:preview -->
+- 2026-12-09: W 88-82 vs Presbyterian Blue Hose. Barometer 74 (buoyant). <!-- g:401926108 -->
+- 2026-12-09: Social recap posted (W 88-82 vs Presbyterian Blue Hose): https://hardwoodbricks.com/socon/games/401926108.html <!-- post:401926108:recap -->

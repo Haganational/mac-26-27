@@ -1,6 +1,6 @@
 # Father Greg Connolly, The Emmitsburg Sentinel
 
-_Mount St. Mary's (Metro). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Mount St. Mary's (Metro). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -91,3 +91,4 @@ Father Greg Connolly spent years as a high school chaplain and JV coach before p
 - 2026-12-05: Social preview posted: https://hardwoodbricks.com/metro/games/401920282.html <!-- post:401920282:preview -->
 - 2026-12-06: W 68-65 at Canisius. Barometer 42 (testy). <!-- g:401920282 -->
 - 2026-12-06: Social recap posted (W 68-65 vs Canisius): https://hardwoodbricks.com/metro/games/401920282.html <!-- post:401920282:recap -->
+- 2026-12-09: Social preview posted: https://hardwoodbricks.com/metro/games/401920926.html <!-- post:401920926:preview -->

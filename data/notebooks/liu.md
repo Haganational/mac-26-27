@@ -1,6 +1,6 @@
 # Victor Lam, The Brooklyn Compass
 
-_LIU (NEC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_LIU (NEC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Victor Lam edits The Brooklyn Compass and narrates LIU basketball like a transit
 
 ## Barometer
 
-**23 of 100, despondent.** Record 1-9 (0-0 in conference), streak L3, last five LWLLL.
+**17 of 100, despondent.** Record 1-10 (0-0 in conference), streak L4, last five WLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Victor editorializes: 77% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Victor editorializes: 81% of stories right now.
 
 ## School and town
 
@@ -62,7 +62,7 @@ Victor Lam edits The Brooklyn Compass and narrates LIU basketball like a transit
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -87,3 +87,5 @@ Victor Lam edits The Brooklyn Compass and narrates LIU basketball like a transit
 - 2026-12-05: L 57-88 at George Washington Revolutionaries. Barometer 23 (despondent). <!-- g:401919811 -->
 - 2026-12-05: Social recap posted (L 57-88 vs George Washington Revolutionaries): https://hardwoodbricks.com/a10/games/401919811.html <!-- post:401919811:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/nec/games/401919812.html <!-- post:401919812:preview -->
+- 2026-12-09: L 46-80 at Notre Dame Fighting Irish. Barometer 17 (despondent). <!-- g:401919812 -->
+- 2026-12-09: Social recap posted (L 46-80 vs Notre Dame Fighting Irish): https://hardwoodbricks.com/nec/games/401919812.html <!-- post:401919812:recap -->

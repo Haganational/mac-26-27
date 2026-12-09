@@ -1,6 +1,6 @@
 # Cody Lindqvist, The Cheney Gazette
 
-_Eastern Washington (Big Sky). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Eastern Washington (Big Sky). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Cody Lindqvist sold insurance in Spokane for fifteen years and moved to Cheney a
 
 ## Barometer
 
-**18 of 100, despondent.** Record 2-8 (0-2 in conference), streak L5, last five LLLLL.
+**40 of 100, testy.** Record 3-8 (0-2 in conference), streak W1, last five LLLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Cody editorializes: 80% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Cody editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -72,7 +72,7 @@ Cody Lindqvist sold insurance in Spokane for fifteen years and moved to Cheney a
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 10
+- Social posts on their games: 9
 
 ## Log
 
@@ -99,3 +99,5 @@ Cody Lindqvist sold insurance in Spokane for fifteen years and moved to Cheney a
 - 2026-12-05: L 73-82 at Northern Colorado. Barometer 18 (despondent). <!-- g:401913421 -->
 - 2026-12-06: Social recap posted (L 73-82 vs Northern Colorado): https://hardwoodbricks.com/bigsky/games/401913421.html <!-- post:401913421:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/bigsky/games/401920723.html <!-- post:401920723:preview -->
+- 2026-12-09: W 111-84 vs Northwest University Eagles. Barometer 40 (testy). <!-- g:401920723 -->
+- 2026-12-09: Social recap posted (W 111-84 vs Northwest University Eagles): https://hardwoodbricks.com/bigsky/games/401920723.html <!-- post:401920723:recap -->

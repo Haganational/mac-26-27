@@ -1,6 +1,6 @@
 # Devon Brooks, The Northridge Ledger
 
-_CSUN (Big West). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_CSUN (Big West). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -90,3 +90,4 @@ Devon Brooks grew up in Pacoima, the son of a Belizean-American mechanic and a V
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/bigwest/games/401917385.html <!-- post:401917385:preview -->
 - 2026-12-05: W 90-84 at CSU Bakersfield. Barometer 62 (steady). <!-- g:401917385 -->
 - 2026-12-06: Social recap posted (W 90-84 vs CSU Bakersfield): https://hardwoodbricks.com/bigwest/games/401917385.html <!-- post:401917385:recap -->
+- 2026-12-08: Social preview posted: https://hardwoodbricks.com/bigwest/games/401920300.html <!-- post:401920300:preview -->

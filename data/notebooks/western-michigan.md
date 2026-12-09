@@ -1,6 +1,6 @@
 # Patty Gallagher, The Kalamazoo Register
 
-_Western Michigan (MAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Western Michigan (MAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -92,3 +92,4 @@ Patty Gallagher is a Kalamazoo native and a retired Western Michigan math profes
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/games/401911040.html <!-- post:401911040:preview -->
 - 2026-12-05: L 64-84 at Bowling Green. Barometer 64 (steady). <!-- g:401911040 -->
 - 2026-12-05: Social recap posted (L 64-84 vs Bowling Green): https://hardwoodbricks.com/games/401911040.html <!-- post:401911040:recap -->
+- 2026-12-08: Social preview posted: https://hardwoodbricks.com/games/401911044.html <!-- post:401911044:preview -->

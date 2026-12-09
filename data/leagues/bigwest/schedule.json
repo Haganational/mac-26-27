@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T23:21:12+00:00",
+ "fetched_at": "2026-12-08T18:06:39+00:00",
  "season": 2027,
  "games": [
   {
@@ -3760,7 +3760,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/san-jose-state-spartans-mens-basketball-tickets-provident-credit-union-event-center-12-8-2026--sports-ncaa-basketball/production/7785763?wsUser=717",
-    "low": 20.0,
+    "low": 41.0,
     "since": "2026-11-18T23:05:53Z"
    },
    "venue": "Provident Credit Union Event Center",
@@ -3771,21 +3771,21 @@
     "key": null,
     "name": "San Jos\u00e9 State Spartans",
     "abbr": "SJSU",
-    "score": null,
-    "winner": null
+    "score": 80,
+    "winner": true
    },
    "away": {
     "espn_id": "299",
     "key": "long-beach-state",
     "name": "Long Beach State Beach",
     "abbr": "LBSU",
-    "score": null,
-    "winner": null
+    "score": 71,
+    "winner": false
    },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "status": "STATUS_FINAL",
+   "completed": true,
    "live": false,
-   "detail": ""
+   "detail": "Final"
   },
   {
    "game_id": "401920346",
@@ -4161,7 +4161,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/pacific-tigers-mens-basketball-tickets-alex-g-spanos-center-12-12-2026--sports-ncaa-basketball/production/7647950?wsUser=717",
-    "low": 64.0,
+    "low": 31.0,
     "since": "2026-11-18T23:05:53Z"
    },
    "venue": "Alex G. Spanos Center",
@@ -4238,7 +4238,13 @@
    "neutral_site": true,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "BallerTV",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": null,
    "venue": "Lee's Family Forum",
    "venue_city": "Henderson",
@@ -4593,7 +4599,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "YouTube",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/boise-state-broncos-mens-basketball-tickets-extramile-arena-12-16-2026--sports-ncaa-basketball/production/7558444?wsUser=717",
     "low": 8.0,
@@ -4731,7 +4743,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/uc-irvine-anteaters-mens-basketball-tickets-bren-events-center-12-18-2026--sports-ncaa-basketball/production/7688174?wsUser=717",
-    "low": 26.0,
+    "low": 15.0,
     "since": "2026-11-18T23:05:53Z"
    },
    "venue": "Bren Events Center",
@@ -4767,7 +4779,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "USA Net",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/fresno-state-bulldogs-mens-basketball-tickets-save-mart-center-12-19-2026--sports-ncaa-basketball/production/7631492?wsUser=717",
     "low": 22.0,
@@ -4941,7 +4959,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "MW+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/hawaii-rainbow-warriors-mens-basketball-tickets-bankoh-arena-at-stan-sheriff-center-12-20-2026--sports-ncaa-basketball/production/7638795?wsUser=717",
     "low": 40.0,
@@ -4989,7 +5013,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/purdue-boilermakers-mens-basketball-tickets-mackey-arena-12-21-2026--sports-ncaa-basketball/production/7037659?wsUser=717",
-    "low": 20.0,
+    "low": 22.0,
     "since": "2026-11-18T23:05:53Z"
    },
    "venue": "Mackey Arena",
@@ -5250,10 +5274,16 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "YouTube",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/fresno-state-bulldogs-mens-basketball-tickets-save-mart-center-12-22-2026--sports-ncaa-basketball/production/7631494?wsUser=717",
-    "low": 16.0,
+    "low": 12.0,
     "since": "2026-11-18T23:05:53Z"
    },
    "venue": "Save Mart Center",
@@ -5289,7 +5319,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "MW+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/san-jose-state-spartans-mens-basketball-tickets-provident-credit-union-event-center-12-22-2026--sports-ncaa-basketball/production/7785769?wsUser=717",
     "low": 44.0,
@@ -5328,7 +5364,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "MW+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/unlv-rebels-mens-basketball-tickets-thomas-and-mack-center-12-22-2026--sports-ncaa-basketball/production/7419567?wsUser=717",
     "low": 9.0,
@@ -5732,7 +5774,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/long-beach-state-beach-mens-basketball-tickets-lbs-financial-credit-union-pyramid-12-31-2026--sports-ncaa-basketball/production/7608580?wsUser=717",
-    "low": 19.0,
+    "low": 15.0,
     "since": "2026-11-18T23:05:53Z"
    },
    "venue": "LBS Financial Credit Union Pyramid",
@@ -5957,7 +5999,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/long-beach-state-beach-mens-basketball-tickets-lbs-financial-credit-union-pyramid-1-2-2027--sports-ncaa-basketball/production/7608586?wsUser=717",
-    "low": 22.0,
+    "low": 19.0,
     "since": "2026-11-18T23:05:53Z"
    },
    "venue": "LBS Financial Credit Union Pyramid",
@@ -7082,7 +7124,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/sacramento-state-hornets-mens-basketball-tickets-sacramento-state-university---the-well-1-16-2027--sports-ncaa-basketball/production/7865600?wsUser=717",
-    "low": 52.0,
+    "low": 51.0,
     "since": "2026-11-18T23:05:53Z"
    },
    "venue": "Hornet Pavilion",
@@ -7352,7 +7394,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/sacramento-state-hornets-mens-basketball-tickets-sacramento-state-university---the-well-1-21-2027--sports-ncaa-basketball/production/7865602?wsUser=717",
-    "low": 61.0,
+    "low": 59.0,
     "since": "2026-11-18T23:05:53Z"
    },
    "venue": "Hornet Pavilion",
@@ -7577,7 +7619,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/sacramento-state-hornets-mens-basketball-tickets-sacramento-state-university---the-well-1-23-2027--sports-ncaa-basketball/production/7865604?wsUser=717",
-    "low": 52.0,
+    "low": 51.0,
     "since": "2026-11-18T23:05:53Z"
    },
    "venue": "Hornet Pavilion",
@@ -9098,7 +9140,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/sacramento-state-hornets-mens-basketball-tickets-sacramento-state-university---the-well-2-13-2027--sports-ncaa-basketball/production/7865608?wsUser=717",
-    "low": 61.0,
+    "low": 55.0,
     "since": "2026-11-18T23:05:53Z"
    },
    "venue": "Hornet Pavilion",
@@ -10034,7 +10076,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/sacramento-state-hornets-mens-basketball-tickets-sacramento-state-university---the-well-2-27-2027--sports-ncaa-basketball/production/7865620?wsUser=717",
-    "low": 50.0,
+    "low": 47.0,
     "since": "2026-11-18T23:05:53Z"
    },
    "venue": "Hornet Pavilion",
@@ -10529,5 +10571,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-09T05:23:32+00:00"
 }

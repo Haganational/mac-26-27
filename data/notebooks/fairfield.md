@@ -1,6 +1,6 @@
 # Olivia Romano, The Fairfield Lantern
 
-_Fairfield (Metro). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Fairfield (Metro). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Olivia Romano grew up in Stratford, spent a few years keeping architects on sche
 
 ## Barometer
 
-**63 of 100, steady.** Record 7-3 (1-1 in conference), streak L1, last five WWWWL.
+**53 of 100, steady.** Record 7-4 (1-1 in conference), streak L2, last five WWWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Olivia editorializes: 68% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Olivia editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -63,7 +63,7 @@ Olivia Romano grew up in Stratford, spent a few years keeping architects on sche
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -92,3 +92,5 @@ Olivia Romano grew up in Stratford, spent a few years keeping architects on sche
 - 2026-12-06: L 60-67 at Merrimack. Barometer 63 (steady). <!-- g:401924766 -->
 - 2026-12-06: Social recap posted (L 60-67 vs Merrimack): https://hardwoodbricks.com/metro/games/401924766.html <!-- post:401924766:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/metro/games/401909539.html <!-- post:401909539:preview -->
+- 2026-12-09: L 56-93 at Providence Friars. Barometer 53 (steady). <!-- g:401909539 -->
+- 2026-12-09: Social recap posted (L 56-93 vs Providence Friars): https://hardwoodbricks.com/metro/games/401909539.html <!-- post:401909539:recap -->

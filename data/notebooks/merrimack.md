@@ -1,6 +1,6 @@
 # Brooke Tremblay, The North Andover Messenger
 
-_Merrimack (Metro). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Merrimack (Metro). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -63,7 +63,7 @@ Brooke Tremblay talks fast, roots hard, and has not taken off her headset since 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 10
+- Social posts on their games: 11
 
 ## Log
 
@@ -91,3 +91,4 @@ Brooke Tremblay talks fast, roots hard, and has not taken off her headset since 
 - 2026-12-05: Social preview posted: https://hardwoodbricks.com/metro/games/401924766.html <!-- post:401924766:preview -->
 - 2026-12-06: W 67-60 vs Fairfield. Barometer 50 (steady). <!-- g:401924766 -->
 - 2026-12-06: Social recap posted (W 67-60 vs Fairfield): https://hardwoodbricks.com/metro/games/401924766.html <!-- post:401924766:recap -->
+- 2026-12-09: Social preview posted: https://hardwoodbricks.com/metro/games/401920697.html <!-- post:401920697:preview -->

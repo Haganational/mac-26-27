@@ -13,7 +13,7 @@
    "school": "Maine",
    "tag": "AI anchor"
   },
-  "max": 198,
+  "max": 211,
   "picks": [
    {
     "abbr": "ME",
@@ -27,26 +27,15 @@
     "worth": 98
    },
    {
-    "abbr": "IDHO",
-    "game_id": "401922265",
+    "abbr": "MONM",
+    "game_id": "401925815",
     "kind": "ratings",
-    "short": "Idaho",
+    "short": "Monmouth",
     "side": "home",
-    "team_id": "70",
-    "tip": "2026-12-09T02:00Z",
-    "why": "Our ratings 64%, pregame win chance 51%.",
-    "worth": 49
-   },
-   {
-    "abbr": "SJSU",
-    "game_id": "401911475",
-    "kind": "ratings",
-    "short": "San Jos\u00e9 St",
-    "side": "home",
-    "team_id": "23",
-    "tip": "2026-12-09T03:00Z",
-    "why": "Our ratings 68%, pregame win chance 81%.",
-    "worth": 19
+    "team_id": "2405",
+    "tip": "2026-12-09T00:00Z",
+    "why": "Our ratings 61%, pregame win chance 48%.",
+    "worth": 52
    },
    {
     "abbr": "COLU",
@@ -56,8 +45,19 @@
     "side": "home",
     "team_id": "171",
     "tip": "2026-12-09T00:00Z",
-    "why": "Our ratings 80%, pregame win chance 68%.",
-    "worth": 32
+    "why": "Our ratings 80%, pregame win chance 66%.",
+    "worth": 34
+   },
+   {
+    "abbr": "UAB",
+    "game_id": "401919024",
+    "kind": "ratings",
+    "short": "UAB",
+    "side": "home",
+    "team_id": "5",
+    "tip": "2026-12-09T00:00Z",
+    "why": "Our ratings 60%, pregame win chance 73%.",
+    "worth": 27
    }
   ],
   "rule": "Pick 1 is the anchor's own school. Picks 2 to 4 are where our ratings disagree most with the pregame win chance, on our ratings' side."
@@ -73,7 +73,7 @@
    "team_id": "2378",
    "tip": "2026-12-08T23:00Z",
    "why": "Homer pick.",
-   "worth": 37
+   "worth": 39
   },
   {
    "abbr": "BUCK",
@@ -85,7 +85,7 @@
    "team_id": "2083",
    "tip": "2026-12-08T23:00Z",
    "why": "Homer pick.",
-   "worth": 64
+   "worth": 61
   },
   {
    "abbr": "KC",
@@ -97,7 +97,7 @@
    "team_id": "140",
    "tip": "2026-12-08T23:30Z",
    "why": "Homer pick.",
-   "worth": 43
+   "worth": 42
   },
   {
    "abbr": "DEN",
@@ -109,7 +109,7 @@
    "team_id": "2172",
    "tip": "2026-12-08T23:30Z",
    "why": "Homer pick.",
-   "worth": 57
+   "worth": 59
   },
   {
    "abbr": "FAIR",
@@ -157,7 +157,7 @@
    "team_id": "5",
    "tip": "2026-12-09T00:00Z",
    "why": "Homer pick.",
-   "worth": 32
+   "worth": 27
   },
   {
    "abbr": "BEL",
@@ -169,7 +169,7 @@
    "team_id": "2057",
    "tip": "2026-12-09T00:00Z",
    "why": "Homer pick.",
-   "worth": 68
+   "worth": 73
   },
   {
    "abbr": "LIU",
@@ -217,7 +217,7 @@
    "team_id": "2603",
    "tip": "2026-12-09T00:00Z",
    "why": "Homer pick.",
-   "worth": 22
+   "worth": 19
   },
   {
    "abbr": "BU",
@@ -229,7 +229,7 @@
    "team_id": "104",
    "tip": "2026-12-09T00:00Z",
    "why": "Homer pick.",
-   "worth": 78
+   "worth": 81
   },
   {
    "abbr": "BCU",
@@ -241,7 +241,7 @@
    "team_id": "2065",
    "tip": "2026-12-09T00:00Z",
    "why": "Homer pick.",
-   "worth": 99
+   "worth": 98
   },
   {
    "abbr": "MAN",
@@ -277,7 +277,7 @@
    "team_id": "172",
    "tip": "2026-12-09T00:00Z",
    "why": "Homer pick.",
-   "worth": 18
+   "worth": 19
   },
   {
    "abbr": "ALB",
@@ -289,7 +289,7 @@
    "team_id": "399",
    "tip": "2026-12-09T00:00Z",
    "why": "Homer pick.",
-   "worth": 82
+   "worth": 81
   },
   {
    "abbr": "COLU",
@@ -301,7 +301,7 @@
    "team_id": "171",
    "tip": "2026-12-09T00:00Z",
    "why": "Homer pick.",
-   "worth": 32
+   "worth": 34
   },
   {
    "abbr": "HOF",
@@ -313,7 +313,7 @@
    "team_id": "2275",
    "tip": "2026-12-09T00:00Z",
    "why": "Homer pick.",
-   "worth": 68
+   "worth": 66
   },
   {
    "abbr": "MONM",
@@ -325,7 +325,7 @@
    "team_id": "2405",
    "tip": "2026-12-09T00:00Z",
    "why": "Homer pick.",
-   "worth": 49
+   "worth": 52
   },
   {
    "abbr": "LAS",
@@ -337,7 +337,7 @@
    "team_id": "2325",
    "tip": "2026-12-09T00:00Z",
    "why": "Homer pick.",
-   "worth": 51
+   "worth": 48
   },
   {
    "abbr": "ETSU",
@@ -349,7 +349,7 @@
    "team_id": "2193",
    "tip": "2026-12-09T00:00Z",
    "why": "Homer pick.",
-   "worth": 31
+   "worth": 30
   },
   {
    "abbr": "PRE",
@@ -361,7 +361,7 @@
    "team_id": "2506",
    "tip": "2026-12-09T00:00Z",
    "why": "Homer pick.",
-   "worth": 69
+   "worth": 70
   },
   {
    "abbr": "BALL",
@@ -397,7 +397,7 @@
    "team_id": "2169",
    "tip": "2026-12-09T00:30Z",
    "why": "Homer pick.",
-   "worth": 52
+   "worth": 47
   },
   {
    "abbr": "BING",
@@ -409,7 +409,7 @@
    "team_id": "2066",
    "tip": "2026-12-09T00:30Z",
    "why": "Homer pick.",
-   "worth": 48
+   "worth": 53
   },
   {
    "abbr": "OMA",
@@ -421,7 +421,7 @@
    "team_id": "2437",
    "tip": "2026-12-09T00:30Z",
    "why": "Homer pick.",
-   "worth": 97
+   "worth": 98
   },
   {
    "abbr": "BRY",
@@ -469,7 +469,7 @@
    "team_id": "326",
    "tip": "2026-12-09T01:00Z",
    "why": "Homer pick.",
-   "worth": 11
+   "worth": 13
   },
   {
    "abbr": "RGV",
@@ -481,7 +481,7 @@
    "team_id": "292",
    "tip": "2026-12-09T01:00Z",
    "why": "Homer pick.",
-   "worth": 89
+   "worth": 87
   },
   {
    "abbr": "SDST",
@@ -493,7 +493,7 @@
    "team_id": "2571",
    "tip": "2026-12-09T01:00Z",
    "why": "Homer pick.",
-   "worth": 32
+   "worth": 31
   },
   {
    "abbr": "MILW",
@@ -505,7 +505,7 @@
    "team_id": "270",
    "tip": "2026-12-09T01:00Z",
    "why": "Homer pick.",
-   "worth": 68
+   "worth": 69
   },
   {
    "abbr": "BRAD",
@@ -517,7 +517,7 @@
    "team_id": "71",
    "tip": "2026-12-09T01:00Z",
    "why": "Homer pick.",
-   "worth": 48
+   "worth": 45
   },
   {
    "abbr": "GB",
@@ -529,7 +529,7 @@
    "team_id": "2739",
    "tip": "2026-12-09T01:00Z",
    "why": "Homer pick.",
-   "worth": 52
+   "worth": 55
   },
   {
    "abbr": "ME",
@@ -589,7 +589,7 @@
    "team_id": "149",
    "tip": "2026-12-09T02:00Z",
    "why": "Homer pick.",
-   "worth": 40
+   "worth": 34
   },
   {
    "abbr": "SDAK",
@@ -601,7 +601,7 @@
    "team_id": "233",
    "tip": "2026-12-09T02:00Z",
    "why": "Homer pick.",
-   "worth": 60
+   "worth": 67
   },
   {
    "abbr": "CSU",
@@ -637,7 +637,7 @@
    "team_id": "70",
    "tip": "2026-12-09T02:00Z",
    "why": "Homer pick.",
-   "worth": 49
+   "worth": 47
   },
   {
    "abbr": "NDSU",
@@ -649,7 +649,7 @@
    "team_id": "2449",
    "tip": "2026-12-09T02:00Z",
    "why": "Homer pick.",
-   "worth": 51
+   "worth": 53
   },
   {
    "abbr": "OAK",
@@ -673,7 +673,7 @@
    "team_id": "301",
    "tip": "2026-12-09T02:30Z",
    "why": "Homer pick.",
-   "worth": 82
+   "worth": 83
   },
   {
    "abbr": "SJSU",
@@ -685,7 +685,7 @@
    "team_id": "23",
    "tip": "2026-12-09T03:00Z",
    "why": "Homer pick.",
-   "worth": 19
+   "worth": 24
   },
   {
    "abbr": "LBSU",
@@ -697,7 +697,7 @@
    "team_id": "299",
    "tip": "2026-12-09T03:00Z",
    "why": "Homer pick.",
-   "worth": 81
+   "worth": 76
   },
   {
    "abbr": "MER",

@@ -1,6 +1,6 @@
 # Dale Pickett, The Pocatello Register
 
-_Idaho State (Big Sky). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Idaho State (Big Sky). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -97,3 +97,4 @@ Dale Pickett has kept a backyard weather station in Pocatello since 1994 and rep
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/bigsky/games/401913423.html <!-- post:401913423:preview -->
 - 2026-12-06: L 74-84 at Utah Tech. Barometer 47 (steady). <!-- g:401913423 -->
 - 2026-12-06: Social recap posted (L 74-84 vs Utah Tech): https://hardwoodbricks.com/bigsky/games/401913423.html <!-- post:401913423:recap -->
+- 2026-12-09: Social preview posted: https://hardwoodbricks.com/bigwest/games/401920161.html <!-- post:401920161:preview -->

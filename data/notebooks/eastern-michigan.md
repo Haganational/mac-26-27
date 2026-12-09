@@ -1,6 +1,6 @@
 # Diane Okafor, The Ypsilanti Beacon
 
-_Eastern Michigan (MAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Eastern Michigan (MAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -68,7 +68,7 @@ Diane Okafor was born in Detroit to Nigerian parents and taught high school civi
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 6
 
 ## Log
 
@@ -94,3 +94,4 @@ Diane Okafor was born in Detroit to Nigerian parents and taught high school civi
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/games/401911041.html <!-- post:401911041:preview -->
 - 2026-12-05: L 83-87 at Ball State. Barometer 53 (steady). <!-- g:401911041 -->
 - 2026-12-05: Social recap posted (L 83-87 vs Ball State): https://hardwoodbricks.com/games/401911041.html <!-- post:401911041:recap -->
+- 2026-12-08: Social preview posted: https://hardwoodbricks.com/games/401911045.html <!-- post:401911045:preview -->

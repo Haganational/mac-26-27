@@ -1,6 +1,6 @@
 # Dominique Vance, The Greensboro Chronicle
 
-_NC A&T (CAA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_NC A&T (CAA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -70,7 +70,7 @@ Dominique Vance led the band as a drum major in college and spent years as a mid
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -93,3 +93,4 @@ Dominique Vance led the band as a drum major in college and spent years as a mid
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/caa/games/401921160.html <!-- post:401921160:preview -->
 - 2026-12-05: W 72-41 at Maryland Eastern Shore Hawks. Barometer 84 (giddy). <!-- g:401921160 -->
 - 2026-12-05: Social recap posted (W 72-41 vs Maryland Eastern Shore Hawks): https://hardwoodbricks.com/caa/games/401921160.html <!-- post:401921160:recap -->
+- 2026-12-08: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401921161.html <!-- post:401921161:preview -->

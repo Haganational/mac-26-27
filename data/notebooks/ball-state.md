@@ -1,6 +1,6 @@
 # Hannah Lindqvist, The Muncie Almanac
 
-_Ball State (MAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Ball State (MAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Hannah Lindqvist grew up in a Muncie apartment over a tire shop, keeping a color
 
 ## Barometer
 
-**51 of 100, steady.** Record 4-5 (1-1 in conference), streak W1, last five LWWLW.
+**45 of 100, steady.** Record 4-6 (1-1 in conference), streak L1, last five WWLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Hannah editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Hannah editorializes: 63% of stories right now.
 
 ## School and town
 
@@ -71,7 +71,7 @@ Hannah Lindqvist grew up in a Muncie apartment over a tire shop, keeping a color
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -97,3 +97,5 @@ Hannah Lindqvist grew up in a Muncie apartment over a tire shop, keeping a color
 - 2026-12-05: W 87-83 vs Eastern Michigan. Barometer 51 (steady). <!-- g:401911041 -->
 - 2026-12-05: Social recap posted (W 87-83 vs Eastern Michigan): https://hardwoodbricks.com/games/401911041.html <!-- post:401911041:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/games/401927371.html <!-- post:401927371:preview -->
+- 2026-12-09: L 67-76 vs Evansville Purple Aces. Barometer 45 (steady). <!-- g:401927371 -->
+- 2026-12-09: Social recap posted (L 67-76 vs Evansville Purple Aces): https://hardwoodbricks.com/games/401927371.html <!-- post:401927371:recap -->

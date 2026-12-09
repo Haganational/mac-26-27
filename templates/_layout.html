@@ -148,7 +148,8 @@
 </aside>{% endif %}
 {%- endmacro %}
 
-{% macro footer(root="", updated="") -%}
+{% macro footer(root="", updated="", slip=True) -%}
+{% if slip %}{% from "_house.html" import house_rotate %}<div class="hs-wrap" style="padding:0 16px">{{ house_rotate(house_slips) }}</div>{% endif %}
 <footer class="sitefoot">
   <div class="sf-in">
     <div class="sf-about">

@@ -438,7 +438,7 @@ def render_site() -> str:
     env.globals["xplayer"] = XPLAYER = all_player_pages()
     env.globals["bylines"] = bylines()  # masthead staff by name: a dispatch byline gets their face and a masthead link
     env.globals["edition_editor"] = edition_editor()  # the human editor featured on this edition's front page
-    env.globals.update(site_url=SITE_URL, noindex=SITE_NOINDEX, season=SEASON_LABEL, brand=site_chrome.BRAND, site_name=site_chrome.SITE_NAME, floor=site_chrome.FLOOR, twitch=site_chrome.TWITCH_CHANNEL, youtube=site_chrome.YOUTUBE_CHANNEL, house_ad=site_chrome.AD, tip=site_chrome.TIP, desk_pages=access.LOCKED_PAGES, asset_v=hashlib.sha1((TEMPLATES_DIR / 'static' / 'site.css').read_bytes() + (TEMPLATES_DIR / 'static' / 'nav.js').read_bytes() + (TEMPLATES_DIR / 'static' / 'specs.js').read_bytes() + (TEMPLATES_DIR / 'static' / 'tidy.css').read_bytes() + (TEMPLATES_DIR / 'static' / 'tidy.js').read_bytes()).hexdigest()[:8], notes_repo=notes.REPO, notes_kinds=notes.KINDS, notes_color=notes.COLOR,
+    env.globals.update(site_url=SITE_URL, noindex=SITE_NOINDEX, season=SEASON_LABEL, brand=site_chrome.BRAND, site_name=site_chrome.SITE_NAME, floor=site_chrome.FLOOR, twitch=site_chrome.TWITCH_CHANNEL, youtube=site_chrome.YOUTUBE_CHANNEL, house_ad=site_chrome.AD, house_slips=site_chrome.HOUSE_SLIPS, tip=site_chrome.TIP, desk_pages=access.LOCKED_PAGES, asset_v=hashlib.sha1((TEMPLATES_DIR / 'static' / 'site.css').read_bytes() + (TEMPLATES_DIR / 'static' / 'nav.js').read_bytes() + (TEMPLATES_DIR / 'static' / 'specs.js').read_bytes() + (TEMPLATES_DIR / 'static' / 'tidy.css').read_bytes() + (TEMPLATES_DIR / 'static' / 'tidy.js').read_bytes()).hexdigest()[:8], notes_repo=notes.REPO, notes_kinds=notes.KINDS, notes_color=notes.COLOR,
                        nav_pages=site_chrome.PAGES, nav_teams=site_chrome.nav_teams(),
                        LG=LEAGUE.short, LG_name=LEAGUE.name, LG_region=LEAGUE.region, LG_key=LEAGUE.key, LG_tourney=LEAGUE.tournament,
                        n_teams=len(TEAMS), feat=LEAGUE.features, theme=LEAGUE.theme, art=f"backdrop-{LEAGUE.key}" if LEAGUE.key != "mac" else "backdrop",
@@ -775,7 +775,11 @@ def render_site() -> str:
 
     static = TEMPLATES_DIR / "static"
     if static.exists():
-        shutil.copytree(static, SITE_DIR / "static", dirs_exist_ok=True)
+        # Dec 8 2026: the podcast audio (~150 MB) is only played from the site root (tops.html, podcast/feed.xml).
+        # Copying it into all 27 editions made the Pages upload ~4.7 GB (limit 1 GB); deploys timed out and the
+        # live site crawled. Editions get the rest of static/ only.
+        skip = shutil.ignore_patterns("podcast") if LEAGUE.path else None
+        shutil.copytree(static, SITE_DIR / "static", dirs_exist_ok=True, ignore=skip)
     finish_site(games, have_box, profiles, standings, m)
     return str(SITE_DIR / HOME)
 

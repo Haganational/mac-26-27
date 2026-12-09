@@ -1,6 +1,6 @@
 # Lauren Cho, The Hamilton Courant
 
-_Colgate (Patriot). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Colgate (Patriot). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Lauren Cho edits The Hamilton Courant and reports Raiders basketball with the ca
 
 ## Barometer
 
-**78 of 100, buoyant.** Record 6-4 (0-0 in conference), streak W6, last five WWWWW.
+**58 of 100, steady.** Record 6-5 (0-0 in conference), streak L1, last five WWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Lauren editorializes: 78% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Lauren editorializes: 65% of stories right now.
 
 ## School and town
 
@@ -65,7 +65,7 @@ Lauren Cho edits The Hamilton Courant and reports Raiders basketball with the ca
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -93,3 +93,5 @@ Lauren Cho edits The Hamilton Courant and reports Raiders basketball with the ca
 - 2026-12-05: W 82-74 vs Cornell Big Red. Barometer 78 (buoyant). <!-- g:401920777 -->
 - 2026-12-05: Social recap posted (W 82-74 vs Cornell Big Red): https://hardwoodbricks.com/ivy/games/401920777.html <!-- post:401920777:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/patriot/games/401909721.html <!-- post:401909721:preview -->
+- 2026-12-09: L 57-81 at Syracuse Orange. Barometer 58 (steady). <!-- g:401909721 -->
+- 2026-12-09: Social recap posted (L 57-81 vs Syracuse Orange): https://hardwoodbricks.com/patriot/games/401909721.html <!-- post:401909721:recap -->

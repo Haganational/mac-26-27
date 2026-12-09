@@ -1,6 +1,6 @@
 # Owen Fitzpatrick, The Highland Heights Sentinel
 
-_Northern Kentucky (Horizon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Northern Kentucky (Horizon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Owen Fitzpatrick grew up in Fort Thomas, Kentucky, the youngest son of a firefig
 
 ## Barometer
 
-**53 of 100, steady.** Record 5-5 (2-0 in conference), streak W2, last five WLLWW.
+**62 of 100, steady.** Record 6-5 (2-0 in conference), streak W3, last five LLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Owen editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Owen editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -98,3 +98,5 @@ Owen Fitzpatrick grew up in Fort Thomas, Kentucky, the youngest son of a firefig
 - 2026-12-05: W 69-63 at Detroit Mercy. Barometer 53 (steady). <!-- g:401919210 -->
 - 2026-12-05: Social recap posted (W 69-63 vs Detroit Mercy): https://hardwoodbricks.com/horizon/games/401919210.html <!-- post:401919210:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/horizon/games/401928813.html <!-- post:401928813:preview -->
+- 2026-12-09: W 97-54 vs Defiance Yellow Jackets. Barometer 62 (steady). <!-- g:401928813 -->
+- 2026-12-09: Social recap posted (W 97-54 vs Defiance Yellow Jackets): https://hardwoodbricks.com/horizon/games/401928813.html <!-- post:401928813:recap -->

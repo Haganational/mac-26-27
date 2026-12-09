@@ -1,6 +1,6 @@
 # Isaiah Grant, The Daytona Beach Mercury
 
-_Bethune-Cookman (SWAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Bethune-Cookman (SWAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Isaiah Grant spent fifteen years changing tires on a regional stock-car pit crew
 
 ## Barometer
 
-**22 of 100, despondent.** Record 1-8 (0-0 in conference), streak L4, last five WLLLL.
+**16 of 100, despondent.** Record 1-9 (0-0 in conference), streak L5, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Isaiah editorializes: 78% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Isaiah editorializes: 81% of stories right now.
 
 ## School and town
 
@@ -93,3 +93,5 @@ Isaiah Grant spent fifteen years changing tires on a regional stock-car pit crew
 - 2026-12-06: L 74-86 at Marshall Thundering Herd. Barometer 22 (despondent). <!-- g:401920861 -->
 - 2026-12-06: Social recap posted (L 74-86 vs Marshall Thundering Herd): https://hardwoodbricks.com/sunbelt/games/401920861.html <!-- post:401920861:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/swac/games/401920431.html <!-- post:401920431:preview -->
+- 2026-12-09: L 42-70 at Virginia Cavaliers. Barometer 16 (despondent). <!-- g:401920431 -->
+- 2026-12-09: Social recap posted (L 42-70 vs Virginia Cavaliers): https://hardwoodbricks.com/swac/games/401920431.html <!-- post:401920431:recap -->

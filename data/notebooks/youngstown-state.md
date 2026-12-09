@@ -1,6 +1,6 @@
 # Brett Callahan, The Youngstown Clarion
 
-_Youngstown State (Horizon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Youngstown State (Horizon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -27,7 +27,7 @@ Brett Callahan grew up in Struthers, Ohio, the son of a steelworker and a lunch 
 
 ## Barometer
 
-**69 of 100, buoyant.** Record 6-4 (2-0 in conference), streak W4, last five LWWWW.
+**70 of 100, buoyant.** Record 6-4 (2-0 in conference), streak W4, last five LWWWW.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Brett editorializes: 72% of stories right now.
 

@@ -1,6 +1,6 @@
 # Paco Mendoza, The Philadelphia Lantern
 
-_Saint Joseph's (A-10). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Saint Joseph's (A-10). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Paco Mendoza grew up in North Philadelphia, the son of a Puerto Rican barber and
 
 ## Barometer
 
-**60 of 100, steady.** Record 7-2 (0-0 in conference), streak L1, last five WLWWL.
+**64 of 100, steady.** Record 8-2 (0-0 in conference), streak W1, last five LWWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Paco editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Paco editorializes: 69% of stories right now.
 
 ## School and town
 
@@ -94,3 +94,5 @@ Paco Mendoza grew up in North Philadelphia, the son of a Puerto Rican barber and
 - 2026-12-06: W 74-68 at Villanova Wildcats. Barometer 74 (buoyant). <!-- g:401929280 -->
 - 2026-12-06: Social recap posted (W 74-68 vs Villanova Wildcats): https://hardwoodbricks.com/a10/games/401929280.html <!-- post:401929280:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/a10/games/401920198.html <!-- post:401920198:preview -->
+- 2026-12-09: W 74-63 vs Boston University Terriers. Barometer 64 (steady). <!-- g:401920198 -->
+- 2026-12-09: Social recap posted (W 74-63 vs Boston University Terriers): https://hardwoodbricks.com/a10/games/401920198.html <!-- post:401920198:recap -->

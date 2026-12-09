@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T23:29:44+00:00",
+ "fetched_at": "2026-12-08T18:13:01+00:00",
  "season": 2027,
  "games": [
   {
@@ -4287,11 +4287,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/loyola-marymount-lions-mens-basketball-tickets-gersten-pavilion-12-7-2026--sports-ncaa-basketball/production/7519437?wsUser=717",
-    "low": 6.0,
-    "since": "2026-11-18T23:09:25Z"
-   },
+   "tickets": null,
    "venue": "Gersten Pavilion",
    "venue_city": "Los Angeles",
    "venue_state": "CA",
@@ -4350,21 +4346,21 @@
     "key": null,
     "name": "Kansas City Roos",
     "abbr": "KC",
-    "score": null,
-    "winner": null
+    "score": 74,
+    "winner": false
    },
    "away": {
     "espn_id": "2172",
     "key": "denver",
     "name": "Denver Pioneers",
     "abbr": "DEN",
-    "score": null,
-    "winner": null
+    "score": 77,
+    "winner": true
    },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "status": "STATUS_FINAL",
+   "completed": true,
    "live": false,
-   "detail": ""
+   "detail": "Final"
   },
   {
    "game_id": "401917563",
@@ -4395,21 +4391,21 @@
     "key": "san-diego",
     "name": "San Diego Toreros",
     "abbr": "USD",
-    "score": null,
-    "winner": null
+    "score": 59,
+    "winner": false
    },
    "away": {
     "espn_id": "30",
     "key": null,
     "name": "USC Trojans",
     "abbr": "USC",
-    "score": null,
-    "winner": null
+    "score": 66,
+    "winner": true
    },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "status": "STATUS_FINAL",
+   "completed": true,
    "live": false,
-   "detail": ""
+   "detail": "Final"
   },
   {
    "game_id": "401929457",
@@ -4440,21 +4436,21 @@
     "key": "san-francisco",
     "name": "San Francisco Dons",
     "abbr": "SF",
-    "score": null,
-    "winner": null
+    "score": 111,
+    "winner": true
    },
    "away": {
     "espn_id": "134743",
     "key": null,
     "name": "Grace (CA) Talons",
     "abbr": "GRCU",
-    "score": null,
-    "winner": null
+    "score": 50,
+    "winner": false
    },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "status": "STATUS_FINAL",
+   "completed": true,
    "live": false,
-   "detail": ""
+   "detail": "Final"
   },
   {
    "game_id": "401926230",
@@ -4465,7 +4461,13 @@
    "neutral_site": true,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "YouTube",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Swinney Center",
    "venue_city": "Kansas City",
@@ -4644,7 +4646,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/portland-pilots-mens-basketball-tickets-chiles-center-12-10-2026--sports-ncaa-basketball/production/7648004?wsUser=717",
-    "low": 24.0,
+    "low": 11.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Chiles Center",
@@ -4820,7 +4822,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/pacific-tigers-mens-basketball-tickets-alex-g-spanos-center-12-12-2026--sports-ncaa-basketball/production/7647950?wsUser=717",
-    "low": 64.0,
+    "low": 31.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Alex G. Spanos Center",
@@ -5278,7 +5280,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "YouTube",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/texas-state-san-marcos-bobcats-mens-basketball-tickets-strahan-arena-at-the-university-events-center-12-16-2026--sports-ncaa-basketball/production/7633890?wsUser=717",
     "low": 20.0,
@@ -5371,7 +5379,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/utah-utes-mens-basketball-tickets-huntsman-center-12-16-2026--sports-ncaa-basketball/production/7418535?wsUser=717",
-    "low": 8.0,
+    "low": 7.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Jon M. Huntsman Center",
@@ -5500,7 +5508,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/pacific-tigers-mens-basketball-tickets-alex-g-spanos-center-12-18-2026--sports-ncaa-basketball/production/7647964?wsUser=717",
-    "low": 64.0,
+    "low": 31.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Alex G. Spanos Center",
@@ -5545,7 +5553,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/denver-pioneers-mens-basketball-tickets-hamilton-gym---denver-12-19-2026--sports-ncaa-basketball/production/7647998?wsUser=717",
-    "low": 20.0,
+    "low": 14.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Hamilton Gymnasium",
@@ -5581,7 +5589,13 @@
    "neutral_site": true,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "CBSSN",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Fifth Third Arena (TX)",
    "venue_city": "Frisco",
@@ -5796,7 +5810,13 @@
    "neutral_site": true,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "CBSSN",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Fifth Third Arena (TX)",
    "venue_city": "Frisco",
@@ -5831,7 +5851,13 @@
    "neutral_site": true,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "YouTube",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Pavilion (CA)",
    "venue_city": "San Juan Capistrano",
@@ -6624,7 +6650,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/pacific-tigers-mens-basketball-tickets-alex-g-spanos-center-1-2-2027--sports-ncaa-basketball/production/7656374?wsUser=717",
-    "low": 32.0,
+    "low": 31.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Alex G. Spanos Center",
@@ -9411,7 +9437,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/pacific-tigers-mens-basketball-tickets-alex-g-spanos-center-2-20-2027--sports-ncaa-basketball/production/7656388?wsUser=717",
-    "low": 125.0,
+    "low": 31.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Alex G. Spanos Center",
@@ -9864,5 +9890,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-08T03:05:09+00:00"
+ "live_at": "2026-12-09T05:28:28+00:00"
 }

@@ -1,6 +1,6 @@
 # Thurston Whitmore, The New Haven Mercury
 
-_Yale (Ivy). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Yale (Ivy). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -68,7 +68,7 @@ Thurston Whitmore poured wine at a New Haven steakhouse for years, delivering Bu
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 6
 
 ## Log
 
@@ -97,3 +97,4 @@ Thurston Whitmore poured wine at a New Haven steakhouse for years, delivering Bu
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/ivy/games/401920908.html <!-- post:401920908:preview -->
 - 2026-12-05: L 58-76 at Delaware Blue Hens. Barometer 51 (steady). <!-- g:401920908 -->
 - 2026-12-05: Social recap posted (L 58-76 vs Delaware Blue Hens): https://hardwoodbricks.com/ivy/games/401920908.html <!-- post:401920908:recap -->
+- 2026-12-08: Social preview posted: https://hardwoodbricks.com/ivy/games/401924746.html <!-- post:401924746:preview -->

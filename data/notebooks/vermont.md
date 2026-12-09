@@ -1,6 +1,6 @@
 # Asa Whitcomb, The Burlington Chronicle
 
-_Vermont (America East). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Vermont (America East). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -103,3 +103,4 @@ Asa Whitcomb grew up on a hill farm outside Burlington and ran a sugarhouse for 
 - 2026-12-05: Social preview posted: https://hardwoodbricks.com/americaeast/games/401906776.html <!-- post:401906776:preview -->
 - 2026-12-06: L 47-87 at Florida Gators. Barometer 17 (despondent). <!-- g:401906776 -->
 - 2026-12-06: Social recap posted (L 47-87 vs Florida Gators): https://hardwoodbricks.com/americaeast/games/401906776.html <!-- post:401906776:recap -->
+- 2026-12-09: Social preview posted: https://hardwoodbricks.com/metro/games/401920697.html <!-- post:401920697:preview -->

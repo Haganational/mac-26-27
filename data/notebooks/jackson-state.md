@@ -1,6 +1,6 @@
 # Brianna Coleman, The Jackson Almanac
 
-_Jackson State (SWAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Jackson State (SWAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Brianna Coleman grew up in west Jackson, a few blocks from campus, braiding her 
 
 ## Barometer
 
-**25 of 100, despondent.** Record 2-6 (0-0 in conference), streak L3, last five LWLLL.
+**19 of 100, despondent.** Record 2-7 (0-0 in conference), streak L4, last five WLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Brianna editorializes: 76% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Brianna editorializes: 79% of stories right now.
 
 ## School and town
 
@@ -87,3 +87,5 @@ Brianna Coleman grew up in west Jackson, a few blocks from campus, braiding her 
 - 2026-12-02: L 57-83 at Memphis Tigers. Barometer 25 (despondent). <!-- g:401918989 -->
 - 2026-12-02: Social recap posted (L 57-83 vs Memphis Tigers): https://hardwoodbricks.com/american/games/401918989.html <!-- post:401918989:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/swac/games/401906871.html <!-- post:401906871:preview -->
+- 2026-12-09: L 41-83 at Texas Longhorns. Barometer 19 (despondent). <!-- g:401906871 -->
+- 2026-12-09: Social recap posted (L 41-83 vs Texas Longhorns): https://hardwoodbricks.com/swac/games/401906871.html <!-- post:401906871:recap -->

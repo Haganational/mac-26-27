@@ -1,6 +1,6 @@
 # Terrence Mabry, The Birmingham Intelligencer
 
-_UAB (American). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_UAB (American). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Terrence Mabry welded beams in a Birmingham fabrication shop for twelve years, l
 
 ## Barometer
 
-**58 of 100, steady.** Record 6-4 (0-0 in conference), streak W1, last five WLWLW.
+**52 of 100, steady.** Record 6-5 (0-0 in conference), streak L1, last five LWLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Terrence editorializes: 65% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Terrence editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -73,7 +73,7 @@ Terrence Mabry welded beams in a Birmingham fabrication shop for twelve years, l
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -100,3 +100,5 @@ Terrence Mabry welded beams in a Birmingham fabrication shop for twelve years, l
 - 2026-12-05: W 84-75 at Troy Trojans. Barometer 58 (steady). <!-- g:401919023 -->
 - 2026-12-06: Social recap posted (W 84-75 vs Troy Trojans): https://hardwoodbricks.com/american/games/401919023.html <!-- post:401919023:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/mvc/games/401919024.html <!-- post:401919024:preview -->
+- 2026-12-09: L 62-68 vs Belmont Bruins. Barometer 52 (steady). <!-- g:401919024 -->
+- 2026-12-09: Social recap posted (L 62-68 vs Belmont Bruins): https://hardwoodbricks.com/mvc/games/401919024.html <!-- post:401919024:recap -->

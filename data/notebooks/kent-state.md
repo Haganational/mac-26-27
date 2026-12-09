@@ -1,6 +1,6 @@
 # Nick DeLuca, The Kent Dispatch
 
-_Kent State (MAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Kent State (MAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -94,3 +94,4 @@ Nick DeLuca grew up in Ravenna, played D-III ball, and sold cars in Cuyahoga Fal
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/games/401911039.html <!-- post:401911039:preview -->
 - 2026-12-05: W 72-56 at Toledo. Barometer 78 (buoyant). <!-- g:401911039 -->
 - 2026-12-06: Social recap posted (W 72-56 vs Toledo): https://hardwoodbricks.com/games/401911039.html <!-- post:401911039:recap -->
+- 2026-12-08: Social preview posted: https://hardwoodbricks.com/games/401911047.html <!-- post:401911047:preview -->

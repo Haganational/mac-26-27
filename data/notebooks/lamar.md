@@ -1,6 +1,6 @@
 # Cassie Boudreaux, The Beaumont Register
 
-_Lamar (Southland). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Lamar (Southland). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -95,3 +95,4 @@ Cassie Boudreaux grew up in Port Arthur, worked six years as a refinery process 
 - 2026-12-06: Social preview posted: https://hardwoodbricks.com/southland/games/401920986.html <!-- post:401920986:preview -->
 - 2026-12-08: W 90-74 vs East Texas A&M. Barometer 65 (buoyant). <!-- g:401920986 -->
 - 2026-12-08: Social recap posted (W 90-74 vs East Texas A&M): https://hardwoodbricks.com/southland/games/401920986.html <!-- post:401920986:recap -->
+- 2026-12-09: Social preview posted: https://hardwoodbricks.com/wcc/games/401917565.html <!-- post:401917565:preview -->

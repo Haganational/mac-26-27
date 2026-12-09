@@ -1,6 +1,6 @@
 # Lance Montgomery, The Westchester Sentinel
 
-_LMU (WCC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_LMU (WCC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -100,3 +100,4 @@ Lance Montgomery spent ten years as the warm-up comic for television game shows 
 - 2026-12-06: Social preview posted: https://hardwoodbricks.com/asun/games/401917562.html <!-- post:401917562:preview -->
 - 2026-12-08: W 73-69 vs Florida Gulf Coast Eagles. Barometer 55 (steady). <!-- g:401917562 -->
 - 2026-12-08: Social recap posted (W 73-69 vs Florida Gulf Coast Eagles): https://hardwoodbricks.com/asun/games/401917562.html <!-- post:401917562:recap -->
+- 2026-12-08: Social preview posted: https://hardwoodbricks.com/mw/games/401911461.html <!-- post:401911461:preview -->

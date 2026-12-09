@@ -1,6 +1,6 @@
 # Darnell Hughes, The Catonsville Sentinel
 
-_UMBC (America East). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_UMBC (America East). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Darnell Hughes taught middle school math and coached the chess club in Catonsvil
 
 ## Barometer
 
-**55 of 100, steady.** Record 6-6 (0-0 in conference), streak W2, last five WLLWW.
+**48 of 100, steady.** Record 6-7 (0-0 in conference), streak L1, last five LLWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Darnell editorializes: 63% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Darnell editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -97,3 +97,5 @@ Darnell Hughes taught middle school math and coached the chess club in Catonsvil
 - 2026-12-05: W 64-60 at Delaware State Hornets. Barometer 55 (steady). <!-- g:401921089 -->
 - 2026-12-05: Social recap posted (W 64-60 vs Delaware State Hornets): https://hardwoodbricks.com/americaeast/games/401921089.html <!-- post:401921089:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/americaeast/games/401921090.html <!-- post:401921090:preview -->
+- 2026-12-08: L 49-51 vs Bucknell Bison. Barometer 48 (steady). <!-- g:401921090 -->
+- 2026-12-09: Social recap posted (L 49-51 vs Bucknell Bison): https://hardwoodbricks.com/americaeast/games/401921090.html <!-- post:401921090:recap -->

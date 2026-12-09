@@ -1,6 +1,6 @@
 # Capt. Kendra Shaw, The Hampton Sentinel
 
-_Hampton (CAA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Hampton (CAA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Capt. Kendra Shaw earned her title on the water, working as a merchant deck offi
 
 ## Barometer
 
-**15 of 100, despondent.** Record 1-8 (0-0 in conference), streak L6, last five LLLLL.
+**13 of 100, despondent.** Record 1-9 (0-0 in conference), streak L7, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Capt. editorializes: 82% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Capt. editorializes: 83% of stories right now.
 
 ## School and town
 
@@ -92,3 +92,5 @@ Capt. Kendra Shaw earned her title on the water, working as a merchant deck offi
 - 2026-12-06: L 60-64 vs (neutral) Howard Bison. Barometer 15 (despondent). <!-- g:401929290 -->
 - 2026-12-06: Social recap posted (L 60-64 vs Howard Bison): https://hardwoodbricks.com/caa/games/401929290.html <!-- post:401929290:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/caa/games/401909733.html <!-- post:401909733:preview -->
+- 2026-12-09: L 64-106 at Wake Forest Demon Deacons. Barometer 13 (despondent). <!-- g:401909733 -->
+- 2026-12-09: Social recap posted (L 64-106 vs Wake Forest Demon Deacons): https://hardwoodbricks.com/caa/games/401909733.html <!-- post:401909733:recap -->

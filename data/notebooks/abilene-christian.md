@@ -1,6 +1,6 @@
 # Wade Crockett, The Abilene Ledger
 
-_Abilene Christian (UAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Abilene Christian (UAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -97,3 +97,4 @@ Wade Crockett ran a TV repair shop in Abilene for twenty-five years and taught h
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/summit/games/401917970.html <!-- post:401917970:preview -->
 - 2026-12-06: L 58-75 vs South Dakota State Jackrabbits. Barometer 58 (steady). <!-- g:401917970 -->
 - 2026-12-06: Social recap posted (L 58-75 vs South Dakota State Jackrabbits): https://hardwoodbricks.com/summit/games/401917970.html <!-- post:401917970:recap -->
+- 2026-12-08: Social preview posted: https://hardwoodbricks.com/uac/games/401917971.html <!-- post:401917971:preview -->

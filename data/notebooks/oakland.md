@@ -1,6 +1,6 @@
 # Brenda Whitfield, The Auburn Hills Beacon
 
-_Oakland (Horizon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Oakland (Horizon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Brenda Whitfield grew up in Pontiac and spent thirty years as a school cafeteria
 
 ## Barometer
 
-**15 of 100, despondent.** Record 1-10 (0-2 in conference), streak L5, last five LLLLL.
+**13 of 100, despondent.** Record 1-11 (0-2 in conference), streak L6, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Brenda editorializes: 82% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Brenda editorializes: 83% of stories right now.
 
 ## School and town
 
@@ -67,7 +67,7 @@ Brenda Whitfield grew up in Pontiac and spent thirty years as a school cafeteria
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -96,3 +96,5 @@ Brenda Whitfield grew up in Pontiac and spent thirty years as a school cafeteria
 - 2026-12-05: L 101-104 at IU Indy. Barometer 15 (despondent). <!-- g:401919211 -->
 - 2026-12-05: Social recap posted (L 101-104 vs IU Indy): https://hardwoodbricks.com/horizon/games/401919211.html <!-- post:401919211:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/horizon/games/401928815.html <!-- post:401928815:preview -->
+- 2026-12-09: L 64-91 at Arkansas Razorbacks. Barometer 13 (despondent). <!-- g:401928815 -->
+- 2026-12-09: Social recap posted (L 64-91 vs Arkansas Razorbacks): https://hardwoodbricks.com/horizon/games/401928815.html <!-- post:401928815:recap -->

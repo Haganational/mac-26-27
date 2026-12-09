@@ -1,6 +1,6 @@
 # Tessa Morales, The Toledo Register
 
-_Toledo (MAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Toledo (MAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -68,7 +68,7 @@ Tessa Morales grew up in Toledo's Old South End and is the first in her family t
 ## What we've made about them
 
 - Film: *A Hundred Dollars to Fumble* (https://youtu.be/S7vx_vBG8qk). Our film on Toledo's point-shaving scandal of the mid-2000s, and the betting business that followed it.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -92,3 +92,4 @@ Tessa Morales grew up in Toledo's Old South End and is the first in her family t
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/games/401911039.html <!-- post:401911039:preview -->
 - 2026-12-05: L 56-72 vs Kent State. Barometer 46 (steady). <!-- g:401911039 -->
 - 2026-12-06: Social recap posted (L 56-72 vs Kent State): https://hardwoodbricks.com/games/401911039.html <!-- post:401911039:recap -->
+- 2026-12-08: Social preview posted: https://hardwoodbricks.com/games/401911045.html <!-- post:401911045:preview -->

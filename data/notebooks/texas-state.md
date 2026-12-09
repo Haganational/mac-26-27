@@ -1,6 +1,6 @@
 # Dusty Kincaid, The San Marcos Banner
 
-_Texas State (Pac-12). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Texas State (Pac-12). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -27,7 +27,7 @@ Dusty Kincaid has rented inner tubes on the San Marcos River for thirty summers 
 
 ## Barometer
 
-**69 of 100, buoyant.** Record 11-1 (0-0 in conference), streak L1, last five WWWWL.
+**70 of 100, buoyant.** Record 12-1 (0-0 in conference), streak W1, last five WWWLW.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Dusty editorializes: 72% of stories right now.
 
@@ -105,3 +105,5 @@ Dusty Kincaid has rented inner tubes on the San Marcos River for thirty summers 
 - 2026-12-05: L 51-73 at Houston Cougars. Barometer 69 (buoyant). <!-- g:401925704 -->
 - 2026-12-06: Social recap posted (L 51-73 vs Houston Cougars): https://hardwoodbricks.com/pac12/games/401925704.html <!-- post:401925704:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/pac12/games/401925110.html <!-- post:401925110:preview -->
+- 2026-12-09: W 57-51 vs UT Rio Grande Valley Vaqueros. Barometer 70 (buoyant). <!-- g:401925110 -->
+- 2026-12-09: Social recap posted (W 57-51 vs UT Rio Grande Valley Vaqueros): https://hardwoodbricks.com/pac12/games/401925110.html <!-- post:401925110:recap -->

@@ -1,6 +1,6 @@
 # Hollis Grant, The Orono Courier
 
-_Maine (America East). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Maine (America East). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Hollis Grant plowed roads for the state and ran a hardware store in Old Town, an
 
 ## Barometer
 
-**47 of 100, steady.** Record 5-7 (0-0 in conference), streak L1, last five WWLWL.
+**40 of 100, testy.** Record 5-8 (0-0 in conference), streak L2, last five WLWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Hollis editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Hollis editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -66,7 +66,7 @@ Hollis Grant plowed roads for the state and ran a hardware store in Old Town, an
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 11
+- Social posts on their games: 12
 
 ## Log
 
@@ -97,3 +97,5 @@ Hollis Grant plowed roads for the state and ran a hardware store in Old Town, an
 - 2026-12-05: L 50-65 vs Stony Brook Seawolves. Barometer 47 (steady). <!-- g:401923308 -->
 - 2026-12-05: Social recap posted (L 50-65 vs Stony Brook Seawolves): https://hardwoodbricks.com/caa/games/401923308.html <!-- post:401923308:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/americaeast/games/401909509.html <!-- post:401909509:preview -->
+- 2026-12-09: L 52-74 at DePaul Blue Demons. Barometer 40 (testy). <!-- g:401909509 -->
+- 2026-12-09: Social recap posted (L 52-74 vs DePaul Blue Demons): https://hardwoodbricks.com/americaeast/games/401909509.html <!-- post:401909509:recap -->

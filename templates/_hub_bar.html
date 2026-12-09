@@ -87,7 +87,8 @@ var f=d.querySelector('[data-ed-find]');if(f)f.addEventListener('input',function
 
 {#- One footer for every site-wide page (Nov 21 2026): the bar's sections again, in the same order and words, then the page's own small print.
     {% call hub_foot(eds) %}Stats from ESPN. Built {{ built }} UTC.{% endcall %} -#}
-{% macro hub_foot(eds, here="") -%}
+{% macro hub_foot(eds, slip=True, here="") -%}
+{% if slip %}{% from "_house.html" import house_rotate %}<div class="hs-wrap" style="padding:0 16px">{{ house_rotate(house_slips) }}</div>{% endif %}
 <footer class="hf">
   <nav class="hf-cols" aria-label="Site map">
     <div><h4>Conferences</h4><a href="./">All conferences</a>{% for e in eds|sort(attribute='short', case_sensitive=False) %}{% if loop.index <= 6 %}<a href="{{ e.href }}">{{ e.short }}</a>{% endif %}{% endfor %}{% if eds|length > 6 %}<span class="hf-more">and {{ eds|length - 6 }} more under Conferences</span>{% endif %}</div>

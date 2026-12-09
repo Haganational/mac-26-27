@@ -1,6 +1,6 @@
 # Tom Leary, The Durham Beacon
 
-_New Hampshire (America East). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_New Hampshire (America East). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -97,3 +97,4 @@ Tom Leary drove an ice resurfacer at a Seacoast rink for decades and coached pee
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/americaeast/games/401923403.html <!-- post:401923403:preview -->
 - 2026-12-05: L 77-80 at Boston University Terriers. Barometer 49 (steady). <!-- g:401923403 -->
 - 2026-12-06: Social recap posted (L 77-80 vs Boston University Terriers): https://hardwoodbricks.com/americaeast/games/401923403.html <!-- post:401923403:recap -->
+- 2026-12-08: Social preview posted: https://hardwoodbricks.com/americaeast/games/401909530.html <!-- post:401909530:preview -->

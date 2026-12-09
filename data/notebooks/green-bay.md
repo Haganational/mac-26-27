@@ -1,6 +1,6 @@
 # Mitch Carlson, The Green Bay Ledger
 
-_Green Bay (Horizon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Green Bay (Horizon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -27,7 +27,7 @@ Mitch Carlson grew up on a dairy farm outside De Pere and drove a snowplow for t
 
 ## Barometer
 
-**46 of 100, steady.** Record 5-6 (1-1 in conference), streak W1, last five LWLLW.
+**54 of 100, steady.** Record 6-6 (1-1 in conference), streak W2, last five WLLWW.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Mitch editorializes: 62% of stories right now.
 
@@ -99,3 +99,5 @@ Mitch Carlson grew up on a dairy farm outside De Pere and drove a snowplow for t
 - 2026-12-05: W 83-75 vs Wright State. Barometer 46 (steady). <!-- g:401919209 -->
 - 2026-12-05: Social recap posted (W 83-75 vs Wright State): https://hardwoodbricks.com/horizon/games/401919209.html <!-- post:401919209:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/horizon/games/401927359.html <!-- post:401927359:preview -->
+- 2026-12-09: W 70-60 at Bradley Braves. Barometer 54 (steady). <!-- g:401927359 -->
+- 2026-12-09: Social recap posted (W 70-60 vs Bradley Braves): https://hardwoodbricks.com/horizon/games/401927359.html <!-- post:401927359:recap -->

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T23:54:38+00:00",
+ "fetched_at": "2026-12-08T18:31:17+00:00",
  "season": 2027,
  "games": [
   {
@@ -4208,11 +4208,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/seton-hall-pirates-mens-basketball-tickets-prudential-center-12-7-2026--sports-ncaa-basketball/production/7465797?wsUser=717",
-    "low": 10.0,
-    "since": "2026-11-18T23:19:56Z"
-   },
+   "tickets": null,
    "venue": "Prudential Center",
    "venue_city": "Newark",
    "venue_state": "NJ",
@@ -4266,21 +4262,21 @@
     "key": "umbc",
     "name": "UMBC Retrievers",
     "abbr": "UMBC",
-    "score": null,
-    "winner": null
+    "score": 49,
+    "winner": false
    },
    "away": {
     "espn_id": "2083",
     "key": null,
     "name": "Bucknell Bison",
     "abbr": "BUCK",
-    "score": null,
-    "winner": null
+    "score": 51,
+    "winner": true
    },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "status": "STATUS_FINAL",
+   "completed": true,
    "live": false,
-   "detail": ""
+   "detail": "Final"
   },
   {
    "game_id": "401923318",
@@ -4311,21 +4307,21 @@
     "key": null,
     "name": "Cornell Big Red",
     "abbr": "COR",
-    "score": null,
-    "winner": null
+    "score": 89,
+    "winner": true
    },
    "away": {
     "espn_id": "399",
     "key": "ualbany",
     "name": "UAlbany Great Danes",
     "abbr": "UALB",
-    "score": null,
-    "winner": null
+    "score": 70,
+    "winner": false
    },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "status": "STATUS_FINAL",
+   "completed": true,
    "live": false,
-   "detail": ""
+   "detail": "Final"
   },
   {
    "game_id": "401911283",
@@ -4356,21 +4352,21 @@
     "key": null,
     "name": "Delaware State Hornets",
     "abbr": "DSU",
-    "score": null,
-    "winner": null
+    "score": 74,
+    "winner": true
    },
    "away": {
     "espn_id": "2066",
     "key": "binghamton",
     "name": "Binghamton Bearcats",
     "abbr": "BING",
-    "score": null,
-    "winner": null
+    "score": 57,
+    "winner": false
    },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "status": "STATUS_FINAL",
+   "completed": true,
    "live": false,
-   "detail": ""
+   "detail": "Final"
   },
   {
    "game_id": "401921806",
@@ -4390,7 +4386,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/kentucky-wildcats-mens-basketball-tickets-rupp-arena-12-8-2026--sports-ncaa-basketball/production/7166220?wsUser=717",
-    "low": 9.0,
+    "low": 8.0,
     "since": "2026-11-18T23:19:56Z"
    },
    "venue": "Rupp Arena",
@@ -4401,21 +4397,21 @@
     "key": null,
     "name": "Kentucky Wildcats",
     "abbr": "UK",
-    "score": null,
-    "winner": null
+    "score": 75,
+    "winner": true
    },
    "away": {
     "espn_id": "2803",
     "key": "bryant",
     "name": "Bryant Bulldogs",
     "abbr": "BRY",
-    "score": null,
-    "winner": null
+    "score": 42,
+    "winner": false
    },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "status": "STATUS_FINAL",
+   "completed": true,
    "live": false,
-   "detail": ""
+   "detail": "Final"
   },
   {
    "game_id": "401909509",
@@ -4435,7 +4431,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/depaul-blue-demons-mens-basketball-tickets-wintrust-arena-12-8-2026--sports-ncaa-basketball/production/7258842?wsUser=717",
-    "low": 6.0,
+    "low": 5.0,
     "since": "2026-11-18T23:19:56Z"
    },
    "venue": "Wintrust Arena",
@@ -4446,21 +4442,21 @@
     "key": null,
     "name": "DePaul Blue Demons",
     "abbr": "DEP",
-    "score": null,
-    "winner": null
+    "score": 74,
+    "winner": true
    },
    "away": {
     "espn_id": "311",
     "key": "maine",
     "name": "Maine Black Bears",
     "abbr": "ME",
-    "score": null,
-    "winner": null
+    "score": 52,
+    "winner": false
    },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "status": "STATUS_FINAL",
+   "completed": true,
    "live": false,
-   "detail": ""
+   "detail": "Final"
   },
   {
    "game_id": "401923326",
@@ -4491,7 +4487,7 @@
     "key": null,
     "name": "Sacred Heart Pioneers",
     "abbr": "SHU",
-    "score": null,
+    "score": 43,
     "winner": null
    },
    "away": {
@@ -4499,13 +4495,13 @@
     "key": "umass-lowell",
     "name": "UMass Lowell River Hawks",
     "abbr": "UML",
-    "score": null,
+    "score": 43,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "10:21 - 2nd"
   },
   {
    "game_id": "401920872",
@@ -4516,7 +4512,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "NEC Front Row",
+     "kind": "TV",
+     "market": "Home"
+    }
+   ],
    "tickets": null,
    "venue": "Jeffery P. Hazell Athletics Center",
    "venue_city": "West Haven",
@@ -5141,7 +5143,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "FloSports",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/drexel-dragons-mens-basketball-tickets-daskalakis-athletic-center-12-19-2026--sports-ncaa-basketball/production/7668557?wsUser=717",
     "low": 38.0,
@@ -5324,7 +5332,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/robert-morris-colonials-mens-basketball-tickets-upmc-events-center-12-20-2026--sports-ncaa-basketball/production/7667090?wsUser=717",
-    "low": 24.0,
+    "low": 37.0,
     "since": "2026-11-18T23:19:56Z"
    },
    "venue": "UPMC Events Center",
@@ -5540,7 +5548,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "MW+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/grand-canyon-university-lopes-mens-basketball-tickets-global-credit-union-arena-12-22-2026--sports-ncaa-basketball/production/7436821?wsUser=717",
     "low": 6.0,
@@ -6104,7 +6118,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/umass-lowell-river-hawks-mens-basketball-tickets-tsongas-center-1-2-2027--sports-ncaa-basketball/production/7776496?wsUser=717",
-    "low": 14.0,
+    "low": 12.0,
     "since": "2026-11-18T23:19:56Z"
    },
    "venue": "Kennedy Family Athletic Complex",
@@ -8945,5 +8959,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-08T02:29:57+00:00"
+ "live_at": "2026-12-09T17:34:50+00:00"
 }

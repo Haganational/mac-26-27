@@ -1,6 +1,6 @@
 # Gina Mendoza, The Fullerton Courant
 
-_CS Fullerton (Big West). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_CS Fullerton (Big West). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -65,7 +65,7 @@ Gina Mendoza grew up in Anaheim, the daughter of a machinist and a seamstress, a
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -89,3 +89,4 @@ Gina Mendoza grew up in Anaheim, the daughter of a machinist and a seamstress, a
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/bigwest/games/401917381.html <!-- post:401917381:preview -->
 - 2026-12-06: L 84-91 vs Long Beach St. Barometer 57 (steady). <!-- g:401917381 -->
 - 2026-12-06: Social recap posted (L 84-91 vs Long Beach St): https://hardwoodbricks.com/bigwest/games/401917381.html <!-- post:401917381:recap -->
+- 2026-12-09: Social preview posted: https://hardwoodbricks.com/bigwest/games/401920161.html <!-- post:401920161:preview -->

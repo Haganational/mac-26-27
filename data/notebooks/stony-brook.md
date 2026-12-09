@@ -1,6 +1,6 @@
 # Skipper Callahan, The Stony Brook Register
 
-_Stony Brook (CAA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Stony Brook (CAA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Skipper Callahan captained a Long Island Sound ferry for decades and spent his s
 
 ## Barometer
 
-**82 of 100, giddy.** Record 7-2 (0-0 in conference), streak W6, last five WWWWW.
+**85 of 100, giddy.** Record 8-2 (0-0 in conference), streak W7, last five WWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Skipper editorializes: 80% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Skipper editorializes: 82% of stories right now.
 
 ## School and town
 
@@ -91,3 +91,5 @@ Skipper Callahan captained a Long Island Sound ferry for decades and spent his s
 - 2026-12-05: W 65-50 at Maine Black Bears. Barometer 82 (giddy). <!-- g:401923308 -->
 - 2026-12-05: Social recap posted (W 65-50 vs Maine Black Bears): https://hardwoodbricks.com/caa/games/401923308.html <!-- post:401923308:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/caa/games/401926836.html <!-- post:401926836:preview -->
+- 2026-12-08: W 95-45 vs SUNY Canton Roos. Barometer 85 (giddy). <!-- g:401926836 -->
+- 2026-12-09: Social recap posted (W 95-45 vs SUNY Canton Roos): https://hardwoodbricks.com/caa/games/401926836.html <!-- post:401926836:recap -->

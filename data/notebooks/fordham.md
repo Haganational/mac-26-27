@@ -1,6 +1,6 @@
 # Carmine Bellini, The Bronx Sentinel
 
-_Fordham (A-10). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Fordham (A-10). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -63,7 +63,7 @@ Carmine Bellini grew up in the Bronx's Belmont neighborhood, the son of a butche
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -95,3 +95,4 @@ Carmine Bellini grew up in the Bronx's Belmont neighborhood, the son of a butche
 - 2026-12-06: Social preview posted: https://hardwoodbricks.com/a10/games/401911205.html <!-- post:401911205:preview -->
 - 2026-12-08: W 89-88 vs Fairleigh Dickinson Knights. Barometer 84 (giddy). <!-- g:401911205 -->
 - 2026-12-08: Social recap posted (W 89-88 vs Fairleigh Dickinson Knights): https://hardwoodbricks.com/a10/games/401911205.html <!-- post:401911205:recap -->
+- 2026-12-09: Social preview posted: https://hardwoodbricks.com/a10/games/401911206.html <!-- post:401911206:preview -->

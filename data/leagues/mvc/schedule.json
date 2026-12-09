@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T23:23:07+00:00",
+ "fetched_at": "2026-12-08T18:08:02+00:00",
  "season": 2027,
  "games": [
   {
@@ -4409,7 +4409,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/uab-blazers-mens-basketball-tickets-bartow-arena-12-8-2026--sports-ncaa-basketball/production/7632071?wsUser=717",
-    "low": 13.0,
+    "low": 14.0,
     "since": "2026-11-18T23:06:45Z"
    },
    "venue": "Bartow Arena",
@@ -4420,21 +4420,21 @@
     "key": null,
     "name": "UAB Blazers",
     "abbr": "UAB",
-    "score": null,
-    "winner": null
+    "score": 62,
+    "winner": false
    },
    "away": {
     "espn_id": "2057",
     "key": "belmont",
     "name": "Belmont Bruins",
     "abbr": "BEL",
-    "score": null,
-    "winner": null
+    "score": 68,
+    "winner": true
    },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "status": "STATUS_FINAL",
+   "completed": true,
    "live": false,
-   "detail": ""
+   "detail": "Final"
   },
   {
    "game_id": "401927371",
@@ -4454,7 +4454,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/ball-state-cardinals-mens-basketball-tickets-john-e-worthen-arena-12-8-2026--sports-ncaa-basketball/production/7627565?wsUser=717",
-    "low": 30.0,
+    "low": 14.0,
     "since": "2026-11-18T23:06:45Z"
    },
    "venue": "Worthen Arena",
@@ -4465,21 +4465,21 @@
     "key": null,
     "name": "Ball State Cardinals",
     "abbr": "BALL",
-    "score": null,
-    "winner": null
+    "score": 67,
+    "winner": false
    },
    "away": {
     "espn_id": "339",
     "key": "evansville",
     "name": "Evansville Purple Aces",
     "abbr": "EVAN",
-    "score": null,
-    "winner": null
+    "score": 76,
+    "winner": true
    },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "status": "STATUS_FINAL",
+   "completed": true,
    "live": false,
-   "detail": ""
+   "detail": "Final"
   },
   {
    "game_id": "401927359",
@@ -4499,7 +4499,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/bradley-braves-mens-basketball-tickets-peoria-civic-center---carver-arena-12-8-2026--sports-ncaa-basketball/production/7588382?wsUser=717",
-    "low": 15.0,
+    "low": 18.0,
     "since": "2026-11-18T23:06:45Z"
    },
    "venue": "Carver Arena",
@@ -4510,21 +4510,21 @@
     "key": "bradley",
     "name": "Bradley Braves",
     "abbr": "BRAD",
-    "score": null,
-    "winner": null
+    "score": 60,
+    "winner": false
    },
    "away": {
     "espn_id": "2739",
     "key": null,
     "name": "Green Bay Phoenix",
     "abbr": "GB",
-    "score": null,
-    "winner": null
+    "score": 70,
+    "winner": true
    },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "status": "STATUS_FINAL",
+   "completed": true,
    "live": false,
-   "detail": ""
+   "detail": "Final"
   },
   {
    "game_id": "401929000",
@@ -4555,21 +4555,21 @@
     "key": "valparaiso",
     "name": "Valparaiso Beacons",
     "abbr": "VAL",
-    "score": null,
-    "winner": null
+    "score": 96,
+    "winner": true
    },
    "away": {
     "espn_id": "2615",
     "key": null,
     "name": "Saint Xavier Cougars",
     "abbr": "STX",
-    "score": null,
-    "winner": null
+    "score": 53,
+    "winner": false
    },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "status": "STATUS_FINAL",
+   "completed": true,
    "live": false,
-   "detail": ""
+   "detail": "Final"
   },
   {
    "game_id": "401927384",
@@ -5327,10 +5327,16 @@
    "neutral_site": true,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "CBSSN",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/basketball-hall-of-fame-classic-tickets-t-mobile-center-12-18-2026--sports-ncaa-basketball/production/6944841?wsUser=717",
-    "low": 24.0,
+    "low": 23.0,
     "since": "2026-11-18T23:06:45Z"
    },
    "venue": "T-Mobile Center",
@@ -5690,7 +5696,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/kansas-jayhawks-mens-basketball-tickets-allen-fieldhouse-12-22-2026--sports-ncaa-basketball/production/7109834?wsUser=717",
-    "low": 47.0,
+    "low": 48.0,
     "since": "2026-11-18T23:06:45Z"
    },
    "venue": "Allen Fieldhouse",
@@ -6476,7 +6482,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/evansville-purple-aces-mens-basketball-tickets-ford-center-evansville-1-5-2027--sports-ncaa-basketball/production/7646833?wsUser=717",
-    "low": 27.0,
+    "low": 30.0,
     "since": "2026-11-18T23:06:45Z"
    },
    "venue": "Ford Center",
@@ -9995,5 +10001,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-09T03:13:04+00:00"
 }

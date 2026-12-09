@@ -1,6 +1,6 @@
 # Kate Brennan, The Staten Island Pilot
 
-_Wagner (NEC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Wagner (NEC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Kate Brennan edits The Staten Island Pilot and stands up for the forgotten borou
 
 ## Barometer
 
-**31 of 100, testy.** Record 2-7 (0-0 in conference), streak L2, last five LLWLL.
+**24 of 100, despondent.** Record 2-8 (0-0 in conference), streak L3, last five LWLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Kate editorializes: 72% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Kate editorializes: 76% of stories right now.
 
 ## School and town
 
@@ -86,3 +86,5 @@ Kate Brennan edits The Staten Island Pilot and stands up for the forgotten borou
 - 2026-12-05: L 46-79 at High Point Panthers. Barometer 31 (testy). <!-- g:401920416 -->
 - 2026-12-05: Social recap posted (L 46-79 vs High Point Panthers): https://hardwoodbricks.com/bigsouth/games/401920416.html <!-- post:401920416:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/nec/games/401920684.html <!-- post:401920684:preview -->
+- 2026-12-08: L 55-85 at St. John's Red Storm. Barometer 24 (despondent). <!-- g:401920684 -->
+- 2026-12-09: Social recap posted (L 55-85 vs St. John's Red Storm): https://hardwoodbricks.com/nec/games/401920684.html <!-- post:401920684:recap -->

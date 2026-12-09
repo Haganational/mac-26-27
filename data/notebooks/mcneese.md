@@ -1,6 +1,6 @@
 # Jean-Luc Fontenot, The Lake Charles Clarion
 
-_McNeese (Southland). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_McNeese (Southland). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -68,7 +68,7 @@ Jean-Luc Fontenot has measured every season of his life in crawfish boils. He ra
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -90,3 +90,4 @@ Jean-Luc Fontenot has measured every season of his life in crawfish boils. He ra
 - 2026-12-06: Social preview posted: https://hardwoodbricks.com/southland/games/401924994.html <!-- post:401924994:preview -->
 - 2026-12-08: W 70-64 vs Incarnate Word. Barometer 76 (buoyant). <!-- g:401924994 -->
 - 2026-12-08: Social recap posted (W 70-64 vs Incarnate Word): https://hardwoodbricks.com/southland/games/401924994.html <!-- post:401924994:recap -->
+- 2026-12-09: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401925034.html <!-- post:401925034:preview -->

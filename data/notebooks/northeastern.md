@@ -1,6 +1,6 @@
 # Nora Sullivan, The Fenway Almanac
 
-_Northeastern (CAA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Northeastern (CAA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -94,3 +94,4 @@ Nora Sullivan grew up in Dorchester, did a string of co-ops through school, and 
 - 2026-12-05: Social preview posted: https://hardwoodbricks.com/ivy/games/401920749.html <!-- post:401920749:preview -->
 - 2026-12-06: W 77-72 vs Princeton Tigers. Barometer 50 (steady). <!-- g:401920749 -->
 - 2026-12-06: Social recap posted (W 77-72 vs Princeton Tigers): https://hardwoodbricks.com/ivy/games/401920749.html <!-- post:401920749:recap -->
+- 2026-12-08: Social preview posted: https://hardwoodbricks.com/caa/games/401909558.html <!-- post:401909558:preview -->

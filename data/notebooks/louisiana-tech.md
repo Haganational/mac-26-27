@@ -1,6 +1,6 @@
 # Lacey Gaspard, The Ruston Messenger
 
-_Louisiana Tech (Sun Belt). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Louisiana Tech (Sun Belt). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -94,3 +94,4 @@ Lacey Gaspard spent twenty years as the parish extension agent in Lincoln Parish
 - 2026-12-05: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401926785.html <!-- post:401926785:preview -->
 - 2026-12-06: W 74-55 at Jacksonville State Gamecocks. Barometer 55 (steady). <!-- g:401926785 -->
 - 2026-12-07: Social recap posted (W 74-55 vs Jacksonville State Gamecocks): https://hardwoodbricks.com/sunbelt/games/401926785.html <!-- post:401926785:recap -->
+- 2026-12-08: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401928470.html <!-- post:401928470:preview -->

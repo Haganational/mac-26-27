@@ -1,6 +1,6 @@
 # Zelda Vance, The Fairfax Courant
 
-_George Mason (A-10). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_George Mason (A-10). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Zelda Vance grew up in Fairfax, the daughter of a federal accountant and a dance
 
 ## Barometer
 
-**63 of 100, steady.** Record 7-2 (0-0 in conference), streak L1, last five WWWWL.
+**68 of 100, buoyant.** Record 8-2 (0-0 in conference), streak W1, last five WWWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Zelda editorializes: 68% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Zelda editorializes: 71% of stories right now.
 
 ## School and town
 
@@ -96,3 +96,5 @@ Zelda Vance grew up in Fairfax, the daughter of a federal accountant and a dance
 - 2026-12-03: L 49-72 at High Point Panthers. Barometer 63 (steady). <!-- g:401920078 -->
 - 2026-12-03: Social recap posted (L 49-72 vs High Point Panthers): https://hardwoodbricks.com/a10/games/401920078.html <!-- post:401920078:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/a10/games/401920079.html <!-- post:401920079:preview -->
+- 2026-12-09: W 93-64 vs Morgan State Bears. Barometer 68 (buoyant). <!-- g:401920079 -->
+- 2026-12-09: Social recap posted (W 93-64 vs Morgan State Bears): https://hardwoodbricks.com/a10/games/401920079.html <!-- post:401920079:recap -->

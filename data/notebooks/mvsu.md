@@ -1,6 +1,6 @@
 # Lorraine Pickett, The Itta Bena Register
 
-_Mississippi Valley State (SWAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Mississippi Valley State (SWAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Lorraine Pickett grew up on her family's farm near Itta Bena and teaches high sc
 
 ## Barometer
 
-**10 of 100, despondent.** Record 0-8 (0-0 in conference), streak L8, last five LLLLL.
+**9 of 100, despondent.** Record 0-9 (0-0 in conference), streak L9, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Lorraine editorializes: 85% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Lorraine editorializes: 86% of stories right now.
 
 ## School and town
 
@@ -83,3 +83,5 @@ Lorraine Pickett grew up on her family's farm near Itta Bena and teaches high sc
 - 2026-12-06: L 60-67 at North Texas Mean Green. Barometer 10 (despondent). <!-- g:401925833 -->
 - 2026-12-07: Social recap posted (L 60-67 vs North Texas Mean Green): https://hardwoodbricks.com/american/games/401925833.html <!-- post:401925833:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/swac/games/401920688.html <!-- post:401920688:preview -->
+- 2026-12-09: L 50-86 at UConn Huskies. Barometer 9 (despondent). <!-- g:401920688 -->
+- 2026-12-09: Social recap posted (L 50-86 vs UConn Huskies): https://hardwoodbricks.com/swac/games/401920688.html <!-- post:401920688:recap -->

@@ -1,6 +1,6 @@
 # Chloe Alverez, The Phoenix Spectator
 
-_Grand Canyon (Mountain West). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Grand Canyon (Mountain West). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Chloe Alverez grew up in Maryvale, danced on every competition team that would t
 
 ## Barometer
 
-**67 of 100, buoyant.** Record 8-1 (0-0 in conference), streak W1, last five WWWLW.
+**71 of 100, buoyant.** Record 9-1 (0-0 in conference), streak W2, last five WWLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Chloe editorializes: 71% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Chloe editorializes: 73% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Chloe Alverez grew up in Maryvale, danced on every competition team that would t
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 10
+- Social posts on their games: 9
 
 ## Log
 
@@ -96,3 +96,5 @@ Chloe Alverez grew up in Maryvale, danced on every competition team that would t
 - 2026-12-06: W 83-78 vs Santa Clara Broncos. Barometer 67 (buoyant). <!-- g:401911350 -->
 - 2026-12-06: Social recap posted (W 83-78 vs Santa Clara Broncos): https://hardwoodbricks.com/mw/games/401911350.html <!-- post:401911350:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/mw/games/401911351.html <!-- post:401911351:preview -->
+- 2026-12-09: W 70-54 vs Northwestern State Demons. Barometer 71 (buoyant). <!-- g:401911351 -->
+- 2026-12-09: Social recap posted (W 70-54 vs Northwestern State Demons): https://hardwoodbricks.com/mw/games/401911351.html <!-- post:401911351:recap -->

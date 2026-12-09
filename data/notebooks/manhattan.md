@@ -1,6 +1,6 @@
 # Siobhan Kelly, The Bronx Examiner
 
-_Manhattan (Metro). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Manhattan (Metro). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Siobhan Kelly taught high school English in the Bronx, graded essays on the 1 tr
 
 ## Barometer
 
-**39 of 100, testy.** Record 3-7 (0-2 in conference), streak L2, last five LWWLL.
+**48 of 100, steady.** Record 4-7 (0-2 in conference), streak W1, last five WWLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Siobhan editorializes: 67% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Siobhan editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -92,3 +92,5 @@ Siobhan Kelly taught high school English in the Bronx, graded essays on the 1 tr
 - 2026-12-05: L 70-81 at Fairfield. Barometer 39 (testy). <!-- g:401924765 -->
 - 2026-12-05: Social recap posted (L 70-81 vs Fairfield): https://hardwoodbricks.com/metro/games/401924765.html <!-- post:401924765:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/metro/games/401921269.html <!-- post:401921269:preview -->
+- 2026-12-09: W 74-63 vs Loyola Maryland Greyhounds. Barometer 48 (steady). <!-- g:401921269 -->
+- 2026-12-09: Social recap posted (W 74-63 vs Loyola Maryland Greyhounds): https://hardwoodbricks.com/metro/games/401921269.html <!-- post:401921269:recap -->

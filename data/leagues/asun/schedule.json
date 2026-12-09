@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T23:13:29+00:00",
+ "fetched_at": "2026-12-08T18:00:54+00:00",
  "season": 2027,
  "games": [
   {
@@ -3549,11 +3549,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/loyola-marymount-lions-mens-basketball-tickets-gersten-pavilion-12-7-2026--sports-ncaa-basketball/production/7519437?wsUser=717",
-    "low": 6.0,
-    "since": "2026-11-18T23:02:30Z"
-   },
+   "tickets": null,
    "venue": "Gersten Pavilion",
    "venue_city": "Los Angeles",
    "venue_state": "CA",
@@ -3607,21 +3603,21 @@
     "key": null,
     "name": "Colorado State Rams",
     "abbr": "CSU",
-    "score": null,
-    "winner": null
+    "score": 88,
+    "winner": true
    },
    "away": {
     "espn_id": "2511",
     "key": "queens",
     "name": "Queens University Royals",
     "abbr": "QUC",
-    "score": null,
-    "winner": null
+    "score": 85,
+    "winner": false
    },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "status": "STATUS_FINAL",
+   "completed": true,
    "live": false,
-   "detail": ""
+   "detail": "Final"
   },
   {
    "game_id": "401918998",
@@ -3641,7 +3637,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/south-florida-bulls-mens-basketball-tickets-yuengling-center-12-9-2026--sports-ncaa-basketball/production/7413177?wsUser=717",
-    "low": 8.0,
+    "low": 7.0,
     "since": "2026-11-18T23:02:30Z"
    },
    "venue": "Yuengling Center",
@@ -4097,7 +4093,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/florida-state-seminoles-mens-basketball-tickets-donald-tucker-center-at-leon-county-civic-center-12-16-2026--sports-ncaa-basketball/production/7398138?wsUser=717",
-    "low": 9.0,
+    "low": 8.0,
     "since": "2026-11-18T23:02:30Z"
    },
    "venue": "Donald L. Tucker Center",
@@ -7074,7 +7070,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/north-florida-ospreys-mens-basketball-tickets-university-of-north-florida-unf-arena-1-28-2027/production/7602316?wsUser=717",
-    "low": 42.0,
+    "low": 40.0,
     "since": "2026-11-18T23:02:30Z"
    },
    "venue": "UNF Arena",
@@ -7679,7 +7675,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/north-florida-ospreys-mens-basketball-tickets-university-of-north-florida-unf-arena-2-11-2027/production/7602366?wsUser=717",
-    "low": 40.0,
+    "low": 42.0,
     "since": "2026-11-18T23:02:30Z"
    },
    "venue": "UNF Arena",
@@ -8405,5 +8401,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-08T02:49:54+00:00"
+ "live_at": "2026-12-09T04:38:54+00:00"
 }

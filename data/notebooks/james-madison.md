@@ -1,6 +1,6 @@
 # Grant Lockhart, The Harrisonburg Chronicle
 
-_James Madison (Sun Belt). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_James Madison (Sun Belt). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -96,3 +96,4 @@ Grant Lockhart led cavern tours in the Shenandoah Valley for eighteen years and 
 - 2026-12-05: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401922050.html <!-- post:401922050:preview -->
 - 2026-12-06: L 79-81 vs Longwood Lancers. Barometer 54 (steady). <!-- g:401922050 -->
 - 2026-12-07: Social recap posted (L 79-81 vs Longwood Lancers): https://hardwoodbricks.com/sunbelt/games/401922050.html <!-- post:401922050:recap -->
+- 2026-12-08: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401921161.html <!-- post:401921161:preview -->

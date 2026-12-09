@@ -1,6 +1,6 @@
 # Tucker Boyd, The Spartanburg Courant
 
-_Wofford (SoCon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Wofford (SoCon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -98,3 +98,4 @@ Tucker Boyd sells irrigation systems to peach growers across the Upstate, and he
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/socon/games/401911823.html <!-- post:401911823:preview -->
 - 2026-12-05: L 70-74 at Mercer. Barometer 41 (testy). <!-- g:401911823 -->
 - 2026-12-06: Social recap posted (L 70-74 vs Mercer): https://hardwoodbricks.com/socon/games/401911823.html <!-- post:401911823:recap -->
+- 2026-12-08: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401921034.html <!-- post:401921034:preview -->

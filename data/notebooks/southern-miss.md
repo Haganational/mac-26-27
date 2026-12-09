@@ -1,6 +1,6 @@
 # Savannah Rowe, The Hattiesburg Courant
 
-_Southern Miss (Sun Belt). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Southern Miss (Sun Belt). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -70,7 +70,7 @@ Savannah Rowe is a physical therapy assistant in Hattiesburg who runs the Longle
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -99,3 +99,4 @@ Savannah Rowe is a physical therapy assistant in Hattiesburg who runs the Longle
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/pac12/games/401929193.html <!-- post:401929193:preview -->
 - 2026-12-06: L 85-99 at Oregon State Beavers. Barometer 35 (testy). <!-- g:401929193 -->
 - 2026-12-06: Social recap posted (L 85-99 vs Oregon State Beavers): https://hardwoodbricks.com/pac12/games/401929193.html <!-- post:401929193:recap -->
+- 2026-12-09: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401925034.html <!-- post:401925034:preview -->

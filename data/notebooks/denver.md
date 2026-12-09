@@ -1,6 +1,6 @@
 # Augustus Pike, The Denver Ledger
 
-_Denver (WCC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Denver (WCC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Augustus Pike ran the ring-toss booth at Colorado county fairs for twenty years 
 
 ## Barometer
 
-**39 of 100, testy.** Record 2-7 (0-0 in conference), streak L1, last five LLLWL.
+**46 of 100, steady.** Record 3-7 (0-0 in conference), streak W1, last five LLWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Augustus editorializes: 67% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Augustus editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Augustus Pike ran the ring-toss booth at Colorado county fairs for twenty years 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 9
 
 ## Log
 
@@ -98,3 +98,6 @@ Augustus Pike ran the ring-toss booth at Colorado county fairs for twenty years 
 - 2026-12-05: L 56-58 at SIU Edwardsville Cougars. Barometer 39 (testy). <!-- g:401926147 -->
 - 2026-12-06: Social recap posted (L 56-58 vs SIU Edwardsville Cougars): https://hardwoodbricks.com/wcc/games/401926147.html <!-- post:401926147:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/wcc/games/401921012.html <!-- post:401921012:preview -->
+- 2026-12-08: Social preview posted: https://hardwoodbricks.com/wcc/games/401926230.html <!-- post:401926230:preview -->
+- 2026-12-08: W 77-74 at Kansas City Roos. Barometer 46 (steady). <!-- g:401921012 -->
+- 2026-12-09: Social recap posted (W 77-74 vs Kansas City Roos): https://hardwoodbricks.com/wcc/games/401921012.html <!-- post:401921012:recap -->

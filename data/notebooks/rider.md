@@ -1,6 +1,6 @@
 # Denise Holloway, The Lawrenceville Courant
 
-_Rider (Metro). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Rider (Metro). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -96,3 +96,4 @@ Denise Holloway spent a long career balancing state budgets in Trenton, and she 
 - 2026-12-05: Social preview posted: https://hardwoodbricks.com/metro/games/401924846.html <!-- post:401924846:preview -->
 - 2026-12-06: L 75-80 at Niagara. Barometer 37 (testy). <!-- g:401924846 -->
 - 2026-12-06: Social recap posted (L 75-80 vs Niagara): https://hardwoodbricks.com/metro/games/401924846.html <!-- post:401924846:recap -->
+- 2026-12-08: Social preview posted: https://hardwoodbricks.com/metro/games/401909519.html <!-- post:401909519:preview -->

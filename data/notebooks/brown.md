@@ -1,6 +1,6 @@
 # Barnaby Thayer, The Providence Sentinel
 
-_Brown (Ivy). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Brown (Ivy). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -104,3 +104,4 @@ Barnaby Thayer taught maritime history at a small Rhode Island community college
 - 2026-12-05: Social preview posted: https://hardwoodbricks.com/ivy/games/401911315.html <!-- post:401911315:preview -->
 - 2026-12-06: L 65-76 vs (neutral) Central Connecticut Blue Devils. Barometer 41 (testy). <!-- g:401911315 -->
 - 2026-12-07: Social recap posted (L 65-76 vs Central Connecticut Blue Devils): https://hardwoodbricks.com/ivy/games/401911315.html <!-- post:401911315:recap -->
+- 2026-12-08: Social preview posted: https://hardwoodbricks.com/ivy/games/401911316.html <!-- post:401911316:preview -->

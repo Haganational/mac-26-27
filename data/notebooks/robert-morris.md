@@ -1,6 +1,6 @@
 # Lauren McAllister, The Moon Township Messenger
 
-_Robert Morris (Horizon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Robert Morris (Horizon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -98,3 +98,4 @@ Lauren McAllister grew up in Coraopolis and spent fifteen years as a high school
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/horizon/games/401919213.html <!-- post:401919213:preview -->
 - 2026-12-05: L 59-69 vs Youngstown State. Barometer 24 (despondent). <!-- g:401919213 -->
 - 2026-12-05: Social recap posted (L 59-69 vs Youngstown State): https://hardwoodbricks.com/horizon/games/401919213.html <!-- post:401919213:recap -->
+- 2026-12-08: Social preview posted: https://hardwoodbricks.com/horizon/games/401921688.html <!-- post:401921688:preview -->

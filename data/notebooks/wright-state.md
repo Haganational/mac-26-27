@@ -1,6 +1,6 @@
 # Maya Delgado, The Fairborn Intelligencer
 
-_Wright State (Horizon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Wright State (Horizon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -73,7 +73,7 @@ Maya Delgado grew up in Fairborn, right outside the base, the daughter of an Air
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 6
 
 ## Log
 
@@ -101,3 +101,4 @@ Maya Delgado grew up in Fairborn, right outside the base, the daughter of an Air
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/horizon/games/401919209.html <!-- post:401919209:preview -->
 - 2026-12-05: L 75-83 at Green Bay. Barometer 55 (steady). <!-- g:401919209 -->
 - 2026-12-05: Social recap posted (L 75-83 vs Green Bay): https://hardwoodbricks.com/horizon/games/401919209.html <!-- post:401919209:recap -->
+- 2026-12-08: Social preview posted: https://hardwoodbricks.com/horizon/games/401928832.html <!-- post:401928832:preview -->

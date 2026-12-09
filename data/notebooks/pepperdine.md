@@ -1,6 +1,6 @@
 # Brody Haskins, The Malibu Courant
 
-_Pepperdine (WCC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Pepperdine (WCC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -101,3 +101,4 @@ Brody Haskins was a Malibu lifeguard for twenty summers and taught surf lessons 
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/asun/games/401917559.html <!-- post:401917559:preview -->
 - 2026-12-06: W 75-67 vs Florida Gulf Coast Eagles. Barometer 63 (steady). <!-- g:401917559 -->
 - 2026-12-06: Social recap posted (W 75-67 vs Florida Gulf Coast Eagles): https://hardwoodbricks.com/asun/games/401917559.html <!-- post:401917559:recap -->
+- 2026-12-08: Social preview posted: https://hardwoodbricks.com/wcc/games/401926120.html <!-- post:401926120:preview -->

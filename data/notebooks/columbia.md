@@ -1,6 +1,6 @@
 # Henrietta Morningside, The Morningside Courier
 
-_Columbia (Ivy). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Columbia (Ivy). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Henrietta Morningside grew up backstage, the daughter of a stagehand and a piano
 
 ## Barometer
 
-**60 of 100, steady.** Record 7-3 (0-0 in conference), streak W1, last five WWLLW.
+**53 of 100, steady.** Record 7-4 (0-0 in conference), streak L1, last five WLLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Henrietta editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Henrietta editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -94,3 +94,5 @@ Henrietta Morningside grew up backstage, the daughter of a stagehand and a piano
 - 2026-12-04: W 79-64 at New Haven Chargers. Barometer 60 (steady). <!-- g:401924706 -->
 - 2026-12-05: Social recap posted (W 79-64 vs New Haven Chargers): https://hardwoodbricks.com/ivy/games/401924706.html <!-- post:401924706:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/ivy/games/401924707.html <!-- post:401924707:preview -->
+- 2026-12-09: L 59-69 vs Hofstra Pride. Barometer 53 (steady). <!-- g:401924707 -->
+- 2026-12-09: Social recap posted (L 59-69 vs Hofstra Pride): https://hardwoodbricks.com/ivy/games/401924707.html <!-- post:401924707:recap -->

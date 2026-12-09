@@ -1,6 +1,6 @@
 # Cadet Sam Prentice, The Lexington Ledger
 
-_VMI (SoCon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_VMI (SoCon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -98,3 +98,4 @@ Sam Prentice graduated from VMI, became a land surveyor in the Shenandoah, and n
 - 2026-12-06: Social preview posted: https://hardwoodbricks.com/socon/games/401926204.html <!-- post:401926204:preview -->
 - 2026-12-07: W 90-41 vs Christendom Crusaders. Barometer 59 (steady). <!-- g:401926204 -->
 - 2026-12-08: Social recap posted (W 90-41 vs Christendom Crusaders): https://hardwoodbricks.com/socon/games/401926204.html <!-- post:401926204:recap -->
+- 2026-12-09: Social preview posted: https://hardwoodbricks.com/socon/games/401926205.html <!-- post:401926205:preview -->

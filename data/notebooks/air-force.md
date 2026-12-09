@@ -1,6 +1,6 @@
 # Col. Hank Sterling, The Colorado Springs Observer
 
-_Air Force (Mountain West). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Air Force (Mountain West). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -98,3 +98,4 @@ Col. Hank Sterling spent thirty years in uniform, most of them fixing schedules 
 - 2026-12-05: Social preview posted: https://hardwoodbricks.com/mw/games/401911340.html <!-- post:401911340:preview -->
 - 2026-12-06: W 88-74 vs Navy Midshipmen. Barometer 56 (steady). <!-- g:401911340 -->
 - 2026-12-06: Social recap posted (W 88-74 vs Navy Midshipmen): https://hardwoodbricks.com/mw/games/401911340.html <!-- post:401911340:recap -->
+- 2026-12-09: Social preview posted: https://hardwoodbricks.com/mw/games/401911341.html <!-- post:401911341:preview -->

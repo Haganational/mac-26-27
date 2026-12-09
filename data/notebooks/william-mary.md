@@ -1,6 +1,6 @@
 # Sir Alistair Finch, The Williamsburg Courier
 
-_William & Mary (CAA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_William & Mary (CAA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -69,7 +69,7 @@ Sir Alistair Finch was born in Leicester to an Indian family, moved to Virginia 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -100,3 +100,4 @@ Sir Alistair Finch was born in Leicester to an Indian family, moved to Virginia 
 - 2026-12-06: Social preview posted: https://hardwoodbricks.com/caa/games/401918458.html <!-- post:401918458:preview -->
 - 2026-12-08: L 72-93 at Ole Miss Rebels. Barometer 53 (steady). <!-- g:401918458 -->
 - 2026-12-08: Social recap posted (L 72-93 vs Ole Miss Rebels): https://hardwoodbricks.com/caa/games/401918458.html <!-- post:401918458:recap -->
+- 2026-12-09: Social preview posted: https://hardwoodbricks.com/caa/games/401918459.html <!-- post:401918459:preview -->

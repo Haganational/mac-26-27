@@ -1,6 +1,6 @@
 # Hamza Vance, The Buies Creek Courant
 
-_Campbell (CAA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Campbell (CAA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -90,3 +90,4 @@ Hamza Vance was an undersized high school power forward who became a physical th
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/caa/games/401920744.html <!-- post:401920744:preview -->
 - 2026-12-05: W 84-72 vs Norfolk State Spartans. Barometer 54 (steady). <!-- g:401920744 -->
 - 2026-12-05: Social recap posted (W 84-72 vs Norfolk State Spartans): https://hardwoodbricks.com/caa/games/401920744.html <!-- post:401920744:recap -->
+- 2026-12-08: Social preview posted: https://hardwoodbricks.com/a10/games/401920745.html <!-- post:401920745:preview -->

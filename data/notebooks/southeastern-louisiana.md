@@ -1,6 +1,6 @@
 # Bryce Guidry, The Hammond Observer
 
-_SE Louisiana (Southland). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_SE Louisiana (Southland). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -66,7 +66,7 @@ Bryce Guidry grew up on his family's strawberry farm outside Ponchatoula and sti
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 8
 
 ## Log
 
@@ -94,3 +94,4 @@ Bryce Guidry grew up on his family's strawberry farm outside Ponchatoula and sti
 - 2026-12-06: Social preview posted: https://hardwoodbricks.com/southland/games/401920821.html <!-- post:401920821:preview -->
 - 2026-12-08: W 84-77 vs Houston Christian. Barometer 54 (steady). <!-- g:401920821 -->
 - 2026-12-08: Social recap posted (W 84-77 vs Houston Christian): https://hardwoodbricks.com/southland/games/401920821.html <!-- post:401920821:recap -->
+- 2026-12-09: Social preview posted: https://hardwoodbricks.com/southland/games/401918060.html <!-- post:401918060:preview -->

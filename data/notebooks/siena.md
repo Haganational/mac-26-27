@@ -1,6 +1,6 @@
 # Sean McDonough Jr., The Loudonville Almanac
 
-_Siena (Metro). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Siena (Metro). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -92,3 +92,4 @@ Sean McDonough Jr. hosted pub trivia in Albany so long-windedly that a regular w
 - 2026-12-05: Social preview posted: https://hardwoodbricks.com/metro/games/401924860.html <!-- post:401924860:preview -->
 - 2026-12-06: W 99-78 at Quinnipiac. Barometer 65 (buoyant). <!-- g:401924860 -->
 - 2026-12-06: Social recap posted (W 99-78 vs Quinnipiac): https://hardwoodbricks.com/metro/games/401924860.html <!-- post:401924860:recap -->
+- 2026-12-08: Social preview posted: https://hardwoodbricks.com/metro/games/401911266.html <!-- post:401911266:preview -->

@@ -1,6 +1,6 @@
 # Fergus Byrne, The Moraga Messenger
 
-_Saint Mary's (WCC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Saint Mary's (WCC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -98,3 +98,4 @@ Fergus Byrne was the children's librarian in Moraga for twenty years and ran a S
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/wcc/games/401917558.html <!-- post:401917558:preview -->
 - 2026-12-05: L 65-87 at Oklahoma State Cowboys. Barometer 57 (steady). <!-- g:401917558 -->
 - 2026-12-06: Social recap posted (L 65-87 vs Oklahoma State Cowboys): https://hardwoodbricks.com/wcc/games/401917558.html <!-- post:401917558:recap -->
+- 2026-12-08: Social preview posted: https://hardwoodbricks.com/wcc/games/401917564.html <!-- post:401917564:preview -->

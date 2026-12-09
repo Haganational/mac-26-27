@@ -1,6 +1,6 @@
 # Jersey Jo Romano, The West Long Branch Courier
 
-_Monmouth (CAA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Monmouth (CAA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -27,7 +27,7 @@ Jersey Jo Romano ran a boardwalk ring-toss stand every summer and drove a school
 
 ## Barometer
 
-**15 of 100, despondent.** Record 1-8 (0-0 in conference), streak L6, last five LLLLL.
+**15 of 100, despondent.** Record 1-9 (0-0 in conference), streak L7, last five LLLLL.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Jersey editorializes: 82% of stories right now.
 
@@ -68,7 +68,7 @@ Jersey Jo Romano ran a boardwalk ring-toss stand every summer and drove a school
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -96,3 +96,5 @@ Jersey Jo Romano ran a boardwalk ring-toss stand every summer and drove a school
 - 2026-12-05: L 71-74 at Lehigh Mountain Hawks. Barometer 15 (despondent). <!-- g:401926759 -->
 - 2026-12-06: Social recap posted (L 71-74 vs Lehigh Mountain Hawks): https://hardwoodbricks.com/caa/games/401926759.html <!-- post:401926759:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/a10/games/401925815.html <!-- post:401925815:preview -->
+- 2026-12-09: L 68-73 vs La Salle Explorers. Barometer 15 (despondent). <!-- g:401925815 -->
+- 2026-12-09: Social recap posted (L 68-73 vs La Salle Explorers): https://hardwoodbricks.com/a10/games/401925815.html <!-- post:401925815:recap -->

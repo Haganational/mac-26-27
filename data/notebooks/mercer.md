@@ -1,6 +1,6 @@
 # Imani Brooks, The Macon Ledger
 
-_Mercer (SoCon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Mercer (SoCon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Imani Brooks worked as a recording engineer at a Macon studio, where she learned
 
 ## Barometer
 
-**62 of 100, steady.** Record 6-5 (1-0 in conference), streak W3, last five WLWWW.
+**50 of 100, steady.** Record 6-6 (1-0 in conference), streak L1, last five LWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Imani editorializes: 68% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Imani editorializes: 60% of stories right now.
 
 ## School and town
 
@@ -96,3 +96,5 @@ Imani Brooks worked as a recording engineer at a Macon studio, where she learned
 - 2026-12-05: W 74-70 vs Wofford. Barometer 62 (steady). <!-- g:401911823 -->
 - 2026-12-06: Social recap posted (W 74-70 vs Wofford): https://hardwoodbricks.com/socon/games/401911823.html <!-- post:401911823:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/socon/games/401921736.html <!-- post:401921736:preview -->
+- 2026-12-09: L 63-88 at Arizona State Sun Devils. Barometer 50 (steady). <!-- g:401921736 -->
+- 2026-12-09: Social recap posted (L 63-88 vs Arizona State Sun Devils): https://hardwoodbricks.com/socon/games/401921736.html <!-- post:401921736:recap -->

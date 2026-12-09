@@ -1,6 +1,6 @@
 # Megan Sorensen, The Reno Courier
 
-_Nevada (Mountain West). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Nevada (Mountain West). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -95,3 +95,4 @@ Megan Sorensen grew up in a ski-patrol family in Truckee and has checked the cha
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/mw/games/401911460.html <!-- post:401911460:preview -->
 - 2026-12-03: W 79-64 vs Pacific Tigers. Barometer 83 (giddy). <!-- g:401911460 -->
 - 2026-12-03: Social recap posted (W 79-64 vs Pacific Tigers): https://hardwoodbricks.com/mw/games/401911460.html <!-- post:401911460:recap -->
+- 2026-12-08: Social preview posted: https://hardwoodbricks.com/mw/games/401911461.html <!-- post:401911461:preview -->

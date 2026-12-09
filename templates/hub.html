@@ -221,9 +221,12 @@
   </section>
 
   <div class="follow"><b>Follow Hardwood Bricks</b><a href="https://www.youtube.com/@hardwoodbricks">YouTube</a><a href="https://open.spotify.com/show/6BaVf8OcQ7o9DolUwjXzFG">Spotify</a><a href="https://www.instagram.com/hardwoodbricks/">Instagram</a><a href="https://www.threads.com/@hardwoodbricks">Threads</a><a href="https://bsky.app/profile/hardwoodbricks.bsky.social">Bluesky</a></div>
+
+  {#- House ad, last thing on the page: partner slips never sit above our own stories. -#}
+  {% from "_house.html" import house_slip %}{{ house_slip(sponsor) }}
 </div>
 </main>
-{% call hub_foot(eds, here="home") %}Stats from ESPN. Built {{ built }} UTC.{% endcall %}
+{% call hub_foot(eds, slip=False, here="home") %}Stats from ESPN. Built {{ built }} UTC.{% endcall %}
 <script>try{if(localStorage.getItem('btb-author')==='1'){document.documentElement.classList.add('is-author');}if(localStorage.getItem('btb-author')==='1')document.querySelectorAll(".ng-plus").forEach(function(a){a.hidden=false})}catch(e){}</script>
 <script>
 (function(){

@@ -1,6 +1,6 @@
 # Monica Ruiz, The Tenleytown Mercury
 
-_American (Patriot). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_American (Patriot). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -68,7 +68,7 @@ Monica Ruiz edits The Tenleytown Mercury and covers the Eagles as the hardest-wo
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 10
+- Social posts on their games: 11
 
 ## Log
 
@@ -99,3 +99,4 @@ Monica Ruiz edits The Tenleytown Mercury and covers the Eagles as the hardest-wo
 - 2026-12-05: Social preview posted: https://hardwoodbricks.com/patriot/games/401912217.html <!-- post:401912217:preview -->
 - 2026-12-06: L 58-86 at UCF Knights. Barometer 47 (steady). <!-- g:401912217 -->
 - 2026-12-06: Social recap posted (L 58-86 vs UCF Knights): https://hardwoodbricks.com/patriot/games/401912217.html <!-- post:401912217:recap -->
+- 2026-12-08: Social preview posted: https://hardwoodbricks.com/a10/games/401911214.html <!-- post:401911214:preview -->

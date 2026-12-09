@@ -1,6 +1,6 @@
 # Lord Percival Finch, The Evansville Mercury
 
-_Evansville (Missouri Valley). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Evansville (Missouri Valley). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Lord Percival Finch is not a lord. He taught high school drama in Evansville for
 
 ## Barometer
 
-**55 of 100, steady.** Record 5-4 (0-0 in conference), streak W2, last five WLLWW.
+**63 of 100, steady.** Record 6-4 (0-0 in conference), streak W3, last five LLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Lord editorializes: 63% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Lord editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -94,3 +94,5 @@ Lord Percival Finch is not a lord. He taught high school drama in Evansville for
 - 2026-12-05: W 79-65 vs Western Kentucky Hilltoppers. Barometer 55 (steady). <!-- g:401927370 -->
 - 2026-12-05: Social recap posted (W 79-65 vs Western Kentucky Hilltoppers): https://hardwoodbricks.com/mvc/games/401927370.html <!-- post:401927370:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/games/401927371.html <!-- post:401927371:preview -->
+- 2026-12-09: W 76-67 at Ball State Cardinals. Barometer 63 (steady). <!-- g:401927371 -->
+- 2026-12-09: Social recap posted (W 76-67 vs Ball State Cardinals): https://hardwoodbricks.com/games/401927371.html <!-- post:401927371:recap -->

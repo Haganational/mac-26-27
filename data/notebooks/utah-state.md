@@ -1,6 +1,6 @@
 # Wes Talbot, The Logan Courier
 
-_Utah State (Pac-12). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Utah State (Pac-12). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -71,7 +71,7 @@ Wes Talbot grew up in Logan, scooped ice cream at the campus creamery through co
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 7
 
 ## Log
 
@@ -96,3 +96,4 @@ Wes Talbot grew up in Logan, scooped ice cream at the campus creamery through co
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/pac12/games/401922033.html <!-- post:401922033:preview -->
 - 2026-12-05: W 97-47 vs Montana Grizzlies. Barometer 72 (buoyant). <!-- g:401922033 -->
 - 2026-12-06: Social recap posted (W 97-47 vs Montana Grizzlies): https://hardwoodbricks.com/pac12/games/401922033.html <!-- post:401922033:recap -->
+- 2026-12-08: Social preview posted: https://hardwoodbricks.com/pac12/games/401921743.html <!-- post:401921743:preview -->

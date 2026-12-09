@@ -1,6 +1,6 @@
 # Calvin Rhodes, The Clinton Beacon
 
-_Presbyterian (Big South). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Presbyterian (Big South). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Calvin Rhodes edits The Clinton Beacon and believes, with his whole chest, that 
 
 ## Barometer
 
-**41 of 100, testy.** Record 3-6 (0-0 in conference), streak L2, last five LWWLL.
+**34 of 100, testy.** Record 3-7 (0-0 in conference), streak L3, last five WWLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Calvin editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Calvin editorializes: 70% of stories right now.
 
 ## School and town
 
@@ -93,3 +93,5 @@ Calvin Rhodes edits The Clinton Beacon and believes, with his whole chest, that 
 - 2026-12-05: L 60-69 at Morehead State Eagles. Barometer 41 (testy). <!-- g:401920967 -->
 - 2026-12-05: Social recap posted (L 60-69 vs Morehead State Eagles): https://hardwoodbricks.com/bigsouth/games/401920967.html <!-- post:401920967:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/socon/games/401926108.html <!-- post:401926108:preview -->
+- 2026-12-09: L 82-88 at East Tennessee State Buccaneers. Barometer 34 (testy). <!-- g:401926108 -->
+- 2026-12-09: Social recap posted (L 82-88 vs East Tennessee State Buccaneers): https://hardwoodbricks.com/socon/games/401926108.html <!-- post:401926108:recap -->

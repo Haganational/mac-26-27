@@ -1,6 +1,6 @@
 # Keisha Barnes, The Atlanta Spectator
 
-_Georgia State (Sun Belt). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Georgia State (Sun Belt). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -97,3 +97,4 @@ Keisha Barnes drove MARTA trains on the downtown line for twelve years, which me
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911944.html <!-- post:401911944:preview -->
 - 2026-12-05: W 80-75 at UL Monroe. Barometer 50 (steady). <!-- g:401911944 -->
 - 2026-12-05: Social recap posted (W 80-75 vs UL Monroe): https://hardwoodbricks.com/sunbelt/games/401911944.html <!-- post:401911944:recap -->
+- 2026-12-08: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401926790.html <!-- post:401926790:preview -->

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-08T00:01:26+00:00",
+ "fetched_at": "2026-12-08T18:36:05+00:00",
  "season": 2027,
  "games": [
   {
@@ -4407,11 +4407,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/mississippi-state-bulldogs-mens-basketball-tickets-humphrey-coliseum-12-7-2026--sports-ncaa-basketball/production/7349719?wsUser=717",
-    "low": 5.0,
-    "since": "2026-11-18T23:22:50Z"
-   },
+   "tickets": null,
    "venue": "Humphrey Coliseum",
    "venue_city": "Starkville",
    "venue_state": "MS",
@@ -4452,11 +4448,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/oklahoma-sooners-mens-basketball-tickets-lloyd-noble-center-12-7-2026--sports-ncaa-basketball/production/7350101?wsUser=717",
-    "low": 5.0,
-    "since": "2026-11-18T23:22:50Z"
-   },
+   "tickets": null,
    "venue": "Lloyd Noble Center",
    "venue_city": "Norman",
    "venue_state": "OK",
@@ -4499,7 +4491,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/uconn-huskies-mens-basketball-tickets-gampel-pavilion-12-8-2026--sports-ncaa-basketball/production/7581917?wsUser=717",
-    "low": 6.0,
+    "low": 7.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "M&T Bank Center at Gampel Pavilion",
@@ -4510,21 +4502,21 @@
     "key": null,
     "name": "UConn Huskies",
     "abbr": "CONN",
-    "score": null,
-    "winner": null
+    "score": 86,
+    "winner": true
    },
    "away": {
     "espn_id": "2400",
     "key": "mvsu",
     "name": "Mississippi Valley State Delta Devils",
     "abbr": "MVSU",
-    "score": null,
-    "winner": null
+    "score": 50,
+    "winner": false
    },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "status": "STATUS_FINAL",
+   "completed": true,
    "live": false,
-   "detail": ""
+   "detail": "Final"
   },
   {
    "game_id": "401920431",
@@ -4555,21 +4547,21 @@
     "key": null,
     "name": "Virginia Cavaliers",
     "abbr": "UVA",
-    "score": null,
-    "winner": null
+    "score": 70,
+    "winner": true
    },
    "away": {
     "espn_id": "2065",
     "key": "bethune-cookman",
     "name": "Bethune-Cookman Wildcats",
     "abbr": "BCU",
-    "score": null,
-    "winner": null
+    "score": 42,
+    "winner": false
    },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "status": "STATUS_FINAL",
+   "completed": true,
    "live": false,
-   "detail": ""
+   "detail": "Final"
   },
   {
    "game_id": "401906871",
@@ -4600,21 +4592,21 @@
     "key": null,
     "name": "Texas Longhorns",
     "abbr": "TEX",
-    "score": null,
-    "winner": null
+    "score": 83,
+    "winner": true
    },
    "away": {
     "espn_id": "2296",
     "key": "jackson-state",
     "name": "Jackson State Tigers",
     "abbr": "JKST",
-    "score": null,
-    "winner": null
+    "score": 41,
+    "winner": false
    },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "status": "STATUS_FINAL",
+   "completed": true,
    "live": false,
-   "detail": ""
+   "detail": "Final"
   },
   {
    "game_id": "401919052",
@@ -4634,7 +4626,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/tcu-horned-frogs-mens-basketball-tickets-schollmaier-arena-12-8-2026--sports-ncaa-basketball/production/7621938?wsUser=717",
-    "low": 7.0,
+    "low": 6.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Schollmaier Arena",
@@ -4645,21 +4637,21 @@
     "key": null,
     "name": "TCU Horned Frogs",
     "abbr": "TCU",
-    "score": null,
-    "winner": null
+    "score": 88,
+    "winner": true
    },
    "away": {
     "espn_id": "2011",
     "key": "alabama-state",
     "name": "Alabama State Hornets",
     "abbr": "ALST",
-    "score": null,
-    "winner": null
+    "score": 51,
+    "winner": false
    },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "status": "STATUS_FINAL",
+   "completed": true,
    "live": false,
-   "detail": ""
+   "detail": "Final"
   },
   {
    "game_id": "401932955",
@@ -4935,7 +4927,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/georgia-state-panthers-mens-basketball-tickets-gsu-convocation-center-12-12-2026--sports-ncaa-basketball/production/7864160?wsUser=717",
-    "low": 20.0,
+    "low": 19.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "GSU Convocation Center",
@@ -5105,7 +5097,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/auburn-tigers-mens-basketball-tickets-neville-arena-12-13-2026--sports-ncaa-basketball/production/7294908?wsUser=717",
-    "low": 29.0,
+    "low": 26.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Neville Arena",
@@ -5232,7 +5224,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/mississippi-state-bulldogs-mens-basketball-tickets-humphrey-coliseum-12-15-2026--sports-ncaa-basketball/production/7369252?wsUser=717",
-    "low": 6.0,
+    "low": 7.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Humphrey Coliseum",
@@ -5796,7 +5788,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "MW+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/air-force-academy-falcons-mens-basketball-tickets-clune-arena-12-18-2026--sports-ncaa-basketball/production/7383952?wsUser=717",
     "low": 14.0,
@@ -5838,7 +5836,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/pacific-tigers-mens-basketball-tickets-alex-g-spanos-center-12-18-2026--sports-ncaa-basketball/production/7647964?wsUser=717",
-    "low": 64.0,
+    "low": 31.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Alex G. Spanos Center",
@@ -5874,7 +5872,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "USA Net",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/texas-state-san-marcos-bobcats-mens-basketball-tickets-strahan-arena-at-the-university-events-center-12-19-2026--sports-ncaa-basketball/production/7633892?wsUser=717",
     "low": 21.0,
@@ -6448,7 +6452,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/florida-state-seminoles-mens-basketball-tickets-donald-tucker-center-at-leon-county-civic-center-12-22-2026--sports-ncaa-basketball/production/7398146?wsUser=717",
-    "low": 17.0,
+    "low": 12.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Donald L. Tucker Center",
@@ -6817,7 +6821,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/texas-am-aggies-mens-basketball-tickets-reed-arena-12-29-2026--sports-ncaa-basketball/production/7350039?wsUser=717",
-    "low": 12.0,
+    "low": 9.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Reed Arena",
@@ -9478,7 +9482,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/florida-am-rattlers-mens-basketball-tickets-famu-al-lawson-jr-multipurpose-center-2-13-2027/production/7978325?wsUser=717",
-    "low": 41.0,
+    "low": 40.0,
     "since": "2026-12-05T18:28:50Z"
    },
    "venue": "Al Lawson Center",
@@ -10919,5 +10923,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-08T05:06:13+00:00"
+ "live_at": "2026-12-09T03:46:09+00:00"
 }

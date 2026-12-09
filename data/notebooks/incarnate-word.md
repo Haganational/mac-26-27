@@ -1,6 +1,6 @@
 # Rudy Salinas, The Alamo Heights Almanac
 
-_Incarnate Word (Southland). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Incarnate Word (Southland). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -96,3 +96,4 @@ Rudy Salinas grew up in San Antonio's North Side, worked fifteen years as a phar
 - 2026-12-06: Social preview posted: https://hardwoodbricks.com/southland/games/401924994.html <!-- post:401924994:preview -->
 - 2026-12-08: L 64-70 at McNeese. Barometer 22 (despondent). <!-- g:401924994 -->
 - 2026-12-08: Social recap posted (L 64-70 vs McNeese): https://hardwoodbricks.com/southland/games/401924994.html <!-- post:401924994:recap -->
+- 2026-12-08: Social preview posted: https://hardwoodbricks.com/pac12/games/401929188.html <!-- post:401929188:preview -->

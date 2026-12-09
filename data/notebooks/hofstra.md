@@ -1,6 +1,6 @@
 # Sal Rizzuto, The Hempstead Clarion
 
-_Hofstra (CAA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Hofstra (CAA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Sal Rizzuto worked the counter at his family's deli on Long Island for twenty ye
 
 ## Barometer
 
-**33 of 100, testy.** Record 3-7 (0-0 in conference), streak L2, last five LLWLL.
+**42 of 100, testy.** Record 4-7 (0-0 in conference), streak W1, last five LWLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Sal editorializes: 71% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Sal editorializes: 65% of stories right now.
 
 ## School and town
 
@@ -67,7 +67,7 @@ Sal Rizzuto worked the counter at his family's deli on Long Island for twenty ye
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 11
+- Social posts on their games: 12
 
 ## Log
 
@@ -96,3 +96,5 @@ Sal Rizzuto worked the counter at his family's deli on Long Island for twenty ye
 - 2026-12-05: L 63-86 at LSU Tigers. Barometer 33 (testy). <!-- g:401921812 -->
 - 2026-12-05: Social recap posted (L 63-86 vs LSU Tigers): https://hardwoodbricks.com/caa/games/401921812.html <!-- post:401921812:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/ivy/games/401924707.html <!-- post:401924707:preview -->
+- 2026-12-09: W 69-59 at Columbia Lions. Barometer 42 (testy). <!-- g:401924707 -->
+- 2026-12-09: Social recap posted (W 69-59 vs Columbia Lions): https://hardwoodbricks.com/ivy/games/401924707.html <!-- post:401924707:recap -->

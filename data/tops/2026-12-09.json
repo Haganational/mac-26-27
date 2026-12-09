@@ -1,0 +1,142 @@
+{
+ "date": "2026-12-09",
+ "locked_at": "2026-12-09T12:36+00:00",
+ "board": 35,
+ "picks": {
+  "merv": [
+   {
+    "kind": "total",
+    "game": "401909530",
+    "tip": "2026-12-10T00:30Z",
+    "matchup": "New Hampshire Wildcats at Marquette Golden Eagles",
+    "side": "under",
+    "line": 136.5,
+    "label": "Under 136.5",
+    "why": "Model has it 10.4 under the total."
+   },
+   {
+    "kind": "side",
+    "game": "401909558",
+    "tip": "2026-12-10T02:00Z",
+    "matchup": "Northeastern Huskies at Boston College Eagles",
+    "side": "home",
+    "team": "Boston College Eagles",
+    "abbr": "BC",
+    "line": -16.0,
+    "label": "Boston College Eagles -16",
+    "why": "Third-stingiest defense on the board: 61.2 allowed a game."
+   }
+  ],
+  "leslie": [
+   {
+    "kind": "total",
+    "game": "401923326",
+    "tip": "2026-12-09T16:00Z",
+    "matchup": "UMass Lowell River Hawks at Sacred Heart Pioneers",
+    "side": "over",
+    "line": 149.5,
+    "label": "Over 149.5",
+    "why": "Model has it 8.6 over the total."
+   },
+   {
+    "kind": "side",
+    "game": "401926120",
+    "tip": "2026-12-10T02:30Z",
+    "matchup": "Prairie View A&M Panthers at Pepperdine Waves",
+    "side": "home",
+    "team": "Pepperdine Waves",
+    "abbr": "PEPP",
+    "line": -16.5,
+    "label": "Pepperdine Waves -16.5",
+    "why": "Second-highest scoring team on the board: 89.8 a game."
+   }
+  ],
+  "brett": [
+   {
+    "kind": "side",
+    "game": "401909548",
+    "tip": "2026-12-10T00:00Z",
+    "matchup": "Purdue Fort Wayne Mastodons at Xavier Musketeers",
+    "side": "away",
+    "team": "Purdue Fort Wayne Mastodons",
+    "abbr": "PFW",
+    "line": 27.5,
+    "label": "Purdue Fort Wayne Mastodons +27.5",
+    "why": "Model is 7.4 points off the number."
+   },
+   {
+    "kind": "side",
+    "game": "401909530",
+    "tip": "2026-12-10T00:30Z",
+    "matchup": "New Hampshire Wildcats at Marquette Golden Eagles",
+    "side": "away",
+    "team": "New Hampshire Wildcats",
+    "abbr": "UNH",
+    "line": 32.5,
+    "label": "New Hampshire Wildcats +32.5",
+    "why": "Model is 7.0 points off the number."
+   }
+  ],
+  "shark": [
+   {
+    "kind": "side",
+    "game": "401926736",
+    "tip": "2026-12-10T00:30Z",
+    "matchup": "UT Martin Skyhawks at North Alabama Lions",
+    "side": "home",
+    "team": "North Alabama Lions",
+    "abbr": "UNA",
+    "line": 4.5,
+    "label": "North Alabama Lions +4.5",
+    "why": "Home dog in the window. I like a building that owes me money."
+   },
+   {
+    "kind": "total",
+    "game": "401926736",
+    "tip": "2026-12-10T00:30Z",
+    "matchup": "UT Martin Skyhawks at North Alabama Lions",
+    "side": "under",
+    "line": 145.5,
+    "label": "Under 145.5",
+    "why": "The night manager at a motel I won't name just bought a jet ski. In November. I'm on the under. You didn't hear it from me."
+   }
+  ]
+ },
+ "column": {
+  "byline": "shark",
+  "by": "Edwin \u201cThe Shark\u201d Sinclair",
+  "head": "Tops: Brett. Bottoms: The Shark.",
+  "paras": [
+   "Morning. Don't use my name on the phone.",
+   "Brett took the top of the board last night at 2-0, +1.82 units.",
+   "The Shark brought up the rear at 1-1, -0.09 units. It happens. It happens to The Shark a lot.",
+   "I'm not going to talk about my night. I'm going to talk about tonight.",
+   "Brett went 2-0. A clean sweep.",
+   "Leslie went 2-0. A clean sweep.",
+   "Leslie got Over 146 home with 16 seconds left, on Joey Chammaa's free throw."
+  ],
+  "lines": [
+   {
+    "key": "merv",
+    "who": "Merv",
+    "text": "Under 136.5. Model has it 10.4 under the total. Nobody's scoring on anybody in my world. Boston College Eagles -16. Third-stingiest defense on the board: 61.2 allowed a game. Defense travels."
+   },
+   {
+    "key": "leslie",
+    "who": "Leslie",
+    "text": "Over 149.5. Model has it 8.6 over the total. Turn the scoreboard up, honey. Pepperdine Waves -16.5. Second-highest scoring team on the board: 89.8 a game. I want the team that brings the buckets."
+   },
+   {
+    "key": "brett",
+    "who": "Brett",
+    "text": "Purdue Fort Wayne Mastodons +27.5. Model is 7.4 points off the number. I don't make the rules. The machine does. New Hampshire Wildcats +32.5. Model is 7.0 points off the number. The spreadsheet has spoken."
+   },
+   {
+    "key": "shark",
+    "who": "The Shark",
+    "text": "North Alabama Lions +4.5. Home dog in the window. I like a building that owes me money. Under 145.5. The night manager at a motel I won't name just bought a jet ski. In November. I'm on the under. You didn't hear it from me."
+   }
+  ],
+  "close": "Season ledger: Brett leads at 25-14-1, +8.75 units."
+ }
+}

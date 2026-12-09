@@ -1,6 +1,6 @@
 # Tess Kowalczyk, The Omaha Mercury
 
-_Omaha (Summit). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Omaha (Summit). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Tess Kowalczyk grew up in South Omaha and worked her way through college as an u
 
 ## Barometer
 
-**63 of 100, steady.** Record 6-5 (0-0 in conference), streak W3, last five LLWWW.
+**51 of 100, steady.** Record 6-6 (0-0 in conference), streak L1, last five LWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Tess editorializes: 68% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Tess editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Tess Kowalczyk grew up in South Omaha and worked her way through college as an u
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 11
+- Social posts on their games: 10
 
 ## Log
 
@@ -97,3 +97,5 @@ Tess Kowalczyk grew up in South Omaha and worked her way through college as an u
 - 2026-12-05: W 84-71 at Lindenwood Lions. Barometer 63 (steady). <!-- g:401929041 -->
 - 2026-12-05: Social recap posted (W 84-71 vs Lindenwood Lions): https://hardwoodbricks.com/summit/games/401929041.html <!-- post:401929041:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/summit/games/401921135.html <!-- post:401921135:preview -->
+- 2026-12-09: L 38-79 at Texas Tech Red Raiders. Barometer 51 (steady). <!-- g:401921135 -->
+- 2026-12-09: Social recap posted (L 38-79 vs Texas Tech Red Raiders): https://hardwoodbricks.com/summit/games/401921135.html <!-- post:401921135:recap -->

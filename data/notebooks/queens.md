@@ -1,6 +1,6 @@
 # Monica Cho, The Charlotte Sentinel
 
-_Queens (ASUN). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Queens (ASUN). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Monica Cho grew up in Charlotte's South End, the daughter of Korean immigrants w
 
 ## Barometer
 
-**51 of 100, steady.** Record 5-5 (0-0 in conference), streak W2, last five LLLWW.
+**45 of 100, steady.** Record 5-6 (0-0 in conference), streak L1, last five LLWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Monica editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Monica editorializes: 63% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Monica Cho grew up in Charlotte's South End, the daughter of Korean immigrants w
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -97,3 +97,6 @@ Monica Cho grew up in Charlotte's South End, the daughter of Korean immigrants w
 - 2026-12-05: W 86-75 at Gardner-Webb Runnin' Bulldogs. Barometer 51 (steady). <!-- g:401911397 -->
 - 2026-12-05: Social recap posted (W 86-75 vs Gardner-Webb Runnin' Bulldogs): https://hardwoodbricks.com/asun/games/401911397.html <!-- post:401911397:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/asun/games/401922234.html <!-- post:401922234:preview -->
+- 2026-12-08: Social preview posted: https://hardwoodbricks.com/asun/games/401909755.html <!-- post:401909755:preview -->
+- 2026-12-09: L 85-88 at Colorado State Rams. Barometer 45 (steady). <!-- g:401922234 -->
+- 2026-12-09: Social recap posted (L 85-88 vs Colorado State Rams): https://hardwoodbricks.com/asun/games/401922234.html <!-- post:401922234:recap -->

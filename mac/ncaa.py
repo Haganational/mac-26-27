@@ -134,6 +134,10 @@ def refresh_season(season: int = SEASON, today: date | None = None, full: bool =
     while d <= end:
         try:
             for g in fetch_scoreboard(d):
+                old = have.get(g["id"])
+                if old and old.get("box") and all(
+                        (old.get(s) or {}).get("pts") == (g.get(s) or {}).get("pts") for s in ("home", "away")):
+                    continue  # already enriched and the score hasn't changed: re-reading it must not wipe the box
                 have[g["id"]] = g
                 fetched += 1
         except requests.RequestException as exc:

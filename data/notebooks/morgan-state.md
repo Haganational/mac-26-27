@@ -1,6 +1,6 @@
 # Cedric Ward, The Northwood Clarion
 
-_Morgan State (MEAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Morgan State (MEAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Cedric Ward edits The Northwood Clarion and believes in defense, fundamentals an
 
 ## Barometer
 
-**23 of 100, despondent.** Record 4-6 (0-0 in conference), streak L5, last five LLLLL.
+**18 of 100, despondent.** Record 4-7 (0-0 in conference), streak L6, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Cedric editorializes: 77% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Cedric editorializes: 80% of stories right now.
 
 ## School and town
 
@@ -91,3 +91,5 @@ Cedric Ward edits The Northwood Clarion and believes in defense, fundamentals an
 - 2026-12-05: L 69-71 vs Mercyhurst Lakers. Barometer 23 (despondent). <!-- g:401919831 -->
 - 2026-12-05: Social recap posted (L 69-71 vs Mercyhurst Lakers): https://hardwoodbricks.com/nec/games/401919831.html <!-- post:401919831:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/a10/games/401920079.html <!-- post:401920079:preview -->
+- 2026-12-09: L 64-93 at George Mason Patriots. Barometer 18 (despondent). <!-- g:401920079 -->
+- 2026-12-09: Social recap posted (L 64-93 vs George Mason Patriots): https://hardwoodbricks.com/a10/games/401920079.html <!-- post:401920079:recap -->

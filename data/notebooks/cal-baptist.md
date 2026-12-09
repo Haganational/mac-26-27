@@ -1,6 +1,6 @@
 # Jordan Whitaker, The Riverside Intelligencer
 
-_Cal Baptist (Big West). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Cal Baptist (Big West). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -68,7 +68,7 @@ Jordan Whitaker grew up in Moreno Valley, the son of a youth pastor and a dental
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -93,3 +93,4 @@ Jordan Whitaker grew up in Moreno Valley, the son of a youth pastor and a dental
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/bigwest/games/401917383.html <!-- post:401917383:preview -->
 - 2026-12-06: W 73-62 at UC Riverside. Barometer 59 (steady). <!-- g:401917383 -->
 - 2026-12-06: Social recap posted (W 73-62 vs UC Riverside): https://hardwoodbricks.com/bigwest/games/401917383.html <!-- post:401917383:recap -->
+- 2026-12-08: Social preview posted: https://hardwoodbricks.com/bigwest/games/401920346.html <!-- post:401920346:preview -->

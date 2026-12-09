@@ -1,6 +1,6 @@
 # Stan Crosswell, The Spokane Courant
 
-_Gonzaga (Pac-12). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Gonzaga (Pac-12). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -69,7 +69,7 @@ Stan Crosswell taught high school biology in Spokane for twenty years and guided
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 8
 
 ## Log
 
@@ -96,3 +96,4 @@ Stan Crosswell taught high school biology in Spokane for twenty years and guided
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/pac12/games/401926138.html <!-- post:401926138:preview -->
 - 2026-12-06: L 81-89 vs (neutral) UCLA Bruins. Barometer 56 (steady). <!-- g:401926138 -->
 - 2026-12-06: Social recap posted (L 81-89 vs UCLA Bruins): https://hardwoodbricks.com/pac12/games/401926138.html <!-- post:401926138:recap -->
+- 2026-12-08: Social preview posted: https://hardwoodbricks.com/pac12/games/401929188.html <!-- post:401929188:preview -->

@@ -1,6 +1,6 @@
 # Beau Thibodeaux, The New Orleans Spectator
 
-_Tulane (American). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-08._
+_Tulane (American). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-09._
 
 ## Who they are
 
@@ -94,3 +94,4 @@ Beau Thibodeaux worked the fryer at a Magazine Street po'boy shop for fifteen ye
 - 2026-12-05: Social preview posted: https://hardwoodbricks.com/american/games/401919009.html <!-- post:401919009:preview -->
 - 2026-12-06: L 73-78 vs Louisiana Ragin' Cajuns. Barometer 46 (steady). <!-- g:401919009 -->
 - 2026-12-07: Social recap posted (L 73-78 vs Louisiana Ragin' Cajuns): https://hardwoodbricks.com/american/games/401919009.html <!-- post:401919009:recap -->
+- 2026-12-08: Social preview posted: https://hardwoodbricks.com/american/games/401919010.html <!-- post:401919010:preview -->
