@@ -70,7 +70,7 @@ Sharon Nakayama grew up in Long Beach's Bixby Knolls, the daughter of a longshor
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -98,3 +98,4 @@ Sharon Nakayama grew up in Long Beach's Bixby Knolls, the daughter of a longshor
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/mw/games/401911475.html <!-- post:401911475:preview -->
 - 2026-12-09: L 71-80 at San José State Spartans. Barometer 47 (steady). <!-- g:401911475 -->
 - 2026-12-09: Social recap posted (L 71-80 vs San José State Spartans): https://hardwoodbricks.com/mw/games/401911475.html <!-- post:401911475:recap -->
+- 2026-12-09: Social preview posted: https://hardwoodbricks.com/bigwest/games/401924269.html <!-- post:401924269:preview -->
