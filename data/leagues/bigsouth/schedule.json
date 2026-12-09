@@ -3978,7 +3978,7 @@
     "key": "winthrop",
     "name": "Winthrop Eagles",
     "abbr": "WIN",
-    "score": 52,
+    "score": 89,
     "winner": null
    },
    "away": {
@@ -3986,13 +3986,13 @@
     "key": null,
     "name": "Bob Jones Bruins",
     "abbr": "BOBJ",
-    "score": 29,
+    "score": 49,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "3:09 - 1st"
+   "detail": "10:23 - 2nd"
   },
   {
    "game_id": "401926108",
@@ -4023,7 +4023,7 @@
     "key": null,
     "name": "East Tennessee State Buccaneers",
     "abbr": "ETSU",
-    "score": 7,
+    "score": 43,
     "winner": null
    },
    "away": {
@@ -4031,13 +4031,13 @@
     "key": "presbyterian",
     "name": "Presbyterian Blue Hose",
     "abbr": "PRES",
-    "score": 10,
+    "score": 38,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "14:43 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401920852",
@@ -9005,5 +9005,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-09T00:12:17+00:00"
+ "live_at": "2026-12-09T00:58:48+00:00"
 }

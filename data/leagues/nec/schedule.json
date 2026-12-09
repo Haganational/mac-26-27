@@ -3982,7 +3982,7 @@
     "key": null,
     "name": "St. John's Red Storm",
     "abbr": "SJU",
-    "score": 41,
+    "score": 59,
     "winner": null
    },
    "away": {
@@ -3990,13 +3990,13 @@
     "key": "wagner",
     "name": "Wagner Seahawks",
     "abbr": "WAG",
-    "score": 22,
+    "score": 36,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "2:16 - 1st"
+   "detail": "13:11 - 2nd"
   },
   {
    "game_id": "401919812",
@@ -4027,7 +4027,7 @@
     "key": null,
     "name": "Notre Dame Fighting Irish",
     "abbr": "ND",
-    "score": 16,
+    "score": 36,
     "winner": null
    },
    "away": {
@@ -4035,13 +4035,13 @@
     "key": "liu",
     "name": "Long Island University Sharks",
     "abbr": "LIU",
-    "score": 11,
+    "score": 23,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "12:34 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401920872",
@@ -8440,5 +8440,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-09T00:19:11+00:00"
+ "live_at": "2026-12-09T01:02:59+00:00"
 }

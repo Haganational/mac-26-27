@@ -5237,7 +5237,7 @@
     "key": "stony-brook",
     "name": "Stony Brook Seawolves",
     "abbr": "STBK",
-    "score": 27,
+    "score": 77,
     "winner": null
    },
    "away": {
@@ -5245,13 +5245,13 @@
     "key": null,
     "name": "SUNY Canton Roos",
     "abbr": "NYCA",
-    "score": 19,
+    "score": 42,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "6:34 - 1st"
+   "detail": "7:50 - 2nd"
   },
   {
    "game_id": "401909733",
@@ -5282,7 +5282,7 @@
     "key": null,
     "name": "Wake Forest Demon Deacons",
     "abbr": "WAKE",
-    "score": null,
+    "score": 59,
     "winner": null
    },
    "away": {
@@ -5290,13 +5290,13 @@
     "key": "hampton",
     "name": "Hampton Pirates",
     "abbr": "HAMP",
-    "score": null,
+    "score": 31,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "2:27 - 1st"
   },
   {
    "game_id": "401924707",
@@ -5327,7 +5327,7 @@
     "key": null,
     "name": "Columbia Lions",
     "abbr": "COLU",
-    "score": null,
+    "score": 36,
     "winner": null
    },
    "away": {
@@ -5335,13 +5335,13 @@
     "key": "hofstra",
     "name": "Hofstra Pride",
     "abbr": "HOF",
-    "score": null,
+    "score": 32,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401925815",
@@ -5372,7 +5372,7 @@
     "key": "monmouth",
     "name": "Monmouth Hawks",
     "abbr": "MONM",
-    "score": null,
+    "score": 28,
     "winner": null
    },
    "away": {
@@ -5380,13 +5380,13 @@
     "key": null,
     "name": "La Salle Explorers",
     "abbr": "LAS",
-    "score": null,
+    "score": 30,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401931656",
@@ -12158,5 +12158,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-08T23:58:40+00:00"
+ "live_at": "2026-12-09T00:50:24+00:00"
 }

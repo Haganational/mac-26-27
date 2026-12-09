@@ -3977,7 +3977,7 @@
     "key": "kansas-city",
     "name": "Kansas City Roos",
     "abbr": "KC",
-    "score": 17,
+    "score": 44,
     "winner": null
    },
    "away": {
@@ -3985,13 +3985,13 @@
     "key": null,
     "name": "Denver Pioneers",
     "abbr": "DEN",
-    "score": 25,
+    "score": 47,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "6:29 - 1st"
+   "detail": "11:51 - 2nd"
   },
   {
    "game_id": "401921135",
@@ -4022,7 +4022,7 @@
     "key": null,
     "name": "Texas Tech Red Raiders",
     "abbr": "TTU",
-    "score": null,
+    "score": 13,
     "winner": null
    },
    "away": {
@@ -4030,13 +4030,13 @@
     "key": "omaha",
     "name": "Omaha Mavericks",
     "abbr": "OMA",
-    "score": null,
+    "score": 10,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "8:55 - 1st"
   },
   {
    "game_id": "401926870",
@@ -8210,5 +8210,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-09T00:09:12+00:00"
+ "live_at": "2026-12-09T00:56:53+00:00"
 }

@@ -3635,7 +3635,7 @@
     "key": "columbia",
     "name": "Columbia Lions",
     "abbr": "COLU",
-    "score": null,
+    "score": 36,
     "winner": null
    },
    "away": {
@@ -3643,13 +3643,13 @@
     "key": null,
     "name": "Hofstra Pride",
     "abbr": "HOF",
-    "score": null,
+    "score": 32,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401923318",
@@ -3680,7 +3680,7 @@
     "key": "cornell",
     "name": "Cornell Big Red",
     "abbr": "COR",
-    "score": null,
+    "score": 40,
     "winner": null
    },
    "away": {
@@ -3688,13 +3688,13 @@
     "key": null,
     "name": "UAlbany Great Danes",
     "abbr": "UALB",
-    "score": null,
+    "score": 30,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "0:33 - 1st"
   },
   {
    "game_id": "401924739",
@@ -3725,7 +3725,7 @@
     "key": "princeton",
     "name": "Princeton Tigers",
     "abbr": "PRIN",
-    "score": null,
+    "score": 49,
     "winner": null
    },
    "away": {
@@ -3733,13 +3733,13 @@
     "key": null,
     "name": "Bryant & Stratton-Albany Bobcats",
     "abbr": "B&SA",
-    "score": null,
+    "score": 28,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "0:48 - 1st"
   },
   {
    "game_id": "401911316",
@@ -7375,5 +7375,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-09T00:49:26+00:00"
 }

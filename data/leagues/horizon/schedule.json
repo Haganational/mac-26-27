@@ -4570,7 +4570,7 @@
     "key": "northern-kentucky",
     "name": "Northern Kentucky Norse",
     "abbr": "NKU",
-    "score": null,
+    "score": 30,
     "winner": null
    },
    "away": {
@@ -4578,13 +4578,13 @@
     "key": null,
     "name": "Defiance Yellow Jackets",
     "abbr": "DFC",
-    "score": null,
+    "score": 28,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:42 - 1st"
   },
   {
    "game_id": "401927359",
@@ -10892,5 +10892,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-09T00:35:36+00:00"
 }

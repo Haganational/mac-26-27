@@ -5191,7 +5191,7 @@
     "key": "uab",
     "name": "UAB Blazers",
     "abbr": "UAB",
-    "score": null,
+    "score": 33,
     "winner": null
    },
    "away": {
@@ -5199,13 +5199,13 @@
     "key": null,
     "name": "Belmont Bruins",
     "abbr": "BEL",
-    "score": null,
+    "score": 29,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "2:22 - 1st"
   },
   {
    "game_id": "401918974",
@@ -12515,5 +12515,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-09T00:46:14+00:00"
 }

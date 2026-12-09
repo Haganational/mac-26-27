@@ -4502,7 +4502,7 @@
     "key": null,
     "name": "UConn Huskies",
     "abbr": "CONN",
-    "score": 22,
+    "score": 52,
     "winner": null
    },
    "away": {
@@ -4510,13 +4510,13 @@
     "key": "mvsu",
     "name": "Mississippi Valley State Delta Devils",
     "abbr": "MVSU",
-    "score": 10,
+    "score": 20,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "10:18 - 1st"
+   "detail": "17:47 - 2nd"
   },
   {
    "game_id": "401920431",
@@ -4547,7 +4547,7 @@
     "key": null,
     "name": "Virginia Cavaliers",
     "abbr": "UVA",
-    "score": 15,
+    "score": 36,
     "winner": null
    },
    "away": {
@@ -4555,13 +4555,13 @@
     "key": "bethune-cookman",
     "name": "Bethune-Cookman Wildcats",
     "abbr": "BCU",
-    "score": 5,
+    "score": 22,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "11:49 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401906871",
@@ -4592,7 +4592,7 @@
     "key": null,
     "name": "Texas Longhorns",
     "abbr": "TEX",
-    "score": null,
+    "score": 4,
     "winner": null
    },
    "away": {
@@ -4600,13 +4600,13 @@
     "key": "jackson-state",
     "name": "Jackson State Tigers",
     "abbr": "JKST",
-    "score": null,
+    "score": 0,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "17:51 - 1st"
   },
   {
    "game_id": "401919052",
@@ -4637,7 +4637,7 @@
     "key": null,
     "name": "TCU Horned Frogs",
     "abbr": "TCU",
-    "score": null,
+    "score": 2,
     "winner": null
    },
    "away": {
@@ -4645,13 +4645,13 @@
     "key": "alabama-state",
     "name": "Alabama State Hornets",
     "abbr": "ALST",
-    "score": null,
+    "score": 8,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "17:47 - 1st"
   },
   {
    "game_id": "401932955",
@@ -10923,5 +10923,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-09T00:22:19+00:00"
+ "live_at": "2026-12-09T01:04:54+00:00"
 }

@@ -4420,7 +4420,7 @@
     "key": null,
     "name": "UAB Blazers",
     "abbr": "UAB",
-    "score": null,
+    "score": 28,
     "winner": null
    },
    "away": {
@@ -4428,13 +4428,13 @@
     "key": "belmont",
     "name": "Belmont Bruins",
     "abbr": "BEL",
-    "score": null,
+    "score": 27,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "4:03 - 1st"
   },
   {
    "game_id": "401927371",
@@ -4465,7 +4465,7 @@
     "key": null,
     "name": "Ball State Cardinals",
     "abbr": "BALL",
-    "score": null,
+    "score": 30,
     "winner": null
    },
    "away": {
@@ -4473,13 +4473,13 @@
     "key": "evansville",
     "name": "Evansville Purple Aces",
     "abbr": "EVAN",
-    "score": null,
+    "score": 28,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:21 - 1st"
   },
   {
    "game_id": "401927359",
@@ -10001,5 +10001,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-09T00:40:48+00:00"
 }
