@@ -427,5 +427,19 @@
   .fr-d { font: 400 15px/1.45 var(--serif); color: var(--ink-2); }
   .fr-go { font: 600 13px/1.2 var(--cond); letter-spacing: .06em; color: var(--ink-2); }
   .fr a:hover .fr-t, .fr a:focus-visible .fr-t { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  /* Phone tab bar (Dec 8 2026): Home, Scores, Search, My Desk. Paper and ink, thin rules, a brick bar over the room you're in. */
+  .tabs { display: none; }
+  @media (max-width: 860px) {
+    .tabs { display: grid; grid-template-columns: repeat(4, 1fr); position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; background: var(--page); border-top: 3px solid var(--ink); padding-bottom: env(safe-area-inset-bottom, 0px); }
+    .tabs a { position: relative; display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 8px 0 7px; font: 800 12px/1 var(--cond); letter-spacing: .14em; text-transform: uppercase; color: var(--ink); }
+    .tabs a + a { border-left: 1px solid var(--rule); }
+    .tabs svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: square; stroke-linejoin: miter; }
+    .tabs a[aria-current] { color: var(--brick, var(--accent)); }
+    .tabs a[aria-current]::before { content: ""; position: absolute; left: 22%; right: 22%; top: -3px; height: 3px; background: var(--brick, var(--accent)); }
+    .tabs a:active { background: var(--rule); }
+    footer.hf { padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px)); }
+    #scores, #find, #desk { scroll-margin-top: 8px; }
+  }
+  @media print { .tabs { display: none !important; } }
 </style>
 {% if not verify|default(false) %}{% include "_analytics.html" %}{% endif %}

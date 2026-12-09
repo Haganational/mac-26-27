@@ -87,7 +87,7 @@ var f=d.querySelector('[data-ed-find]');if(f)f.addEventListener('input',function
 
 {#- One footer for every site-wide page (Nov 21 2026): the bar's sections again, in the same order and words, then the page's own small print.
     {% call hub_foot(eds) %}Stats from ESPN. Built {{ built }} UTC.{% endcall %} -#}
-{% macro hub_foot(eds, slip=True) -%}
+{% macro hub_foot(eds, slip=True, here="") -%}
 {% if slip %}{% from "_house.html" import house_rotate %}<div class="hs-wrap" style="padding:0 16px">{{ house_rotate(house_slips) }}</div>{% endif %}
 <footer class="hf">
   <nav class="hf-cols" aria-label="Site map">
@@ -98,4 +98,14 @@ var f=d.querySelector('[data-ed-find]');if(f)f.addEventListener('input',function
   </nav>
   <p class="hf-fine"><b>Hardwood Bricks</b> <i>Keep it mid. Keep it real.</i> {{ caller() }}</p>
 </footer>
+{#- Phone tab bar (Matthew, Dec 8 2026): four doors pinned to the bottom so a phone reader never scrolls back up to move.
+    Paper, ink and one brick bar over the room you're in; hidden past 860px, where the top bar does the job. -#}
+<nav class="tabs" aria-label="Quick links">
+  <a href="./"{% if here == 'home' %} aria-current="page"{% endif %}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 3.5 21 11M5.5 9v11.5h13V9M10 20.5v-6h4v6"/></svg>Home</a>
+  <a href="./#scores"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM12 5v14M6.5 10h2.5M6.5 14h2.5M15 10h2.5M15 14h2.5"/></svg>Scores</a>
+  <a href="./#find" data-tab-find><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l6 6"/></svg>Search</a>
+  <a href="./#desk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9h20M4 9v11M20 9v11M13 9v6h7M15.5 12h2"/></svg>My Desk</a>
+</nav>
+<script>(function(){function f(){if(location.hash==='#find'){var q=document.getElementById('fq');if(q){q.focus({preventScroll:true});}}}addEventListener('hashchange',f);f();
+  document.querySelectorAll('[data-tab-find]').forEach(function(a){a.addEventListener('click',function(){if(document.getElementById('fq')&&location.hash==='#find'){f();document.getElementById('find').scrollIntoView();}});});})();</script>
 {%- endmacro %}
