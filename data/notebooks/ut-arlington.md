@@ -72,7 +72,7 @@ Rosa Treviño grew up in Arlington, worked ten years as a stadium operations man
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 3
 
 ## Log
 

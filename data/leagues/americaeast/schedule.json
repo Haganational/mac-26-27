@@ -4442,21 +4442,21 @@
     "key": null,
     "name": "DePaul Blue Demons",
     "abbr": "DEP",
-    "score": 47,
-    "winner": null
+    "score": 74,
+    "winner": true
    },
    "away": {
     "espn_id": "311",
     "key": "maine",
     "name": "Maine Black Bears",
     "abbr": "ME",
-    "score": 39,
-    "winner": null
+    "score": 52,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "7:41 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401923326",
@@ -8959,5 +8959,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-09T03:40:17+00:00"
+ "live_at": "2026-12-09T04:26:24+00:00"
 }

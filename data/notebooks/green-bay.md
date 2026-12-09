@@ -100,3 +100,4 @@ Mitch Carlson grew up on a dairy farm outside De Pere and drove a snowplow for t
 - 2026-12-05: Social recap posted (W 83-75 vs Wright State): https://hardwoodbricks.com/horizon/games/401919209.html <!-- post:401919209:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/horizon/games/401927359.html <!-- post:401927359:preview -->
 - 2026-12-09: W 70-60 at Bradley Braves. Barometer 54 (steady). <!-- g:401927359 -->
+- 2026-12-09: Social recap posted (W 70-60 vs Bradley Braves): https://hardwoodbricks.com/horizon/games/401927359.html <!-- post:401927359:recap -->

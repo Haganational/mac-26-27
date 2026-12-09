@@ -27,9 +27,9 @@ Kayla Two Bulls drove a school bus in Vermillion for twelve years and covers the
 
 ## Barometer
 
-**50 of 100, steady.** Record 6-7 (0-0 in conference), streak L1, last five WWLWL.
+**56 of 100, steady.** Record 7-7 (0-0 in conference), streak W1, last five WLWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Kayla editorializes: 60% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Kayla editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -103,3 +103,4 @@ Kayla Two Bulls drove a school bus in Vermillion for twelve years and covers the
 - 2026-12-06: L 58-79 at San Francisco Dons. Barometer 50 (steady). <!-- g:401921067 -->
 - 2026-12-06: Social recap posted (L 58-79 vs San Francisco Dons): https://hardwoodbricks.com/wcc/games/401921067.html <!-- post:401921067:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/bigsky/games/401922034.html <!-- post:401922034:preview -->
+- 2026-12-09: W 65-58 at Montana Grizzlies. Barometer 56 (steady). <!-- g:401922034 -->

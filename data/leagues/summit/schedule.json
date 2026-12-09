@@ -4117,21 +4117,21 @@
     "key": null,
     "name": "Idaho Vandals",
     "abbr": "IDHO",
-    "score": 76,
-    "winner": null
+    "score": 93,
+    "winner": true
    },
    "away": {
     "espn_id": "2449",
     "key": "north-dakota-state",
     "name": "North Dakota State Bison",
     "abbr": "NDSU",
-    "score": 61,
-    "winner": null
+    "score": 68,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "7:46 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401922034",
@@ -4162,21 +4162,21 @@
     "key": null,
     "name": "Montana Grizzlies",
     "abbr": "MONT",
-    "score": 49,
-    "winner": null
+    "score": 58,
+    "winner": false
    },
    "away": {
     "espn_id": "233",
     "key": "south-dakota",
     "name": "South Dakota Coyotes",
     "abbr": "SDAK",
-    "score": 49,
-    "winner": null
+    "score": 65,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "6:42 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401921013",
@@ -8210,5 +8210,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-09T03:34:58+00:00"
+ "live_at": "2026-12-09T04:22:22+00:00"
 }

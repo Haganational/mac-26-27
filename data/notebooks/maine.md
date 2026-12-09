@@ -27,9 +27,9 @@ Hollis Grant plowed roads for the state and ran a hardware store in Old Town, an
 
 ## Barometer
 
-**47 of 100, steady.** Record 5-7 (0-0 in conference), streak L1, last five WWLWL.
+**40 of 100, testy.** Record 5-8 (0-0 in conference), streak L2, last five WLWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Hollis editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Hollis editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -97,3 +97,4 @@ Hollis Grant plowed roads for the state and ran a hardware store in Old Town, an
 - 2026-12-05: L 50-65 vs Stony Brook Seawolves. Barometer 47 (steady). <!-- g:401923308 -->
 - 2026-12-05: Social recap posted (L 50-65 vs Stony Brook Seawolves): https://hardwoodbricks.com/caa/games/401923308.html <!-- post:401923308:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/americaeast/games/401909509.html <!-- post:401909509:preview -->
+- 2026-12-09: L 52-74 at DePaul Blue Demons. Barometer 40 (testy). <!-- g:401909509 -->

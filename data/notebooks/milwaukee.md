@@ -71,7 +71,7 @@ Andre Bellamy grew up in Milwaukee's Bay View, the son of a brewery maintenance 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -100,3 +100,4 @@ Andre Bellamy grew up in Milwaukee's Bay View, the son of a brewery maintenance 
 - 2026-12-05: Social recap posted (L 66-84 vs Northern Illinois): https://hardwoodbricks.com/horizon/games/401919208.html <!-- post:401919208:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/horizon/games/401926870.html <!-- post:401926870:preview -->
 - 2026-12-09: L 76-84 at South Dakota State Jackrabbits. Barometer 15 (despondent). <!-- g:401926870 -->
+- 2026-12-09: Social recap posted (L 76-84 vs South Dakota State Jackrabbits): https://hardwoodbricks.com/horizon/games/401926870.html <!-- post:401926870:recap -->

@@ -3718,21 +3718,21 @@
     "key": "colorado-state",
     "name": "Colorado State Rams",
     "abbr": "CSU",
-    "score": 61,
-    "winner": null
+    "score": 88,
+    "winner": true
    },
    "away": {
     "espn_id": "2511",
     "key": null,
     "name": "Queens University Royals",
     "abbr": "QUC",
-    "score": 46,
-    "winner": null
+    "score": 85,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "12:46 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401925951",
@@ -8560,5 +8560,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-09T03:17:21+00:00"
+ "live_at": "2026-12-09T04:09:01+00:00"
 }

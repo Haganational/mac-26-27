@@ -67,7 +67,7 @@ Marcus Bell graduated from business school, launched a startup selling artisanal
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -96,3 +96,4 @@ Marcus Bell graduated from business school, launched a startup selling artisanal
 - 2026-12-05: Social recap posted (L 64-67 vs Brown Bears): https://hardwoodbricks.com/ivy/games/401911314.html <!-- post:401911314:recap -->
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/americaeast/games/401921806.html <!-- post:401921806:preview -->
 - 2026-12-09: L 42-75 at Kentucky Wildcats. Barometer 44 (testy). <!-- g:401921806 -->
+- 2026-12-09: Social recap posted (L 42-75 vs Kentucky Wildcats): https://hardwoodbricks.com/americaeast/games/401921806.html <!-- post:401921806:recap -->

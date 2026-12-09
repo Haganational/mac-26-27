@@ -3603,7 +3603,7 @@
     "key": null,
     "name": "Colorado State Rams",
     "abbr": "CSU",
-    "score": 47,
+    "score": 88,
     "winner": null
    },
    "away": {
@@ -3611,13 +3611,13 @@
     "key": "queens",
     "name": "Queens University Royals",
     "abbr": "QUC",
-    "score": 34,
+    "score": 85,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_END_PERIOD",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "End of 2nd"
   },
   {
    "game_id": "401918998",
@@ -8401,5 +8401,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-09T03:04:52+00:00"
+ "live_at": "2026-12-09T03:59:09+00:00"
 }

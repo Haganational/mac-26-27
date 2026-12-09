@@ -4710,7 +4710,7 @@
     "key": null,
     "name": "Kansas State Wildcats",
     "abbr": "KSU",
-    "score": 33,
+    "score": 77,
     "winner": null
    },
    "away": {
@@ -4718,13 +4718,13 @@
     "key": "iu-indy",
     "name": "IU Indianapolis Jaguars",
     "abbr": "IUIN",
-    "score": 31,
+    "score": 59,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "2:06 - 2nd"
   },
   {
    "game_id": "401928815",
@@ -4755,21 +4755,21 @@
     "key": null,
     "name": "Arkansas Razorbacks",
     "abbr": "ARK",
-    "score": 42,
-    "winner": null
+    "score": 91,
+    "winner": true
    },
    "away": {
     "espn_id": "2473",
     "key": "oakland",
     "name": "Oakland Golden Grizzlies",
     "abbr": "OAK",
-    "score": 37,
-    "winner": null
+    "score": 64,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401909548",
@@ -10893,5 +10893,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-09T03:06:05+00:00"
+ "live_at": "2026-12-09T04:00:04+00:00"
 }
