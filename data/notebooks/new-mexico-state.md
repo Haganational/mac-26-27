@@ -27,9 +27,9 @@ Lupe Archuleta taught high school Spanish and civics in Las Cruces for twelve ye
 
 ## Barometer
 
-**36 of 100, testy.** Record 2-7 (0-0 in conference), streak L1, last five LLLWL.
+**34 of 100, testy.** Record 2-8 (0-0 in conference), streak L2, last five LLWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Lupe editorializes: 69% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Lupe editorializes: 70% of stories right now.
 
 ## School and town
 
@@ -97,3 +97,4 @@ Lupe Archuleta taught high school Spanish and civics in Las Cruces for twelve ye
 - 2026-12-05: L 64-72 at New Mexico Lobos. Barometer 36 (testy). <!-- g:401924899 -->
 - 2026-12-05: Social recap posted (L 64-72 vs New Mexico Lobos): https://hardwoodbricks.com/mw/games/401924899.html <!-- post:401924899:recap -->
 - 2026-12-08: Social preview posted: https://hardwoodbricks.com/wcc/games/401917564.html <!-- post:401917564:preview -->
+- 2026-12-10: L 73-77 at Saint Mary's Gaels. Barometer 34 (testy). <!-- g:401917564 -->
