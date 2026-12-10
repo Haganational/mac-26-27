@@ -1,0 +1,211 @@
+{
+ "date": "2026-12-10",
+ "picked_at": "2026-12-10T08:08-05:00",
+ "ratings_as_of": "2026-12-10T11:54:27+00:00",
+ "base": {
+  "median_em": -2.0,
+  "sd_em": 13.619241192745147,
+  "avg_total": 149.06521739130434,
+  "teams": 365
+ },
+ "bigmid": {
+  "game_id": "401927394",
+  "tip": "2026-12-11T01:00Z",
+  "neutral": false,
+  "matchup": "Loyola Chicago at Howard",
+  "home": {
+   "name": "Howard",
+   "rank": 195,
+   "adj_em": -2.95,
+   "conf": "16"
+  },
+  "away": {
+   "name": "Loyola Chicago",
+   "rank": 137,
+   "adj_em": 2.09,
+   "conf": "3"
+  },
+  "home_spread": 1.5,
+  "total": 145.5,
+  "from": "line",
+  "model": {
+   "home_margin": 0.0,
+   "total": 139.3
+  },
+  "mid": 0.56,
+  "parts": {
+   "home": -0.07,
+   "away": 0.3,
+   "spread": 0.3,
+   "total": -0.36
+  },
+  "mid_rank": 1
+ },
+ "board": [
+  {
+   "game_id": "401927394",
+   "tip": "2026-12-11T01:00Z",
+   "neutral": false,
+   "matchup": "Loyola Chicago at Howard",
+   "home": {
+    "name": "Howard",
+    "rank": 195,
+    "adj_em": -2.95,
+    "conf": "16"
+   },
+   "away": {
+    "name": "Loyola Chicago",
+    "rank": 137,
+    "adj_em": 2.09,
+    "conf": "3"
+   },
+   "home_spread": 1.5,
+   "total": 145.5,
+   "from": "line",
+   "model": {
+    "home_margin": 0.0,
+    "total": 139.3
+   },
+   "mid": 0.56,
+   "parts": {
+    "home": -0.07,
+    "away": 0.3,
+    "spread": 0.3,
+    "total": -0.36
+   },
+   "mid_rank": 1
+  },
+  {
+   "game_id": "401918459",
+   "tip": "2026-12-11T00:00Z",
+   "neutral": false,
+   "matchup": "William & Mary at Delaware",
+   "home": {
+    "name": "Delaware",
+    "rank": 152,
+    "adj_em": 0.53,
+    "conf": "11"
+   },
+   "away": {
+    "name": "William & Mary",
+    "rank": 174,
+    "adj_em": -1.46,
+    "conf": "10"
+   },
+   "home_spread": 1.5,
+   "total": 154.5,
+   "from": "line",
+   "model": {
+    "home_margin": 5.0,
+    "total": 152.5
+   },
+   "mid": 0.65,
+   "parts": {
+    "home": 0.19,
+    "away": 0.04,
+    "spread": 0.3,
+    "total": 0.54
+   },
+   "mid_rank": 2
+  },
+  {
+   "game_id": "401917565",
+   "tip": "2026-12-10T21:00Z",
+   "neutral": false,
+   "matchup": "Lamar at Portland",
+   "home": {
+    "name": "Portland",
+    "rank": 224,
+    "adj_em": -5.86,
+    "conf": "29"
+   },
+   "away": {
+    "name": "Lamar",
+    "rank": 125,
+    "adj_em": 3.13,
+    "conf": "25"
+   },
+   "home_spread": 1.5,
+   "total": 162.5,
+   "from": "line",
+   "model": {
+    "home_margin": -2.9,
+    "total": 163.5
+   },
+   "mid": 1.46,
+   "parts": {
+    "home": -0.28,
+    "away": 0.38,
+    "spread": 0.3,
+    "total": 1.34
+   },
+   "mid_rank": 3
+  },
+  {
+   "game_id": "401920161",
+   "tip": "2026-12-11T02:00Z",
+   "neutral": false,
+   "matchup": "Fullerton at Idaho St",
+   "home": {
+    "name": "Idaho St",
+    "rank": 217,
+    "adj_em": -4.94,
+    "conf": "5"
+   },
+   "away": {
+    "name": "Fullerton",
+    "rank": 157,
+    "adj_em": 0.0,
+    "conf": "9"
+   },
+   "home_spread": 1.5,
+   "total": 166.5,
+   "from": "line",
+   "model": {
+    "home_margin": 0.1,
+    "total": 170.7
+   },
+   "mid": 1.79,
+   "parts": {
+    "home": -0.22,
+    "away": 0.15,
+    "spread": 0.3,
+    "total": 1.74
+   },
+   "mid_rank": 4
+  },
+  {
+   "game_id": "401920926",
+   "tip": "2026-12-11T00:00Z",
+   "neutral": false,
+   "matchup": "Mount St Marys at Coppin St",
+   "home": {
+    "name": "Coppin St",
+    "rank": 334,
+    "adj_em": -15.67,
+    "conf": "16"
+   },
+   "away": {
+    "name": "Mount St Marys",
+    "rank": 351,
+    "adj_em": -19.63,
+    "conf": "13"
+   },
+   "home_spread": 1.5,
+   "total": 134.5,
+   "from": "line",
+   "model": {
+    "home_margin": 6.3,
+    "total": 130.8
+   },
+   "mid": 2.21,
+   "parts": {
+    "home": -1.0,
+    "away": -1.29,
+    "spread": 0.3,
+    "total": -1.46
+   },
+   "mid_rank": 5
+  }
+ ]
+}
