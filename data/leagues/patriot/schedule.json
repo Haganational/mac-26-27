@@ -4803,7 +4803,7 @@
     "key": null,
     "name": "George Washington Revolutionaries",
     "abbr": "GW",
-    "score": null,
+    "score": 48,
     "winner": null
    },
    "away": {
@@ -4811,13 +4811,13 @@
     "key": "american-u",
     "name": "American University Eagles",
     "abbr": "AMER",
-    "score": null,
+    "score": 26,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401912236",
@@ -9596,5 +9596,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-10T00:58:21+00:00"
 }

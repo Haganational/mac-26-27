@@ -5818,7 +5818,7 @@
     "key": "george-washington",
     "name": "George Washington Revolutionaries",
     "abbr": "GW",
-    "score": null,
+    "score": 20,
     "winner": null
    },
    "away": {
@@ -5826,13 +5826,13 @@
     "key": null,
     "name": "American University Eagles",
     "abbr": "AMER",
-    "score": null,
+    "score": 10,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "9:58 - 1st"
   },
   {
    "game_id": "401911266",
@@ -5863,7 +5863,7 @@
     "key": null,
     "name": "Siena Saints",
     "abbr": "SIE",
-    "score": null,
+    "score": 22,
     "winner": null
    },
    "away": {
@@ -5871,13 +5871,13 @@
     "key": "st-bonaventure",
     "name": "St. Bonaventure Bonnies",
     "abbr": "SBU",
-    "score": null,
+    "score": 21,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "8:24 - 1st"
   },
   {
    "game_id": "401920745",
@@ -13262,5 +13262,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-10T00:26:51+00:00"
 }

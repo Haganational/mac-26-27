@@ -5269,21 +5269,21 @@
     "key": "tulane",
     "name": "Tulane Green Wave",
     "abbr": "TULN",
-    "score": null,
-    "winner": null
+    "score": 78,
+    "winner": true
    },
    "away": {
     "espn_id": "2176",
     "key": null,
     "name": "Dillard Blue Devils",
     "abbr": "DLRD",
-    "score": null,
-    "winner": null
+    "score": 46,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "8:38 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401925859",
@@ -5314,7 +5314,7 @@
     "key": "temple",
     "name": "Temple Owls",
     "abbr": "TEM",
-    "score": null,
+    "score": 77,
     "winner": null
    },
    "away": {
@@ -5322,13 +5322,13 @@
     "key": null,
     "name": "Cheyney (PA) Wolves",
     "abbr": "CHEY",
-    "score": null,
+    "score": 20,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "18:14 - 2nd"
   },
   {
    "game_id": "401918982",
@@ -5364,7 +5364,7 @@
     "key": "east-carolina",
     "name": "East Carolina Pirates",
     "abbr": "ECU",
-    "score": null,
+    "score": 22,
     "winner": null
    },
    "away": {
@@ -5372,13 +5372,13 @@
     "key": null,
     "name": "Coastal Carolina Chanticleers",
     "abbr": "CCU",
-    "score": null,
+    "score": 18,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:44 - 1st"
   },
   {
    "game_id": "401923265",
@@ -5409,7 +5409,7 @@
     "key": "fau",
     "name": "Florida Atlantic Owls",
     "abbr": "FAU",
-    "score": null,
+    "score": 16,
     "winner": null
    },
    "away": {
@@ -5417,13 +5417,13 @@
     "key": null,
     "name": "Barry Buccaneers",
     "abbr": "BARR",
-    "score": null,
+    "score": 14,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "5:54 - 1st"
   },
   {
    "game_id": "401918998",
@@ -5454,7 +5454,7 @@
     "key": "south-florida",
     "name": "South Florida Bulls",
     "abbr": "USF",
-    "score": null,
+    "score": 23,
     "winner": null
    },
    "away": {
@@ -5462,13 +5462,13 @@
     "key": null,
     "name": "Jacksonville Dolphins",
     "abbr": "JAX",
-    "score": null,
+    "score": 27,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "5:47 - 1st"
   },
   {
    "game_id": "401921100",
@@ -12517,5 +12517,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-10T00:33:28+00:00"
 }

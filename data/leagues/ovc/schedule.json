@@ -4042,7 +4042,7 @@
     "key": null,
     "name": "Kansas City Roos",
     "abbr": "KC",
-    "score": null,
+    "score": 50,
     "winner": null
    },
    "away": {
@@ -4050,13 +4050,13 @@
     "key": "eastern-illinois",
     "name": "Eastern Illinois Panthers",
     "abbr": "EIU",
-    "score": null,
+    "score": 43,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "11:20 - 1st"
+   "detail": "14:48 - 2nd"
   },
   {
    "game_id": "401926148",
@@ -4087,7 +4087,7 @@
     "key": "siue",
     "name": "SIU Edwardsville Cougars",
     "abbr": "SIUE",
-    "score": null,
+    "score": 29,
     "winner": null
    },
    "away": {
@@ -4095,13 +4095,13 @@
     "key": null,
     "name": "North Dakota Fighting Hawks",
     "abbr": "UND",
-    "score": null,
+    "score": 29,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401926736",
@@ -4132,7 +4132,7 @@
     "key": null,
     "name": "North Alabama Lions",
     "abbr": "UNA",
-    "score": null,
+    "score": 9,
     "winner": null
    },
    "away": {
@@ -4140,13 +4140,13 @@
     "key": "ut-martin",
     "name": "UT Martin Skyhawks",
     "abbr": "UTM",
-    "score": null,
+    "score": 12,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:18 - 1st"
   },
   {
    "game_id": "401920956",
@@ -8590,5 +8590,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-10T00:55:04+00:00"
 }

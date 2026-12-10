@@ -4780,7 +4780,7 @@
     "key": null,
     "name": "Xavier Musketeers",
     "abbr": "XAV",
-    "score": null,
+    "score": 15,
     "winner": null
    },
    "away": {
@@ -4788,13 +4788,13 @@
     "key": "purdue-fort-wayne",
     "name": "Purdue Fort Wayne Mastodons",
     "abbr": "PFW",
-    "score": null,
+    "score": 14,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:27 - 1st"
   },
   {
    "game_id": "401928832",
@@ -4825,7 +4825,7 @@
     "key": "wright-state",
     "name": "Wright State Raiders",
     "abbr": "WRST",
-    "score": null,
+    "score": 25,
     "winner": null
    },
    "away": {
@@ -4833,13 +4833,13 @@
     "key": null,
     "name": "Cornerstone CORNERSTNE",
     "abbr": "CRST",
-    "score": null,
+    "score": 10,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "12:13 - 1st"
   },
   {
    "game_id": "401921688",
@@ -10883,5 +10883,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-10T00:16:49+00:00"
 }

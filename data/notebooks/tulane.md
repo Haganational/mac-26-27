@@ -27,7 +27,7 @@ Beau Thibodeaux worked the fryer at a Magazine Street po'boy shop for fifteen ye
 
 ## Barometer
 
-**46 of 100, steady.** Record 4-6 (0-0 in conference), streak L1, last five LLWWL.
+**54 of 100, steady.** Record 5-6 (0-0 in conference), streak W1, last five LWWLW.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Beau editorializes: 62% of stories right now.
 
@@ -66,7 +66,7 @@ Beau Thibodeaux worked the fryer at a Magazine Street po'boy shop for fifteen ye
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -95,3 +95,5 @@ Beau Thibodeaux worked the fryer at a Magazine Street po'boy shop for fifteen ye
 - 2026-12-06: L 73-78 vs Louisiana Ragin' Cajuns. Barometer 46 (steady). <!-- g:401919009 -->
 - 2026-12-07: Social recap posted (L 73-78 vs Louisiana Ragin' Cajuns): https://hardwoodbricks.com/american/games/401919009.html <!-- post:401919009:recap -->
 - 2026-12-08: Social preview posted: https://hardwoodbricks.com/american/games/401919010.html <!-- post:401919010:preview -->
+- 2026-12-09: W 78-46 vs Dillard Blue Devils. Barometer 54 (steady). <!-- g:401919010 -->
+- 2026-12-10: Social recap posted (W 78-46 vs Dillard Blue Devils): https://hardwoodbricks.com/american/games/401919010.html <!-- post:401919010:recap -->

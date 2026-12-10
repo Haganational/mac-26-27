@@ -3758,7 +3758,7 @@
     "key": "brown",
     "name": "Brown Bears",
     "abbr": "BRWN",
-    "score": null,
+    "score": 84,
     "winner": null
    },
    "away": {
@@ -3766,13 +3766,13 @@
     "key": null,
     "name": "Wheaton (MA) WHEATON (MA)",
     "abbr": "WCMA",
-    "score": null,
+    "score": 52,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "4:45 - 1st"
+   "detail": "4:14 - 2nd"
   },
   {
    "game_id": "401937694",
@@ -3799,7 +3799,7 @@
     "key": "cornell",
     "name": "Cornell Big Red",
     "abbr": "COR",
-    "score": null,
+    "score": 50,
     "winner": null
    },
    "away": {
@@ -3807,13 +3807,13 @@
     "key": null,
     "name": "Bryant & Stratton-Syracuse Bobcats",
     "abbr": "B&SS",
-    "score": null,
+    "score": 20,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "2:40 - 1st"
   },
   {
    "game_id": "401924746",
@@ -3844,7 +3844,7 @@
     "key": "yale",
     "name": "Yale Bulldogs",
     "abbr": "YALE",
-    "score": null,
+    "score": 26,
     "winner": null
    },
    "away": {
@@ -3852,13 +3852,13 @@
     "key": null,
     "name": "Rhode Island College Anchormen",
     "abbr": "RIC",
-    "score": null,
+    "score": 12,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:35 - 1st"
   },
   {
    "game_id": "401912236",
@@ -7373,5 +7373,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-10T00:38:36+00:00"
 }

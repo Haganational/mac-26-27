@@ -6033,7 +6033,7 @@
     "key": null,
     "name": "Wofford Terriers",
     "abbr": "WOF",
-    "score": null,
+    "score": 52,
     "winner": null
    },
    "away": {
@@ -6041,13 +6041,13 @@
     "key": "georgia-southern",
     "name": "Georgia Southern Eagles",
     "abbr": "GASO",
-    "score": null,
+    "score": 59,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "6:01 - 1st"
+   "detail": "7:37 - 2nd"
   },
   {
    "game_id": "401918982",
@@ -6083,7 +6083,7 @@
     "key": null,
     "name": "East Carolina Pirates",
     "abbr": "ECU",
-    "score": null,
+    "score": 22,
     "winner": null
    },
    "away": {
@@ -6091,13 +6091,13 @@
     "key": "coastal-carolina",
     "name": "Coastal Carolina Chanticleers",
     "abbr": "CCU",
-    "score": null,
+    "score": 18,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "6:28 - 1st"
   },
   {
    "game_id": "401926790",
@@ -6128,7 +6128,7 @@
     "key": "georgia-state",
     "name": "Georgia State Panthers",
     "abbr": "GAST",
-    "score": null,
+    "score": 29,
     "winner": null
    },
    "away": {
@@ -6136,13 +6136,13 @@
     "key": null,
     "name": "Kennesaw State Owls",
     "abbr": "KENN",
-    "score": null,
+    "score": 23,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "4:55 - 1st"
   },
   {
    "game_id": "401921161",
@@ -6173,7 +6173,7 @@
     "key": null,
     "name": "North Carolina A&T Aggies",
     "abbr": "NCAT",
-    "score": null,
+    "score": 19,
     "winner": null
    },
    "away": {
@@ -6181,13 +6181,13 @@
     "key": "james-madison",
     "name": "James Madison Dukes",
     "abbr": "JMU",
-    "score": null,
+    "score": 27,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "5:27 - 1st"
   },
   {
    "game_id": "401928470",
@@ -6218,7 +6218,7 @@
     "key": "louisiana-tech",
     "name": "Louisiana Tech Bulldogs",
     "abbr": "LT",
-    "score": null,
+    "score": 8,
     "winner": null
    },
    "away": {
@@ -6226,13 +6226,13 @@
     "key": null,
     "name": "Arkansas Baptist Buffaloes",
     "abbr": "ARBA",
-    "score": null,
+    "score": 5,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "17:28 - 1st"
   },
   {
    "game_id": "401925034",
@@ -12838,5 +12838,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-10T00:36:03+00:00"
 }
