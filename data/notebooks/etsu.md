@@ -67,7 +67,7 @@ Josie Blevins played point guard for her high school in Johnson City and then sp
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 10
+- Social posts on their games: 9
 
 ## Log
 

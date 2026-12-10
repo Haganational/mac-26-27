@@ -1,0 +1,141 @@
+{
+ "date": "2026-12-10",
+ "locked_at": "2026-12-10T12:47+00:00",
+ "board": 14,
+ "picks": {
+  "merv": [
+   {
+    "kind": "total",
+    "game": "401927394",
+    "tip": "2026-12-11T01:00Z",
+    "matchup": "Loyola Chicago Ramblers at Howard Bison",
+    "side": "under",
+    "line": 145.5,
+    "label": "Under 145.5",
+    "why": "Model has it 6.2 under the total."
+   },
+   {
+    "kind": "side",
+    "game": "401911206",
+    "tip": "2026-12-11T00:00Z",
+    "matchup": "Bryant Bulldogs at Fordham Rams",
+    "side": "home",
+    "team": "Fordham Rams",
+    "abbr": "FOR",
+    "line": -12.5,
+    "label": "Fordham Rams -12.5",
+    "why": "Third-stingiest defense on the board: 66.7 allowed a game."
+   }
+  ],
+  "leslie": [
+   {
+    "kind": "total",
+    "game": "401925034",
+    "tip": "2026-12-11T00:30Z",
+    "matchup": "Southern Miss Golden Eagles at McNeese Cowboys",
+    "side": "over",
+    "line": 152.5,
+    "label": "Over 152.5",
+    "why": "Model has it 7.0 over the total."
+   },
+   {
+    "kind": "side",
+    "game": "401920161",
+    "tip": "2026-12-11T02:00Z",
+    "matchup": "Cal State Fullerton Titans at Idaho State Bengals",
+    "side": "away",
+    "team": "Cal State Fullerton Titans",
+    "abbr": "CSUF",
+    "line": -1.5,
+    "label": "Cal State Fullerton Titans -1.5",
+    "why": "Second-highest scoring team on the board: 88.6 a game."
+   }
+  ],
+  "brett": [
+   {
+    "kind": "side",
+    "game": "401920926",
+    "tip": "2026-12-11T00:00Z",
+    "matchup": "Mount St. Mary's Mountaineers at Coppin State Eagles",
+    "side": "home",
+    "team": "Coppin State Eagles",
+    "abbr": "COPP",
+    "line": 1.5,
+    "label": "Coppin State Eagles +1.5",
+    "why": "Model is 7.8 points off the number."
+   },
+   {
+    "kind": "side",
+    "game": "401920385",
+    "tip": "2026-12-11T00:00Z",
+    "matchup": "Maryland Eastern Shore Hawks at Virginia Tech Hokies",
+    "side": "away",
+    "team": "Maryland Eastern Shore Hawks",
+    "abbr": "UMES",
+    "line": 36.2,
+    "label": "Maryland Eastern Shore Hawks +36.2",
+    "why": "Model is 7.0 points off the number."
+   }
+  ],
+  "shark": [
+   {
+    "kind": "side",
+    "game": "401918459",
+    "tip": "2026-12-11T00:00Z",
+    "matchup": "William & Mary Tribe at Delaware Blue Hens",
+    "side": "home",
+    "team": "Delaware Blue Hens",
+    "abbr": "DEL",
+    "line": 2.0,
+    "label": "Delaware Blue Hens +2",
+    "why": "Closest thing to a home dog in my window tonight. A building that owes me money is a building that owes me money."
+   },
+   {
+    "kind": "total",
+    "game": "401918459",
+    "tip": "2026-12-11T00:00Z",
+    "matchup": "William & Mary Tribe at Delaware Blue Hens",
+    "side": "over",
+    "line": 155.0,
+    "label": "Over 155",
+    "why": "My guy at the car wash says they've been running the rinse cycle backwards since Tuesday. Over. That's all I can say."
+   }
+  ]
+ },
+ "column": {
+  "byline": "merv",
+  "by": "Merv Crutch",
+  "head": "Tops: Merv. Bottoms: The Shark.",
+  "paras": [
+   "My doctor says no more excitement. I told him I only bet defense.",
+   "Merv owned last night: 1-1, -0.09 units.",
+   "The Shark brought up the rear at 0-2, -2.00 units. It happens. It happens to The Shark a lot.",
+   "Yes, that was me on top. I'd like the record to show it.",
+   "The Shark's Under 145.5 died with 1:06 left, on Filip Petkovski's free throw.",
+   "My Under 136.5 died with 1:16 left on a dunk. Sixty-one years and it still stings."
+  ],
+  "lines": [
+   {
+    "key": "merv",
+    "who": "Merv",
+    "text": "Under 145.5. Model has it 6.2 under the total. Nobody's scoring on anybody in my world. Fordham Rams -12.5. Third-stingiest defense on the board: 66.7 allowed a game. I've seen that team guard a man into retirement."
+   },
+   {
+    "key": "leslie",
+    "who": "Leslie",
+    "text": "Over 152.5. Model has it 7.0 over the total. Turn the scoreboard up, honey. Cal State Fullerton Titans -1.5. Second-highest scoring team on the board: 88.6 a game. I want the team that brings the buckets."
+   },
+   {
+    "key": "brett",
+    "who": "Brett",
+    "text": "Coppin State Eagles +1.5. Model is 7.8 points off the number. Big number, big hair, big night. Maryland Eastern Shore Hawks +36.2. Model is 7.0 points off the number. Big number, big hair, big night."
+   },
+   {
+    "key": "shark",
+    "who": "The Shark",
+    "text": "Delaware Blue Hens +2. Closest thing to a home dog in my window tonight. A building that owes me money is a building that owes me money. Over 155. My guy at the car wash says they've been running the rinse cycle backwards since Tuesday. Over. That's all I can say."
+   }
+  ],
+  "close": "Season ledger: Brett leads at 25-16-1, +6.75 units."
+ }
+}

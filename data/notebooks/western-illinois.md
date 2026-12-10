@@ -68,7 +68,7 @@ Jess Rademacher edits The Macomb Examiner and will tell you, correctly, that Mac
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -102,3 +102,4 @@ Jess Rademacher edits The Macomb Examiner and will tell you, correctly, that Mac
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/ovc/games/401929050.html <!-- post:401929050:preview -->
 - 2026-12-09: W 96-61 vs St. Ambrose Fighting Bees. Barometer 43 (testy). <!-- g:401929050 -->
 - 2026-12-09: Social recap posted (W 96-61 vs St. Ambrose Fighting Bees): https://hardwoodbricks.com/ovc/games/401929050.html <!-- post:401929050:recap -->
+- 2026-12-10: Social preview posted: https://hardwoodbricks.com/ovc/games/401911710.html <!-- post:401911710:preview -->
