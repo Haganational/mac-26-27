@@ -27,9 +27,9 @@ Devon Brooks grew up in Pacoima, the son of a Belizean-American mechanic and a V
 
 ## Barometer
 
-**62 of 100, steady.** Record 4-4 (2-0 in conference), streak W3, last five LLWWW.
+**50 of 100, steady.** Record 4-5 (2-0 in conference), streak L1, last five LWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Devon editorializes: 68% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Devon editorializes: 60% of stories right now.
 
 ## School and town
 
@@ -91,3 +91,4 @@ Devon Brooks grew up in Pacoima, the son of a Belizean-American mechanic and a V
 - 2026-12-05: W 90-84 at CSU Bakersfield. Barometer 62 (steady). <!-- g:401917385 -->
 - 2026-12-06: Social recap posted (W 90-84 vs CSU Bakersfield): https://hardwoodbricks.com/bigwest/games/401917385.html <!-- post:401917385:recap -->
 - 2026-12-08: Social preview posted: https://hardwoodbricks.com/bigwest/games/401920300.html <!-- post:401920300:preview -->
+- 2026-12-10: L 75-89 at Fresno State Bulldogs. Barometer 50 (steady). <!-- g:401920300 -->

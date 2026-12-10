@@ -4870,21 +4870,21 @@
     "key": "robert-morris",
     "name": "Robert Morris Colonials",
     "abbr": "RMU",
-    "score": 59,
-    "winner": null
+    "score": 66,
+    "winner": true
    },
    "away": {
     "espn_id": "2184",
     "key": null,
     "name": "Duquesne Dukes",
     "abbr": "DUQ",
-    "score": 37,
-    "winner": null
+    "score": 43,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "4:27 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401925928",
@@ -10884,5 +10884,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-10T03:26:00+00:00"
+ "live_at": "2026-12-10T04:21:45+00:00"
 }

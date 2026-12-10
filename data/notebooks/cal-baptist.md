@@ -27,9 +27,9 @@ Jordan Whitaker grew up in Moreno Valley, the son of a youth pastor and a dental
 
 ## Barometer
 
-**59 of 100, steady.** Record 4-5 (2-0 in conference), streak W3, last five LLWWW.
+**66 of 100, buoyant.** Record 5-5 (2-0 in conference), streak W4, last five LWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Jordan editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Jordan editorializes: 70% of stories right now.
 
 ## School and town
 
@@ -94,3 +94,4 @@ Jordan Whitaker grew up in Moreno Valley, the son of a youth pastor and a dental
 - 2026-12-06: W 73-62 at UC Riverside. Barometer 59 (steady). <!-- g:401917383 -->
 - 2026-12-06: Social recap posted (W 73-62 vs UC Riverside): https://hardwoodbricks.com/bigwest/games/401917383.html <!-- post:401917383:recap -->
 - 2026-12-08: Social preview posted: https://hardwoodbricks.com/bigwest/games/401920346.html <!-- post:401920346:preview -->
+- 2026-12-10: W 80-77 at Utah Utes. Barometer 66 (buoyant). <!-- g:401920346 -->

@@ -27,9 +27,9 @@ Nora Sullivan grew up in Dorchester, did a string of co-ops through school, and 
 
 ## Barometer
 
-**50 of 100, steady.** Record 4-6 (0-0 in conference), streak W2, last five LLLWW.
+**43 of 100, testy.** Record 4-7 (0-0 in conference), streak L1, last five LLWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Nora editorializes: 60% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Nora editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -95,3 +95,4 @@ Nora Sullivan grew up in Dorchester, did a string of co-ops through school, and 
 - 2026-12-06: W 77-72 vs Princeton Tigers. Barometer 50 (steady). <!-- g:401920749 -->
 - 2026-12-06: Social recap posted (W 77-72 vs Princeton Tigers): https://hardwoodbricks.com/ivy/games/401920749.html <!-- post:401920749:recap -->
 - 2026-12-08: Social preview posted: https://hardwoodbricks.com/caa/games/401909558.html <!-- post:401909558:preview -->
+- 2026-12-10: L 58-80 at Boston College Eagles. Barometer 43 (testy). <!-- g:401909558 -->
