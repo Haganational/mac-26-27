@@ -4645,7 +4645,7 @@
     "key": "portland",
     "name": "Portland Pilots",
     "abbr": "PORT",
-    "score": null,
+    "score": 26,
     "winner": null
    },
    "away": {
@@ -4653,13 +4653,13 @@
     "key": null,
     "name": "Lamar Cardinals",
     "abbr": "LAM",
-    "score": null,
+    "score": 25,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "8:31 - 1st"
   },
   {
    "game_id": "401926231",
@@ -9878,5 +9878,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-10T05:30:38+00:00"
+ "live_at": "2026-12-10T21:30:27+00:00"
 }
