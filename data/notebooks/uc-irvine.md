@@ -70,7 +70,7 @@ Tiffany Park grew up in Irvine's Woodbridge, the daughter of Korean-American sof
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -95,3 +95,4 @@ Tiffany Park grew up in Irvine's Woodbridge, the daughter of Korean-American sof
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/bigwest/games/401917384.html <!-- post:401917384:preview -->
 - 2026-12-06: W 77-57 vs UC San Diego. Barometer 67 (buoyant). <!-- g:401917384 -->
 - 2026-12-06: Social recap posted (W 77-57 vs UC San Diego): https://hardwoodbricks.com/bigwest/games/401917384.html <!-- post:401917384:recap -->
+- 2026-12-10: Social preview posted: https://hardwoodbricks.com/bigwest/games/401927391.html <!-- post:401927391:preview -->
