@@ -65,7 +65,7 @@ Marcus Delane is a civil engineer who spent twenty years designing highway inter
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -89,3 +89,4 @@ Marcus Delane is a civil engineer who spent twenty years designing highway inter
 - 2026-12-08: Social preview posted: https://hardwoodbricks.com/wcc/games/401926120.html <!-- post:401926120:preview -->
 - 2026-12-10: L 68-75 at Pepperdine Waves. Barometer 36 (testy). <!-- g:401926120 -->
 - 2026-12-10: Social recap posted (L 68-75 vs Pepperdine Waves): https://hardwoodbricks.com/wcc/games/401926120.html <!-- post:401926120:recap -->
+- 2026-12-10: Social preview posted: https://hardwoodbricks.com/wcc/games/401917566.html <!-- post:401917566:preview -->
