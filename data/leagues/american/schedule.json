@@ -5454,8 +5454,8 @@
     "key": "south-florida",
     "name": "South Florida Bulls",
     "abbr": "USF",
-    "score": 80,
-    "winner": null
+    "score": 85,
+    "winner": true
    },
    "away": {
     "espn_id": "294",
@@ -5463,12 +5463,12 @@
     "name": "Jacksonville Dolphins",
     "abbr": "JAX",
     "score": 82,
-    "winner": null
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "1:00 - OT"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final/OT"
   },
   {
    "game_id": "401921100",
@@ -12518,5 +12518,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-10T02:11:51+00:00"
+ "live_at": "2026-12-10T02:54:18+00:00"
 }

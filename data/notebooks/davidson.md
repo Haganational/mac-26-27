@@ -27,7 +27,7 @@ Sterling Prescott grew up in Mooresville, North Carolina, the son of a racetrack
 
 ## Barometer
 
-**83 of 100, giddy.** Record 8-2 (0-0 in conference), streak W5, last five WWWWW.
+**84 of 100, giddy.** Record 9-2 (0-0 in conference), streak W6, last five WWWWW.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Sterling editorializes: 81% of stories right now.
 
@@ -95,3 +95,4 @@ Sterling Prescott grew up in Mooresville, North Carolina, the son of a racetrack
 - 2026-12-06: W 98-79 at Charleston Cougars. Barometer 83 (giddy). <!-- g:401925776 -->
 - 2026-12-07: Social recap posted (W 98-79 vs Charleston Cougars): https://hardwoodbricks.com/a10/games/401925776.html <!-- post:401925776:recap -->
 - 2026-12-08: Social preview posted: https://hardwoodbricks.com/a10/games/401920745.html <!-- post:401920745:preview -->
+- 2026-12-10: W 80-70 vs Campbell Fighting Camels. Barometer 84 (giddy). <!-- g:401920745 -->

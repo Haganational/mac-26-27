@@ -3796,7 +3796,7 @@
     "key": "fresno-state",
     "name": "Fresno State Bulldogs",
     "abbr": "FRES",
-    "score": 3,
+    "score": 44,
     "winner": null
    },
    "away": {
@@ -3804,13 +3804,13 @@
     "key": null,
     "name": "Cal State Northridge Matadors",
     "abbr": "CSUN",
-    "score": 11,
+    "score": 33,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "15:57 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401929188",
@@ -3837,7 +3837,7 @@
     "key": "gonzaga",
     "name": "Gonzaga Bulldogs",
     "abbr": "GONZ",
-    "score": 2,
+    "score": 45,
     "winner": null
    },
    "away": {
@@ -3845,13 +3845,13 @@
     "key": null,
     "name": "Incarnate Word Cardinals",
     "abbr": "UIW",
-    "score": 2,
+    "score": 26,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "17:57 - 1st"
+   "detail": "1:52 - 1st"
   },
   {
    "game_id": "401921743",
@@ -8548,5 +8548,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-10T02:09:25+00:00"
+ "live_at": "2026-12-10T02:51:58+00:00"
 }

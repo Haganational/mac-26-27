@@ -27,7 +27,7 @@ Tamika Jordan grew up in Pine Bluff fishing the Arkansas River with her grandmot
 
 ## Barometer
 
-**6 of 100, despondent.** Record 0-10 (0-0 in conference), streak L10, last five LLLLL.
+**6 of 100, despondent.** Record 0-11 (0-0 in conference), streak L11, last five LLLLL.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Tamika editorializes: 87% of stories right now.
 
@@ -96,3 +96,4 @@ Tamika Jordan grew up in Pine Bluff fishing the Arkansas River with her grandmot
 - 2026-12-06: L 42-120 at Texas A&M Aggies. Barometer 6 (despondent). <!-- g:401920812 -->
 - 2026-12-07: Social recap posted (L 42-120 vs Texas A&M Aggies): https://hardwoodbricks.com/swac/games/401920812.html <!-- post:401920812:recap -->
 - 2026-12-08: Social preview posted: https://hardwoodbricks.com/mvc/games/401927384.html <!-- post:401927384:preview -->
+- 2026-12-10: L 67-103 at Murray State Racers. Barometer 6 (despondent). <!-- g:401927384 -->

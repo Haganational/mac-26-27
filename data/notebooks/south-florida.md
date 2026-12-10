@@ -27,9 +27,9 @@ Nico Albrecht grew up in Seminole Heights and spent his early twenties renting k
 
 ## Barometer
 
-**71 of 100, buoyant.** Record 6-3 (0-0 in conference), streak W3, last five WLWWW.
+**75 of 100, buoyant.** Record 7-3 (0-0 in conference), streak W4, last five LWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Nico editorializes: 73% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Nico editorializes: 76% of stories right now.
 
 ## School and town
 
@@ -93,3 +93,4 @@ Nico Albrecht grew up in Seminole Heights and spent his early twenties renting k
 - 2026-12-03: W 94-60 vs West Florida Argonauts. Barometer 71 (buoyant). <!-- g:401918997 -->
 - 2026-12-03: Social recap posted (W 94-60 vs West Florida Argonauts): https://hardwoodbricks.com/asun/games/401918997.html <!-- post:401918997:recap -->
 - 2026-12-08: Social preview posted: https://hardwoodbricks.com/asun/games/401918998.html <!-- post:401918998:preview -->
+- 2026-12-10: W 85-82 vs Jacksonville Dolphins. Barometer 75 (buoyant). <!-- g:401918998 -->

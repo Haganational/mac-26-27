@@ -27,9 +27,9 @@ Vivian Earl edits The North Nashville Beacon and treats a Tigers win like homeco
 
 ## Barometer
 
-**55 of 100, steady.** Record 4-4 (0-0 in conference), streak W2, last five LLLWW.
+**65 of 100, buoyant.** Record 5-4 (0-0 in conference), streak W3, last five LLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Vivian editorializes: 63% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Vivian editorializes: 69% of stories right now.
 
 ## School and town
 
@@ -90,3 +90,4 @@ Vivian Earl edits The North Nashville Beacon and treats a Tigers win like homeco
 - 2026-12-05: W 93-56 vs (neutral) Florida A&M Rattlers. Barometer 55 (steady). <!-- g:401911709 -->
 - 2026-12-06: Social recap posted (W 93-56 vs Florida A&M Rattlers): https://hardwoodbricks.com/ovc/games/401911709.html <!-- post:401911709:recap -->
 - 2026-12-08: Social preview posted: https://hardwoodbricks.com/ovc/games/401920767.html <!-- post:401920767:preview -->
+- 2026-12-10: W 114-60 vs Oakwood Ambassadors. Barometer 65 (buoyant). <!-- g:401920767 -->

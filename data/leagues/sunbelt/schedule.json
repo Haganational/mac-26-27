@@ -6219,7 +6219,7 @@
     "name": "Louisiana Tech Bulldogs",
     "abbr": "LT",
     "score": 81,
-    "winner": null
+    "winner": true
    },
    "away": {
     "espn_id": "2027",
@@ -6227,12 +6227,12 @@
     "name": "Arkansas Baptist Buffaloes",
     "abbr": "ARBA",
     "score": 63,
-    "winner": null
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:34 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401925034",
@@ -12839,5 +12839,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-10T02:13:38+00:00"
+ "live_at": "2026-12-10T02:56:08+00:00"
 }

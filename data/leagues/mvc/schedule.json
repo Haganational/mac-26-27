@@ -4584,7 +4584,7 @@
     "key": "murray-state",
     "name": "Murray State Racers",
     "abbr": "MUR",
-    "score": 44,
+    "score": 78,
     "winner": null
    },
    "away": {
@@ -4592,13 +4592,13 @@
     "key": null,
     "name": "Arkansas-Pine Bluff Golden Lions",
     "abbr": "UAPB",
-    "score": 30,
+    "score": 50,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "7:26 - 2nd"
   },
   {
    "game_id": "401920956",
@@ -4629,7 +4629,7 @@
     "key": "southern-illinois",
     "name": "Southern Illinois Salukis",
     "abbr": "SIU",
-    "score": 35,
+    "score": 71,
     "winner": null
    },
    "away": {
@@ -4637,13 +4637,13 @@
     "key": null,
     "name": "Southeast Missouri State Redhawks",
     "abbr": "SEMO",
-    "score": 30,
+    "score": 50,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "4:28 - 2nd"
   },
   {
    "game_id": "401924269",
@@ -9986,5 +9986,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-10T02:05:44+00:00"
+ "live_at": "2026-12-10T02:47:46+00:00"
 }

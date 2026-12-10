@@ -65,7 +65,7 @@ Tasha Greer spent twenty years as a construction project manager in Cobb County,
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -93,3 +93,4 @@ Tasha Greer spent twenty years as a construction project manager in Cobb County,
 - 2026-12-06: Social recap posted (W 84-66 vs Austin Peay Governors): https://hardwoodbricks.com/cusa/games/401917956.html <!-- post:401917956:recap -->
 - 2026-12-08: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401926790.html <!-- post:401926790:preview -->
 - 2026-12-10: W 75-73 at Georgia State Panthers. Barometer 67 (buoyant). <!-- g:401926790 -->
+- 2026-12-10: Social recap posted (W 75-73 vs Georgia State Panthers): https://hardwoodbricks.com/sunbelt/games/401926790.html <!-- post:401926790:recap -->

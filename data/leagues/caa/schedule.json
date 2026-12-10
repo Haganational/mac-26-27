@@ -5491,21 +5491,21 @@
     "key": null,
     "name": "Davidson Wildcats",
     "abbr": "DAV",
-    "score": 72,
-    "winner": null
+    "score": 80,
+    "winner": true
    },
    "away": {
     "espn_id": "2097",
     "key": "campbell",
     "name": "Campbell Fighting Camels",
     "abbr": "CAM",
-    "score": 56,
-    "winner": null
+    "score": 70,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "3:36 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401909558",
@@ -5536,7 +5536,7 @@
     "key": null,
     "name": "Boston College Eagles",
     "abbr": "BC",
-    "score": 9,
+    "score": 36,
     "winner": null
    },
    "away": {
@@ -5544,13 +5544,13 @@
     "key": "northeastern",
     "name": "Northeastern Huskies",
     "abbr": "NE",
-    "score": 0,
+    "score": 21,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "15:35 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401918459",
@@ -12147,5 +12147,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-10T02:16:38+00:00"
+ "live_at": "2026-12-10T02:59:34+00:00"
 }

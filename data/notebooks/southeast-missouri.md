@@ -27,9 +27,9 @@ Bonnie Kasten edits The Cape Girardeau Chronicle and checks the Mississippi Rive
 
 ## Barometer
 
-**36 of 100, testy.** Record 4-7 (0-0 in conference), streak L1, last five LLLWL.
+**30 of 100, testy.** Record 4-8 (0-0 in conference), streak L2, last five LLWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Bonnie editorializes: 69% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Bonnie editorializes: 72% of stories right now.
 
 ## School and town
 
@@ -99,3 +99,4 @@ Bonnie Kasten edits The Cape Girardeau Chronicle and checks the Mississippi Rive
 - 2026-12-06: L 73-98 at Saint Louis Billikens. Barometer 36 (testy). <!-- g:401911257 -->
 - 2026-12-07: Social recap posted (L 73-98 vs Saint Louis Billikens): https://hardwoodbricks.com/a10/games/401911257.html <!-- post:401911257:recap -->
 - 2026-12-08: Social preview posted: https://hardwoodbricks.com/mvc/games/401920956.html <!-- post:401920956:preview -->
+- 2026-12-10: L 55-77 at Southern Illinois Salukis. Barometer 30 (testy). <!-- g:401920956 -->
