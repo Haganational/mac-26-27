@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-08T18:01:57+00:00",
+ "fetched_at": "2026-12-09T23:12:29+00:00",
  "season": 2027,
  "games": [
   {
@@ -4557,11 +4557,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/northern-kentucky-norse-mens-basketball-tickets-truist-arena-12-8-2026--sports-ncaa-basketball/production/7762878?wsUser=717",
-    "low": 34.0,
-    "since": "2026-11-18T23:03:11Z"
-   },
+   "tickets": null,
    "venue": "Truist Arena",
    "venue_city": "Highland Heights",
    "venue_state": "KY",
@@ -4602,11 +4598,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/bradley-braves-mens-basketball-tickets-peoria-civic-center---carver-arena-12-8-2026--sports-ncaa-basketball/production/7588382?wsUser=717",
-    "low": 18.0,
-    "since": "2026-11-18T23:03:11Z"
-   },
+   "tickets": null,
    "venue": "Carver Arena",
    "venue_city": "Peoria",
    "venue_state": "IL",
@@ -4652,11 +4644,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/south-dakota-state-jackrabbits-mens-basketball-tickets-first-bank-and-trust-arena-12-8-2026--sports-ncaa-basketball/production/7589454?wsUser=717",
-    "low": 14.0,
-    "since": "2026-11-18T23:03:11Z"
-   },
+   "tickets": null,
    "venue": "First Bank & Trust Arena",
    "venue_city": "Brookings",
    "venue_state": "SD",
@@ -4697,11 +4685,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/kansas-state-wildcats-mens-basketball-tickets-bramlage-coliseum-12-8-2026--sports-ncaa-basketball/production/7355612?wsUser=717",
-    "low": 6.0,
-    "since": "2026-11-18T23:03:11Z"
-   },
+   "tickets": null,
    "venue": "Bramlage Coliseum",
    "venue_city": "Manhattan",
    "venue_state": "KS",
@@ -4742,11 +4726,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/arkansas-razorbacks-mens-basketball-tickets-bud-walton-arena-12-8-2026--sports-ncaa-basketball/production/7575779?wsUser=717",
-    "low": 7.0,
-    "since": "2026-11-18T23:03:11Z"
-   },
+   "tickets": null,
    "venue": "Bud Walton Arena",
    "venue_city": "Fayetteville",
    "venue_state": "AR",
@@ -4789,7 +4769,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/xavier-musketeers-mens-basketball-tickets-cintas-center-12-9-2026--sports-ncaa-basketball/production/7339604?wsUser=717",
-    "low": 9.0,
+    "low": 6.0,
     "since": "2026-11-18T23:03:11Z"
    },
    "venue": "Cintas Center",
@@ -4834,7 +4814,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/wright-state-raiders-mens-basketball-tickets-nutter-center-12-9-2026--sports-ncaa-basketball/production/7676471?wsUser=717",
-    "low": 25.0,
+    "low": 28.0,
     "since": "2026-11-18T23:03:11Z"
    },
    "venue": "Nutter Center",
@@ -4870,10 +4850,16 @@
    "neutral_site": true,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "SportsNet PIT",
+     "kind": "TV",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/pittsburgh-panthers-mens-basketball-tickets-ppg-paints-arena-12-9-2026--sports-ncaa-basketball/production/7187064?wsUser=717",
-    "low": 68.0,
+    "low": 89.0,
     "since": "2026-11-18T23:03:11Z"
    },
    "venue": "PPG Paints Arena",
@@ -5143,7 +5129,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/loyola-ramblers-mens-basketball-tickets-joseph-j-gentile-arena-12-12-2026--sports-ncaa-basketball/production/7617740?wsUser=717",
-    "low": 21.0,
+    "low": 17.0,
     "since": "2026-11-18T23:03:11Z"
    },
    "venue": "Gentile Arena",
@@ -5360,7 +5346,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/ole-miss-rebels-mens-basketball-tickets-the-sandy-and-john-black-pavilion-at-ole-miss-12-15-2026--sports-ncaa-basketball/production/7600228?wsUser=717",
-    "low": 9.0,
+    "low": 8.0,
     "since": "2026-11-18T23:03:11Z"
    },
    "venue": "The Sandy and John Black Pavilion at Ole Miss",
@@ -5575,6 +5561,11 @@
    "broadcasts": [
     {
      "name": "Summit League Network",
+     "kind": "Streaming",
+     "market": "Home"
+    },
+    {
+     "name": "Midco Sports Plus",
      "kind": "Streaming",
      "market": "Home"
     }
@@ -5839,7 +5830,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/robert-morris-colonials-mens-basketball-tickets-upmc-events-center-12-20-2026--sports-ncaa-basketball/production/7667090?wsUser=717",
-    "low": 37.0,
+    "low": 38.0,
     "since": "2026-11-18T23:03:11Z"
    },
    "venue": "UPMC Events Center",
@@ -5974,7 +5965,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/michigan-wolverines-mens-basketball-tickets-crisler-center-12-21-2026--sports-ncaa-basketball/production/7522605?wsUser=717",
-    "low": 12.0,
+    "low": 13.0,
     "since": "2026-11-18T23:03:11Z"
    },
    "venue": "Crisler Center",
@@ -6148,7 +6139,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/arizona-wildcats-mens-basketball-tickets-mckale-center-12-21-2026--sports-ncaa-basketball/production/7363515?wsUser=717",
-    "low": 10.0,
+    "low": 9.0,
     "since": "2026-11-18T23:03:11Z"
    },
    "venue": "McKale Center at ALKEME Arena",
@@ -6238,7 +6229,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/michigan-state-spartans-mens-basketball-tickets-jack-breslin-student-events-center-12-22-2026--sports-ncaa-basketball/production/7603598?wsUser=717",
-    "low": 34.0,
+    "low": 36.0,
     "since": "2026-11-18T23:03:11Z"
    },
    "venue": "Breslin Center",
@@ -6283,7 +6274,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/miami-redhawks-mens-basketball-tickets-millett-hall-12-22-2026--sports-ncaa-basketball/production/7639761?wsUser=717",
-    "low": 29.0,
+    "low": 30.0,
     "since": "2026-11-18T23:03:11Z"
    },
    "venue": "Millett Hall",
@@ -8272,7 +8263,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/robert-morris-colonials-mens-basketball-tickets-upmc-events-center-1-23-2027--sports-ncaa-basketball/production/7647500?wsUser=717",
-    "low": 27.0,
+    "low": 28.0,
     "since": "2026-11-18T23:03:11Z"
    },
    "venue": "UPMC Events Center",
@@ -10892,6 +10883,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-09T04:39:51+00:00"
+ ]
 }

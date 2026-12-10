@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-08T18:20:59+00:00",
+ "fetched_at": "2026-12-09T23:40:57+00:00",
  "season": 2027,
  "games": [
   {
@@ -4025,21 +4025,21 @@
     "key": null,
     "name": "Denver Pioneers",
     "abbr": "DEN",
-    "score": 56,
-    "winner": null
+    "score": 64,
+    "winner": false
    },
    "away": {
     "espn_id": "2534",
     "key": "sam-houston",
     "name": "Sam Houston Bearkats",
     "abbr": "SHSU",
-    "score": 67,
-    "winner": null
+    "score": 77,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "4:55 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401926790",
@@ -4059,7 +4059,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/georgia-state-panthers-mens-basketball-tickets-gsu-convocation-center-12-9-2026--sports-ncaa-basketball/production/7864146?wsUser=717",
-    "low": 15.0,
+    "low": 69.0,
     "since": "2026-11-18T23:13:59Z"
    },
    "venue": "GSU Convocation Center",
@@ -4104,7 +4104,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/st-marys-gaels-mens-basketball-tickets-university-credit-union-pavilion-12-9-2026--sports-ncaa-basketball/production/7686823?wsUser=717",
-    "low": 30.0,
+    "low": 36.0,
     "since": "2026-11-18T23:13:59Z"
    },
    "venue": "University Credit Union Pavilion",
@@ -4149,7 +4149,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/delaware-blue-hens-mens-basketball-tickets-bob-carpenter-center-at-university-of-delaware-12-10-2026--sports-ncaa-basketball/production/7651894?wsUser=717",
-    "low": 16.0,
+    "low": 21.0,
     "since": "2026-11-18T23:13:59Z"
    },
    "venue": "Bob Carpenter Center",
@@ -4194,7 +4194,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/liberty-flames-mens-basketball-tickets-liberty-arena-12-11-2026--sports-ncaa-basketball/production/7558827?wsUser=717",
-    "low": 42.0,
+    "low": 28.0,
     "since": "2026-11-18T23:13:59Z"
    },
    "venue": "Liberty Arena (VA)",
@@ -4370,7 +4370,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/western-kentucky-hilltoppers-mens-basketball-tickets-diddle-arena-12-12-2026--sports-ncaa-basketball/production/7555402?wsUser=717",
-    "low": 7.0,
+    "low": 6.0,
     "since": "2026-11-18T23:13:59Z"
    },
    "venue": "E.A. Diddle Arena",
@@ -4596,7 +4596,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/nebraska-omaha-mavericks-mens-basketball-tickets-baxter-arena-12-15-2026--sports-ncaa-basketball/production/7656476?wsUser=717",
-    "low": 17.0,
+    "low": 18.0,
     "since": "2026-11-18T23:13:59Z"
    },
    "venue": "Baxter Arena",
@@ -4948,7 +4948,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/south-florida-bulls-mens-basketball-tickets-yuengling-center-12-19-2026--sports-ncaa-basketball/production/7413183?wsUser=717",
-    "low": 18.0,
+    "low": 14.0,
     "since": "2026-11-18T23:13:59Z"
    },
    "venue": "Yuengling Center",
@@ -5038,7 +5038,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/utah-utes-mens-basketball-tickets-huntsman-center-12-19-2026--sports-ncaa-basketball/production/7418557?wsUser=717",
-    "low": 11.0,
+    "low": 7.0,
     "since": "2026-11-18T23:13:59Z"
    },
    "venue": "Jon M. Huntsman Center",
@@ -6040,7 +6040,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/western-kentucky-hilltoppers-mens-basketball-tickets-diddle-arena-1-7-2027--sports-ncaa-basketball/production/7290334?wsUser=717",
-    "low": 8.0,
+    "low": 7.0,
     "since": "2026-11-18T23:13:59Z"
    },
    "venue": "E.A. Diddle Arena",
@@ -6382,7 +6382,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/delaware-blue-hens-mens-basketball-tickets-bob-carpenter-center-at-university-of-delaware-1-14-2027--sports-ncaa-basketball/production/7323628?wsUser=717",
-    "low": 21.0,
+    "low": 20.0,
     "since": "2026-11-18T23:13:59Z"
    },
    "venue": "Bob Carpenter Center",
@@ -7306,7 +7306,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/delaware-blue-hens-mens-basketball-tickets-bob-carpenter-center-at-university-of-delaware-1-30-2027--sports-ncaa-basketball/production/7323340?wsUser=717",
-    "low": 21.0,
+    "low": 20.0,
     "since": "2026-11-18T23:13:59Z"
    },
    "venue": "Bob Carpenter Center",
@@ -7351,7 +7351,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/florida-international-panthers-mens-basketball-tickets-ocean-bank-convocation-center-1-30-2027--sports-ncaa-basketball/production/7290240?wsUser=717",
-    "low": 22.0,
+    "low": 15.0,
     "since": "2026-11-18T23:13:59Z"
    },
    "venue": "Ocean Bank Convocation Center",
@@ -8326,7 +8326,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/liberty-flames-mens-basketball-tickets-liberty-arena-2-18-2027--sports-ncaa-basketball/production/7290165?wsUser=717",
-    "low": 61.0,
+    "low": 85.0,
     "since": "2026-11-18T23:13:59Z"
    },
    "venue": "Liberty Arena (VA)",
@@ -9242,6 +9242,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-09T22:41:53+00:00"
+ ]
 }

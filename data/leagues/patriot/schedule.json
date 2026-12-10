@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-08T18:32:24+00:00",
+ "fetched_at": "2026-12-09T23:57:36+00:00",
  "season": 2027,
  "games": [
   {
@@ -4575,11 +4575,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/umbc-retrievers-mens-basketball-tickets-chesapeake-employers-insurance-arena-12-8-2026--sports-ncaa-basketball/production/7748248?wsUser=717",
-    "low": 31.0,
-    "since": "2026-11-18T23:20:39Z"
-   },
+   "tickets": null,
    "venue": "Chesapeake Employers Insurance Arena",
    "venue_city": "Baltimore",
    "venue_state": "MD",
@@ -4625,11 +4621,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/saint-josephs-hawks-mens-basketball-tickets-michael-j-hagan-arena-12-8-2026--sports-ncaa-basketball/production/7581672?wsUser=717",
-    "low": 36.0,
-    "since": "2026-11-18T23:20:39Z"
-   },
+   "tickets": null,
    "venue": "Michael J. Hagan '85 Arena",
    "venue_city": "Philadelphia",
    "venue_state": "PA",
@@ -4670,11 +4662,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/syracuse-orange-mens-basketball-tickets-jma-wireless-dome-12-8-2026--sports-ncaa-basketball/production/7517631?wsUser=717",
-    "low": 4.0,
-    "since": "2026-11-18T23:20:39Z"
-   },
+   "tickets": null,
    "venue": "JMA Wireless Dome",
    "venue_city": "Syracuse",
    "venue_state": "NY",
@@ -4715,11 +4703,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/holy-cross-crusaders-mens-basketball-tickets-hart-center-12-8-2026--sports-ncaa-basketball/production/7584101?wsUser=717",
-    "low": 26.0,
-    "since": "2026-11-18T23:20:39Z"
-   },
+   "tickets": null,
    "venue": "Hart Center Arena",
    "venue_city": "Worcester",
    "venue_state": "MA",
@@ -4765,11 +4749,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/manhattan-jaspers-mens-basketball-tickets-draddy-gymnasium-12-8-2026--sports-ncaa-basketball/production/7711531?wsUser=717",
-    "low": 22.0,
-    "since": "2026-11-18T23:20:39Z"
-   },
+   "tickets": null,
    "venue": "Draddy Gymnasium",
    "venue_city": "Riverdale",
    "venue_state": "NY",
@@ -4812,7 +4792,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/george-washington-revolutionaries-mens-basketball-tickets-charles-e-smith-center-12-9-2026--sports-ncaa-basketball/production/7625622?wsUser=717",
-    "low": 7.0,
+    "low": 17.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Charles E. Smith Center",
@@ -4907,7 +4887,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/maine-black-bears-mens-basketball-tickets-memorial-gymnasium---university-of-maine-12-12-2026--sports-ncaa-basketball/production/7593892?wsUser=717",
-    "low": 17.0,
+    "low": 14.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Skip Chappelle Court in Memorial Gymnasium",
@@ -5269,6 +5249,11 @@
      "name": "ESPN+",
      "kind": "Streaming",
      "market": "National"
+    },
+    {
+     "name": "Patriot League TV",
+     "kind": "Streaming",
+     "market": "Home"
     }
    ],
    "tickets": null,
@@ -5310,6 +5295,11 @@
      "name": "ESPN+",
      "kind": "Streaming",
      "market": "National"
+    },
+    {
+     "name": "Patriot League TV",
+     "kind": "Streaming",
+     "market": "Home"
     }
    ],
    "tickets": {
@@ -5449,7 +5439,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/rutgers-scarlet-knights-mens-basketball-tickets-jersey-mikes-arena-12-20-2026--sports-ncaa-basketball/production/7463047?wsUser=717",
-    "low": 15.0,
+    "low": 14.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Jersey Mike\u2019s Arena",
@@ -5715,6 +5705,11 @@
      "name": "ESPN+",
      "kind": "Streaming",
      "market": "National"
+    },
+    {
+     "name": "Patriot League TV",
+     "kind": "Streaming",
+     "market": "Home"
     }
    ],
    "tickets": {
@@ -6071,7 +6066,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/bucknell-bison-mens-basketball-tickets-sojka-pavilion-12-30-2026--sports-ncaa-basketball/production/7581612?wsUser=717",
-    "low": 43.0,
+    "low": 34.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Sojka Pavilion",
@@ -6640,7 +6635,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/bucknell-bison-mens-basketball-tickets-sojka-pavilion-1-9-2027--sports-ncaa-basketball/production/7581614?wsUser=717",
-    "low": 43.0,
+    "low": 40.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Sojka Pavilion",
@@ -6724,7 +6719,11 @@
      "market": "National"
     }
    ],
-   "tickets": null,
+   "tickets": {
+    "url": "https://www.vividseats.com/american-university-eagles-mens-basketball-tickets-american-university-1-9-2027/production/7909461?wsUser=717",
+    "low": 173.0,
+    "since": "2026-12-09T23:57:36Z"
+   },
    "venue": "Bender Arena",
    "venue_city": "Washington",
    "venue_state": "DC",
@@ -7326,7 +7325,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/bucknell-bison-mens-basketball-tickets-sojka-pavilion-1-20-2027--sports-ncaa-basketball/production/7581618?wsUser=717",
-    "low": 43.0,
+    "low": 37.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Sojka Pavilion",
@@ -8178,7 +8177,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/bucknell-bison-mens-basketball-tickets-sojka-pavilion-2-3-2027--sports-ncaa-basketball/production/7581622?wsUser=717",
-    "low": 43.0,
+    "low": 34.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Sojka Pavilion",
@@ -9597,6 +9596,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-09T02:50:49+00:00"
+ ]
 }

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-08T18:03:37+00:00",
+ "fetched_at": "2026-12-09T23:14:49+00:00",
  "season": 2027,
  "games": [
   {
@@ -3829,11 +3829,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/grand-canyon-university-lopes-mens-basketball-tickets-global-credit-union-arena-12-8-2026--sports-ncaa-basketball/production/7436789?wsUser=717",
-    "low": 6.0,
-    "since": "2026-11-18T23:04:04Z"
-   },
+   "tickets": null,
    "venue": "Global Credit Union Arena",
    "venue_city": "Phoenix",
    "venue_state": "AZ",
@@ -3874,11 +3870,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/san-jose-state-spartans-mens-basketball-tickets-provident-credit-union-event-center-12-8-2026--sports-ncaa-basketball/production/7785763?wsUser=717",
-    "low": 41.0,
-    "since": "2026-11-18T23:04:04Z"
-   },
+   "tickets": null,
    "venue": "Provident Credit Union Event Center",
    "venue_city": "San Jose",
    "venue_state": "CA",
@@ -3921,7 +3913,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/nevada-wolf-pack-mens-basketball-tickets-lawlor-events-center-12-9-2026--sports-ncaa-basketball/production/7459086?wsUser=717",
-    "low": 10.0,
+    "low": 9.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Lawlor Events Center",
@@ -3966,7 +3958,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/hawaii-rainbow-warriors-mens-basketball-tickets-bankoh-arena-at-stan-sheriff-center-12-9-2026--sports-ncaa-basketball/production/7638787?wsUser=717",
-    "low": 21.0,
+    "low": 20.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Stan Sheriff Center",
@@ -4101,7 +4093,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/colorado-state-rams-mens-basketball-tickets-moby-arena-12-11-2026--sports-ncaa-basketball/production/7575845?wsUser=717",
-    "low": 21.0,
+    "low": 17.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Moby Arena",
@@ -4187,7 +4179,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/new-mexico-lobos-mens-basketball-tickets-the-pit---university-arena-12-12-2026--sports-ncaa-basketball/production/7117728?wsUser=717",
-    "low": 20.0,
+    "low": 16.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "The Pit",
@@ -4322,7 +4314,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/hawaii-rainbow-warriors-mens-basketball-tickets-bankoh-arena-at-stan-sheriff-center-12-12-2026--sports-ncaa-basketball/production/7638793?wsUser=717",
-    "low": 27.0,
+    "low": 15.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Stan Sheriff Center",
@@ -4367,7 +4359,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/wyoming-cowboys-mens-basketball-tickets-arena-auditorium-12-14-2026--sports-ncaa-basketball/production/7699982?wsUser=717",
-    "low": 29.0,
+    "low": 24.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Arena-Auditorium",
@@ -4412,7 +4404,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/uc-davis-aggies-mens-basketball-tickets-university-credit-union-center-12-14-2026--sports-ncaa-basketball/production/7656412?wsUser=717",
-    "low": 26.0,
+    "low": 14.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "University Credit Union Center",
@@ -4637,7 +4629,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/florida-gators-mens-basketball-tickets-vystar-veterans-memorial-arena-12-18-2026--sports-ncaa-basketball/production/7673530?wsUser=717",
-    "low": 37.0,
+    "low": 38.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "VyStar Veterans Memorial Arena",
@@ -4941,7 +4933,7 @@
    "time_tba": false,
    "broadcasts": [
     {
-     "name": "YouTube",
+     "name": "MW+",
      "kind": "Streaming",
      "market": "National"
     }
@@ -4993,7 +4985,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/hawaii-rainbow-warriors-mens-basketball-tickets-bankoh-arena-at-stan-sheriff-center-12-20-2026--sports-ncaa-basketball/production/7638795?wsUser=717",
-    "low": 40.0,
+    "low": 27.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Stan Sheriff Center",
@@ -5259,7 +5251,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/seattle-university-redhawks-mens-basketball-tickets-seattle-university-redhawk-center-12-22-2026--sports-ncaa-basketball/production/7662436?wsUser=717",
-    "low": 35.0,
+    "low": 29.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Redhawk Center",
@@ -5340,10 +5332,16 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "MW+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/hawaii-rainbow-warriors-mens-basketball-tickets-bankoh-arena-at-stan-sheriff-center-12-22-2026--sports-ncaa-basketball/production/7638901?wsUser=717",
-    "low": 27.0,
+    "low": 15.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Stan Sheriff Center",
@@ -5573,7 +5571,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/utep-miners-mens-basketball-tickets-don-haskins-center-12-29-2026--sports-ncaa-basketball/production/7660730?wsUser=717",
-    "low": 14.0,
+    "low": 13.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Don Haskins Center",
@@ -6053,7 +6051,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/grand-canyon-university-lopes-mens-basketball-tickets-global-credit-union-arena-1-5-2027--sports-ncaa-basketball/production/7436865?wsUser=717",
-    "low": 13.0,
+    "low": 12.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Global Credit Union Arena",
@@ -6299,7 +6297,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/wyoming-cowboys-mens-basketball-tickets-arena-auditorium-1-12-2027--sports-ncaa-basketball/production/7699986?wsUser=717",
-    "low": 25.0,
+    "low": 50.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Arena-Auditorium",
@@ -6416,7 +6414,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/hawaii-rainbow-warriors-mens-basketball-tickets-bankoh-arena-at-stan-sheriff-center-1-12-2027--sports-ncaa-basketball/production/7460532?wsUser=717",
-    "low": 27.0,
+    "low": 21.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Stan Sheriff Center",
@@ -6656,7 +6654,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/hawaii-rainbow-warriors-mens-basketball-tickets-bankoh-arena-at-stan-sheriff-center-1-16-2027--sports-ncaa-basketball/production/7460534?wsUser=717",
-    "low": 34.0,
+    "low": 27.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Stan Sheriff Center",
@@ -7214,7 +7212,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/hawaii-rainbow-warriors-mens-basketball-tickets-bankoh-arena-at-stan-sheriff-center-1-26-2027--sports-ncaa-basketball/production/7460536?wsUser=717",
-    "low": 27.0,
+    "low": 21.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Stan Sheriff Center",
@@ -7331,7 +7329,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/wyoming-cowboys-mens-basketball-tickets-arena-auditorium-1-30-2027--sports-ncaa-basketball/production/7699993?wsUser=717",
-    "low": 32.0,
+    "low": 37.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Arena-Auditorium",
@@ -7415,7 +7413,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/hawaii-rainbow-warriors-mens-basketball-tickets-bankoh-arena-at-stan-sheriff-center-1-30-2027--sports-ncaa-basketball/production/7460538?wsUser=717",
-    "low": 34.0,
+    "low": 27.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Stan Sheriff Center",
@@ -7727,7 +7725,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/hawaii-rainbow-warriors-mens-basketball-tickets-bankoh-arena-at-stan-sheriff-center-2-6-2027--sports-ncaa-basketball/production/7460542?wsUser=717",
-    "low": 34.0,
+    "low": 27.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Stan Sheriff Center",
@@ -8265,7 +8263,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/hawaii-rainbow-warriors-mens-basketball-tickets-bankoh-arena-at-stan-sheriff-center-2-16-2027--sports-ncaa-basketball/production/7460544?wsUser=717",
-    "low": 27.0,
+    "low": 21.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Stan Sheriff Center",
@@ -8421,7 +8419,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/hawaii-rainbow-warriors-mens-basketball-tickets-bankoh-arena-at-stan-sheriff-center-2-20-2027--sports-ncaa-basketball/production/7460548?wsUser=717",
-    "low": 34.0,
+    "low": 27.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Stan Sheriff Center",
@@ -8694,7 +8692,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/grand-canyon-university-lopes-mens-basketball-tickets-global-credit-union-arena-2-27-2027--sports-ncaa-basketball/production/7436951?wsUser=717",
-    "low": 18.0,
+    "low": 13.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Global Credit Union Arena",
@@ -8733,7 +8731,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/wyoming-cowboys-mens-basketball-tickets-arena-auditorium-2-27-2027--sports-ncaa-basketball/production/7699999?wsUser=717",
-    "low": 32.0,
+    "low": 61.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Arena-Auditorium",
@@ -9045,7 +9043,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/hawaii-rainbow-warriors-mens-basketball-tickets-bankoh-arena-at-stan-sheriff-center-3-2-2027--sports-ncaa-basketball/production/7460552?wsUser=717",
-    "low": 27.0,
+    "low": 21.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Stan Sheriff Center",
@@ -9084,7 +9082,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/wyoming-cowboys-mens-basketball-tickets-arena-auditorium-3-5-2027--sports-ncaa-basketball/production/7700001?wsUser=717",
-    "low": 32.0,
+    "low": 56.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Arena-Auditorium",
@@ -9123,7 +9121,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/grand-canyon-university-lopes-mens-basketball-tickets-global-credit-union-arena-3-6-2027--sports-ncaa-basketball/production/7436969?wsUser=717",
-    "low": 19.0,
+    "low": 13.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Global Credit Union Arena",
@@ -9240,7 +9238,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/hawaii-rainbow-warriors-mens-basketball-tickets-bankoh-arena-at-stan-sheriff-center-3-6-2027--sports-ncaa-basketball/production/7460554?wsUser=717",
-    "low": 45.0,
+    "low": 39.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Stan Sheriff Center",
@@ -9267,6 +9265,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-09T05:21:03+00:00"
+ ]
 }

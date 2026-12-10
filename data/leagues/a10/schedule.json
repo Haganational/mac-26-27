@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-08T18:09:35+00:00",
+ "fetched_at": "2026-12-09T23:23:32+00:00",
  "season": 2027,
  "games": [
   {
@@ -5677,11 +5677,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/george-mason-patriots-mens-basketball-tickets-eaglebank-arena-12-8-2026--sports-ncaa-basketball/production/7627379?wsUser=717",
-    "low": 9.0,
-    "since": "2026-11-18T23:07:36Z"
-   },
+   "tickets": null,
    "venue": "EagleBank Arena",
    "venue_city": "Fairfax",
    "venue_state": "VA",
@@ -5722,11 +5718,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/monmouth-hawks-mens-basketball-tickets-oceanfirst-bank-center-12-8-2026--sports-ncaa-basketball/production/7883469?wsUser=717",
-    "low": 74.0,
-    "since": "2026-11-20T23:18:50Z"
-   },
+   "tickets": null,
    "venue": "Hackensack Meridian Athletic Center",
    "venue_city": "West Long Branch",
    "venue_state": "NJ",
@@ -5772,11 +5764,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/saint-josephs-hawks-mens-basketball-tickets-michael-j-hagan-arena-12-8-2026--sports-ncaa-basketball/production/7581672?wsUser=717",
-    "low": 36.0,
-    "since": "2026-11-18T23:07:36Z"
-   },
+   "tickets": null,
    "venue": "Michael J. Hagan '85 Arena",
    "venue_city": "Philadelphia",
    "venue_state": "PA",
@@ -5819,7 +5807,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/george-washington-revolutionaries-mens-basketball-tickets-charles-e-smith-center-12-9-2026--sports-ncaa-basketball/production/7625622?wsUser=717",
-    "low": 7.0,
+    "low": 17.0,
     "since": "2026-11-18T23:07:36Z"
    },
    "venue": "Charles E. Smith Center",
@@ -5864,7 +5852,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/siena-saints-mens-basketball-tickets-mvp-arena-12-9-2026--sports-ncaa-basketball/production/7518059?wsUser=717",
-    "low": 15.0,
+    "low": 66.0,
     "since": "2026-11-18T23:07:36Z"
    },
    "venue": "MVP Arena",
@@ -5909,7 +5897,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/davidson-college-wildcats-mens-basketball-tickets-belk-arena-12-9-2026--sports-ncaa-basketball/production/7627854?wsUser=717",
-    "low": 10.0,
+    "low": 9.0,
     "since": "2026-11-18T23:07:36Z"
    },
    "venue": "John M. Belk Arena",
@@ -5945,10 +5933,16 @@
    "neutral_site": true,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "SportsNet PIT",
+     "kind": "TV",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/pittsburgh-panthers-mens-basketball-tickets-ppg-paints-arena-12-9-2026--sports-ncaa-basketball/production/7187064?wsUser=717",
-    "low": 68.0,
+    "low": 89.0,
     "since": "2026-11-18T23:07:36Z"
    },
    "venue": "PPG Paints Arena",
@@ -5993,7 +5987,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/fordham-rams-mens-basketball-tickets-rose-hill-gym-12-10-2026--sports-ncaa-basketball/production/7609123?wsUser=717",
-    "low": 29.0,
+    "low": 18.0,
     "since": "2026-11-18T23:07:36Z"
    },
    "venue": "Rose Hill Gym",
@@ -6038,7 +6032,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/howard-university-bison-mens-basketball-tickets-burr-gymnasium-12-10-2026--sports-ncaa-basketball/production/7849036?wsUser=717",
-    "low": 61.0,
+    "low": 63.0,
     "since": "2026-11-18T23:07:36Z"
    },
    "venue": "Burr Gymnasium",
@@ -6165,6 +6159,11 @@
    "conference_game": false,
    "time_tba": false,
    "broadcasts": [
+    {
+     "name": "SNY",
+     "kind": "TV",
+     "market": "Home"
+    },
     {
      "name": "FloSports",
      "kind": "Streaming",
@@ -6443,7 +6442,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/st-louis-billikens-mens-basketball-tickets-chaifetz-arena-12-12-2026--sports-ncaa-basketball/production/7092333?wsUser=717",
-    "low": 23.0,
+    "low": 20.0,
     "since": "2026-11-18T23:07:36Z"
    },
    "venue": "Chaifetz Arena",
@@ -6538,7 +6537,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/duquesne-dukes-mens-basketball-tickets-upmc-cooper-fieldhouse-12-12-2026--sports-ncaa-basketball/production/7627779?wsUser=717",
-    "low": 49.0,
+    "low": 32.0,
     "since": "2026-11-18T23:07:36Z"
    },
    "venue": "UPMC Cooper Fieldhouse",
@@ -6583,7 +6582,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/loyola-ramblers-mens-basketball-tickets-joseph-j-gentile-arena-12-12-2026--sports-ncaa-basketball/production/7617740?wsUser=717",
-    "low": 21.0,
+    "low": 17.0,
     "since": "2026-11-18T23:07:36Z"
    },
    "venue": "Gentile Arena",
@@ -7079,6 +7078,11 @@
      "name": "ESPN+",
      "kind": "Streaming",
      "market": "National"
+    },
+    {
+     "name": "YES",
+     "kind": "TV",
+     "market": "Home"
     }
    ],
    "tickets": {
@@ -7169,7 +7173,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/saint-josephs-hawks-mens-basketball-tickets-michael-j-hagan-arena-12-19-2026--sports-ncaa-basketball/production/7581676?wsUser=717",
-    "low": 40.0,
+    "low": 41.0,
     "since": "2026-11-18T23:07:36Z"
    },
    "venue": "Michael J. Hagan '85 Arena",
@@ -7772,7 +7776,13 @@
    "neutral_site": true,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "B1G+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/penn-state-nittany-lions-mens-basketball-tickets-giant-center-12-22-2026--sports-ncaa-basketball/production/7487524?wsUser=717",
     "low": 38.0,
@@ -7816,6 +7826,11 @@
      "name": "ESPN+",
      "kind": "Streaming",
      "market": "National"
+    },
+    {
+     "name": "MASN",
+     "kind": "TV",
+     "market": "Home"
     }
    ],
    "tickets": {
@@ -7865,7 +7880,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/byu-cougars-mens-basketball-tickets-marriott-center-12-22-2026--sports-ncaa-basketball/production/7156093?wsUser=717",
-    "low": 39.0,
+    "low": 34.0,
     "since": "2026-11-18T23:07:36Z"
    },
    "venue": "Marriott Center",
@@ -8360,7 +8375,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/loyola-ramblers-mens-basketball-tickets-joseph-j-gentile-arena-10-4-2026--sports-ncaa-basketball/production/7188010?wsUser=717",
-    "low": 38.0,
+    "low": 32.0,
     "since": "2026-11-18T23:07:36Z"
    },
    "venue": "Gentile Arena",
@@ -8651,7 +8666,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/richmond-spiders-mens-basketball-tickets-robins-center-10-8-2026--sports-ncaa-basketball/production/7188072?wsUser=717",
-    "low": 18.0,
+    "low": 15.0,
     "since": "2026-11-18T23:07:36Z"
    },
    "venue": "Robins Center",
@@ -9284,7 +9299,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/st-louis-billikens-mens-basketball-tickets-chaifetz-arena-10-1-2026--sports-ncaa-basketball/production/7188094?wsUser=717",
-    "low": 53.0,
+    "low": 57.0,
     "since": "2026-11-18T23:07:36Z"
    },
    "venue": "Chaifetz Arena",
@@ -10722,7 +10737,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/davidson-college-wildcats-mens-basketball-tickets-belk-arena-10-3-2026--sports-ncaa-basketball/production/7187900?wsUser=717",
-    "low": 23.0,
+    "low": 18.0,
     "since": "2026-11-18T23:07:36Z"
    },
    "venue": "John M. Belk Arena",
@@ -10761,7 +10776,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/vcu-rams-mens-basketball-tickets-stuart-c-siegel-center-10-3-2026--sports-ncaa-basketball/production/7188134?wsUser=717",
-    "low": 74.0,
+    "low": 73.0,
     "since": "2026-11-18T23:07:36Z"
    },
    "venue": "Siegel Center",
@@ -10839,7 +10854,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/richmond-spiders-mens-basketball-tickets-robins-center-10-1-2026--sports-ncaa-basketball/production/7188058?wsUser=717",
-    "low": 18.0,
+    "low": 15.0,
     "since": "2026-11-18T23:07:36Z"
    },
    "venue": "Robins Center",
@@ -10995,7 +11010,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/st-louis-billikens-mens-basketball-tickets-chaifetz-arena-10-5-2026--sports-ncaa-basketball/production/7188102?wsUser=717",
-    "low": 58.0,
+    "low": 56.0,
     "since": "2026-11-18T23:07:36Z"
    },
    "venue": "Chaifetz Arena",
@@ -11346,7 +11361,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/davidson-college-wildcats-mens-basketball-tickets-belk-arena-10-9-2026--sports-ncaa-basketball/production/7187912?wsUser=717",
-    "low": 19.0,
+    "low": 18.0,
     "since": "2026-11-18T23:07:36Z"
    },
    "venue": "John M. Belk Arena",
@@ -11502,7 +11517,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/st-louis-billikens-mens-basketball-tickets-chaifetz-arena-10-4-2026--sports-ncaa-basketball/production/7188100?wsUser=717",
-    "low": 19.0,
+    "low": 18.0,
     "since": "2026-11-18T23:07:36Z"
    },
    "venue": "Chaifetz Arena",
@@ -11541,7 +11556,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/dayton-flyers-mens-basketball-tickets-university-of-dayton-arena-10-1-2026--sports-ncaa-basketball/production/7188022?wsUser=717",
-    "low": 35.0,
+    "low": 32.0,
     "since": "2026-11-18T23:07:36Z"
    },
    "venue": "UD Arena",
@@ -13247,6 +13262,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-09T02:27:41+00:00"
+ ]
 }

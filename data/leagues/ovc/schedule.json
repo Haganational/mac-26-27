@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-08T18:30:08+00:00",
+ "fetched_at": "2026-12-09T23:54:04+00:00",
  "season": 2027,
  "games": [
   {
@@ -3983,11 +3983,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/western-illinois-leathernecks-mens-basketball-tickets-western-hall-12-8-2026--sports-ncaa-basketball/production/7770306?wsUser=717",
-    "low": 28.0,
-    "since": "2026-11-18T23:19:12Z"
-   },
+   "tickets": null,
    "venue": "Western Hall",
    "venue_city": "Macomb",
    "venue_state": "IL",
@@ -4035,7 +4031,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/kansas-city-roos-mens-basketball-tickets-municipal-auditorium---mo-12-9-2026--sports-ncaa-basketball/production/7987166?wsUser=717",
-    "low": 28.0,
+    "low": 17.0,
     "since": "2026-12-07T23:53:01Z"
    },
    "venue": "Swinney Center",
@@ -4057,10 +4053,10 @@
     "score": null,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:20 - 1st"
   },
   {
    "game_id": "401926148",
@@ -4911,6 +4907,11 @@
      "name": "Summit League Network",
      "kind": "Streaming",
      "market": "Home"
+    },
+    {
+     "name": "Midco Sports Plus",
+     "kind": "Streaming",
+     "market": "Home"
     }
    ],
    "tickets": {
@@ -5167,6 +5168,11 @@
      "name": "Summit League Network",
      "kind": "Streaming",
      "market": "Home"
+    },
+    {
+     "name": "Midco Sports Plus",
+     "kind": "Streaming",
+     "market": "Home"
     }
    ],
    "tickets": {
@@ -5392,7 +5398,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/davidson-college-wildcats-mens-basketball-tickets-belk-arena-12-22-2026--sports-ncaa-basketball/production/7627877?wsUser=717",
-    "low": 12.0,
+    "low": 11.0,
     "since": "2026-11-18T23:19:12Z"
    },
    "venue": "John M. Belk Arena",
@@ -8584,6 +8590,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-09T01:58:59+00:00"
+ ]
 }

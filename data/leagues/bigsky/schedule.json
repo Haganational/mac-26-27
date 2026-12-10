@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-08T18:24:02+00:00",
+ "fetched_at": "2026-12-09T23:45:00+00:00",
  "season": 2027,
  "games": [
   {
@@ -4114,11 +4114,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/eastern-washington-eagles-mens-basketball-tickets-reese-court-12-8-2026--sports-ncaa-basketball/production/7877384?wsUser=717",
-    "low": 30.0,
-    "since": "2026-11-20T12:13:50Z"
-   },
+   "tickets": null,
    "venue": "Reese Court",
    "venue_city": "Cheney",
    "venue_state": "WA",
@@ -4159,11 +4155,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/idaho-vandals-mens-basketball-tickets-idaho-central-credit-union-arena-12-8-2026--sports-ncaa-basketball/production/7710741?wsUser=717",
-    "low": 29.0,
-    "since": "2026-11-18T23:15:35Z"
-   },
+   "tickets": null,
    "venue": "ICCU Arena",
    "venue_city": "Moscow",
    "venue_state": "ID",
@@ -4204,11 +4196,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/montana-grizzlies-mens-basketball-tickets-dahlberg-arena-12-8-2026--sports-ncaa-basketball/production/7742951?wsUser=717",
-    "low": 27.0,
-    "since": "2026-11-18T23:15:35Z"
-   },
+   "tickets": null,
    "venue": "Dahlberg Arena",
    "venue_city": "Missoula",
    "venue_state": "MT",
@@ -4290,11 +4278,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/washington-huskies-mens-basketball-tickets-alaska-airlines-arena-12-8-2026--sports-ncaa-basketball/production/7540600?wsUser=717",
-    "low": 7.0,
-    "since": "2026-11-18T23:15:35Z"
-   },
+   "tickets": null,
    "venue": "Alaska Airlines Arena",
    "venue_city": "Seattle",
    "venue_state": "WA",
@@ -4335,11 +4319,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/weber-state-wildcats-mens-basketball-tickets-dee-events-center-12-9-2026--sports-ncaa-basketball/production/7763380?wsUser=717",
-    "low": 29.0,
-    "since": "2026-12-07T12:32:15Z"
-   },
+   "tickets": null,
    "venue": "Dee Events Center",
    "venue_city": "Ogden",
    "venue_state": "UT",
@@ -4604,7 +4584,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/south-dakota-state-jackrabbits-mens-basketball-tickets-first-bank-and-trust-arena-12-12-2026--sports-ncaa-basketball/production/7749741?wsUser=717",
-    "low": 58.0,
+    "low": 39.0,
     "since": "2026-11-18T23:15:35Z"
    },
    "venue": "First Bank & Trust Arena",
@@ -4956,7 +4936,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/byu-cougars-mens-basketball-tickets-marriott-center-12-15-2026--sports-ncaa-basketball/production/7156087?wsUser=717",
-    "low": 18.0,
+    "low": 16.0,
     "since": "2026-11-18T23:15:35Z"
    },
    "venue": "Marriott Center",
@@ -5001,7 +4981,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/west-virginia-mountaineers-mens-basketball-tickets-hope-coliseum-12-16-2026--sports-ncaa-basketball/production/7533750?wsUser=717",
-    "low": 12.0,
+    "low": 11.0,
     "since": "2026-11-18T23:15:35Z"
    },
    "venue": "Hope Coliseum",
@@ -5271,7 +5251,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/montana-grizzlies-mens-basketball-tickets-dahlberg-arena-12-18-2026--sports-ncaa-basketball/production/7743143?wsUser=717",
-    "low": 33.0,
+    "low": 35.0,
     "since": "2026-11-18T23:15:35Z"
    },
    "venue": "Dahlberg Arena",
@@ -5354,14 +5334,24 @@
    "time_tba": false,
    "broadcasts": [
     {
+     "name": "WDAY",
+     "kind": "TV",
+     "market": "Home"
+    },
+    {
      "name": "Summit League Network",
+     "kind": "Streaming",
+     "market": "Home"
+    },
+    {
+     "name": "Midco Sports Plus",
      "kind": "Streaming",
      "market": "Home"
     }
    ],
    "tickets": {
     "url": "https://www.vividseats.com/north-dakota-state-bison-mens-basketball-tickets-scheels-center-at-sanford-health-athletic-complex-12-20-2026--sports-ncaa-basketball/production/7890602?wsUser=717",
-    "low": 37.0,
+    "low": 36.0,
     "since": "2026-11-20T12:13:50Z"
    },
    "venue": "Scheels Center",
@@ -5451,7 +5441,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/oregon-ducks-mens-basketball-tickets-matthew-knight-arena-12-20-2026--sports-ncaa-basketball/production/7636972?wsUser=717",
-    "low": 10.0,
+    "low": 11.0,
     "since": "2026-11-18T23:15:35Z"
    },
    "venue": "Matthew Knight Arena",
@@ -5721,7 +5711,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/utah-utes-mens-basketball-tickets-huntsman-center-12-22-2026--sports-ncaa-basketball/production/7418583?wsUser=717",
-    "low": 14.0,
+    "low": 8.0,
     "since": "2026-11-18T23:15:35Z"
    },
    "venue": "Jon M. Huntsman Center",
@@ -5801,7 +5791,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/arizona-state-sun-devils-mens-basketball-tickets-desert-financial-arena-12-23-2026--sports-ncaa-basketball/production/7507712?wsUser=717",
-    "low": 5.0,
+    "low": 7.0,
     "since": "2026-11-18T23:15:35Z"
    },
    "venue": "Desert Financial Arena",
@@ -10044,6 +10034,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-09T21:55:10+00:00"
+ ]
 }

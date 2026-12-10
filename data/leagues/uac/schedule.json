@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-08T18:28:05+00:00",
+ "fetched_at": "2026-12-09T23:50:52+00:00",
  "season": 2027,
  "games": [
   {
@@ -3613,11 +3613,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/tarleton-state-texans-mens-basketball-tickets-eecu-center-12-8-2026--sports-ncaa-basketball/production/7863286?wsUser=717",
-    "low": 34.0,
-    "since": "2026-11-18T23:17:56Z"
-   },
+   "tickets": null,
    "venue": "EECU Center",
    "venue_city": "Stephenville",
    "venue_state": "TX",
@@ -3705,7 +3701,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/stephen-f-austin-lumberjacks-mens-basketball-tickets-william-r-johnson-coliseum-12-9-2026--sports-ncaa-basketball/production/7752083?wsUser=717",
-    "low": 21.0,
+    "low": 10.0,
     "since": "2026-11-18T23:17:56Z"
    },
    "venue": "William R. Johnson Coliseum",
@@ -3840,7 +3836,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/north-alabama-lions-mens-basketball-tickets-university-of-north-alabama---flowers-hall-12-11-2026--sports-ncaa-basketball/production/7856645?wsUser=717",
-    "low": 17.0,
+    "low": 23.0,
     "since": "2026-11-18T23:17:56Z"
    },
    "venue": "CB&S Bank Arena at Flowers Hall",
@@ -4061,7 +4057,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/utah-utes-mens-basketball-tickets-huntsman-center-12-13-2026--sports-ncaa-basketball/production/7418517?wsUser=717",
-    "low": 8.0,
+    "low": 7.0,
     "since": "2026-11-18T23:17:56Z"
    },
    "venue": "Jon M. Huntsman Center",
@@ -4106,7 +4102,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/eastern-kentucky-colonels-mens-basketball-tickets-alumni-coliseum-baptist-health-arena-12-13-2026--sports-ncaa-basketball/production/7662711?wsUser=717",
-    "low": 9.0,
+    "low": 8.0,
     "since": "2026-11-18T23:17:56Z"
    },
    "venue": "Baptist Health Arena",
@@ -4151,7 +4147,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/arkansas-razorbacks-mens-basketball-tickets-bud-walton-arena-12-13-2026--sports-ncaa-basketball/production/7575783?wsUser=717",
-    "low": 9.0,
+    "low": 10.0,
     "since": "2026-11-18T23:17:56Z"
    },
    "venue": "Bud Walton Arena",
@@ -4859,11 +4855,16 @@
      "name": "Summit League Network",
      "kind": "Streaming",
      "market": "Home"
+    },
+    {
+     "name": "Midco Sports Plus",
+     "kind": "Streaming",
+     "market": "Home"
     }
    ],
    "tickets": {
     "url": "https://www.vividseats.com/oral-roberts-golden-eagles-mens-basketball-tickets-mabee-center-12-19-2026--sports-ncaa-basketball/production/7529809?wsUser=717",
-    "low": 25.0,
+    "low": 16.0,
     "since": "2026-11-18T23:17:56Z"
    },
    "venue": "Mabee Center",
@@ -6907,7 +6908,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/austin-peay-governors-mens-basketball-tickets-fm-bank-arena-1-20-2027--sports-ncaa-basketball/production/7667525?wsUser=717",
-    "low": 29.0,
+    "low": 20.0,
     "since": "2026-11-18T23:17:56Z"
    },
    "venue": "F&M Bank Arena",
@@ -8512,7 +8513,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/austin-peay-governors-mens-basketball-tickets-fm-bank-arena-2-24-2027--sports-ncaa-basketball/production/7667540?wsUser=717",
-    "low": 25.0,
+    "low": 20.0,
     "since": "2026-11-18T23:17:56Z"
    },
    "venue": "F&M Bank Arena",
@@ -8707,7 +8708,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/austin-peay-governors-mens-basketball-tickets-fm-bank-arena-2-27-2027--sports-ncaa-basketball/production/7667249?wsUser=717",
-    "low": 29.0,
+    "low": 20.0,
     "since": "2026-11-18T23:17:56Z"
    },
    "venue": "F&M Bank Arena",
@@ -9124,6 +9125,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-09T03:36:20+00:00"
+ ]
 }

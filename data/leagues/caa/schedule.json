@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-08T18:18:50+00:00",
+ "fetched_at": "2026-12-09T23:38:13+00:00",
  "season": 2027,
  "games": [
   {
@@ -5224,11 +5224,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/stony-brook-seawolves-mens-basketball-tickets-stony-brook-arena-12-8-2026--sports-ncaa-basketball/production/7661803?wsUser=717",
-    "low": 30.0,
-    "since": "2026-11-18T23:13:01Z"
-   },
+   "tickets": null,
    "venue": "Stony Brook Arena",
    "venue_city": "Stony Brook",
    "venue_state": "NY",
@@ -5269,11 +5265,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/wake-forest-demon-deacons-mens-basketball-tickets-lawrence-joel-veterans-memorial-coliseum-12-8-2026--sports-ncaa-basketball/production/7260417?wsUser=717",
-    "low": 6.0,
-    "since": "2026-11-18T23:13:01Z"
-   },
+   "tickets": null,
    "venue": "LJVM Coliseum",
    "venue_city": "Winston-Salem",
    "venue_state": "NC",
@@ -5314,11 +5306,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/columbia-lions-mens-basketball-tickets-levien-gymnasium-12-8-2026--sports-ncaa-basketball/production/7490026?wsUser=717",
-    "low": 8.0,
-    "since": "2026-11-18T23:13:01Z"
-   },
+   "tickets": null,
    "venue": "Levien Gymnasium",
    "venue_city": "New York",
    "venue_state": "NY",
@@ -5359,11 +5347,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/monmouth-hawks-mens-basketball-tickets-oceanfirst-bank-center-12-8-2026--sports-ncaa-basketball/production/7883469?wsUser=717",
-    "low": 74.0,
-    "since": "2026-11-20T23:23:15Z"
-   },
+   "tickets": null,
    "venue": "Hackensack Meridian Athletic Center",
    "venue_city": "West Long Branch",
    "venue_state": "NJ",
@@ -5406,7 +5390,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/charleston-cougars-mens-basketball-tickets-td-arena-11-28-2026--sports-ncaa-basketball/production/7604194?wsUser=717",
-    "low": 15.0,
+    "low": 12.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "TD Arena",
@@ -5496,7 +5480,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/davidson-college-wildcats-mens-basketball-tickets-belk-arena-12-9-2026--sports-ncaa-basketball/production/7627854?wsUser=717",
-    "low": 10.0,
+    "low": 9.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "John M. Belk Arena",
@@ -5586,7 +5570,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/delaware-blue-hens-mens-basketball-tickets-bob-carpenter-center-at-university-of-delaware-12-10-2026--sports-ncaa-basketball/production/7651894?wsUser=717",
-    "low": 16.0,
+    "low": 21.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Bob Carpenter Center",
@@ -5713,6 +5697,11 @@
    "conference_game": false,
    "time_tba": false,
    "broadcasts": [
+    {
+     "name": "SNY",
+     "kind": "TV",
+     "market": "Home"
+    },
     {
      "name": "FloSports",
      "kind": "Streaming",
@@ -6036,7 +6025,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/vermont-catamounts-mens-basketball-tickets-roy-l-patrick-memorial-gymnasium-12-13-2026--sports-ncaa-basketball/production/7626617?wsUser=717",
-    "low": 23.0,
+    "low": 26.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Patrick Gymnasium",
@@ -6075,7 +6064,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/howard-university-bison-mens-basketball-tickets-burr-gymnasium-12-14-2026--sports-ncaa-basketball/production/7849038?wsUser=717",
-    "low": 61.0,
+    "low": 63.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Burr Gymnasium",
@@ -6435,7 +6424,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/howard-university-bison-mens-basketball-tickets-burr-gymnasium-12-17-2026--sports-ncaa-basketball/production/7849044?wsUser=717",
-    "low": 61.0,
+    "low": 63.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Burr Gymnasium",
@@ -7150,7 +7139,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/brown-university-bears-mens-basketball-tickets-pizzitola-memorial-sports-center-12-22-2027--sports-ncaa-basketball/production/7444657?wsUser=717",
-    "low": 29.0,
+    "low": 12.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Pizzitola Sports Center",
@@ -7537,7 +7526,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/mississippi-state-bulldogs-mens-basketball-tickets-humphrey-coliseum-12-28-2026--sports-ncaa-basketball/production/7369256?wsUser=717",
-    "low": 9.0,
+    "low": 8.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Humphrey Coliseum",
@@ -8313,7 +8302,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/monmouth-hawks-mens-basketball-tickets-oceanfirst-bank-center-1-9-2027--sports-ncaa-basketball/production/7883483?wsUser=717",
-    "low": 74.0,
+    "low": 39.0,
     "since": "2026-11-20T23:23:15Z"
    },
    "venue": "Hackensack Meridian Athletic Center",
@@ -9357,8 +9346,8 @@
    "time_tba": false,
    "broadcasts": [],
    "tickets": {
-    "url": "https://www.vividseats.com/monmouth-hawks-mens-basketball-tickets-hackensack-meridian-athletic-center-1-21-2027--sports-ncaa-basketball/production/7883495?wsUser=717",
-    "low": 27.0,
+    "url": "https://www.vividseats.com/monmouth-hawks-mens-basketball-tickets-oceanfirst-bank-center-1-21-2027--sports-ncaa-basketball/production/8001625?wsUser=717",
+    "low": 119.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Hackensack Meridian Athletic Center",
@@ -10211,8 +10200,8 @@
    "time_tba": false,
    "broadcasts": [],
    "tickets": {
-    "url": "https://www.vividseats.com/monmouth-hawks-mens-basketball-tickets-hackensack-meridian-athletic-center-2-4-2027--sports-ncaa-basketball/production/7883497?wsUser=717",
-    "low": 27.0,
+    "url": "https://www.vividseats.com/monmouth-hawks-mens-basketball-tickets-oceanfirst-bank-center-2-4-2027--sports-ncaa-basketball/production/8001629?wsUser=717",
+    "low": 119.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Hackensack Meridian Athletic Center",
@@ -10745,8 +10734,8 @@
    "time_tba": false,
    "broadcasts": [],
    "tickets": {
-    "url": "https://www.vividseats.com/monmouth-hawks-mens-basketball-tickets-hackensack-meridian-athletic-center-2-11-2027--sports-ncaa-basketball/production/7883499?wsUser=717",
-    "low": 27.0,
+    "url": "https://www.vividseats.com/monmouth-hawks-mens-basketball-tickets-oceanfirst-bank-center-2-11-2027--sports-ncaa-basketball/production/8001633?wsUser=717",
+    "low": 119.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Hackensack Meridian Athletic Center",
@@ -10785,7 +10774,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/campbell-fighting-camels-mens-basketball-tickets-john-w-pope-convocation-center-2-13-2027--sports-ncaa-basketball/production/7608244?wsUser=717",
-    "low": 26.0,
+    "low": 27.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "John W. Pope Jr. Convocation Center",
@@ -10979,8 +10968,8 @@
    "time_tba": false,
    "broadcasts": [],
    "tickets": {
-    "url": "https://www.vividseats.com/monmouth-hawks-mens-basketball-tickets-hackensack-meridian-athletic-center-2-15-2027--sports-ncaa-basketball/production/7883501?wsUser=717",
-    "low": 27.0,
+    "url": "https://www.vividseats.com/monmouth-hawks-mens-basketball-tickets-oceanfirst-bank-center-2-15-2027--sports-ncaa-basketball/production/8001637?wsUser=717",
+    "low": 119.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Hackensack Meridian Athletic Center",
@@ -11630,8 +11619,8 @@
    "time_tba": false,
    "broadcasts": [],
    "tickets": {
-    "url": "https://www.vividseats.com/monmouth-hawks-mens-basketball-tickets-hackensack-meridian-athletic-center-2-25-2027--sports-ncaa-basketball/production/7883503?wsUser=717",
-    "low": 27.0,
+    "url": "https://www.vividseats.com/monmouth-hawks-mens-basketball-tickets-oceanfirst-bank-center-2-25-2027--sports-ncaa-basketball/production/8001639?wsUser=717",
+    "low": 119.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Hackensack Meridian Athletic Center",
@@ -12157,6 +12146,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-09T02:37:33+00:00"
+ ]
 }

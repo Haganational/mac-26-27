@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-08T18:27:05+00:00",
+ "fetched_at": "2026-12-09T23:49:16+00:00",
  "season": 2027,
  "games": [
   {
@@ -3964,11 +3964,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/kansas-city-roos-mens-basketball-tickets-municipal-auditorium---mo-12-8-2026--sports-ncaa-basketball/production/7849540?wsUser=717",
-    "low": 28.0,
-    "since": "2026-11-18T23:17:16Z"
-   },
+   "tickets": null,
    "venue": "Swinney Center",
    "venue_city": "Kansas City",
    "venue_state": "MO",
@@ -4009,11 +4005,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/texas-tech-red-raiders-mens-basketball-tickets-united-supermarkets-arena-12-8-2026--sports-ncaa-basketball/production/7436699?wsUser=717",
-    "low": 8.0,
-    "since": "2026-11-18T23:17:16Z"
-   },
+   "tickets": null,
    "venue": "United Supermarkets Arena",
    "venue_city": "Lubbock",
    "venue_state": "TX",
@@ -4059,11 +4051,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/south-dakota-state-jackrabbits-mens-basketball-tickets-first-bank-and-trust-arena-12-8-2026--sports-ncaa-basketball/production/7589454?wsUser=717",
-    "low": 14.0,
-    "since": "2026-11-18T23:17:16Z"
-   },
+   "tickets": null,
    "venue": "First Bank & Trust Arena",
    "venue_city": "Brookings",
    "venue_state": "SD",
@@ -4104,11 +4092,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/idaho-vandals-mens-basketball-tickets-idaho-central-credit-union-arena-12-8-2026--sports-ncaa-basketball/production/7710741?wsUser=717",
-    "low": 29.0,
-    "since": "2026-11-18T23:17:16Z"
-   },
+   "tickets": null,
    "venue": "ICCU Arena",
    "venue_city": "Moscow",
    "venue_state": "ID",
@@ -4149,11 +4133,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/montana-grizzlies-mens-basketball-tickets-dahlberg-arena-12-8-2026--sports-ncaa-basketball/production/7742951?wsUser=717",
-    "low": 27.0,
-    "since": "2026-11-18T23:17:16Z"
-   },
+   "tickets": null,
    "venue": "Dahlberg Arena",
    "venue_city": "Missoula",
    "venue_state": "MT",
@@ -4201,7 +4181,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/kansas-city-roos-mens-basketball-tickets-municipal-auditorium---mo-12-9-2026--sports-ncaa-basketball/production/7987166?wsUser=717",
-    "low": 28.0,
+    "low": 17.0,
     "since": "2026-12-07T23:48:25Z"
    },
    "venue": "Swinney Center",
@@ -4223,10 +4203,10 @@
     "score": null,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:50 - 1st"
   },
   {
    "game_id": "401926148",
@@ -4541,7 +4521,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/south-dakota-state-jackrabbits-mens-basketball-tickets-first-bank-and-trust-arena-12-12-2026--sports-ncaa-basketball/production/7749741?wsUser=717",
-    "low": 58.0,
+    "low": 39.0,
     "since": "2026-11-18T23:17:16Z"
    },
    "venue": "First Bank & Trust Arena",
@@ -4781,7 +4761,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/nebraska-omaha-mavericks-mens-basketball-tickets-baxter-arena-12-15-2026--sports-ncaa-basketball/production/7656476?wsUser=717",
-    "low": 17.0,
+    "low": 18.0,
     "since": "2026-11-18T23:17:16Z"
    },
    "venue": "Baxter Arena",
@@ -4826,7 +4806,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/oklahoma-state-cowboys-mens-basketball-tickets-gallagher-iba-arena-12-16-2026--sports-ncaa-basketball/production/7457400?wsUser=717",
-    "low": 15.0,
+    "low": 14.0,
     "since": "2026-11-18T23:17:16Z"
    },
    "venue": "Gallagher-Iba Arena",
@@ -4865,6 +4845,11 @@
    "broadcasts": [
     {
      "name": "Summit League Network",
+     "kind": "Streaming",
+     "market": "Home"
+    },
+    {
+     "name": "Midco Sports Plus",
      "kind": "Streaming",
      "market": "Home"
     }
@@ -4957,6 +4942,11 @@
      "name": "Summit League Network",
      "kind": "Streaming",
      "market": "Home"
+    },
+    {
+     "name": "Midco Sports Plus",
+     "kind": "Streaming",
+     "market": "Home"
     }
    ],
    "tickets": {
@@ -5000,6 +4990,11 @@
    "broadcasts": [
     {
      "name": "Summit League Network",
+     "kind": "Streaming",
+     "market": "Home"
+    },
+    {
+     "name": "Midco Sports Plus",
      "kind": "Streaming",
      "market": "Home"
     }
@@ -5047,11 +5042,16 @@
      "name": "Summit League Network",
      "kind": "Streaming",
      "market": "Home"
+    },
+    {
+     "name": "Midco Sports Plus",
+     "kind": "Streaming",
+     "market": "Home"
     }
    ],
    "tickets": {
     "url": "https://www.vividseats.com/oral-roberts-golden-eagles-mens-basketball-tickets-mabee-center-12-19-2026--sports-ncaa-basketball/production/7529809?wsUser=717",
-    "low": 25.0,
+    "low": 16.0,
     "since": "2026-11-18T23:17:16Z"
    },
    "venue": "Mabee Center",
@@ -5089,14 +5089,24 @@
    "time_tba": false,
    "broadcasts": [
     {
+     "name": "WDAY",
+     "kind": "TV",
+     "market": "Home"
+    },
+    {
      "name": "Summit League Network",
+     "kind": "Streaming",
+     "market": "Home"
+    },
+    {
+     "name": "Midco Sports Plus",
      "kind": "Streaming",
      "market": "Home"
     }
    ],
    "tickets": {
     "url": "https://www.vividseats.com/north-dakota-state-bison-mens-basketball-tickets-scheels-center-at-sanford-health-athletic-complex-12-20-2026--sports-ncaa-basketball/production/7890602?wsUser=717",
-    "low": 37.0,
+    "low": 36.0,
     "since": "2026-11-20T12:15:21Z"
    },
    "venue": "Scheels Center",
@@ -5223,6 +5233,11 @@
      "name": "Summit League Network",
      "kind": "Streaming",
      "market": "Home"
+    },
+    {
+     "name": "Midco Sports Plus",
+     "kind": "Streaming",
+     "market": "Home"
     }
    ],
    "tickets": {
@@ -5311,7 +5326,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/colorado-buffaloes-mens-basketball-tickets-cu-events-center-12-22-2026--sports-ncaa-basketball/production/7418325?wsUser=717",
-    "low": 12.0,
+    "low": 11.0,
     "since": "2026-11-18T23:17:16Z"
    },
    "venue": "CU Events Center",
@@ -5350,6 +5365,11 @@
    "broadcasts": [
     {
      "name": "Summit League Network",
+     "kind": "Streaming",
+     "market": "Home"
+    },
+    {
+     "name": "Midco Sports Plus",
      "kind": "Streaming",
      "market": "Home"
     }
@@ -5577,7 +5597,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/iowa-hawkeyes-mens-basketball-tickets-carver-hawkeye-arena-12-29-2026--sports-ncaa-basketball/production/7463015?wsUser=717",
-    "low": 9.0,
+    "low": 8.0,
     "since": "2026-11-18T23:17:16Z"
    },
    "venue": "Carver-Hawkeye Arena",
@@ -5772,7 +5792,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/nebraska-omaha-mavericks-mens-basketball-tickets-baxter-arena-12-31-2026--sports-ncaa-basketball/production/7656484?wsUser=717",
-    "low": 21.0,
+    "low": 24.0,
     "since": "2026-11-18T23:17:16Z"
    },
    "venue": "Baxter Arena",
@@ -5811,7 +5831,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/kansas-city-roos-mens-basketball-tickets-municipal-auditorium---mo-1-2-2027--sports-ncaa-basketball/production/7987178?wsUser=717",
-    "low": 28.0,
+    "low": 20.0,
     "since": "2026-12-07T23:48:25Z"
    },
    "venue": "Swinney Center",
@@ -6587,7 +6607,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/kansas-city-roos-mens-basketball-tickets-municipal-auditorium---mo-1-21-2027--sports-ncaa-basketball/production/7987190?wsUser=717",
-    "low": 28.0,
+    "low": 20.0,
     "since": "2026-12-07T23:48:25Z"
    },
    "venue": "Swinney Center",
@@ -7055,7 +7075,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/kansas-city-roos-mens-basketball-tickets-municipal-auditorium---mo-1-30-2027--sports-ncaa-basketball/production/7987198?wsUser=717",
-    "low": 28.0,
+    "low": 20.0,
     "since": "2026-12-07T23:48:25Z"
    },
    "venue": "Swinney Center",
@@ -8209,6 +8229,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-09T04:22:22+00:00"
+ ]
 }

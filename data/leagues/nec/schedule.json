@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-08T18:33:46+00:00",
+ "fetched_at": "2026-12-09T23:59:45+00:00",
  "season": 2027,
  "games": [
   {
@@ -3969,11 +3969,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/st-johns-red-storm-mens-basketball-tickets-carnesecca-arena-12-8-2026--sports-ncaa-basketball/production/7555658?wsUser=717",
-    "low": 5.0,
-    "since": "2026-11-18T23:21:25Z"
-   },
+   "tickets": null,
    "venue": "Carnesecca Arena",
    "venue_city": "Queens",
    "venue_state": "NY",
@@ -4014,11 +4010,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/notre-dame-fighting-irish-mens-basketball-tickets-purcell-pavilion-at-the-joyce-center-12-8-2026--sports-ncaa-basketball/production/7583708?wsUser=717",
-    "low": 6.0,
-    "since": "2026-11-18T23:21:25Z"
-   },
+   "tickets": null,
    "venue": "Purcell Pavilion",
    "venue_city": "South Bend",
    "venue_state": "IN",
@@ -4278,7 +4270,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/syracuse-orange-mens-basketball-tickets-jma-wireless-dome-12-12-2026--sports-ncaa-basketball/production/7517636?wsUser=717",
-    "low": 5.0,
+    "low": 6.0,
     "since": "2026-11-18T23:21:25Z"
    },
    "venue": "JMA Wireless Dome",
@@ -4369,7 +4361,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/fairfield-stags-mens-basketball-tickets-leo-d-mahoney-arena-12-13-2026--sports-ncaa-basketball/production/7877454?wsUser=717",
-    "low": 32.0,
+    "low": 37.0,
     "since": "2026-11-19T23:22:53Z"
    },
    "venue": "Leo D. Mahoney Arena",
@@ -4731,6 +4723,11 @@
      "name": "ESPN+",
      "kind": "Streaming",
      "market": "National"
+    },
+    {
+     "name": "Patriot League TV",
+     "kind": "Streaming",
+     "market": "Home"
     }
    ],
    "tickets": null,
@@ -4817,6 +4814,11 @@
      "name": "ESPN+",
      "kind": "Streaming",
      "market": "National"
+    },
+    {
+     "name": "YES",
+     "kind": "TV",
+     "market": "Home"
     }
    ],
    "tickets": {
@@ -4899,6 +4901,11 @@
    "broadcasts": [
     {
      "name": "Summit League Network",
+     "kind": "Streaming",
+     "market": "Home"
+    },
+    {
+     "name": "Midco Sports Plus",
      "kind": "Streaming",
      "market": "Home"
     }
@@ -5040,7 +5047,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/nebraska-cornhuskers-mens-basketball-tickets-pinnacle-bank-arena-12-20-2026--sports-ncaa-basketball/production/7359034?wsUser=717",
-    "low": 9.0,
+    "low": 11.0,
     "since": "2026-11-18T23:21:25Z"
    },
    "venue": "Pinnacle Bank Arena",
@@ -5130,7 +5137,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/san-diego-state-aztecs-mens-basketball-tickets-viejas-arena-12-22-2026--sports-ncaa-basketball/production/7563292?wsUser=717",
-    "low": 9.0,
+    "low": 8.0,
     "since": "2026-11-18T23:21:25Z"
    },
    "venue": "Viejas Arena",
@@ -5429,7 +5436,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/florida-gators-mens-basketball-tickets-stephen-c-oconnell-center---exactech-arena-12-29-2026--sports-ncaa-basketball/production/7350066?wsUser=717",
-    "low": 24.0,
+    "low": 26.0,
     "since": "2026-11-18T23:21:25Z"
    },
    "venue": "Tower Hill Arena",
@@ -5864,7 +5871,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/stonehill-skyhawks-mens-basketball-tickets-merkert-gymnasium-1-4-2027--sports-ncaa-basketball/production/7987060?wsUser=717",
-    "low": 31.0,
+    "low": 17.0,
     "since": "2026-12-07T23:58:10Z"
    },
    "venue": "Merkert Gymnasium",
@@ -6636,7 +6643,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/stonehill-skyhawks-mens-basketball-tickets-merkert-gymnasium-1-20-2027--sports-ncaa-basketball/production/7987062?wsUser=717",
-    "low": 31.0,
+    "low": 17.0,
     "since": "2026-12-07T23:58:10Z"
    },
    "venue": "Merkert Gymnasium",
@@ -6720,7 +6727,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/liu-sharks-mens-basketball-tickets-steinberg-wellness-center-1-21-2027--sports-ncaa-basketball/production/7662093?wsUser=717",
-    "low": 28.0,
+    "low": 29.0,
     "since": "2026-11-18T23:21:25Z"
    },
    "venue": "Brooklyn Athletic Center",
@@ -6911,7 +6918,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/stonehill-skyhawks-mens-basketball-tickets-merkert-gymnasium-1-27-2027--sports-ncaa-basketball/production/7580697?wsUser=717",
-    "low": 34.0,
+    "low": 31.0,
     "since": "2026-11-18T23:21:25Z"
    },
    "venue": "Merkert Gymnasium",
@@ -7570,7 +7577,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/stonehill-skyhawks-mens-basketball-tickets-merkert-gymnasium-2-11-2027--sports-ncaa-basketball/production/7580701?wsUser=717",
-    "low": 33.0,
+    "low": 31.0,
     "since": "2026-11-18T23:21:25Z"
    },
    "venue": "Merkert Gymnasium",
@@ -7921,7 +7928,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/stonehill-skyhawks-mens-basketball-tickets-merkert-gymnasium-2-18-2027--sports-ncaa-basketball/production/7987096?wsUser=717",
-    "low": 31.0,
+    "low": 17.0,
     "since": "2026-12-07T23:58:10Z"
    },
    "venue": "Merkert Gymnasium",
@@ -8377,7 +8384,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/stonehill-skyhawks-mens-basketball-tickets-merkert-gymnasium-2-27-2027--sports-ncaa-basketball/production/7580703?wsUser=717",
-    "low": 34.0,
+    "low": 31.0,
     "since": "2026-11-18T23:21:25Z"
    },
    "venue": "Merkert Gymnasium",
@@ -8439,6 +8446,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-09T02:03:46+00:00"
+ ]
 }

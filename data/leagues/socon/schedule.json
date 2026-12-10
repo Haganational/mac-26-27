@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-08T18:22:23+00:00",
+ "fetched_at": "2026-12-09T23:42:44+00:00",
  "season": 2027,
  "games": [
   {
@@ -4580,11 +4580,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/chattanooga-mocs-mens-basketball-tickets-utc-mckenzie-arena-12-8-2026--sports-ncaa-basketball/production/7745864?wsUser=717",
-    "low": 14.0,
-    "since": "2026-11-18T23:14:44Z"
-   },
+   "tickets": null,
    "venue": "McKenzie Arena",
    "venue_city": "Chattanooga",
    "venue_state": "TN",
@@ -4625,11 +4621,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/east-tennessee-state-buccaneers-mens-basketball-tickets-freedom-hall-civic-center-tn-12-8-2026--sports-ncaa-basketball/production/7745421?wsUser=717",
-    "low": 59.0,
-    "since": "2026-11-18T23:14:44Z"
-   },
+   "tickets": null,
    "venue": "Freedom Hall (TN)",
    "venue_city": "Johnson City",
    "venue_state": "TN",
@@ -4670,11 +4662,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/arizona-state-sun-devils-mens-basketball-tickets-desert-financial-arena-12-8-2026--sports-ncaa-basketball/production/7507708?wsUser=717",
-    "low": 6.0,
-    "since": "2026-11-18T23:14:44Z"
-   },
+   "tickets": null,
    "venue": "Desert Financial Arena",
    "venue_city": "Tempe",
    "venue_state": "AZ",
@@ -4739,10 +4727,10 @@
     "score": null,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:24 - 1st"
   },
   {
    "game_id": "401920312",
@@ -4852,7 +4840,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/north-carolina-state-wolfpack-mens-basketball-tickets-lenovo-center-12-11-2026--sports-ncaa-basketball/production/7538353?wsUser=717",
-    "low": 82.0,
+    "low": 102.0,
     "since": "2026-11-18T23:14:44Z"
    },
    "venue": "Reynolds Coliseum",
@@ -4942,7 +4930,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/arizona-wildcats-mens-basketball-tickets-mckale-center-12-12-2026--sports-ncaa-basketball/production/7363513?wsUser=717",
-    "low": 13.0,
+    "low": 11.0,
     "since": "2026-11-18T23:14:44Z"
    },
    "venue": "McKale Center at ALKEME Arena",
@@ -5867,7 +5855,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/chattanooga-mocs-mens-basketball-tickets-utc-mckenzie-arena-12-22-2026--sports-ncaa-basketball/production/7745870?wsUser=717",
-    "low": 26.0,
+    "low": 20.0,
     "since": "2026-11-30T23:25:12Z"
    },
    "venue": "McKenzie Arena",
@@ -6002,7 +5990,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/alabama-crimson-tide-mens-basketball-tickets-coleman-coliseum-12-29-2026--sports-ncaa-basketball/production/7340419?wsUser=717",
-    "low": 11.0,
+    "low": 8.0,
     "since": "2026-11-18T23:14:44Z"
    },
    "venue": "Coleman Coliseum",
@@ -8290,7 +8278,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/vmi-keydets-mens-basketball-tickets-cameron-hall-1-30-2027--sports-ncaa-basketball/production/7767103?wsUser=717",
-    "low": 26.0,
+    "low": 25.0,
     "since": "2026-11-18T23:14:44Z"
    },
    "venue": "Cameron Hall",
@@ -9942,7 +9930,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/vmi-keydets-mens-basketball-tickets-cameron-hall-2-27-2027--sports-ncaa-basketball/production/7767115?wsUser=717",
-    "low": 26.0,
+    "low": 25.0,
     "since": "2026-11-18T23:14:44Z"
    },
    "venue": "Cameron Hall",
@@ -10047,6 +10035,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-09T05:36:00+00:00"
+ ]
 }

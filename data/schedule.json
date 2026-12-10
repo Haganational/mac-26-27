@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T23:10:36+00:00",
+ "fetched_at": "2026-12-09T23:08:02+00:00",
  "season": 2027,
  "games": [
   {
@@ -3846,11 +3846,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/ball-state-cardinals-mens-basketball-tickets-john-e-worthen-arena-12-8-2026--sports-ncaa-basketball/production/7627565?wsUser=717",
-    "low": 30.0,
-    "since": "2026-11-18T23:00:48Z"
-   },
+   "tickets": null,
    "venue": "Worthen Arena",
    "venue_city": "Muncie",
    "venue_state": "IN",
@@ -3893,7 +3889,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/central-michigan-chippewas-mens-basketball-tickets-mcguirk-arena-12-9-2026--sports-ncaa-basketball/production/7425548?wsUser=717",
-    "low": 26.0,
+    "low": 25.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "McGuirk Arena",
@@ -3938,7 +3934,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/toledo-rockets-mens-basketball-tickets-savage-arena-12-9-2026--sports-ncaa-basketball/production/7429727?wsUser=717",
-    "low": 10.0,
+    "low": 7.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "Savage Arena",
@@ -4243,7 +4239,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/akron-zips-mens-basketball-tickets-rhodes-arena-12-13-2026--sports-ncaa-basketball/production/7630663?wsUser=717",
-    "low": 15.0,
+    "low": 14.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "James A. Rhodes Arena",
@@ -4554,7 +4550,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/miami-redhawks-mens-basketball-tickets-millett-hall-12-19-2026--sports-ncaa-basketball/production/7424791?wsUser=717",
-    "low": 18.0,
+    "low": 26.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "Millett Hall",
@@ -4638,7 +4634,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/louisville-cardinals-mens-basketball-tickets-kfc-yum-center-12-19-2026--sports-ncaa-basketball/production/7503579?wsUser=717",
-    "low": 6.0,
+    "low": 7.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "KFC Yum! Center",
@@ -4764,7 +4760,13 @@
    "neutral_site": true,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "YouTube",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Don Haskins Center",
    "venue_city": "El Paso",
@@ -5033,7 +5035,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/miami-redhawks-mens-basketball-tickets-millett-hall-12-22-2026--sports-ncaa-basketball/production/7639761?wsUser=717",
-    "low": 29.0,
+    "low": 30.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "Millett Hall",
@@ -5168,7 +5170,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/ohio-bobcats-mens-basketball-tickets-ohio-convocation-center-12-29-2026--sports-ncaa-basketball/production/7580392?wsUser=717",
-    "low": 13.0,
+    "low": 10.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "Convocation Center (OH)",
@@ -5393,7 +5395,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/miami-redhawks-mens-basketball-tickets-millett-hall-12-29-2026--sports-ncaa-basketball/production/7639762?wsUser=717",
-    "low": 29.0,
+    "low": 26.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "Millett Hall",
@@ -6222,7 +6224,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/eastern-michigan-eagles-mens-basketball-tickets-gervin-gameabove-center-1-9-2027--sports-ncaa-basketball/production/7425494?wsUser=717",
-    "low": 29.0,
+    "low": 28.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "Gervin GameAbove Center",
@@ -6267,7 +6269,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/eastern-michigan-eagles-mens-basketball-tickets-gervin-gameabove-center-1-12-2027--sports-ncaa-basketball/production/7425496?wsUser=717",
-    "low": 27.0,
+    "low": 25.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "Gervin GameAbove Center",
@@ -6791,7 +6793,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/eastern-michigan-eagles-mens-basketball-tickets-gervin-gameabove-center-1-19-2027--sports-ncaa-basketball/production/7425498?wsUser=717",
-    "low": 25.0,
+    "low": 24.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "Gervin GameAbove Center",
@@ -7274,7 +7276,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/eastern-michigan-eagles-mens-basketball-tickets-gervin-gameabove-center-1-23-2027--sports-ncaa-basketball/production/7425500?wsUser=717",
-    "low": 27.0,
+    "low": 26.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "Gervin GameAbove Center",
@@ -8880,7 +8882,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/ohio-bobcats-mens-basketball-tickets-ohio-convocation-center-2-20-2027--sports-ncaa-basketball/production/7425019?wsUser=717",
-    "low": 28.0,
+    "low": 30.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "Convocation Center (OH)",
@@ -9691,7 +9693,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/akron-zips-mens-basketball-tickets-rhodes-arena-3-5-2027--sports-ncaa-basketball/production/7430567?wsUser=717",
-    "low": 27.0,
+    "low": 26.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "James A. Rhodes Arena",
@@ -9913,6 +9915,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-09T02:17:01+00:00"
+ ]
 }
