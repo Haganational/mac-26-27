@@ -3796,7 +3796,7 @@
     "key": "fresno-state",
     "name": "Fresno State Bulldogs",
     "abbr": "FRES",
-    "score": 44,
+    "score": 64,
     "winner": null
    },
    "away": {
@@ -3804,13 +3804,13 @@
     "key": null,
     "name": "Cal State Northridge Matadors",
     "abbr": "CSUN",
-    "score": 33,
+    "score": 48,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "9:22 - 2nd"
   },
   {
    "game_id": "401929188",
@@ -3837,7 +3837,7 @@
     "key": "gonzaga",
     "name": "Gonzaga Bulldogs",
     "abbr": "GONZ",
-    "score": 45,
+    "score": 66,
     "winner": null
    },
    "away": {
@@ -3845,13 +3845,13 @@
     "key": null,
     "name": "Incarnate Word Cardinals",
     "abbr": "UIW",
-    "score": 26,
+    "score": 45,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "1:52 - 1st"
+   "detail": "9:19 - 2nd"
   },
   {
    "game_id": "401921743",
@@ -3882,7 +3882,7 @@
     "key": null,
     "name": "BYU Cougars",
     "abbr": "BYU",
-    "score": null,
+    "score": 29,
     "winner": null
    },
    "away": {
@@ -3890,13 +3890,13 @@
     "key": "utah-state",
     "name": "Utah State Aggies",
     "abbr": "USU",
-    "score": null,
+    "score": 27,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "5:09 - 1st"
   },
   {
    "game_id": "401924923",
@@ -8548,5 +8548,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-10T02:51:58+00:00"
+ "live_at": "2026-12-10T03:38:18+00:00"
 }

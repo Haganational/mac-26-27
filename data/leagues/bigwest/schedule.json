@@ -3812,7 +3812,7 @@
     "key": null,
     "name": "Utah Utes",
     "abbr": "UTAH",
-    "score": 34,
+    "score": 57,
     "winner": null
    },
    "away": {
@@ -3820,13 +3820,13 @@
     "key": "cal-baptist",
     "name": "California Baptist Lancers",
     "abbr": "CBU",
-    "score": 47,
+    "score": 63,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "7:11 - 2nd"
   },
   {
    "game_id": "401920300",
@@ -3857,7 +3857,7 @@
     "key": null,
     "name": "Fresno State Bulldogs",
     "abbr": "FRES",
-    "score": 36,
+    "score": 63,
     "winner": null
    },
    "away": {
@@ -3865,13 +3865,13 @@
     "key": "csun",
     "name": "Cal State Northridge Matadors",
     "abbr": "CSUN",
-    "score": 31,
+    "score": 43,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "1:50 - 1st"
+   "detail": "11:38 - 2nd"
   },
   {
    "game_id": "401920351",
@@ -3902,7 +3902,7 @@
     "key": "sacramento-state",
     "name": "Sacramento State Hornets",
     "abbr": "SAC",
-    "score": null,
+    "score": 34,
     "winner": null
    },
    "away": {
@@ -3910,13 +3910,13 @@
     "key": null,
     "name": "Bethesda Flames",
     "abbr": "BTHS",
-    "score": null,
+    "score": 13,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:19 - 1st"
   },
   {
    "game_id": "401924269",
@@ -10562,5 +10562,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-10T02:46:26+00:00"
+ "live_at": "2026-12-10T03:31:48+00:00"
 }

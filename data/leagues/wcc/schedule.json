@@ -4510,7 +4510,7 @@
     "key": "pepperdine",
     "name": "Pepperdine Waves",
     "abbr": "PEPP",
-    "score": 18,
+    "score": 51,
     "winner": null
    },
    "away": {
@@ -4518,13 +4518,13 @@
     "key": null,
     "name": "Prairie View A&M Panthers",
     "abbr": "PV",
-    "score": 23,
+    "score": 37,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "9:12 - 1st"
+   "detail": "16:19 - 2nd"
   },
   {
    "game_id": "401911461",
@@ -4555,7 +4555,7 @@
     "key": null,
     "name": "Nevada Wolf Pack",
     "abbr": "NEV",
-    "score": null,
+    "score": 20,
     "winner": null
    },
    "away": {
@@ -4563,13 +4563,13 @@
     "key": "loyola-marymount",
     "name": "Loyola Marymount Lions",
     "abbr": "LMU",
-    "score": null,
+    "score": 17,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "6:47 - 1st"
   },
   {
    "game_id": "401917564",
@@ -4600,7 +4600,7 @@
     "key": "saint-marys",
     "name": "Saint Mary's Gaels",
     "abbr": "SMC",
-    "score": null,
+    "score": 35,
     "winner": null
    },
    "away": {
@@ -4608,13 +4608,13 @@
     "key": null,
     "name": "New Mexico State Aggies",
     "abbr": "NMSU",
-    "score": null,
+    "score": 30,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:34 - 1st"
   },
   {
    "game_id": "401917565",
@@ -9878,5 +9878,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-10T02:53:03+00:00"
+ "live_at": "2026-12-10T03:39:47+00:00"
 }

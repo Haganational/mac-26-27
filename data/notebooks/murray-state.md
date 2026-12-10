@@ -27,9 +27,9 @@ Magnolia Dupree grew up in Murray, spent her teens walking hot horses on a Kentu
 
 ## Barometer
 
-**82 of 100, giddy.** Record 9-1 (0-0 in conference), streak W4, last five LWWWW.
+**87 of 100, giddy.** Record 10-1 (0-0 in conference), streak W5, last five WWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Magnolia editorializes: 80% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Magnolia editorializes: 83% of stories right now.
 
 ## School and town
 
@@ -96,3 +96,4 @@ Magnolia Dupree grew up in Murray, spent her teens walking hot horses on a Kentu
 - 2026-12-06: W 88-77 vs (neutral) Georgia Tech Yellow Jackets. Barometer 82 (giddy). <!-- g:401920311 -->
 - 2026-12-07: Social recap posted (W 88-77 vs Georgia Tech Yellow Jackets): https://hardwoodbricks.com/mvc/games/401920311.html <!-- post:401920311:recap -->
 - 2026-12-08: Social preview posted: https://hardwoodbricks.com/mvc/games/401927384.html <!-- post:401927384:preview -->
+- 2026-12-10: W 103-67 vs Arkansas-Pine Bluff Golden Lions. Barometer 87 (giddy). <!-- g:401927384 -->

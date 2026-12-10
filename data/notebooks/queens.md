@@ -27,9 +27,9 @@ Monica Cho grew up in Charlotte's South End, the daughter of Korean immigrants w
 
 ## Barometer
 
-**45 of 100, steady.** Record 5-6 (0-0 in conference), streak L1, last five LLWWL.
+**37 of 100, testy.** Record 5-7 (0-0 in conference), streak L2, last five LWWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Monica editorializes: 63% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Monica editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -100,3 +100,4 @@ Monica Cho grew up in Charlotte's South End, the daughter of Korean immigrants w
 - 2026-12-08: Social preview posted: https://hardwoodbricks.com/asun/games/401909755.html <!-- post:401909755:preview -->
 - 2026-12-09: L 85-88 at Colorado State Rams. Barometer 45 (steady). <!-- g:401922234 -->
 - 2026-12-09: Social recap posted (L 85-88 vs Colorado State Rams): https://hardwoodbricks.com/asun/games/401922234.html <!-- post:401922234:recap -->
+- 2026-12-10: L 60-85 at Baylor Bears. Barometer 37 (testy). <!-- g:401909755 -->

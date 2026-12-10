@@ -4115,7 +4115,7 @@
     "key": null,
     "name": "Saint Mary's Gaels",
     "abbr": "SMC",
-    "score": null,
+    "score": 39,
     "winner": null
    },
    "away": {
@@ -4123,13 +4123,13 @@
     "key": "new-mexico-state",
     "name": "New Mexico State Aggies",
     "abbr": "NMSU",
-    "score": null,
+    "score": 32,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401918459",
@@ -9243,5 +9243,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-10T02:18:26+00:00"
+ "live_at": "2026-12-10T03:50:27+00:00"
 }
