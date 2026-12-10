@@ -4716,21 +4716,21 @@
     "key": "wofford",
     "name": "Wofford Terriers",
     "abbr": "WOF",
-    "score": 58,
-    "winner": null
+    "score": 71,
+    "winner": false
    },
    "away": {
     "espn_id": "290",
     "key": null,
     "name": "Georgia Southern Eagles",
     "abbr": "GASO",
-    "score": 65,
-    "winner": null
+    "score": 76,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "3:42 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920312",
@@ -4761,7 +4761,7 @@
     "key": null,
     "name": "Georgia Tech Yellow Jackets",
     "abbr": "GT",
-    "score": 28,
+    "score": 49,
     "winner": null
    },
    "away": {
@@ -4769,13 +4769,13 @@
     "key": "the-citadel",
     "name": "The Citadel Bulldogs",
     "abbr": "CIT",
-    "score": 18,
+    "score": 33,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "3:43 - 1st"
+   "detail": "10:55 - 2nd"
   },
   {
    "game_id": "401926205",
@@ -10036,5 +10036,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-10T00:44:38+00:00"
+ "live_at": "2026-12-10T01:35:44+00:00"
 }

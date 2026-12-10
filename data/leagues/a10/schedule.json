@@ -5818,7 +5818,7 @@
     "key": "george-washington",
     "name": "George Washington Revolutionaries",
     "abbr": "GW",
-    "score": 20,
+    "score": 61,
     "winner": null
    },
    "away": {
@@ -5826,13 +5826,13 @@
     "key": null,
     "name": "American University Eagles",
     "abbr": "AMER",
-    "score": 10,
+    "score": 36,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "9:58 - 1st"
+   "detail": "14:23 - 2nd"
   },
   {
    "game_id": "401911266",
@@ -5863,7 +5863,7 @@
     "key": null,
     "name": "Siena Saints",
     "abbr": "SIE",
-    "score": 22,
+    "score": 54,
     "winner": null
    },
    "away": {
@@ -5871,13 +5871,13 @@
     "key": "st-bonaventure",
     "name": "St. Bonaventure Bonnies",
     "abbr": "SBU",
-    "score": 21,
+    "score": 55,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "8:24 - 1st"
+   "detail": "13:41 - 2nd"
   },
   {
    "game_id": "401920745",
@@ -5908,7 +5908,7 @@
     "key": "davidson",
     "name": "Davidson Wildcats",
     "abbr": "DAV",
-    "score": null,
+    "score": 32,
     "winner": null
    },
    "away": {
@@ -5916,13 +5916,13 @@
     "key": null,
     "name": "Campbell Fighting Camels",
     "abbr": "CAM",
-    "score": null,
+    "score": 31,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401921688",
@@ -13263,5 +13263,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-10T00:26:51+00:00"
+ "live_at": "2026-12-10T01:21:30+00:00"
 }

@@ -4060,7 +4060,7 @@
     "key": "new-haven",
     "name": "New Haven Chargers",
     "abbr": "NHVN",
-    "score": 26,
+    "score": 58,
     "winner": null
    },
    "away": {
@@ -4068,13 +4068,13 @@
     "key": null,
     "name": "NJIT Highlanders",
     "abbr": "NJIT",
-    "score": 34,
+    "score": 63,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "0:13 - 2nd"
   },
   {
    "game_id": "401921091",
@@ -8447,5 +8447,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-10T01:00:24+00:00"
+ "live_at": "2026-12-10T01:48:12+00:00"
 }

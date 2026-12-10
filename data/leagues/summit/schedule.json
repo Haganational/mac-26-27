@@ -4192,21 +4192,21 @@
     "key": "kansas-city",
     "name": "Kansas City Roos",
     "abbr": "KC",
-    "score": 45,
-    "winner": null
+    "score": 82,
+    "winner": true
    },
    "away": {
     "espn_id": "2197",
     "key": null,
     "name": "Eastern Illinois Panthers",
     "abbr": "EIU",
-    "score": 41,
-    "winner": null
+    "score": 69,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "16:27 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401926148",
@@ -4237,7 +4237,7 @@
     "key": null,
     "name": "SIU Edwardsville Cougars",
     "abbr": "SIUE",
-    "score": 29,
+    "score": 57,
     "winner": null
    },
    "away": {
@@ -4245,13 +4245,13 @@
     "key": "north-dakota",
     "name": "North Dakota Fighting Hawks",
     "abbr": "UND",
-    "score": 29,
+    "score": 52,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "5:29 - 2nd"
   },
   {
    "game_id": "401920852",
@@ -8230,5 +8230,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-10T00:50:33+00:00"
+ "live_at": "2026-12-10T01:40:28+00:00"
 }

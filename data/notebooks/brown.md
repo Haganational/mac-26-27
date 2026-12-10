@@ -27,9 +27,9 @@ Barnaby Thayer taught maritime history at a small Rhode Island community college
 
 ## Barometer
 
-**41 of 100, testy.** Record 4-8 (0-0 in conference), streak L1, last five WLLWL.
+**50 of 100, steady.** Record 5-8 (0-0 in conference), streak W1, last five LLWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Barnaby editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Barnaby editorializes: 60% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Barnaby Thayer taught maritime history at a small Rhode Island community college
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -105,3 +105,5 @@ Barnaby Thayer taught maritime history at a small Rhode Island community college
 - 2026-12-06: L 65-76 vs (neutral) Central Connecticut Blue Devils. Barometer 41 (testy). <!-- g:401911315 -->
 - 2026-12-07: Social recap posted (L 65-76 vs Central Connecticut Blue Devils): https://hardwoodbricks.com/ivy/games/401911315.html <!-- post:401911315:recap -->
 - 2026-12-08: Social preview posted: https://hardwoodbricks.com/ivy/games/401911316.html <!-- post:401911316:preview -->
+- 2026-12-09: W 91-59 vs Wheaton (MA) WHEATON (MA). Barometer 50 (steady). <!-- g:401911316 -->
+- 2026-12-10: Social recap posted (W 91-59 vs Wheaton (MA) WHEATON (MA)): https://hardwoodbricks.com/ivy/games/401911316.html <!-- post:401911316:recap -->

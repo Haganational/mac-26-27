@@ -27,9 +27,9 @@ Marcus Pryor was a certified barbecue judge for fifteen years before he judged a
 
 ## Barometer
 
-**54 of 100, steady.** Record 6-6 (0-0 in conference), streak L1, last five LWWWL.
+**61 of 100, steady.** Record 7-6 (0-0 in conference), streak W1, last five WWWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Marcus editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Marcus editorializes: 67% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Marcus Pryor was a certified barbecue judge for fifteen years before he judged a
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -100,3 +100,5 @@ Marcus Pryor was a certified barbecue judge for fifteen years before he judged a
 - 2026-12-08: Social preview posted: https://hardwoodbricks.com/summit/games/401921013.html <!-- post:401921013:preview -->
 - 2026-12-08: L 74-77 vs Denver Pioneers. Barometer 54 (steady). <!-- g:401921012 -->
 - 2026-12-09: Social recap posted (L 74-77 vs Denver Pioneers): https://hardwoodbricks.com/wcc/games/401921012.html <!-- post:401921012:recap -->
+- 2026-12-09: W 82-69 vs Eastern Illinois Panthers. Barometer 61 (steady). <!-- g:401921013 -->
+- 2026-12-10: Social recap posted (W 82-69 vs Eastern Illinois Panthers): https://hardwoodbricks.com/summit/games/401921013.html <!-- post:401921013:recap -->

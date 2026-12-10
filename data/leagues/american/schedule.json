@@ -5314,21 +5314,21 @@
     "key": "temple",
     "name": "Temple Owls",
     "abbr": "TEM",
-    "score": 77,
-    "winner": null
+    "score": 142,
+    "winner": true
    },
    "away": {
     "espn_id": "2129",
     "key": null,
     "name": "Cheyney (PA) Wolves",
     "abbr": "CHEY",
-    "score": 20,
-    "winner": null
+    "score": 54,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "18:14 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401918982",
@@ -5364,7 +5364,7 @@
     "key": "east-carolina",
     "name": "East Carolina Pirates",
     "abbr": "ECU",
-    "score": 22,
+    "score": 40,
     "winner": null
    },
    "away": {
@@ -5372,13 +5372,13 @@
     "key": null,
     "name": "Coastal Carolina Chanticleers",
     "abbr": "CCU",
-    "score": 18,
+    "score": 42,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "7:44 - 1st"
+   "detail": "11:48 - 2nd"
   },
   {
    "game_id": "401923265",
@@ -5409,7 +5409,7 @@
     "key": "fau",
     "name": "Florida Atlantic Owls",
     "abbr": "FAU",
-    "score": 16,
+    "score": 60,
     "winner": null
    },
    "away": {
@@ -5417,13 +5417,13 @@
     "key": null,
     "name": "Barry Buccaneers",
     "abbr": "BARR",
-    "score": 14,
+    "score": 43,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "5:54 - 1st"
+   "detail": "9:37 - 2nd"
   },
   {
    "game_id": "401918998",
@@ -5454,7 +5454,7 @@
     "key": "south-florida",
     "name": "South Florida Bulls",
     "abbr": "USF",
-    "score": 23,
+    "score": 56,
     "winner": null
    },
    "away": {
@@ -5462,13 +5462,13 @@
     "key": null,
     "name": "Jacksonville Dolphins",
     "abbr": "JAX",
-    "score": 27,
+    "score": 64,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "5:47 - 1st"
+   "detail": "10:07 - 2nd"
   },
   {
    "game_id": "401921100",
@@ -12518,5 +12518,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-10T00:33:28+00:00"
+ "live_at": "2026-12-10T01:26:53+00:00"
 }

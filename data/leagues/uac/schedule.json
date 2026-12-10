@@ -3667,7 +3667,7 @@
     "key": "north-alabama",
     "name": "North Alabama Lions",
     "abbr": "UNA",
-    "score": 9,
+    "score": 25,
     "winner": null
    },
    "away": {
@@ -3675,13 +3675,13 @@
     "key": null,
     "name": "UT Martin Skyhawks",
     "abbr": "UTM",
-    "score": 11,
+    "score": 34,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "11:54 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401925090",
@@ -3712,7 +3712,7 @@
     "key": null,
     "name": "Stephen F. Austin Lumberjacks",
     "abbr": "SFA",
-    "score": 14,
+    "score": 40,
     "winner": null
    },
    "away": {
@@ -3720,13 +3720,13 @@
     "key": "ut-arlington",
     "name": "UT Arlington Mavericks",
     "abbr": "UTA",
-    "score": 4,
+    "score": 35,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "11:55 - 1st"
+   "detail": "18:05 - 2nd"
   },
   {
    "game_id": "401917971",
@@ -3757,7 +3757,7 @@
     "key": "abilene-christian",
     "name": "Abilene Christian Wildcats",
     "abbr": "ACU",
-    "score": null,
+    "score": 36,
     "winner": null
    },
    "away": {
@@ -3765,13 +3765,13 @@
     "key": null,
     "name": "Hardin Simmons Cowboys",
     "abbr": "HSU",
-    "score": null,
+    "score": 24,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "1:53 - 1st"
   },
   {
    "game_id": "401911341",
@@ -9126,5 +9126,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-10T00:52:03+00:00"
+ "live_at": "2026-12-10T01:41:42+00:00"
 }

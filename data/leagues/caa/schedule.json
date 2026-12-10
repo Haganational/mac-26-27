@@ -5401,7 +5401,7 @@
     "key": "charleston",
     "name": "Charleston Cougars",
     "abbr": "COFC",
-    "score": 50,
+    "score": 99,
     "winner": null
    },
    "away": {
@@ -5409,13 +5409,13 @@
     "key": null,
     "name": "Voorhees Tigers",
     "abbr": "VRHS",
-    "score": 24,
+    "score": 53,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "3:53 - 1st"
+   "detail": "8:56 - 2nd"
   },
   {
    "game_id": "401921161",
@@ -5446,7 +5446,7 @@
     "key": "nc-at",
     "name": "North Carolina A&T Aggies",
     "abbr": "NCAT",
-    "score": 21,
+    "score": 42,
     "winner": null
    },
    "away": {
@@ -5454,13 +5454,13 @@
     "key": null,
     "name": "James Madison Dukes",
     "abbr": "JMU",
-    "score": 32,
+    "score": 56,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "3:43 - 1st"
+   "detail": "8:23 - 2nd"
   },
   {
    "game_id": "401920745",
@@ -5491,7 +5491,7 @@
     "key": null,
     "name": "Davidson Wildcats",
     "abbr": "DAV",
-    "score": 0,
+    "score": 32,
     "winner": null
    },
    "away": {
@@ -5499,13 +5499,13 @@
     "key": "campbell",
     "name": "Campbell Fighting Camels",
     "abbr": "CAM",
-    "score": 0,
+    "score": 31,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "19:40 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401909558",
@@ -12147,5 +12147,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-10T00:40:11+00:00"
+ "live_at": "2026-12-10T01:32:20+00:00"
 }

@@ -4042,21 +4042,21 @@
     "key": null,
     "name": "Kansas City Roos",
     "abbr": "KC",
-    "score": 50,
-    "winner": null
+    "score": 82,
+    "winner": true
    },
    "away": {
     "espn_id": "2197",
     "key": "eastern-illinois",
     "name": "Eastern Illinois Panthers",
     "abbr": "EIU",
-    "score": 43,
-    "winner": null
+    "score": 69,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "14:48 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401926148",
@@ -4087,7 +4087,7 @@
     "key": "siue",
     "name": "SIU Edwardsville Cougars",
     "abbr": "SIUE",
-    "score": 29,
+    "score": 57,
     "winner": null
    },
    "away": {
@@ -4095,13 +4095,13 @@
     "key": null,
     "name": "North Dakota Fighting Hawks",
     "abbr": "UND",
-    "score": 29,
+    "score": 52,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "4:59 - 2nd"
   },
   {
    "game_id": "401926736",
@@ -4132,7 +4132,7 @@
     "key": null,
     "name": "North Alabama Lions",
     "abbr": "UNA",
-    "score": 9,
+    "score": 25,
     "winner": null
    },
    "away": {
@@ -4140,13 +4140,13 @@
     "key": "ut-martin",
     "name": "UT Martin Skyhawks",
     "abbr": "UTM",
-    "score": 12,
+    "score": 34,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "11:18 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401920956",
@@ -4177,7 +4177,7 @@
     "key": null,
     "name": "Southern Illinois Salukis",
     "abbr": "SIU",
-    "score": null,
+    "score": 33,
     "winner": null
    },
    "away": {
@@ -4185,13 +4185,13 @@
     "key": "southeast-missouri",
     "name": "Southeast Missouri State Redhawks",
     "abbr": "SEMO",
-    "score": null,
+    "score": 25,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "1:38 - 1st"
   },
   {
    "game_id": "401920767",
@@ -4218,7 +4218,7 @@
     "key": "tennessee-state",
     "name": "Tennessee State Tigers",
     "abbr": "TNST",
-    "score": null,
+    "score": 47,
     "winner": null
    },
    "away": {
@@ -4226,13 +4226,13 @@
     "key": null,
     "name": "Oakwood Ambassadors",
     "abbr": "OAKW",
-    "score": null,
+    "score": 19,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "2:11 - 1st"
   },
   {
    "game_id": "401911710",
@@ -8591,5 +8591,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-10T00:55:04+00:00"
+ "live_at": "2026-12-10T01:44:06+00:00"
 }

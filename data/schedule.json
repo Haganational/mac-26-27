@@ -3900,7 +3900,7 @@
     "key": "central-michigan",
     "name": "Central Michigan Chippewas",
     "abbr": "CMU",
-    "score": 5,
+    "score": 39,
     "winner": null
    },
    "away": {
@@ -3908,13 +3908,13 @@
     "key": "kent-state",
     "name": "Kent State Golden Flashes",
     "abbr": "KENT",
-    "score": 6,
+    "score": 49,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "13:53 - 1st"
+   "detail": "15:15 - 2nd"
   },
   {
    "game_id": "401911045",
@@ -3945,7 +3945,7 @@
     "key": "toledo",
     "name": "Toledo Rockets",
     "abbr": "TOL",
-    "score": 11,
+    "score": 58,
     "winner": null
    },
    "away": {
@@ -3953,13 +3953,13 @@
     "key": "eastern-michigan",
     "name": "Eastern Michigan Eagles",
     "abbr": "EMU",
-    "score": 8,
+    "score": 44,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "13:50 - 1st"
+   "detail": "14:29 - 2nd"
   },
   {
    "game_id": "401911044",
@@ -3990,7 +3990,7 @@
     "key": "umass",
     "name": "Massachusetts Minutemen",
     "abbr": "MASS",
-    "score": 6,
+    "score": 31,
     "winner": null
    },
    "away": {
@@ -3998,13 +3998,13 @@
     "key": "western-michigan",
     "name": "Western Michigan Broncos",
     "abbr": "WMU",
-    "score": 12,
+    "score": 28,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "13:27 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401911052",
@@ -9916,5 +9916,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-10T00:12:55+00:00"
+ "live_at": "2026-12-10T01:10:17+00:00"
 }

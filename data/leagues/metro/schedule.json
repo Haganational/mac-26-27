@@ -4980,7 +4980,7 @@
     "key": null,
     "name": "Georgetown Hoyas",
     "abbr": "GTWN",
-    "score": 57,
+    "score": 113,
     "winner": null
    },
    "away": {
@@ -4988,13 +4988,13 @@
     "key": "rider",
     "name": "Rider Broncs",
     "abbr": "RID",
-    "score": 40,
+    "score": 85,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "2:27 - 2nd"
   },
   {
    "game_id": "401911266",
@@ -5025,7 +5025,7 @@
     "key": "siena",
     "name": "Siena Saints",
     "abbr": "SIE",
-    "score": 17,
+    "score": 45,
     "winner": null
    },
    "away": {
@@ -5033,13 +5033,13 @@
     "key": null,
     "name": "St. Bonaventure Bonnies",
     "abbr": "SBU",
-    "score": 20,
+    "score": 51,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "9:32 - 1st"
+   "detail": "15:44 - 2nd"
   },
   {
    "game_id": "401920697",
@@ -11612,5 +11612,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-10T00:20:38+00:00"
+ "live_at": "2026-12-10T01:16:33+00:00"
 }
