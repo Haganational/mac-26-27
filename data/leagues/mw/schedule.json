@@ -3925,7 +3925,7 @@
     "name": "Nevada Wolf Pack",
     "abbr": "NEV",
     "score": 78,
-    "winner": null
+    "winner": true
    },
    "away": {
     "espn_id": "2351",
@@ -3933,12 +3933,12 @@
     "name": "Loyola Marymount Lions",
     "abbr": "LMU",
     "score": 68,
-    "winner": null
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:32 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401929006",
@@ -3969,7 +3969,7 @@
     "key": "hawaii",
     "name": "Hawai'i Rainbow Warriors",
     "abbr": "HAW",
-    "score": 17,
+    "score": 54,
     "winner": null
    },
    "away": {
@@ -3977,13 +3977,13 @@
     "key": null,
     "name": "Hawai\u02bbi Hilo Vulcans",
     "abbr": "HAWH",
-    "score": 6,
+    "score": 36,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "13:32 - 1st"
+   "detail": "16:24 - 2nd"
   },
   {
    "game_id": "401911341",
@@ -9266,5 +9266,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-10T05:17:56+00:00"
+ "live_at": "2026-12-10T06:15:21+00:00"
 }
