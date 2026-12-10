@@ -4504,8 +4504,8 @@
     "key": null,
     "name": "New Haven Chargers",
     "abbr": "NHVN",
-    "score": 57,
-    "winner": null
+    "score": 60,
+    "winner": false
    },
    "away": {
     "espn_id": "2885",
@@ -4513,12 +4513,12 @@
     "name": "NJIT Highlanders",
     "abbr": "NJIT",
     "score": 63,
-    "winner": null
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:48 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401909530",
@@ -4549,21 +4549,21 @@
     "key": null,
     "name": "Marquette Golden Eagles",
     "abbr": "MARQ",
-    "score": 65,
-    "winner": null
+    "score": 96,
+    "winner": true
    },
    "away": {
     "espn_id": "160",
     "key": "new-hampshire",
     "name": "New Hampshire Wildcats",
     "abbr": "UNH",
-    "score": 21,
-    "winner": null
+    "score": 45,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "14:18 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911206",
@@ -8935,5 +8935,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-10T01:45:22+00:00"
+ "live_at": "2026-12-10T02:27:41+00:00"
 }

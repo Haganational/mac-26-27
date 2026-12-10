@@ -4803,21 +4803,21 @@
     "key": null,
     "name": "George Washington Revolutionaries",
     "abbr": "GW",
-    "score": 77,
-    "winner": null
+    "score": 88,
+    "winner": true
    },
    "away": {
     "espn_id": "44",
     "key": "american-u",
     "name": "American University Eagles",
     "abbr": "AMER",
-    "score": 52,
-    "winner": null
+    "score": 67,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "3:41 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401912236",
@@ -9597,5 +9597,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-10T01:46:42+00:00"
+ "live_at": "2026-12-10T02:28:52+00:00"
 }

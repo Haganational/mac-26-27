@@ -4656,7 +4656,7 @@
     "key": "grambling",
     "name": "Grambling Tigers",
     "abbr": "GRAM",
-    "score": 40,
+    "score": 67,
     "winner": null
    },
    "away": {
@@ -4664,13 +4664,13 @@
     "key": null,
     "name": "Jarvis Christian Bulldogs",
     "abbr": "JVCU",
-    "score": 20,
+    "score": 36,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "7:19 - 2nd"
   },
   {
    "game_id": "401927384",
@@ -4701,7 +4701,7 @@
     "key": null,
     "name": "Murray State Racers",
     "abbr": "MUR",
-    "score": 41,
+    "score": 66,
     "winner": null
    },
    "away": {
@@ -4709,13 +4709,13 @@
     "key": "uapb",
     "name": "Arkansas-Pine Bluff Golden Lions",
     "abbr": "UAPB",
-    "score": 20,
+    "score": 36,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "2:45 - 1st"
+   "detail": "13:09 - 2nd"
   },
   {
    "game_id": "401926120",
@@ -10925,5 +10925,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-10T01:50:39+00:00"
+ "live_at": "2026-12-10T02:32:16+00:00"
 }

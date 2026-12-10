@@ -27,9 +27,9 @@ Denise Holloway spent a long career balancing state budgets in Trenton, and she 
 
 ## Barometer
 
-**37 of 100, testy.** Record 3-9 (1-1 in conference), streak L1, last five LLLWL.
+**32 of 100, testy.** Record 3-10 (1-1 in conference), streak L2, last five LLWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Denise editorializes: 68% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Denise editorializes: 71% of stories right now.
 
 ## School and town
 
@@ -65,7 +65,7 @@ Denise Holloway spent a long career balancing state budgets in Trenton, and she 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -97,3 +97,5 @@ Denise Holloway spent a long career balancing state budgets in Trenton, and she 
 - 2026-12-06: L 75-80 at Niagara. Barometer 37 (testy). <!-- g:401924846 -->
 - 2026-12-06: Social recap posted (L 75-80 vs Niagara): https://hardwoodbricks.com/metro/games/401924846.html <!-- post:401924846:recap -->
 - 2026-12-08: Social preview posted: https://hardwoodbricks.com/metro/games/401909519.html <!-- post:401909519:preview -->
+- 2026-12-09: L 87-119 at Georgetown Hoyas. Barometer 32 (testy). <!-- g:401909519 -->
+- 2026-12-10: Social recap posted (L 87-119 vs Georgetown Hoyas): https://hardwoodbricks.com/metro/games/401909519.html <!-- post:401909519:recap -->

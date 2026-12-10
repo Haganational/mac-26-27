@@ -3534,7 +3534,7 @@
     "name": "Norfolk State Spartans",
     "abbr": "NORF",
     "score": 92,
-    "winner": null
+    "winner": true
    },
    "away": {
     "espn_id": "3111",
@@ -3542,12 +3542,12 @@
     "name": "Apprentice School Builders",
     "abbr": "APPR",
     "score": 47,
-    "winner": null
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:00 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920385",
@@ -7623,5 +7623,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-10T01:49:32+00:00"
+ "live_at": "2026-12-10T02:31:17+00:00"
 }

@@ -5364,21 +5364,21 @@
     "key": "east-carolina",
     "name": "East Carolina Pirates",
     "abbr": "ECU",
-    "score": 40,
-    "winner": null
+    "score": 53,
+    "winner": false
    },
    "away": {
     "espn_id": "324",
     "key": null,
     "name": "Coastal Carolina Chanticleers",
     "abbr": "CCU",
-    "score": 42,
-    "winner": null
+    "score": 59,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "11:48 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401923265",
@@ -5409,21 +5409,21 @@
     "key": "fau",
     "name": "Florida Atlantic Owls",
     "abbr": "FAU",
-    "score": 60,
-    "winner": null
+    "score": 88,
+    "winner": true
    },
    "away": {
     "espn_id": "2053",
     "key": null,
     "name": "Barry Buccaneers",
     "abbr": "BARR",
-    "score": 43,
-    "winner": null
+    "score": 61,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "9:37 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401918998",
@@ -5454,7 +5454,7 @@
     "key": "south-florida",
     "name": "South Florida Bulls",
     "abbr": "USF",
-    "score": 56,
+    "score": 80,
     "winner": null
    },
    "away": {
@@ -5462,13 +5462,13 @@
     "key": null,
     "name": "Jacksonville Dolphins",
     "abbr": "JAX",
-    "score": 64,
+    "score": 82,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "10:07 - 2nd"
+   "detail": "1:00 - OT"
   },
   {
    "game_id": "401921100",
@@ -12518,5 +12518,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-10T01:26:53+00:00"
+ "live_at": "2026-12-10T02:11:51+00:00"
 }

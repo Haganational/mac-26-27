@@ -3644,7 +3644,7 @@
     "key": null,
     "name": "South Florida Bulls",
     "abbr": "USF",
-    "score": 48,
+    "score": 75,
     "winner": null
    },
    "away": {
@@ -3652,13 +3652,13 @@
     "key": "jacksonville",
     "name": "Jacksonville Dolphins",
     "abbr": "JAX",
-    "score": 48,
+    "score": 75,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_END_PERIOD",
    "completed": false,
    "live": true,
-   "detail": "16:15 - 2nd"
+   "detail": "End of 2nd"
   },
   {
    "game_id": "401909755",
@@ -3689,7 +3689,7 @@
     "key": null,
     "name": "Baylor Bears",
     "abbr": "BAY",
-    "score": 8,
+    "score": 36,
     "winner": null
    },
    "away": {
@@ -3697,13 +3697,13 @@
     "key": "queens",
     "name": "Queens University Royals",
     "abbr": "QUC",
-    "score": 7,
+    "score": 34,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "15:38 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401921110",
@@ -8397,5 +8397,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-10T01:12:18+00:00"
+ "live_at": "2026-12-10T01:58:58+00:00"
 }

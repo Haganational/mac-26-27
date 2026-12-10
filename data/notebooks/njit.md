@@ -27,9 +27,9 @@ Priya Raman spent years as a structural engineer on bridge retrofits in North Je
 
 ## Barometer
 
-**32 of 100, testy.** Record 2-10 (0-0 in conference), streak L1, last five LLLWL.
+**40 of 100, testy.** Record 3-10 (0-0 in conference), streak W1, last five LLWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Priya editorializes: 71% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Priya editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -101,3 +101,4 @@ Priya Raman spent years as a structural engineer on bridge retrofits in North Je
 - 2026-12-08: L 33-70 at Seton Hall Pirates. Barometer 32 (testy). <!-- g:401920871 -->
 - 2026-12-08: Social recap posted (L 33-70 vs Seton Hall Pirates): https://hardwoodbricks.com/americaeast/games/401920871.html <!-- post:401920871:recap -->
 - 2026-12-08: Social preview posted: https://hardwoodbricks.com/americaeast/games/401920872.html <!-- post:401920872:preview -->
+- 2026-12-10: W 63-60 at New Haven Chargers. Barometer 40 (testy). <!-- g:401920872 -->

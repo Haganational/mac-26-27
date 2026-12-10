@@ -5818,21 +5818,21 @@
     "key": "george-washington",
     "name": "George Washington Revolutionaries",
     "abbr": "GW",
-    "score": 61,
-    "winner": null
+    "score": 88,
+    "winner": true
    },
    "away": {
     "espn_id": "44",
     "key": null,
     "name": "American University Eagles",
     "abbr": "AMER",
-    "score": 36,
-    "winner": null
+    "score": 67,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "14:23 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911266",
@@ -5863,21 +5863,21 @@
     "key": null,
     "name": "Siena Saints",
     "abbr": "SIE",
-    "score": 54,
-    "winner": null
+    "score": 92,
+    "winner": true
    },
    "away": {
     "espn_id": "179",
     "key": "st-bonaventure",
     "name": "St. Bonaventure Bonnies",
     "abbr": "SBU",
-    "score": 55,
-    "winner": null
+    "score": 90,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "13:41 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920745",
@@ -5908,7 +5908,7 @@
     "key": "davidson",
     "name": "Davidson Wildcats",
     "abbr": "DAV",
-    "score": 32,
+    "score": 65,
     "winner": null
    },
    "away": {
@@ -5916,13 +5916,13 @@
     "key": null,
     "name": "Campbell Fighting Camels",
     "abbr": "CAM",
-    "score": 31,
+    "score": 50,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "7:07 - 2nd"
   },
   {
    "game_id": "401921688",
@@ -5953,7 +5953,7 @@
     "key": null,
     "name": "Robert Morris Colonials",
     "abbr": "RMU",
-    "score": null,
+    "score": 12,
     "winner": null
    },
    "away": {
@@ -5961,13 +5961,13 @@
     "key": "duquesne",
     "name": "Duquesne Dukes",
     "abbr": "DUQ",
-    "score": null,
+    "score": 13,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:55 - 1st"
   },
   {
    "game_id": "401911206",
@@ -13263,5 +13263,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-10T01:21:30+00:00"
+ "live_at": "2026-12-10T02:07:05+00:00"
 }

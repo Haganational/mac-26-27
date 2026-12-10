@@ -27,9 +27,9 @@ Dominique Vance led the band as a drum major in college and spent years as a mid
 
 ## Barometer
 
-**84 of 100, giddy.** Record 7-2 (0-0 in conference), streak W6, last five WWWWW.
+**63 of 100, steady.** Record 7-3 (0-0 in conference), streak L1, last five WWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Dominique editorializes: 81% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Dominique editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -94,3 +94,4 @@ Dominique Vance led the band as a drum major in college and spent years as a mid
 - 2026-12-05: W 72-41 at Maryland Eastern Shore Hawks. Barometer 84 (giddy). <!-- g:401921160 -->
 - 2026-12-05: Social recap posted (W 72-41 vs Maryland Eastern Shore Hawks): https://hardwoodbricks.com/caa/games/401921160.html <!-- post:401921160:recap -->
 - 2026-12-08: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401921161.html <!-- post:401921161:preview -->
+- 2026-12-10: L 65-78 vs James Madison Dukes. Barometer 63 (steady). <!-- g:401921161 -->

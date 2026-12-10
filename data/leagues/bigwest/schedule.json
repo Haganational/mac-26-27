@@ -3812,7 +3812,7 @@
     "key": null,
     "name": "Utah Utes",
     "abbr": "UTAH",
-    "score": null,
+    "score": 0,
     "winner": null
    },
    "away": {
@@ -3820,13 +3820,13 @@
     "key": "cal-baptist",
     "name": "California Baptist Lancers",
     "abbr": "CBU",
-    "score": null,
+    "score": 6,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "18:44 - 1st"
   },
   {
    "game_id": "401920300",
@@ -3857,7 +3857,7 @@
     "key": null,
     "name": "Fresno State Bulldogs",
     "abbr": "FRES",
-    "score": null,
+    "score": 0,
     "winner": null
    },
    "away": {
@@ -3865,13 +3865,13 @@
     "key": "csun",
     "name": "Cal State Northridge Matadors",
     "abbr": "CSUN",
-    "score": null,
+    "score": 5,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "18:17 - 1st"
   },
   {
    "game_id": "401920351",
@@ -10561,5 +10561,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-10T02:04:22+00:00"
 }

@@ -3799,21 +3799,21 @@
     "key": "cornell",
     "name": "Cornell Big Red",
     "abbr": "COR",
-    "score": 80,
-    "winner": null
+    "score": 99,
+    "winner": true
    },
    "away": {
     "espn_id": "131614",
     "key": null,
     "name": "Bryant & Stratton-Syracuse Bobcats",
     "abbr": "B&SS",
-    "score": 65,
-    "winner": null
+    "score": 82,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "7:07 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401924746",
@@ -3844,21 +3844,21 @@
     "key": "yale",
     "name": "Yale Bulldogs",
     "abbr": "YALE",
-    "score": 66,
-    "winner": null
+    "score": 98,
+    "winner": true
    },
    "away": {
     "espn_id": "226",
     "key": null,
     "name": "Rhode Island College Anchormen",
     "abbr": "RIC",
-    "score": 26,
-    "winner": null
+    "score": 47,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "11:25 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401912236",
@@ -7374,5 +7374,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-10T01:31:05+00:00"
+ "live_at": "2026-12-10T02:15:32+00:00"
 }

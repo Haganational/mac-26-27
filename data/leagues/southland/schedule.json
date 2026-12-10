@@ -4339,7 +4339,7 @@
     "key": "stephen-f-austin",
     "name": "Stephen F. Austin Lumberjacks",
     "abbr": "SFA",
-    "score": 37,
+    "score": 82,
     "winner": null
    },
    "away": {
@@ -4347,13 +4347,13 @@
     "key": null,
     "name": "UT Arlington Mavericks",
     "abbr": "UTA",
-    "score": 33,
+    "score": 67,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "19:03 - 2nd"
+   "detail": "4:02 - 2nd"
   },
   {
    "game_id": "401929188",
@@ -4380,7 +4380,7 @@
     "key": null,
     "name": "Gonzaga Bulldogs",
     "abbr": "GONZ",
-    "score": null,
+    "score": 17,
     "winner": null
    },
    "away": {
@@ -4388,13 +4388,13 @@
     "key": "incarnate-word",
     "name": "Incarnate Word Cardinals",
     "abbr": "UIW",
-    "score": null,
+    "score": 11,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:49 - 1st"
   },
   {
    "game_id": "401917565",
@@ -10466,5 +10466,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-10T01:38:52+00:00"
+ "live_at": "2026-12-10T02:22:13+00:00"
 }
