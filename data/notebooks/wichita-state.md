@@ -98,3 +98,4 @@ Hank Dreiling sold combines and grain carts across south-central Kansas for twen
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/pac12/games/401919035.html <!-- post:401919035:preview -->
 - 2026-12-06: W 93-75 vs Boise State Broncos. Barometer 88 (giddy). <!-- g:401919035 -->
 - 2026-12-06: Social recap posted (W 93-75 vs Boise State Broncos): https://hardwoodbricks.com/pac12/games/401919035.html <!-- post:401919035:recap -->
+- 2026-12-10: Social preview posted: https://hardwoodbricks.com/american/games/401909803.html <!-- post:401909803:preview -->
