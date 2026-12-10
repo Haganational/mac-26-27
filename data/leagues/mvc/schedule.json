@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-09T23:21:20+00:00",
+ "fetched_at": "2026-12-10T23:09:18+00:00",
  "season": 2027,
  "games": [
   {
@@ -4571,11 +4571,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/murray-state-racers-mens-basketball-tickets-cfsb-center-12-9-2026--sports-ncaa-basketball/production/7717528?wsUser=717",
-    "low": 12.0,
-    "since": "2026-11-18T23:06:45Z"
-   },
+   "tickets": null,
    "venue": "CFSB Center",
    "venue_city": "Murray",
    "venue_state": "KY",
@@ -4616,11 +4612,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/southern-illinois-salukis-mens-basketball-tickets-banterra-center-12-9-2026--sports-ncaa-basketball/production/7919030?wsUser=717",
-    "low": 26.0,
-    "since": "2026-11-25T12:12:32Z"
-   },
+   "tickets": null,
    "venue": "Banterra Center",
    "venue_city": "Carbondale",
    "venue_state": "IL",
@@ -4663,7 +4655,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/illinois-state-redbirds-mens-basketball-tickets-cefcu-arena-12-10-2026--sports-ncaa-basketball/production/7683446?wsUser=717",
-    "low": 22.0,
+    "low": 21.0,
     "since": "2026-11-18T23:06:45Z"
    },
    "venue": "CEFCU Arena",
@@ -4702,7 +4694,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/evansville-purple-aces-mens-basketball-tickets-ford-center-evansville-12-11-2026--sports-ncaa-basketball/production/7274639?wsUser=717",
-    "low": 20.0,
+    "low": 19.0,
     "since": "2026-11-18T23:06:45Z"
    },
    "venue": "Ford Center",
@@ -4966,7 +4958,11 @@
      "market": "National"
     }
    ],
-   "tickets": null,
+   "tickets": {
+    "url": "https://www.vividseats.com/jack-jones-classic-tickets-lees-family-forum-12-12-2026--sports-ncaa-basketball/production/8024097?wsUser=717",
+    "low": 56.0,
+    "since": "2026-12-10T23:09:18Z"
+   },
    "venue": "Lee's Family Forum",
    "venue_city": "Henderson",
    "venue_state": "NV",
@@ -5680,7 +5676,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/kansas-jayhawks-mens-basketball-tickets-allen-fieldhouse-12-22-2026--sports-ncaa-basketball/production/7109834?wsUser=717",
-    "low": 54.0,
+    "low": 45.0,
     "since": "2026-11-18T23:06:45Z"
    },
    "venue": "Allen Fieldhouse",
@@ -9985,6 +9981,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-10T03:33:31+00:00"
+ ]
 }

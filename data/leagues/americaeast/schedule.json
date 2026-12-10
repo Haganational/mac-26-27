@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-09T23:55:46+00:00",
+ "fetched_at": "2026-12-10T23:36:32+00:00",
  "season": 2027,
  "games": [
   {
@@ -4536,11 +4536,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/marquette-golden-eagles-mens-basketball-tickets-fiserv-forum-12-9-2026--sports-ncaa-basketball/production/7269717?wsUser=717",
-    "low": 5.0,
-    "since": "2026-11-18T23:19:56Z"
-   },
+   "tickets": null,
    "venue": "Fiserv Forum",
    "venue_city": "Milwaukee",
    "venue_state": "WI",
@@ -4723,7 +4719,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/new-hampshire-wildcats-mens-basketball-tickets-lundholm-gymnasium-12-12-2026--sports-ncaa-basketball/production/7510188?wsUser=717",
-    "low": 109.0,
+    "low": 143.0,
     "since": "2026-11-18T23:19:56Z"
    },
    "venue": "Lundholm Gymnasium",
@@ -4858,7 +4854,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/albany-great-danes-mens-basketball-tickets-broadview-center-12-12-2026--sports-ncaa-basketball/production/7608763?wsUser=717",
-    "low": 50.0,
+    "low": 89.0,
     "since": "2026-11-18T23:19:56Z"
    },
    "venue": "Broadview Center",
@@ -5488,7 +5484,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/george-mason-patriots-mens-basketball-tickets-eaglebank-arena-12-22-2026--sports-ncaa-basketball/production/7627391?wsUser=717",
-    "low": 10.0,
+    "low": 9.0,
     "since": "2026-11-18T23:19:56Z"
    },
    "venue": "EagleBank Arena",
@@ -5924,7 +5920,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/vermont-catamounts-mens-basketball-tickets-roy-l-patrick-memorial-gymnasium-12-29-2026--sports-ncaa-basketball/production/7626623?wsUser=717",
-    "low": 28.0,
+    "low": 39.0,
     "since": "2026-11-18T23:19:56Z"
    },
    "venue": "Patrick Gymnasium",
@@ -5969,7 +5965,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/iowa-state-cyclones-mens-basketball-tickets-hilton-coliseum-12-29-2026--sports-ncaa-basketball/production/7264756?wsUser=717",
-    "low": 8.0,
+    "low": 7.0,
     "since": "2026-11-18T23:19:56Z"
    },
    "venue": "Hilton Coliseum",
@@ -7285,7 +7281,11 @@
      "market": "National"
     }
    ],
-   "tickets": null,
+   "tickets": {
+    "url": "https://www.vividseats.com/maine-black-bears-mens-basketball-tickets-memorial-gymnasium---university-of-maine-1-28-2027--sports-ncaa-basketball/production/7593934?wsUser=717",
+    "low": 43.0,
+    "since": "2026-12-10T23:36:32Z"
+   },
    "venue": "Skip Chappelle Court in Memorial Gymnasium",
    "venue_city": "Orono",
    "venue_state": "ME",
@@ -7412,7 +7412,11 @@
      "market": "National"
     }
    ],
-   "tickets": null,
+   "tickets": {
+    "url": "https://www.vividseats.com/maine-black-bears-mens-basketball-tickets-memorial-gymnasium---university-of-maine-1-30-2027--sports-ncaa-basketball/production/7593942?wsUser=717",
+    "low": 43.0,
+    "since": "2026-12-10T23:36:32Z"
+   },
    "venue": "Skip Chappelle Court in Memorial Gymnasium",
    "venue_city": "Orono",
    "venue_state": "ME",
@@ -8934,6 +8938,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-10T02:27:41+00:00"
+ ]
 }

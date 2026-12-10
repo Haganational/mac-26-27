@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-09T23:12:29+00:00",
+ "fetched_at": "2026-12-10T23:02:07+00:00",
  "season": 2027,
  "games": [
   {
@@ -4767,11 +4767,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/xavier-musketeers-mens-basketball-tickets-cintas-center-12-9-2026--sports-ncaa-basketball/production/7339604?wsUser=717",
-    "low": 6.0,
-    "since": "2026-11-18T23:03:11Z"
-   },
+   "tickets": null,
    "venue": "Cintas Center",
    "venue_city": "Cincinnati",
    "venue_state": "OH",
@@ -4812,11 +4808,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/wright-state-raiders-mens-basketball-tickets-nutter-center-12-9-2026--sports-ncaa-basketball/production/7676471?wsUser=717",
-    "low": 28.0,
-    "since": "2026-11-18T23:03:11Z"
-   },
+   "tickets": null,
    "venue": "Nutter Center",
    "venue_city": "Dayton",
    "venue_state": "OH",
@@ -4844,8 +4836,8 @@
   {
    "game_id": "401921688",
    "date": "2026-12-10T01:30Z",
-   "name": "Duquesne Dukes at Robert Morris Colonials",
-   "short_name": "DUQ VS RMU",
+   "name": "Robert Morris Colonials at Duquesne Dukes",
+   "short_name": "RMU VS DUQ",
    "season_type": "reg",
    "neutral_site": true,
    "conference_game": false,
@@ -4857,27 +4849,23 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/pittsburgh-panthers-mens-basketball-tickets-ppg-paints-arena-12-9-2026--sports-ncaa-basketball/production/7187064?wsUser=717",
-    "low": 89.0,
-    "since": "2026-11-18T23:03:11Z"
-   },
+   "tickets": null,
    "venue": "PPG Paints Arena",
    "venue_city": "Pittsburgh",
    "venue_state": "PA",
    "home": {
-    "espn_id": "2523",
-    "key": "robert-morris",
-    "name": "Robert Morris Colonials",
-    "abbr": "RMU",
-    "score": 66,
-    "winner": true
-   },
-   "away": {
     "espn_id": "2184",
     "key": null,
     "name": "Duquesne Dukes",
     "abbr": "DUQ",
+    "score": 66,
+    "winner": true
+   },
+   "away": {
+    "espn_id": "2523",
+    "key": "robert-morris",
+    "name": "Robert Morris Colonials",
+    "abbr": "RMU",
     "score": 43,
     "winner": false
    },
@@ -4994,7 +4982,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/buffalo-bulls-mens-basketball-tickets-broadview-arena---university-at-buffalo-12-12-2026--sports-ncaa-basketball/production/7872840?wsUser=717",
-    "low": 17.0,
+    "low": 8.0,
     "since": "2026-11-18T23:03:11Z"
    },
    "venue": "Broadview Arena",
@@ -5129,7 +5117,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/loyola-ramblers-mens-basketball-tickets-joseph-j-gentile-arena-12-12-2026--sports-ncaa-basketball/production/7617740?wsUser=717",
-    "low": 17.0,
+    "low": 15.0,
     "since": "2026-11-18T23:03:11Z"
    },
    "venue": "Gentile Arena",
@@ -5920,7 +5908,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/harvard-crimson-mens-basketball-tickets-lavietes-pavilion-11-28-2026--sports-ncaa-basketball/production/7467537?wsUser=717",
-    "low": 29.0,
+    "low": 26.0,
     "since": "2026-11-18T23:03:11Z"
    },
    "venue": "Lavietes Pavilion",
@@ -6229,7 +6217,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/michigan-state-spartans-mens-basketball-tickets-jack-breslin-student-events-center-12-22-2026--sports-ncaa-basketball/production/7603598?wsUser=717",
-    "low": 36.0,
+    "low": 35.0,
     "since": "2026-11-18T23:03:11Z"
    },
    "venue": "Breslin Center",
@@ -10883,6 +10871,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-10T04:21:45+00:00"
+ ]
 }

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-09T23:28:49+00:00",
+ "fetched_at": "2026-12-10T23:15:07+00:00",
  "season": 2027,
  "games": [
   {
@@ -4497,11 +4497,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/oregon-ducks-mens-basketball-tickets-matthew-knight-arena-11-15-2026--sports-ncaa-basketball/production/7636968?wsUser=717",
-    "low": 13.0,
-    "since": "2026-11-18T23:09:25Z"
-   },
+   "tickets": null,
    "venue": "The Mountain at Mullin Park",
    "venue_city": "Malibu",
    "venue_state": "CA",
@@ -4542,11 +4538,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/nevada-wolf-pack-mens-basketball-tickets-lawlor-events-center-12-9-2026--sports-ncaa-basketball/production/7459086?wsUser=717",
-    "low": 9.0,
-    "since": "2026-11-18T23:09:25Z"
-   },
+   "tickets": null,
    "venue": "Lawlor Events Center",
    "venue_city": "Reno",
    "venue_state": "NV",
@@ -4587,11 +4579,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/st-marys-gaels-mens-basketball-tickets-university-credit-union-pavilion-12-9-2026--sports-ncaa-basketball/production/7686823?wsUser=717",
-    "low": 36.0,
-    "since": "2026-11-18T23:09:25Z"
-   },
+   "tickets": null,
    "venue": "University Credit Union Pavilion",
    "venue_city": "Moraga",
    "venue_state": "CA",
@@ -4645,7 +4633,7 @@
     "key": "portland",
     "name": "Portland Pilots",
     "abbr": "PORT",
-    "score": 58,
+    "score": null,
     "winner": null
    },
    "away": {
@@ -4653,13 +4641,13 @@
     "key": null,
     "name": "Lamar Cardinals",
     "abbr": "LAM",
-    "score": 50,
+    "score": null,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "14:46 - 2nd"
+   "detail": "0:30 - 2nd"
   },
   {
    "game_id": "401926231",
@@ -4898,7 +4886,11 @@
      "market": "National"
     }
    ],
-   "tickets": null,
+   "tickets": {
+    "url": "https://www.vividseats.com/jack-jones-classic-tickets-lees-family-forum-12-12-2026--sports-ncaa-basketball/production/8024097?wsUser=717",
+    "low": 54.0,
+    "since": "2026-12-10T23:15:07Z"
+   },
    "venue": "Lee's Family Forum",
    "venue_city": "Henderson",
    "venue_state": "NV",
@@ -4941,7 +4933,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/seattle-university-redhawks-mens-basketball-tickets-seattle-university-redhawk-center-12-12-2026--sports-ncaa-basketball/production/7662432?wsUser=717",
-    "low": 36.0,
+    "low": 34.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Redhawk Center",
@@ -6284,7 +6276,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/illinois-fighting-illini-mens-basketball-tickets-state-farm-center-12-29-2026--sports-ncaa-basketball/production/7466254?wsUser=717",
-    "low": 73.0,
+    "low": 84.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "State Farm Center",
@@ -9877,6 +9869,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-10T22:31:49+00:00"
+ ]
 }

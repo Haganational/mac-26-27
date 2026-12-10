@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-09T23:36:31+00:00",
+ "fetched_at": "2026-12-10T23:21:21+00:00",
  "season": 2027,
  "games": [
   {
@@ -3745,11 +3745,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/brown-university-bears-mens-basketball-tickets-pizzitola-memorial-sports-center-12-9-2027--sports-ncaa-basketball/production/7444655?wsUser=717",
-    "low": 12.0,
-    "since": "2026-11-18T23:12:20Z"
-   },
+   "tickets": null,
    "venue": "Pizzitola Sports Center",
    "venue_city": "Providence",
    "venue_state": "RI",
@@ -3831,11 +3827,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/yale-bulldogs-mens-basketball-tickets-payne-whitney-gymnasium-12-9-2026--sports-ncaa-basketball/production/7641073?wsUser=717",
-    "low": 17.0,
-    "since": "2026-11-18T23:12:20Z"
-   },
+   "tickets": null,
    "venue": "John J. Lee Amphitheater",
    "venue_city": "New Haven",
    "venue_state": "CT",
@@ -3878,7 +3870,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/columbia-lions-mens-basketball-tickets-levien-gymnasium-12-11-2026--sports-ncaa-basketball/production/7490028?wsUser=717",
-    "low": 24.0,
+    "low": 25.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Levien Gymnasium",
@@ -3923,7 +3915,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/new-hampshire-wildcats-mens-basketball-tickets-lundholm-gymnasium-12-12-2026--sports-ncaa-basketball/production/7510188?wsUser=717",
-    "low": 109.0,
+    "low": 143.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Lundholm Gymnasium",
@@ -4007,7 +3999,11 @@
      "market": "Home"
     }
    ],
-   "tickets": null,
+   "tickets": {
+    "url": "https://www.vividseats.com/jack-jones-classic-tickets-lees-family-forum-12-12-2026--sports-ncaa-basketball/production/8024097?wsUser=717",
+    "low": 54.0,
+    "since": "2026-12-10T23:21:21Z"
+   },
    "venue": "Lee's Family Forum",
    "venue_city": "Henderson",
    "venue_state": "NV",
@@ -4050,7 +4046,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/columbia-lions-mens-basketball-tickets-levien-gymnasium-12-16-2026--sports-ncaa-basketball/production/7490030?wsUser=717",
-    "low": 8.0,
+    "low": 6.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Levien Gymnasium",
@@ -4185,7 +4181,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/yale-bulldogs-mens-basketball-tickets-payne-whitney-gymnasium-12-19-2026--sports-ncaa-basketball/production/7641075?wsUser=717",
-    "low": 22.0,
+    "low": 19.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "John J. Lee Amphitheater",
@@ -5002,7 +4998,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/princeton-tigers-mens-basketball-tickets-jadwin-gymnasium-1-4-2027--sports-ncaa-basketball/production/7597832?wsUser=717",
-    "low": 21.0,
+    "low": 18.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Jadwin Gymnasium",
@@ -7373,6 +7369,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-10T02:15:32+00:00"
+ ]
 }

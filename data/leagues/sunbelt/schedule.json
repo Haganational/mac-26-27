@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-09T23:33:48+00:00",
+ "fetched_at": "2026-12-10T23:18:59+00:00",
  "season": 2027,
  "games": [
   {
@@ -6020,11 +6020,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/wofford-college-terriers-mens-basketball-tickets-jerry-richardson-indoor-stadium-12-9-2026--sports-ncaa-basketball/production/7595590?wsUser=717",
-    "low": 32.0,
-    "since": "2026-11-18T23:11:12Z"
-   },
+   "tickets": null,
    "venue": "Jerry Richardson Indoor Stadium",
    "venue_city": "Spartanburg",
    "venue_state": "SC",
@@ -6070,11 +6066,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/east-carolina-pirates-mens-basketball-tickets-williams-arena-at-minges-coliseum-12-9-2026--sports-ncaa-basketball/production/7387451?wsUser=717",
-    "low": 11.0,
-    "since": "2026-11-18T23:11:12Z"
-   },
+   "tickets": null,
    "venue": "Williams Arena at Minges Coliseum",
    "venue_city": "Greenville",
    "venue_state": "NC",
@@ -6115,11 +6107,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/georgia-state-panthers-mens-basketball-tickets-gsu-convocation-center-12-9-2026--sports-ncaa-basketball/production/7864146?wsUser=717",
-    "low": 26.0,
-    "since": "2026-11-18T23:11:12Z"
-   },
+   "tickets": null,
    "venue": "GSU Convocation Center",
    "venue_city": "Atlanta",
    "venue_state": "GA",
@@ -6160,11 +6148,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/north-carolina-at-aggies-mens-basketball-tickets-corbett-sports-center-12-9-2026/production/7909377?wsUser=717",
-    "low": 28.0,
-    "since": "2026-11-21T18:11:15Z"
-   },
+   "tickets": null,
    "venue": "Ellis Corbett Sports Center",
    "venue_city": "Greensboro",
    "venue_state": "NC",
@@ -6205,11 +6189,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/louisiana-tech-bulldogs-mens-basketball-tickets-thomas-assembly-center-12-9-2026--sports-ncaa-basketball/production/7667295?wsUser=717",
-    "low": 9.0,
-    "since": "2026-11-18T23:11:12Z"
-   },
+   "tickets": null,
    "venue": "Thomas Assembly Center",
    "venue_city": "Ruston",
    "venue_state": "LA",
@@ -6297,7 +6277,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/george-mason-patriots-mens-basketball-tickets-eaglebank-arena-12-12-2026--sports-ncaa-basketball/production/7627385?wsUser=717",
-    "low": 21.0,
+    "low": 14.0,
     "since": "2026-11-18T23:11:12Z"
    },
    "venue": "EagleBank Arena",
@@ -6568,7 +6548,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "BallerTV",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": null,
    "venue": "Trojan Arena",
    "venue_city": "Troy",
@@ -6702,7 +6688,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/appalachian-state-mountaineers-mens-basketball-tickets-george-m-holmes-convocation-center-12-13-2026--sports-ncaa-basketball/production/7706560?wsUser=717",
-    "low": 40.0,
+    "low": 29.0,
     "since": "2026-11-18T23:11:12Z"
    },
    "venue": "Holmes Convocation Center",
@@ -6882,7 +6868,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/james-madison-dukes-mens-basketball-tickets-atlantic-union-bank-center-12-16-2026--sports-ncaa-basketball/production/7398164?wsUser=717",
-    "low": 16.0,
+    "low": 14.0,
     "since": "2026-11-18T23:11:12Z"
    },
    "venue": "Atlantic Union Bank Center",
@@ -7768,7 +7754,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/lsu-tigers-mens-basketball-tickets-lsu-pete-maravich-assembly-center-12-22-2026--sports-ncaa-basketball/production/7349949?wsUser=717",
-    "low": 9.0,
+    "low": 8.0,
     "since": "2026-11-18T23:11:12Z"
    },
    "venue": "Pete Maravich Assembly Center",
@@ -7903,7 +7889,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/old-dominion-monarchs-mens-basketball-tickets-chartway-arena-12-28-2026--sports-ncaa-basketball/production/7399890?wsUser=717",
-    "low": 37.0,
+    "low": 36.0,
     "since": "2026-11-18T23:11:12Z"
    },
    "venue": "Chartway Arena",
@@ -10131,7 +10117,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/louisiana-ragin-cajuns-mens-basketball-tickets-cajundome-1-21-2027--sports-ncaa-basketball/production/7398270?wsUser=717",
-    "low": 42.0,
+    "low": 38.0,
     "since": "2026-11-18T23:11:12Z"
    },
    "venue": "Cajundome",
@@ -12838,6 +12824,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-10T02:56:08+00:00"
+ ]
 }
