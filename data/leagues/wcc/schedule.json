@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-11T12:22:03+00:00",
+ "fetched_at": "2026-12-11T21:13:06+00:00",
  "season": 2027,
  "games": [
   {
@@ -4670,21 +4670,21 @@
     "key": null,
     "name": "UTSA Roadrunners",
     "abbr": "UTSA",
-    "score": null,
-    "winner": null
+    "score": 73,
+    "winner": false
    },
    "away": {
     "espn_id": "2172",
     "key": "denver",
     "name": "Denver Pioneers",
     "abbr": "DEN",
-    "score": null,
-    "winner": null
+    "score": 81,
+    "winner": true
    },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "status": "STATUS_FINAL",
+   "completed": true,
    "live": false,
-   "detail": ""
+   "detail": "Final"
   },
   {
    "game_id": "401917566",
@@ -4867,51 +4867,6 @@
    "detail": ""
   },
   {
-   "game_id": "401917570",
-   "date": "2026-12-13T00:00Z",
-   "name": "Santa Clara Broncos at Murray State Racers",
-   "short_name": "SCU VS MUR",
-   "season_type": "reg",
-   "neutral_site": true,
-   "conference_game": false,
-   "time_tba": false,
-   "broadcasts": [
-    {
-     "name": "CW",
-     "kind": "TV",
-     "market": "National"
-    }
-   ],
-   "tickets": {
-    "url": "https://www.vividseats.com/jack-jones-classic-tickets-lees-family-forum-12-12-2026--sports-ncaa-basketball/production/8024097?wsUser=717",
-    "low": 54.0,
-    "since": "2026-12-10T23:15:07Z"
-   },
-   "venue": "Lee's Family Forum",
-   "venue_city": "Henderson",
-   "venue_state": "NV",
-   "home": {
-    "espn_id": "93",
-    "key": null,
-    "name": "Murray State Racers",
-    "abbr": "MUR",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2541",
-    "key": "santa-clara",
-    "name": "Santa Clara Broncos",
-    "abbr": "SCU",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401917567",
    "date": "2026-12-13T01:00Z",
    "name": "Puget Sound Loggers at Seattle U Redhawks",
@@ -4948,6 +4903,51 @@
     "key": null,
     "name": "Puget Sound Loggers",
     "abbr": "PUG",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401917570",
+   "date": "2026-12-13T04:59Z",
+   "name": "Santa Clara Broncos at Murray State Racers",
+   "short_name": "SCU VS MUR",
+   "season_type": "reg",
+   "neutral_site": true,
+   "conference_game": false,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "CW",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
+   "tickets": {
+    "url": "https://www.vividseats.com/jack-jones-classic-tickets-lees-family-forum-12-12-2026--sports-ncaa-basketball/production/8024097?wsUser=717",
+    "low": 55.0,
+    "since": "2026-12-10T23:15:07Z"
+   },
+   "venue": "Lee's Family Forum",
+   "venue_city": "Henderson",
+   "venue_state": "NV",
+   "home": {
+    "espn_id": "93",
+    "key": null,
+    "name": "Murray State Racers",
+    "abbr": "MUR",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2541",
+    "key": "santa-clara",
+    "name": "Santa Clara Broncos",
+    "abbr": "SCU",
     "score": null,
     "winner": null
    },
@@ -5055,7 +5055,13 @@
    "neutral_site": true,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "BallerTV",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": null,
    "venue": "Lee's Family Forum",
    "venue_city": "Henderson",
@@ -6536,7 +6542,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/san-francisco-dons-mens-basketball-tickets-war-memorial-gymnasium-12-29-2026--sports-ncaa-basketball/production/7570918?wsUser=717",
-    "low": 41.0,
+    "low": 32.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "The Sobrato Center",

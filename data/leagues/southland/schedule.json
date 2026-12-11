@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-11T12:34:33+00:00",
+ "fetched_at": "2026-12-11T21:24:26+00:00",
  "season": 2027,
  "games": [
   {
@@ -4780,7 +4780,13 @@
    "neutral_site": true,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "BallerTV",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": null,
    "venue": "Lee's Family Forum",
    "venue_city": "Henderson",
@@ -5516,7 +5522,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/texas-am-corpus-christi-islanders-mens-basketball-tickets-hilliard-center-12-21-2026--sports-ncaa-basketball/production/7692386?wsUser=717",
-    "low": 18.0,
+    "low": 17.0,
     "since": "2026-11-18T23:16:26Z"
    },
    "venue": "Hilliard Center",
@@ -5741,7 +5747,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/houston-cougars-mens-basketball-tickets-fertitta-center-12-29-2026--sports-ncaa-basketball/production/7106298?wsUser=717",
-    "low": 66.0,
+    "low": 45.0,
     "since": "2026-11-18T23:16:26Z"
    },
    "venue": "Fertitta Center",
@@ -5921,7 +5927,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/kansas-jayhawks-mens-basketball-tickets-allen-fieldhouse-12-29-2026--sports-ncaa-basketball/production/7109876?wsUser=717",
-    "low": 43.0,
+    "low": 48.0,
     "since": "2026-11-18T23:16:26Z"
    },
    "venue": "Allen Fieldhouse",
@@ -6005,7 +6011,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/boise-state-broncos-mens-basketball-tickets-extramile-arena-12-29-2026--sports-ncaa-basketball/production/7558456?wsUser=717",
-    "low": 6.0,
+    "low": 7.0,
     "since": "2026-11-18T23:16:26Z"
    },
    "venue": "ExtraMile Arena",

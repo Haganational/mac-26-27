@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-11T12:17:02+00:00",
+ "fetched_at": "2026-12-11T21:08:36+00:00",
  "season": 2027,
  "games": [
   {
@@ -4688,11 +4688,7 @@
    "conference_game": false,
    "time_tba": false,
    "broadcasts": [],
-   "tickets": {
-    "url": "https://www.vividseats.com/evansville-purple-aces-mens-basketball-tickets-ford-center-evansville-12-11-2026--sports-ncaa-basketball/production/7274639?wsUser=717",
-    "low": 19.0,
-    "since": "2026-11-18T23:06:45Z"
-   },
+   "tickets": null,
    "venue": "Ford Center",
    "venue_city": "Evansville",
    "venue_state": "IN",
@@ -4701,21 +4697,21 @@
     "key": "evansville",
     "name": "Evansville Purple Aces",
     "abbr": "EVAN",
-    "score": null,
-    "winner": null
+    "score": 105,
+    "winner": true
    },
    "away": {
     "espn_id": "2855",
     "key": null,
     "name": "Brescia Bearcats",
     "abbr": "BRES",
-    "score": null,
-    "winner": null
+    "score": 62,
+    "winner": false
    },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "status": "STATUS_FINAL",
+   "completed": true,
    "live": false,
-   "detail": ""
+   "detail": "Final"
   },
   {
    "game_id": "401927355",
@@ -4911,7 +4907,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/oregon-ducks-mens-basketball-tickets-matthew-knight-arena-12-12-2026--sports-ncaa-basketball/production/7636970?wsUser=717",
-    "low": 8.0,
+    "low": 7.0,
     "since": "2026-11-18T23:06:45Z"
    },
    "venue": "Matthew Knight Arena",
@@ -4930,51 +4926,6 @@
     "key": "indiana-state",
     "name": "Indiana State Sycamores",
     "abbr": "INST",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
-   "game_id": "401917570",
-   "date": "2026-12-13T00:00Z",
-   "name": "Santa Clara Broncos at Murray State Racers",
-   "short_name": "SCU VS MUR",
-   "season_type": "reg",
-   "neutral_site": true,
-   "conference_game": false,
-   "time_tba": false,
-   "broadcasts": [
-    {
-     "name": "CW",
-     "kind": "TV",
-     "market": "National"
-    }
-   ],
-   "tickets": {
-    "url": "https://www.vividseats.com/jack-jones-classic-tickets-lees-family-forum-12-12-2026--sports-ncaa-basketball/production/8024097?wsUser=717",
-    "low": 54.0,
-    "since": "2026-12-10T23:09:18Z"
-   },
-   "venue": "Lee's Family Forum",
-   "venue_city": "Henderson",
-   "venue_state": "NV",
-   "home": {
-    "espn_id": "93",
-    "key": "murray-state",
-    "name": "Murray State Racers",
-    "abbr": "MUR",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2541",
-    "key": null,
-    "name": "Santa Clara Broncos",
-    "abbr": "SCU",
     "score": null,
     "winner": null
    },
@@ -5016,6 +4967,51 @@
     "key": "southern-illinois",
     "name": "Southern Illinois Salukis",
     "abbr": "SIU",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401917570",
+   "date": "2026-12-13T04:59Z",
+   "name": "Santa Clara Broncos at Murray State Racers",
+   "short_name": "SCU VS MUR",
+   "season_type": "reg",
+   "neutral_site": true,
+   "conference_game": false,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "CW",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
+   "tickets": {
+    "url": "https://www.vividseats.com/jack-jones-classic-tickets-lees-family-forum-12-12-2026--sports-ncaa-basketball/production/8024097?wsUser=717",
+    "low": 55.0,
+    "since": "2026-12-10T23:09:18Z"
+   },
+   "venue": "Lee's Family Forum",
+   "venue_city": "Henderson",
+   "venue_state": "NV",
+   "home": {
+    "espn_id": "93",
+    "key": "murray-state",
+    "name": "Murray State Racers",
+    "abbr": "MUR",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2541",
+    "key": null,
+    "name": "Santa Clara Broncos",
+    "abbr": "SCU",
     "score": null,
     "winner": null
    },
@@ -5672,7 +5668,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/kansas-jayhawks-mens-basketball-tickets-allen-fieldhouse-12-22-2026--sports-ncaa-basketball/production/7109834?wsUser=717",
-    "low": 44.0,
+    "low": 43.0,
     "since": "2026-11-18T23:06:45Z"
    },
    "venue": "Allen Fieldhouse",

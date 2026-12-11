@@ -66,7 +66,7 @@ Bryce Guidry grew up on his family's strawberry farm outside Ponchatoula and sti
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -97,3 +97,4 @@ Bryce Guidry grew up on his family's strawberry farm outside Ponchatoula and sti
 - 2026-12-09: Social preview posted: https://hardwoodbricks.com/southland/games/401918060.html <!-- post:401918060:preview -->
 - 2026-12-11: L 62-77 at California Golden Bears. Barometer 47 (steady). <!-- g:401918060 -->
 - 2026-12-11: Social recap posted (L 62-77 vs California Golden Bears): https://hardwoodbricks.com/southland/games/401918060.html <!-- post:401918060:recap -->
+- 2026-12-11: Social preview posted: https://hardwoodbricks.com/mw/games/401929007.html <!-- post:401929007:preview -->

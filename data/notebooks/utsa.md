@@ -27,9 +27,9 @@ Ximena Salazar grew up on the South Side of San Antonio and coached high school 
 
 ## Barometer
 
-**28 of 100, despondent.** Record 4-6 (0-0 in conference), streak L4, last five WLLLL.
+**23 of 100, despondent.** Record 4-7 (0-0 in conference), streak L5, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Ximena editorializes: 74% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Ximena editorializes: 77% of stories right now.
 
 ## School and town
 
@@ -71,7 +71,7 @@ Ximena Salazar grew up on the South Side of San Antonio and coached high school 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -100,3 +100,5 @@ Ximena Salazar grew up on the South Side of San Antonio and coached high school 
 - 2026-12-09: L 46-103 at SMU Mustangs. Barometer 28 (despondent). <!-- g:401918974 -->
 - 2026-12-09: Social recap posted (L 46-103 vs SMU Mustangs): https://hardwoodbricks.com/american/games/401918974.html <!-- post:401918974:recap -->
 - 2026-12-10: Social preview posted: https://hardwoodbricks.com/wcc/games/401926231.html <!-- post:401926231:preview -->
+- 2026-12-11: L 73-81 vs Denver Pioneers. Barometer 23 (despondent). <!-- g:401926231 -->
+- 2026-12-11: Social recap posted (L 73-81 vs Denver Pioneers): https://hardwoodbricks.com/wcc/games/401926231.html <!-- post:401926231:recap -->

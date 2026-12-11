@@ -27,9 +27,9 @@ Augustus Pike ran the ring-toss booth at Colorado county fairs for twenty years 
 
 ## Barometer
 
-**41 of 100, testy.** Record 3-8 (0-0 in conference), streak L1, last five LWLWL.
+**49 of 100, steady.** Record 4-8 (0-0 in conference), streak W1, last five WLWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Augustus editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Augustus editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Augustus Pike ran the ring-toss booth at Colorado county fairs for twenty years 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 10
+- Social posts on their games: 11
 
 ## Log
 
@@ -104,3 +104,5 @@ Augustus Pike ran the ring-toss booth at Colorado county fairs for twenty years 
 - 2026-12-09: L 64-77 vs (neutral) Sam Houston Bearkats. Barometer 41 (testy). <!-- g:401926230 -->
 - 2026-12-10: Social recap posted (L 64-77 vs Sam Houston Bearkats): https://hardwoodbricks.com/wcc/games/401926230.html <!-- post:401926230:recap -->
 - 2026-12-10: Social preview posted: https://hardwoodbricks.com/wcc/games/401926231.html <!-- post:401926231:preview -->
+- 2026-12-11: W 81-73 at UTSA Roadrunners. Barometer 49 (steady). <!-- g:401926231 -->
+- 2026-12-11: Social recap posted (W 81-73 vs UTSA Roadrunners): https://hardwoodbricks.com/wcc/games/401926231.html <!-- post:401926231:recap -->
