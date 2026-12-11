@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Every issue · Mid-Major Mid-Mornin&rsquo;</title>
+<meta name="description" content="Every Mid-Major Mid-Mornin&rsquo;, the Hardwood Bricks morning paper: three plays and the morning's BricksIt papers, one issue a day.">
+{% if noindex %}<meta name="robots" content="noindex, nofollow">
+{% endif %}<link rel="canonical" href="{{ base }}morning/issues.html">
+<base href="../">
+<meta name="theme-color" content="#2a1a10">
+<link rel="icon" href="static/og/icon-192.png" type="image/png">
+{% include "_hub_style.html" %}
+{% include "_front_style.html" %}
+{% from "_morning.html" import morning_form, morning_style %}{{ morning_style() }}
+<style>
+  .mc { max-width: 860px; margin: 0 auto; padding: 34px max(16px, env(safe-area-inset-left, 0px)) 40px; }
+  .mc h1 { margin: 6px 0 4px; font: 900 clamp(48px, 7vw, 84px)/.9 var(--cond); text-transform: uppercase; } .mc h1 span { color: var(--brick); }
+  .mc .lab { color: var(--brick); }
+  .mc ol { list-style: none; margin: 26px 0 0; padding: 0; border-top: 3px solid var(--ink); }
+  .mc li { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 4px 22px; padding: 16px 0; border-bottom: 1px solid var(--rule, #d9cfbd); }
+  .mc .d { font: 800 13px/1.3 var(--sans); letter-spacing: .1em; text-transform: uppercase; color: var(--ink-2); } .mc .d b { display: block; font: 900 34px/1 var(--cond); color: var(--brick); }
+  .mc h2 { margin: 0 0 4px; font: 700 22px/1.2 var(--plaque); } .mc h2 a { color: var(--ink); text-decoration: none; } .mc h2 a:hover { text-decoration: underline; }
+  .mc p { margin: 0; font: 16px/1.45 var(--serif); color: var(--ink-2); }
+  .mc .pp { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 6px 14px; font: 700 13px/1.3 var(--sans); } .mc .pp a { text-decoration: none; border-bottom: 2px solid; }
+  @media (max-width: 600px) { .mc li { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+{% from "_hub_bar.html" import hub_bar, hub_foot %}{{ hub_bar(eds, "") }}
+<main class="fp"><div class="mc">
+  <span class="lab">The morning paper · every issue</span>
+  <h1>Mid-Major <span>Mid-Mornin&rsquo;</span></h1>
+  <p>One issue every morning at 7:52: three plays, then the morning&rsquo;s BricksIt papers boiled down. <a href="morning/">Get it by email</a>.</p>
+  <ol>{% for i in issues %}
+    <li><div class="d"><b>No. {{ i.no }}</b>{{ i.short_date }}</div>
+      <div><h2><a href="{{ i.href }}">{{ i.title }}</a></h2><p>{{ i.date }}</p>
+      {% if i.papers %}<div class="pp">{% for p in i.papers %}<a href="{{ p.href }}" style="color:{{ p.accent }}">{{ p.paper }}</a>{% endfor %}</div>{% endif %}</div></li>{% endfor %}
+  </ol>
+</div></main>
+{% call hub_foot(eds) %}{% endcall %}
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ issue.title }} · Mid-Major Mid-Mornin&rsquo; No. {{ issue.no }}</title>
+<meta name="description" content="{{ issue.dek }}">
+{% if noindex %}<meta name="robots" content="noindex, nofollow">
+{% endif %}<link rel="canonical" href="{{ base }}{{ issue.href }}">
+<meta property="og:type" content="article">
+<meta property="og:title" content="{{ issue.title }} · Mid-Mornin&rsquo; No. {{ issue.no }}">
+<meta property="og:description" content="{{ issue.dek }}">
+<meta property="og:url" content="{{ base }}{{ issue.href }}">
+<meta property="og:image" content="{{ base }}static/og/site.png">
+<meta property="article:published_time" content="{{ issue.day }}T07:52:00-05:00">
+<base href="../">
+<meta name="theme-color" content="#2a1a10">
+<link rel="icon" href="static/og/icon-192.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@800&display=swap" rel="stylesheet">
+{% include "_hub_style.html" %}
+{% include "_front_style.html" %}
+{% from "_morning.html" import morning_form, morning_style %}{{ morning_style() }}
+<style>
+{{ plate_css }}
+  body { background: #f4efe4; }
+  .mi { padding: 18px 0 40px; }
+  .mi-nav { max-width: 600px; margin: 0 auto 10px; padding: 0 16px; display: flex; justify-content: space-between; gap: 12px; font: 700 13px/1.3 var(--sans); letter-spacing: .06em; text-transform: uppercase; }
+  .mi-nav a { color: #8c2311; text-decoration: none; } .mi-nav a:hover { text-decoration: underline; }
+  .mm-issue a:hover { text-decoration: underline !important; }
+  .mm-col p { margin: 0 0 14px; } .mm-col a { color: #8c2311; }
+  .mi-sign .lab { color: #8c2311; } .mi-sign h2 { margin: 4px 0 6px; font: 800 24px/1.15 'Zilla Slab', Georgia, serif; color: #1a1410; }
+  .mi-sign p.d { margin: 0 0 12px; font: 15px/1.45 'Zilla Slab', Georgia, serif; color: #6b5d50; }
+  @media (max-width: 640px) { .mm-issue td { padding-left: 16px !important; padding-right: 16px !important; } }
+</style>
+</head>
+<body>
+{% from "_hub_bar.html" import hub_bar, hub_foot %}{{ hub_bar(eds, "") }}
+<main class="mi">
+  <nav class="mi-nav" aria-label="Issues">{% if older %}<a href="{{ older }}">&larr; Yesterday</a>{% else %}<span></span>{% endif %}<a href="morning/issues.html">Every issue</a>{% if newer %}<a href="{{ newer }}">Next day &rarr;</a>{% else %}<span></span>{% endif %}</nav>
+  <article>
+  <h1 class="sr-only" style="position:absolute;left:-9999px">{{ issue.title }}</h1>
+  {% set sign %}<div class="mi-sign"><span class="lab">Get it at 7:52 every morning</span><h2>Like this? It lands in your inbox before your coffee.</h2>
+    <p class="d">Three plays, this morning&rsquo;s papers, and whatever the Fieldhouse filed overnight.</p>{% if morning %}{{ morning_form(morning, "issue") }}{% endif %}</div>{% endset %}
+  {{ body|replace("<!--SIGNUP-->", sign)|safe }}
+  </article>
+  <nav class="mi-nav" style="margin-top:14px" aria-label="Issues">{% if older %}<a href="{{ older }}">&larr; Yesterday</a>{% else %}<span></span>{% endif %}<a href="morning/issues.html">Every issue</a>{% if newer %}<a href="{{ newer }}">Next day &rarr;</a>{% else %}<span></span>{% endif %}</nav>
+</main>
+{% call hub_foot(eds) %}{% endcall %}
+</body>
+</html>
