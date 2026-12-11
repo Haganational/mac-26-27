@@ -68,7 +68,7 @@ Heather Takahashi grew up in Arroyo Grande, the daughter of a Japanese-American 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -91,3 +91,4 @@ Heather Takahashi grew up in Arroyo Grande, the daughter of a Japanese-American 
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/bigwest/games/401917380.html <!-- post:401917380:preview -->
 - 2026-12-06: L 56-72 at UCSB. Barometer 37 (testy). <!-- g:401917380 -->
 - 2026-12-06: Social recap posted (L 56-72 vs UCSB): https://hardwoodbricks.com/bigwest/games/401917380.html <!-- post:401917380:recap -->
+- 2026-12-11: Social preview posted: https://hardwoodbricks.com/bigwest/games/401920126.html <!-- post:401920126:preview -->

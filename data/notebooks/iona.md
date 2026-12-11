@@ -63,7 +63,7 @@ Vinnie Moretti sold restaurant supplies across Westchester for decades and calle
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -92,3 +92,4 @@ Vinnie Moretti sold restaurant supplies across Westchester for decades and calle
 - 2026-12-05: Social preview posted: https://hardwoodbricks.com/metro/games/401921194.html <!-- post:401921194:preview -->
 - 2026-12-06: W 57-55 vs Marist. Barometer 50 (steady). <!-- g:401921194 -->
 - 2026-12-06: Social recap posted (W 57-55 vs Marist): https://hardwoodbricks.com/metro/games/401921194.html <!-- post:401921194:recap -->
+- 2026-12-11: Social preview posted: https://hardwoodbricks.com/metro/games/401920778.html <!-- post:401920778:preview -->

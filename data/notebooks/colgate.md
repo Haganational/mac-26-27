@@ -65,7 +65,7 @@ Lauren Cho edits The Hamilton Courant and reports Raiders basketball with the ca
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -95,3 +95,4 @@ Lauren Cho edits The Hamilton Courant and reports Raiders basketball with the ca
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/patriot/games/401909721.html <!-- post:401909721:preview -->
 - 2026-12-09: L 57-81 at Syracuse Orange. Barometer 58 (steady). <!-- g:401909721 -->
 - 2026-12-09: Social recap posted (L 57-81 vs Syracuse Orange): https://hardwoodbricks.com/patriot/games/401909721.html <!-- post:401909721:recap -->
+- 2026-12-11: Social preview posted: https://hardwoodbricks.com/metro/games/401920778.html <!-- post:401920778:preview -->

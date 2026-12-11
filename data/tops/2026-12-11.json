@@ -1,0 +1,140 @@
+{
+ "date": "2026-12-11",
+ "locked_at": "2026-12-11T12:47+00:00",
+ "board": 13,
+ "picks": {
+  "merv": [
+   {
+    "kind": "total",
+    "game": "401925928",
+    "tip": "2026-12-12T00:00Z",
+    "matchup": "South Carolina State Bulldogs at Northern Kentucky Norse",
+    "side": "under",
+    "line": 147.5,
+    "label": "Under 147.5",
+    "why": "Model has it 6.6 under the total."
+   },
+   {
+    "kind": "side",
+    "game": "401912236",
+    "tip": "2026-12-12T00:00Z",
+    "matchup": "Army Black Knights at Columbia Lions",
+    "side": "home",
+    "team": "Columbia Lions",
+    "abbr": "COLU",
+    "line": -9.5,
+    "label": "Columbia Lions -9.5",
+    "why": "Third-stingiest defense on the board: 67.5 allowed a game."
+   }
+  ],
+  "leslie": [
+   {
+    "kind": "total",
+    "game": "401918963",
+    "tip": "2026-12-12T00:00Z",
+    "matchup": "UNC Greensboro Spartans at NC State Wolfpack",
+    "side": "over",
+    "line": 151.0,
+    "label": "Over 151",
+    "why": "Model has it 7.5 over the total."
+   },
+   {
+    "kind": "side",
+    "game": "401925016",
+    "tip": "2026-12-12T02:30Z",
+    "matchup": "Lamar Cardinals at Oregon State Beavers",
+    "side": "home",
+    "team": "Oregon State Beavers",
+    "abbr": "ORST",
+    "line": -13.5,
+    "label": "Oregon State Beavers -13.5",
+    "why": "Second-highest scoring team on the board: 90.4 a game."
+   }
+  ],
+  "brett": [
+   {
+    "kind": "side",
+    "game": "401909803",
+    "tip": "2026-12-12T01:30Z",
+    "matchup": "Wichita State Shockers vs. Kansas State Wildcats",
+    "side": "away",
+    "team": "Wichita State Shockers",
+    "abbr": "WICH",
+    "line": -7.0,
+    "label": "Wichita State Shockers -7",
+    "why": "Model is 6.4 points off the number."
+   },
+   {
+    "kind": "side",
+    "game": "401927355",
+    "tip": "2026-12-12T00:30Z",
+    "matchup": "North Carolina Central Eagles at Drake Bulldogs",
+    "side": "away",
+    "team": "North Carolina Central Eagles",
+    "abbr": "NCCU",
+    "line": 17.5,
+    "label": "North Carolina Central Eagles +17.5",
+    "why": "Model is 6.2 points off the number."
+   }
+  ],
+  "shark": [
+   {
+    "kind": "side",
+    "game": "401924923",
+    "tip": "2026-12-12T01:00Z",
+    "matchup": "Wyoming Cowboys at Colorado State Rams",
+    "side": "home",
+    "team": "Colorado State Rams",
+    "abbr": "CSU",
+    "line": 1.5,
+    "label": "Colorado State Rams +1.5",
+    "why": "Closest thing to a home dog in my window tonight. A building that owes me money is a building that owes me money."
+   },
+   {
+    "kind": "total",
+    "game": "401924923",
+    "tip": "2026-12-12T01:00Z",
+    "matchup": "Wyoming Cowboys at Colorado State Rams",
+    "side": "over",
+    "line": 149.0,
+    "label": "Over 149",
+    "why": "Somebody's been buying every rubber duck in South Jersey. Every single one. Over. That's all I can say."
+   }
+  ]
+ },
+ "column": {
+  "byline": "leslie",
+  "by": "Leslie Phyllis",
+  "head": "Tops: Brett. Bottoms: The Shark.",
+  "paras": [
+   "Mama said points are the only thing nobody can take back.",
+   "Brett owned last night: 2-0, +1.82 units.",
+   "Bottom of the barrel: The Shark, 1-1, -0.09 units.",
+   "Brett went 2-0. A clean sweep.",
+   "Merv went 2-0. A clean sweep."
+  ],
+  "lines": [
+   {
+    "key": "merv",
+    "who": "Merv",
+    "text": "Under 147.5. Model has it 6.6 under the total. Nobody's scoring on anybody in my world. Columbia Lions -9.5. Third-stingiest defense on the board: 67.5 allowed a game. I've seen that team guard a man into retirement."
+   },
+   {
+    "key": "leslie",
+    "who": "Leslie",
+    "text": "Over 151. Model has it 7.5 over the total. Turn the scoreboard up, honey. Oregon State Beavers -13.5. Second-highest scoring team on the board: 90.4 a game. Let 'em cook."
+   },
+   {
+    "key": "brett",
+    "who": "Brett",
+    "text": "Wichita State Shockers -7. Model is 6.4 points off the number. I don't make the rules. The machine does. North Carolina Central Eagles +17.5. Model is 6.2 points off the number. I don't make the rules. The machine does."
+   },
+   {
+    "key": "shark",
+    "who": "The Shark",
+    "text": "Colorado State Rams +1.5. Closest thing to a home dog in my window tonight. A building that owes me money is a building that owes me money. Over 149. Somebody's been buying every rubber duck in South Jersey. Every single one. Over. That's all I can say."
+   }
+  ],
+  "close": "Season ledger: Brett leads at 27-16-1, +8.57 units."
+ }
+}

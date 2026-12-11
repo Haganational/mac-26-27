@@ -61,7 +61,7 @@ Kevin Donahue is a Worcester kid, son of a Boston firefighter, and a UMass dropo
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -87,3 +87,4 @@ Kevin Donahue is a Worcester kid, son of a Boston firefighter, and a UMass dropo
 - 2026-12-08: Social preview posted: https://hardwoodbricks.com/games/401911044.html <!-- post:401911044:preview -->
 - 2026-12-10: W 77-74 vs Western Michigan. Barometer 51 (steady). <!-- g:401911044 -->
 - 2026-12-10: Social recap posted (W 77-74 vs Western Michigan): https://hardwoodbricks.com/games/401911044.html <!-- post:401911044:recap -->
+- 2026-12-11: Social preview posted: https://hardwoodbricks.com/games/401911051.html <!-- post:401911051:preview -->

@@ -101,3 +101,4 @@ Fergus Byrne was the children's librarian in Moraga for twenty years and ran a S
 - 2026-12-08: Social preview posted: https://hardwoodbricks.com/wcc/games/401917564.html <!-- post:401917564:preview -->
 - 2026-12-10: W 77-73 vs New Mexico State Aggies. Barometer 60 (steady). <!-- g:401917564 -->
 - 2026-12-10: Social recap posted (W 77-73 vs New Mexico State Aggies): https://hardwoodbricks.com/wcc/games/401917564.html <!-- post:401917564:recap -->
+- 2026-12-11: Social preview posted: https://hardwoodbricks.com/mw/games/401917568.html <!-- post:401917568:preview -->
