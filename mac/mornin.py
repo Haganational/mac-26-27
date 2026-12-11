@@ -256,7 +256,7 @@ def html_body(data: dict[str, Any]) -> str:
                 f'<div style="font:700 12px/18px {SANS};letter-spacing:.08em;text-transform:uppercase;color:{BRICK}">Best book: {e(", ".join(p["books"]))}</div>'
                 f'<div style="font:14px/20px {SANS};color:{INK2}">{e(p["short_matchup"])} &middot; {e(plays._tip_et(p["tip"]))}</div>'
                 f'<div style="font:15px/22px {SERIF};color:{INK};padding-top:3px">{e(_why(p))} That\'s {p["edge"]:g} points of daylight.'
-                + (f' <span style="color:{INK2}">{e(sharp.replace("Pinnacle (sharp reference)", "Pinnacle, the sharp book, has"))}.</span>' if sharp else "")
+                + (f' <span style="color:{INK2}">{e(sharp.replace("Pinnacle (sharp reference):", "Pinnacle, the sharp book, has"))}.</span>' if sharp else "")
                 + '</div></td></tr></table>')
         body = "".join(items)
     rows.append(_row(_section("Three Plays") + f'<div style="font:800 28px/32px {SERIF};color:{INK};padding-bottom:14px">'
