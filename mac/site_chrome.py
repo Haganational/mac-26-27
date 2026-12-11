@@ -576,7 +576,13 @@ def news_sitemap(items: Iterable[tuple[str, str, str]], now: datetime, days: flo
             'xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">' + "".join(rows[:1000]) + "</urlset>\n")
 
 
-def sitemap(paths: Iterable[str]) -> str:
+def sitemap(paths: Iterable[str], lastmod: dict[str, str] | None = None) -> str:
     # A folder's index.html is listed as the folder, matching its canonical link.
-    urls = "".join(f"<url><loc>{html.escape(SITE_URL + (p[:-10] if p.endswith('index.html') else p))}</loc></url>" for p in paths)
+    # lastmod: path -> the page's own dateModified (game recaps). Google only trusts <lastmod> when it is
+    # accurate, so pages rebuilt every run without a real change get none (Matthew, Dec 11 2026: recaps in search).
+    lastmod = lastmod or {}
+    def row(p: str) -> str:
+        lm = f"<lastmod>{html.escape(lastmod[p])}</lastmod>" if lastmod.get(p) else ""
+        return f"<url><loc>{html.escape(SITE_URL + (p[:-10] if p.endswith('index.html') else p))}</loc>{lm}</url>"
+    urls = "".join(row(p) for p in paths)
     return f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n'

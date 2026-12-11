@@ -101,3 +101,9 @@ def test_game_card_draws_with_box(tmp_path):
     box = {"players": [{"team_espn_id": "5", "name": "Al Smith", "pts": 22, "reb": 7}, {"team_espn_id": "9", "name": "Cy Day", "pts": 9}]}
     game_card(tmp_path / "c.png", g, {}, box)
     assert (tmp_path / "c.png").stat().st_size > 1000
+
+
+def test_sitemap_lastmod_only_where_known():
+    xml = site_chrome.sitemap(["games/1.html", "teams/a.html"], {"games/1.html": "2026-12-11T14:11:35Z"})
+    assert "<loc>" in xml and xml.count("<lastmod>") == 1
+    assert "games/1.html</loc><lastmod>2026-12-11T14:11:35Z</lastmod>" in xml
