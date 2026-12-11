@@ -97,3 +97,4 @@ Jace Thorson grew up in Brookings, worked the campus dairy bar through college a
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/horizon/games/401926870.html <!-- post:401926870:preview -->
 - 2026-12-09: W 84-76 vs Milwaukee Panthers. Barometer 57 (steady). <!-- g:401926870 -->
 - 2026-12-09: Social recap posted (W 84-76 vs Milwaukee Panthers): https://hardwoodbricks.com/horizon/games/401926870.html <!-- post:401926870:recap -->
+- 2026-12-11: Social preview posted: https://hardwoodbricks.com/bigsky/games/401922266.html <!-- post:401922266:preview -->

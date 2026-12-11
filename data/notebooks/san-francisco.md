@@ -67,7 +67,7 @@ Hollis Wexford spent thirty years as maître d' at a grand Nob Hill hotel dining
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -98,3 +98,4 @@ Hollis Wexford spent thirty years as maître d' at a grand Nob Hill hotel dining
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/wcc/games/401929457.html <!-- post:401929457:preview -->
 - 2026-12-09: W 111-50 vs Grace (CA) Talons. Barometer 59 (steady). <!-- g:401929457 -->
 - 2026-12-09: Social recap posted (W 111-50 vs Grace (CA) Talons): https://hardwoodbricks.com/wcc/games/401929457.html <!-- post:401929457:recap -->
+- 2026-12-11: Social preview posted: https://hardwoodbricks.com/pac12/games/401921068.html <!-- post:401921068:preview -->

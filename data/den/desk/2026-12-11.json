@@ -34,19 +34,8 @@
     "side": "away",
     "team_id": "2172",
     "tip": "2026-12-11T17:00Z",
-    "why": "Our ratings 62%, pregame win chance 47%.",
-    "worth": 53
-   },
-   {
-    "abbr": "WYO",
-    "game_id": "401924923",
-    "kind": "ratings",
-    "short": "Wyoming",
-    "side": "away",
-    "team_id": "2751",
-    "tip": "2026-12-12T01:00Z",
-    "why": "Our ratings 60%, pregame win chance 50%.",
-    "worth": 50
+    "why": "Our ratings 62%, pregame win chance 46%.",
+    "worth": 54
    },
    {
     "abbr": "DRKE",
@@ -58,6 +47,17 @@
     "tip": "2026-12-12T00:30Z",
     "why": "Our ratings 83%, pregame win chance 92%.",
     "worth": 7
+   },
+   {
+    "abbr": "WYO",
+    "game_id": "401924923",
+    "kind": "ratings",
+    "short": "Wyoming",
+    "side": "away",
+    "team_id": "2751",
+    "tip": "2026-12-12T01:00Z",
+    "why": "Our ratings 60%, pregame win chance 51%.",
+    "worth": 49
    }
   ],
   "rule": "Pick 1 is the anchor's own school. Picks 2 to 4 are where our ratings disagree most with the pregame win chance, on our ratings' side."
@@ -73,7 +73,7 @@
    "team_id": "2636",
    "tip": "2026-12-11T17:00Z",
    "why": "Homer pick.",
-   "worth": 47
+   "worth": 46
   },
   {
    "abbr": "DEN",
@@ -85,7 +85,7 @@
    "team_id": "2172",
    "tip": "2026-12-11T17:00Z",
    "why": "Homer pick.",
-   "worth": 53
+   "worth": 54
   },
   {
    "abbr": "WIU",
@@ -229,7 +229,7 @@
    "team_id": "36",
    "tip": "2026-12-12T01:00Z",
    "why": "Homer pick.",
-   "worth": 50
+   "worth": 51
   },
   {
    "abbr": "WYO",
@@ -241,7 +241,7 @@
    "team_id": "2751",
    "tip": "2026-12-12T01:00Z",
    "why": "Homer pick.",
-   "worth": 50
+   "worth": 49
   },
   {
    "abbr": "WICH",
