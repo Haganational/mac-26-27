@@ -69,7 +69,7 @@ Terrence Boyd edits The Norfolk Spectator and reads Spartans games like tides, w
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 10
+- Social posts on their games: 11
 
 ## Log
 
@@ -104,3 +104,4 @@ Terrence Boyd edits The Norfolk Spectator and reads Spartans games like tides, w
 - 2026-12-08: Social preview posted: https://hardwoodbricks.com/meac/games/401925900.html <!-- post:401925900:preview -->
 - 2026-12-10: W 92-47 vs Apprentice School Builders. Barometer 42 (testy). <!-- g:401925900 -->
 - 2026-12-10: Social recap posted (W 92-47 vs Apprentice School Builders): https://hardwoodbricks.com/meac/games/401925900.html <!-- post:401925900:recap -->
+- 2026-12-11: Social preview posted: https://hardwoodbricks.com/caa/games/401925901.html <!-- post:401925901:preview -->

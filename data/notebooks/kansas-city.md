@@ -69,7 +69,7 @@ Marcus Pryor was a certified barbecue judge for fifteen years before he judged a
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -102,3 +102,4 @@ Marcus Pryor was a certified barbecue judge for fifteen years before he judged a
 - 2026-12-09: Social recap posted (L 74-77 vs Denver Pioneers): https://hardwoodbricks.com/wcc/games/401921012.html <!-- post:401921012:recap -->
 - 2026-12-09: W 82-69 vs Eastern Illinois Panthers. Barometer 61 (steady). <!-- g:401921013 -->
 - 2026-12-10: Social recap posted (W 82-69 vs Eastern Illinois Panthers): https://hardwoodbricks.com/summit/games/401921013.html <!-- post:401921013:recap -->
+- 2026-12-11: Social preview posted: https://hardwoodbricks.com/summit/games/401921014.html <!-- post:401921014:preview -->

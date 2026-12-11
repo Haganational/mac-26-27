@@ -68,7 +68,7 @@ Boone Callahan sang lounge standards at a supper club on Wabash Avenue for ten y
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -97,3 +97,4 @@ Boone Callahan sang lounge standards at a supper club on Wabash Avenue for ten y
 - 2026-12-05: Social preview posted: https://hardwoodbricks.com/mvc/games/401923396.html <!-- post:401923396:preview -->
 - 2026-12-06: L 64-65 vs Southern Indiana Screaming Eagles. Barometer 54 (steady). <!-- g:401923396 -->
 - 2026-12-07: Social recap posted (L 64-65 vs Southern Indiana Screaming Eagles): https://hardwoodbricks.com/mvc/games/401923396.html <!-- post:401923396:recap -->
+- 2026-12-11: Social preview posted: https://hardwoodbricks.com/mvc/games/401926074.html <!-- post:401926074:preview -->

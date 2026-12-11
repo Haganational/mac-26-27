@@ -70,7 +70,7 @@ Darius Lyles edits The Spartanburg Observer and calls Spartanburg the Hub City a
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -100,3 +100,4 @@ Darius Lyles edits The Spartanburg Observer and calls Spartanburg the Hub City a
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401922286.html <!-- post:401922286:preview -->
 - 2026-12-05: W 56-53 at North Carolina Central Eagles. Barometer 65 (buoyant). <!-- g:401922286 -->
 - 2026-12-05: Social recap posted (W 56-53 vs North Carolina Central Eagles): https://hardwoodbricks.com/bigsouth/games/401922286.html <!-- post:401922286:recap -->
+- 2026-12-11: Social preview posted: https://hardwoodbricks.com/a10/games/401922287.html <!-- post:401922287:preview -->
