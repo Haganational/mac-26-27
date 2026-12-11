@@ -1,0 +1,38 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:ital,wght@0,700;1,400&family=Sofia+Sans:wght@800&family=Sofia+Sans+Extra+Condensed:wght@800&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;background:#f4efe4}
+#p{width:536px;height:200px;position:relative;background:#f4efe4;overflow:hidden}
+.pre{position:absolute;top:10px;left:0;right:0;text-align:center;font:800 11px/14px 'Sofia Sans';letter-spacing:.32em;color:#33200f}
+.name{position:absolute;top:28px;left:0;right:0;text-align:center;font:700 47px/52px 'Zilla Slab';white-space:nowrap;letter-spacing:-.5px}
+.name i{font-style:normal;color:#8c2311;-webkit-background-clip:text;background-clip:text}
+.name i.w{color:#33200f}
+.name.sh i{color:transparent;background-image:linear-gradient(100deg,var(--c) 0%,var(--c) calc(var(--x) - 9%),#f0a37e calc(var(--x) - 3%),#fff4e4 var(--x),#f0a37e calc(var(--x) + 3%),var(--c) calc(var(--x) + 9%),var(--c) 100%);background-size:536px 100%;background-attachment:fixed}
+.tag{position:absolute;top:84px;left:0;right:0;text-align:center;font:italic 400 15px/18px 'Zilla Slab';color:#8c2311}
+.band{position:absolute;left:0;right:0;top:114px;height:70px;background:#33200f;overflow:hidden}
+.band:before,.band:after{content:"";position:absolute;left:10px;right:10px;height:1px;background:#d8b98f;opacity:.55}
+.band:before{top:6px}.band:after{bottom:6px}
+.k{position:absolute;top:0;height:70px;display:flex;align-items:center;white-space:nowrap;color:#f4efe4;font:800 25px/1 'Sofia Sans Extra Condensed';letter-spacing:.05em;text-transform:uppercase}
+.lab{position:relative;isolation:isolate;color:#f0a37e;margin-right:12px;padding:4px 8px 3px}
+.hl{position:absolute;left:0;top:0;bottom:0;background:#8c2311;z-index:-1}
+.lab span{position:relative}
+.foot{position:absolute;left:0;right:0;top:190px;border-top:3px solid #1a1410}
+</style></head><body><div id="p">
+<div class="pre">HARDWOOD BRICKS PRESENTS</div>
+<div class="name" id="n"><i style="--c:#8c2311">Mid-Major</i> <i class="w" style="--c:#33200f">Mid-Mornin&rsquo;</i></div>
+<div class="tag">Keep it mid. Keep it real.</div>
+<div class="band"><div class="k" id="k"><span class="lab" id="lab"><b class="hl" id="hl"></b><span id="lt"></span></span><span id="v"></span></div></div>
+<div class="foot"></div>
+</div>
+<script>
+let L=[];window.setL=x=>{L=x};
+window.reveal=r=>{const n=document.getElementById('n');n.style.clipPath=r>=1?'':`inset(0 ${100-100*r}% 0 0)`;n.style.transform=r>=1?'':`translateX(${-30*(1-r)}px)`};
+// sweep: x from -10% to 110% across the nameplate
+window.shine=x=>{const n=document.getElementById('n');if(x===null){n.classList.remove('sh');return}n.classList.add('sh');n.style.setProperty('--x',x+'%');for(const i of n.children)i.style.setProperty('--x',x+'%')};
+// item i, slide s (0 = off right .. 1 = centered .. 2 = off left), highlight h 0..1
+window.item=(i,s,h)=>{const o=L[i];document.getElementById('lt').textContent=o.k;document.getElementById('v').textContent=o.v;
+const k=document.getElementById('k');const w=k.offsetWidth;const c=(536-w)/2;
+const e=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
+let x=s<=1?536+(c-536)*e(s):c+(-w-40-c)*e(s-1);k.style.left=x+'px';
+document.getElementById('hl').style.width=(100*h)+'%'};
+</script></body></html>

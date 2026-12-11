@@ -35,3 +35,16 @@ def test_paper_block_links_and_circle():
     assert "bigsky/weekly/003.html" in h and "<b>Montana State</b>" in h and "CIRCLE IT" in h
     assert "Read the full Clark Fork Mercury" in h
     assert mornin.subject(d).endswith("+ Big Sky")
+
+
+def test_plate_img_or_text_fallback():
+    d = _data()
+    assert 'src="cid:att0"' in mornin.html_body(d)
+    h = mornin.html_body(d, None)
+    assert "cid:att0" not in h and "HARDWOOD BRICKS PRESENTS" in h
+
+
+def test_ticker_items():
+    d = _data()
+    t = mornin.ticker(d)
+    assert t[0]["k"] == "Top play" and "None today" in t[0]["v"]
