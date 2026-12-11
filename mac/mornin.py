@@ -206,24 +206,24 @@ def _row(inner: str, pad: str = "22px 32px", top: str = f"1px solid {RULE}") -> 
     return f'<tr><td style="padding:{pad};border-top:{top}">{inner}</td></tr>'
 
 
-def html_body(data: dict[str, Any]) -> str:
+def html_body(data: dict[str, Any], plate_src: str | None = "cid:att0") -> str:
     e = html.escape
     d0 = Date.fromisoformat(data["day"])
     c, y = data["card"], data["yesterday"]
     ear_l, ear_r = EARS[d0.toordinal() % len(EARS)]
     rows = []
 
-    # nameplate
-    top = c["plays"][0] if c["plays"] else None
-    ribbon = (f'TODAY\'S TOP PLAY &nbsp;<span style="color:#fbf8f1">{e(top["short_label"])} &middot; {e(", ".join(top["books"]))}</span>'
-              if top else 'NO PLAY TODAY &nbsp;<span style="color:#fbf8f1">KEEP IT IN YOUR POCKET</span>')
+    # nameplate: the moving GIF (tools/mornin_plate), sent inline as cid:att0; its first frame is the whole plate
     toc = " &middot; ".join(e(p["short"]) for p in data["papers"])
-    rows.append(f"""<tr><td style="padding:18px 32px 0;text-align:center">
-<div style="font:700 10px/14px {SANS};letter-spacing:.22em;color:{WALNUT}">HARDWOOD BRICKS PRESENTS</div>
-<div style="font:800 40px/44px {SERIF};color:{BRICK};padding-top:4px">Mid-Major <span style="color:{WALNUT}">Mid-Mornin'</span></div>
-<div style="font:italic 400 14px/20px {SERIF};color:{BRICK}">Keep it mid. Keep it real.</div></td></tr>
-<tr><td style="padding:14px 32px 0"><div style="background:{WALNUT};padding:12px 14px;text-align:center;font:700 13px/18px {SANS};letter-spacing:.1em;color:#f0a37e">{ribbon}</div></td></tr>
-<tr><td style="padding:12px 32px 0"><div style="border-top:3px solid {INK};border-bottom:1px solid {INK};padding:7px 0">
+    plate = (f'<img src="{plate_src}" width="536" alt="Mid-Major Mid-Mornin. Keep it mid. Keep it real." '
+             'style="display:block;width:100%;max-width:536px;height:auto;border:0">')
+    if not plate_src:  # no GIF today: the still, text nameplate
+        plate = (f'<div style="font:700 10px/14px {SANS};letter-spacing:.22em;color:{WALNUT}">HARDWOOD BRICKS PRESENTS</div>'
+                 f'<div style="font:800 40px/44px {SERIF};color:{BRICK};padding-top:4px">Mid-Major <span style="color:{WALNUT}">Mid-Mornin\'</span></div>'
+                 f'<div style="font:italic 400 14px/20px {SERIF};color:{BRICK};padding-bottom:8px">Keep it mid. Keep it real.</div>')
+    rows.append(f"""<tr><td style="padding:14px 32px 0;text-align:center">
+{plate}</td></tr>
+<tr><td style="padding:6px 32px 0"><div style="border-bottom:1px solid {INK};padding:7px 0">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
 <td width="120" style="font:italic 12px/15px {SERIF};color:#4f453d">{e(ear_l)}</td>
 <td align="center" style="font:700 11px/15px {SANS};letter-spacing:.14em;text-transform:uppercase;color:{INK}">No. {data['issue_no']} &middot; {e(d0.strftime('%A, %B %-d, %Y'))}</td>
@@ -358,13 +358,46 @@ def subject(data: dict[str, Any]) -> str:
     return f"Mid-Mornin': {lead}" + (f" + {leagues}" if leagues else "")
 
 
-def build(day: str, now: datetime, out: Path) -> dict[str, Any]:
+def ticker(data: dict[str, Any]) -> list[dict[str, str]]:
+    """The band items for the moving nameplate: today's top play, yesterday, then each paper's kicker."""
+    c, y = data["card"], data["yesterday"]
+    out = []
+    if c["plays"]:
+        p = c["plays"][0]
+        out.append({"k": "Top play", "v": f"{p['short_label']} · {p['books'][0]}"})
+    else:
+        out.append({"k": "Top play", "v": "None today. Pocket the money."})
+    w, l = _w(y["plays"])
+    if w + l:
+        out.append({"k": "Yesterday", "v": f"{w}-{l}. " + yesterday_say(y).split(".")[0] + "."})
+    for pp in data["papers"]:
+        out.append({"k": pp["short"], "v": _plain(pp["kicker"] or pp["headline"])[:40]})
+    return out
+
+
+def make_plate(items: list[dict[str, str]], out: Path) -> bool:
+    """Render the moving nameplate GIF with Playwright (tools/mornin_plate/plate.js). False if it can't."""
+    import subprocess
+    try:
+        subprocess.run(["node", str(ROOT / "tools" / "mornin_plate" / "plate.js"), json.dumps(items), str(out)],
+                       check=True, timeout=240, cwd=str(ROOT))
+    except (OSError, subprocess.SubprocessError) as exc:
+        print(f"plate: failed ({exc})")
+        return False
+    return out.exists()
+
+
+def build(day: str, now: datetime, out: Path, plate: bool = True) -> dict[str, Any]:
     data = build_data(day, now)
     out.mkdir(parents=True, exist_ok=True)
-    (out / f"{day}.html").write_text(html_body(data))
+    gif = out / f"{day}-plate.gif"
+    has_plate = plate and make_plate(ticker(data), gif)
+    (out / f"{day}.html").write_text(html_body(data, "cid:att0" if has_plate else None))
+    (out / f"{day}-preview.html").write_text(html_body(data, gif.name if has_plate else None))
     (out / f"{day}.txt").write_text(text(data))
     meta = {"subject": subject(data), "day": day, "games": data["card"]["games"],
-            "plays": [p["short_label"] for p in data["card"]["plays"]], "papers": [p["key"] for p in data["papers"]]}
+            "plays": [p["short_label"] for p in data["card"]["plays"]], "papers": [p["key"] for p in data["papers"]],
+            "plate": str(gif) if has_plate else None}
     (out / f"{day}.json").write_text(json.dumps(meta, indent=1))
     return meta
 
@@ -374,13 +407,14 @@ def main(argv: list[str] | None = None) -> None:
     ap.add_argument("--day")
     ap.add_argument("--at", help="HH:MM UTC on --day")
     ap.add_argument("--out", default=str(ROOT / "out" / "mornin"))
+    ap.add_argument("--no-plate", action="store_true", help="skip the moving nameplate GIF")
     a = ap.parse_args(argv)
     now = datetime.now(timezone.utc)
     day = a.day or now.astimezone(ET).date().isoformat()
     if a.at:
         h, m = map(int, a.at.split(":"))
         now = datetime.combine(Date.fromisoformat(day), time(h, m), timezone.utc)
-    print(json.dumps(build(day, now, Path(a.out)), indent=1))
+    print(json.dumps(build(day, now, Path(a.out), plate=not a.no_plate), indent=1))
 
 
 if __name__ == "__main__":
