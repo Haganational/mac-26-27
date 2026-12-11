@@ -1,6 +1,6 @@
 # Capt. Wendell Ashby, The Portland Register
 
-_Portland (WCC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-10._
+_Portland (WCC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-11._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Wendell Ashby piloted cargo ships up the Columbia and the Willamette for twenty-
 
 ## Barometer
 
-**45 of 100, steady.** Record 5-5 (0-0 in conference), streak W1, last five WLLLW.
+**52 of 100, steady.** Record 6-5 (0-0 in conference), streak W2, last five LLLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Capt. editorializes: 63% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Capt. editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -72,7 +72,7 @@ Wendell Ashby piloted cargo ships up the Columbia and the Willamette for twenty-
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -97,3 +97,5 @@ Wendell Ashby piloted cargo ships up the Columbia and the Willamette for twenty-
 - 2026-12-02: W 66-60 at UC Davis Aggies. Barometer 45 (steady). <!-- g:401911525 -->
 - 2026-12-02: Social recap posted (W 66-60 vs UC Davis Aggies): https://hardwoodbricks.com/mw/games/401911525.html <!-- post:401911525:recap -->
 - 2026-12-09: Social preview posted: https://hardwoodbricks.com/wcc/games/401917565.html <!-- post:401917565:preview -->
+- 2026-12-10: W 88-79 vs Lamar Cardinals. Barometer 52 (steady). <!-- g:401917565 -->
+- 2026-12-11: Social recap posted (W 88-79 vs Lamar Cardinals): https://hardwoodbricks.com/wcc/games/401917565.html <!-- post:401917565:recap -->

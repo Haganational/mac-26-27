@@ -1,6 +1,6 @@
 # Cassie Boudreaux, The Beaumont Register
 
-_Lamar (Southland). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-10._
+_Lamar (Southland). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-11._
 
 ## Who they are
 
@@ -70,7 +70,7 @@ Cassie Boudreaux grew up in Port Arthur, worked six years as a refinery process 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -98,3 +98,4 @@ Cassie Boudreaux grew up in Port Arthur, worked six years as a refinery process 
 - 2026-12-09: Social preview posted: https://hardwoodbricks.com/wcc/games/401917565.html <!-- post:401917565:preview -->
 - 2026-12-10: Social preview posted: https://hardwoodbricks.com/pac12/games/401925016.html <!-- post:401925016:preview -->
 - 2026-12-10: L 79-88 at Portland Pilots. Barometer 56 (steady). <!-- g:401917565 -->
+- 2026-12-11: Social recap posted (L 79-88 vs Portland Pilots): https://hardwoodbricks.com/wcc/games/401917565.html <!-- post:401917565:recap -->

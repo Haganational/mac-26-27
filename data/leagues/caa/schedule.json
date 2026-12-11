@@ -5565,7 +5565,7 @@
     "key": null,
     "name": "Delaware Blue Hens",
     "abbr": "DEL",
-    "score": null,
+    "score": 22,
     "winner": null
    },
    "away": {
@@ -5573,13 +5573,13 @@
     "key": "william-mary",
     "name": "William & Mary Tribe",
     "abbr": "W&M",
-    "score": null,
+    "score": 12,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "12:42 - 1st"
   },
   {
    "game_id": "401911398",
@@ -12130,5 +12130,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-11T00:15:34+00:00"
 }
