@@ -4462,21 +4462,21 @@
     "key": "mcneese",
     "name": "McNeese Cowboys",
     "abbr": "MCN",
-    "score": 77,
-    "winner": null
+    "score": 83,
+    "winner": true
    },
    "away": {
     "espn_id": "2572",
     "key": null,
     "name": "Southern Miss Golden Eagles",
     "abbr": "USM",
-    "score": 66,
-    "winner": null
+    "score": 68,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "1:25 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401921100",
@@ -4507,21 +4507,21 @@
     "key": null,
     "name": "Rice Owls",
     "abbr": "RICE",
-    "score": 61,
-    "winner": null
+    "score": 88,
+    "winner": true
    },
    "away": {
     "espn_id": "2447",
     "key": "nicholls",
     "name": "Nicholls Colonels",
     "abbr": "NICH",
-    "score": 41,
-    "winner": null
+    "score": 59,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "14:45 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401918060",
@@ -4552,7 +4552,7 @@
     "key": null,
     "name": "California Golden Bears",
     "abbr": "CAL",
-    "score": null,
+    "score": 8,
     "winner": null
    },
    "away": {
@@ -4560,13 +4560,13 @@
     "key": "southeastern-louisiana",
     "name": "SE Louisiana Lions",
     "abbr": "SELA",
-    "score": null,
+    "score": 7,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:33 - 1st"
   },
   {
    "game_id": "401925016",
@@ -10458,5 +10458,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-11T02:21:22+00:00"
+ "live_at": "2026-12-11T03:07:25+00:00"
 }

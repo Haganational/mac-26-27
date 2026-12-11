@@ -5107,8 +5107,8 @@
     "key": null,
     "name": "Coppin State Eagles",
     "abbr": "COPP",
-    "score": 59,
-    "winner": null
+    "score": 63,
+    "winner": true
    },
    "away": {
     "espn_id": "116",
@@ -5116,12 +5116,12 @@
     "name": "Mount St. Mary's Mountaineers",
     "abbr": "MSM",
     "score": 60,
-    "winner": null
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "2:34 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401924781",
@@ -11604,5 +11604,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-11T01:52:13+00:00"
+ "live_at": "2026-12-11T02:47:19+00:00"
 }

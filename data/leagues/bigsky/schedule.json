@@ -4369,21 +4369,21 @@
     "key": "northern-arizona",
     "name": "Northern Arizona Lumberjacks",
     "abbr": "NAU",
-    "score": 56,
-    "winner": null
+    "score": 82,
+    "winner": true
    },
    "away": {
     "espn_id": "131646",
     "key": null,
     "name": "Nelson American Indian Warriors",
     "abbr": "NAIC",
-    "score": 51,
-    "winner": null
+    "score": 68,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "14:48 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920161",
@@ -4414,7 +4414,7 @@
     "key": "idaho-state",
     "name": "Idaho State Bengals",
     "abbr": "IDST",
-    "score": 7,
+    "score": 24,
     "winner": null
    },
    "away": {
@@ -4422,13 +4422,13 @@
     "key": null,
     "name": "Cal State Fullerton Titans",
     "abbr": "CSUF",
-    "score": 12,
+    "score": 31,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "11:41 - 1st"
+   "detail": "20:00 - 2nd"
   },
   {
    "game_id": "401925944",
@@ -4459,7 +4459,7 @@
     "key": "utah-tech",
     "name": "Utah Tech Trailblazers",
     "abbr": "UTU",
-    "score": 19,
+    "score": 61,
     "winner": null
    },
    "away": {
@@ -4467,13 +4467,13 @@
     "key": null,
     "name": "Justice Lions",
     "abbr": "JUS",
-    "score": 18,
+    "score": 37,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "11:16 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401925883",
@@ -10035,5 +10035,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-11T02:19:34+00:00"
+ "live_at": "2026-12-11T03:06:04+00:00"
 }
