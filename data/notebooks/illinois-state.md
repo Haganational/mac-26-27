@@ -27,9 +27,9 @@ Kiki Takahashi grew up in Normal skating figures at the town rink before school 
 
 ## Barometer
 
-**55 of 100, steady.** Record 5-5 (0-0 in conference), streak L1, last five WLWWL.
+**62 of 100, steady.** Record 6-5 (0-0 in conference), streak W1, last five LWWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Kiki editorializes: 63% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Kiki editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Kiki Takahashi grew up in Normal skating figures at the town rink before school 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -97,3 +97,5 @@ Kiki Takahashi grew up in Normal skating figures at the town rink before school 
 - 2026-12-05: L 54-63 at Chicago State Cougars. Barometer 55 (steady). <!-- g:401919739 -->
 - 2026-12-05: Social recap posted (L 54-63 vs Chicago State Cougars): https://hardwoodbricks.com/mvc/games/401919739.html <!-- post:401919739:recap -->
 - 2026-12-09: Social preview posted: https://hardwoodbricks.com/bigwest/games/401924269.html <!-- post:401924269:preview -->
+- 2026-12-11: W 78-54 vs Long Beach State Beach. Barometer 62 (steady). <!-- g:401924269 -->
+- 2026-12-11: Social recap posted (W 78-54 vs Long Beach State Beach): https://hardwoodbricks.com/bigwest/games/401924269.html <!-- post:401924269:recap -->

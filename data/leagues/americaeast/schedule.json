@@ -4590,21 +4590,21 @@
     "key": null,
     "name": "Fordham Rams",
     "abbr": "FOR",
-    "score": 59,
-    "winner": null
+    "score": 77,
+    "winner": true
    },
    "away": {
     "espn_id": "2803",
     "key": "bryant",
     "name": "Bryant Bulldogs",
     "abbr": "BRY",
-    "score": 48,
-    "winner": null
+    "score": 60,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "7:12 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920697",
@@ -4635,21 +4635,21 @@
     "key": null,
     "name": "Merrimack Warriors",
     "abbr": "MRMK",
-    "score": 55,
-    "winner": null
+    "score": 74,
+    "winner": false
    },
    "away": {
     "espn_id": "261",
     "key": "vermont",
     "name": "Vermont Catamounts",
     "abbr": "UVM",
-    "score": 70,
-    "winner": null
+    "score": 84,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "6:39 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401923309",
@@ -8939,5 +8939,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-11T01:31:33+00:00"
+ "live_at": "2026-12-11T02:29:06+00:00"
 }

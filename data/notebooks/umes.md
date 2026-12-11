@@ -27,9 +27,9 @@ Shanice Hall edits The Princess Anne Chronicle and is shamelessly loyal to the S
 
 ## Barometer
 
-**14 of 100, despondent.** Record 2-10 (0-0 in conference), streak L5, last five LLLLL.
+**10 of 100, despondent.** Record 2-11 (0-0 in conference), streak L6, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Shanice editorializes: 82% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Shanice editorializes: 85% of stories right now.
 
 ## School and town
 
@@ -66,7 +66,7 @@ Shanice Hall edits The Princess Anne Chronicle and is shamelessly loyal to the S
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -97,3 +97,5 @@ Shanice Hall edits The Princess Anne Chronicle and is shamelessly loyal to the S
 - 2026-12-05: L 41-72 vs North Carolina A&T Aggies. Barometer 14 (despondent). <!-- g:401921160 -->
 - 2026-12-05: Social recap posted (L 41-72 vs North Carolina A&T Aggies): https://hardwoodbricks.com/caa/games/401921160.html <!-- post:401921160:recap -->
 - 2026-12-09: Social preview posted: https://hardwoodbricks.com/meac/games/401920385.html <!-- post:401920385:preview -->
+- 2026-12-11: L 51-83 at Virginia Tech Hokies. Barometer 10 (despondent). <!-- g:401920385 -->
+- 2026-12-11: Social recap posted (L 51-83 vs Virginia Tech Hokies): https://hardwoodbricks.com/meac/games/401920385.html <!-- post:401920385:recap -->

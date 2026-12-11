@@ -27,9 +27,9 @@ Hank Sorensen sold poultry feed up and down the Delmarva Peninsula for twenty-ei
 
 ## Barometer
 
-**61 of 100, steady.** Record 6-4 (0-0 in conference), streak W2, last five WLLWW.
+**68 of 100, buoyant.** Record 7-4 (0-0 in conference), streak W3, last five LLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Hank editorializes: 67% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Hank editorializes: 71% of stories right now.
 
 ## School and town
 
@@ -67,7 +67,7 @@ Hank Sorensen sold poultry feed up and down the Delmarva Peninsula for twenty-ei
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -95,3 +95,5 @@ Hank Sorensen sold poultry feed up and down the Delmarva Peninsula for twenty-ei
 - 2026-12-05: W 76-58 vs Yale Bulldogs. Barometer 61 (steady). <!-- g:401920908 -->
 - 2026-12-05: Social recap posted (W 76-58 vs Yale Bulldogs): https://hardwoodbricks.com/ivy/games/401920908.html <!-- post:401920908:recap -->
 - 2026-12-09: Social preview posted: https://hardwoodbricks.com/caa/games/401918459.html <!-- post:401918459:preview -->
+- 2026-12-11: W 84-69 vs William & Mary Tribe. Barometer 68 (buoyant). <!-- g:401918459 -->
+- 2026-12-11: Social recap posted (W 84-69 vs William & Mary Tribe): https://hardwoodbricks.com/caa/games/401918459.html <!-- post:401918459:recap -->

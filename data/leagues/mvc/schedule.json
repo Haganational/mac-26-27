@@ -4666,21 +4666,21 @@
     "key": "illinois-state",
     "name": "Illinois State Redbirds",
     "abbr": "ILST",
-    "score": 45,
-    "winner": null
+    "score": 78,
+    "winner": true
    },
    "away": {
     "espn_id": "299",
     "key": null,
     "name": "Long Beach State Beach",
     "abbr": "LBSU",
-    "score": 33,
-    "winner": null
+    "score": 54,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401927372",
@@ -9982,5 +9982,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-11T00:58:01+00:00"
+ "live_at": "2026-12-11T01:56:59+00:00"
 }

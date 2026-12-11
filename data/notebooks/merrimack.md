@@ -27,9 +27,9 @@ Brooke Tremblay talks fast, roots hard, and has not taken off her headset since 
 
 ## Barometer
 
-**50 of 100, steady.** Record 4-6 (1-1 in conference), streak W1, last five WWLLW.
+**44 of 100, testy.** Record 4-7 (1-1 in conference), streak L1, last five WLLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Brooke editorializes: 60% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Brooke editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -63,7 +63,7 @@ Brooke Tremblay talks fast, roots hard, and has not taken off her headset since 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 10
+- Social posts on their games: 11
 
 ## Log
 
@@ -92,3 +92,5 @@ Brooke Tremblay talks fast, roots hard, and has not taken off her headset since 
 - 2026-12-06: W 67-60 vs Fairfield. Barometer 50 (steady). <!-- g:401924766 -->
 - 2026-12-06: Social recap posted (W 67-60 vs Fairfield): https://hardwoodbricks.com/metro/games/401924766.html <!-- post:401924766:recap -->
 - 2026-12-09: Social preview posted: https://hardwoodbricks.com/metro/games/401920697.html <!-- post:401920697:preview -->
+- 2026-12-11: L 74-84 vs Vermont Catamounts. Barometer 44 (testy). <!-- g:401920697 -->
+- 2026-12-11: Social recap posted (L 74-84 vs Vermont Catamounts): https://hardwoodbricks.com/metro/games/401920697.html <!-- post:401920697:recap -->

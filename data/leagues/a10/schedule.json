@@ -5982,21 +5982,21 @@
     "key": "fordham",
     "name": "Fordham Rams",
     "abbr": "FOR",
-    "score": 44,
-    "winner": null
+    "score": 77,
+    "winner": true
    },
    "away": {
     "espn_id": "2803",
     "key": null,
     "name": "Bryant Bulldogs",
     "abbr": "BRY",
-    "score": 27,
-    "winner": null
+    "score": 60,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "18:28 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401927394",
@@ -6027,7 +6027,7 @@
     "key": null,
     "name": "Howard Bison",
     "abbr": "HOW",
-    "score": null,
+    "score": 26,
     "winner": null
    },
    "away": {
@@ -6035,13 +6035,13 @@
     "key": "loyola-chicago",
     "name": "Loyola Chicago Ramblers",
     "abbr": "LUC",
-    "score": null,
+    "score": 41,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401909559",
@@ -13247,5 +13247,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-11T01:00:07+00:00"
+ "live_at": "2026-12-11T01:59:13+00:00"
 }
