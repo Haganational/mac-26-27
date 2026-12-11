@@ -71,7 +71,7 @@ Barnaby St. Clair grew up in Pittsburgh's Squirrel Hill, the son of a hardware s
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -99,3 +99,4 @@ Barnaby St. Clair grew up in Pittsburgh's Squirrel Hill, the son of a hardware s
 - 2026-12-08: Social preview posted: https://hardwoodbricks.com/horizon/games/401921688.html <!-- post:401921688:preview -->
 - 2026-12-10: L 43-66 vs (neutral) Robert Morris Colonials. Barometer 43 (testy). <!-- g:401921688 -->
 - 2026-12-10: Social recap posted (L 43-66 vs Robert Morris Colonials): https://hardwoodbricks.com/horizon/games/401921688.html <!-- post:401921688:recap -->
+- 2026-12-11: Social preview posted: https://hardwoodbricks.com/metro/games/401920283.html <!-- post:401920283:preview -->

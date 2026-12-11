@@ -68,7 +68,7 @@ Natalie Lin grew up in Clairemont, San Diego, the daughter of Taiwanese-American
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -95,3 +95,4 @@ Natalie Lin grew up in Clairemont, San Diego, the daughter of Taiwanese-American
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/bigwest/games/401917384.html <!-- post:401917384:preview -->
 - 2026-12-06: L 57-77 at UC Irvine. Barometer 37 (testy). <!-- g:401917384 -->
 - 2026-12-06: Social recap posted (L 57-77 vs UC Irvine): https://hardwoodbricks.com/bigwest/games/401917384.html <!-- post:401917384:recap -->
+- 2026-12-11: Social preview posted: https://hardwoodbricks.com/bigwest/games/401920374.html <!-- post:401920374:preview -->

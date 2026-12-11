@@ -13,7 +13,7 @@
    "school": "Lamar",
    "tag": "AI anchor"
   },
-  "max": 198,
+  "max": 199,
   "picks": [
    {
     "abbr": "LAM",
@@ -24,7 +24,7 @@
     "team_id": "2320",
     "tip": "2026-12-12T02:30Z",
     "why": "Homer pick: the anchor's own school, always.",
-    "worth": 87
+    "worth": 88
    },
    {
     "abbr": "DEN",
@@ -34,19 +34,8 @@
     "side": "away",
     "team_id": "2172",
     "tip": "2026-12-11T17:00Z",
-    "why": "Our ratings 62%, pregame win chance 46%.",
-    "worth": 54
-   },
-   {
-    "abbr": "WYO",
-    "game_id": "401924923",
-    "kind": "ratings",
-    "short": "Wyoming",
-    "side": "away",
-    "team_id": "2751",
-    "tip": "2026-12-12T01:00Z",
-    "why": "Our ratings 60%, pregame win chance 50%.",
-    "worth": 50
+    "why": "Our ratings 62%, pregame win chance 45%.",
+    "worth": 55
    },
    {
     "abbr": "DRKE",
@@ -58,6 +47,17 @@
     "tip": "2026-12-12T00:30Z",
     "why": "Our ratings 83%, pregame win chance 93%.",
     "worth": 7
+   },
+   {
+    "abbr": "WYO",
+    "game_id": "401924923",
+    "kind": "ratings",
+    "short": "Wyoming",
+    "side": "away",
+    "team_id": "2751",
+    "tip": "2026-12-12T01:00Z",
+    "why": "Our ratings 60%, pregame win chance 51%.",
+    "worth": 49
    }
   ],
   "rule": "Pick 1 is the anchor's own school. Picks 2 to 4 are where our ratings disagree most with the pregame win chance, on our ratings' side."
@@ -73,7 +73,7 @@
    "team_id": "2636",
    "tip": "2026-12-11T17:00Z",
    "why": "Homer pick.",
-   "worth": 46
+   "worth": 45
   },
   {
    "abbr": "DEN",
@@ -85,7 +85,7 @@
    "team_id": "2172",
    "tip": "2026-12-11T17:00Z",
    "why": "Homer pick.",
-   "worth": 54
+   "worth": 55
   },
   {
    "abbr": "WIU",
@@ -205,7 +205,7 @@
    "team_id": "235",
    "tip": "2026-12-12T01:00Z",
    "why": "Homer pick.",
-   "worth": 45
+   "worth": 46
   },
   {
    "abbr": "GCU",
@@ -217,7 +217,7 @@
    "team_id": "2253",
    "tip": "2026-12-12T01:00Z",
    "why": "Homer pick.",
-   "worth": 55
+   "worth": 54
   },
   {
    "abbr": "CSU",
@@ -229,7 +229,7 @@
    "team_id": "36",
    "tip": "2026-12-12T01:00Z",
    "why": "Homer pick.",
-   "worth": 50
+   "worth": 51
   },
   {
    "abbr": "WYO",
@@ -241,7 +241,7 @@
    "team_id": "2751",
    "tip": "2026-12-12T01:00Z",
    "why": "Homer pick.",
-   "worth": 50
+   "worth": 49
   },
   {
    "abbr": "WICH",
@@ -265,7 +265,7 @@
    "team_id": "301",
    "tip": "2026-12-12T02:30Z",
    "why": "Homer pick.",
-   "worth": 6
+   "worth": 7
   },
   {
    "abbr": "PV",
@@ -277,7 +277,7 @@
    "team_id": "2504",
    "tip": "2026-12-12T02:30Z",
    "why": "Homer pick.",
-   "worth": 94
+   "worth": 93
   },
   {
    "abbr": "ORST",
@@ -289,7 +289,7 @@
    "team_id": "204",
    "tip": "2026-12-12T02:30Z",
    "why": "Homer pick.",
-   "worth": 13
+   "worth": 12
   },
   {
    "abbr": "LAM",
@@ -301,7 +301,7 @@
    "team_id": "2320",
    "tip": "2026-12-12T02:30Z",
    "why": "Homer pick.",
-   "worth": 87
+   "worth": 88
   },
   {
    "abbr": "SDSU",
