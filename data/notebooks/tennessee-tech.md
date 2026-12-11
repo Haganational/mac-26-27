@@ -102,3 +102,4 @@ Ronnie Maddox taught shop class in Cookeville for thirty years and now spends ev
 - 2026-12-06: Social preview posted: https://hardwoodbricks.com/socon/games/401926220.html <!-- post:401926220:preview -->
 - 2026-12-08: W 120-65 vs Welch Flames. Barometer 89 (giddy). <!-- g:401926220 -->
 - 2026-12-08: Social recap posted (W 120-65 vs Welch Flames): https://hardwoodbricks.com/socon/games/401926220.html <!-- post:401926220:recap -->
+- 2026-12-11: Social preview posted: https://hardwoodbricks.com/socon/games/401909746.html <!-- post:401909746:preview -->

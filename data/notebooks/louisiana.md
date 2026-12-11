@@ -98,3 +98,4 @@ Remy Fontenot repairs accordions for a living and plays rubboard in a zydeco ban
 - 2026-12-05: Social preview posted: https://hardwoodbricks.com/american/games/401919009.html <!-- post:401919009:preview -->
 - 2026-12-06: W 78-73 at Tulane Green Wave. Barometer 45 (steady). <!-- g:401919009 -->
 - 2026-12-07: Social recap posted (W 78-73 vs Tulane Green Wave): https://hardwoodbricks.com/american/games/401919009.html <!-- post:401919009:recap -->
+- 2026-12-11: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401929401.html <!-- post:401929401:preview -->

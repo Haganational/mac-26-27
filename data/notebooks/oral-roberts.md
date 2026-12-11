@@ -72,7 +72,7 @@ Hal Brennan drove a delivery truck along old Route 66 for thirty years and remem
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -96,3 +96,4 @@ Hal Brennan drove a delivery truck along old Route 66 for thirty years and remem
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/summit/games/401929374.html <!-- post:401929374:preview -->
 - 2026-12-05: L 69-80 vs (neutral) Arkansas Razorbacks. Barometer 53 (steady). <!-- g:401929374 -->
 - 2026-12-06: Social recap posted (L 69-80 vs Arkansas Razorbacks): https://hardwoodbricks.com/summit/games/401929374.html <!-- post:401929374:recap -->
+- 2026-12-11: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401929401.html <!-- post:401929401:preview -->

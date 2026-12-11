@@ -68,7 +68,7 @@ Andre Whitfield edits The Roseland Clarion and treats every Cougars game as proo
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -98,3 +98,4 @@ Andre Whitfield edits The Roseland Clarion and treats every Cougars game as proo
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/mvc/games/401919739.html <!-- post:401919739:preview -->
 - 2026-12-05: W 63-54 vs Illinois State Redbirds. Barometer 41 (testy). <!-- g:401919739 -->
 - 2026-12-05: Social recap posted (W 63-54 vs Illinois State Redbirds): https://hardwoodbricks.com/mvc/games/401919739.html <!-- post:401919739:recap -->
+- 2026-12-11: Social preview posted: https://hardwoodbricks.com/mvc/games/401919740.html <!-- post:401919740:preview -->
