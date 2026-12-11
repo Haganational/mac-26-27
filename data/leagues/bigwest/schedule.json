@@ -3980,21 +3980,21 @@
     "key": null,
     "name": "Idaho State Bengals",
     "abbr": "IDST",
-    "score": 44,
-    "winner": null
+    "score": 51,
+    "winner": false
    },
    "away": {
     "espn_id": "2239",
     "key": "cal-state-fullerton",
     "name": "Cal State Fullerton Titans",
     "abbr": "CSUF",
-    "score": 55,
-    "winner": null
+    "score": 81,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "8:00 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401927391",
@@ -10554,5 +10554,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-11T03:37:02+00:00"
+ "live_at": "2026-12-11T04:35:07+00:00"
 }

@@ -27,7 +27,7 @@ Bryce Guidry grew up on his family's strawberry farm outside Ponchatoula and sti
 
 ## Barometer
 
-**54 of 100, steady.** Record 5-5 (2-0 in conference), streak W2, last five WWLWW.
+**47 of 100, steady.** Record 5-6 (2-0 in conference), streak L1, last five WLWWL.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Bryce editorializes: 62% of stories right now.
 
@@ -66,7 +66,7 @@ Bryce Guidry grew up on his family's strawberry farm outside Ponchatoula and sti
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -95,3 +95,5 @@ Bryce Guidry grew up on his family's strawberry farm outside Ponchatoula and sti
 - 2026-12-08: W 84-77 vs Houston Christian. Barometer 54 (steady). <!-- g:401920821 -->
 - 2026-12-08: Social recap posted (W 84-77 vs Houston Christian): https://hardwoodbricks.com/southland/games/401920821.html <!-- post:401920821:recap -->
 - 2026-12-09: Social preview posted: https://hardwoodbricks.com/southland/games/401918060.html <!-- post:401918060:preview -->
+- 2026-12-11: L 62-77 at California Golden Bears. Barometer 47 (steady). <!-- g:401918060 -->
+- 2026-12-11: Social recap posted (L 62-77 vs California Golden Bears): https://hardwoodbricks.com/southland/games/401918060.html <!-- post:401918060:recap -->
