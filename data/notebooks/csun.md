@@ -66,7 +66,7 @@ Devon Brooks grew up in Pacoima, the son of a Belizean-American mechanic and a V
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -93,3 +93,4 @@ Devon Brooks grew up in Pacoima, the son of a Belizean-American mechanic and a V
 - 2026-12-08: Social preview posted: https://hardwoodbricks.com/bigwest/games/401920300.html <!-- post:401920300:preview -->
 - 2026-12-10: L 75-89 at Fresno State Bulldogs. Barometer 50 (steady). <!-- g:401920300 -->
 - 2026-12-10: Social recap posted (L 75-89 vs Fresno State Bulldogs): https://hardwoodbricks.com/bigwest/games/401920300.html <!-- post:401920300:recap -->
+- 2026-12-11: Social preview posted: https://hardwoodbricks.com/bigwest/games/401920301.html <!-- post:401920301:preview -->
