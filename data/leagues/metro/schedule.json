@@ -5062,7 +5062,7 @@
     "key": "merrimack",
     "name": "Merrimack Warriors",
     "abbr": "MRMK",
-    "score": null,
+    "score": 35,
     "winner": null
    },
    "away": {
@@ -5070,13 +5070,13 @@
     "key": null,
     "name": "Vermont Catamounts",
     "abbr": "UVM",
-    "score": null,
+    "score": 44,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401920926",
@@ -5107,7 +5107,7 @@
     "key": null,
     "name": "Coppin State Eagles",
     "abbr": "COPP",
-    "score": null,
+    "score": 28,
     "winner": null
    },
    "away": {
@@ -5115,13 +5115,13 @@
     "key": "mount-st-marys",
     "name": "Mount St. Mary's Mountaineers",
     "abbr": "MSM",
-    "score": null,
+    "score": 29,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401924781",
@@ -11603,5 +11603,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-11T00:53:22+00:00"
 }

@@ -3790,7 +3790,7 @@
     "key": "austin-peay",
     "name": "Austin Peay Governors",
     "abbr": "APSU",
-    "score": null,
+    "score": 18,
     "winner": null
    },
    "away": {
@@ -3798,13 +3798,13 @@
     "key": null,
     "name": "Air Force Falcons",
     "abbr": "AF",
-    "score": null,
+    "score": 5,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "10:32 - 1st"
   },
   {
    "game_id": "401929375",
@@ -9113,5 +9113,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-11T01:26:44+00:00"
 }

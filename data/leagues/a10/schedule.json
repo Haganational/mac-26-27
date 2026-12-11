@@ -5982,7 +5982,7 @@
     "key": "fordham",
     "name": "Fordham Rams",
     "abbr": "FOR",
-    "score": null,
+    "score": 44,
     "winner": null
    },
    "away": {
@@ -5990,13 +5990,13 @@
     "key": null,
     "name": "Bryant Bulldogs",
     "abbr": "BRY",
-    "score": null,
+    "score": 27,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "18:28 - 2nd"
   },
   {
    "game_id": "401927394",
@@ -13246,5 +13246,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-11T01:00:07+00:00"
 }

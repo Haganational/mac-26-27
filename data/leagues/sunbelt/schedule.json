@@ -6243,7 +6243,7 @@
     "key": null,
     "name": "McNeese Cowboys",
     "abbr": "MCN",
-    "score": null,
+    "score": 34,
     "winner": null
    },
    "away": {
@@ -6251,13 +6251,13 @@
     "key": "southern-miss",
     "name": "Southern Miss Golden Eagles",
     "abbr": "USM",
-    "score": null,
+    "score": 25,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:43 - 1st"
   },
   {
    "game_id": "401920080",
@@ -12824,5 +12824,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-11T01:09:49+00:00"
 }

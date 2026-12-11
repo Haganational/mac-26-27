@@ -4369,7 +4369,7 @@
     "key": "northern-arizona",
     "name": "Northern Arizona Lumberjacks",
     "abbr": "NAU",
-    "score": null,
+    "score": 11,
     "winner": null
    },
    "away": {
@@ -4377,13 +4377,13 @@
     "key": null,
     "name": "Nelson American Indian Warriors",
     "abbr": "NAIC",
-    "score": null,
+    "score": 17,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "13:55 - 1st"
   },
   {
    "game_id": "401920161",
@@ -10034,5 +10034,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-11T01:21:04+00:00"
 }

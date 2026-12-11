@@ -5483,7 +5483,7 @@
     "key": "rice",
     "name": "Rice Owls",
     "abbr": "RICE",
-    "score": null,
+    "score": 11,
     "winner": null
    },
    "away": {
@@ -5491,13 +5491,13 @@
     "key": null,
     "name": "Nicholls Colonels",
     "abbr": "NICH",
-    "score": null,
+    "score": 4,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "16:58 - 1st"
   },
   {
    "game_id": "401926231",
@@ -12501,5 +12501,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-11T01:07:04+00:00"
 }

@@ -3726,7 +3726,7 @@
     "key": "bellarmine",
     "name": "Bellarmine Knights",
     "abbr": "BELL",
-    "score": null,
+    "score": 40,
     "winner": null
    },
    "away": {
@@ -3734,13 +3734,13 @@
     "key": null,
     "name": "Spalding Pelicans",
     "abbr": "SPLD",
-    "score": null,
+    "score": 20,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401922227",
@@ -8388,5 +8388,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-11T00:47:45+00:00"
 }
