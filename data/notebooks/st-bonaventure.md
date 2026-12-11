@@ -67,7 +67,7 @@ Jasper Whitmore grew up in Olean, New York, the son of a machinist and a high sc
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -95,3 +95,4 @@ Jasper Whitmore grew up in Olean, New York, the son of a machinist and a high sc
 - 2026-12-08: Social preview posted: https://hardwoodbricks.com/metro/games/401911266.html <!-- post:401911266:preview -->
 - 2026-12-10: L 90-92 at Siena Saints. Barometer 64 (steady). <!-- g:401911266 -->
 - 2026-12-10: Social recap posted (L 90-92 vs Siena Saints): https://hardwoodbricks.com/metro/games/401911266.html <!-- post:401911266:recap -->
+- 2026-12-11: Social preview posted: https://hardwoodbricks.com/a10/games/401925860.html <!-- post:401925860:preview -->

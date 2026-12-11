@@ -71,7 +71,7 @@ Andre Baptiste is a retired pharmacist who filled prescriptions in Tallahassee f
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -97,3 +97,4 @@ Andre Baptiste is a retired pharmacist who filled prescriptions in Tallahassee f
 - 2026-12-05: Social recap posted (L 59-70 vs Norfolk State Spartans): https://hardwoodbricks.com/meac/games/401925899.html <!-- post:401925899:recap -->
 - 2026-12-05: L 56-93 vs (neutral) Tennessee State Tigers. Barometer 8 (despondent). <!-- g:401911709 -->
 - 2026-12-06: Social recap posted (L 56-93 vs Tennessee State Tigers): https://hardwoodbricks.com/ovc/games/401911709.html <!-- post:401911709:recap -->
+- 2026-12-11: Social preview posted: https://hardwoodbricks.com/american/games/401925869.html <!-- post:401925869:preview -->
