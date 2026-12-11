@@ -547,7 +547,17 @@ def leading(now: datetime) -> dict[str, Any] | None:
 
 
 PLATE_CSS = """
-.mmn{position:relative;max-width:600px;margin:0 auto;text-align:center;background:#f4efe4;padding:12px 0 0;overflow:hidden;color:#33200f}
+.mmn{position:relative;max-width:600px;margin:0 auto;text-align:center;background:#f4efe4;padding:12px 0 0;overflow:hidden;color:#33200f;container-type:inline-size}
+.mmn-head{display:flex;align-items:center;justify-content:center;gap:16px}
+.mmn-mid{min-width:0}
+.mmn-side{display:none;flex:none;gap:6px;text-decoration:none}
+.mmn-side img{display:block;width:54px;height:72px;object-fit:cover;border:3px solid #fbf8f1;outline:1px solid #33200f;box-shadow:0 2px 6px rgba(51,32,15,.25);
+  filter:sepia(.18) saturate(.9);transition:transform .25s,filter .25s;animation:mmn-in .7s ease-out both}
+.mmn-side.l img:nth-child(1){transform:rotate(-4deg)}.mmn-side.l img:nth-child(2){transform:rotate(2deg)}
+.mmn-side.r img:nth-child(1){transform:rotate(-2deg)}.mmn-side.r img:nth-child(2){transform:rotate(4deg)}
+.mmn-side.l img{animation-delay:.6s}.mmn-side.r img{animation-delay:.9s}
+.mmn-side:hover img{filter:none;transform:rotate(0) scale(1.06)}
+@keyframes mmn-in{from{opacity:0;translate:0 8px}to{opacity:1;translate:0 0}}
 .mmn-pre{font:800 11px/14px 'Sofia Sans',Arial,sans-serif;letter-spacing:.32em}
 .mmn-name{font:700 clamp(30px,8.4vw,50px)/1.12 'Zilla Slab',Georgia,serif;white-space:nowrap;letter-spacing:-.5px;margin-top:4px;
   animation:mmn-wipe 1.1s cubic-bezier(.2,.7,.2,1) both}
@@ -568,8 +578,18 @@ PLATE_CSS = """
 @keyframes mmn-shine{0%,70%{background-position:100% 0}100%{background-position:0 0}}
 @keyframes mmn-roll{to{transform:translateX(-50%)}}
 @keyframes mmn-hl{0%{transform:scaleX(0)}25%,100%{transform:scaleX(1)}}
-@media (prefers-reduced-motion:reduce){.mmn-name,.mmn-name i,.mmn-track,.mmn-k b:before{animation:none}}
+@container (min-width:500px){.mmn-side{display:flex}.mmn-side img:nth-child(2){display:none}.mmn-name{font-size:min(7.1cqi,50px)}}
+@container (min-width:800px){.mmn-side img:nth-child(2){display:block}}
+@media (prefers-reduced-motion:reduce){.mmn-name,.mmn-name i,.mmn-track,.mmn-k b:before,.mmn-side img{animation:none}}
 """
+
+
+# Matthew's own photos either side of the nameplate (Dec 11 2026: "small thumbnail-sized ... pics from my library
+# or things that I've already published ... from the Cleveland State game"). From his Nov 22 Fieldhouse Note,
+# Kent State at Cleveland State; crops in templates/static/mornin/. Change the set here.
+PLATE_LINK = "horizon/articles/2026-11-22-401921169-1136.html"
+PLATE_PHOTOS = [("csu-wxovvr", "Free throws, Golden Flashes, Wolstein Center"), ("csu-lg2sin", "Kent State at the stripe"),
+                ("csu-bd054a", "Cleveland State at the line"), ("csu-gfuohv", "Cleveland State")]
 
 
 def plate_html(data: dict[str, Any]) -> str:
@@ -577,10 +597,15 @@ def plate_html(data: dict[str, Any]) -> str:
     e = html.escape
     items = "".join(f'<span class="mmn-k"><b>{e(t["k"])}</b>{e(t["v"])}</span>' for t in data.get("ticker") or ticker(data))
     secs = max(24, 7 * len(data.get("ticker") or [1]))
-    return ('<div class="mmn" role="img" aria-label="Mid-Major Mid-Mornin\u2019. Keep it mid. Keep it real.">'
+    def side(pics: list[tuple[str, str]], cls: str) -> str:
+        return (f'<a class="mmn-side {cls}" href="{PLATE_LINK}" title="From the Fieldhouse: Kent State at Cleveland State">'
+                + "".join(f'<img src="static/mornin/{f}.jpg" alt="{e(alt)}" width="54" height="72" loading="lazy">' for f, alt in pics) + "</a>")
+    half = len(PLATE_PHOTOS) // 2
+    return ('<div class="mmn"><div class="mmn-head">' + side(PLATE_PHOTOS[:half], "l")
+            + '<div class="mmn-mid" role="img" aria-label="Mid-Major Mid-Mornin\u2019. Keep it mid. Keep it real.">'
             '<div class="mmn-pre">HARDWOOD BRICKS PRESENTS</div>'
             '<div class="mmn-name"><i>Mid-Major</i> <i class="w">Mid-Mornin&rsquo;</i></div>'
-            '<div class="mmn-tag">Keep it mid. Keep it real.</div>'
+            '<div class="mmn-tag">Keep it mid. Keep it real.</div></div>' + side(PLATE_PHOTOS[half:], "r") + '</div>'
             f'<div class="mmn-band"><div class="mmn-track" style="--t:{secs}s">{items}{items}</div></div></div>')
 
 
