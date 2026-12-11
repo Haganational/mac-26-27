@@ -68,7 +68,7 @@ Trevor Holloway grew up in Midland, walked on at Central Michigan, and spent fou
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -96,3 +96,4 @@ Trevor Holloway grew up in Midland, walked on at Central Michigan, and spent fou
 - 2026-12-08: Social preview posted: https://hardwoodbricks.com/games/401911047.html <!-- post:401911047:preview -->
 - 2026-12-10: L 71-86 vs Kent State. Barometer 20 (despondent). <!-- g:401911047 -->
 - 2026-12-10: Social recap posted (L 71-86 vs Kent State): https://hardwoodbricks.com/games/401911047.html <!-- post:401911047:recap -->
+- 2026-12-11: Social preview posted: https://hardwoodbricks.com/games/401911049.html <!-- post:401911049:preview -->

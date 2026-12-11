@@ -95,3 +95,4 @@ Tessa Morales grew up in Toledo's Old South End and is the first in her family t
 - 2026-12-08: Social preview posted: https://hardwoodbricks.com/games/401911045.html <!-- post:401911045:preview -->
 - 2026-12-10: W 80-67 vs Eastern Michigan. Barometer 53 (steady). <!-- g:401911045 -->
 - 2026-12-10: Social recap posted (W 80-67 vs Eastern Michigan): https://hardwoodbricks.com/games/401911045.html <!-- post:401911045:recap -->
+- 2026-12-11: Social preview posted: https://hardwoodbricks.com/games/401911050.html <!-- post:401911050:preview -->

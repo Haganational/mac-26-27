@@ -94,3 +94,4 @@ Siobhan Kelly taught high school English in the Bronx, graded essays on the 1 tr
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/metro/games/401921269.html <!-- post:401921269:preview -->
 - 2026-12-09: W 74-63 vs Loyola Maryland Greyhounds. Barometer 48 (steady). <!-- g:401921269 -->
 - 2026-12-09: Social recap posted (W 74-63 vs Loyola Maryland Greyhounds): https://hardwoodbricks.com/metro/games/401921269.html <!-- post:401921269:recap -->
+- 2026-12-11: Social preview posted: https://hardwoodbricks.com/metro/games/401924781.html <!-- post:401924781:preview -->

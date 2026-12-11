@@ -102,3 +102,4 @@ Tyler Sato grew up in Atlantic Beach, the son of a Japanese-American surf shop o
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/asun/games/401922226.html <!-- post:401922226:preview -->
 - 2026-12-05: W 85-75 vs Florida Polytechnic Phoenix. Barometer 57 (steady). <!-- g:401922226 -->
 - 2026-12-05: Social recap posted (W 85-75 vs Florida Polytechnic Phoenix): https://hardwoodbricks.com/asun/games/401922226.html <!-- post:401922226:recap -->
+- 2026-12-11: Social preview posted: https://hardwoodbricks.com/asun/games/401922227.html <!-- post:401922227:preview -->

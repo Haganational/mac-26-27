@@ -69,7 +69,7 @@ Kayla Two Bulls drove a school bus in Vermillion for twelve years and covers the
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -105,3 +105,4 @@ Kayla Two Bulls drove a school bus in Vermillion for twelve years and covers the
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/bigsky/games/401922034.html <!-- post:401922034:preview -->
 - 2026-12-09: W 65-58 at Montana Grizzlies. Barometer 56 (steady). <!-- g:401922034 -->
 - 2026-12-09: Social recap posted (W 65-58 vs Montana Grizzlies): https://hardwoodbricks.com/bigsky/games/401922034.html <!-- post:401922034:recap -->
+- 2026-12-11: Social preview posted: https://hardwoodbricks.com/asun/games/401922227.html <!-- post:401922227:preview -->

@@ -99,3 +99,4 @@ Rachelle Novak grew up in Downers Grove and spent twenty years as a crop insuran
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/horizon/games/401919208.html <!-- post:401919208:preview -->
 - 2026-12-05: W 84-66 vs Milwaukee. Barometer 81 (giddy). <!-- g:401919208 -->
 - 2026-12-05: Social recap posted (W 84-66 vs Milwaukee): https://hardwoodbricks.com/horizon/games/401919208.html <!-- post:401919208:recap -->
+- 2026-12-11: Social preview posted: https://hardwoodbricks.com/horizon/games/401920918.html <!-- post:401920918:preview -->
