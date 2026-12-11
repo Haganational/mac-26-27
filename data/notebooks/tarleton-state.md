@@ -69,7 +69,7 @@ Bo Jennings grew up in Stephenville, rode bulls for five years and broke enough 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -98,3 +98,4 @@ Bo Jennings grew up in Stephenville, rode bulls for five years and broke enough 
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/uac/games/401929369.html <!-- post:401929369:preview -->
 - 2026-12-09: W 81-64 vs UNT Dallas Trailblazers. Barometer 59 (steady). <!-- g:401929369 -->
 - 2026-12-09: Social recap posted (W 81-64 vs UNT Dallas Trailblazers): https://hardwoodbricks.com/uac/games/401929369.html <!-- post:401929369:recap -->
+- 2026-12-11: Social preview posted: https://hardwoodbricks.com/cusa/games/401928627.html <!-- post:401928627:preview -->
