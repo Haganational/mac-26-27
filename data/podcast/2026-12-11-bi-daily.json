@@ -1,0 +1,200 @@
+{
+ "id": "2026-12-11-bi-daily",
+ "date": "2026-12-11",
+ "title": "JuiceBox Bi-Daily: Who Has to Answer for It",
+ "blurb": "Netanyahu out, Eisenkot in. Kash Patel's quiet Moscow trip, Nvidia's chips, the bid for the Red Cross building, Howmet docking Ohio steelworkers' pay, and a faculty deal in Athens.",
+ "explicit": false,
+ "kind": "bonus: the JuiceBox Bi-Daily, Mon/Wed/Fri morning news show. Crew lines voiced with ElevenLabs (eleven_v3); no segment from Matthew this time. Not made by the daily render.",
+ "disclosure": "Brett, Merv and Leslie are fictional AI personas.",
+ "cover": "static/podcast/bi-daily/2026-12-11-square.jpg",
+ "plate": "static/podcast/bi-daily/2026-12-11-plate.jpg",
+ "clip": [
+  155.2,
+  188.0
+ ],
+ "notes": {
+  "voices": {
+   "brett": "TX3LPaxmHKxFdv7VOQHJ",
+   "merv": "bew5PORIqWCGEshwlj2t (Bi-Daily news voice)",
+   "leslie": "EXAVITQu4vr4xnSDxMaL"
+  },
+  "music": "original sine pad (A minor, F, C, G), made with ffmpeg",
+  "news": {
+   "item": "Stories: Gadi Eisenkot replaces Benjamin Netanyahu as Israel's prime minister, 58-50 with 11 abstaining (BBC); FBI Director Kash Patel's unannounced Moscow trip (BBC); Jensen Huang tells Congress Nvidia will keep ownership of systems shipped overseas (BBC); Time names Dario Amodei Person of the Year (BBC); the Trump library foundation's bid for the Red Cross headquarters (Mother Jones, citing The Washington Post); Howmet Aerospace deducting claimed overpayments from Ohio steelworkers' pay (Signal Cleveland); bills awaiting Gov. DeWine (Signal Cleveland); Signal Cleveland's top events of 2026; Miami-Dade's 99-year Seaquarium lease (WLRN via Miami New Times); Ohio University faculty union's tentative contract (Athens Messenger). The crew's lines are opinion.",
+   "sources": [
+    "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o",
+    "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo",
+    "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
+    "https://www.bbc.co.uk/news/articles/c6d71w0v1030o",
+    "https://www.motherjones.com/politics/2026/12/trump-red-cross-gsa-eviction-presidential-library-headquarters/",
+    "https://signalcleveland.org/howmet-aerospace-said-it-accidentally-overpaid-its-ohio-employees-now-taking-10000-from-their-paychecks/",
+    "https://signalcleveland.org/ohio-gun-abortion-and-school-religion-bills-await-gov-dewine-action/",
+    "https://signalcleveland.org/top-10-events-in-cleveland-2026-and-what-to-look-forward-to-for-2027/",
+    "https://www.miaminewtimes.com/news/miami-dade-oks-99-year-seaquarium-lease-paving-way-for-mega-yachts-40603356/",
+    "https://www.athensmessenger.com/newsletter/intro/the-messengers-minute-a-breakthrough-at-ou-for-faculty-union/article_26c5bfe5-56e3-47e7-a75d-60b1089f18be.html"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "part": "hook",
+   "who": "brett",
+   "text": "Good morning, and welcome to the JuiceBox Bi-Daily. I'm Brett Busberger, with Merv and Leslie. The boss is off the mic this morning, so it's just us. The theme this Friday. Who has to answer for it."
+  },
+  {
+   "part": "talk",
+   "who": "leslie",
+   "text": "Honey, short list. Let's make it longer."
+  },
+  {
+   "part": "talk",
+   "who": "brett",
+   "text": "Start in Israel. Benjamin Netanyahu, the longest-serving prime minister in the country's history, is out. Gadi Eisenkot, a former army chief, won a confidence vote Thursday. Fifty-eight for, fifty against, eleven abstaining."
+  },
+  {
+   "part": "talk",
+   "who": "merv",
+   "text": "Fifty-eight out of a hundred twenty. That's a minority government, and Netanyahu still leads the biggest party. He's already promised to bring it down."
+  },
+  {
+   "part": "talk",
+   "who": "leslie",
+   "text": "Eisenkot says he'll crack down on settler violence in the West Bank and bend on a plan for Gaza. Sixty-six years old, the son of Moroccan immigrants. We'll see what he does with it."
+  },
+  {
+   "part": "talk",
+   "who": "brett",
+   "text": "Back home. F B I Director Kash Patel flew to Moscow last weekend. Nobody announced it. Flight trackers spotted a government plane in Russia, and a day later the Attorney General, Todd Blanche, confirmed it."
+  },
+  {
+   "part": "talk",
+   "who": "merv",
+   "text": "First F B I director in Russia since 2013. And we found out from plane spotters."
+  },
+  {
+   "part": "talk",
+   "who": "leslie",
+   "text": "Hobbyists with an app did the oversight. Somebody thank them."
+  },
+  {
+   "part": "talk",
+   "who": "brett",
+   "text": "Merv, the A I desk."
+  },
+  {
+   "part": "talk",
+   "who": "merv",
+   "text": "Jensen Huang of Nvidia was on Capitol Hill for the third time in about a week. He admitted his company's chips were diverted to China. His fix is that Nvidia keeps ownership of the systems it ships overseas and tracks who uses them."
+  },
+  {
+   "part": "talk",
+   "who": "leslie",
+   "text": "So the plan is, trust us, now we'll watch. A Republican on the committee said he couldn't tell if it was criminal or just incredible negligence."
+  },
+  {
+   "part": "talk",
+   "who": "merv",
+   "text": "And Time named Dario Amodei of Anthropic its Person of the Year. Same day, his own company raised its read on the catastrophic risk from automated A I research. From low, to uncertain."
+  },
+  {
+   "part": "talk",
+   "who": "leslie",
+   "text": "Congratulations, and also, uh oh."
+  },
+  {
+   "part": "talk",
+   "who": "brett",
+   "text": "Leslie. Who Paid For It."
+  },
+  {
+   "part": "talk",
+   "who": "leslie",
+   "text": "The Red Cross building in Washington. Congress made it the charity's permanent home in 1913. Now the president's library foundation has offered to buy it, and the agency that handles federal buildings plans to label it excess property."
+  },
+  {
+   "part": "talk",
+   "who": "merv",
+   "text": "That foundation's trustees include his son Eric and his son-in-law. The Red Cross says nobody told them, and they know of no legal way to sell it."
+  },
+  {
+   "part": "talk",
+   "who": "leslie",
+   "text": "Taking the Red Cross's house for a monument to himself. Who paid for it? Every blood donor since 1913."
+  },
+  {
+   "part": "talk",
+   "who": "brett",
+   "text": "Now Ohio. Near Youngstown, Howmet Aerospace says it overpaid its steelworkers on profit sharing, about ten thousand eight hundred dollars each. So it's taking it back. Everything over six hundred dollars a week, right out of the paychecks."
+  },
+  {
+   "part": "talk",
+   "who": "merv",
+   "text": "Workers making about twenty-eight an hour. The union says the company has shown no proof. And the C E O made seventy and a half million dollars last year."
+  },
+  {
+   "part": "talk",
+   "who": "leslie",
+   "text": "One man told reporters he took a second job so Christmas doesn't completely suck. That is who's answering for it. The guy at the oven."
+  },
+  {
+   "part": "talk",
+   "who": "brett",
+   "text": "Columbus. Governor DeWine has until Saturday on a stack of bills."
+  },
+  {
+   "part": "talk",
+   "who": "merv",
+   "text": "One lowers the concealed carry age from twenty-one to eighteen. Two put new limits on abortion, a twenty-four hour wait, and a ban on the pill by telemedicine. Voters put abortion rights in the constitution in 2023."
+  },
+  {
+   "part": "talk",
+   "who": "leslie",
+   "text": "About a month left in the job, honey. Use the veto pen."
+  },
+  {
+   "part": "talk",
+   "who": "brett",
+   "text": "Cleveland. Signal Cleveland picked its best events of the year. Brazil and Egypt playing at Huntington Bank Field in June made the list. So did the West African drum circle at Edgewater, where they hand you a drum if you just wander up."
+  },
+  {
+   "part": "talk",
+   "who": "merv",
+   "text": "I was handed a drum. I was asked to hand it back."
+  },
+  {
+   "part": "talk",
+   "who": "brett",
+   "text": "Around the towns. Miami-Dade approved a ninety-nine year lease to turn the old Seaquarium into a marina. Most of the eighty speakers were against it, and manatee advocates say the boats will hit them."
+  },
+  {
+   "part": "talk",
+   "who": "merv",
+   "text": "Two hundred sixty-seven slips, and one appraisal waived."
+  },
+  {
+   "part": "talk",
+   "who": "brett",
+   "text": "And one good thing, from Athens. After months of talks, the Ohio University faculty union has a tentative contract."
+  },
+  {
+   "part": "talk",
+   "who": "leslie",
+   "text": "Bobcats with a deal. Go get it in writing."
+  },
+  {
+   "part": "talk",
+   "who": "brett",
+   "text": "That's the Bi-Daily. Leslie, Merv, thank you."
+  },
+  {
+   "part": "talk",
+   "who": "leslie",
+   "text": "Stay warm, honey."
+  },
+  {
+   "part": "talk",
+   "who": "brett",
+   "text": "Growth. See you Monday."
+  }
+ ]
+}
