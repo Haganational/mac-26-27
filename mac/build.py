@@ -807,6 +807,7 @@ def scene_setters(tonight: list[dict[str, Any]], flavor: dict[str, Any], on: str
 
 
 _NOINDEX = re.compile(r'<meta name="robots" content="[^"]*noindex', re.I)
+_DATE_MODIFIED = re.compile(r'"dateModified":\s*"(\d{4}-\d\d-\d\dT[0-9:]+(?:Z|[+-]\d\d:\d\d))"')
 CANON: dict[str, str] = {}  # game id -> canonical URL in another edition; those pages stay out of our sitemaps
 
 
@@ -1133,9 +1134,21 @@ def finish_site(games: list[dict[str, Any]], have_box: set[str], profiles: dict[
             return bool(_NOINDEX.search(f.read_text(errors="ignore")[:4000]))
         except OSError:
             return False
+    listed = [f for f in pages if not f.name.startswith("_") and f.name != "desk.html"
+              and not (f.parent.name == "games" and f.stem in CANON) and (SITE_NOINDEX or not _noindex(f))]
+    # Game pages carry a real dateModified (the recap's last rewrite); hand it to Google as <lastmod> so a
+    # fresh final gets recrawled ahead of the thousands of unchanged pages (Matthew, Dec 11 2026).
+    lastmod: dict[str, str] = {}
+    for f in listed:
+        if f.parent.name == "games":
+            try:
+                m = _DATE_MODIFIED.search(f.read_text(errors="ignore"))
+            except OSError:
+                m = None
+            if m:
+                lastmod[f.relative_to(SITE_DIR).as_posix()] = m.group(1)
     (SITE_DIR / "sitemap.xml").write_text(site_chrome.sitemap(
-        f.relative_to(SITE_DIR).as_posix() for f in pages if not f.name.startswith("_") and f.name != "desk.html"
-        and not (f.parent.name == "games" and f.stem in CANON) and (SITE_NOINDEX or not _noindex(f))))
+        (f.relative_to(SITE_DIR).as_posix() for f in listed), lastmod))
 
     if not site_chrome.pillow_ok():
         print("share cards: skipped (Pillow not installed)")
