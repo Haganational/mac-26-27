@@ -71,7 +71,7 @@ Mallory Hayes gave campus tours at Western Kentucky for four years and walked up
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -97,3 +97,4 @@ Mallory Hayes gave campus tours at Western Kentucky for four years and walked up
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/mvc/games/401927370.html <!-- post:401927370:preview -->
 - 2026-12-05: L 65-79 at Evansville Purple Aces. Barometer 51 (steady). <!-- g:401927370 -->
 - 2026-12-05: Social recap posted (L 65-79 vs Evansville Purple Aces): https://hardwoodbricks.com/mvc/games/401927370.html <!-- post:401927370:recap -->
+- 2026-12-11: Social preview posted: https://hardwoodbricks.com/american/games/401919025.html <!-- post:401919025:preview -->

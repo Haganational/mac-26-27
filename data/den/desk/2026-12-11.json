@@ -38,17 +38,6 @@
     "worth": 54
    },
    {
-    "abbr": "DRKE",
-    "game_id": "401927355",
-    "kind": "ratings",
-    "short": "Drake",
-    "side": "home",
-    "team_id": "2181",
-    "tip": "2026-12-12T00:30Z",
-    "why": "Our ratings 83%, pregame win chance 93%.",
-    "worth": 7
-   },
-   {
     "abbr": "WYO",
     "game_id": "401924923",
     "kind": "ratings",
@@ -58,6 +47,17 @@
     "tip": "2026-12-12T01:00Z",
     "why": "Our ratings 60%, pregame win chance 50%.",
     "worth": 50
+   },
+   {
+    "abbr": "DRKE",
+    "game_id": "401927355",
+    "kind": "ratings",
+    "short": "Drake",
+    "side": "home",
+    "team_id": "2181",
+    "tip": "2026-12-12T00:30Z",
+    "why": "Our ratings 83%, pregame win chance 93%.",
+    "worth": 7
    }
   ],
   "rule": "Pick 1 is the anchor's own school. Picks 2 to 4 are where our ratings disagree most with the pregame win chance, on our ratings' side."
@@ -97,7 +97,7 @@
    "team_id": "2710",
    "tip": "2026-12-12T00:00Z",
    "why": "Homer pick.",
-   "worth": 86
+   "worth": 85
   },
   {
    "abbr": "TNST",
@@ -109,7 +109,7 @@
    "team_id": "2634",
    "tip": "2026-12-12T00:00Z",
    "why": "Homer pick.",
-   "worth": 14
+   "worth": 15
   },
   {
    "abbr": "COLU",
@@ -229,7 +229,7 @@
    "team_id": "36",
    "tip": "2026-12-12T01:00Z",
    "why": "Homer pick.",
-   "worth": 51
+   "worth": 50
   },
   {
    "abbr": "WYO",
@@ -253,7 +253,7 @@
    "team_id": "2724",
    "tip": "2026-12-12T01:30Z",
    "why": "Homer pick.",
-   "worth": 28
+   "worth": 29
   },
   {
    "abbr": "USD",

@@ -69,7 +69,7 @@ Magnolia Dupree grew up in Murray, spent her teens walking hot horses on a Kentu
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -98,3 +98,4 @@ Magnolia Dupree grew up in Murray, spent her teens walking hot horses on a Kentu
 - 2026-12-08: Social preview posted: https://hardwoodbricks.com/mvc/games/401927384.html <!-- post:401927384:preview -->
 - 2026-12-10: W 103-67 vs Arkansas-Pine Bluff Golden Lions. Barometer 87 (giddy). <!-- g:401927384 -->
 - 2026-12-10: Social recap posted (W 103-67 vs Arkansas-Pine Bluff Golden Lions): https://hardwoodbricks.com/mvc/games/401927384.html <!-- post:401927384:recap -->
+- 2026-12-11: Social preview posted: https://hardwoodbricks.com/mvc/games/401917570.html <!-- post:401917570:preview -->
