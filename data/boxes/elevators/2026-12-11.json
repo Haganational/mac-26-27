@@ -1,0 +1,520 @@
+{
+ "kind": "elevators",
+ "date": "2026-12-11",
+ "through": "Dec 10",
+ "built_utc": "2026-12-11T01:54+00:00",
+ "sat_out": [],
+ "teams": [
+  {
+   "key": "high-point",
+   "team": "High Point",
+   "conf": "Big South",
+   "conf_key": "bigsouth",
+   "color": "#330072",
+   "href": "bigsouth/teams/high-point.html",
+   "record": "11-0",
+   "conf_record": "0-0",
+   "cw": 0,
+   "cl": 0,
+   "w": 11,
+   "l": 0,
+   "streak": "W11",
+   "streak_n": 11,
+   "streak_w": true,
+   "floor": 49,
+   "floor_last_week": 48,
+   "net_per_100": 16.4,
+   "last4": [
+    {
+     "date_et": "Nov 28",
+     "opp": "The Citadel Bulldogs",
+     "site": "vs",
+     "score": "95-89",
+     "won": true,
+     "margin": 6,
+     "model_margin": 21.9,
+     "beat_by": -15.9
+    },
+    {
+     "date_et": "Dec 2",
+     "opp": "George Mason Patriots",
+     "site": "vs",
+     "score": "72-49",
+     "won": true,
+     "margin": 23,
+     "model_margin": 3.3,
+     "beat_by": 19.7
+    },
+    {
+     "date_et": "Dec 4",
+     "opp": "Wagner Seahawks",
+     "site": "vs",
+     "score": "79-46",
+     "won": true,
+     "margin": 33,
+     "model_margin": 23.5,
+     "beat_by": 9.5
+    },
+    {
+     "date_et": "Dec 6",
+     "opp": "William Peace Pacers",
+     "site": "vs",
+     "score": "127-61",
+     "won": true,
+     "margin": 66,
+     "model_margin": 55.8,
+     "beat_by": 10.2
+    }
+   ],
+   "beat_total": 23.5,
+   "proj_place": 1,
+   "proj_place_last_week": 1,
+   "lane": "streak",
+   "lane_label": "Streaking",
+   "move": "11 straight wins"
+  },
+  {
+   "key": "kent-state",
+   "team": "Kent State",
+   "conf": "MAC",
+   "conf_key": "mac",
+   "color": "#002664",
+   "href": "teams/kent-state.html",
+   "record": "7-3",
+   "conf_record": "3-0",
+   "cw": 3,
+   "cl": 0,
+   "w": 7,
+   "l": 3,
+   "streak": "W6",
+   "streak_n": 6,
+   "streak_w": true,
+   "floor": 134,
+   "floor_last_week": 201,
+   "net_per_100": 1.5,
+   "last4": [
+    {
+     "date_et": "Nov 29",
+     "opp": "Malone Pioneers",
+     "site": "vs",
+     "score": "93-51",
+     "won": true,
+     "margin": 42,
+     "model_margin": 37.9,
+     "beat_by": 4.1
+    },
+    {
+     "date_et": "Dec 2",
+     "opp": "Bowling Green Falcons",
+     "site": "vs",
+     "score": "82-74",
+     "won": true,
+     "margin": 8,
+     "model_margin": 2.9,
+     "beat_by": 5.1
+    },
+    {
+     "date_et": "Dec 5",
+     "opp": "Toledo Rockets",
+     "site": "at",
+     "score": "72-56",
+     "won": true,
+     "margin": 16,
+     "model_margin": -7.1,
+     "beat_by": 23.1
+    },
+    {
+     "date_et": "Dec 9",
+     "opp": "Central Michigan Chippewas",
+     "site": "at",
+     "score": "86-71",
+     "won": true,
+     "margin": 15,
+     "model_margin": 0.4,
+     "beat_by": 14.6
+    }
+   ],
+   "beat_total": 46.9,
+   "proj_place": 3,
+   "proj_place_last_week": 7,
+   "lane": "national",
+   "lane_label": "Rising nationally",
+   "move": "up from 201 to 134 among all D-I teams"
+  },
+  {
+   "key": "northwestern-state",
+   "team": "Northwestern State",
+   "conf": "Southland",
+   "conf_key": "southland",
+   "color": "#492F92",
+   "href": "southland/teams/northwestern-state.html",
+   "record": "4-6",
+   "conf_record": "1-0",
+   "cw": 1,
+   "cl": 0,
+   "w": 4,
+   "l": 6,
+   "streak": "L1",
+   "streak_n": 1,
+   "streak_w": false,
+   "floor": 227,
+   "floor_last_week": 264,
+   "net_per_100": -6.7,
+   "last4": [
+    {
+     "date_et": "Nov 25",
+     "opp": "West Florida Argonauts",
+     "site": "vs",
+     "score": "71-57",
+     "won": true,
+     "margin": 14,
+     "model_margin": -3.0,
+     "beat_by": 17.0
+    },
+    {
+     "date_et": "Dec 1",
+     "opp": "Ecclesia Royals",
+     "site": "vs",
+     "score": "126-54",
+     "won": true,
+     "margin": 72,
+     "model_margin": 33.3,
+     "beat_by": 38.7
+    },
+    {
+     "date_et": "Dec 5",
+     "opp": "Lamar Cardinals",
+     "site": "at",
+     "score": "70-69",
+     "won": true,
+     "margin": 1,
+     "model_margin": -14.4,
+     "beat_by": 15.4
+    },
+    {
+     "date_et": "Dec 8",
+     "opp": "Grand Canyon Lopes",
+     "site": "at",
+     "score": "70-54",
+     "won": false,
+     "margin": -16,
+     "model_margin": -17.8,
+     "beat_by": 1.8
+    }
+   ],
+   "beat_total": 72.9,
+   "proj_place": 6,
+   "proj_place_last_week": 7,
+   "lane": "beat",
+   "lane_label": "Above expectation",
+   "move": "beat our model by 72.9 points over its last 4 games"
+  },
+  {
+   "key": "chicago-state",
+   "team": "Chicago State",
+   "conf": "NEC",
+   "conf_key": "nec",
+   "color": "#006700",
+   "href": "nec/teams/chicago-state.html",
+   "record": "4-8",
+   "conf_record": "0-0",
+   "cw": 0,
+   "cl": 0,
+   "w": 4,
+   "l": 8,
+   "streak": "W1",
+   "streak_n": 1,
+   "streak_w": true,
+   "floor": 307,
+   "floor_last_week": 337,
+   "net_per_100": -13.4,
+   "last4": [
+    {
+     "date_et": "Nov 28",
+     "opp": "Bradley Braves",
+     "site": "at",
+     "score": "57-49",
+     "won": true,
+     "margin": 8,
+     "model_margin": -14.6,
+     "beat_by": 22.6
+    },
+    {
+     "date_et": "Nov 30",
+     "opp": "Evansville Purple Aces",
+     "site": "at",
+     "score": "85-81",
+     "won": false,
+     "margin": -4,
+     "model_margin": -9.1,
+     "beat_by": 5.1
+    },
+    {
+     "date_et": "Dec 2",
+     "opp": "Murray State Racers",
+     "site": "at",
+     "score": "89-53",
+     "won": false,
+     "margin": -36,
+     "model_margin": -24.5,
+     "beat_by": -11.5
+    },
+    {
+     "date_et": "Dec 5",
+     "opp": "Illinois State Redbirds",
+     "site": "vs",
+     "score": "63-54",
+     "won": true,
+     "margin": 9,
+     "model_margin": -14.6,
+     "beat_by": 23.6
+    }
+   ],
+   "beat_total": 39.8,
+   "proj_place": 3,
+   "proj_place_last_week": 9,
+   "lane": "league",
+   "lane_label": "Rising in the league",
+   "move": "projected league finish up from 9 to 3"
+  },
+  {
+   "key": "oregon-state",
+   "team": "Oregon St",
+   "conf": "Pac-12",
+   "conf_key": "pac12",
+   "color": "#DC4405",
+   "href": "pac12/teams/oregon-state.html",
+   "record": "10-0",
+   "conf_record": "0-0",
+   "cw": 0,
+   "cl": 0,
+   "w": 10,
+   "l": 0,
+   "streak": "W10",
+   "streak_n": 10,
+   "streak_w": true,
+   "floor": 86,
+   "floor_last_week": 82,
+   "net_per_100": 12.1,
+   "last4": [
+    {
+     "date_et": "Nov 23",
+     "opp": "Tulsa Golden Hurricane",
+     "site": "vs",
+     "score": "69-66",
+     "won": true,
+     "margin": 3,
+     "model_margin": 2.2,
+     "beat_by": 0.8
+    },
+    {
+     "date_et": "Nov 24",
+     "opp": "San Francisco Dons",
+     "site": "vs",
+     "score": "87-73",
+     "won": true,
+     "margin": 14,
+     "model_margin": 9.9,
+     "beat_by": 4.1
+    },
+    {
+     "date_et": "Nov 29",
+     "opp": "Milwaukee Panthers",
+     "site": "vs",
+     "score": "85-76",
+     "won": true,
+     "margin": 9,
+     "model_margin": 16.4,
+     "beat_by": -7.4
+    },
+    {
+     "date_et": "Dec 5",
+     "opp": "Southern Miss Golden Eagles",
+     "site": "vs",
+     "score": "99-85",
+     "won": true,
+     "margin": 14,
+     "model_margin": 18.5,
+     "beat_by": -4.5
+    }
+   ],
+   "beat_total": -7.0,
+   "proj_place": 5,
+   "proj_place_last_week": 6,
+   "lane": "streak",
+   "lane_label": "Streaking",
+   "move": "10 straight wins"
+  }
+ ],
+ "also_qualified": {
+  "streak": [
+   {
+    "team": "High Point",
+    "conf": "Big South",
+    "move": "11 straight wins"
+   },
+   {
+    "team": "Oregon St",
+    "conf": "Pac-12",
+    "move": "10 straight wins"
+   },
+   {
+    "team": "Wichita State",
+    "conf": "American",
+    "move": "8 straight wins"
+   },
+   {
+    "team": "Tennessee Tech",
+    "conf": "SoCon",
+    "move": "8 straight wins"
+   },
+   {
+    "team": "Arkansas State",
+    "conf": "Sun Belt",
+    "move": "8 straight wins"
+   },
+   {
+    "team": "Stony Brook",
+    "conf": "CAA",
+    "move": "7 straight wins"
+   },
+   {
+    "team": "Davidson",
+    "conf": "A-10",
+    "move": "6 straight wins"
+   },
+   {
+    "team": "Nevada",
+    "conf": "Mountain West",
+    "move": "6 straight wins"
+   }
+  ],
+  "beat": [
+   {
+    "team": "Northwestern State",
+    "conf": "Southland",
+    "move": "beat our model by 72.9 points over its last 4 games"
+   },
+   {
+    "team": "Cal Baptist",
+    "conf": "Big West",
+    "move": "beat our model by 70.6 points over its last 4 games"
+   },
+   {
+    "team": "Tulsa",
+    "conf": "American",
+    "move": "beat our model by 65.7 points over its last 4 games"
+   },
+   {
+    "team": "Fairleigh Dickinson",
+    "conf": "NEC",
+    "move": "beat our model by 62.9 points over its last 4 games"
+   },
+   {
+    "team": "Radford",
+    "conf": "Big South",
+    "move": "beat our model by 59.1 points over its last 4 games"
+   },
+   {
+    "team": "Louisiana",
+    "conf": "Sun Belt",
+    "move": "beat our model by 54.8 points over its last 4 games"
+   },
+   {
+    "team": "New Mexico State",
+    "conf": "CUSA",
+    "move": "beat our model by 50.2 points over its last 4 games"
+   },
+   {
+    "team": "Hofstra",
+    "conf": "CAA",
+    "move": "beat our model by 47.9 points over its last 4 games"
+   }
+  ],
+  "league": [
+   {
+    "team": "Chicago State",
+    "conf": "NEC",
+    "move": "projected league finish up from 9 to 3"
+   },
+   {
+    "team": "Bowling Green",
+    "conf": "MAC",
+    "move": "projected league finish up from 11 to 5"
+   },
+   {
+    "team": "Kent State",
+    "conf": "MAC",
+    "move": "projected league finish up from 7 to 3"
+   },
+   {
+    "team": "Green Bay",
+    "conf": "Horizon",
+    "move": "projected league finish up from 7 to 3"
+   },
+   {
+    "team": "Central Connecticut",
+    "conf": "NEC",
+    "move": "projected league finish up from 8 to 4"
+   },
+   {
+    "team": "Cal Baptist",
+    "conf": "Big West",
+    "move": "projected league finish up from 12 to 8"
+   },
+   {
+    "team": "Penn",
+    "conf": "Ivy",
+    "move": "projected league finish up from 5 to 2"
+   },
+   {
+    "team": "Iona",
+    "conf": "Metro",
+    "move": "projected league finish up from 6 to 3"
+   }
+  ],
+  "national": [
+   {
+    "team": "Kent State",
+    "conf": "MAC",
+    "move": "up from 201 to 134 among all D-I teams"
+   },
+   {
+    "team": "NC A&T",
+    "conf": "CAA",
+    "move": "up from 292 to 232 among all D-I teams"
+   },
+   {
+    "team": "Cal Baptist",
+    "conf": "Big West",
+    "move": "up from 305 to 246 among all D-I teams"
+   },
+   {
+    "team": "Northern Arizona",
+    "conf": "Big Sky",
+    "move": "up from 293 to 237 among all D-I teams"
+   },
+   {
+    "team": "Green Bay",
+    "conf": "Horizon",
+    "move": "up from 261 to 206 among all D-I teams"
+   },
+   {
+    "team": "Evansville",
+    "conf": "Missouri Valley",
+    "move": "up from 277 to 222 among all D-I teams"
+   },
+   {
+    "team": "Bowling Green",
+    "conf": "MAC",
+    "move": "up from 217 to 166 among all D-I teams"
+   },
+   {
+    "team": "New Mexico State",
+    "conf": "CUSA",
+    "move": "up from 263 to 212 among all D-I teams"
+   }
+  ]
+ },
+ "note": "floor = rank among all D-I teams in The National Poll (rk_poll). beat = final margin minus our model's pregame margin, last 4 D-I games. league = projected finish from the league sim, now vs 7 days ago."
+}
