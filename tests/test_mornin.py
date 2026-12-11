@@ -48,3 +48,47 @@ def test_ticker_items():
     d = _data()
     t = mornin.ticker(d)
     assert t[0]["k"] == "Top play" and "None today" in t[0]["v"]
+
+
+def test_top_column_and_fieldhouse_bites_lead_the_issue():
+    d = _data()
+    d["top"] = [{"title": "His column", "author": "Matthew Hagan", "league": "", "column": True, "href": "https://x/c",
+                 "bite": "", "html": "<p>Words <a href='#'>here</a>.</p>", "text": "Words here."},
+                {"title": "A note", "author": "", "league": "MAC", "column": False, "href": "https://x/n",
+                 "bite": "Two sentences.", "html": "", "text": ""}]
+    h = mornin.html_body(d)
+    assert h.index("From the Editor") < h.index("From the Fieldhouse") < h.index("The Numbers")
+    assert "Read the note" in h and "https://x/n" in h
+    t = mornin.text(d)
+    assert t.index("FROM THE EDITOR") < t.index("THE NUMBERS")
+
+
+def test_web_issue_swaps_plate_and_reply_box():
+    d = _data()
+    w = mornin.html_body(d, web=True)
+    assert w.startswith("<table") and "<!--PLATE-->" in w and "<!--SIGNUP-->" in w and "Hit reply" not in w
+    assert "mmn-track" in mornin.plate_html(d)
+
+
+def test_front_lead_window_is_press_to_half_past_seven(tmp_path, monkeypatch):
+    import json
+    from datetime import datetime, timezone
+    monkeypatch.setattr(mornin, "ISSUES", tmp_path)
+    d = _data()
+    d["ticker"] = [{"k": "Top play", "v": "None"}]
+    (tmp_path / "2026-12-11.json").write_text(json.dumps(d))
+    at = lambda h, m: datetime(2026, 12, 11, h, m, tzinfo=timezone.utc)  # noqa: E731  (ET = UTC-5)
+    assert mornin.front_lead(at(12, 51)) is None
+    assert mornin.front_lead(at(12, 52))["href"] == "morning/2026-12-11.html"
+    assert mornin.front_lead(at(23, 59)) is not None
+    assert mornin.front_lead(at(0, 31).replace(day=12)) is None
+
+
+def test_front_rotation_puts_the_issue_first():
+    from datetime import datetime, timezone
+    from mac import hub
+    mm = {"title": "T", "dek": "D", "href": "morning/2026-12-11.html", "plate": "<div></div>", "no": 3}
+    pin = {"label": "Article", "title": "P", "href": "articles/p.html", "league": "", "photo": "", "dek": "", "author": "",
+           "until_ms": 0, "article": True}
+    r = hub.front_rotation(pin, None, [], [], datetime(2026, 12, 11, 15, tzinfo=timezone.utc), mornin=mm)
+    assert r[0]["href"] == "morning/2026-12-11.html" and r[0]["plate"] and r[1]["href"] == "articles/p.html"

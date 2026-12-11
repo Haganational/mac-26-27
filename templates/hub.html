@@ -77,7 +77,8 @@
   {% set h = rotation[0] if rotation else none %}
   <section class="top">
     {% if h %}
-    <article class="lead{{ ' has-photo' if h.photo }}{{ ' has-clip' if h.clip }}">
+    <article class="lead{{ ' has-photo' if h.photo }}{{ ' has-clip' if h.clip }}{{ ' mm-lead' if h.plate }}">
+      {% if h.plate %}<style>{{ mm_plate_css|safe }}</style><div class="mm-plate">{{ h.plate|safe }}</div>{% endif %}
       {% if h.photo %}<img class="lead-img" src="{{ h.photo }}" alt="" fetchpriority="high">{% endif %}
       <div class="lead-txt">
         <span class="lab"><b>{{ h.label }}</b>{{ [h.league, h.author, h.age]|select|join(" · ") }}</span>

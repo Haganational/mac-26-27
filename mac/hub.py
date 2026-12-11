@@ -483,6 +483,7 @@ def robots(base: str = SITE_BASE, noindex: bool = SITE_NOINDEX) -> str:
     maps = "".join(f"Sitemap: {base}{lg.path}{m}\n" for lg in LEAGUES.values() for m in ("sitemap.xml", "news-sitemap.xml"))
     maps += f"Sitemap: {base}tags/sitemap.xml\n"  # Tags (mac.storytags): every story about a person, team or conference
     maps += f"Sitemap: {base}towns/sitemap.xml\n"  # Our towns (mac.towns): one landing page per college town
+    maps += f"Sitemap: {base}morning/sitemap.xml\n"  # Mid-Major Mid-Mornin' (mac.mornin): one page per morning issue
     return f"User-agent: *\nAllow: /\n{maps}"
 
 
@@ -604,7 +605,8 @@ FRESH_NOTE_HOURS = 36  # a Fieldhouse Note with a photo leads over a photo-less 
 
 
 def front_rotation(pin: dict[str, Any] | None, lead: dict[str, Any] | None, home: list[dict[str, Any]],
-                   dispatches: list[dict[str, Any]], now: datetime, brick: dict[str, Any] | None = None) -> list[dict[str, Any]]:
+                   dispatches: list[dict[str, Any]], now: datetime, brick: dict[str, Any] | None = None,
+                   mornin: dict[str, Any] | None = None) -> list[dict[str, Any]]:
     """What can lead the front page, best first (Matthew, Dec 4 2026: "the biggest upset, a local, or current
     article or fieldhouse note"). The first is the big picture; the rest sit in the strip under it.
     Order: his pin; the night's top recap when it has a photo or a highlight; a fresh Fieldhouse Note with a
@@ -624,6 +626,9 @@ def front_rotation(pin: dict[str, Any] | None, lead: dict[str, Any] | None, home
     def note(d: dict[str, Any]) -> None:
         add("Fieldhouse Notes", d["title"], d["href"], league=d.get("league", ""), photo=d["photo"], age=d.get("date_label", ""), go="Read the note")
 
+    if mornin:  # the morning issue owns the front page from press until 7:30 PM ET (Matthew, Dec 11 2026)
+        add("This morning's paper", mornin["title"], mornin["href"], dek=mornin["dek"], plate=mornin["plate"],
+            age=f"No. {mornin['no']}", go="Read today's issue")
     if pin:
         add(pin["label"], pin["title"], pin["href"], league=pin["league"], photo=pin["photo"], dek=pin["dek"] if pin["photo"] else "",
             author=pin["author"], until_ms=pin["until_ms"], go="Read the article" if pin["article"] else "Read the dispatch")
@@ -773,6 +778,20 @@ def build(site_root: Path | None = None, base: str = SITE_BASE) -> Path:
         print(f"find: skipped ({e})")
         n_find, n_players = 0, 0
     morning = morning_config()
+    # Mid-Major Mid-Mornin' (Matthew, Dec 11 2026): each morning's issue is posted as a page, catalogued, and leads
+    # the front page from press (7:52 AM ET) until 7:30 PM ET.
+    from . import mornin
+    mm_lead, mm_list = None, []
+    try:
+        mornin.press(now)
+        mm_list = mornin.publish(env, site_root, eds, base, SITE_NOINDEX, morning)
+        (site_root / "morning" / "sitemap.xml").write_text(
+            '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+            + "".join(f"<url><loc>{base}{i['href']}</loc><lastmod>{i['day']}</lastmod></url>\n" for i in mm_list)
+            + f"<url><loc>{base}morning/issues.html</loc></url>\n</urlset>\n")
+        mm_lead = mornin.front_lead(now)
+    except Exception as exc:  # noqa: BLE001 - the front page must still publish
+        print(f"mid-mornin: skipped ({exc!r})")
     from . import bigbrick
     bb = None
     try:  # The Big Brick, the national weekly (Matthew, Dec 6 2026): its page, and its cover first on the newsstand
@@ -797,10 +816,10 @@ def build(site_root: Path | None = None, base: str = SITE_BASE) -> Path:
             bb = bigbrick.cover(bbc["issue"])
     except Exception as exc:  # noqa: BLE001 - the front page must still publish
         print(f"big brick: skipped ({exc!r})")
-    rotation = front_rotation(pin, lead, home, dispatches, now, brick=bigbrick.front_lead(bb, now.astimezone(ET).date()))
+    rotation = front_rotation(pin, lead, home, dispatches, now, brick=bigbrick.front_lead(bb, now.astimezone(ET).date()), mornin=mm_lead)
     html = env.get_template("hub.html").render(bigbrick=bb, morning=morning, stand_faces=weekly.face_css_url([e["key"] for e in eds]), den=den, tb=tb, weave=weave_billing(now), night=night, pin=pin,
         eds=eds, names=names, base=base, season=SEASON_LABEL, noindex=SITE_NOINDEX,
-        rotation=rotation, ribbon=ribbon(eds, night), top100=top_hundred(), n_find=n_find, find_players=players_line(n_players),
+        mm_plate_css=mornin.PLATE_CSS, rotation=rotation, ribbon=ribbon(eds, night), top100=top_hundred(), n_find=n_find, find_players=players_line(n_players),
         lead=lead, river=[x for x in ranked if not any(r["href"] == x["href"] for r in rotation[:1])][:7], n_recaps=len(recaps), home=home, tops=tops,
         tonight=tonight_across(eds), dispatches=dispatches, known_dispatches=known_dispatches, editor=editor,
         today=now.astimezone(ET).strftime("%A, %B %-d, %Y"), weekday=now.astimezone(ET).strftime("%A"),
@@ -880,7 +899,7 @@ def build(site_root: Path | None = None, base: str = SITE_BASE) -> Path:
     if morning:
         (site_root / "morning").mkdir(exist_ok=True)
         (site_root / "morning" / "index.html").write_text(env.get_template("morning.html").render(
-            eds=eds, base=base, noindex=SITE_NOINDEX, morning=morning))
+            eds=eds, base=base, noindex=SITE_NOINDEX, morning=morning, issues=mm_list[:7]))
         (site_root / "morning" / "welcome").mkdir(exist_ok=True)
         (site_root / "morning" / "welcome" / "index.html").write_text(env.get_template("morning_welcome.html").render(
             eds=eds, base=base, noindex=SITE_NOINDEX, morning=morning))

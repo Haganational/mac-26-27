@@ -21,6 +21,10 @@
   .mm-get b { display: block; font: 700 22px/1.2 var(--plaque); margin: 8px 0 4px; } .mm-get p { margin: 0; font: 16px/1.5 var(--serif); color: var(--ink-2); }
   .mm-foot { margin-top: 30px; padding: 22px 0 0; border-top: 1px solid var(--ink); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px 44px; align-items: end; }
   .mm-foot > p { margin: 0; font: italic 500 20px/1.4 var(--plaque); }
+  .mm-latest { margin-top: 30px; padding-top: 18px; border-top: 3px solid var(--ink); }
+  .mm-latest h2 { margin: 6px 0 6px; font: 700 clamp(24px, 3vw, 34px)/1.15 var(--plaque); } .mm-latest h2 a { color: var(--ink); text-decoration: none; }
+  .mm-latest p, .mm-latest li { font: 16px/1.5 var(--serif); color: var(--ink-2); } .mm-latest a { color: var(--brick); }
+  .mm-latest ul { list-style: none; padding: 0; margin: 10px 0; } .mm-latest li { padding: 6px 0; border-bottom: 1px solid #d9cfbd; } .mm-latest li a { color: var(--ink); text-decoration: none; }
   @media (max-width: 760px) { .mm-top, .mm-foot, .mm-get { grid-template-columns: 1fr; } .mm-get div { border-top: 1px solid var(--ink); } .mm-get div:first-child { border-top: 0; } }
 </style>
 </head>
@@ -38,6 +42,15 @@
     <div><em>2</em><b>The Lede</b><p>One story with an opinion in it, from the Bricks staff.</p></div>
     <div><em>3</em><b>The Big Mid</b><p>Tonight's most mid game, the Lock Call, and something from the stacks.</p></div>
   </section>
+  {% if issues %}
+  <section class="mm-latest" aria-labelledby="h-latest">
+    <span class="lab" id="h-latest">Read it here first</span>
+    <h2><a href="{{ issues[0].href }}">No. {{ issues[0].no }}: {{ issues[0].title }}</a></h2>
+    <p>{{ issues[0].date }}. <a href="{{ issues[0].href }}">Read today&rsquo;s issue &rarr;</a></p>
+    {% if issues|length > 1 %}<ul>{% for i in issues[1:] %}<li><a href="{{ i.href }}"><b>No. {{ i.no }}</b> {{ i.short_date }}: {{ i.title }}</a></li>{% endfor %}</ul>{% endif %}
+    <p><a href="morning/issues.html">Every issue &rarr;</a></p>
+  </section>
+  {% endif %}
   <div class="mm-foot"><p>Keep it mid. Keep it real.</p>{{ morning_form(morning, "foot") }}</div>
 </div></main>
 {% call hub_foot(eds) %}{% endcall %}

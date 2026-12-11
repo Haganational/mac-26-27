@@ -111,6 +111,7 @@
       <label for="title">Headline</label>
       <input type="text" id="title" placeholder="Optional">
       <label class="artchk"><input type="checkbox" id="article"> <span><b>Original article</b>: gets its own page, with a teaser on Fieldhouse Notes. Give it a headline.</span></label>
+      <label class="artchk author-pin"><input type="checkbox" id="mornin"> <span><b>Mid-Mornin&rsquo; column</b>: runs in full at the top of the next 7:52 AM issue (email and site). Any note you file still gets a bite up top.</span></label>
       <label class="artchk pinchk author-pin" for="pin"><span><b>Above the fold</b>: lead the front page in place of the lead game card, counted from when you save.</span>
         <select id="pin"><option value="">Off</option><option value="12">12 hours</option><option value="24">24 hours</option></select></label>
       <div class="bodyhead"><label for="body">Dispatch</label><button class="btn" id="dictate" type="button" aria-pressed="false" hidden>🎙 Dictate</button></div>
@@ -240,7 +241,7 @@
     const g = lookup($('#game').value, gameByLabel), p = lookup($('#player').value, playerByLabel);
     hint('#gamehint', $('#game').value, g, 'game'); hint('#playerhint', $('#player').value, p, 'player');
     return { kind: ($('input[name=kind]:checked') || {}).value || 'arena', game: g ? g.id : '', teams: $$('input[name=team]:checked').map(i => i.value),
-             player: p ? p.id : '', playerName: p ? p.name : '', article: $('#article').checked, pin: $('#pin').value, author: $('#author').value.trim(), bylineOff: !$('#bylineon').checked, title: $('#title').value.trim(), stitle: $('#stitle').value.trim(), tags: $('#tagsin').value.trim(), date: $('#date').value || today(), body: $('#body').value };
+             player: p ? p.id : '', playerName: p ? p.name : '', article: $('#article').checked, mornin: $('#mornin').checked, pin: $('#pin').value, author: $('#author').value.trim(), bylineOff: !$('#bylineon').checked, title: $('#title').value.trim(), stitle: $('#stitle').value.trim(), tags: $('#tagsin').value.trim(), date: $('#date').value || today(), body: $('#body').value };
   }
   function toFile(f) {
     const L = ['---', 'kind: ' + f.kind];
@@ -257,6 +258,7 @@
     if (about.video) L.push('video: ' + about.video.id + (about.video.title ? ' | ' + about.video.title.replace(/[\n#]/g, ' ') : ''));
     if (about.ref) L.push('ref: ' + about.ref.url.replace(/#/g, '%23') + (about.ref.title ? ' | ' + about.ref.title.replace(/[\n#|]/g, ' ') : ''));
     if (f.article) L.push('format: article');
+    if (f.mornin) L.push('mornin: column');
     carry.forEach(l => L.push(l));
     // Above the fold: 12 or 24 hours from this save; "keep:<time>" re-saves an existing pin unchanged.
     if (f.pin) L.push('pin_until: ' + (f.pin.startsWith('keep:') ? f.pin.slice(5) : new Date(Date.now() + (+f.pin) * 3600e3).toISOString().slice(0, 16) + 'Z'));
@@ -297,6 +299,7 @@
     setAbout(meta.about === 'conference', vm[0].trim() ? { id: vm[0].trim(), title: vm.slice(1).join('|').trim() } : null,
              rm[0].trim() ? { url: rm[0].trim().replace(/%23/g, '#'), title: rm.slice(1).join('|').trim() } : null);
     $('#article').checked = (meta.format || '').toLowerCase() === 'article';
+    $('#mornin').checked = (meta.mornin || '').toLowerCase() === 'column';
     { const sel = $('#pin'); sel.querySelectorAll('option.keep').forEach(o => o.remove()); sel.value = '';
       const until = meta.pin_until ? new Date(meta.pin_until) : null;
       if (until && until > new Date()) { const o = document.createElement('option'); o.className = 'keep'; o.value = 'keep:' + meta.pin_until;
@@ -321,7 +324,7 @@
   function reset() {
     clip = null; clipShape = ''; drawClip(); carry = []; carryTeams = [];
     editing = null; $('#formtitle').textContent = CONTRIB ? 'New dispatch from ' + CONTRIB : 'New dispatch'; $('#save').textContent = 'Save draft';
-    $('#author').value = CONTRIB || ''; $('#bylineon').checked = true; $('#article').checked = false; $('#pin').value = ''; setAbout(false, null);
+    $('#author').value = CONTRIB || ''; $('#bylineon').checked = true; $('#article').checked = false; $('#mornin').checked = false; $('#pin').value = ''; setAbout(false, null);
     $$('input[name=kind]').forEach(i => i.checked = i.value === 'arena'); $('#game').value = ''; $$('input[name=team]').forEach(i => i.checked = false);
     $('#player').value = ''; $('#title').value = ''; $('#stitle').value = ''; $('#tagsin').value = ''; $('#date').value = today(); $('#body').value = ''; photos.forEach(ph => ph.blob && kept.drop(ph.name)); photos = []; drawPhotos(); drawChips(); render();
   }

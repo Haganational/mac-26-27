@@ -58,6 +58,16 @@
   .lead h2 a:hover { text-decoration: underline; text-decoration-thickness: 4px; text-underline-offset: 6px; text-decoration-color: var(--hot); }
   .lead p { font: 600 clamp(17px, 1.7vw, 20px)/1.35 var(--serif); margin: 0 0 14px; max-width: 640px; color: #f3eee3; }
   .lead .go { color: #fff; border-color: var(--hot); font-size: 17px; }
+  /* Mid-Major Mid-Mornin' leads from press until 7:30 PM ET (Matthew, Dec 11 2026): paper, not night */
+  .lead.mm-lead { flex-direction: column; align-items: stretch; justify-content: flex-start; min-height: 0; background: #f4efe4; color: #1a1410; border-bottom: 3px double #33200f; }
+  .lead.mm-lead .mm-plate { padding: 14px 16px 0; }
+  .lead.mm-lead .mmn { max-width: 760px; }
+  .lead.mm-lead .lead-txt { color: #1a1410; text-align: center; max-width: 900px; margin: 0 auto; padding: 16px 16px 26px; }
+  .lead.mm-lead .lab { color: #6b5d50; } .lead.mm-lead .lab b { color: #8c2311; }
+  .lead.mm-lead h2 { font: 700 clamp(30px, 4vw, 52px)/1.05 'Zilla Slab', Georgia, serif; text-transform: none; letter-spacing: -.01em; }
+  .lead.mm-lead h2 a { color: #1a1410; }
+  .lead.mm-lead p { color: #4f453d; margin-left: auto; margin-right: auto; font-weight: 500; }
+  .lead.mm-lead .go { color: #8c2311; border-color: #8c2311; }
   .lead-clip { position: relative; z-index: 3; margin: 0 0 14px; max-width: 560px; }
   .lead-clip figcaption { font: 800 12px/1 var(--cond); letter-spacing: .14em; text-transform: uppercase; opacity: .75; margin-top: 6px; }
   .desk { background: var(--desk); color: var(--ink); padding: 22px max(16px, calc((100vw - 1160px) / 2 + 16px)) 16px 24px; border-top: 10px solid var(--desk-rule); }
