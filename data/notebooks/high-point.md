@@ -98,3 +98,4 @@ Jalen Pierce edits The High Point Examiner and reviews Panthers basketball like 
 - 2026-12-05: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401920417.html <!-- post:401920417:preview -->
 - 2026-12-06: W 127-61 vs William Peace Pacers. Barometer 91 (giddy). <!-- g:401920417 -->
 - 2026-12-06: Social recap posted (W 127-61 vs William Peace Pacers): https://hardwoodbricks.com/bigsouth/games/401920417.html <!-- post:401920417:recap -->
+- 2026-12-11: Social preview posted: https://hardwoodbricks.com/games/401911052.html <!-- post:401911052:preview -->

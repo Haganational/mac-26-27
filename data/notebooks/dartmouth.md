@@ -69,7 +69,7 @@ Winnie Hollis taught skiing and led trail crews around Hanover before she ever p
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -95,3 +95,4 @@ Winnie Hollis taught skiing and led trail crews around Hanover before she ever p
 - 2026-12-05: Social preview posted: https://hardwoodbricks.com/ivy/games/401920240.html <!-- post:401920240:preview -->
 - 2026-12-06: W 98-61 vs Maine Maritime Mariners. Barometer 50 (steady). <!-- g:401920240 -->
 - 2026-12-07: Social recap posted (W 98-61 vs Maine Maritime Mariners): https://hardwoodbricks.com/ivy/games/401920240.html <!-- post:401920240:recap -->
+- 2026-12-11: Social preview posted: https://hardwoodbricks.com/ivy/games/401920241.html <!-- post:401920241:preview -->
