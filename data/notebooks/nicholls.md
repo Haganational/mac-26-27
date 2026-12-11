@@ -67,7 +67,7 @@ Remy Thibodeaux grew up on Bayou Lafourche and drove a shrimp boat for his uncle
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -95,3 +95,4 @@ Remy Thibodeaux grew up on Bayou Lafourche and drove a shrimp boat for his uncle
 - 2026-12-06: Social recap posted (L 66-86 vs Texas A&M-CC): https://hardwoodbricks.com/southland/games/401925069.html <!-- post:401925069:recap -->
 - 2026-12-09: Social preview posted: https://hardwoodbricks.com/american/games/401921100.html <!-- post:401921100:preview -->
 - 2026-12-11: L 59-88 at Rice Owls. Barometer 12 (despondent). <!-- g:401921100 -->
+- 2026-12-11: Social recap posted (L 59-88 vs Rice Owls): https://hardwoodbricks.com/american/games/401921100.html <!-- post:401921100:recap -->

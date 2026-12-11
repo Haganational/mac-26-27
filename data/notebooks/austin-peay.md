@@ -27,9 +27,9 @@ Shelby Ray grew up in Clarksville, worked as a county election clerk for ten yea
 
 ## Barometer
 
-**26 of 100, despondent.** Record 3-6 (0-0 in conference), streak L4, last five WLLLL.
+**42 of 100, testy.** Record 4-6 (0-0 in conference), streak W1, last five LLLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Shelby editorializes: 75% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Shelby editorializes: 65% of stories right now.
 
 ## School and town
 
@@ -56,7 +56,7 @@ Shelby Ray grew up in Clarksville, worked as a county election clerk for ten yea
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -80,3 +80,5 @@ Shelby Ray grew up in Clarksville, worked as a county election clerk for ten yea
 - 2026-12-05: L 66-84 vs Kennesaw State Owls. Barometer 26 (despondent). <!-- g:401917956 -->
 - 2026-12-06: Social recap posted (L 66-84 vs Kennesaw State Owls): https://hardwoodbricks.com/cusa/games/401917956.html <!-- post:401917956:recap -->
 - 2026-12-09: Social preview posted: https://hardwoodbricks.com/mw/games/401911341.html <!-- post:401911341:preview -->
+- 2026-12-11: W 76-68 vs Air Force Falcons. Barometer 42 (testy). <!-- g:401911341 -->
+- 2026-12-11: Social recap posted (W 76-68 vs Air Force Falcons): https://hardwoodbricks.com/mw/games/401911341.html <!-- post:401911341:recap -->

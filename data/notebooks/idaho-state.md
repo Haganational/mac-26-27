@@ -27,9 +27,9 @@ Dale Pickett has kept a backyard weather station in Pocatello since 1994 and rep
 
 ## Barometer
 
-**47 of 100, steady.** Record 3-6 (1-1 in conference), streak L1, last five WLWWL.
+**40 of 100, testy.** Record 3-7 (1-1 in conference), streak L2, last five LWWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Dale editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Dale editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -98,3 +98,4 @@ Dale Pickett has kept a backyard weather station in Pocatello since 1994 and rep
 - 2026-12-06: L 74-84 at Utah Tech. Barometer 47 (steady). <!-- g:401913423 -->
 - 2026-12-06: Social recap posted (L 74-84 vs Utah Tech): https://hardwoodbricks.com/bigsky/games/401913423.html <!-- post:401913423:recap -->
 - 2026-12-09: Social preview posted: https://hardwoodbricks.com/bigwest/games/401920161.html <!-- post:401920161:preview -->
+- 2026-12-11: L 51-81 vs Cal State Fullerton Titans. Barometer 40 (testy). <!-- g:401920161 -->
