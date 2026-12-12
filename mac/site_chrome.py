@@ -549,6 +549,12 @@ def desk_manifest() -> str:
     m = json.loads(manifest())
     m.update(name=f"{SITE_NAME} desk · {LEAGUE.short}", short_name="HB Desk", id="./desk.html",
              description="File a Fieldhouse Notes dispatch: dictate it, add photos, publish.", start_url="./desk.html")
+    # Installed on a computer (Chrome or Edge: Install app), the desk opens stories written elsewhere:
+    # right-click a Word, text or Markdown file > Open with > HB Desk and it lands in the form (Dec 12 2026).
+    m["file_handlers"] = [{"action": "./desk.html", "accept": {
+        "application/vnd.openxmlformats-officedocument.wordprocessingml.document": [".docx"],
+        "text/plain": [".txt"], "text/markdown": [".md", ".markdown"], "text/html": [".html", ".htm"]}}]
+    m["launch_handler"] = {"client_mode": "navigate-new"}
     return json.dumps(m, indent=1)
 
 

@@ -26,6 +26,13 @@ def _editor_email() -> str:
     return "press@hardwoodbricks.com"
 
 
+def _editor_name() -> str:
+    for p in (DATA_DIR / "masthead.json", SHARED_DIR / "masthead.json"):
+        if p.exists():
+            return json.loads(p.read_text()).get("editor") or ""
+    return ""
+
+
 def bylines() -> dict[str, dict[str, Any]]:
     """Masthead staff and contributors keyed by the byline they file under (desk.html?by=<name>)."""
     for p in (DATA_DIR / "masthead.json", SHARED_DIR / "masthead.json"):
@@ -914,6 +921,7 @@ def render_notes(env: Environment, data: dict[str, Any], season: list[dict[str, 
         "teams": [{"key": t.key, "short": t.short} for t in TEAMS],
         "kinds": {k: [v[0], f'<svg class="fh-ic k-{k}" viewBox="0 0 20 20" width="15" height="15" aria-hidden="true">{v[1]}</svg>'] for k, v in notes.KINDS.items()},
         "aliases": notes.ALIASES,
+        "editor": _editor_name(),  # a "By <editor>" line in a brought-in story is dropped, not made a byline
     }
     (SITE_DIR / "desk.html").write_text(env.get_template("desk.html").render(
         d=data, games=desk["games"], players=players_list, editor_email=_editor_email(),
