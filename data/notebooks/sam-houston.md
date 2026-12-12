@@ -70,7 +70,7 @@ Travis Kell taught high school history in Huntsville for thirty-four years and s
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 5
 
 ## Log
 

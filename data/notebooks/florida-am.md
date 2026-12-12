@@ -27,9 +27,9 @@ Andre Baptiste is a retired pharmacist who filled prescriptions in Tallahassee f
 
 ## Barometer
 
-**8 of 100, despondent.** Record 0-10 (0-0 in conference), streak L10, last five LLLLL.
+**7 of 100, despondent.** Record 0-11 (0-0 in conference), streak L11, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Andre editorializes: 86% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Andre editorializes: 87% of stories right now.
 
 ## School and town
 
@@ -98,3 +98,4 @@ Andre Baptiste is a retired pharmacist who filled prescriptions in Tallahassee f
 - 2026-12-05: L 56-93 vs (neutral) Tennessee State Tigers. Barometer 8 (despondent). <!-- g:401911709 -->
 - 2026-12-06: Social recap posted (L 56-93 vs Tennessee State Tigers): https://hardwoodbricks.com/ovc/games/401911709.html <!-- post:401911709:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/american/games/401925869.html <!-- post:401925869:preview -->
+- 2026-12-12: L 64-85 at Tulsa Golden Hurricane. Barometer 7 (despondent). <!-- g:401925869 -->

@@ -27,7 +27,7 @@ Tessa Morales grew up in Toledo's Old South End and is the first in her family t
 
 ## Barometer
 
-**53 of 100, steady.** Record 5-5 (2-1 in conference), streak W1, last five WLWLW.
+**47 of 100, steady.** Record 5-6 (2-2 in conference), streak L1, last five LWLWL.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Tessa editorializes: 62% of stories right now.
 
@@ -96,3 +96,5 @@ Tessa Morales grew up in Toledo's Old South End and is the first in her family t
 - 2026-12-10: W 80-67 vs Eastern Michigan. Barometer 53 (steady). <!-- g:401911045 -->
 - 2026-12-10: Social recap posted (W 80-67 vs Eastern Michigan): https://hardwoodbricks.com/games/401911045.html <!-- post:401911045:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/games/401911050.html <!-- post:401911050:preview -->
+- 2026-12-12: L 66-75 at Western Michigan. Barometer 47 (steady). <!-- g:401911050 -->
+- 2026-12-12: Social recap posted (L 66-75 vs Western Michigan): https://hardwoodbricks.com/games/401911050.html <!-- post:401911050:recap -->

@@ -6375,21 +6375,21 @@
     "key": null,
     "name": "St. Thomas Tommies",
     "abbr": "STMN",
-    "score": 64,
-    "winner": null
+    "score": 96,
+    "winner": true
    },
    "away": {
     "espn_id": "2032",
     "key": "arkansas-state",
     "name": "Arkansas State Red Wolves",
     "abbr": "ARST",
-    "score": 51,
-    "winner": null
+    "score": 84,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "15:01 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401929415",
@@ -6420,7 +6420,7 @@
     "key": "georgia-state",
     "name": "Georgia State Panthers",
     "abbr": "GAST",
-    "score": 40,
+    "score": 74,
     "winner": null
    },
    "away": {
@@ -6428,13 +6428,13 @@
     "key": null,
     "name": "Texas Southern Tigers",
     "abbr": "TXSO",
-    "score": 50,
+    "score": 76,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "0:38 - 1st"
+   "detail": "6:32 - 2nd"
   },
   {
    "game_id": "401929401",
@@ -6470,7 +6470,7 @@
     "key": null,
     "name": "Oral Roberts Golden Eagles",
     "abbr": "ORU",
-    "score": 25,
+    "score": 63,
     "winner": null
    },
    "away": {
@@ -6478,13 +6478,13 @@
     "key": "louisiana",
     "name": "Louisiana Ragin' Cajuns",
     "abbr": "UL",
-    "score": 31,
+    "score": 62,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "17:57 - 2nd"
+   "detail": "1:33 - OT"
   },
   {
    "game_id": "401925091",
@@ -6515,7 +6515,7 @@
     "key": "louisiana-tech",
     "name": "Louisiana Tech Bulldogs",
     "abbr": "LT",
-    "score": 15,
+    "score": 41,
     "winner": null
    },
    "away": {
@@ -6523,13 +6523,13 @@
     "key": null,
     "name": "Stephen F. Austin Lumberjacks",
     "abbr": "SFA",
-    "score": 10,
+    "score": 36,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "11:07 - 1st"
+   "detail": "15:07 - 2nd"
   },
   {
    "game_id": "401929437",
@@ -6561,7 +6561,7 @@
     "key": "troy",
     "name": "Troy Trojans",
     "abbr": "TROY",
-    "score": null,
+    "score": 33,
     "winner": null
    },
    "away": {
@@ -6569,13 +6569,13 @@
     "key": null,
     "name": "Mississippi U for Women Owls",
     "abbr": "MUW",
-    "score": null,
+    "score": 21,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "4:06 - 1st"
   },
   {
    "game_id": "401921035",
@@ -6606,7 +6606,7 @@
     "key": "georgia-southern",
     "name": "Georgia Southern Eagles",
     "abbr": "GASO",
-    "score": null,
+    "score": 13,
     "winner": null
    },
    "away": {
@@ -6614,13 +6614,13 @@
     "key": null,
     "name": "UNC Wilmington Seahawks",
     "abbr": "UNCW",
-    "score": null,
+    "score": 13,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "14:47 - 1st"
   },
   {
    "game_id": "401920862",
@@ -12822,5 +12822,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-12T21:22:08+00:00"
+ "live_at": "2026-12-12T22:15:06+00:00"
 }

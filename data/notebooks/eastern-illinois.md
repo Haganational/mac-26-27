@@ -27,9 +27,9 @@ Dana Kohler grew up in the bleachers of a Coles County gym where her father coac
 
 ## Barometer
 
-**22 of 100, despondent.** Record 2-10 (0-0 in conference), streak L4, last five WLLLL.
+**41 of 100, testy.** Record 3-10 (0-0 in conference), streak W1, last five LLLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Dana editorializes: 78% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Dana editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -72,7 +72,7 @@ Dana Kohler grew up in the bleachers of a Coles County gym where her father coac
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 7
 
 ## Log
 
@@ -105,3 +105,4 @@ Dana Kohler grew up in the bleachers of a Coles County gym where her father coac
 - 2026-12-09: L 69-82 at Kansas City Roos. Barometer 22 (despondent). <!-- g:401921013 -->
 - 2026-12-10: Social recap posted (L 69-82 vs Kansas City Roos): https://hardwoodbricks.com/summit/games/401921013.html <!-- post:401921013:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/ovc/games/401926071.html <!-- post:401926071:preview -->
+- 2026-12-12: W 68-47 vs Arkansas-Pine Bluff Golden Lions. Barometer 41 (testy). <!-- g:401926071 -->

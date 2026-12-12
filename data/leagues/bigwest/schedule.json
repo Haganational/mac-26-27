@@ -4058,7 +4058,7 @@
     "key": null,
     "name": "California Golden Bears",
     "abbr": "CAL",
-    "score": 37,
+    "score": 90,
     "winner": null
    },
    "away": {
@@ -4066,13 +4066,13 @@
     "key": "uc-riverside",
     "name": "UC Riverside Highlanders",
     "abbr": "UCR",
-    "score": 40,
+    "score": 72,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "0:06 - 2nd"
   },
   {
    "game_id": "401920162",
@@ -4103,7 +4103,7 @@
     "key": null,
     "name": "BYU Cougars",
     "abbr": "BYU",
-    "score": null,
+    "score": 28,
     "winner": null
    },
    "away": {
@@ -4111,13 +4111,13 @@
     "key": "cal-state-fullerton",
     "name": "Cal State Fullerton Titans",
     "abbr": "CSUF",
-    "score": null,
+    "score": 5,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "9:29 - 1st"
   },
   {
    "game_id": "401917569",
@@ -10546,5 +10546,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-12T21:11:23+00:00"
+ "live_at": "2026-12-12T22:02:27+00:00"
 }

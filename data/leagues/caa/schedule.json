@@ -5746,7 +5746,7 @@
     "key": "hampton",
     "name": "Hampton Pirates",
     "abbr": "HAMP",
-    "score": 12,
+    "score": 41,
     "winner": null
    },
    "away": {
@@ -5754,13 +5754,13 @@
     "key": null,
     "name": "Norfolk State Spartans",
     "abbr": "NORF",
-    "score": 10,
+    "score": 31,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "12:56 - 1st"
+   "detail": "18:12 - 2nd"
   },
   {
    "game_id": "401921162",
@@ -5791,7 +5791,7 @@
     "key": null,
     "name": "Furman Paladins",
     "abbr": "FUR",
-    "score": 28,
+    "score": 64,
     "winner": null
    },
    "away": {
@@ -5799,13 +5799,13 @@
     "key": "nc-at",
     "name": "North Carolina A&T Aggies",
     "abbr": "NCAT",
-    "score": 21,
+    "score": 51,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "9:08 - 1st"
+   "detail": "14:18 - 2nd"
   },
   {
    "game_id": "401921035",
@@ -5836,7 +5836,7 @@
     "key": null,
     "name": "Georgia Southern Eagles",
     "abbr": "GASO",
-    "score": null,
+    "score": 15,
     "winner": null
    },
    "away": {
@@ -5844,13 +5844,13 @@
     "key": "uncw",
     "name": "UNC Wilmington Seahawks",
     "abbr": "UNCW",
-    "score": null,
+    "score": 19,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "12:01 - 1st"
   },
   {
    "game_id": "401911245",
@@ -12127,5 +12127,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-12T21:25:53+00:00"
+ "live_at": "2026-12-12T22:19:38+00:00"
 }

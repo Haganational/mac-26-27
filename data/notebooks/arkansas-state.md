@@ -27,9 +27,9 @@ Boyd Henley farms rice in the Delta outside Jonesboro and guides duck hunters be
 
 ## Barometer
 
-**85 of 100, giddy.** Record 9-2 (0-0 in conference), streak W8, last five WWWWW.
+**65 of 100, buoyant.** Record 9-3 (0-0 in conference), streak L1, last five WWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Boyd editorializes: 82% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Boyd editorializes: 69% of stories right now.
 
 ## School and town
 
@@ -101,3 +101,4 @@ Boyd Henley farms rice in the Delta outside Jonesboro and guides duck hunters be
 - 2026-12-06: W 88-77 vs Little Rock Trojans. Barometer 85 (giddy). <!-- g:401929382 -->
 - 2026-12-07: Social recap posted (W 88-77 vs Little Rock Trojans): https://hardwoodbricks.com/sunbelt/games/401929382.html <!-- post:401929382:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401920853.html <!-- post:401920853:preview -->
+- 2026-12-12: L 84-96 at St. Thomas Tommies. Barometer 65 (buoyant). <!-- g:401920853 -->

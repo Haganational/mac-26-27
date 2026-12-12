@@ -27,9 +27,9 @@ Darla Pruitt spent thirty-four years as an aircraft mechanic at the American Air
 
 ## Barometer
 
-**70 of 100, buoyant.** Record 7-3 (0-0 in conference), streak W3, last five LLWWW.
+**77 of 100, buoyant.** Record 8-3 (0-0 in conference), streak W4, last five LWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Darla editorializes: 72% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Darla editorializes: 77% of stories right now.
 
 ## School and town
 
@@ -101,3 +101,4 @@ Darla Pruitt spent thirty-four years as an aircraft mechanic at the American Air
 - 2026-12-07: W 75-50 at Missouri State Bears. Barometer 70 (buoyant). <!-- g:401925868 -->
 - 2026-12-07: Social recap posted (W 75-50 vs Missouri State Bears): https://hardwoodbricks.com/american/games/401925868.html <!-- post:401925868:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/american/games/401925869.html <!-- post:401925869:preview -->
+- 2026-12-12: W 85-64 vs Florida A&M Rattlers. Barometer 77 (buoyant). <!-- g:401925869 -->

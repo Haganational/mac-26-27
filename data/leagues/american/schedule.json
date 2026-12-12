@@ -5737,21 +5737,21 @@
     "key": null,
     "name": "VCU Rams",
     "abbr": "VCU",
-    "score": 48,
-    "winner": null
+    "score": 71,
+    "winner": false
    },
    "away": {
     "espn_id": "2226",
     "key": "fau",
     "name": "Florida Atlantic Owls",
     "abbr": "FAU",
-    "score": 59,
-    "winner": null
+    "score": 82,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "12:06 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401925869",
@@ -5782,21 +5782,21 @@
     "key": "tulsa",
     "name": "Tulsa Golden Hurricane",
     "abbr": "TLSA",
-    "score": 46,
-    "winner": null
+    "score": 85,
+    "winner": true
    },
    "away": {
     "espn_id": "50",
     "key": null,
     "name": "Florida A&M Rattlers",
     "abbr": "FAMU",
-    "score": 23,
-    "winner": null
+    "score": 64,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "15:46 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911191",
@@ -12490,5 +12490,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-12T21:20:01+00:00"
+ "live_at": "2026-12-12T22:12:26+00:00"
 }

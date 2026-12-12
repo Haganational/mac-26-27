@@ -6205,7 +6205,7 @@
     "name": "Tulane Green Wave",
     "abbr": "TULN",
     "score": 79,
-    "winner": null
+    "winner": true
    },
    "away": {
     "espn_id": "227",
@@ -6213,12 +6213,12 @@
     "name": "Rhode Island Rams",
     "abbr": "URI",
     "score": 65,
-    "winner": null
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:28 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401925860",
@@ -6294,21 +6294,21 @@
     "key": "vcu",
     "name": "VCU Rams",
     "abbr": "VCU",
-    "score": 43,
-    "winner": null
+    "score": 71,
+    "winner": false
    },
    "away": {
     "espn_id": "2226",
     "key": null,
     "name": "Florida Atlantic Owls",
     "abbr": "FAU",
-    "score": 53,
-    "winner": null
+    "score": 82,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "13:34 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401922287",
@@ -6339,7 +6339,7 @@
     "key": "davidson",
     "name": "Davidson Wildcats",
     "abbr": "DAV",
-    "score": 11,
+    "score": 30,
     "winner": null
    },
    "away": {
@@ -6347,13 +6347,13 @@
     "key": null,
     "name": "South Carolina Upstate Spartans",
     "abbr": "UPST",
-    "score": 11,
+    "score": 24,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "14:08 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401911245",
@@ -13239,5 +13239,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-12T21:14:35+00:00"
+ "live_at": "2026-12-12T22:05:53+00:00"
 }

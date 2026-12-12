@@ -4533,7 +4533,7 @@
     "key": "portland-state",
     "name": "Portland State Vikings",
     "abbr": "PRST",
-    "score": null,
+    "score": 19,
     "winner": null
    },
    "away": {
@@ -4541,13 +4541,13 @@
     "key": null,
     "name": "George Fox Bruins",
     "abbr": "GFU",
-    "score": null,
+    "score": 5,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:21 - 1st"
   },
   {
    "game_id": "401922266",
@@ -10022,5 +10022,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-12T22:25:49+00:00"
 }

@@ -4275,7 +4275,7 @@
     "key": "jacksonville-state",
     "name": "Jacksonville State Gamecocks",
     "abbr": "JXST",
-    "score": null,
+    "score": 12,
     "winner": null
    },
    "away": {
@@ -4283,13 +4283,13 @@
     "key": null,
     "name": "East Tennessee State Buccaneers",
     "abbr": "ETSU",
-    "score": null,
+    "score": 15,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "10:15 - 1st"
   },
   {
    "game_id": "401909549",
@@ -9227,5 +9227,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-12T20:43:29+00:00"
+ "live_at": "2026-12-12T22:22:12+00:00"
 }

@@ -27,9 +27,9 @@ Enzo Moretti grew up on Taylor Street in Chicago's Little Italy, a few blocks fr
 
 ## Barometer
 
-**69 of 100, buoyant.** Record 7-3 (1-0 in conference), streak W3, last five LLWWW.
+**74 of 100, buoyant.** Record 8-3 (1-0 in conference), streak W4, last five LWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Enzo editorializes: 72% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Enzo editorializes: 75% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Enzo Moretti grew up on Taylor Street in Chicago's Little Italy, a few blocks fr
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -96,3 +96,5 @@ Enzo Moretti grew up on Taylor Street in Chicago's Little Italy, a few blocks fr
 - 2026-12-06: W 131-47 vs Calumet St. Joseph Crimson Wave. Barometer 69 (buoyant). <!-- g:401928860 -->
 - 2026-12-07: Social recap posted (W 131-47 vs Calumet St. Joseph Crimson Wave): https://hardwoodbricks.com/mvc/games/401928860.html <!-- post:401928860:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/horizon/games/401926871.html <!-- post:401926871:preview -->
+- 2026-12-12: W 74-68 at Milwaukee Panthers. Barometer 74 (buoyant). <!-- g:401926871 -->
+- 2026-12-12: Social recap posted (W 74-68 vs Milwaukee Panthers): https://hardwoodbricks.com/horizon/games/401926871.html <!-- post:401926871:recap -->

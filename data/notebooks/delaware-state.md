@@ -101,3 +101,4 @@ Alicia Grant edits The Dover Register and brings small-state pride and a big per
 - 2026-12-09: Social recap posted (W 74-57 vs Binghamton Bearcats): https://hardwoodbricks.com/americaeast/games/401911283.html <!-- post:401911283:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401922051.html <!-- post:401922051:preview -->
 - 2026-12-12: W 91-80 vs Longwood Lancers. Barometer 55 (steady). <!-- g:401922051 -->
+- 2026-12-12: Social recap posted (W 91-80 vs Longwood Lancers): https://hardwoodbricks.com/bigsouth/games/401922051.html <!-- post:401922051:recap -->

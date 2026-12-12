@@ -4926,7 +4926,7 @@
     "name": "Arizona Wildcats",
     "abbr": "ARIZ",
     "score": 132,
-    "winner": null
+    "winner": true
    },
    "away": {
     "espn_id": "2635",
@@ -4934,12 +4934,12 @@
     "name": "Tennessee Tech Golden Eagles",
     "abbr": "TNTC",
     "score": 101,
-    "winner": null
+    "winner": false
    },
-   "status": "STATUS_END_PERIOD",
-   "completed": false,
-   "live": true,
-   "detail": "End of 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401921162",
@@ -4970,7 +4970,7 @@
     "key": "furman",
     "name": "Furman Paladins",
     "abbr": "FUR",
-    "score": 28,
+    "score": 64,
     "winner": null
    },
    "away": {
@@ -4978,13 +4978,13 @@
     "key": null,
     "name": "North Carolina A&T Aggies",
     "abbr": "NCAT",
-    "score": 21,
+    "score": 52,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "7:55 - 1st"
+   "detail": "13:30 - 2nd"
   },
   {
    "game_id": "401926109",
@@ -5011,7 +5011,7 @@
     "key": null,
     "name": "Jacksonville State Gamecocks",
     "abbr": "JXST",
-    "score": null,
+    "score": 12,
     "winner": null
    },
    "away": {
@@ -5019,13 +5019,13 @@
     "key": "etsu",
     "name": "East Tennessee State Buccaneers",
     "abbr": "ETSU",
-    "score": null,
+    "score": 17,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "10:00 - 1st"
   },
   {
    "game_id": "401926118",
@@ -10020,5 +10020,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-12T21:29:55+00:00"
+ "live_at": "2026-12-12T22:23:48+00:00"
 }
