@@ -1,0 +1,55 @@
+name: HB Outbox stories to Fieldhouse Notes
+
+# The HB Outbox (Dec 12 2026): the watcher on Matthew's PC (tools/hb-outbox/) uploads any Word, text or Markdown
+# file he saves into the "HB Outbox" folder on his Desktop to inbox/stories/. This turns each into a dispatch
+# (python -m mac.inbox), removes the uploaded file, and asks collect.yml for a dispatch-lane republish.
+
+on:
+  push:
+    branches: [main]
+    paths: ["inbox/stories/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write  # to start collect.yml's dispatch lane
+
+concurrency:
+  group: hb-outbox
+  cancel-in-progress: false
+
+jobs:
+  file:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: File the stories
+        id: file
+        run: python -m mac.inbox
+      - name: Commit and republish
+        if: steps.file.outputs.filed != '' && steps.file.outputs.filed != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "mac-collector"
+          git config user.email "mac-collector@users.noreply.github.com"
+          git add -A inbox/ notes/dispatches/ notes/photos/
+          git commit -m "HB Outbox: file ${{ steps.file.outputs.filed }} stor$([ '${{ steps.file.outputs.filed }}' = 1 ] && echo y || echo ies)"
+          git push || { git pull --rebase origin main && git push; }
+          # A push made with this workflow's token starts no other workflow, so ask for the dispatch lane directly.
+          gh workflow run collect.yml -R "$GITHUB_REPOSITORY" -f mode=notes
+      - name: Clear skipped files
+        if: steps.file.outputs.filed == '0'
+        run: |
+          if [ -n "$(git status --porcelain inbox/)" ]; then
+            git config user.name "mac-collector"
+            git config user.email "mac-collector@users.noreply.github.com"
+            git add -A inbox/ && git commit -m "HB Outbox: clear unreadable files" && { git push || { git pull --rebase origin main && git push; }; }
+          fi
