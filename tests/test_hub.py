@@ -359,7 +359,11 @@ def test_marquee_letter_board_rows():
                      g(away_name="South Carolina State", home_name="Northern Kentucky")]}
     m = hub.marquee({"n": 4, "live": 1, "left": 2}, rib, [{"href": "morning/2026-12-11.html", "no": 3}])
     assert m["head"] == "Tonight · 4 games" and m["head_more"] == "1 live" and len(m["rows"]) == 3
-    assert m["rows"][0] == {"lead": "Live", "live": True, "href": "mac/games/1.html", "text": "Ohio 44, Kent State 40", "more": "MAC", "fit": ""}
+    assert m["rows"][0] == {"lead": "Live", "live": True, "href": "mac/games/1.html", "text": "Ohio 44, Kent State 40", "more": "MAC", "fit": "",
+                            "final": False, "gid": "", "t": "", "away": "Kent State", "home": "Ohio"}
+    assert m["rows"][2]["final"] and m["chase"] == "", "live rows carry what the browser needs to flip a score in"
+    up = [{"href": "mac/games/9.html", "fs": {"upset": 30.0, "day": "2026-12-11"}}, {"href": "x", "fs": {"upset": 40.0, "day": "2026-12-01"}}]
+    assert hub.chase_key(up, "2026-12-12") == hub.frontscore.game_id("mac/games/9.html") and hub.chase_key(up[1:], "2026-12-12") == ""
     assert m["rows"][1]["lead"] == "7 PM" and m["rows"][1]["text"] == "Kent State at Ohio" and m["rows"][1]["more"] == "ESPN+"
     assert m["rows"][2]["lead"] == "Final" and m["rows"][2]["text"] == "Kent State 70, Ohio 61"
     assert m["show"]["href"] == "morning/2026-12-11.html"

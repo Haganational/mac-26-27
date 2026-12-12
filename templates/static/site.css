@@ -1698,7 +1698,7 @@ section h2 a { color: inherit; }
 /* Hunter green, site-wide (Matthew, Dec 11 2026: "a dark hunter green becoming a dominant brand color, with the bricks staying
    in the mix"). Every edition's menu bar is the front door's green with a brass rule; the brick course under it stays, and each
    edition keeps its own accents below the bar. */
-:root { --hunter: #0f2d22; --hunter-2: #17402f; --hunter-ink: #0a1f17; --brass: #c9a36a; }
+:root { --hunter: #1b3b2b; --hunter-2: #24503a; --hunter-ink: #0f241a; --brass: #c9a36a; }
 .topbar, html[class*="lg-"] .topbar, .tb-nav.open, html[class*="lg-"] .tb-nav.open { background: var(--hunter); border-bottom: 2px solid var(--brass); }
 .wall .topbar, html[class*="lg-"] .wall .topbar { background: var(--hunter); border-bottom: 3px solid var(--brass); color: #e8dcc0; }
 .wall .tb-search, .wall .tb-btn { color: #e8dcc0; border-color: rgba(232,220,192,.45); }

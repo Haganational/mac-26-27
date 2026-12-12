@@ -19,12 +19,15 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0f2d22">
+<meta name="theme-color" content="#1b3b2b">
 <link rel="icon" href="static/og/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="static/og/icon-180.png">
 <link rel="manifest" href="manifest.webmanifest">
 <script type="application/ld+json">{{ ld_json|safe }}</script>
 {% include "_hub_style.html" %}
+{#- Daylight and dusk (Matthew's marquee notes, Dec 12 2026): painted enamel by day, bulbs and the lit board from late
+    afternoon, by the reader's own clock. ?mq=day or ?mq=night shows either look. -#}
+<script>(function(){var m=/[?&]mq=(day|night)/.exec(location.search),h=new Date().getHours();document.documentElement.classList.add(m?'mq-'+m[1]:(h>=7&&h<16?'mq-day':'mq-night'));})();</script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Krona+One&text=FINALEWSTD&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shrikhand&text=4&display=swap">
 {% if stand_faces %}<link rel="stylesheet" href="{{ stand_faces }}">{% endif %}
@@ -43,11 +46,12 @@
 {#- The front door (Matthew, Dec 11 2026): a hunter green marquee on the brick wall; the letter board is tonight's slate. -#}
 <div class="mq">
   <div class="mq-steps" aria-hidden="true"><i></i><i></i><i>Mid-major basketball</i></div>
-  <div class="mq-box"><div class="mq-in">
+  <div class="mq-box"{% if marquee and marquee.chase %} data-chase="{{ marquee.chase }}"{% endif %}><i class="mq-fl" aria-hidden="true"></i><i class="mq-fl" aria-hidden="true"></i><i class="mq-fl" aria-hidden="true"></i><div class="mq-in">
     <div class="mq-sign"><p class="mq-name">Hardwood <span>Bricks</span></p><p class="mq-tag">Keep it mid. Keep it real.</p></div>
+    {#- Every line is a link: the marquee is the front door, not decoration (his notes, Dec 12 2026). -#}
     {% if marquee %}<div class="mq-board" aria-label="On the board">
-      <span class="hd">{{ marquee.head }}{% if marquee.head_more %}<span class="tv"> · {{ marquee.head_more }}</span>{% endif %}</span>
-      {% for r in marquee.rows %}<a href="{{ r.href }}" class="{{ 'live ' if r.live }}{{ r.fit }}">{% if r.lead %}<b>{{ r.lead }}</b> {% endif %}{{ r.text }}{% if r.more %}<span class="tv"> · {{ r.more }}</span>{% endif %}</a>{% endfor %}
+      <a class="hd" href="#scores">{{ marquee.head }}{% if marquee.head_more %}<span class="tv"> · {{ marquee.head_more }}</span>{% endif %}</a>
+      {% for r in marquee.rows %}<a href="{{ r.href }}" class="mq-row {{ 'live ' if r.live }}{{ 'is-final ' if r.final }}{{ r.fit }}"{% if r.gid %} data-gid="{{ r.gid }}" data-t="{{ r.t }}" data-a="{{ r.away }}" data-h="{{ r.home }}"{% endif %}><b class="mq-l">{{ r.lead }}</b> <span class="mq-t">{{ r.text }}</span>{% if r.more %}<span class="tv"> · {{ r.more }}</span>{% endif %}</a>{% endfor %}
       {% if marquee.show %}<a class="show" href="{{ marquee.show.href }}"><span class="tv">Now showing: </span>{{ marquee.show.text }}</a>{% endif %}
     </div>{% endif %}
   </div></div>
@@ -266,6 +270,19 @@
      scoreboard for the current score about once a minute and updates the ribbon and the Home Desk in place. No back end;
      if the feed fails the page simply keeps the scores it was built with. Stops when every game is final or the tab is hidden. */
   /* window.btbLive(scope) so the reader's own Home Desk (static/desk.js) can hand over the rows it draws. */
+  /* Mechanical letter changes (his marquee notes, Dec 12 2026): each letter is its own tile, and only the tiles that
+     changed flip. Reduced-motion readers get the new line with no flip. */
+  function mqSet(e,lead,text,live){var l=e.querySelector('.mq-l'),t=e.querySelector('.mq-t');if(!l||!t)return;
+    var old=t.dataset.v||t.textContent,tv=e.querySelector('.tv');if(tv)tv.remove();
+    l.textContent=lead;e.classList.toggle('live',live);if(old===text&&t.dataset.v)return;
+    t.dataset.v=text;t.textContent='';var n=0;
+    text.split('').forEach(function(c,i){var s=document.createElement('i');s.textContent=c;if(c!==old.charAt(i)){s.className='flip';s.style.animationDelay=(n++*45)+'ms';}t.appendChild(s);});
+    t.setAttribute('aria-label',text);}
+  window.mqSet=mqSet;
+  /* One slow chase round the sign for a major upset, once per reader per upset. */
+  (function(){var b=document.querySelector('.mq-box[data-chase]');if(!b)return;var k='hb-chase',v=b.dataset.chase;
+    try{if(localStorage.getItem(k)===v&&!/[?&]chase=1/.test(location.search))return;localStorage.setItem(k,v);}catch(x){}
+    b.classList.add('chase');setTimeout(function(){b.classList.remove('chase');},7000);})();
   (window.btbLive=function(scope){
     var els=[].slice.call((scope||document).querySelectorAll('[data-gid][data-t]')).filter(function(e){return e.dataset.gid&&e.dataset.t&&!e.classList.contains('is-final');});
     if(!els.length||!window.fetch)return;
@@ -275,6 +292,9 @@
     function open(){var now=Date.now();return els.filter(function(e){return !e._done&&Date.parse(e.dataset.t)<=now+6e5&&Date.parse(e.dataset.t)>now-18e6;});}
     function put(e,ev){var c=ev.competitions[0],st=ev.status.type,H,A;c.competitors.forEach(function(x){if(x.homeAway==='home')H=x;else A=x;});
       if(!H||!A||st.state==='pre')return; var fin=st.state==='post',det=fin?(st.shortDetail||'Final'):(st.shortDetail||'Live');
+      if(e.classList.contains('mq-row')){  /* the letter board: changed letters flip into place, no ticker */
+        var w=+A.score>=+H.score?[e.dataset.a,A.score,e.dataset.h,H.score]:[e.dataset.h,H.score,e.dataset.a,A.score];
+        mqSet(e,fin?'Final':'Live',w[0]+' '+w[1]+', '+w[2]+' '+w[3],!fin);if(fin)e._done=1;return;}
       if(e.tagName==='A'){var sp=e.querySelectorAll('span');if(sp.length<2)return;
         e.classList.toggle('is-live',!fin);e.classList.toggle('is-final',fin);
         e.querySelector('i').textContent=(e.dataset.lg?e.dataset.lg+' · ':'')+det;
