@@ -4106,21 +4106,21 @@
     "key": "gardner-webb",
     "name": "Gardner-Webb Runnin' Bulldogs",
     "abbr": "GWEB",
-    "score": 65,
-    "winner": null
+    "score": 71,
+    "winner": false
    },
    "away": {
     "espn_id": "2097",
     "key": null,
     "name": "Campbell Fighting Camels",
     "abbr": "CAM",
-    "score": 73,
-    "winner": null
+    "score": 75,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "2:11 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911052",
@@ -4152,7 +4152,7 @@
     "name": "High Point Panthers",
     "abbr": "HPU",
     "score": 92,
-    "winner": null
+    "winner": true
    },
    "away": {
     "espn_id": "193",
@@ -4160,12 +4160,12 @@
     "name": "Miami (OH) RedHawks",
     "abbr": "M-OH",
     "score": 69,
-    "winner": null
+    "winner": false
    },
-   "status": "STATUS_END_PERIOD",
-   "completed": false,
-   "live": true,
-   "detail": "End of 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401922051",
@@ -4196,7 +4196,7 @@
     "key": null,
     "name": "Delaware State Hornets",
     "abbr": "DSU",
-    "score": 43,
+    "score": 89,
     "winner": null
    },
    "away": {
@@ -4204,13 +4204,13 @@
     "key": "longwood",
     "name": "Longwood Lancers",
     "abbr": "LONG",
-    "score": 35,
+    "score": 77,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "17:48 - 2nd"
+   "detail": "0:57 - 2nd"
   },
   {
    "game_id": "401922287",
@@ -8964,5 +8964,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-12T20:05:07+00:00"
+ "live_at": "2026-12-12T20:50:21+00:00"
 }

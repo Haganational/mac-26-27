@@ -6109,21 +6109,21 @@
     "key": "george-mason",
     "name": "George Mason Patriots",
     "abbr": "GMU",
-    "score": 61,
-    "winner": null
+    "score": 79,
+    "winner": true
    },
    "away": {
     "espn_id": "295",
     "key": null,
     "name": "Old Dominion Monarchs",
     "abbr": "ODU",
-    "score": 60,
-    "winner": null
+    "score": 70,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "3:56 - OT"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final/OT"
   },
   {
    "game_id": "401925816",
@@ -6159,7 +6159,7 @@
     "key": null,
     "name": "Stony Brook Seawolves",
     "abbr": "STBK",
-    "score": 37,
+    "score": 63,
     "winner": null
    },
    "away": {
@@ -6167,13 +6167,13 @@
     "key": "la-salle",
     "name": "La Salle Explorers",
     "abbr": "LAS",
-    "score": 18,
+    "score": 41,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "1:59 - 1st"
+   "detail": "8:02 - 2nd"
   },
   {
    "game_id": "401919011",
@@ -6204,7 +6204,7 @@
     "key": null,
     "name": "Tulane Green Wave",
     "abbr": "TULN",
-    "score": 28,
+    "score": 41,
     "winner": null
    },
    "away": {
@@ -6212,13 +6212,13 @@
     "key": "rhode-island",
     "name": "Rhode Island Rams",
     "abbr": "URI",
-    "score": 17,
+    "score": 34,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "5:46 - 1st"
+   "detail": "15:16 - 2nd"
   },
   {
    "game_id": "401925860",
@@ -6249,7 +6249,7 @@
     "key": null,
     "name": "Temple Owls",
     "abbr": "TEM",
-    "score": 27,
+    "score": 54,
     "winner": null
    },
    "away": {
@@ -6257,13 +6257,13 @@
     "key": "st-bonaventure",
     "name": "St. Bonaventure Bonnies",
     "abbr": "SBU",
-    "score": 38,
+    "score": 56,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "1:51 - 1st"
+   "detail": "8:08 - 2nd"
   },
   {
    "game_id": "401920205",
@@ -6294,7 +6294,7 @@
     "key": "vcu",
     "name": "VCU Rams",
     "abbr": "VCU",
-    "score": null,
+    "score": 28,
     "winner": null
    },
    "away": {
@@ -6302,13 +6302,13 @@
     "key": null,
     "name": "Florida Atlantic Owls",
     "abbr": "FAU",
-    "score": null,
+    "score": 30,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "2:59 - 1st"
   },
   {
    "game_id": "401922287",
@@ -13239,5 +13239,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-12T19:41:42+00:00"
+ "live_at": "2026-12-12T20:32:01+00:00"
 }

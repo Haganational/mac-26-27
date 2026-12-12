@@ -4820,7 +4820,7 @@
     "key": null,
     "name": "Eastern Illinois Panthers",
     "abbr": "EIU",
-    "score": 8,
+    "score": 38,
     "winner": null
    },
    "away": {
@@ -4828,13 +4828,13 @@
     "key": "uapb",
     "name": "Arkansas-Pine Bluff Golden Lions",
     "abbr": "UAPB",
-    "score": 2,
+    "score": 28,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "15:36 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401925869",
@@ -4865,7 +4865,7 @@
     "key": null,
     "name": "Tulsa Golden Hurricane",
     "abbr": "TLSA",
-    "score": 10,
+    "score": 31,
     "winner": null
    },
    "away": {
@@ -4873,13 +4873,13 @@
     "key": "florida-am",
     "name": "Florida A&M Rattlers",
     "abbr": "FAMU",
-    "score": 3,
+    "score": 19,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "15:18 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401929415",
@@ -4910,7 +4910,7 @@
     "key": null,
     "name": "Georgia State Panthers",
     "abbr": "GAST",
-    "score": null,
+    "score": 27,
     "winner": null
    },
    "away": {
@@ -4918,13 +4918,13 @@
     "key": "texas-southern",
     "name": "Texas Southern Tigers",
     "abbr": "TXSO",
-    "score": null,
+    "score": 30,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "8:28 - 1st"
   },
   {
    "game_id": "401922214",
@@ -10955,5 +10955,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-12T20:13:12+00:00"
+ "live_at": "2026-12-12T20:56:37+00:00"
 }

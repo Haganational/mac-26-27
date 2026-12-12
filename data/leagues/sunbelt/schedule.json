@@ -6280,21 +6280,21 @@
     "key": null,
     "name": "George Mason Patriots",
     "abbr": "GMU",
-    "score": 71,
-    "winner": null
+    "score": 79,
+    "winner": true
    },
    "away": {
     "espn_id": "295",
     "key": "old-dominion",
     "name": "Old Dominion Monarchs",
     "abbr": "ODU",
-    "score": 68,
-    "winner": null
+    "score": 70,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:38 - OT"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final/OT"
   },
   {
    "game_id": "401917986",
@@ -6325,7 +6325,7 @@
     "key": null,
     "name": "Ole Miss Rebels",
     "abbr": "MISS",
-    "score": 38,
+    "score": 73,
     "winner": null
    },
    "away": {
@@ -6333,13 +6333,13 @@
     "key": "ul-monroe",
     "name": "UL Monroe Warhawks",
     "abbr": "ULM",
-    "score": 23,
+    "score": 51,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "7:44 - 2nd"
   },
   {
    "game_id": "401920853",
@@ -6375,7 +6375,7 @@
     "key": null,
     "name": "St. Thomas Tommies",
     "abbr": "STMN",
-    "score": null,
+    "score": 31,
     "winner": null
    },
    "away": {
@@ -6383,13 +6383,13 @@
     "key": "arkansas-state",
     "name": "Arkansas State Red Wolves",
     "abbr": "ARST",
-    "score": null,
+    "score": 20,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:06 - 1st"
   },
   {
    "game_id": "401929415",
@@ -6420,7 +6420,7 @@
     "key": "georgia-state",
     "name": "Georgia State Panthers",
     "abbr": "GAST",
-    "score": null,
+    "score": 11,
     "winner": null
    },
    "away": {
@@ -6428,13 +6428,13 @@
     "key": null,
     "name": "Texas Southern Tigers",
     "abbr": "TXSO",
-    "score": null,
+    "score": 16,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "14:51 - 1st"
   },
   {
    "game_id": "401929401",
@@ -6470,7 +6470,7 @@
     "key": null,
     "name": "Oral Roberts Golden Eagles",
     "abbr": "ORU",
-    "score": null,
+    "score": 14,
     "winner": null
    },
    "away": {
@@ -6478,13 +6478,13 @@
     "key": "louisiana",
     "name": "Louisiana Ragin' Cajuns",
     "abbr": "UL",
-    "score": null,
+    "score": 16,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:22 - 1st"
   },
   {
    "game_id": "401925091",
@@ -12822,5 +12822,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-12T19:49:38+00:00"
+ "live_at": "2026-12-12T20:38:25+00:00"
 }

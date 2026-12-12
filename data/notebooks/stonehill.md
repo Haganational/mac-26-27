@@ -27,9 +27,9 @@ Megan Costa edits The Easton Chronicle and grades every Skyhawks performance lik
 
 ## Barometer
 
-**45 of 100, steady.** Record 4-6 (0-0 in conference), streak W1, last five WWLLW.
+**51 of 100, steady.** Record 5-6 (0-0 in conference), streak W2, last five WLLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Megan editorializes: 63% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Megan editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -93,3 +93,4 @@ Megan Costa edits The Easton Chronicle and grades every Skyhawks performance lik
 - 2026-12-05: W 70-68 vs Holy Cross Crusaders. Barometer 45 (steady). <!-- g:401919852 -->
 - 2026-12-05: Social recap posted (W 70-68 vs Holy Cross Crusaders): https://hardwoodbricks.com/patriot/games/401919852.html <!-- post:401919852:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/americaeast/games/401919853.html <!-- post:401919853:preview -->
+- 2026-12-12: W 72-66 at UMass Lowell River Hawks. Barometer 51 (steady). <!-- g:401919853 -->

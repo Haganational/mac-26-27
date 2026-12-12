@@ -4023,21 +4023,21 @@
     "key": null,
     "name": "High Point Panthers",
     "abbr": "HPU",
-    "score": 67,
-    "winner": null
+    "score": 92,
+    "winner": true
    },
    "away": {
     "espn_id": "193",
     "key": "miami-oh",
     "name": "Miami (OH) RedHawks",
     "abbr": "M-OH",
-    "score": 54,
-    "winner": null
+    "score": 69,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "12:18 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911048",
@@ -4068,7 +4068,7 @@
     "key": "buffalo",
     "name": "Buffalo Bulls",
     "abbr": "BUF",
-    "score": 19,
+    "score": 49,
     "winner": null
    },
    "away": {
@@ -4076,13 +4076,13 @@
     "key": null,
     "name": "Purdue Fort Wayne Mastodons",
     "abbr": "PFW",
-    "score": 10,
+    "score": 30,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "7:38 - 1st"
+   "detail": "10:40 - 2nd"
   },
   {
    "game_id": "401911049",
@@ -4113,7 +4113,7 @@
     "key": "eastern-michigan",
     "name": "Eastern Michigan Eagles",
     "abbr": "EMU",
-    "score": 25,
+    "score": 44,
     "winner": null
    },
    "away": {
@@ -4121,13 +4121,13 @@
     "key": "central-michigan",
     "name": "Central Michigan Chippewas",
     "abbr": "CMU",
-    "score": 11,
+    "score": 29,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "6:52 - 1st"
+   "detail": "11:24 - 2nd"
   },
   {
    "game_id": "401911050",
@@ -4154,7 +4154,7 @@
     "key": "western-michigan",
     "name": "Western Michigan Broncos",
     "abbr": "WMU",
-    "score": 23,
+    "score": 48,
     "winner": null
    },
    "away": {
@@ -4162,13 +4162,13 @@
     "key": "toledo",
     "name": "Toledo Rockets",
     "abbr": "TOL",
-    "score": 20,
+    "score": 42,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "9:11 - 1st"
+   "detail": "13:12 - 2nd"
   },
   {
    "game_id": "401911051",
@@ -9904,5 +9904,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-12T19:29:52+00:00"
+ "live_at": "2026-12-12T20:21:22+00:00"
 }

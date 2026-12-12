@@ -5647,7 +5647,7 @@
     "key": "temple",
     "name": "Temple Owls",
     "abbr": "TEM",
-    "score": 29,
+    "score": 59,
     "winner": null
    },
    "away": {
@@ -5655,13 +5655,13 @@
     "key": null,
     "name": "St. Bonaventure Bonnies",
     "abbr": "SBU",
-    "score": 44,
+    "score": 56,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "0:12 - 1st"
+   "detail": "7:28 - 2nd"
   },
   {
    "game_id": "401919011",
@@ -5692,7 +5692,7 @@
     "key": "tulane",
     "name": "Tulane Green Wave",
     "abbr": "TULN",
-    "score": 30,
+    "score": 43,
     "winner": null
    },
    "away": {
@@ -5700,13 +5700,13 @@
     "key": null,
     "name": "Rhode Island Rams",
     "abbr": "URI",
-    "score": 25,
+    "score": 39,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "3:08 - 1st"
+   "detail": "12:47 - 2nd"
   },
   {
    "game_id": "401920205",
@@ -5737,7 +5737,7 @@
     "key": null,
     "name": "VCU Rams",
     "abbr": "VCU",
-    "score": null,
+    "score": 32,
     "winner": null
    },
    "away": {
@@ -5745,13 +5745,13 @@
     "key": "fau",
     "name": "Florida Atlantic Owls",
     "abbr": "FAU",
-    "score": null,
+    "score": 35,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "0:56 - 1st"
   },
   {
    "game_id": "401925869",
@@ -5782,7 +5782,7 @@
     "key": "tulsa",
     "name": "Tulsa Golden Hurricane",
     "abbr": "TLSA",
-    "score": null,
+    "score": 20,
     "winner": null
    },
    "away": {
@@ -5790,13 +5790,13 @@
     "key": null,
     "name": "Florida A&M Rattlers",
     "abbr": "FAMU",
-    "score": null,
+    "score": 17,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "6:41 - 1st"
   },
   {
    "game_id": "401911191",
@@ -12490,5 +12490,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-12T19:47:23+00:00"
+ "live_at": "2026-12-12T20:36:38+00:00"
 }

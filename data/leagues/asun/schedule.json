@@ -3772,7 +3772,7 @@
     "key": null,
     "name": "South Dakota Coyotes",
     "abbr": "SDAK",
-    "score": 13,
+    "score": 44,
     "winner": null
    },
    "away": {
@@ -3780,13 +3780,13 @@
     "key": "north-florida",
     "name": "North Florida Ospreys",
     "abbr": "UNF",
-    "score": 28,
+    "score": 50,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "9:24 - 1st"
+   "detail": "18:10 - 2nd"
   },
   {
    "game_id": "401920882",
@@ -3813,7 +3813,7 @@
     "key": "jacksonville",
     "name": "Jacksonville Dolphins",
     "abbr": "JAX",
-    "score": null,
+    "score": 22,
     "winner": null
    },
    "away": {
@@ -3821,13 +3821,13 @@
     "key": null,
     "name": "Baptist (Fl) Eagles",
     "abbr": "BAP",
-    "score": null,
+    "score": 9,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "10:06 - 1st"
   },
   {
    "game_id": "401922214",
@@ -8385,5 +8385,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-12T19:31:59+00:00"
+ "live_at": "2026-12-12T20:23:24+00:00"
 }
