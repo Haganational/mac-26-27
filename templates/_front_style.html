@@ -231,4 +231,19 @@
   @keyframes tap { 0% { box-shadow: 0 0 0 0 rgba(224,74,43,.6); } 100% { box-shadow: 0 0 0 10px rgba(224,74,43,0); } }
   @media (prefers-reduced-motion: no-preference) { .tap { animation: tap .7s ease-out 2; } }
   .dr i.live-now { color: var(--brick); }
+  /* Keepers shelf under the raised Fieldhouse Notes (Dec 12 2026): evergreen pieces and long articles */
+  .fh .keep { grid-column: 2; border-top: 1px solid rgba(227,194,122,.45); padding-top: 12px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 4px 22px; }
+  .fh .keep h3 { grid-column: 1 / -1; margin: 0 0 4px; color: var(--gold); }
+  .fh .keep h3 span { color: #cdb894; letter-spacing: .06em; text-transform: none; font-weight: 500; }
+  .fh .keep a { display: grid; grid-template-columns: auto 1fr; gap: 12px; align-items: center; padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,.1); color: #fff; }
+  .fh .keep a:not(:has(img)) { grid-template-columns: 1fr; }
+  .fh .keep img { width: 64px; height: 64px; object-fit: cover; margin: 0; aspect-ratio: auto; }
+  .fh .keep i { display: block; font: 600 12px/1.2 var(--cond); font-style: normal; letter-spacing: .12em; text-transform: uppercase; color: #cdb894; margin-bottom: 3px; }
+  .fh .keep b { font: 600 18px/1.2 var(--serif); }
+  .fh .keep a:hover b { text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 3px; }
+  @media (max-width: 760px) {
+    .fh-up .fh .keep { grid-column: 1; grid-template-columns: 1fr; margin: 0 16px; }
+    .fh .keep b { font-size: 17px; }
+    .fh .keep img { width: 56px; height: 56px; }
+  }
 </style>

@@ -371,11 +371,17 @@ def front_pin(site_root: Path, now: datetime) -> dict[str, Any] | None:
     return best
 
 
-def front_dispatches(site_root: Path, most: int = 3, now: datetime | None = None) -> list[dict[str, Any]]:
+SHELF_WORDS = 250  # an article this long keeps a place on the front page's Fieldhouse Notes shelf
+
+
+def front_dispatches(site_root: Path, most: int = 3, now: datetime | None = None,
+                     shelf: list[dict[str, Any]] | None = None, shelf_most: int = 4) -> list[dict[str, Any]]:
     """The best Fieldhouse Notes from every edition, for the front page (Matthew, Dec 5 2026: "keep the best and
     most intriguing near the front, tuck the game notes and dispatches to the teams and players and games tagged").
     Ranked by notes.front_score; routine game-night notes stay on their game, team, player and tag pages.
-    If nothing qualifies, the newest dispatch still shows, so the section is never empty."""
+    If nothing qualifies, the newest dispatch still shows, so the section is never empty.
+    Pass a list as shelf to also get the keepers under them (Matthew, Dec 12 2026: Fieldhouse Notes "will have all
+    the evergreen" pieces): evergreen: yes first, then long articles, newest first, never one marked front: no."""
     from . import notes
     eds = {lg.key: lg for lg in LEAGUES.values()}
     now = now or datetime.now(timezone.utc)
@@ -403,7 +409,10 @@ def front_dispatches(site_root: Path, most: int = 3, now: datetime | None = None
         if not (text or photos):
             continue
         published = notes._published(meta, path.stem)
+        keeps = notes.evergreen(meta) or ((meta.get("format") or "").lower() == "article" and bool(meta.get("title"))
+                                          and len(body.split()) >= SHELF_WORDS)
         out.append({"title": meta.get("title") or "From the fieldhouse", "text": text,
+                    "evergreen": notes.evergreen(meta), "keeps": keeps and notes.front_flag(meta) is not False,
                     "score": notes.front_score(meta, body, len(photos), published, now),
                     "kind": notes.kind_of(meta.get("kind") or meta.get("icon")),
                     "published": published, "date": meta.get("date") or path.stem[:10],
@@ -411,9 +420,13 @@ def front_dispatches(site_root: Path, most: int = 3, now: datetime | None = None
                     "league": "" if notes.unfiled(meta) else lg.short,
                     "photo": (lg.path + photos[0]["src"]) if photos else ""})
     out.sort(key=lambda d: d["published"], reverse=True)
-    newest = out[:1]
+    pool, newest = out, out[:1]
     out = sorted((d for d in out if d["score"] is not None), key=lambda d: d["score"], reverse=True) or newest
-    for d in out:
+    if shelf is not None:
+        shown = {d["href"] for d in out[:most]}
+        shelf[:] = sorted((d for d in pool if d["keeps"] and d["href"] not in shown),
+                          key=lambda d: (d["evergreen"], d["published"]), reverse=True)[:shelf_most]
+    for d in out + (shelf or []):
         d["kind_label"] = notes.KINDS[d["kind"]][0]
         try:
             d["date_label"] = datetime.fromisoformat(d["date"]).strftime("%b %-d")
@@ -817,7 +830,8 @@ def build(site_root: Path | None = None, base: str = SITE_BASE) -> Path:
     tb = tops_page(env, site_root, eds, names, base, now)
     night = game_night(eds, now)  # game night: tonight's games fill the scores ribbon in place of last night's finals
     pin = front_pin(site_root, now)
-    dispatches = front_dispatches(site_root, now=now)
+    shelf: list[dict[str, Any]] = []
+    dispatches = front_dispatches(site_root, now=now, shelf=shelf)
     from . import notes as notes_mod
     known_dispatches = sorted(p.stem for p in notes_mod.NOTES_DIR.glob("*.md")) if notes_mod.NOTES_DIR.exists() else []
     # The big picture and the strip under it: his pin, the top recap, a fresh Fieldhouse Note, the home desk.
@@ -870,7 +884,7 @@ def build(site_root: Path | None = None, base: str = SITE_BASE) -> Path:
         eds=eds, names=names, base=base, season=SEASON_LABEL, noindex=SITE_NOINDEX,
         mm_plate_css=mornin.PLATE_CSS, rotation=rotation, ribbon=(rib := ribbon(eds, night)), marquee=marquee(night, rib, mm_list, chase_key(ranked, today_et)), top100=top_hundred(), n_find=n_find, find_players=players_line(n_players),
         lead=lead, river=[x for x in ranked if not any(r["href"] == x["href"] for r in rotation[:1])][:7], n_recaps=len(recaps), home=home, tops=tops,
-        tonight=tonight_across(eds), dispatches=dispatches, known_dispatches=known_dispatches, editor=editor,
+        tonight=tonight_across(eds), dispatches=dispatches, shelf=shelf, known_dispatches=known_dispatches, editor=editor,
         today=now.astimezone(ET).strftime("%A, %B %-d, %Y"), weekday=now.astimezone(ET).strftime("%A"),
         ld_json=json.dumps(json_ld(eds, base)).replace("</", "<\\/"),
         built=datetime.now(timezone.utc).isoformat(timespec="minutes"))

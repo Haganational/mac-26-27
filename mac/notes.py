@@ -29,6 +29,8 @@ Each dispatch is a Markdown file in notes/dispatches/, committed to the repo:
     front: yes               optional: yes = feature it near the front of the front page; no = keep it off the front
                              (it still files to its game, teams, players and tags). Left out, the front picks the most
                              intriguing dispatches on its own (front_score).
+    evergreen: yes           optional: a piece that keeps (a history, an essay, a place): it never fades off the front
+                             page's Fieldhouse Notes shelf the way a game-night note does (Dec 12 2026).
     ref: /tops.html | Title  optional: the page of the site it is about (a pick, a ranking, a list): a path from the site root
     pin_until: 2026-11-22T16:00Z   optional: leads the front page ("above the fold") in place of the lead game card
                              until this time (UTC). The desk writes it from "Above the fold: 12 / 24 hours".
@@ -350,6 +352,11 @@ def front_flag(meta: dict[str, str]) -> bool | None:
     return None
 
 
+def evergreen(meta: dict[str, str]) -> bool:
+    """evergreen: yes from the file: a piece that keeps."""
+    return (meta.get("evergreen") or "").strip().lower() in ("yes", "true", "1")
+
+
 FRONT_DAYS = 7  # a dispatch fades off the front over a week unless it is marked front: yes
 
 
@@ -368,6 +375,8 @@ def front_score(meta: dict[str, str], body: str, n_photos: int, published: str, 
     except (ValueError, TypeError):
         age_h = 1e9
     fresh = max(0.0, 1 - age_h / (FRONT_DAYS * 24))
+    if evergreen(meta):
+        fresh = max(fresh, 0.5)  # evergreen pieces hold half their freshness for good
     words = len(body.split())
     article = (meta.get("format") or "").lower() == "article"
     quality = (3.0 if article else 0) + (2.0 if n_photos else 0) + min(words, 400) / 100 \
