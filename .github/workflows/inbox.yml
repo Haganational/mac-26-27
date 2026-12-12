@@ -3,6 +3,8 @@ name: HB Outbox stories to Fieldhouse Notes
 # The HB Outbox (Dec 12 2026): the watcher on Matthew's PC (tools/hb-outbox/) uploads any Word, text or Markdown
 # file he saves into the "HB Outbox" folder on his Desktop to inbox/stories/. This turns each into a dispatch
 # (python -m mac.inbox), removes the uploaded file, and asks collect.yml for a dispatch-lane republish.
+# Drive outbox (Dec 12 2026): heartbeat.yml also starts this every 15 minutes; mac.drivebox first takes the
+# stories in the "HB Outbox" Google Drive folder (shared with the GDRIVE_SA_JSON service account), from any device.
 
 on:
   push:
@@ -32,7 +34,10 @@ jobs:
       - run: pip install -r requirements.txt
       - name: File the stories
         id: file
-        run: python -m mac.inbox
+        env:
+          GDRIVE_SA_JSON: ${{ secrets.GDRIVE_SA_JSON }}
+          GDRIVE_OUTBOX_ID: ${{ vars.GDRIVE_OUTBOX_ID }}
+        run: python -m mac.drivebox
       - name: Commit and republish
         if: steps.file.outputs.filed != '' && steps.file.outputs.filed != '0'
         env:

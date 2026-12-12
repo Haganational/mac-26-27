@@ -37,6 +37,8 @@ jobs:
             next=$(( (now / 900 + 1) * 900 ))
             sleep $(( next - now + 5 ))
             min=$(date -u +%M)
+            # HB Outbox on Google Drive: stories dropped in the shared folder from any device (mac/drivebox.py).
+            gh workflow run inbox.yml --ref main || echo "HB Outbox dispatch failed, will try next tick"
             if [ "$min" = "15" ] || [ "$min" = "45" ]; then
               # Game nights, 6:30 PM to 1:30 AM Eastern: a live-score run between the half-hour ticks.
               # ESPN only, so it spends no Odds API credits.
