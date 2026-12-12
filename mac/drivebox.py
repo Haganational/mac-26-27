@@ -171,16 +171,18 @@ def stage_videos(drive: Drive, box: str, now: datetime | None = None) -> list[st
             print(f"video {f['name']}: already staged")
             continue
         _, data = drive.download(f)
-        blob = gh.post(f"{api}/git/blobs", json={"content": base64.b64encode(data).decode(), "encoding": "base64"},
-                       timeout=600)
-        blob.raise_for_status()
-        tree = gh.post(f"{api}/git/trees", json={"tree": [{"path": f"videos/{name}", "mode": "100644", "type": "blob",
-                                                            "sha": blob.json()["sha"]}]}, timeout=60)
-        tree.raise_for_status()
-        com = gh.post(f"{api}/git/commits", json={"message": f"HB Outbox video {name}", "tree": tree.json()["sha"],
-                                                  "parents": []}, timeout=60)
-        com.raise_for_status()
-        gh.post(f"{api}/git/refs", json={"ref": "refs/" + ref, "sha": com.json()["sha"]}, timeout=60).raise_for_status()
+        tmp = Path("/tmp/outbox-video") / name
+        tmp.parent.mkdir(parents=True, exist_ok=True)
+        tmp.write_bytes(data)
+        import subprocess
+        def git(*a: str, inp: str | None = None) -> str:
+            return subprocess.run(["git", *a], input=inp, capture_output=True, text=True, check=True).stdout.strip()
+        blob = git("hash-object", "-w", str(tmp))
+        sub = git("mktree", inp=f"100644 blob {blob}\t{name}\n")
+        tree = git("mktree", inp=f"040000 tree {sub}\tvideos\n")
+        com = git("-c", "user.name=mac-collector", "-c", "user.email=mac-collector@users.noreply.github.com",
+                  "commit-tree", tree, "-m", f"HB Outbox video {name}")
+        git("push", "origin", f"{com}:refs/{ref}")
         print(f"video {f['name']}: staged on branch outbox-video/{Path(name).stem}")
         done.append(name)
     return done
