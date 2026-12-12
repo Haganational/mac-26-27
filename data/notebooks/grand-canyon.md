@@ -27,9 +27,9 @@ Chloe Alverez grew up in Maryvale, danced on every competition team that would t
 
 ## Barometer
 
-**71 of 100, buoyant.** Record 9-1 (0-0 in conference), streak W2, last five WWLWW.
+**75 of 100, buoyant.** Record 10-1 (0-0 in conference), streak W3, last five WLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Chloe editorializes: 73% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Chloe editorializes: 76% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Chloe Alverez grew up in Maryvale, danced on every competition team that would t
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -99,3 +99,5 @@ Chloe Alverez grew up in Maryvale, danced on every competition team that would t
 - 2026-12-09: W 70-54 vs Northwestern State Demons. Barometer 71 (buoyant). <!-- g:401911351 -->
 - 2026-12-09: Social recap posted (W 70-54 vs Northwestern State Demons): https://hardwoodbricks.com/mw/games/401911351.html <!-- post:401911351:recap -->
 - 2026-12-10: Social preview posted: https://hardwoodbricks.com/mw/games/401911402.html <!-- post:401911402:preview -->
+- 2026-12-12: W 84-78 at Memphis Tigers. Barometer 75 (buoyant). <!-- g:401911402 -->
+- 2026-12-12: Social recap posted (W 84-78 vs Memphis Tigers): https://hardwoodbricks.com/mw/games/401911402.html <!-- post:401911402:recap -->
