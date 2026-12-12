@@ -164,3 +164,108 @@
   html.mq-day .mq-a10 .mq-in, html.mq-day .mq-ivy .mq-in, html.mq-day .mq-wcc .mq-in { background: linear-gradient(var(--hunter-2), var(--hunter) 70%); }
   @media (min-width: 761px) { .mq-wcc .canopy a, .mq-wcc .canopy a:first-child { border-radius: 130px 130px 0 0 / 80px 80px 0 0; padding-top: 34px; } }
   @media (max-width: 760px) { .mq-ivy .mq-board .long { font-size: 3.4vw; } .mq-ivy .mq-board .xl { font-size: 2.9vw; } }
+  /* ---- Third four (Matthew tapped "Ship, keep pushing variety", Dec 12): four more shapes. ---- */
+  /* Sun Belt: the French Quarter gallery. The league office is in New Orleans: salmon stucco, green louvered shutters,
+     a cast-iron lace balcony over the door. No bulbs; the stucco catches the lamplight. */
+  .mq-sunbelt .mq, .mq-sunbelt .canopy { --hunter: #d9967a; --hunter-2: #e8b097; --hunter-ink: #17201b; --brass: #17201b; --bulb: #17201b; --mq-accent: #1f4a37; --dot: linear-gradient(transparent, transparent); }
+  .mq-sunbelt .mq-fl { display: none !important; }
+  .mq-sunbelt .mq-steps i:nth-child(1) { display: none; }
+  .mq-sunbelt .mq-steps i:nth-child(2) { width: 96%; height: 62px; border: 0; border-top: 5px solid #17201b; border-bottom: 5px solid #17201b; border-radius: 0;
+    background: radial-gradient(circle at 50% 50%, transparent 0 5px, #17201b 5px 7px, transparent 7.5px 12px, #17201b 12px 14px, transparent 14.5px) 0 50% / 36px 36px repeat-x,
+      radial-gradient(circle at 50% 50%, transparent 0 9px, #17201b 9px 11px, transparent 11.5px) 18px 50% / 36px 36px repeat-x,
+      repeating-linear-gradient(90deg, #17201b 0 3px, transparent 3px 36px); }
+  .mq-sunbelt .mq-steps i:nth-child(3) { width: 96%; padding: 10px 8px 9px; border: 0; border-radius: 0; background: #17201b; color: #e8b097; }
+  .mq-sunbelt .mq-box { border-radius: 0; border-color: #17201b; padding: 10px; background: #f1e3cf; box-shadow: 0 26px 44px rgba(0,0,0,.5); }
+  html.mq-night .mq-sunbelt .mq-box { box-shadow: 0 30px 50px rgba(0,0,0,.6), 0 0 120px rgba(255,190,120,.35); }
+  .mq-sunbelt .mq-in { border-radius: 0; border: 2px solid #17201b; background: linear-gradient(var(--hunter-2), var(--hunter)); }
+  .mq-sunbelt .mq-name, .mq-sunbelt .canopy b { font-family: 'Playfair Display', Georgia, serif; font-style: italic; font-weight: 800; letter-spacing: 0; }
+  .wall.mq-sunbelt .mq-name { color: #17201b; text-shadow: 0 2px 0 rgba(255,240,220,.6); }
+  .wall.mq-sunbelt .mq-name span, html.mq-day .wall.mq-sunbelt .mq-name span { color: #1f4a37; text-shadow: 0 2px 0 rgba(255,240,220,.6); }
+  .mq-sunbelt .mq-tag { color: #3d2a20; } .mq-sunbelt .mq-board .hd { color: #1f4a37; }
+  .mq-sunbelt .mq-sign::before, .mq-sunbelt .mq-sign::after { width: 58px; height: 96px; top: 6px; margin-top: 0; opacity: 1; -webkit-mask-image: none; mask-image: none; border: 3px solid #173a2b; box-sizing: border-box;
+    background: linear-gradient(#173a2b, #173a2b) 50% 50% / 100% 5px no-repeat, repeating-linear-gradient(#2a6048 0 5px, #173a2b 5px 8px); }
+  .mq-sunbelt .mq-sign::before { left: 1.5%; } .mq-sunbelt .mq-sign::after { right: 1.5%; }
+  .mq-sunbelt .canopy-in { border: 0; border-top: 5px solid #17201b; border-radius: 0 0 8px 8px; padding-top: 34px;
+    background: radial-gradient(circle at 50% 50%, transparent 0 4px, #e8b097 4px 5.5px, transparent 6px) 0 4px / 24px 24px repeat-x, linear-gradient(#17201b 0 30px, #1f4a37 30px, #173a2b); }
+  html.mq-day .mq-sunbelt .mq-steps i:nth-child(3) { color: #e8b097; }
+  /* Big Sky: the park lodge. Old Faithful Inn (1904) set the style: logs, routed timber, cream-yellow letters. A ridge line
+     and pines for a crown, bark posts where the bulbs would be. */
+  .mq-bigsky .mq, .mq-bigsky .canopy { --hunter: #4b301f; --hunter-2: #62402a; --hunter-ink: #22140c; --brass: #2b1a10; --bulb: #f3dfa2; --mq-accent: #f6b54a; --dot: linear-gradient(transparent, transparent); }
+  .mq-bigsky .mq-fl { display: none !important; }
+  .mq-bigsky .mq-steps i:nth-child(1) { display: none; }
+  .mq-bigsky .mq-steps i:nth-child(2) { width: 88%; height: 110px; border: 0; border-radius: 0; background: linear-gradient(#2f4a3a, #1d3327);
+    clip-path: polygon(0 100%, 0 78%, 4% 60%, 6% 78%, 9% 52%, 12% 78%, 18% 62%, 27% 30%, 33% 46%, 41% 8%, 47% 30%, 52% 20%, 60% 48%, 68% 26%, 76% 58%, 82% 70%, 88% 78%, 91% 52%, 94% 78%, 96% 60%, 100% 78%, 100% 100%); }
+  .mq-bigsky .mq-steps i:nth-child(3) { width: 96%; padding: 11px 8px 10px; border: 0; border-radius: 999px; margin-bottom: -6px; position: relative; z-index: 1; color: #f3dfa2;
+    background: radial-gradient(circle at 14px 50%, #d9b88a 0 3px, #8a5f3c 3.5px 7px, #d9b88a 7.5px 9px, #6b452b 9.5px 12px, transparent 12.5px), radial-gradient(circle at calc(100% - 14px) 50%, #d9b88a 0 3px, #8a5f3c 3.5px 7px, #d9b88a 7.5px 9px, #6b452b 9.5px 12px, transparent 12.5px), linear-gradient(#7a5236, #4b301f 55%, #2b1a10); }
+  .mq-bigsky .mq-box { border-radius: 4px; border-color: #2b1a10; background: repeating-linear-gradient(90deg, #5b3b26 0 3px, #3c2618 3px 5px, #4b301f 5px 9px, #2b1a10 9px 10px); box-shadow: 0 26px 44px rgba(0,0,0,.55); }
+  html.mq-night .mq-bigsky .mq-box { box-shadow: 0 30px 50px rgba(0,0,0,.6), 0 0 110px rgba(255,180,90,.3); }
+  .mq-bigsky .mq-in { border-radius: 2px; border-color: #2b1a10; background: repeating-linear-gradient(rgba(0,0,0,.0) 0 43px, rgba(20,10,5,.55) 43px 45px), repeating-linear-gradient(92deg, rgba(255,220,170,.05) 0 2px, transparent 2px 7px), linear-gradient(var(--hunter-2), var(--hunter)); }
+  html.mq-day .mq-bigsky .mq-in { background: repeating-linear-gradient(rgba(0,0,0,.0) 0 43px, rgba(20,10,5,.5) 43px 45px), repeating-linear-gradient(92deg, rgba(255,220,170,.06) 0 2px, transparent 2px 7px), linear-gradient(#6d4930, #563826); }
+  .mq-bigsky .mq-name, .mq-bigsky .canopy b { font-family: 'Alfa Slab One', Georgia, serif; letter-spacing: .03em; }
+  .wall.mq-bigsky .mq-name { color: #f3dfa2; text-shadow: 0 -2px 0 #22140c, 0 1px 0 rgba(255,235,190,.35); }
+  .wall.mq-bigsky .mq-name span, html.mq-day .wall.mq-bigsky .mq-name span { color: #f6b54a; text-shadow: 0 -2px 0 #22140c, 0 1px 0 rgba(255,235,190,.35); }
+  .mq-bigsky .mq-tag { color: #e9d7ae; }
+  .mq-bigsky .mq-sign::before, .mq-bigsky .mq-sign::after { width: 46px; height: 74px; margin-top: -42px; opacity: 1; -webkit-mask-image: none; mask-image: none; background: #1d3327;
+    clip-path: polygon(50% 0, 72% 28%, 60% 28%, 84% 56%, 68% 56%, 96% 86%, 58% 86%, 58% 100%, 42% 100%, 42% 86%, 4% 86%, 32% 56%, 16% 56%, 40% 28%, 28% 28%); }
+  .mq-bigsky .mq-sign::before { left: 3%; } .mq-bigsky .mq-sign::after { right: 3%; }
+  .mq-bigsky .canopy-in { border: 0; border-radius: 999px; padding: 14px 40px;
+    background: radial-gradient(circle at 22px 50%, #d9b88a 0 4px, #8a5f3c 4.5px 9px, #d9b88a 9.5px 12px, #6b452b 12.5px 17px, transparent 17.5px), radial-gradient(circle at calc(100% - 22px) 50%, #d9b88a 0 4px, #8a5f3c 4.5px 9px, #d9b88a 9.5px 12px, #6b452b 12.5px 17px, transparent 17.5px), linear-gradient(#7a5236, #4b301f 50%, #2b1a10); }
+  .mq-bigsky .canopy a { border-left-color: rgba(34,20,12,.7); color: #f3dfa2; } .mq-bigsky .canopy span, html.mq-day .mq-bigsky .canopy span { color: #e9d7ae; }
+  /* Missouri Valley: the depot. St. Louis Union Station (1894) is the league's home-town landmark: black iron, brass rivets,
+     a station clock over a cream enamel name plate. */
+  .mq-mvc .mq, .mq-mvc .canopy { --hunter: #1b1d20; --hunter-2: #2a2d31; --hunter-ink: #0a0b0c; --brass: #c7a24e; --bulb: #c7a24e; --mq-accent: #a3271e;
+    --dot: radial-gradient(circle, #f1d98f 0 1.5px, #c7a24e 2px 3.5px, #5c4716 4px 4.5px, transparent 5px); }
+  html.mq-day .mq-mvc .mq, html.mq-day .mq-mvc .canopy { --dot: radial-gradient(circle, #f1d98f 0 1.5px, #c7a24e 2px 3.5px, #5c4716 4px 4.5px, transparent 5px); }
+  .mq-mvc .mq-fl { display: none !important; }
+  .mq-mvc .mq-steps i:nth-child(1) { width: 124px; height: 124px; margin-bottom: -8px; border: 7px solid #c7a24e; border-radius: 50%; box-shadow: 0 0 0 4px #0a0b0c, inset 0 0 0 2px #5c4716; position: relative; z-index: 1;
+    background: radial-gradient(circle, #0a0b0c 0 5px, transparent 5.5px), conic-gradient(from 58deg, #0a0b0c 0 4deg, transparent 4deg), radial-gradient(circle, transparent 0 27px, #f6efdc 27.5px 43px, transparent 43.5px), conic-gradient(from 297deg, #0a0b0c 0 7deg, transparent 7deg),
+      radial-gradient(circle, #f6efdc 0 43px, transparent 43.5px), repeating-conic-gradient(from -1.5deg, #0a0b0c 0 3deg, transparent 3deg 30deg), #f6efdc; }
+  html.mq-night .mq-mvc .mq-steps i:nth-child(1) { box-shadow: 0 0 0 4px #0a0b0c, inset 0 0 0 2px #5c4716, 0 0 50px rgba(255,225,160,.6); }
+  .mq-mvc .mq-steps i:nth-child(2) { width: 30%; height: 16px; border-radius: 0; border-color: #c7a24e; background: #1b1d20; }
+  .mq-mvc .mq-steps i:nth-child(3) { width: 72%; padding: 12px 8px 9px; border-radius: 0; background: var(--dot) 50% 2px / 40px 10px repeat-x, #1b1d20; }
+  .mq-mvc .mq-box { border-radius: 0; box-shadow: 0 26px 44px rgba(0,0,0,.55); background: var(--dot) 12px 2px / 44px 12px repeat-x, var(--dot) 12px calc(100% - 2px) / 44px 12px repeat-x, var(--dot) 2px 12px / 12px 44px repeat-y, var(--dot) calc(100% - 2px) 12px / 12px 44px repeat-y, linear-gradient(#2a2d31, #131517); }
+  .mq-mvc .mq-in { border-radius: 0; }
+  .mq-mvc .mq-sign { margin: 8px auto 12px; padding: 14px 20px 10px; max-width: 86%; background: linear-gradient(#fbf6e6, #ece3cb); border: 3px solid #0a0b0c; outline: 2px solid #c7a24e; border-radius: 999px / 60px; box-shadow: inset 0 0 0 4px #fbf6e6, inset 0 0 0 6px #0a0b0c; }
+  .mq-mvc .mq-sign::before, .mq-mvc .mq-sign::after { display: none; }
+  .mq-mvc .mq-name, .mq-mvc .canopy b { font-family: 'Rozha One', Georgia, serif; letter-spacing: .01em; }
+  .wall.mq-mvc .mq-name { color: #0a0b0c; text-shadow: none; font-size: min(74px, calc(980px / var(--n)), calc(78vw / var(--n))); }
+  .wall.mq-mvc .mq-name span, html.mq-day .wall.mq-mvc .mq-name span { color: #a3271e; text-shadow: none; }
+  .mq-mvc .mq-tag { color: #3a3320; }
+  .mq-mvc .canopy-in { border-radius: 0; background: var(--dot) 12px 2px / 44px 12px repeat-x, var(--dot) 12px calc(100% - 2px) / 44px 12px repeat-x, linear-gradient(#2a2d31, #131517); }
+  /* CAA: the tavern sign. William & Mary sits beside Colonial Williamsburg: a painted board hung on chains from a
+     wrought-iron bracket, ochre and lampblack, the lettering straight off a colonial press. */
+  .mq-caa .mq, .mq-caa .canopy { --hunter: #c5922f; --hunter-2: #d8aa48; --hunter-ink: #15120e; --brass: #15120e; --bulb: #15120e; --mq-accent: #8f2219; --dot: linear-gradient(transparent, transparent); }
+  .mq-caa .mq-fl { display: none !important; }
+  .mq-caa .mq-steps i { border: 0; }
+  .mq-caa .mq-steps i:nth-child(1) { width: 78%; height: 34px; border-radius: 0;
+    background: radial-gradient(circle at 9px 9px, #15120e 0 9px, transparent 9.5px), radial-gradient(circle at calc(100% - 9px) 9px, #15120e 0 9px, transparent 9.5px),
+      radial-gradient(circle at 50% 100%, transparent 0 15px, #15120e 15.5px 19px, transparent 19.5px) 50% 100% / 46px 23px no-repeat, linear-gradient(#15120e, #15120e) 0 5px / 100% 8px no-repeat; }
+  .mq-caa .mq-steps i:nth-child(2) { width: 60%; height: 54px; border-radius: 0;
+    background: radial-gradient(ellipse 4px 6px at 50% 50%, transparent 0 55%, #15120e 60% 100%, transparent 105%) 0 0 / 12px 14px repeat-y, radial-gradient(ellipse 4px 6px at 50% 50%, transparent 0 55%, #15120e 60% 100%, transparent 105%) 100% 0 / 12px 14px repeat-y; }
+  .mq-caa .mq-steps i:nth-child(3) { width: 64%; padding: 26px 8px 8px; border: 4px solid #15120e; border-bottom: 0; border-radius: 50% 50% 0 0 / 100% 100% 0 0; background: linear-gradient(var(--hunter-2), var(--hunter)); color: #15120e; font-family: 'IM Fell English SC', Georgia, serif; font-size: 13px; letter-spacing: .22em; }
+  .mq-caa .mq-box { border-radius: 0 0 26px 26px; border: 4px solid #15120e; outline: 0; padding: 10px; background: linear-gradient(var(--hunter-2), var(--hunter)); box-shadow: 0 26px 44px rgba(0,0,0,.55); }
+  html.mq-night .mq-caa .mq-box { box-shadow: 0 30px 50px rgba(0,0,0,.6), 0 0 110px rgba(255,200,110,.38); }
+  .mq-caa .mq-in { border: 2px solid #15120e; border-radius: 0 0 16px 16px; background: none; box-shadow: inset 0 0 0 3px var(--hunter-2), inset 0 0 0 4px #15120e; padding: 10px 18px 18px; }
+  html.mq-day .mq-caa .mq-in { background: none; }
+  .mq-caa .mq-name, .mq-caa .canopy b { font-family: 'IM Fell English SC', Georgia, serif; letter-spacing: .04em; }
+  .wall.mq-caa .mq-name { color: #15120e; text-shadow: 0 1px 0 rgba(255,235,180,.6); }
+  .wall.mq-caa .mq-name span, html.mq-day .wall.mq-caa .mq-name span { color: #8f2219; text-shadow: 0 1px 0 rgba(255,235,180,.6); }
+  .mq-caa .mq-tag { color: #2e2414; }
+  .mq-caa .mq-sign::before, .mq-caa .mq-sign::after { width: 12%; height: 22px; margin-top: -14px; opacity: 1; -webkit-mask-image: none; mask-image: none;
+    background: linear-gradient(#15120e, #15120e) 0 50% / 100% 2px no-repeat, radial-gradient(circle, #15120e 0 4px, transparent 4.5px) 50% 50% / 22px 22px no-repeat; }
+  .mq-caa .mq-sign::before { left: 3%; } .mq-caa .mq-sign::after { right: 3%; }
+  .mq-caa .canopy { margin-top: 14px; }
+  .mq-caa .canopy-in { border: 4px solid #15120e; border-radius: 4px; background: linear-gradient(var(--hunter-2), var(--hunter)); box-shadow: 0 22px 34px rgba(0,0,0,.5), inset 0 0 0 3px var(--hunter-2), inset 0 0 0 4px #15120e; }
+  .mq-caa .canopy a { color: #15120e; border-left-color: rgba(21,18,14,.5); } .mq-caa .canopy span, html.mq-day .mq-caa .canopy span { color: #4a2a16; }
+  .mq-caa .canopy a:hover b, .mq-caa .canopy a:focus-visible b, .mq-sunbelt .canopy a:hover b { text-shadow: none; }
+  html.mq-day .mq-caa .mq-steps i:nth-child(3) { color: #15120e; }
+  html.mq-day .mq-sunbelt .mq-in, html.mq-day .mq-mvc .mq-in { background: linear-gradient(var(--hunter-2), var(--hunter) 70%); }
+  @media (max-width: 760px) { .mq-sunbelt .mq-sign::before, .mq-sunbelt .mq-sign::after, .mq-bigsky .mq-sign::before, .mq-bigsky .mq-sign::after, .mq-caa .mq-sign::before, .mq-caa .mq-sign::after { display: none; }
+    .mq-sunbelt .mq-steps i:nth-child(2) { height: 48px; } .mq-bigsky .mq-steps i:nth-child(2) { height: 78px; width: 94%; } .mq-bigsky .canopy-in { border-radius: 26px; padding: 14px 12px; background: linear-gradient(#7a5236, #4b301f 50%, #2b1a10); }
+    .mq-mvc .mq-steps i:nth-child(1) { width: 96px; height: 96px; background-size: auto; transform: scale(1); } .mq-mvc .mq-sign { max-width: 100%; padding: 12px 8px 8px; border-radius: 40px / 50%; }
+    .wall.mq-mvc .mq-name { font-size: min(11vw, calc(84vw / var(--m))); } .mq-mvc .mq-name span { display: inline; }
+    .mq-caa .mq-steps i:nth-child(2) { height: 36px; } .mq-caa .mq-steps i:nth-child(3) { width: 84%; font-size: 10px; } .mq-caa .mq-in { padding: 6px 8px 12px; } }
+  .mq-sunbelt .canopy span, html.mq-day .mq-sunbelt .canopy span { color: #e8b097; } .mq-caa .mq-board .hd { color: #15120e; }
+  .mq-caa .mq-steps i:nth-child(2) { background: radial-gradient(ellipse 5px 8px at 50% 50%, transparent 0 45%, #15120e 50% 100%, transparent 105%) 0 0 / 16px 18px repeat-y, radial-gradient(ellipse 5px 8px at 50% 50%, transparent 0 45%, #15120e 50% 100%, transparent 105%) 100% 0 / 16px 18px repeat-y; }
+  @media (min-width: 761px) { .wall.mq-mvc .mq-name { font-size: min(84px, calc(1100px / var(--n))); } }
+
