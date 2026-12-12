@@ -3919,7 +3919,7 @@
     "key": "colorado-state",
     "name": "Colorado State Rams",
     "abbr": "CSU",
-    "score": 60,
+    "score": 84,
     "winner": null
    },
    "away": {
@@ -3927,13 +3927,13 @@
     "key": null,
     "name": "Wyoming Cowboys",
     "abbr": "WYO",
-    "score": 65,
+    "score": 82,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "4:11 - 2nd"
+   "detail": "2:03 - 2OT"
   },
   {
    "game_id": "401925016",
@@ -3964,7 +3964,7 @@
     "key": "oregon-state",
     "name": "Oregon State Beavers",
     "abbr": "ORST",
-    "score": 19,
+    "score": 67,
     "winner": null
    },
    "away": {
@@ -3972,13 +3972,13 @@
     "key": null,
     "name": "Lamar Cardinals",
     "abbr": "LAM",
-    "score": 16,
+    "score": 46,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "13:12 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401925883",
@@ -4009,7 +4009,7 @@
     "key": "san-diego-state",
     "name": "San Diego State Aztecs",
     "abbr": "SDSU",
-    "score": null,
+    "score": 31,
     "winner": null
    },
    "away": {
@@ -4017,13 +4017,13 @@
     "key": null,
     "name": "Montana State Bobcats",
     "abbr": "MTST",
-    "score": null,
+    "score": 26,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "5:29 - 1st"
   },
   {
    "game_id": "401925101",
@@ -8544,5 +8544,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-12T02:52:10+00:00"
+ "live_at": "2026-12-12T03:32:07+00:00"
 }

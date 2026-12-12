@@ -4715,7 +4715,7 @@
     "key": "san-diego",
     "name": "San Diego Toreros",
     "abbr": "USD",
-    "score": 18,
+    "score": 37,
     "winner": null
    },
    "away": {
@@ -4723,13 +4723,13 @@
     "key": null,
     "name": "Prairie View A&M Panthers",
     "abbr": "PV",
-    "score": 8,
+    "score": 28,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "10:47 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401921068",
@@ -9872,5 +9872,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-12T02:53:08+00:00"
+ "live_at": "2026-12-12T03:33:19+00:00"
 }

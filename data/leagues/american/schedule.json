@@ -5565,7 +5565,7 @@
     "key": "memphis",
     "name": "Memphis Tigers",
     "abbr": "MEM",
-    "score": 58,
+    "score": 75,
     "winner": null
    },
    "away": {
@@ -5573,13 +5573,13 @@
     "key": null,
     "name": "Grand Canyon Lopes",
     "abbr": "GCU",
-    "score": 60,
+    "score": 77,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "4:35 - 2nd"
+   "detail": "1:41 - OT"
   },
   {
    "game_id": "401909803",
@@ -5610,21 +5610,21 @@
     "key": null,
     "name": "Kansas State Wildcats",
     "abbr": "KSU",
-    "score": 54,
-    "winner": null
+    "score": 75,
+    "winner": true
    },
    "away": {
     "espn_id": "2724",
     "key": "wichita-state",
     "name": "Wichita State Shockers",
     "abbr": "WICH",
-    "score": 48,
-    "winner": null
+    "score": 69,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "12:10 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401925860",
@@ -12498,5 +12498,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-12T02:54:17+00:00"
+ "live_at": "2026-12-12T03:34:42+00:00"
 }

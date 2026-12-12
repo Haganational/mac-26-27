@@ -4783,7 +4783,7 @@
     "key": null,
     "name": "UC Irvine Anteaters",
     "abbr": "UCI",
-    "score": null,
+    "score": 22,
     "winner": null
    },
    "away": {
@@ -4791,13 +4791,13 @@
     "key": "northern-iowa",
     "name": "Northern Iowa Panthers",
     "abbr": "UNI",
-    "score": null,
+    "score": 22,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "9:46 - 1st"
   },
   {
    "game_id": "401926871",
@@ -9974,5 +9974,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-12T02:48:54+00:00"
+ "live_at": "2026-12-12T03:27:52+00:00"
 }
