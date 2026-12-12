@@ -18,7 +18,7 @@
   <div class="rib-row">{% for g in d.tonight %}{{ rcell(g) }}{% endfor %}{% for g in rib_fin %}{{ rcell(g) }}{% endfor %}</div>
 </section>
 {% endif %}
-<div class="wall{{ ' has-town' if home_photo }}">{% if home_photo %}<i class="wall-town" aria-hidden="true" style="background-image:url({{ home_photo.src }})"></i>{% endif %}
+<div class="wall{{ ' has-town' if home_photo }} mq-{{ LG_key }}">{% if home_photo %}<i class="wall-town" aria-hidden="true" style="background-image:url({{ home_photo.src }})"></i>{% endif %}
 {{ L.topbar(root="", active="index.html") }}
 {#- The marquee (Matthew, Dec 12 2026: the vintage marquee plus the newsstand, "our signature across conference landing
     pages"). The sign names the conference, the letter board carries its next games or latest finals and its paper, and
@@ -64,11 +64,13 @@
   <div class="shelf" aria-hidden="true"></div>
   {% include "_rack_js.html" %}
 </section>{% endif %}
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Limelight&family=Oswald:wght@500;600&display=swap">
+{% set mq_face = {'mac': 'Abril+Fatface', 'horizon': 'Big+Shoulders+Stencil+Display:wght@800', 'mw': 'Federo', 'asun': 'Yeseva+One'}.get(LG_key, 'Limelight') %}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family={{ mq_face }}&family=Oswald:wght@500;600&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Krona+One&text=NEWSTAND&display=swap">
 <style>
 {% include "_marquee_css.html" %}
 {% include "_stand_css.html" %}
+{% include "_marquee_regions.html" %}
   /* The conference page's own fit: the league name sizes itself to the sign, the home-city photo stays faint behind it. */
   :root { --plaque: var(--serif, Georgia, serif); }
   .wall .mq-name { font-size: min(90px, calc(1150px / var(--n)), calc(92vw / var(--n))); } .mq-steps i a { color: inherit; text-decoration: none; } .mq-steps i a:hover { text-decoration: underline; }
