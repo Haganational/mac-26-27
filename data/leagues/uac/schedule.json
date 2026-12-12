@@ -3831,21 +3831,21 @@
     "key": "north-alabama",
     "name": "North Alabama Lions",
     "abbr": "UNA",
-    "score": null,
-    "winner": null
+    "score": 118,
+    "winner": true
    },
    "away": {
     "espn_id": "2161",
     "key": null,
     "name": "Cumberland Phoenix",
     "abbr": "CMBL",
-    "score": null,
-    "winner": null
+    "score": 71,
+    "winner": false
    },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "status": "STATUS_FINAL",
+   "completed": true,
    "live": false,
-   "detail": ""
+   "detail": "Final"
   },
   {
    "game_id": "401928627",
@@ -9109,5 +9109,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-12T02:24:31+00:00"
 }

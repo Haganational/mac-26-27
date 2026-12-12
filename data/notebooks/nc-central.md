@@ -1,6 +1,6 @@
 # Toya Barnes, The Durham Courant
 
-_NC Central (MEAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-11._
+_NC Central (MEAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-12._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Toya Barnes edits The Durham Courant and roots openly for NC Central, with a rai
 
 ## Barometer
 
-**39 of 100, testy.** Record 3-8 (0-0 in conference), streak L2, last five WLWLL.
+**31 of 100, testy.** Record 3-9 (0-0 in conference), streak L3, last five LWLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Toya editorializes: 67% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Toya editorializes: 72% of stories right now.
 
 ## School and town
 
@@ -99,3 +99,4 @@ Toya Barnes edits The Durham Courant and roots openly for NC Central, with a rai
 - 2026-12-08: L 63-93 at VCU Rams. Barometer 39 (testy). <!-- g:401920204 -->
 - 2026-12-08: Social recap posted (L 63-93 vs VCU Rams): https://hardwoodbricks.com/a10/games/401920204.html <!-- post:401920204:recap -->
 - 2026-12-10: Social preview posted: https://hardwoodbricks.com/mvc/games/401927355.html <!-- post:401927355:preview -->
+- 2026-12-12: L 67-85 at Drake Bulldogs. Barometer 31 (testy). <!-- g:401927355 -->

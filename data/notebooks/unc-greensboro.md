@@ -1,6 +1,6 @@
 # Desmond Hale, The Greensboro Courier
 
-_UNC Greensboro (SoCon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-11._
+_UNC Greensboro (SoCon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-12._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Desmond Hale is a data analyst at Cone Health who tracks deflections in a spread
 
 ## Barometer
 
-**31 of 100, testy.** Record 4-6 (0-2 in conference), streak L4, last five WLLLL.
+**21 of 100, despondent.** Record 4-7 (0-2 in conference), streak L5, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Desmond editorializes: 72% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Desmond editorializes: 78% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Desmond Hale is a data analyst at Cone Health who tracks deflections in a spread
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -97,3 +97,5 @@ Desmond Hale is a data analyst at Cone Health who tracks deflections in a spread
 - 2026-12-05: L 73-78 vs Furman. Barometer 31 (testy). <!-- g:401911822 -->
 - 2026-12-05: Social recap posted (L 73-78 vs Furman): https://hardwoodbricks.com/socon/games/401911822.html <!-- post:401911822:recap -->
 - 2026-12-10: Social preview posted: https://hardwoodbricks.com/socon/games/401918963.html <!-- post:401918963:preview -->
+- 2026-12-12: L 49-80 at NC State Wolfpack. Barometer 21 (despondent). <!-- g:401918963 -->
+- 2026-12-12: Social recap posted (L 49-80 vs NC State Wolfpack): https://hardwoodbricks.com/socon/games/401918963.html <!-- post:401918963:recap -->

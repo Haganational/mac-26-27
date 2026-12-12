@@ -1,6 +1,6 @@
 # Caleb Whitfield, The Lynchburg Tribune
 
-_Liberty (CUSA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-11._
+_Liberty (CUSA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-12._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Caleb Whitfield coached youth soccer and led summer hikes on the Blue Ridge Park
 
 ## Barometer
 
-**57 of 100, steady.** Record 6-4 (0-0 in conference), streak W1, last five LLWLW.
+**65 of 100, buoyant.** Record 7-4 (0-0 in conference), streak W2, last five LWLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Caleb editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Caleb editorializes: 69% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Caleb Whitfield coached youth soccer and led summer hikes on the Blue Ridge Park
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -98,3 +98,5 @@ Caleb Whitfield coached youth soccer and led summer hikes on the Blue Ridge Park
 - 2026-12-05: W 91-49 vs Christendom Crusaders. Barometer 57 (steady). <!-- g:401926797 -->
 - 2026-12-05: Social recap posted (W 91-49 vs Christendom Crusaders): https://hardwoodbricks.com/cusa/games/401926797.html <!-- post:401926797:recap -->
 - 2026-12-10: Social preview posted: https://hardwoodbricks.com/cusa/games/401926798.html <!-- post:401926798:preview -->
+- 2026-12-12: W 118-47 vs Kentucky Christian Knights. Barometer 65 (buoyant). <!-- g:401926798 -->
+- 2026-12-12: Social recap posted (W 118-47 vs Kentucky Christian Knights): https://hardwoodbricks.com/cusa/games/401926798.html <!-- post:401926798:recap -->

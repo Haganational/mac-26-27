@@ -1,6 +1,6 @@
 # Vivian Earl, The North Nashville Beacon
 
-_Tennessee State (OVC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-11._
+_Tennessee State (OVC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-12._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Vivian Earl edits The North Nashville Beacon and treats a Tigers win like homeco
 
 ## Barometer
 
-**65 of 100, buoyant.** Record 5-4 (0-0 in conference), streak W3, last five LLWWW.
+**72 of 100, buoyant.** Record 6-4 (1-0 in conference), streak W4, last five LWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Vivian editorializes: 69% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Vivian editorializes: 74% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Vivian Earl edits The North Nashville Beacon and treats a Tigers win like homeco
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -93,3 +93,5 @@ Vivian Earl edits The North Nashville Beacon and treats a Tigers win like homeco
 - 2026-12-10: W 114-60 vs Oakwood Ambassadors. Barometer 65 (buoyant). <!-- g:401920767 -->
 - 2026-12-10: Social recap posted (W 114-60 vs Oakwood Ambassadors): https://hardwoodbricks.com/ovc/games/401920767.html <!-- post:401920767:recap -->
 - 2026-12-10: Social preview posted: https://hardwoodbricks.com/ovc/games/401911710.html <!-- post:401911710:preview -->
+- 2026-12-12: W 70-56 at Western Illinois. Barometer 72 (buoyant). <!-- g:401911710 -->
+- 2026-12-12: Social recap posted (W 70-56 vs Western Illinois): https://hardwoodbricks.com/ovc/games/401911710.html <!-- post:401911710:recap -->

@@ -4193,21 +4193,21 @@
     "key": "liberty",
     "name": "Liberty Flames",
     "abbr": "LIB",
-    "score": null,
-    "winner": null
+    "score": 118,
+    "winner": true
    },
    "away": {
     "espn_id": "3077",
     "key": null,
     "name": "Kentucky Christian Knights",
     "abbr": "KCU",
-    "score": null,
-    "winner": null
+    "score": 47,
+    "winner": false
    },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "status": "STATUS_FINAL",
+   "completed": true,
    "live": false,
-   "detail": ""
+   "detail": "Final"
   },
   {
    "game_id": "401928627",
@@ -9230,5 +9230,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-12T02:15:47+00:00"
 }

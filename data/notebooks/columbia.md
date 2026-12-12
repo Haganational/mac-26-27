@@ -1,6 +1,6 @@
 # Henrietta Morningside, The Morningside Courier
 
-_Columbia (Ivy). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-11._
+_Columbia (Ivy). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-12._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Henrietta Morningside grew up backstage, the daughter of a stagehand and a piano
 
 ## Barometer
 
-**53 of 100, steady.** Record 7-4 (0-0 in conference), streak L1, last five WLLWL.
+**57 of 100, steady.** Record 8-4 (0-0 in conference), streak W1, last five LLWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Henrietta editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Henrietta editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -67,7 +67,7 @@ Henrietta Morningside grew up backstage, the daughter of a stagehand and a piano
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -97,3 +97,5 @@ Henrietta Morningside grew up backstage, the daughter of a stagehand and a piano
 - 2026-12-09: L 59-69 vs Hofstra Pride. Barometer 53 (steady). <!-- g:401924707 -->
 - 2026-12-09: Social recap posted (L 59-69 vs Hofstra Pride): https://hardwoodbricks.com/ivy/games/401924707.html <!-- post:401924707:recap -->
 - 2026-12-10: Social preview posted: https://hardwoodbricks.com/ivy/games/401912236.html <!-- post:401912236:preview -->
+- 2026-12-12: W 88-82 vs Army Black Knights. Barometer 57 (steady). <!-- g:401912236 -->
+- 2026-12-12: Social recap posted (W 88-82 vs Army Black Knights): https://hardwoodbricks.com/ivy/games/401912236.html <!-- post:401912236:recap -->

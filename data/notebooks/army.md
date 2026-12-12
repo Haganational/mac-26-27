@@ -1,6 +1,6 @@
 # Grant Holloway, The West Point Dispatch
 
-_Army (Patriot). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-11._
+_Army (Patriot). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-12._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Grant Holloway edits The West Point Dispatch and grades every Black Knights game
 
 ## Barometer
 
-**59 of 100, steady.** Record 6-6 (0-0 in conference), streak W2, last five WWLWW.
+**52 of 100, steady.** Record 6-7 (0-0 in conference), streak L1, last five WLWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Grant editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Grant editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -65,7 +65,7 @@ Grant Holloway edits The West Point Dispatch and grades every Black Knights game
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -98,3 +98,5 @@ Grant Holloway edits The West Point Dispatch and grades every Black Knights game
 - 2026-12-07: W 88-36 vs York (NY) Cardinals. Barometer 59 (steady). <!-- g:401912235 -->
 - 2026-12-08: Social recap posted (W 88-36 vs York (NY) Cardinals): https://hardwoodbricks.com/patriot/games/401912235.html <!-- post:401912235:recap -->
 - 2026-12-10: Social preview posted: https://hardwoodbricks.com/ivy/games/401912236.html <!-- post:401912236:preview -->
+- 2026-12-12: L 82-88 at Columbia Lions. Barometer 52 (steady). <!-- g:401912236 -->
+- 2026-12-12: Social recap posted (L 82-88 vs Columbia Lions): https://hardwoodbricks.com/ivy/games/401912236.html <!-- post:401912236:recap -->

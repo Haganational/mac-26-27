@@ -1,6 +1,6 @@
 # Janelle Mims, The Orangeburg Courier
 
-_South Carolina State (MEAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-11._
+_South Carolina State (MEAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-12._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Janelle Mims edits The Orangeburg Courier and wants the free throw percentage no
 
 ## Barometer
 
-**40 of 100, testy.** Record 4-6 (0-0 in conference), streak W1, last five LLLLW.
+**35 of 100, testy.** Record 4-7 (0-0 in conference), streak L1, last five LLLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Janelle editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Janelle editorializes: 69% of stories right now.
 
 ## School and town
 
@@ -94,3 +94,4 @@ Janelle Mims edits The Orangeburg Courier and wants the free throw percentage no
 - 2026-12-06: W 59-54 vs Charleston Southern Buccaneers. Barometer 40 (testy). <!-- g:401911383 -->
 - 2026-12-06: Social recap posted (W 59-54 vs Charleston Southern Buccaneers): https://hardwoodbricks.com/bigsouth/games/401911383.html <!-- post:401911383:recap -->
 - 2026-12-10: Social preview posted: https://hardwoodbricks.com/horizon/games/401925928.html <!-- post:401925928:preview -->
+- 2026-12-12: L 76-82 at Northern Kentucky Norse. Barometer 35 (testy). <!-- g:401925928 -->

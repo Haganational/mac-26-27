@@ -1,6 +1,6 @@
 # Callie Mae Hester, The Florence Chronicle
 
-_North Alabama (UAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-11._
+_North Alabama (UAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-12._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Callie Mae Hester grew up in Muscle Shoals, worked twenty years as a recording-s
 
 ## Barometer
 
-**36 of 100, testy.** Record 5-5 (0-0 in conference), streak L3, last five WWLLL.
+**48 of 100, steady.** Record 6-5 (0-0 in conference), streak W1, last five WLLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Callie editorializes: 69% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Callie editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Callie Mae Hester grew up in Muscle Shoals, worked twenty years as a recording-s
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -96,3 +96,5 @@ Callie Mae Hester grew up in Muscle Shoals, worked twenty years as a recording-s
 - 2026-12-10: L 67-83 vs UT Martin Skyhawks. Barometer 36 (testy). <!-- g:401926736 -->
 - 2026-12-10: Social recap posted (L 67-83 vs UT Martin Skyhawks): https://hardwoodbricks.com/uac/games/401926736.html <!-- post:401926736:recap -->
 - 2026-12-10: Social preview posted: https://hardwoodbricks.com/uac/games/401929375.html <!-- post:401929375:preview -->
+- 2026-12-12: W 118-71 vs Cumberland Phoenix. Barometer 48 (steady). <!-- g:401929375 -->
+- 2026-12-12: Social recap posted (W 118-71 vs Cumberland Phoenix): https://hardwoodbricks.com/uac/games/401929375.html <!-- post:401929375:recap -->

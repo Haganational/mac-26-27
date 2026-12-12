@@ -1,6 +1,6 @@
 # Jess Rademacher, The Macomb Examiner
 
-_Western Illinois (OVC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-11._
+_Western Illinois (OVC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-12._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Jess Rademacher edits The Macomb Examiner and will tell you, correctly, that Mac
 
 ## Barometer
 
-**43 of 100, testy.** Record 3-9 (0-0 in conference), streak W1, last five WLLLW.
+**36 of 100, testy.** Record 3-10 (0-1 in conference), streak L1, last five LLLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Jess editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Jess editorializes: 69% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Jess Rademacher edits The Macomb Examiner and will tell you, correctly, that Mac
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -103,3 +103,5 @@ Jess Rademacher edits The Macomb Examiner and will tell you, correctly, that Mac
 - 2026-12-09: W 96-61 vs St. Ambrose Fighting Bees. Barometer 43 (testy). <!-- g:401929050 -->
 - 2026-12-09: Social recap posted (W 96-61 vs St. Ambrose Fighting Bees): https://hardwoodbricks.com/ovc/games/401929050.html <!-- post:401929050:recap -->
 - 2026-12-10: Social preview posted: https://hardwoodbricks.com/ovc/games/401911710.html <!-- post:401911710:preview -->
+- 2026-12-12: L 56-70 vs Tennessee State. Barometer 36 (testy). <!-- g:401911710 -->
+- 2026-12-12: Social recap posted (L 56-70 vs Tennessee State): https://hardwoodbricks.com/ovc/games/401911710.html <!-- post:401911710:recap -->
