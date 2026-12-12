@@ -1,0 +1,49 @@
+{#- Regional marquees (Matthew, Dec 12 2026: "our regionally distinct marquee for each conference"). Each league's sign is
+    drawn from the old theaters of its home region; the letter board stays cream and black so every sign reads the same.
+    A league with no entry here wears the house sign (forest green, stepped deco crown). First four, held for his look. -#}
+  /* MAC: the Main Street opera house. Athens, Ohio's Athena Cinema (1915) and its brick Court Street neighbors:
+     oxblood enamel, brass, a sunburst arch over the door. */
+  .mq-mac .mq, .mq-mac .canopy { --hunter: #5a1d14; --hunter-2: #74281b; --hunter-ink: #33100b; --brass: #d2aa63; --mq-accent: #f3d9a2; }
+  .mq-mac .mq-steps i:nth-child(1) { width: 34%; height: 70px; border-radius: 50% 50% 0 0 / 100% 100% 0 0; background: var(--dot) 50% 200px / 22px 14px repeat-x, repeating-conic-gradient(from -90deg at 50% 100%, var(--hunter-2) 0 7.5deg, var(--hunter-ink) 7.5deg 15deg); }
+  .mq-mac .mq-steps i:nth-child(2) { width: 34%; height: 8px; border-radius: 0; background: var(--brass); }
+  .mq-mac .mq-steps i:nth-child(3) { width: 80%; border-radius: 6px 6px 0 0; }
+  .mq-mac .mq-name, .mq-mac .canopy b { font-family: 'Abril Fatface', 'Limelight', Georgia, serif; letter-spacing: .01em; }
+  .mq-mac .mq-sign::before, .mq-mac .mq-sign::after { height: 34px; margin-top: -24px; background: radial-gradient(circle, var(--brass) 0 3px, transparent 4px) 0 50% / 18px 18px repeat-x; }
+  /* Horizon: Streamline steel. Cleveland's mills and the lake freighters: gunmetal enamel, chrome bands, rounded shoulders,
+     stencil letters like the side of a rail car. */
+  .mq-horizon .mq, .mq-horizon .canopy { --hunter: #27333d; --hunter-2: #354653; --hunter-ink: #131b22; --brass: #c3ccd2; --bulb: #dfe7ec; --mq-accent: #ff9b52; }
+  .mq-horizon .mq-steps i { border-radius: 999px 999px 0 0; background: repeating-linear-gradient(var(--hunter) 0 4px, #8996a0 4px 5px, var(--hunter) 5px 8px); }
+  .mq-horizon .mq-steps i:nth-child(1) { width: 22%; height: 14px; } .mq-horizon .mq-steps i:nth-child(2) { width: 44%; height: 16px; }
+  .mq-horizon .mq-steps i:nth-child(3) { width: 70%; background: var(--hunter); padding-top: 12px; }
+  .mq-horizon .mq-box { border-radius: 34px; } .mq-horizon .mq-in { border-radius: 20px; } .mq-horizon .mq-box.chase::after { border-radius: 31px; }
+  .mq-horizon .mq-name, .mq-horizon .canopy b { font-family: 'Big Shoulders Stencil Display', 'Oswald', sans-serif; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; }
+  .mq-horizon .mq-sign::before, .mq-horizon .mq-sign::after { width: 14%; height: 30px; margin-top: -22px; background: repeating-linear-gradient(#c3ccd2 0 3px, transparent 3px 9px); }
+  .mq-horizon .canopy-in { border-radius: 999px; }
+  /* Mountain West: Pueblo Deco. Albuquerque's KiMo Theatre (1927): adobe red, turquoise, a square-shouldered stepped crown
+     and a chevron band. */
+  .mq-mw .mq, .mq-mw .canopy { --hunter: #7d3a22; --hunter-2: #96492c; --hunter-ink: #3f1c10; --brass: #e2c08a; --mq-accent: #7fd9cf; }
+  .mq-mw .mq-steps i { border-radius: 0; background: var(--hunter-ink); height: 18px; border-color: #2f8f8a; border-width: 3px; }
+  .mq-mw .mq-steps i:nth-child(1) { width: 18%; } .mq-mw .mq-steps i:nth-child(2) { width: 38%; }
+  .mq-mw .mq-steps i:nth-child(3) { width: 62%; height: auto; padding: 12px 8px 9px; border-color: #2f8f8a; color: #9be3da; }
+  .mq-mw .mq-box { border-radius: 0; } .mq-mw .mq-in { border-radius: 0; } .mq-mw .mq-box.chase::after { border-radius: 0; }
+  .mq-mw .mq-name, .mq-mw .canopy b { font-family: 'Federo', 'Limelight', Georgia, serif; letter-spacing: .03em; }
+  .mq-mw .mq-sign::before, .mq-mw .mq-sign::after { width: 100%; left: 0; right: 0; top: auto; bottom: -2px; height: 10px; margin: 0; opacity: 1; -webkit-mask-image: none; mask-image: none;
+    background: linear-gradient(135deg, #2f8f8a 25%, transparent 25%) 0 0 / 20px 10px, linear-gradient(225deg, #2f8f8a 25%, transparent 25%) 0 0 / 20px 10px; }
+  .mq-mw .mq-sign::before { top: 0; bottom: auto; transform: scaleY(-1); }
+  .mq-mw .mq-sign { padding: 20px 0 18px; }
+  .mq-mw .canopy-in { border-radius: 0; border-color: #2f8f8a; border-width: 3px; }
+  /* ASUN: Mediterranean Revival. Jacksonville's Florida Theatre (1927): deep teal, coral, a barrel-tile crown. */
+  .mq-asun .mq, .mq-asun .canopy { --hunter: #0f4a50; --hunter-2: #17626a; --hunter-ink: #082a2e; --brass: #f0c9a0; --mq-accent: #ff9a7b; }
+  .mq-asun .mq-steps i:nth-child(1) { width: 26%; height: 40px; border-radius: 999px 999px 0 0 / 100% 100% 0 0; background: var(--dot) 50% 8px / 22px 14px repeat-x, var(--hunter); }
+  .mq-asun .mq-steps i:nth-child(2) { width: 66%; height: 22px; border: 0; border-radius: 4px 4px 0 0; background: radial-gradient(circle at 50% 0, #c9603c 0 9px, #a4472a 9px 11px, transparent 11.5px) 0 0 / 22px 12px repeat-x, radial-gradient(circle at 50% 0, #b9532f 0 9px, #8f3b21 9px 11px, transparent 11.5px) 11px 10px / 22px 12px repeat-x, #7a3019; }
+  .mq-asun .mq-steps i:nth-child(3) { width: 80%; border-radius: 0; }
+  .mq-asun .mq-name, .mq-asun .canopy b { font-family: 'Yeseva One', 'Limelight', Georgia, serif; letter-spacing: 0; }
+  .mq-asun .mq-sign::before, .mq-asun .mq-sign::after { width: 46px; height: 46px; margin-top: -30px; opacity: .9; -webkit-mask-image: none; mask-image: none; border-radius: 50%;
+    background: radial-gradient(circle, transparent 0 6px, var(--brass) 6px 8px, transparent 8px 13px, var(--brass) 13px 15px, transparent 15px 20px, var(--brass) 20px 22px, transparent 22px); }
+  .mq-asun .mq-sign::before { left: 3%; } .mq-asun .mq-sign::after { right: 3%; }
+  .mq-asun .canopy-in { border-radius: 14px 14px 40px 40px; }
+  /* shared: the league name in the sign's own accent, the crown line in its trim */
+  [class*="mq-"] .mq-name span { color: var(--mq-accent, #d9583b); text-shadow: 0 0 14px color-mix(in srgb, var(--mq-accent, #d9583b) 55%, transparent), 0 2px 0 var(--hunter-ink); }
+  html.mq-day [class*="mq-"] .mq-name span { color: var(--mq-accent, #cf4434); text-shadow: 0 2px 0 var(--hunter-ink); }
+  html.mq-day .mq-mac .mq-in, html.mq-day .mq-horizon .mq-in, html.mq-day .mq-mw .mq-in, html.mq-day .mq-asun .mq-in { background: linear-gradient(var(--hunter-2), var(--hunter) 70%); }
+  @media (max-width: 760px) { .mq-mac .mq-steps i:nth-child(1) { width: 50%; height: 52px; } .mq-mac .mq-steps i:nth-child(2) { width: 46%; } .mq-horizon .mq-box { border-radius: 24px; } .mq-horizon .canopy-in { border-radius: 28px; } .mq-asun .mq-sign::before, .mq-asun .mq-sign::after { display: none; } }
