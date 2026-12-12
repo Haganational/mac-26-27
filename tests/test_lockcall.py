@@ -161,3 +161,15 @@ def test_one_bluesky_post_per_show():
     assert lockcall.has_clip({"id": "2026-12-11"})
     assert lockcall.has_clip({"id": "2026-12-11-bi-daily", "bonus": True})
     assert not lockcall.has_clip({"id": "up-closer-3", "bonus": True})
+
+
+def test_matthews_own_recording_is_allowed_and_never_rendered():
+    import json
+    import pytest
+    from pathlib import Path
+    from mac import lockcall
+    script = json.loads((Path(lockcall.POD_DIR) / "2026-12-12.json").read_text())
+    assert any(ln["who"] == lockcall.REAL for ln in script["lines"])
+    assert lockcall.check(script) == []  # his words don't count against the crew's length or line share
+    with pytest.raises(ValueError):
+        lockcall.render(script, Path("/tmp/never.mp3"))

@@ -38,10 +38,11 @@ BIGMID_FROM = "2026-11-28"
 PARTS_BIGMID = ("hook", "open", "picks", "bigmid", "board", "close")
 TARGET_CHARS_BIGMID = (1700, 2600)  # about two and a half to three minutes
 # Conference season (Matthew, Dec 2 2026): the Big Mid shrinks to last night's score and tonight's game (plus one
-# "most mid game of the year" line at most); conference talk fills the space. Edwin is suspended (the LimeWire CD) and
-# Patty Gallagher holds his chair: she doesn't bet, scolds the gang for not beating the closing number, and ends on
+# "most mid game of the year" line at most); conference talk fills the space. Edwin was suspended Dec 2-11 (the LimeWire CD) and
+# Patty Gallagher held his chair; he came back Dec 12 and she is a recurring guest: she doesn't bet, scolds the gang for not beating the closing number, and ends on
 # Patty's Predictions (good cheer, reason over superstition, no billionaire worship). Edwin's record stays on the board.
 CONF_FROM = "2026-12-02"
+REAL = "matthew"  # the real Matthew; see check()
 PARTS_CONF = ("hook", "open", "picks", "conference", "bigmid", "board", "patty", "close")
 TARGET_CHARS_CONF = (1900, 2800)
 API = "https://api.elevenlabs.io/v1/text-to-dialogue"
@@ -175,14 +176,17 @@ def check(script: dict[str, Any]) -> list[str]:
             bad.append(f"the Big Mid is {big} characters; in conference season it is last night's score and tonight's game (380 at most)")
     if order != list(parts):
         bad.append(f"parts must run {' > '.join(parts)}; got {' > '.join(map(str, order))}")
-    for ln in lines:
+    # "matthew" is the real Matthew, cut in from his own recording (never synthesized): his lines are his words as
+    # transcribed, kept for the timings and the record, and do not count toward the crew's length or line share.
+    crew = [ln for ln in lines if ln.get("who") != REAL]
+    for ln in crew:
         if ln.get("who") not in cast:
             bad.append(f"unknown speaker: {ln.get('who')}")
-    n = sum(len(ln.get("text", "")) for ln in lines)
+    n = sum(len(ln.get("text", "")) for ln in crew)
     if not lo <= n <= hi:
         bad.append(f"{n} characters; aim for {lo}-{hi} ({'about three minutes' if mid else 'about two minutes'})")
     talk: dict[str, int] = {}
-    for ln in lines:
+    for ln in crew:
         talk[ln.get("who")] = talk.get(ln.get("who"), 0) + len(ln.get("text", ""))
     if lines and sorted(talk, key=talk.get, reverse=True)[:2] not in (["leslie", "brett"], ["brett", "leslie"]):
         bad.append("Leslie and Brett are the main hosts and should carry the most lines")
@@ -248,6 +252,8 @@ def _speak(lines: list[dict[str, Any]], cast: dict[str, Any], out: Path) -> None
 
 
 def render(script: dict[str, Any], out: Path) -> None:
+    if any(ln.get("who") == REAL for ln in script["lines"]):
+        raise ValueError("this script has Matthew's own recording in it; his voice is never synthesized, so mix it by hand")
     cast = json.loads(VOICES.read_text())
     keep = os.environ.get("LOCKCALL_KEEP")  # a folder to keep the raw voice renders in, for checking or remixing
     with tempfile.TemporaryDirectory() as tmp:
