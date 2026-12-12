@@ -4880,21 +4880,21 @@
     "key": "wofford",
     "name": "Wofford Terriers",
     "abbr": "WOF",
-    "score": 84,
-    "winner": null
+    "score": 128,
+    "winner": true
    },
    "away": {
     "espn_id": "3229",
     "key": null,
     "name": "Virginia Lynchburg Dragons",
     "abbr": "VUL",
-    "score": 22,
-    "winner": null
+    "score": 41,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "13:41 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401909746",
@@ -4925,7 +4925,7 @@
     "key": null,
     "name": "Arizona Wildcats",
     "abbr": "ARIZ",
-    "score": null,
+    "score": 27,
     "winner": null
    },
    "away": {
@@ -4933,13 +4933,13 @@
     "key": "tennessee-tech",
     "name": "Tennessee Tech Golden Eagles",
     "abbr": "TNTC",
-    "score": null,
+    "score": 16,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:51 - 1st"
   },
   {
    "game_id": "401921162",
@@ -10020,5 +10020,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-12T19:09:52+00:00"
+ "live_at": "2026-12-12T19:57:23+00:00"
 }

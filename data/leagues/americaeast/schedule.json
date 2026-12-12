@@ -4677,21 +4677,21 @@
     "key": "maine",
     "name": "Maine Black Bears",
     "abbr": "ME",
-    "score": 34,
-    "winner": null
+    "score": 49,
+    "winner": false
    },
    "away": {
     "espn_id": "104",
     "key": null,
     "name": "Boston University Terriers",
     "abbr": "BU",
-    "score": 50,
-    "winner": null
+    "score": 75,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "14:28 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920241",
@@ -4722,21 +4722,21 @@
     "key": "new-hampshire",
     "name": "New Hampshire Wildcats",
     "abbr": "UNH",
-    "score": 52,
-    "winner": null
+    "score": 75,
+    "winner": false
    },
    "away": {
     "espn_id": "159",
     "key": null,
     "name": "Dartmouth Big Green",
     "abbr": "DART",
-    "score": 60,
-    "winner": null
+    "score": 87,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "14:12 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401921091",
@@ -4767,21 +4767,21 @@
     "key": null,
     "name": "Wagner Seahawks",
     "abbr": "WAG",
-    "score": 44,
-    "winner": null
+    "score": 62,
+    "winner": true
    },
    "away": {
     "espn_id": "2378",
     "key": "umbc",
     "name": "UMBC Retrievers",
     "abbr": "UMBC",
-    "score": 36,
-    "winner": null
+    "score": 51,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "13:09 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401919853",
@@ -4812,7 +4812,7 @@
     "key": "umass-lowell",
     "name": "UMass Lowell River Hawks",
     "abbr": "UML",
-    "score": 19,
+    "score": 44,
     "winner": null
    },
    "away": {
@@ -4820,13 +4820,13 @@
     "key": null,
     "name": "Stonehill Skyhawks",
     "abbr": "STO",
-    "score": 16,
+    "score": 43,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "11:43 - 1st"
+   "detail": "16:18 - 2nd"
   },
   {
    "game_id": "401923319",
@@ -8931,5 +8931,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-12T19:18:09+00:00"
+ "live_at": "2026-12-12T20:07:43+00:00"
 }

@@ -6280,7 +6280,7 @@
     "key": null,
     "name": "George Mason Patriots",
     "abbr": "GMU",
-    "score": 45,
+    "score": 71,
     "winner": null
    },
    "away": {
@@ -6288,13 +6288,13 @@
     "key": "old-dominion",
     "name": "Old Dominion Monarchs",
     "abbr": "ODU",
-    "score": 36,
+    "score": 68,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "8:35 - 2nd"
+   "detail": "0:38 - OT"
   },
   {
    "game_id": "401917986",
@@ -6325,7 +6325,7 @@
     "key": null,
     "name": "Ole Miss Rebels",
     "abbr": "MISS",
-    "score": 3,
+    "score": 38,
     "winner": null
    },
    "away": {
@@ -6333,13 +6333,13 @@
     "key": "ul-monroe",
     "name": "UL Monroe Warhawks",
     "abbr": "ULM",
-    "score": 2,
+    "score": 23,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "18:53 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401920853",
@@ -12822,5 +12822,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-12T19:03:57+00:00"
+ "live_at": "2026-12-12T19:49:38+00:00"
 }

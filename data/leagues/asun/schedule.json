@@ -3772,7 +3772,7 @@
     "key": null,
     "name": "South Dakota Coyotes",
     "abbr": "SDAK",
-    "score": null,
+    "score": 13,
     "winner": null
    },
    "away": {
@@ -3780,13 +3780,13 @@
     "key": "north-florida",
     "name": "North Florida Ospreys",
     "abbr": "UNF",
-    "score": null,
+    "score": 28,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "9:24 - 1st"
   },
   {
    "game_id": "401920882",
@@ -8384,5 +8384,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-12T19:31:59+00:00"
 }

@@ -4023,7 +4023,7 @@
     "key": null,
     "name": "High Point Panthers",
     "abbr": "HPU",
-    "score": 41,
+    "score": 67,
     "winner": null
    },
    "away": {
@@ -4031,13 +4031,13 @@
     "key": "miami-oh",
     "name": "Miami (OH) RedHawks",
     "abbr": "M-OH",
-    "score": 40,
+    "score": 54,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "0:32 - 1st"
+   "detail": "12:18 - 2nd"
   },
   {
    "game_id": "401911048",
@@ -4068,7 +4068,7 @@
     "key": "buffalo",
     "name": "Buffalo Bulls",
     "abbr": "BUF",
-    "score": null,
+    "score": 19,
     "winner": null
    },
    "away": {
@@ -4076,13 +4076,13 @@
     "key": null,
     "name": "Purdue Fort Wayne Mastodons",
     "abbr": "PFW",
-    "score": null,
+    "score": 10,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:38 - 1st"
   },
   {
    "game_id": "401911049",
@@ -4113,7 +4113,7 @@
     "key": "eastern-michigan",
     "name": "Eastern Michigan Eagles",
     "abbr": "EMU",
-    "score": null,
+    "score": 25,
     "winner": null
    },
    "away": {
@@ -4121,13 +4121,13 @@
     "key": "central-michigan",
     "name": "Central Michigan Chippewas",
     "abbr": "CMU",
-    "score": null,
+    "score": 11,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "6:52 - 1st"
   },
   {
    "game_id": "401911050",
@@ -4154,7 +4154,7 @@
     "key": "western-michigan",
     "name": "Western Michigan Broncos",
     "abbr": "WMU",
-    "score": null,
+    "score": 23,
     "winner": null
    },
    "away": {
@@ -4162,13 +4162,13 @@
     "key": "toledo",
     "name": "Toledo Rockets",
     "abbr": "TOL",
-    "score": null,
+    "score": 20,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "9:11 - 1st"
   },
   {
    "game_id": "401911051",
@@ -9904,5 +9904,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-12T18:47:33+00:00"
+ "live_at": "2026-12-12T19:29:52+00:00"
 }

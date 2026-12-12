@@ -5647,7 +5647,7 @@
     "key": "temple",
     "name": "Temple Owls",
     "abbr": "TEM",
-    "score": 0,
+    "score": 29,
     "winner": null
    },
    "away": {
@@ -5655,13 +5655,13 @@
     "key": null,
     "name": "St. Bonaventure Bonnies",
     "abbr": "SBU",
-    "score": 2,
+    "score": 44,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "19:43 - 1st"
+   "detail": "0:12 - 1st"
   },
   {
    "game_id": "401919011",
@@ -5692,7 +5692,7 @@
     "key": "tulane",
     "name": "Tulane Green Wave",
     "abbr": "TULN",
-    "score": null,
+    "score": 30,
     "winner": null
    },
    "away": {
@@ -5700,13 +5700,13 @@
     "key": null,
     "name": "Rhode Island Rams",
     "abbr": "URI",
-    "score": null,
+    "score": 25,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:08 - 1st"
   },
   {
    "game_id": "401920205",
@@ -12490,5 +12490,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-12T19:02:10+00:00"
+ "live_at": "2026-12-12T19:47:23+00:00"
 }

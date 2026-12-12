@@ -27,9 +27,9 @@ Hollis Grant plowed roads for the state and ran a hardware store in Old Town, an
 
 ## Barometer
 
-**40 of 100, testy.** Record 5-8 (0-0 in conference), streak L2, last five WLWLL.
+**31 of 100, testy.** Record 5-9 (0-0 in conference), streak L3, last five LWLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Hollis editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Hollis editorializes: 72% of stories right now.
 
 ## School and town
 
@@ -66,7 +66,7 @@ Hollis Grant plowed roads for the state and ran a hardware store in Old Town, an
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -100,3 +100,5 @@ Hollis Grant plowed roads for the state and ran a hardware store in Old Town, an
 - 2026-12-09: L 52-74 at DePaul Blue Demons. Barometer 40 (testy). <!-- g:401909509 -->
 - 2026-12-09: Social recap posted (L 52-74 vs DePaul Blue Demons): https://hardwoodbricks.com/americaeast/games/401909509.html <!-- post:401909509:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/americaeast/games/401923309.html <!-- post:401923309:preview -->
+- 2026-12-12: L 49-75 vs Boston University Terriers. Barometer 31 (testy). <!-- g:401923309 -->
+- 2026-12-12: Social recap posted (L 49-75 vs Boston University Terriers): https://hardwoodbricks.com/americaeast/games/401923309.html <!-- post:401923309:recap -->

@@ -4042,7 +4042,7 @@
     "key": "boise-state",
     "name": "Boise State Broncos",
     "abbr": "BOIS",
-    "score": null,
+    "score": 6,
     "winner": null
    },
    "away": {
@@ -4050,13 +4050,13 @@
     "key": null,
     "name": "Texas A&M-Corpus Christi Islanders",
     "abbr": "AMCC",
-    "score": null,
+    "score": 7,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "14:56 - 1st"
   },
   {
    "game_id": "401924915",
@@ -8531,5 +8531,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-12T19:44:24+00:00"
 }

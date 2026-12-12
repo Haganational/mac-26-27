@@ -27,9 +27,9 @@ Siobhan Doyle edits The Kenmore Clarion and covers the Terriers with a big heart
 
 ## Barometer
 
-**49 of 100, steady.** Record 7-4 (0-0 in conference), streak L1, last five LWLWL.
+**57 of 100, steady.** Record 8-4 (0-0 in conference), streak W1, last five WLWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Siobhan editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Siobhan editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Siobhan Doyle edits The Kenmore Clarion and covers the Terriers with a big heart
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -100,3 +100,5 @@ Siobhan Doyle edits The Kenmore Clarion and covers the Terriers with a big heart
 - 2026-12-09: L 63-74 at Saint Joseph's Hawks. Barometer 49 (steady). <!-- g:401920198 -->
 - 2026-12-09: Social recap posted (L 63-74 vs Saint Joseph's Hawks): https://hardwoodbricks.com/a10/games/401920198.html <!-- post:401920198:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/americaeast/games/401923309.html <!-- post:401923309:preview -->
+- 2026-12-12: W 75-49 at Maine Black Bears. Barometer 57 (steady). <!-- g:401923309 -->
+- 2026-12-12: Social recap posted (W 75-49 vs Maine Black Bears): https://hardwoodbricks.com/americaeast/games/401923309.html <!-- post:401923309:recap -->

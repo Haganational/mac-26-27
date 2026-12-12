@@ -5140,7 +5140,7 @@
     "key": "manhattan",
     "name": "Manhattan Jaspers",
     "abbr": "MAN",
-    "score": null,
+    "score": 37,
     "winner": null
    },
    "away": {
@@ -5148,13 +5148,13 @@
     "key": null,
     "name": "City College NY Beavers",
     "abbr": "CCNY",
-    "score": null,
+    "score": 23,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "4:35 - 1st"
   },
   {
    "game_id": "401924813",
@@ -5185,7 +5185,7 @@
     "key": null,
     "name": "Michigan State Spartans",
     "abbr": "MSU",
-    "score": null,
+    "score": 30,
     "winner": null
    },
    "away": {
@@ -5193,13 +5193,13 @@
     "key": "merrimack",
     "name": "Merrimack Warriors",
     "abbr": "MRMK",
-    "score": null,
+    "score": 19,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "5:41 - 1st"
   },
   {
    "game_id": "401924861",
@@ -5230,7 +5230,7 @@
     "key": "quinnipiac",
     "name": "Quinnipiac Bobcats",
     "abbr": "QUIN",
-    "score": null,
+    "score": 27,
     "winner": null
    },
    "away": {
@@ -5238,13 +5238,13 @@
     "key": null,
     "name": "Hofstra Pride",
     "abbr": "HOF",
-    "score": null,
+    "score": 18,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:51 - 1st"
   },
   {
    "game_id": "401920778",
@@ -11595,5 +11595,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-12T19:36:29+00:00"
 }

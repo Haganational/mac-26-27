@@ -4288,7 +4288,7 @@
     "key": "lindenwood",
     "name": "Lindenwood Lions",
     "abbr": "LIN",
-    "score": 10,
+    "score": 31,
     "winner": null
    },
    "away": {
@@ -4296,13 +4296,13 @@
     "key": null,
     "name": "Northern Illinois Huskies",
     "abbr": "NIU",
-    "score": 11,
+    "score": 29,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "13:27 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401926071",
@@ -4329,7 +4329,7 @@
     "key": "eastern-illinois",
     "name": "Eastern Illinois Panthers",
     "abbr": "EIU",
-    "score": null,
+    "score": 5,
     "winner": null
    },
    "away": {
@@ -4337,13 +4337,13 @@
     "key": null,
     "name": "Arkansas-Pine Bluff Golden Lions",
     "abbr": "UAPB",
-    "score": null,
+    "score": 2,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "17:48 - 1st"
   },
   {
    "game_id": "401921014",
@@ -8571,5 +8571,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-12T19:17:03+00:00"
+ "live_at": "2026-12-12T20:06:23+00:00"
 }

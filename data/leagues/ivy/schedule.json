@@ -3922,7 +3922,7 @@
     "key": null,
     "name": "New Hampshire Wildcats",
     "abbr": "UNH",
-    "score": 45,
+    "score": 75,
     "winner": null
    },
    "away": {
@@ -3930,13 +3930,13 @@
     "key": "dartmouth",
     "name": "Dartmouth Big Green",
     "abbr": "DART",
-    "score": 51,
+    "score": 85,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "19:10 - 2nd"
+   "detail": "0:33 - 2nd"
   },
   {
    "game_id": "401919813",
@@ -3963,7 +3963,7 @@
     "key": null,
     "name": "Long Island University Sharks",
     "abbr": "LIU",
-    "score": 42,
+    "score": 72,
     "winner": null
    },
    "away": {
@@ -3971,13 +3971,13 @@
     "key": "princeton",
     "name": "Princeton Tigers",
     "abbr": "PRIN",
-    "score": 30,
+    "score": 72,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_END_PERIOD",
    "completed": false,
    "live": true,
-   "detail": "18:47 - 2nd"
+   "detail": "End of 2nd"
   },
   {
    "game_id": "401924747",
@@ -7366,5 +7366,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-12T19:05:58+00:00"
+ "live_at": "2026-12-12T19:52:09+00:00"
 }

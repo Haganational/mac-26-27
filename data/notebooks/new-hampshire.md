@@ -27,9 +27,9 @@ Tom Leary drove an ice resurfacer at a Seacoast rink for decades and coached pee
 
 ## Barometer
 
-**41 of 100, testy.** Record 6-6 (0-0 in conference), streak L2, last five LWWLL.
+**33 of 100, testy.** Record 6-7 (0-0 in conference), streak L3, last five WWLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Tom editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Tom editorializes: 71% of stories right now.
 
 ## School and town
 
@@ -101,3 +101,4 @@ Tom Leary drove an ice resurfacer at a Seacoast rink for decades and coached pee
 - 2026-12-10: L 45-96 at Marquette Golden Eagles. Barometer 41 (testy). <!-- g:401909530 -->
 - 2026-12-10: Social recap posted (L 45-96 vs Marquette Golden Eagles): https://hardwoodbricks.com/americaeast/games/401909530.html <!-- post:401909530:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/ivy/games/401920241.html <!-- post:401920241:preview -->
+- 2026-12-12: L 75-87 vs Dartmouth Big Green. Barometer 33 (testy). <!-- g:401920241 -->

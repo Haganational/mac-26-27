@@ -27,9 +27,9 @@ Tucker Boyd sells irrigation systems to peach growers across the Upstate, and he
 
 ## Barometer
 
-**34 of 100, testy.** Record 5-7 (0-1 in conference), streak L4, last five WLLLL.
+**49 of 100, steady.** Record 6-7 (0-1 in conference), streak W1, last five LLLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Tucker editorializes: 70% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Tucker editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Tucker Boyd sells irrigation systems to peach growers across the Upstate, and he
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -102,3 +102,5 @@ Tucker Boyd sells irrigation systems to peach growers across the Upstate, and he
 - 2026-12-09: L 71-76 vs Georgia Southern Eagles. Barometer 34 (testy). <!-- g:401921034 -->
 - 2026-12-10: Social recap posted (L 71-76 vs Georgia Southern Eagles): https://hardwoodbricks.com/sunbelt/games/401921034.html <!-- post:401921034:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/socon/games/401926213.html <!-- post:401926213:preview -->
+- 2026-12-12: W 128-41 vs Virginia Lynchburg Dragons. Barometer 49 (steady). <!-- g:401926213 -->
+- 2026-12-12: Social recap posted (W 128-41 vs Virginia Lynchburg Dragons): https://hardwoodbricks.com/socon/games/401926213.html <!-- post:401926213:recap -->

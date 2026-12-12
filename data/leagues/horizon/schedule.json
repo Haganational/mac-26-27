@@ -4944,7 +4944,7 @@
     "key": null,
     "name": "Lindenwood Lions",
     "abbr": "LIN",
-    "score": null,
+    "score": 19,
     "winner": null
    },
    "away": {
@@ -4952,13 +4952,13 @@
     "key": "northern-illinois",
     "name": "Northern Illinois Huskies",
     "abbr": "NIU",
-    "score": null,
+    "score": 19,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "6:49 - 1st"
   },
   {
    "game_id": "401911048",
@@ -4989,7 +4989,7 @@
     "key": null,
     "name": "Buffalo Bulls",
     "abbr": "BUF",
-    "score": null,
+    "score": 19,
     "winner": null
    },
    "away": {
@@ -4997,13 +4997,13 @@
     "key": "purdue-fort-wayne",
     "name": "Purdue Fort Wayne Mastodons",
     "abbr": "PFW",
-    "score": null,
+    "score": 12,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "6:49 - 1st"
   },
   {
    "game_id": "401926871",
@@ -10867,5 +10867,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-12T19:33:10+00:00"
 }
