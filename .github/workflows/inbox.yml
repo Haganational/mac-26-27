@@ -26,7 +26,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ github.ref_name }}
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -37,6 +37,7 @@ jobs:
         env:
           GDRIVE_SA_JSON: ${{ secrets.GDRIVE_SA_JSON }}
           GDRIVE_OUTBOX_ID: ${{ vars.GDRIVE_OUTBOX_ID }}
+          GITHUB_TOKEN: ${{ github.token }}
         run: python -m mac.drivebox
       - name: Commit and republish
         if: steps.file.outputs.filed != '' && steps.file.outputs.filed != '0'
