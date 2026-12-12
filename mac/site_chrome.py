@@ -552,10 +552,24 @@ def desk_manifest() -> str:
     return json.dumps(m, indent=1)
 
 
+# Author-desk shortcuts (desk.html?game=..., ?player=..., ?by=...) are noindex tool links, one per game and
+# player. Google crawled 2,481 of them by Dec 11 2026 while 727 real pages waited; keep crawlers off them.
+DESK_SHORTCUTS = "Disallow: /*desk.html?\n"
+
+
 def robots() -> str:
     if SITE_NOINDEX:
         return "User-agent: *\nDisallow: /\n"
-    return f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}sitemap.xml\n"
+    return f"User-agent: *\nAllow: /\n{DESK_SHORTCUTS}Sitemap: {SITE_URL}sitemap.xml\n"
+
+
+def forward(href: str) -> str:
+    """A tiny page that sends readers and crawlers on to `href` (a retired address that should not 404)."""
+    h = html.escape(href, quote=True)
+    return (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Moved</title>'
+            f'<meta name="robots" content="noindex, follow"><link rel="canonical" href="{h}">'
+            f'<meta http-equiv="refresh" content="0; url={h}"></head>'
+            f'<body><p><a href="{h}">This page has moved.</a></p></body></html>\n')
 
 
 def news_sitemap(items: Iterable[tuple[str, str, str]], now: datetime, days: float = 2.0) -> str:
