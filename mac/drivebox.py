@@ -132,7 +132,7 @@ def pull(drive: Drive, box: str, inbox_dir: Path, now: datetime | None = None) -
     got = []
     for f in drive.list(f"'{box}' in parents and trashed = false and mimeType != '{FOLDER}'"):
         if not wanted(f):
-            print(f"skip {f['name']}: not a Google Doc, Word, text or Markdown file")
+            print(f"skip {f['name']}: not a Google Doc, Word, PDF, text or Markdown file")
             continue
         if not settled(f, now):
             print(f"wait {f['name']}: edited in the last few minutes")

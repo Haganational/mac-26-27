@@ -1,5 +1,5 @@
 # HB Outbox watcher (Matthew, Dec 12 2026). Runs quietly in the tray on Matthew's PC.
-# Save a Word (.docx), text (.txt) or Markdown (.md) file into the "HB Outbox" folder on the Desktop and close it:
+# Save a Word (.docx), PDF, text (.txt) or Markdown (.md) file into the "HB Outbox" folder on the Desktop and close it:
 # it is uploaded to Haganational/mac-26-27 (inbox/stories/), the site files it as a Fieldhouse Notes dispatch,
 # and it is live in about ten minutes. The file then moves to "HB Outbox\Posted". Drag it back in to post an update
 # (same file name = same dispatch). A file that is still open in Word waits until you close it, so AutoSave never
@@ -14,7 +14,7 @@ $Box = Join-Path ([Environment]::GetFolderPath('Desktop')) 'HB Outbox'
 $Posted = Join-Path $Box 'Posted'
 $LogFile = Join-Path $App 'outbox.log'
 $LedgerFile = Join-Path $App 'posted.json'
-$Exts = @('.docx', '.txt', '.md', '.markdown', '.html', '.htm')
+$Exts = @('.docx', '.pdf', '.txt', '.md', '.markdown', '.html', '.htm')
 $SettleSeconds = 8
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 
