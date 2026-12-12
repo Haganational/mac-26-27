@@ -94,3 +94,4 @@ Ainsley MacRae edits The Radford Register and covers Highlanders basketball with
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/american/games/401918981.html <!-- post:401918981:preview -->
 - 2026-12-05: L 79-85 at East Carolina Pirates. Barometer 56 (steady). <!-- g:401918981 -->
 - 2026-12-05: Social recap posted (L 79-85 vs East Carolina Pirates): https://hardwoodbricks.com/american/games/401918981.html <!-- post:401918981:recap -->
+- 2026-12-12: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401920386.html <!-- post:401920386:preview -->
