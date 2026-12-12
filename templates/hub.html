@@ -138,6 +138,28 @@
   <nav class="rot" aria-label="Also leading">{% for r in rotation %}<a{% if loop.first %} class="on" aria-current="true"{% endif %} href="{{ r.href }}">{{ r.label }}<b>{{ r.title }}</b></a>{% endfor %}<a class="rot-more" href="notes.html">More<b>All stories →</b></a></nav>
   {% endif %}
 
+  {#- Fieldhouse Notes sit right under the lead (Matthew, Dec 12 2026: "elevate fieldhouse notes on main... it's really
+      buried now on mobile"). On phones: one header line, then the notes swipe sideways. -#}
+<div class="in fh-up">
+  {% if dispatches %}
+  <section class="fh" id="notes" aria-labelledby="h-fh">
+    <div class="who">
+      {% if editor.photo and editor.photo_fx == "jacket" %}<span class="jacket" style="--jacket:url('{{ editor.photo|replace('.jpg', '-jacket.png') }}')"><img src="{{ editor.photo }}" alt="{{ editor.name }}" width="96" height="120" loading="lazy"></span>
+      {% elif editor.photo %}<img src="{{ editor.photo }}" alt="{{ editor.name }}" width="96" height="120" loading="lazy">{% endif %}
+      <span class="kick" style="color:var(--gold)">Fieldhouse Notes</span>
+      <b id="h-fh">From the baseline</b>
+      {% if editor.name %}<span>Reporting and photos by {{ editor.name }}, from the arenas and the couch.</span>{% endif %}
+      <a class="more" href="{{ dispatches[0].notes_url }}">All Fieldhouse Notes →</a>
+    </div>
+    <div class="notes">
+      <div data-live-notes hidden data-league="*" data-style="tile" data-known="{{ known_dispatches|join(' ') }}" style="display:contents"></div>
+      {% for n in dispatches %}<article><a href="{{ n.href }}">{% if n.photo %}<img src="{{ n.photo }}" alt="" loading="lazy">{% endif %}<span class="kick">{% if n.league %}{{ n.league }} · {% endif %}{{ n.date_label }} · {{ n.kind_label }}</span><h3>{{ n.title }}</h3><p>{{ n.text }}</p></a></article>{% endfor %}
+    </div>
+  </section>
+  {% endif %}
+  <script src="static/livenotes.js" defer></script>
+</div>
+
   {% if morning %}
   {#- The morning paper waits its turn as a pop-up now (Matthew, Dec 5 2026); the full sign-up page is morning/. -#}
   {% from "_morning.html" import morning_form, morning_style, morning_popup %}{{ morning_style() }}{{ morning_popup(morning) }}
@@ -193,23 +215,6 @@
   </section>
 
 <div class="in">
-  {% if dispatches %}
-  <section class="fh" aria-labelledby="h-fh">
-    <div class="who">
-      {% if editor.photo and editor.photo_fx == "jacket" %}<span class="jacket" style="--jacket:url('{{ editor.photo|replace('.jpg', '-jacket.png') }}')"><img src="{{ editor.photo }}" alt="{{ editor.name }}" width="96" height="120" loading="lazy"></span>
-      {% elif editor.photo %}<img src="{{ editor.photo }}" alt="{{ editor.name }}" width="96" height="120" loading="lazy">{% endif %}
-      <span class="kick" style="color:var(--gold)">Fieldhouse Notes</span>
-      <b id="h-fh">From the baseline</b>
-      {% if editor.name %}<span>Reporting and photos by {{ editor.name }}, from the arenas and the couch.</span>{% endif %}
-      <a class="more" href="{{ dispatches[0].notes_url }}">All Fieldhouse Notes →</a>
-    </div>
-    <div class="notes">
-      <div data-live-notes hidden data-league="*" data-style="tile" data-known="{{ known_dispatches|join(' ') }}" style="display:contents"></div>
-      {% for n in dispatches %}<article><a href="{{ n.href }}">{% if n.photo %}<img src="{{ n.photo }}" alt="" loading="lazy">{% endif %}<span class="kick">{% if n.league %}{{ n.league }} · {% endif %}{{ n.date_label }} · {{ n.kind_label }}</span><h3>{{ n.title }}</h3><p>{{ n.text }}</p></a></article>{% endfor %}
-    </div>
-  </section>
-  {% endif %}
-  <script src="static/livenotes.js" defer></script>
 
   {{ pipeline("front") }}
 
