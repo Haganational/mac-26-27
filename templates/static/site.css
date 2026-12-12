@@ -1694,3 +1694,14 @@ section h2 a { color: inherit; }
 .howwatch h2 { margin: 0 0 6px; font: 800 17px/1.2 var(--cond); letter-spacing: .08em; text-transform: uppercase; }
 .howwatch p { margin: 0; font: 600 17px/1.4 var(--serif); }
 .howwatch .hw-more { margin-top: 8px; font: 800 13px/1 var(--cond); letter-spacing: .12em; text-transform: uppercase; }
+
+/* Hunter green, site-wide (Matthew, Dec 11 2026: "a dark hunter green becoming a dominant brand color, with the bricks staying
+   in the mix"). Every edition's menu bar is the front door's green with a brass rule; the brick course under it stays, and each
+   edition keeps its own accents below the bar. */
+:root { --hunter: #0f2d22; --hunter-2: #17402f; --hunter-ink: #0a1f17; --brass: #c9a36a; }
+.topbar, html[class*="lg-"] .topbar, .tb-nav.open, html[class*="lg-"] .tb-nav.open { background: var(--hunter); border-bottom: 2px solid var(--brass); }
+.wall .topbar, html[class*="lg-"] .wall .topbar { background: var(--hunter); border-bottom: 3px solid var(--brass); color: #e8dcc0; }
+.wall .tb-search, .wall .tb-btn { color: #e8dcc0; border-color: rgba(232,220,192,.45); }
+.wall .tb-nav > a, .wall .tb-teams > summary { color: #e8dcc0; }
+.wall .tb-nav > a:hover, .wall .tb-teams > summary:hover, .wall .tb-nav > a.on, .wall .tb-teams.on > summary { color: #fbf3dc; }
+.rib { background: var(--hunter); } .rib-hd { background: var(--hunter-ink); box-shadow: 0 0 0 100vmax var(--hunter-ink); } .rib .g { border-right-color: rgba(201,163,106,.35); }
