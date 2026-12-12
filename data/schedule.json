@@ -4068,21 +4068,21 @@
     "key": "buffalo",
     "name": "Buffalo Bulls",
     "abbr": "BUF",
-    "score": 49,
-    "winner": null
+    "score": 73,
+    "winner": true
    },
    "away": {
     "espn_id": "2870",
     "key": null,
     "name": "Purdue Fort Wayne Mastodons",
     "abbr": "PFW",
-    "score": 30,
-    "winner": null
+    "score": 45,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "10:40 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911049",
@@ -4113,21 +4113,21 @@
     "key": "eastern-michigan",
     "name": "Eastern Michigan Eagles",
     "abbr": "EMU",
-    "score": 44,
-    "winner": null
+    "score": 67,
+    "winner": true
    },
    "away": {
     "espn_id": "2117",
     "key": "central-michigan",
     "name": "Central Michigan Chippewas",
     "abbr": "CMU",
-    "score": 29,
-    "winner": null
+    "score": 44,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "11:24 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911050",
@@ -4154,7 +4154,7 @@
     "key": "western-michigan",
     "name": "Western Michigan Broncos",
     "abbr": "WMU",
-    "score": 48,
+    "score": 71,
     "winner": null
    },
    "away": {
@@ -4162,13 +4162,13 @@
     "key": "toledo",
     "name": "Toledo Rockets",
     "abbr": "TOL",
-    "score": 42,
+    "score": 63,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "13:12 - 2nd"
+   "detail": "0:43 - 2nd"
   },
   {
    "game_id": "401911051",
@@ -9904,5 +9904,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-12T20:21:22+00:00"
+ "live_at": "2026-12-12T21:02:59+00:00"
 }

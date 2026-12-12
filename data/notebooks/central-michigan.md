@@ -27,9 +27,9 @@ Trevor Holloway grew up in Midland, walked on at Central Michigan, and spent fou
 
 ## Barometer
 
-**20 of 100, despondent.** Record 4-6 (0-3 in conference), streak L6, last five LLLLL.
+**15 of 100, despondent.** Record 4-7 (0-4 in conference), streak L7, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Trevor editorializes: 79% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Trevor editorializes: 82% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Trevor Holloway grew up in Midland, walked on at Central Michigan, and spent fou
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -97,3 +97,5 @@ Trevor Holloway grew up in Midland, walked on at Central Michigan, and spent fou
 - 2026-12-10: L 71-86 vs Kent State. Barometer 20 (despondent). <!-- g:401911047 -->
 - 2026-12-10: Social recap posted (L 71-86 vs Kent State): https://hardwoodbricks.com/games/401911047.html <!-- post:401911047:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/games/401911049.html <!-- post:401911049:preview -->
+- 2026-12-12: L 44-67 at Eastern Michigan. Barometer 15 (despondent). <!-- g:401911049 -->
+- 2026-12-12: Social recap posted (L 44-67 vs Eastern Michigan): https://hardwoodbricks.com/games/401911049.html <!-- post:401911049:recap -->

@@ -4058,7 +4058,7 @@
     "key": null,
     "name": "California Golden Bears",
     "abbr": "CAL",
-    "score": 15,
+    "score": 37,
     "winner": null
    },
    "away": {
@@ -4066,13 +4066,13 @@
     "key": "uc-riverside",
     "name": "UC Riverside Highlanders",
     "abbr": "UCR",
-    "score": 19,
+    "score": 40,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "8:07 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401920162",
@@ -10546,5 +10546,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-12T20:29:17+00:00"
+ "live_at": "2026-12-12T21:11:23+00:00"
 }

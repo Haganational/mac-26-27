@@ -64,7 +64,9 @@
     "abbr": "MRMK",
     "line": 28.0,
     "label": "Merrimack Warriors +28",
-    "why": "Model is 7.6 points off the number."
+    "why": "Model is 7.6 points off the number.",
+    "result": "push",
+    "final": "55-83"
    },
    {
     "kind": "side",
@@ -76,7 +78,9 @@
     "abbr": "AMCC",
     "line": 17.2,
     "label": "Texas A&M-Corpus Christi Islanders +17.2",
-    "why": "Model is 6.0 points off the number."
+    "why": "Model is 6.0 points off the number.",
+    "result": "loss",
+    "final": "62-94"
    }
   ],
   "shark": [
@@ -90,7 +94,9 @@
     "abbr": "TULN",
     "line": 4.0,
     "label": "Tulane Green Wave +4",
-    "why": "Home dog in the window. I like a building that owes me money."
+    "why": "Home dog in the window. I like a building that owes me money.",
+    "result": "win",
+    "final": "65-79"
    },
    {
     "kind": "total",
@@ -100,7 +106,9 @@
     "side": "over",
     "line": 146.0,
     "label": "Over 146",
-    "why": "A man in a wet trench coat slipped me a napkin with a goat drawn on it. I've seen that goat before. I'm on the over. You didn't hear it from me."
+    "why": "A man in a wet trench coat slipped me a napkin with a goat drawn on it. I've seen that goat before. I'm on the over. You didn't hear it from me.",
+    "result": "loss",
+    "final": "65-79"
    }
   ]
  },

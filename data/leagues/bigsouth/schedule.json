@@ -4196,21 +4196,21 @@
     "key": null,
     "name": "Delaware State Hornets",
     "abbr": "DSU",
-    "score": 89,
-    "winner": null
+    "score": 91,
+    "winner": true
    },
    "away": {
     "espn_id": "2344",
     "key": "longwood",
     "name": "Longwood Lancers",
     "abbr": "LONG",
-    "score": 77,
-    "winner": null
+    "score": 80,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:57 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401922287",
@@ -4241,7 +4241,7 @@
     "key": null,
     "name": "Davidson Wildcats",
     "abbr": "DAV",
-    "score": null,
+    "score": 23,
     "winner": null
    },
    "away": {
@@ -4249,13 +4249,13 @@
     "key": "usc-upstate",
     "name": "South Carolina Upstate Spartans",
     "abbr": "UPST",
-    "score": null,
+    "score": 19,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "4:41 - 1st"
   },
   {
    "game_id": "401926118",
@@ -8964,5 +8964,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-12T20:50:21+00:00"
+ "live_at": "2026-12-12T21:37:21+00:00"
 }

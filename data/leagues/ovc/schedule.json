@@ -4288,21 +4288,21 @@
     "key": "lindenwood",
     "name": "Lindenwood Lions",
     "abbr": "LIN",
-    "score": 57,
-    "winner": null
+    "score": 67,
+    "winner": true
    },
    "away": {
     "espn_id": "2459",
     "key": null,
     "name": "Northern Illinois Huskies",
     "abbr": "NIU",
-    "score": 47,
-    "winner": null
+    "score": 61,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "6:28 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401926071",
@@ -4329,7 +4329,7 @@
     "key": "eastern-illinois",
     "name": "Eastern Illinois Panthers",
     "abbr": "EIU",
-    "score": 38,
+    "score": 57,
     "winner": null
    },
    "away": {
@@ -4337,13 +4337,13 @@
     "key": null,
     "name": "Arkansas-Pine Bluff Golden Lions",
     "abbr": "UAPB",
-    "score": 28,
+    "score": 43,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "8:00 - 2nd"
   },
   {
    "game_id": "401921014",
@@ -4374,7 +4374,7 @@
     "key": "southeast-missouri",
     "name": "Southeast Missouri State Redhawks",
     "abbr": "SEMO",
-    "score": null,
+    "score": 4,
     "winner": null
    },
    "away": {
@@ -4382,13 +4382,13 @@
     "key": null,
     "name": "Kansas City Roos",
     "abbr": "KC",
-    "score": null,
+    "score": 7,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "16:39 - 1st"
   },
   {
    "game_id": "401926149",
@@ -8571,5 +8571,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-12T20:51:20+00:00"
+ "live_at": "2026-12-12T21:38:38+00:00"
 }

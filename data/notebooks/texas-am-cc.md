@@ -27,9 +27,9 @@ Marisa Delgado grew up in Corpus Christi, spent ten years as a marine scientist 
 
 ## Barometer
 
-**62 of 100, steady.** Record 5-5 (2-0 in conference), streak W3, last five LLWWW.
+**50 of 100, steady.** Record 5-6 (2-0 in conference), streak L1, last five LWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Marisa editorializes: 68% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Marisa editorializes: 60% of stories right now.
 
 ## School and town
 
@@ -96,3 +96,4 @@ Marisa Delgado grew up in Corpus Christi, spent ten years as a marine scientist 
 - 2026-12-08: W 86-77 at New Orleans. Barometer 62 (steady). <!-- g:401925052 -->
 - 2026-12-08: Social recap posted (W 86-77 vs New Orleans): https://hardwoodbricks.com/southland/games/401925052.html <!-- post:401925052:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/pac12/games/401925101.html <!-- post:401925101:preview -->
+- 2026-12-12: L 62-94 at Boise State Broncos. Barometer 50 (steady). <!-- g:401925101 -->

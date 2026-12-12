@@ -27,9 +27,9 @@ Alicia Grant edits The Dover Register and brings small-state pride and a big per
 
 ## Barometer
 
-**48 of 100, steady.** Record 4-7 (0-0 in conference), streak W1, last five LLWLW.
+**55 of 100, steady.** Record 5-7 (0-0 in conference), streak W2, last five LWLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Alicia editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Alicia editorializes: 63% of stories right now.
 
 ## School and town
 
@@ -100,3 +100,4 @@ Alicia Grant edits The Dover Register and brings small-state pride and a big per
 - 2026-12-09: W 74-57 vs Binghamton Bearcats. Barometer 48 (steady). <!-- g:401911283 -->
 - 2026-12-09: Social recap posted (W 74-57 vs Binghamton Bearcats): https://hardwoodbricks.com/americaeast/games/401911283.html <!-- post:401911283:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401922051.html <!-- post:401922051:preview -->
+- 2026-12-12: W 91-80 vs Longwood Lancers. Barometer 55 (steady). <!-- g:401922051 -->

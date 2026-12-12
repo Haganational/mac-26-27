@@ -4824,7 +4824,7 @@
     "key": null,
     "name": "Milwaukee Panthers",
     "abbr": "MILW",
-    "score": 29,
+    "score": 41,
     "winner": null
    },
    "away": {
@@ -4832,13 +4832,13 @@
     "key": "uic",
     "name": "UIC Flames",
     "abbr": "UIC",
-    "score": 17,
+    "score": 43,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "6:28 - 1st"
+   "detail": "15:40 - 2nd"
   },
   {
    "game_id": "401919740",
@@ -4869,7 +4869,7 @@
     "key": "valparaiso",
     "name": "Valparaiso Beacons",
     "abbr": "VAL",
-    "score": 16,
+    "score": 38,
     "winner": null
    },
    "away": {
@@ -4877,13 +4877,13 @@
     "key": null,
     "name": "Chicago State Cougars",
     "abbr": "CHST",
-    "score": 13,
+    "score": 32,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "9:40 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401926074",
@@ -4914,7 +4914,7 @@
     "key": null,
     "name": "Oregon Ducks",
     "abbr": "ORE",
-    "score": null,
+    "score": 11,
     "winner": null
    },
    "away": {
@@ -4922,13 +4922,13 @@
     "key": "indiana-state",
     "name": "Indiana State Sycamores",
     "abbr": "INST",
-    "score": null,
+    "score": 2,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "16:24 - 1st"
   },
   {
    "game_id": "401920957",
@@ -9970,5 +9970,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-12T20:30:40+00:00"
+ "live_at": "2026-12-12T21:12:55+00:00"
 }

@@ -27,9 +27,9 @@ Simone Baptiste grew up on Buffalo's East Side, where her Haitian mother ran a b
 
 ## Barometer
 
-**50 of 100, steady.** Record 4-5 (1-1 in conference), streak W1, last five LWLLW.
+**58 of 100, steady.** Record 5-5 (1-1 in conference), streak W2, last five WLLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Simone editorializes: 60% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Simone editorializes: 65% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Simone Baptiste grew up on Buffalo's East Side, where her Haitian mother ran a b
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -96,3 +96,5 @@ Simone Baptiste grew up on Buffalo's East Side, where her Haitian mother ran a b
 - 2026-12-05: W 75-72 vs Miami (OH). Barometer 50 (steady). <!-- g:401911042 -->
 - 2026-12-06: Social recap posted (W 75-72 vs Miami (OH)): https://hardwoodbricks.com/games/401911042.html <!-- post:401911042:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/games/401911048.html <!-- post:401911048:preview -->
+- 2026-12-12: W 73-45 vs Purdue Fort Wayne Mastodons. Barometer 58 (steady). <!-- g:401911048 -->
+- 2026-12-12: Social recap posted (W 73-45 vs Purdue Fort Wayne Mastodons): https://hardwoodbricks.com/games/401911048.html <!-- post:401911048:recap -->

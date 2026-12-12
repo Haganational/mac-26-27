@@ -27,9 +27,9 @@ Yvette Moreau grew up in Philadelphia's Germantown, the daughter of a Haitian-bo
 
 ## Barometer
 
-**77 of 100, buoyant.** Record 7-4 (0-0 in conference), streak W5, last five WWWWW.
+**56 of 100, steady.** Record 7-5 (0-0 in conference), streak L1, last five WWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Yvette editorializes: 77% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Yvette editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Yvette Moreau grew up in Philadelphia's Germantown, the daughter of a Haitian-bo
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -100,3 +100,5 @@ Yvette Moreau grew up in Philadelphia's Germantown, the daughter of a Haitian-bo
 - 2026-12-09: W 73-68 at Monmouth Hawks. Barometer 77 (buoyant). <!-- g:401925815 -->
 - 2026-12-09: Social recap posted (W 73-68 vs Monmouth Hawks): https://hardwoodbricks.com/a10/games/401925815.html <!-- post:401925815:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/a10/games/401925816.html <!-- post:401925816:preview -->
+- 2026-12-12: L 51-77 at Stony Brook Seawolves. Barometer 56 (steady). <!-- g:401925816 -->
+- 2026-12-12: Social recap posted (L 51-77 vs Stony Brook Seawolves): https://hardwoodbricks.com/a10/games/401925816.html <!-- post:401925816:recap -->

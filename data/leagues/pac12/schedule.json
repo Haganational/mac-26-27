@@ -4042,7 +4042,7 @@
     "key": "boise-state",
     "name": "Boise State Broncos",
     "abbr": "BOIS",
-    "score": 39,
+    "score": 80,
     "winner": null
    },
    "away": {
@@ -4050,13 +4050,13 @@
     "key": null,
     "name": "Texas A&M-Corpus Christi Islanders",
     "abbr": "AMCC",
-    "score": 26,
+    "score": 56,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "5:27 - 2nd"
   },
   {
    "game_id": "401924915",
@@ -4087,7 +4087,7 @@
     "key": null,
     "name": "UNLV Rebels",
     "abbr": "UNLV",
-    "score": null,
+    "score": 16,
     "winner": null
    },
    "away": {
@@ -4095,13 +4095,13 @@
     "key": "washington-state",
     "name": "Washington State Cougars",
     "abbr": "WSU",
-    "score": null,
+    "score": 15,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "9:46 - 1st"
   },
   {
    "game_id": "401921068",
@@ -8532,5 +8532,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-12T20:34:16+00:00"
+ "live_at": "2026-12-12T21:17:09+00:00"
 }
