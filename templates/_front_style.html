@@ -199,6 +199,21 @@
   /* Fieldhouse Notes: every other story on a lighter shade so they read apart */
   .fh article { padding: 12px; background: rgba(0,0,0,.2); }
   .fh article:nth-child(even) { background: rgba(255,255,255,.08); }
+  /* Raised under the lead (Dec 12 2026). Phones: compact header row, notes swipe sideways so the section stays short. */
+  .fh-up .fh { margin: 18px 0 8px; }
+  @media (max-width: 760px) {
+    .fh-up .fh { padding: 14px 0 16px; gap: 12px; margin: 12px -16px 6px; }
+    .fh-up .fh .who { display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto auto; column-gap: 12px; row-gap: 2px; align-items: center; padding: 0 16px; }
+    .fh-up .fh .who > img, .fh-up .fh .who > .jacket { grid-row: 1 / span 3; width: 52px; }
+    .fh-up .fh .who > .jacket img { width: 52px; height: auto; }
+    .fh-up .fh .who b { font-size: 21px; }
+    .fh-up .fh .who > span:not(.kick):not(.jacket) { display: none; }
+    .fh-up .fh .notes { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 10px; padding: 0 16px 4px; scroll-padding: 0 16px; -webkit-overflow-scrolling: touch; }
+    .fh-up .fh .notes { align-items: flex-start; }
+    .fh-up .fh .notes article { flex: 0 0 82%; scroll-snap-align: start; }
+    .fh-up .fh article p { -webkit-line-clamp: 3; font-size: 15px; }
+    .fh-up .fh article img { aspect-ratio: 16 / 9; }
+  }
   .find input::placeholder { color: var(--muted); }
   .chips { columns: 3; column-gap: 24px; }
   .chips a { display: block; break-inside: avoid; font: 700 18px/1.55 var(--serif); border-bottom: 1px solid var(--rule); }
