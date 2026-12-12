@@ -165,6 +165,22 @@
   <script src="static/livenotes.js" defer></script>
 </div>
 
+  {#- Newsstand right under Fieldhouse Notes (Matthew, Dec 12 2026: "elevate newstand under the notes, and the rest
+      tucked under that"). The newsstand (Matthew, Dec 4 2026: "I do want to push the magazines"): all 27 conference weeklies on one rack,
+      each nameplate on its own paper stock and accent, home desk first. -#}
+  {% set rack = (eds|selectattr('key', 'in', ['mac', 'horizon'])|list + eds|rejectattr('key', 'in', ['mac', 'horizon'])|sort(attribute='short', case_sensitive=False)|list)|selectattr('weekly')|selectattr('paper')|list %}
+  {% if rack %}
+  <section class="stand" aria-labelledby="h-stand">
+    <div class="awning-rod" aria-hidden="true"></div><div class="awning" aria-hidden="true"></div>
+    <div class="in stand-hd"><h2 id="h-stand"><span>Newsstand</span></h2><p class="lab">{% if bigbrick %}<b>The Big Brick</b> · {% endif %}<b>{{ rack|length }} weeklies</b> · one per conference</p></div>
+    <div class="rack-wrap"><button type="button" class="rack-go prev" aria-label="Scroll the newsstand left" hidden>&lsaquo;</button><button type="button" class="rack-go next" aria-label="Scroll the newsstand right" hidden>&rsaquo;</button>
+    <div class="rack" id="rack" tabindex="0" aria-label="The magazines, scroll sideways">{% if bigbrick %}<a class="bigbrick" href="bigbrick.html" title="The Big Brick, No. {{ bigbrick.no }}: the national weekly, all 27 conferences"><i>National · {% if bigbrick.preview %}Preview{% else %}No. {{ bigbrick.no }}{% endif %}</i><b>The <em>Big</em> Brick</b><small>{{ bigbrick.headline }}</small><u>{{ bigbrick.week }}</u><span>Read it →</span></a>{% endif %}{% for e in rack %}{% set p = e.paper %}<a href="{{ e.prefix }}weekly.html"{% if e.cover %} class="has-cover" title="On the cover: {{ e.cover.town.split(',')[0] }}. {{ e.cover.title }}{% if e.cover.year %}, {{ e.cover.year }}{% endif %}. {{ e.cover.credit }}"{% endif %} style="--p:{{ e.cream }};--k:{{ p.stock.ink }};--a:{{ p.accent }}">{% if e.cover %}<img src="{{ e.cover.src }}" alt="" loading="lazy" width="376" height="520">{% endif %}<i>{{ e.short }}</i><b{% if p.face %} class="face" style="font-family:{{ p.face.stack }}{% if p.face.scale %};font-size:calc(30px * {{ p.face.scale }}){% endif %}"{% endif %}>{% for part in p.parts %}{% if part.accent %}<em>{{ part.text }}</em>{% else %}{{ part.text }}{% endif %}{% endfor %}</b>{% set cap_forms = ["On the cover: %s", "Pictured: %s", "%s", "Shown: %s", "On the cover: %s", "%s, this week", "Cover town: %s", "%s"] %}<small>{% if e.cover %}{{ cap_forms[loop.index0 % cap_forms|length]|format(e.cover.town) }}{% else %}{{ p.capital }}{% endif %}</small>{% if e.paper_day %}<u{% if e.paper_day == weekday %} class="new"{% endif %}>{% if e.paper_day == weekday %}New today{% else %}New every {{ e.paper_day }}{% endif %}</u>{% endif %}<span>Read it →</span></a>{% endfor %}</div></div>
+    <div class="shelf" aria-hidden="true"></div>
+    {% include "_rack_js.html" %}
+    {% set shot = rack|selectattr('cover')|list %}{% if shot %}<details class="stand-cr"><summary class="in">Cover photo credits</summary><p class="in">{% for e in shot %}{{ e.cover.town }}: <a href="{{ e.cover.source }}" rel="noopener">{{ e.cover.title }}</a>{% if e.cover.year %}, {{ e.cover.year }}{% endif %}. {{ e.cover.credit }}.{{ ' ' if not loop.last }}{% endfor %}</p></details>{% endif %}
+  </section>
+  {% endif %}
+
   {% if morning %}
   {#- The morning paper waits its turn as a pop-up now (Matthew, Dec 5 2026); the full sign-up page is morning/. -#}
   {% from "_morning.html" import morning_form, morning_style, morning_popup %}{{ morning_style() }}{{ morning_popup(morning) }}
@@ -189,20 +205,6 @@
     <a class="tools-door" href="{{ dp }}odds.html">Data Center <i>→</i></a>
   </section>
 
-  {#- The newsstand (Matthew, Dec 4 2026: "I do want to push the magazines"): all 27 conference weeklies on one rack,
-      each nameplate on its own paper stock and accent, home desk first. -#}
-  {% set rack = (eds|selectattr('key', 'in', ['mac', 'horizon'])|list + eds|rejectattr('key', 'in', ['mac', 'horizon'])|sort(attribute='short', case_sensitive=False)|list)|selectattr('weekly')|selectattr('paper')|list %}
-  {% if rack %}
-  <section class="stand" aria-labelledby="h-stand">
-    <div class="awning-rod" aria-hidden="true"></div><div class="awning" aria-hidden="true"></div>
-    <div class="in stand-hd"><h2 id="h-stand"><span>Newsstand</span></h2><p class="lab">{% if bigbrick %}<b>The Big Brick</b> · {% endif %}<b>{{ rack|length }} weeklies</b> · one per conference</p></div>
-    <div class="rack-wrap"><button type="button" class="rack-go prev" aria-label="Scroll the newsstand left" hidden>&lsaquo;</button><button type="button" class="rack-go next" aria-label="Scroll the newsstand right" hidden>&rsaquo;</button>
-    <div class="rack" id="rack" tabindex="0" aria-label="The magazines, scroll sideways">{% if bigbrick %}<a class="bigbrick" href="bigbrick.html" title="The Big Brick, No. {{ bigbrick.no }}: the national weekly, all 27 conferences"><i>National · {% if bigbrick.preview %}Preview{% else %}No. {{ bigbrick.no }}{% endif %}</i><b>The <em>Big</em> Brick</b><small>{{ bigbrick.headline }}</small><u>{{ bigbrick.week }}</u><span>Read it →</span></a>{% endif %}{% for e in rack %}{% set p = e.paper %}<a href="{{ e.prefix }}weekly.html"{% if e.cover %} class="has-cover" title="On the cover: {{ e.cover.town.split(',')[0] }}. {{ e.cover.title }}{% if e.cover.year %}, {{ e.cover.year }}{% endif %}. {{ e.cover.credit }}"{% endif %} style="--p:{{ e.cream }};--k:{{ p.stock.ink }};--a:{{ p.accent }}">{% if e.cover %}<img src="{{ e.cover.src }}" alt="" loading="lazy" width="376" height="520">{% endif %}<i>{{ e.short }}</i><b{% if p.face %} class="face" style="font-family:{{ p.face.stack }}{% if p.face.scale %};font-size:calc(30px * {{ p.face.scale }}){% endif %}"{% endif %}>{% for part in p.parts %}{% if part.accent %}<em>{{ part.text }}</em>{% else %}{{ part.text }}{% endif %}{% endfor %}</b>{% set cap_forms = ["On the cover: %s", "Pictured: %s", "%s", "Shown: %s", "On the cover: %s", "%s, this week", "Cover town: %s", "%s"] %}<small>{% if e.cover %}{{ cap_forms[loop.index0 % cap_forms|length]|format(e.cover.town) }}{% else %}{{ p.capital }}{% endif %}</small>{% if e.paper_day %}<u{% if e.paper_day == weekday %} class="new"{% endif %}>{% if e.paper_day == weekday %}New today{% else %}New every {{ e.paper_day }}{% endif %}</u>{% endif %}<span>Read it →</span></a>{% endfor %}</div></div>
-    <div class="shelf" aria-hidden="true"></div>
-    {% include "_rack_js.html" %}
-    {% set shot = rack|selectattr('cover')|list %}{% if shot %}<details class="stand-cr"><summary class="in">Cover photo credits</summary><p class="in">{% for e in shot %}{{ e.cover.town }}: <a href="{{ e.cover.source }}" rel="noopener">{{ e.cover.title }}</a>{% if e.cover.year %}, {{ e.cover.year }}{% endif %}. {{ e.cover.credit }}.{{ ' ' if not loop.last }}{% endfor %}</p></details>{% endif %}
-  </section>
-  {% endif %}
 
   <section class="in two">
     <div class="rc"{% if not ribbon %} id="scores"{% endif %} aria-labelledby="h-wire">
