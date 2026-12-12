@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T12:19:46+00:00",
+ "fetched_at": "2026-12-12T17:27:51+00:00",
  "season": 2027,
  "games": [
   {
@@ -6075,10 +6075,10 @@
     "score": null,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "9:55 - 1st"
   },
   {
    "game_id": "401920080",
@@ -6098,7 +6098,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/george-mason-patriots-mens-basketball-tickets-eaglebank-arena-12-12-2026--sports-ncaa-basketball/production/7627385?wsUser=717",
-    "low": 20.0,
+    "low": 42.0,
     "since": "2026-11-18T23:07:36Z"
    },
    "venue": "EagleBank Arena",
@@ -6268,8 +6268,8 @@
   {
    "game_id": "401920205",
    "date": "2026-12-12T19:30Z",
-   "name": "VCU Rams at Florida Atlantic Owls",
-   "short_name": "VCU VS FAU",
+   "name": "Florida Atlantic Owls at VCU Rams",
+   "short_name": "FAU VS VCU",
    "season_type": "reg",
    "neutral_site": true,
    "conference_game": false,
@@ -6283,25 +6283,25 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/hall-of-fame-series-tickets-kia-center-12-12-2026--sports-ncaa-basketball/production/7419675?wsUser=717",
-    "low": 49.0,
+    "low": 43.0,
     "since": "2026-11-18T23:07:36Z"
    },
    "venue": "Kia Center",
    "venue_city": "Orlando",
    "venue_state": "FL",
    "home": {
-    "espn_id": "2226",
-    "key": null,
-    "name": "Florida Atlantic Owls",
-    "abbr": "FAU",
-    "score": null,
-    "winner": null
-   },
-   "away": {
     "espn_id": "2670",
     "key": "vcu",
     "name": "VCU Rams",
     "abbr": "VCU",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2226",
+    "key": null,
+    "name": "Florida Atlantic Owls",
+    "abbr": "FAU",
     "score": null,
     "winner": null
    },
@@ -6418,7 +6418,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/st-louis-billikens-mens-basketball-tickets-chaifetz-arena-12-12-2026--sports-ncaa-basketball/production/7092333?wsUser=717",
-    "low": 9.0,
+    "low": 11.0,
     "since": "2026-11-18T23:07:36Z"
    },
    "venue": "Chaifetz Arena",
@@ -6468,7 +6468,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/dayton-flyers-mens-basketball-tickets-university-of-dayton-arena-12-12-2026--sports-ncaa-basketball/production/7116695?wsUser=717",
-    "low": 13.0,
+    "low": 10.0,
     "since": "2026-11-18T23:07:36Z"
    },
    "venue": "UD Arena",
@@ -6923,7 +6923,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/basketball-hall-of-fame-classic-tickets-t-mobile-center-12-18-2026--sports-ncaa-basketball/production/6944841?wsUser=717",
-    "low": 24.0,
+    "low": 23.0,
     "since": "2026-11-18T23:07:36Z"
    },
    "venue": "T-Mobile Center",
