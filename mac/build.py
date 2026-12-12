@@ -935,6 +935,10 @@ def render_notes(env: Environment, data: dict[str, Any], season: list[dict[str, 
         n["game"] = dispatch_game(by_id.get(str(n.get("game_id") or "")), links)
         n["same_game"] = [x for x in notes_by_game.get(str(n.get("game_id") or ""), []) if x["slug"] != n["slug"]][:6]
     art_tpl = env.get_template("article.html")
+    # A story refiled to another conference leaves a forwarding page at its old address (Dec 12 2026).
+    for href, url in notes.moved_away() if LEAGUE.has("notes") else []:
+        (SITE_DIR / href).parent.mkdir(parents=True, exist_ok=True)
+        (SITE_DIR / href).write_text(site_chrome.forward(url))
     # A story with no photo gets a link preview of its own, set like the page it came from (Dec 7 2026), so a note
     # sent by text or posted to Bluesky shows its headline instead of the generic Fieldhouse Notes card.
     for n in dispatches:
