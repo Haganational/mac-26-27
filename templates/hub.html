@@ -27,12 +27,12 @@
 {% include "_hub_style.html" %}
 {#- Daylight and dusk (Matthew's marquee notes, Dec 12 2026): painted enamel by day, bulbs and the lit board from late
     afternoon, by the reader's own clock. ?mq=day or ?mq=night shows either look. -#}
-<script>(function(){var m=/[?&]mq=(day|night)/.exec(location.search),h=new Date().getHours();document.documentElement.classList.add(m?'mq-'+m[1]:(h>=7&&h<16?'mq-day':'mq-night'));if(/[?&]mqfont=playfair/.test(location.search))document.documentElement.classList.add('mq-playfair');})();</script>
+<script>(function(){var m=/[?&]mq=(day|night)/.exec(location.search),h=new Date().getHours();document.documentElement.classList.add(m?'mq-'+m[1]:(h>=7&&h<16?'mq-day':'mq-night'));})();</script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Krona+One&text=FINALEWSTD&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shrikhand&text=4&display=swap">
 {% if stand_faces %}<link rel="stylesheet" href="{{ stand_faces }}">{% endif %}
 {% if bigbrick %}<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,900;1,6..96,700&family=Libre+Caslon+Text:ital@1&family=Libre+Franklin:wght@600;700&display=swap">{% endif %}
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Limelight&family=Oswald:wght@500;600&family=Playfair+Display:wght@700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Limelight&family=Oswald:wght@500;600&display=swap">
 {% include "_front_style.html" %}
 <link rel="preload" as="image" href="static/art/ryors-hall-brick.webp" type="image/webp">
 </head>
