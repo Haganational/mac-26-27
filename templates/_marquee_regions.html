@@ -473,4 +473,166 @@
   .mq-southland .canopy-in { background: repeating-linear-gradient(90deg, #d3d9da 0 7px, #b9c1c2 7px 12px, #c9d0d1 12px 16px); } .mq-southland .canopy b { text-shadow: 0 1px 0 rgba(255,255,255,.8); }
   .mq-patriot .mq-steps i:nth-child(1) { background: radial-gradient(circle at 50% 66%, #1b2a4a 0 5px, transparent 5.5px 10px, #1b2a4a 10.5px 12.5px, transparent 13px), linear-gradient(var(--hunter-2), var(--hunter)); }
   @media (max-width: 760px) { .mq-pac12 .canopy b { letter-spacing: .04em; font-size: 18px; } }
+  /* ---- The last seven (Matthew, Dec 12: "carry on"). ---- */
+  /* American: the stainless diner. A league that runs from Philadelphia to Tampa to Texas eats at the same counter:
+     a barrel roof, quilted steel, red enamel bands, a checkerboard floor for the tabs. */
+  .mq-american .mq, .mq-american .canopy { --hunter: #b3202a; --hunter-2: #cf2e36; --hunter-ink: #23262a; --brass: #e6e9ec; --bulb: #fff; --mq-accent: #fff2c2; }
+  .mq-american .mq-fl { display: none !important; }
+  .mq-american .mq-steps i { border: 0; }
+  .mq-american .mq-steps i:nth-child(1) { display: none; }
+  .mq-american .mq-steps i:nth-child(2) { width: 100%; height: 46px; border-radius: 300px 300px 0 0 / 46px 46px 0 0; background: repeating-linear-gradient(#f4f6f7 0 3px, #9aa3aa 3px 4px, #dfe3e6 4px 9px); }
+  .mq-american .mq-steps i:nth-child(3) { width: 100%; padding: 11px 8px 9px; border-radius: 0; background: linear-gradient(#cf2e36, #b3202a); color: #fff; border-top: 3px solid #f4f6f7; border-bottom: 3px solid #f4f6f7; }
+  html.mq-day .mq-american .mq-steps i:nth-child(3) { color: #fff; }
+  .mq-american .mq-box { border: 0; outline: 0; border-radius: 0 0 46px 46px; padding: 16px 20px 20px; box-shadow: 0 26px 44px rgba(0,0,0,.55);
+    background: linear-gradient(45deg, transparent 47%, rgba(90,100,108,.55) 47% 53%, transparent 53%) 0 0 / 22px 22px, linear-gradient(-45deg, transparent 47%, rgba(90,100,108,.55) 47% 53%, transparent 53%) 0 0 / 22px 22px, linear-gradient(#f4f6f7, #c5cbd0); }
+  html.mq-night .mq-american .mq-box { box-shadow: 0 30px 50px rgba(0,0,0,.6), 0 0 120px rgba(255,120,120,.3); }
+  .mq-american .mq-in { border: 3px solid #f4f6f7; border-radius: 0 0 30px 30px; box-shadow: 0 0 0 2px #8d969d; }
+  .mq-american .mq-name, .mq-american .canopy b { font-family: 'Lobster', Georgia, cursive; letter-spacing: 0; }
+  .wall.mq-american .mq-name { line-height: 1.2; text-shadow: 0 3px 0 #6d0f16; } .wall.mq-american .mq-name span { text-shadow: 0 3px 0 #6d0f16, 0 0 16px rgba(255,242,194,.5); }
+  html.mq-day .wall.mq-american .mq-name span { color: #fff2c2; text-shadow: 0 3px 0 #6d0f16; }
+  .mq-american .mq-sign::before, .mq-american .mq-sign::after { width: 12%; height: 34px; margin-top: -22px; opacity: 1; background: repeating-linear-gradient(#f4f6f7 0 3px, transparent 3px 10px); }
+  .mq-american .canopy-in { border: 4px solid #f4f6f7; border-radius: 8px; background: conic-gradient(#23262a 25%, #f4f6f7 0 50%, #23262a 0 75%, #f4f6f7 0) 0 0 / 28px 28px; padding: 14px; gap: 8px; }
+  .mq-american .canopy a, .mq-american .canopy a:first-child { border: 0; background: #b3202a; border-radius: 6px; box-shadow: 0 0 0 2px #f4f6f7; }
+  /* Big South: the front porch. Its paper is The Front Porch: a red standing-seam tin roof, a haint-blue ceiling,
+     white trim, and the porch rail along the walk. */
+  .mq-bigsouth .mq, .mq-bigsouth .canopy { --hunter: #9fcfd0; --hunter-2: #c2e3e2; --hunter-ink: #24423f; --brass: #fbfaf4; --bulb: #24423f; --mq-accent: #9b2c22; --dot: linear-gradient(transparent, transparent); }
+  .mq-bigsouth .mq-fl { display: none !important; }
+  .mq-bigsouth .mq-steps i { border: 0; border-radius: 0; }
+  .mq-bigsouth .mq-steps i:nth-child(1) { display: none; }
+  .mq-bigsouth .mq-steps i:nth-child(2) { width: 108%; margin: 0 -4%; height: 64px; clip-path: polygon(7% 0, 93% 0, 100% 100%, 0 100%); background: repeating-linear-gradient(90deg, #a63a2c 0 30px, #7c2419 30px 33px, #c2503f 33px 35px); }
+  .mq-bigsouth .mq-steps i:nth-child(3) { width: 100%; padding: 11px 8px 9px; background: #fbfaf4; color: #24423f; box-shadow: inset 0 -3px 0 #d5d2c4; }
+  html.mq-day .mq-bigsouth .mq-steps i:nth-child(3) { color: #24423f; }
+  .mq-bigsouth .mq-box { border: 0; outline: 0; border-radius: 0; padding: 12px 34px; box-shadow: 0 26px 44px rgba(0,0,0,.5);
+    background: linear-gradient(90deg, #fbfaf4 0 22px, #d5d2c4 22px 24px, transparent 24px calc(100% - 24px), #d5d2c4 calc(100% - 24px) calc(100% - 22px), #fbfaf4 calc(100% - 22px)), repeating-linear-gradient(transparent 0 15px, rgba(36,66,63,.18) 15px 16px), linear-gradient(var(--hunter-2), var(--hunter)); }
+  html.mq-night .mq-bigsouth .mq-box { box-shadow: 0 30px 50px rgba(0,0,0,.6), 0 0 120px rgba(255,214,140,.34); }
+  .mq-bigsouth .mq-in, html.mq-day .mq-bigsouth .mq-in { border: 0; background: none; }
+  .mq-bigsouth .mq-name, .mq-bigsouth .canopy b { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 700; letter-spacing: .01em; }
+  .wall.mq-bigsouth .mq-name { color: #24423f; text-shadow: 0 2px 0 rgba(255,255,255,.7); } .wall.mq-bigsouth .mq-name span, html.mq-day .wall.mq-bigsouth .mq-name span { color: #9b2c22; text-shadow: 0 2px 0 rgba(255,255,255,.7); }
+  .mq-bigsouth .mq-tag { color: #24423f; } .mq-bigsouth .mq-board .hd { color: #24423f; }
+  .mq-bigsouth .mq-sign::before, .mq-bigsouth .mq-sign::after { width: 30px; height: 52px; margin-top: -40px; opacity: 1; -webkit-mask-image: none; mask-image: none; border-radius: 6px 6px 12px 12px; border: 3px solid #1d2a28; border-top-width: 8px; box-sizing: border-box; background: #f6d98a; }
+  .mq-bigsouth .mq-sign::before { left: 3%; } .mq-bigsouth .mq-sign::after { right: 3%; }
+  html.mq-night .mq-bigsouth .mq-sign::before, html.mq-night .mq-bigsouth .mq-sign::after { background: #ffe9a8; box-shadow: 0 0 26px 8px rgba(255,214,140,.7); }
+  .mq-bigsouth .canopy-in { border: 0; border-top: 8px solid #fbfaf4; border-bottom: 8px solid #fbfaf4; border-radius: 0; background: repeating-linear-gradient(90deg, #fbfaf4 0 7px, transparent 7px 22px), linear-gradient(#35524e, #24423f); }
+  .mq-bigsouth .canopy a, .mq-bigsouth .canopy a:first-child { border: 0; margin: 0 8px; background: #fbfaf4; color: #24423f; border-radius: 3px; } .mq-bigsouth .canopy span, html.mq-day .mq-bigsouth .canopy span { color: #9b2c22; }
+  .mq-bigsouth .canopy a:hover b, .mq-cusa .canopy a:hover b, .mq-metro .canopy a:hover b, .mq-socon .canopy a:hover b { text-shadow: none; }
+  /* CUSA: the interstate sign. Its teams sit from El Paso to Delaware, so the sign is the one you read at 70:
+     highway green, a white reflective border, a route shield over the top. */
+  .mq-cusa .mq, .mq-cusa .canopy { --hunter: #006a4d; --hunter-2: #00795a; --hunter-ink: #0b1512; --brass: #fff; --bulb: #fff; --mq-accent: #ffd447; --dot: linear-gradient(transparent, transparent); }
+  .mq-cusa .mq-fl { display: none !important; }
+  .mq-cusa .mq-steps i { border: 0; }
+  .mq-cusa .mq-steps i:nth-child(1) { width: 104px; height: 104px; margin-bottom: 8px; border-radius: 12px 12px 52px 52px / 12px 12px 70px 70px; box-shadow: 0 0 0 4px #fff, 0 0 0 6px #0b1512;
+    background: linear-gradient(#b3202a, #b3202a) 0 0 / 100% 30px no-repeat, linear-gradient(#fff, #fff) 0 30px / 100% 3px no-repeat, linear-gradient(#fff,#fff) 50% 46px / 44px 9px no-repeat, linear-gradient(#fff,#fff) 50% 62px / 44px 9px no-repeat, linear-gradient(#fff,#fff) 50% 78px / 30px 9px no-repeat, #1d4aa0; }
+  .mq-cusa .mq-steps i:nth-child(2) { width: 34%; height: 14px; border-radius: 0; background: linear-gradient(90deg, #8d969d 0 14px, transparent 14px calc(100% - 14px), #8d969d calc(100% - 14px)); }
+  .mq-cusa .mq-steps i:nth-child(3) { width: 46%; padding: 10px 8px 8px; border: 3px solid #fff; border-bottom: 0; border-radius: 12px 12px 0 0; background: #ffd447; color: #0b1512; font-family: 'Overpass', Arial, sans-serif; font-weight: 800; }
+  html.mq-day .mq-cusa .mq-steps i:nth-child(3) { color: #0b1512; }
+  .mq-cusa .mq-box { border: 5px solid #fff; outline: 3px solid var(--hunter); border-radius: 22px; padding: 12px; background: var(--hunter); box-shadow: 0 26px 44px rgba(0,0,0,.55); }
+  html.mq-night .mq-cusa .mq-box { box-shadow: 0 30px 50px rgba(0,0,0,.6), 0 0 90px rgba(190,255,225,.28); }
+  .mq-cusa .mq-in, html.mq-day .mq-cusa .mq-in { border: 0; background: none; }
+  .mq-cusa .mq-name, .mq-cusa .canopy b { font-family: 'Overpass', Arial, sans-serif; font-weight: 800; letter-spacing: .02em; }
+  .wall.mq-cusa .mq-name { color: #fff; text-shadow: none; line-height: 1.15; } .wall.mq-cusa .mq-name span, html.mq-day .wall.mq-cusa .mq-name span { color: #ffd447; text-shadow: none; }
+  .mq-cusa .mq-tag { color: #fff; font-style: normal; }
+  .mq-cusa .mq-sign::before, .mq-cusa .mq-sign::after { width: 70px; height: 34px; margin-top: -22px; opacity: 1; -webkit-mask-image: none; mask-image: none; background: #fff; clip-path: polygon(0 36%, 60% 36%, 60% 0, 100% 50%, 60% 100%, 60% 64%, 0 64%); }
+  .mq-cusa .mq-sign::before { left: 3%; transform: scaleX(-1); } .mq-cusa .mq-sign::after { right: 3%; }
+  .mq-cusa .mq-board { border-color: #fff; outline: 0; border-radius: 8px; }
+  .mq-cusa .canopy-in { border: 4px solid #fff; border-radius: 18px; background: var(--hunter); box-shadow: 0 0 0 3px var(--hunter), 0 22px 34px rgba(0,0,0,.5); }
+  .mq-cusa .canopy a { border-left-color: rgba(255,255,255,.7); } .mq-cusa .canopy span, html.mq-day .mq-cusa .canopy span { color: #ffd447; }
+  /* MEAC: homecoming. Howard, Norfolk State, Morgan, the bands and the yard: purple and old gold felt, a string of
+     pennants, a bass drum over the door, and the bulbs lit. */
+  .mq-meac .mq, .mq-meac .canopy { --hunter: #3a1f5d; --hunter-2: #4f2c7c; --hunter-ink: #1a0d2b; --brass: #e2b43c; --bulb: #ffdf7e; --mq-accent: #ffd24a; }
+  .mq-meac .mq-steps i { border: 0; }
+  .mq-meac .mq-steps i:nth-child(1) { width: 128px; height: 128px; margin-bottom: -18px; border-radius: 50%; position: relative; z-index: 1; box-shadow: 0 0 0 5px #1a0d2b, 0 10px 20px rgba(0,0,0,.5);
+    background: radial-gradient(circle, transparent 0 49px, #e2b43c 49.5px 58px, transparent 58.5px), repeating-conic-gradient(from -4deg, #1a0d2b 0 8deg, transparent 8deg 45deg), radial-gradient(circle, #fbf6e6 0 49px, #e2b43c 49.5px);
+    font: 400 44px/128px 'Graduate', Georgia, serif; }
+  .mq-meac .mq-steps i:nth-child(2) { width: 100%; height: 44px; border-radius: 0; border-top: 3px solid #fbf6e6;
+    background: linear-gradient(135deg, #e2b43c 50%, transparent 50.5%) 0 0 / 22px 40px repeat-x, linear-gradient(225deg, #e2b43c 50%, transparent 50.5%) 22px 0 / 44px 40px repeat-x, linear-gradient(135deg, #6c3fa6 50%, transparent 50.5%) 22px 0 / 44px 40px repeat-x, linear-gradient(225deg, #6c3fa6 50%, transparent 50.5%) 0 0 / 44px 40px repeat-x; background-size: 44px 40px; }
+  .mq-meac .mq-steps i:nth-child(3) { width: 76%; border-color: #e2b43c; border-radius: 0; }
+  .mq-meac .mq-box { border-radius: 6px; } .mq-meac .mq-box.chase::after { border-radius: 4px; }
+  .mq-meac .mq-name, .mq-meac .canopy b { font-family: 'Graduate', Georgia, serif; letter-spacing: .04em; }
+  .wall.mq-meac .mq-name { line-height: 1.15; }
+  .mq-meac .mq-sign::before, .mq-meac .mq-sign::after { width: 12%; height: 30px; margin-top: -20px; opacity: 1; background: repeating-linear-gradient(#e2b43c 0 4px, transparent 4px 13px); }
+  .mq-meac .canopy-in { border-radius: 6px; border-width: 4px; }
+  /* Metro: the boardwalk. Its theme is the harbor: a scalloped stripe awning, mint and cherry like a taffy stand,
+     boardwalk planks for the tabs. */
+  .mq-metro .mq, .mq-metro .canopy { --hunter: #bfe6d6; --hunter-2: #dff3ea; --hunter-ink: #1f3a4a; --brass: #1f3a4a; --bulb: #c8343a; --mq-accent: #c8343a; }
+  html.mq-day .mq-metro .mq, .mq-metro .mq { --dot: radial-gradient(circle, #fff6d8 0 2.5px, #e5b95c 3.5px, rgba(31,58,74,.45) 5px, transparent 6px); }
+  .mq-metro .mq-fl { display: none !important; }
+  .mq-metro .mq-steps i { border: 0; border-radius: 0; }
+  .mq-metro .mq-steps i:nth-child(1) { display: none; }
+  .mq-metro .mq-steps i:nth-child(2) { width: 106%; margin: 0 -3%; height: 78px; clip-path: polygon(5% 0, 95% 0, 100% 78%, 0 78%, 0 100%, 100% 100%, 100% 78%);
+    background: repeating-linear-gradient(90deg, #c8343a 0 40px, #fbf6e6 40px 80px); -webkit-mask: radial-gradient(circle at 50% 0, #000 0 20px, transparent 20.5px) 0 100% / 40px 20px repeat-x, linear-gradient(#000, #000) 0 0 / 100% 61px no-repeat; mask: radial-gradient(circle at 50% 0, #000 0 20px, transparent 20.5px) 0 100% / 40px 20px repeat-x, linear-gradient(#000, #000) 0 0 / 100% 61px no-repeat; clip-path: polygon(5% 0, 95% 0, 100% 62px, 100% 100%, 0 100%, 0 62px); }
+  .mq-metro .mq-steps i:nth-child(3) { width: 100%; margin-top: -14px; padding: 22px 8px 9px; background: #1f3a4a; color: #dff3ea; }
+  html.mq-day .mq-metro .mq-steps i:nth-child(3) { color: #dff3ea; }
+  .mq-metro .mq-box { border-radius: 0 0 14px 14px; border-color: #1f3a4a; outline-color: #fbf6e6; background-color: #1f3a4a; box-shadow: 0 26px 44px rgba(0,0,0,.5); }
+  html.mq-night .mq-metro .mq-box { box-shadow: 0 30px 50px rgba(0,0,0,.6), 0 0 120px rgba(255,214,140,.34); }
+  .mq-metro .mq-in { border-color: #1f3a4a; }
+  .mq-metro .mq-name, .mq-metro .canopy b { font-family: 'Lilita One', Georgia, sans-serif; letter-spacing: .02em; }
+  .wall.mq-metro .mq-name { color: #1f3a4a; text-shadow: 0 3px 0 #fff; } .wall.mq-metro .mq-name span, html.mq-day .wall.mq-metro .mq-name span { color: #c8343a; text-shadow: 0 3px 0 #fff; }
+  .mq-metro .mq-tag { color: #1f3a4a; } .mq-metro .mq-board .hd { color: #1f3a4a; }
+  .mq-metro .mq-sign::before, .mq-metro .mq-sign::after { width: 12%; height: 30px; margin-top: -20px; opacity: 1; background: repeating-linear-gradient(#c8343a 0 4px, transparent 4px 13px); }
+  .mq-metro .canopy-in { border: 0; border-radius: 4px; background: repeating-linear-gradient(90deg, #c9a878 0 58px, #8a6a43 58px 60px), #c9a878; background-blend-mode: normal; box-shadow: 0 22px 34px rgba(0,0,0,.5), inset 0 3px 0 rgba(255,255,255,.35), inset 0 -4px 0 rgba(0,0,0,.25); }
+  .mq-metro .canopy a { color: #1f3a4a; border-left: 0; } .mq-metro .canopy span, html.mq-day .mq-metro .canopy span { color: #7a1d22; }
+  html.mq-day .mq-metro .mq-in { background: linear-gradient(var(--hunter-2), var(--hunter) 70%); }
+  /* SoCon: the mill. Spartanburg, Greenville, Chattanooga: a sawtooth roof and a smokestack, and a sign cut from denim,
+     stitched in gold thread with copper rivets and a leather name patch. */
+  .mq-socon .mq, .mq-socon .canopy { --hunter: #2c446e; --hunter-2: #3a5788; --hunter-ink: #16233b; --brass: #e0a23c; --bulb: #e0a23c; --mq-accent: #7a2c18;
+    --dot: radial-gradient(circle, #f0b98a 0 2px, #b56a3a 2.5px 5px, #6b3a1c 5.5px 6px, transparent 6.5px); }
+  html.mq-day .mq-socon .mq, html.mq-day .mq-socon .canopy { --dot: radial-gradient(circle, #f0b98a 0 2px, #b56a3a 2.5px 5px, #6b3a1c 5.5px 6px, transparent 6.5px); }
+  .mq-socon .mq-fl { display: none !important; }
+  .mq-socon .mq-steps i { border: 0; border-radius: 0; }
+  .mq-socon .mq-steps i:nth-child(1) { width: 100%; height: 118px;
+    background: linear-gradient(#5a2a1c, #5a2a1c) 88% 0 / 30px 100% no-repeat, linear-gradient(#2a2522, #2a2522) 88% 0 / 38px 10px no-repeat, linear-gradient(#f3ecdc, #f3ecdc) 88% 22px / 30px 6px no-repeat,
+      linear-gradient(118deg, transparent 49.5%, #2a2f38 50%) 0 100% / 110px 56px repeat-x, linear-gradient(90deg, #9fc4d8 0 2px, transparent 2px) 0 100% / 110px 56px repeat-x; }
+  .mq-socon .mq-steps i:nth-child(2) { display: none; }
+  .mq-socon .mq-steps i:nth-child(3) { width: 100%; padding: 11px 8px 9px; background: #2a2f38; color: #e0a23c; }
+  .mq-socon .mq-box { border: 0; outline: 0; border-radius: 6px; padding: 20px; box-shadow: 0 26px 44px rgba(0,0,0,.55);
+    background: var(--dot) 4px 4px / 14px 14px no-repeat, var(--dot) calc(100% - 4px) 4px / 14px 14px no-repeat, var(--dot) 4px calc(100% - 4px) / 14px 14px no-repeat, var(--dot) calc(100% - 4px) calc(100% - 4px) / 14px 14px no-repeat,
+      repeating-linear-gradient(45deg, rgba(255,255,255,.07) 0 2px, transparent 2px 5px), linear-gradient(var(--hunter-2), var(--hunter)); }
+  html.mq-night .mq-socon .mq-box { box-shadow: 0 30px 50px rgba(0,0,0,.6), 0 0 110px rgba(255,214,140,.3); }
+  .mq-socon .mq-in, html.mq-day .mq-socon .mq-in { border: 3px dashed #e0a23c; border-radius: 4px; background: none; outline: 3px dashed rgba(224,162,60,.55); outline-offset: 5px; padding: 12px 16px 16px; }
+  .mq-socon .mq-sign { margin: 4px auto 12px; max-width: 78%; padding: 14px 16px 10px; background: linear-gradient(#c98f5a, #b0733f); border: 2px dashed #5a3418; border-radius: 6px; box-shadow: 0 0 0 5px #b97f4b, 0 3px 6px 5px rgba(0,0,0,.3); }
+  .mq-socon .mq-sign::before, .mq-socon .mq-sign::after { display: none; }
+  .mq-socon .mq-name, .mq-socon .canopy b { font-family: 'Arvo', Georgia, serif; font-weight: 700; letter-spacing: .02em; }
+  .wall.mq-socon .mq-name { color: #3d1f0e; text-shadow: 0 1px 0 rgba(255,220,180,.5); } .wall.mq-socon .mq-name span, html.mq-day .wall.mq-socon .mq-name span { color: #7a2c18; text-shadow: 0 1px 0 rgba(255,220,180,.5); }
+  .mq-socon .mq-tag { color: #3d1f0e; }
+  .mq-socon .canopy-in { border: 0; border-radius: 6px; outline: 3px dashed #e0a23c; outline-offset: -9px; background: repeating-linear-gradient(45deg, rgba(255,255,255,.07) 0 2px, transparent 2px 5px), linear-gradient(var(--hunter-2), var(--hunter)); }
+  .mq-socon .canopy a { border-left: 2px dashed rgba(224,162,60,.7); } .mq-socon .canopy a:first-child { border-left: 0; }
+  /* UAC: the water tower. Stephenville, Abilene, St. George: every town on the route announces itself on the tank.
+     A tower over the sign, a desert sunset on the enamel, mesas along the bottom. */
+  .mq-uac .mq, .mq-uac .canopy { --hunter: #c4472a; --hunter-2: #f08a3c; --hunter-ink: #2a1626; --brass: #f6e2b8; --bulb: #fff1c9; --mq-accent: #ffe07a; --dot: linear-gradient(transparent, transparent); }
+  .mq-uac .mq-fl { display: none !important; }
+  .mq-uac .mq-steps i { border: 0; border-radius: 0; }
+  .mq-uac .mq-steps i:nth-child(1) { width: 150px; height: 70px; border-radius: 50% 50% 14px 14px / 44% 44% 14px 14px; background: linear-gradient(90deg, #c9d0d3, #f4f6f7 35%, #aab2b6); box-shadow: inset 0 -8px 0 rgba(0,0,0,.12), 0 0 0 3px #2a1626;
+    font: 800 22px/74px var(--cond, 'Oswald'), sans-serif; }
+  .mq-uac .mq-steps i:nth-child(2) { width: 132px; height: 58px; background: linear-gradient(#2a1626, #2a1626) 50% 0 / 12px 100% no-repeat, linear-gradient(104deg, transparent 0 8px, #2a1626 8px 14px, transparent 14px) 0 0 / 30px 100% no-repeat, linear-gradient(76deg, transparent 0 16px, #2a1626 16px 22px, transparent 22px) 100% 0 / 30px 100% no-repeat,
+      linear-gradient(#2a1626, #2a1626) 0 50% / 100% 3px no-repeat; }
+  .mq-uac .mq-steps i:nth-child(3) { width: 100%; padding: 11px 8px 9px; background: #2a1626; color: #f6e2b8; }
+  html.mq-day .mq-uac .mq-steps i:nth-child(3) { color: #f6e2b8; }
+  .mq-uac .mq-box { border-radius: 0; border-color: #2a1626; outline: 0; padding: 10px; background: #f6e2b8; box-shadow: 0 26px 44px rgba(0,0,0,.55); }
+  html.mq-night .mq-uac .mq-box { box-shadow: 0 30px 50px rgba(0,0,0,.6), 0 0 120px rgba(255,150,90,.38); }
+  .mq-uac .mq-in, html.mq-day .mq-uac .mq-in { border: 2px solid #2a1626; border-radius: 0; padding-bottom: 46px; position: relative;
+    background: linear-gradient(#3b1d4e, #8d2f5a 30%, #d9532f 58%, #f6a23c 82%, #ffd27a); }
+  .mq-uac .mq-in::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 44px; background: #2a1626;
+    clip-path: polygon(0 100%, 0 62%, 6% 62%, 8% 22%, 17% 22%, 19% 62%, 30% 70%, 38% 70%, 40% 40%, 43% 40%, 44% 10%, 49% 10%, 50% 40%, 54% 40%, 56% 70%, 70% 74%, 74% 30%, 88% 30%, 91% 66%, 100% 70%, 100% 100%); }
+  .mq-uac .mq-name, .mq-uac .canopy b { font-family: 'Bebas Neue', 'Oswald', sans-serif; letter-spacing: .08em; }
+  .wall.mq-uac .mq-name { color: #fff6e0; text-shadow: 0 3px 0 #2a1626; } .wall.mq-uac .mq-name span, html.mq-day .wall.mq-uac .mq-name span { color: #ffe07a; text-shadow: 0 3px 0 #2a1626; }
+  .mq-uac .mq-tag { color: #fff1d6; }
+  .mq-uac .mq-sign::before, .mq-uac .mq-sign::after { width: 11%; height: 30px; margin-top: -20px; opacity: 1; background: repeating-linear-gradient(#ffe07a 0 3px, transparent 3px 10px); }
+  .mq-uac .canopy-in { border: 3px solid #2a1626; border-radius: 0; background: linear-gradient(#2a1626, #3b1d4e); box-shadow: 0 0 0 6px #f6e2b8, 0 22px 34px rgba(0,0,0,.5); }
+  .mq-uac .canopy a { border-left-color: rgba(246,226,184,.5); }
+  @media (max-width: 760px) { .mq-american .mq-sign::before, .mq-american .mq-sign::after, .mq-bigsouth .mq-sign::before, .mq-bigsouth .mq-sign::after, .mq-cusa .mq-sign::before, .mq-cusa .mq-sign::after, .mq-meac .mq-sign::before, .mq-meac .mq-sign::after, .mq-metro .mq-sign::before, .mq-metro .mq-sign::after, .mq-uac .mq-sign::before, .mq-uac .mq-sign::after { display: none; }
+    .mq-american .mq-box { padding: 12px; border-radius: 0 0 30px 30px; } .mq-american .mq-in { border-radius: 0 0 20px 20px; } .mq-american .canopy-in { padding: 10px; }
+    .mq-bigsouth .mq-box { padding: 10px 22px; background: linear-gradient(90deg, #fbfaf4 0 14px, transparent 14px calc(100% - 14px), #fbfaf4 calc(100% - 14px)), linear-gradient(var(--hunter-2), var(--hunter)); } .mq-bigsouth .mq-steps i:nth-child(2) { height: 46px; } .mq-bigsouth .canopy a, .mq-bigsouth .canopy a:first-child { margin: 4px; border-top: 0; }
+    .mq-bigsouth .mq-board .long { font-size: 3.4vw; } .mq-bigsouth .mq-board .xl { font-size: 2.8vw; } .mq-bigsouth .mq-board .xxl { font-size: 2.4vw; }
+    .mq-cusa .mq-steps i:nth-child(1) { width: 84px; height: 84px; background-size: 100% 24px, 100% 3px, 36px 7px, 36px 7px, 24px 7px, auto; background-position: 0 0, 0 24px, 50% 38px, 50% 51px, 50% 64px, 0 0; } .mq-cusa .mq-steps i:nth-child(3) { width: 80%; }
+    .mq-meac .mq-steps i:nth-child(1) { width: 100px; height: 100px; background: radial-gradient(circle, transparent 0 37px, #e2b43c 37.5px 45px, transparent 45.5px), repeating-conic-gradient(from -4deg, #1a0d2b 0 8deg, transparent 8deg 45deg), radial-gradient(circle, #fbf6e6 0 37px, #e2b43c 37.5px); }
+    .mq-metro .mq-steps i:nth-child(2) { height: 62px; -webkit-mask-size: 30px 15px, 100% 48px; mask-size: 30px 15px, 100% 48px; background: repeating-linear-gradient(90deg, #c8343a 0 30px, #fbf6e6 30px 60px); clip-path: none; }
+    .mq-socon .mq-steps i:nth-child(1) { height: 92px; background-size: 22px 100%, 30px 8px, 22px 5px, 80px 40px, 80px 40px; } .mq-socon .mq-box { padding: 14px; } .mq-socon .mq-in { padding: 8px 8px 10px; } .mq-socon .mq-sign { max-width: 92%; }
+    .mq-socon .mq-board .long { font-size: 3.3vw; } .mq-socon .mq-board .xl { font-size: 2.7vw; } .mq-socon .mq-board .xxl { font-size: 2.3vw; } .mq-socon .canopy a:nth-child(3) { border-left: 0; }
+    .mq-uac .mq-steps i:nth-child(1) { width: 120px; height: 58px; } .mq-uac .mq-steps i:nth-child(2) { width: 106px; height: 44px; } .mq-uac .mq-in { padding-bottom: 36px; } .mq-uac .mq-in::after { height: 34px; } }
+  .mq-meac .mq-steps i:nth-child(1) { background: radial-gradient(circle, #fbf6e6 0 46px, transparent 46.5px), repeating-conic-gradient(from -4deg, #1a0d2b 0 8deg, transparent 8deg 45deg), radial-gradient(circle, #e2b43c 0 58px, #b8892a 58.5px); }
+  @media (max-width: 760px) { .mq-meac .mq-steps i:nth-child(1) { background: radial-gradient(circle, #fbf6e6 0 35px, transparent 35.5px), repeating-conic-gradient(from -4deg, #1a0d2b 0 8deg, transparent 8deg 45deg), radial-gradient(circle, #e2b43c 0 45px, #b8892a 45.5px); }
+    .mq-meac .mq-board .long, .mq-bigsouth .mq-board .long { font-size: 3.3vw; letter-spacing: 0; } .mq-meac .mq-board .xl { font-size: 2.8vw; } .mq-meac .mq-board .xxl { font-size: 2.3vw; }
+    .mq-bigsouth .mq-board { font-size: clamp(13px, 4vw, 20px); } .mq-metro .mq-steps i:nth-child(2) { width: 100%; margin: 0; } }
 
+  html.mq-day .mq-american .mq-in, html.mq-day .mq-meac .mq-in { background: linear-gradient(var(--hunter-2), var(--hunter) 70%); }
+  @media (max-width: 760px) { .mq-meac .mq-board { font-size: clamp(13px, 4.1vw, 20px); } }
