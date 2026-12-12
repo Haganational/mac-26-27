@@ -5606,7 +5606,7 @@
     "key": null,
     "name": "Gardner-Webb Runnin' Bulldogs",
     "abbr": "GWEB",
-    "score": null,
+    "score": 34,
     "winner": null
    },
    "away": {
@@ -5614,13 +5614,13 @@
     "key": "campbell",
     "name": "Campbell Fighting Camels",
     "abbr": "CAM",
-    "score": null,
+    "score": 46,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "10:47 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401924861",
@@ -5651,7 +5651,7 @@
     "key": null,
     "name": "Quinnipiac Bobcats",
     "abbr": "QUIN",
-    "score": null,
+    "score": 9,
     "winner": null
    },
    "away": {
@@ -5659,13 +5659,13 @@
     "key": "hofstra",
     "name": "Hofstra Pride",
     "abbr": "HOF",
-    "score": null,
+    "score": 2,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "16:41 - 1st"
   },
   {
    "game_id": "401925816",
@@ -5701,7 +5701,7 @@
     "key": "stony-brook",
     "name": "Stony Brook Seawolves",
     "abbr": "STBK",
-    "score": null,
+    "score": 0,
     "winner": null
    },
    "away": {
@@ -5709,13 +5709,13 @@
     "key": null,
     "name": "La Salle Explorers",
     "abbr": "LAS",
-    "score": null,
+    "score": 7,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "17:13 - 1st"
   },
   {
    "game_id": "401925901",
@@ -12126,5 +12126,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-12T19:06:59+00:00"
 }

@@ -4890,7 +4890,7 @@
     "key": null,
     "name": "Maine Black Bears",
     "abbr": "ME",
-    "score": null,
+    "score": 37,
     "winner": null
    },
    "away": {
@@ -4898,13 +4898,13 @@
     "key": "boston-u",
     "name": "Boston University Terriers",
     "abbr": "BU",
-    "score": null,
+    "score": 50,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "2:56 - 1st"
+   "detail": "13:34 - 2nd"
   },
   {
    "game_id": "401920778",
@@ -9588,5 +9588,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-12T19:19:17+00:00"
 }

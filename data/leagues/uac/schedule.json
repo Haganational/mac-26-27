@@ -3872,7 +3872,7 @@
     "key": "tarleton-state",
     "name": "Tarleton State Texans",
     "abbr": "TAR",
-    "score": null,
+    "score": 40,
     "winner": null
    },
    "away": {
@@ -3880,13 +3880,13 @@
     "key": null,
     "name": "Missouri State Bears",
     "abbr": "MOST",
-    "score": null,
+    "score": 43,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "4:18 - 1st"
+   "detail": "11:41 - 2nd"
   },
   {
    "game_id": "401917908",
@@ -3917,7 +3917,7 @@
     "key": null,
     "name": "Vanderbilt Commodores",
     "abbr": "VAN",
-    "score": null,
+    "score": 17,
     "winner": null
    },
    "away": {
@@ -3925,13 +3925,13 @@
     "key": "west-georgia",
     "name": "West Georgia Wolves",
     "abbr": "WGA",
-    "score": null,
+    "score": 4,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "14:00 - 1st"
   },
   {
    "game_id": "401920957",
@@ -9105,5 +9105,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-12T19:14:57+00:00"
 }

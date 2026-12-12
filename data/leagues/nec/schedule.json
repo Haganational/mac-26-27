@@ -4105,7 +4105,7 @@
     "key": "wagner",
     "name": "Wagner Seahawks",
     "abbr": "WAG",
-    "score": null,
+    "score": 44,
     "winner": null
    },
    "away": {
@@ -4113,13 +4113,13 @@
     "key": null,
     "name": "UMBC Retrievers",
     "abbr": "UMBC",
-    "score": null,
+    "score": 39,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "0:19 - 1st"
+   "detail": "11:48 - 2nd"
   },
   {
    "game_id": "401919813",
@@ -4146,7 +4146,7 @@
     "key": "liu",
     "name": "Long Island University Sharks",
     "abbr": "LIU",
-    "score": null,
+    "score": 50,
     "winner": null
    },
    "away": {
@@ -4154,13 +4154,13 @@
     "key": null,
     "name": "Princeton Tigers",
     "abbr": "PRIN",
-    "score": null,
+    "score": 43,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "3:25 - 1st"
+   "detail": "13:01 - 2nd"
   },
   {
    "game_id": "401919853",
@@ -4191,7 +4191,7 @@
     "key": null,
     "name": "UMass Lowell River Hawks",
     "abbr": "UML",
-    "score": null,
+    "score": 19,
     "winner": null
    },
    "away": {
@@ -4199,13 +4199,13 @@
     "key": "stonehill",
     "name": "Stonehill Skyhawks",
     "abbr": "STO",
-    "score": null,
+    "score": 16,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:43 - 1st"
   },
   {
    "game_id": "401919740",
@@ -8446,5 +8446,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-12T19:20:36+00:00"
 }

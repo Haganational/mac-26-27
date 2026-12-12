@@ -4106,7 +4106,7 @@
     "key": "gardner-webb",
     "name": "Gardner-Webb Runnin' Bulldogs",
     "abbr": "GWEB",
-    "score": null,
+    "score": 34,
     "winner": null
    },
    "away": {
@@ -4114,13 +4114,13 @@
     "key": null,
     "name": "Campbell Fighting Camels",
     "abbr": "CAM",
-    "score": null,
+    "score": 46,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "7:09 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401911052",
@@ -4151,7 +4151,7 @@
     "key": "high-point",
     "name": "High Point Panthers",
     "abbr": "HPU",
-    "score": null,
+    "score": 58,
     "winner": null
    },
    "away": {
@@ -4159,13 +4159,13 @@
     "key": null,
     "name": "Miami (OH) RedHawks",
     "abbr": "M-OH",
-    "score": null,
+    "score": 47,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "6:12 - 1st"
+   "detail": "16:01 - 2nd"
   },
   {
    "game_id": "401922051",
@@ -4196,7 +4196,7 @@
     "key": null,
     "name": "Delaware State Hornets",
     "abbr": "DSU",
-    "score": null,
+    "score": 23,
     "winner": null
    },
    "away": {
@@ -4204,13 +4204,13 @@
     "key": "longwood",
     "name": "Longwood Lancers",
     "abbr": "LONG",
-    "score": null,
+    "score": 10,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:30 - 1st"
   },
   {
    "game_id": "401922287",
@@ -8963,5 +8963,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-12T19:15:59+00:00"
 }

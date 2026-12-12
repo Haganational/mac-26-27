@@ -6064,7 +6064,7 @@
     "key": null,
     "name": "Boston College Eagles",
     "abbr": "BC",
-    "score": null,
+    "score": 70,
     "winner": null
    },
    "away": {
@@ -6072,13 +6072,13 @@
     "key": "george-washington",
     "name": "George Washington Revolutionaries",
     "abbr": "GW",
-    "score": null,
+    "score": 63,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "19:09 - 2nd"
+   "detail": "6:09 - 2nd"
   },
   {
    "game_id": "401920080",
@@ -6109,7 +6109,7 @@
     "key": "george-mason",
     "name": "George Mason Patriots",
     "abbr": "GMU",
-    "score": null,
+    "score": 42,
     "winner": null
    },
    "away": {
@@ -6117,13 +6117,13 @@
     "key": null,
     "name": "Old Dominion Monarchs",
     "abbr": "ODU",
-    "score": null,
+    "score": 35,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "1:23 - 1st"
+   "detail": "10:47 - 2nd"
   },
   {
    "game_id": "401925816",
@@ -13238,5 +13238,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-12T18:57:31+00:00"
 }

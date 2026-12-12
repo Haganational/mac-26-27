@@ -4023,7 +4023,7 @@
     "key": null,
     "name": "High Point Panthers",
     "abbr": "HPU",
-    "score": null,
+    "score": 41,
     "winner": null
    },
    "away": {
@@ -4031,13 +4031,13 @@
     "key": "miami-oh",
     "name": "Miami (OH) RedHawks",
     "abbr": "M-OH",
-    "score": null,
+    "score": 40,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "18:54 - 1st"
+   "detail": "0:32 - 1st"
   },
   {
    "game_id": "401911048",
@@ -9903,5 +9903,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-12T18:47:33+00:00"
 }
