@@ -27,9 +27,9 @@ Cassie Boudreaux grew up in Port Arthur, worked six years as a refinery process 
 
 ## Barometer
 
-**56 of 100, steady.** Record 6-4 (1-1 in conference), streak L1, last five WWLWL.
+**46 of 100, steady.** Record 6-5 (1-1 in conference), streak L2, last five WLWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Cassie editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Cassie editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Cassie Boudreaux grew up in Port Arthur, worked six years as a refinery process 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -99,3 +99,5 @@ Cassie Boudreaux grew up in Port Arthur, worked six years as a refinery process 
 - 2026-12-10: Social preview posted: https://hardwoodbricks.com/pac12/games/401925016.html <!-- post:401925016:preview -->
 - 2026-12-10: L 79-88 at Portland Pilots. Barometer 56 (steady). <!-- g:401917565 -->
 - 2026-12-11: Social recap posted (L 79-88 vs Portland Pilots): https://hardwoodbricks.com/wcc/games/401917565.html <!-- post:401917565:recap -->
+- 2026-12-12: L 90-117 at Oregon State Beavers. Barometer 46 (steady). <!-- g:401925016 -->
+- 2026-12-12: Social recap posted (L 90-117 vs Oregon State Beavers): https://hardwoodbricks.com/pac12/games/401925016.html <!-- post:401925016:recap -->
