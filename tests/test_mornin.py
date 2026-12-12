@@ -92,3 +92,23 @@ def test_front_rotation_puts_the_issue_first():
            "until_ms": 0, "article": True}
     r = hub.front_rotation(pin, None, [], [], datetime(2026, 12, 11, 15, tzinfo=timezone.utc), mornin=mm)
     assert r[0]["href"] == "morning/2026-12-11.html" and r[0]["plate"] and r[1]["href"] == "articles/p.html"
+
+
+def test_on_the_air_block_links_the_daily_show():
+    d = _data()
+    d["pod"] = {"title": "The Lock Call: Friday, December 11", "blurb": "Brett covers 36.", "length": "3:30", "today": False,
+                "audio": "https://hardwoodbricks.com/static/podcast/lock-call-2026-12-11.mp3",
+                "page": mornin.POD_PAGE, "spotify": mornin.SPOTIFY}
+    h, t = mornin.html_body(d), mornin.text(d)
+    assert "On the Air" in h and mornin.SPOTIFY in h and "lands at 8 AM ET" in h and "lock-call-2026-12-11.mp3" in h
+    assert "ON THE AIR: The Lock Call: Friday, December 11 (3:30)" in t and mornin.SPOTIFY in t
+    d["pod"]["today"] = True
+    assert "Today's show" in mornin.html_body(d) and "lands at 8 AM" not in mornin.text(d)
+    assert "On the Air" not in mornin.html_body(_data())
+
+
+def test_pod_picks_the_newest_show_up_to_the_day():
+    from datetime import date
+    p = mornin.pod(date(2026, 12, 11))
+    assert p and p["title"].endswith("December 11") and not p["title"].startswith("JuiceBox Bi-Daily") and p["length"] == "3:30"
+    assert mornin.pod(date(2026, 11, 1)) is None

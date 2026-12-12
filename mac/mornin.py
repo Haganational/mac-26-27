@@ -168,6 +168,26 @@ def top_notes(day: Date, now: datetime) -> list[dict[str, Any]]:
     return out
 
 
+SPOTIFY = "https://open.spotify.com/show/6BaVf8OcQ7o9DolUwjXzFG"  # same show link as mac/lockcall.py
+POD_PAGE = f"{SITE}/tops.html"
+
+
+def pod(day: Date) -> dict[str, Any] | None:
+    """The newest daily show on or before this issue's day (data/podcast/episodes.json). The email goes out a little
+    before the day's show at 8 AM, so most mornings this is yesterday's and the copy says when today's lands."""
+    try:
+        eps = json.loads((ROOT / "data" / "podcast" / "episodes.json").read_text())
+    except (OSError, ValueError):
+        return None
+    eps = [x for x in eps if not x.get("pilot") and x.get("date", "9999") <= day.isoformat()]
+    if not eps:
+        return None
+    ep = max(eps, key=lambda x: (x["date"], x.get("published", "")))
+    m, sec = divmod(int(ep.get("seconds") or 0), 60)
+    return {"title": ep["title"], "blurb": ep.get("blurb", ""), "length": f"{m}:{sec:02d}", "today": ep["date"] == day.isoformat(),
+            "audio": f"{SITE}/{ep['audio']}", "page": POD_PAGE, "spotify": SPOTIFY}
+
+
 def build_data(day: str, now: datetime) -> dict[str, Any]:
     d0 = Date.fromisoformat(day)
     scores = tops.final_scores()
@@ -180,7 +200,7 @@ def build_data(day: str, now: datetime) -> dict[str, Any]:
         p["short_label"] = shorten(p["label"], names)
         p["short_matchup"] = shorten(p["matchup"], names)
     return {"day": day, "card": card, "yesterday": y, "ledger": led, "papers": papers(d0),
-            "issue_no": (d0 - FIRST_SEND).days + 1, "top": top_notes(d0, now)}
+            "issue_no": (d0 - FIRST_SEND).days + 1, "top": top_notes(d0, now), "pod": pod(d0)}
 
 
 # ---------------------------------------------------------------- copy
@@ -348,6 +368,20 @@ def html_body(data: dict[str, Any], plate_src: str | None = "cid:att0", web: boo
         rows.append(_row(_section("Yesterday, in agate", WALNUT) + '<table role="presentation" width="100%" cellpadding="0" '
                          f'cellspacing="0">{"".join(ag)}</table>', pad="16px 32px 20px"))
 
+    # the daily show
+    pd = data.get("pod")
+    if pd:
+        when = "Today's show" if pd["today"] else "Latest show &middot; today's lands at 8 AM ET"
+        rows.append(_row(
+            _section("On the Air") + f'<div style="font:700 11px/16px {SANS};letter-spacing:.14em;text-transform:uppercase;color:{INK2}">'
+            f'{when} &middot; {e(pd["length"])}</div>'
+            f'<div style="font:800 24px/29px {SERIF};padding-top:2px"><a href="{pd["spotify"]}" style="color:{INK};text-decoration:none">{e(pd["title"])}</a></div>'
+            f'<div style="font:15px/22px {SERIF};color:{INK};padding-top:4px">{e(pd["blurb"])}</div>'
+            f'<div style="padding-top:10px;font:700 13px/18px {SANS}"><a href="{pd["spotify"]}" style="color:{BRICK}">Listen on Spotify &rarr;</a>'
+            f' &nbsp;&middot;&nbsp; <a href="{pd["audio"]}" style="color:{BRICK}">Play it here</a>'
+            f' &nbsp;&middot;&nbsp; <a href="{pd["page"]}" style="color:{BRICK}">The crew\'s page</a></div>',
+            top=f"3px solid {INK}", pad="20px 32px"))
+
     # the papers
     if data["papers"]:
         rows.append(_row(_section("This Morning's Papers") + f'<div style="font:800 28px/32px {SERIF};color:{INK}">'
@@ -423,6 +457,10 @@ def text(data: dict[str, Any]) -> str:
                 f"   {p['short_matchup']}, {plays._tip_et(p['tip'])}. {_why(p)}"]
     if y["plays"]:
         out += ["", "YESTERDAY: " + ", ".join(f"{p['short_label']} ({(p.get('result') or 'pending').upper()})" for p in y["plays"])]
+    if data.get("pod"):
+        pd = data["pod"]
+        out += ["", "ON THE AIR: " + pd["title"] + f" ({pd['length']})" + ("" if pd["today"] else ". Today's show lands at 8 AM ET."),
+                pd["blurb"], pd["spotify"]]
     for pp in data["papers"]:
         out += ["", f"{pp['paper'].upper()} ({pp['short']})", _plain(pp["headline"]), _plain(pp["deck"])]
         out += [f"- {_plain(b['headline'])}. {_plain(b['body'])}" for b in pp["bites"]]
