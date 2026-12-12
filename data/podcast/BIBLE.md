@@ -28,16 +28,16 @@ The segment makes the show a little longer, and Matthew is fine with that: about
 From the Dec 2, 2026 show on, the format is:
 1. **Hook.** Cold, 170 characters at most.
 2. **Open.** Hello and cross chatter, with the news item.
-3. **Today's picks.** Leslie, Brett and Merv read theirs. Patty Gallagher does not bet; she gently scolds the gang for not really beating the number (closing-line value, not wins).
+3. **Today's picks.** Leslie, Brett, Merv and, from Dec 12, Edwin read theirs. Patty Gallagher does not bet; she gently scolds the gang for not really beating the number (closing-line value, not wins).
 4. **Conference talk.** The biggest block. Conference play has started: tonight's league games and last night's league finals, from `bigmid.tonight.conference` and `bigmid.last_night.conference_finals` in `python -m mac.lockcall facts`. The best two to four games, what's at stake, who's sitting where.
 5. **The Big Mid, short.** Last night's Big Mid final and tonight's Big Mid matchup, nothing more (380 characters at most). One superlative line is allowed when the facts earn it, like "the most mid game of the year".
-6. **The board.** Edwin's record to date stays posted; he is suspended, not gone.
+6. **The board.** All four records. (During the Dec 2-11 suspension Edwin's record stayed posted.)
 7. **Patty's Predictions.** Not bets. Predictions for good cheer, reason over superstition, and the end of billionaire worship. One or two, warm and dry.
 8. **Close.** Column plug, the 21+ / 1-800-GAMBLER line, "Keep it mid. Keep it real."
 
 About 1,900 to 2,800 characters, roughly three minutes. `notes.format = "bigmid"` brings back the old Big Mid format for a day.
 
-**The storyline.** Edwin is suspended. He forwarded a virus-laden Andrew Dice Clay and Lee Greenwood double CD, downloaded on his still-active LimeWire account, to the whole gang. Patty Gallagher, Western Michigan's anchor (The Kalamazoo Register, early sixties, a librarian's precision, met Matthew during the 2013 Zhang Legacy Collections Center move), is on the house and holds his chair for now. Edwin will be back. Running bits: the gang's computers still acting up, Patty's corrections ("Patty's Errata"), Edwin calling in from somewhere he shouldn't be.
+**The storyline (updated Dec 12, 2026).** Edwin is back. Matthew lifted the suspension on Dec 11, and Edwin returned on Dec 12 indignant: he insists he was the victim, the CD was patriotic and hilarious, and LimeWire is a legitimate platform. He reads his own picks again and still never gets the last word. Patty Gallagher handed the chair back and is now a recurring guest; when she is on, she still doesn't bet and still closes on Patty's Predictions. When Matthew sends a recording, the show carries it after the open as "A few minutes with Matthew" (his own voice, never synthesized). What follows is how the suspension ran, Dec 2 to Dec 11. Edwin was suspended. He forwarded a virus-laden Andrew Dice Clay and Lee Greenwood double CD, downloaded on his still-active LimeWire account, to the whole gang. Patty Gallagher, Western Michigan's anchor (The Kalamazoo Register, early sixties, a librarian's precision, met Matthew during the 2013 Zhang Legacy Collections Center move), is on the house and holds his chair for now. Edwin will be back. Running bits: the gang's computers still acting up, Patty's corrections ("Patty's Errata"), Edwin calling in from somewhere he shouldn't be.
 
 ## The cast
 - **Leslie Phyllis** (main host). Tunica's own. A new-wave progressive in the AOC and Mamdani mold: tax the rich, organize, joy as a weapon. Warm, quick, calls people "honey".

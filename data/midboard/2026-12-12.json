@@ -1,0 +1,211 @@
+{
+ "date": "2026-12-12",
+ "picked_at": "2026-12-12T08:06-05:00",
+ "ratings_as_of": "2026-12-12T12:05:42+00:00",
+ "base": {
+  "median_em": -2.2,
+  "sd_em": 13.629499130500744,
+  "avg_total": 149.06874638937032,
+  "teams": 365
+ },
+ "bigmid": {
+  "game_id": "401921068",
+  "tip": "2026-12-12T21:30Z",
+  "neutral": false,
+  "matchup": "San Francisco at Fresno St",
+  "home": {
+   "name": "Fresno St",
+   "rank": 185,
+   "adj_em": -2.2,
+   "conf": "21"
+  },
+  "away": {
+   "name": "San Francisco",
+   "rank": 169,
+   "adj_em": -0.85,
+   "conf": "29"
+  },
+  "home_spread": -2.5,
+  "total": 145.5,
+  "from": "line",
+  "model": {
+   "home_margin": 2.5,
+   "total": 149.7
+  },
+  "mid": 0.62,
+  "parts": {
+   "home": 0.0,
+   "away": 0.1,
+   "spread": 0.5,
+   "total": -0.36
+  },
+  "mid_rank": 1
+ },
+ "board": [
+  {
+   "game_id": "401921068",
+   "tip": "2026-12-12T21:30Z",
+   "neutral": false,
+   "matchup": "San Francisco at Fresno St",
+   "home": {
+    "name": "Fresno St",
+    "rank": 185,
+    "adj_em": -2.2,
+    "conf": "21"
+   },
+   "away": {
+    "name": "San Francisco",
+    "rank": 169,
+    "adj_em": -0.85,
+    "conf": "29"
+   },
+   "home_spread": -2.5,
+   "total": 145.5,
+   "from": "line",
+   "model": {
+    "home_margin": 2.5,
+    "total": 149.7
+   },
+   "mid": 0.62,
+   "parts": {
+    "home": 0.0,
+    "away": 0.1,
+    "spread": 0.5,
+    "total": -0.36
+   },
+   "mid_rank": 1
+  },
+  {
+   "game_id": "401926118",
+   "tip": "2026-12-13T00:00Z",
+   "neutral": false,
+   "matchup": "Samford at Presbyterian",
+   "home": {
+    "name": "Presbyterian",
+    "rank": 249,
+    "adj_em": -8.31,
+    "conf": "6"
+   },
+   "away": {
+    "name": "Samford",
+    "rank": 171,
+    "adj_em": -1.27,
+    "conf": "24"
+   },
+   "home_spread": 2.5,
+   "total": 151.5,
+   "from": "line",
+   "model": {
+    "home_margin": -1.3,
+    "total": 156.4
+   },
+   "mid": 0.72,
+   "parts": {
+    "home": -0.45,
+    "away": 0.07,
+    "spread": 0.5,
+    "total": 0.24
+   },
+   "mid_rank": 2
+  },
+  {
+   "game_id": "401911050",
+   "tip": "2026-12-12T19:00Z",
+   "neutral": false,
+   "matchup": "Toledo at W Michigan",
+   "home": {
+    "name": "W Michigan",
+    "rank": 144,
+    "adj_em": 1.03,
+    "conf": "14"
+   },
+   "away": {
+    "name": "Toledo",
+    "rank": 174,
+    "adj_em": -1.44,
+    "conf": "14"
+   },
+   "home_spread": -3.5,
+   "total": 149.5,
+   "from": "line",
+   "model": {
+    "home_margin": 5.3,
+    "total": 146.6
+   },
+   "mid": 0.74,
+   "parts": {
+    "home": 0.24,
+    "away": 0.06,
+    "spread": 0.7,
+    "total": 0.04
+   },
+   "mid_rank": 3
+  },
+  {
+   "game_id": "401919011",
+   "tip": "2026-12-12T19:00Z",
+   "neutral": false,
+   "matchup": "Rhode Island at Tulane",
+   "home": {
+    "name": "Tulane",
+    "rank": 242,
+    "adj_em": -7.48,
+    "conf": "62"
+   },
+   "away": {
+    "name": "Rhode Island",
+    "rank": 115,
+    "adj_em": 4.95,
+    "conf": "3"
+   },
+   "home_spread": 3.5,
+   "total": 147.5,
+   "from": "line",
+   "model": {
+    "home_margin": -4.9,
+    "total": 148.9
+   },
+   "mid": 0.97,
+   "parts": {
+    "home": -0.39,
+    "away": 0.52,
+    "spread": 0.7,
+    "total": -0.16
+   },
+   "mid_rank": 4
+  },
+  {
+   "game_id": "401922266",
+   "tip": "2026-12-12T22:30Z",
+   "neutral": false,
+   "matchup": "Idaho at S Dakota St",
+   "home": {
+    "name": "S Dakota St",
+    "rank": 187,
+    "adj_em": -2.4,
+    "conf": "49"
+   },
+   "away": {
+    "name": "Idaho",
+    "rank": 199,
+    "adj_em": -3.4,
+    "conf": "5"
+   },
+   "home_spread": -4.5,
+   "total": 145.5,
+   "from": "line",
+   "model": {
+    "home_margin": 4.0,
+    "total": 150.2
+   },
+   "mid": 0.97,
+   "parts": {
+    "home": -0.01,
+    "away": -0.09,
+    "spread": 0.9,
+    "total": -0.36
+   },
+   "mid_rank": 5
+  }
+ ]
+}
