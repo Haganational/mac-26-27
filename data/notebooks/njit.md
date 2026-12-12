@@ -70,7 +70,7 @@ Priya Raman spent years as a structural engineer on bridge retrofits in North Je
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -103,3 +103,4 @@ Priya Raman spent years as a structural engineer on bridge retrofits in North Je
 - 2026-12-08: Social preview posted: https://hardwoodbricks.com/americaeast/games/401920872.html <!-- post:401920872:preview -->
 - 2026-12-10: W 63-60 at New Haven Chargers. Barometer 40 (testy). <!-- g:401920872 -->
 - 2026-12-10: Social recap posted (W 63-60 vs New Haven Chargers): https://hardwoodbricks.com/americaeast/games/401920872.html <!-- post:401920872:recap -->
+- 2026-12-12: Social preview posted: https://hardwoodbricks.com/caa/games/401920873.html <!-- post:401920873:preview -->

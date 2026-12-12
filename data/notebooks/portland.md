@@ -99,3 +99,4 @@ Wendell Ashby piloted cargo ships up the Columbia and the Willamette for twenty-
 - 2026-12-09: Social preview posted: https://hardwoodbricks.com/wcc/games/401917565.html <!-- post:401917565:preview -->
 - 2026-12-10: W 88-79 vs Lamar Cardinals. Barometer 52 (steady). <!-- g:401917565 -->
 - 2026-12-11: Social recap posted (W 88-79 vs Lamar Cardinals): https://hardwoodbricks.com/wcc/games/401917565.html <!-- post:401917565:recap -->
+- 2026-12-12: Social preview posted: https://hardwoodbricks.com/wcc/games/401917572.html <!-- post:401917572:preview -->

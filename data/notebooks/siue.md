@@ -98,3 +98,4 @@ Andre Whitlow edits The Edwardsville Observer and covers the Cougars with a lapt
 - 2026-12-08: Social preview posted: https://hardwoodbricks.com/summit/games/401926148.html <!-- post:401926148:preview -->
 - 2026-12-10: W 72-62 vs North Dakota Fighting Hawks. Barometer 55 (steady). <!-- g:401926148 -->
 - 2026-12-10: Social recap posted (W 72-62 vs North Dakota Fighting Hawks): https://hardwoodbricks.com/summit/games/401926148.html <!-- post:401926148:recap -->
+- 2026-12-12: Social preview posted: https://hardwoodbricks.com/ovc/games/401926149.html <!-- post:401926149:preview -->
