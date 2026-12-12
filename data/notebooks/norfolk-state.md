@@ -27,9 +27,9 @@ Terrence Boyd edits The Norfolk Spectator and reads Spartans games like tides, w
 
 ## Barometer
 
-**42 of 100, testy.** Record 4-9 (0-0 in conference), streak W1, last five LLWLW.
+**37 of 100, testy.** Record 4-10 (0-0 in conference), streak L1, last five LWLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Terrence editorializes: 65% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Terrence editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -105,3 +105,4 @@ Terrence Boyd edits The Norfolk Spectator and reads Spartans games like tides, w
 - 2026-12-10: W 92-47 vs Apprentice School Builders. Barometer 42 (testy). <!-- g:401925900 -->
 - 2026-12-10: Social recap posted (W 92-47 vs Apprentice School Builders): https://hardwoodbricks.com/meac/games/401925900.html <!-- post:401925900:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/caa/games/401925901.html <!-- post:401925901:preview -->
+- 2026-12-12: L 73-86 at Hampton Pirates. Barometer 37 (testy). <!-- g:401925901 -->

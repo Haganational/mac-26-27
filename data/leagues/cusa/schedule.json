@@ -4275,7 +4275,7 @@
     "key": "jacksonville-state",
     "name": "Jacksonville State Gamecocks",
     "abbr": "JXST",
-    "score": 12,
+    "score": 47,
     "winner": null
    },
    "away": {
@@ -4283,13 +4283,13 @@
     "key": null,
     "name": "East Tennessee State Buccaneers",
     "abbr": "ETSU",
-    "score": 15,
+    "score": 50,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "10:15 - 1st"
+   "detail": "15:38 - 2nd"
   },
   {
    "game_id": "401909549",
@@ -4320,7 +4320,7 @@
     "key": null,
     "name": "Xavier Musketeers",
     "abbr": "XAV",
-    "score": null,
+    "score": 14,
     "winner": null
    },
    "away": {
@@ -4328,13 +4328,13 @@
     "key": "fiu",
     "name": "Florida International Panthers",
     "abbr": "FIU",
-    "score": null,
+    "score": 0,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "14:11 - 1st"
   },
   {
    "game_id": "401919025",
@@ -9227,5 +9227,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-12T22:22:12+00:00"
+ "live_at": "2026-12-12T23:15:21+00:00"
 }

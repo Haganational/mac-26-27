@@ -27,9 +27,9 @@ Remy Fontenot repairs accordions for a living and plays rubboard in a zydeco ban
 
 ## Barometer
 
-**45 of 100, steady.** Record 3-6 (0-0 in conference), streak W1, last five LWLLW.
+**41 of 100, testy.** Record 3-7 (0-0 in conference), streak L1, last five WLLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Remy editorializes: 63% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Remy editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -99,3 +99,4 @@ Remy Fontenot repairs accordions for a living and plays rubboard in a zydeco ban
 - 2026-12-06: W 78-73 at Tulane Green Wave. Barometer 45 (steady). <!-- g:401919009 -->
 - 2026-12-07: Social recap posted (W 78-73 vs Tulane Green Wave): https://hardwoodbricks.com/american/games/401919009.html <!-- post:401919009:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401929401.html <!-- post:401929401:preview -->
+- 2026-12-12: L 67-68 at Oral Roberts Golden Eagles. Barometer 41 (testy). <!-- g:401929401 -->

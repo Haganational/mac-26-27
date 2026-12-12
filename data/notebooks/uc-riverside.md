@@ -27,9 +27,9 @@ Malcolm Reyes grew up in Riverside's Casa Blanca neighborhood, the son of a citr
 
 ## Barometer
 
-**40 of 100, testy.** Record 4-5 (0-2 in conference), streak L2, last five LLWLL.
+**32 of 100, testy.** Record 4-6 (0-2 in conference), streak L3, last five LWLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Malcolm editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Malcolm editorializes: 71% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Malcolm Reyes grew up in Riverside's Casa Blanca neighborhood, the son of a citr
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -95,3 +95,5 @@ Malcolm Reyes grew up in Riverside's Casa Blanca neighborhood, the son of a citr
 - 2026-12-06: L 62-73 vs Cal Baptist. Barometer 40 (testy). <!-- g:401917383 -->
 - 2026-12-06: Social recap posted (L 62-73 vs Cal Baptist): https://hardwoodbricks.com/bigwest/games/401917383.html <!-- post:401917383:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/bigwest/games/401918061.html <!-- post:401918061:preview -->
+- 2026-12-12: L 72-90 at California Golden Bears. Barometer 32 (testy). <!-- g:401918061 -->
+- 2026-12-12: Social recap posted (L 72-90 vs California Golden Bears): https://hardwoodbricks.com/bigwest/games/401918061.html <!-- post:401918061:recap -->

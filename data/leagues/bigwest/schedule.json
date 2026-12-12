@@ -4059,7 +4059,7 @@
     "name": "California Golden Bears",
     "abbr": "CAL",
     "score": 90,
-    "winner": null
+    "winner": true
    },
    "away": {
     "espn_id": "27",
@@ -4067,12 +4067,12 @@
     "name": "UC Riverside Highlanders",
     "abbr": "UCR",
     "score": 72,
-    "winner": null
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:06 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920162",
@@ -4103,7 +4103,7 @@
     "key": null,
     "name": "BYU Cougars",
     "abbr": "BYU",
-    "score": 28,
+    "score": 78,
     "winner": null
    },
    "away": {
@@ -4111,13 +4111,13 @@
     "key": "cal-state-fullerton",
     "name": "Cal State Fullerton Titans",
     "abbr": "CSUF",
-    "score": 5,
+    "score": 35,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "9:29 - 1st"
+   "detail": "15:03 - 2nd"
   },
   {
    "game_id": "401917569",
@@ -4148,7 +4148,7 @@
     "key": null,
     "name": "Pacific Tigers",
     "abbr": "PAC",
-    "score": null,
+    "score": 45,
     "winner": null
    },
    "away": {
@@ -4156,13 +4156,13 @@
     "key": "utah-valley",
     "name": "Utah Valley Wolverines",
     "abbr": "UVU",
-    "score": null,
+    "score": 28,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401920126",
@@ -4189,7 +4189,7 @@
     "key": "cal-poly",
     "name": "Cal Poly Mustangs",
     "abbr": "CP",
-    "score": null,
+    "score": 14,
     "winner": null
    },
    "away": {
@@ -4197,13 +4197,13 @@
     "key": null,
     "name": "Montana Grizzlies",
     "abbr": "MONT",
-    "score": null,
+    "score": 13,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "10:46 - 1st"
   },
   {
    "game_id": "401924747",
@@ -10546,5 +10546,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-12T22:02:27+00:00"
+ "live_at": "2026-12-12T22:58:16+00:00"
 }

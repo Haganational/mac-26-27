@@ -4533,7 +4533,7 @@
     "key": "portland-state",
     "name": "Portland State Vikings",
     "abbr": "PRST",
-    "score": 19,
+    "score": 67,
     "winner": null
    },
    "away": {
@@ -4541,13 +4541,13 @@
     "key": null,
     "name": "George Fox Bruins",
     "abbr": "GFU",
-    "score": 5,
+    "score": 37,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "11:21 - 1st"
+   "detail": "14:56 - 2nd"
   },
   {
    "game_id": "401922266",
@@ -4583,7 +4583,7 @@
     "key": null,
     "name": "South Dakota State Jackrabbits",
     "abbr": "SDST",
-    "score": null,
+    "score": 27,
     "winner": null
    },
    "away": {
@@ -4591,13 +4591,13 @@
     "key": "idaho",
     "name": "Idaho Vandals",
     "abbr": "IDHO",
-    "score": null,
+    "score": 31,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:11 - 1st"
   },
   {
    "game_id": "401920126",
@@ -4624,7 +4624,7 @@
     "key": null,
     "name": "Cal Poly Mustangs",
     "abbr": "CP",
-    "score": null,
+    "score": 26,
     "winner": null
    },
    "away": {
@@ -4632,13 +4632,13 @@
     "key": "montana",
     "name": "Montana Grizzlies",
     "abbr": "MONT",
-    "score": null,
+    "score": 22,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "2:05 - 1st"
   },
   {
    "game_id": "401922025",
@@ -4669,7 +4669,7 @@
     "key": "idaho-state",
     "name": "Idaho State Bengals",
     "abbr": "IDST",
-    "score": null,
+    "score": 19,
     "winner": null
    },
    "away": {
@@ -4677,13 +4677,13 @@
     "key": null,
     "name": "Justice Lions",
     "abbr": "JUS",
-    "score": null,
+    "score": 19,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:27 - 1st"
   },
   {
    "game_id": "401911476",
@@ -10023,5 +10023,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-12T22:25:49+00:00"
+ "live_at": "2026-12-12T23:18:30+00:00"
 }
