@@ -122,3 +122,15 @@ def test_pdf_becomes_paragraphs_with_a_headline(tmp_path, monkeypatch):
     assert meta["title"] == "Wolstein goes dark"
     paras = body.split("\n\n")
     assert len(paras) == 2 and paras[0].startswith("The lights went out") and paras[1].endswith("barely played in November.")
+
+
+def test_headline_school_files_with_its_team_and_conference():
+    assert inbox.find_team("Saint Peter's, 2022: The Peacock") == "saint-peters"
+    assert inbox.find_team("", "05 - Saint Peters 2022") == "saint-peters"
+    assert inbox.find_team("St. Bonaventure rolls") == "st-bonaventure"
+    assert inbox.find_team("Kent State 61, Akron 60") == ""      # two schools: no team
+    assert inbox.find_team("The Ohio legislature") == ""         # a state is not the Bobcats
+    assert inbox.find_team("Ohio Bobcats roll") == "ohio"
+    text = inbox.file_text({"title": "Saint Peter's, 2022", "author": "", "body": "Words."}, "2026-12-12", [], "x.docx")
+    meta, _ = notes.parse(text)
+    assert meta["team"] == "saint-peters" and meta["league"] == "metro"
