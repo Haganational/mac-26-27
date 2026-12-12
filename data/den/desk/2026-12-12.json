@@ -2,29 +2,29 @@
  "date": "2026-12-12",
  "desk": {
   "anchor": {
-   "alt": "Tanner Holt, the Southern Utah AI anchor",
-   "color": "#C8102E",
-   "color2": "#FFFFFF",
-   "initials": "TH",
+   "alt": "Phoenix Fontaine, the Elon AI anchor",
+   "color": "#73000A",
+   "color2": "#B59A57",
+   "initials": "PF",
    "ink": "#ffffff",
-   "key": "southern-utah",
-   "name": "Tanner Holt",
-   "portrait": "den/anchors/southern-utah.webp",
-   "school": "Southern Utah",
+   "key": "elon",
+   "name": "Phoenix Fontaine",
+   "portrait": "den/anchors/elon.webp",
+   "school": "Elon",
    "tag": "AI anchor"
   },
-  "max": 208,
+  "max": 194,
   "picks": [
    {
-    "abbr": "SUU",
-    "game_id": "401911476",
+    "abbr": "ELON",
+    "game_id": "401911245",
     "kind": "homer",
-    "short": "Southern Utah",
+    "short": "Elon",
     "side": "away",
-    "team_id": "253",
-    "tip": "2026-12-13T02:00Z",
+    "team_id": "2210",
+    "tip": "2026-12-12T23:00Z",
     "why": "Homer pick: the anchor's own school, always.",
-    "worth": 89
+    "worth": 75
    },
    {
     "abbr": "WAG",
@@ -73,7 +73,7 @@
    "team_id": "45",
    "tip": "2026-12-12T17:00Z",
    "why": "Homer pick.",
-   "worth": 59
+   "worth": 60
   },
   {
    "abbr": "GMU",
@@ -397,7 +397,7 @@
    "team_id": "2349",
    "tip": "2026-12-12T19:00Z",
    "why": "Homer pick.",
-   "worth": 20
+   "worth": 19
   },
   {
    "abbr": "STO",
@@ -409,7 +409,7 @@
    "team_id": "284",
    "tip": "2026-12-12T19:00Z",
    "why": "Homer pick.",
-   "worth": 80
+   "worth": 81
   },
   {
    "abbr": "LIN",
@@ -469,7 +469,7 @@
    "team_id": "233",
    "tip": "2026-12-12T19:00Z",
    "why": "Homer pick.",
-   "worth": 25
+   "worth": 26
   },
   {
    "abbr": "UNF",
@@ -481,7 +481,7 @@
    "team_id": "2454",
    "tip": "2026-12-12T19:00Z",
    "why": "Homer pick.",
-   "worth": 75
+   "worth": 74
   },
   {
    "abbr": "MRMK",
@@ -541,7 +541,7 @@
    "team_id": "2325",
    "tip": "2026-12-12T19:00Z",
    "why": "Homer pick.",
-   "worth": 59
+   "worth": 60
   },
   {
    "abbr": "TEM",
@@ -865,7 +865,7 @@
    "team_id": "2348",
    "tip": "2026-12-12T21:00Z",
    "why": "Homer pick.",
-   "worth": 45
+   "worth": 44
   },
   {
    "abbr": "SFA",
@@ -877,7 +877,7 @@
    "team_id": "2617",
    "tip": "2026-12-12T21:00Z",
    "why": "Homer pick.",
-   "worth": 55
+   "worth": 56
   },
   {
    "abbr": "HAMP",
@@ -889,7 +889,7 @@
    "team_id": "2261",
    "tip": "2026-12-12T21:00Z",
    "why": "Homer pick.",
-   "worth": 33
+   "worth": 36
   },
   {
    "abbr": "NSU",
@@ -901,7 +901,7 @@
    "team_id": "2450",
    "tip": "2026-12-12T21:00Z",
    "why": "Homer pick.",
-   "worth": 67
+   "worth": 64
   },
   {
    "abbr": "INST",
@@ -1189,7 +1189,7 @@
    "team_id": "2309",
    "tip": "2026-12-13T00:00Z",
    "why": "Homer pick.",
-   "worth": 31
+   "worth": 32
   },
   {
    "abbr": "MASS",
@@ -1201,7 +1201,7 @@
    "team_id": "113",
    "tip": "2026-12-13T00:00Z",
    "why": "Homer pick.",
-   "worth": 69
+   "worth": 68
   },
   {
    "abbr": "DAY",
@@ -1273,7 +1273,7 @@
    "team_id": "2142",
    "tip": "2026-12-13T00:00Z",
    "why": "Homer pick.",
-   "worth": 48
+   "worth": 47
   },
   {
    "abbr": "ALB",
@@ -1285,7 +1285,7 @@
    "team_id": "399",
    "tip": "2026-12-13T00:00Z",
    "why": "Homer pick.",
-   "worth": 81
+   "worth": 82
   },
   {
    "abbr": "SIE",
@@ -1297,7 +1297,7 @@
    "team_id": "2561",
    "tip": "2026-12-13T00:00Z",
    "why": "Homer pick.",
-   "worth": 19
+   "worth": 18
   },
   {
    "abbr": "PRE",
@@ -1514,6 +1514,30 @@
    "tip": "2026-12-13T03:00Z",
    "why": "Homer pick.",
    "worth": 80
+  },
+  {
+   "abbr": "USU",
+   "game_id": "401925714",
+   "key": "utah-state",
+   "kind": "homer",
+   "short": "Utah State",
+   "side": "home",
+   "team_id": "328",
+   "tip": "2026-12-13T03:00Z",
+   "why": "Homer pick.",
+   "worth": 3
+  },
+  {
+   "abbr": "WIN",
+   "game_id": "401925714",
+   "key": "winthrop",
+   "kind": "homer",
+   "short": "Winthrop",
+   "side": "away",
+   "team_id": "2737",
+   "tip": "2026-12-13T03:00Z",
+   "why": "Homer pick.",
+   "worth": 97
   },
   {
    "abbr": "MUR",
