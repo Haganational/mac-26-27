@@ -107,3 +107,4 @@ Dusty Kincaid has rented inner tubes on the San Marcos River for thirty summers 
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/pac12/games/401925110.html <!-- post:401925110:preview -->
 - 2026-12-09: W 57-51 vs UT Rio Grande Valley Vaqueros. Barometer 70 (buoyant). <!-- g:401925110 -->
 - 2026-12-09: Social recap posted (W 57-51 vs UT Rio Grande Valley Vaqueros): https://hardwoodbricks.com/pac12/games/401925110.html <!-- post:401925110:recap -->
+- 2026-12-12: Social preview posted: https://hardwoodbricks.com/pac12/games/401921421.html <!-- post:401921421:preview -->

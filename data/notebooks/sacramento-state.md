@@ -71,7 +71,7 @@ Connor Briggs grew up in West Sacramento, the son of a state worker and a dental
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -95,3 +95,4 @@ Connor Briggs grew up in West Sacramento, the son of a state worker and a dental
 - 2026-12-08: Social preview posted: https://hardwoodbricks.com/bigwest/games/401920351.html <!-- post:401920351:preview -->
 - 2026-12-10: W 116-55 vs Bethesda Flames. Barometer 39 (testy). <!-- g:401920351 -->
 - 2026-12-10: Social recap posted (W 116-55 vs Bethesda Flames): https://hardwoodbricks.com/bigwest/games/401920351.html <!-- post:401920351:recap -->
+- 2026-12-12: Social preview posted: https://hardwoodbricks.com/bigwest/games/401920352.html <!-- post:401920352:preview -->

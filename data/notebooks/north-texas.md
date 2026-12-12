@@ -96,3 +96,4 @@ Wade Kittredge spent twelve years holding a stop-slow sign on I-35 and has opini
 - 2026-12-05: Social preview posted: https://hardwoodbricks.com/american/games/401925833.html <!-- post:401925833:preview -->
 - 2026-12-06: W 67-60 vs Mississippi Valley State Delta Devils. Barometer 69 (buoyant). <!-- g:401925833 -->
 - 2026-12-07: Social recap posted (W 67-60 vs Mississippi Valley State Delta Devils): https://hardwoodbricks.com/american/games/401925833.html <!-- post:401925833:recap -->
+- 2026-12-12: Social preview posted: https://hardwoodbricks.com/pac12/games/401921421.html <!-- post:401921421:preview -->
