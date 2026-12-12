@@ -359,16 +359,24 @@ def find_team(*texts: str) -> str:
                         seen.setdefault(_fold(n), t.key)
         _NAMES.extend(sorted(seen.items(), key=lambda kv: -len(kv[0])))
     for text in texts:
-        hay, hits = _fold(text or ""), set()
-        for name, key in _NAMES:
-            if name in hay:
-                hits.add(key)
-                hay = hay.replace(name, " ")
+        hits = find_teams(text)
         if len(hits) == 1:
             return hits.pop()
         if hits:
             return ""
     return ""
+
+
+def find_teams(text: str) -> set[str]:
+    """Every school one text names (see find_team)."""
+    if not _NAMES:
+        find_team("")
+    hay, hits = _fold(text or ""), set()
+    for name, key in _NAMES:
+        if name in hay:
+            hits.add(key)
+            hay = hay.replace(name, " ")
+    return hits
 
 
 def slugify(s: str, words: int = 5) -> str:
@@ -412,9 +420,72 @@ def to_dispatch(name: str, data: bytes, now: datetime, editor: str) -> tuple[str
     return None, tidy(raw), []
 
 
+# Desk lines (Dec 12 2026, Matthew's tablet gamer): a line of its own reading "Game: 401911051", "Kind: arena" or
+# "Team: kent-state" anywhere in the story sets that field and is taken out of the text.
+_DESK_LINE = re.compile(r"(?im)^[ \t*_]*(game|kind|team|filed from)[ \t]*[:=][ \t]*([^\n]+?)[ \t*_]*$\n?")
+
+
+def desk_lines(body: str) -> tuple[str, dict[str, str]]:
+    found: dict[str, str] = {}
+
+    def take(m: re.Match) -> str:
+        k = m.group(1).lower().replace("filed from", "kind")
+        v = m.group(2).strip()
+        if k == "game":
+            g = re.search(r"\d{6,}", v)  # a bare id or an ESPN game link
+            if not g:
+                return m.group(0)
+            v = g.group(0)
+        found.setdefault(k, v)
+        return ""
+    return tidy(_DESK_LINE.sub(take, body)), found
+
+
+def find_game(teams: list[str], date: str) -> tuple[str, str]:
+    """(game id, home team key) for the one game on `date` (ET) or the day before that has every named team;
+    ("", "") when none or several fit. Lets a headline like "UMass at Kent State" land on that game's page."""
+    if not teams:
+        return "", ""
+    from datetime import date as _d, timedelta
+    from .config import LEAGUES
+    try:
+        day = _d.fromisoformat(date)
+    except ValueError:
+        return "", ""
+    days = {day, day - timedelta(days=1)}
+    hits: dict[str, str] = {}
+    for lg in LEAGUES.values():
+        f = lg.data_dir / "schedule.json"
+        if not f.exists():
+            continue
+        try:
+            games = json.loads(f.read_text()).get("games", [])
+        except ValueError:
+            continue
+        for g in games:
+            keys = {(g.get("home") or {}).get("key"), (g.get("away") or {}).get("key")}
+            if not set(teams) <= keys:
+                continue
+            try:
+                when = datetime.fromisoformat(g["date"].replace("Z", "+00:00")).astimezone(ET).date()
+            except (KeyError, ValueError):
+                continue
+            if when in days:
+                hits[str(g["game_id"])] = (g.get("home") or {}).get("key") or teams[0]
+    return next(iter(hits.items())) if len(hits) == 1 else ("", "")
+
+
 def file_text(story: dict[str, str], date: str, photos: list[str], source: str) -> str:
-    lines = ["---", "kind: computer"]
-    team = find_team(story["title"], Path(source).stem)
+    body, desk = desk_lines(story["body"])
+    story = {**story, "body": body}
+    lines = ["---", "kind: " + (desk.get("kind") or "computer").replace("\n", " ")]
+    named = find_teams(story["title"]) or find_teams(Path(source).stem)
+    game, home = desk.get("game", ""), ""
+    if not game and len(named) == 2:  # "UMass at Kent State": both schools named, and they play that night
+        game, home = find_game(sorted(named), date)
+    team = desk.get("team") or (next(iter(named)) if len(named) == 1 else home)
+    if game:
+        lines.append("game: " + game)  # shows on the game page; both teams' pages pick it up from the game
     if team:
         lines.append("team: " + team)  # notes.parse files it with the team's conference
     if story["title"]:
