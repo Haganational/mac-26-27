@@ -109,3 +109,16 @@ def test_run_saves_word_photos_small_and_as_jpeg(tmp_path, monkeypatch):
     name = meta["photo"]
     im = Image.open(tmp_path / "p" / name)
     assert name.endswith("-1.jpg") and im.format == "JPEG" and max(im.size) == 1600
+
+
+def test_pdf_becomes_paragraphs_with_a_headline(tmp_path, monkeypatch):
+    monkeypatch.setattr(notes, "house_editor", lambda: "Matthew Hagan")
+    from pathlib import Path
+    box = tmp_path / "in"
+    box.mkdir()
+    (box / "Wolstein.pdf").write_bytes((Path(__file__).parent / "fixtures" / "story.pdf").read_bytes())
+    done = inbox.run(box, tmp_path / "n", tmp_path / "p", tmp_path / "l.json", NOW)
+    meta, body = notes.parse(open(done[0]).read())
+    assert meta["title"] == "Wolstein goes dark"
+    paras = body.split("\n\n")
+    assert len(paras) == 2 and paras[0].startswith("The lights went out") and paras[1].endswith("barely played in November.")

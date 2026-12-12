@@ -30,7 +30,7 @@ from .config import ROOT
 INBOX = ROOT / "inbox" / "stories"
 LEDGER = ROOT / "inbox" / "ledger.json"
 ET = ZoneInfo("America/New_York")
-EXTS = {".docx", ".txt", ".md", ".markdown", ".html", ".htm"}
+EXTS = {".docx", ".pdf", ".txt", ".md", ".markdown", ".html", ".htm"}
 W = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
 R = "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}"
 PKG_REL = "{http://schemas.openxmlformats.org/package/2006/relationships}"
@@ -155,6 +155,48 @@ def docx_to_md(data: bytes) -> tuple[str, list[tuple[str, bytes]]]:
         if path in names:
             pics.append((path.rsplit("/", 1)[-1], z.read(path)))
     return tidy("\n\n".join(out)), pics
+
+
+# ------------------------------------------------------------------ PDF (text only: a PDF keeps no bold or links worth trusting)
+
+def pdf_to_md(data: bytes) -> str:
+    """Plain paragraphs from a PDF's text layer. A line ends a paragraph when it ends a sentence and runs well short
+    of the page's usual line length, or when the PDF itself leaves a blank line. Scanned PDFs (no text layer) give ""."""
+    from pypdf import PdfReader
+    reader = PdfReader(io.BytesIO(data))
+    lines: list[str] = []
+    for page in reader.pages:
+        lines += [ln.rstrip() for ln in (page.extract_text() or "").replace("\r", "").split("\n")]
+        lines.append("")
+    widths = sorted(len(ln) for ln in lines if ln.strip())
+    full = widths[int(len(widths) * 0.8)] if widths else 0
+    paras: list[str] = []
+    cur = ""
+    for ln in lines:
+        t = ln.strip()
+        if not t:
+            if cur:
+                paras.append(cur)
+            cur = ""
+            continue
+        if re.fullmatch(r"(page\s*)?\d+(\s*(of|/)\s*\d+)?", t, re.I):  # page numbers
+            continue
+        if cur.endswith("-") and t[:1].islower():
+            cur = cur[:-1] + t
+        else:
+            cur = (cur + " " + t).strip()
+        if re.search(r"[.!?:\"”’)]$", t) and len(t) < 0.8 * full:
+            paras.append(cur)
+            cur = ""
+        elif not paras and not cur.count(" ") >= 12 and len(t) < 0.6 * full and not re.search(r"[.,;]$", t):
+            paras.append(cur)  # a short first line with no closing punctuation: the title
+            cur = ""
+    if cur:
+        paras.append(cur)
+    out = []
+    for p in paras:
+        out.append("- " + p[1:].strip() if re.match(r"^[•·▪●]\s*", p) else p)
+    return tidy("\n\n".join(out))
 
 
 # ------------------------------------------------------------------ HTML (a saved web page)
@@ -317,6 +359,8 @@ def to_dispatch(name: str, data: bytes, now: datetime, editor: str) -> tuple[str
     if ext == ".docx":
         text, pics = docx_to_md(data)
         return None, text, pics
+    if ext == ".pdf":
+        return None, pdf_to_md(data), []
     raw = data.decode("utf-8-sig", errors="replace").replace("\r\n", "\n").replace("\r", "\n")
     if re.match(r"^---\n(?:[^\n]*\n)*?kind:[\s\S]*?\n---", raw):
         return raw, "", []
