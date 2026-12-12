@@ -62,7 +62,7 @@ Keisha Robinson grew up in Grambling, where the band is not an activity but a we
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -92,3 +92,4 @@ Keisha Robinson grew up in Grambling, where the band is not an activity but a we
 - 2026-12-08: Social preview posted: https://hardwoodbricks.com/swac/games/401932955.html <!-- post:401932955:preview -->
 - 2026-12-10: W 78-51 vs Jarvis Christian Bulldogs. Barometer 53 (steady). <!-- g:401932955 -->
 - 2026-12-10: Social recap posted (W 78-51 vs Jarvis Christian Bulldogs): https://hardwoodbricks.com/swac/games/401932955.html <!-- post:401932955:recap -->
+- 2026-12-12: Social preview posted: https://hardwoodbricks.com/southland/games/401925053.html <!-- post:401925053:preview -->

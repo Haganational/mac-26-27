@@ -98,3 +98,4 @@ Curtis Mayes spent thirty years as an aircraft mechanic at the Air Force base in
 - 2026-12-08: Social recap posted (L 45-86 vs Oklahoma Sooners): https://hardwoodbricks.com/swac/games/401906810.html <!-- post:401906810:recap -->
 - 2026-12-09: L 51-88 at TCU Horned Frogs. Barometer 33 (testy). <!-- g:401919052 -->
 - 2026-12-09: Social recap posted (L 51-88 vs TCU Horned Frogs): https://hardwoodbricks.com/swac/games/401919052.html <!-- post:401919052:recap -->
+- 2026-12-12: Social preview posted: https://hardwoodbricks.com/swac/games/401920801.html <!-- post:401920801:preview -->

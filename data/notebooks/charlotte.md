@@ -95,3 +95,4 @@ Desmond Okoye grew up in Plaza Midwood, where his stepfather Emeka ran the rec c
 - 2026-12-05: Social preview posted: https://hardwoodbricks.com/american/games/401925823.html <!-- post:401925823:preview -->
 - 2026-12-06: W 89-78 vs North Alabama Lions. Barometer 81 (giddy). <!-- g:401925823 -->
 - 2026-12-07: Social recap posted (W 89-78 vs North Alabama Lions): https://hardwoodbricks.com/american/games/401925823.html <!-- post:401925823:recap -->
+- 2026-12-12: Social preview posted: https://hardwoodbricks.com/american/games/401925824.html <!-- post:401925824:preview -->

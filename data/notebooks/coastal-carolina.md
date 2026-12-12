@@ -71,7 +71,7 @@ Jada Pinckney managed a surf shop in Myrtle Beach and scouted rec-league talent 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -100,3 +100,4 @@ Jada Pinckney managed a surf shop in Myrtle Beach and scouted rec-league talent 
 - 2026-12-08: Social preview posted: https://hardwoodbricks.com/american/games/401918982.html <!-- post:401918982:preview -->
 - 2026-12-10: W 59-53 at East Carolina Pirates. Barometer 53 (steady). <!-- g:401918982 -->
 - 2026-12-10: Social recap posted (W 59-53 vs East Carolina Pirates): https://hardwoodbricks.com/american/games/401918982.html <!-- post:401918982:recap -->
+- 2026-12-12: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401929448.html <!-- post:401929448:preview -->
