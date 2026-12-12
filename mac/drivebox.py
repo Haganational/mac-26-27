@@ -131,6 +131,8 @@ def pull(drive: Drive, box: str, inbox_dir: Path, now: datetime | None = None) -
     now = now or datetime.now(timezone.utc)
     got = []
     for f in drive.list(f"'{box}' in parents and trashed = false and mimeType != '{FOLDER}'"):
+        if Path(f["name"]).suffix.lower() in VIDEO_EXTS:
+            continue  # stage_videos takes these
         if not wanted(f):
             print(f"skip {f['name']}: not a Google Doc, Word, PDF, text or Markdown file")
             continue
@@ -146,6 +148,44 @@ def pull(drive: Drive, box: str, inbox_dir: Path, now: datetime | None = None) -
     return got
 
 
+VIDEO_EXTS = {".mp4", ".mov", ".m4v", ".webm"}
+
+
+def stage_videos(drive: Drive, box: str, now: datetime | None = None) -> list[str]:
+    """Videos dropped in the Drive folder: push each (settled) to its own branch outbox-video/<name> so an editor
+    can trim and post it as a dispatch clip. Needs GITHUB_TOKEN + GITHUB_REPOSITORY (the workflow's)."""
+    tok, repo = os.environ.get("GITHUB_TOKEN", ""), os.environ.get("GITHUB_REPOSITORY", "")
+    if not (tok and repo):
+        return []
+    now = now or datetime.now(timezone.utc)
+    gh = requests.Session()
+    gh.headers.update({"Authorization": f"Bearer {tok}", "Accept": "application/vnd.github+json"})
+    api = f"https://api.github.com/repos/{repo}"
+    done = []
+    for f in drive.list(f"'{box}' in parents and trashed = false and mimeType != '{FOLDER}'"):
+        if Path(f["name"]).suffix.lower() not in VIDEO_EXTS or not settled(f, now):
+            continue
+        name = safe_name(f["name"])
+        ref = f"heads/outbox-video/{Path(name).stem}"
+        if gh.get(f"{api}/git/ref/{ref}", timeout=30).status_code == 200:
+            print(f"video {f['name']}: already staged")
+            continue
+        _, data = drive.download(f)
+        blob = gh.post(f"{api}/git/blobs", json={"content": base64.b64encode(data).decode(), "encoding": "base64"},
+                       timeout=600)
+        blob.raise_for_status()
+        tree = gh.post(f"{api}/git/trees", json={"tree": [{"path": f"videos/{name}", "mode": "100644", "type": "blob",
+                                                            "sha": blob.json()["sha"]}]}, timeout=60)
+        tree.raise_for_status()
+        com = gh.post(f"{api}/git/commits", json={"message": f"HB Outbox video {name}", "tree": tree.json()["sha"],
+                                                  "parents": []}, timeout=60)
+        com.raise_for_status()
+        gh.post(f"{api}/git/refs", json={"ref": "refs/" + ref, "sha": com.json()["sha"]}, timeout=60).raise_for_status()
+        print(f"video {f['name']}: staged on branch outbox-video/{Path(name).stem}")
+        done.append(name)
+    return done
+
+
 def main() -> int:
     """Take the Drive folder's stories (when the Drive outbox is set up), then file everything in the inbox,
     PC uploads included."""
@@ -159,6 +199,10 @@ def main() -> int:
         box = drive.find_box(os.environ.get("GDRIVE_OUTBOX_ID", "").strip())
         if box:
             got = pull(drive, box, inbox.INBOX)
+            try:
+                stage_videos(drive, box)
+            except Exception as e:  # a video problem never blocks the stories
+                print(f"video staging failed: {e}")
         else:
             print(f'No "{BOX_NAME}" folder is shared with the service account yet.')
     filed = inbox.run()
