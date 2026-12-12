@@ -4585,7 +4585,7 @@
     "key": null,
     "name": "Oregon State Beavers",
     "abbr": "ORST",
-    "score": null,
+    "score": 34,
     "winner": null
    },
    "away": {
@@ -4593,13 +4593,13 @@
     "key": "lamar",
     "name": "Lamar Cardinals",
     "abbr": "LAM",
-    "score": null,
+    "score": 24,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "8:34 - 1st"
   },
   {
    "game_id": "401925101",
@@ -10451,5 +10451,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-12T03:03:34+00:00"
 }

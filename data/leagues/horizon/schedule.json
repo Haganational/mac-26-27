@@ -4903,21 +4903,21 @@
     "key": "northern-kentucky",
     "name": "Northern Kentucky Norse",
     "abbr": "NKU",
-    "score": 68,
-    "winner": null
+    "score": 82,
+    "winner": true
    },
    "away": {
     "espn_id": "2569",
     "key": null,
     "name": "South Carolina State Bulldogs",
     "abbr": "SCST",
-    "score": 64,
-    "winner": null
+    "score": 76,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "4:21 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final/OT"
   },
   {
    "game_id": "401920918",
@@ -10872,5 +10872,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-12T01:50:40+00:00"
+ "live_at": "2026-12-12T02:43:46+00:00"
 }

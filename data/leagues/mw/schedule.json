@@ -4047,7 +4047,7 @@
     "key": null,
     "name": "Memphis Tigers",
     "abbr": "MEM",
-    "score": 31,
+    "score": 54,
     "winner": null
    },
    "away": {
@@ -4055,13 +4055,13 @@
     "key": "grand-canyon",
     "name": "Grand Canyon Lopes",
     "abbr": "GCU",
-    "score": 38,
+    "score": 56,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "6:33 - 2nd"
   },
   {
    "game_id": "401924923",
@@ -4092,7 +4092,7 @@
     "key": null,
     "name": "Colorado State Rams",
     "abbr": "CSU",
-    "score": 34,
+    "score": 57,
     "winner": null
    },
    "away": {
@@ -4100,13 +4100,13 @@
     "key": "wyoming",
     "name": "Wyoming Cowboys",
     "abbr": "WYO",
-    "score": 38,
+    "score": 60,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "6:21 - 2nd"
   },
   {
    "game_id": "401924915",
@@ -9258,5 +9258,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-12T01:52:39+00:00"
+ "live_at": "2026-12-12T02:45:06+00:00"
 }
