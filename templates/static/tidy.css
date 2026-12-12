@@ -26,7 +26,7 @@ html.is-author .td-top, html.author .td-top { bottom: calc(66px + env(safe-area-
 
 /* The Desk (Dec 1 2026): Odds, Ratings and Data Viz as one room. Fonts ride the house tokens (--serif headings, --cond labels),
    so the site-wide font change carries through. Square corners, hickory and brick, like the rest of the house. */
-:root { --desk-dark: #1f140c; --desk-brass: #e6b54a; --desk-brick: #b5452b; --desk-cream: #f3e9d8; }
+:root { --desk-dark: #0f2d22; --desk-brass: #e6b54a; --desk-brick: #b5452b; --desk-cream: #f3e9d8; }
 .desk-state { font-style: normal; flex: none; font: 600 11px/1 var(--cond, "Sofia Sans Extra Condensed", sans-serif); letter-spacing: .12em; text-transform: uppercase; padding: 3px 6px; border: 1px solid currentColor; color: var(--desk-brass); }
 .desk-state::before { content: "Locked"; }
 html.hb-has-key .desk-state { color: #7fcf9c; }
@@ -52,7 +52,7 @@ html.hb-has-key .desk-state::before { content: "Open"; }
 .deskbar-name h2 { margin: 0; font: 700 clamp(34px, 5vw, 52px)/1 var(--serif, Georgia, serif); color: var(--desk-cream); letter-spacing: -.005em; }
 .deskbar-conf { display: flex; align-items: center; gap: 10px; }
 .deskbar-conf span { font: 600 13px/1 var(--cond, "Sofia Sans Extra Condensed", sans-serif); letter-spacing: .12em; text-transform: uppercase; color: #cbbb9f; }
-.deskbar-conf select { min-height: 44px; font: 600 17px/1 var(--cond, "Sofia Sans Extra Condensed", sans-serif); padding: 8px 12px; background: #2a1a10; color: var(--desk-cream); border: 1px solid #5a4330; border-radius: 0; }
+.deskbar-conf select { min-height: 44px; font: 600 17px/1 var(--cond, "Sofia Sans Extra Condensed", sans-serif); padding: 8px 12px; background: #0a1f17; color: var(--desk-cream); border: 1px solid #c9a36a; border-radius: 0; }
 .deskbar-tabs { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; }
 .deskbar-tabs::-webkit-scrollbar { display: none; }
 .deskbar-tabs a { flex: 0 0 auto; display: flex; flex-direction: column; gap: 2px; padding: 11px 20px 12px; min-height: 44px; box-sizing: border-box; color: #d9ccb6; text-decoration: none; border-top: 4px solid transparent; }
