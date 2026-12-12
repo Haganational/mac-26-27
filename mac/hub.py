@@ -484,7 +484,8 @@ def robots(base: str = SITE_BASE, noindex: bool = SITE_NOINDEX) -> str:
     maps += f"Sitemap: {base}tags/sitemap.xml\n"  # Tags (mac.storytags): every story about a person, team or conference
     maps += f"Sitemap: {base}towns/sitemap.xml\n"  # Our towns (mac.towns): one landing page per college town
     maps += f"Sitemap: {base}morning/sitemap.xml\n"  # Mid-Major Mid-Mornin' (mac.mornin): one page per morning issue
-    return f"User-agent: *\nAllow: /\n{maps}"
+    from .site_chrome import DESK_SHORTCUTS
+    return f"User-agent: *\nAllow: /\n{DESK_SHORTCUTS}{maps}"
 
 
 def load_masthead() -> dict[str, Any]:

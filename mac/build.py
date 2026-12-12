@@ -538,6 +538,9 @@ def render_site() -> str:
         html = game_tpl.render(window=win, d=data, teamlinks=teamlinks, fmt_spread=fmt_spread, game_notes=notes_by_game.get(gid, []),
                                mp=mp, gm=gm, pre=pre, published=pub, hl=highlights.for_game(gid, clips), phref=phref, lead_photo=(game_photos or [None])[0], ld_json=json.dumps(ld).replace("</", "<\\/"), **gc)
         (SITE_DIR / "games" / f"{gid}.html").write_text(html)
+        # The pregame notes sheet is only built for upcoming games; once the game is final its address
+        # went 404 in Search Console (Dec 11 2026). Leave a forward to the game page instead.
+        (SITE_DIR / "games" / f"{gid}-notes.html").write_text(site_chrome.forward(f"{gid}.html"))
         have_box.add(gid)
         desk.append({"href": f"games/{gid}.html", "title": gm["headline"], "kind": "recap", "published": pub,
                      "dek": (gm["paragraphs"] or [""])[0], "photo": (game_photos or [None])[0], "video": gid in clips})
@@ -1142,11 +1145,11 @@ def finish_site(games: list[dict[str, Any]], have_box: set[str], profiles: dict[
     for f in listed:
         if f.parent.name == "games":
             try:
-                m = _DATE_MODIFIED.search(f.read_text(errors="ignore"))
+                dm = _DATE_MODIFIED.search(f.read_text(errors="ignore"))  # not `m`: that is the model, used below
             except OSError:
-                m = None
-            if m:
-                lastmod[f.relative_to(SITE_DIR).as_posix()] = m.group(1)
+                dm = None
+            if dm:
+                lastmod[f.relative_to(SITE_DIR).as_posix()] = dm.group(1)
     (SITE_DIR / "sitemap.xml").write_text(site_chrome.sitemap(
         (f.relative_to(SITE_DIR).as_posix() for f in listed), lastmod))
 
