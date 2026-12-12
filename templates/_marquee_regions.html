@@ -1,6 +1,7 @@
 {#- Regional marquees (Matthew, Dec 12 2026: "our regionally distinct marquee for each conference"). Each league's sign is
     drawn from the old theaters of its home region; the letter board stays cream and black so every sign reads the same.
-    A league with no entry here wears the house sign (forest green, stepped deco crown). First four, held for his look. -#}
+    A league with no entry here wears the house sign (forest green, stepped deco crown). First four shipped Dec 12; the second four (A-10, Ivy, WCC, SWAC) change the sign's shape, not only its paint
+    (Matthew, Dec 12: "let's offer more variance with next 4"). -#}
   /* MAC: the Main Street opera house. Athens, Ohio's Athena Cinema (1915) and its brick Court Street neighbors:
      oxblood enamel, brass, a sunburst arch over the door. */
   .mq-mac .mq, .mq-mac .canopy { --hunter: #5a1d14; --hunter-2: #74281b; --hunter-ink: #33100b; --brass: #d2aa63; --mq-accent: #f3d9a2; }
@@ -47,3 +48,119 @@
   html.mq-day [class*="mq-"] .mq-name span { color: var(--mq-accent, #cf4434); text-shadow: 0 2px 0 var(--hunter-ink); }
   html.mq-day .mq-mac .mq-in, html.mq-day .mq-horizon .mq-in, html.mq-day .mq-mw .mq-in, html.mq-day .mq-asun .mq-in { background: linear-gradient(var(--hunter-2), var(--hunter) 70%); }
   @media (max-width: 760px) { .mq-mac .mq-steps i:nth-child(1) { width: 50%; height: 52px; } .mq-mac .mq-steps i:nth-child(2) { width: 46%; } .mq-horizon .mq-box { border-radius: 24px; } .mq-horizon .canopy-in { border-radius: 28px; } .mq-asun .mq-sign::before, .mq-asun .mq-sign::after { display: none; } }
+
+  /* ---- Second four: different shapes, not just different paint. ---- */
+  /* A-10: the vertical blade. Richmond's Byrd Theatre (1928) is red brick with white terracotta; the downtown houses of the
+     Atlantic seaboard hung a tall fin over the sidewalk. Navy enamel, ivory trim, the name stacked down the blade. */
+  .mq-a10 .mq, .mq-a10 .canopy { --hunter: #14284a; --hunter-2: #1d3963; --hunter-ink: #0a1528; --brass: #ece6d6; --mq-accent: #ff6a55; }
+  .mq-a10 .mq-name, .mq-a10 .canopy b { font-family: 'Bungee', 'Oswald', sans-serif; letter-spacing: .02em; }
+  .mq-a10 .canopy b { font-size: clamp(17px, 2vw, 25px); }
+  .mq-a10 .mq-sign::before, .mq-a10 .mq-sign::after { display: none; }
+  .mq-a10 .canopy-in { border-radius: 6px; }
+  @media (min-width: 761px) {
+    .mq-a10 .mq { margin-top: 96px; }
+    .mq-a10 .mq-steps { align-items: flex-end; padding-right: 6%; } .mq-a10 .mq-steps i:nth-child(1) { width: 26%; margin-right: 17%; } .mq-a10 .mq-steps i:nth-child(2) { width: 44%; margin-right: 8%; } .mq-a10 .mq-steps i:nth-child(3) { width: 60%; }
+    .mq-a10 .mq-in { display: grid; grid-template-columns: 168px minmax(0, 1fr); column-gap: 16px; align-items: end; padding: 14px; }
+    .mq-a10 .mq-sign { align-self: stretch; margin: -176px 0 -40px -44px; padding: 30px 0 16px; display: flex; flex-direction: column; align-items: center; justify-content: space-between; z-index: 2;
+      border: 3px solid var(--brass); outline: 5px solid var(--hunter-ink); border-radius: 84px 84px 10px 10px; box-shadow: 0 24px 40px rgba(0,0,0,.55), 0 0 70px rgba(255,214,140,.22);
+      background: var(--dot) 4px 20px / 16px 22px repeat-y, var(--dot) calc(100% - 4px) 20px / 16px 22px repeat-y, linear-gradient(var(--hunter-2), var(--hunter)); }
+    .wall.mq-a10 .mq-name { font-size: 26px; line-height: 1.1; white-space: normal; }
+    .mq-a10 .mq-name span { display: block; margin: 8px auto 0; writing-mode: vertical-rl; text-orientation: upright; font-size: 84px; line-height: 1; letter-spacing: -.04em; }
+    .mq-a10 .mq-tag { font-size: 14px; line-height: 1.25; padding: 0 22px; }
+    .mq-a10 .mq-board { margin-top: 0; }
+    html.mq-day .mq-a10 .mq-sign { box-shadow: 0 16px 26px rgba(0,0,0,.4); }
+  }
+  /* Ivy: no bulbs at all. Princeton's McCarter Theatre (1930) wears collegiate Gothic; this sign is a carved limestone
+     tablet under a pointed arch, the name cut into the stone, two iron lanterns the only light. */
+  .mq-ivy .mq, .mq-ivy .canopy { --hunter: #d6d0bf; --hunter-2: #e7e2d4; --hunter-ink: #33382f; --brass: #8f8975; --bulb: #23452e; --mq-accent: #1d5230;
+    --dot: linear-gradient(transparent, transparent); }
+  .mq-ivy .mq-fl { display: none !important; }
+  .mq-ivy .mq-steps i { border: 0; border-radius: 0; }
+  .mq-ivy .mq-steps i:nth-child(1) { width: 190px; height: 104px; clip-path: polygon(50% 0, 64% 16%, 76% 36%, 85% 62%, 89% 100%, 11% 100%, 15% 62%, 24% 36%, 36% 16%);
+    background: radial-gradient(circle at 50% calc(58% - 9px), #33382f 0 9px, transparent 9.5px), radial-gradient(circle at calc(50% - 9px) 58%, #33382f 0 9px, transparent 9.5px), radial-gradient(circle at calc(50% + 9px) 58%, #33382f 0 9px, transparent 9.5px), radial-gradient(circle at 50% calc(58% + 9px), #33382f 0 9px, transparent 9.5px),
+      radial-gradient(circle at 50% 58%, transparent 0 24px, #8f8975 24px 26px, transparent 26.5px), linear-gradient(var(--hunter-2), var(--hunter)); }
+  .mq-ivy .mq-steps i:nth-child(2) { width: 80%; height: 16px; background: repeating-linear-gradient(90deg, var(--hunter) 0 26px, transparent 26px 40px); }
+  .mq-ivy .mq-steps i:nth-child(3) { width: 80%; padding: 12px 8px 10px; background: linear-gradient(var(--hunter-2), var(--hunter)); border-top: 2px solid #8f8975; color: #23452e; font-family: 'Cinzel', Georgia, serif; letter-spacing: .3em; }
+  .mq-ivy .mq-box { border-radius: 2px; border-color: #8f8975; padding: 12px; background: repeating-linear-gradient(90deg, transparent 0 139px, rgba(51,56,47,.22) 139px 140px), repeating-linear-gradient(transparent 0 11px, rgba(51,56,47,.18) 11px 12px), #c4bead; box-shadow: 0 26px 44px rgba(0,0,0,.5); }
+  .mq-ivy .mq-in { border-radius: 0; border-color: #8f8975; background: linear-gradient(var(--hunter-2), var(--hunter)); box-shadow: inset 0 2px 0 rgba(255,255,255,.6), inset 0 -3px 8px rgba(51,56,47,.25); }
+  .mq-ivy .mq-name, .mq-ivy .canopy b { font-family: 'Cinzel', Georgia, serif; font-weight: 700; letter-spacing: .06em; }
+  .wall.mq-ivy .mq-name { color: #33382f; text-shadow: 0 1px 0 rgba(255,255,255,.85), 0 -1px 0 rgba(0,0,0,.35); text-transform: uppercase; }
+  .wall.mq-ivy .mq-name span, html.mq-day .wall.mq-ivy .mq-name span { color: #1d5230; text-shadow: 0 1px 0 rgba(255,255,255,.85), 0 -1px 0 rgba(0,0,0,.4); }
+  .mq-ivy .mq-tag { color: #4a4f44; } .mq-ivy .mq-board .hd { color: #1d5230; }
+  .mq-ivy .mq-sign::before, .mq-ivy .mq-sign::after { width: 26px; height: 44px; margin-top: -26px; opacity: 1; -webkit-mask-image: none; mask-image: none; border-radius: 4px 4px 9px 9px; border: 3px solid #23271f; border-top-width: 7px; box-sizing: border-box;
+    background: linear-gradient(90deg, transparent 45%, #23271f 45% 55%, transparent 55%), #f1c66a; }
+  .mq-ivy .mq-sign::before { left: 3%; } .mq-ivy .mq-sign::after { right: 3%; }
+  html.mq-night .mq-ivy .mq-sign::before, html.mq-night .mq-ivy .mq-sign::after { background-color: #ffdf8e; box-shadow: 0 0 26px 8px rgba(255,205,110,.75), 0 0 90px 40px rgba(255,196,110,.3); }
+  html.mq-night .mq-ivy .mq-box { box-shadow: 0 30px 50px rgba(0,0,0,.6); filter: brightness(.9); }
+  html.mq-day .mq-ivy .mq-sign::before, html.mq-day .mq-ivy .mq-sign::after { background-color: #d9d2bd; }
+  .mq-ivy .canopy-in { border-radius: 0; border-color: #8f8975; box-shadow: 0 22px 34px rgba(0,0,0,.5), inset 0 2px 0 rgba(255,255,255,.6);
+    background: radial-gradient(circle at 50% 50%, transparent 0 3px, rgba(51,56,47,.35) 3px 4px, transparent 4.5px) 0 2px / 20px 10px repeat-x, linear-gradient(var(--hunter-2), var(--hunter)); }
+  .mq-ivy .canopy a { color: #23452e; border-left-color: rgba(51,56,47,.4); } .mq-ivy .canopy span, html.mq-day .mq-ivy .canopy span { color: #4a4f44; }
+  .mq-ivy .canopy a:hover b, .mq-ivy .canopy a:focus-visible b { text-shadow: none; text-decoration-color: #1d5230; }
+  .mq-ivy .canopy-lights { opacity: .35; }
+  html.mq-day .mq-ivy .mq-steps i:nth-child(3) { color: #23452e; }
+  /* WCC: the mission front. Santa Clara and San Diego play on mission campuses: whitewashed stucco, a bell gable,
+     terracotta, a band of cobalt-and-gold tile where the bulbs would be, and an arcade for the doors. */
+  .mq-wcc .mq, .mq-wcc .canopy { --hunter: #ece2cc; --hunter-2: #f8f2e2; --hunter-ink: #50261a; --brass: #b4532f; --bulb: #8a3a1c; --mq-accent: #1c5a94;
+    --dot: radial-gradient(circle, #f3c63a 0 2.5px, #fbf6e6 3px 4.5px, transparent 5.5px); }
+  html.mq-day .mq-wcc .mq, html.mq-day .mq-wcc .canopy { --dot: radial-gradient(circle, #e9bd3a 0 2.5px, #f1ead6 3px 4.5px, transparent 5.5px); }
+  .mq-wcc .mq-fl { display: none !important; }
+  .mq-wcc .mq-steps i { border-color: #b4532f; }
+  .mq-wcc .mq-steps i:nth-child(1) { width: 150px; height: 104px; border-width: 4px 4px 0; border-radius: 75px 75px 0 0;
+    background: radial-gradient(circle at 50% 66%, #d9a531 0 9px, #7a5312 9px 10.5px, transparent 11px), linear-gradient(#3b241a, #3b241a) 50% 46% / 3px 26px no-repeat,
+      radial-gradient(circle at 50% 50px, #3b241a 0 25px, transparent 25.5px), linear-gradient(#3b241a, #3b241a) 50% 100% / 50px 54px no-repeat, linear-gradient(var(--hunter-2), var(--hunter)); }
+  .mq-wcc .mq-steps i:nth-child(2) { width: 46%; height: 40px; border-width: 4px 4px 0; border-radius: 120px 120px 0 0 / 40px 40px 0 0; background: linear-gradient(var(--hunter-2), var(--hunter)); }
+  .mq-wcc .mq-steps i:nth-child(3) { width: 80%; padding: 14px 8px 10px; border-width: 6px 3px 0; border-radius: 4px 4px 0 0; background: linear-gradient(var(--hunter-2), var(--hunter)); color: #8a3a1c; }
+  .mq-wcc .mq-box { border-radius: 4px; background-color: #1c5a94; box-shadow: 0 26px 44px rgba(0,0,0,.5); }
+  .mq-wcc .mq-in { border-radius: 0; border: 2px solid #b4532f; }
+  .mq-wcc .mq-name, .mq-wcc .canopy b { font-family: 'Berkshire Swash', Georgia, serif; letter-spacing: 0; }
+  .wall.mq-wcc .mq-name { color: #50261a; text-shadow: 0 2px 0 rgba(255,255,255,.7); }
+  .wall.mq-wcc .mq-name span, html.mq-day .wall.mq-wcc .mq-name span { color: #1c5a94; text-shadow: 0 2px 0 rgba(255,255,255,.7); }
+  .mq-wcc .mq-tag { color: #6b3a26; } .mq-wcc .mq-board .hd { color: #1c5a94; }
+  .mq-wcc .mq-sign::before, .mq-wcc .mq-sign::after { width: 44px; height: 44px; margin-top: -28px; opacity: 1; -webkit-mask-image: none; mask-image: none; border: 2px solid #1c5a94; box-sizing: border-box; transform: rotate(45deg);
+    background: radial-gradient(circle, #f3c63a 0 5px, #1c5a94 5.5px 9px, #fbf6e6 9.5px 13px, #1c5a94 13.5px 15px, transparent 15.5px), #fbf6e6; }
+  .mq-wcc .mq-sign::before { left: 4%; } .mq-wcc .mq-sign::after { right: 4%; }
+  html.mq-night .mq-wcc .mq-box, html.mq-night .mq-wcc .canopy-in { box-shadow: 0 30px 50px rgba(0,0,0,.6), 0 0 120px rgba(255,214,140,.3); }
+  .mq-wcc .canopy-in { border: 0; border-top: 8px solid #b4532f; border-radius: 0; padding: 14px 10px 0; gap: 10px; background: linear-gradient(var(--hunter-2), var(--hunter)); }
+  .mq-wcc .canopy a, .mq-wcc .canopy a:first-child { border: 3px solid #b4532f; border-bottom: 0; border-radius: 999px 999px 0 0 / 70px 70px 0 0; padding: 26px 10px 14px; color: #50261a; background: linear-gradient(rgba(80,38,26,.14), rgba(80,38,26,.03)); }
+  .mq-wcc .canopy span, html.mq-day .mq-wcc .canopy span { color: #8a3a1c; }
+  .mq-wcc .canopy a:hover b, .mq-wcc .canopy a:focus-visible b { text-shadow: none; text-decoration-color: #1c5a94; }
+  html.mq-day .mq-wcc .mq-steps i:nth-child(3) { color: #8a3a1c; }
+  /* SWAC: neon after dark. Birmingham's Alabama Theatre (1927) traded its bulbs for neon in 1957; this sign is glass tube
+     on black: a starburst up top, pink and blue tubing round the box, the name in gold. */
+  .mq-swac .mq, .mq-swac .canopy { --hunter: #150f1d; --hunter-2: #20172c; --hunter-ink: #08050c; --brass: #ff4fa3; --bulb: #ffd34d; --mq-accent: #ffd34d; --tube2: #58e0ff;
+    --dot: linear-gradient(transparent, transparent); }
+  html.mq-day .mq-swac .mq, html.mq-day .mq-swac .canopy { --brass: #e3c9d6; --tube2: #cfe2e8; --bulb: #efe3b4; --mq-accent: #f1e2a6; --hunter: #221a2c; --hunter-2: #2e243a; }
+  .mq-swac .mq-fl { display: none !important; }
+  .mq-swac .mq-steps i:nth-child(1) { width: 120px; height: 120px; margin-bottom: -22px; border: 0; border-radius: 0; background: var(--bulb);
+    clip-path: polygon(50% 0, 54% 38%, 79% 12%, 60% 43%, 100% 50%, 60% 57%, 79% 88%, 54% 62%, 50% 100%, 46% 62%, 21% 88%, 40% 57%, 0 50%, 40% 43%, 21% 12%, 46% 38%); }
+  html.mq-night .mq-swac .mq-steps i:nth-child(1) { filter: drop-shadow(0 0 10px #ffd34d); background: #fff1b8; }
+  html.mq-night .mq-swac .mq-steps { filter: drop-shadow(0 0 14px rgba(255,211,77,.55)); }
+  .mq-swac .mq-steps i:nth-child(2) { display: none; }
+  .mq-swac .mq-steps i:nth-child(3) { width: 56%; padding: 12px 8px 10px; border: 2px solid var(--tube2); border-bottom: 0; border-radius: 22px 22px 0 0; background: var(--hunter-ink); color: var(--tube2); }
+  .mq-swac .mq-box { border-radius: 10px; border-color: var(--brass); background: var(--hunter-ink); padding: 12px; }
+  .mq-swac .mq-in { border: 2px solid var(--tube2); border-radius: 6px; background: linear-gradient(var(--hunter-2), var(--hunter)); }
+  html.mq-night .mq-swac .mq-box { box-shadow: 0 30px 50px rgba(0,0,0,.6), 0 0 18px #ff4fa3, 0 0 90px rgba(255,79,163,.45), inset 0 0 14px rgba(255,79,163,.7); }
+  html.mq-night .mq-swac .mq-in { box-shadow: 0 0 12px rgba(88,224,255,.8), inset 0 0 16px rgba(88,224,255,.35); }
+  html.mq-day .mq-swac .mq-in { background: linear-gradient(var(--hunter-2), var(--hunter)); }
+  .mq-swac .mq-name { font-family: 'Monoton', 'Limelight', Georgia, serif; letter-spacing: .04em; }
+  .wall.mq-swac .mq-name { color: #fff; text-shadow: 0 0 6px #fff, 0 0 16px #ff4fa3, 0 0 34px #ff4fa3; }
+  .wall.mq-swac .mq-name span { color: #fff6d0; text-shadow: 0 0 6px #fff1b8, 0 0 16px #ffd34d, 0 0 36px #ffb300; }
+  html.mq-day .wall.mq-swac .mq-name { color: #e3c9d6; text-shadow: 0 2px 0 #08050c; } html.mq-day .wall.mq-swac .mq-name span { color: #f1e2a6; text-shadow: 0 2px 0 #08050c; }
+  .mq-swac .mq-tag { color: var(--tube2); font-style: normal; letter-spacing: .08em; }
+  .mq-swac .mq-sign::before, .mq-swac .mq-sign::after { width: 11%; height: 40px; margin-top: -28px; opacity: 1; -webkit-mask-image: none; mask-image: none;
+    background: linear-gradient(60deg, transparent 44%, var(--brass) 44% 56%, transparent 56%) 0 0 / 24px 50% repeat-x, linear-gradient(120deg, transparent 44%, var(--brass) 44% 56%, transparent 56%) 0 100% / 24px 50% repeat-x; }
+  .mq-swac .mq-sign::after { transform: scaleX(-1); }
+  html.mq-night .mq-swac .mq-sign::before, html.mq-night .mq-swac .mq-sign::after { filter: drop-shadow(0 0 6px #ff4fa3); }
+  .mq-swac .canopy-in { border-radius: 10px; background: var(--hunter-ink); }
+  html.mq-night .mq-swac .canopy-in { box-shadow: 0 22px 34px rgba(0,0,0,.5), 0 0 16px rgba(255,79,163,.8), inset 0 0 12px rgba(255,79,163,.5); }
+  .mq-swac .canopy b { font: 600 clamp(19px, 2.2vw, 27px)/1.1 'Oswald', sans-serif; letter-spacing: .12em; text-transform: uppercase; color: #fff; }
+  html.mq-night .mq-swac .canopy b { text-shadow: 0 0 10px var(--tube2), 0 0 24px var(--tube2); }
+  .mq-swac .canopy a { border-left-color: rgba(88,224,255,.45); }
+  @media (max-width: 760px) { .mq-ivy .mq-steps i:nth-child(1) { width: 150px; height: 84px; } .mq-ivy .mq-sign::before, .mq-ivy .mq-sign::after, .mq-wcc .mq-sign::before, .mq-wcc .mq-sign::after { display: none; }
+    .mq-wcc .mq-steps i:nth-child(1) { width: 124px; height: 92px; } .mq-wcc .mq-steps i:nth-child(2) { width: 62%; } .mq-wcc .canopy-in { gap: 8px; padding: 12px 8px 0; } .mq-wcc .canopy a:nth-child(n+3) { border-top: 3px solid #b4532f; }
+    .mq-swac .mq-steps i:nth-child(1) { width: 92px; height: 92px; } .mq-swac .mq-steps i:nth-child(3) { width: 80%; }
+    .mq-a10 .mq-name span { letter-spacing: -.02em; } }
+  html.mq-day .mq-a10 .mq-in, html.mq-day .mq-ivy .mq-in, html.mq-day .mq-wcc .mq-in { background: linear-gradient(var(--hunter-2), var(--hunter) 70%); }
+  @media (min-width: 761px) { .mq-wcc .canopy a, .mq-wcc .canopy a:first-child { border-radius: 130px 130px 0 0 / 80px 80px 0 0; padding-top: 34px; } }
+  @media (max-width: 760px) { .mq-ivy .mq-board .long { font-size: 3.4vw; } .mq-ivy .mq-board .xl { font-size: 2.9vw; } }
