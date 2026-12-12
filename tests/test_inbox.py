@@ -149,3 +149,18 @@ def test_refile_to_another_conference_leaves_a_forwarding_page(tmp_path, monkeyp
     assert notes.editions_for(["notes/dispatches/" + done[0].split("/")[-1]], nd) == {"metro", "mac"}
     stem = done[0].split("/")[-1][:-3]
     assert notes.moved_away(nd) == [(f"notes/{stem}.html", f"https://hardwoodbricks.com/metro/notes/{stem}.html")]
+
+
+def test_desk_lines_set_game_and_kind_and_leave_the_text():
+    story = {"title": "Flashes stay perfect", "author": "",
+             "body": "**Game: https://www.espn.com/mens-college-basketball/game/_/gameId/401911051**\nFiled from: arena\n\n"
+                     "KENT, Ohio. The game: tight all night."}
+    out = inbox.file_text(story, "2026-12-12", [], "gamer.docx")
+    assert "kind: arena" in out and "game: 401911051" in out
+    assert "gameId" not in out and "Filed from" not in out and "The game: tight all night." in out
+
+
+def test_two_schools_in_the_headline_find_their_game(monkeypatch):
+    monkeypatch.setattr(inbox, "find_game", lambda teams, date: ("401911051", "kent-state") if teams == ["kent-state", "umass"] else ("", ""))
+    out = inbox.file_text({"title": "UMass at Kent State", "author": "", "body": "Words."}, "2026-12-12", [], "g.docx")
+    assert "game: 401911051" in out and "team: kent-state" in out and "kind: computer" in out
