@@ -68,7 +68,7 @@ Monica Ruiz edits The Tenleytown Mercury and covers the Eagles as the hardest-wo
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -102,3 +102,4 @@ Monica Ruiz edits The Tenleytown Mercury and covers the Eagles as the hardest-wo
 - 2026-12-08: Social preview posted: https://hardwoodbricks.com/a10/games/401911214.html <!-- post:401911214:preview -->
 - 2026-12-10: L 67-88 at George Washington Revolutionaries. Barometer 37 (testy). <!-- g:401911214 -->
 - 2026-12-10: Social recap posted (L 67-88 vs George Washington Revolutionaries): https://hardwoodbricks.com/a10/games/401911214.html <!-- post:401911214:recap -->
+- 2026-12-12: Social preview posted: https://hardwoodbricks.com/patriot/games/401912218.html <!-- post:401912218:preview -->

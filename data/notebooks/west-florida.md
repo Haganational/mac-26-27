@@ -69,7 +69,7 @@ Brianna Jenkins grew up in Pensacola's Belmont-DeVilliers neighborhood, the daug
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -99,3 +99,4 @@ Brianna Jenkins grew up in Pensacola's Belmont-DeVilliers neighborhood, the daug
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/asun/games/401922255.html <!-- post:401922255:preview -->
 - 2026-12-05: W 109-33 vs Pensacola Christian PENSACOLA CHRISTIAN. Barometer 41 (testy). <!-- g:401922255 -->
 - 2026-12-05: Social recap posted (W 109-33 vs Pensacola Christian PENSACOLA CHRISTIAN): https://hardwoodbricks.com/asun/games/401922255.html <!-- post:401922255:recap -->
+- 2026-12-12: Social preview posted: https://hardwoodbricks.com/asun/games/401921246.html <!-- post:401921246:preview -->

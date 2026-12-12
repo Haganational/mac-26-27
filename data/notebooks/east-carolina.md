@@ -70,7 +70,7 @@ Tamsin Whitley grew up in Pitt County in a family that has argued about vinegar 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -99,3 +99,4 @@ Tamsin Whitley grew up in Pitt County in a family that has argued about vinegar 
 - 2026-12-08: Social preview posted: https://hardwoodbricks.com/american/games/401918982.html <!-- post:401918982:preview -->
 - 2026-12-10: L 53-59 vs Coastal Carolina Chanticleers. Barometer 45 (steady). <!-- g:401918982 -->
 - 2026-12-10: Social recap posted (L 53-59 vs Coastal Carolina Chanticleers): https://hardwoodbricks.com/american/games/401918982.html <!-- post:401918982:recap -->
+- 2026-12-12: Social preview posted: https://hardwoodbricks.com/american/games/401918983.html <!-- post:401918983:preview -->
