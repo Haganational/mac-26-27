@@ -134,3 +134,18 @@ def test_headline_school_files_with_its_team_and_conference():
     text = inbox.file_text({"title": "Saint Peter's, 2022", "author": "", "body": "Words."}, "2026-12-12", [], "x.docx")
     meta, _ = notes.parse(text)
     assert meta["team"] == "saint-peters" and meta["league"] == "metro"
+
+
+def test_refile_to_another_conference_leaves_a_forwarding_page(tmp_path, monkeypatch):
+    monkeypatch.setattr(notes, "house_editor", lambda: "Matthew Hagan")
+    box, nd = tmp_path / "in", tmp_path / "n"
+    box.mkdir()
+    (box / "Story.txt").write_text("Peacocks and prestige\n\nWords.")
+    inbox.run(box, nd, tmp_path / "p", tmp_path / "l.json", NOW)
+    (box / "Story.txt").write_text("Saint Peter's, 2022\n\nWords.")
+    done = inbox.run(box, nd, tmp_path / "p", tmp_path / "l.json", NOW)
+    meta, _ = notes.parse(open(done[0]).read())
+    assert meta["league"] == "metro" and meta["moved_from"] == "mac"
+    assert notes.editions_for(["notes/dispatches/" + done[0].split("/")[-1]], nd) == {"metro", "mac"}
+    stem = done[0].split("/")[-1][:-3]
+    assert notes.moved_away(nd) == [(f"notes/{stem}.html", f"https://hardwoodbricks.com/metro/notes/{stem}.html")]

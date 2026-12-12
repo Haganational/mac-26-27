@@ -471,6 +471,16 @@ def run(inbox: Path = INBOX, notes_dir: Path = notes.NOTES_DIR, photos_dir: Path
             stem = f"{now.date().isoformat()}-{slugify(Path(f.name).stem) or 'outbox'}-{now:%H%M}"
         notes_dir.mkdir(parents=True, exist_ok=True)
         path = notes_dir / (stem + ".md")
+        if path.exists():  # an update that moves the story to another conference leaves a forwarding page behind
+            old_meta, _ = notes.parse(path.read_text())
+            new_meta, _ = notes.parse(out)
+            old_lg, new_lg = (old_meta.get("league") or "mac").lower(), (new_meta.get("league") or "mac").lower()
+            moved = notes._list(old_meta.get("moved_from"))
+            if old_lg != new_lg and old_lg not in moved:
+                moved.append(old_lg)
+            moved = [k for k in moved if k != new_lg]
+            if moved and "\nmoved_from:" not in out and "\ndate: " in out:
+                out = out.replace("\ndate: ", "\nmoved_from: " + ", ".join(moved) + "\ndate: ", 1)
         path.write_text(out)
         ledger[key] = {"stem": stem, "updated": now.isoformat(timespec="seconds")}
         f.unlink()

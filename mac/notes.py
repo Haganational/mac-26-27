@@ -464,6 +464,25 @@ def by_game(dispatches: list[dict[str, Any]]) -> dict[str, list[dict[str, Any]]]
 NEW_URL = f"https://github.com/{REPO}/new/{BRANCH}"
 
 
+def moved_away(notes_dir: Path | None = None) -> list[tuple[str, str]]:
+    """Dispatches refiled from this edition to another (front matter `moved_from: mac`, written when a story
+    moves conference): (old page path from this edition's root, its new full URL), so links already shared
+    (Bluesky posts, texts) still land on the story."""
+    from .config import LEAGUES, SITE_BASE
+    notes_dir = notes_dir or NOTES_DIR
+    out = []
+    for path in sorted(notes_dir.glob("*.md")) if notes_dir.exists() else []:
+        if path.name.lower() == "readme.md":
+            continue
+        meta, _ = parse(path.read_text(encoding="utf-8"))
+        here = (meta.get("league") or "mac").lower()
+        if LEAGUE.key not in _list(meta.get("moved_from")) or here == LEAGUE.key or here not in LEAGUES:
+            continue
+        href = href_of(meta, path.stem)
+        out.append((href, SITE_BASE + LEAGUES[here].path + href))
+    return out
+
+
 def editions_for(paths: list[str], notes_dir: Path | None = None) -> set[str] | None:
     """Which editions (league keys) a set of changed dispatch files belong to, so a dispatch push can
     re-render only those (Nov 27 2026: re-rendering all 27 took ~16 minutes and queued behind game-night runs).
@@ -479,6 +498,7 @@ def editions_for(paths: list[str], notes_dir: Path | None = None) -> set[str] | 
             return None
         meta, _ = parse(path.read_text(encoding="utf-8"))
         out.add((meta.get("league") or "mac").strip().lower())
+        out.update(k.lower() for k in _list(meta.get("moved_from")))  # the old edition gets its forwarding page
     return out or None  # only photos or the README changed: can't tell which edition, so all
 
 
