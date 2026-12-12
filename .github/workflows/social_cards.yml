@@ -68,6 +68,12 @@ jobs:
           tag="cards-$day"
           kind="${{ github.event.inputs.kind || 'all' }}"
           if [ "$kind" = "all" ]; then
+            # GitHub's backup cron can fire many hours late (it started the cards at ~1:50 AM ET on Dec 11 and 12,
+            # beating the heartbeat's 8:30 AM start). The paced morning run only begins between 8 AM and 2 PM ET.
+            hour=$((10#$(TZ=America/New_York date +%H)))
+            if [ "$hour" -lt 8 ] || [ "$hour" -ge 14 ]; then
+              echo "It's ${hour}:xx ET, outside the 8 AM-2 PM morning window; the heartbeat starts the cards at 8:30."; exit 0
+            fi
             if gh release view "$tag" --json assets -q '.assets[].name' 2>/dev/null | grep -qx started.txt; then
               echo "Today's cards already started in another run; stopping."; exit 0
             fi

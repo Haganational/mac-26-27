@@ -130,6 +130,10 @@ def is_new(item: Item, ledger: dict[str, Any], now: datetime) -> bool:
     """Published recently, after the ledger started, and never storied."""
     if item.key in ledger["posted"] or not item.published:
         return False
+    # A carousel is one release, so it gets one Story: its cover slide (Matthew, Dec 12 2026: four a day plus
+    # one per new release; each Players of the Night slide used to get its own Story, ~20 a day).
+    if item.tag.startswith("cards-") and not item.name.endswith("-1.jpg"):
+        return False
     pub = _t(item.published)
     return pub > _t(ledger["since"]) and now - pub < timedelta(hours=NEW_HOURS)
 

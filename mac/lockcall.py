@@ -277,6 +277,12 @@ def bluesky_text(ep: dict[str, Any], base: str = "https://hardwoodbricks.com/") 
     return f"{ep['title']}\n\n{ep['blurb']}{tag}\n\n{base}{SHOW['page']}\n\n#Midmaxxing"
 
 
+def has_clip(ep: dict[str, Any]) -> bool:
+    """Regular shows (lockclip.yml) and Bi-Dailies (bidailyclip.yml) already post a vertical clip to Bluesky.
+    Matthew, Dec 12 2026: one Bluesky post per show, so the square video is only for the other bonus episodes."""
+    return not ep.get("bonus") or ep["id"].endswith("-bi-daily")
+
+
 def bluesky(ep_id: str | None = None) -> str:
     """Post one episode's video to Bluesky. Skips an episode already posted; needs BSKY_HANDLE and BSKY_APP_PASSWORD."""
     from . import reels
@@ -284,6 +290,8 @@ def bluesky(ep_id: str | None = None) -> str:
     ep = next((e for e in eps if e["id"] == ep_id), None) if ep_id else (eps[0] if eps else None)
     if not ep:
         return "no such episode"
+    if has_clip(ep):
+        return "skipped: its vertical clip posts to Bluesky (one post per show)"
     text = bluesky_text(ep)
     if len(text) > 300:
         return f"caption is {len(text)} characters; Bluesky takes 300"
