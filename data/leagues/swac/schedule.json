@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-11T21:34:07+00:00",
+ "fetched_at": "2026-12-12T12:56:07+00:00",
  "season": 2027,
  "games": [
   {
@@ -4770,11 +4770,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/san-diego-toreros-mens-basketball-tickets-jenny-craig-pavilion-12-11-2026--sports-ncaa-basketball/production/7647888?wsUser=717",
-    "low": 35.0,
-    "since": "2026-11-18T23:22:50Z"
-   },
+   "tickets": null,
    "venue": "Jenny Craig Pavilion",
    "venue_city": "San Diego",
    "venue_state": "CA",
@@ -4903,7 +4899,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/georgia-state-panthers-mens-basketball-tickets-gsu-convocation-center-12-12-2026--sports-ncaa-basketball/production/7864160?wsUser=717",
-    "low": 24.0,
+    "low": 26.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "GSU Convocation Center",
@@ -5159,7 +5155,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/mississippi-state-bulldogs-mens-basketball-tickets-humphrey-coliseum-12-15-2026--sports-ncaa-basketball/production/7369252?wsUser=717",
-    "low": 7.0,
+    "low": 6.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Humphrey Coliseum",
@@ -5609,7 +5605,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/oklahoma-sooners-mens-basketball-tickets-lloyd-noble-center-12-17-2026--sports-ncaa-basketball/production/7350103?wsUser=717",
-    "low": 6.0,
+    "low": 8.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Lloyd Noble Center",
@@ -5825,7 +5821,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/pacific-tigers-mens-basketball-tickets-alex-g-spanos-center-12-18-2026--sports-ncaa-basketball/production/7647964?wsUser=717",
     "low": 31.0,
@@ -6049,7 +6051,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/california-golden-bears-mens-basketball-tickets-haas-pavilion-12-20-2026--sports-ncaa-basketball/production/7536127?wsUser=717",
-    "low": 7.0,
+    "low": 8.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Haas Pavilion",
@@ -6174,7 +6176,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/florida-gators-mens-basketball-tickets-stephen-c-oconnell-center---exactech-arena-12-21-2026--sports-ncaa-basketball/production/7350062?wsUser=717",
-    "low": 14.0,
+    "low": 15.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Tower Hill Arena",
@@ -6264,7 +6266,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/north-carolina-state-wolfpack-mens-basketball-tickets-lenovo-center-12-22-2026--sports-ncaa-basketball/production/7538363?wsUser=717",
-    "low": 14.0,
+    "low": 13.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Lenovo Center",
@@ -6444,7 +6446,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/florida-state-seminoles-mens-basketball-tickets-donald-tucker-center-at-leon-county-civic-center-12-22-2026--sports-ncaa-basketball/production/7398146?wsUser=717",
-    "low": 11.0,
+    "low": 10.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Donald L. Tucker Center",
@@ -10388,7 +10390,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/florida-am-rattlers-mens-basketball-tickets-famu-al-lawson-jr-multipurpose-center-2-27-2027/production/7978329?wsUser=717",
-    "low": 40.0,
+    "low": 72.0,
     "since": "2026-12-05T18:28:50Z"
    },
    "venue": "Al Lawson Center",
@@ -10952,6 +10954,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-12T04:38:57+00:00"
+ ]
 }

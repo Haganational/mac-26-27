@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-11T21:13:06+00:00",
+ "fetched_at": "2026-12-12T12:24:27+00:00",
  "season": 2027,
  "games": [
   {
@@ -4702,11 +4702,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/san-diego-toreros-mens-basketball-tickets-jenny-craig-pavilion-12-11-2026--sports-ncaa-basketball/production/7647888?wsUser=717",
-    "low": 35.0,
-    "since": "2026-11-18T23:09:25Z"
-   },
+   "tickets": null,
    "venue": "Jenny Craig Pavilion",
    "venue_city": "San Diego",
    "venue_state": "CA",
@@ -4749,7 +4745,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/fresno-state-bulldogs-mens-basketball-tickets-save-mart-center-12-12-2026--sports-ncaa-basketball/production/7631490?wsUser=717",
-    "low": 11.0,
+    "low": 10.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Save Mart Center",
@@ -4839,7 +4835,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/new-mexico-lobos-mens-basketball-tickets-the-pit---university-arena-12-12-2026--sports-ncaa-basketball/production/7117728?wsUser=717",
-    "low": 14.0,
+    "low": 27.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "The Pit",
@@ -4884,7 +4880,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/seattle-university-redhawks-mens-basketball-tickets-seattle-university-redhawk-center-12-12-2026--sports-ncaa-basketball/production/7662432?wsUser=717",
-    "low": 34.0,
+    "low": 29.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Redhawk Center",
@@ -5361,7 +5357,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/utah-utes-mens-basketball-tickets-huntsman-center-12-16-2026--sports-ncaa-basketball/production/7418535?wsUser=717",
-    "low": 6.0,
+    "low": 8.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Jon M. Huntsman Center",
@@ -5487,7 +5483,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/pacific-tigers-mens-basketball-tickets-alex-g-spanos-center-12-18-2026--sports-ncaa-basketball/production/7647964?wsUser=717",
     "low": 31.0,
@@ -5973,7 +5975,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/long-beach-state-beach-mens-basketball-tickets-lbs-financial-credit-union-pyramid-12-22-2026--sports-ncaa-basketball/production/7608578?wsUser=717",
-    "low": 18.0,
+    "low": 16.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "LBS Financial Credit Union Pyramid",
@@ -6542,7 +6544,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/san-francisco-dons-mens-basketball-tickets-war-memorial-gymnasium-12-29-2026--sports-ncaa-basketball/production/7570918?wsUser=717",
-    "low": 32.0,
+    "low": 34.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "The Sobrato Center",
@@ -6755,7 +6757,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/st-marys-gaels-mens-basketball-tickets-university-credit-union-pavilion-1-2-2027--sports-ncaa-basketball/production/7686833?wsUser=717",
-    "low": 47.0,
+    "low": 55.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "University Credit Union Pavilion",
@@ -7150,7 +7152,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/loyola-marymount-lions-mens-basketball-tickets-gersten-pavilion-1-12-2027--sports-ncaa-basketball/production/7519479?wsUser=717",
-    "low": 13.0,
+    "low": 10.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Gersten Pavilion",
@@ -7285,7 +7287,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/st-marys-gaels-mens-basketball-tickets-university-credit-union-pavilion-1-13-2027--sports-ncaa-basketball/production/7686839?wsUser=717",
-    "low": 47.0,
+    "low": 49.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "University Credit Union Pavilion",
@@ -7893,7 +7895,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/st-marys-gaels-mens-basketball-tickets-university-credit-union-pavilion-1-23-2027--sports-ncaa-basketball/production/7686805?wsUser=717",
-    "low": 51.0,
+    "low": 59.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "University Credit Union Pavilion",
@@ -8247,7 +8249,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/loyola-marymount-lions-mens-basketball-tickets-gersten-pavilion-1-30-2027--sports-ncaa-basketball/production/7519496?wsUser=717",
-    "low": 12.0,
+    "low": 9.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Gersten Pavilion",
@@ -8721,7 +8723,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/st-marys-gaels-mens-basketball-tickets-university-credit-union-pavilion-2-9-2027--sports-ncaa-basketball/production/7686924?wsUser=717",
-    "low": 48.0,
+    "low": 62.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "University Credit Union Pavilion",
@@ -9068,7 +9070,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/loyola-marymount-lions-mens-basketball-tickets-gersten-pavilion-2-13-2027--sports-ncaa-basketball/production/7556425?wsUser=717",
-    "low": 21.0,
+    "low": 18.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Gersten Pavilion",
@@ -9458,7 +9460,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/st-marys-gaels-mens-basketball-tickets-university-credit-union-pavilion-2-21-2027--sports-ncaa-basketball/production/7686807?wsUser=717",
-    "low": 42.0,
+    "low": 62.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "University Credit Union Pavilion",
@@ -9871,6 +9873,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-12T05:00:42+00:00"
+ ]
 }

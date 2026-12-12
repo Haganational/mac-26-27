@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-11T21:21:54+00:00",
+ "fetched_at": "2026-12-12T12:37:29+00:00",
  "season": 2027,
  "games": [
   {
@@ -4826,11 +4826,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/north-carolina-state-wolfpack-mens-basketball-tickets-lenovo-center-12-11-2026--sports-ncaa-basketball/production/7538353?wsUser=717",
-    "low": 95.0,
-    "since": "2026-11-18T23:14:44Z"
-   },
+   "tickets": null,
    "venue": "Reynolds Coliseum",
    "venue_city": "Raleigh",
    "venue_state": "NC",
@@ -4918,7 +4914,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/arizona-wildcats-mens-basketball-tickets-mckale-center-12-12-2026--sports-ncaa-basketball/production/7363513?wsUser=717",
-    "low": 10.0,
+    "low": 13.0,
     "since": "2026-11-18T23:14:44Z"
    },
    "venue": "McKale Center at ALKEME Arena",
@@ -5225,7 +5221,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/seton-hall-pirates-mens-basketball-tickets-prudential-center-12-15-2026--sports-ncaa-basketball/production/7465806?wsUser=717",
-    "low": 72.0,
+    "low": 83.0,
     "since": "2026-11-18T23:14:44Z"
    },
    "venue": "Prudential Center",
@@ -5309,7 +5305,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/furman-paladins-mens-basketball-tickets-timmons-arena-12-16-2026--sports-ncaa-basketball/production/7513303?wsUser=717",
-    "low": 24.0,
+    "low": 14.0,
     "since": "2026-11-18T23:14:44Z"
    },
    "venue": "Timmons Arena",
@@ -5573,7 +5569,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/furman-paladins-mens-basketball-tickets-timmons-arena-12-19-2026--sports-ncaa-basketball/production/7513305?wsUser=717",
-    "low": 24.0,
+    "low": 21.0,
     "since": "2026-11-18T23:14:44Z"
    },
    "venue": "Timmons Arena",
@@ -5753,7 +5749,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/north-carolina-tar-heels-mens-basketball-tickets-dean-smith-center-12-21-2026--sports-ncaa-basketball/production/7153201?wsUser=717",
-    "low": 24.0,
+    "low": 25.0,
     "since": "2026-11-18T23:14:44Z"
    },
    "venue": "Dean E. Smith Center",
@@ -6422,7 +6418,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/furman-paladins-mens-basketball-tickets-timmons-arena-1-2-2027--sports-ncaa-basketball/production/7513307?wsUser=717",
-    "low": 29.0,
+    "low": 20.0,
     "since": "2026-11-18T23:14:44Z"
    },
    "venue": "Timmons Arena",
@@ -6557,7 +6553,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/furman-paladins-mens-basketball-tickets-timmons-arena-1-6-2027--sports-ncaa-basketball/production/7513309?wsUser=717",
-    "low": 29.0,
+    "low": 26.0,
     "since": "2026-11-18T23:14:44Z"
    },
    "venue": "Timmons Arena",
@@ -6939,6 +6935,47 @@
    "detail": ""
   },
   {
+   "game_id": "401911856",
+   "date": "2027-01-12T00:00Z",
+   "name": "Samford Bulldogs at Mercer Bears",
+   "short_name": "SAM @ MER",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
+   "tickets": null,
+   "venue": "Hawkins Arena",
+   "venue_city": "Macon",
+   "venue_state": "GA",
+   "home": {
+    "espn_id": "2382",
+    "key": "mercer",
+    "name": "Mercer Bears",
+    "abbr": "MER",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2535",
+    "key": "samford",
+    "name": "Samford Bulldogs",
+    "abbr": "SAM",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
    "game_id": "401911858",
    "date": "2027-01-13T23:00Z",
    "name": "Wofford Terriers at VMI Keydets",
@@ -7059,47 +7096,6 @@
     "key": "furman",
     "name": "Furman Paladins",
     "abbr": "FUR",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
-   "game_id": "401911856",
-   "date": "2027-01-14T00:00Z",
-   "name": "Samford Bulldogs at Mercer Bears",
-   "short_name": "SAM @ MER",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": false,
-   "broadcasts": [
-    {
-     "name": "ESPN+",
-     "kind": "Streaming",
-     "market": "National"
-    }
-   ],
-   "tickets": null,
-   "venue": "Hawkins Arena",
-   "venue_city": "Macon",
-   "venue_state": "GA",
-   "home": {
-    "espn_id": "2382",
-    "key": "mercer",
-    "name": "Mercer Bears",
-    "abbr": "MER",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2535",
-    "key": "samford",
-    "name": "Samford Bulldogs",
-    "abbr": "SAM",
     "score": null,
     "winner": null
    },
@@ -7509,7 +7505,7 @@
   },
   {
    "game_id": "401911868",
-   "date": "2027-01-19T02:30Z",
+   "date": "2027-01-19T01:30Z",
    "name": "Tennessee Tech Golden Eagles at Chattanooga Mocs",
    "short_name": "TNTC @ UTC",
    "season_type": "reg",
@@ -10023,6 +10019,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-12T02:17:27+00:00"
+ ]
 }

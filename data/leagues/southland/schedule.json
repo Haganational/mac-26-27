@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-11T21:24:26+00:00",
+ "fetched_at": "2026-12-12T12:41:24+00:00",
  "season": 2027,
  "games": [
   {
@@ -4572,11 +4572,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/oregon-state-beavers-mens-basketball-tickets-gill-coliseum-12-11-2026--sports-ncaa-basketball/production/7631677?wsUser=717",
-    "low": 8.0,
-    "since": "2026-11-18T23:16:26Z"
-   },
+   "tickets": null,
    "venue": "Gill Coliseum",
    "venue_city": "Corvallis",
    "venue_state": "OR",
@@ -4906,7 +4902,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/dayton-flyers-mens-basketball-tickets-university-of-dayton-arena-12-15-2026--sports-ncaa-basketball/production/7413793?wsUser=717",
-    "low": 9.0,
+    "low": 8.0,
     "since": "2026-11-18T23:16:26Z"
    },
    "venue": "UD Arena",
@@ -6260,11 +6256,6 @@
     {
      "name": "ESPNU",
      "kind": "TV",
-     "market": "National"
-    },
-    {
-     "name": "ESPN+",
-     "kind": "Streaming",
      "market": "National"
     }
    ],
@@ -10451,6 +10442,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-12T05:14:47+00:00"
+ ]
 }

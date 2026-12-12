@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-11T21:12:03+00:00",
+ "fetched_at": "2026-12-12T12:22:49+00:00",
  "season": 2027,
  "games": [
   {
@@ -3906,11 +3906,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/colorado-state-rams-mens-basketball-tickets-moby-arena-12-11-2026--sports-ncaa-basketball/production/7575845?wsUser=717",
-    "low": 19.0,
-    "since": "2026-11-18T23:08:43Z"
-   },
+   "tickets": null,
    "venue": "Moby Arena",
    "venue_city": "Fort Collins",
    "venue_state": "CO",
@@ -3951,11 +3947,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/oregon-state-beavers-mens-basketball-tickets-gill-coliseum-12-11-2026--sports-ncaa-basketball/production/7631677?wsUser=717",
-    "low": 8.0,
-    "since": "2026-11-18T23:08:43Z"
-   },
+   "tickets": null,
    "venue": "Gill Coliseum",
    "venue_city": "Corvallis",
    "venue_state": "OR",
@@ -3996,11 +3988,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/san-diego-state-aztecs-mens-basketball-tickets-viejas-arena-12-11-2026--sports-ncaa-basketball/production/7563290?wsUser=717",
-    "low": 7.0,
-    "since": "2026-11-18T23:08:43Z"
-   },
+   "tickets": null,
    "venue": "Viejas Arena",
    "venue_city": "San Diego",
    "venue_state": "CA",
@@ -4133,7 +4121,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/fresno-state-bulldogs-mens-basketball-tickets-save-mart-center-12-12-2026--sports-ncaa-basketball/production/7631490?wsUser=717",
-    "low": 11.0,
+    "low": 10.0,
     "since": "2026-11-18T23:08:43Z"
    },
    "venue": "Save Mart Center",
@@ -4178,7 +4166,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/creighton-bluejays-mens-basketball-tickets-chi-health-center-omaha-12-12-2026--sports-ncaa-basketball/production/7171618?wsUser=717",
-    "low": 19.0,
+    "low": 20.0,
     "since": "2026-11-18T23:08:43Z"
    },
    "venue": "CHI Health Center Omaha",
@@ -4223,7 +4211,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/utah-state-aggies-mens-basketball-tickets-dee-glen-smith-spectrum-12-12-2026--sports-ncaa-basketball/production/7382796?wsUser=717",
-    "low": 31.0,
+    "low": 39.0,
     "since": "2026-11-18T23:08:43Z"
    },
    "venue": "Dee Glen Smith Spectrum",
@@ -4313,7 +4301,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/oregon-state-beavers-mens-basketball-tickets-gill-coliseum-12-14-2026--sports-ncaa-basketball/production/7631679?wsUser=717",
-    "low": 14.0,
+    "low": 13.0,
     "since": "2026-11-18T23:08:43Z"
    },
    "venue": "Gill Coliseum",
@@ -4448,7 +4436,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/oregon-state-beavers-mens-basketball-tickets-gill-coliseum-12-17-2026--sports-ncaa-basketball/production/7631681?wsUser=717",
-    "low": 10.0,
+    "low": 8.0,
     "since": "2026-11-18T23:08:43Z"
    },
    "venue": "Gill Coliseum",
@@ -4628,7 +4616,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/michigan-state-spartans-mens-basketball-tickets-acrisure-arena-12-19-2026--sports-ncaa-basketball/production/7282788?wsUser=717",
-    "low": 64.0,
+    "low": 60.0,
     "since": "2026-11-18T23:08:43Z"
    },
    "venue": "Acrisure Arena",
@@ -5230,47 +5218,8 @@
    "detail": ""
   },
   {
-   "game_id": "401917592",
-   "date": "2026-12-30T02:00Z",
-   "name": "Pacific Tigers at Utah State Aggies",
-   "short_name": "PAC @ USU",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": false,
-   "time_tba": false,
-   "broadcasts": [],
-   "tickets": {
-    "url": "https://www.vividseats.com/utah-state-aggies-mens-basketball-tickets-dee-glen-smith-spectrum-12-29-2026--sports-ncaa-basketball/production/7382798?wsUser=717",
-    "low": 28.0,
-    "since": "2026-11-18T23:08:43Z"
-   },
-   "venue": "Dee Glen Smith Spectrum",
-   "venue_city": "Logan",
-   "venue_state": "UT",
-   "home": {
-    "espn_id": "328",
-    "key": "utah-state",
-    "name": "Utah State Aggies",
-    "abbr": "USU",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "279",
-    "key": null,
-    "name": "Pacific Tigers",
-    "abbr": "PAC",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401929183",
-   "date": "2026-12-30T03:00Z",
+   "date": "2026-12-30T02:00Z",
    "name": "Fresno State Bulldogs at UC Irvine Anteaters",
    "short_name": "FRES @ UCI",
    "season_type": "reg",
@@ -5301,6 +5250,45 @@
     "key": "fresno-state",
     "name": "Fresno State Bulldogs",
     "abbr": "FRES",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401917592",
+   "date": "2026-12-30T02:00Z",
+   "name": "Pacific Tigers at Utah State Aggies",
+   "short_name": "PAC @ USU",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": false,
+   "time_tba": false,
+   "broadcasts": [],
+   "tickets": {
+    "url": "https://www.vividseats.com/utah-state-aggies-mens-basketball-tickets-dee-glen-smith-spectrum-12-29-2026--sports-ncaa-basketball/production/7382798?wsUser=717",
+    "low": 28.0,
+    "since": "2026-11-18T23:08:43Z"
+   },
+   "venue": "Dee Glen Smith Spectrum",
+   "venue_city": "Logan",
+   "venue_state": "UT",
+   "home": {
+    "espn_id": "328",
+    "key": "utah-state",
+    "name": "Utah State Aggies",
+    "abbr": "USU",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "279",
+    "key": null,
+    "name": "Pacific Tigers",
+    "abbr": "PAC",
     "score": null,
     "winner": null
    },
@@ -6326,7 +6314,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/san-diego-state-aztecs-mens-basketball-tickets-viejas-arena-1-20-2027--sports-ncaa-basketball/production/7631879?wsUser=717",
-    "low": 20.0,
+    "low": 19.0,
     "since": "2026-11-18T23:08:43Z"
    },
    "venue": "Viejas Arena",
@@ -7586,7 +7574,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/utah-state-aggies-mens-basketball-tickets-dee-glen-smith-spectrum-2-17-2027--sports-ncaa-basketball/production/7633961?wsUser=717",
-    "low": 132.0,
+    "low": 122.0,
     "since": "2026-11-18T23:08:43Z"
    },
    "venue": "Dee Glen Smith Spectrum",
@@ -7861,7 +7849,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/duke-blue-devils-mens-basketball-tickets-little-caesars-arena-2-20-2027--sports-ncaa-basketball/production/6971447?wsUser=717",
-    "low": 198.0,
+    "low": 246.0,
     "since": "2026-11-18T23:08:43Z"
    },
    "venue": "Little Caesars Arena",
@@ -8543,6 +8531,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-12T04:59:21+00:00"
+ ]
 }

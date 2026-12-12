@@ -1,0 +1,139 @@
+{
+ "date": "2026-12-12",
+ "locked_at": "2026-12-12T12:58+00:00",
+ "board": 72,
+ "picks": {
+  "merv": [
+   {
+    "kind": "total",
+    "game": "401929401",
+    "tip": "2026-12-12T20:00Z",
+    "matchup": "Louisiana Ragin' Cajuns at Oral Roberts Golden Eagles",
+    "side": "under",
+    "line": 134.5,
+    "label": "Under 134.5",
+    "why": "Model has it 5.9 under the total."
+   },
+   {
+    "kind": "side",
+    "game": "401920080",
+    "tip": "2026-12-12T17:30Z",
+    "matchup": "Old Dominion Monarchs at George Mason Patriots",
+    "side": "home",
+    "team": "George Mason Patriots",
+    "abbr": "GMU",
+    "line": -11.0,
+    "label": "George Mason Patriots -11",
+    "why": "Third-stingiest defense on the board: 59.3 allowed a game."
+   }
+  ],
+  "leslie": [
+   {
+    "kind": "total",
+    "game": "401911476",
+    "tip": "2026-12-13T02:00Z",
+    "matchup": "Southern Utah Thunderbirds at San Jos\u00e9 State Spartans",
+    "side": "over",
+    "line": 150.5,
+    "label": "Over 150.5",
+    "why": "Model has it 9.3 over the total."
+   },
+   {
+    "kind": "side",
+    "game": "401925714",
+    "tip": "2026-12-13T03:00Z",
+    "matchup": "Winthrop Eagles at Utah State Aggies",
+    "side": "home",
+    "team": "Utah State Aggies",
+    "abbr": "USU",
+    "line": -31.5,
+    "label": "Utah State Aggies -31.5",
+    "why": "Second-highest scoring team on the board: 95.7 a game."
+   }
+  ],
+  "brett": [
+   {
+    "kind": "side",
+    "game": "401924813",
+    "tip": "2026-12-12T19:00Z",
+    "matchup": "Merrimack Warriors at Michigan State Spartans",
+    "side": "away",
+    "team": "Merrimack Warriors",
+    "abbr": "MRMK",
+    "line": 28.0,
+    "label": "Merrimack Warriors +28",
+    "why": "Model is 7.6 points off the number."
+   },
+   {
+    "kind": "side",
+    "game": "401925101",
+    "tip": "2026-12-12T19:30Z",
+    "matchup": "Texas A&M-Corpus Christi Islanders at Boise State Broncos",
+    "side": "away",
+    "team": "Texas A&M-Corpus Christi Islanders",
+    "abbr": "AMCC",
+    "line": 17.2,
+    "label": "Texas A&M-Corpus Christi Islanders +17.2",
+    "why": "Model is 6.0 points off the number."
+   }
+  ],
+  "shark": [
+   {
+    "kind": "side",
+    "game": "401919011",
+    "tip": "2026-12-12T19:00Z",
+    "matchup": "Rhode Island Rams at Tulane Green Wave",
+    "side": "home",
+    "team": "Tulane Green Wave",
+    "abbr": "TULN",
+    "line": 4.0,
+    "label": "Tulane Green Wave +4",
+    "why": "Home dog in the window. I like a building that owes me money."
+   },
+   {
+    "kind": "total",
+    "game": "401919011",
+    "tip": "2026-12-12T19:00Z",
+    "matchup": "Rhode Island Rams at Tulane Green Wave",
+    "side": "over",
+    "line": 146.0,
+    "label": "Over 146",
+    "why": "A man in a wet trench coat slipped me a napkin with a goat drawn on it. I've seen that goat before. I'm on the over. You didn't hear it from me."
+   }
+  ]
+ },
+ "column": {
+  "byline": "brett",
+  "by": "Brett Busberger",
+  "head": "Tops: The Shark. Bottoms: Merv.",
+  "paras": [
+   "The machine ran all night and so did the hair dryer.",
+   "Top of the night: The Shark, 2-0, +1.82 units. Somebody frame it.",
+   "Merv brought up the rear at 0-2, -2.00 units. It happens. It happens to Merv a lot.",
+   "The Shark went 2-0. A clean sweep."
+  ],
+  "lines": [
+   {
+    "key": "merv",
+    "who": "Merv",
+    "text": "Under 134.5. Model has it 5.9 under the total. Nobody's scoring on anybody in my world. George Mason Patriots -11. Third-stingiest defense on the board: 59.3 allowed a game. Defense travels."
+   },
+   {
+    "key": "leslie",
+    "who": "Leslie",
+    "text": "Over 150.5. Model has it 9.3 over the total. Turn the scoreboard up, honey. Utah State Aggies -31.5. Second-highest scoring team on the board: 95.7 a game. I want the team that brings the buckets."
+   },
+   {
+    "key": "brett",
+    "who": "Brett",
+    "text": "Merrimack Warriors +28. Model is 7.6 points off the number. Big number, big hair, big night. Texas A&M-Corpus Christi Islanders +17.2. Model is 6.0 points off the number. I don't make the rules. The machine does."
+   },
+   {
+    "key": "shark",
+    "who": "The Shark",
+    "text": "Tulane Green Wave +4. Home dog in the window. I like a building that owes me money. Over 146. A man in a wet trench coat slipped me a napkin with a goat drawn on it. I've seen that goat before. I'm on the over. You didn't hear it from me."
+   }
+  ],
+  "close": "Season ledger: Brett leads at 27-18-1, +6.57 units."
+ }
+}
