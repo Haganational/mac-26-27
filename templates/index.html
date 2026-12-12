@@ -20,28 +20,66 @@
 {% endif %}
 <div class="wall{{ ' has-town' if home_photo }}">{% if home_photo %}<i class="wall-town" aria-hidden="true" style="background-image:url({{ home_photo.src }})"></i>{% endif %}
 {{ L.topbar(root="", active="index.html") }}
-<div class="plate"><a class="plate-hb" href="{{ site_up }}index.html">Hardwood <span>Bricks</span></a><h1 class="plate-name">{{ LG }}</h1><p class="plate-tag">Men's basketball · {{ d.season }}</p>
-<div class="hh-stripe" aria-hidden="true">{% for t in nav_teams %}<i style="background:{{ t.color }}"></i>{% endfor %}</div></div>
+{#- The marquee (Matthew, Dec 12 2026: the vintage marquee plus the newsstand, "our signature across conference landing
+    pages"). The sign names the conference, the letter board carries its next games or latest finals and its paper, and
+    every line is a link. Day and dusk follow the reader's clock; live scores flip into place (static/live.js). -#}
+<script>(function(){var m=/[?&]mq=(day|night)/.exec(location.search),h=new Date().getHours();document.documentElement.classList.add(m?'mq-'+m[1]:(h>=7&&h<16?'mq-day':'mq-night'));})();</script>
+{% macro brow(g) %}{% set started = g.live or g.completed %}{% set a = rname(g.away)|trim %}{% set h = rname(g.home)|trim %}{% set as = g.away.score or 0 %}{% set hs = g.home.score or 0 %}
+{%- set lead = 'Live' if g.live else 'Final' if g.completed else ((g.et.time if not g.et.tba else 'TBA')|replace(' ET', '')|replace(':00', '')) %}
+{%- set text = ((a ~ ' ' ~ as ~ ', ' ~ h ~ ' ' ~ hs) if as >= hs else (h ~ ' ' ~ hs ~ ', ' ~ a ~ ' ' ~ as)) if started else (a ~ ' at ' ~ h) %}{% set n = (lead ~ ' ' ~ text)|length %}
+<a class="mq-row{{ ' live' if g.live }}{{ ' is-final' if g.completed }}{{ ' xxl' if n > 46 else ' xl' if n > 40 else ' long' if n > 31 }}" href="{{ game_href.get(g.game_id) or (('games/' ~ g.game_id ~ '.html') if (g.mv or g.completed) else ('tv.html#g' ~ g.game_id)) }}" data-gid="{{ g.game_id }}" data-t="{{ g.date }}" data-a="{{ a }}" data-h="{{ h }}"><b class="mq-l">{{ lead }}</b> <span class="mq-t">{{ text }}</span></a>{% endmacro %}
+{% set board = (d.tonight|list + rib_fin|list)[:3] %}{% set nlg = ('The ' ~ LG)|length %}
+<div class="mq">
+  <div class="mq-steps"><i aria-hidden="true"></i><i aria-hidden="true"></i><i><a href="{{ site_up }}index.html">Hardwood Bricks presents</a></i></div>
+  <div class="mq-box"><i class="mq-fl" aria-hidden="true"></i><i class="mq-fl" aria-hidden="true"></i><i class="mq-fl" aria-hidden="true"></i><div class="mq-in">
+    <div class="mq-sign"><h1 class="mq-name" style="--n:{{ nlg }};--m:{{ LG|length }}">The <span>{{ LG }}</span></h1><p class="mq-tag">Men's basketball · {{ d.season }}</p></div>
+    {% if board or mag %}<div class="mq-board" aria-label="On the board">
+      {% if board %}<a class="hd" href="{{ '#tonight' if d.tonight else '#results' }}">{% if d.tonight %}{% if n_live %}{{ n_live }} live · {% endif %}{{ d.tonight|length }} game{{ '' if d.tonight|length == 1 else 's' }} on deck{% else %}Latest finals{% endif %}</a>{% endif %}
+      {% for g in board %}{{ brow(g) }}{% endfor %}
+      {% if mag %}<a class="show" href="weekly.html"><span class="tv">Now showing: </span>{{ mag.paper.plain }}{% if mag.issue %} No. {{ mag.issue.edition }}{% endif %}</a>{% endif %}
+    </div>{% endif %}
+  </div></div>
+</div>
+<nav class="canopy" aria-label="Ways in"><div class="canopy-in">
+  <a href="{{ '#tonight' if d.tonight else '#results' }}"><b>Games</b><span>{% if d.tonight %}{{ d.tonight|length }} on deck, live as they go{% else %}Scores, tips and TV{% endif %}</span></a>
+  <a href="#standings"><b>Standings</b><span>The full {{ LG }} table</span></a>
+  <a href="#teams"><b>Teams</b><span>All {{ d.teams|length }}, rosters and ratings</span></a>
+  <a href="odds.html"><b>Data Center</b><span>Ratings, odds, the move</span></a>
+</div></nav>
+<div class="canopy-lights" aria-hidden="true"></div>
+<div class="hh-stripe" aria-hidden="true">{% for t in nav_teams %}<i style="background:{{ t.color }}"></i>{% endfor %}</div>
 {% if home_photo %}<a class="wall-cred" href="{{ home_photo.source }}" rel="noopener">{{ home_photo.town }}{% if home_photo.year %}, {{ home_photo.year }}{% endif %} · {{ home_photo.credit }}</a>{% endif %}
 </div>
-{% if mag %}{% set p = mag.paper %}{% if p.face_url %}<link rel="stylesheet" href="{{ p.face_url }}">{% endif %}
-<a class="magband" href="weekly.html" style="--mp:{{ p.stock.p }};--mk:{{ p.stock.ink }};--ma:{{ p.accent }}">
-  {% if mag.cover %}<img src="{{ site_up }}{{ mag.cover.src }}" alt="" width="94" height="130" loading="lazy">{% endif %}
-  <span class="mb-t"><i>This week's magazine{% if mag.issue %} · No. {{ mag.issue.edition }} · {{ mag.date }}{% endif %}</i>
-  <b{% if p.face %} style="font-family:{{ p.face.stack }}"{% endif %}>{% for part in p.parts %}{% if part.accent %}<em>{{ part.text }}</em>{% else %}{{ part.text }}{% endif %}{% endfor %}</b>
-  {% if mag.headline %}<small>{{ mag.headline }}</small>{% endif %}<u>Read the {{ LG }} weekly →</u></span>
-</a>
+{% if mag or rack %}{% if mag and mag.paper.face_url %}<link rel="stylesheet" href="{{ mag.paper.face_url }}">{% endif %}
+<section class="stand" aria-labelledby="h-stand">
+  <div class="awning-rod" aria-hidden="true"></div><div class="awning" aria-hidden="true"></div>
+  <div class="in stand-hd"><h2 id="h-stand"><span>Newsstand</span></h2><p class="lab">{% if mag %}<b>{{ mag.paper.plain }}</b> · {% endif %}The Big Brick · Mid-Mornin’ · {{ rack|length }} more papers</p></div>
+  <div class="rack-wrap"><button type="button" class="rack-go prev" aria-label="Scroll the newsstand left" hidden>&lsaquo;</button><button type="button" class="rack-go next" aria-label="Scroll the newsstand right" hidden>&rsaquo;</button>
+  <div class="rack" id="rack" tabindex="0" aria-label="The magazines, scroll sideways">
+    {%- if mag %}{% set p = mag.paper %}<a href="weekly.html" class="own{{ ' has-cover' if mag.cover }}" style="--p:{{ p.stock.p }};--k:{{ p.stock.ink }};--a:{{ p.accent }}">{% if mag.cover %}<img src="{{ site_up }}{{ mag.cover.src }}" alt="" loading="lazy" width="376" height="520">{% endif %}<i>{{ LG }} · this week{% if mag.issue %} · No. {{ mag.issue.edition }}{% endif %}</i><b{% if p.face %} class="face" style="font-family:{{ p.face.stack }}"{% endif %}>{% for part in p.parts %}{% if part.accent %}<em>{{ part.text }}</em>{% else %}{{ part.text }}{% endif %}{% endfor %}</b><small>{{ mag.headline or p.capital }}</small><u>{{ mag.date or 'New every week' }}</u><span>Read it →</span></a>{% endif -%}
+    <a class="bigbrick" href="{{ site_up }}bigbrick.html" title="The Big Brick: the national weekly, all 27 conferences"><i>National</i><b>The <em>Big</em> Brick</b><small>All 27 conferences, one magazine</small><u>New every week</u><span>Read it →</span></a>
+    <a href="{{ site_up }}morning/today.html" style="--p:#f8f3e3;--k:#1b3b2b;--a:#b8332a"><i>Daily</i><b>Mid-Major Mid-<em>Mornin’</em></b><small>Three plays, four papers</small><u>Every morning</u><span>Read it →</span></a>
+    {%- for e in rack %}{% set p = e.paper %}<a href="{{ e.href }}" style="--p:{{ e.cream }};--k:{{ p.stock.ink }};--a:{{ p.accent }}"><i>{{ e.short }}</i><b>{% for part in p.parts %}{% if part.accent %}<em>{{ part.text }}</em>{% else %}{{ part.text }}{% endif %}{% endfor %}</b><small>{{ p.capital }}</small><u>Weekly</u><span>Read it →</span></a>{% endfor %}
+  </div></div>
+  <div class="shelf" aria-hidden="true"></div>
+  {% include "_rack_js.html" %}
+</section>{% endif %}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Limelight&family=Oswald:wght@500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Krona+One&text=NEWSTAND&display=swap">
 <style>
-.magband{display:flex;gap:16px;align-items:center;max-width:1080px;margin:18px auto 0;padding:14px 18px;background:var(--mp);color:var(--mk);text-decoration:none;border:1px solid var(--mk);border-left:8px solid var(--ma);box-sizing:border-box}
-.magband img{width:94px;height:130px;object-fit:cover;flex:none;border:1px solid var(--mk);box-shadow:3px 3px 0 rgba(0,0,0,.25)}
-.magband .mb-t{display:flex;flex-direction:column;gap:4px;min-width:0}
-.magband i{font:700 11.5px/1.2 var(--cond,sans-serif);letter-spacing:.14em;text-transform:uppercase;font-style:normal;opacity:.8}
-.magband b{font-size:clamp(26px,5vw,38px);line-height:1;letter-spacing:-.01em}.magband b em{font-style:normal;color:var(--ma)}
-.magband small{font:italic 16px/1.35 var(--serif,Georgia,serif)}
-.magband u{text-decoration:none;font:700 13px/1 var(--cond,sans-serif);letter-spacing:.12em;text-transform:uppercase;color:var(--ma);margin-top:2px}
-.magband:hover u{text-decoration:underline}
-@media (max-width:760px){.magband{margin:14px 12px 0}.magband img{width:72px;height:100px}}
-</style>{% endif %}
+{% include "_marquee_css.html" %}
+{% include "_stand_css.html" %}
+  /* The conference page's own fit: the league name sizes itself to the sign, the home-city photo stays faint behind it. */
+  :root { --plaque: var(--serif, Georgia, serif); }
+  .wall .mq-name { font-size: min(90px, calc(1150px / var(--n)), calc(92vw / var(--n))); } .mq-steps i a { color: inherit; text-decoration: none; } .mq-steps i a:hover { text-decoration: underline; }
+  .wall::before { top: auto; } .wall::after { display: none; } .wall.has-town { background-blend-mode: normal; } .wall-town { opacity: .28; width: 46%; }
+  .wall .topbar, html[class*="lg-"] .wall .topbar { background: var(--hunter); }
+  .wall > .hh-stripe { position: absolute; left: 0; right: 0; bottom: 0; height: 5px; display: flex; z-index: 3; } .wall > .hh-stripe i { flex: 1; }
+  .stand { margin-top: 0; } .stand .in { max-width: 1160px; margin: 0 auto; padding-left: 16px; padding-right: 16px; box-sizing: border-box; }
+  .stand .lab { font: 800 13px/1.2 var(--cond); letter-spacing: .14em; text-transform: uppercase; }
+  .rack a.own { flex-basis: 214px; min-height: 314px; transform: none; }
+  @media (max-width: 760px) { .wall .mq-name { font-size: min(14.5vw, calc(112vw / var(--m))); } }
+</style>
 <script src="static/live.js?v={{ asset_v }}" defer></script>
 <main id="main">
 {% macro tm(side, bold=False) %}<span class="tm-c{% if side.key %} t-{{ side.key }}{% endif %}">{{ side.abbr }}</span>{% endmacro %}

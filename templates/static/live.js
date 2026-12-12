@@ -22,6 +22,9 @@
         k.textContent='Pregame preview, written before the tip.'+(fin?' The recap and box score post here shortly.':'');st0.insertBefore(k,st0.firstChild);}
       var mh=document.querySelector('#model h2');if(mh)mh.textContent="Before tip: the model's call";
       if(fin)e._done=1;return;}
+    if(e.classList.contains('mq-row')){  /* the marquee's letter board: changed letters flip into place, no ticker */
+      var w=+A.score>=+H.score?[e.dataset.a,A.score,e.dataset.h,H.score]:[e.dataset.h,H.score,e.dataset.a,A.score];
+      mqSet(e,fin?'Final':'Live',w[0]+' '+w[1]+', '+w[2]+' '+w[3],!fin);if(fin)e._done=1;return;}
   if(e.tagName==='A'){var sp=e.querySelectorAll('span');if(sp.length<2)return;
       e.classList.toggle('is-live',!fin);e.classList.toggle('is-final',fin);
       e.querySelector('i').textContent=(e.dataset.lg?e.dataset.lg+' · ':'')+det;
@@ -29,6 +32,11 @@
         r[0].classList.toggle('lose',fin&&+r[1].score<+r[2].score);});
     }else{e.textContent=(fin?'Final: ':'Live: ')+A.team.shortDisplayName+' '+A.score+', '+H.team.shortDisplayName+' '+H.score+(fin?'':' · '+det);e.classList.toggle('live-now',!fin);}
     if(fin)e._done=1;}
+  function mqSet(e,lead,text,live){var l=e.querySelector('.mq-l'),t=e.querySelector('.mq-t');if(!l||!t)return;
+    var old=t.dataset.v||t.textContent;l.textContent=lead;e.classList.toggle('live',live);if(old===text&&t.dataset.v)return;
+    t.dataset.v=text;t.textContent='';var n=0;
+    text.split('').forEach(function(c,i){var s=document.createElement('i');s.textContent=c;if(c!==old.charAt(i)){s.className='flip';s.style.animationDelay=(n++*45)+'ms';}t.appendChild(s);});
+    t.setAttribute('aria-label',text);}
   function tick(){var o=open();
     if(!o.length){var nx=els.filter(function(e){return !e._done&&Date.parse(e.dataset.t)>Date.now();}).map(function(e){return Date.parse(e.dataset.t);}).sort()[0];
       if(nx)setTimeout(tick,Math.min(nx-Date.now()-3e5,36e5)>0?Math.min(nx-Date.now()-3e5,36e5):6e4);return;}

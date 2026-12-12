@@ -25,86 +25,7 @@
   .rib .g:hover span, .rib .g:focus-visible span { text-decoration: underline; text-underline-offset: 3px; }
   .rib .ng-plus { flex: 0 0 auto; align-self: center; margin-right: 8px; color: var(--hot); font: 900 22px/1 var(--cond); }
 
-  /* The front door (Matthew, Dec 11 2026: "showing up to the arena, and seeing the marquee"; "a dark hunter green becoming
-     a dominant brand color, with the bricks staying in the mix"; "green marquee over a photoreal bricks into hardwood").
-     His Ryors Hall brick is the wall, his Olmsted gym floor is the ground, the sign is hunter green with brass trim. */
-  :root { --hunter: #1b3b2b; --hunter-2: #24503a; --hunter-ink: #0f241a; --brass: #c9a36a; --bulb: #e5b95c; --cream: #f8f3e3; --crimson: #b8332a;
-    /* his palette, Dec 12 2026: forest green enamel, illuminated cream, marquee bulb gold, crimson lettering */
-    --dot: radial-gradient(circle, #fff6d8 0 2.5px, #e5b95c 3.5px, rgba(229,185,92,.3) 5px, transparent 7px); }
-  html.mq-day { --dot: radial-gradient(circle, #f4ecd6 0 2px, #cfc4a6 3px, rgba(10,25,18,.35) 4px, transparent 5px); }  /* unlit frosted glass */
-  .wall { position: relative; overflow: hidden; background: linear-gradient(rgba(20,10,6,.38), rgba(20,10,6,.12) 55%, rgba(20,10,6,.3)), #a8452f url(static/art/ryors-hall-brick.webp) 50% 0 / 1011px 235px repeat; }
-  .wall::before { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 330px; background: linear-gradient(rgba(20,10,6,.05), rgba(20,10,6,.35)), #8a5a25 url(static/art/floor.webp) 12% 100% / max(135%, 1500px) auto no-repeat; -webkit-mask-image: linear-gradient(transparent, #000 38%); mask-image: linear-gradient(transparent, #000 38%); }
-  .wall .bar { position: relative; z-index: 5; background: var(--hunter); border-bottom: 3px solid var(--brass); color: #e8dcc0; }
-  .wall .brand { display: none; }  /* the marquee is the wordmark on the front page */
-  .wall .bar nav > a, .wall .hb-eds > summary { color: #e8dcc0; font-weight: 800; font-size: 17px; }
-  .wall .bar nav > a:hover, .wall .hb-eds > summary:hover, .wall .hb-eds[open] > summary { color: var(--cream); background: none; text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 5px; }
-  .wall .bar .soc, .wall .bar .soc a { color: var(--bulb); font-weight: 700; }
-  .wall .bar .soc a:hover { color: var(--cream); text-decoration: underline; }
-  .mq { position: relative; z-index: 2; max-width: 980px; margin: 26px auto 0; padding: 0 14px; }
-  /* stepped deco crown: three tiers, each ringed in bulbs */
-  .mq-steps { display: flex; flex-direction: column; align-items: center; }
-  .mq-steps i { display: block; box-sizing: border-box; height: 20px; border: 2px solid var(--brass); border-bottom: 0; border-radius: 12px 12px 0 0; background: var(--dot) 50% 5px / 22px 14px repeat-x, var(--hunter); font: 800 11px/1 var(--sans); font-style: normal; }
-  .mq-steps i:nth-child(1) { width: 30%; } .mq-steps i:nth-child(2) { width: 52%; }
-  .mq-steps i:nth-child(3) { width: 76%; height: auto; padding: 22px 8px 9px; text-align: center; letter-spacing: .34em; color: var(--bulb); text-transform: uppercase; white-space: nowrap; overflow: hidden; }
-  /* the sign: a ring of bulbs all the way round, then brass, then green enamel */
-  .mq-box { position: relative; padding: 16px; border: 3px solid var(--brass); outline: 6px solid var(--hunter-ink); border-radius: 14px; box-shadow: 0 30px 50px rgba(0,0,0,.55), 0 0 110px rgba(255,214,140,.28);
-    background: var(--dot) 3px 1px / 22px 16px repeat-x,
-                var(--dot) 3px calc(100% - 1px) / 22px 16px repeat-x,
-                var(--dot) 1px 3px / 16px 22px repeat-y,
-                var(--dot) calc(100% - 1px) 3px / 16px 22px repeat-y, var(--hunter-ink); }
-  .mq-in { background: linear-gradient(var(--hunter-2), var(--hunter)); border: 1px solid var(--brass); border-radius: 4px; padding: 6px 14px 14px; }
-  .mq-sign { position: relative; padding: 12px 0 8px; text-align: center; }
-  .mq-sign::before, .mq-sign::after { content: ""; position: absolute; top: 50%; width: 9%; height: 46px; margin-top: -30px; background: repeating-linear-gradient(var(--brass) 0 2px, transparent 2px 11px); opacity: .8; }  /* deco speed lines */
-  .mq-sign::before { left: 0; -webkit-mask-image: linear-gradient(90deg, #000, transparent); mask-image: linear-gradient(90deg, #000, transparent); } .mq-sign::after { right: 0; -webkit-mask-image: linear-gradient(270deg, #000, transparent); mask-image: linear-gradient(270deg, #000, transparent); }
-  .mq-name { margin: 0; font: 400 min(6.9vw, 90px)/1 'Limelight', var(--plaque), Georgia, serif; white-space: nowrap; letter-spacing: .02em; color: var(--cream); text-shadow: 0 0 14px rgba(255,236,170,.55), 0 2px 0 var(--hunter-ink); }
-  .mq-name span { color: #d9583b; text-shadow: 0 0 14px rgba(217,88,59,.5), 0 2px 0 var(--hunter-ink); }
-  .mq-tag { margin: 0; font: italic 400 17px/1.6 var(--plaque); color: #e8dcc0; }
-  .mq-board { --r: 48px; margin-top: 4px; padding: 0 10px; border: 3px solid var(--hunter-ink); outline: 1px solid var(--brass); background: linear-gradient(90deg, rgba(120,90,40,.10), transparent 12% 88%, rgba(120,90,40,.10)), repeating-linear-gradient(#fdf9ea 0 calc(var(--r) - 2px), #cfc9b6 calc(var(--r) - 2px) var(--r)); box-shadow: inset 0 0 26px rgba(255,214,140,.5); text-align: center; font: 600 31px/48px 'Oswald', var(--cond), sans-serif; letter-spacing: .1em; text-transform: uppercase; color: #14110e; }
-  .mq-board > * { display: block; height: var(--r); white-space: nowrap; overflow: hidden; color: inherit; text-decoration: none; }
-  .mq-board a:hover { background: rgba(15,45,34,.08); }
-  .mq-board b { font-weight: 600; color: var(--crimson); } .mq-board .live b { color: #d2331c; }
-  .mq-board .long { font-size: 27px; letter-spacing: .05em; } .mq-board .xl { font-size: 22px; letter-spacing: .03em; }
-  .mq-board .hd { color: var(--hunter); font-weight: 600; } .mq-board .show { color: var(--crimson); font-weight: 600; }
-  /* Bringing the sign to life, with restraint (his notes, Dec 12 2026). */
-  .mq-board .mq-t i { display: inline-block; font-style: normal; white-space: pre; }
-  .mq-fl { display: none; position: absolute; top: 3px; left: calc(8px + 22px * var(--k)); width: 12px; height: 12px; border-radius: 50%; background: var(--hunter-ink); opacity: 0; pointer-events: none; }
-  .mq-fl:nth-child(1) { --k: 5; } .mq-fl:nth-child(2) { --k: 19; } .mq-fl:nth-child(3) { --k: 33; }
-  @property --mq-a { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
-  .mq-box.chase::after { content: ""; position: absolute; inset: 0; border-radius: 11px; padding: 16px; pointer-events: none; mix-blend-mode: screen;
-    background: conic-gradient(from var(--mq-a), transparent 0 82%, rgba(255,240,200,.95) 94%, transparent 100%);
-    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); }
-  @media (prefers-reduced-motion: no-preference) {
-    .mq-board .mq-t i.flip { animation: mq-flip .34s cubic-bezier(.3,.7,.3,1) backwards; transform-origin: 50% 55%; }
-    html.mq-night .mq-fl { display: block; animation: mq-fl 13s linear infinite; } html.mq-night .mq-fl:nth-child(2) { animation-duration: 19s; animation-delay: 6s; } html.mq-night .mq-fl:nth-child(3) { animation-duration: 29s; animation-delay: 11s; }
-    .mq-box.chase::after { animation: mq-chase 6.5s linear 1 forwards; }
-  }
-  @media (prefers-reduced-motion: reduce) { .mq-box.chase::after { display: none; } }
-  @keyframes mq-flip { 0% { transform: rotateX(-90deg); opacity: .15; } 60% { transform: rotateX(12deg); opacity: 1; } 100% { transform: none; } }
-  @keyframes mq-fl { 0%, 61%, 100% { opacity: 0; } 61.6% { opacity: .6; } 62.2% { opacity: .1; } 62.8% { opacity: .45; } 63.6% { opacity: 0; } }
-  @keyframes mq-chase { 0% { --mq-a: 0deg; opacity: 1; } 92% { opacity: 1; } 100% { --mq-a: 360deg; opacity: 0; } }
-  /* Daylight: painted enamel, bulbs off, board plain cream. Dusk and night: the lit sign above. */
-  html.mq-day .wall { background-image: linear-gradient(rgba(255,244,220,.10), rgba(255,244,220,.02) 55%, rgba(20,10,6,.12)), url(static/art/ryors-hall-brick.webp); }
-  html.mq-day .mq-box { box-shadow: 0 18px 30px rgba(0,0,0,.4); }
-  html.mq-day .mq-in { background: linear-gradient(#2a5a41, var(--hunter) 70%); }
-  html.mq-day .mq-name { text-shadow: 0 2px 0 var(--hunter-ink); } html.mq-day .mq-name span { color: #cf4434; text-shadow: 0 2px 0 var(--hunter-ink); }
-  html.mq-day .mq-steps i:nth-child(3) { color: #e8dcc0; }
-  html.mq-day .mq-board { box-shadow: inset 0 2px 6px rgba(0,0,0,.18); background: repeating-linear-gradient(var(--cream) 0 calc(var(--r) - 2px), #cfc9b6 calc(var(--r) - 2px) var(--r)); }
-  html.mq-day .canopy-lights { opacity: 0; } html.mq-day .canopy span { color: #e8dcc0; }
-  html.mq-night .wall { background-image: linear-gradient(rgba(12,6,4,.55), rgba(12,6,4,.3) 55%, rgba(12,6,4,.45)), url(static/art/ryors-hall-brick.webp); }
-  html.mq-night .mq-box { box-shadow: 0 30px 50px rgba(0,0,0,.6), 0 0 140px rgba(255,214,140,.4); }
-  /* the canopy: wider than the sign, bulbs along both edges, four tabs */
-  .canopy { position: relative; z-index: 3; max-width: 1200px; margin: -4px auto 0; padding: 0 8px; }
-  .canopy-in { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border: 2px solid var(--brass); border-radius: 26px / 50%; padding: 17px 22px; box-shadow: 0 22px 34px rgba(0,0,0,.5);
-    background: var(--dot) 0 1px / 22px 15px repeat-x,
-                var(--dot) 11px calc(100% - 1px) / 22px 15px repeat-x, linear-gradient(#1b4a37, var(--hunter) 60%, var(--hunter-ink)); }
-  .canopy a { display: block; padding: 9px 12px 10px; text-align: center; color: var(--cream); text-decoration: none; border-left: 1px solid rgba(201,163,106,.55); min-height: 44px; }
-  .canopy a:first-child { border-left: 0; }
-  .canopy b { display: block; font: 400 clamp(19px, 2.3vw, 29px)/1.1 'Limelight', var(--plaque), serif; letter-spacing: .03em; }
-  .canopy span { display: block; margin-top: 5px; font: 700 12px/1.3 var(--cond); letter-spacing: .12em; text-transform: uppercase; color: var(--bulb); }
-  .canopy a:hover b, .canopy a:focus-visible b { text-shadow: 0 0 14px rgba(255,236,170,.8); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; text-decoration-color: var(--bulb); }
-  /* warm light thrown down the wall onto the floor */
-  .canopy-lights { position: relative; z-index: 1; height: 190px; max-width: 1200px; margin: 0 auto; background: radial-gradient(60% 120% at 50% 0, rgba(255,196,110,.5), rgba(255,180,90,.16) 45%, transparent 72%), repeating-linear-gradient(90deg, transparent 0 11%, rgba(255,214,140,.16) 12.5%, transparent 14% 25%); -webkit-mask-image: linear-gradient(#000, transparent); mask-image: linear-gradient(#000, transparent); }
-  .wall::before { height: 250px; }
+{% include "_marquee_css.html" %}
   /* the brass-framed cases on the wall: the lead and the Home Desk */
   @media (min-width: 861px) {
     .top { gap: 30px; padding: 30px max(22px, calc((100vw - 1260px) / 2)); background: linear-gradient(rgba(20,10,6,.5), rgba(20,10,6,.5)), #7a2a17 url(static/art/ryors-hall-brick.webp) 50% 0 / 1011px 235px repeat; }
@@ -113,16 +34,6 @@
     .top .lead-txt { padding-left: 28px; }
   }
   .rib { background: var(--hunter); border-top: 3px solid var(--brass); } .rib-hd { background: var(--hunter-ink); box-shadow: 0 0 0 100vmax var(--hunter-ink); } .rib .g { border-right-color: #2c5a47; } .rib-hd h2 b, .rib .g.is-live i { color: #ff8a66; }
-  @media (max-width: 760px) {
-    .mq { margin-top: 22px; } .mq-steps i:nth-child(3) { width: 84%; letter-spacing: .16em; font-size: 10px; }
-    .mq-box { padding: 14px; } .mq-in { padding: 4px 8px 8px; } .mq-sign::before, .mq-sign::after { display: none; }
-    .mq-name { font-size: 14.5vw; line-height: .95; white-space: normal; } .mq-name span { display: block; }
-    .mq-fl:nth-child(1) { --k: 2; } .mq-fl:nth-child(2) { --k: 8; } .mq-fl:nth-child(3) { --k: 13; }
-    .mq-board { --r: 36px; font-size: clamp(14px, 4.6vw, 22px); line-height: 36px; letter-spacing: .04em; } .mq-board .tv { display: none; } .mq-board .long { font-size: 3.8vw; letter-spacing: .02em; } .mq-board .xl { font-size: 3.1vw; letter-spacing: 0; }
-    .canopy-in { grid-template-columns: repeat(2, minmax(0, 1fr)); border-radius: 22px; padding: 16px 8px; } .canopy a:nth-child(3) { border-left: 0; } .canopy a:nth-child(n+3) { border-top: 1px solid rgba(201,163,106,.55); }
-    .canopy span { font-size: 11px; letter-spacing: .08em; } .canopy-lights { height: 120px; }
-    .wall::before { height: 200px; background-size: auto 100%; background-position: 20% 100%; }
-  }
 
 
   /* The big picture, with the Home Desk beside it */
@@ -246,68 +157,7 @@
   .t.jb:hover b { -webkit-text-fill-color: currentColor; }
   @media (max-width: 860px) { .tiles { grid-template-columns: 1fr; } .t { border-right: 0; margin-right: 0; border-top: 1px solid var(--ink); padding: 14px 0; } .t:first-child { border-top: 0; } }
 
-  /* The newsstand: 27 weeklies on one rack, each on its own paper stock */
-  /* An old corner newsstand (Matthew, Dec 4 2026): a striped canvas awning with a scalloped edge, the sign in the same
-     1970s bulletin face as FINAL, covers leaning in a row on a hardwood shelf. Same look in light and dark: it is a place. */
-  .stand { position: relative; margin: 34px 0 10px; padding: 0 0 0; background: #1f2a24; color: #f3eee3; }
-  /* Dressed a touch (Matthew, Dec 4 2026): a brass rod it hangs from, light falling across the canvas folds,
-     and a thin cream valance line along the scallops. Same two colors, nothing new hung on it. */
-  .awning-rod { height: 9px; background: linear-gradient(180deg, #e7c98a, #b38a46 45%, #7a5a26); box-shadow: 0 2px 3px rgba(0,0,0,.45); position: relative; z-index: 2; }
-  .awning-rod::before, .awning-rod::after { content: ""; position: absolute; top: -3px; width: 15px; height: 15px; border-radius: 50%; background: radial-gradient(circle at 35% 35%, #f6e2b0, #b38a46 55%, #6b4c1e); }
-  .awning-rod::before { left: 6px; } .awning-rod::after { right: 6px; }
-  .awning { position: relative; }
-  .awning::after { content: ""; position: absolute; inset: 0; pointer-events: none;
-    background: linear-gradient(180deg, rgba(0,0,0,.28) 0, rgba(0,0,0,0) 30%, rgba(255,255,255,.08) 62%, rgba(0,0,0,.14) 100%),
-                repeating-linear-gradient(90deg, rgba(0,0,0,.10) 0 2px, transparent 2px 22px, rgba(255,255,255,.07) 22px 24px, transparent 24px 44px);
-    -webkit-mask: inherit; mask: inherit; }
-  .awning::before { content: ""; position: absolute; left: 0; right: 0; bottom: 14px; height: 2px; background: repeating-linear-gradient(90deg, rgba(243,231,204,.85) 0 6px, transparent 6px 10px); z-index: 1; }
-  .awning { height: 58px; background: repeating-linear-gradient(90deg, #00694e 0 44px, #f3e7cc 44px 88px); -webkit-mask: radial-gradient(22px 16px at 22px calc(100% - 16px), #000 98%, transparent) 0 0 / 44px 100% repeat-x, linear-gradient(#000, #000) 0 0 / 100% calc(100% - 16px) no-repeat; mask: radial-gradient(22px 16px at 22px calc(100% - 16px), #000 98%, transparent) 0 0 / 44px 100% repeat-x, linear-gradient(#000, #000) 0 0 / 100% calc(100% - 16px) no-repeat; filter: drop-shadow(0 6px 5px rgba(0,0,0,.45)); }
-  .stand-hd { display: flex; align-items: center; justify-content: space-between; gap: 6px 24px; flex-wrap: wrap; padding-top: 16px; padding-bottom: 14px; }
-  .stand-hd h2 { margin: 0; }
-  .stand-hd h2 span { display: inline-block; font: 400 clamp(30px, 5vw, 52px)/1 "Krona One", "Arial Black", var(--cond); text-transform: uppercase; letter-spacing: .02em; color: #f3e7cc; transform: skewX(-12deg); transform-origin: left bottom; text-shadow: 3px 3px 0 #b23a1e; }
-  .stand-hd .lab { color: #cfd8cc; margin: 0; } .stand-hd .lab b { color: #f3e7cc; }
-  .shelf { height: 24px; background: repeating-linear-gradient(90deg, rgba(60,32,10,.22) 0 2px, transparent 2px 190px), linear-gradient(180deg, #c99d5c, #a8773a 55%, #7d5424); box-shadow: inset 0 5px 6px rgba(0,0,0,.4), 0 4px 0 #3b2414; }
-  .rack { display: flex; gap: 12px; overflow-x: auto; scroll-padding-left: max(16px, calc((100vw - 1160px) / 2 + 16px)); padding: 10px max(16px, calc((100vw - 1160px) / 2 + 16px)) 0; scrollbar-width: none; align-items: flex-end; }
-  .rack::-webkit-scrollbar { display: none; }
-  .rack-wrap { position: relative; }
-  .rack-go { position: absolute; top: 50%; z-index: 3; transform: translateY(-40%); width: 44px; height: 64px; border: 0; border-radius: 3px; cursor: pointer;
-             background: rgba(31,42,36,.82); color: #f3e7cc; font: 400 40px/1 var(--serif); box-shadow: 0 2px 8px rgba(0,0,0,.4); }
-  .rack-go:hover, .rack-go:focus-visible { background: #b23a1e; }
-  .rack-go.prev { left: max(4px, calc((100vw - 1160px) / 2 - 22px)); } .rack-go.next { right: max(4px, calc((100vw - 1160px) / 2 - 22px)); }
-  @media (pointer: fine) { .rack { cursor: grab; } .rack.drag { cursor: grabbing; scroll-behavior: auto; } .rack.drag a { pointer-events: none; } }
-  .rack:focus-visible { outline: 2px solid #f3e7cc; outline-offset: -2px; }
-  .rack a { flex: 0 0 188px; min-height: 250px; display: flex; flex-direction: column; padding: 14px 14px 12px; background: var(--p); color: var(--k); border-top: 8px solid var(--a); box-shadow: 3px 0 0 rgba(0,0,0,.35), 0 -2px 6px rgba(0,0,0,.3); transform-origin: 50% 100%; }
-  .rack a:nth-child(3n+1) { transform: rotate(-.8deg); } .rack a:nth-child(3n) { transform: rotate(.7deg); min-height: 262px; } .rack a:nth-child(4n+2) { min-height: 240px; }
-  .rack i { font: 800 13px/1 var(--cond); font-style: normal; letter-spacing: .16em; text-transform: uppercase; padding-bottom: 8px; border-bottom: 1px solid var(--k); }
-  .rack b { font: 700 30px/1 var(--serif); margin: 14px 0 10px; text-wrap: balance; }
-  .rack b em { font-style: italic; color: var(--a); }
-  .rack small { font: 800 13px/1.3 var(--cond); letter-spacing: .12em; text-transform: uppercase; opacity: .8; }
-  .rack u { margin-top: auto; text-decoration: none; font: 800 14px/1.2 var(--cond); letter-spacing: .14em; text-transform: uppercase; padding: 8px 0; border-top: 1px solid var(--k); }
-  .rack u.new { color: var(--a); border-top: 3px solid var(--a); }
-  .rack span { margin-top: 2px; align-self: flex-start; font: 800 14px/1 var(--cond); letter-spacing: .14em; text-transform: uppercase; color: var(--a); border-bottom: 2px solid var(--a); padding-bottom: 2px; }
-  /* A real cover: this week's town, faded like old newsprint, under the nameplate (mac.covers) */
-  /* The Big Brick (Matthew, Dec 6 2026): the national weekly leads the rack, a little taller, printed on brick */
-  .rack a.bigbrick { flex: 0 0 214px; min-height: 314px; position: relative; isolation: isolate; transform: none; padding-bottom: 14px; color: #f7eee0;
-    background: #b77a60 url("static/bigbrick/brick.svg") 0 0 / 360px 180px; border-top: 8px solid #241812; }
-  .rack a.bigbrick::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(52,20,12,.6) 0, rgba(52,20,12,.42) 40%, rgba(52,20,12,.5) 70%, rgba(52,20,12,.72) 100%); }
-  .rack a.bigbrick i { font: 600 12px/1 "Libre Franklin", var(--cond); letter-spacing: .2em; border-bottom-color: rgba(247,238,224,.6); }
-  .rack a.bigbrick b { margin: 18px -14px 14px; padding: 12px 14px 10px; background: #f7eee0; color: #7a3a26; font: 900 40px/.9 "Bodoni Moda", Didot, Georgia, serif; letter-spacing: -.035em; text-align: center; border-top: 3px solid #241812; border-bottom: 1px solid #241812; }
-  .rack a.bigbrick b em { color: #241812; font-weight: 700; display: inline; }
-  .rack a.bigbrick small { font: italic 400 17px/1.3 "Libre Caslon Text", Georgia, serif; letter-spacing: 0; text-transform: none; opacity: 1; }
-  .rack a.bigbrick u { border-top-color: rgba(247,238,224,.6); font-family: "Libre Franklin", var(--cond); font-weight: 600; letter-spacing: .12em; font-size: 13px; }
-  .rack a.bigbrick span { color: #f7eee0; border-bottom-color: #f7eee0; }
-  .rack a.has-cover { position: relative; overflow: hidden; min-height: 276px; isolation: isolate; }
-  .rack a.has-cover img { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; max-width: none; object-fit: cover; filter: grayscale(1) sepia(.45) contrast(1.05); opacity: .62; mix-blend-mode: multiply; }
-  .rack a.has-cover::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, var(--p) 0, color-mix(in srgb, var(--p) 86%, transparent) 34%, color-mix(in srgb, var(--p) 18%, transparent) 58%, color-mix(in srgb, var(--p) 80%, transparent) 80%, var(--p) 100%); }
-  .rack a.has-cover b { text-shadow: 0 0 6px var(--p), 0 0 2px var(--p); }
-  .rack a.has-cover small { margin-top: auto; padding-top: 70px; opacity: 1; text-shadow: 0 0 5px var(--p), 0 0 2px var(--p); }
-  .rack a.has-cover u { margin-top: 6px; }
-  .stand-cr { background: #1f2a24; color: #cfd8cc; font: 600 12px/1.5 var(--sans); padding: 8px 0 12px; }
-  .stand-cr summary { cursor: pointer; font: 800 12px/1 var(--cond); letter-spacing: .14em; text-transform: uppercase; }
-  .stand-cr a { text-decoration: underline; text-underline-offset: 2px; }
-  .rack a:hover, .rack a:focus-visible { transform: translateY(-8px); } .rack a { transition: transform .15s; }
-  @media (prefers-reduced-motion: reduce) { .rack a { transition: none; } .rack a:hover { transform: none; } }
-
+{% include "_stand_css.html" %}
   /* Desk tools rail (Dec 8 2026): three rooms of the Desk, set like a program's index. Thin rules, line icons, no boxes. */
   .tools { display: grid; grid-template-columns: auto repeat(3, minmax(0, 1fr)) auto; align-items: stretch; gap: 0 22px; padding-top: 18px; padding-bottom: 18px; border-bottom: 1px solid var(--ink); }
   .tools > h2 { margin: 0; align-self: center; color: var(--brick); writing-mode: vertical-rl; transform: rotate(180deg); font-size: 13px; }

@@ -172,33 +172,7 @@
     <div class="rack-wrap"><button type="button" class="rack-go prev" aria-label="Scroll the newsstand left" hidden>&lsaquo;</button><button type="button" class="rack-go next" aria-label="Scroll the newsstand right" hidden>&rsaquo;</button>
     <div class="rack" id="rack" tabindex="0" aria-label="The magazines, scroll sideways">{% if bigbrick %}<a class="bigbrick" href="bigbrick.html" title="The Big Brick, No. {{ bigbrick.no }}: the national weekly, all 27 conferences"><i>National · {% if bigbrick.preview %}Preview{% else %}No. {{ bigbrick.no }}{% endif %}</i><b>The <em>Big</em> Brick</b><small>{{ bigbrick.headline }}</small><u>{{ bigbrick.week }}</u><span>Read it →</span></a>{% endif %}{% for e in rack %}{% set p = e.paper %}<a href="{{ e.prefix }}weekly.html"{% if e.cover %} class="has-cover" title="On the cover: {{ e.cover.town.split(',')[0] }}. {{ e.cover.title }}{% if e.cover.year %}, {{ e.cover.year }}{% endif %}. {{ e.cover.credit }}"{% endif %} style="--p:{{ e.cream }};--k:{{ p.stock.ink }};--a:{{ p.accent }}">{% if e.cover %}<img src="{{ e.cover.src }}" alt="" loading="lazy" width="376" height="520">{% endif %}<i>{{ e.short }}</i><b{% if p.face %} class="face" style="font-family:{{ p.face.stack }}{% if p.face.scale %};font-size:calc(30px * {{ p.face.scale }}){% endif %}"{% endif %}>{% for part in p.parts %}{% if part.accent %}<em>{{ part.text }}</em>{% else %}{{ part.text }}{% endif %}{% endfor %}</b>{% set cap_forms = ["On the cover: %s", "Pictured: %s", "%s", "Shown: %s", "On the cover: %s", "%s, this week", "Cover town: %s", "%s"] %}<small>{% if e.cover %}{{ cap_forms[loop.index0 % cap_forms|length]|format(e.cover.town) }}{% else %}{{ p.capital }}{% endif %}</small>{% if e.paper_day %}<u{% if e.paper_day == weekday %} class="new"{% endif %}>{% if e.paper_day == weekday %}New today{% else %}New every {{ e.paper_day }}{% endif %}</u>{% endif %}<span>Read it →</span></a>{% endfor %}</div></div>
     <div class="shelf" aria-hidden="true"></div>
-    <script>
-    /* Desktop: a mouse can't swipe, so the rack gets arrows, a scroll wheel that moves it sideways, and click-and-drag. */
-    (() => {
-      const r = document.getElementById('rack'); if (!r) return;
-      const w = r.parentNode, prev = w.querySelector('.prev'), next = w.querySelector('.next');
-      const fine = matchMedia('(pointer: fine)').matches;
-      const step = () => Math.max(220, r.clientWidth * .8);
-      const sync = () => { const max = r.scrollWidth - r.clientWidth - 2; prev.hidden = !fine || r.scrollLeft < 4; next.hidden = !fine || r.scrollLeft > max; };
-      prev.onclick = () => r.scrollBy({ left: -step(), behavior: 'smooth' });
-      next.onclick = () => r.scrollBy({ left: step(), behavior: 'smooth' });
-      r.addEventListener('scroll', sync, { passive: true }); addEventListener('resize', sync); sync();
-      if (!fine) return;
-      r.addEventListener('wheel', (e) => {
-        if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;  /* trackpads already scroll sideways */
-        const max = r.scrollWidth - r.clientWidth;
-        if ((e.deltaY < 0 && r.scrollLeft <= 0) || (e.deltaY > 0 && r.scrollLeft >= max - 1)) return;  /* at an end: let the page scroll */
-        e.preventDefault(); r.scrollLeft += e.deltaY;
-      }, { passive: false });
-      let x0 = null, s0 = 0, moved = false;
-      r.addEventListener('pointerdown', (e) => { if (e.pointerType !== 'mouse' || e.button) return; x0 = e.clientX; s0 = r.scrollLeft; moved = false; });
-      addEventListener('pointermove', (e) => { if (x0 === null) return; const dx = e.clientX - x0; if (Math.abs(dx) > 5) { moved = true; r.classList.add('drag'); } r.scrollLeft = s0 - dx; });
-      addEventListener('pointerup', () => { x0 = null; setTimeout(() => r.classList.remove('drag'), 0); });
-      r.addEventListener('click', (e) => { if (moved) { e.preventDefault(); moved = false; } }, true);
-      r.addEventListener('dragstart', (e) => e.preventDefault());
-      r.addEventListener('keydown', (e) => { if (e.key === 'ArrowRight') { e.preventDefault(); next.click(); } if (e.key === 'ArrowLeft') { e.preventDefault(); prev.click(); } });
-    })();
-    </script>
+    {% include "_rack_js.html" %}
     {% set shot = rack|selectattr('cover')|list %}{% if shot %}<details class="stand-cr"><summary class="in">Cover photo credits</summary><p class="in">{% for e in shot %}{{ e.cover.town }}: <a href="{{ e.cover.source }}" rel="noopener">{{ e.cover.title }}</a>{% if e.cover.year %}, {{ e.cover.year }}{% endif %}. {{ e.cover.credit }}.{{ ' ' if not loop.last }}{% endfor %}</p></details>{% endif %}
   </section>
   {% endif %}

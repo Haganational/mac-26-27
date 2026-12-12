@@ -635,7 +635,7 @@ def marquee(night: dict[str, Any] | None, rib: dict[str, Any] | None, issues: li
         r.update(gid=g.get("game_id", ""), t=g.get("date", ""), away=g.get("away_name", ""), home=g.get("home_name", ""))
     for r in rows:  # a letter board has only so many letters: long lines drop the TV and tighten up
         n = len(f"{r['lead']} {r['text']}")
-        r["fit"] = "xl" if n > 40 else "long" if n > 31 else ""
+        r["fit"] = "xxl" if n > 46 else "xl" if n > 40 else "long" if n > 31 else ""
         if n + len(r["more"]) > 38:
             r["more"] = ""
     show = {"href": issues[0]["href"], "text": f"Mid-Mornin\u2019 No. {issues[0]['no']}"} if issues else None

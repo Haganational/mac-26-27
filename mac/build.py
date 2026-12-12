@@ -462,6 +462,16 @@ def render_site() -> str:
     except Exception as exc:  # noqa: BLE001  (the front page must build even if the magazine can't)
         print(f"mag: skipped ({exc})")
         env.globals["mag"] = None
+    # The newsstand on every conference landing page (Matthew, Dec 12 2026: the vintage marquee plus the newsstand is
+    # "our signature across conference landing pages"): this league's paper first, then the other papers.
+    up = "../" * LEAGUE.path.count("/") if LEAGUE.path else ""
+    rack = []
+    for i, lg in enumerate(LEAGUES.values()):
+        pap = weekly.paper(lg.key)
+        if pap and lg.key != LEAGUE.key:
+            rack.append({"short": lg.short, "href": f"{up}{lg.path + '/' if lg.path else ''}weekly.html", "paper": pap,
+                         "cream": hub.cream(lg.key, pap.get("accent", ""), i)})
+    env.globals["rack"] = rack
     scene = scene_setters(data.get("tonight") or [], flavor, on)
     window_rows = tops.window()  # The Window (Nov 21 2026): Tops and Bottoms picks by game, for Tonight cards and recaps
     house = tops.standings(tops.load_cards())  # the four cappers' ledger, for the front's Window corner
