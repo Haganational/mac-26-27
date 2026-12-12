@@ -601,6 +601,38 @@ def ribbon(eds: list[dict[str, Any]], night: dict[str, Any] | None) -> dict[str,
     return {"night": False, "games": games, "finals": len(finals)} if games else None
 
 
+def marquee(night: dict[str, Any] | None, rib: dict[str, Any] | None, issues: list[dict[str, Any]]) -> dict[str, Any] | None:
+    """The letter board on the front-door marquee (Matthew, Dec 11 2026): tonight's count, the first three games
+    of the ribbon's own order (live, then the biggest still to tip, then finals), and the morning issue."""
+    games = (rib or {}).get("games") or []
+    rows = []
+    for g in games[:3]:
+        if g.get("live") or g.get("completed"):
+            a, h = g.get("away_score") or 0, g.get("home_score") or 0
+            first, second = ((g["away_name"], a), (g["home_name"], h)) if a >= h else ((g["home_name"], h), (g["away_name"], a))
+            rows.append({"lead": "Live" if g.get("live") else "Final", "live": bool(g.get("live")), "href": g["href"],
+                         "text": f"{first[0]} {first[1]}, {second[0]} {second[1]}", "more": g.get("league", "")})
+        else:
+            when = (g.get("when") or "").split(" ", 1)
+            rows.append({"lead": (when[1] if len(when) > 1 else when[0]).replace(" ET", ""), "live": False, "href": g["href"],
+                         "text": f"{g['away_name']} at {g['home_name']}", "more": g.get("tv") or g.get("league", "")})
+    for r in rows:  # a letter board has only so many letters: long lines drop the TV and tighten up
+        n = len(f"{r['lead']} {r['text']}")
+        r["fit"] = "xl" if n > 40 else "long" if n > 31 else ""
+        if n + len(r["more"]) > 38:
+            r["more"] = ""
+    show = {"href": issues[0]["href"], "text": f"Mid-Mornin\u2019 No. {issues[0]['no']}"} if issues else None
+    if not rows and not show:
+        return None
+    if night:
+        n = night["n"]
+        head, more = f"Tonight \u00b7 {n} game{'' if n == 1 else 's'}", (f"{night['live']} live" if night.get("live") else
+                                                                     f"{night['left']} still to tip" if night.get("left") else "")
+    else:
+        head, more = ("Last night\u2019s finals" if rows and rows[0]["lead"] == "Final" else "Next up" if rows else "On the stand"), ""
+    return {"head": head, "head_more": more, "rows": rows, "show": show}
+
+
 FRESH_NOTE_HOURS = 36  # a Fieldhouse Note with a photo leads over a photo-less recap this long
 
 
@@ -819,7 +851,7 @@ def build(site_root: Path | None = None, base: str = SITE_BASE) -> Path:
     rotation = front_rotation(pin, lead, home, dispatches, now, brick=bigbrick.front_lead(bb, now.astimezone(ET).date()), mornin=mm_lead)
     html = env.get_template("hub.html").render(bigbrick=bb, morning=morning, stand_faces=weekly.face_css_url([e["key"] for e in eds]), den=den, tb=tb, weave=weave_billing(now), night=night, pin=pin,
         eds=eds, names=names, base=base, season=SEASON_LABEL, noindex=SITE_NOINDEX,
-        mm_plate_css=mornin.PLATE_CSS, rotation=rotation, ribbon=ribbon(eds, night), top100=top_hundred(), n_find=n_find, find_players=players_line(n_players),
+        mm_plate_css=mornin.PLATE_CSS, rotation=rotation, ribbon=(rib := ribbon(eds, night)), marquee=marquee(night, rib, mm_list), top100=top_hundred(), n_find=n_find, find_players=players_line(n_players),
         lead=lead, river=[x for x in ranked if not any(r["href"] == x["href"] for r in rotation[:1])][:7], n_recaps=len(recaps), home=home, tops=tops,
         tonight=tonight_across(eds), dispatches=dispatches, known_dispatches=known_dispatches, editor=editor,
         today=now.astimezone(ET).strftime("%A, %B %-d, %Y"), weekday=now.astimezone(ET).strftime("%A"),

@@ -19,7 +19,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#2a1a10">
+<meta name="theme-color" content="#0f2d22">
 <link rel="icon" href="static/og/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="static/og/icon-180.png">
 <link rel="manifest" href="manifest.webmanifest">
@@ -29,8 +29,9 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shrikhand&text=4&display=swap">
 {% if stand_faces %}<link rel="stylesheet" href="{{ stand_faces }}">{% endif %}
 {% if bigbrick %}<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,900;1,6..96,700&family=Libre+Caslon+Text:ital@1&family=Libre+Franklin:wght@600;700&display=swap">{% endif %}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Limelight&family=Oswald:wght@500;600&display=swap">
 {% include "_front_style.html" %}
-<link rel="preload" as="image" href="static/art/floor.webp" type="image/webp">
+<link rel="preload" as="image" href="static/art/ryors-hall-brick.webp" type="image/webp">
 </head>
 <body>
 {% from "_hub_bar.html" import hub_bar, hub_foot %}{% from "_hub_bar.html" import hub_bar, hub_foot %}{% from "_further.html" import pipeline %}
@@ -38,6 +39,29 @@
     Top to bottom: scores ribbon, the nameplate (Olmsted gym floor fading into Ryors Hall brick, the original logo's idea,
     black paint lettering), the big picture with the Home Desk beside it, the strip of what else could lead,
     three numbers, the finals and Find anything. -#}
+<div class="wall">{{ hub_bar(eds, "", socials=True, mateo=True) }}
+{#- The front door (Matthew, Dec 11 2026): a hunter green marquee on the brick wall; the letter board is tonight's slate. -#}
+<div class="mq">
+  <div class="mq-steps" aria-hidden="true"><i></i><i></i><i>Mid-major basketball</i></div>
+  <div class="mq-box"><div class="mq-in">
+    <div class="mq-sign"><p class="mq-name">Hardwood <span>Bricks</span></p><p class="mq-tag">Keep it mid. Keep it real.</p></div>
+    {% if marquee %}<div class="mq-board" aria-label="On the board">
+      <span class="hd">{{ marquee.head }}{% if marquee.head_more %}<span class="tv"> · {{ marquee.head_more }}</span>{% endif %}</span>
+      {% for r in marquee.rows %}<a href="{{ r.href }}" class="{{ 'live ' if r.live }}{{ r.fit }}">{% if r.lead %}<b>{{ r.lead }}</b> {% endif %}{{ r.text }}{% if r.more %}<span class="tv"> · {{ r.more }}</span>{% endif %}</a>{% endfor %}
+      {% if marquee.show %}<a class="show" href="{{ marquee.show.href }}"><span class="tv">Now showing: </span>{{ marquee.show.text }}</a>{% endif %}
+    </div>{% endif %}
+  </div></div>
+</div>
+{#- The canopy: four tabs (Matthew, Dec 11 2026: "i like a four tab setup... newsroom, games, data center, your desk"). -#}
+{% set macs = eds|selectattr('short', 'equalto', 'MAC')|list %}
+<nav class="canopy" aria-label="Ways in"><div class="canopy-in">
+  <a href="#newsroom"><b>Newsroom</b><span>The Mid-Mornin&rsquo;, stories and {{ n_conf }} papers</span></a>
+  <a href="#scores"><b>Games</b><span>{% if night %}{{ night.n }} tonight, live as they go{% else %}Scores, tips and TV{% endif %}</span></a>
+  <a href="{{ (macs[0].prefix if macs else '') or '' }}odds.html" data-desk-door><b>Data Center</b><span>Ratings, odds, At-Large Watch</span></a>
+  <a href="#desk"><b>Home Desk</b><span>Your teams, your way</span></a>
+</div></nav>
+<div class="canopy-lights" aria-hidden="true"></div>
+</div>
 {% if ribbon %}
 {% macro cell(g) %}{% set started = g.live or g.completed %}{% if g.desk %}<a class="ng-plus" hidden href="{{ g.desk }}" title="Add a dispatch about {{ g.away_name }} at {{ g.home_name }}" aria-label="Add a dispatch about {{ g.away_name }} at {{ g.home_name }}">+</a>{% endif %}<a class="g{{ ' is-live' if g.live }}{{ ' is-final' if g.completed }}" href="{{ g.href }}" data-gid="{{ g.game_id }}" data-t="{{ g.date }}" data-lg="{{ g.league }}" title="{% if started %}{{ g.away_name }} {{ g.away_score or 0 }}, {{ g.home_name }} {{ g.home_score or 0 }}{% else %}{{ g.away_name }} at {{ g.home_name }}{% endif %}"><i>{{ g.league }} · {% if g.live %}{{ g.detail or 'Live' }}{% elif g.completed %}{{ g.detail or 'Final' }}{% else %}{{ g.when }}{% if g.tv %} · {{ g.tv }}{% endif %}{% endif %}</i><span{% if g.completed and not g.away_win %} class="lose"{% endif %}>{{ g.away_name }}{% if started %}<b>{{ g.away_score if g.away_score is not none else 0 }}</b>{% endif %}</span><span{% if g.completed and not g.home_win %} class="lose"{% endif %}>{{ g.home_name }}{% if started %}<b>{{ g.home_score if g.home_score is not none else 0 }}</b>{% endif %}</span></a>{% endmacro %}
 <section class="rib" id="scores" aria-labelledby="h-night">
@@ -45,8 +69,6 @@
   <div class="rib-row">{% for g in ribbon.games %}{{ cell(g) }}{% endfor %}</div>
 </section>
 {% endif %}
-<div class="wall">{{ hub_bar(eds, "", socials=True, mateo=True) }}
-<div class="plate"><p class="plate-name">Hardwood <span>Bricks</span></p><p class="plate-tag">Keep it mid. Keep it real.</p></div></div>
 {% macro conf_tile(e) %}{% set top = tops.get(e.key) %}
     <section class="conf" id="{{ e.key }}" style="--c:{{ e.color }}" aria-labelledby="h-{{ e.key }}">
       <h2 id="h-{{ e.key }}"><a href="{{ e.href }}">{{ e.name }}</a></h2>
@@ -75,7 +97,7 @@
   <script>(function(){var w=document.getElementById('weave');if(w&&Date.now()>+w.dataset.until)w.remove();})();</script>
   </div>{% endif %}
   {% set h = rotation[0] if rotation else none %}
-  <section class="top">
+  <section class="top" id="newsroom">
     {% if h %}
     <article class="lead{{ ' has-photo' if h.photo }}{{ ' has-clip' if h.clip }}{{ ' mm-lead' if h.plate }}">
       {% if h.plate %}<style>{{ mm_plate_css|safe }}</style><div class="mm-plate">{{ h.plate|safe }}</div>{% endif %}
@@ -129,11 +151,11 @@
       one line each, thin rules, no boxes. -#}
   {% set macs = eds|selectattr('short', 'equalto', 'MAC')|list %}{% set dp = macs[0].prefix if macs and macs[0].prefix else '' %}
   <section class="in tools" aria-labelledby="h-tools">
-    <h2 class="lab" id="h-tools">From the Desk</h2>
+    <h2 class="lab" id="h-tools">From the Data Center</h2>
     <a href="at-large.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 6h7v6H3zM3 20h7v6H3zM10 9h5v14h-5M15 16h6M21 13h8v6h-8z"/></svg><b>At-Large Watch</b><span>Who gets in without the auto bid.</span></a>
     <a href="rankings.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 28h24M7 28V19M13 28V13M19 28V16M25 28V6"/></svg><b>The Bricks Index</b><span>Our poll beside the NET, AP and coaches.</span></a>
     <a href="{{ dp }}move.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 24 11 16l5 5 9-12M19 9h6v6"/></svg><b>The Move</b><span>Every line, open to close.</span></a>
-    <a class="tools-door" href="{{ dp }}odds.html">The Desk <i>→</i></a>
+    <a class="tools-door" href="{{ dp }}odds.html">Data Center <i>→</i></a>
   </section>
 
   {#- The newsstand (Matthew, Dec 4 2026: "I do want to push the magazines"): all 27 conference weeklies on one rack,
