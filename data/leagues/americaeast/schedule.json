@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T17:53:32+00:00",
+ "fetched_at": "2026-12-12T18:37:14+00:00",
  "season": 2027,
  "games": [
   {
@@ -4688,10 +4688,10 @@
     "score": null,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:23 - 1st"
   },
   {
    "game_id": "401920241",
@@ -4733,10 +4733,10 @@
     "score": null,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "4:14 - 1st"
   },
   {
    "game_id": "401921091",
@@ -4778,10 +4778,10 @@
     "score": null,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "0:54 - 1st"
   },
   {
    "game_id": "401919853",
@@ -5431,7 +5431,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/syracuse-orange-mens-basketball-tickets-jma-wireless-dome-12-22-2026--sports-ncaa-basketball/production/7355860?wsUser=717",
-    "low": 4.0,
+    "low": 5.0,
     "since": "2026-11-18T23:19:56Z"
    },
    "venue": "JMA Wireless Dome",

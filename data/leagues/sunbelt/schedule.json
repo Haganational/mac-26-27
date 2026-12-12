@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T17:35:42+00:00",
+ "fetched_at": "2026-12-12T18:22:02+00:00",
  "season": 2027,
  "games": [
   {
@@ -6271,11 +6271,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/george-mason-patriots-mens-basketball-tickets-eaglebank-arena-12-12-2026--sports-ncaa-basketball/production/7627385?wsUser=717",
-    "low": 42.0,
-    "since": "2026-11-18T23:11:12Z"
-   },
+   "tickets": null,
    "venue": "EagleBank Arena",
    "venue_city": "Fairfax",
    "venue_state": "VA",
@@ -6284,7 +6280,7 @@
     "key": null,
     "name": "George Mason Patriots",
     "abbr": "GMU",
-    "score": null,
+    "score": 29,
     "winner": null
    },
    "away": {
@@ -6292,13 +6288,13 @@
     "key": "old-dominion",
     "name": "Old Dominion Monarchs",
     "abbr": "ODU",
-    "score": null,
+    "score": 25,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "18:34 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401917986",
@@ -6318,7 +6314,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/ole-miss-rebels-mens-basketball-tickets-landers-center-12-12-2026--sports-ncaa-basketball/production/7804835?wsUser=717",
-    "low": 27.0,
+    "low": 43.0,
     "since": "2026-11-18T23:11:12Z"
    },
    "venue": "Landers Center",
@@ -11554,7 +11550,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/appalachian-state-mountaineers-mens-basketball-tickets-george-m-holmes-convocation-center-2-13-2027--sports-ncaa-basketball/production/7396588?wsUser=717",
-    "low": 35.0,
+    "low": 33.0,
     "since": "2026-11-18T23:11:12Z"
    },
    "venue": "Holmes Convocation Center",

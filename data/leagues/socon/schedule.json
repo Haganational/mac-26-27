@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T17:43:08+00:00",
+ "fetched_at": "2026-12-12T18:28:24+00:00",
  "season": 2027,
  "games": [
   {
@@ -4891,10 +4891,10 @@
     "score": null,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "8:08 - 1st"
   },
   {
    "game_id": "401909746",
@@ -4914,7 +4914,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/arizona-wildcats-mens-basketball-tickets-mckale-center-12-12-2026--sports-ncaa-basketball/production/7363513?wsUser=717",
-    "low": 13.0,
+    "low": 12.0,
     "since": "2026-11-18T23:14:44Z"
    },
    "venue": "McKale Center at ALKEME Arena",
@@ -5090,7 +5090,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/virginia-cavaliers-mens-basketball-tickets-credit-one-stadium-12-13-2026--sports-ncaa-basketball/production/7532401?wsUser=717",
-    "low": 6.0,
+    "low": 7.0,
     "since": "2026-11-18T23:14:44Z"
    },
    "venue": "John Paul Jones Arena",

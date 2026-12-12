@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T17:38:09+00:00",
+ "fetched_at": "2026-12-12T18:24:08+00:00",
  "season": 2027,
  "games": [
   {
@@ -3933,10 +3933,10 @@
     "score": null,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "9:09 - 1st"
   },
   {
    "game_id": "401919813",
@@ -3974,10 +3974,10 @@
     "score": null,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "10:38 - 1st"
   },
   {
    "game_id": "401924747",
@@ -4863,7 +4863,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/san-francisco-dons-mens-basketball-tickets-war-memorial-gymnasium-12-29-2026--sports-ncaa-basketball/production/7570918?wsUser=717",
-    "low": 32.0,
+    "low": 37.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "The Sobrato Center",
