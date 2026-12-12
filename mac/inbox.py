@@ -328,6 +328,49 @@ def split_story(text: str, editor: str) -> dict[str, str]:
     return {"title": title.replace("*", "").strip(), "author": author, "body": "\n\n".join(blocks).strip()}
 
 
+def _fold(s: str) -> str:
+    s = s.lower().replace("’", "'").replace("'", "")
+    s = re.sub(r"[^a-z0-9]+", " ", s)
+    s = re.sub(r"\bst\b", "saint", s)
+    return f" {' '.join(s.split())} "
+
+
+_NAMES: list[tuple[str, str]] = []
+# A school whose short name is just a state ("Ohio", "Hawaii") counts only by its full name ("Ohio Bobcats"):
+# "The Ohio legislature" is not a Bobcats story.
+_STATES = {"alabama", "alaska", "arizona", "arkansas", "california", "colorado", "connecticut", "delaware", "florida",
+           "georgia", "hawaii", "idaho", "illinois", "indiana", "iowa", "kansas", "kentucky", "louisiana", "maine",
+           "maryland", "massachusetts", "michigan", "minnesota", "mississippi", "missouri", "montana", "nebraska",
+           "nevada", "new hampshire", "new jersey", "new mexico", "new york", "north carolina", "north dakota", "ohio",
+           "oklahoma", "oregon", "pennsylvania", "rhode island", "south carolina", "south dakota", "tennessee", "texas",
+           "utah", "vermont", "virginia", "washington", "west virginia", "wisconsin", "wyoming"}
+
+
+def find_team(*texts: str) -> str:
+    """The one school a headline (or file name) names, by its short or full name: "Saint Peter's, 2022" -> saint-peters.
+    Longest name wins ("Ohio State" over "Ohio"); two different schools, or none, gives "" (filed with no team)."""
+    if not _NAMES:
+        from .config import LEAGUES
+        seen: dict[str, str] = {}
+        for lg in LEAGUES.values():
+            for t in lg.teams:
+                for n in (t.short, t.name):
+                    if _fold(n).strip() not in _STATES:
+                        seen.setdefault(_fold(n), t.key)
+        _NAMES.extend(sorted(seen.items(), key=lambda kv: -len(kv[0])))
+    for text in texts:
+        hay, hits = _fold(text or ""), set()
+        for name, key in _NAMES:
+            if name in hay:
+                hits.add(key)
+                hay = hay.replace(name, " ")
+        if len(hits) == 1:
+            return hits.pop()
+        if hits:
+            return ""
+    return ""
+
+
 def slugify(s: str, words: int = 5) -> str:
     w = re.sub(r"[^a-z0-9]+", " ", s.lower()).split()
     return "-".join(w[:words])[:48].strip("-")
@@ -371,6 +414,9 @@ def to_dispatch(name: str, data: bytes, now: datetime, editor: str) -> tuple[str
 
 def file_text(story: dict[str, str], date: str, photos: list[str], source: str) -> str:
     lines = ["---", "kind: computer"]
+    team = find_team(story["title"], Path(source).stem)
+    if team:
+        lines.append("team: " + team)  # notes.parse files it with the team's conference
     if story["title"]:
         lines.append("title: " + story["title"].replace("\n", " "))
     if story["author"]:
