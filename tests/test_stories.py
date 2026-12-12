@@ -57,3 +57,9 @@ def test_networks():
     env = {"FB_PAGE_ID": "1", "FB_PAGE_TOKEN": "t", "IG_USER_ID": "2"}
     assert s.networks(env) == ["facebook", "instagram"]
     assert s.networks({**env, "STORY_NETWORKS": "facebook"}) == ["facebook"]
+
+
+def test_a_carousel_gets_one_new_story():
+    items = s.items_from([{"tag_name": "cards-2026-11-18", "published_at": "2026-11-18T13:31:06Z",
+                           "assets": [{"name": "potn-2026-11-17-1.jpg"}, {"name": "potn-2026-11-17-2.jpg"}]}])
+    assert [i.name for i in items if s.is_new(i, led(), NOW)] == ["potn-2026-11-17-1.jpg"]

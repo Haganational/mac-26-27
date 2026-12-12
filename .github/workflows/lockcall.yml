@@ -1,6 +1,7 @@
 name: lock call
 
-# Posts the newest Lock Call episode's video to Bluesky when an episode is added on main (or by hand).
+# Posts a bonus episode's square video to Bluesky when it lands on main (or by hand). Regular shows and Bi-Dailies
+# are skipped: their vertical clip already posts there (Matthew, Dec 12 2026: one Bluesky post per show).
 # An episode already posted is skipped, so a re-run is safe.
 on:
   push:

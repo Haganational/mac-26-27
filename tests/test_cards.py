@@ -41,10 +41,12 @@ def test_potn_card_has_a_cover_and_varied_captions():
     assert cards.potn_card("2026-11-14", []) is None
 
 
-def test_routes_and_secrets(tmp_path):
+def test_routes_and_secrets(tmp_path, monkeypatch):
+    monkeypatch.setattr(cardpost, "IG_REST_UNTIL", "2000-01-01")
     man = {"captions": {"instagram": "a", "facebook": "b", "threads": "c", "bluesky": "d"}}
     env = {"FB_PAGE_ID": "1", "FB_PAGE_TOKEN": "t", "IG_USER_ID": "2", "BSKY_HANDLE": "h", "BSKY_APP_PASSWORD": "p"}
     assert cardpost.networks("potn", man, env) == ["instagram", "facebook", "bluesky"]
+    assert cardpost.networks("desk", man, env) == ["facebook", "bluesky"]
     assert cardpost.networks("slate", man, env) == ["bluesky"]
     env["THREADS_ACCESS_TOKEN"] = "x"
     # The daily automated cards stay off Threads (about one automated post a day); "announce" is
@@ -104,3 +106,9 @@ def test_threads_publish_retries_media_not_found(monkeypatch):
     answers = [R(False, '{"error":{"error_subcode":4279009}}'), R(True, '{"id":"42"}')]
     monkeypatch.setattr(cardpost.requests, "post", lambda *a, **k: answers.pop(0))
     assert cardpost.th_publish("me", "t", "c", pause=0) == "42"
+
+
+def test_instagram_cards_rest_a_week():
+    assert cardpost.ig_resting("potn", "2026-12-12")
+    assert not cardpost.ig_resting("potn", "2026-12-19")
+    assert not cardpost.ig_resting("announce", "2026-12-12")

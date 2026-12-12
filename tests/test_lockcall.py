@@ -154,3 +154,10 @@ def test_conference_season_format():
     assert lockcall.check(s) == []
     lines[7]["text"] = "x" * 500
     assert any("Big Mid" in b for b in lockcall.check(s))
+
+
+def test_one_bluesky_post_per_show():
+    from mac import lockcall
+    assert lockcall.has_clip({"id": "2026-12-11"})
+    assert lockcall.has_clip({"id": "2026-12-11-bi-daily", "bonus": True})
+    assert not lockcall.has_clip({"id": "up-closer-3", "bonus": True})

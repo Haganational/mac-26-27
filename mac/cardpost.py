@@ -32,6 +32,7 @@ import sys
 import tempfile
 import time
 from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
 from pathlib import Path
 from typing import Any
 
@@ -46,13 +47,22 @@ ROUTES = {
     "potn": ("instagram", "facebook", "bluesky"),
     "bricked": ("facebook", "bluesky"),
     "slate": ("bluesky",),
-    "desk": ("instagram", "facebook", "bluesky"),
+    "desk": ("facebook", "bluesky"),  # Instagram takes Players of the Night only (Matthew, Dec 12 2026)
     # One-off announcements Matthew asks for (announce/<slug>/announce.json, workflow announce.yml):
     # a live push, so Threads too.
     "announce": ("instagram", "facebook", "threads", "bluesky"),
 }
 NAMES = {"potn": "Players of the Night", "bricked": "Bricked", "slate": "Tonight's Four", "desk": "Beat the Desk", "announce": "Announcement"}
 IG_MAX, TH_MAX, BSKY_MAX = 10, 20, 4
+# Instagram has answered "action blocked" (code 4, subcode 2207051, its spam flag) to every card since at least
+# Nov 25 2026. Matthew, Dec 12: rest the cards there for a week, then Players of the Night only. Announcements
+# are his live pushes and still go.
+IG_REST_UNTIL = "2026-12-19"
+
+
+def ig_resting(kind: str, today: str | None = None) -> bool:
+    day = today or datetime.now(ZoneInfo("America/New_York")).date().isoformat()
+    return kind != "announce" and day < IG_REST_UNTIL
 
 
 def first_line(text: str) -> str:
@@ -78,7 +88,8 @@ def has_secrets(net: str, e: dict[str, str]) -> bool:
 def networks(kind: str, man: dict[str, Any], env: dict[str, str] | None = None) -> list[str]:
     """The networks this card goes to: routed for its kind, with a caption, and with secrets set."""
     e = {k: v.strip() for k, v in (env if env is not None else os.environ).items()}
-    return [n for n in ROUTES.get(kind, ()) if man.get("captions", {}).get(n) and has_secrets(n, e)]
+    return [n for n in ROUTES.get(kind, ()) if man.get("captions", {}).get(n) and has_secrets(n, e)
+            and not (n == "instagram" and ig_resting(kind))]
 
 
 # ---------- Facebook ----------
