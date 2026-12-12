@@ -135,7 +135,7 @@ DESK_TABS = (
 
 def key_form(err_id: str = "", compact: bool = False, label: str = "") -> str:
     """The key slot: one code opens the whole Desk on this device. Used at the front door and in place on teases."""
-    label = label or ("Open" if compact else "Open the Desk")
+    label = label or ("Open" if compact else "Open the Data Center")
     return (f'<form class="hb-gate-form{" sm" if compact else ""}" autocomplete="off">'
             f'<input type="password" name="code" placeholder="Access code" aria-label="Access code" required autocapitalize="off" spellcheck="false">'
             f'<button type="submit">{label}</button></form>'
@@ -153,8 +153,8 @@ def gate_card(page: str = "") -> str:
   </div>
   <div class="hb-gate-in">
     <span class="hb-gate-k">Your key</span>
-    <h1>Step up to the Desk</h1>
-    <p>One code opens every Desk tab in every conference, plus Best number today and line moves across the site. This device remembers it.</p>
+    <h1>Step into the Data Center</h1>
+    <p>One code opens every Data Center tab in every conference, plus Best number today and line moves across the site. This device remembers it.</p>
     {key_form()}
     <p class="hb-gate-ask">No code yet? Email {ask_links()} and we'll send one.</p>
     <p class="hb-gate-fine"><b>21 and over.</b> {ELIGIBILITY} Lines and model numbers are information, not a guarantee.</p>
@@ -175,7 +175,7 @@ def gamer_gate() -> str:
   <div class="hb-gate-in">
     <span class="hb-gate-k">Your key</span>
     <h1>Open The Daily Gamer</h1>
-    <p>The same code that opens the Desk opens every Daily Gamer. This device remembers it.</p>
+    <p>The same code that opens the Data Center opens every Daily Gamer. This device remembers it.</p>
     {key_form(label="Open the kit")}
     <p class="hb-gate-ask">No code yet? Email {ask_links()} and we'll send one.</p>
     <p class="hb-gate-fine"><b>21 and over.</b> {ELIGIBILITY}</p>
@@ -209,7 +209,7 @@ def lock_best_play(page: str, sealer: Sealer, root: str = "") -> str:
     def sub(m: re.Match) -> str:
         inner = m.group(2)
         return (f'{m.group(1)}<div class="bp-body bp-locked">{_blob_tag(sealer.seal(json.dumps({"html": inner, "scripts": []})))}'
-                f'<div class="bp-lock desk-inplace"><b>Behind the Desk</b>{key_form(compact=True)}'
+                f'<div class="bp-lock desk-inplace"><b>In the Data Center</b>{key_form(compact=True)}'
                 f'<span>21+ only. No code? Email {ask_links()}.</span></div></div></details>')
     return _BP_BODY.sub(sub, page)
 
@@ -229,7 +229,7 @@ def lock_regions(page: str, sealer: Sealer, root: str = "") -> str:
         body = _PLAIN_SCRIPT.sub("", inner)
         blob = _blob_tag(sealer.seal(json.dumps({"html": body, "scripts": scripts})))
         return (f'<div class="hb-region hb-{m.group(1)}">{blob}<div class="hb-tease" aria-hidden="true">{tease.group(1) if tease else ""}</div>'
-                f'<div class="hb-tease-lock desk-inplace"><b>Behind the Desk</b>{key_form(compact=True)}<span>21+ only. No code? Email {ask_links()}.</span></div></div>')
+                f'<div class="hb-tease-lock desk-inplace"><b>In the Data Center</b>{key_form(compact=True)}<span>21+ only. No code? Email {ask_links()}.</span></div></div>')
     return _REGION.sub(sub, page)
 
 

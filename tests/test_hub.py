@@ -44,7 +44,7 @@ def test_build_links_canonical_copy_and_writes_robots(tmp_path):
     hub.build(tmp_path, "https://x.com/")
     html = (tmp_path / "index.html").read_text()
     assert '<link rel="canonical" href="https://x.com/">' in html and 'href="mac/index.html"' in html
-    assert html.count('href="games/1.html"') == 3 and "horizon/games/1.html" not in html, "the ribbon and both conference tiles link the MAC copy Google indexes"
+    assert html.count('href="games/1.html"') == 4 and "horizon/games/1.html" not in html, "the marquee board, the ribbon and both conference tiles link the MAC copy Google indexes"
     assert "A2 at Akron" in html and "A3 at Youngstown State" in html and "A1 at Akron" not in html, "finished games are not 'next up'"
     robots = (tmp_path / "robots.txt").read_text()
     assert "Sitemap: https://x.com/horizon/sitemap.xml" in robots and "Sitemap: https://x.com/news-sitemap.xml" in robots
@@ -224,7 +224,7 @@ def test_game_night_fills_the_scores_ribbon(tmp_path):
         hub.build(site, "https://x.com/")
     html = (site / "index.html").read_text()
     assert 'id="h-night"' in html and "Tonight's games" in html and "1 live" in html
-    rib = html[html.index('class="rib"'):html.index('class="wall"')]
+    rib = html[html.index('class="rib"'):html.index('<main')]
     assert rib.count('class="g') == 3 and 'class="g is-live"' in rib, "tonight's three games, each a link, last night's final left out"
 
 
@@ -351,3 +351,18 @@ def test_reader_desk_data_has_every_team_with_town_and_watch_rank(tmp_path):
     tol = next(t for t in d["teams"] if t["k"] == "toledo")
     assert tol["w"] == 12 and tol["l"].startswith("W 80-70") and len(tol["ll"]) == 2
     assert all("ll" in t for t in d["teams"]), "every school has a spot on the map for 'teams near mine'"
+
+
+def test_marquee_letter_board_rows():
+    g = lambda **k: {"away_name": "Kent State", "home_name": "Ohio", "href": "mac/games/1.html", "league": "MAC", "when": "Fri 7 PM", "tv": "ESPN+", **k}  # noqa: E731
+    rib = {"games": [g(live=True, away_score=40, home_score=44), g(), g(completed=True, away_score=70, home_score=61),
+                     g(away_name="South Carolina State", home_name="Northern Kentucky")]}
+    m = hub.marquee({"n": 4, "live": 1, "left": 2}, rib, [{"href": "morning/2026-12-11.html", "no": 3}])
+    assert m["head"] == "Tonight · 4 games" and m["head_more"] == "1 live" and len(m["rows"]) == 3
+    assert m["rows"][0] == {"lead": "Live", "live": True, "href": "mac/games/1.html", "text": "Ohio 44, Kent State 40", "more": "MAC", "fit": ""}
+    assert m["rows"][1]["lead"] == "7 PM" and m["rows"][1]["text"] == "Kent State at Ohio" and m["rows"][1]["more"] == "ESPN+"
+    assert m["rows"][2]["lead"] == "Final" and m["rows"][2]["text"] == "Kent State 70, Ohio 61"
+    assert m["show"]["href"] == "morning/2026-12-11.html"
+    long = hub.marquee({"n": 1, "left": 1}, {"games": rib["games"][3:]}, [])
+    assert long["rows"][0]["fit"] == "xl" and long["rows"][0]["more"] == "" and long["show"] is None
+    assert hub.marquee(None, None, []) is None
