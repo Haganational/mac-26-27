@@ -1,6 +1,6 @@
 # Greta Von Berg, The Valparaiso Ledger
 
-_Valparaiso (Missouri Valley). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-12._
+_Valparaiso (Missouri Valley). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-13._
 
 ## Who they are
 
@@ -69,7 +69,7 @@ Greta Von Berg grew up on a dairy farm outside Valparaiso and spent thirty years
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -99,3 +99,4 @@ Greta Von Berg grew up on a dairy farm outside Valparaiso and spent thirty years
 - 2026-12-09: Social recap posted (W 96-53 vs Saint Xavier Cougars): https://hardwoodbricks.com/mvc/games/401929000.html <!-- post:401929000:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/mvc/games/401919740.html <!-- post:401919740:preview -->
 - 2026-12-12: W 87-57 vs Chicago State Cougars. Barometer 60 (steady). <!-- g:401919740 -->
+- 2026-12-13: Social recap posted (W 87-57 vs Chicago State Cougars): https://hardwoodbricks.com/mvc/games/401919740.html <!-- post:401919740:recap -->

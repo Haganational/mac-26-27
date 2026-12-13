@@ -4756,21 +4756,21 @@
     "key": null,
     "name": "Fresno State Bulldogs",
     "abbr": "FRES",
-    "score": 34,
-    "winner": null
+    "score": 52,
+    "winner": false
    },
    "away": {
     "espn_id": "2539",
     "key": "san-francisco",
     "name": "San Francisco Dons",
     "abbr": "SF",
-    "score": 44,
-    "winner": null
+    "score": 64,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "10:03 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917569",
@@ -4801,21 +4801,21 @@
     "key": "pacific",
     "name": "Pacific Tigers",
     "abbr": "PAC",
-    "score": 45,
-    "winner": null
+    "score": 77,
+    "winner": true
    },
    "away": {
     "espn_id": "3084",
     "key": null,
     "name": "Utah Valley Wolverines",
     "abbr": "UVU",
-    "score": 30,
-    "winner": null
+    "score": 57,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "19:22 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917568",
@@ -4846,7 +4846,7 @@
     "key": null,
     "name": "New Mexico Lobos",
     "abbr": "UNM",
-    "score": null,
+    "score": 23,
     "winner": null
    },
    "away": {
@@ -4854,13 +4854,13 @@
     "key": "saint-marys",
     "name": "Saint Mary's Gaels",
     "abbr": "SMC",
-    "score": null,
+    "score": 20,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "8:49 - 1st"
   },
   {
    "game_id": "401917567",
@@ -9874,5 +9874,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-12T23:05:35+00:00"
+ "live_at": "2026-12-13T00:06:14+00:00"
 }

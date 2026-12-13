@@ -1,6 +1,6 @@
 # Boone Callahan, The Terre Haute Intelligencer
 
-_Indiana State (Missouri Valley). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-12._
+_Indiana State (Missouri Valley). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-13._
 
 ## Who they are
 
@@ -27,7 +27,7 @@ Boone Callahan sang lounge standards at a supper club on Wabash Avenue for ten y
 
 ## Barometer
 
-**54 of 100, steady.** Record 5-5 (0-0 in conference), streak L1, last five LWWWL.
+**47 of 100, steady.** Record 5-6 (0-0 in conference), streak L2, last five WWWLL.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Boone editorializes: 62% of stories right now.
 
@@ -98,3 +98,4 @@ Boone Callahan sang lounge standards at a supper club on Wabash Avenue for ten y
 - 2026-12-06: L 64-65 vs Southern Indiana Screaming Eagles. Barometer 54 (steady). <!-- g:401923396 -->
 - 2026-12-07: Social recap posted (L 64-65 vs Southern Indiana Screaming Eagles): https://hardwoodbricks.com/mvc/games/401923396.html <!-- post:401923396:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/mvc/games/401926074.html <!-- post:401926074:preview -->
+- 2026-12-12: L 65-79 at Oregon Ducks. Barometer 47 (steady). <!-- g:401926074 -->

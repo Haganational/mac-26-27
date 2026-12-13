@@ -4857,7 +4857,7 @@
     "key": "ualbany",
     "name": "UAlbany Great Danes",
     "abbr": "UALB",
-    "score": null,
+    "score": 20,
     "winner": null
    },
    "away": {
@@ -4865,13 +4865,13 @@
     "key": null,
     "name": "Siena Saints",
     "abbr": "SIE",
-    "score": null,
+    "score": 36,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "4:07 - 1st"
   },
   {
    "game_id": "401920873",
@@ -8931,5 +8931,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-12T21:39:57+00:00"
+ "live_at": "2026-12-13T00:39:36+00:00"
 }

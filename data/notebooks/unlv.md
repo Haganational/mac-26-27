@@ -1,6 +1,6 @@
 # Vanessa Cruz, The Las Vegas Ledger
 
-_UNLV (Mountain West). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-12._
+_UNLV (Mountain West). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-13._
 
 ## Who they are
 
@@ -27,7 +27,7 @@ Vanessa Cruz grew up in North Las Vegas, the daughter of a showroom stagehand, a
 
 ## Barometer
 
-**53 of 100, steady.** Record 6-4 (0-0 in conference), streak L1, last five LWWWL.
+**46 of 100, steady.** Record 6-5 (0-0 in conference), streak L2, last five WWWLL.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Vanessa editorializes: 62% of stories right now.
 
@@ -69,7 +69,7 @@ Vanessa Cruz grew up in North Las Vegas, the daughter of a showroom stagehand, a
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -100,3 +100,5 @@ Vanessa Cruz grew up in North Las Vegas, the daughter of a showroom stagehand, a
 - 2026-12-05: L 62-87 at San Diego State Aztecs. Barometer 53 (steady). <!-- g:401924914 -->
 - 2026-12-06: Social recap posted (L 62-87 vs San Diego State Aztecs): https://hardwoodbricks.com/mw/games/401924914.html <!-- post:401924914:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/mw/games/401924915.html <!-- post:401924915:preview -->
+- 2026-12-12: L 66-72 vs (neutral) Washington State Cougars. Barometer 46 (steady). <!-- g:401924915 -->
+- 2026-12-13: Social recap posted (L 66-72 vs Washington State Cougars): https://hardwoodbricks.com/mw/games/401924915.html <!-- post:401924915:recap -->

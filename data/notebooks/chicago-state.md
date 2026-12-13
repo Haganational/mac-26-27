@@ -1,6 +1,6 @@
 # Andre Whitfield, The Roseland Clarion
 
-_Chicago State (NEC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-12._
+_Chicago State (NEC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-13._
 
 ## Who they are
 
@@ -68,7 +68,7 @@ Andre Whitfield edits The Roseland Clarion and treats every Cougars game as proo
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -100,3 +100,4 @@ Andre Whitfield edits The Roseland Clarion and treats every Cougars game as proo
 - 2026-12-05: Social recap posted (W 63-54 vs Illinois State Redbirds): https://hardwoodbricks.com/mvc/games/401919739.html <!-- post:401919739:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/mvc/games/401919740.html <!-- post:401919740:preview -->
 - 2026-12-12: L 57-87 at Valparaiso Beacons. Barometer 35 (testy). <!-- g:401919740 -->
+- 2026-12-13: Social recap posted (L 57-87 vs Valparaiso Beacons): https://hardwoodbricks.com/mvc/games/401919740.html <!-- post:401919740:recap -->

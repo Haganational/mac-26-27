@@ -1,6 +1,6 @@
 # Brian Kowalczyk, The Erie Lantern
 
-_Mercyhurst (NEC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-12._
+_Mercyhurst (NEC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-13._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Brian Kowalczyk edits The Erie Lantern and is still pinching himself that Mercyh
 
 ## Barometer
 
-**59 of 100, steady.** Record 6-6 (0-0 in conference), streak W2, last five WWLWW.
+**48 of 100, steady.** Record 6-7 (0-0 in conference), streak L1, last five WLWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Brian editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Brian editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -99,3 +99,4 @@ Brian Kowalczyk edits The Erie Lantern and is still pinching himself that Mercyh
 - 2026-12-08: W 89-87 at Coppin State Eagles. Barometer 59 (steady). <!-- g:401919832 -->
 - 2026-12-08: Social recap posted (W 89-87 vs Coppin State Eagles): https://hardwoodbricks.com/nec/games/401919832.html <!-- post:401919832:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/nec/games/401909722.html <!-- post:401909722:preview -->
+- 2026-12-12: L 51-91 at Syracuse Orange. Barometer 48 (steady). <!-- g:401909722 -->

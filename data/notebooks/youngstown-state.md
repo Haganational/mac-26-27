@@ -1,6 +1,6 @@
 # Brett Callahan, The Youngstown Clarion
 
-_Youngstown State (Horizon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-12._
+_Youngstown State (Horizon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-13._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Brett Callahan grew up in Struthers, Ohio, the son of a steelworker and a lunch 
 
 ## Barometer
 
-**70 of 100, buoyant.** Record 6-4 (2-0 in conference), streak W4, last five LWWWW.
+**54 of 100, steady.** Record 6-5 (2-0 in conference), streak L1, last five WWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Brett editorializes: 72% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Brett editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -74,7 +74,7 @@ Brett Callahan grew up in Struthers, Ohio, the son of a steelworker and a lunch 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -103,3 +103,5 @@ Brett Callahan grew up in Struthers, Ohio, the son of a steelworker and a lunch 
 - 2026-12-05: W 69-59 at Robert Morris. Barometer 69 (buoyant). <!-- g:401919213 -->
 - 2026-12-05: Social recap posted (W 69-59 vs Robert Morris): https://hardwoodbricks.com/horizon/games/401919213.html <!-- post:401919213:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/horizon/games/401920757.html <!-- post:401920757:preview -->
+- 2026-12-12: L 67-76 at South Carolina Gamecocks. Barometer 54 (steady). <!-- g:401920757 -->
+- 2026-12-13: Social recap posted (L 67-76 vs South Carolina Gamecocks): https://hardwoodbricks.com/horizon/games/401920757.html <!-- post:401920757:recap -->

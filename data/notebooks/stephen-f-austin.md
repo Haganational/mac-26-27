@@ -1,6 +1,6 @@
 # Hollis Pruett, The Nacogdoches Lantern
 
-_Stephen F. Austin (Southland). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-12._
+_Stephen F. Austin (Southland). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-13._
 
 ## Who they are
 
@@ -70,7 +70,7 @@ Hollis Pruett taught Texas history at the junior high in Nacogdoches for thirty 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -98,3 +98,4 @@ Hollis Pruett taught Texas history at the junior high in Nacogdoches for thirty 
 - 2026-12-10: Social recap posted (W 90-79 vs UT Arlington Mavericks): https://hardwoodbricks.com/southland/games/401925090.html <!-- post:401925090:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401925091.html <!-- post:401925091:preview -->
 - 2026-12-12: L 61-64 at Louisiana Tech Bulldogs. Barometer 57 (steady). <!-- g:401925091 -->
+- 2026-12-13: Social recap posted (L 61-64 vs Louisiana Tech Bulldogs): https://hardwoodbricks.com/sunbelt/games/401925091.html <!-- post:401925091:recap -->

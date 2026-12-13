@@ -1,6 +1,6 @@
 # Surfer Sid, The Wilmington Lantern
 
-_UNC Wilmington (CAA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-12._
+_UNC Wilmington (CAA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-13._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Surfer Sid was born on Oahu to a Samoan-Hawaiian family, moved to Wrightsville B
 
 ## Barometer
 
-**84 of 100, giddy.** Record 10-1 (0-0 in conference), streak W6, last five WWWWW.
+**85 of 100, giddy.** Record 11-1 (0-0 in conference), streak W7, last five WWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Surfer editorializes: 81% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Surfer editorializes: 82% of stories right now.
 
 ## School and town
 
@@ -104,3 +104,4 @@ Surfer Sid was born on Oahu to a Samoan-Hawaiian family, moved to Wrightsville B
 - 2026-12-06: W 87-77 vs Valparaiso Beacons. Barometer 84 (giddy). <!-- g:401926865 -->
 - 2026-12-06: Social recap posted (W 87-77 vs Valparaiso Beacons): https://hardwoodbricks.com/mvc/games/401926865.html <!-- post:401926865:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401921035.html <!-- post:401921035:preview -->
+- 2026-12-12: W 78-68 at Georgia Southern Eagles. Barometer 85 (giddy). <!-- g:401921035 -->

@@ -1,6 +1,6 @@
 # Hollis Wexford, The Lone Mountain Mercury
 
-_San Francisco (WCC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-12._
+_San Francisco (WCC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-13._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Hollis Wexford spent thirty years as maître d' at a grand Nob Hill hotel dining
 
 ## Barometer
 
-**59 of 100, steady.** Record 7-4 (0-0 in conference), streak W2, last five LWLWW.
+**67 of 100, buoyant.** Record 8-4 (0-0 in conference), streak W3, last five WLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Hollis editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Hollis editorializes: 71% of stories right now.
 
 ## School and town
 
@@ -99,3 +99,4 @@ Hollis Wexford spent thirty years as maître d' at a grand Nob Hill hotel dining
 - 2026-12-09: W 111-50 vs Grace (CA) Talons. Barometer 59 (steady). <!-- g:401929457 -->
 - 2026-12-09: Social recap posted (W 111-50 vs Grace (CA) Talons): https://hardwoodbricks.com/wcc/games/401929457.html <!-- post:401929457:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/pac12/games/401921068.html <!-- post:401921068:preview -->
+- 2026-12-12: W 64-52 at Fresno State Bulldogs. Barometer 67 (buoyant). <!-- g:401921068 -->

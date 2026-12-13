@@ -1,6 +1,6 @@
 # Rex Stockwell, The Stockton Clarion
 
-_Pacific (WCC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-12._
+_Pacific (WCC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-13._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Rex Stockwell sold used cars on a Stockton lot for twenty-five years, filmed his
 
 ## Barometer
 
-**48 of 100, steady.** Record 7-4 (0-0 in conference), streak L2, last five LWWLL.
+**56 of 100, steady.** Record 8-4 (0-0 in conference), streak W1, last five WWLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Rex editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Rex editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -72,7 +72,7 @@ Rex Stockwell sold used cars on a Stockton lot for twenty-five years, filmed his
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -105,3 +105,5 @@ Rex Stockwell sold used cars on a Stockton lot for twenty-five years, filmed his
 - 2026-12-06: L 49-62 at Stanford Cardinal. Barometer 48 (steady). <!-- g:401917561 -->
 - 2026-12-07: Social recap posted (L 49-62 vs Stanford Cardinal): https://hardwoodbricks.com/wcc/games/401917561.html <!-- post:401917561:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/bigwest/games/401917569.html <!-- post:401917569:preview -->
+- 2026-12-12: W 77-57 vs Utah Valley Wolverines. Barometer 56 (steady). <!-- g:401917569 -->
+- 2026-12-13: Social recap posted (W 77-57 vs Utah Valley Wolverines): https://hardwoodbricks.com/bigwest/games/401917569.html <!-- post:401917569:recap -->

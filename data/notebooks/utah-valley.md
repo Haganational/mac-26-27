@@ -1,6 +1,6 @@
 # Whitney Sorenson, The Orem Sentinel
 
-_Utah Valley (Big West). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-12._
+_Utah Valley (Big West). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-13._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Whitney Sorenson grew up in Provo, the daughter of a dairy farmer and a seamstre
 
 ## Barometer
 
-**53 of 100, steady.** Record 6-3 (1-1 in conference), streak W1, last five WLLLW.
+**45 of 100, steady.** Record 6-4 (1-1 in conference), streak L1, last five LLLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Whitney editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Whitney editorializes: 63% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Whitney Sorenson grew up in Provo, the daughter of a dairy farmer and a seamstre
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -97,3 +97,5 @@ Whitney Sorenson grew up in Provo, the daughter of a dairy farmer and a seamstre
 - 2026-12-05: W 86-59 vs Sacramento St. Barometer 53 (steady). <!-- g:401917382 -->
 - 2026-12-06: Social recap posted (W 86-59 vs Sacramento St): https://hardwoodbricks.com/bigwest/games/401917382.html <!-- post:401917382:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/bigwest/games/401917569.html <!-- post:401917569:preview -->
+- 2026-12-12: L 57-77 at Pacific Tigers. Barometer 45 (steady). <!-- g:401917569 -->
+- 2026-12-13: Social recap posted (L 57-77 vs Pacific Tigers): https://hardwoodbricks.com/bigwest/games/401917569.html <!-- post:401917569:recap -->

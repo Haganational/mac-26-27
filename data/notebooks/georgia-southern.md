@@ -1,6 +1,6 @@
 # Luke Bramlett, The Statesboro Mercury
 
-_Georgia Southern (Sun Belt). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-12._
+_Georgia Southern (Sun Belt). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-13._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Luke Bramlett spent ten years as a pest-control technician in Bulloch County, wh
 
 ## Barometer
 
-**52 of 100, steady.** Record 5-7 (0-0 in conference), streak W2, last five LLLWW.
+**46 of 100, steady.** Record 5-8 (0-0 in conference), streak L1, last five LLWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Luke editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Luke editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -102,3 +102,4 @@ Luke Bramlett spent ten years as a pest-control technician in Bulloch County, wh
 - 2026-12-09: W 76-71 at Wofford Terriers. Barometer 52 (steady). <!-- g:401921034 -->
 - 2026-12-10: Social recap posted (W 76-71 vs Wofford Terriers): https://hardwoodbricks.com/sunbelt/games/401921034.html <!-- post:401921034:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401921035.html <!-- post:401921035:preview -->
+- 2026-12-12: L 68-78 vs UNC Wilmington Seahawks. Barometer 46 (steady). <!-- g:401921035 -->

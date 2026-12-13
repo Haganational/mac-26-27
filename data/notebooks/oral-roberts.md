@@ -1,6 +1,6 @@
 # Hal Brennan, The Tulsa Intelligencer
 
-_Oral Roberts (Summit). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-12._
+_Oral Roberts (Summit). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-13._
 
 ## Who they are
 
@@ -72,7 +72,7 @@ Hal Brennan drove a delivery truck along old Route 66 for thirty years and remem
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -98,3 +98,4 @@ Hal Brennan drove a delivery truck along old Route 66 for thirty years and remem
 - 2026-12-06: Social recap posted (L 69-80 vs Arkansas Razorbacks): https://hardwoodbricks.com/summit/games/401929374.html <!-- post:401929374:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401929401.html <!-- post:401929401:preview -->
 - 2026-12-12: W 68-67 vs Louisiana Ragin' Cajuns. Barometer 58 (steady). <!-- g:401929401 -->
+- 2026-12-13: Social recap posted (W 68-67 vs Louisiana Ragin' Cajuns): https://hardwoodbricks.com/sunbelt/games/401929401.html <!-- post:401929401:recap -->

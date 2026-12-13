@@ -1,6 +1,6 @@
 # Keisha Barnes, The Atlanta Spectator
 
-_Georgia State (Sun Belt). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-12._
+_Georgia State (Sun Belt). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-13._
 
 ## Who they are
 
@@ -71,7 +71,7 @@ Keisha Barnes drove MARTA trains on the downtown line for twelve years, which me
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -102,3 +102,4 @@ Keisha Barnes drove MARTA trains on the downtown line for twelve years, which me
 - 2026-12-10: Social recap posted (L 73-75 vs Kennesaw State Owls): https://hardwoodbricks.com/sunbelt/games/401926790.html <!-- post:401926790:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401929415.html <!-- post:401929415:preview -->
 - 2026-12-12: W 85-80 vs Texas Southern Tigers. Barometer 53 (steady). <!-- g:401929415 -->
+- 2026-12-13: Social recap posted (W 85-80 vs Texas Southern Tigers): https://hardwoodbricks.com/sunbelt/games/401929415.html <!-- post:401929415:recap -->

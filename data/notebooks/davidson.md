@@ -1,6 +1,6 @@
 # Sterling Prescott, The Davidson Spectator
 
-_Davidson (A-10). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-12._
+_Davidson (A-10). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-13._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Sterling Prescott grew up in Mooresville, North Carolina, the son of a racetrack
 
 ## Barometer
 
-**84 of 100, giddy.** Record 9-2 (0-0 in conference), streak W6, last five WWWWW.
+**85 of 100, giddy.** Record 10-2 (0-0 in conference), streak W7, last five WWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Sterling editorializes: 81% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Sterling editorializes: 82% of stories right now.
 
 ## School and town
 
@@ -98,3 +98,4 @@ Sterling Prescott grew up in Mooresville, North Carolina, the son of a racetrack
 - 2026-12-10: W 80-70 vs Campbell Fighting Camels. Barometer 84 (giddy). <!-- g:401920745 -->
 - 2026-12-10: Social recap posted (W 80-70 vs Campbell Fighting Camels): https://hardwoodbricks.com/a10/games/401920745.html <!-- post:401920745:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/a10/games/401922287.html <!-- post:401922287:preview -->
+- 2026-12-12: W 69-62 vs South Carolina Upstate Spartans. Barometer 85 (giddy). <!-- g:401922287 -->

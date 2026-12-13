@@ -1,6 +1,6 @@
 # Remy Fontenot, The Lafayette Observer
 
-_Louisiana (Sun Belt). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-12._
+_Louisiana (Sun Belt). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-13._
 
 ## Who they are
 
@@ -73,7 +73,7 @@ Remy Fontenot repairs accordions for a living and plays rubboard in a zydeco ban
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -100,3 +100,4 @@ Remy Fontenot repairs accordions for a living and plays rubboard in a zydeco ban
 - 2026-12-07: Social recap posted (W 78-73 vs Tulane Green Wave): https://hardwoodbricks.com/american/games/401919009.html <!-- post:401919009:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401929401.html <!-- post:401929401:preview -->
 - 2026-12-12: L 67-68 at Oral Roberts Golden Eagles. Barometer 41 (testy). <!-- g:401929401 -->
+- 2026-12-13: Social recap posted (L 67-68 vs Oral Roberts Golden Eagles): https://hardwoodbricks.com/sunbelt/games/401929401.html <!-- post:401929401:recap -->
