@@ -27,9 +27,9 @@ Dale Kinnaird carried mail in Huntington for thirty-three years and knows which 
 
 ## Barometer
 
-**56 of 100, steady.** Record 5-5 (0-0 in conference), streak W1, last five LWWLW.
+**62 of 100, steady.** Record 6-5 (0-0 in conference), streak W2, last five WWLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Dale editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Dale editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -102,3 +102,4 @@ Dale Kinnaird carried mail in Huntington for thirty-three years and knows which 
 - 2026-12-06: W 86-74 vs Bethune-Cookman Wildcats. Barometer 56 (steady). <!-- g:401920861 -->
 - 2026-12-06: Social recap posted (W 86-74 vs Bethune-Cookman Wildcats): https://hardwoodbricks.com/sunbelt/games/401920861.html <!-- post:401920861:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401920862.html <!-- post:401920862:preview -->
+- 2026-12-13: W 115-70 vs Kentucky Christian Knights. Barometer 62 (steady). <!-- g:401920862 -->

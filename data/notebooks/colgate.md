@@ -27,9 +27,9 @@ Lauren Cho edits The Hamilton Courant and reports Raiders basketball with the ca
 
 ## Barometer
 
-**58 of 100, steady.** Record 6-5 (0-0 in conference), streak L1, last five WWWWL.
+**49 of 100, steady.** Record 6-6 (0-0 in conference), streak L2, last five WWWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Lauren editorializes: 65% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Lauren editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -96,3 +96,4 @@ Lauren Cho edits The Hamilton Courant and reports Raiders basketball with the ca
 - 2026-12-09: L 57-81 at Syracuse Orange. Barometer 58 (steady). <!-- g:401909721 -->
 - 2026-12-09: Social recap posted (L 57-81 vs Syracuse Orange): https://hardwoodbricks.com/patriot/games/401909721.html <!-- post:401909721:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/metro/games/401920778.html <!-- post:401920778:preview -->
+- 2026-12-13: L 48-69 at Iona Gaels. Barometer 49 (steady). <!-- g:401920778 -->

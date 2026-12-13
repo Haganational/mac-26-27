@@ -65,7 +65,7 @@ Beau Tillman is a diesel mechanic who has sat at the same counter seat at the di
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -96,3 +96,4 @@ Beau Tillman is a diesel mechanic who has sat at the same counter seat at the di
 - 2026-12-07: Social recap posted (L 55-74 vs Louisiana Tech Bulldogs): https://hardwoodbricks.com/sunbelt/games/401926785.html <!-- post:401926785:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/cusa/games/401926109.html <!-- post:401926109:preview -->
 - 2026-12-12: W 75-72 vs East Tennessee State Buccaneers. Barometer 50 (steady). <!-- g:401926109 -->
+- 2026-12-13: Social recap posted (W 75-72 vs East Tennessee State Buccaneers): https://hardwoodbricks.com/cusa/games/401926109.html <!-- post:401926109:recap -->

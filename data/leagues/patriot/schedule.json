@@ -4936,20 +4936,20 @@
     "name": "Iona Gaels",
     "abbr": "IONA",
     "score": 69,
-    "winner": null
+    "winner": true
    },
    "away": {
     "espn_id": "2142",
     "key": "colgate",
     "name": "Colgate Raiders",
     "abbr": "COLG",
-    "score": 46,
-    "winner": null
+    "score": 48,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "1:32 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401921246",
@@ -9589,5 +9589,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-13T01:44:32+00:00"
+ "live_at": "2026-12-13T02:52:56+00:00"
 }

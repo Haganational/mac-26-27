@@ -108,3 +108,4 @@ Juniper Tran rode the streetcar to every Vikings home game as a student and neve
 - 2026-12-09: Social recap posted (W 102-48 vs Evergreen State Geoducks): https://hardwoodbricks.com/bigsky/games/401925918.html <!-- post:401925918:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/bigsky/games/401925919.html <!-- post:401925919:preview -->
 - 2026-12-12: W 104-53 vs George Fox Bruins. Barometer 85 (giddy). <!-- g:401925919 -->
+- 2026-12-13: Social recap posted (W 104-53 vs George Fox Bruins): https://hardwoodbricks.com/bigsky/games/401925919.html <!-- post:401925919:recap -->

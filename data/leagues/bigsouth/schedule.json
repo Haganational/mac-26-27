@@ -4286,21 +4286,21 @@
     "key": "presbyterian",
     "name": "Presbyterian Blue Hose",
     "abbr": "PRES",
-    "score": 56,
-    "winner": null
+    "score": 73,
+    "winner": true
    },
    "away": {
     "espn_id": "2535",
     "key": null,
     "name": "Samford Bulldogs",
     "abbr": "SAM",
-    "score": 45,
-    "winner": null
+    "score": 57,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "8:16 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401925714",
@@ -8964,5 +8964,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-13T01:40:09+00:00"
+ "live_at": "2026-12-13T02:47:53+00:00"
 }

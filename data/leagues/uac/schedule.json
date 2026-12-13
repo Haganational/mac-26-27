@@ -3958,7 +3958,7 @@
     "key": "little-rock",
     "name": "Little Rock Trojans",
     "abbr": "LR",
-    "score": 37,
+    "score": 80,
     "winner": null
    },
    "away": {
@@ -3966,13 +3966,13 @@
     "key": null,
     "name": "Southern Illinois Salukis",
     "abbr": "SIU",
-    "score": 37,
+    "score": 85,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "3:58 - 1st"
+   "detail": "4:55 - 2nd"
   },
   {
    "game_id": "401909766",
@@ -4003,7 +4003,7 @@
     "key": null,
     "name": "Colorado Buffaloes",
     "abbr": "COLO",
-    "score": null,
+    "score": 25,
     "winner": null
    },
    "away": {
@@ -4011,13 +4011,13 @@
     "key": "central-arkansas",
     "name": "Central Arkansas Bears",
     "abbr": "CARK",
-    "score": null,
+    "score": 37,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401917972",
@@ -9106,5 +9106,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-13T01:38:46+00:00"
+ "live_at": "2026-12-13T02:46:17+00:00"
 }

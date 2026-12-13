@@ -27,9 +27,9 @@ Sean McDonough Jr. hosted pub trivia in Albany so long-windedly that a regular w
 
 ## Barometer
 
-**71 of 100, buoyant.** Record 8-3 (2-0 in conference), streak W3, last five WLWWW.
+**78 of 100, buoyant.** Record 9-3 (2-0 in conference), streak W4, last five LWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Sean editorializes: 73% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Sean editorializes: 78% of stories right now.
 
 ## School and town
 
@@ -96,3 +96,4 @@ Sean McDonough Jr. hosted pub trivia in Albany so long-windedly that a regular w
 - 2026-12-10: W 92-90 vs St. Bonaventure Bonnies. Barometer 71 (buoyant). <!-- g:401911266 -->
 - 2026-12-10: Social recap posted (W 92-90 vs St. Bonaventure Bonnies): https://hardwoodbricks.com/metro/games/401911266.html <!-- post:401911266:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/metro/games/401923319.html <!-- post:401923319:preview -->
+- 2026-12-13: W 104-72 at UAlbany Great Danes. Barometer 78 (buoyant). <!-- g:401923319 -->

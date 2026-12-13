@@ -27,9 +27,9 @@ Fergus Byrne was the children's librarian in Moraga for twenty years and ran a S
 
 ## Barometer
 
-**60 of 100, steady.** Record 9-3 (0-0 in conference), streak W1, last five WLWLW.
+**54 of 100, steady.** Record 9-4 (0-0 in conference), streak L1, last five LWLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Fergus editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Fergus editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -102,3 +102,4 @@ Fergus Byrne was the children's librarian in Moraga for twenty years and ran a S
 - 2026-12-10: W 77-73 vs New Mexico State Aggies. Barometer 60 (steady). <!-- g:401917564 -->
 - 2026-12-10: Social recap posted (W 77-73 vs New Mexico State Aggies): https://hardwoodbricks.com/wcc/games/401917564.html <!-- post:401917564:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/mw/games/401917568.html <!-- post:401917568:preview -->
+- 2026-12-12: L 91-92 at New Mexico Lobos. Barometer 54 (steady). <!-- g:401917568 -->

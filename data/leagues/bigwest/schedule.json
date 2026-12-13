@@ -4234,7 +4234,7 @@
     "key": "uc-santa-barbara",
     "name": "UC Santa Barbara Gauchos",
     "abbr": "UCSB",
-    "score": 13,
+    "score": 38,
     "winner": null
    },
    "away": {
@@ -4242,13 +4242,13 @@
     "key": null,
     "name": "Yale Bulldogs",
     "abbr": "YALE",
-    "score": 9,
+    "score": 30,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "14:36 - 1st"
+   "detail": "15:58 - 2nd"
   },
   {
    "game_id": "401920374",
@@ -4279,7 +4279,7 @@
     "key": "uc-san-diego",
     "name": "UC San Diego Tritons",
     "abbr": "UCSD",
-    "score": null,
+    "score": 21,
     "winner": null
    },
    "away": {
@@ -4287,13 +4287,13 @@
     "key": null,
     "name": "Stanton Elks",
     "abbr": "STN",
-    "score": null,
+    "score": 7,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "14:10 - 1st"
   },
   {
    "game_id": "401920140",
@@ -10546,5 +10546,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-13T01:11:16+00:00"
+ "live_at": "2026-12-13T02:13:21+00:00"
 }

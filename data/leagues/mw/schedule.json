@@ -4174,7 +4174,7 @@
     "key": "new-mexico",
     "name": "New Mexico Lobos",
     "abbr": "UNM",
-    "score": 48,
+    "score": 90,
     "winner": null
    },
    "away": {
@@ -4182,13 +4182,13 @@
     "key": null,
     "name": "Saint Mary's Gaels",
     "abbr": "SMC",
-    "score": 46,
+    "score": 89,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "15:59 - 2nd"
+   "detail": "1:06 - OT"
   },
   {
    "game_id": "401911476",
@@ -4219,7 +4219,7 @@
     "key": "san-jose-state",
     "name": "San Jos\u00e9 State Spartans",
     "abbr": "SJSU",
-    "score": null,
+    "score": 3,
     "winner": null
    },
    "away": {
@@ -4227,13 +4227,13 @@
     "key": null,
     "name": "Southern Utah Thunderbirds",
     "abbr": "SUU",
-    "score": null,
+    "score": 2,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "18:08 - 1st"
   },
   {
    "game_id": "401911462",
@@ -9250,5 +9250,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-13T01:07:26+00:00"
+ "live_at": "2026-12-13T02:08:31+00:00"
 }
