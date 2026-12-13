@@ -4936,7 +4936,7 @@
     "key": null,
     "name": "Murray State Racers",
     "abbr": "MUR",
-    "score": null,
+    "score": 8,
     "winner": null
    },
    "away": {
@@ -4944,13 +4944,13 @@
     "key": "santa-clara",
     "name": "Santa Clara Broncos",
     "abbr": "SCU",
-    "score": null,
+    "score": 11,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "13:54 - 1st"
   },
   {
    "game_id": "401917572",
@@ -9874,5 +9874,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-13T03:31:14+00:00"
+ "live_at": "2026-12-13T05:24:15+00:00"
 }
