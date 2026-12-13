@@ -4199,7 +4199,7 @@
     "key": "kent-state",
     "name": "Kent State Golden Flashes",
     "abbr": "KENT",
-    "score": null,
+    "score": 37,
     "winner": null
    },
    "away": {
@@ -4207,13 +4207,13 @@
     "key": "umass",
     "name": "Massachusetts Minutemen",
     "abbr": "MASS",
-    "score": null,
+    "score": 27,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401928837",
@@ -9904,5 +9904,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-12T21:53:06+00:00"
+ "live_at": "2026-12-13T01:01:40+00:00"
 }

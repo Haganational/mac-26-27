@@ -5124,7 +5124,7 @@
     "key": null,
     "name": "Loyola Chicago Ramblers",
     "abbr": "LUC",
-    "score": null,
+    "score": 0,
     "winner": null
    },
    "away": {
@@ -5132,13 +5132,13 @@
     "key": "iu-indy",
     "name": "IU Indianapolis Jaguars",
     "abbr": "IUIN",
-    "score": null,
+    "score": 0,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "19:48 - 1st"
   },
   {
    "game_id": "401921171",
@@ -10868,5 +10868,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-12T23:45:58+00:00"
+ "live_at": "2026-12-13T01:05:24+00:00"
 }

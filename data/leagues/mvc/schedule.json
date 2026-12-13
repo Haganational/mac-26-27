@@ -4955,7 +4955,7 @@
     "key": null,
     "name": "Little Rock Trojans",
     "abbr": "LR",
-    "score": null,
+    "score": 10,
     "winner": null
    },
    "away": {
@@ -4963,13 +4963,13 @@
     "key": "southern-illinois",
     "name": "Southern Illinois Salukis",
     "abbr": "SIU",
-    "score": null,
+    "score": 11,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:38 - 1st"
   },
   {
    "game_id": "401917570",
@@ -9970,5 +9970,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-12T23:57:03+00:00"
+ "live_at": "2026-12-13T01:13:05+00:00"
 }

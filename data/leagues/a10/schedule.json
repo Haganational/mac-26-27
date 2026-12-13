@@ -6384,21 +6384,21 @@
     "key": "richmond",
     "name": "Richmond Spiders",
     "abbr": "RICH",
-    "score": 45,
-    "winner": null
+    "score": 87,
+    "winner": true
    },
    "away": {
     "espn_id": "2210",
     "key": null,
     "name": "Elon Phoenix",
     "abbr": "ELON",
-    "score": 32,
-    "winner": null
+    "score": 68,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401909510",
@@ -6429,7 +6429,7 @@
     "key": "saint-louis",
     "name": "Saint Louis Billikens",
     "abbr": "SLU",
-    "score": 26,
+    "score": 56,
     "winner": null
    },
    "away": {
@@ -6437,13 +6437,13 @@
     "key": null,
     "name": "DePaul Blue Demons",
     "abbr": "DEP",
-    "score": 15,
+    "score": 49,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "10:45 - 1st"
+   "detail": "13:43 - 2nd"
   },
   {
    "game_id": "401911191",
@@ -6479,7 +6479,7 @@
     "key": "dayton",
     "name": "Dayton Flyers",
     "abbr": "DAY",
-    "score": null,
+    "score": 38,
     "winner": null
    },
    "away": {
@@ -6487,13 +6487,13 @@
     "key": null,
     "name": "South Florida Bulls",
     "abbr": "USF",
-    "score": null,
+    "score": 35,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "18:32 - 2nd"
   },
   {
    "game_id": "401920283",
@@ -6524,7 +6524,7 @@
     "key": "duquesne",
     "name": "Duquesne Dukes",
     "abbr": "DUQ",
-    "score": null,
+    "score": 32,
     "winner": null
    },
    "away": {
@@ -6532,13 +6532,13 @@
     "key": null,
     "name": "Canisius Golden Griffins",
     "abbr": "CAN",
-    "score": null,
+    "score": 21,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:03 - 1st"
   },
   {
    "game_id": "401921178",
@@ -6569,7 +6569,7 @@
     "key": "loyola-chicago",
     "name": "Loyola Chicago Ramblers",
     "abbr": "LUC",
-    "score": null,
+    "score": 7,
     "winner": null
    },
    "away": {
@@ -6577,13 +6577,13 @@
     "key": null,
     "name": "IU Indianapolis Jaguars",
     "abbr": "IUIN",
-    "score": null,
+    "score": 11,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:42 - 1st"
   },
   {
    "game_id": "401911192",
@@ -13239,5 +13239,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-12T23:59:48+00:00"
+ "live_at": "2026-12-13T01:14:58+00:00"
 }

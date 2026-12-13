@@ -27,9 +27,9 @@ Jace Thorson grew up in Brookings, worked the campus dairy bar through college a
 
 ## Barometer
 
-**57 of 100, steady.** Record 7-4 (0-0 in conference), streak W2, last five LLLWW.
+**64 of 100, steady.** Record 8-4 (0-0 in conference), streak W3, last five LLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Jace editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Jace editorializes: 69% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Jace Thorson grew up in Brookings, worked the campus dairy bar through college a
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 6
 
 ## Log
 
@@ -98,3 +98,4 @@ Jace Thorson grew up in Brookings, worked the campus dairy bar through college a
 - 2026-12-09: W 84-76 vs Milwaukee Panthers. Barometer 57 (steady). <!-- g:401926870 -->
 - 2026-12-09: Social recap posted (W 84-76 vs Milwaukee Panthers): https://hardwoodbricks.com/horizon/games/401926870.html <!-- post:401926870:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/bigsky/games/401922266.html <!-- post:401922266:preview -->
+- 2026-12-12: W 94-87 vs Idaho Vandals. Barometer 64 (steady). <!-- g:401922266 -->

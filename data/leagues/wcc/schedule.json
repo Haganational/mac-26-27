@@ -4846,7 +4846,7 @@
     "key": null,
     "name": "New Mexico Lobos",
     "abbr": "UNM",
-    "score": 23,
+    "score": 52,
     "winner": null
    },
    "away": {
@@ -4854,13 +4854,13 @@
     "key": "saint-marys",
     "name": "Saint Mary's Gaels",
     "abbr": "SMC",
-    "score": 20,
+    "score": 58,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "8:49 - 1st"
+   "detail": "11:21 - 2nd"
   },
   {
    "game_id": "401917567",
@@ -4891,7 +4891,7 @@
     "key": "seattle",
     "name": "Seattle U Redhawks",
     "abbr": "SEA",
-    "score": null,
+    "score": 15,
     "winner": null
    },
    "away": {
@@ -4899,13 +4899,13 @@
     "key": null,
     "name": "Puget Sound Loggers",
     "abbr": "PUG",
-    "score": null,
+    "score": 6,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:50 - 1st"
   },
   {
    "game_id": "401917570",
@@ -9874,5 +9874,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-13T00:06:14+00:00"
+ "live_at": "2026-12-13T01:19:29+00:00"
 }

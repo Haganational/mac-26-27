@@ -5275,7 +5275,7 @@
     "key": "iona",
     "name": "Iona Gaels",
     "abbr": "IONA",
-    "score": null,
+    "score": 48,
     "winner": null
    },
    "away": {
@@ -5283,13 +5283,13 @@
     "key": null,
     "name": "Colgate Raiders",
     "abbr": "COLG",
-    "score": null,
+    "score": 31,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "13:52 - 2nd"
   },
   {
    "game_id": "401924798",
@@ -5320,7 +5320,7 @@
     "key": "marist",
     "name": "Marist Red Foxes",
     "abbr": "MRST",
-    "score": null,
+    "score": 49,
     "winner": null
    },
    "away": {
@@ -5328,13 +5328,13 @@
     "key": null,
     "name": "SUNY Oneonta Red Dragons",
     "abbr": "SNYO",
-    "score": null,
+    "score": 28,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:37 - 2nd"
   },
   {
    "game_id": "401923319",
@@ -5365,7 +5365,7 @@
     "key": null,
     "name": "UAlbany Great Danes",
     "abbr": "UALB",
-    "score": null,
+    "score": 26,
     "winner": null
    },
    "away": {
@@ -5373,13 +5373,13 @@
     "key": "siena",
     "name": "Siena Saints",
     "abbr": "SIE",
-    "score": null,
+    "score": 54,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "19:01 - 2nd"
   },
   {
    "game_id": "401920283",
@@ -5410,7 +5410,7 @@
     "key": null,
     "name": "Duquesne Dukes",
     "abbr": "DUQ",
-    "score": null,
+    "score": 29,
     "winner": null
    },
    "away": {
@@ -5418,13 +5418,13 @@
     "key": "canisius",
     "name": "Canisius Golden Griffins",
     "abbr": "CAN",
-    "score": null,
+    "score": 21,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "4:44 - 1st"
   },
   {
    "game_id": "401924847",
@@ -11596,5 +11596,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-12T21:09:24+00:00"
+ "live_at": "2026-12-13T01:09:04+00:00"
 }

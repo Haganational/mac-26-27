@@ -27,9 +27,9 @@ Phoenix Fontaine taught high school drama in Burlington, North Carolina, and she
 
 ## Barometer
 
-**54 of 100, steady.** Record 5-5 (0-0 in conference), streak W2, last five WLLWW.
+**44 of 100, testy.** Record 5-6 (0-0 in conference), streak L1, last five LLWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Phoenix editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Phoenix editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -93,3 +93,4 @@ Phoenix Fontaine taught high school drama in Burlington, North Carolina, and she
 - 2026-12-06: W 102-68 vs North Carolina Wesleyan Battling Bishops. Barometer 54 (steady). <!-- g:401921144 -->
 - 2026-12-07: Social recap posted (W 102-68 vs North Carolina Wesleyan Battling Bishops): https://hardwoodbricks.com/caa/games/401921144.html <!-- post:401921144:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/a10/games/401911245.html <!-- post:401911245:preview -->
+- 2026-12-12: L 68-87 at Richmond Spiders. Barometer 44 (testy). <!-- g:401911245 -->

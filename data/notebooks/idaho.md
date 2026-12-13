@@ -27,9 +27,9 @@ Josie Carver grew up in Moscow, worked summers on Forest Service trail crews and
 
 ## Barometer
 
-**49 of 100, steady.** Record 5-6 (0-2 in conference), streak W1, last five WLLLW.
+**44 of 100, testy.** Record 5-7 (0-2 in conference), streak L1, last five LLLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Josie editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Josie editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -104,3 +104,4 @@ Josie Carver grew up in Moscow, worked summers on Forest Service trail crews and
 - 2026-12-09: W 93-68 vs North Dakota State Bison. Barometer 49 (steady). <!-- g:401922265 -->
 - 2026-12-09: Social recap posted (W 93-68 vs North Dakota State Bison): https://hardwoodbricks.com/bigsky/games/401922265.html <!-- post:401922265:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/bigsky/games/401922266.html <!-- post:401922266:preview -->
+- 2026-12-12: L 87-94 at South Dakota State Jackrabbits. Barometer 44 (testy). <!-- g:401922266 -->
