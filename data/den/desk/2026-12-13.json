@@ -38,17 +38,6 @@
     "worth": 33
    },
    {
-    "abbr": "GRAM",
-    "game_id": "401925053",
-    "kind": "ratings",
-    "short": "Grambling",
-    "side": "home",
-    "team_id": "2755",
-    "tip": "2026-12-13T20:00Z",
-    "why": "Our ratings 79%, pregame win chance 65%.",
-    "worth": 35
-   },
-   {
     "abbr": "PORT",
     "game_id": "401917572",
     "kind": "ratings",
@@ -58,6 +47,17 @@
     "tip": "2026-12-13T21:00Z",
     "why": "Our ratings 75%, pregame win chance 61%.",
     "worth": 39
+   },
+   {
+    "abbr": "GRAM",
+    "game_id": "401925053",
+    "kind": "ratings",
+    "short": "Grambling",
+    "side": "home",
+    "team_id": "2755",
+    "tip": "2026-12-13T20:00Z",
+    "why": "Our ratings 79%, pregame win chance 65%.",
+    "worth": 35
    }
   ],
   "rule": "Pick 1 is the anchor's own school. Picks 2 to 4 are where our ratings disagree most with the pregame win chance, on our ratings' side."
@@ -229,7 +229,7 @@
    "team_id": "2000",
    "tip": "2026-12-13T20:00Z",
    "why": "Homer pick.",
-   "worth": 86
+   "worth": 85
   },
   {
    "abbr": "GRAM",
@@ -313,7 +313,7 @@
    "team_id": "288",
    "tip": "2026-12-13T21:00Z",
    "why": "Homer pick.",
-   "worth": 50
+   "worth": 51
   },
   {
    "abbr": "NJIT",
@@ -349,7 +349,7 @@
    "team_id": "249",
    "tip": "2026-12-13T21:30Z",
    "why": "Homer pick.",
-   "worth": 59
+   "worth": 61
   },
   {
    "abbr": "TXST",
@@ -361,7 +361,7 @@
    "team_id": "326",
    "tip": "2026-12-13T21:30Z",
    "why": "Homer pick.",
-   "worth": 41
+   "worth": 39
   },
   {
    "abbr": "FAIR",
@@ -373,7 +373,7 @@
    "team_id": "2217",
    "tip": "2026-12-13T22:00Z",
    "why": "Homer pick.",
-   "worth": 31
+   "worth": 30
   },
   {
    "abbr": "LEM",
@@ -385,7 +385,7 @@
    "team_id": "2330",
    "tip": "2026-12-13T22:00Z",
    "why": "Homer pick.",
-   "worth": 69
+   "worth": 70
   },
   {
    "abbr": "SAC",
