@@ -127,6 +127,11 @@ def ledger(day: Date, scores: dict[str, dict[str, Any]]) -> list[dict[str, Any]]
     return out
 
 
+def _count_word(n: int) -> str:
+    """The papers headline counts what is actually in the issue (Sunday's rotation has three)."""
+    return {1: "One", 2: "Two", 3: "Three", 4: "Four", 5: "Five"}.get(n, str(n))
+
+
 def press_time(day: Date) -> datetime:
     return datetime.combine(day, PRESS, ET).astimezone(timezone.utc)
 
@@ -385,8 +390,8 @@ def html_body(data: dict[str, Any], plate_src: str | None = "cid:att0", web: boo
     # the papers
     if data["papers"]:
         rows.append(_row(_section("This Morning's Papers") + f'<div style="font:800 28px/32px {SERIF};color:{INK}">'
-                         f'Four leagues before your second coffee</div><div style="font:14px/20px {SANS};color:{INK2};padding-top:4px">'
-                         f'BricksIt Weekly drops four conference papers every morning. Here are the bites. The full papers are a tap away.</div>',
+                         f'{_count_word(len(data["papers"]))} league{"" if len(data["papers"]) == 1 else "s"} before your second coffee</div><div style="font:14px/20px {SANS};color:{INK2};padding-top:4px">'
+                         f'BricksIt Weekly drops conference papers every morning. Here are the bites. The full papers are a tap away.</div>',
                          top=f"3px solid {INK}", pad="22px 32px 6px"))
         for pp in data["papers"]:
             bites = "".join(
