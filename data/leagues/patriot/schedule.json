@@ -4977,7 +4977,7 @@
     "key": null,
     "name": "West Florida Argonauts",
     "abbr": "UWF",
-    "score": null,
+    "score": 30,
     "winner": null
    },
    "away": {
@@ -4985,13 +4985,13 @@
     "key": "navy",
     "name": "Navy Midshipmen",
     "abbr": "NAVY",
-    "score": null,
+    "score": 17,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:10 - 1st"
   },
   {
    "game_id": "401912218",
@@ -9580,5 +9580,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-13T18:35:11+00:00"
 }

@@ -6668,7 +6668,7 @@
     "key": "app-state",
     "name": "App State Mountaineers",
     "abbr": "APP",
-    "score": null,
+    "score": 12,
     "winner": null
    },
    "away": {
@@ -6676,13 +6676,13 @@
     "key": null,
     "name": "East Carolina Pirates",
     "abbr": "ECU",
-    "score": null,
+    "score": 8,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:34 - 1st"
   },
   {
    "game_id": "401929448",
@@ -12793,5 +12793,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-13T18:11:53+00:00"
 }

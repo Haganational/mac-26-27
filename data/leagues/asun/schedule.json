@@ -3854,7 +3854,7 @@
     "key": "fgcu",
     "name": "Florida Gulf Coast Eagles",
     "abbr": "FGCU",
-    "score": null,
+    "score": 33,
     "winner": null
    },
    "away": {
@@ -3862,13 +3862,13 @@
     "key": null,
     "name": "Alcorn State Braves",
     "abbr": "ALCN",
-    "score": null,
+    "score": 26,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "1:30 - 1st"
   },
   {
    "game_id": "401921246",
@@ -8380,5 +8380,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-13T17:50:19+00:00"
 }
