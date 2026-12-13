@@ -1,0 +1,211 @@
+{
+ "date": "2026-12-13",
+ "picked_at": "2026-12-13T08:06-05:00",
+ "ratings_as_of": "2026-12-13T12:02:19+00:00",
+ "base": {
+  "median_em": -2.31,
+  "sd_em": 13.644824468924657,
+  "avg_total": 149.08836443468715,
+  "teams": 365
+ },
+ "bigmid": {
+  "game_id": "401920698",
+  "tip": "2026-12-13T21:00Z",
+  "neutral": false,
+  "matchup": "Northeastern at Vermont",
+  "home": {
+   "name": "Vermont",
+   "rank": 250,
+   "adj_em": -8.09,
+   "conf": "1"
+  },
+  "away": {
+   "name": "Northeastern",
+   "rank": 221,
+   "adj_em": -6.08,
+   "conf": "10"
+  },
+  "home_spread": -3.5,
+  "total": 148.5,
+  "from": "line",
+  "model": {
+   "home_margin": 2.1,
+   "total": 157.5
+  },
+  "mid": 0.87,
+  "parts": {
+   "home": -0.42,
+   "away": -0.28,
+   "spread": 0.7,
+   "total": -0.06
+  },
+  "mid_rank": 1
+ },
+ "board": [
+  {
+   "game_id": "401920698",
+   "tip": "2026-12-13T21:00Z",
+   "neutral": false,
+   "matchup": "Northeastern at Vermont",
+   "home": {
+    "name": "Vermont",
+    "rank": 250,
+    "adj_em": -8.09,
+    "conf": "1"
+   },
+   "away": {
+    "name": "Northeastern",
+    "rank": 221,
+    "adj_em": -6.08,
+    "conf": "10"
+   },
+   "home_spread": -3.5,
+   "total": 148.5,
+   "from": "line",
+   "model": {
+    "home_margin": 2.1,
+    "total": 157.5
+   },
+   "mid": 0.87,
+   "parts": {
+    "home": -0.42,
+    "away": -0.28,
+    "spread": 0.7,
+    "total": -0.06
+   },
+   "mid_rank": 1
+  },
+  {
+   "game_id": "401917571",
+   "tip": "2026-12-14T00:00Z",
+   "neutral": true,
+   "matchup": "LMU vs McNeese",
+   "home": {
+    "name": "McNeese",
+    "rank": 127,
+    "adj_em": 3.23,
+    "conf": "25"
+   },
+   "away": {
+    "name": "LMU",
+    "rank": 179,
+    "adj_em": -1.78,
+    "conf": "29"
+   },
+   "home_spread": -3.5,
+   "total": 144.5,
+   "from": "line",
+   "model": {
+    "home_margin": 3.4,
+    "total": 148.1
+   },
+   "mid": 0.93,
+   "parts": {
+    "home": 0.41,
+    "away": 0.04,
+    "spread": 0.7,
+    "total": -0.46
+   },
+   "mid_rank": 2
+  },
+  {
+   "game_id": "401920712",
+   "tip": "2026-12-13T21:00Z",
+   "neutral": false,
+   "matchup": "Lipscomb at E Kentucky",
+   "home": {
+    "name": "E Kentucky",
+    "rank": 274,
+    "adj_em": -9.97,
+    "conf": "30"
+   },
+   "away": {
+    "name": "Lipscomb",
+    "rank": 272,
+    "adj_em": -9.87,
+    "conf": "46"
+   },
+   "home_spread": -1.5,
+   "total": 156.5,
+   "from": "line",
+   "model": {
+    "home_margin": 3.7,
+    "total": 157.3
+   },
+   "mid": 1.12,
+   "parts": {
+    "home": -0.56,
+    "away": -0.55,
+    "spread": 0.3,
+    "total": 0.74
+   },
+   "mid_rank": 3
+  },
+  {
+   "game_id": "401917572",
+   "tip": "2026-12-13T21:00Z",
+   "neutral": false,
+   "matchup": "E Washington at Portland",
+   "home": {
+    "name": "Portland",
+    "rank": 207,
+    "adj_em": -4.36,
+    "conf": "29"
+   },
+   "away": {
+    "name": "E Washington",
+    "rank": 279,
+    "adj_em": -10.25,
+    "conf": "5"
+   },
+   "home_spread": -3.5,
+   "total": 155.5,
+   "from": "line",
+   "model": {
+    "home_margin": 8.2,
+    "total": 156.5
+   },
+   "mid": 1.12,
+   "parts": {
+    "home": -0.15,
+    "away": -0.58,
+    "spread": 0.7,
+    "total": 0.64
+   },
+   "mid_rank": 4
+  },
+  {
+   "game_id": "401920352",
+   "tip": "2026-12-13T22:00Z",
+   "neutral": false,
+   "matchup": "Pepperdine at Sacramento St",
+   "home": {
+    "name": "Sacramento St",
+    "rank": 294,
+    "adj_em": -12.03,
+    "conf": "9"
+   },
+   "away": {
+    "name": "Pepperdine",
+    "rank": 171,
+    "adj_em": -1.22,
+    "conf": "29"
+   },
+   "home_spread": 4.5,
+   "total": 153.5,
+   "from": "line",
+   "model": {
+    "home_margin": -4.1,
+    "total": 158.7
+   },
+   "mid": 1.23,
+   "parts": {
+    "home": -0.71,
+    "away": 0.08,
+    "spread": 0.9,
+    "total": 0.44
+   },
+   "mid_rank": 5
+  }
+ ]
+}
