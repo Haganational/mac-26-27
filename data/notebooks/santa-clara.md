@@ -67,7 +67,7 @@ Grant Silva grew up in Santa Clara, the son of a Portuguese-American orchard fam
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -99,3 +99,4 @@ Grant Silva grew up in Santa Clara, the son of a Portuguese-American orchard fam
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/mvc/games/401917570.html <!-- post:401917570:preview -->
 - 2026-12-13: L 65-83 vs (neutral) Murray State Racers. Barometer 47 (steady). <!-- g:401917570 -->
 - 2026-12-13: Social recap posted (L 65-83 vs Murray State Racers): https://hardwoodbricks.com/mvc/games/401917570.html <!-- post:401917570:recap -->
+- 2026-12-13: Social preview posted: https://hardwoodbricks.com/wcc/games/401917573.html <!-- post:401917573:preview -->
