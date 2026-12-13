@@ -68,7 +68,7 @@ Jace Thorson grew up in Brookings, worked the campus dairy bar through college a
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -100,3 +100,4 @@ Jace Thorson grew up in Brookings, worked the campus dairy bar through college a
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/bigsky/games/401922266.html <!-- post:401922266:preview -->
 - 2026-12-12: W 94-87 vs Idaho Vandals. Barometer 64 (steady). <!-- g:401922266 -->
 - 2026-12-13: Social recap posted (W 94-87 vs Idaho Vandals): https://hardwoodbricks.com/bigsky/games/401922266.html <!-- post:401922266:recap -->
+- 2026-12-13: Social preview posted: https://hardwoodbricks.com/summit/games/401929435.html <!-- post:401929435:preview -->

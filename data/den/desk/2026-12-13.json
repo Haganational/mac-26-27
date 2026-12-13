@@ -13,7 +13,7 @@
    "school": "McNeese",
    "tag": "AI anchor"
   },
-  "max": 150,
+  "max": 149,
   "picks": [
    {
     "abbr": "MCN",
@@ -24,18 +24,7 @@
     "team_id": "2377",
     "tip": "2026-12-14T00:00Z",
     "why": "Homer pick: the anchor's own school, always.",
-    "worth": 43
-   },
-   {
-    "abbr": "PORT",
-    "game_id": "401917572",
-    "kind": "ratings",
-    "short": "Portland",
-    "side": "home",
-    "team_id": "2501",
-    "tip": "2026-12-13T21:00Z",
-    "why": "Our ratings 75%, pregame win chance 61%.",
-    "worth": 39
+    "worth": 42
    },
    {
     "abbr": "APP",
@@ -47,6 +36,17 @@
     "tip": "2026-12-13T18:00Z",
     "why": "Our ratings 81%, pregame win chance 67%.",
     "worth": 33
+   },
+   {
+    "abbr": "PORT",
+    "game_id": "401917572",
+    "kind": "ratings",
+    "short": "Portland",
+    "side": "home",
+    "team_id": "2501",
+    "tip": "2026-12-13T21:00Z",
+    "why": "Our ratings 75%, pregame win chance 61%.",
+    "worth": 39
    },
    {
     "abbr": "GRAM",
@@ -181,7 +181,7 @@
    "team_id": "2379",
    "tip": "2026-12-13T19:00Z",
    "why": "Homer pick.",
-   "worth": 88
+   "worth": 89
   },
   {
    "abbr": "AMER",
@@ -373,7 +373,7 @@
    "team_id": "2217",
    "tip": "2026-12-13T22:00Z",
    "why": "Homer pick.",
-   "worth": 30
+   "worth": 31
   },
   {
    "abbr": "LEM",
@@ -481,7 +481,7 @@
    "team_id": "2377",
    "tip": "2026-12-14T00:00Z",
    "why": "Homer pick.",
-   "worth": 43
+   "worth": 42
   },
   {
    "abbr": "LMU",
@@ -493,7 +493,7 @@
    "team_id": "2351",
    "tip": "2026-12-14T00:00Z",
    "why": "Homer pick.",
-   "worth": 57
+   "worth": 58
   }
  ]
 }

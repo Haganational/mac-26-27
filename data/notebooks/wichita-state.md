@@ -101,3 +101,4 @@ Hank Dreiling sold combines and grain carts across south-central Kansas for twen
 - 2026-12-10: Social preview posted: https://hardwoodbricks.com/american/games/401909803.html <!-- post:401909803:preview -->
 - 2026-12-12: L 69-75 vs (neutral) Kansas State Wildcats. Barometer 67 (buoyant). <!-- g:401909803 -->
 - 2026-12-12: Social recap posted (L 69-75 vs Kansas State Wildcats): https://hardwoodbricks.com/american/games/401909803.html <!-- post:401909803:recap -->
+- 2026-12-13: Social preview posted: https://hardwoodbricks.com/american/games/401919036.html <!-- post:401919036:preview -->
