@@ -27,9 +27,9 @@ Dwayne Hollis spent twenty years as a claims adjuster in Conway and trusts rebou
 
 ## Barometer
 
-**60 of 100, steady.** Record 6-4 (0-0 in conference), streak W1, last five WWWLW.
+**62 of 100, steady.** Record 7-4 (0-0 in conference), streak W2, last five WWLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Dwayne editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Dwayne editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -97,3 +97,4 @@ Dwayne Hollis spent twenty years as a claims adjuster in Conway and trusts rebou
 - 2026-12-05: W 117-52 vs Kansas Christian Falcons. Barometer 60 (steady). <!-- g:401917922 -->
 - 2026-12-05: Social recap posted (W 117-52 vs Kansas Christian Falcons): https://hardwoodbricks.com/uac/games/401917922.html <!-- post:401917922:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/uac/games/401909766.html <!-- post:401909766:preview -->
+- 2026-12-13: W 72-70 at Colorado Buffaloes. Barometer 62 (steady). <!-- g:401909766 -->

@@ -27,9 +27,9 @@ Priya Deshmukh spent eight years as a release engineer in Sunnyvale before decid
 
 ## Barometer
 
-**58 of 100, steady.** Record 6-4 (0-0 in conference), streak W1, last five LWWLW.
+**63 of 100, steady.** Record 7-4 (0-0 in conference), streak W2, last five WWLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Priya editorializes: 65% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Priya editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -100,3 +100,4 @@ Priya Deshmukh spent eight years as a release engineer in Sunnyvale before decid
 - 2026-12-09: W 80-71 vs Long Beach State Beach. Barometer 58 (steady). <!-- g:401911475 -->
 - 2026-12-09: Social recap posted (W 80-71 vs Long Beach State Beach): https://hardwoodbricks.com/mw/games/401911475.html <!-- post:401911475:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/mw/games/401911476.html <!-- post:401911476:preview -->
+- 2026-12-13: W 82-71 vs Southern Utah Thunderbirds. Barometer 63 (steady). <!-- g:401911476 -->
