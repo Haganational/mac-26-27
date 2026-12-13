@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The National Mid Awards: Player of the Year, All-American and Coach of the Year races · Hardwood Bricks</title>
+<meta name="description" content="The Mid-National Player of the Year race, the All-National-American Team and the National-Mid Coach of the Year race across {{ teams_rated }} mid-major schools, re-voted every morning.">
+{% if noindex %}<meta name="robots" content="noindex, nofollow">
+{% else %}<meta name="robots" content="max-image-preview:large">
+{% endif %}<link rel="canonical" href="{{ base }}awards.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hardwood Bricks">
+<meta property="og:title" content="The National Mid Awards">
+<meta property="og:url" content="{{ base }}awards.html">
+<meta property="og:image" content="{{ base }}static/og/site.png">
+<meta name="theme-color" content="#1b3b2b">
+<link rel="icon" href="static/og/icon-192.png" type="image/png">
+{% include "_hub_style.html" %}
+<style>
+  .aw { max-width: 1060px; }
+  .aw h1 { font: 600 clamp(32px, 4.4vw, 46px)/1.02 var(--serif); letter-spacing: -.025em; margin: 16px 0 6px; }
+  .aw .dek { font: 400 17px/1.45 var(--serif); color: var(--ink-2); margin: 0; max-width: 66ch; }
+  .aw .dek .how { font: 600 13px/1 var(--cond); letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin-left: 6px; white-space: nowrap; }
+  .aw section { border-top: 3px solid var(--rule-2); padding-top: 12px; margin: 34px 0 0; }
+  .aw h2 { font: 600 26px/1.1 var(--serif); letter-spacing: -.01em; margin: 0 0 4px; }
+  .aw h2 + .sub { font: 600 12.5px/1.3 var(--cond); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 0 0 6px; }
+  .chip { display: inline-block; width: 9px; height: 9px; margin-right: 7px; background: var(--c); box-shadow: inset 0 0 0 1px rgba(0,0,0,.15); }
+
+  /* The three leaders up top */
+  .leads { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; margin: 20px 0 0; }
+  .lead { border-top: 6px solid var(--c); background: var(--card, transparent); padding: 12px 0 4px; }
+  .lead .k { font: 700 12.5px/1.2 var(--cond); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+  .lead .who { display: block; font: 600 26px/1.08 var(--serif); letter-spacing: -.015em; margin: 6px 0 2px; }
+  .lead .tm { font: 600 13px/1.3 var(--cond); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  .lead .line { font: 400 16px/1.45 var(--serif); color: var(--ink-2); margin: 6px 0 0; }
+
+  /* Race tables */
+  .tbl { width: 100%; border-collapse: collapse; margin-top: 10px; font-variant-numeric: tabular-nums; }
+  .tbl th { font: 600 12.5px/1.2 var(--cond); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); text-align: right; padding: 0 8px 8px; border-bottom: 2px solid var(--rule-2); white-space: nowrap; }
+  .tbl td { padding: 9px 8px; border-bottom: 1px solid var(--rule); text-align: right; white-space: nowrap; vertical-align: middle; }
+  .tbl th.l, .tbl td.l { text-align: left; }
+  .tbl td.rk { font: 600 20px/1.1 var(--serif); width: 1%; }
+  .tbl td.tm { white-space: normal; }
+  .tbl td.tm a.nm { font: 600 18px/1.2 var(--serif); }
+  .tbl td.tm small { display: block; font: 600 12px/1.3 var(--cond); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 2px 0 0 16px; }
+  .tbl td.tm small a { color: inherit; }
+  .mv { font: 700 13px/1 var(--cond); letter-spacing: .04em; }
+  .mv.up { color: #2f6b3a; } .mv.dn { color: #a8441c; } .mv.nw { color: var(--accent); }
+  .bal { width: 120px; }
+  .bar { position: relative; height: 10px; background: var(--rule); }
+  .bar i { position: absolute; inset: 0 auto 0 0; background: var(--c, var(--ink)); }
+  .bar + b { display: block; font: 700 13px/1 var(--cond); margin-top: 4px; }
+  .dash { color: var(--muted); }
+  .tbl tr.more { display: none; } .tbl.open tr.more { display: table-row; }
+  .showall { margin: 12px 0 0; font: 600 13px/1 var(--cond); letter-spacing: .1em; text-transform: uppercase; color: var(--accent); background: none; border: 1px solid var(--rule-2); padding: 10px 14px; cursor: pointer; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .mv.up { color: #6cb478; } :root:not([data-theme="light"]) .mv.dn { color: #e3784a; } }
+  :root[data-theme="dark"] .mv.up { color: #6cb478; } :root[data-theme="dark"] .mv.dn { color: #e3784a; }
+
+  /* The All-National-American fives */
+  .fives { display: grid; gap: 18px; margin: 14px 0 0; }
+  .five h3 { font: 700 14px/1.2 var(--cond); letter-spacing: .12em; text-transform: uppercase; margin: 0 0 8px; border-bottom: 2px solid var(--ink); padding-bottom: 6px; }
+  .five ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; }
+  .five li { border-top: 4px solid var(--c); padding: 8px 0 0; }
+  .five li .pos { font: 700 11.5px/1 var(--cond); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+  .five li a.nm { display: block; font: 600 18px/1.15 var(--serif); margin: 4px 0 2px; }
+  .five li .tm { font: 600 12px/1.3 var(--cond); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  .five li .ln { font: 600 14px/1.3 var(--cond); margin-top: 5px; font-variant-numeric: tabular-nums; }
+  .five.first li a.nm { font-size: 20px; }
+  .hm { font: 400 15.5px/1.6 var(--serif); color: var(--ink-2); margin: 16px 0 0; }
+  .hm b { font: 700 12.5px/1 var(--cond); letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin-right: 6px; }
+
+  /* 27 conference favorites */
+  .confs { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 0 18px; margin: 12px 0 0; }
+  .confs div { padding: 8px 0; border-bottom: 1px solid var(--rule); display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 8px; align-items: baseline; }
+  .confs .lg { grid-column: 1 / -1; font: 700 12px/1.2 var(--cond); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+  .confs a { font: 600 16px/1.2 var(--serif); }
+  .confs .n { font: 700 13px/1 var(--cond); color: var(--muted); font-variant-numeric: tabular-nums; }
+
+  .aw dl { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 6px 14px; font: 400 16px/1.5 var(--serif); color: var(--ink-2); max-width: 72ch; }
+  .aw dt { font: 700 13px/1.6 var(--cond); letter-spacing: .1em; text-transform: uppercase; color: var(--ink); }
+  .aw dd { margin: 0; }
+  @media (max-width: 720px) {
+    .tbl .hide-sm { display: none; }
+    .tbl td, .tbl th { padding-left: 5px; padding-right: 5px; }
+    .tbl td.tm a.nm { font-size: 16px; }
+    .bal { width: 64px; }
+    .five ol { grid-template-columns: 1fr; gap: 0; }
+    .five li { display: grid; grid-template-columns: minmax(0, 1fr) auto; border-top: 0; border-left: 4px solid var(--c); padding: 6px 0 6px 10px; margin-bottom: 6px; }
+    .five li a.nm, .five.first li a.nm { font-size: 17px; margin: 0; }
+    .five li .ln { grid-column: 2; grid-row: 1 / span 3; align-self: center; margin: 0; }
+    .aw dl { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+{% from "_hub_bar.html" import hub_bar, hub_foot %}{{ hub_bar(eds, "awards.html") }}
+<div class="bricks" aria-hidden="true"></div>
+{% macro nth(n) -%}{{ n }}{% if n % 100 in (11, 12, 13) %}th{% elif n % 10 == 1 %}st{% elif n % 10 == 2 %}nd{% elif n % 10 == 3 %}rd{% else %}th{% endif %}{%- endmacro %}
+{% macro move(r, key) -%}
+  {%- set now = r[key] -%}
+  {%- if r.rank_last_week is none -%}<span class="mv nw" title="Not on last week's ballot">NEW</span>
+  {%- elif r.rank_last_week > now -%}<span class="mv up" title="Was {{ r.rank_last_week }} a week ago">▲{{ r.rank_last_week - now }}</span>
+  {%- elif r.rank_last_week < now -%}<span class="mv dn" title="Was {{ r.rank_last_week }} a week ago">▼{{ now - r.rank_last_week }}</span>
+  {%- else -%}<span class="dash">–</span>{%- endif -%}
+{%- endmacro %}
+<main class="aw">
+  <div class="dateline"><span>Through {{ through }}</span><span class="tag">Twenty-seven leagues. One ballot. Re-voted every morning.</span><span>{{ season }}</span></div>
+  <h1>The National Mid Awards</h1>
+  <p class="dek">Who'd win if the votes were due tonight, across all {{ teams_rated }} of our schools. The ballot reads box scores and our ratings. It doesn't take calls from sports information directors. <a class="how" href="#method">How the ballot works</a></p>
+
+  {% set p1 = poy[0] %}{% set c1 = coy[0] %}
+  <div class="leads">
+    <div class="lead" style="--c:{{ p1.color }}"><span class="k">Mid-National Player of the Year</span>
+      <a class="who" href="{{ p1.href }}">{{ p1.name }}</a><span class="tm">{{ p1.team }} · {{ p1.conf }}</span>
+      <p class="line">{{ p1.ppg }} points, {{ p1.rpg }} boards, {{ "%+.1f"|format(p1.rating) }} rating. {% if poy[1] %}{{ (p1.ballot - poy[1].ballot)|round|int }} ballot points clear of {{ poy[1].name }}.{% endif %}</p></div>
+    <div class="lead" style="--c:{{ c1.color }}"><span class="k">National-Mid Coach of the Year</span>
+      <a class="who" href="{{ c1.href }}">{{ c1.coach or c1.team }}</a><span class="tm">{{ c1.team }} · {{ c1.conf }} · {{ c1.record }}</span>
+      <p class="line">Picked {{ nth(c1.start_rank) }} by the preseason numbers, {{ nth(c1.rank) }} now. {{ "%+.1f"|format(c1.woe) }} wins over what the start predicted.</p></div>
+    {% set big = all_american[0][0] %}
+    <div class="lead" style="--c:#1b3b2b"><span class="k">All-National-American first five</span>
+      <p class="line" style="margin-top:8px">{% for p in all_american[0] %}<a href="{{ p.href }}">{{ p.name }}</a> <span class="dash">({{ p.team }})</span>{% if not loop.last %}, {% endif %}{% endfor %}</p></div>
+  </div>
+
+  <section id="poy" aria-labelledby="h-poy">
+    <h2 id="h-poy">The Mid-National Player of the Year race</h2>
+    <p class="sub">{{ pool }} regulars on the ballot · leader = 100</p>
+    <table class="tbl" id="t-poy">
+      <thead><tr><th>#</th><th title="Ballot rank change from a week ago">Wk</th><th class="l">Player</th><th class="bal l">Ballot</th><th>Pts</th><th class="hide-sm">Reb</th><th class="hide-sm">Ast</th><th title="Player rating: points per 100 possessions better than an average D-I player. +5 is all-conference.">Rtg</th><th class="hide-sm" title="Average Game Score (Hollinger)">GmSc</th><th class="hide-sm" title="His team in The National Poll">Team</th></tr></thead>
+      <tbody>
+      {% for p in poy %}
+        <tr{% if loop.index > 10 %} class="more"{% endif %}>
+          <td class="rk">{{ p.rank }}</td><td>{{ move(p, "rank") }}</td>
+          <td class="tm l"><a class="nm" href="{{ p.href }}"><span class="chip" style="--c:{{ p.color }}"></span>{{ p.name }}</a><small><a href="{{ p.team_href }}">{{ p.team }}</a> · {{ p.conf }}{% if p.pos %} · {{ p.pos }}{% endif %}</small></td>
+          <td class="bal l"><div class="bar" style="--c:{{ p.color }}"><i style="width:{{ [p.ballot, 2]|max }}%"></i></div><b>{{ p.ballot|round|int }}</b></td>
+          <td>{{ p.ppg }}</td><td class="hide-sm">{{ p.rpg }}</td><td class="hide-sm">{{ p.apg }}</td>
+          <td>{{ "%+.1f"|format(p.rating) }}</td><td class="hide-sm">{{ p.gmsc }}</td><td class="hide-sm">{{ p.team_rank or "–" }}</td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+    <button class="showall" type="button" data-t="t-poy">Show the top {{ poy|length }}</button>
+  </section>
+
+  <section id="all-american" aria-labelledby="h-aa">
+    <h2 id="h-aa">The All-National-American Team</h2>
+    <p class="sub">Three fives, two guards and two bigs minimum, one man per school per five</p>
+    <div class="fives">
+      {% for five in all_american %}
+      <div class="five{% if loop.first %} first{% endif %}"><h3>{{ ["First team", "Second team", "Third team"][loop.index0] }}</h3>
+        <ol>{% for p in five %}<li style="--c:{{ p.color }}"><span class="pos">{{ {"G": "Guard", "PG": "Guard", "SG": "Guard", "F": "Forward", "SF": "Forward", "PF": "Forward", "C": "Center"}.get(p.pos, "") }}</span>
+          <a class="nm" href="{{ p.href }}">{{ p.name }}</a><span class="tm">{{ p.team }} · {{ p.conf }}</span>
+          <div class="ln">{{ p.ppg }} / {{ p.rpg }} / {{ p.apg }}</div></li>{% endfor %}</ol>
+      </div>
+      {% endfor %}
+    </div>
+    {% if honorable %}<p class="hm"><b>Honorable mention</b>{% for p in honorable %}<a href="{{ p.href }}">{{ p.name }}</a> <span class="dash">({{ p.team }})</span>{% if not loop.last %}, {% endif %}{% endfor %}</p>{% endif %}
+  </section>
+
+  <section id="coy" aria-labelledby="h-coy">
+    <h2 id="h-coy">The National-Mid Coach of the Year race</h2>
+    <p class="sub">Where they started, where they are, and the wins nobody saw coming</p>
+    <table class="tbl" id="t-coy">
+      <thead><tr><th>#</th><th>Wk</th><th class="l">Coach</th><th class="bal l">Ballot</th><th>W-L</th><th title="Preseason rank by our numbers">Picked</th><th title="Rank in The National Poll now">Now</th><th class="hide-sm" title="Rating now minus preseason, points per 100 possessions">Climb</th><th title="Wins over what the preseason ratings expected">+Wins</th></tr></thead>
+      <tbody>
+      {% for c in coy %}
+        <tr{% if loop.index > 10 %} class="more"{% endif %}>
+          <td class="rk">{{ c.ballot_rank }}</td><td>{{ move(c, "ballot_rank") }}</td>
+          <td class="tm l"><a class="nm" href="{{ c.href }}"><span class="chip" style="--c:{{ c.color }}"></span>{{ c.coach or "Coach TBA" }}{% if c.interim %} (interim){% endif %}</a><small><a href="{{ c.href }}">{{ c.team }}</a> · {{ c.conf }}</small></td>
+          <td class="bal l"><div class="bar" style="--c:{{ c.color }}"><i style="width:{{ [c.ballot, 2]|max }}%"></i></div><b>{{ c.ballot|round|int }}</b></td>
+          <td>{{ c.record }}</td><td>{{ c.start_rank or "–" }}</td><td>{{ c.rank or "–" }}</td>
+          <td class="hide-sm">{{ "%+.1f"|format(c.climb) }}</td><td>{{ "%+.1f"|format(c.woe) }}</td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+    <button class="showall" type="button" data-t="t-coy">Show the top {{ coy|length }}</button>
+  </section>
+
+  <section id="leagues" aria-labelledby="h-lg">
+    <h2 id="h-lg">Player of the Year favorite in all 27</h2>
+    <p class="sub">Each league's best man on the national ballot · number = national rank</p>
+    <div class="confs">
+      {% for p in conference_leaders %}<div><span class="lg">{{ p.conf }}</span><a href="{{ p.href }}"><span class="chip" style="--c:{{ p.color }}"></span>{{ p.name }}</a><span class="n">{{ p.rank }}</span></div>{% endfor %}
+    </div>
+  </section>
+
+  <section id="method" aria-labelledby="h-method">
+    <h2 id="h-method">How the ballot works</h2>
+    <dl>
+      <dt>Player</dt><dd>55% value, 30% production, 15% winning. Value is his player rating above a replacement-level -2, times his share of the minutes. Production is his average Game Score. Winning is his team's rating in The National Poll. A regular has played 60% of his team's games at 20 minutes a night.</dd>
+      <dt>Rtg</dt><dd>Our player rating: points per 100 possessions better than an average D-I player, built from the box score and tied to how good his team actually is. +5 is all-conference.</dd>
+      <dt>All-American</dt><dd>The top of the player ballot, set into three fives. Every five needs two guards and two bigs, and no school doubles up on one five.</dd>
+      <dt>Coach</dt><dd>45% climb, 35% wins over expected, 20% where the team stands now. The preseason line is where our model had the team before the opener. Beat it and the ballot notices.</dd>
+      <dt>Wk</dt><dd>Ballot rank against seven days ago.</dd>
+      <dt>The conference cut</dt><dd>League by league, the Monday <a href="notes.html">All-Conference Watch</a> runs the same Game Score lens on six conferences a week.</dd>
+    </dl>
+  </section>
+</main>
+{% call hub_foot(eds) %}Box scores from ESPN, ratings ours. Coaches from ESPN with hand-checked changes. Built {{ built }} UTC.{% endcall %}
+<script>
+document.querySelectorAll('.showall').forEach(function (b) {
+  b.addEventListener('click', function () { document.getElementById(b.dataset.t).classList.add('open'); b.remove(); });
+});
+</script>
+</body>
+</html>
