@@ -73,7 +73,7 @@ Gus Ferraro ran a diner on Eighth Avenue in Greeley for thirty-one years and sti
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -102,3 +102,4 @@ Gus Ferraro ran a diner on Eighth Avenue in Greeley for thirty-one years and sti
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/bigsky/games/401913421.html <!-- post:401913421:preview -->
 - 2026-12-05: W 82-73 vs Eastern Washington. Barometer 56 (steady). <!-- g:401913421 -->
 - 2026-12-06: Social recap posted (W 82-73 vs Eastern Washington): https://hardwoodbricks.com/bigsky/games/401913421.html <!-- post:401913421:recap -->
+- 2026-12-13: Social preview posted: https://hardwoodbricks.com/bigsky/games/401921730.html <!-- post:401921730:preview -->
