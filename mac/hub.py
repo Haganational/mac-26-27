@@ -930,6 +930,15 @@ def build(site_root: Path | None = None, base: str = SITE_BASE) -> Path:
                 built=datetime.now(timezone.utc).isoformat(timespec="minutes"), **rr))
     except Exception as e:  # noqa: BLE001 - a bad poll file must not take the front page down
         print(f"rankings: skipped ({e})")
+    from . import awards
+    try:  # The National Mid Awards: Player of the Year, All-National-American Team, Coach of the Year
+        aw = awards.page_context()
+        if aw:
+            (site_root / "awards.html").write_text(env.get_template("awards.html").render(
+                eds=eds, names=names, base=base, season=SEASON_LABEL, noindex=SITE_NOINDEX,
+                built=datetime.now(timezone.utc).isoformat(timespec="minutes"), **aw))
+    except Exception as e:  # noqa: BLE001 - a bad awards file must not take the front page down
+        print(f"awards: skipped ({e!r})")
     from . import clutch
     try:  # Crunch Time: Comeback Kings and Foul Him, from the book's play-by-play
         ct = clutch.page_context()

@@ -144,6 +144,12 @@ jobs:
         continue-on-error: true
         run: |
           if [ "$(date -u +%H)" = "12" ] || [ ! -f data/rankings/polls.json ]; then python -m mac.polls; fi
+      - name: The National Mid Awards (Player of the Year, All-National-American Team, Coach of the Year)
+        # Re-voted once a day on the 12 UTC run, after last night's box scores; one dated file a day for the week arrows.
+        if: ${{ !(github.event_name == 'push' || inputs.mode == 'notes') }}
+        continue-on-error: true
+        run: |
+          if [ "$(date -u +%H)" = "12" ] || [ ! -f data/awards/latest.json ]; then python -m mac.awards build; fi
       - name: All-conference front page (hardwoodbricks.com/)
         # After the editions, so the hub shows every conference's latest games.
         continue-on-error: true
