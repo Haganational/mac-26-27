@@ -4177,21 +4177,21 @@
     "key": null,
     "name": "Creighton Bluejays",
     "abbr": "CREI",
-    "score": 71,
-    "winner": null
+    "score": 73,
+    "winner": true
    },
    "away": {
     "espn_id": "2250",
     "key": "gonzaga",
     "name": "Gonzaga Bulldogs",
     "abbr": "GONZ",
-    "score": 64,
-    "winner": null
+    "score": 69,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:12 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401925714",
@@ -8532,5 +8532,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-13T05:23:01+00:00"
+ "live_at": "2026-12-13T06:12:24+00:00"
 }

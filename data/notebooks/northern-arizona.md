@@ -71,7 +71,7 @@ Rita Yazzie spent twenty-five years running the visitor programs at an observato
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -97,3 +97,4 @@ Rita Yazzie spent twenty-five years running the visitor programs at an observato
 - 2026-12-09: Social preview posted: https://hardwoodbricks.com/bigsky/games/401927868.html <!-- post:401927868:preview -->
 - 2026-12-11: W 82-68 vs Nelson American Indian Warriors. Barometer 56 (steady). <!-- g:401927868 -->
 - 2026-12-11: Social recap posted (W 82-68 vs Nelson American Indian Warriors): https://hardwoodbricks.com/bigsky/games/401927868.html <!-- post:401927868:recap -->
+- 2026-12-13: Social preview posted: https://hardwoodbricks.com/bigsky/games/401927869.html <!-- post:401927869:preview -->
