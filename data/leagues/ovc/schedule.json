@@ -4411,21 +4411,21 @@
     "key": "siue",
     "name": "SIU Edwardsville Cougars",
     "abbr": "SIUE",
-    "score": 73,
-    "winner": null
+    "score": 109,
+    "winner": true
    },
    "away": {
     "espn_id": "2880",
     "key": null,
     "name": "Missouri Baptist Spartans",
     "abbr": "MOBU",
-    "score": 28,
-    "winner": null
+    "score": 38,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "10:49 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920729",
@@ -4456,7 +4456,7 @@
     "key": null,
     "name": "Iowa Hawkeyes",
     "abbr": "IOWA",
-    "score": null,
+    "score": 11,
     "winner": null
    },
    "away": {
@@ -4464,13 +4464,13 @@
     "key": "western-illinois",
     "name": "Western Illinois Leathernecks",
     "abbr": "WIU",
-    "score": null,
+    "score": 8,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:20 - 1st"
   },
   {
    "game_id": "401926737",
@@ -8563,5 +8563,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-13T22:23:14+00:00"
+ "live_at": "2026-12-13T23:08:46+00:00"
 }

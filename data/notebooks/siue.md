@@ -27,9 +27,9 @@ Andre Whitlow edits The Edwardsville Observer and covers the Cougars with a lapt
 
 ## Barometer
 
-**55 of 100, steady.** Record 6-6 (0-0 in conference), streak W2, last five LWLWW.
+**66 of 100, buoyant.** Record 7-6 (0-0 in conference), streak W3, last five WLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Andre editorializes: 63% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Andre editorializes: 70% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Andre Whitlow edits The Edwardsville Observer and covers the Cougars with a lapt
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -99,3 +99,5 @@ Andre Whitlow edits The Edwardsville Observer and covers the Cougars with a lapt
 - 2026-12-10: W 72-62 vs North Dakota Fighting Hawks. Barometer 55 (steady). <!-- g:401926148 -->
 - 2026-12-10: Social recap posted (W 72-62 vs North Dakota Fighting Hawks): https://hardwoodbricks.com/summit/games/401926148.html <!-- post:401926148:recap -->
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/ovc/games/401926149.html <!-- post:401926149:preview -->
+- 2026-12-13: W 109-38 vs Missouri Baptist Spartans. Barometer 66 (buoyant). <!-- g:401926149 -->
+- 2026-12-13: Social recap posted (W 109-38 vs Missouri Baptist Spartans): https://hardwoodbricks.com/ovc/games/401926149.html <!-- post:401926149:recap -->

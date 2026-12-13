@@ -4036,21 +4036,21 @@
     "key": null,
     "name": "Utah Utes",
     "abbr": "UTAH",
-    "score": 89,
-    "winner": null
+    "score": 100,
+    "winner": true
    },
    "away": {
     "espn_id": "2000",
     "key": "abilene-christian",
     "name": "Abilene Christian Wildcats",
     "abbr": "ACU",
-    "score": 81,
-    "winner": null
+    "score": 96,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "2:56 - OT"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final/OT"
   },
   {
    "game_id": "401920712",
@@ -4081,7 +4081,7 @@
     "key": "eastern-kentucky",
     "name": "Eastern Kentucky Colonels",
     "abbr": "EKU",
-    "score": 58,
+    "score": 81,
     "winner": null
    },
    "away": {
@@ -4089,13 +4089,13 @@
     "key": null,
     "name": "Lipscomb Bisons",
     "abbr": "LIP",
-    "score": 59,
+    "score": 83,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "12:16 - 2nd"
+   "detail": "3:57 - OT"
   },
   {
    "game_id": "401929360",
@@ -4126,7 +4126,7 @@
     "key": null,
     "name": "Arkansas Razorbacks",
     "abbr": "ARK",
-    "score": 15,
+    "score": 52,
     "winner": null
    },
    "away": {
@@ -4134,13 +4134,13 @@
     "key": "ut-arlington",
     "name": "UT Arlington Mavericks",
     "abbr": "UTA",
-    "score": 11,
+    "score": 26,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "11:14 - 1st"
+   "detail": "18:37 - 2nd"
   },
   {
    "game_id": "401929361",
@@ -9094,5 +9094,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-13T22:21:12+00:00"
+ "live_at": "2026-12-13T23:06:31+00:00"
 }

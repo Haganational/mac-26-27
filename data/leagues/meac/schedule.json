@@ -3951,7 +3951,7 @@
     "key": null,
     "name": "Iowa State Cyclones",
     "abbr": "ISU",
-    "score": null,
+    "score": 8,
     "winner": null
    },
    "away": {
@@ -3959,13 +3959,13 @@
     "key": "nc-central",
     "name": "North Carolina Central Eagles",
     "abbr": "NCCU",
-    "score": null,
+    "score": 6,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "14:40 - 1st"
   },
   {
    "game_id": "401926860",
@@ -7597,5 +7597,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-13T22:27:41+00:00"
+ "live_at": "2026-12-13T23:13:50+00:00"
 }

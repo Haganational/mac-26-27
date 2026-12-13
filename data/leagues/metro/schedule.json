@@ -5472,7 +5472,7 @@
     "key": "fairfield",
     "name": "Fairfield Stags",
     "abbr": "FAIR",
-    "score": null,
+    "score": 41,
     "winner": null
    },
    "away": {
@@ -5480,13 +5480,13 @@
     "key": null,
     "name": "Le Moyne Dolphins",
     "abbr": "LEM",
-    "score": null,
+    "score": 25,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "0:41 - 1st"
   },
   {
    "game_id": "401922235",
@@ -11572,5 +11572,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-13T21:07:58+00:00"
+ "live_at": "2026-12-13T22:41:03+00:00"
 }

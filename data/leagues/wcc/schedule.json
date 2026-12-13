@@ -4961,7 +4961,7 @@
     "key": "portland",
     "name": "Portland Pilots",
     "abbr": "PORT",
-    "score": 33,
+    "score": 56,
     "winner": null
    },
    "away": {
@@ -4969,13 +4969,13 @@
     "key": null,
     "name": "Eastern Washington Eagles",
     "abbr": "EWU",
-    "score": 52,
+    "score": 80,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "7:16 - 2nd"
   },
   {
    "game_id": "401920352",
@@ -5006,7 +5006,7 @@
     "key": null,
     "name": "Sacramento State Hornets",
     "abbr": "SAC",
-    "score": 7,
+    "score": 31,
     "winner": null
    },
    "away": {
@@ -5014,13 +5014,13 @@
     "key": "pepperdine",
     "name": "Pepperdine Waves",
     "abbr": "PEPP",
-    "score": 0,
+    "score": 37,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "17:23 - 1st"
+   "detail": "2:46 - 1st"
   },
   {
    "game_id": "401917571",
@@ -9854,5 +9854,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-13T22:07:11+00:00"
+ "live_at": "2026-12-13T22:50:33+00:00"
 }
