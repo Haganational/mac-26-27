@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T18:20:07+00:00",
+ "fetched_at": "2026-12-13T12:23:08+00:00",
  "season": 2027,
  "games": [
   {
@@ -5634,11 +5634,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/temple-owls-mens-basketball-tickets-palestra-12-12-2026--sports-ncaa-basketball/production/7395801?wsUser=717",
-    "low": 65.0,
-    "since": "2026-11-18T23:10:13Z"
-   },
+   "tickets": null,
    "venue": "The Palestra",
    "venue_city": "Philadelphia",
    "venue_state": "PA",
@@ -5679,11 +5675,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/tulane-green-wave-mens-basketball-tickets-devlin-fieldhouse-12-12-2026--sports-ncaa-basketball/production/7647555?wsUser=717",
-    "low": 10.0,
-    "since": "2026-11-18T23:10:13Z"
-   },
+   "tickets": null,
    "venue": "Avron B. Fogelman Arena in the Devlin Fieldhouse",
    "venue_city": "New Orleans",
    "venue_state": "LA",
@@ -5711,8 +5703,8 @@
   {
    "game_id": "401920205",
    "date": "2026-12-12T19:30Z",
-   "name": "Florida Atlantic Owls at VCU Rams",
-   "short_name": "FAU VS VCU",
+   "name": "VCU Rams at Florida Atlantic Owls",
+   "short_name": "VCU VS FAU",
    "season_type": "reg",
    "neutral_site": true,
    "conference_game": false,
@@ -5724,27 +5716,23 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/hall-of-fame-series-tickets-kia-center-12-12-2026--sports-ncaa-basketball/production/7419675?wsUser=717",
-    "low": 43.0,
-    "since": "2026-11-18T23:10:13Z"
-   },
+   "tickets": null,
    "venue": "Kia Center",
    "venue_city": "Orlando",
    "venue_state": "FL",
    "home": {
-    "espn_id": "2670",
-    "key": null,
-    "name": "VCU Rams",
-    "abbr": "VCU",
-    "score": 71,
-    "winner": false
-   },
-   "away": {
     "espn_id": "2226",
     "key": "fau",
     "name": "Florida Atlantic Owls",
     "abbr": "FAU",
+    "score": 71,
+    "winner": false
+   },
+   "away": {
+    "espn_id": "2670",
+    "key": null,
+    "name": "VCU Rams",
+    "abbr": "VCU",
     "score": 82,
     "winner": true
    },
@@ -5769,11 +5757,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/tulsa-golden-hurricane-mens-basketball-tickets-reynolds-center-12-12-2026--sports-ncaa-basketball/production/7630467?wsUser=717",
-    "low": 9.0,
-    "since": "2026-11-18T23:10:13Z"
-   },
+   "tickets": null,
    "venue": "Reynolds Center",
    "venue_city": "Tulsa",
    "venue_state": "OK",
@@ -5819,11 +5803,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/dayton-flyers-mens-basketball-tickets-university-of-dayton-arena-12-12-2026--sports-ncaa-basketball/production/7116695?wsUser=717",
-    "low": 12.0,
-    "since": "2026-11-18T23:10:13Z"
-   },
+   "tickets": null,
    "venue": "UD Arena",
    "venue_city": "Dayton",
    "venue_state": "OH",
@@ -5864,11 +5844,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/western-kentucky-hilltoppers-mens-basketball-tickets-diddle-arena-12-12-2026--sports-ncaa-basketball/production/7555402?wsUser=717",
-    "low": 7.0,
-    "since": "2026-11-18T23:10:13Z"
-   },
+   "tickets": null,
    "venue": "E.A. Diddle Arena",
    "venue_city": "Bowling Green",
    "venue_state": "KY",
@@ -5911,7 +5887,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/appalachian-state-mountaineers-mens-basketball-tickets-george-m-holmes-convocation-center-12-13-2026--sports-ncaa-basketball/production/7706560?wsUser=717",
-    "low": 20.0,
+    "low": 15.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Holmes Convocation Center",
@@ -5997,7 +5973,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/coast-to-coast-challenge-tickets-dickies-arena-12-13-2026--sports-ncaa-basketball/production/7506172?wsUser=717",
-    "low": 43.0,
+    "low": 33.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Ariat Arena",
@@ -6042,7 +6018,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/wichita-state-shockers-mens-basketball-tickets-charles-koch-arena-12-14-2026--sports-ncaa-basketball/production/7519351?wsUser=717",
-    "low": 21.0,
+    "low": 26.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Charles Koch Arena",
@@ -6312,7 +6288,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/south-florida-bulls-mens-basketball-tickets-yuengling-center-12-16-2026--sports-ncaa-basketball/production/7340455?wsUser=717",
-    "low": 26.0,
+    "low": 30.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Yuengling Center",
@@ -9852,7 +9828,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/wichita-state-shockers-mens-basketball-tickets-charles-koch-arena-1-28-2027--sports-ncaa-basketball/production/7630258?wsUser=717",
-    "low": 50.0,
+    "low": 52.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Charles Koch Arena",
@@ -12345,7 +12321,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/florida-atlantic-owls-mens-basketball-tickets-eleanor-r-baldwin-arena-10-7-2026--sports-ncaa-basketball/production/7613234?wsUser=717",
-    "low": 45.0,
+    "low": 46.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Abessinio Court at Eleanor R. Baldwin Arena",
@@ -12489,6 +12465,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-13T02:25:28+00:00"
+ ]
 }

@@ -69,7 +69,7 @@ Tiger Priya earned her nickname as a high school point guard who pressed full co
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 2
+- Social posts on their games: 3
 
 ## Log
 
@@ -93,3 +93,4 @@ Tiger Priya earned her nickname as a high school point guard who pressed full co
 - 2026-12-01: Social preview posted: https://hardwoodbricks.com/caa/games/401926839.html <!-- post:401926839:preview -->
 - 2026-12-03: W 93-65 vs Penn State York Nittany Lions. Barometer 67 (buoyant). <!-- g:401926839 -->
 - 2026-12-03: Social recap posted (W 93-65 vs Penn State York Nittany Lions): https://hardwoodbricks.com/caa/games/401926839.html <!-- post:401926839:recap -->
+- 2026-12-13: Social preview posted: https://hardwoodbricks.com/caa/games/401926860.html <!-- post:401926860:preview -->

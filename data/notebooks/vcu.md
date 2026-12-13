@@ -27,9 +27,9 @@ Diamond Brooks grew up in Richmond's Jackson Ward, the daughter of a gospel orga
 
 ## Barometer
 
-**61 of 100, steady.** Record 7-3 (0-0 in conference), streak L1, last five WWWWL.
+**83 of 100, giddy.** Record 8-2 (0-0 in conference), streak W5, last five WWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Diamond editorializes: 67% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Diamond editorializes: 81% of stories right now.
 
 ## School and town
 

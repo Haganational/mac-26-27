@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T18:22:02+00:00",
+ "fetched_at": "2026-12-13T12:25:44+00:00",
  "season": 2027,
  "games": [
   {
@@ -6312,11 +6312,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/ole-miss-rebels-mens-basketball-tickets-landers-center-12-12-2026--sports-ncaa-basketball/production/7804835?wsUser=717",
-    "low": 43.0,
-    "since": "2026-11-18T23:11:12Z"
-   },
+   "tickets": null,
    "venue": "Landers Center",
    "venue_city": "Southaven",
    "venue_state": "MS",
@@ -6362,11 +6358,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/st-thomas-tommies-mens-basketball-tickets-lee-and-penny-anderson-arena-12-12-2026--sports-ncaa-basketball/production/7710768?wsUser=717",
-    "low": 40.0,
-    "since": "2026-11-18T23:11:12Z"
-   },
+   "tickets": null,
    "venue": "Lee & Penny Anderson Arena",
    "venue_city": "Saint Paul",
    "venue_state": "MN",
@@ -6384,51 +6376,6 @@
     "name": "Arkansas State Red Wolves",
     "abbr": "ARST",
     "score": 84,
-    "winner": false
-   },
-   "status": "STATUS_FINAL",
-   "completed": true,
-   "live": false,
-   "detail": "Final"
-  },
-  {
-   "game_id": "401929415",
-   "date": "2026-12-12T20:00Z",
-   "name": "Texas Southern Tigers at Georgia State Panthers",
-   "short_name": "TXSO @ GAST",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": false,
-   "time_tba": false,
-   "broadcasts": [
-    {
-     "name": "ESPN+",
-     "kind": "Streaming",
-     "market": "National"
-    }
-   ],
-   "tickets": {
-    "url": "https://www.vividseats.com/georgia-state-panthers-mens-basketball-tickets-gsu-convocation-center-12-12-2026--sports-ncaa-basketball/production/7864160?wsUser=717",
-    "low": 26.0,
-    "since": "2026-11-18T23:11:12Z"
-   },
-   "venue": "GSU Convocation Center",
-   "venue_city": "Atlanta",
-   "venue_state": "GA",
-   "home": {
-    "espn_id": "2247",
-    "key": "georgia-state",
-    "name": "Georgia State Panthers",
-    "abbr": "GAST",
-    "score": 85,
-    "winner": true
-   },
-   "away": {
-    "espn_id": "2640",
-    "key": null,
-    "name": "Texas Southern Tigers",
-    "abbr": "TXSO",
-    "score": 80,
     "winner": false
    },
    "status": "STATUS_FINAL",
@@ -6457,11 +6404,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/oral-roberts-golden-eagles-mens-basketball-tickets-mabee-center-12-12-2026--sports-ncaa-basketball/production/7529808?wsUser=717",
-    "low": 59.0,
-    "since": "2026-11-18T23:11:12Z"
-   },
+   "tickets": null,
    "venue": "Mabee Center",
    "venue_city": "Tulsa",
    "venue_state": "OK",
@@ -6487,6 +6430,47 @@
    "detail": "Final/OT"
   },
   {
+   "game_id": "401929415",
+   "date": "2026-12-12T20:25Z",
+   "name": "Texas Southern Tigers at Georgia State Panthers",
+   "short_name": "TXSO @ GAST",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": false,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
+   "tickets": null,
+   "venue": "GSU Convocation Center",
+   "venue_city": "Atlanta",
+   "venue_state": "GA",
+   "home": {
+    "espn_id": "2247",
+    "key": "georgia-state",
+    "name": "Georgia State Panthers",
+    "abbr": "GAST",
+    "score": 85,
+    "winner": true
+   },
+   "away": {
+    "espn_id": "2640",
+    "key": null,
+    "name": "Texas Southern Tigers",
+    "abbr": "TXSO",
+    "score": 80,
+    "winner": false
+   },
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
+  },
+  {
    "game_id": "401925091",
    "date": "2026-12-12T21:00Z",
    "name": "Stephen F. Austin Lumberjacks at Louisiana Tech Bulldogs",
@@ -6502,11 +6486,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/louisiana-tech-bulldogs-mens-basketball-tickets-thomas-assembly-center-12-12-2026--sports-ncaa-basketball/production/7667299?wsUser=717",
-    "low": 9.0,
-    "since": "2026-11-18T23:11:12Z"
-   },
+   "tickets": null,
    "venue": "Thomas Assembly Center",
    "venue_city": "Ruston",
    "venue_state": "LA",
@@ -6593,11 +6573,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/georgia-southern-eagles-mens-basketball-tickets-jack-and-ruth-ann-hill-convocation-center-12-12-2026--sports-ncaa-basketball/production/7913040?wsUser=717",
-    "low": 41.0,
-    "since": "2026-11-20T23:21:50Z"
-   },
+   "tickets": null,
    "venue": "Jack and Ruth Ann Hill Convocation Center",
    "venue_city": "Statesboro",
    "venue_state": "GA",
@@ -6638,11 +6614,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/marshall-thundering-herd-mens-basketball-tickets-cam-henderson-center-12-12-2026--sports-ncaa-basketball/production/7420274?wsUser=717",
-    "low": 14.0,
-    "since": "2026-11-18T23:11:12Z"
-   },
+   "tickets": null,
    "venue": "Cam Henderson Center",
    "venue_city": "Huntington",
    "venue_state": "WV",
@@ -6685,7 +6657,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/appalachian-state-mountaineers-mens-basketball-tickets-george-m-holmes-convocation-center-12-13-2026--sports-ncaa-basketball/production/7706560?wsUser=717",
-    "low": 20.0,
+    "low": 15.0,
     "since": "2026-11-18T23:11:12Z"
    },
    "venue": "Holmes Convocation Center",
@@ -6730,7 +6702,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/coastal-carolina-chanticleers-mens-basketball-tickets-htc-center-12-13-2026--sports-ncaa-basketball/production/7728811?wsUser=717",
-    "low": 35.0,
+    "low": 24.0,
     "since": "2026-11-18T23:11:12Z"
    },
    "venue": "The HTC Center",
@@ -6775,7 +6747,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/southern-miss-golden-eagles-mens-basketball-tickets-reed-green-coliseum-12-14-2026--sports-ncaa-basketball/production/7892481?wsUser=717",
-    "low": 15.0,
+    "low": 13.0,
     "since": "2026-11-19T12:09:49Z"
    },
    "venue": "Reed Green Coliseum",
@@ -9304,7 +9276,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/old-dominion-monarchs-mens-basketball-tickets-chartway-arena-1-13-2027--sports-ncaa-basketball/production/7398238?wsUser=717",
-    "low": 49.0,
+    "low": 48.0,
     "since": "2026-11-18T23:11:12Z"
    },
    "venue": "Chartway Arena",
@@ -12821,6 +12793,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-13T02:28:24+00:00"
+ ]
 }

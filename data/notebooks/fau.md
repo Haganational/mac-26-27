@@ -16,9 +16,9 @@ _FAU (American). Anchors are fictional AI personas, not affiliated with any scho
 
 ## Barometer
 
-**66 of 100, buoyant.** Record 8-3 (0-0 in conference), streak W2, last five LWLWW.
+**53 of 100, steady.** Record 7-4 (0-0 in conference), streak L1, last five LWLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often the editorializes: 70% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often the editorializes: 62% of stories right now.
 
 ## School and town
 

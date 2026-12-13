@@ -1,0 +1,141 @@
+{
+ "date": "2026-12-13",
+ "locked_at": "2026-12-13T12:53+00:00",
+ "board": 25,
+ "picks": {
+  "merv": [
+   {
+    "kind": "total",
+    "game": "401926832",
+    "tip": "2026-12-13T19:00Z",
+    "matchup": "Monmouth Hawks at Robert Morris Colonials",
+    "side": "under",
+    "line": 137.0,
+    "label": "Under 137",
+    "why": "Model has it 8.3 under the total."
+   },
+   {
+    "kind": "side",
+    "game": "401921421",
+    "tip": "2026-12-13T21:30Z",
+    "matchup": "Texas State Bobcats vs. North Texas Mean Green",
+    "side": "away",
+    "team": "Texas State Bobcats",
+    "abbr": "TXST",
+    "line": -4.0,
+    "label": "Texas State Bobcats -4",
+    "why": "Third-stingiest defense on the board: 62.8 allowed a game."
+   }
+  ],
+  "leslie": [
+   {
+    "kind": "total",
+    "game": "401920698",
+    "tip": "2026-12-13T21:00Z",
+    "matchup": "Northeastern Huskies at Vermont Catamounts",
+    "side": "over",
+    "line": 148.5,
+    "label": "Over 148.5",
+    "why": "Model has it 9.0 over the total."
+   },
+   {
+    "kind": "side",
+    "game": "401917572",
+    "tip": "2026-12-13T21:00Z",
+    "matchup": "Eastern Washington Eagles at Portland Pilots",
+    "side": "home",
+    "team": "Portland Pilots",
+    "abbr": "PORT",
+    "line": -4.0,
+    "label": "Portland Pilots -4",
+    "why": "Second-highest scoring team on the board: 85.5 a game."
+   }
+  ],
+  "brett": [
+   {
+    "kind": "side",
+    "game": "401909779",
+    "tip": "2026-12-13T23:00Z",
+    "matchup": "North Carolina Central Eagles at Iowa State Cyclones",
+    "side": "away",
+    "team": "North Carolina Central Eagles",
+    "abbr": "NCCU",
+    "line": 41.5,
+    "label": "North Carolina Central Eagles +41.5",
+    "why": "Model is 10.0 points off the number."
+   },
+   {
+    "kind": "side",
+    "game": "401906787",
+    "tip": "2026-12-13T19:00Z",
+    "matchup": "Alabama A&M Bulldogs at Georgia Bulldogs",
+    "side": "away",
+    "team": "Alabama A&M Bulldogs",
+    "abbr": "AAMU",
+    "line": 29.5,
+    "label": "Alabama A&M Bulldogs +29.5",
+    "why": "Model is 8.9 points off the number."
+   }
+  ],
+  "shark": [
+   {
+    "kind": "side",
+    "game": "401920873",
+    "tip": "2026-12-13T21:00Z",
+    "matchup": "Drexel Dragons at NJIT Highlanders",
+    "side": "home",
+    "team": "NJIT Highlanders",
+    "abbr": "NJIT",
+    "line": 4.5,
+    "label": "NJIT Highlanders +4.5",
+    "why": "Home dog in the window. I like a building that owes me money."
+   },
+   {
+    "kind": "total",
+    "game": "401920873",
+    "tip": "2026-12-13T21:00Z",
+    "matchup": "Drexel Dragons at NJIT Highlanders",
+    "side": "over",
+    "line": 133.5,
+    "label": "Over 133.5",
+    "why": "The organ player at the ice rink hasn't missed a note in nine years. Tonight he's out sick. Over. That's all I can say."
+   }
+  ]
+ },
+ "column": {
+  "byline": "shark",
+  "by": "Edwin \u201cThe Shark\u201d Sinclair",
+  "head": "Tops: Leslie. Bottoms: Merv.",
+  "paras": [
+   "The sun's up over the boardwalk and so are my associates.",
+   "Leslie took the top of the board last night at 2-0, +1.82 units.",
+   "And at the bottom, Merv: 0-2, -2.00 units. Somebody check on them.",
+   "Leslie went 2-0. A clean sweep.",
+   "Merv's Under 134.5 died with 2 seconds left in overtime, on Boden Williams's three-pointer.",
+   "Over 150.5 was dead for Leslie until Mikhail Protsenko's free throw with 28 seconds left. Back door, front door, still a door."
+  ],
+  "lines": [
+   {
+    "key": "merv",
+    "who": "Merv",
+    "text": "Under 137. Model has it 8.3 under the total. Nobody's scoring on anybody in my world. Texas State Bobcats -4. Third-stingiest defense on the board: 62.8 allowed a game. Defense travels."
+   },
+   {
+    "key": "leslie",
+    "who": "Leslie",
+    "text": "Over 148.5. Model has it 9.0 over the total. Turn the scoreboard up, honey. Portland Pilots -4. Second-highest scoring team on the board: 85.5 a game. Let 'em cook."
+   },
+   {
+    "key": "brett",
+    "who": "Brett",
+    "text": "North Carolina Central Eagles +41.5. Model is 10.0 points off the number. The spreadsheet has spoken. Alabama A&M Bulldogs +29.5. Model is 8.9 points off the number. The spreadsheet has spoken."
+   },
+   {
+    "key": "shark",
+    "who": "The Shark",
+    "text": "NJIT Highlanders +4.5. Home dog in the window. I like a building that owes me money. Over 133.5. The organ player at the ice rink hasn't missed a note in nine years. Tonight he's out sick. Over. That's all I can say."
+   }
+  ],
+  "close": "Season ledger: Brett leads at 27-19-2, +5.57 units."
+ }
+}
