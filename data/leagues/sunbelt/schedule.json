@@ -6713,21 +6713,21 @@
     "key": "coastal-carolina",
     "name": "Coastal Carolina Chanticleers",
     "abbr": "CCU",
-    "score": 63,
-    "winner": null
+    "score": 91,
+    "winner": true
    },
    "away": {
     "espn_id": "108942",
     "key": null,
     "name": "Carolina University Bruins",
     "abbr": "CU",
-    "score": 31,
-    "winner": null
+    "score": 49,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "11:17 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401929443",
@@ -12794,5 +12794,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-13T21:22:14+00:00"
+ "live_at": "2026-12-13T22:10:08+00:00"
 }

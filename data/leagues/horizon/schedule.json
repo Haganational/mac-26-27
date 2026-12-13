@@ -5231,7 +5231,7 @@
     "key": "detroit-mercy",
     "name": "Detroit Mercy Titans",
     "abbr": "DETM",
-    "score": 5,
+    "score": 48,
     "winner": null
    },
    "away": {
@@ -5239,13 +5239,13 @@
     "key": null,
     "name": "Cleary University Cougars",
     "abbr": "CLRY",
-    "score": 2,
+    "score": 27,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "18:24 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401926110",
@@ -10848,5 +10848,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-13T21:04:32+00:00"
+ "live_at": "2026-12-13T21:56:30+00:00"
 }

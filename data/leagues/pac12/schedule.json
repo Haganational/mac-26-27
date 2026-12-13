@@ -4247,7 +4247,7 @@
     "key": null,
     "name": "North Texas Mean Green",
     "abbr": "UNT",
-    "score": null,
+    "score": 5,
     "winner": null
    },
    "away": {
@@ -4255,13 +4255,13 @@
     "key": "texas-state",
     "name": "Texas State Bobcats",
     "abbr": "TXST",
-    "score": null,
+    "score": 15,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:48 - 1st"
   },
   {
    "game_id": "401921737",
@@ -8511,5 +8511,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-13T22:06:09+00:00"
 }

@@ -27,9 +27,9 @@ Desmond Okoye grew up in Plaza Midwood, where his stepfather Emeka ran the rec c
 
 ## Barometer
 
-**81 of 100, giddy.** Record 8-2 (0-0 in conference), streak W6, last five WWWWW.
+**85 of 100, giddy.** Record 9-2 (0-0 in conference), streak W7, last five WWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Desmond editorializes: 79% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Desmond editorializes: 82% of stories right now.
 
 ## School and town
 
@@ -96,3 +96,5 @@ Desmond Okoye grew up in Plaza Midwood, where his stepfather Emeka ran the rec c
 - 2026-12-06: W 89-78 vs North Alabama Lions. Barometer 81 (giddy). <!-- g:401925823 -->
 - 2026-12-07: Social recap posted (W 89-78 vs North Alabama Lions): https://hardwoodbricks.com/american/games/401925823.html <!-- post:401925823:recap -->
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/american/games/401925824.html <!-- post:401925824:preview -->
+- 2026-12-13: W 102-51 vs Johnson C. Smith Golden Bulls. Barometer 85 (giddy). <!-- g:401925824 -->
+- 2026-12-13: Social recap posted (W 102-51 vs Johnson C. Smith Golden Bulls): https://hardwoodbricks.com/american/games/401925824.html <!-- post:401925824:recap -->
