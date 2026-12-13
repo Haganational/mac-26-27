@@ -4747,7 +4747,7 @@
     "key": null,
     "name": "Portland Pilots",
     "abbr": "PORT",
-    "score": null,
+    "score": 18,
     "winner": null
    },
    "away": {
@@ -4755,13 +4755,13 @@
     "key": "eastern-washington",
     "name": "Eastern Washington Eagles",
     "abbr": "EWU",
-    "score": null,
+    "score": 26,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "8:04 - 1st"
   },
   {
    "game_id": "401927869",
@@ -10010,5 +10010,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-13T21:31:52+00:00"
 }

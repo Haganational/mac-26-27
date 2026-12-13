@@ -5427,21 +5427,21 @@
     "key": "niagara",
     "name": "Niagara Purple Eagles",
     "abbr": "NIA",
-    "score": 44,
-    "winner": null
+    "score": 96,
+    "winner": true
    },
    "away": {
     "espn_id": "2365",
     "key": null,
     "name": "Mansfield Mountaineers",
     "abbr": "MNFD",
-    "score": 28,
-    "winner": null
+    "score": 70,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "19:37 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401919789",
@@ -11572,5 +11572,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-13T20:03:53+00:00"
+ "live_at": "2026-12-13T21:07:58+00:00"
 }

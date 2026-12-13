@@ -5898,21 +5898,21 @@
     "key": null,
     "name": "Robert Morris Colonials",
     "abbr": "RMU",
-    "score": 56,
-    "winner": null
+    "score": 76,
+    "winner": true
    },
    "away": {
     "espn_id": "2405",
     "key": "monmouth",
     "name": "Monmouth Hawks",
     "abbr": "MONM",
-    "score": 37,
-    "winner": null
+    "score": 57,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "9:30 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920873",
@@ -5943,7 +5943,7 @@
     "key": null,
     "name": "NJIT Highlanders",
     "abbr": "NJIT",
-    "score": null,
+    "score": 9,
     "winner": null
    },
    "away": {
@@ -5951,13 +5951,13 @@
     "key": "drexel",
     "name": "Drexel Dragons",
     "abbr": "DREX",
-    "score": null,
+    "score": 20,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "9:06 - 1st"
   },
   {
    "game_id": "401920698",
@@ -5988,7 +5988,7 @@
     "key": null,
     "name": "Vermont Catamounts",
     "abbr": "UVM",
-    "score": null,
+    "score": 12,
     "winner": null
    },
    "away": {
@@ -5996,13 +5996,13 @@
     "key": "northeastern",
     "name": "Northeastern Huskies",
     "abbr": "NE",
-    "score": null,
+    "score": 15,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "14:13 - 1st"
   },
   {
    "game_id": "401926860",
@@ -12099,5 +12099,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-13T20:26:06+00:00"
+ "live_at": "2026-12-13T21:26:21+00:00"
 }

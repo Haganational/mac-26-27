@@ -5145,21 +5145,21 @@
     "key": "cleveland-state",
     "name": "Cleveland State Vikings",
     "abbr": "CLE",
-    "score": 46,
-    "winner": null
+    "score": 89,
+    "winner": true
    },
    "away": {
     "espn_id": "478",
     "key": null,
     "name": "Penn State Altoona Nittany Lions",
     "abbr": "PSAL",
-    "score": 26,
-    "winner": null
+    "score": 56,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401926832",
@@ -5190,21 +5190,21 @@
     "key": "robert-morris",
     "name": "Robert Morris Colonials",
     "abbr": "RMU",
-    "score": 38,
-    "winner": null
+    "score": 76,
+    "winner": true
    },
    "away": {
     "espn_id": "2405",
     "key": null,
     "name": "Monmouth Hawks",
     "abbr": "MONM",
-    "score": 16,
-    "winner": null
+    "score": 57,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401928805",
@@ -5231,7 +5231,7 @@
     "key": "detroit-mercy",
     "name": "Detroit Mercy Titans",
     "abbr": "DETM",
-    "score": null,
+    "score": 5,
     "winner": null
    },
    "away": {
@@ -5239,13 +5239,13 @@
     "key": null,
     "name": "Cleary University Cougars",
     "abbr": "CLRY",
-    "score": null,
+    "score": 2,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "18:24 - 1st"
   },
   {
    "game_id": "401926110",
@@ -10848,5 +10848,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-13T19:59:44+00:00"
+ "live_at": "2026-12-13T21:04:32+00:00"
 }

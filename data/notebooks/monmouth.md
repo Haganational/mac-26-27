@@ -27,9 +27,9 @@ Jersey Jo Romano ran a boardwalk ring-toss stand every summer and drove a school
 
 ## Barometer
 
-**15 of 100, despondent.** Record 1-9 (0-0 in conference), streak L7, last five LLLLL.
+**13 of 100, despondent.** Record 1-10 (0-0 in conference), streak L8, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Jersey editorializes: 82% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Jersey editorializes: 83% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Jersey Jo Romano ran a boardwalk ring-toss stand every summer and drove a school
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -99,3 +99,5 @@ Jersey Jo Romano ran a boardwalk ring-toss stand every summer and drove a school
 - 2026-12-09: L 68-73 vs La Salle Explorers. Barometer 15 (despondent). <!-- g:401925815 -->
 - 2026-12-09: Social recap posted (L 68-73 vs La Salle Explorers): https://hardwoodbricks.com/a10/games/401925815.html <!-- post:401925815:recap -->
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/horizon/games/401926832.html <!-- post:401926832:preview -->
+- 2026-12-13: L 57-76 at Robert Morris Colonials. Barometer 13 (despondent). <!-- g:401926832 -->
+- 2026-12-13: Social recap posted (L 57-76 vs Robert Morris Colonials): https://hardwoodbricks.com/horizon/games/401926832.html <!-- post:401926832:recap -->

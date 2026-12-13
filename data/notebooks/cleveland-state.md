@@ -27,9 +27,9 @@ Dan Kowalski grew up in Slavic Village, son of a steel mill electrician and a pa
 
 ## Barometer
 
-**51 of 100, steady.** Record 5-5 (1-1 in conference), streak W1, last five LLWLW.
+**60 of 100, steady.** Record 6-5 (1-1 in conference), streak W2, last five LWLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Dan editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Dan editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Dan Kowalski grew up in Slavic Village, son of a steel mill electrician and a pa
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -99,3 +99,5 @@ Dan Kowalski grew up in Slavic Village, son of a steel mill electrician and a pa
 - 2026-12-05: W 68-67 at Purdue Fort Wayne. Barometer 51 (steady). <!-- g:401919212 -->
 - 2026-12-05: Social recap posted (W 68-67 vs Purdue Fort Wayne): https://hardwoodbricks.com/horizon/games/401919212.html <!-- post:401919212:recap -->
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/horizon/games/401921171.html <!-- post:401921171:preview -->
+- 2026-12-13: W 89-56 vs Penn State Altoona Nittany Lions. Barometer 60 (steady). <!-- g:401921171 -->
+- 2026-12-13: Social recap posted (W 89-56 vs Penn State Altoona Nittany Lions): https://hardwoodbricks.com/horizon/games/401921171.html <!-- post:401921171:recap -->

@@ -4411,7 +4411,7 @@
     "key": "siue",
     "name": "SIU Edwardsville Cougars",
     "abbr": "SIUE",
-    "score": null,
+    "score": 41,
     "winner": null
    },
    "away": {
@@ -4419,13 +4419,13 @@
     "key": null,
     "name": "Missouri Baptist Spartans",
     "abbr": "MOBU",
-    "score": null,
+    "score": 19,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "2:08 - 1st"
   },
   {
    "game_id": "401920729",
@@ -8562,5 +8562,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-13T21:39:24+00:00"
 }

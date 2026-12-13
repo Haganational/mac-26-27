@@ -4882,7 +4882,7 @@
     "key": "njit",
     "name": "NJIT Highlanders",
     "abbr": "NJIT",
-    "score": null,
+    "score": 16,
     "winner": null
    },
    "away": {
@@ -4890,13 +4890,13 @@
     "key": null,
     "name": "Drexel Dragons",
     "abbr": "DREX",
-    "score": null,
+    "score": 29,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:02 - 1st"
   },
   {
    "game_id": "401920698",
@@ -4927,7 +4927,7 @@
     "key": "vermont",
     "name": "Vermont Catamounts",
     "abbr": "UVM",
-    "score": null,
+    "score": 21,
     "winner": null
    },
    "away": {
@@ -4935,13 +4935,13 @@
     "key": null,
     "name": "Northeastern Huskies",
     "abbr": "NE",
-    "score": null,
+    "score": 22,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "8:08 - 1st"
   },
   {
    "game_id": "401923450",
@@ -8910,5 +8910,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-13T21:40:47+00:00"
 }

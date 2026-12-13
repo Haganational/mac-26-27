@@ -27,9 +27,9 @@ Monica Ruiz edits The Tenleytown Mercury and covers the Eagles as the hardest-wo
 
 ## Barometer
 
-**37 of 100, testy.** Record 6-6 (0-0 in conference), streak L3, last five LWLLL.
+**50 of 100, steady.** Record 7-6 (0-0 in conference), streak W1, last five WLLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Monica editorializes: 68% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Monica editorializes: 60% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Monica Ruiz edits The Tenleytown Mercury and covers the Eagles as the hardest-wo
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -103,3 +103,5 @@ Monica Ruiz edits The Tenleytown Mercury and covers the Eagles as the hardest-wo
 - 2026-12-10: L 67-88 at George Washington Revolutionaries. Barometer 37 (testy). <!-- g:401911214 -->
 - 2026-12-10: Social recap posted (L 67-88 vs George Washington Revolutionaries): https://hardwoodbricks.com/a10/games/401911214.html <!-- post:401911214:recap -->
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/patriot/games/401912218.html <!-- post:401912218:preview -->
+- 2026-12-13: W 75-42 at Maryland Eastern Shore Hawks. Barometer 50 (steady). <!-- g:401912218 -->
+- 2026-12-13: Social recap posted (W 75-42 vs Maryland Eastern Shore Hawks): https://hardwoodbricks.com/patriot/games/401912218.html <!-- post:401912218:recap -->
