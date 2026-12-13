@@ -27,17 +27,6 @@
     "worth": 43
    },
    {
-    "abbr": "APP",
-    "game_id": "401918983",
-    "kind": "ratings",
-    "short": "App State",
-    "side": "home",
-    "team_id": "2026",
-    "tip": "2026-12-13T18:00Z",
-    "why": "Our ratings 81%, pregame win chance 67%.",
-    "worth": 33
-   },
-   {
     "abbr": "PORT",
     "game_id": "401917572",
     "kind": "ratings",
@@ -47,6 +36,17 @@
     "tip": "2026-12-13T21:00Z",
     "why": "Our ratings 75%, pregame win chance 61%.",
     "worth": 39
+   },
+   {
+    "abbr": "APP",
+    "game_id": "401918983",
+    "kind": "ratings",
+    "short": "App State",
+    "side": "home",
+    "team_id": "2026",
+    "tip": "2026-12-13T18:00Z",
+    "why": "Our ratings 81%, pregame win chance 67%.",
+    "worth": 33
    },
    {
     "abbr": "GRAM",
@@ -229,7 +229,7 @@
    "team_id": "2000",
    "tip": "2026-12-13T20:00Z",
    "why": "Homer pick.",
-   "worth": 85
+   "worth": 86
   },
   {
    "abbr": "GRAM",
@@ -361,7 +361,7 @@
    "team_id": "326",
    "tip": "2026-12-13T21:30Z",
    "why": "Homer pick.",
-   "worth": 39
+   "worth": 40
   },
   {
    "abbr": "FAIR",
@@ -373,7 +373,7 @@
    "team_id": "2217",
    "tip": "2026-12-13T22:00Z",
    "why": "Homer pick.",
-   "worth": 31
+   "worth": 30
   },
   {
    "abbr": "LEM",
