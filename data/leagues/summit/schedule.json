@@ -4565,7 +4565,7 @@
     "key": null,
     "name": "Cal State Northridge Matadors",
     "abbr": "CSUN",
-    "score": null,
+    "score": 41,
     "winner": null
    },
    "away": {
@@ -4573,13 +4573,13 @@
     "key": "north-dakota",
     "name": "North Dakota Fighting Hawks",
     "abbr": "UND",
-    "score": null,
+    "score": 30,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401927376",
@@ -8218,5 +8218,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-13T01:37:22+00:00"
+ "live_at": "2026-12-13T03:51:45+00:00"
 }

@@ -68,7 +68,7 @@ Anastasia Volkov grew up in St. Louis's Tower Grove, the daughter of a Russian-b
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -98,3 +98,4 @@ Anastasia Volkov grew up in St. Louis's Tower Grove, the daughter of a Russian-b
 - 2026-12-07: Social recap posted (W 98-73 vs Southeast Missouri State Redhawks): https://hardwoodbricks.com/a10/games/401911257.html <!-- post:401911257:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/a10/games/401909510.html <!-- post:401909510:preview -->
 - 2026-12-12: W 86-84 vs DePaul Blue Demons. Barometer 66 (buoyant). <!-- g:401909510 -->
+- 2026-12-13: Social recap posted (W 86-84 vs DePaul Blue Demons): https://hardwoodbricks.com/a10/games/401909510.html <!-- post:401909510:recap -->

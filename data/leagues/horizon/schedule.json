@@ -5124,21 +5124,21 @@
     "key": null,
     "name": "Loyola Chicago Ramblers",
     "abbr": "LUC",
-    "score": 40,
-    "winner": null
+    "score": 69,
+    "winner": true
    },
    "away": {
     "espn_id": "85",
     "key": "iu-indy",
     "name": "IU Indianapolis Jaguars",
     "abbr": "IUIN",
-    "score": 38,
-    "winner": null
+    "score": 66,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401921171",
@@ -10868,5 +10868,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-13T02:06:13+00:00"
+ "live_at": "2026-12-13T03:15:16+00:00"
 }

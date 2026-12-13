@@ -4234,21 +4234,21 @@
     "key": "uc-santa-barbara",
     "name": "UC Santa Barbara Gauchos",
     "abbr": "UCSB",
-    "score": 38,
-    "winner": null
+    "score": 60,
+    "winner": true
    },
    "away": {
     "espn_id": "43",
     "key": null,
     "name": "Yale Bulldogs",
     "abbr": "YALE",
-    "score": 30,
-    "winner": null
+    "score": 51,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "15:58 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920374",
@@ -4279,7 +4279,7 @@
     "key": "uc-san-diego",
     "name": "UC San Diego Tritons",
     "abbr": "UCSD",
-    "score": 21,
+    "score": 63,
     "winner": null
    },
    "away": {
@@ -4287,13 +4287,13 @@
     "key": null,
     "name": "Stanton Elks",
     "abbr": "STN",
-    "score": 7,
+    "score": 30,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "14:10 - 1st"
+   "detail": "11:33 - 2nd"
   },
   {
    "game_id": "401920140",
@@ -4324,7 +4324,7 @@
     "key": "csu-bakersfield",
     "name": "Cal State Bakersfield Roadrunners",
     "abbr": "CSUB",
-    "score": null,
+    "score": 49,
     "winner": null
    },
    "away": {
@@ -4332,13 +4332,13 @@
     "key": null,
     "name": "Whittier Poets",
     "abbr": "WHTR",
-    "score": null,
+    "score": 30,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "0:31 - 1st"
   },
   {
    "game_id": "401920301",
@@ -4369,7 +4369,7 @@
     "key": "csun",
     "name": "Cal State Northridge Matadors",
     "abbr": "CSUN",
-    "score": null,
+    "score": 17,
     "winner": null
    },
    "away": {
@@ -4377,13 +4377,13 @@
     "key": null,
     "name": "North Dakota Fighting Hawks",
     "abbr": "UND",
-    "score": null,
+    "score": 14,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "10:37 - 1st"
   },
   {
    "game_id": "401920352",
@@ -10546,5 +10546,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-13T02:13:21+00:00"
+ "live_at": "2026-12-13T03:21:54+00:00"
 }

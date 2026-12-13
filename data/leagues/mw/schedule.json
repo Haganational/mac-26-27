@@ -4174,21 +4174,21 @@
     "key": "new-mexico",
     "name": "New Mexico Lobos",
     "abbr": "UNM",
-    "score": 90,
-    "winner": null
+    "score": 92,
+    "winner": true
    },
    "away": {
     "espn_id": "2608",
     "key": null,
     "name": "Saint Mary's Gaels",
     "abbr": "SMC",
-    "score": 89,
-    "winner": null
+    "score": 91,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "1:06 - OT"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final/OT"
   },
   {
    "game_id": "401911476",
@@ -4219,7 +4219,7 @@
     "key": "san-jose-state",
     "name": "San Jos\u00e9 State Spartans",
     "abbr": "SJSU",
-    "score": 3,
+    "score": 53,
     "winner": null
    },
    "away": {
@@ -4227,13 +4227,13 @@
     "key": null,
     "name": "Southern Utah Thunderbirds",
     "abbr": "SUU",
-    "score": 2,
+    "score": 38,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "18:08 - 1st"
+   "detail": "14:20 - 2nd"
   },
   {
    "game_id": "401911462",
@@ -4264,7 +4264,7 @@
     "key": "nevada",
     "name": "Nevada Wolf Pack",
     "abbr": "NEV",
-    "score": null,
+    "score": 8,
     "winner": null
    },
    "away": {
@@ -4272,13 +4272,13 @@
     "key": null,
     "name": "Sam Houston Bearkats",
     "abbr": "SHSU",
-    "score": null,
+    "score": 6,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:43 - 1st"
   },
   {
    "game_id": "401929007",
@@ -9250,5 +9250,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-13T02:08:31+00:00"
+ "live_at": "2026-12-13T03:17:31+00:00"
 }

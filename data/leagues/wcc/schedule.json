@@ -4891,21 +4891,21 @@
     "key": "seattle",
     "name": "Seattle U Redhawks",
     "abbr": "SEA",
-    "score": 68,
-    "winner": null
+    "score": 85,
+    "winner": true
    },
    "away": {
     "espn_id": "2508",
     "key": null,
     "name": "Puget Sound Loggers",
     "abbr": "PUG",
-    "score": 38,
-    "winner": null
+    "score": 48,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "8:14 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917570",
@@ -9874,5 +9874,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-13T02:23:25+00:00"
+ "live_at": "2026-12-13T03:31:14+00:00"
 }

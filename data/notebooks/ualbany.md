@@ -71,7 +71,7 @@ Renee Castillo worked as a legislative aide in Albany, counting votes in the hal
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -104,3 +104,4 @@ Renee Castillo worked as a legislative aide in Albany, counting votes in the hal
 - 2026-12-09: Social recap posted (L 70-89 vs Cornell Big Red): https://hardwoodbricks.com/ivy/games/401923318.html <!-- post:401923318:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/metro/games/401923319.html <!-- post:401923319:preview -->
 - 2026-12-13: L 72-104 vs Siena Saints. Barometer 13 (despondent). <!-- g:401923319 -->
+- 2026-12-13: Social recap posted (L 72-104 vs Siena Saints): https://hardwoodbricks.com/metro/games/401923319.html <!-- post:401923319:recap -->

@@ -4008,21 +4008,21 @@
     "key": null,
     "name": "UC Santa Barbara Gauchos",
     "abbr": "UCSB",
-    "score": 47,
-    "winner": null
+    "score": 60,
+    "winner": true
    },
    "away": {
     "espn_id": "43",
     "key": "yale",
     "name": "Yale Bulldogs",
     "abbr": "YALE",
-    "score": 45,
-    "winner": null
+    "score": 51,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "7:52 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401924708",
@@ -7366,5 +7366,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-13T02:31:47+00:00"
+ "live_at": "2026-12-13T03:39:05+00:00"
 }

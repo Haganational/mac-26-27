@@ -4331,7 +4331,7 @@
     "key": null,
     "name": "Utah State Aggies",
     "abbr": "USU",
-    "score": null,
+    "score": 68,
     "winner": null
    },
    "away": {
@@ -4339,13 +4339,13 @@
     "key": "winthrop",
     "name": "Winthrop Eagles",
     "abbr": "WIN",
-    "score": null,
+    "score": 30,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "0:32 - 1st"
   },
   {
    "game_id": "401920386",
@@ -8964,5 +8964,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-13T02:47:53+00:00"
+ "live_at": "2026-12-13T03:54:57+00:00"
 }

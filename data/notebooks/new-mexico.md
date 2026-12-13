@@ -27,9 +27,9 @@ Mateo Sandoval grew up in the South Valley, roasting green chile with his uncles
 
 ## Barometer
 
-**69 of 100, buoyant.** Record 6-2 (0-0 in conference), streak W3, last five LLWWW.
+**73 of 100, buoyant.** Record 7-2 (0-0 in conference), streak W4, last five LWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Mateo editorializes: 72% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Mateo editorializes: 74% of stories right now.
 
 ## School and town
 
@@ -93,3 +93,4 @@ Mateo Sandoval grew up in the South Valley, roasting green chile with his uncles
 - 2026-12-05: W 72-64 vs New Mexico State Aggies. Barometer 69 (buoyant). <!-- g:401924899 -->
 - 2026-12-05: Social recap posted (W 72-64 vs New Mexico State Aggies): https://hardwoodbricks.com/mw/games/401924899.html <!-- post:401924899:recap -->
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/mw/games/401917568.html <!-- post:401917568:preview -->
+- 2026-12-12: W 92-91 vs Saint Mary's Gaels. Barometer 73 (buoyant). <!-- g:401917568 -->
