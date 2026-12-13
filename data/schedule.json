@@ -4222,7 +4222,7 @@
     "key": "akron",
     "name": "Akron Zips",
     "abbr": "AKR",
-    "score": null,
+    "score": 64,
     "winner": null
    },
    "away": {
@@ -4230,13 +4230,13 @@
     "key": null,
     "name": "Frostburg State Bobcats",
     "abbr": "FSTU",
-    "score": null,
+    "score": 27,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401928846",
@@ -9887,5 +9887,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-13T19:55:29+00:00"
 }

@@ -4992,7 +4992,7 @@
     "key": null,
     "name": "Georgia Bulldogs",
     "abbr": "UGA",
-    "score": 30,
+    "score": 86,
     "winner": null
    },
    "away": {
@@ -5000,13 +5000,13 @@
     "key": "alabama-am",
     "name": "Alabama A&M Bulldogs",
     "abbr": "AAMU",
-    "score": 13,
+    "score": 50,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "4:00 - 1st"
+   "detail": "3:48 - 2nd"
   },
   {
    "game_id": "401925053",
@@ -5027,7 +5027,7 @@
     "key": "grambling",
     "name": "Grambling Tigers",
     "abbr": "GRAM",
-    "score": null,
+    "score": 37,
     "winner": null
    },
    "away": {
@@ -5035,13 +5035,13 @@
     "key": null,
     "name": "LSU New Orleans Privateers",
     "abbr": "NOLA",
-    "score": null,
+    "score": 39,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401920801",
@@ -10947,5 +10947,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-13T19:42:51+00:00"
+ "live_at": "2026-12-13T20:51:19+00:00"
 }

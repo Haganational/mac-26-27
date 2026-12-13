@@ -3861,7 +3861,7 @@
     "key": "umes",
     "name": "Maryland Eastern Shore Hawks",
     "abbr": "UMES",
-    "score": 7,
+    "score": 42,
     "winner": null
    },
    "away": {
@@ -3869,13 +3869,13 @@
     "key": null,
     "name": "American University Eagles",
     "abbr": "AMER",
-    "score": 26,
+    "score": 71,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "4:03 - 1st"
+   "detail": "2:02 - 2nd"
   },
   {
    "game_id": "401921769",
@@ -3906,7 +3906,7 @@
     "key": null,
     "name": "West Virginia Mountaineers",
     "abbr": "WVU",
-    "score": null,
+    "score": 49,
     "winner": null
    },
    "away": {
@@ -3914,13 +3914,13 @@
     "key": "coppin-state",
     "name": "Coppin State Eagles",
     "abbr": "COPP",
-    "score": null,
+    "score": 26,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:07 - 1st"
   },
   {
    "game_id": "401909779",
@@ -7597,5 +7597,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-13T19:41:17+00:00"
+ "live_at": "2026-12-13T20:49:45+00:00"
 }
