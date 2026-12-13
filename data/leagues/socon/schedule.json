@@ -5085,21 +5085,21 @@
     "key": null,
     "name": "Virginia Cavaliers",
     "abbr": "UVA",
-    "score": 44,
-    "winner": null
+    "score": 92,
+    "winner": true
    },
    "away": {
     "espn_id": "2717",
     "key": "western-carolina",
     "name": "Western Carolina Catamounts",
     "abbr": "WCU",
-    "score": 25,
-    "winner": null
+    "score": 54,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "18:58 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401926119",
@@ -10004,5 +10004,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-13T18:20:57+00:00"
+ "live_at": "2026-12-13T19:22:33+00:00"
 }

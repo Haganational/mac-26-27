@@ -3854,7 +3854,7 @@
     "key": "fgcu",
     "name": "Florida Gulf Coast Eagles",
     "abbr": "FGCU",
-    "score": 33,
+    "score": 69,
     "winner": null
    },
    "away": {
@@ -3862,13 +3862,13 @@
     "key": null,
     "name": "Alcorn State Braves",
     "abbr": "ALCN",
-    "score": 26,
+    "score": 60,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "1:30 - 1st"
+   "detail": "4:44 - 2nd"
   },
   {
    "game_id": "401921246",
@@ -3904,7 +3904,7 @@
     "key": "west-florida",
     "name": "West Florida Argonauts",
     "abbr": "UWF",
-    "score": null,
+    "score": 45,
     "winner": null
    },
    "away": {
@@ -3912,13 +3912,13 @@
     "key": null,
     "name": "Navy Midshipmen",
     "abbr": "NAVY",
-    "score": null,
+    "score": 40,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "0:00 - 1st"
   },
   {
    "game_id": "401920712",
@@ -8381,5 +8381,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-13T17:50:19+00:00"
+ "live_at": "2026-12-13T18:49:58+00:00"
 }
