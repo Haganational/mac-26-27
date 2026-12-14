@@ -73,16 +73,6 @@
   <div class="rib-row">{% for g in ribbon.games %}{{ cell(g) }}{% endfor %}</div>
 </section>
 {% endif %}
-{% macro conf_tile(e) %}{% set top = tops.get(e.key) %}
-    <section class="conf" id="{{ e.key }}" style="--c:{{ e.color }}" aria-labelledby="h-{{ e.key }}">
-      <h2 id="h-{{ e.key }}"><a href="{{ e.href }}">{{ e.name }}</a></h2>
-      {% if top %}<a class="top" href="{{ top.href }}">{{ top.title|nobreak }}</a>
-      {% elif e.finals %}{% set g = e.finals[0] %}<a class="top" href="{{ g.href }}">{% if g.away_win %}{{ g.away_name }} {{ g.away_score }}, {{ g.home_name }} {{ g.home_score }}{% else %}{{ g.home_name }} {{ g.home_score }}, {{ g.away_name }} {{ g.away_score }}{% endif %}</a>
-      {% else %}<p class="rg">{{ e.region }}</p>{% endif %}
-      <p class="go"><a href="{{ e.href }}">Front page</a>{% if e.weekly %} · <a href="{{ e.prefix }}weekly.html">BricksIt Weekly</a>{% endif %}</p>
-      <details><summary>{{ e.n_teams }} teams</summary><ul aria-label="{{ e.short }} teams">{% for t in e.teams %}<li><a href="{{ t.href }}">{{ t.short }}</a></li>{% endfor %}</ul></details>
-    </section>
-{% endmacro %}
 <main data-nojump class="fp">
   <h1 style="position:absolute;left:-9999px">Hardwood Bricks: mid-major men's basketball, every game, in {{ n_conf }} conferences: {{ names }}</h1>
 
@@ -191,7 +181,7 @@
     {% else %}<a class="t" href="den.html"><em>0</em><b>Bricksanity</b><span class="lab">The Den · no slate tonight</span><span class="go">Open the Den →</span></a>{% endif %}
     <a class="t jb" href="tops.html"><em>4</em><b>{{ tb.text if tb else 'Tops and Bottoms' }}</b><span class="lab">Tops and Bottoms · four handicappers, every unit kept</span><span class="go">See the card →</span></a>
     {% if top100 is not none %}<a class="t" href="rankings.html"><em>{{ top100 }}</em><b>Of ours in the top 100</b><span class="lab">The Bricks Index · ranked against all of D-I</span><span class="go">Open the board →</span></a>
-    {% else %}<a class="t" href="#h-confs"><em>{{ n_schools }}</em><b>Schools, every one a page</b><span class="lab">{{ n_conf }} conferences · {{ season }}</span><span class="go">Find yours →</span></a>{% endif %}
+    {% else %}<a class="t" href="#find"><em>{{ n_schools }}</em><b>Schools, every one a page</b><span class="lab">{{ n_conf }} conferences · {{ season }}</span><span class="go">Find yours →</span></a>{% endif %}
   </section></div>
 
   {#- Desk tools rail (Matthew, Dec 8 2026): the Desk was easy to miss from the front door. Three rooms, a line icon and
@@ -217,21 +207,13 @@
       <input id="fq" type="search" placeholder="Player, coach, team, nickname, town" aria-label="Find a player, coach, team, nickname, conference or town" autocomplete="off" spellcheck="false">
       <div class="hits" id="fhits" hidden aria-live="polite"></div>
       <div id="fchips" hidden></div>
-      <p>{{ n_schools }} schools · {{ n_conf }} conferences · {% if find_players %}{{ find_players }}{% else %}<a href="#h-confs">all listed below</a>{% endif %}</p>
+      <p>{{ n_schools }} schools · {{ n_conf }} conferences · {% if find_players %}{{ find_players }}{% else %}all under Conferences up top{% endif %}</p>
     </div>
   </section>
 
 <div class="in">
 
   {{ pipeline("front") }}
-
-  <section class="confs-wrap" aria-labelledby="h-confs">
-  <div class="sh"><h2 id="h-confs">Every conference</h2><span class="sub">Each edition's top story</span></div>
-  <div class="confs">
-  {% for e in eds|sort(attribute='short') if e.key in ('mac', 'horizon') %}{{ conf_tile(e) }}{% endfor %}
-  {% for e in eds|sort(attribute='short') if e.key not in ('mac', 'horizon') %}{{ conf_tile(e) }}{% endfor %}
-  </div>
-  </section>
 
   <div class="follow"><b>Follow Hardwood Bricks</b><a href="https://www.youtube.com/@hardwoodbricks">YouTube</a><a href="https://open.spotify.com/show/6BaVf8OcQ7o9DolUwjXzFG">Spotify</a><a href="https://www.instagram.com/hardwoodbricks/">Instagram</a><a href="https://www.threads.com/@hardwoodbricks">Threads</a><a href="https://bsky.app/profile/hardwoodbricks.bsky.social">Bluesky</a></div>
 
