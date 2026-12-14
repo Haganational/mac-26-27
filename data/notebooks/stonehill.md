@@ -66,7 +66,7 @@ Megan Costa edits The Easton Chronicle and grades every Skyhawks performance lik
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -95,3 +95,4 @@ Megan Costa edits The Easton Chronicle and grades every Skyhawks performance lik
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/americaeast/games/401919853.html <!-- post:401919853:preview -->
 - 2026-12-12: W 72-66 at UMass Lowell River Hawks. Barometer 51 (steady). <!-- g:401919853 -->
 - 2026-12-12: Social recap posted (W 72-66 vs UMass Lowell River Hawks): https://hardwoodbricks.com/americaeast/games/401919853.html <!-- post:401919853:recap -->
+- 2026-12-14: Social preview posted: https://hardwoodbricks.com/nec/games/401919854.html <!-- post:401919854:preview -->
