@@ -74,7 +74,7 @@ Brett Callahan grew up in Struthers, Ohio, the son of a steelworker and a lunch 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -105,3 +105,4 @@ Brett Callahan grew up in Struthers, Ohio, the son of a steelworker and a lunch 
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/horizon/games/401920757.html <!-- post:401920757:preview -->
 - 2026-12-12: L 67-76 at South Carolina Gamecocks. Barometer 54 (steady). <!-- g:401920757 -->
 - 2026-12-13: Social recap posted (L 67-76 vs South Carolina Gamecocks): https://hardwoodbricks.com/horizon/games/401920757.html <!-- post:401920757:recap -->
+- 2026-12-14: Social preview posted: https://hardwoodbricks.com/horizon/games/401920754.html <!-- post:401920754:preview -->

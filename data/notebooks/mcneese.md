@@ -27,9 +27,9 @@ Jean-Luc Fontenot has measured every season of his life in crawfish boils. He ra
 
 ## Barometer
 
-**60 of 100, steady.** Record 7-3 (2-0 in conference), streak L1, last five WWWWL.
+**85 of 100, giddy.** Record 8-2 (2-0 in conference), streak W6, last five WWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Jean-Luc editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Jean-Luc editorializes: 82% of stories right now.
 
 ## School and town
 

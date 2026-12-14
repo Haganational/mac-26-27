@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13T12:37:49+00:00",
+ "fetched_at": "2026-12-14T12:33:37+00:00",
  "season": 2027,
  "games": [
   {
@@ -4758,8 +4758,8 @@
   {
    "game_id": "401917571",
    "date": "2026-12-14T00:00Z",
-   "name": "Loyola Marymount Lions at McNeese Cowboys",
-   "short_name": "LMU VS MCN",
+   "name": "McNeese Cowboys at Loyola Marymount Lions",
+   "short_name": "MCN VS LMU",
    "season_type": "reg",
    "neutral_site": true,
    "conference_game": false,
@@ -4776,18 +4776,18 @@
    "venue_city": "Henderson",
    "venue_state": "NV",
    "home": {
-    "espn_id": "2377",
-    "key": "mcneese",
-    "name": "McNeese Cowboys",
-    "abbr": "MCN",
-    "score": 56,
-    "winner": false
-   },
-   "away": {
     "espn_id": "2351",
     "key": null,
     "name": "Loyola Marymount Lions",
     "abbr": "LMU",
+    "score": 56,
+    "winner": false
+   },
+   "away": {
+    "espn_id": "2377",
+    "key": "mcneese",
+    "name": "McNeese Cowboys",
+    "abbr": "MCN",
     "score": 75,
     "winner": true
    },
@@ -4846,7 +4846,13 @@
    "neutral_site": true,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "BallerTV",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": null,
    "venue": "Lee's Family Forum",
    "venue_city": "Henderson",
@@ -4890,7 +4896,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/dayton-flyers-mens-basketball-tickets-university-of-dayton-arena-12-15-2026--sports-ncaa-basketball/production/7413793?wsUser=717",
-    "low": 8.0,
+    "low": 10.0,
     "since": "2026-11-18T23:16:26Z"
    },
    "venue": "UD Arena",
@@ -5109,7 +5115,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/texas-am-corpus-christi-islanders-mens-basketball-tickets-hilliard-center-12-19-2026--sports-ncaa-basketball/production/7692384?wsUser=717",
-    "low": 18.0,
+    "low": 17.0,
     "since": "2026-11-18T23:16:26Z"
    },
    "venue": "Hilliard Center",
@@ -10430,6 +10436,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-14T02:38:04+00:00"
+ ]
 }

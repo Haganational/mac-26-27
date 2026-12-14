@@ -70,7 +70,7 @@ Roxanne Vega grew up in Dayton's East End, the daughter of a Mexican-American ma
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -101,3 +101,4 @@ Roxanne Vega grew up in Dayton's East End, the daughter of a Mexican-American ma
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/a10/games/401911191.html <!-- post:401911191:preview -->
 - 2026-12-13: L 77-81 vs South Florida Bulls. Barometer 45 (steady). <!-- g:401911191 -->
 - 2026-12-13: Social recap posted (L 77-81 vs South Florida Bulls): https://hardwoodbricks.com/a10/games/401911191.html <!-- post:401911191:recap -->
+- 2026-12-14: Social preview posted: https://hardwoodbricks.com/a10/games/401911192.html <!-- post:401911192:preview -->

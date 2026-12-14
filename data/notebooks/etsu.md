@@ -101,3 +101,4 @@ Josie Blevins played point guard for her high school in Johnson City and then sp
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/cusa/games/401926109.html <!-- post:401926109:preview -->
 - 2026-12-12: L 72-75 at Jacksonville State Gamecocks. Barometer 60 (steady). <!-- g:401926109 -->
 - 2026-12-13: Social recap posted (L 72-75 vs Jacksonville State Gamecocks): https://hardwoodbricks.com/cusa/games/401926109.html <!-- post:401926109:recap -->
+- 2026-12-14: Social preview posted: https://hardwoodbricks.com/horizon/games/401926110.html <!-- post:401926110:preview -->
