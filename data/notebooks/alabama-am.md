@@ -66,7 +66,7 @@ Reginald Toney spent thirty-five years as a rocket-engine test technician in Hun
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -93,3 +93,4 @@ Reginald Toney spent thirty-five years as a rocket-engine test technician in Hun
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/swac/games/401906787.html <!-- post:401906787:preview -->
 - 2026-12-13: L 56-92 at Georgia Bulldogs. Barometer 41 (testy). <!-- g:401906787 -->
 - 2026-12-13: Social recap posted (L 56-92 vs Georgia Bulldogs): https://hardwoodbricks.com/swac/games/401906787.html <!-- post:401906787:recap -->
+- 2026-12-14: Social preview posted: https://hardwoodbricks.com/swac/games/401925643.html <!-- post:401925643:preview -->
