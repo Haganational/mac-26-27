@@ -1,0 +1,211 @@
+{
+ "date": "2026-12-14",
+ "picked_at": "2026-12-14T08:06-05:00",
+ "ratings_as_of": "2026-12-14T12:10:12+00:00",
+ "base": {
+  "median_em": -2.37,
+  "sd_em": 13.725034081740663,
+  "avg_total": 149.0572972972973,
+  "teams": 365
+ },
+ "bigmid": {
+  "game_id": "401925945",
+  "tip": "2026-12-15T02:00Z",
+  "neutral": false,
+  "matchup": "Denver at Utah Tech",
+  "home": {
+   "name": "Utah Tech",
+   "rank": 232,
+   "adj_em": -7.21,
+   "conf": "5"
+  },
+  "away": {
+   "name": "Denver",
+   "rank": 203,
+   "adj_em": -4.0,
+   "conf": "29"
+  },
+  "home_spread": -1.5,
+  "total": 145.5,
+  "from": "line",
+  "model": {
+   "home_margin": 1.3,
+   "total": 149.4
+  },
+  "mid": 0.6,
+  "parts": {
+   "home": -0.35,
+   "away": -0.12,
+   "spread": 0.3,
+   "total": -0.36
+  },
+  "mid_rank": 1
+ },
+ "board": [
+  {
+   "game_id": "401925945",
+   "tip": "2026-12-15T02:00Z",
+   "neutral": false,
+   "matchup": "Denver at Utah Tech",
+   "home": {
+    "name": "Utah Tech",
+    "rank": 232,
+    "adj_em": -7.21,
+    "conf": "5"
+   },
+   "away": {
+    "name": "Denver",
+    "rank": 203,
+    "adj_em": -4.0,
+    "conf": "29"
+   },
+   "home_spread": -1.5,
+   "total": 145.5,
+   "from": "line",
+   "model": {
+    "home_margin": 1.3,
+    "total": 149.4
+   },
+   "mid": 0.6,
+   "parts": {
+    "home": -0.35,
+    "away": -0.12,
+    "spread": 0.3,
+    "total": -0.36
+   },
+   "mid_rank": 1
+  },
+  {
+   "game_id": "401920764",
+   "tip": "2026-12-15T00:30Z",
+   "neutral": false,
+   "matchup": "Charleston at Belmont",
+   "home": {
+    "name": "Belmont",
+    "rank": 157,
+    "adj_em": 0.02,
+    "conf": "18"
+   },
+   "away": {
+    "name": "Charleston",
+    "rank": 162,
+    "adj_em": -0.5,
+    "conf": "10"
+   },
+   "home_spread": 1.5,
+   "total": 154.5,
+   "from": "line",
+   "model": {
+    "home_margin": 4.0,
+    "total": 153.2
+   },
+   "mid": 0.66,
+   "parts": {
+    "home": 0.17,
+    "away": 0.14,
+    "spread": 0.3,
+    "total": 0.54
+   },
+   "mid_rank": 2
+  },
+  {
+   "game_id": "401926860",
+   "tip": "2026-12-15T00:00Z",
+   "neutral": false,
+   "matchup": "Towson at Howard",
+   "home": {
+    "name": "Howard",
+    "rank": 208,
+    "adj_em": -4.34,
+    "conf": "16"
+   },
+   "away": {
+    "name": "Towson",
+    "rank": 152,
+    "adj_em": 0.68,
+    "conf": "10"
+   },
+   "home_spread": 1.5,
+   "total": 137.5,
+   "from": "line",
+   "model": {
+    "home_margin": 0.1,
+    "total": 134.9
+   },
+   "mid": 1.22,
+   "parts": {
+    "home": -0.14,
+    "away": 0.22,
+    "spread": 0.3,
+    "total": -1.16
+   },
+   "mid_rank": 3
+  },
+  {
+   "game_id": "401911527",
+   "tip": "2026-12-15T02:00Z",
+   "neutral": false,
+   "matchup": "CA Baptist at UC Davis",
+   "home": {
+    "name": "UC Davis",
+    "rank": 280,
+    "adj_em": -10.81,
+    "conf": "44"
+   },
+   "away": {
+    "name": "CA Baptist",
+    "rank": 270,
+    "adj_em": -9.71,
+    "conf": "9"
+   },
+   "home_spread": -3.5,
+   "total": 142.5,
+   "from": "line",
+   "model": {
+    "home_margin": 2.7,
+    "total": 141.6
+   },
+   "mid": 1.26,
+   "parts": {
+    "home": -0.61,
+    "away": -0.53,
+    "spread": 0.7,
+    "total": -0.66
+   },
+   "mid_rank": 4
+  },
+  {
+   "game_id": "401917573",
+   "tip": "2026-12-15T02:00Z",
+   "neutral": true,
+   "matchup": "Santa Clara vs McNeese",
+   "home": {
+    "name": "McNeese",
+    "rank": 111,
+    "adj_em": 5.57,
+    "conf": "25"
+   },
+   "away": {
+    "name": "Santa Clara",
+    "rank": 95,
+    "adj_em": 9.93,
+    "conf": "29"
+   },
+   "home_spread": 4.5,
+   "total": 153.5,
+   "from": "line",
+   "model": {
+    "home_margin": -3.1,
+    "total": 158.1
+   },
+   "mid": 1.46,
+   "parts": {
+    "home": 0.58,
+    "away": 0.9,
+    "spread": 0.9,
+    "total": 0.44
+   },
+   "mid_rank": 5
+  }
+ ]
+}

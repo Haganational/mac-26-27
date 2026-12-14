@@ -173,3 +173,13 @@ def test_matthews_own_recording_is_allowed_and_never_rendered():
     assert lockcall.check(script) == []  # his words don't count against the crew's length or line share
     with pytest.raises(ValueError):
         lockcall.render(script, Path("/tmp/never.mp3"))
+
+
+def test_matthews_written_copy_read_by_an_anchor_does_not_count_toward_length():
+    script = json.loads((lockcall.POD_DIR / "2026-12-14.json").read_text())
+    copy = [ln for ln in script["lines"] if ln.get("copy") == lockcall.REAL]
+    assert copy and all(ln["who"] != lockcall.REAL for ln in copy)  # an anchor's voice, never his
+    assert lockcall.check(script) == []
+    for ln in copy:
+        ln.pop("copy")
+    assert any("characters" in b for b in lockcall.check(script))
