@@ -70,7 +70,7 @@ Desmond Hale is a data analyst at Cone Health who tracks deflections in a spread
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -99,3 +99,4 @@ Desmond Hale is a data analyst at Cone Health who tracks deflections in a spread
 - 2026-12-10: Social preview posted: https://hardwoodbricks.com/socon/games/401918963.html <!-- post:401918963:preview -->
 - 2026-12-12: L 49-80 at NC State Wolfpack. Barometer 21 (despondent). <!-- g:401918963 -->
 - 2026-12-12: Social recap posted (L 49-80 vs NC State Wolfpack): https://hardwoodbricks.com/socon/games/401918963.html <!-- post:401918963:recap -->
+- 2026-12-14: Social preview posted: https://hardwoodbricks.com/socon/games/401920892.html <!-- post:401920892:preview -->

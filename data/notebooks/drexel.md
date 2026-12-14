@@ -95,3 +95,4 @@ Draco McAllister designed escape rooms in Philadelphia before he started designi
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/caa/games/401920873.html <!-- post:401920873:preview -->
 - 2026-12-13: W 62-50 at NJIT Highlanders. Barometer 50 (steady). <!-- g:401920873 -->
 - 2026-12-14: Social recap posted (W 62-50 vs NJIT Highlanders): https://hardwoodbricks.com/caa/games/401920873.html <!-- post:401920873:recap -->
+- 2026-12-14: Social preview posted: https://hardwoodbricks.com/caa/games/401909713.html <!-- post:401909713:preview -->
