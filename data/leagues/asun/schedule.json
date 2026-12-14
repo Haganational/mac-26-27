@@ -3949,21 +3949,21 @@
     "key": null,
     "name": "Eastern Kentucky Colonels",
     "abbr": "EKU",
-    "score": 96,
-    "winner": null
+    "score": 105,
+    "winner": true
    },
    "away": {
     "espn_id": "288",
     "key": "lipscomb",
     "name": "Lipscomb Bisons",
     "abbr": "LIP",
-    "score": 96,
-    "winner": null
+    "score": 103,
+    "winner": false
    },
-   "status": "STATUS_END_PERIOD",
-   "completed": false,
-   "live": true,
-   "detail": "End of OT"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final/2OT"
   },
   {
    "game_id": "401922235",
@@ -8381,5 +8381,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-13T23:22:22+00:00"
+ "live_at": "2026-12-14T00:07:41+00:00"
 }

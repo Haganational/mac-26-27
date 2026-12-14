@@ -27,9 +27,9 @@ Olivia Romano grew up in Stratford, spent a few years keeping architects on sche
 
 ## Barometer
 
-**53 of 100, steady.** Record 7-4 (1-1 in conference), streak L2, last five WWWLL.
+**59 of 100, steady.** Record 8-4 (1-1 in conference), streak W1, last five WWLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Olivia editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Olivia editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -63,7 +63,7 @@ Olivia Romano grew up in Stratford, spent a few years keeping architects on sche
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -95,3 +95,5 @@ Olivia Romano grew up in Stratford, spent a few years keeping architects on sche
 - 2026-12-09: L 56-93 at Providence Friars. Barometer 53 (steady). <!-- g:401909539 -->
 - 2026-12-09: Social recap posted (L 56-93 vs Providence Friars): https://hardwoodbricks.com/metro/games/401909539.html <!-- post:401909539:recap -->
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/metro/games/401919789.html <!-- post:401919789:preview -->
+- 2026-12-13: W 75-63 vs Le Moyne Dolphins. Barometer 59 (steady). <!-- g:401919789 -->
+- 2026-12-14: Social recap posted (W 75-63 vs Le Moyne Dolphins): https://hardwoodbricks.com/metro/games/401919789.html <!-- post:401919789:recap -->

@@ -27,9 +27,9 @@ Jess Rademacher edits The Macomb Examiner and will tell you, correctly, that Mac
 
 ## Barometer
 
-**36 of 100, testy.** Record 3-10 (0-1 in conference), streak L1, last five LLLWL.
+**31 of 100, testy.** Record 3-11 (0-1 in conference), streak L2, last five LLWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Jess editorializes: 69% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Jess editorializes: 72% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Jess Rademacher edits The Macomb Examiner and will tell you, correctly, that Mac
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -106,3 +106,5 @@ Jess Rademacher edits The Macomb Examiner and will tell you, correctly, that Mac
 - 2026-12-12: L 56-70 vs Tennessee State. Barometer 36 (testy). <!-- g:401911710 -->
 - 2026-12-12: Social recap posted (L 56-70 vs Tennessee State): https://hardwoodbricks.com/ovc/games/401911710.html <!-- post:401911710:recap -->
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/ovc/games/401920729.html <!-- post:401920729:preview -->
+- 2026-12-13: L 49-76 at Iowa Hawkeyes. Barometer 31 (testy). <!-- g:401920729 -->
+- 2026-12-14: Social recap posted (L 49-76 vs Iowa Hawkeyes): https://hardwoodbricks.com/ovc/games/401920729.html <!-- post:401920729:recap -->

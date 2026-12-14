@@ -27,9 +27,9 @@ Susan Whitaker was born in Franklin, Tennessee, and taught high school English f
 
 ## Barometer
 
-**45 of 100, steady.** Record 5-7 (0-0 in conference), streak W1, last five WLLLW.
+**40 of 100, testy.** Record 5-8 (0-0 in conference), streak L1, last five LLLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Susan editorializes: 63% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Susan editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Susan Whitaker was born in Franklin, Tennessee, and taught high school English f
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -103,3 +103,5 @@ Susan Whitaker was born in Franklin, Tennessee, and taught high school English f
 - 2026-12-05: W 85-63 vs Rhodes Lynx. Barometer 45 (steady). <!-- g:401920711 -->
 - 2026-12-06: Social recap posted (W 85-63 vs Rhodes Lynx): https://hardwoodbricks.com/asun/games/401920711.html <!-- post:401920711:recap -->
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/asun/games/401920712.html <!-- post:401920712:preview -->
+- 2026-12-13: L 103-105 at Eastern Kentucky Colonels. Barometer 40 (testy). <!-- g:401920712 -->
+- 2026-12-14: Social recap posted (L 103-105 vs Eastern Kentucky Colonels): https://hardwoodbricks.com/asun/games/401920712.html <!-- post:401920712:recap -->

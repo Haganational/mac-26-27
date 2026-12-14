@@ -27,9 +27,9 @@ Dusty Kincaid has rented inner tubes on the San Marcos River for thirty summers 
 
 ## Barometer
 
-**70 of 100, buoyant.** Record 12-1 (0-0 in conference), streak W1, last five WWWLW.
+**72 of 100, buoyant.** Record 13-1 (0-0 in conference), streak W2, last five WWLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Dusty editorializes: 72% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Dusty editorializes: 74% of stories right now.
 
 ## School and town
 
@@ -108,3 +108,5 @@ Dusty Kincaid has rented inner tubes on the San Marcos River for thirty summers 
 - 2026-12-09: W 57-51 vs UT Rio Grande Valley Vaqueros. Barometer 70 (buoyant). <!-- g:401925110 -->
 - 2026-12-09: Social recap posted (W 57-51 vs UT Rio Grande Valley Vaqueros): https://hardwoodbricks.com/pac12/games/401925110.html <!-- post:401925110:recap -->
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/pac12/games/401921421.html <!-- post:401921421:preview -->
+- 2026-12-13: W 83-73 vs (neutral) North Texas Mean Green. Barometer 72 (buoyant). <!-- g:401921421 -->
+- 2026-12-14: Social recap posted (W 83-73 vs North Texas Mean Green): https://hardwoodbricks.com/pac12/games/401921421.html <!-- post:401921421:recap -->

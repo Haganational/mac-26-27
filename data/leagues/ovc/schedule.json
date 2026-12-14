@@ -4456,21 +4456,21 @@
     "key": null,
     "name": "Iowa Hawkeyes",
     "abbr": "IOWA",
-    "score": 35,
-    "winner": null
+    "score": 76,
+    "winner": true
    },
    "away": {
     "espn_id": "2710",
     "key": "western-illinois",
     "name": "Western Illinois Leathernecks",
     "abbr": "WIU",
-    "score": 21,
-    "winner": null
+    "score": 49,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401926737",
@@ -8563,5 +8563,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-13T23:52:01+00:00"
+ "live_at": "2026-12-14T00:51:14+00:00"
 }

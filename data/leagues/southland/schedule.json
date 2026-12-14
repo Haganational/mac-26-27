@@ -4780,7 +4780,7 @@
     "key": "mcneese",
     "name": "McNeese Cowboys",
     "abbr": "MCN",
-    "score": null,
+    "score": 25,
     "winner": null
    },
    "away": {
@@ -4788,13 +4788,13 @@
     "key": null,
     "name": "Loyola Marymount Lions",
     "abbr": "LMU",
-    "score": null,
+    "score": 32,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "1:59 - 1st"
   },
   {
    "game_id": "401926737",
@@ -10431,5 +10431,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-13T22:18:47+00:00"
+ "live_at": "2026-12-14T00:44:08+00:00"
 }

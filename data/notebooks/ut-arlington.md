@@ -27,9 +27,9 @@ Rosa Treviño grew up in Arlington, worked ten years as a stadium operations man
 
 ## Barometer
 
-**41 of 100, testy.** Record 6-4 (0-0 in conference), streak L3, last five WWLLL.
+**30 of 100, testy.** Record 6-5 (0-0 in conference), streak L4, last five WLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Rosa editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Rosa editorializes: 72% of stories right now.
 
 ## School and town
 
@@ -72,7 +72,7 @@ Rosa Treviño grew up in Arlington, worked ten years as a stadium operations man
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -97,3 +97,5 @@ Rosa Treviño grew up in Arlington, worked ten years as a stadium operations man
 - 2026-12-10: L 79-90 at Stephen F. Austin Lumberjacks. Barometer 41 (testy). <!-- g:401925090 -->
 - 2026-12-10: Social recap posted (L 79-90 vs Stephen F. Austin Lumberjacks): https://hardwoodbricks.com/southland/games/401925090.html <!-- post:401925090:recap -->
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/uac/games/401929360.html <!-- post:401929360:preview -->
+- 2026-12-13: L 71-101 at Arkansas Razorbacks. Barometer 30 (testy). <!-- g:401929360 -->
+- 2026-12-14: Social recap posted (L 71-101 vs Arkansas Razorbacks): https://hardwoodbricks.com/uac/games/401929360.html <!-- post:401929360:recap -->

@@ -4386,21 +4386,21 @@
     "key": "sacramento-state",
     "name": "Sacramento State Hornets",
     "abbr": "SAC",
-    "score": 47,
-    "winner": null
+    "score": 63,
+    "winner": false
    },
    "away": {
     "espn_id": "2492",
     "key": null,
     "name": "Pepperdine Waves",
     "abbr": "PEPP",
-    "score": 47,
-    "winner": null
+    "score": 76,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "13:42 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911527",
@@ -10518,5 +10518,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-13T23:28:02+00:00"
+ "live_at": "2026-12-14T00:16:01+00:00"
 }
