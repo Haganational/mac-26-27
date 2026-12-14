@@ -1,0 +1,650 @@
+{
+ "week": "2026-12-14",
+ "frozen_at": "2026-12-14T06:39-05:00",
+ "method": {
+  "half_life_days": 21.0,
+  "road_bonus_pts": 1.38,
+  "neutral_share": 0.5
+ },
+ "teams": [
+  {
+   "key": "penn",
+   "short": "Penn",
+   "rank": 1,
+   "score": 2.3,
+   "form": 1.0,
+   "road": 1.3,
+   "road_wins": [
+    {
+     "opp": "La Salle Explorers",
+     "site": "road",
+     "score": "83-73",
+     "date": "Nov 21",
+     "bonus": 0.33
+    },
+    {
+     "opp": "Temple Owls",
+     "site": "neutral",
+     "score": "94-88",
+     "date": "Dec 5",
+     "bonus": 0.51
+    },
+    {
+     "opp": "Lafayette Leopards",
+     "site": "road",
+     "score": "82-75",
+     "date": "Dec 7",
+     "bonus": 0.5
+    }
+   ],
+   "prev_rank": 4,
+   "record": "8-4",
+   "conf_record": "0-0",
+   "streak": "W4",
+   "last_week": [
+    {
+     "date": "Mon Dec 7",
+     "opp": "Lafayette Leopards",
+     "site": "road",
+     "conf": false,
+     "result": "W 82-75"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Sat Dec 19",
+     "opp": "Monmouth Hawks",
+     "site": "home",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Michael Zanoni",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 21.7,
+     "rpg": 2.6,
+     "apg": 1.2,
+     "gp": 12
+    },
+    {
+     "name": "TJ Power",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 17.4,
+     "rpg": 6.9,
+     "apg": 4.1,
+     "gp": 12
+    },
+    {
+     "name": "Sir Mohammed",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 14.0,
+     "rpg": 5.7,
+     "apg": 2.7,
+     "gp": 3
+    }
+   ]
+  },
+  {
+   "key": "columbia",
+   "short": "Columbia",
+   "rank": 2,
+   "score": 0.9,
+   "form": -0.7,
+   "road": 1.7,
+   "road_wins": [
+    {
+     "opp": "Bucknell Bison",
+     "site": "road",
+     "score": "77-59",
+     "date": "Nov 13",
+     "bonus": 0.15
+    },
+    {
+     "opp": "Northwestern Wildcats",
+     "site": "road",
+     "score": "75-53",
+     "date": "Nov 16",
+     "bonus": 0.61
+    },
+    {
+     "opp": "Boston University Terriers",
+     "site": "road",
+     "score": "80-71",
+     "date": "Nov 21",
+     "bonus": 0.59
+    },
+    {
+     "opp": "New Haven Chargers",
+     "site": "road",
+     "score": "79-64",
+     "date": "Dec 4",
+     "bonus": 0.3
+    }
+   ],
+   "prev_rank": 1,
+   "record": "8-4",
+   "conf_record": "0-0",
+   "streak": "W1",
+   "last_week": [
+    {
+     "date": "Tue Dec 8",
+     "opp": "Hofstra Pride",
+     "site": "home",
+     "conf": false,
+     "result": "L 59-69"
+    },
+    {
+     "date": "Fri Dec 11",
+     "opp": "Army Black Knights",
+     "site": "home",
+     "conf": false,
+     "result": "W 88-82"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Wed Dec 16",
+     "opp": "Norfolk State Spartans",
+     "site": "home",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Gerard O'Keefe",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 14.0,
+     "rpg": 1.9,
+     "apg": 0.7,
+     "gp": 12
+    },
+    {
+     "name": "Josiah Cunningham",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 11.8,
+     "rpg": 3.0,
+     "apg": 1.4,
+     "gp": 12
+    },
+    {
+     "name": "Josh Pratt",
+     "class": "Freshman",
+     "pos": "G",
+     "ppg": 11.2,
+     "rpg": 1.7,
+     "apg": 0.7,
+     "gp": 12
+    }
+   ]
+  },
+  {
+   "key": "yale",
+   "short": "Yale",
+   "rank": 3,
+   "score": 0.7,
+   "form": -0.4,
+   "road": 1.1,
+   "road_wins": [
+    {
+     "opp": "App State Mountaineers",
+     "site": "neutral",
+     "score": "57-50",
+     "date": "Nov 24",
+     "bonus": 0.51
+    },
+    {
+     "opp": "Wright State Raiders",
+     "site": "neutral",
+     "score": "72-70",
+     "date": "Nov 25",
+     "bonus": 0.62
+    }
+   ],
+   "prev_rank": 5,
+   "record": "7-6",
+   "conf_record": "0-0",
+   "streak": "L1",
+   "last_week": [
+    {
+     "date": "Wed Dec 9",
+     "opp": "Rhode Island College Anchormen",
+     "site": "home",
+     "conf": false,
+     "result": "W 98-47"
+    },
+    {
+     "date": "Sat Dec 12",
+     "opp": "UC Santa Barbara Gauchos",
+     "site": "neutral",
+     "conf": false,
+     "result": "L 51-60"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Sat Dec 19",
+     "opp": "St. Joseph's Brooklyn Bears",
+     "site": "home",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Trevor Mullin",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 15.2,
+     "rpg": 4.1,
+     "apg": 3.1,
+     "gp": 13
+    },
+    {
+     "name": "Riley Fox",
+     "class": "Junior",
+     "pos": "F",
+     "ppg": 15.1,
+     "rpg": 4.2,
+     "apg": 0.8,
+     "gp": 13
+    },
+    {
+     "name": "Courtney Wallace",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 9.5,
+     "rpg": 3.5,
+     "apg": 2.8,
+     "gp": 13
+    }
+   ]
+  },
+  {
+   "key": "princeton",
+   "short": "Princeton",
+   "rank": 4,
+   "score": 0.4,
+   "form": -0.9,
+   "road": 1.3,
+   "road_wins": [
+    {
+     "opp": "Liberty Flames",
+     "site": "neutral",
+     "score": "79-72",
+     "date": "Nov 25",
+     "bonus": 0.46
+    },
+    {
+     "opp": "St. Thomas Tommies",
+     "site": "neutral",
+     "score": "77-76",
+     "date": "Nov 28",
+     "bonus": 0.47
+    },
+    {
+     "opp": "Vermont Catamounts",
+     "site": "road",
+     "score": "78-73",
+     "date": "Dec 3",
+     "bonus": 0.38
+    }
+   ],
+   "prev_rank": 2,
+   "record": "8-5",
+   "conf_record": "0-0",
+   "streak": "L1",
+   "last_week": [
+    {
+     "date": "Tue Dec 8",
+     "opp": "Bryant & Stratton-Albany Bobcats",
+     "site": "home",
+     "conf": false,
+     "result": "W 103-66"
+    },
+    {
+     "date": "Sat Dec 12",
+     "opp": "Long Island University Sharks",
+     "site": "road",
+     "conf": false,
+     "result": "L 83-84"
+    }
+   ],
+   "next_week": [],
+   "top_scorers": [
+    {
+     "name": "Jackson Hicke",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 20.1,
+     "rpg": 6.2,
+     "apg": 4.4,
+     "gp": 12
+    },
+    {
+     "name": "Christopher Kirkpatrick",
+     "class": "Freshman",
+     "pos": "G",
+     "ppg": 13.2,
+     "rpg": 2.9,
+     "apg": 1.5,
+     "gp": 13
+    },
+    {
+     "name": "Jack Stanton",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 11.4,
+     "rpg": 3.1,
+     "apg": 1.7,
+     "gp": 11
+    }
+   ]
+  },
+  {
+   "key": "cornell",
+   "short": "Cornell",
+   "rank": 5,
+   "score": -1.0,
+   "form": -1.5,
+   "road": 0.5,
+   "road_wins": [
+    {
+     "opp": "Morgan State Bears",
+     "site": "road",
+     "score": "84-63",
+     "date": "Nov 21",
+     "bonus": 0.2
+    },
+    {
+     "opp": "Long Island University Sharks",
+     "site": "road",
+     "score": "92-81",
+     "date": "Dec 2",
+     "bonus": 0.28
+    }
+   ],
+   "prev_rank": 3,
+   "record": "8-4",
+   "conf_record": "0-0",
+   "streak": "W2",
+   "last_week": [
+    {
+     "date": "Tue Dec 8",
+     "opp": "UAlbany Great Danes",
+     "site": "home",
+     "conf": false,
+     "result": "W 89-70"
+    },
+    {
+     "date": "Wed Dec 9",
+     "opp": "Bryant & Stratton-Syracuse Bobcats",
+     "site": "home",
+     "conf": false,
+     "result": "W 99-82"
+    }
+   ],
+   "next_week": [],
+   "top_scorers": [
+    {
+     "name": "Mateen Rafiq",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 12.3,
+     "rpg": 2.1,
+     "apg": 1.4,
+     "gp": 12
+    },
+    {
+     "name": "Anthony Nimani",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 9.8,
+     "rpg": 2.3,
+     "apg": 2.8,
+     "gp": 10
+    },
+    {
+     "name": "Jacob Beccles",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 9.8,
+     "rpg": 1.4,
+     "apg": 1.9,
+     "gp": 12
+    }
+   ]
+  },
+  {
+   "key": "dartmouth",
+   "short": "Dartmouth",
+   "rank": 6,
+   "score": -2.7,
+   "form": -3.3,
+   "road": 0.6,
+   "road_wins": [
+    {
+     "opp": "Marist Red Foxes",
+     "site": "road",
+     "score": "69-62",
+     "date": "Nov 2",
+     "bonus": 0.1
+    },
+    {
+     "opp": "UAlbany Great Danes",
+     "site": "road",
+     "score": "85-76",
+     "date": "Nov 11",
+     "bonus": 0.14
+    },
+    {
+     "opp": "New Hampshire Wildcats",
+     "site": "road",
+     "score": "87-75",
+     "date": "Dec 12",
+     "bonus": 0.39
+    }
+   ],
+   "prev_rank": 7,
+   "record": "6-5",
+   "conf_record": "0-0",
+   "streak": "W2",
+   "last_week": [
+    {
+     "date": "Sat Dec 12",
+     "opp": "New Hampshire Wildcats",
+     "site": "road",
+     "conf": false,
+     "result": "W 87-75"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Wed Dec 16",
+     "opp": "Temple Owls",
+     "site": "road",
+     "conf": false
+    },
+    {
+     "date": "Sun Dec 20",
+     "opp": "Sacred Heart Pioneers",
+     "site": "home",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Anton Strelnikov",
+     "class": "Sophomore",
+     "pos": "C",
+     "ppg": 14.2,
+     "rpg": 2.5,
+     "apg": 2.2,
+     "gp": 11
+    },
+    {
+     "name": "Ernas Valauskas",
+     "class": "Freshman",
+     "pos": "G",
+     "ppg": 12.2,
+     "rpg": 3.6,
+     "apg": 1.2,
+     "gp": 8
+    },
+    {
+     "name": "Cameron McNamee",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 11.6,
+     "rpg": 4.9,
+     "apg": 1.4,
+     "gp": 11
+    }
+   ]
+  },
+  {
+   "key": "harvard",
+   "short": "Harvard",
+   "rank": 7,
+   "score": -4.4,
+   "form": -4.7,
+   "road": 0.3,
+   "road_wins": [
+    {
+     "opp": "Chicago Maroons",
+     "site": "road",
+     "score": "63-47",
+     "date": "Nov 8",
+     "bonus": 0.13
+    },
+    {
+     "opp": "Holy Cross Crusaders",
+     "site": "road",
+     "score": "77-65",
+     "date": "Nov 20",
+     "bonus": 0.19
+    }
+   ],
+   "prev_rank": 6,
+   "record": "3-8",
+   "conf_record": "0-0",
+   "streak": "L4",
+   "last_week": [],
+   "next_week": [
+    {
+     "date": "Sun Dec 20",
+     "opp": "Northern Kentucky Norse",
+     "site": "home",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Robert Hinton",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 13.0,
+     "rpg": 4.0,
+     "apg": 2.1,
+     "gp": 11
+    },
+    {
+     "name": "Thomas Batties II",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 12.6,
+     "rpg": 3.9,
+     "apg": 2.4,
+     "gp": 11
+    },
+    {
+     "name": "Tey Barbour",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 12.6,
+     "rpg": 4.3,
+     "apg": 0.9,
+     "gp": 11
+    }
+   ]
+  },
+  {
+   "key": "brown",
+   "short": "Brown",
+   "rank": 8,
+   "score": -8.0,
+   "form": -8.7,
+   "road": 0.7,
+   "road_wins": [
+    {
+     "opp": "Lehigh Mountain Hawks",
+     "site": "road",
+     "score": "65-55",
+     "date": "Nov 8",
+     "bonus": 0.17
+    },
+    {
+     "opp": "Holy Cross Crusaders",
+     "site": "road",
+     "score": "74-63",
+     "date": "Nov 18",
+     "bonus": 0.18
+    },
+    {
+     "opp": "Bryant Bulldogs",
+     "site": "road",
+     "score": "67-64",
+     "date": "Dec 4",
+     "bonus": 0.3
+    }
+   ],
+   "prev_rank": 8,
+   "record": "5-8",
+   "conf_record": "0-0",
+   "streak": "W1",
+   "last_week": [
+    {
+     "date": "Wed Dec 9",
+     "opp": "Wheaton (MA) WHEATON (MA)",
+     "site": "home",
+     "conf": false,
+     "result": "W 91-59"
+    }
+   ],
+   "next_week": [],
+   "top_scorers": [
+    {
+     "name": "Jeremiah Jenkins",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 12.3,
+     "rpg": 3.2,
+     "apg": 4.5,
+     "gp": 13
+    },
+    {
+     "name": "N'famara Dabo",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 10.8,
+     "rpg": 7.5,
+     "apg": 0.7,
+     "gp": 13
+    },
+    {
+     "name": "Isaiah Langham",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 8.5,
+     "rpg": 3.2,
+     "apg": 1.0,
+     "gp": 12
+    }
+   ]
+  }
+ ]
+}

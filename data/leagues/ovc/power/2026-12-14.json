@@ -1,0 +1,678 @@
+{
+ "week": "2026-12-14",
+ "frozen_at": "2026-12-14T06:56-05:00",
+ "method": {
+  "half_life_days": 21.0,
+  "road_bonus_pts": 1.38,
+  "neutral_share": 0.5
+ },
+ "teams": [
+  {
+   "key": "ut-martin",
+   "short": "UT Martin",
+   "rank": 1,
+   "score": 4.7,
+   "form": 2.9,
+   "road": 1.8,
+   "road_wins": [
+    {
+     "opp": "Arkansas State Red Wolves",
+     "site": "road",
+     "score": "82-65",
+     "date": "Nov 10",
+     "bonus": 0.45
+    },
+    {
+     "opp": "Southern Illinois Salukis",
+     "site": "neutral",
+     "score": "76-73",
+     "date": "Nov 20",
+     "bonus": 0.37
+    },
+    {
+     "opp": "Temple Owls",
+     "site": "neutral",
+     "score": "90-81",
+     "date": "Nov 23",
+     "bonus": 0.34
+    },
+    {
+     "opp": "Eastern Kentucky Colonels",
+     "site": "road",
+     "score": "72-67",
+     "date": "Dec 2",
+     "bonus": 0.3
+    },
+    {
+     "opp": "North Alabama Lions",
+     "site": "road",
+     "score": "83-67",
+     "date": "Dec 9",
+     "bonus": 0.36
+    }
+   ],
+   "prev_rank": 1,
+   "record": "8-4",
+   "conf_record": "0-0",
+   "streak": "W1",
+   "last_week": [
+    {
+     "date": "Wed Dec 9",
+     "opp": "North Alabama Lions",
+     "site": "road",
+     "conf": false,
+     "result": "W 83-67"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Mon Dec 14",
+     "opp": "Northwestern State Demons",
+     "site": "home",
+     "conf": false
+    },
+    {
+     "date": "Wed Dec 16",
+     "opp": "Penn State Nittany Lions",
+     "site": "road",
+     "conf": false
+    },
+    {
+     "date": "Sat Dec 19",
+     "opp": "Champion Christian Tigers",
+     "site": "home",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Davi Remagen",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 18.5,
+     "rpg": 4.2,
+     "apg": 2.9,
+     "gp": 11
+    },
+    {
+     "name": "Sasha Savkov",
+     "class": "Freshman",
+     "pos": "G",
+     "ppg": 11.8,
+     "rpg": 7.2,
+     "apg": 1.3,
+     "gp": 12
+    },
+    {
+     "name": "Nikola Janicic",
+     "class": "Freshman",
+     "pos": "G",
+     "ppg": 9.8,
+     "rpg": 2.8,
+     "apg": 1.5,
+     "gp": 12
+    }
+   ]
+  },
+  {
+   "key": "tennessee-state",
+   "short": "Tennessee State",
+   "rank": 2,
+   "score": 3.5,
+   "form": 2.7,
+   "road": 0.8,
+   "road_wins": [
+    {
+     "opp": "Grambling Tigers",
+     "site": "neutral",
+     "score": "64-56",
+     "date": "Dec 4",
+     "bonus": 0.25
+    },
+    {
+     "opp": "Florida A&M Rattlers",
+     "site": "neutral",
+     "score": "93-56",
+     "date": "Dec 5",
+     "bonus": 0.16
+    },
+    {
+     "opp": "Western Illinois Leathernecks",
+     "site": "road",
+     "score": "70-56",
+     "date": "Dec 11",
+     "bonus": 0.38
+    }
+   ],
+   "prev_rank": 2,
+   "record": "6-4",
+   "conf_record": "1-0",
+   "streak": "W4",
+   "last_week": [
+    {
+     "date": "Wed Dec 9",
+     "opp": "Oakwood Ambassadors",
+     "site": "home",
+     "conf": false,
+     "result": "W 114-60"
+    },
+    {
+     "date": "Fri Dec 11",
+     "opp": "Western Illinois Leathernecks",
+     "site": "road",
+     "conf": true,
+     "result": "W 70-56"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Sat Dec 19",
+     "opp": "Alabama A&M Bulldogs",
+     "site": "home",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Ty-Laur Johnson",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 15.5,
+     "rpg": 3.1,
+     "apg": 5.9,
+     "gp": 10
+    },
+    {
+     "name": "Aaron Bradshaw",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 12.7,
+     "rpg": 5.7,
+     "apg": 0.9,
+     "gp": 10
+    },
+    {
+     "name": "Arterio Morris",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 10.8,
+     "rpg": 2.5,
+     "apg": 3.5,
+     "gp": 10
+    }
+   ]
+  },
+  {
+   "key": "siue",
+   "short": "SIUE",
+   "rank": 3,
+   "score": -4.0,
+   "form": -4.0,
+   "road": 0.0,
+   "road_wins": [],
+   "prev_rank": 3,
+   "record": "7-6",
+   "conf_record": "0-0",
+   "streak": "W3",
+   "last_week": [
+    {
+     "date": "Wed Dec 9",
+     "opp": "North Dakota Fighting Hawks",
+     "site": "home",
+     "conf": false,
+     "result": "W 72-62"
+    },
+    {
+     "date": "Sun Dec 13",
+     "opp": "Missouri Baptist Spartans",
+     "site": "home",
+     "conf": false,
+     "result": "W 109-38"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Fri Dec 18",
+     "opp": "Valparaiso Beacons",
+     "site": "road",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Tyler King",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 13.5,
+     "rpg": 2.5,
+     "apg": 2.5,
+     "gp": 6
+    },
+    {
+     "name": "Jordan Pickett",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 12.9,
+     "rpg": 4.0,
+     "apg": 1.5,
+     "gp": 13
+    },
+    {
+     "name": "Brennan Miller",
+     "class": "Freshman",
+     "pos": "F",
+     "ppg": 9.2,
+     "rpg": 6.5,
+     "apg": 1.1,
+     "gp": 13
+    }
+   ]
+  },
+  {
+   "key": "lindenwood",
+   "short": "Lindenwood",
+   "rank": 4,
+   "score": -5.8,
+   "form": -5.8,
+   "road": 0.0,
+   "road_wins": [],
+   "prev_rank": 4,
+   "record": "5-7",
+   "conf_record": "0-0",
+   "streak": "W2",
+   "last_week": [
+    {
+     "date": "Tue Dec 8",
+     "opp": "Mission Patriots",
+     "site": "home",
+     "conf": false,
+     "result": "W 109-60"
+    },
+    {
+     "date": "Sat Dec 12",
+     "opp": "Northern Illinois Huskies",
+     "site": "home",
+     "conf": false,
+     "result": "W 67-61"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Tue Dec 15",
+     "opp": "Westminster (MO) Blue Jays",
+     "site": "home",
+     "conf": false
+    },
+    {
+     "date": "Sat Dec 19",
+     "opp": "Kansas City Roos",
+     "site": "road",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Shamiere Green",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 12.4,
+     "rpg": 4.2,
+     "apg": 1.8,
+     "gp": 12
+    },
+    {
+     "name": "Marsai Mason",
+     "class": "Junior",
+     "pos": "F",
+     "ppg": 10.3,
+     "rpg": 7.3,
+     "apg": 0.9,
+     "gp": 10
+    },
+    {
+     "name": "Makhan Diouf",
+     "class": "Junior",
+     "pos": "F",
+     "ppg": 9.6,
+     "rpg": 5.2,
+     "apg": 1.1,
+     "gp": 9
+    }
+   ]
+  },
+  {
+   "key": "morehead-state",
+   "short": "Morehead State",
+   "rank": 5,
+   "score": -7.8,
+   "form": -7.8,
+   "road": 0.0,
+   "road_wins": [],
+   "prev_rank": 5,
+   "record": "4-7",
+   "conf_record": "0-0",
+   "streak": "W1",
+   "last_week": [],
+   "next_week": [
+    {
+     "date": "Tue Dec 15",
+     "opp": "North Alabama Lions",
+     "site": "home",
+     "conf": false
+    },
+    {
+     "date": "Wed Dec 16",
+     "opp": "Tennessee Volunteers",
+     "site": "road",
+     "conf": false
+    },
+    {
+     "date": "Sat Dec 19",
+     "opp": "UNC Asheville Bulldogs",
+     "site": "road",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Clayton Parker",
+     "class": "Sophomore",
+     "pos": "F",
+     "ppg": 19.2,
+     "rpg": 6.1,
+     "apg": 2.7,
+     "gp": 11
+    },
+    {
+     "name": "Chase Dawson",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 10.9,
+     "rpg": 1.6,
+     "apg": 3.5,
+     "gp": 11
+    },
+    {
+     "name": "Davion Cunningham",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 9.1,
+     "rpg": 3.0,
+     "apg": 1.0,
+     "gp": 8
+    }
+   ]
+  },
+  {
+   "key": "southeast-missouri",
+   "short": "SEMO",
+   "rank": 6,
+   "score": -9.7,
+   "form": -9.7,
+   "road": 0.0,
+   "road_wins": [],
+   "prev_rank": 6,
+   "record": "5-8",
+   "conf_record": "0-0",
+   "streak": "W1",
+   "last_week": [
+    {
+     "date": "Wed Dec 9",
+     "opp": "Southern Illinois Salukis",
+     "site": "road",
+     "conf": false,
+     "result": "L 55-77"
+    },
+    {
+     "date": "Sat Dec 12",
+     "opp": "Kansas City Roos",
+     "site": "home",
+     "conf": false,
+     "result": "W 67-66"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Sat Dec 19",
+     "opp": "Lipscomb Bisons",
+     "site": "road",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Fontaine Williams Jr.",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 14.8,
+     "rpg": 2.8,
+     "apg": 3.5,
+     "gp": 13
+    },
+    {
+     "name": "Alonzo Clawson-Smith",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 9.3,
+     "rpg": 2.8,
+     "apg": 2.1,
+     "gp": 12
+    },
+    {
+     "name": "Marqueas Bell",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 8.5,
+     "rpg": 4.5,
+     "apg": 2.5,
+     "gp": 13
+    }
+   ]
+  },
+  {
+   "key": "southern-indiana",
+   "short": "Southern Indiana",
+   "rank": 7,
+   "score": -9.8,
+   "form": -10.4,
+   "road": 0.6,
+   "road_wins": [
+    {
+     "opp": "Indiana State Sycamores",
+     "site": "road",
+     "score": "65-64",
+     "date": "Dec 6",
+     "bonus": 0.61
+    }
+   ],
+   "prev_rank": 8,
+   "record": "3-8",
+   "conf_record": "0-0",
+   "streak": "W1",
+   "last_week": [],
+   "next_week": [
+    {
+     "date": "Wed Dec 16",
+     "opp": "Bellarmine Knights",
+     "site": "home",
+     "conf": false
+    },
+    {
+     "date": "Fri Dec 18",
+     "opp": "Vanderbilt Commodores",
+     "site": "road",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Kaden Brown",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 10.2,
+     "rpg": 2.5,
+     "apg": 0.5,
+     "gp": 11
+    },
+    {
+     "name": "Josh Smith",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 9.1,
+     "rpg": 3.6,
+     "apg": 1.9,
+     "gp": 10
+    },
+    {
+     "name": "Afan Trnka",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 8.4,
+     "rpg": 3.2,
+     "apg": 2.7,
+     "gp": 11
+    }
+   ]
+  },
+  {
+   "key": "eastern-illinois",
+   "short": "Eastern Illinois",
+   "rank": 8,
+   "score": -11.9,
+   "form": -11.9,
+   "road": 0.0,
+   "road_wins": [],
+   "prev_rank": 9,
+   "record": "3-10",
+   "conf_record": "0-0",
+   "streak": "W1",
+   "last_week": [
+    {
+     "date": "Wed Dec 9",
+     "opp": "Kansas City Roos",
+     "site": "road",
+     "conf": false,
+     "result": "L 69-82"
+    },
+    {
+     "date": "Sat Dec 12",
+     "opp": "Arkansas-Pine Bluff Golden Lions",
+     "site": "home",
+     "conf": false,
+     "result": "W 68-47"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Sat Dec 19",
+     "opp": "Northern Illinois Huskies",
+     "site": "road",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Demar Burton",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 13.1,
+     "rpg": 3.4,
+     "apg": 1.4,
+     "gp": 7
+    },
+    {
+     "name": "Tanner Vogel",
+     "class": "Senior",
+     "pos": "C",
+     "ppg": 12.2,
+     "rpg": 7.8,
+     "apg": 1.6,
+     "gp": 12
+    },
+    {
+     "name": "Jalen Calloway",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 11.3,
+     "rpg": 2.4,
+     "apg": 2.6,
+     "gp": 12
+    }
+   ]
+  },
+  {
+   "key": "western-illinois",
+   "short": "Western Illinois",
+   "rank": 9,
+   "score": -12.7,
+   "form": -12.9,
+   "road": 0.2,
+   "road_wins": [
+    {
+     "opp": "Canisius Golden Griffins",
+     "site": "road",
+     "score": "66-46",
+     "date": "Nov 22",
+     "bonus": 0.2
+    }
+   ],
+   "prev_rank": 7,
+   "record": "3-11",
+   "conf_record": "0-1",
+   "streak": "L2",
+   "last_week": [
+    {
+     "date": "Tue Dec 8",
+     "opp": "St. Ambrose Fighting Bees",
+     "site": "home",
+     "conf": false,
+     "result": "W 96-61"
+    },
+    {
+     "date": "Fri Dec 11",
+     "opp": "Tennessee State Tigers",
+     "site": "home",
+     "conf": true,
+     "result": "L 56-70"
+    },
+    {
+     "date": "Sun Dec 13",
+     "opp": "Iowa Hawkeyes",
+     "site": "road",
+     "conf": false,
+     "result": "L 49-76"
+    }
+   ],
+   "next_week": [],
+   "top_scorers": [
+    {
+     "name": "Daivion Traylor",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 14.8,
+     "rpg": 6.5,
+     "apg": 0.4,
+     "gp": 11
+    },
+    {
+     "name": "Makai Kvamme",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 10.7,
+     "rpg": 3.8,
+     "apg": 2.6,
+     "gp": 14
+    },
+    {
+     "name": "Jack Riley",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 7.5,
+     "rpg": 5.4,
+     "apg": 1.0,
+     "gp": 14
+    }
+   ]
+  }
+ ]
+}

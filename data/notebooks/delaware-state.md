@@ -70,7 +70,7 @@ Alicia Grant edits The Dover Register and brings small-state pride and a big per
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -102,3 +102,4 @@ Alicia Grant edits The Dover Register and brings small-state pride and a big per
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401922051.html <!-- post:401922051:preview -->
 - 2026-12-12: W 91-80 vs Longwood Lancers. Barometer 55 (steady). <!-- g:401922051 -->
 - 2026-12-12: Social recap posted (W 91-80 vs Longwood Lancers): https://hardwoodbricks.com/bigsouth/games/401922051.html <!-- post:401922051:recap -->
+- 2026-12-14: Social preview posted: https://hardwoodbricks.com/meac/games/401920689.html <!-- post:401920689:preview -->
