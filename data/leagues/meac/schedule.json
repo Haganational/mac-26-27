@@ -3951,8 +3951,8 @@
     "key": null,
     "name": "Iowa State Cyclones",
     "abbr": "ISU",
-    "score": 89,
-    "winner": null
+    "score": 93,
+    "winner": true
    },
    "away": {
     "espn_id": "2428",
@@ -3960,12 +3960,12 @@
     "name": "North Carolina Central Eagles",
     "abbr": "NCCU",
     "score": 42,
-    "winner": null
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "1:40 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401926860",
@@ -7597,5 +7597,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-14T00:58:29+00:00"
+ "live_at": "2026-12-14T02:02:08+00:00"
 }
