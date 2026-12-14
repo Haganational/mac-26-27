@@ -72,7 +72,7 @@ Rosa Treviño grew up in Arlington, worked ten years as a stadium operations man
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -99,3 +99,4 @@ Rosa Treviño grew up in Arlington, worked ten years as a stadium operations man
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/uac/games/401929360.html <!-- post:401929360:preview -->
 - 2026-12-13: L 71-101 at Arkansas Razorbacks. Barometer 30 (testy). <!-- g:401929360 -->
 - 2026-12-14: Social recap posted (L 71-101 vs Arkansas Razorbacks): https://hardwoodbricks.com/uac/games/401929360.html <!-- post:401929360:recap -->
+- 2026-12-14: Social preview posted: https://hardwoodbricks.com/uac/games/401929361.html <!-- post:401929361:preview -->
