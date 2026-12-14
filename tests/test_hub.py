@@ -44,7 +44,7 @@ def test_build_links_canonical_copy_and_writes_robots(tmp_path):
     hub.build(tmp_path, "https://x.com/")
     html = (tmp_path / "index.html").read_text()
     assert '<link rel="canonical" href="https://x.com/">' in html and 'href="mac/index.html"' in html
-    assert html.count('href="games/1.html"') == 4 and "horizon/games/1.html" not in html, "the marquee board, the ribbon and both conference tiles link the MAC copy Google indexes"
+    assert html.count('href="games/1.html"') == 2 and "horizon/games/1.html" not in html, "the marquee board and the ribbon link the MAC copy Google indexes (the every-conference tiles left the front page Dec 14)"
     assert "A2 at Akron" in html and "A3 at Youngstown State" in html and "A1 at Akron" not in html, "finished games are not 'next up'"
     robots = (tmp_path / "robots.txt").read_text()
     assert "Sitemap: https://x.com/horizon/sitemap.xml" in robots and "Sitemap: https://x.com/news-sitemap.xml" in robots
