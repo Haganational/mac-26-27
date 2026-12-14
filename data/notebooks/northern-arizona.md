@@ -27,9 +27,9 @@ Rita Yazzie spent twenty-five years running the visitor programs at an observato
 
 ## Barometer
 
-**56 of 100, steady.** Record 4-6 (1-1 in conference), streak W2, last five LWLWW.
+**67 of 100, buoyant.** Record 5-6 (1-1 in conference), streak W3, last five WLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Rita editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Rita editorializes: 71% of stories right now.
 
 ## School and town
 
@@ -71,7 +71,7 @@ Rita Yazzie spent twenty-five years running the visitor programs at an observato
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -98,3 +98,5 @@ Rita Yazzie spent twenty-five years running the visitor programs at an observato
 - 2026-12-11: W 82-68 vs Nelson American Indian Warriors. Barometer 56 (steady). <!-- g:401927868 -->
 - 2026-12-11: Social recap posted (W 82-68 vs Nelson American Indian Warriors): https://hardwoodbricks.com/bigsky/games/401927868.html <!-- post:401927868:recap -->
 - 2026-12-13: Social preview posted: https://hardwoodbricks.com/bigsky/games/401927869.html <!-- post:401927869:preview -->
+- 2026-12-14: W 93-65 vs Justice Lions. Barometer 67 (buoyant). <!-- g:401927869 -->
+- 2026-12-14: Social recap posted (W 93-65 vs Justice Lions): https://hardwoodbricks.com/bigsky/games/401927869.html <!-- post:401927869:recap -->

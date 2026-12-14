@@ -4784,21 +4784,21 @@
     "key": "northern-arizona",
     "name": "Northern Arizona Lumberjacks",
     "abbr": "NAU",
-    "score": 46,
-    "winner": null
+    "score": 93,
+    "winner": true
    },
    "away": {
     "espn_id": "130183",
     "key": null,
     "name": "Justice Lions",
     "abbr": "JUS",
-    "score": 33,
-    "winner": null
+    "score": 65,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:00 - 1st"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401925945",
@@ -10007,5 +10007,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-14T17:56:09+00:00"
+ "live_at": "2026-12-14T18:59:00+00:00"
 }

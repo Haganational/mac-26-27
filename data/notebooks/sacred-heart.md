@@ -27,9 +27,9 @@ Tommy DiNapoli was a personal trainer in Bridgeport who posted Sacred Heart reac
 
 ## Barometer
 
-**40 of 100, testy.** Record 4-6 (1-1 in conference), streak L2, last five LWWLL.
+**33 of 100, testy.** Record 4-7 (1-1 in conference), streak L3, last five WWLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Tommy editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Tommy editorializes: 71% of stories right now.
 
 ## School and town
 
@@ -65,7 +65,7 @@ Tommy DiNapoli was a personal trainer in Bridgeport who posted Sacred Heart reac
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -94,3 +94,5 @@ Tommy DiNapoli was a personal trainer in Bridgeport who posted Sacred Heart reac
 - 2026-12-09: L 62-63 vs UMass Lowell River Hawks. Barometer 40 (testy). <!-- g:401923326 -->
 - 2026-12-09: Social recap posted (L 62-63 vs UMass Lowell River Hawks): https://hardwoodbricks.com/metro/games/401923326.html <!-- post:401923326:recap -->
 - 2026-12-13: Social preview posted: https://hardwoodbricks.com/asun/games/401922235.html <!-- post:401922235:preview -->
+- 2026-12-14: L 85-89 vs Queens University Royals. Barometer 33 (testy). <!-- g:401922235 -->
+- 2026-12-14: Social recap posted (L 85-89 vs Queens University Royals): https://hardwoodbricks.com/asun/games/401922235.html <!-- post:401922235:recap -->
