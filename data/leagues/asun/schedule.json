@@ -3982,7 +3982,7 @@
     "key": null,
     "name": "Sacred Heart Pioneers",
     "abbr": "SHU",
-    "score": null,
+    "score": 10,
     "winner": null
    },
    "away": {
@@ -3990,13 +3990,13 @@
     "key": "queens",
     "name": "Queens University Royals",
     "abbr": "QUC",
-    "score": null,
+    "score": 21,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:54 - 1st"
   },
   {
    "game_id": "401921750",
@@ -8368,5 +8368,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-14T16:16:57+00:00"
 }
