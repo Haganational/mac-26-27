@@ -1,6 +1,6 @@
 # Ray Abernathy, The Athens Clarion
 
-_Ohio (MAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-13._
+_Ohio (MAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Ray Abernathy was born in Nelsonville, rolled into Athens in the fall of 1985 wi
 
 ## Barometer
 
-**55 of 100, steady.** Record 5-3 (1-1 in conference), streak W1, last five WWLLW.
+**62 of 100, steady.** Record 6-3 (1-1 in conference), streak W2, last five WLLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Ray editorializes: 63% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Ray editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Ray Abernathy was born in Nelsonville, rolled into Athens in the fall of 1985 wi
 
 - Film: *South Bridge* (https://youtu.be/H6GUKT38RN0). Our film on Athens, Ohio, its river, its bricks and its Bobcats.
 - Fight song: *Stand Up and Cheer* (https://youtu.be/Zc_R-kJrtxo)
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -97,3 +97,5 @@ Ray Abernathy was born in Nelsonville, rolled into Athens in the fall of 1985 wi
 - 2026-12-05: W 91-77 at Central Michigan. Barometer 55 (steady). <!-- g:401911043 -->
 - 2026-12-06: Social recap posted (W 91-77 vs Central Michigan): https://hardwoodbricks.com/games/401911043.html <!-- post:401911043:recap -->
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/games/401928846.html <!-- post:401928846:preview -->
+- 2026-12-13: W 113-51 vs Kent State Tuscarawas Golden Eagles. Barometer 62 (steady). <!-- g:401928846 -->
+- 2026-12-14: Social recap posted (W 113-51 vs Kent State Tuscarawas Golden Eagles): https://hardwoodbricks.com/games/401928846.html <!-- post:401928846:recap -->

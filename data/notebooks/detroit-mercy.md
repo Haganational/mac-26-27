@@ -1,6 +1,6 @@
 # Nadia Haddad, The Detroit Standard
 
-_Detroit Mercy (Horizon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-13._
+_Detroit Mercy (Horizon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Nadia Haddad grew up in Dearborn, the daughter of a Lebanese-American grocer and
 
 ## Barometer
 
-**31 of 100, testy.** Record 1-8 (1-1 in conference), streak L1, last five LLLWL.
+**43 of 100, testy.** Record 2-8 (1-1 in conference), streak W1, last five LLWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Nadia editorializes: 72% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Nadia editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Nadia Haddad grew up in Dearborn, the daughter of a Lebanese-American grocer and
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -97,3 +97,5 @@ Nadia Haddad grew up in Dearborn, the daughter of a Lebanese-American grocer and
 - 2026-12-05: L 63-69 vs Northern Kentucky. Barometer 31 (testy). <!-- g:401919210 -->
 - 2026-12-05: Social recap posted (L 63-69 vs Northern Kentucky): https://hardwoodbricks.com/horizon/games/401919210.html <!-- post:401919210:recap -->
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/horizon/games/401928805.html <!-- post:401928805:preview -->
+- 2026-12-13: W 90-66 vs Cleary University Cougars. Barometer 43 (testy). <!-- g:401928805 -->
+- 2026-12-14: Social recap posted (W 90-66 vs Cleary University Cougars): https://hardwoodbricks.com/horizon/games/401928805.html <!-- post:401928805:recap -->

@@ -4267,21 +4267,21 @@
     "key": "ohio",
     "name": "Ohio Bobcats",
     "abbr": "OHIO",
-    "score": 92,
-    "winner": null
+    "score": 113,
+    "winner": true
    },
    "away": {
     "espn_id": "134939",
     "key": null,
     "name": "Kent State Tuscarawas Golden Eagles",
     "abbr": "KSUT",
-    "score": 44,
-    "winner": null
+    "score": 51,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "7:30 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911053",
@@ -9888,5 +9888,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-13T22:34:57+00:00"
+ "live_at": "2026-12-13T23:20:29+00:00"
 }

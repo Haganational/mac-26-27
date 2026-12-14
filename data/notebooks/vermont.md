@@ -1,6 +1,6 @@
 # Asa Whitcomb, The Burlington Chronicle
 
-_Vermont (America East). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-13._
+_Vermont (America East). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
 
 ## Who they are
 
@@ -71,7 +71,7 @@ Asa Whitcomb grew up on a hill farm outside Burlington and ran a sugarhouse for 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -108,3 +108,4 @@ Asa Whitcomb grew up on a hill farm outside Burlington and ran a sugarhouse for 
 - 2026-12-11: Social recap posted (W 84-74 vs Merrimack Warriors): https://hardwoodbricks.com/metro/games/401920697.html <!-- post:401920697:recap -->
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/caa/games/401920698.html <!-- post:401920698:preview -->
 - 2026-12-13: L 69-76 vs Northeastern Huskies. Barometer 33 (testy). <!-- g:401920698 -->
+- 2026-12-14: Social recap posted (L 69-76 vs Northeastern Huskies): https://hardwoodbricks.com/caa/games/401920698.html <!-- post:401920698:recap -->

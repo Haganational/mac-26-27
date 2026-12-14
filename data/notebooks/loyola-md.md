@@ -1,6 +1,6 @@
 # Tessa Quinn, The Charles Street Spectator
 
-_Loyola Maryland (Patriot). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-13._
+_Loyola Maryland (Patriot). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Tessa Quinn edits The Charles Street Spectator and covers the Greyhounds with cr
 
 ## Barometer
 
-**37 of 100, testy.** Record 3-7 (0-0 in conference), streak L2, last five LWWLL.
+**48 of 100, steady.** Record 4-7 (0-0 in conference), streak W1, last five WWLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Tessa editorializes: 68% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Tessa editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Tessa Quinn edits The Charles Street Spectator and covers the Greyhounds with cr
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -95,3 +95,5 @@ Tessa Quinn edits The Charles Street Spectator and covers the Greyhounds with cr
 - 2026-12-09: L 63-74 at Manhattan Jaspers. Barometer 37 (testy). <!-- g:401921269 -->
 - 2026-12-09: Social recap posted (L 63-74 vs Manhattan Jaspers): https://hardwoodbricks.com/metro/games/401921269.html <!-- post:401921269:recap -->
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/patriot/games/401921270.html <!-- post:401921270:preview -->
+- 2026-12-13: W 69-53 vs Central Connecticut Blue Devils. Barometer 48 (steady). <!-- g:401921270 -->
+- 2026-12-14: Social recap posted (W 69-53 vs Central Connecticut Blue Devils): https://hardwoodbricks.com/patriot/games/401921270.html <!-- post:401921270:recap -->

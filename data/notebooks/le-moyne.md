@@ -1,6 +1,6 @@
 # Gina Russo, The Syracuse Courant
 
-_Le Moyne (NEC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-13._
+_Le Moyne (NEC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Gina Russo edits The Syracuse Courant and believes the most important part of an
 
 ## Barometer
 
-**32 of 100, testy.** Record 4-8 (0-0 in conference), streak L3, last five LWLLL.
+**24 of 100, despondent.** Record 4-9 (0-0 in conference), streak L4, last five WLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Gina editorializes: 71% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Gina editorializes: 76% of stories right now.
 
 ## School and town
 
@@ -103,3 +103,4 @@ Gina Russo edits The Syracuse Courant and believes the most important part of an
 - 2026-12-06: L 40-64 at Clemson Tigers. Barometer 32 (testy). <!-- g:401918078 -->
 - 2026-12-06: Social recap posted (L 40-64 vs Clemson Tigers): https://hardwoodbricks.com/nec/games/401918078.html <!-- post:401918078:recap -->
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/metro/games/401919789.html <!-- post:401919789:preview -->
+- 2026-12-13: L 63-75 at Fairfield Stags. Barometer 24 (despondent). <!-- g:401919789 -->

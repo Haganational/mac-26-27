@@ -1,6 +1,6 @@
 # Priya Raman, The Newark Argus
 
-_NJIT (America East). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-13._
+_NJIT (America East). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
 
 ## Who they are
 
@@ -70,7 +70,7 @@ Priya Raman spent years as a structural engineer on bridge retrofits in North Je
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -105,3 +105,4 @@ Priya Raman spent years as a structural engineer on bridge retrofits in North Je
 - 2026-12-10: Social recap posted (W 63-60 vs New Haven Chargers): https://hardwoodbricks.com/americaeast/games/401920872.html <!-- post:401920872:recap -->
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/caa/games/401920873.html <!-- post:401920873:preview -->
 - 2026-12-13: L 50-62 vs Drexel Dragons. Barometer 36 (testy). <!-- g:401920873 -->
+- 2026-12-14: Social recap posted (L 50-62 vs Drexel Dragons): https://hardwoodbricks.com/caa/games/401920873.html <!-- post:401920873:recap -->

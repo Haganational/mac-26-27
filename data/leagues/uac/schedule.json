@@ -4081,21 +4081,21 @@
     "key": "eastern-kentucky",
     "name": "Eastern Kentucky Colonels",
     "abbr": "EKU",
-    "score": 81,
-    "winner": null
+    "score": 105,
+    "winner": true
    },
    "away": {
     "espn_id": "288",
     "key": null,
     "name": "Lipscomb Bisons",
     "abbr": "LIP",
-    "score": 83,
-    "winner": null
+    "score": 103,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "3:57 - OT"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final/2OT"
   },
   {
    "game_id": "401929360",
@@ -4126,7 +4126,7 @@
     "key": null,
     "name": "Arkansas Razorbacks",
     "abbr": "ARK",
-    "score": 52,
+    "score": 93,
     "winner": null
    },
    "away": {
@@ -4134,13 +4134,13 @@
     "key": "ut-arlington",
     "name": "UT Arlington Mavericks",
     "abbr": "UTA",
-    "score": 26,
+    "score": 59,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "18:37 - 2nd"
+   "detail": "3:58 - 2nd"
   },
   {
    "game_id": "401929361",
@@ -9094,5 +9094,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-13T23:06:31+00:00"
+ "live_at": "2026-12-13T23:49:39+00:00"
 }

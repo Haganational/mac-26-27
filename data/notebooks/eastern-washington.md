@@ -1,6 +1,6 @@
 # Cody Lindqvist, The Cheney Gazette
 
-_Eastern Washington (Big Sky). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-13._
+_Eastern Washington (Big Sky). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Cody Lindqvist sold insurance in Spokane for fifteen years and moved to Cheney a
 
 ## Barometer
 
-**40 of 100, testy.** Record 3-8 (0-2 in conference), streak W1, last five LLLLW.
+**50 of 100, steady.** Record 4-8 (0-2 in conference), streak W2, last five LLLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Cody editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Cody editorializes: 60% of stories right now.
 
 ## School and town
 
@@ -72,7 +72,7 @@ Cody Lindqvist sold insurance in Spokane for fifteen years and moved to Cheney a
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -102,3 +102,5 @@ Cody Lindqvist sold insurance in Spokane for fifteen years and moved to Cheney a
 - 2026-12-09: W 111-84 vs Northwest University Eagles. Barometer 40 (testy). <!-- g:401920723 -->
 - 2026-12-09: Social recap posted (W 111-84 vs Northwest University Eagles): https://hardwoodbricks.com/bigsky/games/401920723.html <!-- post:401920723:recap -->
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/wcc/games/401917572.html <!-- post:401917572:preview -->
+- 2026-12-13: W 89-72 at Portland Pilots. Barometer 50 (steady). <!-- g:401917572 -->
+- 2026-12-14: Social recap posted (W 89-72 vs Portland Pilots): https://hardwoodbricks.com/wcc/games/401917572.html <!-- post:401917572:recap -->

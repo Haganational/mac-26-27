@@ -1,6 +1,6 @@
 # Nora Sullivan, The Fenway Almanac
 
-_Northeastern (CAA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-13._
+_Northeastern (CAA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Nora Sullivan grew up in Dorchester, did a string of co-ops through school, and 
 
 ## Barometer
 
-**43 of 100, testy.** Record 4-7 (0-0 in conference), streak L1, last five LLWWL.
+**51 of 100, steady.** Record 5-7 (0-0 in conference), streak W1, last five LWWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Nora editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Nora editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Nora Sullivan grew up in Dorchester, did a string of co-ops through school, and 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -98,3 +98,5 @@ Nora Sullivan grew up in Dorchester, did a string of co-ops through school, and 
 - 2026-12-10: L 58-80 at Boston College Eagles. Barometer 43 (testy). <!-- g:401909558 -->
 - 2026-12-10: Social recap posted (L 58-80 vs Boston College Eagles): https://hardwoodbricks.com/caa/games/401909558.html <!-- post:401909558:recap -->
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/caa/games/401920698.html <!-- post:401920698:preview -->
+- 2026-12-13: W 76-69 at Vermont Catamounts. Barometer 51 (steady). <!-- g:401920698 -->
+- 2026-12-14: Social recap posted (W 76-69 vs Vermont Catamounts): https://hardwoodbricks.com/caa/games/401920698.html <!-- post:401920698:recap -->

@@ -1,6 +1,6 @@
 # Capt. Wendell Ashby, The Portland Register
 
-_Portland (WCC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-13._
+_Portland (WCC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Wendell Ashby piloted cargo ships up the Columbia and the Willamette for twenty-
 
 ## Barometer
 
-**52 of 100, steady.** Record 6-5 (0-0 in conference), streak W2, last five LLLWW.
+**44 of 100, testy.** Record 6-6 (0-0 in conference), streak L1, last five LLWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Capt. editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Capt. editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -100,3 +100,5 @@ Wendell Ashby piloted cargo ships up the Columbia and the Willamette for twenty-
 - 2026-12-10: W 88-79 vs Lamar Cardinals. Barometer 52 (steady). <!-- g:401917565 -->
 - 2026-12-11: Social recap posted (W 88-79 vs Lamar Cardinals): https://hardwoodbricks.com/wcc/games/401917565.html <!-- post:401917565:recap -->
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/wcc/games/401917572.html <!-- post:401917572:preview -->
+- 2026-12-13: L 72-89 vs Eastern Washington Eagles. Barometer 44 (testy). <!-- g:401917572 -->
+- 2026-12-14: Social recap posted (L 72-89 vs Eastern Washington Eagles): https://hardwoodbricks.com/wcc/games/401917572.html <!-- post:401917572:recap -->

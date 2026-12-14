@@ -1,6 +1,6 @@
 # Joe Pawlowski, The New Britain Gazette
 
-_Central Connecticut (NEC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-13._
+_Central Connecticut (NEC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Joe Pawlowski edits The New Britain Gazette and believes Central Connecticut is 
 
 ## Barometer
 
-**61 of 100, steady.** Record 6-4 (0-0 in conference), streak W2, last five WLLWW.
+**52 of 100, steady.** Record 6-5 (0-0 in conference), streak L1, last five LLWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Joe editorializes: 67% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Joe editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -67,7 +67,7 @@ Joe Pawlowski edits The New Britain Gazette and believes Central Connecticut is 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -96,3 +96,5 @@ Joe Pawlowski edits The New Britain Gazette and believes Central Connecticut is 
 - 2026-12-06: W 76-65 vs (neutral) Brown Bears. Barometer 61 (steady). <!-- g:401911315 -->
 - 2026-12-07: Social recap posted (W 76-65 vs Brown Bears): https://hardwoodbricks.com/ivy/games/401911315.html <!-- post:401911315:recap -->
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/patriot/games/401921270.html <!-- post:401921270:preview -->
+- 2026-12-13: L 53-69 at Loyola Maryland Greyhounds. Barometer 52 (steady). <!-- g:401921270 -->
+- 2026-12-14: Social recap posted (L 53-69 vs Loyola Maryland Greyhounds): https://hardwoodbricks.com/patriot/games/401921270.html <!-- post:401921270:recap -->
