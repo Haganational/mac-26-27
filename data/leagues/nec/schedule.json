@@ -4394,7 +4394,7 @@
     "name": "Mercyhurst Lakers",
     "abbr": "MERC",
     "score": 87,
-    "winner": null
+    "winner": true
    },
    "away": {
     "espn_id": "111943",
@@ -4402,12 +4402,12 @@
     "name": "Mount Aloysius Mounties",
     "abbr": "MTAL",
     "score": 51,
-    "winner": null
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:07 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401919854",
@@ -8427,5 +8427,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-14T20:01:26+00:00"
+ "live_at": "2026-12-14T20:47:24+00:00"
 }

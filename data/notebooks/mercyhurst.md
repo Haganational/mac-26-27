@@ -27,9 +27,9 @@ Brian Kowalczyk edits The Erie Lantern and is still pinching himself that Mercyh
 
 ## Barometer
 
-**48 of 100, steady.** Record 6-7 (0-0 in conference), streak L1, last five WLWWL.
+**58 of 100, steady.** Record 7-7 (0-0 in conference), streak W1, last five LWWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Brian editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Brian editorializes: 65% of stories right now.
 
 ## School and town
 
@@ -66,7 +66,7 @@ Brian Kowalczyk edits The Erie Lantern and is still pinching himself that Mercyh
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -102,3 +102,5 @@ Brian Kowalczyk edits The Erie Lantern and is still pinching himself that Mercyh
 - 2026-12-12: L 51-91 at Syracuse Orange. Barometer 48 (steady). <!-- g:401909722 -->
 - 2026-12-13: Social recap posted (L 51-91 vs Syracuse Orange): https://hardwoodbricks.com/nec/games/401909722.html <!-- post:401909722:recap -->
 - 2026-12-13: Social preview posted: https://hardwoodbricks.com/nec/games/401919833.html <!-- post:401919833:preview -->
+- 2026-12-14: W 87-51 vs Mount Aloysius Mounties. Barometer 58 (steady). <!-- g:401919833 -->
+- 2026-12-14: Social recap posted (W 87-51 vs Mount Aloysius Mounties): https://hardwoodbricks.com/nec/games/401919833.html <!-- post:401919833:recap -->
