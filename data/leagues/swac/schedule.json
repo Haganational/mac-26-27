@@ -5101,7 +5101,7 @@
     "key": "prairie-view",
     "name": "Prairie View A&M Panthers",
     "abbr": "PV",
-    "score": null,
+    "score": 18,
     "winner": null
    },
    "away": {
@@ -5109,13 +5109,13 @@
     "key": null,
     "name": "Texas College Steers",
     "abbr": "TXCL",
-    "score": null,
+    "score": 12,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:42 - 1st"
   },
   {
    "game_id": "401906798",
@@ -10958,5 +10958,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-15T22:17:13+00:00"
 }

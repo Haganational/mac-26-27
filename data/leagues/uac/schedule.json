@@ -4204,7 +4204,7 @@
     "key": null,
     "name": "Morehead State Eagles",
     "abbr": "MORE",
-    "score": null,
+    "score": 12,
     "winner": null
    },
    "away": {
@@ -4212,13 +4212,13 @@
     "key": "north-alabama",
     "name": "North Alabama Lions",
     "abbr": "UNA",
-    "score": null,
+    "score": 9,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:21 - 1st"
   },
   {
    "game_id": "401917943",
@@ -9082,5 +9082,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-15T19:12:41+00:00"
+ "live_at": "2026-12-15T22:09:24+00:00"
 }
