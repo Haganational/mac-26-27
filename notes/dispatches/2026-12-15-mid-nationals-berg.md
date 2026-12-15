@@ -12,7 +12,7 @@ photo: 2026-12-15-wichita-1874.jpg | Wichita, 1874. Ten years earlier this groun
 credit: Library of Congress, Prints and Photographs Division (no known restrictions)
 date: 2026-12-15
 ---
-Awards season is open at the Bricks. We call it the Mid-Nationals: a Mid-National Player of the Year, an All-National-American Team three fives deep, and a National-Mid Coach of the Year, re-voted every morning off the numbers and posted on [the awards page](/awards.html). No panel. No campaign. No regional bias with a vote. Just the ballot, every day, out loud.
+Awards season is open at the Bricks. We call it the Mid-Nationals: a Mid-National Player of the Year, an All-National-American Team three fives deep, and a National-Mid Coach of the Year, re-voted every morning off the numbers and posted on [the awards page](https://hardwoodbricks.com/awards.html). No panel. No campaign. No regional bias with a vote. Just the ballot, every day, out loud.
 
 In the inaugural Player of the Year vote, first place belongs to William Berg, Wichita State's 7-2 center from Stockholm. He topped our first board and has topped every one since. Nothing is won in December. On this morning's vote he sits at 100, with Utah State's Mason Falslev second at 79.9 and UNC Wilmington's Patrick Wessler third. On the coaching side, Terrence Johnson has Texas State 13-1 and holds the top line.
 
