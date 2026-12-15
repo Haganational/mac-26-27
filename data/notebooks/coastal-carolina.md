@@ -103,3 +103,4 @@ Jada Pinckney managed a surf shop in Myrtle Beach and scouted rec-league talent 
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401929448.html <!-- post:401929448:preview -->
 - 2026-12-13: W 91-49 vs Carolina University Bruins. Barometer 65 (buoyant). <!-- g:401929448 -->
 - 2026-12-13: Social recap posted (W 91-49 vs Carolina University Bruins): https://hardwoodbricks.com/sunbelt/games/401929448.html <!-- post:401929448:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911945.html <!-- post:401911945:preview -->
