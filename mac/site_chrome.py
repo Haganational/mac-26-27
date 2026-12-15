@@ -394,6 +394,119 @@ def story_card(path: Path, kicker: str, title: str, deck: str = "", by: str = ""
     img.save(path, optimize=True)
 
 
+def _headline(d, text: str, width: int, sizes: tuple[int, ...], most: int = 3):
+    """The largest serif size that sets the headline in `most` lines or fewer -> (font, lines)."""
+    for size in sizes:
+        f = _font(size, face="serif")
+        lines = _wrap(d, text, f, width)
+        if len(lines) <= most:
+            break
+    return f, lines[:most]
+
+
+def _deck_lines(d, deck: str, font, width: int, most: int) -> list[str]:
+    lines = _wrap(d, deck, font, width)
+    keep = lines[:max(0, most)]
+    if keep and len(lines) > len(keep):
+        keep[-1] = keep[-1].rstrip(" ,;:.") + "…"
+    return keep
+
+
+def photo_card(path: Path, photo: Path, kicker: str, title: str, deck: str = "", by: str = "") -> None:
+    """1200x630 link preview for a story with a photo (Matthew, Dec 14 2026: cards with "sex appeal and pull").
+    A wide photo runs full bleed under a dark fade with the headline set over it in white; a tall photo stands at
+    the left with the headline beside it on the paper. A course of brick at the foot either way."""
+    from PIL import Image, ImageDraw, ImageOps
+    W, H = 1200, 630
+    src = ImageOps.exif_transpose(Image.open(photo)).convert("RGB")
+    url = SITE_URL.split("//", 1)[-1].rstrip("/").upper()
+    if src.width >= src.height * 1.15:
+        img = ImageOps.fit(src, (W, H), centering=(0.5, 0.42))
+        fade = Image.new("L", (1, H))
+        for y in range(H):
+            fade.putpixel((0, y), int(min(238, 36 + 250 * max(0.0, (y - 110) / (H - 110)) ** 0.8)))
+        img = Image.composite(Image.new("RGB", (W, H), "#140b08"), img, fade.resize((W, H)))
+        d = ImageDraw.Draw(img)
+        _bricks(d, 0, H - 26, W, H, brick=56, course=13, gap=3)
+        tf, lines = _headline(d, title, W - 128, (84, 76, 68, 60, 54))
+        foot = H - 78
+        y = foot - 26 - int(tf.size * 1.1) * len(lines)
+        kf = _font(26, face="cond-bold")
+        kw = _spaced_len(d, kicker.upper(), kf, 0.14)
+        d.rectangle([64, y - 62, 64 + kw + 28, y - 20], fill=BRICK)
+        _spaced(d, (78, y - 55), kicker.upper(), kf, "#ffffff", 0.14)
+        for ln in lines:
+            d.text((64, y), ln, font=tf, fill="#ffffff")
+            y += int(tf.size * 1.1)
+        credit = (f"BY {by.upper()}  ·  " if by else "") + url
+        _spaced(d, (64, foot), credit, _font(24, face="cond-bold"), "#e9dccb", 0.12)
+    else:
+        img = Image.new("RGB", (W, H), PAPER)
+        d = ImageDraw.Draw(img)
+        pw = 470
+        img.paste(ImageOps.fit(src, (pw, H - 40), centering=(0.5, 0.2)), (0, 0))
+        d.rectangle([pw, 0, pw + 8, H - 40], fill=BRICK)
+        left, right = pw + 50, 56
+        width = W - left - right
+        d.rectangle([left, 52, W - right, 59], fill=INK)
+        _spaced(d, (left, 80), kicker.upper(), _font(26, face="cond"), BRICK, 0.14)
+        tf, lines = _headline(d, title, width, (64, 58, 54, 50, 46, 42), most=4)
+        y = 128
+        for ln in lines:
+            d.text((left - 2, y), ln, font=tf, fill=INK)
+            y += int(tf.size * 1.12)
+        df = _font(28, False, face="serif-reg")
+        room = (H - 150) - (y + 30)
+        if deck and room >= 38:
+            d.line([left, y + 14, W - right, y + 14], fill=GRID, width=2)
+            y += 30
+            for ln in _deck_lines(d, deck, df, width, min(3, room // 38)):
+                d.text((left, y), ln, font=df, fill=INK2)
+                y += 38
+        if by:
+            _spaced(d, (left, H - 120), f"BY {by.upper()}", _font(24, face="cond-bold"), INK, 0.12)
+        _footer(d, W, H)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    img.save(path, quality=88, optimize=True)
+
+
+def poster_card(path: Path, kicker: str, title: str, deck: str = "", by: str = "", color: str = BRAND) -> None:
+    """1200x630 link preview for a story with no photo: a poster in the team's color (the house hickory when the
+    story has no team), a gold slash down the right, the headline large in white (Dec 14 2026)."""
+    from PIL import Image, ImageDraw
+    W, H = 1200, 630
+    base = _mix(color, "#0d0706", 0.30)
+    if contrast(base, "#ffffff") < 6:  # a pale team color: deepen it until white type reads
+        base = _mix(color, "#0d0706", 0.62)
+    img = Image.new("RGB", (W, H), base)
+    d = ImageDraw.Draw(img)
+    d.polygon([(1010, 0), (W, 0), (W, H), (860, H)], fill=_mix(base, "#ffffff", 0.10))
+    d.polygon([(985, 0), (1010, 0), (860, H), (835, H)], fill=GOLD)
+    _bricks(d, 0, H - 26, W, H, brick=56, course=13, gap=3)
+    _spaced(d, (64, 56), kicker.upper(), _font(26, face="cond-bold"), GOLD, 0.14)
+    width = 740
+    tf, lines = _headline(d, title, width, (112, 98), most=2)  # a short headline gets poster-size type
+    if len(_wrap(d, title, tf, width)) > 2:
+        tf, lines = _headline(d, title, width, (84, 76, 70, 64, 58, 52), most=4)
+    y = 106
+    for ln in lines:
+        d.text((64, y), ln, font=tf, fill="#ffffff")
+        y += int(tf.size * 1.1)
+    foot = H - 78
+    df = _font(30, False, face="serif-reg")
+    room = (foot - 14) - (y + 34)
+    if deck and room >= 40:
+        d.rectangle([64, y + 14, 64 + width, y + 16], fill="#ffffff")
+        y += 34
+        for ln in _deck_lines(d, deck, df, width, min(2, room // 40)):
+            d.text((64, y), ln, font=df, fill="#eadfd2")
+            y += 40
+    url = SITE_URL.split("//", 1)[-1].rstrip("/").upper()
+    _spaced(d, (64, foot), (f"BY {by.upper()}  ·  " if by else "") + url, _font(24, face="cond-bold"), "#e9dccb", 0.12)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    img.save(path, optimize=True)
+
+
 def top_performer(box: dict[str, Any] | None, espn_id: Any) -> dict[str, Any] | None:
     """The side's leading scorer from the box (rebounds plus assists break a tie), with up to two other lines
     worth printing beside his points: 5+ rebounds, 4+ assists, 3+ blocks or steals, best first."""
