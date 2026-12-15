@@ -27,9 +27,9 @@ Savannah Rowe is a physical therapy assistant in Hattiesburg who runs the Longle
 
 ## Barometer
 
-**28 of 100, despondent.** Record 5-7 (0-0 in conference), streak L4, last five WLLLL.
+**44 of 100, testy.** Record 6-7 (0-0 in conference), streak W1, last five LLLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Savannah editorializes: 74% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Savannah editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Savannah Rowe is a physical therapy assistant in Hattiesburg who runs the Longle
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -103,3 +103,5 @@ Savannah Rowe is a physical therapy assistant in Hattiesburg who runs the Longle
 - 2026-12-11: L 68-83 at McNeese Cowboys. Barometer 28 (despondent). <!-- g:401925034 -->
 - 2026-12-11: Social recap posted (L 68-83 vs McNeese Cowboys): https://hardwoodbricks.com/sunbelt/games/401925034.html <!-- post:401925034:recap -->
 - 2026-12-13: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401929443.html <!-- post:401929443:preview -->
+- 2026-12-15: W 70-43 vs Tuskegee Golden Tigers. Barometer 44 (testy). <!-- g:401929443 -->
+- 2026-12-15: Social recap posted (W 70-43 vs Tuskegee Golden Tigers): https://hardwoodbricks.com/sunbelt/games/401929443.html <!-- post:401929443:recap -->

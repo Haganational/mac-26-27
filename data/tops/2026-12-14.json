@@ -50,7 +50,9 @@
     "abbr": "COFC",
     "line": -1.0,
     "label": "Charleston Cougars -1",
-    "why": "Second-highest scoring team on the board: 90.0 a game."
+    "why": "Second-highest scoring team on the board: 90.0 a game.",
+    "result": "loss",
+    "final": "74-81"
    }
   ],
   "brett": [
@@ -64,7 +66,9 @@
     "abbr": "BEL",
     "line": 1.0,
     "label": "Belmont Bruins +1",
-    "why": "Model is 5.0 points off the number."
+    "why": "Model is 5.0 points off the number.",
+    "result": "win",
+    "final": "74-81"
    },
    {
     "kind": "side",
@@ -76,7 +80,9 @@
     "abbr": "STET",
     "line": 30.5,
     "label": "Stetson Hatters +30.5",
-    "why": "Model is 4.0 points off the number."
+    "why": "Model is 4.0 points off the number.",
+    "result": "win",
+    "final": "64-89"
    }
   ],
   "shark": [

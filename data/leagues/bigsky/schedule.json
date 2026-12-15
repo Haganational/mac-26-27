@@ -4829,7 +4829,7 @@
     "key": "utah-tech",
     "name": "Utah Tech Trailblazers",
     "abbr": "UTU",
-    "score": 21,
+    "score": 76,
     "winner": null
    },
    "away": {
@@ -4837,13 +4837,13 @@
     "key": null,
     "name": "Denver Pioneers",
     "abbr": "DEN",
-    "score": 15,
+    "score": 56,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "9:54 - 1st"
+   "detail": "8:04 - 2nd"
   },
   {
    "game_id": "401921730",
@@ -4874,7 +4874,7 @@
     "key": null,
     "name": "Stanford Cardinal",
     "abbr": "STAN",
-    "score": null,
+    "score": 18,
     "winner": null
    },
    "away": {
@@ -4882,13 +4882,13 @@
     "key": "northern-colorado",
     "name": "Northern Colorado Bears",
     "abbr": "UNCO",
-    "score": null,
+    "score": 11,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:33 - 1st"
   },
   {
    "game_id": "401921744",
@@ -10007,5 +10007,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-15T02:21:42+00:00"
+ "live_at": "2026-12-15T03:20:12+00:00"
 }
