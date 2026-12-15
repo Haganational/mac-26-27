@@ -1,6 +1,6 @@
 # Tess Kowalczyk, The Omaha Mercury
 
-_Omaha (Summit). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
+_Omaha (Summit). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
 
 ## Who they are
 
@@ -99,3 +99,4 @@ Tess Kowalczyk grew up in South Omaha and worked her way through college as an u
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/summit/games/401921135.html <!-- post:401921135:preview -->
 - 2026-12-09: L 38-79 at Texas Tech Red Raiders. Barometer 51 (steady). <!-- g:401921135 -->
 - 2026-12-09: Social recap posted (L 38-79 vs Texas Tech Red Raiders): https://hardwoodbricks.com/summit/games/401921135.html <!-- post:401921135:recap -->
+- 2026-12-14: Social preview posted: https://hardwoodbricks.com/cusa/games/401928798.html <!-- post:401928798:preview -->

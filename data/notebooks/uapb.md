@@ -1,6 +1,6 @@
 # Tamika Jordan, The Pine Bluff Courier
 
-_Arkansas-Pine Bluff (SWAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
+_Arkansas-Pine Bluff (SWAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
 
 ## Who they are
 
@@ -67,7 +67,7 @@ Tamika Jordan grew up in Pine Bluff fishing the Arkansas River with her grandmot
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -101,3 +101,4 @@ Tamika Jordan grew up in Pine Bluff fishing the Arkansas River with her grandmot
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/ovc/games/401926071.html <!-- post:401926071:preview -->
 - 2026-12-12: L 47-68 at Eastern Illinois Panthers. Barometer 5 (despondent). <!-- g:401926071 -->
 - 2026-12-12: Social recap posted (L 47-68 vs Eastern Illinois Panthers): https://hardwoodbricks.com/ovc/games/401926071.html <!-- post:401926071:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/swac/games/401928400.html <!-- post:401928400:preview -->

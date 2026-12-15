@@ -1,0 +1,157 @@
+{
+ "date": "2026-12-14",
+ "locked_at": "2026-12-14T12:44+00:00",
+ "board": 11,
+ "picks": {
+  "merv": [
+   {
+    "kind": "total",
+    "game": "401921730",
+    "tip": "2026-12-15T03:00Z",
+    "matchup": "Northern Colorado Bears at Stanford Cardinal",
+    "side": "under",
+    "line": 140.5,
+    "label": "Under 140.5",
+    "why": "Model has it 2.7 under the total.",
+    "result": "loss",
+    "final": "80-92"
+   },
+   {
+    "kind": "side",
+    "game": "401924924",
+    "tip": "2026-12-15T01:30Z",
+    "matchup": "Winthrop Eagles at Wyoming Cowboys",
+    "side": "home",
+    "team": "Wyoming Cowboys",
+    "abbr": "WYO",
+    "line": -21.5,
+    "label": "Wyoming Cowboys -21.5",
+    "why": "Third-stingiest defense on the board: 65.4 allowed a game.",
+    "result": "loss",
+    "final": "79-88"
+   }
+  ],
+  "leslie": [
+   {
+    "kind": "total",
+    "game": "401922235",
+    "tip": "2026-12-14T16:00Z",
+    "matchup": "Queens University Royals at Sacred Heart Pioneers",
+    "side": "over",
+    "line": 166.5,
+    "label": "Over 166.5",
+    "why": "Model has it 9.3 over the total.",
+    "result": "win",
+    "final": "89-85"
+   },
+   {
+    "kind": "side",
+    "game": "401920764",
+    "tip": "2026-12-15T00:30Z",
+    "matchup": "Charleston Cougars at Belmont Bruins",
+    "side": "away",
+    "team": "Charleston Cougars",
+    "abbr": "COFC",
+    "line": -1.0,
+    "label": "Charleston Cougars -1",
+    "why": "Second-highest scoring team on the board: 90.0 a game.",
+    "result": "loss",
+    "final": "74-81"
+   }
+  ],
+  "brett": [
+   {
+    "kind": "side",
+    "game": "401920764",
+    "tip": "2026-12-15T00:30Z",
+    "matchup": "Charleston Cougars at Belmont Bruins",
+    "side": "home",
+    "team": "Belmont Bruins",
+    "abbr": "BEL",
+    "line": 1.0,
+    "label": "Belmont Bruins +1",
+    "why": "Model is 5.0 points off the number.",
+    "result": "win",
+    "final": "74-81"
+   },
+   {
+    "kind": "side",
+    "game": "401921750",
+    "tip": "2026-12-15T00:00Z",
+    "matchup": "Stetson Hatters at Cincinnati Bearcats",
+    "side": "away",
+    "team": "Stetson Hatters",
+    "abbr": "STET",
+    "line": 30.5,
+    "label": "Stetson Hatters +30.5",
+    "why": "Model is 4.0 points off the number.",
+    "result": "win",
+    "final": "64-89"
+   }
+  ],
+  "shark": [
+   {
+    "kind": "side",
+    "game": "401922235",
+    "tip": "2026-12-14T16:00Z",
+    "matchup": "Queens University Royals at Sacred Heart Pioneers",
+    "side": "home",
+    "team": "Sacred Heart Pioneers",
+    "abbr": "SHU",
+    "line": 5.5,
+    "label": "Sacred Heart Pioneers +5.5",
+    "why": "Home dog in the window. I like a building that owes me money.",
+    "result": "win",
+    "final": "89-85"
+   },
+   {
+    "kind": "total",
+    "game": "401922235",
+    "tip": "2026-12-14T16:00Z",
+    "matchup": "Queens University Royals at Sacred Heart Pioneers",
+    "side": "under",
+    "line": 166.5,
+    "label": "Under 166.5",
+    "why": "Big Tino's nephew paid cash for a boat and named it Plausible Deniability. Under. That's all I can say.",
+    "result": "loss",
+    "final": "89-85"
+   }
+  ]
+ },
+ "column": {
+  "byline": "merv",
+  "by": "Merv Crutch",
+  "head": "Tops: Merv. Bottoms: The Shark.",
+  "paras": [
+   "They put me in the Hall of Fame for knowing when to shut up and take the under.",
+   "Merv took the top of the board last night at 2-0, +1.82 units.",
+   "And at the bottom, The Shark: 0-2, -2.00 units. Somebody check on them.",
+   "I'll be brief about my own night. I was great.",
+   "Merv went 2-0. A clean sweep.",
+   "Texas State Bobcats -4 came home with 1:37 left on a layup. You wait long enough, the game pays you."
+  ],
+  "lines": [
+   {
+    "key": "merv",
+    "who": "Merv",
+    "text": "Under 140.5. Model has it 2.7 under the total. Nobody's scoring on anybody in my world. Wyoming Cowboys -21.5. Third-stingiest defense on the board: 65.4 allowed a game. I've seen that team guard a man into retirement."
+   },
+   {
+    "key": "leslie",
+    "who": "Leslie",
+    "text": "Over 166.5. Model has it 9.3 over the total. Turn the scoreboard up, honey. Charleston Cougars -1. Second-highest scoring team on the board: 90.0 a game. I want the team that brings the buckets."
+   },
+   {
+    "key": "brett",
+    "who": "Brett",
+    "text": "Belmont Bruins +1. Model is 5.0 points off the number. The spreadsheet has spoken. Stetson Hatters +30.5. Model is 4.0 points off the number. Big number, big hair, big night."
+   },
+   {
+    "key": "shark",
+    "who": "The Shark",
+    "text": "Sacred Heart Pioneers +5.5. Home dog in the window. I like a building that owes me money. Under 166.5. Big Tino's nephew paid cash for a boat and named it Plausible Deniability. Under. That's all I can say."
+   }
+  ],
+  "close": "Season ledger: Brett leads at 27-21-2, +3.57 units."
+ }
+}

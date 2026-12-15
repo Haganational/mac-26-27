@@ -1,6 +1,6 @@
 # Dolly McAllister, The Hillsboro Courant
 
-_Belmont (Missouri Valley). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
+_Belmont (Missouri Valley). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Dolly McAllister grew up above her father's guitar-repair shop in East Nashville
 
 ## Barometer
 
-**55 of 100, steady.** Record 7-4 (0-0 in conference), streak W2, last five LLLWW.
+**62 of 100, steady.** Record 8-4 (0-0 in conference), streak W3, last five LLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Dolly editorializes: 63% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Dolly editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -102,3 +102,5 @@ Dolly McAllister grew up above her father's guitar-repair shop in East Nashville
 - 2026-12-09: W 68-62 at UAB Blazers. Barometer 55 (steady). <!-- g:401919024 -->
 - 2026-12-09: Social recap posted (W 68-62 vs UAB Blazers): https://hardwoodbricks.com/mvc/games/401919024.html <!-- post:401919024:recap -->
 - 2026-12-13: Social preview posted: https://hardwoodbricks.com/mvc/games/401920764.html <!-- post:401920764:preview -->
+- 2026-12-15: W 81-74 vs Charleston Cougars. Barometer 62 (steady). <!-- g:401920764 -->
+- 2026-12-15: Social recap posted (W 81-74 vs Charleston Cougars): https://hardwoodbricks.com/mvc/games/401920764.html <!-- post:401920764:recap -->

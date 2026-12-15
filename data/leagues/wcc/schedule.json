@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13T12:21:12+00:00",
+ "fetched_at": "2026-12-14T23:26:52+00:00",
  "season": 2027,
  "games": [
   {
@@ -4948,11 +4948,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/portland-pilots-mens-basketball-tickets-chiles-center-12-13-2026--sports-ncaa-basketball/production/7648006?wsUser=717",
-    "low": 24.0,
-    "since": "2026-11-18T23:09:25Z"
-   },
+   "tickets": null,
    "venue": "Chiles Center",
    "venue_city": "Portland",
    "venue_state": "OR",
@@ -4993,11 +4989,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/sacramento-state-hornets-mens-basketball-tickets-sacramento-state-university---the-well-12-13-2026--sports-ncaa-basketball/production/7865590?wsUser=717",
-    "low": 19.0,
-    "since": "2026-11-18T23:09:25Z"
-   },
+   "tickets": null,
    "venue": "Hornet Pavilion",
    "venue_city": "Sacramento",
    "venue_state": "CA",
@@ -5025,8 +5017,8 @@
   {
    "game_id": "401917571",
    "date": "2026-12-14T00:00Z",
-   "name": "Loyola Marymount Lions at McNeese Cowboys",
-   "short_name": "LMU VS MCN",
+   "name": "McNeese Cowboys at Loyola Marymount Lions",
+   "short_name": "MCN VS LMU",
    "season_type": "reg",
    "neutral_site": true,
    "conference_game": false,
@@ -5043,25 +5035,25 @@
    "venue_city": "Henderson",
    "venue_state": "NV",
    "home": {
-    "espn_id": "2377",
-    "key": null,
-    "name": "McNeese Cowboys",
-    "abbr": "MCN",
-    "score": 15,
-    "winner": null
-   },
-   "away": {
     "espn_id": "2351",
     "key": "loyola-marymount",
     "name": "Loyola Marymount Lions",
     "abbr": "LMU",
-    "score": 28,
-    "winner": null
+    "score": 56,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "8:29 - 1st"
+   "away": {
+    "espn_id": "2377",
+    "key": null,
+    "name": "McNeese Cowboys",
+    "abbr": "MCN",
+    "score": 75,
+    "winner": true
+   },
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401925945",
@@ -5092,21 +5084,21 @@
     "key": null,
     "name": "Utah Tech Trailblazers",
     "abbr": "UTU",
-    "score": null,
-    "winner": null
+    "score": 89,
+    "winner": true
    },
    "away": {
     "espn_id": "2172",
     "key": "denver",
     "name": "Denver Pioneers",
     "abbr": "DEN",
-    "score": null,
-    "winner": null
+    "score": 78,
+    "winner": false
    },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "status": "STATUS_FINAL",
+   "completed": true,
    "live": false,
-   "detail": ""
+   "detail": "Final"
   },
   {
    "game_id": "401917573",
@@ -5117,7 +5109,13 @@
    "neutral_site": true,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "BallerTV",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": null,
    "venue": "Lee's Family Forum",
    "venue_city": "Henderson",
@@ -5127,21 +5125,21 @@
     "key": null,
     "name": "McNeese Cowboys",
     "abbr": "MCN",
-    "score": null,
-    "winner": null
+    "score": 86,
+    "winner": true
    },
    "away": {
     "espn_id": "2541",
     "key": "santa-clara",
     "name": "Santa Clara Broncos",
     "abbr": "SCU",
-    "score": null,
-    "winner": null
+    "score": 84,
+    "winner": false
    },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "status": "STATUS_FINAL",
+   "completed": true,
    "live": false,
-   "detail": ""
+   "detail": "Final"
   },
   {
    "game_id": "401917575",
@@ -5955,7 +5953,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/long-beach-state-beach-mens-basketball-tickets-lbs-financial-credit-union-pyramid-12-22-2026--sports-ncaa-basketball/production/7608578?wsUser=717",
-    "low": 16.0,
+    "low": 15.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "LBS Financial Credit Union Pyramid",
@@ -6479,7 +6477,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/st-marys-gaels-mens-basketball-tickets-university-credit-union-pavilion-12-29-2026--sports-ncaa-basketball/production/7686926?wsUser=717",
-    "low": 128.0,
+    "low": 91.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "University Credit Union Pavilion",
@@ -6698,7 +6696,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/seattle-university-redhawks-mens-basketball-tickets-seattle-university-redhawk-center-2-2-2027--sports-ncaa-basketball/production/7682890?wsUser=717",
-    "low": 39.0,
+    "low": 36.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Redhawk Center",
@@ -7222,7 +7220,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/san-diego-toreros-mens-basketball-tickets-jenny-craig-pavilion-1-12-2027--sports-ncaa-basketball/production/7647896?wsUser=717",
-    "low": 52.0,
+    "low": 74.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Jenny Craig Pavilion",
@@ -8625,7 +8623,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/san-francisco-dons-mens-basketball-tickets-colonial-life-arena-2-6-2027--sports-ncaa-basketball/production/7581851?wsUser=717",
-    "low": 46.0,
+    "low": 39.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "The Sobrato Center",
@@ -9854,5 +9852,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-14T00:25:31+00:00"
+ "live_at": "2026-12-15T04:54:06+00:00"
 }

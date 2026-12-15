@@ -1,6 +1,6 @@
 # Darla LaCour, The Natchitoches Messenger
 
-_Northwestern State (Southland). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
+_Northwestern State (Southland). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Darla LaCour taught history at the high school in Natchitoches for twenty-eight 
 
 ## Barometer
 
-**49 of 100, steady.** Record 4-6 (1-0 in conference), streak L1, last five LWWWL.
+**56 of 100, steady.** Record 5-6 (1-0 in conference), streak W1, last five WWWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Darla editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Darla editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -90,3 +90,5 @@ Darla LaCour taught history at the high school in Natchitoches for twenty-eight 
 - 2026-12-09: L 54-70 at Grand Canyon Lopes. Barometer 49 (steady). <!-- g:401911351 -->
 - 2026-12-09: Social recap posted (L 54-70 vs Grand Canyon Lopes): https://hardwoodbricks.com/mw/games/401911351.html <!-- post:401911351:recap -->
 - 2026-12-13: Social preview posted: https://hardwoodbricks.com/southland/games/401926737.html <!-- post:401926737:preview -->
+- 2026-12-15: W 72-65 at UT Martin Skyhawks. Barometer 56 (steady). <!-- g:401926737 -->
+- 2026-12-15: Social recap posted (W 72-65 vs UT Martin Skyhawks): https://hardwoodbricks.com/southland/games/401926737.html <!-- post:401926737:recap -->

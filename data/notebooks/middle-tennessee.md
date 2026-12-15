@@ -1,6 +1,6 @@
 # Darlene Pruitt, The Murfreesboro Gazette
 
-_Middle Tennessee (CUSA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
+_Middle Tennessee (CUSA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
 
 ## Who they are
 
@@ -100,3 +100,4 @@ Darlene Pruitt spent twenty-five years as a deputy clerk at the county courthous
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/mvc/games/401920763.html <!-- post:401920763:preview -->
 - 2026-12-06: L 65-71 at Belmont Bruins. Barometer 50 (steady). <!-- g:401920763 -->
 - 2026-12-06: Social recap posted (L 65-71 vs Belmont Bruins): https://hardwoodbricks.com/mvc/games/401920763.html <!-- post:401920763:recap -->
+- 2026-12-14: Social preview posted: https://hardwoodbricks.com/cusa/games/401920802.html <!-- post:401920802:preview -->

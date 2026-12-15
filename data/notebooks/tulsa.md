@@ -1,6 +1,6 @@
 # Darla Pruitt, The Tulsa Dispatch
 
-_Tulsa (American). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
+_Tulsa (American). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
 
 ## Who they are
 
@@ -72,7 +72,7 @@ Darla Pruitt spent thirty-four years as an aircraft mechanic at the American Air
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -103,3 +103,4 @@ Darla Pruitt spent thirty-four years as an aircraft mechanic at the American Air
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/american/games/401925869.html <!-- post:401925869:preview -->
 - 2026-12-12: W 85-64 vs Florida A&M Rattlers. Barometer 77 (buoyant). <!-- g:401925869 -->
 - 2026-12-12: Social recap posted (W 85-64 vs Florida A&M Rattlers): https://hardwoodbricks.com/american/games/401925869.html <!-- post:401925869:recap -->
+- 2026-12-14: Social preview posted: https://hardwoodbricks.com/american/games/401921039.html <!-- post:401921039:preview -->

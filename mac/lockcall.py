@@ -182,6 +182,9 @@ def check(script: dict[str, Any]) -> list[str]:
     for ln in crew:
         if ln.get("who") not in cast:
             bad.append(f"unknown speaker: {ln.get('who')}")
+    # A line marked "copy": "matthew" is Matthew's own written copy read by an anchor in the anchor's voice (Dec 14 2026);
+    # it is rendered like any line but, like his recordings, does not count toward the crew's length or line share.
+    crew = [ln for ln in crew if ln.get("copy") != REAL]
     n = sum(len(ln.get("text", "")) for ln in crew)
     if not lo <= n <= hi:
         bad.append(f"{n} characters; aim for {lo}-{hi} ({'about three minutes' if mid else 'about two minutes'})")

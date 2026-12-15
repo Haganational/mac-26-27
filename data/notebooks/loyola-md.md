@@ -1,6 +1,6 @@
 # Tessa Quinn, The Charles Street Spectator
 
-_Loyola Maryland (Patriot). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
+_Loyola Maryland (Patriot). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
 
 ## Who they are
 
@@ -70,7 +70,7 @@ Tessa Quinn edits The Charles Street Spectator and covers the Greyhounds with cr
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 6
 
 ## Log
 

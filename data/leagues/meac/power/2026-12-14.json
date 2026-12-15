@@ -1,0 +1,640 @@
+{
+ "week": "2026-12-14",
+ "frozen_at": "2026-12-14T06:05-05:00",
+ "method": {
+  "half_life_days": 21.0,
+  "road_bonus_pts": 1.38,
+  "neutral_share": 0.5
+ },
+ "teams": [
+  {
+   "key": "howard",
+   "short": "Howard",
+   "rank": 1,
+   "score": -1.9,
+   "form": -3.1,
+   "road": 1.2,
+   "road_wins": [
+    {
+     "opp": "Alcorn State Braves",
+     "site": "road",
+     "score": "94-83",
+     "date": "Nov 5",
+     "bonus": 0.12
+    },
+    {
+     "opp": "Davidson Wildcats",
+     "site": "road",
+     "score": "64-58",
+     "date": "Nov 14",
+     "bonus": 0.89
+    },
+    {
+     "opp": "Hampton Pirates",
+     "site": "neutral",
+     "score": "64-60",
+     "date": "Dec 5",
+     "bonus": 0.16
+    }
+   ],
+   "prev_rank": 1,
+   "record": "6-5",
+   "conf_record": "0-0",
+   "streak": "L1",
+   "last_week": [
+    {
+     "date": "Thu Dec 10",
+     "opp": "Loyola Chicago Ramblers",
+     "site": "home",
+     "conf": false,
+     "result": "L 61-71"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Mon Dec 14",
+     "opp": "Towson Tigers",
+     "site": "home",
+     "conf": false
+    },
+    {
+     "date": "Thu Dec 17",
+     "opp": "North Carolina A&T Aggies",
+     "site": "home",
+     "conf": false
+    },
+    {
+     "date": "Sun Dec 20",
+     "opp": "UTEP Miners",
+     "site": "road",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Cedric Taylor III",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 17.7,
+     "rpg": 8.0,
+     "apg": 3.0,
+     "gp": 10
+    },
+    {
+     "name": "James Brown",
+     "class": "Junior",
+     "pos": "C",
+     "ppg": 12.5,
+     "rpg": 7.8,
+     "apg": 1.5,
+     "gp": 11
+    },
+    {
+     "name": "Cam Gillus",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 10.2,
+     "rpg": 4.4,
+     "apg": 3.8,
+     "gp": 10
+    }
+   ]
+  },
+  {
+   "key": "delaware-state",
+   "short": "Delaware State",
+   "rank": 2,
+   "score": -10.1,
+   "form": -10.1,
+   "road": 0.0,
+   "road_wins": [],
+   "prev_rank": 5,
+   "record": "5-7",
+   "conf_record": "0-0",
+   "streak": "W2",
+   "last_week": [
+    {
+     "date": "Tue Dec 8",
+     "opp": "Binghamton Bearcats",
+     "site": "home",
+     "conf": false,
+     "result": "W 74-57"
+    },
+    {
+     "date": "Sat Dec 12",
+     "opp": "Longwood Lancers",
+     "site": "home",
+     "conf": false,
+     "result": "W 91-80"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Tue Dec 15",
+     "opp": "UConn Huskies",
+     "site": "road",
+     "conf": false
+    },
+    {
+     "date": "Sat Dec 19",
+     "opp": "Franklin Pierce Ravens",
+     "site": "home",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Perry Smith Jr.",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 16.3,
+     "rpg": 5.3,
+     "apg": 2.3,
+     "gp": 3
+    },
+    {
+     "name": "Nehemiah Reedus",
+     "class": "Senior",
+     "pos": "SG",
+     "ppg": 16.2,
+     "rpg": 6.0,
+     "apg": 2.2,
+     "gp": 4
+    },
+    {
+     "name": "Nasir Muhammad",
+     "class": "Senior",
+     "pos": "PG",
+     "ppg": 14.4,
+     "rpg": 3.8,
+     "apg": 3.5,
+     "gp": 11
+    }
+   ]
+  },
+  {
+   "key": "south-carolina-state",
+   "short": "South Carolina State",
+   "rank": 3,
+   "score": -10.6,
+   "form": -10.9,
+   "road": 0.3,
+   "road_wins": [
+    {
+     "opp": "South Carolina Upstate Spartans",
+     "site": "road",
+     "score": "78-70",
+     "date": "Nov 6",
+     "bonus": 0.12
+    },
+    {
+     "opp": "Chicago State Cougars",
+     "site": "road",
+     "score": "82-67",
+     "date": "Nov 9",
+     "bonus": 0.13
+    }
+   ],
+   "prev_rank": 4,
+   "record": "4-7",
+   "conf_record": "0-0",
+   "streak": "L1",
+   "last_week": [
+    {
+     "date": "Fri Dec 11",
+     "opp": "Northern Kentucky Norse",
+     "site": "road",
+     "conf": false,
+     "result": "L 76-82"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Wed Dec 16",
+     "opp": "Chattanooga Mocs",
+     "site": "road",
+     "conf": false
+    },
+    {
+     "date": "Fri Dec 18",
+     "opp": "Wichita State Shockers",
+     "site": "road",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Noah Treadwell",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 11.4,
+     "rpg": 2.2,
+     "apg": 0.6,
+     "gp": 10
+    },
+    {
+     "name": "Mitchell Taylor",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 9.7,
+     "rpg": 3.1,
+     "apg": 3.0,
+     "gp": 9
+    },
+    {
+     "name": "DeShaun Jackson Jr.",
+     "class": "Junior",
+     "pos": "PG",
+     "ppg": 7.2,
+     "rpg": 2.3,
+     "apg": 3.4,
+     "gp": 11
+    }
+   ]
+  },
+  {
+   "key": "norfolk-state",
+   "short": "Norfolk State",
+   "rank": 4,
+   "score": -12.3,
+   "form": -12.5,
+   "road": 0.2,
+   "road_wins": [
+    {
+     "opp": "Florida A&M Rattlers",
+     "site": "neutral",
+     "score": "70-59",
+     "date": "Dec 4",
+     "bonus": 0.15
+    }
+   ],
+   "prev_rank": 6,
+   "record": "4-10",
+   "conf_record": "0-0",
+   "streak": "L1",
+   "last_week": [
+    {
+     "date": "Wed Dec 9",
+     "opp": "Apprentice School Builders",
+     "site": "home",
+     "conf": false,
+     "result": "W 92-47"
+    },
+    {
+     "date": "Sat Dec 12",
+     "opp": "Hampton Pirates",
+     "site": "road",
+     "conf": false,
+     "result": "L 73-86"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Wed Dec 16",
+     "opp": "Columbia Lions",
+     "site": "road",
+     "conf": false
+    },
+    {
+     "date": "Fri Dec 18",
+     "opp": "Virginia Lynchburg Dragons",
+     "site": "home",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Jordan Skyers",
+     "class": "Freshman",
+     "pos": "G",
+     "ppg": 15.7,
+     "rpg": 4.8,
+     "apg": 3.7,
+     "gp": 14
+    },
+    {
+     "name": "Bahsil Laster",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 14.5,
+     "rpg": 4.2,
+     "apg": 2.9,
+     "gp": 14
+    },
+    {
+     "name": "Jahki Gupton",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 10.7,
+     "rpg": 3.0,
+     "apg": 1.6,
+     "gp": 9
+    }
+   ]
+  },
+  {
+   "key": "nc-central",
+   "short": "NC Central",
+   "rank": 5,
+   "score": -12.5,
+   "form": -12.5,
+   "road": 0.0,
+   "road_wins": [],
+   "prev_rank": 2,
+   "record": "3-10",
+   "conf_record": "0-0",
+   "streak": "L4",
+   "last_week": [
+    {
+     "date": "Mon Dec 7",
+     "opp": "VCU Rams",
+     "site": "road",
+     "conf": false,
+     "result": "L 63-93"
+    },
+    {
+     "date": "Fri Dec 11",
+     "opp": "Drake Bulldogs",
+     "site": "road",
+     "conf": false,
+     "result": "L 67-85"
+    },
+    {
+     "date": "Sun Dec 13",
+     "opp": "Iowa State Cyclones",
+     "site": "road",
+     "conf": false,
+     "result": "L 42-93"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Tue Dec 15",
+     "opp": "High Point Panthers",
+     "site": "road",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Cristian Sanon",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 12.2,
+     "rpg": 3.4,
+     "apg": 0.2,
+     "gp": 13
+    },
+    {
+     "name": "Tyler Mason",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 11.1,
+     "rpg": 5.2,
+     "apg": 0.5,
+     "gp": 13
+    },
+    {
+     "name": "Duor Duor",
+     "class": "Freshman",
+     "pos": "F",
+     "ppg": 7.8,
+     "rpg": 4.8,
+     "apg": 0.8,
+     "gp": 12
+    }
+   ]
+  },
+  {
+   "key": "coppin-state",
+   "short": "Coppin State",
+   "rank": 6,
+   "score": -12.8,
+   "form": -12.8,
+   "road": 0.0,
+   "road_wins": [],
+   "prev_rank": 3,
+   "record": "3-10",
+   "conf_record": "0-0",
+   "streak": "L1",
+   "last_week": [
+    {
+     "date": "Mon Dec 7",
+     "opp": "Mercyhurst Lakers",
+     "site": "home",
+     "conf": false,
+     "result": "L 87-89"
+    },
+    {
+     "date": "Thu Dec 10",
+     "opp": "Mount St. Mary's Mountaineers",
+     "site": "home",
+     "conf": false,
+     "result": "W 63-60"
+    },
+    {
+     "date": "Sun Dec 13",
+     "opp": "West Virginia Mountaineers",
+     "site": "road",
+     "conf": false,
+     "result": "L 47-89"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Thu Dec 17",
+     "opp": "Liberty Flames",
+     "site": "road",
+     "conf": false
+    },
+    {
+     "date": "Sat Dec 19",
+     "opp": "Saint Joseph's Hawks",
+     "site": "road",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Brendan Johnson",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 12.2,
+     "rpg": 2.5,
+     "apg": 1.8,
+     "gp": 13
+    },
+    {
+     "name": "Tafara Gapare",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 8.2,
+     "rpg": 4.0,
+     "apg": 1.8,
+     "gp": 13
+    },
+    {
+     "name": "Hussain Williams",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 7.7,
+     "rpg": 3.0,
+     "apg": 0.4,
+     "gp": 13
+    }
+   ]
+  },
+  {
+   "key": "morgan-state",
+   "short": "Morgan State",
+   "rank": 7,
+   "score": -15.7,
+   "form": -15.9,
+   "road": 0.2,
+   "road_wins": [
+    {
+     "opp": "Niagara Purple Eagles",
+     "site": "road",
+     "score": "73-67",
+     "date": "Nov 7",
+     "bonus": 0.12
+    },
+    {
+     "opp": "Loyola Maryland Greyhounds",
+     "site": "neutral",
+     "score": "63-61",
+     "date": "Nov 14",
+     "bonus": 0.08
+    }
+   ],
+   "prev_rank": 7,
+   "record": "4-7",
+   "conf_record": "0-0",
+   "streak": "L6",
+   "last_week": [
+    {
+     "date": "Tue Dec 8",
+     "opp": "George Mason Patriots",
+     "site": "road",
+     "conf": false,
+     "result": "L 64-93"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Tue Dec 15",
+     "opp": "Maryland Terrapins",
+     "site": "road",
+     "conf": false
+    },
+    {
+     "date": "Sat Dec 19",
+     "opp": "Longwood Lancers",
+     "site": "road",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Alfred Worrell Jr.",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 21.4,
+     "rpg": 4.7,
+     "apg": 1.3,
+     "gp": 11
+    },
+    {
+     "name": "Keith Richard",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 10.3,
+     "rpg": 3.4,
+     "apg": 2.8,
+     "gp": 10
+    },
+    {
+     "name": "Ibrahima Traore",
+     "class": "Junior",
+     "pos": "F",
+     "ppg": 8.8,
+     "rpg": 7.4,
+     "apg": 1.1,
+     "gp": 11
+    }
+   ]
+  },
+  {
+   "key": "umes",
+   "short": "Maryland Eastern Shore",
+   "rank": 8,
+   "score": -20.2,
+   "form": -20.2,
+   "road": 0.0,
+   "road_wins": [],
+   "prev_rank": 8,
+   "record": "2-12",
+   "conf_record": "0-0",
+   "streak": "L7",
+   "last_week": [
+    {
+     "date": "Thu Dec 10",
+     "opp": "Virginia Tech Hokies",
+     "site": "road",
+     "conf": false,
+     "result": "L 51-83"
+    },
+    {
+     "date": "Sun Dec 13",
+     "opp": "American University Eagles",
+     "site": "home",
+     "conf": false,
+     "result": "L 42-75"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Wed Dec 16",
+     "opp": "Saint Joseph's Hawks",
+     "site": "road",
+     "conf": false
+    },
+    {
+     "date": "Sat Dec 19",
+     "opp": "Hampton Pirates",
+     "site": "road",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Bobby Gardner",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 15.3,
+     "rpg": 3.5,
+     "apg": 2.8,
+     "gp": 13
+    },
+    {
+     "name": "Isaiah Griffin",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 14.2,
+     "rpg": 2.8,
+     "apg": 2.7,
+     "gp": 13
+    },
+    {
+     "name": "Alvin Cole",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 6.1,
+     "rpg": 2.6,
+     "apg": 0.4,
+     "gp": 14
+    }
+   ]
+  }
+ ]
+}

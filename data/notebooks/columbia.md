@@ -1,6 +1,6 @@
 # Henrietta Morningside, The Morningside Courier
 
-_Columbia (Ivy). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
+_Columbia (Ivy). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
 
 ## Who they are
 
@@ -99,3 +99,4 @@ Henrietta Morningside grew up backstage, the daughter of a stagehand and a piano
 - 2026-12-10: Social preview posted: https://hardwoodbricks.com/ivy/games/401912236.html <!-- post:401912236:preview -->
 - 2026-12-12: W 88-82 vs Army Black Knights. Barometer 57 (steady). <!-- g:401912236 -->
 - 2026-12-12: Social recap posted (W 88-82 vs Army Black Knights): https://hardwoodbricks.com/ivy/games/401912236.html <!-- post:401912236:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/ivy/games/401924708.html <!-- post:401924708:preview -->

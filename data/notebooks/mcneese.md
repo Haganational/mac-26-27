@@ -1,6 +1,6 @@
 # Jean-Luc Fontenot, The Lake Charles Clarion
 
-_McNeese (Southland). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
+_McNeese (Southland). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Jean-Luc Fontenot has measured every season of his life in crawfish boils. He ra
 
 ## Barometer
 
-**82 of 100, giddy.** Record 7-2 (2-0 in conference), streak W5, last five WWWWW.
+**84 of 100, giddy.** Record 9-2 (2-0 in conference), streak W7, last five WWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Jean-Luc editorializes: 80% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Jean-Luc editorializes: 81% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Jean-Luc Fontenot has measured every season of his life in crawfish boils. He ra
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -95,3 +95,7 @@ Jean-Luc Fontenot has measured every season of his life in crawfish boils. He ra
 - 2026-12-11: Social recap posted (W 83-68 vs Southern Miss Golden Eagles): https://hardwoodbricks.com/sunbelt/games/401925034.html <!-- post:401925034:recap -->
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/wcc/games/401917571.html <!-- post:401917571:preview -->
 - 2026-12-13: Social preview posted: https://hardwoodbricks.com/wcc/games/401917573.html <!-- post:401917573:preview -->
+- 2026-12-14: L 56-75 vs (neutral) Loyola Marymount Lions. Barometer 60 (steady). <!-- g:401917571 -->
+- 2026-12-14: Social recap posted (L 56-75 vs Loyola Marymount Lions): https://hardwoodbricks.com/wcc/games/401917571.html <!-- post:401917571:recap -->
+- 2026-12-15: W 86-84 vs (neutral) Santa Clara Broncos. Barometer 84 (giddy). <!-- g:401917573 -->
+- 2026-12-15: Social recap posted (W 86-84 vs Santa Clara Broncos): https://hardwoodbricks.com/wcc/games/401917573.html <!-- post:401917573:recap -->

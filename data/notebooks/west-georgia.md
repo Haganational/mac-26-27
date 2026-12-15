@@ -1,6 +1,6 @@
 # Terrell Moss, The Carrollton Mercury
 
-_West Georgia (UAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
+_West Georgia (UAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
 
 ## Who they are
 
@@ -95,3 +95,4 @@ Terrell Moss grew up in Carrollton, worked three years at an Atlanta startup tha
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/uac/games/401917908.html <!-- post:401917908:preview -->
 - 2026-12-12: L 59-109 at Vanderbilt Commodores. Barometer 48 (steady). <!-- g:401917908 -->
 - 2026-12-12: Social recap posted (L 59-109 vs Vanderbilt Commodores): https://hardwoodbricks.com/uac/games/401917908.html <!-- post:401917908:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/uac/games/401906788.html <!-- post:401906788:preview -->

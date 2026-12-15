@@ -1,6 +1,6 @@
 # Opal Caudill, The Morehead Ledger
 
-_Morehead State (OVC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
+_Morehead State (OVC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
 
 ## Who they are
 
@@ -70,7 +70,7 @@ Opal Caudill edits The Morehead Ledger from a desk that faces the hills she grew
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -101,3 +101,4 @@ Opal Caudill edits The Morehead Ledger from a desk that faces the hills she grew
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401920967.html <!-- post:401920967:preview -->
 - 2026-12-05: W 69-60 vs Presbyterian Blue Hose. Barometer 43 (testy). <!-- g:401920967 -->
 - 2026-12-05: Social recap posted (W 69-60 vs Presbyterian Blue Hose): https://hardwoodbricks.com/bigsouth/games/401920967.html <!-- post:401920967:recap -->
+- 2026-12-14: Social preview posted: https://hardwoodbricks.com/uac/games/401920968.html <!-- post:401920968:preview -->

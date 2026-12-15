@@ -1,6 +1,6 @@
 # Grant Silva, The Santa Clara Standard
 
-_Santa Clara (WCC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
+_Santa Clara (WCC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Grant Silva grew up in Santa Clara, the son of a Portuguese-American orchard fam
 
 ## Barometer
 
-**47 of 100, steady.** Record 8-4 (0-0 in conference), streak L2, last five LWWLL.
+**39 of 100, testy.** Record 8-5 (0-0 in conference), streak L3, last five WWLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Grant editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Grant editorializes: 67% of stories right now.
 
 ## School and town
 
@@ -67,7 +67,7 @@ Grant Silva grew up in Santa Clara, the son of a Portuguese-American orchard fam
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -100,3 +100,5 @@ Grant Silva grew up in Santa Clara, the son of a Portuguese-American orchard fam
 - 2026-12-13: L 65-83 vs (neutral) Murray State Racers. Barometer 47 (steady). <!-- g:401917570 -->
 - 2026-12-13: Social recap posted (L 65-83 vs Murray State Racers): https://hardwoodbricks.com/mvc/games/401917570.html <!-- post:401917570:recap -->
 - 2026-12-13: Social preview posted: https://hardwoodbricks.com/wcc/games/401917573.html <!-- post:401917573:preview -->
+- 2026-12-15: L 84-86 vs (neutral) McNeese Cowboys. Barometer 39 (testy). <!-- g:401917573 -->
+- 2026-12-15: Social recap posted (L 84-86 vs McNeese Cowboys): https://hardwoodbricks.com/wcc/games/401917573.html <!-- post:401917573:recap -->

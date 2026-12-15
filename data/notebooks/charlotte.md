@@ -1,6 +1,6 @@
 # Desmond Okoye, The Charlotte Courant
 
-_Charlotte (American). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
+_Charlotte (American). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
 
 ## Who they are
 
@@ -69,7 +69,7 @@ Desmond Okoye grew up in Plaza Midwood, where his stepfather Emeka ran the rec c
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -98,3 +98,4 @@ Desmond Okoye grew up in Plaza Midwood, where his stepfather Emeka ran the rec c
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/american/games/401925824.html <!-- post:401925824:preview -->
 - 2026-12-13: W 102-51 vs Johnson C. Smith Golden Bulls. Barometer 85 (giddy). <!-- g:401925824 -->
 - 2026-12-13: Social recap posted (W 102-51 vs Johnson C. Smith Golden Bulls): https://hardwoodbricks.com/american/games/401925824.html <!-- post:401925824:recap -->
+- 2026-12-14: Social preview posted: https://hardwoodbricks.com/metro/games/401921195.html <!-- post:401921195:preview -->

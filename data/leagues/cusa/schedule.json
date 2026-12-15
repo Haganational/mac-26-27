@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13T12:32:24+00:00",
+ "fetched_at": "2026-12-14T23:40:35+00:00",
  "season": 2027,
  "games": [
   {
@@ -4473,7 +4473,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/rocket-city-classic-tickets-huntsville-propst-arena-at-the-von-braun-center-12-15-2026/production/7116679?wsUser=717",
-    "low": 62.0,
+    "low": 63.0,
     "since": "2026-11-18T23:13:59Z"
    },
    "venue": "Propst Arena",
@@ -4564,7 +4564,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/nebraska-omaha-mavericks-mens-basketball-tickets-baxter-arena-12-15-2026--sports-ncaa-basketball/production/7656476?wsUser=717",
-    "low": 16.0,
+    "low": 17.0,
     "since": "2026-11-18T23:13:59Z"
    },
    "venue": "Baxter Arena",
@@ -4785,7 +4785,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/uab-blazers-mens-basketball-tickets-bartow-arena-12-17-2026--sports-ncaa-basketball/production/7632077?wsUser=717",
-    "low": 13.0,
+    "low": 12.0,
     "since": "2026-11-18T23:13:59Z"
    },
    "venue": "Bartow Arena",
@@ -4916,7 +4916,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/south-florida-bulls-mens-basketball-tickets-yuengling-center-12-19-2026--sports-ncaa-basketball/production/7413183?wsUser=717",
-    "low": 19.0,
+    "low": 16.0,
     "since": "2026-11-18T23:13:59Z"
    },
    "venue": "Yuengling Center",
@@ -4961,7 +4961,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/liberty-flames-mens-basketball-tickets-liberty-arena-12-19-2026--sports-ncaa-basketball/production/7558849?wsUser=717",
-    "low": 54.0,
+    "low": 24.0,
     "since": "2026-11-18T23:13:59Z"
    },
    "venue": "Liberty Arena (VA)",
@@ -5096,7 +5096,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/florida-international-panthers-mens-basketball-tickets-ocean-bank-convocation-center-12-20-2026--sports-ncaa-basketball/production/7745950?wsUser=717",
-    "low": 11.0,
+    "low": 22.0,
     "since": "2026-11-18T23:13:59Z"
    },
    "venue": "Ocean Bank Convocation Center",
@@ -5295,6 +5295,47 @@
     "key": "jacksonville-state",
     "name": "Jacksonville State Gamecocks",
     "abbr": "JXST",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401942284",
+   "date": "2026-12-22T01:30Z",
+   "name": "Nelson American Indian Warriors at New Mexico State Aggies",
+   "short_name": "NAIC @ NMSU",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": false,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
+   "tickets": null,
+   "venue": "Pan American Center",
+   "venue_city": "Las Cruces",
+   "venue_state": "NM",
+   "home": {
+    "espn_id": "166",
+    "key": "new-mexico-state",
+    "name": "New Mexico State Aggies",
+    "abbr": "NMSU",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "131646",
+    "key": null,
+    "name": "Nelson American Indian Warriors",
+    "abbr": "NAIC",
     "score": null,
     "winner": null
    },

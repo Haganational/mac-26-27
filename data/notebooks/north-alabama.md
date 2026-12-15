@@ -1,6 +1,6 @@
 # Callie Mae Hester, The Florence Chronicle
 
-_North Alabama (UAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
+_North Alabama (UAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
 
 ## Who they are
 
@@ -98,3 +98,4 @@ Callie Mae Hester grew up in Muscle Shoals, worked twenty years as a recording-s
 - 2026-12-10: Social preview posted: https://hardwoodbricks.com/uac/games/401929375.html <!-- post:401929375:preview -->
 - 2026-12-12: W 118-71 vs Cumberland Phoenix. Barometer 48 (steady). <!-- g:401929375 -->
 - 2026-12-12: Social recap posted (W 118-71 vs Cumberland Phoenix): https://hardwoodbricks.com/uac/games/401929375.html <!-- post:401929375:recap -->
+- 2026-12-14: Social preview posted: https://hardwoodbricks.com/uac/games/401920968.html <!-- post:401920968:preview -->

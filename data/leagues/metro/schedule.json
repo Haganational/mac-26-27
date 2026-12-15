@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13T12:10:03+00:00",
+ "fetched_at": "2026-12-14T23:13:36+00:00",
  "season": 2027,
  "games": [
   {
@@ -5459,11 +5459,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/fairfield-stags-mens-basketball-tickets-leo-d-mahoney-arena-12-13-2026--sports-ncaa-basketball/production/7877454?wsUser=717",
-    "low": 37.0,
-    "since": "2026-11-20T12:04:23Z"
-   },
+   "tickets": null,
    "venue": "Leo D. Mahoney Arena",
    "venue_city": "Fairfield",
    "venue_state": "CT",
@@ -5504,11 +5500,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/sacred-heart-pioneers-mens-basketball-tickets-william-pitt-center-sacred-heart-12-14-2026--sports-ncaa-basketball/production/7685648?wsUser=717",
-    "low": 27.0,
-    "since": "2026-11-18T23:04:51Z"
-   },
+   "tickets": null,
    "venue": "William H. Pitt Center",
    "venue_city": "Fairfield",
    "venue_state": "CT",
@@ -5517,21 +5509,21 @@
     "key": "sacred-heart",
     "name": "Sacred Heart Pioneers",
     "abbr": "SHU",
-    "score": null,
-    "winner": null
+    "score": 85,
+    "winner": false
    },
    "away": {
     "espn_id": "2511",
     "key": null,
     "name": "Queens University Royals",
     "abbr": "QUC",
-    "score": null,
-    "winner": null
+    "score": 89,
+    "winner": true
    },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "status": "STATUS_FINAL",
+   "completed": true,
    "live": false,
-   "detail": ""
+   "detail": "Final"
   },
   {
    "game_id": "401924885",
@@ -6046,7 +6038,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/ucla-bruins-mens-basketball-tickets-pauley-pavilion---ucla-12-19-2026--sports-ncaa-basketball/production/7569880?wsUser=717",
-    "low": 13.0,
+    "low": 8.0,
     "since": "2026-11-18T23:04:51Z"
    },
    "venue": "Pauley Pavilion",
@@ -6222,7 +6214,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/duquesne-dukes-mens-basketball-tickets-upmc-cooper-fieldhouse-12-20-2026--sports-ncaa-basketball/production/7627793?wsUser=717",
-    "low": 101.0,
+    "low": 90.0,
     "since": "2026-11-18T23:04:51Z"
    },
    "venue": "UPMC Cooper Fieldhouse",
@@ -6492,7 +6484,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/kentucky-wildcats-mens-basketball-tickets-rupp-arena-12-22-2026--sports-ncaa-basketball/production/7166222?wsUser=717",
-    "low": 17.0,
+    "low": 18.0,
     "since": "2026-11-18T23:04:51Z"
    },
    "venue": "Rupp Arena",
@@ -6670,7 +6662,11 @@
      "market": "National"
     }
    ],
-   "tickets": null,
+   "tickets": {
+    "url": "https://www.vividseats.com/fairfield-stags-mens-basketball-tickets-leo-d-mahoney-arena-12-29-2026--sports-ncaa-basketball/production/8040627?wsUser=717",
+    "low": 35.0,
+    "since": "2026-12-14T12:15:16Z"
+   },
    "venue": "Leo D. Mahoney Arena",
    "venue_city": "Fairfield",
    "venue_state": "CT",
@@ -11571,6 +11567,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-14T00:13:27+00:00"
+ ]
 }

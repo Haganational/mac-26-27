@@ -1,6 +1,6 @@
 # Ainsley MacRae, The Radford Register
 
-_Radford (Big South). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
+_Radford (Big South). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
 
 ## Who they are
 
@@ -65,7 +65,7 @@ Ainsley MacRae edits The Radford Register and covers Highlanders basketball with
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -97,3 +97,4 @@ Ainsley MacRae edits The Radford Register and covers Highlanders basketball with
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401920386.html <!-- post:401920386:preview -->
 - 2026-12-13: L 48-86 at Virginia Tech Hokies. Barometer 48 (steady). <!-- g:401920386 -->
 - 2026-12-13: Social recap posted (L 48-86 vs Virginia Tech Hokies): https://hardwoodbricks.com/bigsouth/games/401920386.html <!-- post:401920386:recap -->
+- 2026-12-14: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401922057.html <!-- post:401922057:preview -->

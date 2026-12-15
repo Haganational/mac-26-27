@@ -1,6 +1,6 @@
 # Rosa Treviño, The Arlington Courier
 
-_UT Arlington (UAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
+_UT Arlington (UAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
 
 ## Who they are
 
@@ -99,3 +99,4 @@ Rosa Treviño grew up in Arlington, worked ten years as a stadium operations man
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/uac/games/401929360.html <!-- post:401929360:preview -->
 - 2026-12-13: L 71-101 at Arkansas Razorbacks. Barometer 30 (testy). <!-- g:401929360 -->
 - 2026-12-14: Social recap posted (L 71-101 vs Arkansas Razorbacks): https://hardwoodbricks.com/uac/games/401929360.html <!-- post:401929360:recap -->
+- 2026-12-14: Social preview posted: https://hardwoodbricks.com/uac/games/401929361.html <!-- post:401929361:preview -->

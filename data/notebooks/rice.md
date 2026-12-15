@@ -1,6 +1,6 @@
 # Eleanor Pryce, The Houston Almanac
 
-_Rice (American). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
+_Rice (American). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
 
 ## Who they are
 
@@ -69,7 +69,7 @@ Eleanor Pryce taught AP English in Houston for eighteen years and never once gav
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -98,3 +98,4 @@ Eleanor Pryce taught AP English in Houston for eighteen years and never once gav
 - 2026-12-09: Social preview posted: https://hardwoodbricks.com/american/games/401921100.html <!-- post:401921100:preview -->
 - 2026-12-11: W 88-59 vs Nicholls Colonels. Barometer 67 (buoyant). <!-- g:401921100 -->
 - 2026-12-11: Social recap posted (W 88-59 vs Nicholls Colonels): https://hardwoodbricks.com/american/games/401921100.html <!-- post:401921100:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/american/games/401921101.html <!-- post:401921101:preview -->

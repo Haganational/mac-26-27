@@ -1,6 +1,6 @@
 # Lance Montgomery, The Westchester Sentinel
 
-_LMU (WCC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
+_LMU (WCC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Lance Montgomery spent ten years as the warm-up comic for television game shows 
 
 ## Barometer
 
-**47 of 100, steady.** Record 6-6 (0-0 in conference), streak L1, last five WLLWL.
+**40 of 100, testy.** Record 6-7 (0-0 in conference), streak L2, last five LLWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Lance editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Lance editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -71,7 +71,7 @@ Lance Montgomery spent ten years as the warm-up comic for television game shows 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -104,3 +104,5 @@ Lance Montgomery spent ten years as the warm-up comic for television game shows 
 - 2026-12-10: L 68-78 at Nevada Wolf Pack. Barometer 47 (steady). <!-- g:401911461 -->
 - 2026-12-10: Social recap posted (L 68-78 vs Nevada Wolf Pack): https://hardwoodbricks.com/mw/games/401911461.html <!-- post:401911461:recap -->
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/wcc/games/401917571.html <!-- post:401917571:preview -->
+- 2026-12-14: W 75-56 vs (neutral) McNeese Cowboys. Barometer 56 (steady). <!-- g:401917571 -->
+- 2026-12-14: Social recap posted (W 75-56 vs McNeese Cowboys): https://hardwoodbricks.com/wcc/games/401917571.html <!-- post:401917571:recap -->

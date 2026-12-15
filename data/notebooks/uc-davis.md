@@ -1,6 +1,6 @@
 # Walter Jennings, The Davis Clarion
 
-_UC Davis (Mountain West). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
+_UC Davis (Mountain West). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Walter Jennings farmed processing tomatoes outside Woodland for thirty years, th
 
 ## Barometer
 
-**53 of 100, steady.** Record 6-4 (0-0 in conference), streak W1, last five WWLLW.
+**60 of 100, steady.** Record 7-4 (0-0 in conference), streak W2, last five WLLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Walter editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Walter editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -94,3 +94,5 @@ Walter Jennings farmed processing tomatoes outside Woodland for thirty years, th
 - 2026-12-04: W 98-95 at North Dakota State Bison. Barometer 53 (steady). <!-- g:401911526 -->
 - 2026-12-04: Social recap posted (W 98-95 vs North Dakota State Bison): https://hardwoodbricks.com/mw/games/401911526.html <!-- post:401911526:recap -->
 - 2026-12-13: Social preview posted: https://hardwoodbricks.com/mw/games/401911527.html <!-- post:401911527:preview -->
+- 2026-12-15: W 71-53 vs California Baptist Lancers. Barometer 60 (steady). <!-- g:401911527 -->
+- 2026-12-15: Social recap posted (W 71-53 vs California Baptist Lancers): https://hardwoodbricks.com/mw/games/401911527.html <!-- post:401911527:recap -->

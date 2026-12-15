@@ -1,6 +1,6 @@
 # Alicia Grant, The Dover Register
 
-_Delaware State (MEAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
+_Delaware State (MEAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
 
 ## Who they are
 
@@ -102,3 +102,4 @@ Alicia Grant edits The Dover Register and brings small-state pride and a big per
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401922051.html <!-- post:401922051:preview -->
 - 2026-12-12: W 91-80 vs Longwood Lancers. Barometer 55 (steady). <!-- g:401922051 -->
 - 2026-12-12: Social recap posted (W 91-80 vs Longwood Lancers): https://hardwoodbricks.com/bigsouth/games/401922051.html <!-- post:401922051:recap -->
+- 2026-12-14: Social preview posted: https://hardwoodbricks.com/meac/games/401920689.html <!-- post:401920689:preview -->

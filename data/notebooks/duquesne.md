@@ -1,6 +1,6 @@
 # Barnaby St. Clair, The Pittsburgh Clarion
 
-_Duquesne (A-10). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
+_Duquesne (A-10). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
 
 ## Who they are
 
@@ -71,7 +71,7 @@ Barnaby St. Clair grew up in Pittsburgh's Squirrel Hill, the son of a hardware s
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -102,3 +102,4 @@ Barnaby St. Clair grew up in Pittsburgh's Squirrel Hill, the son of a hardware s
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/metro/games/401920283.html <!-- post:401920283:preview -->
 - 2026-12-13: W 85-67 vs Canisius Golden Griffins. Barometer 64 (steady). <!-- g:401920283 -->
 - 2026-12-13: Social recap posted (W 85-67 vs Canisius Golden Griffins): https://hardwoodbricks.com/metro/games/401920283.html <!-- post:401920283:recap -->
+- 2026-12-14: Social preview posted: https://hardwoodbricks.com/a10/games/401920909.html <!-- post:401920909:preview -->

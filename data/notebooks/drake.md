@@ -1,6 +1,6 @@
 # Vivian Sterling, The Des Moines Courant
 
-_Drake (Missouri Valley). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
+_Drake (Missouri Valley). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
 
 ## Who they are
 
@@ -101,3 +101,4 @@ Vivian Sterling grew up in Des Moines, threw her first party at nine, and charge
 - 2026-12-10: Social preview posted: https://hardwoodbricks.com/mvc/games/401927355.html <!-- post:401927355:preview -->
 - 2026-12-12: W 85-67 vs North Carolina Central Eagles. Barometer 49 (steady). <!-- g:401927355 -->
 - 2026-12-12: Social recap posted (W 85-67 vs North Carolina Central Eagles): https://hardwoodbricks.com/mvc/games/401927355.html <!-- post:401927355:recap -->
+- 2026-12-14: Social preview posted: https://hardwoodbricks.com/mvc/games/401922511.html <!-- post:401922511:preview -->

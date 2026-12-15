@@ -1,6 +1,6 @@
 # Brianna Coleman, The Jackson Almanac
 
-_Jackson State (SWAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
+_Jackson State (SWAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
 
 ## Who they are
 
@@ -89,3 +89,4 @@ Brianna Coleman grew up in west Jackson, a few blocks from campus, braiding her 
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/swac/games/401906871.html <!-- post:401906871:preview -->
 - 2026-12-09: L 41-83 at Texas Longhorns. Barometer 19 (despondent). <!-- g:401906871 -->
 - 2026-12-09: Social recap posted (L 41-83 vs Texas Longhorns): https://hardwoodbricks.com/swac/games/401906871.html <!-- post:401906871:recap -->
+- 2026-12-14: Social preview posted: https://hardwoodbricks.com/american/games/401921039.html <!-- post:401921039:preview -->

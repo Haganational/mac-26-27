@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13T12:50:33+00:00",
+ "fetched_at": "2026-12-15T00:03:17+00:00",
  "season": 2027,
  "games": [
   {
@@ -3848,11 +3848,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/maryland-eastern-shore-hawks-mens-basketball-tickets-hytche-athletic-center-12-13-2026--sports-ncaa-basketball/production/7854762?wsUser=717",
-    "low": 30.0,
-    "since": "2026-11-18T23:22:09Z"
-   },
+   "tickets": null,
    "venue": "Hytche Center",
    "venue_city": "Princess Anne",
    "venue_state": "MD",
@@ -3893,11 +3889,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/west-virginia-mountaineers-mens-basketball-tickets-hope-coliseum-12-13-2026--sports-ncaa-basketball/production/7355655?wsUser=717",
-    "low": 25.0,
-    "since": "2026-11-18T23:22:09Z"
-   },
+   "tickets": null,
    "venue": "Hope Coliseum",
    "venue_city": "Morgantown",
    "venue_state": "WV",
@@ -3938,11 +3930,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/iowa-state-cyclones-mens-basketball-tickets-hilton-coliseum-12-13-2026--sports-ncaa-basketball/production/7264751?wsUser=717",
-    "low": 7.0,
-    "since": "2026-11-18T23:22:09Z"
-   },
+   "tickets": null,
    "venue": "Hilton Coliseum",
    "venue_city": "Ames",
    "venue_state": "IA",
@@ -3951,8 +3939,8 @@
     "key": null,
     "name": "Iowa State Cyclones",
     "abbr": "ISU",
-    "score": 89,
-    "winner": null
+    "score": 93,
+    "winner": true
    },
    "away": {
     "espn_id": "2428",
@@ -3960,12 +3948,12 @@
     "name": "North Carolina Central Eagles",
     "abbr": "NCCU",
     "score": 42,
-    "winner": null
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "1:40 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401926860",
@@ -3990,21 +3978,21 @@
     "key": "howard",
     "name": "Howard Bison",
     "abbr": "HOW",
-    "score": null,
-    "winner": null
+    "score": 49,
+    "winner": false
    },
    "away": {
     "espn_id": "119",
     "key": null,
     "name": "Towson Tigers",
     "abbr": "TOW",
-    "score": null,
-    "winner": null
+    "score": 78,
+    "winner": true
    },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "status": "STATUS_FINAL",
+   "completed": true,
    "live": false,
-   "detail": ""
+   "detail": "Final"
   },
   {
    "game_id": "401920689",
@@ -4114,7 +4102,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/maryland-terrapins-mens-basketball-tickets-xfinity-center---md-12-15-2026--sports-ncaa-basketball/production/7382617?wsUser=717",
-    "low": 7.0,
+    "low": 6.0,
     "since": "2026-11-18T23:22:09Z"
    },
    "venue": "XFINITY Center",
@@ -4159,7 +4147,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/columbia-lions-mens-basketball-tickets-levien-gymnasium-12-16-2026--sports-ncaa-basketball/production/7490030?wsUser=717",
-    "low": 6.0,
+    "low": 25.0,
     "since": "2026-11-18T23:22:09Z"
    },
    "venue": "Levien Gymnasium",
@@ -4204,7 +4192,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/saint-josephs-hawks-mens-basketball-tickets-michael-j-hagan-arena-12-16-2026--sports-ncaa-basketball/production/7581674?wsUser=717",
-    "low": 37.0,
+    "low": 35.0,
     "since": "2026-11-18T23:22:09Z"
    },
    "venue": "Michael J. Hagan '85 Arena",
@@ -4429,7 +4417,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/wichita-state-shockers-mens-basketball-tickets-charles-koch-arena-12-18-2026--sports-ncaa-basketball/production/7519357?wsUser=717",
-    "low": 36.0,
+    "low": 37.0,
     "since": "2026-11-18T23:22:09Z"
    },
    "venue": "Charles Koch Arena",
@@ -4744,7 +4732,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/james-madison-dukes-mens-basketball-tickets-atlantic-union-bank-center-12-22-2026--sports-ncaa-basketball/production/7403507?wsUser=717",
-    "low": 14.0,
+    "low": 12.0,
     "since": "2026-11-18T23:22:09Z"
    },
    "venue": "Atlantic Union Bank Center",
@@ -4879,7 +4867,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/drexel-dragons-mens-basketball-tickets-daskalakis-athletic-center-12-22-2026--sports-ncaa-basketball/production/7668559?wsUser=717",
-    "low": 38.0,
+    "low": 32.0,
     "since": "2026-11-18T23:22:09Z"
    },
    "venue": "Daskalakis Athletic Center",
@@ -5193,7 +5181,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/auburn-tigers-mens-basketball-tickets-neville-arena-12-29-2026--sports-ncaa-basketball/production/7294917?wsUser=717",
-    "low": 57.0,
+    "low": 63.0,
     "since": "2026-11-18T23:22:09Z"
    },
    "venue": "Neville Arena",
@@ -7597,5 +7585,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-14T00:58:29+00:00"
+ "live_at": "2026-12-15T02:37:13+00:00"
 }

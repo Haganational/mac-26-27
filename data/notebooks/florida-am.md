@@ -1,6 +1,6 @@
 # Andre Baptiste, The Tallahassee Clarion
 
-_Florida A&M (SWAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
+_Florida A&M (SWAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
 
 ## Who they are
 
@@ -100,3 +100,4 @@ Andre Baptiste is a retired pharmacist who filled prescriptions in Tallahassee f
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/american/games/401925869.html <!-- post:401925869:preview -->
 - 2026-12-12: L 64-85 at Tulsa Golden Hurricane. Barometer 7 (despondent). <!-- g:401925869 -->
 - 2026-12-12: Social recap posted (L 64-85 vs Tulsa Golden Hurricane): https://hardwoodbricks.com/american/games/401925869.html <!-- post:401925869:recap -->
+- 2026-12-14: Social preview posted: https://hardwoodbricks.com/a10/games/401911258.html <!-- post:401911258:preview -->

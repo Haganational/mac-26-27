@@ -1,6 +1,6 @@
 # Travis Kell, The Huntsville Observer
 
-_Sam Houston (CUSA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
+_Sam Houston (CUSA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
 
 ## Who they are
 
@@ -70,7 +70,7 @@ Travis Kell taught high school history in Huntsville for thirty-four years and s
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -99,3 +99,4 @@ Travis Kell taught high school history in Huntsville for thirty-four years and s
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/mw/games/401911462.html <!-- post:401911462:preview -->
 - 2026-12-13: L 64-79 at Nevada Wolf Pack. Barometer 47 (steady). <!-- g:401911462 -->
 - 2026-12-13: Social recap posted (L 64-79 vs Nevada Wolf Pack): https://hardwoodbricks.com/mw/games/401911462.html <!-- post:401911462:recap -->
+- 2026-12-14: Social preview posted: https://hardwoodbricks.com/cusa/games/401928798.html <!-- post:401928798:preview -->

@@ -1,6 +1,6 @@
 # Hank Sorensen, The Newark Chronicle
 
-_Delaware (CUSA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
+_Delaware (CUSA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
 
 ## Who they are
 
@@ -67,7 +67,7 @@ Hank Sorensen sold poultry feed up and down the Delmarva Peninsula for twenty-ei
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -97,3 +97,4 @@ Hank Sorensen sold poultry feed up and down the Delmarva Peninsula for twenty-ei
 - 2026-12-09: Social preview posted: https://hardwoodbricks.com/caa/games/401918459.html <!-- post:401918459:preview -->
 - 2026-12-11: W 84-69 vs William & Mary Tribe. Barometer 68 (buoyant). <!-- g:401918459 -->
 - 2026-12-11: Social recap posted (W 84-69 vs William & Mary Tribe): https://hardwoodbricks.com/caa/games/401918459.html <!-- post:401918459:recap -->
+- 2026-12-14: Social preview posted: https://hardwoodbricks.com/a10/games/401920909.html <!-- post:401920909:preview -->

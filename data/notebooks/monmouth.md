@@ -1,6 +1,6 @@
 # Jersey Jo Romano, The West Long Branch Courier
 
-_Monmouth (CAA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
+_Monmouth (CAA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
 
 ## Who they are
 
@@ -68,7 +68,7 @@ Jersey Jo Romano ran a boardwalk ring-toss stand every summer and drove a school
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -101,3 +101,4 @@ Jersey Jo Romano ran a boardwalk ring-toss stand every summer and drove a school
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/horizon/games/401926832.html <!-- post:401926832:preview -->
 - 2026-12-13: L 57-76 at Robert Morris Colonials. Barometer 13 (despondent). <!-- g:401926832 -->
 - 2026-12-13: Social recap posted (L 57-76 vs Robert Morris Colonials): https://hardwoodbricks.com/horizon/games/401926832.html <!-- post:401926832:recap -->
+- 2026-12-14: Social preview posted: https://hardwoodbricks.com/metro/games/401924885.html <!-- post:401924885:preview -->

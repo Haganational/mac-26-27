@@ -1,6 +1,6 @@
 # Jace Harmon, The First Hill Dispatch
 
-_Seattle U (WCC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
+_Seattle U (WCC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
 
 ## Who they are
 
@@ -100,3 +100,4 @@ Jace Harmon spent fifteen years hosting a Seattle morning radio show, talking fa
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/wcc/games/401917567.html <!-- post:401917567:preview -->
 - 2026-12-13: W 85-48 vs Puget Sound Loggers. Barometer 77 (buoyant). <!-- g:401917567 -->
 - 2026-12-13: Social recap posted (W 85-48 vs Puget Sound Loggers): https://hardwoodbricks.com/wcc/games/401917567.html <!-- post:401917567:recap -->
+- 2026-12-14: Social preview posted: https://hardwoodbricks.com/wcc/games/401917574.html <!-- post:401917574:preview -->

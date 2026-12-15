@@ -1,6 +1,6 @@
 # Kerry Flanagan, The Lowell Spectator
 
-_UMass Lowell (America East). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
+_UMass Lowell (America East). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
 
 ## Who they are
 
@@ -69,7 +69,7 @@ Kerry Flanagan grew up in Lowell's Acre neighborhood, the granddaughter of mill 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -105,3 +105,4 @@ Kerry Flanagan grew up in Lowell's Acre neighborhood, the granddaughter of mill 
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/americaeast/games/401919853.html <!-- post:401919853:preview -->
 - 2026-12-12: L 66-72 vs Stonehill Skyhawks. Barometer 40 (testy). <!-- g:401919853 -->
 - 2026-12-12: Social recap posted (L 66-72 vs Stonehill Skyhawks): https://hardwoodbricks.com/americaeast/games/401919853.html <!-- post:401919853:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/americaeast/games/401923450.html <!-- post:401923450:preview -->

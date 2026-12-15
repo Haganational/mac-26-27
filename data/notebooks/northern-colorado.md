@@ -1,6 +1,6 @@
 # Gus Ferraro, The Greeley Argus
 
-_Northern Colorado (Big Sky). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
+_Northern Colorado (Big Sky). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Gus Ferraro ran a diner on Eighth Avenue in Greeley for thirty-one years and sti
 
 ## Barometer
 
-**56 of 100, steady.** Record 6-5 (2-0 in conference), streak W2, last five LWLWW.
+**49 of 100, steady.** Record 6-6 (2-0 in conference), streak L1, last five WLWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Gus editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Gus editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -73,7 +73,7 @@ Gus Ferraro ran a diner on Eighth Avenue in Greeley for thirty-one years and sti
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -103,3 +103,5 @@ Gus Ferraro ran a diner on Eighth Avenue in Greeley for thirty-one years and sti
 - 2026-12-05: W 82-73 vs Eastern Washington. Barometer 56 (steady). <!-- g:401913421 -->
 - 2026-12-06: Social recap posted (W 82-73 vs Eastern Washington): https://hardwoodbricks.com/bigsky/games/401913421.html <!-- post:401913421:recap -->
 - 2026-12-13: Social preview posted: https://hardwoodbricks.com/bigsky/games/401921730.html <!-- post:401921730:preview -->
+- 2026-12-15: L 80-92 at Stanford Cardinal. Barometer 49 (steady). <!-- g:401921730 -->
+- 2026-12-15: Social recap posted (L 80-92 vs Stanford Cardinal): https://hardwoodbricks.com/bigsky/games/401921730.html <!-- post:401921730:recap -->

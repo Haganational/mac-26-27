@@ -20,6 +20,7 @@
 {% endif %}
 <div class="wall{{ ' has-town' if home_photo }} mq-{{ LG_key }}">{% if home_photo %}<i class="wall-town" aria-hidden="true" style="background-image:url({{ home_photo.src }})"></i>{% endif %}
 {{ L.topbar(root="", active="index.html") }}
+<i class="wx" aria-hidden="true"></i>
 {#- The marquee (Matthew, Dec 12 2026: the vintage marquee plus the newsstand, "our signature across conference landing
     pages"). The sign names the conference, the letter board carries its next games or latest finals and its paper, and
     every line is a link. Day and dusk follow the reader's clock; live scores flip into place (static/live.js). -#}

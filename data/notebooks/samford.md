@@ -1,6 +1,6 @@
 # Will Ashford, The Homewood Almanac
 
-_Samford (SoCon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
+_Samford (SoCon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
 
 ## Who they are
 
@@ -66,7 +66,7 @@ Will Ashford is an insurance claims adjuster in Homewood who has spent more of h
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -96,3 +96,4 @@ Will Ashford is an insurance claims adjuster in Homewood who has spent more of h
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/socon/games/401926118.html <!-- post:401926118:preview -->
 - 2026-12-13: L 57-73 at Presbyterian Blue Hose. Barometer 50 (steady). <!-- g:401926118 -->
 - 2026-12-13: Social recap posted (L 57-73 vs Presbyterian Blue Hose): https://hardwoodbricks.com/socon/games/401926118.html <!-- post:401926118:recap -->
+- 2026-12-14: Social preview posted: https://hardwoodbricks.com/socon/games/401926119.html <!-- post:401926119:preview -->

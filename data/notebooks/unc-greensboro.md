@@ -1,6 +1,6 @@
 # Desmond Hale, The Greensboro Courier
 
-_UNC Greensboro (SoCon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
+_UNC Greensboro (SoCon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
 
 ## Who they are
 
@@ -99,3 +99,4 @@ Desmond Hale is a data analyst at Cone Health who tracks deflections in a spread
 - 2026-12-10: Social preview posted: https://hardwoodbricks.com/socon/games/401918963.html <!-- post:401918963:preview -->
 - 2026-12-12: L 49-80 at NC State Wolfpack. Barometer 21 (despondent). <!-- g:401918963 -->
 - 2026-12-12: Social recap posted (L 49-80 vs NC State Wolfpack): https://hardwoodbricks.com/socon/games/401918963.html <!-- post:401918963:recap -->
+- 2026-12-14: Social preview posted: https://hardwoodbricks.com/socon/games/401920892.html <!-- post:401920892:preview -->

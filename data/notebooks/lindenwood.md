@@ -1,6 +1,6 @@
 # Mike Brandt, The St. Charles Register
 
-_Lindenwood (OVC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
+_Lindenwood (OVC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
 
 ## Who they are
 
@@ -100,3 +100,4 @@ Mike Brandt edits The St. Charles Register and believes every Lions win deserves
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/horizon/games/401920918.html <!-- post:401920918:preview -->
 - 2026-12-12: W 67-61 vs Northern Illinois Huskies. Barometer 55 (steady). <!-- g:401920918 -->
 - 2026-12-12: Social recap posted (W 67-61 vs Northern Illinois Huskies): https://hardwoodbricks.com/horizon/games/401920918.html <!-- post:401920918:recap -->
+- 2026-12-14: Social preview posted: https://hardwoodbricks.com/ovc/games/401929043.html <!-- post:401929043:preview -->

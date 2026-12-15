@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13T12:35:58+00:00",
+ "fetched_at": "2026-12-14T23:45:07+00:00",
  "season": 2027,
  "games": [
   {
@@ -4734,11 +4734,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/portland-pilots-mens-basketball-tickets-chiles-center-12-13-2026--sports-ncaa-basketball/production/7648006?wsUser=717",
-    "low": 24.0,
-    "since": "2026-11-18T23:15:35Z"
-   },
+   "tickets": null,
    "venue": "Chiles Center",
    "venue_city": "Portland",
    "venue_state": "OR",
@@ -4788,21 +4784,21 @@
     "key": "northern-arizona",
     "name": "Northern Arizona Lumberjacks",
     "abbr": "NAU",
-    "score": null,
-    "winner": null
+    "score": 93,
+    "winner": true
    },
    "away": {
     "espn_id": "130183",
     "key": null,
     "name": "Justice Lions",
     "abbr": "JUS",
-    "score": null,
-    "winner": null
+    "score": 65,
+    "winner": false
    },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "status": "STATUS_FINAL",
+   "completed": true,
    "live": false,
-   "detail": ""
+   "detail": "Final"
   },
   {
    "game_id": "401925945",
@@ -4833,21 +4829,21 @@
     "key": "utah-tech",
     "name": "Utah Tech Trailblazers",
     "abbr": "UTU",
-    "score": null,
-    "winner": null
+    "score": 89,
+    "winner": true
    },
    "away": {
     "espn_id": "2172",
     "key": null,
     "name": "Denver Pioneers",
     "abbr": "DEN",
-    "score": null,
-    "winner": null
+    "score": 78,
+    "winner": false
    },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "status": "STATUS_FINAL",
+   "completed": true,
    "live": false,
-   "detail": ""
+   "detail": "Final"
   },
   {
    "game_id": "401921730",
@@ -4867,7 +4863,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/stanford-cardinal-mens-basketball-tickets-maples-pavilion-12-14-2026--sports-ncaa-basketball/production/7457246?wsUser=717",
-    "low": 10.0,
+    "low": 9.0,
     "since": "2026-11-18T23:15:35Z"
    },
    "venue": "Maples Pavilion",
@@ -4878,21 +4874,21 @@
     "key": null,
     "name": "Stanford Cardinal",
     "abbr": "STAN",
-    "score": null,
-    "winner": null
+    "score": 92,
+    "winner": true
    },
    "away": {
     "espn_id": "2458",
     "key": "northern-colorado",
     "name": "Northern Colorado Bears",
     "abbr": "UNCO",
-    "score": null,
-    "winner": null
+    "score": 80,
+    "winner": false
    },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "status": "STATUS_FINAL",
+   "completed": true,
    "live": false,
-   "detail": ""
+   "detail": "Final"
   },
   {
    "game_id": "401921744",
@@ -4912,7 +4908,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/byu-cougars-mens-basketball-tickets-marriott-center-12-15-2026--sports-ncaa-basketball/production/7156087?wsUser=717",
-    "low": 19.0,
+    "low": 14.0,
     "since": "2026-11-18T23:15:35Z"
    },
    "venue": "Marriott Center",
@@ -4957,7 +4953,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/west-virginia-mountaineers-mens-basketball-tickets-hope-coliseum-12-16-2026--sports-ncaa-basketball/production/7533750?wsUser=717",
-    "low": 12.0,
+    "low": 10.0,
     "since": "2026-11-18T23:15:35Z"
    },
    "venue": "Hope Coliseum",
@@ -5327,7 +5323,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/north-dakota-state-bison-mens-basketball-tickets-scheels-center-at-sanford-health-athletic-complex-12-20-2026--sports-ncaa-basketball/production/7890602?wsUser=717",
-    "low": 36.0,
+    "low": 31.0,
     "since": "2026-11-20T12:13:50Z"
    },
    "venue": "Scheels Center",
@@ -5372,7 +5368,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/northern-colorado-bears-mens-basketball-tickets-bank-of-colorado-arena-at-butler-hancock-athletic-center-12-20-2026--sports-ncaa-basketball/production/7877456?wsUser=717",
-    "low": 15.0,
+    "low": 10.0,
     "since": "2026-11-18T23:15:35Z"
    },
    "venue": "Bank of Colorado Arena",
@@ -5552,7 +5548,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/iowa-state-cyclones-mens-basketball-tickets-hilton-coliseum-12-21-2026--sports-ncaa-basketball/production/7264754?wsUser=717",
-    "low": 7.0,
+    "low": 6.0,
     "since": "2026-11-18T23:15:35Z"
    },
    "venue": "Hilton Coliseum",
@@ -10011,5 +10007,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-13T23:45:39+00:00"
+ "live_at": "2026-12-15T05:10:03+00:00"
 }

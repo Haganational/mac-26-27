@@ -1,6 +1,6 @@
 # Malcolm Reed, The Shaw Courier
 
-_Howard (MEAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
+_Howard (MEAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Malcolm Reed edits The Shaw Courier and talks about Howard basketball with the p
 
 ## Barometer
 
-**53 of 100, steady.** Record 6-5 (0-0 in conference), streak L1, last five WLWWL.
+**44 of 100, testy.** Record 6-6 (0-0 in conference), streak L2, last five LWWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Malcolm editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Malcolm editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -66,7 +66,7 @@ Malcolm Reed edits The Shaw Courier and talks about Howard basketball with the p
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -97,3 +97,5 @@ Malcolm Reed edits The Shaw Courier and talks about Howard basketball with the p
 - 2026-12-11: L 61-71 vs Loyola Chicago Ramblers. Barometer 53 (steady). <!-- g:401927394 -->
 - 2026-12-11: Social recap posted (L 61-71 vs Loyola Chicago Ramblers): https://hardwoodbricks.com/a10/games/401927394.html <!-- post:401927394:recap -->
 - 2026-12-13: Social preview posted: https://hardwoodbricks.com/caa/games/401926860.html <!-- post:401926860:preview -->
+- 2026-12-15: L 49-78 vs Towson Tigers. Barometer 44 (testy). <!-- g:401926860 -->
+- 2026-12-15: Social recap posted (L 49-78 vs Towson Tigers): https://hardwoodbricks.com/caa/games/401926860.html <!-- post:401926860:recap -->

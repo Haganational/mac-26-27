@@ -1,6 +1,6 @@
 # Beau Tillman, The Jacksonville Sentinel
 
-_Jacksonville State (CUSA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
+_Jacksonville State (CUSA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
 
 ## Who they are
 
@@ -97,3 +97,4 @@ Beau Tillman is a diesel mechanic who has sat at the same counter seat at the di
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/cusa/games/401926109.html <!-- post:401926109:preview -->
 - 2026-12-12: W 75-72 vs East Tennessee State Buccaneers. Barometer 50 (steady). <!-- g:401926109 -->
 - 2026-12-13: Social recap posted (W 75-72 vs East Tennessee State Buccaneers): https://hardwoodbricks.com/cusa/games/401926109.html <!-- post:401926109:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/cusa/games/401926786.html <!-- post:401926786:preview -->

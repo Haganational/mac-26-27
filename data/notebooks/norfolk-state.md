@@ -1,6 +1,6 @@
 # Terrence Boyd, The Norfolk Spectator
 
-_Norfolk State (MEAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
+_Norfolk State (MEAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
 
 ## Who they are
 
@@ -69,7 +69,7 @@ Terrence Boyd edits The Norfolk Spectator and reads Spartans games like tides, w
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 11
+- Social posts on their games: 10
 
 ## Log
 
@@ -107,3 +107,4 @@ Terrence Boyd edits The Norfolk Spectator and reads Spartans games like tides, w
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/caa/games/401925901.html <!-- post:401925901:preview -->
 - 2026-12-12: L 73-86 at Hampton Pirates. Barometer 37 (testy). <!-- g:401925901 -->
 - 2026-12-13: Social recap posted (L 73-86 vs Hampton Pirates): https://hardwoodbricks.com/caa/games/401925901.html <!-- post:401925901:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/ivy/games/401924708.html <!-- post:401924708:preview -->

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13T12:01:57+00:00",
+ "fetched_at": "2026-12-14T23:03:55+00:00",
  "season": 2027,
  "games": [
   {
@@ -4209,11 +4209,7 @@
    "conference_game": false,
    "time_tba": false,
    "broadcasts": [],
-   "tickets": {
-    "url": "https://www.vividseats.com/akron-zips-mens-basketball-tickets-rhodes-arena-12-13-2026--sports-ncaa-basketball/production/7630663?wsUser=717",
-    "low": 10.0,
-    "since": "2026-11-18T23:00:48Z"
-   },
+   "tickets": null,
    "venue": "James A. Rhodes Arena",
    "venue_city": "Akron",
    "venue_state": "OH",
@@ -4254,11 +4250,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/ohio-bobcats-mens-basketball-tickets-ohio-convocation-center-12-13-2026--sports-ncaa-basketball/production/7580368?wsUser=717",
-    "low": 9.0,
-    "since": "2026-11-18T23:00:48Z"
-   },
+   "tickets": null,
    "venue": "Convocation Center (OH)",
    "venue_city": "Athens",
    "venue_state": "OH",
@@ -4301,7 +4293,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/buffalo-bulls-mens-basketball-tickets-broadview-arena---university-at-buffalo-12-16-2026--sports-ncaa-basketball/production/7455562?wsUser=717",
-    "low": 17.0,
+    "low": 12.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "Broadview Arena",
@@ -4436,7 +4428,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/toledo-rockets-mens-basketball-tickets-savage-arena-12-16-2026--sports-ncaa-basketball/production/7539326?wsUser=717",
-    "low": 8.0,
+    "low": 7.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "Savage Arena",
@@ -5052,7 +5044,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/usc-trojans-mens-basketball-tickets-galen-center-12-22-2026--sports-ncaa-basketball/production/7508079?wsUser=717",
-    "low": 14.0,
+    "low": 11.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "Galen Center",
@@ -5412,7 +5404,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/michigan-wolverines-mens-basketball-tickets-crisler-center-12-30-2026--sports-ncaa-basketball/production/7522607?wsUser=717",
-    "low": 19.0,
+    "low": 21.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "Crisler Center",
@@ -5936,7 +5928,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/toledo-rockets-mens-basketball-tickets-savage-arena-1-5-2027--sports-ncaa-basketball/production/7429731?wsUser=717",
-    "low": 17.0,
+    "low": 20.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "Savage Arena",
@@ -9127,7 +9119,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/umass-minutemen-mens-basketball-tickets-mullins-center-2-23-2027--sports-ncaa-basketball/production/7456091?wsUser=717",
-    "low": 20.0,
+    "low": 26.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "Mullins Center",
@@ -9359,7 +9351,11 @@
    "conference_game": true,
    "time_tba": false,
    "broadcasts": [],
-   "tickets": null,
+   "tickets": {
+    "url": "https://www.vividseats.com/western-michigan-broncos-mens-basketball-tickets-university-arena-western-michigan-university-2-27-2027--sports-ncaa-basketball/production/7456117?wsUser=717",
+    "low": 32.0,
+    "since": "2026-12-14T23:03:55Z"
+   },
    "venue": "University Arena (MI)",
    "venue_city": "Kalamazoo",
    "venue_state": "MI",
@@ -9887,6 +9883,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-13T23:20:29+00:00"
+ ]
 }

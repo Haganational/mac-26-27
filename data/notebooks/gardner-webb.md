@@ -1,6 +1,6 @@
 # Mary Beth Yount, The Boiling Springs Sentinel
 
-_Gardner-Webb (Big South). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
+_Gardner-Webb (Big South). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
 
 ## Who they are
 
@@ -96,3 +96,4 @@ Mary Beth Yount runs The Boiling Springs Sentinel out of a back room that smells
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/caa/games/401911398.html <!-- post:401911398:preview -->
 - 2026-12-12: L 71-75 vs Campbell Fighting Camels. Barometer 40 (testy). <!-- g:401911398 -->
 - 2026-12-12: Social recap posted (L 71-75 vs Campbell Fighting Camels): https://hardwoodbricks.com/caa/games/401911398.html <!-- post:401911398:recap -->
+- 2026-12-14: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401909734.html <!-- post:401909734:preview -->

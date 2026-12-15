@@ -1,6 +1,6 @@
 # Heather Takahashi, The San Luis Obispo Record
 
-_Cal Poly (Big West). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
+_Cal Poly (Big West). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
 
 ## Who they are
 
@@ -68,7 +68,7 @@ Heather Takahashi grew up in Arroyo Grande, the daughter of a Japanese-American 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -94,3 +94,4 @@ Heather Takahashi grew up in Arroyo Grande, the daughter of a Japanese-American 
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/bigwest/games/401920126.html <!-- post:401920126:preview -->
 - 2026-12-12: L 60-61 vs Montana Grizzlies. Barometer 32 (testy). <!-- g:401920126 -->
 - 2026-12-13: Social recap posted (L 60-61 vs Montana Grizzlies): https://hardwoodbricks.com/bigwest/games/401920126.html <!-- post:401920126:recap -->
+- 2026-12-14: Social preview posted: https://hardwoodbricks.com/bigwest/games/401909767.html <!-- post:401909767:preview -->

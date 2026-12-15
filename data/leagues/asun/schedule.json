@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13T12:04:41+00:00",
+ "fetched_at": "2026-12-14T23:07:18+00:00",
  "season": 2027,
  "games": [
   {
@@ -3841,11 +3841,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/florida-gulf-coast-eagles-mens-basketball-tickets-alico-arena-12-13-2026--sports-ncaa-basketball/production/7603967?wsUser=717",
-    "low": 31.0,
-    "since": "2026-11-18T23:02:30Z"
-   },
+   "tickets": null,
    "venue": "Alico Arena",
    "venue_city": "Fort Myers",
    "venue_state": "FL",
@@ -3891,11 +3887,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/west-florida-argonauts-mens-basketball-tickets-uwf-field-house-12-13-2026--sports-basketball/production/7367653?wsUser=717",
-    "low": 47.0,
-    "since": "2026-11-18T23:02:30Z"
-   },
+   "tickets": null,
    "venue": "UWF Field House",
    "venue_city": "Pensacola",
    "venue_state": "FL",
@@ -3936,11 +3928,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/eastern-kentucky-colonels-mens-basketball-tickets-alumni-coliseum-baptist-health-arena-12-13-2026--sports-ncaa-basketball/production/7662711?wsUser=717",
-    "low": 8.0,
-    "since": "2026-11-18T23:02:30Z"
-   },
+   "tickets": null,
    "venue": "Baptist Health Arena",
    "venue_city": "Richmond",
    "venue_state": "KY",
@@ -3981,11 +3969,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/sacred-heart-pioneers-mens-basketball-tickets-william-pitt-center-sacred-heart-12-14-2026--sports-ncaa-basketball/production/7685648?wsUser=717",
-    "low": 27.0,
-    "since": "2026-11-18T23:02:30Z"
-   },
+   "tickets": null,
    "venue": "William H. Pitt Center",
    "venue_city": "Fairfield",
    "venue_state": "CT",
@@ -3994,21 +3978,21 @@
     "key": null,
     "name": "Sacred Heart Pioneers",
     "abbr": "SHU",
-    "score": null,
-    "winner": null
+    "score": 85,
+    "winner": false
    },
    "away": {
     "espn_id": "2511",
     "key": "queens",
     "name": "Queens University Royals",
     "abbr": "QUC",
-    "score": null,
-    "winner": null
+    "score": 89,
+    "winner": true
    },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "status": "STATUS_FINAL",
+   "completed": true,
    "live": false,
-   "detail": ""
+   "detail": "Final"
   },
   {
    "game_id": "401921750",
@@ -4039,21 +4023,21 @@
     "key": null,
     "name": "Cincinnati Bearcats",
     "abbr": "CIN",
-    "score": null,
-    "winner": null
+    "score": 89,
+    "winner": true
    },
    "away": {
     "espn_id": "56",
     "key": "stetson",
     "name": "Stetson Hatters",
     "abbr": "STET",
-    "score": null,
-    "winner": null
+    "score": 64,
+    "winner": false
    },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "status": "STATUS_FINAL",
+   "completed": true,
    "live": false,
-   "detail": ""
+   "detail": "Final"
   },
   {
    "game_id": "401909702",
@@ -4564,7 +4548,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/north-alabama-lions-mens-basketball-tickets-university-of-north-alabama---flowers-hall-12-19-2026--sports-ncaa-basketball/production/7856657?wsUser=717",
-    "low": 31.0,
+    "low": 15.0,
     "since": "2026-11-18T23:02:30Z"
    },
    "venue": "CB&S Bank Arena at Flowers Hall",
@@ -4783,7 +4767,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/texas-am-aggies-mens-basketball-tickets-reed-arena-12-21-2026--sports-ncaa-basketball/production/7350037?wsUser=717",
-    "low": 7.0,
+    "low": 6.0,
     "since": "2026-11-18T23:02:30Z"
    },
    "venue": "Reed Arena",
@@ -4959,7 +4943,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/north-alabama-lions-mens-basketball-tickets-university-of-north-alabama---flowers-hall-12-21-2026--sports-ncaa-basketball/production/7856665?wsUser=717",
-    "low": 27.0,
+    "low": 15.0,
     "since": "2026-11-18T23:02:30Z"
    },
    "venue": "CB&S Bank Arena at Flowers Hall",
@@ -5225,7 +5209,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/georgia-bulldogs-mens-basketball-tickets-stegeman-coliseum-12-29-2026--sports-ncaa-basketball/production/7402697?wsUser=717",
-    "low": 9.0,
+    "low": 6.0,
     "since": "2026-11-18T23:02:30Z"
    },
    "venue": "Stegeman Coliseum",
@@ -8381,5 +8365,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-14T00:07:41+00:00"
+ "live_at": "2026-12-15T02:49:57+00:00"
 }

@@ -1,6 +1,6 @@
 # Nora Lindgren, The St. Paul Courant
 
-_St. Thomas (Summit). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
+_St. Thomas (Summit). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
 
 ## Who they are
 
@@ -69,7 +69,7 @@ Nora Lindgren taught Latin at a St. Paul parochial school for twenty-six years a
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -108,3 +108,4 @@ Nora Lindgren taught Latin at a St. Paul parochial school for twenty-six years a
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401920853.html <!-- post:401920853:preview -->
 - 2026-12-12: W 96-84 vs Arkansas State Red Wolves. Barometer 60 (steady). <!-- g:401920853 -->
 - 2026-12-12: Social recap posted (W 96-84 vs Arkansas State Red Wolves): https://hardwoodbricks.com/sunbelt/games/401920853.html <!-- post:401920853:recap -->
+- 2026-12-14: Social preview posted: https://hardwoodbricks.com/bigwest/games/401920375.html <!-- post:401920375:preview -->

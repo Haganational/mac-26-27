@@ -1,6 +1,6 @@
 # Vinnie Moretti, The New Rochelle Messenger
 
-_Iona (Metro). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-14._
+_Iona (Metro). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
 
 ## Who they are
 
@@ -63,7 +63,7 @@ Vinnie Moretti sold restaurant supplies across Westchester for decades and calle
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -95,3 +95,4 @@ Vinnie Moretti sold restaurant supplies across Westchester for decades and calle
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/metro/games/401920778.html <!-- post:401920778:preview -->
 - 2026-12-13: W 69-48 vs Colgate Raiders. Barometer 60 (steady). <!-- g:401920778 -->
 - 2026-12-13: Social recap posted (W 69-48 vs Colgate Raiders): https://hardwoodbricks.com/metro/games/401920778.html <!-- post:401920778:recap -->
+- 2026-12-14: Social preview posted: https://hardwoodbricks.com/metro/games/401921195.html <!-- post:401921195:preview -->
