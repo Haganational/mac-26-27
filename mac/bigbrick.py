@@ -9,11 +9,16 @@ The issue is a hand-edited file, data/bigbrick/NNN.json (newest shows), written 
     python -m mac.bigbrick brief [YYYY-MM-DD]     # facts for the week ending the Saturday on or before that day
 
     {"issue": 1, "date": "2026-12-06", "week": "Nov. 29 - Dec. 5",
-     "cover": {"kicker", "headline", "deck"},
+     "cover": {"kicker", "headline", "deck", "game_id", "body": [paragraphs],
+               "image": {"file" (in templates/static/bigbrick/), "caption", "credit"}},  # the long-lens picture
      "upsets":    [{"headline", "score", "body", "conf"}],
      "comebacks": [{"headline", "score", "body", "conf"}],
      "stories":   [{"kicker", "headline", "body": [paragraphs], "lean": "local" | "at-large"}],
      "byline": "Hardwood Bricks staff"}
+
+The weekly run (Dec 15 2026): a scheduled task every Monday morning asks `python -m mac.bigbrick due`, writes the
+issue from the facts sheet by data/bigbrick/WRITING.md, and merges it. The Mid-Nationals box is not written by
+hand: it is read from the awards snapshot of the issue's own date (data/awards/YYYY-MM-DD.json), so it stays put too.
 
 The issue stays put for the week. The standings page does not: it is read from every edition's data.json
 at each build, so it is current every day (Matthew, Dec 6 2026).
@@ -176,9 +181,41 @@ def page_context(site_root: Path, issue: dict[str, Any] | None = None) -> dict[s
     for part in [issue.get("cover") or {}, *issue.get("upsets", []), *issue.get("comebacks", [])]:
         part["href"] = _game_href(site_root, part.get("game_id", ""))
     d = date.fromisoformat(issue["date"])
-    return {"issue": issue, "no": int(issue["issue"]), "volume": 1, "dated": d.strftime("%A, %B %-d, %Y"), "preview": bool(issue.get("preview")),
+    img = (issue.get("cover") or {}).get("image") or {}
+    if img.get("file"):
+        issue["cover"]["img"] = {"src": f"static/bigbrick/{img['file']}", "caption": img.get("caption", ""), "credit": img.get("credit", "")}
+    return {"issue": issue, "awards": awards_box(d), "no": int(issue["issue"]), "volume": 1, "dated": d.strftime("%A, %B %-d, %Y"), "preview": bool(issue.get("preview")),
             "week_label": _dates(issue["week"]), "tables": standings(list(ALL.values()), site_root), "fonts": FONTS,
             "feature": feature(int(issue["issue"])), "permalink": permalink(issue["issue"])}
+
+
+def awards_box(day: date, root: Path | None = None) -> dict[str, Any] | None:
+    """The Mid-Nationals as they stood the morning the issue came out: the newest awards snapshot on or before
+    the issue's date, so an old issue keeps its own box. Top five players, top three coaches."""
+    root = root or SHARED_DIR / "awards"
+    best = None
+    for f in root.glob("2*.json") if root.exists() else []:
+        try:
+            d = date.fromisoformat(f.stem)
+        except ValueError:
+            continue
+        if d <= day and (best is None or d > best[0]):
+            best = (d, f)
+    if not best:
+        return None
+    a = json.loads(best[1].read_text())
+
+    def move(r: dict[str, Any], key: str = "rank") -> str:
+        was = r.get("rank_last_week")
+        if not was:
+            return "new"
+        n = was - r[key]
+        return "–" if n == 0 else (f"▲{n}" if n > 0 else f"▼{-n}")
+    poy = [{"rank": p["rank"], "name": p["name"], "team": p["team"], "conf": p["conf"], "href": p["href"], "team_href": p["team_href"],
+            "line": f"{p['ppg']:.1f} pts · {p['rpg']:.1f} reb · {p['apg']:.1f} ast", "move": move(p)} for p in (a.get("poy") or [])[:5]]
+    coy = [{"rank": c["ballot_rank"], "coach": c["coach"], "team": c["team"], "conf": c["conf"], "href": c["href"], "record": c["record"],
+            "climb": f"{c['start_rank']} → {c['rank']}", "move": move(c, "ballot_rank")} for c in (a.get("coy") or [])[:3]]
+    return {"through": a.get("through", ""), "poy": poy, "coy": coy} if poy else None
 
 
 def cover(issue: dict[str, Any] | None) -> dict[str, Any] | None:
@@ -188,8 +225,10 @@ def cover(issue: dict[str, Any] | None) -> dict[str, Any] | None:
     f = feature(int(issue["issue"]))
     return {"headline": (f or {}).get("title") or (issue.get("cover") or {}).get("headline", ""), "week": _dates(issue["week"]),
             "no": int(issue["issue"]), "preview": bool(issue.get("preview")), "date": issue["date"],
-            "dek": (f or {}).get("deck", ""), "photo": next((i["src"] for i in ((f or {}).get("tease") or {}).get("images") or [] if i.get("src")),
-                                                          next((i["src"] for i in (f or {}).get("images") or []), ""))}
+            "dek": (f or {}).get("deck") or (issue.get("cover") or {}).get("deck", ""),
+            "photo": next((i["src"] for i in ((f or {}).get("tease") or {}).get("images") or [] if i.get("src")),
+                          next((i["src"] for i in (f or {}).get("images") or []),
+                               f"static/bigbrick/{img}" if (img := ((issue.get("cover") or {}).get("image") or {}).get("file")) else ""))}
 
 
 def issue_card(path: Path, ctx: dict[str, Any]) -> None:
@@ -435,9 +474,26 @@ def lines_svg(opacity: float = 0.11) -> str:
     return f'{head}<g stroke="#7a3a26" stroke-opacity="{opacity}" stroke-width="1">{body}</g></svg>'
 
 
+def due(today: date | None = None, root: Path = DIR) -> dict[str, Any]:
+    """What the Monday run should write: the next issue number, its date (today, Eastern) and the Sunday-Saturday
+    week it covers. `written` is true when an issue for that week already exists, so a rerun does nothing."""
+    if today is None:
+        from .schedule_view import ET
+        today = datetime.now(timezone.utc).astimezone(ET).date()
+    start, end = _week(today)
+    have = [json.loads(f.read_text()) for f in issues(root)]
+    done = any((h.get("week") or [None])[0] == start.isoformat() for h in have)
+    no = max((int(h["issue"]) for h in have), default=0) + (0 if done else 1)
+    return {"issue": no, "file": f"data/bigbrick/{no:03d}.json", "date": today.isoformat(), "week": [start.isoformat(), end.isoformat()],
+            "written": done, "feature_from_matthew": (root / "feature" / f"{no:03d}.json").exists()}
+
+
 def main() -> None:
     args = sys.argv[1:]
-    if args and args[0] == "brief":
+    if args and args[0] == "due":
+        day = date.fromisoformat(args[1]) if len(args) > 1 else None
+        print(json.dumps(due(day), indent=1))
+    elif args and args[0] == "brief":
         day = date.fromisoformat(args[1]) if len(args) > 1 else None
         json.dump(brief(day), sys.stdout, indent=1, default=str)
         print()

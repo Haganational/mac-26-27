@@ -183,7 +183,25 @@
   .bb-tease .txt p { margin: 0; font: 400 16.5px/1.55 var(--text); }
   .bb-tease .txt .bb-kick { margin-bottom: 8px; }
   .bb-tease .txt .cr { margin-top: 10px; font: 600 11px/1.3 var(--agate); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+  /* The long-lens picture over the cover story (Dec 15 2026): an old public-domain photo of the place, captioned */
+  .bb-cover-pic { grid-column: 1 / -1; margin: 0 0 8px; }
+  .bb-cover-pic ~ div:not(.body) { position: sticky; top: 24px; align-self: start; }
+  .bb-cover-pic img { width: 100%; max-height: 520px; object-fit: cover; display: block; filter: contrast(1.04); }
+  .bb-cover-pic figcaption { margin-top: 7px; font: italic 400 15px/1.45 var(--text); color: var(--ink-2); max-width: 78ch; }
+  .bb-cover-pic figcaption span { font: 600 10.5px/1.3 var(--agate); font-style: normal; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin-left: 6px; }
+  /* The Mid-Nationals box (Dec 15 2026) */
+  .bb-mn-grid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 18px 40px; }
+  .bb-mn h3 { margin: 0 0 8px; font: 700 13px/1.2 var(--agate); letter-spacing: .16em; text-transform: uppercase; color: var(--acc); }
+  .bb-mn ol { list-style: none; margin: 0; padding: 0; }
+  .bb-mn li { display: grid; grid-template-columns: 30px minmax(0, 1fr) auto; gap: 10px; align-items: baseline; padding: 8px 0; border-top: 1px solid var(--hair); }
+  .bb-mn li .n { font: 400 26px/1 var(--fat); color: var(--brick); }
+  .bb-mn li > div > a { font: 700 19px/1.2 var(--text); text-decoration: none; } .bb-mn li a:hover { text-decoration: underline; }
+  .bb-mn .nm { font: 700 19px/1.2 var(--text); }
+  .bb-mn .t { font-size: 14px; color: var(--ink-2); } .bb-mn .t a { color: inherit; }
+  .bb-mn .bb-line { margin: 2px 0 0; }
+  .bb-mn .mv { font: 600 12px/1 var(--agate); letter-spacing: .08em; color: var(--muted); }
   @media (max-width: 760px) {
+    .bb-mn-grid { grid-template-columns: minmax(0, 1fr); }
     .bb-page { padding: 14px 8px 28px; background-size: 360px 180px; }
     .bb { font-size: 17px; padding-top: 18px; }
     .bb-cover { grid-template-columns: minmax(0, 1fr); padding-top: 24px; }
@@ -246,6 +264,7 @@
   {% endif %}
   {% set c = iss.cover %}
   <section class="bb-cover{% if feature %} second{% endif %}">
+    {% if c.img %}<figure class="bb-cover-pic"><img src="{{ c.img.src }}" alt="{{ c.img.caption }}" loading="lazy"><figcaption>{{ c.img.caption }}{% if c.img.credit %} <span>{{ c.img.credit }}</span>{% endif %}</figcaption></figure>{% endif %}
     <div>
       <p class="bb-kick">{{ c.kicker }}</p>
       <h2 class="ch">{{ c.headline }}</h2>
@@ -277,6 +296,18 @@
       <article><p class="bb-kick {{ s.lean }}">{{ s.kicker }}</p><h3>{{ s.headline }}</h3>{% for p in s.body %}<p>{{ p }}</p>{% endfor %}</article>{% endfor %}
     </div>
   </section>
+
+  {% if awards %}{% set a = awards %}
+  <section class="bb-sec bb-mn" id="mid-nationals" aria-labelledby="h-mn">
+    <header><h2 id="h-mn">The <span>Mid-Nationals</span></h2><p>The award races the morning this issue came out, through {{ a.through }}. <a href="awards.html">Every ballot →</a></p></header>
+    <div class="bb-mn-grid">
+      <div><h3>Mid-National Player of the Year</h3>
+        <ol>{% for p in a.poy %}<li><span class="n">{{ p.rank }}</span><div><a href="{{ p.href }}">{{ p.name }}</a> <span class="t"><a href="{{ p.team_href }}">{{ p.team }}</a> · {{ p.conf }}</span><p class="bb-line">{{ p.line }}</p></div><span class="mv">{{ p.move }}</span></li>{% endfor %}</ol></div>
+      <div><h3>National-Mid Coach of the Year</h3>
+        <ol>{% for c in a.coy %}<li><span class="n">{{ c.rank }}</span><div><b class="nm">{{ c.coach }}</b> <span class="t"><a href="{{ c.href }}">{{ c.team }}</a> · {{ c.conf }}</span><p class="bb-line">{{ c.record }} · Index rank {{ c.climb }}</p></div><span class="mv">{{ c.move }}</span></li>{% endfor %}</ol></div>
+    </div>
+  </section>
+  {% endif %}
 
   <section class="bb-rec" id="record" aria-labelledby="h-rec">
     <header><h2 id="h-rec">For the Record</h2><p>Every conference, through last night's games. This page updates every day.</p></header>
