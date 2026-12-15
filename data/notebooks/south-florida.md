@@ -69,7 +69,7 @@ Nico Albrecht grew up in Seminole Heights and spent his early twenties renting k
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -98,3 +98,4 @@ Nico Albrecht grew up in Seminole Heights and spent his early twenties renting k
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/a10/games/401911191.html <!-- post:401911191:preview -->
 - 2026-12-13: W 81-77 at Dayton Flyers. Barometer 79 (buoyant). <!-- g:401911191 -->
 - 2026-12-13: Social recap posted (W 81-77 vs Dayton Flyers): https://hardwoodbricks.com/a10/games/401911191.html <!-- post:401911191:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/american/games/401906766.html <!-- post:401906766:preview -->
