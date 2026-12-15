@@ -222,3 +222,10 @@ def test_dispatches_are_bylined_by_default_and_can_be_turned_off(tmp_path):
     by = {d["title"]: d["author"] for d in notes.load(tmp_path)}
     assert by["Mine"] == notes.house_editor() and by["Mine"]
     assert by["Theirs"] == "Darin Paintrags" and by["Nobody's"] == ""
+
+
+def test_site_root_link_is_a_real_link():
+    from mac import notes
+    h = notes.render_markdown("See [the awards page](/awards.html) and [x](//evil.com).")
+    assert '<a href="/awards.html">the awards page</a>' in h
+    assert "evil.com\"" not in h
