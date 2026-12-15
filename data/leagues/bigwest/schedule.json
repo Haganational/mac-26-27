@@ -4427,21 +4427,21 @@
     "key": null,
     "name": "UC Davis Aggies",
     "abbr": "UCD",
-    "score": 42,
-    "winner": null
+    "score": 71,
+    "winner": true
    },
    "away": {
     "espn_id": "2856",
     "key": "cal-baptist",
     "name": "California Baptist Lancers",
     "abbr": "CBU",
-    "score": 17,
-    "winner": null
+    "score": 53,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920375",
@@ -10514,5 +10514,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-15T02:57:18+00:00"
+ "live_at": "2026-12-15T03:53:48+00:00"
 }

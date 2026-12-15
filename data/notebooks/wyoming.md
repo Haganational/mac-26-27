@@ -27,9 +27,9 @@ Darlene Pickett ran cattle outside Laramie for forty years, raised three kids an
 
 ## Barometer
 
-**61 of 100, steady.** Record 8-3 (0-0 in conference), streak L1, last five LWWWL.
+**65 of 100, buoyant.** Record 9-3 (0-0 in conference), streak W1, last five WWWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Darlene editorializes: 67% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Darlene editorializes: 69% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Darlene Pickett ran cattle outside Laramie for forty years, raised three kids an
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -100,3 +100,5 @@ Darlene Pickett ran cattle outside Laramie for forty years, raised three kids an
 - 2026-12-12: L 84-88 at Colorado State Rams. Barometer 61 (steady). <!-- g:401924923 -->
 - 2026-12-12: Social recap posted (L 84-88 vs Colorado State Rams): https://hardwoodbricks.com/mw/games/401924923.html <!-- post:401924923:recap -->
 - 2026-12-13: Social preview posted: https://hardwoodbricks.com/mw/games/401924924.html <!-- post:401924924:preview -->
+- 2026-12-15: W 88-79 vs Winthrop Eagles. Barometer 65 (buoyant). <!-- g:401924924 -->
+- 2026-12-15: Social recap posted (W 88-79 vs Winthrop Eagles): https://hardwoodbricks.com/mw/games/401924924.html <!-- post:401924924:recap -->
