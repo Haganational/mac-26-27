@@ -96,3 +96,4 @@ Janelle Mims edits The Orangeburg Courier and wants the free throw percentage no
 - 2026-12-10: Social preview posted: https://hardwoodbricks.com/horizon/games/401925928.html <!-- post:401925928:preview -->
 - 2026-12-12: L 76-82 at Northern Kentucky Norse. Barometer 35 (testy). <!-- g:401925928 -->
 - 2026-12-12: Social recap posted (L 76-82 vs Northern Kentucky Norse): https://hardwoodbricks.com/horizon/games/401925928.html <!-- post:401925928:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/socon/games/401920981.html <!-- post:401920981:preview -->
