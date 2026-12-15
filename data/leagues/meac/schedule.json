@@ -3978,7 +3978,7 @@
     "key": "howard",
     "name": "Howard Bison",
     "abbr": "HOW",
-    "score": null,
+    "score": 32,
     "winner": null
    },
    "away": {
@@ -3986,13 +3986,13 @@
     "key": null,
     "name": "Towson Tigers",
     "abbr": "TOW",
-    "score": null,
+    "score": 35,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401920689",
@@ -7584,5 +7584,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-15T00:56:53+00:00"
 }
