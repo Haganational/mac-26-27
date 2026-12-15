@@ -4380,7 +4380,7 @@
     "name": "UC Davis Aggies",
     "abbr": "UCD",
     "score": 71,
-    "winner": null
+    "winner": true
    },
    "away": {
     "espn_id": "2856",
@@ -4388,12 +4388,12 @@
     "name": "California Baptist Lancers",
     "abbr": "CBU",
     "score": 53,
-    "winner": null
+    "winner": false
    },
-   "status": "STATUS_END_PERIOD",
-   "completed": false,
-   "live": true,
-   "detail": "End of 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401924900",
@@ -9230,5 +9230,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-15T03:50:17+00:00"
+ "live_at": "2026-12-15T04:40:44+00:00"
 }

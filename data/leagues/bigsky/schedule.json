@@ -4874,21 +4874,21 @@
     "key": null,
     "name": "Stanford Cardinal",
     "abbr": "STAN",
-    "score": 60,
-    "winner": null
+    "score": 92,
+    "winner": true
    },
    "away": {
     "espn_id": "2458",
     "key": "northern-colorado",
     "name": "Northern Colorado Bears",
     "abbr": "UNCO",
-    "score": 43,
-    "winner": null
+    "score": 80,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "15:08 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401921744",
@@ -10007,5 +10007,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-15T04:14:23+00:00"
+ "live_at": "2026-12-15T05:10:03+00:00"
 }
