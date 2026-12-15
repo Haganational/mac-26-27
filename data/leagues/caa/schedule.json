@@ -6105,7 +6105,7 @@
     "key": "monmouth",
     "name": "Monmouth Hawks",
     "abbr": "MONM",
-    "score": null,
+    "score": 40,
     "winner": null
    },
    "away": {
@@ -6113,13 +6113,13 @@
     "key": null,
     "name": "Siena Saints",
     "abbr": "SIE",
-    "score": null,
+    "score": 40,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401916322",
@@ -12087,5 +12087,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-15T03:14:17+00:00"
+ "live_at": "2026-12-15T22:56:54+00:00"
 }

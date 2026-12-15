@@ -5554,7 +5554,7 @@
     "key": null,
     "name": "Monmouth Hawks",
     "abbr": "MONM",
-    "score": null,
+    "score": 16,
     "winner": null
    },
    "away": {
@@ -5562,13 +5562,13 @@
     "key": "siena",
     "name": "Siena Saints",
     "abbr": "SIE",
-    "score": null,
+    "score": 18,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:41 - 1st"
   },
   {
    "game_id": "401921195",
@@ -11567,5 +11567,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-15T22:31:48+00:00"
 }
