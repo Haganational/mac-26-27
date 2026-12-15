@@ -6021,7 +6021,7 @@
     "key": "wichita-state",
     "name": "Wichita State Shockers",
     "abbr": "WICH",
-    "score": null,
+    "score": 50,
     "winner": null
    },
    "away": {
@@ -6029,13 +6029,13 @@
     "key": null,
     "name": "Cameron Aggies",
     "abbr": "CAMR",
-    "score": null,
+    "score": 27,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401921195",
@@ -12457,5 +12457,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-15T01:19:30+00:00"
 }
