@@ -68,7 +68,7 @@ Lacey Gaspard spent twenty years as the parish extension agent in Lincoln Parish
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -100,3 +100,4 @@ Lacey Gaspard spent twenty years as the parish extension agent in Lincoln Parish
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401925091.html <!-- post:401925091:preview -->
 - 2026-12-12: W 64-61 vs Stephen F. Austin Lumberjacks. Barometer 66 (buoyant). <!-- g:401925091 -->
 - 2026-12-13: Social recap posted (W 64-61 vs Stephen F. Austin Lumberjacks): https://hardwoodbricks.com/sunbelt/games/401925091.html <!-- post:401925091:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911950.html <!-- post:401911950:preview -->

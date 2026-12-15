@@ -4443,7 +4443,7 @@
     "key": "stonehill",
     "name": "Stonehill Skyhawks",
     "abbr": "STO",
-    "score": null,
+    "score": 17,
     "winner": null
    },
    "away": {
@@ -4451,13 +4451,13 @@
     "key": null,
     "name": "Regis College Pride",
     "abbr": "RGIS",
-    "score": null,
+    "score": 6,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:56 - 1st"
   },
   {
    "game_id": "401920206",
@@ -8426,5 +8426,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-15T16:18:45+00:00"
 }

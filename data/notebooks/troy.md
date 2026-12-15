@@ -67,7 +67,7 @@ Earl Weatherby directed high school marching bands across the Wiregrass for thir
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -96,3 +96,4 @@ Earl Weatherby directed high school marching bands across the Wiregrass for thir
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401929437.html <!-- post:401929437:preview -->
 - 2026-12-12: W 84-74 vs Mississippi U for Women Owls. Barometer 51 (steady). <!-- g:401929437 -->
 - 2026-12-13: Social recap posted (W 84-74 vs Mississippi U for Women Owls): https://hardwoodbricks.com/sunbelt/games/401929437.html <!-- post:401929437:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911950.html <!-- post:401911950:preview -->
