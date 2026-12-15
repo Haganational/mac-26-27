@@ -69,7 +69,7 @@ Gary Mercer is a third-generation Wood County farmer who sold the soybean ground
 ## What we've made about them
 
 - Film: *The Lightest Banner in Basketball* (https://youtu.be/yg-gdhcFoP8). Our film on Nate Thurmond, the 31 rebounds that are still Bowling Green's record, and the Cleveland banner that weighs the least.
-- Social posts on their games: 3
+- Social posts on their games: 4
 
 ## Log
 
@@ -96,3 +96,4 @@ Gary Mercer is a third-generation Wood County farmer who sold the soybean ground
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/games/401911040.html <!-- post:401911040:preview -->
 - 2026-12-05: W 84-64 vs Western Michigan. Barometer 51 (steady). <!-- g:401911040 -->
 - 2026-12-05: Social recap posted (W 84-64 vs Western Michigan): https://hardwoodbricks.com/games/401911040.html <!-- post:401911040:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/games/401911055.html <!-- post:401911055:preview -->
