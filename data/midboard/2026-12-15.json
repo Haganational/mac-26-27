@@ -1,0 +1,211 @@
+{
+ "date": "2026-12-15",
+ "picked_at": "2026-12-15T08:07-05:00",
+ "ratings_as_of": "2026-12-15T11:55:56+00:00",
+ "base": {
+  "median_em": -2.45,
+  "sd_em": 13.705965551175083,
+  "avg_total": 149.0951101558302,
+  "teams": 365
+ },
+ "bigmid": {
+  "game_id": "401922511",
+  "tip": "2026-12-16T01:00Z",
+  "neutral": false,
+  "matchup": "Drake at Evansville",
+  "home": {
+   "name": "Evansville",
+   "rank": 221,
+   "adj_em": -5.83,
+   "conf": "18"
+  },
+  "away": {
+   "name": "Drake",
+   "rank": 178,
+   "adj_em": -2.01,
+   "conf": "18"
+  },
+  "home_spread": 3.5,
+  "total": 143.5,
+  "from": "line",
+  "model": {
+   "home_margin": 0.9,
+   "total": 146.9
+  },
+  "mid": 0.93,
+  "parts": {
+   "home": -0.25,
+   "away": 0.03,
+   "spread": 0.7,
+   "total": -0.56
+  },
+  "mid_rank": 1
+ },
+ "board": [
+  {
+   "game_id": "401922511",
+   "tip": "2026-12-16T01:00Z",
+   "neutral": false,
+   "matchup": "Drake at Evansville",
+   "home": {
+    "name": "Evansville",
+    "rank": 221,
+    "adj_em": -5.83,
+    "conf": "18"
+   },
+   "away": {
+    "name": "Drake",
+    "rank": 178,
+    "adj_em": -2.01,
+    "conf": "18"
+   },
+   "home_spread": 3.5,
+   "total": 143.5,
+   "from": "line",
+   "model": {
+    "home_margin": 0.9,
+    "total": 146.9
+   },
+   "mid": 0.93,
+   "parts": {
+    "home": -0.25,
+    "away": 0.03,
+    "spread": 0.7,
+    "total": -0.56
+   },
+   "mid_rank": 1
+  },
+  {
+   "game_id": "401926872",
+   "tip": "2026-12-16T01:00Z",
+   "neutral": false,
+   "matchup": "Milwaukee at Little Rock",
+   "home": {
+    "name": "Little Rock",
+    "rank": 284,
+    "adj_em": -10.94,
+    "conf": "30"
+   },
+   "away": {
+    "name": "Milwaukee",
+    "rank": 249,
+    "adj_em": -8.24,
+    "conf": "45"
+   },
+   "home_spread": -4.5,
+   "total": 151.5,
+   "from": "line",
+   "model": {
+    "home_margin": 1.6,
+    "total": 157.4
+   },
+   "mid": 1.2,
+   "parts": {
+    "home": -0.62,
+    "away": -0.42,
+    "spread": 0.9,
+    "total": 0.24
+   },
+   "mid_rank": 2
+  },
+  {
+   "game_id": "401920968",
+   "tip": "2026-12-15T22:00Z",
+   "neutral": false,
+   "matchup": "North Alabama at Morehead St",
+   "home": {
+    "name": "Morehead St",
+    "rank": 308,
+    "adj_em": -13.34,
+    "conf": "20"
+   },
+   "away": {
+    "name": "North Alabama",
+    "rank": 315,
+    "adj_em": -13.88,
+    "conf": "30"
+   },
+   "home_spread": 1.5,
+   "total": 151.5,
+   "from": "line",
+   "model": {
+    "home_margin": 3.9,
+    "total": 155.8
+   },
+   "mid": 1.21,
+   "parts": {
+    "home": -0.79,
+    "away": -0.83,
+    "spread": 0.3,
+    "total": 0.24
+   },
+   "mid_rank": 3
+  },
+  {
+   "game_id": "401917575",
+   "tip": "2026-12-16T01:30Z",
+   "neutral": false,
+   "matchup": "Pacific at New Mexico St",
+   "home": {
+    "name": "New Mexico St",
+    "rank": 214,
+    "adj_em": -4.93,
+    "conf": "11"
+   },
+   "away": {
+    "name": "Pacific",
+    "rank": 137,
+    "adj_em": 2.45,
+    "conf": "29"
+   },
+   "home_spread": -1.5,
+   "total": 136.5,
+   "from": "line",
+   "model": {
+    "home_margin": -1.5,
+    "total": 132.4
+   },
+   "mid": 1.36,
+   "parts": {
+    "home": -0.18,
+    "away": 0.36,
+    "spread": 0.3,
+    "total": -1.26
+   },
+   "mid_rank": 4
+  },
+  {
+   "game_id": "401928798",
+   "tip": "2026-12-16T01:45Z",
+   "neutral": false,
+   "matchup": "Sam Houston at Omaha",
+   "home": {
+    "name": "Omaha",
+    "rank": 294,
+    "adj_em": -12.08,
+    "conf": "49"
+   },
+   "away": {
+    "name": "Sam Houston",
+    "rank": 115,
+    "adj_em": 5.11,
+    "conf": "11"
+   },
+   "home_spread": 5.5,
+   "total": 151.5,
+   "from": "line",
+   "model": {
+    "home_margin": -8.6,
+    "total": 147.4
+   },
+   "mid": 1.44,
+   "parts": {
+    "home": -0.7,
+    "away": 0.55,
+    "spread": 1.1,
+    "total": 0.24
+   },
+   "mid_rank": 5
+  }
+ ]
+}
