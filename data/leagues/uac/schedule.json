@@ -4159,21 +4159,21 @@
     "key": "ut-arlington",
     "name": "UT Arlington Mavericks",
     "abbr": "UTA",
-    "score": 63,
-    "winner": null
+    "score": 102,
+    "winner": true
    },
    "away": {
     "espn_id": "2326",
     "key": null,
     "name": "LeTourneau Yellow Jackets",
     "abbr": "LETU",
-    "score": 37,
-    "winner": null
+    "score": 60,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "15:25 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920968",
@@ -9082,5 +9082,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-15T18:08:05+00:00"
+ "live_at": "2026-12-15T19:12:41+00:00"
 }

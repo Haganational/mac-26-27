@@ -4438,21 +4438,21 @@
     "key": "presbyterian",
     "name": "Presbyterian Blue Hose",
     "abbr": "PRES",
-    "score": 54,
-    "winner": null
+    "score": 107,
+    "winner": true
    },
    "away": {
     "espn_id": "2019",
     "key": null,
     "name": "Allen Yellow Jackets",
     "abbr": "ALNU",
-    "score": 41,
-    "winner": null
+    "score": 65,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "16:49 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920418",
@@ -8936,5 +8936,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-15T18:09:48+00:00"
+ "live_at": "2026-12-15T19:14:22+00:00"
 }
