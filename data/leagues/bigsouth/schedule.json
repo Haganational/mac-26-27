@@ -4438,7 +4438,7 @@
     "key": "presbyterian",
     "name": "Presbyterian Blue Hose",
     "abbr": "PRES",
-    "score": null,
+    "score": 5,
     "winner": null
    },
    "away": {
@@ -4446,13 +4446,13 @@
     "key": null,
     "name": "Allen Yellow Jackets",
     "abbr": "ALNU",
-    "score": null,
+    "score": 2,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "16:06 - 1st"
   },
   {
    "game_id": "401920418",
@@ -8936,5 +8936,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-15T04:20:22+00:00"
+ "live_at": "2026-12-15T17:06:53+00:00"
 }
