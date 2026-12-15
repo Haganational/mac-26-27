@@ -5122,7 +5122,7 @@
     "key": "samford",
     "name": "Samford Bulldogs",
     "abbr": "SAM",
-    "score": null,
+    "score": 49,
     "winner": null
    },
    "away": {
@@ -5130,13 +5130,13 @@
     "key": null,
     "name": "Bryan Lions",
     "abbr": "BRYN",
-    "score": null,
+    "score": 15,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "18:52 - 2nd"
   },
   {
    "game_id": "401926110",
@@ -9999,5 +9999,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-15T17:59:24+00:00"
 }
