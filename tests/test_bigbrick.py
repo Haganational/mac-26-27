@@ -40,3 +40,24 @@ def test_send_row_has_no_x():
     assert "bsky.app" in html and "facebook.com/sharer" in html and "threads.com" in html and "mailto:" in html and "sms:" in html
     assert "x.com" not in html and "twitter" not in html
     assert "%23nobodys-home" in html
+
+
+def test_due_and_awards_box(tmp_path):
+    import json
+    from datetime import date
+    from mac import bigbrick
+    (tmp_path / "001.json").write_text(json.dumps({"issue": 1, "date": "2026-12-07", "week": ["2026-11-29", "2026-12-05"]}))
+    d = bigbrick.due(date(2026, 12, 14), tmp_path)
+    assert d["issue"] == 2 and d["week"] == ["2026-12-06", "2026-12-12"] and not d["written"]
+    (tmp_path / "002.json").write_text(json.dumps({"issue": 2, "date": "2026-12-14", "week": ["2026-12-06", "2026-12-12"]}))
+    assert bigbrick.due(date(2026, 12, 15), tmp_path)["written"]
+    assert bigbrick.due(date(2026, 12, 21), tmp_path)["issue"] == 3
+    aw = tmp_path / "awards"
+    aw.mkdir()
+    p = {"rank": 1, "name": "A", "team": "T", "conf": "C", "href": "x.html", "team_href": "t.html", "ppg": 20, "rpg": 5, "apg": 3, "rank_last_week": 3}
+    c = {"ballot_rank": 1, "coach": "K", "team": "T", "conf": "C", "href": "t.html", "record": "9-1", "start_rank": 200, "rank": 70, "rank_last_week": None}
+    (aw / "2026-12-13.json").write_text(json.dumps({"through": "Dec 12", "poy": [p], "coy": [c]}))
+    (aw / "2026-12-20.json").write_text(json.dumps({"through": "Dec 19", "poy": [], "coy": []}))
+    box = bigbrick.awards_box(date(2026, 12, 14), aw)
+    assert box["through"] == "Dec 12" and box["poy"][0]["move"] == "▲2" and box["coy"][0]["move"] == "new"
+    assert bigbrick.awards_box(date(2026, 12, 1), aw) is None
