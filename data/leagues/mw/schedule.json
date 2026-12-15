@@ -4334,7 +4334,7 @@
     "key": "wyoming",
     "name": "Wyoming Cowboys",
     "abbr": "WYO",
-    "score": null,
+    "score": 16,
     "winner": null
    },
    "away": {
@@ -4342,13 +4342,13 @@
     "key": null,
     "name": "Winthrop Eagles",
     "abbr": "WIN",
-    "score": null,
+    "score": 11,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "12:35 - 1st"
   },
   {
    "game_id": "401911527",
@@ -9229,5 +9229,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-15T01:52:40+00:00"
 }

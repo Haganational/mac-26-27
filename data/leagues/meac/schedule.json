@@ -3978,21 +3978,21 @@
     "key": "howard",
     "name": "Howard Bison",
     "abbr": "HOW",
-    "score": 41,
-    "winner": null
+    "score": 49,
+    "winner": false
    },
    "away": {
     "espn_id": "119",
     "key": null,
     "name": "Towson Tigers",
     "abbr": "TOW",
-    "score": 57,
-    "winner": null
+    "score": 78,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "9:27 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920689",
@@ -7585,5 +7585,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-15T01:40:41+00:00"
+ "live_at": "2026-12-15T02:37:13+00:00"
 }

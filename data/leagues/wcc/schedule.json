@@ -5084,7 +5084,7 @@
     "key": null,
     "name": "Utah Tech Trailblazers",
     "abbr": "UTU",
-    "score": null,
+    "score": 5,
     "winner": null
    },
    "away": {
@@ -5092,13 +5092,13 @@
     "key": "denver",
     "name": "Denver Pioneers",
     "abbr": "DEN",
-    "score": null,
+    "score": 8,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "17:14 - 1st"
   },
   {
    "game_id": "401917573",
@@ -5125,7 +5125,7 @@
     "key": null,
     "name": "McNeese Cowboys",
     "abbr": "MCN",
-    "score": null,
+    "score": 5,
     "winner": null
    },
    "away": {
@@ -5133,13 +5133,13 @@
     "key": "santa-clara",
     "name": "Santa Clara Broncos",
     "abbr": "SCU",
-    "score": null,
+    "score": 8,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "17:03 - 1st"
   },
   {
    "game_id": "401917575",
@@ -9851,5 +9851,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-15T02:05:52+00:00"
 }
