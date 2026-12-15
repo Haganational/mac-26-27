@@ -4632,7 +4632,7 @@
     "key": "south-dakota-state",
     "name": "South Dakota State Jackrabbits",
     "abbr": "SDST",
-    "score": null,
+    "score": 26,
     "winner": null
    },
    "away": {
@@ -4640,13 +4640,13 @@
     "key": null,
     "name": "Buena Vista Beavers",
     "abbr": "BVU",
-    "score": null,
+    "score": 16,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:50 - 1st"
   },
   {
    "game_id": "401920375",
@@ -8189,5 +8189,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-15T01:33:04+00:00"
 }
