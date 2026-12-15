@@ -939,6 +939,12 @@ def build(site_root: Path | None = None, base: str = SITE_BASE) -> Path:
                 built=datetime.now(timezone.utc).isoformat(timespec="minutes"), **aw))
     except Exception as e:  # noqa: BLE001 - a bad awards file must not take the front page down
         print(f"awards: skipped ({e!r})")
+    from . import tradecards
+    try:  # Anchor Cards: a pack a day, collect The 27 (binder lives in the reader's browser)
+        from .den_connect import DISCLOSURE
+        print(f"cards: {tradecards.build(env, site_root, eds=eds, names=names, base=base, season=SEASON_LABEL, noindex=SITE_NOINDEX, disclosure=DISCLOSURE)} cards")
+    except Exception as e:  # noqa: BLE001 - a bad roster row must not take the front page down
+        print(f"cards: skipped ({e!r})")
     from . import clutch
     try:  # Crunch Time: Comeback Kings and Foul Him, from the book's play-by-play
         ct = clutch.page_context()
