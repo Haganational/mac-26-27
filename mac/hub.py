@@ -448,7 +448,7 @@ def tonight_across(eds: list[dict[str, Any]], most: int = 10) -> list[dict[str, 
     return out[:most]
 
 
-GAME_NIGHT_FROM = 12  # noon ET: from here on, today's slate takes the main column over last night's finals
+GAME_NIGHT_FROM = 10  # 10 AM ET (was noon until Dec 15 2026): Mid-Mornin' has told last night's story, so today's slate takes over
 NIGHT_ENDS = 6  # before 6 AM ET the night is still yesterday's (late West Coast tips)
 SLATE_SHOWN = 12  # tiles before "All N games"
 
@@ -457,7 +457,7 @@ def game_night(eds: list[dict[str, Any]], now: datetime) -> dict[str, Any] | Non
     """Tonight's games across every edition, for the cover's main column on game nights (Matthew, Nov 18 2026:
     "we shouldn't have yesterday's scores up during game nights on main").
 
-    On from noon ET when today has games, and any other hour while a game is live; after the last
+    On from 10 AM ET when today has games, and any other hour while a game is live; after the last
     late game ends (or by 6 AM ET) it steps aside and the night's finals lead again. Live games first,
     then the ones still to tip, soonest first, then tonight's finals, newest first; Ohio, Akron, Kent
     State and Cleveland State, then the MAC and the Horizon, go first within each group."""
@@ -628,11 +628,20 @@ def chase_key(ranked: list[dict[str, Any]], today_et: str) -> str:
     return ""
 
 
+BOARD_STORY = 38  # letters a story line gets on the board before it trails off
+
+
 def marquee(night: dict[str, Any] | None, rib: dict[str, Any] | None, issues: list[dict[str, Any]],
-            chase: str = "") -> dict[str, Any] | None:
+            chase: str = "", story: dict[str, Any] | None = None) -> dict[str, Any] | None:
     """The letter board on the front-door marquee (Matthew, Dec 11 2026): tonight's count, the first three games
     of the ribbon's own order (live, then the biggest still to tip, then finals), and the morning issue."""
     games = (rib or {}).get("games") or []
+    if not night and games and games[0].get("completed"):
+        # The morning board (Matthew, Dec 15 2026): two of last night's finals, then today's biggest tip,
+        # so the sign never looks all the way backward.
+        ahead = [g for g in games if not g.get("completed") and not g.get("live")][:1]
+        if ahead:
+            games = [g for g in games if g.get("completed")][:2] + ahead
     rows = []
     for g in games[:3]:
         if g.get("live") or g.get("completed"):
@@ -652,7 +661,19 @@ def marquee(night: dict[str, Any] | None, rib: dict[str, Any] | None, issues: li
         if n + len(r["more"]) > 38:
             r["more"] = ""
     show = {"href": issues[0]["href"], "text": f"Mid-Mornin\u2019 No. {issues[0]['no']}"} if issues else None
-    if not rows and not show:
+    if story and story.get("href") and story.get("title"):  # the fifth line: one story, never more (Matthew, Dec 15 2026)
+        words, text = story["title"].split(), ""
+        for w in words:
+            if len(text) + len(w) + 1 > BOARD_STORY:
+                text = text.rstrip(" ,:;-\u2014") + "\u2026"
+                break
+            text = f"{text} {w}".strip()
+        lead = "Upset" if "upset" in (story.get("label") or "").lower() else "Note" if "note" in (story.get("label") or "").lower() else "Read"
+        n = len(f"{lead} {text}")
+        story = {"href": story["href"], "lead": lead, "text": text, "fit": "xxl" if n > 46 else "xl" if n > 40 else "long" if n > 31 else ""}
+    else:
+        story = None
+    if not rows and not show and not story:
         return None
     if night:
         n = night["n"]
@@ -660,7 +681,7 @@ def marquee(night: dict[str, Any] | None, rib: dict[str, Any] | None, issues: li
                                                                      f"{night['left']} still to tip" if night.get("left") else "")
     else:
         head, more = ("Last night\u2019s finals" if rows and rows[0]["lead"] == "Final" else "Next up" if rows else "On the stand"), ""
-    return {"head": head, "head_more": more, "rows": rows, "show": show, "chase": chase}
+    return {"head": head, "head_more": more, "rows": rows, "story": story, "show": show, "chase": chase}
 
 
 FRESH_NOTE_HOURS = 36  # a Fieldhouse Note with a photo leads over a photo-less recap this long
@@ -882,7 +903,7 @@ def build(site_root: Path | None = None, base: str = SITE_BASE) -> Path:
     rotation = front_rotation(pin, lead, home, dispatches, now, brick=bigbrick.front_lead(bb, now.astimezone(ET).date()), mornin=mm_lead)
     html = env.get_template("hub.html").render(bigbrick=bb, morning=morning, stand_faces=weekly.face_css_url([e["key"] for e in eds]), den=den, tb=tb, weave=weave_billing(now), night=night, pin=pin,
         eds=eds, names=names, base=base, season=SEASON_LABEL, noindex=SITE_NOINDEX,
-        mm_plate_css=mornin.PLATE_CSS, rotation=rotation, ribbon=(rib := ribbon(eds, night)), marquee=marquee(night, rib, mm_list, chase_key(ranked, today_et)), top100=top_hundred(), n_find=n_find, find_players=players_line(n_players),
+        mm_plate_css=mornin.PLATE_CSS, rotation=rotation, ribbon=(rib := ribbon(eds, night)), marquee=marquee(night, rib, mm_list, chase_key(ranked, today_et), story=next((r for r in rotation if "morning" not in r["label"].lower()), None)), top100=top_hundred(), n_find=n_find, find_players=players_line(n_players),
         lead=lead, river=[x for x in ranked if not any(r["href"] == x["href"] for r in rotation[:1])][:7], n_recaps=len(recaps), home=home, tops=tops,
         tonight=tonight_across(eds), dispatches=dispatches, shelf=shelf, known_dispatches=known_dispatches, editor=editor,
         today=now.astimezone(ET).strftime("%A, %B %-d, %Y"), weekday=now.astimezone(ET).strftime("%A"),
