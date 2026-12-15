@@ -939,17 +939,26 @@ def render_notes(env: Environment, data: dict[str, Any], season: list[dict[str, 
     for href, url in notes.moved_away() if LEAGUE.has("notes") else []:
         (SITE_DIR / href).parent.mkdir(parents=True, exist_ok=True)
         (SITE_DIR / href).write_text(site_chrome.forward(url))
-    # A story with no photo gets a link preview of its own, set like the page it came from (Dec 7 2026), so a note
-    # sent by text or posted to Bluesky shows its headline instead of the generic Fieldhouse Notes card.
+    # Every story gets a link preview of its own (Dec 7 2026; photo and poster cards Dec 14 2026: Matthew wanted
+    # cards with pull on Bluesky). A story with a photo wears it under or beside its headline; one without gets a
+    # poster in its team's color. A dispatch whose clip is on YouTube keeps the video's own frame.
+    team_color = {t.key: t.color for t in TEAMS}
     for n in dispatches:
         n["card"] = None
-        if n.get("photos") or (n.get("video") and n.get("clip")):
+        if n.get("video") and n.get("clip") and not n.get("photos"):
             continue
         kick = {"elevators": "Elevators", "watch": "All-Conference Watch"}.get((n.get("box") or {}).get("kind", ""), "Fieldhouse Notes")
+        kicker, title = f"{kick} · {LEAGUE.short}", n.get("title") or dispatch_title(n) or "Fieldhouse Notes"
+        deck, by = (n.get("text") or "")[:220], n.get("author") or ""
         try:
-            site_chrome.story_card(SITE_DIR / "static" / "og" / f"note-{n['slug']}.png", f"{kick} · {LEAGUE.short}",
-                                   n.get("title") or dispatch_title(n) or "Fieldhouse Notes", (n.get("text") or "")[:220], n.get("author") or "")
-            n["card"] = f"static/og/note-{n['slug']}.png"
+            photo = notes.PHOTOS_DIR / n["photos"][0]["file"] if n.get("photos") else None
+            if photo and photo.exists():
+                site_chrome.photo_card(SITE_DIR / "static" / "og" / f"note-{n['slug']}.jpg", photo, kicker, title, deck, by)
+                n["card"] = f"static/og/note-{n['slug']}.jpg"
+            elif not n.get("photos"):
+                color = next((team_color[k] for k in n.get("teams") or [] if team_color.get(k)), site_chrome.BRAND)
+                site_chrome.poster_card(SITE_DIR / "static" / "og" / f"note-{n['slug']}.png", kicker, title, deck, by, color)
+                n["card"] = f"static/og/note-{n['slug']}.png"
         except Exception as exc:  # noqa: BLE001 - a preview image must never stop the page
             print(f"story card {n['slug']}: skipped ({exc!r})")
     for n in dispatches:
