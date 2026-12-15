@@ -66,6 +66,18 @@
   html.mq-day .canopy-lights { opacity: 0; } html.mq-day .canopy span { color: #e8dcc0; }
   html.mq-night .wall { background-image: linear-gradient(rgba(12,6,4,.55), rgba(12,6,4,.3) 55%, rgba(12,6,4,.45)), url(static/art/ryors-hall-brick.webp); }
   html.mq-night .mq-box { box-shadow: 0 30px 50px rgba(0,0,0,.6), 0 0 140px rgba(255,214,140,.4); }
+  /* Age on the signs (Matthew, Dec 14 2026: "Can we age and texture our marquees?"). One patina layer over every sign,
+     house and regional alike: chipped enamel and rust at the corners, rain streaks running down from the top bulb row,
+     and a light all-over wash of grime and hairline scratches. Our own textures (tools/patina_textures.py). The letter
+     board rides above it so the slate stays crisp. Still images: nothing moves. */
+  .mq-box::before, .canopy-in::before { content: ""; position: absolute; inset: 0; z-index: 1; border-radius: inherit; pointer-events: none; --pc: min(220px, 34%);
+    background: url(static/art/patina-tl.webp) 0 0 / var(--pc) auto no-repeat, url(static/art/patina-tr.webp) 100% 0 / var(--pc) auto no-repeat,
+                url(static/art/patina-bl.webp) 0 100% / var(--pc) auto no-repeat, url(static/art/patina-br.webp) 100% 100% / var(--pc) auto no-repeat,
+                url(static/art/patina-streaks.webp) 0 6px / 600px 44% repeat-x, url(static/art/patina-tile.webp) 0 0 / 420px 420px repeat; opacity: .9; }
+  .canopy-in { position: relative; } .canopy-in::before { --pc: min(130px, 24%); background-size: var(--pc) auto, var(--pc) auto, var(--pc) auto, var(--pc) auto, 600px 0, 420px 420px; }
+  .mq-board { position: relative; z-index: 2; }
+  html.mq-night .mq-box::before, html.mq-night .canopy-in::before { opacity: .7; }
+  @media (max-width: 760px) { .mq-box::before { --pc: min(150px, 36%); } .canopy-in::before { --pc: min(100px, 30%); } }
   /* Weathering (Matthew, Dec 14 2026: corners that show "dynamism and imperfection and texture", so the brick reads less
      like a stamped photo). Our own textures (tools/weather_*.py): rime, hairline scratches and crackle bloom from the
      top corners of the wall, and a ragged frost fringe hangs off the bar near the edges, fading out toward the sign.
