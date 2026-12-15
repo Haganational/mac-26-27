@@ -370,3 +370,10 @@ def test_marquee_letter_board_rows():
     long = hub.marquee({"n": 1, "left": 1}, {"games": rib["games"][3:]}, [])
     assert long["rows"][0]["fit"] == "xl" and long["rows"][0]["more"] == "" and long["show"] is None
     assert hub.marquee(None, None, []) is None
+    # The fifth line and the morning board (Matthew, Dec 15 2026): one story line, and two finals then today's biggest tip.
+    st = hub.marquee(None, None, [], story={"href": "a.html", "label": "Fieldhouse Notes", "title": "David vs. Goliath: High Point and the Road to Baton Rouge"})
+    assert st["story"]["lead"] == "Note" and st["story"]["text"].endswith("\u2026") and len(st["story"]["text"]) <= hub.BOARD_STORY + 1
+    fin = [g(completed=True, away_score=70, home_score=61, href=f"f{i}.html") for i in range(3)]
+    am = hub.marquee(None, {"games": fin + [g(href="up.html")]}, [])
+    assert [r["lead"] for r in am["rows"]] == ["Final", "Final", "7 PM"] and am["rows"][2]["href"] == "up.html" and am["story"] is None
+    assert hub.GAME_NIGHT_FROM == 10
