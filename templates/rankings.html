@@ -122,9 +122,15 @@
 
   /* Compare two */
   .ctl #pick[aria-pressed="true"] { background: #1b3b2b; border-color: #1b3b2b; color: #f6ecd8; }
-  .tbl.picking tbody tr { cursor: pointer; }
+  .tbl.picking tbody tr, .picking .board li, .picking .board li a { cursor: pointer; }
+  .pk { display: none; appearance: none; -webkit-appearance: none; width: 22px; height: 22px; margin: 0 8px 0 0; padding: 0; border: 2px solid #1b3b2b; border-radius: 50%; background: transparent; vertical-align: -4px; cursor: pointer; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .pk { border-color: #c9a36a; } }
+  :root[data-theme="dark"] .pk { border-color: #c9a36a; }
+  .picking .pk { display: inline-block; } .picking .tbl .star, .tbl.picking .star { display: none; }
+  .picked .pk { background: #c9a36a; border-color: #1b3b2b; box-shadow: inset 0 0 0 3px var(--page); }
+  .board li.picked { background: color-mix(in srgb, #c9a36a 22%, transparent); }
   .tbl tr.picked td { background: color-mix(in srgb, #c9a36a 22%, transparent); }
-  .pickbar { position: fixed; left: 50%; bottom: 14px; transform: translateX(-50%); z-index: 20; display: flex; gap: 12px; align-items: center; background: #1b3b2b; color: #f6ecd8; border-bottom: 3px solid #c9a36a; padding: 11px 14px; font: 600 14px/1.2 var(--cond); letter-spacing: .08em; text-transform: uppercase; box-shadow: 0 6px 24px rgba(0,0,0,.3); max-width: calc(100vw - 20px); }
+  .pickbar { position: fixed; left: 50%; top: calc(10px + env(safe-area-inset-top)); transform: translateX(-50%); z-index: 60; white-space: nowrap; border-top: 0; display: flex; gap: 12px; align-items: center; background: #1b3b2b; color: #f6ecd8; border-bottom: 3px solid #c9a36a; padding: 11px 14px; font: 600 14px/1.2 var(--cond); letter-spacing: .08em; text-transform: uppercase; box-shadow: 0 6px 24px rgba(0,0,0,.3); max-width: calc(100vw - 20px); }
   .pickbar[hidden] { display: none; }
   .pickbar b { font: 600 16px/1 var(--serif); letter-spacing: 0; text-transform: none; color: #fff; }
   .pickbar button { all: unset; cursor: pointer; color: #e3c27a; padding: 4px 2px; }
@@ -170,14 +176,14 @@
   <div class="boards">
     {% if net_on %}
     <div class="board"><h3>We like them more than the NET</h3>
-      {% if over %}<ol>{% for r in over %}<li><a href="{{ r.href }}"><span class="chip{% if r.tone %} {{ r.tone }}{% endif %}" style="--c:{{ r.color }}"></span>{{ r.short }}</a><span class="n">{{ r.ours }} vs {{ r.net }}</span><small>{{ r.tag or r.conf_short }}</small></li>{% endfor %}</ol>{% else %}<p class="none">No big gaps this week.</p>{% endif %}</div>
+      {% if over %}<ol>{% for r in over %}<li data-key="{{ r.key }}"><a href="{{ r.href }}"><span class="chip{% if r.tone %} {{ r.tone }}{% endif %}" style="--c:{{ r.color }}"></span>{{ r.short }}</a><span class="n">{{ r.ours }} vs {{ r.net }}</span><small>{{ r.tag or r.conf_short }}</small></li>{% endfor %}</ol>{% else %}<p class="none">No big gaps this week.</p>{% endif %}</div>
     <div class="board"><h3>The NET likes them more</h3>
-      {% if under %}<ol>{% for r in under %}<li><a href="{{ r.href }}"><span class="chip{% if r.tone %} {{ r.tone }}{% endif %}" style="--c:{{ r.color }}"></span>{{ r.short }}</a><span class="n">{{ r.ours }} vs {{ r.net }}</span><small>{{ r.tag or r.conf_short }}</small></li>{% endfor %}</ol>{% else %}<p class="none">No big gaps this week.</p>{% endif %}</div>
+      {% if under %}<ol>{% for r in under %}<li data-key="{{ r.key }}"><a href="{{ r.href }}"><span class="chip{% if r.tone %} {{ r.tone }}{% endif %}" style="--c:{{ r.color }}"></span>{{ r.short }}</a><span class="n">{{ r.ours }} vs {{ r.net }}</span><small>{{ r.tag or r.conf_short }}</small></li>{% endfor %}</ol>{% else %}<p class="none">No big gaps this week.</p>{% endif %}</div>
     {% endif %}
     <div class="board"><h3>In the polls</h3>
-      {% if voted %}<ol>{% for r in voted %}<li><a href="{{ r.href }}"><span class="chip{% if r.tone %} {{ r.tone }}{% endif %}" style="--c:{{ r.color }}"></span>{{ r.short }}</a><span class="n">{% if r.ap %}AP {{ r.ap }}{% elif r.coaches %}Coaches {{ r.coaches }}{% else %}{{ r.votes }} pts{% endif %}</span><small>Ours {{ r.ours }}{% if r.net %} · NET {{ r.net }}{% endif %}</small></li>{% endfor %}</ol>{% else %}<p class="none">Not one vote for our leagues this week.</p>{% endif %}</div>
+      {% if voted %}<ol>{% for r in voted %}<li data-key="{{ r.key }}"><a href="{{ r.href }}"><span class="chip{% if r.tone %} {{ r.tone }}{% endif %}" style="--c:{{ r.color }}"></span>{{ r.short }}</a><span class="n">{% if r.ap %}AP {{ r.ap }}{% elif r.coaches %}Coaches {{ r.coaches }}{% else %}{{ r.votes }} pts{% endif %}</span><small>Ours {{ r.ours }}{% if r.net %} · NET {{ r.net }}{% endif %}</small></li>{% endfor %}</ol>{% else %}<p class="none">Not one vote for our leagues this week.</p>{% endif %}</div>
     <div class="board"><h3>Under the radar</h3>
-      {% if radar %}<ol>{% for r in radar %}<li><a href="{{ r.href }}"><span class="chip{% if r.tone %} {{ r.tone }}{% endif %}" style="--c:{{ r.color }}"></span>{{ r.short }}</a><span class="n">Ours {{ r.ours }}{% if r.net %} · NET {{ r.net }}{% endif %}</span><small>{{ r.conf_short }} · no poll votes</small></li>{% endfor %}</ol>{% else %}<p class="none">No mid-major in the computers' top 40 is being ignored this week.</p>{% endif %}</div>
+      {% if radar %}<ol>{% for r in radar %}<li data-key="{{ r.key }}"><a href="{{ r.href }}"><span class="chip{% if r.tone %} {{ r.tone }}{% endif %}" style="--c:{{ r.color }}"></span>{{ r.short }}</a><span class="n">Ours {{ r.ours }}{% if r.net %} · NET {{ r.net }}{% endif %}</span><small>{{ r.conf_short }} · no poll votes</small></li>{% endfor %}</ol>{% else %}<p class="none">No mid-major in the computers' top 40 is being ignored this week.</p>{% endif %}</div>
   </div>
 
   <section id="table" aria-label="Every team">
@@ -193,7 +199,7 @@
       {% for r in rows %}
         <tr class="{% if loop.index > 30 %}more {% endif %}{% if r.tag %}has-why{% endif %}" data-key="{{ r.key }}" data-lg="{{ r.conf_short }}">
           <td class="rk">{{ r.ours }}</td>
-          <td class="tm l"><button type="button" class="star" aria-pressed="false" aria-label="Star {{ r.short }}" data-star="{{ r.key }}">☆</button><a href="{{ r.href }}"><span class="chip{% if r.tone %} {{ r.tone }}{% endif %}" style="--c:{{ r.color }}"></span>{{ r.short }}</a><small>{{ r.conf_short }}</small></td>
+          <td class="tm l"><button type="button" class="star" aria-pressed="false" aria-label="Star {{ r.short }}" data-star="{{ r.key }}">☆</button><button type="button" class="pk" aria-pressed="false" aria-label="Pick {{ r.short }} to compare" data-pick="{{ r.key }}"></button><a href="{{ r.href }}"><span class="chip{% if r.tone %} {{ r.tone }}{% endif %}" style="--c:{{ r.color }}"></span>{{ r.short }}</a><small>{{ r.conf_short }}</small></td>
           <td>{{ r.net or "–" }}</td>
           <td>{% if r.ap %}{{ r.ap }}{% elif r.ap_votes %}<span class="dash" title="Receiving votes">RV</span>{% else %}<span class="dash">–</span>{% endif %}</td>
           <td class="hide-sm">{% if r.coaches %}{{ r.coaches }}{% elif r.co_votes %}<span class="dash" title="Receiving votes">RV</span>{% else %}<span class="dash">–</span>{% endif %}</td>
@@ -214,9 +220,9 @@
     <h2 id="h-resume">Résumé against rating</h2>
     <div class="boards">
       <div class="board"><h3>The résumé is ahead of the team</h3>
-        {% if earned %}<ol>{% for r in earned %}<li><a href="{{ r.href }}"><span class="chip{% if r.tone %} {{ r.tone }}{% endif %}" style="--c:{{ r.color }}"></span>{{ r.short }}</a><span class="n">Résumé {{ r.wab_rk }} · Ours {{ r.ours }}</span><small>{{ r.conf_short }} · banked wins the rating doesn't back</small></li>{% endfor %}</ol>{% else %}<p class="none">No big splits this week.</p>{% endif %}</div>
+        {% if earned %}<ol>{% for r in earned %}<li data-key="{{ r.key }}"><a href="{{ r.href }}"><span class="chip{% if r.tone %} {{ r.tone }}{% endif %}" style="--c:{{ r.color }}"></span>{{ r.short }}</a><span class="n">Résumé {{ r.wab_rk }} · Ours {{ r.ours }}</span><small>{{ r.conf_short }} · banked wins the rating doesn't back</small></li>{% endfor %}</ol>{% else %}<p class="none">No big splits this week.</p>{% endif %}</div>
       <div class="board"><h3>The team is ahead of the résumé</h3>
-        {% if owed %}<ol>{% for r in owed %}<li><a href="{{ r.href }}"><span class="chip{% if r.tone %} {{ r.tone }}{% endif %}" style="--c:{{ r.color }}"></span>{{ r.short }}</a><span class="n">Ours {{ r.ours }} · Résumé {{ r.wab_rk }}</span><small>{{ r.conf_short }} · good enough, still owed the wins</small></li>{% endfor %}</ol>{% else %}<p class="none">No big splits this week.</p>{% endif %}</div>
+        {% if owed %}<ol>{% for r in owed %}<li data-key="{{ r.key }}"><a href="{{ r.href }}"><span class="chip{% if r.tone %} {{ r.tone }}{% endif %}" style="--c:{{ r.color }}"></span>{{ r.short }}</a><span class="n">Ours {{ r.ours }} · Résumé {{ r.wab_rk }}</span><small>{{ r.conf_short }} · good enough, still owed the wins</small></li>{% endfor %}</ol>{% else %}<p class="none">No big splits this week.</p>{% endif %}</div>
     </div>
   </section>
 
@@ -367,23 +373,36 @@
 
   /* ---------- compare two: pick mode, then a receipt ---------- */
   var pickBtn = document.getElementById('pick'), bar = document.getElementById('pickbar'), msg = document.getElementById('pickmsg'), picked = [];
+  var room = document.querySelector('main.rr'), PH = q.placeholder;
   function setPick(on) {
-    pickBtn.setAttribute('aria-pressed', on); t.classList.toggle('picking', on); mine.classList.toggle('picking', on); bar.hidden = !on;
+    pickBtn.setAttribute('aria-pressed', on); room.classList.toggle('picking', on); t.classList.toggle('picking', on); mine.classList.toggle('picking', on); bar.hidden = !on;
     picked = []; Array.prototype.forEach.call(document.querySelectorAll('.picked'), function (r) { r.classList.remove('picked'); });
-    msg.innerHTML = 'Tap two schools';
+    Array.prototype.forEach.call(document.querySelectorAll('.pk'), function (b) { b.setAttribute('aria-pressed', 'false'); });
+    msg.innerHTML = 'Tap two schools'; q.placeholder = on ? 'Find a school to compare…' : PH;
   }
   pickBtn.addEventListener('click', function () { setPick(pickBtn.getAttribute('aria-pressed') !== 'true'); });
   document.getElementById('pickx').addEventListener('click', function () { setPick(false); });
+  function pickKey(el) {
+    // Any row, its phone-only reason row, a board line or a starred card: all of them name a school.
+    var pk = el.closest('[data-pick]'); if (pk) return pk.dataset.pick;
+    var r = el.closest('#tbl tbody tr, .board li[data-key], #strip .card'); if (!r) return null;
+    while (r && r.dataset.sub) r = r.previousElementSibling;
+    return r && r.dataset.key && D[r.dataset.key] ? r.dataset.key : null;
+  }
   document.addEventListener('click', function (e) {
-    if (pickBtn.getAttribute('aria-pressed') !== 'true') return;
-    var r = e.target.closest && e.target.closest('#tbl tbody tr[data-key], #strip .card'); if (!r) return;
-    e.preventDefault();
-    var k = r.dataset.key, i = picked.indexOf(k);
+    if (pickBtn.getAttribute('aria-pressed') !== 'true' || !e.target.closest) return;
+    if (e.target.closest('#pickbar, #pick, .ctl, [data-star]')) return;
+    var k = pickKey(e.target); if (!k) return;
+    e.preventDefault(); e.stopPropagation();
+    var i = picked.indexOf(k);
     if (i >= 0) picked.splice(i, 1); else picked.push(k);
-    Array.prototype.forEach.call(document.querySelectorAll('[data-key="' + k + '"]'), function (el) { el.classList.toggle('picked', picked.indexOf(k) >= 0); });
-    msg.innerHTML = picked.length ? '<b>' + esc(D[picked[0]].s) + '</b>&nbsp;vs&nbsp;…' : 'Tap two schools';
-    if (picked.length === 2) { var p = picked.slice(); setPick(false); openReceipt(p[0], p[1]); }
-  });
+    var on = picked.indexOf(k) >= 0;
+    Array.prototype.forEach.call(document.querySelectorAll('[data-key="' + k + '"]'), function (el) { el.classList.toggle('picked', on); });
+    Array.prototype.forEach.call(document.querySelectorAll('[data-pick="' + k + '"]'), function (b) { b.setAttribute('aria-pressed', on); });
+    if (picked.length === 2) { var p = picked.slice(); setPick(false); q.value = ''; paint(); openReceipt(p[0], p[1]); return; }
+    msg.innerHTML = picked.length ? '<b>' + esc(D[picked[0]].s) + '</b>&nbsp;vs&nbsp;…&nbsp;pick one more' : 'Tap two schools';
+    if (picked.length === 1 && q.value) { q.value = ''; paint(); }
+  }, true);
 
   /* The receipt: the same picture you see is the one you save or send. */
   var LINES = [
