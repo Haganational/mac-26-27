@@ -62,7 +62,7 @@ Keisha Robinson grew up in Grambling, where the band is not an activity but a we
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -95,3 +95,4 @@ Keisha Robinson grew up in Grambling, where the band is not an activity but a we
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/southland/games/401925053.html <!-- post:401925053:preview -->
 - 2026-12-13: W 81-80 vs LSU New Orleans Privateers. Barometer 57 (steady). <!-- g:401925053 -->
 - 2026-12-13: Social recap posted (W 81-80 vs LSU New Orleans Privateers): https://hardwoodbricks.com/southland/games/401925053.html <!-- post:401925053:recap -->
+- 2026-12-16: Social preview posted: https://hardwoodbricks.com/swac/games/401909691.html <!-- post:401909691:preview -->
