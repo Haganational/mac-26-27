@@ -4045,7 +4045,7 @@
     "key": "columbia",
     "name": "Columbia Lions",
     "abbr": "COLU",
-    "score": null,
+    "score": 17,
     "winner": null
    },
    "away": {
@@ -4053,13 +4053,13 @@
     "key": null,
     "name": "Norfolk State Spartans",
     "abbr": "NORF",
-    "score": null,
+    "score": 15,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "9:45 - 1st"
   },
   {
    "game_id": "401920242",
@@ -7353,5 +7353,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-16T23:20:40+00:00"
 }
