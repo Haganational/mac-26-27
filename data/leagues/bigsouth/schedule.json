@@ -4573,7 +4573,7 @@
     "key": null,
     "name": "Wake Forest Demon Deacons",
     "abbr": "WAKE",
-    "score": null,
+    "score": 36,
     "winner": null
    },
    "away": {
@@ -4581,13 +4581,13 @@
     "key": "gardner-webb",
     "name": "Gardner-Webb Runnin' Bulldogs",
     "abbr": "GWEB",
-    "score": null,
+    "score": 22,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:44 - 1st"
   },
   {
    "game_id": "401911385",
@@ -8936,5 +8936,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-16T01:53:59+00:00"
+ "live_at": "2026-12-16T02:44:45+00:00"
 }

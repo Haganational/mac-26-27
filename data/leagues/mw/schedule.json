@@ -4424,7 +4424,7 @@
     "key": "new-mexico",
     "name": "New Mexico Lobos",
     "abbr": "UNM",
-    "score": null,
+    "score": 4,
     "winner": null
    },
    "away": {
@@ -4432,13 +4432,13 @@
     "key": null,
     "name": "Mercer Bears",
     "abbr": "MER",
-    "score": null,
+    "score": 8,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "16:22 - 1st"
   },
   {
    "game_id": "401930159",
@@ -9230,5 +9230,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-15T04:40:44+00:00"
+ "live_at": "2026-12-16T02:12:19+00:00"
 }

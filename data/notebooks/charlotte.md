@@ -27,7 +27,7 @@ Desmond Okoye grew up in Plaza Midwood, where his stepfather Emeka ran the rec c
 
 ## Barometer
 
-**85 of 100, giddy.** Record 9-2 (0-0 in conference), streak W7, last five WWWWW.
+**86 of 100, giddy.** Record 10-2 (0-0 in conference), streak W8, last five WWWWW.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Desmond editorializes: 82% of stories right now.
 
@@ -69,7 +69,7 @@ Desmond Okoye grew up in Plaza Midwood, where his stepfather Emeka ran the rec c
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -99,3 +99,5 @@ Desmond Okoye grew up in Plaza Midwood, where his stepfather Emeka ran the rec c
 - 2026-12-13: W 102-51 vs Johnson C. Smith Golden Bulls. Barometer 85 (giddy). <!-- g:401925824 -->
 - 2026-12-13: Social recap posted (W 102-51 vs Johnson C. Smith Golden Bulls): https://hardwoodbricks.com/american/games/401925824.html <!-- post:401925824:recap -->
 - 2026-12-14: Social preview posted: https://hardwoodbricks.com/metro/games/401921195.html <!-- post:401921195:preview -->
+- 2026-12-16: W 84-71 vs Iona Gaels. Barometer 86 (giddy). <!-- g:401921195 -->
+- 2026-12-16: Social recap posted (W 84-71 vs Iona Gaels): https://hardwoodbricks.com/metro/games/401921195.html <!-- post:401921195:recap -->

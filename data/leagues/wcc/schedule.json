@@ -5166,7 +5166,7 @@
     "key": null,
     "name": "New Mexico State Aggies",
     "abbr": "NMSU",
-    "score": null,
+    "score": 9,
     "winner": null
    },
    "away": {
@@ -5174,13 +5174,13 @@
     "key": "pacific",
     "name": "Pacific Tigers",
     "abbr": "PAC",
-    "score": null,
+    "score": 9,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:02 - 1st"
   },
   {
    "game_id": "401917574",
@@ -9852,5 +9852,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-15T04:54:06+00:00"
+ "live_at": "2026-12-16T02:24:13+00:00"
 }

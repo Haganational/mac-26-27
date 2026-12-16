@@ -27,9 +27,9 @@ Desmond Hale is a data analyst at Cone Health who tracks deflections in a spread
 
 ## Barometer
 
-**21 of 100, despondent.** Record 4-7 (0-2 in conference), streak L5, last five LLLLL.
+**18 of 100, despondent.** Record 4-8 (0-2 in conference), streak L6, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Desmond editorializes: 78% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Desmond editorializes: 80% of stories right now.
 
 ## School and town
 
@@ -100,3 +100,4 @@ Desmond Hale is a data analyst at Cone Health who tracks deflections in a spread
 - 2026-12-12: L 49-80 at NC State Wolfpack. Barometer 21 (despondent). <!-- g:401918963 -->
 - 2026-12-12: Social recap posted (L 49-80 vs NC State Wolfpack): https://hardwoodbricks.com/socon/games/401918963.html <!-- post:401918963:recap -->
 - 2026-12-14: Social preview posted: https://hardwoodbricks.com/socon/games/401920892.html <!-- post:401920892:preview -->
+- 2026-12-16: L 61-76 at Seton Hall Pirates. Barometer 18 (despondent). <!-- g:401920892 -->

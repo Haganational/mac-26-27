@@ -4477,7 +4477,7 @@
     "key": null,
     "name": "St. Thomas Tommies",
     "abbr": "STMN",
-    "score": 21,
+    "score": 44,
     "winner": null
    },
    "away": {
@@ -4485,13 +4485,13 @@
     "key": "uc-san-diego",
     "name": "UC San Diego Tritons",
     "abbr": "UCSD",
-    "score": 15,
+    "score": 29,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "8:00 - 1st"
+   "detail": "16:01 - 2nd"
   },
   {
    "game_id": "401909767",
@@ -4522,7 +4522,7 @@
     "key": null,
     "name": "Colorado Buffaloes",
     "abbr": "COLO",
-    "score": null,
+    "score": 6,
     "winner": null
    },
    "away": {
@@ -4530,13 +4530,13 @@
     "key": "cal-poly",
     "name": "Cal Poly Mustangs",
     "abbr": "CP",
-    "score": null,
+    "score": 4,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "13:31 - 1st"
   },
   {
    "game_id": "401920437",
@@ -10514,5 +10514,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-16T01:33:04+00:00"
+ "live_at": "2026-12-16T02:16:11+00:00"
 }
