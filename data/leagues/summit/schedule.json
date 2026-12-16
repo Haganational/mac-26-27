@@ -4682,21 +4682,21 @@
     "key": "st-thomas",
     "name": "St. Thomas Tommies",
     "abbr": "STMN",
-    "score": null,
-    "winner": null
+    "score": 81,
+    "winner": true
    },
    "away": {
     "espn_id": "28",
     "key": null,
     "name": "UC San Diego Tritons",
     "abbr": "UCSD",
-    "score": null,
-    "winner": null
+    "score": 63,
+    "winner": false
    },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "status": "STATUS_FINAL",
+   "completed": true,
    "live": false,
-   "detail": ""
+   "detail": "Final"
   },
   {
    "game_id": "401928798",
@@ -4732,7 +4732,7 @@
     "key": "omaha",
     "name": "Omaha Mavericks",
     "abbr": "OMA",
-    "score": null,
+    "score": 60,
     "winner": null
    },
    "away": {
@@ -4740,13 +4740,13 @@
     "key": null,
     "name": "Sam Houston Bearkats",
     "abbr": "SHSU",
-    "score": null,
+    "score": 64,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:36 - 2nd"
   },
   {
    "game_id": "401919044",
@@ -8190,5 +8190,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-15T03:23:55+00:00"
+ "live_at": "2026-12-16T03:44:05+00:00"
 }

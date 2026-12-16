@@ -1,6 +1,6 @@
 # Brian Kowalczyk, The Erie Lantern
 
-_Mercyhurst (NEC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_Mercyhurst (NEC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -104,3 +104,4 @@ Brian Kowalczyk edits The Erie Lantern and is still pinching himself that Mercyh
 - 2026-12-13: Social preview posted: https://hardwoodbricks.com/nec/games/401919833.html <!-- post:401919833:preview -->
 - 2026-12-14: W 87-51 vs Mount Aloysius Mounties. Barometer 58 (steady). <!-- g:401919833 -->
 - 2026-12-14: Social recap posted (W 87-51 vs Mount Aloysius Mounties): https://hardwoodbricks.com/nec/games/401919833.html <!-- post:401919833:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/nec/games/401919834.html <!-- post:401919834:preview -->

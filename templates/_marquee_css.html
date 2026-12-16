@@ -66,6 +66,62 @@
   html.mq-day .canopy-lights { opacity: 0; } html.mq-day .canopy span { color: #e8dcc0; }
   html.mq-night .wall { background-image: linear-gradient(rgba(12,6,4,.55), rgba(12,6,4,.3) 55%, rgba(12,6,4,.45)), url(static/art/ryors-hall-brick.webp); }
   html.mq-night .mq-box { box-shadow: 0 30px 50px rgba(0,0,0,.6), 0 0 140px rgba(255,214,140,.4); }
+  /* Power-on (Matthew, Dec 15 2026: "upon page land, light up the board... our lights illuminate and Hardwood Bricks
+     gets its glow"). Front door only (.mq-pow on its wall). The sign lands dark, then throws the switch: crown bulbs
+     tier by tier, the ring round the sign with one stutter, the name warming up with a flicker, the board's backlight,
+     and last the light spilling down the wall. About two and a half seconds, once per landing, and the sign stays lit at
+     any hour. Each step is an animation that holds the dark state and then lets go, so a browser that skips it simply
+     shows the lit sign. */
+  .mq-pow { --dot-off: radial-gradient(circle, #cfc6ac 0 2px, #8f866c 3px, rgba(10,25,18,.4) 4px, transparent 5px); }
+  html.mq-day .mq-pow { --dot: radial-gradient(circle, #fff6d8 0 2.5px, #e5b95c 3.5px, rgba(229,185,92,.3) 5px, transparent 7px); }
+  .mq-pow .mq-name { text-shadow: 0 0 12px rgba(255,236,170,.6), 0 0 38px rgba(255,214,140,.38), 0 2px 0 var(--hunter-ink); }
+  .mq-pow .mq-name span { color: #d9583b; text-shadow: 0 0 12px rgba(217,88,59,.6), 0 0 38px rgba(217,88,59,.36), 0 2px 0 var(--hunter-ink); }
+  html.mq-day .mq-pow .mq-name { text-shadow: 0 0 10px rgba(255,236,170,.45), 0 0 26px rgba(255,214,140,.22), 0 2px 0 var(--hunter-ink); }
+  html.mq-day .mq-pow .mq-name span { color: #d9583b; text-shadow: 0 0 10px rgba(217,88,59,.45), 0 0 26px rgba(217,88,59,.2), 0 2px 0 var(--hunter-ink); }
+  html.mq-day .mq-pow .mq-board { box-shadow: inset 0 0 22px rgba(255,214,140,.4); background: linear-gradient(90deg, rgba(120,90,40,.10), transparent 12% 88%, rgba(120,90,40,.10)), repeating-linear-gradient(#fdf9ea 0 calc(var(--r) - 2px), #cfc9b6 calc(var(--r) - 2px) var(--r)); }
+  html.mq-day .mq-pow .mq-box { box-shadow: 0 18px 30px rgba(0,0,0,.4), 0 0 70px rgba(255,214,140,.22); }
+  @media (prefers-reduced-motion: no-preference) {
+    .mq-pow .mq-steps i:nth-child(3) { animation: mq-off .35s steps(1, end) backwards; }
+    .mq-pow .mq-steps i:nth-child(2) { animation: mq-off .5s steps(1, end) backwards; }
+    .mq-pow .mq-steps i:nth-child(1) { animation: mq-off .65s steps(1, end) backwards; }
+    .mq-pow .mq-box { animation: mq-off .8s steps(1, end) backwards, mq-off .08s steps(1, end) 1s, mq-halo 1.1s ease-out 1.3s backwards; }
+    .mq-pow .canopy-in { animation: mq-off 1.15s steps(1, end) backwards; }
+    .mq-pow .mq-name { animation: mq-name 1.75s linear backwards; }
+    .mq-pow .mq-tag { animation: mq-dim 1.6s steps(1, end) backwards; }
+    .mq-pow .mq-board { animation: mq-back 2.1s ease-out backwards; }
+    .mq-pow .canopy-lights { animation: mq-spill 2.5s ease-out backwards; }
+  }
+  @keyframes mq-off { from, to { --dot: var(--dot-off); } }
+  @keyframes mq-halo { from { box-shadow: 0 18px 30px rgba(0,0,0,.5), 0 0 0 rgba(255,214,140,0); } }
+  @keyframes mq-name { 0%, 70% { filter: brightness(.5) saturate(.55); text-shadow: 0 2px 0 var(--hunter-ink); } 72% { filter: brightness(1.15); } 76% { filter: brightness(.6) saturate(.7); text-shadow: 0 2px 0 var(--hunter-ink); } 82% { filter: brightness(1.2); } 86% { filter: brightness(.85); } 100% { filter: none; } }
+  @keyframes mq-dim { from, to { opacity: .55; } }
+  @keyframes mq-back { 0%, 68% { filter: brightness(.7) sepia(.12); box-shadow: inset 0 2px 8px rgba(0,0,0,.3); } 100% { filter: none; } }
+  @keyframes mq-spill { 0%, 66% { opacity: 0; } }
+  html.mq-day .mq-pow .canopy-lights { opacity: .45; }
+  /* Letter tiles (Matthew, Dec 15 2026, with a photo of the Bluebird's board: "the texture of the block letters on sign").
+     hub.html cuts every board line into one tile per letter: a faint clear-plastic slab with a seam either side, and a
+     hair of tilt and sag so no row is laser-straight. Tiles add no more width than the letter-spacing they replace, so
+     the fit classes hold on a phone. */
+  .mq-board.mq-tiles { letter-spacing: 0; } .mq-board.mq-tiles .long, .mq-board.mq-tiles .xl, .mq-board.mq-tiles .xxl { letter-spacing: 0; }
+  .mq-board.mq-tiles i { display: inline-block; box-sizing: border-box; font-style: normal; white-space: pre; height: calc(var(--r) - 9px); line-height: calc(var(--r) - 9px); vertical-align: middle; padding: 0 .05em; border-radius: 1.5px;
+    background: linear-gradient(rgba(255,255,255,.6), rgba(240,232,208,.25) 60%, rgba(210,200,172,.3)); box-shadow: inset 0 0 0 1px rgba(70,58,34,.14), 0 1px 1px rgba(0,0,0,.14);
+    transform: rotate(var(--j, 0deg)) translateY(var(--y, 0px)); text-shadow: 0 1px 0 rgba(255,255,255,.5); }
+  .mq-board.mq-tiles i.sp { background: none; box-shadow: none; padding: 0; }
+  .mq-board.mq-tiles .long i { padding: 0 .025em; } .mq-board.mq-tiles .xl i { padding: 0 .015em; } .mq-board.mq-tiles .xxl i { padding: 0 .005em; }
+  .mq-board.mq-tiles .mq-t i.flip { transform: none; }
+  @media (max-width: 760px) { .mq-board.mq-tiles i { transform: rotate(calc(var(--j, 0deg) * .3)) translateY(calc(var(--y, 0px) * .35)); box-shadow: inset 0 0 0 1px rgba(70,58,34,.09); padding: 0 .02em; height: calc(var(--r) - 7px); line-height: calc(var(--r) - 7px); } .mq-board.mq-tiles .long i { padding: 0 .008em; } .mq-board.mq-tiles .xl i, .mq-board.mq-tiles .xxl i { padding: 0; } }
+  /* Age on the signs (Matthew, Dec 14 2026: "Can we age and texture our marquees?"). One patina layer over every sign,
+     house and regional alike: chipped enamel and rust at the corners, rain streaks running down from the top bulb row,
+     and a light all-over wash of grime and hairline scratches. Our own textures (tools/patina_textures.py). The letter
+     board rides above it so the slate stays crisp. Still images: nothing moves. */
+  .mq-box::before, .canopy-in::before { content: ""; position: absolute; inset: 0; z-index: 1; border-radius: inherit; pointer-events: none; --pc: min(220px, 34%);
+    background: url(static/art/patina-tl.webp) 0 0 / var(--pc) auto no-repeat, url(static/art/patina-tr.webp) 100% 0 / var(--pc) auto no-repeat,
+                url(static/art/patina-bl.webp) 0 100% / var(--pc) auto no-repeat, url(static/art/patina-br.webp) 100% 100% / var(--pc) auto no-repeat,
+                url(static/art/patina-streaks.webp) 0 6px / 600px 44% repeat-x, url(static/art/patina-tile.webp) 0 0 / 420px 420px repeat; opacity: .9; }
+  .canopy-in { position: relative; } .canopy-in::before { --pc: min(130px, 24%); background-size: var(--pc) auto, var(--pc) auto, var(--pc) auto, var(--pc) auto, 600px 0, 420px 420px; }
+  .mq-board { position: relative; z-index: 2; }
+  html.mq-night .mq-box::before, html.mq-night .canopy-in::before { opacity: .7; }
+  @media (max-width: 760px) { .mq-box::before { --pc: min(150px, 36%); } .canopy-in::before { --pc: min(100px, 30%); } }
   /* Weathering (Matthew, Dec 14 2026: corners that show "dynamism and imperfection and texture", so the brick reads less
      like a stamped photo). Our own textures (tools/weather_*.py): rime, hairline scratches and crackle bloom from the
      top corners of the wall, and a ragged frost fringe hangs off the bar near the edges, fading out toward the sign.

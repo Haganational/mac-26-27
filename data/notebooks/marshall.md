@@ -1,6 +1,6 @@
 # Dale Kinnaird, The Huntington Courant
 
-_Marshall (Sun Belt). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_Marshall (Sun Belt). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -104,3 +104,4 @@ Dale Kinnaird carried mail in Huntington for thirty-three years and knows which 
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401920862.html <!-- post:401920862:preview -->
 - 2026-12-13: W 115-70 vs Kentucky Christian Knights. Barometer 62 (steady). <!-- g:401920862 -->
 - 2026-12-13: Social recap posted (W 115-70 vs Kentucky Christian Knights): https://hardwoodbricks.com/sunbelt/games/401920862.html <!-- post:401920862:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911947.html <!-- post:401911947:preview -->

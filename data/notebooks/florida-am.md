@@ -1,6 +1,6 @@
 # Andre Baptiste, The Tallahassee Clarion
 
-_Florida A&M (SWAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_Florida A&M (SWAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -27,7 +27,7 @@ Andre Baptiste is a retired pharmacist who filled prescriptions in Tallahassee f
 
 ## Barometer
 
-**7 of 100, despondent.** Record 0-11 (0-0 in conference), streak L11, last five LLLLL.
+**6 of 100, despondent.** Record 0-12 (0-0 in conference), streak L12, last five LLLLL.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Andre editorializes: 87% of stories right now.
 
@@ -101,3 +101,4 @@ Andre Baptiste is a retired pharmacist who filled prescriptions in Tallahassee f
 - 2026-12-12: L 64-85 at Tulsa Golden Hurricane. Barometer 7 (despondent). <!-- g:401925869 -->
 - 2026-12-12: Social recap posted (L 64-85 vs Tulsa Golden Hurricane): https://hardwoodbricks.com/american/games/401925869.html <!-- post:401925869:recap -->
 - 2026-12-14: Social preview posted: https://hardwoodbricks.com/a10/games/401911258.html <!-- post:401911258:preview -->
+- 2026-12-16: L 51-93 at Saint Louis Billikens. Barometer 6 (despondent). <!-- g:401911258 -->

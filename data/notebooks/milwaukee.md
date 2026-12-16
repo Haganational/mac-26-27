@@ -1,6 +1,6 @@
 # Andre Bellamy, The Milwaukee Lantern
 
-_Milwaukee (Horizon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_Milwaukee (Horizon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Andre Bellamy grew up in Milwaukee's Bay View, the son of a brewery maintenance 
 
 ## Barometer
 
-**15 of 100, despondent.** Record 2-10 (0-2 in conference), streak L8, last five LLLLL.
+**12 of 100, despondent.** Record 2-11 (0-2 in conference), streak L9, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Andre editorializes: 82% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Andre editorializes: 84% of stories right now.
 
 ## School and town
 
@@ -71,7 +71,7 @@ Andre Bellamy grew up in Milwaukee's Bay View, the son of a brewery maintenance 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -105,3 +105,5 @@ Andre Bellamy grew up in Milwaukee's Bay View, the son of a brewery maintenance 
 - 2026-12-12: L 68-74 vs UIC Flames. Barometer 15 (despondent). <!-- g:401926871 -->
 - 2026-12-12: Social recap posted (L 68-74 vs UIC Flames): https://hardwoodbricks.com/horizon/games/401926871.html <!-- post:401926871:recap -->
 - 2026-12-14: Social preview posted: https://hardwoodbricks.com/horizon/games/401926872.html <!-- post:401926872:preview -->
+- 2026-12-16: L 69-84 at Little Rock Trojans. Barometer 12 (despondent). <!-- g:401926872 -->
+- 2026-12-16: Social recap posted (L 69-84 vs Little Rock Trojans): https://hardwoodbricks.com/horizon/games/401926872.html <!-- post:401926872:recap -->

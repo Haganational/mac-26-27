@@ -1,6 +1,6 @@
 # Skipper Callahan, The Stony Brook Register
 
-_Stony Brook (CAA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_Stony Brook (CAA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Skipper Callahan captained a Long Island Sound ferry for decades and spent his s
 
 ## Barometer
 
-**87 of 100, giddy.** Record 9-2 (0-0 in conference), streak W8, last five WWWWW.
+**66 of 100, buoyant.** Record 9-3 (0-0 in conference), streak L1, last five WWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Skipper editorializes: 83% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Skipper editorializes: 70% of stories right now.
 
 ## School and town
 
@@ -97,3 +97,5 @@ Skipper Callahan captained a Long Island Sound ferry for decades and spent his s
 - 2026-12-12: W 77-51 vs La Salle Explorers. Barometer 87 (giddy). <!-- g:401925816 -->
 - 2026-12-12: Social recap posted (W 77-51 vs La Salle Explorers): https://hardwoodbricks.com/a10/games/401925816.html <!-- post:401925816:recap -->
 - 2026-12-14: Social preview posted: https://hardwoodbricks.com/caa/games/401916322.html <!-- post:401916322:preview -->
+- 2026-12-15: L 76-99 at Ohio State Buckeyes. Barometer 66 (buoyant). <!-- g:401916322 -->
+- 2026-12-16: Social recap posted (L 76-99 vs Ohio State Buckeyes): https://hardwoodbricks.com/caa/games/401916322.html <!-- post:401916322:recap -->

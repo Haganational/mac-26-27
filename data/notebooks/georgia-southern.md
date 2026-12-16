@@ -1,6 +1,6 @@
 # Luke Bramlett, The Statesboro Mercury
 
-_Georgia Southern (Sun Belt). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_Georgia Southern (Sun Belt). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -104,3 +104,4 @@ Luke Bramlett spent ten years as a pest-control technician in Bulloch County, wh
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401921035.html <!-- post:401921035:preview -->
 - 2026-12-12: L 68-78 vs UNC Wilmington Seahawks. Barometer 46 (steady). <!-- g:401921035 -->
 - 2026-12-13: Social recap posted (L 68-78 vs UNC Wilmington Seahawks): https://hardwoodbricks.com/sunbelt/games/401921035.html <!-- post:401921035:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911945.html <!-- post:401911945:preview -->

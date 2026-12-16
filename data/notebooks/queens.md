@@ -1,6 +1,6 @@
 # Monica Cho, The Charlotte Sentinel
 
-_Queens (ASUN). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_Queens (ASUN). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -105,3 +105,4 @@ Monica Cho grew up in Charlotte's South End, the daughter of Korean immigrants w
 - 2026-12-13: Social preview posted: https://hardwoodbricks.com/asun/games/401922235.html <!-- post:401922235:preview -->
 - 2026-12-14: W 89-85 at Sacred Heart Pioneers. Barometer 46 (steady). <!-- g:401922235 -->
 - 2026-12-14: Social recap posted (W 89-85 vs Sacred Heart Pioneers): https://hardwoodbricks.com/asun/games/401922235.html <!-- post:401922235:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/asun/games/401922236.html <!-- post:401922236:preview -->

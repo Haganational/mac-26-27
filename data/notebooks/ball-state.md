@@ -1,6 +1,6 @@
 # Hannah Lindqvist, The Muncie Almanac
 
-_Ball State (MAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_Ball State (MAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -99,3 +99,4 @@ Hannah Lindqvist grew up in a Muncie apartment over a tire shop, keeping a color
 - 2026-12-07: Social preview posted: https://hardwoodbricks.com/games/401927371.html <!-- post:401927371:preview -->
 - 2026-12-09: L 67-76 vs Evansville Purple Aces. Barometer 45 (steady). <!-- g:401927371 -->
 - 2026-12-09: Social recap posted (L 67-76 vs Evansville Purple Aces): https://hardwoodbricks.com/games/401927371.html <!-- post:401927371:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/games/401911054.html <!-- post:401911054:preview -->

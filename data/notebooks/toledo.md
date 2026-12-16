@@ -1,6 +1,6 @@
 # Tessa Morales, The Toledo Register
 
-_Toledo (MAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_Toledo (MAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -98,3 +98,4 @@ Tessa Morales grew up in Toledo's Old South End and is the first in her family t
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/games/401911050.html <!-- post:401911050:preview -->
 - 2026-12-12: L 66-75 at Western Michigan. Barometer 47 (steady). <!-- g:401911050 -->
 - 2026-12-12: Social recap posted (L 66-75 vs Western Michigan): https://hardwoodbricks.com/games/401911050.html <!-- post:401911050:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/games/401928816.html <!-- post:401928816:preview -->

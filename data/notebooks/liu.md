@@ -1,6 +1,6 @@
 # Victor Lam, The Brooklyn Compass
 
-_LIU (NEC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_LIU (NEC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -92,3 +92,4 @@ Victor Lam edits The Brooklyn Compass and narrates LIU basketball like a transit
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/ivy/games/401919813.html <!-- post:401919813:preview -->
 - 2026-12-12: W 84-83 vs Princeton Tigers. Barometer 34 (testy). <!-- g:401919813 -->
 - 2026-12-12: Social recap posted (W 84-83 vs Princeton Tigers): https://hardwoodbricks.com/ivy/games/401919813.html <!-- post:401919813:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/nec/games/401918953.html <!-- post:401918953:preview -->

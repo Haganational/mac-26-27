@@ -1,6 +1,6 @@
 # Diego Cantu, The Edinburg Argus
 
-_UTRGV (Southland). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_UTRGV (Southland). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Diego Cantu grew up in Edinburg, worked twelve years as a high school counselor 
 
 ## Barometer
 
-**52 of 100, steady.** Record 6-4 (2-0 in conference), streak L1, last five WLWWL.
+**44 of 100, testy.** Record 6-5 (2-0 in conference), streak L2, last five LWWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Diego editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Diego editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -66,7 +66,7 @@ Diego Cantu grew up in Edinburg, worked twelve years as a high school counselor 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -93,3 +93,5 @@ Diego Cantu grew up in Edinburg, worked twelve years as a high school counselor 
 - 2026-12-09: L 51-57 at Texas State Bobcats. Barometer 52 (steady). <!-- g:401925110 -->
 - 2026-12-09: Social recap posted (L 51-57 vs Texas State Bobcats): https://hardwoodbricks.com/pac12/games/401925110.html <!-- post:401925110:recap -->
 - 2026-12-14: Social preview posted: https://hardwoodbricks.com/a10/games/401911192.html <!-- post:401911192:preview -->
+- 2026-12-16: L 55-67 at Dayton Flyers. Barometer 44 (testy). <!-- g:401911192 -->
+- 2026-12-16: Social recap posted (L 55-67 vs Dayton Flyers): https://hardwoodbricks.com/a10/games/401911192.html <!-- post:401911192:recap -->

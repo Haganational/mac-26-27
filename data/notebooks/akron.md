@@ -1,6 +1,6 @@
 # Marcus Vance, The Akron Ledger
 
-_Akron (MAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_Akron (MAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -102,3 +102,4 @@ Marcus Vance grew up in North Hill, the grandson of a Goodyear tire builder, and
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/games/401928837.html <!-- post:401928837:preview -->
 - 2026-12-13: W 124-54 vs Frostburg State Bobcats. Barometer 66 (buoyant). <!-- g:401928837 -->
 - 2026-12-13: Social recap posted (W 124-54 vs Frostburg State Bobcats): https://hardwoodbricks.com/games/401928837.html <!-- post:401928837:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/games/401911053.html <!-- post:401911053:preview -->

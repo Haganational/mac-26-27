@@ -1,6 +1,6 @@
 # Frankie Castellano, The DeLand Spectator
 
-_Stetson (ASUN). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_Stetson (ASUN). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -98,3 +98,4 @@ Frankie Castellano grew up in Sanford, Florida, the son of a citrus grower and a
 - 2026-12-13: Social preview posted: https://hardwoodbricks.com/asun/games/401921750.html <!-- post:401921750:preview -->
 - 2026-12-15: L 64-89 at Cincinnati Bearcats. Barometer 38 (testy). <!-- g:401921750 -->
 - 2026-12-15: Social recap posted (L 64-89 vs Cincinnati Bearcats): https://hardwoodbricks.com/asun/games/401921750.html <!-- post:401921750:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/asun/games/401922243.html <!-- post:401922243:preview -->

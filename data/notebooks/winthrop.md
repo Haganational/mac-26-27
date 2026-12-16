@@ -1,6 +1,6 @@
 # Royce Bynum, The Rock Hill Courant
 
-_Winthrop (Big South). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_Winthrop (Big South). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -104,3 +104,4 @@ Royce Bynum edits The Rock Hill Courant and treats every Winthrop game like Sund
 - 2026-12-13: Social preview posted: https://hardwoodbricks.com/mw/games/401924924.html <!-- post:401924924:preview -->
 - 2026-12-15: L 79-88 at Wyoming Cowboys. Barometer 39 (testy). <!-- g:401924924 -->
 - 2026-12-15: Social recap posted (L 79-88 vs Wyoming Cowboys): https://hardwoodbricks.com/mw/games/401924924.html <!-- post:401924924:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/american/games/401925834.html <!-- post:401925834:preview -->

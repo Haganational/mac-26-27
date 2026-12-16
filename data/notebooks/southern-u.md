@@ -1,6 +1,6 @@
 # Monique Batiste, The Baton Rouge Courier
 
-_Southern (SWAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_Southern (SWAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -89,3 +89,4 @@ Monique Batiste grew up in Scotlandville, just below the bluff, in a Black Creol
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/pac12/games/401928362.html <!-- post:401928362:preview -->
 - 2026-12-05: L 69-87 at Fresno State Bulldogs. Barometer 35 (testy). <!-- g:401928362 -->
 - 2026-12-05: Social recap posted (L 69-87 vs Fresno State Bulldogs): https://hardwoodbricks.com/pac12/games/401928362.html <!-- post:401928362:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/swac/games/401926075.html <!-- post:401926075:preview -->

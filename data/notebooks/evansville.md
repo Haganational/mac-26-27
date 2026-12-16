@@ -1,6 +1,6 @@
 # Lord Percival Finch, The Evansville Mercury
 
-_Evansville (Missouri Valley). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_Evansville (Missouri Valley). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Lord Percival Finch is not a lord. He taught high school drama in Evansville for
 
 ## Barometer
 
-**71 of 100, buoyant.** Record 7-4 (0-0 in conference), streak W4, last five LWWWW.
+**56 of 100, steady.** Record 7-5 (0-1 in conference), streak L1, last five WWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Lord editorializes: 73% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Lord editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -100,3 +100,4 @@ Lord Percival Finch is not a lord. He taught high school drama in Evansville for
 - 2026-12-11: W 105-62 vs Brescia Bearcats. Barometer 71 (buoyant). <!-- g:401927372 -->
 - 2026-12-11: Social recap posted (W 105-62 vs Brescia Bearcats): https://hardwoodbricks.com/mvc/games/401927372.html <!-- post:401927372:recap -->
 - 2026-12-14: Social preview posted: https://hardwoodbricks.com/mvc/games/401922511.html <!-- post:401922511:preview -->
+- 2026-12-16: L 74-79 vs Drake. Barometer 56 (steady). <!-- g:401922511 -->

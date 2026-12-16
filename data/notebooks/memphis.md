@@ -1,6 +1,6 @@
 # Calvin Booker, The Memphis Lantern
 
-_Memphis (American). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_Memphis (American). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -73,7 +73,7 @@ Calvin Booker played bass in Midtown bar bands for twenty years and tuned pianos
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -104,3 +104,4 @@ Calvin Booker played bass in Midtown bar bands for twenty years and tuned pianos
 - 2026-12-10: Social preview posted: https://hardwoodbricks.com/mw/games/401911402.html <!-- post:401911402:preview -->
 - 2026-12-12: L 78-84 vs Grand Canyon Lopes. Barometer 48 (steady). <!-- g:401911402 -->
 - 2026-12-12: Social recap posted (L 78-84 vs Grand Canyon Lopes): https://hardwoodbricks.com/mw/games/401911402.html <!-- post:401911402:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/american/games/401906873.html <!-- post:401906873:preview -->

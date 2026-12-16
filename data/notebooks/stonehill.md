@@ -1,6 +1,6 @@
 # Megan Costa, The Easton Chronicle
 
-_Stonehill (NEC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_Stonehill (NEC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Megan Costa edits The Easton Chronicle and grades every Skyhawks performance lik
 
 ## Barometer
 
-**51 of 100, steady.** Record 5-6 (0-0 in conference), streak W2, last five WLLWW.
+**63 of 100, steady.** Record 6-6 (0-0 in conference), streak W3, last five LLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Megan editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Megan editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -96,3 +96,5 @@ Megan Costa edits The Easton Chronicle and grades every Skyhawks performance lik
 - 2026-12-12: W 72-66 at UMass Lowell River Hawks. Barometer 51 (steady). <!-- g:401919853 -->
 - 2026-12-12: Social recap posted (W 72-66 vs UMass Lowell River Hawks): https://hardwoodbricks.com/americaeast/games/401919853.html <!-- post:401919853:recap -->
 - 2026-12-14: Social preview posted: https://hardwoodbricks.com/nec/games/401919854.html <!-- post:401919854:preview -->
+- 2026-12-15: W 100-46 vs Regis College Pride. Barometer 63 (steady). <!-- g:401919854 -->
+- 2026-12-15: Social recap posted (W 100-46 vs Regis College Pride): https://hardwoodbricks.com/nec/games/401919854.html <!-- post:401919854:recap -->

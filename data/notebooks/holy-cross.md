@@ -1,6 +1,6 @@
 # Frank Moriarty, The Worcester Clarion
 
-_Holy Cross (Patriot). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_Holy Cross (Patriot). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Frank Moriarty edits The Worcester Clarion and believes every Crusaders win dese
 
 ## Barometer
 
-**41 of 100, testy.** Record 2-9 (0-0 in conference), streak W1, last five WLLLW.
+**51 of 100, steady.** Record 3-9 (0-0 in conference), streak W2, last five LLLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Frank editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Frank editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -101,3 +101,5 @@ Frank Moriarty edits The Worcester Clarion and believes every Crusaders win dese
 - 2026-12-09: W 89-67 vs Johnson & Wales Griffins. Barometer 41 (testy). <!-- g:401921289 -->
 - 2026-12-09: Social recap posted (W 89-67 vs Johnson & Wales Griffins): https://hardwoodbricks.com/patriot/games/401921289.html <!-- post:401921289:recap -->
 - 2026-12-14: Social preview posted: https://hardwoodbricks.com/patriot/games/401921290.html <!-- post:401921290:preview -->
+- 2026-12-16: W 90-42 vs Lesley Lynx. Barometer 51 (steady). <!-- g:401921290 -->
+- 2026-12-16: Social recap posted (W 90-42 vs Lesley Lynx): https://hardwoodbricks.com/patriot/games/401921290.html <!-- post:401921290:recap -->

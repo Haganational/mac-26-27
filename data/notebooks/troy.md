@@ -1,6 +1,6 @@
 # Earl Weatherby, The Troy Clarion
 
-_Troy (Sun Belt). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_Troy (Sun Belt). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -96,3 +96,4 @@ Earl Weatherby directed high school marching bands across the Wiregrass for thir
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401929437.html <!-- post:401929437:preview -->
 - 2026-12-12: W 84-74 vs Mississippi U for Women Owls. Barometer 51 (steady). <!-- g:401929437 -->
 - 2026-12-13: Social recap posted (W 84-74 vs Mississippi U for Women Owls): https://hardwoodbricks.com/sunbelt/games/401929437.html <!-- post:401929437:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911950.html <!-- post:401911950:preview -->

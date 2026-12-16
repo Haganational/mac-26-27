@@ -1,6 +1,6 @@
 # Diamond Brooks, The Richmond Observer
 
-_VCU (A-10). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_VCU (A-10). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Diamond Brooks grew up in Richmond's Jackson Ward, the daughter of a gospel orga
 
 ## Barometer
 
-**83 of 100, giddy.** Record 8-2 (0-0 in conference), streak W5, last five WWWWW.
+**86 of 100, giddy.** Record 9-2 (0-0 in conference), streak W6, last five WWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Diamond editorializes: 81% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Diamond editorializes: 82% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Diamond Brooks grew up in Richmond's Jackson Ward, the daughter of a gospel orga
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -97,3 +97,5 @@ Diamond Brooks grew up in Richmond's Jackson Ward, the daughter of a gospel orga
 - 2026-12-12: L 71-82 vs (neutral) Florida Atlantic Owls. Barometer 61 (steady). <!-- g:401920205 -->
 - 2026-12-12: Social recap posted (L 71-82 vs Florida Atlantic Owls): https://hardwoodbricks.com/a10/games/401920205.html <!-- post:401920205:recap -->
 - 2026-12-14: Social preview posted: https://hardwoodbricks.com/a10/games/401920206.html <!-- post:401920206:preview -->
+- 2026-12-16: W 67-38 vs Central Connecticut Blue Devils. Barometer 86 (giddy). <!-- g:401920206 -->
+- 2026-12-16: Social recap posted (W 67-38 vs Central Connecticut Blue Devils): https://hardwoodbricks.com/a10/games/401920206.html <!-- post:401920206:recap -->

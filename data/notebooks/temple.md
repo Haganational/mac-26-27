@@ -1,6 +1,6 @@
 # Gina Falcone, The North Philadelphia Clarion
 
-_Temple (American). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_Temple (American). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -104,3 +104,4 @@ Gina Falcone drove a SEPTA bus up and down Broad Street for twenty-six years and
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/a10/games/401925860.html <!-- post:401925860:preview -->
 - 2026-12-12: W 72-68 vs (neutral) St. Bonaventure Bonnies. Barometer 52 (steady). <!-- g:401925860 -->
 - 2026-12-12: Social recap posted (W 72-68 vs St. Bonaventure Bonnies): https://hardwoodbricks.com/a10/games/401925860.html <!-- post:401925860:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/american/games/401920242.html <!-- post:401920242:preview -->

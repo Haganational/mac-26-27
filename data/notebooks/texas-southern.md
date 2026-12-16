@@ -1,6 +1,6 @@
 # Simone Okafor, The Third Ward Lantern
 
-_Texas Southern (SWAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_Texas Southern (SWAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -95,3 +95,4 @@ Simone Okafor grew up in Houston's Third Ward, the daughter of Nigerian-born par
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401929415.html <!-- post:401929415:preview -->
 - 2026-12-12: L 80-85 at Georgia State Panthers. Barometer 14 (despondent). <!-- g:401929415 -->
 - 2026-12-13: Social recap posted (L 80-85 vs Georgia State Panthers): https://hardwoodbricks.com/sunbelt/games/401929415.html <!-- post:401929415:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/swac/games/401916310.html <!-- post:401916310:preview -->

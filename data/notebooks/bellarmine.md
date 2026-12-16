@@ -1,6 +1,6 @@
 # Craig Halvorsen, The Louisville Clarion
 
-_Bellarmine (ASUN). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_Bellarmine (ASUN). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -106,3 +106,4 @@ Craig Halvorsen grew up in Louisville's Germantown, the son of a church organist
 - 2026-12-09: Social preview posted: https://hardwoodbricks.com/asun/games/401921110.html <!-- post:401921110:preview -->
 - 2026-12-11: W 80-44 vs Spalding Pelicans. Barometer 71 (buoyant). <!-- g:401921110 -->
 - 2026-12-11: Social recap posted (W 80-44 vs Spalding Pelicans): https://hardwoodbricks.com/asun/games/401921110.html <!-- post:401921110:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/asun/games/401921111.html <!-- post:401921111:preview -->

@@ -1,6 +1,6 @@
 # Susan Whitaker, The Nashville Courier
 
-_Lipscomb (ASUN). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_Lipscomb (ASUN). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -105,3 +105,4 @@ Susan Whitaker was born in Franklin, Tennessee, and taught high school English f
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/asun/games/401920712.html <!-- post:401920712:preview -->
 - 2026-12-13: L 103-105 at Eastern Kentucky Colonels. Barometer 40 (testy). <!-- g:401920712 -->
 - 2026-12-14: Social recap posted (L 103-105 vs Eastern Kentucky Colonels): https://hardwoodbricks.com/asun/games/401920712.html <!-- post:401920712:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/asun/games/401920713.html <!-- post:401920713:preview -->

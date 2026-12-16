@@ -1,6 +1,6 @@
 # Monique Tate, The Norfolk Lantern
 
-_Old Dominion (Sun Belt). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_Old Dominion (Sun Belt). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -99,3 +99,4 @@ Monique Tate spent eighteen years as a Navy officer and another ten as a harbor 
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/a10/games/401920080.html <!-- post:401920080:preview -->
 - 2026-12-12: L 70-79 at George Mason Patriots. Barometer 55 (steady). <!-- g:401920080 -->
 - 2026-12-12: Social recap posted (L 70-79 vs George Mason Patriots): https://hardwoodbricks.com/a10/games/401920080.html <!-- post:401920080:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911947.html <!-- post:401911947:preview -->

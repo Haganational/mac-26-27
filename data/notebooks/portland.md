@@ -1,6 +1,6 @@
 # Capt. Wendell Ashby, The Portland Register
 
-_Portland (WCC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_Portland (WCC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -72,7 +72,7 @@ Wendell Ashby piloted cargo ships up the Columbia and the Willamette for twenty-
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -102,3 +102,4 @@ Wendell Ashby piloted cargo ships up the Columbia and the Willamette for twenty-
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/wcc/games/401917572.html <!-- post:401917572:preview -->
 - 2026-12-13: L 72-89 vs Eastern Washington Eagles. Barometer 44 (testy). <!-- g:401917572 -->
 - 2026-12-14: Social recap posted (L 72-89 vs Eastern Washington Eagles): https://hardwoodbricks.com/wcc/games/401917572.html <!-- post:401917572:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/wcc/games/401917576.html <!-- post:401917576:preview -->

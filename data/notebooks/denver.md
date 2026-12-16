@@ -1,6 +1,6 @@
 # Augustus Pike, The Denver Ledger
 
-_Denver (WCC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_Denver (WCC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -70,7 +70,7 @@ Augustus Pike ran the ring-toss booth at Colorado county fairs for twenty years 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 11
+- Social posts on their games: 12
 
 ## Log
 
@@ -109,3 +109,4 @@ Augustus Pike ran the ring-toss booth at Colorado county fairs for twenty years 
 - 2026-12-13: Social preview posted: https://hardwoodbricks.com/wcc/games/401925945.html <!-- post:401925945:preview -->
 - 2026-12-15: L 78-89 at Utah Tech Trailblazers. Barometer 44 (testy). <!-- g:401925945 -->
 - 2026-12-15: Social recap posted (L 78-89 vs Utah Tech Trailblazers): https://hardwoodbricks.com/wcc/games/401925945.html <!-- post:401925945:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/wcc/games/401926232.html <!-- post:401926232:preview -->

@@ -1,302 +1,278 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-14",
  "season": 2027,
  "polls": {
   "ap": {
    "label": "AP",
-   "headline": "2027 NCAA Basketball Rankings - AP Top 25 Week 6",
-   "date": "2026-12-07",
+   "headline": "2027 NCAA Basketball Rankings - AP Top 25 Week 7",
+   "date": "2026-12-14",
    "ranked": [
-    {
-     "espn_id": "248",
-     "key": null,
-     "school": "Houston",
-     "record": "10-0",
-     "points": 1497,
-     "first": 57,
-     "rank": 1,
-     "previous": 1
-    },
     {
      "espn_id": "356",
      "key": null,
      "school": "Illinois",
-     "record": "8-1",
-     "points": 1420,
-     "first": 3,
-     "rank": 2,
-     "previous": 4
+     "record": "10-1",
+     "points": 1486,
+     "first": 49,
+     "rank": 1,
+     "previous": 2
     },
     {
      "espn_id": "251",
      "key": null,
      "school": "Texas",
-     "record": "9-0",
-     "points": 1381,
+     "record": "11-0",
+     "points": 1438,
+     "first": 8,
+     "rank": 2,
+     "previous": 3
+    },
+    {
+     "espn_id": "248",
+     "key": null,
+     "school": "Houston",
+     "record": "11-1",
+     "points": 1290,
      "first": 0,
      "rank": 3,
-     "previous": 5
+     "previous": 1
     },
     {
      "espn_id": "127",
      "key": null,
      "school": "Michigan State",
-     "record": "8-1",
-     "points": 1195,
+     "record": "10-1",
+     "points": 1283,
      "first": 0,
      "rank": 4,
-     "previous": 8
+     "previous": 4
     },
     {
-     "espn_id": "2305",
+     "espn_id": "99",
      "key": null,
-     "school": "Kansas",
-     "record": "9-1",
-     "points": 1154,
-     "first": 0,
+     "school": "LSU",
+     "record": "11-0",
+     "points": 1215,
+     "first": 3,
      "rank": 5,
-     "previous": 10
+     "previous": 14
     },
     {
      "espn_id": "150",
      "key": null,
      "school": "Duke",
-     "record": "7-2",
-     "points": 1115,
+     "record": "8-2",
+     "points": 1199,
      "first": 0,
      "rank": 6,
-     "previous": 13
-    },
-    {
-     "espn_id": "2599",
-     "key": null,
-     "school": "St. John's",
-     "record": "9-1",
-     "points": 1037,
-     "first": 0,
-     "rank": 7,
-     "previous": 15
-    },
-    {
-     "espn_id": "2641",
-     "key": null,
-     "school": "Texas Tech",
-     "record": "7-1",
-     "points": 1027,
-     "first": 0,
-     "rank": 8,
-     "previous": 9
+     "previous": 6
     },
     {
      "espn_id": "57",
      "key": null,
      "school": "Florida",
-     "record": "8-2",
-     "points": 1026,
+     "record": "9-2",
+     "points": 1082,
      "first": 0,
-     "rank": 9,
-     "previous": 3
+     "rank": 7,
+     "previous": 9
     },
     {
      "espn_id": "238",
      "key": null,
      "school": "Vanderbilt",
-     "record": "10-0",
-     "points": 1020,
+     "record": "11-0",
+     "points": 1076,
      "first": 0,
-     "rank": 10,
+     "rank": 8,
+     "previous": 10
+    },
+    {
+     "espn_id": "26",
+     "key": null,
+     "school": "UCLA",
+     "record": "10-1",
+     "points": 979,
+     "first": 0,
+     "rank": 9,
      "previous": 12
     },
     {
      "espn_id": "258",
      "key": null,
      "school": "Virginia",
-     "record": "9-1",
-     "points": 981,
+     "record": "11-1",
+     "points": 971,
      "first": 0,
-     "rank": 11,
-     "previous": 2
-    },
-    {
-     "espn_id": "26",
-     "key": null,
-     "school": "UCLA",
-     "record": "9-1",
-     "points": 915,
-     "first": 0,
-     "rank": 12,
-     "previous": 14
+     "rank": 10,
+     "previous": 11
     },
     {
      "espn_id": "12",
      "key": null,
      "school": "Arizona",
-     "record": "8-2",
-     "points": 907,
+     "record": "9-2",
+     "points": 893,
      "first": 0,
-     "rank": 13,
-     "previous": 6
+     "rank": 11,
+     "previous": 13
     },
     {
-     "espn_id": "99",
+     "espn_id": "2305",
      "key": null,
-     "school": "LSU",
-     "record": "10-0",
-     "points": 632,
+     "school": "Kansas",
+     "record": "9-2",
+     "points": 845,
      "first": 0,
-     "rank": 14,
-     "previous": 17
+     "rank": 12,
+     "previous": 5
     },
     {
      "espn_id": "84",
      "key": null,
      "school": "Indiana",
-     "record": "10-0",
-     "points": 583,
+     "record": "12-0",
+     "points": 777,
      "first": 0,
-     "rank": 15,
-     "previous": 19
+     "rank": 13,
+     "previous": 15
     },
     {
-     "espn_id": "2390",
+     "espn_id": "2599",
      "key": null,
-     "school": "Miami",
-     "record": "9-2",
-     "points": 550,
+     "school": "St. John's",
+     "record": "10-2",
+     "points": 686,
      "first": 0,
-     "rank": 16,
-     "previous": 20
-    },
-    {
-     "espn_id": "2633",
-     "key": null,
-     "school": "Tennessee",
-     "record": "8-2",
-     "points": 538,
-     "first": 0,
-     "rank": 17,
-     "previous": 11
-    },
-    {
-     "espn_id": "97",
-     "key": null,
-     "school": "Louisville",
-     "record": "7-3",
-     "points": 460,
-     "first": 0,
-     "rank": 18,
+     "rank": 14,
      "previous": 7
     },
     {
-     "espn_id": "252",
+     "espn_id": "30",
      "key": null,
-     "school": "BYU",
-     "record": "8-1",
-     "points": 346,
+     "school": "USC",
+     "record": "11-1",
+     "points": 662,
      "first": 0,
-     "rank": 19,
-     "previous": 21
+     "rank": 15,
+     "previous": 22
     },
     {
      "espn_id": "41",
      "key": null,
      "school": "UConn",
-     "record": "5-3",
-     "points": 330,
+     "record": "7-3",
+     "points": 656,
      "first": 0,
-     "rank": 20,
+     "rank": 16,
+     "previous": 20
+    },
+    {
+     "espn_id": "2641",
+     "key": null,
+     "school": "Texas Tech",
+     "record": "8-2",
+     "points": 583,
+     "first": 0,
+     "rank": 17,
+     "previous": 8
+    },
+    {
+     "espn_id": "328",
+     "key": "utah-state",
+     "school": "Utah State",
+     "record": "10-1",
+     "points": 463,
+     "first": 0,
+     "rank": 18,
+     "previous": 25
+    },
+    {
+     "espn_id": "2390",
+     "key": null,
+     "school": "Miami",
+     "record": "9-3",
+     "points": 402,
+     "first": 0,
+     "rank": 19,
      "previous": 16
     },
     {
      "espn_id": "145",
      "key": null,
      "school": "Ole Miss",
-     "record": "7-1",
-     "points": 302,
-     "first": 0,
-     "rank": 21,
-     "previous": 23
-    },
-    {
-     "espn_id": "30",
-     "key": null,
-     "school": "USC",
      "record": "9-1",
-     "points": 287,
+     "points": 366,
      "first": 0,
-     "rank": 22,
-     "previous": 22
-    },
-    {
-     "espn_id": "221",
-     "key": null,
-     "school": "Pittsburgh",
-     "record": "10-0",
-     "points": 275,
-     "first": 0,
-     "rank": 23,
-     "previous": 25
+     "rank": 20,
+     "previous": 21
     },
     {
      "espn_id": "158",
      "key": null,
      "school": "Nebraska",
-     "record": "8-1",
-     "points": 237,
+     "record": "10-1",
+     "points": 344,
      "first": 0,
-     "rank": 24,
-     "previous": 18
+     "rank": 21,
+     "previous": 24
     },
     {
-     "espn_id": "328",
-     "key": "utah-state",
-     "school": "Utah State",
-     "record": "8-1",
-     "points": 82,
+     "espn_id": "277",
+     "key": null,
+     "school": "West Virginia",
+     "record": "9-2",
+     "points": 188,
      "first": 0,
-     "rank": 25,
+     "rank": 22,
      "previous": null
-    }
-   ],
-   "others": [
+    },
     {
      "espn_id": "245",
      "key": null,
      "school": "Texas A&M",
-     "record": "0-0",
-     "points": 74,
-     "first": 0
+     "record": "10-1",
+     "points": 182,
+     "first": 0,
+     "rank": 23,
+     "previous": null
     },
     {
-     "espn_id": "2250",
-     "key": "gonzaga",
-     "school": "Gonzaga",
-     "record": "0-0",
-     "points": 30,
-     "first": 0
+     "espn_id": "252",
+     "key": null,
+     "school": "BYU",
+     "record": "9-2",
+     "points": 97,
+     "first": 0,
+     "rank": 24,
+     "previous": 19
     },
+    {
+     "espn_id": "2633",
+     "key": null,
+     "school": "Tennessee",
+     "record": "8-3",
+     "points": 57,
+     "first": 0,
+     "rank": 25,
+     "previous": 17
+    }
+   ],
+   "others": [
     {
      "espn_id": "2628",
      "key": null,
      "school": "TCU",
      "record": "0-0",
-     "points": 14,
+     "points": 48,
      "first": 0
     },
     {
-     "espn_id": "2132",
+     "espn_id": "97",
      "key": null,
-     "school": "Cincinnati",
+     "school": "Louisville",
      "record": "0-0",
-     "points": 14,
-     "first": 0
-    },
-    {
-     "espn_id": "2724",
-     "key": "wichita-state",
-     "school": "Wichita State",
-     "record": "0-0",
-     "points": 13,
+     "points": 48,
      "first": 0
     },
     {
@@ -304,23 +280,23 @@
      "key": "high-point",
      "school": "High Point",
      "record": "0-0",
-     "points": 13,
+     "points": 47,
      "first": 0
     },
     {
-     "espn_id": "277",
+     "espn_id": "2132",
      "key": null,
-     "school": "West Virginia",
+     "school": "Cincinnati",
      "record": "0-0",
-     "points": 10,
+     "points": 26,
      "first": 0
     },
     {
-     "espn_id": "197",
+     "espn_id": "96",
      "key": null,
-     "school": "Oklahoma State",
+     "school": "Kentucky",
      "record": "0-0",
-     "points": 7,
+     "points": 26,
      "first": 0
     },
     {
@@ -328,15 +304,7 @@
      "key": null,
      "school": "Creighton",
      "record": "0-0",
-     "points": 7,
-     "first": 0
-    },
-    {
-     "espn_id": "204",
-     "key": "oregon-state",
-     "school": "Oregon State",
-     "record": "0-0",
-     "points": 5,
+     "points": 24,
      "first": 0
     },
     {
@@ -344,13 +312,45 @@
      "key": null,
      "school": "Iowa State",
      "record": "0-0",
-     "points": 5,
+     "points": 18,
+     "first": 0
+    },
+    {
+     "espn_id": "221",
+     "key": null,
+     "school": "Pittsburgh",
+     "record": "0-0",
+     "points": 14,
      "first": 0
     },
     {
      "espn_id": "2550",
      "key": null,
      "school": "Seton Hall",
+     "record": "0-0",
+     "points": 8,
+     "first": 0
+    },
+    {
+     "espn_id": "204",
+     "key": "oregon-state",
+     "school": "Oregon State",
+     "record": "0-0",
+     "points": 6,
+     "first": 0
+    },
+    {
+     "espn_id": "2250",
+     "key": "gonzaga",
+     "school": "Gonzaga",
+     "record": "0-0",
+     "points": 5,
+     "first": 0
+    },
+    {
+     "espn_id": "2253",
+     "key": "grand-canyon",
+     "school": "Grand Canyon",
      "record": "0-0",
      "points": 4,
      "first": 0
@@ -360,23 +360,15 @@
      "key": null,
      "school": "Alabama",
      "record": "0-0",
-     "points": 2,
+     "points": 3,
      "first": 0
     },
     {
-     "espn_id": "235",
-     "key": "memphis",
-     "school": "Memphis",
-     "record": "0-0",
-     "points": 2,
-     "first": 0
-    },
-    {
-     "espn_id": "96",
+     "espn_id": "2579",
      "key": null,
-     "school": "Kentucky",
+     "school": "South Carolina",
      "record": "0-0",
-     "points": 2,
+     "points": 1,
      "first": 0
     },
     {
@@ -386,280 +378,278 @@
      "record": "0-0",
      "points": 1,
      "first": 0
+    },
+    {
+     "espn_id": "2",
+     "key": null,
+     "school": "Auburn",
+     "record": "0-0",
+     "points": 1,
+     "first": 0
     }
    ]
   },
   "usa": {
    "label": "Coaches",
-   "headline": "2027 NCAA Basketball Rankings - Coaches Poll Week 6",
-   "date": "2026-12-07",
+   "headline": "2027 NCAA Basketball Rankings - Coaches Poll Week 7",
+   "date": "2026-12-14",
    "ranked": [
-    {
-     "espn_id": "248",
-     "key": null,
-     "school": "Houston",
-     "record": "10-0",
-     "points": 800,
-     "first": 32,
-     "rank": 1,
-     "previous": 1
-    },
     {
      "espn_id": "356",
      "key": null,
      "school": "Illinois",
-     "record": "8-1",
-     "points": 760,
-     "first": 0,
-     "rank": 2,
-     "previous": 4
+     "record": "10-1",
+     "points": 792,
+     "first": 26,
+     "rank": 1,
+     "previous": 2
     },
     {
      "espn_id": "251",
      "key": null,
      "school": "Texas",
-     "record": "9-0",
-     "points": 732,
+     "record": "11-0",
+     "points": 766,
+     "first": 6,
+     "rank": 2,
+     "previous": 3
+    },
+    {
+     "espn_id": "248",
+     "key": null,
+     "school": "Houston",
+     "record": "11-1",
+     "points": 698,
      "first": 0,
      "rank": 3,
-     "previous": 5
+     "previous": 1
     },
     {
      "espn_id": "127",
      "key": null,
      "school": "Michigan State",
-     "record": "8-1",
-     "points": 636,
+     "record": "10-1",
+     "points": 677,
      "first": 0,
      "rank": 4,
-     "previous": 8
-    },
-    {
-     "espn_id": "2305",
-     "key": null,
-     "school": "Kansas",
-     "record": "9-1",
-     "points": 603,
-     "first": 0,
-     "rank": 5,
-     "previous": 9
-    },
-    {
-     "espn_id": "57",
-     "key": null,
-     "school": "Florida",
-     "record": "8-2",
-     "points": 601,
-     "first": 0,
-     "rank": 6,
-     "previous": 3
+     "previous": 4
     },
     {
      "espn_id": "238",
      "key": null,
      "school": "Vanderbilt",
-     "record": "10-0",
-     "points": 582,
+     "record": "11-0",
+     "points": 639,
      "first": 0,
-     "rank": 7,
-     "previous": 10
+     "rank": 5,
+     "previous": 7
+    },
+    {
+     "espn_id": "57",
+     "key": null,
+     "school": "Florida",
+     "record": "9-2",
+     "points": 608,
+     "first": 0,
+     "rank": 6,
+     "previous": 6
     },
     {
      "espn_id": "150",
      "key": null,
      "school": "Duke",
-     "record": "7-2",
-     "points": 562,
-     "first": 0,
-     "rank": 8,
-     "previous": 13
-    },
-    {
-     "espn_id": "2599",
-     "key": null,
-     "school": "St. John's",
-     "record": "9-1",
-     "points": 537,
-     "first": 0,
-     "rank": 9,
-     "previous": 14
-    },
-    {
-     "espn_id": "258",
-     "key": null,
-     "school": "Virginia",
-     "record": "9-1",
-     "points": 535,
-     "first": 0,
-     "rank": 10,
-     "previous": 2
-    },
-    {
-     "espn_id": "2641",
-     "key": null,
-     "school": "Texas Tech",
-     "record": "7-1",
-     "points": 513,
-     "first": 0,
-     "rank": 11,
-     "previous": 11
-    },
-    {
-     "espn_id": "12",
-     "key": null,
-     "school": "Arizona",
      "record": "8-2",
-     "points": 493,
+     "points": 595,
      "first": 0,
-     "rank": 12,
-     "previous": 6
-    },
-    {
-     "espn_id": "26",
-     "key": null,
-     "school": "UCLA",
-     "record": "9-1",
-     "points": 424,
-     "first": 0,
-     "rank": 13,
-     "previous": 15
-    },
-    {
-     "espn_id": "84",
-     "key": null,
-     "school": "Indiana",
-     "record": "10-0",
-     "points": 311,
-     "first": 0,
-     "rank": 14,
-     "previous": 19
-    },
-    {
-     "espn_id": "2390",
-     "key": null,
-     "school": "Miami",
-     "record": "9-2",
-     "points": 303,
-     "first": 0,
-     "rank": 15,
-     "previous": 20
+     "rank": 7,
+     "previous": 8
     },
     {
      "espn_id": "99",
      "key": null,
      "school": "LSU",
-     "record": "10-0",
-     "points": 271,
+     "record": "11-0",
+     "points": 540,
      "first": 0,
-     "rank": 16,
-     "previous": 18
+     "rank": 8,
+     "previous": 16
     },
     {
-     "espn_id": "2633",
+     "espn_id": "258",
      "key": null,
-     "school": "Tennessee",
-     "record": "8-2",
-     "points": 251,
+     "school": "Virginia",
+     "record": "11-1",
+     "points": 519,
      "first": 0,
-     "rank": 17,
+     "rank": 9,
+     "previous": 10
+    },
+    {
+     "espn_id": "12",
+     "key": null,
+     "school": "Arizona",
+     "record": "9-2",
+     "points": 500,
+     "first": 0,
+     "rank": 10,
      "previous": 12
+    },
+    {
+     "espn_id": "2305",
+     "key": null,
+     "school": "Kansas",
+     "record": "9-2",
+     "points": 471,
+     "first": 0,
+     "rank": 11,
+     "previous": 5
+    },
+    {
+     "espn_id": "26",
+     "key": null,
+     "school": "UCLA",
+     "record": "10-1",
+     "points": 449,
+     "first": 0,
+     "rank": 12,
+     "previous": 13
+    },
+    {
+     "espn_id": "84",
+     "key": null,
+     "school": "Indiana",
+     "record": "12-0",
+     "points": 430,
+     "first": 0,
+     "rank": 13,
+     "previous": 14
     },
     {
      "espn_id": "41",
      "key": null,
      "school": "UConn",
-     "record": "5-3",
-     "points": 244,
-     "first": 0,
-     "rank": 18,
-     "previous": 15
-    },
-    {
-     "espn_id": "97",
-     "key": null,
-     "school": "Louisville",
      "record": "7-3",
-     "points": 227,
+     "points": 397,
      "first": 0,
-     "rank": 19,
-     "previous": 7
+     "rank": 14,
+     "previous": 18
     },
     {
-     "espn_id": "158",
+     "espn_id": "2599",
      "key": null,
-     "school": "Nebraska",
-     "record": "8-1",
-     "points": 223,
+     "school": "St. John's",
+     "record": "10-2",
+     "points": 374,
      "first": 0,
-     "rank": 20,
-     "previous": 17
+     "rank": 15,
+     "previous": 9
     },
     {
-     "espn_id": "252",
+     "espn_id": "2641",
      "key": null,
-     "school": "BYU",
-     "record": "8-1",
-     "points": 159,
+     "school": "Texas Tech",
+     "record": "8-2",
+     "points": 343,
      "first": 0,
-     "rank": 21,
-     "previous": 21
+     "rank": 16,
+     "previous": 11
     },
     {
      "espn_id": "30",
      "key": null,
      "school": "USC",
-     "record": "9-1",
-     "points": 149,
+     "record": "11-1",
+     "points": 299,
      "first": 0,
-     "rank": 22,
-     "previous": 24
+     "rank": 17,
+     "previous": 22
+    },
+    {
+     "espn_id": "158",
+     "key": null,
+     "school": "Nebraska",
+     "record": "10-1",
+     "points": 238,
+     "first": 0,
+     "rank": 18,
+     "previous": 20
+    },
+    {
+     "espn_id": "2390",
+     "key": null,
+     "school": "Miami",
+     "record": "9-3",
+     "points": 205,
+     "first": 0,
+     "rank": 19,
+     "previous": 15
     },
     {
      "espn_id": "145",
      "key": null,
      "school": "Ole Miss",
-     "record": "7-1",
-     "points": 133,
+     "record": "9-1",
+     "points": 199,
      "first": 0,
-     "rank": 23,
-     "previous": 25
-    },
-    {
-     "espn_id": "221",
-     "key": null,
-     "school": "Pittsburgh",
-     "record": "10-0",
-     "points": 110,
-     "first": 0,
-     "rank": 24,
-     "previous": null
+     "rank": 20,
+     "previous": 23
     },
     {
      "espn_id": "328",
      "key": "utah-state",
      "school": "Utah State",
-     "record": "8-1",
-     "points": 57,
+     "record": "10-1",
+     "points": 197,
      "first": 0,
-     "rank": 25,
-     "previous": null
+     "rank": 21,
+     "previous": 25
     },
     {
      "espn_id": "245",
      "key": null,
      "school": "Texas A&M",
-     "record": "9-1",
-     "points": 57,
+     "record": "10-1",
+     "points": 108,
+     "first": 0,
+     "rank": 22,
+     "previous": 25
+    },
+    {
+     "espn_id": "252",
+     "key": null,
+     "school": "BYU",
+     "record": "9-2",
+     "points": 73,
+     "first": 0,
+     "rank": 23,
+     "previous": 21
+    },
+    {
+     "espn_id": "277",
+     "key": null,
+     "school": "West Virginia",
+     "record": "9-2",
+     "points": 53,
+     "first": 0,
+     "rank": 24,
+     "previous": null
+    },
+    {
+     "espn_id": "97",
+     "key": null,
+     "school": "Louisville",
+     "record": "7-4",
+     "points": 52,
      "first": 0,
      "rank": 25,
-     "previous": null
+     "previous": 19
     }
    ],
    "others": [
     {
-     "espn_id": "2250",
-     "key": "gonzaga",
-     "school": "Gonzaga",
+     "espn_id": "2633",
+     "key": null,
+     "school": "Tennessee",
      "record": "0-0",
      "points": 40,
      "first": 0
@@ -669,23 +659,7 @@
      "key": null,
      "school": "Alabama",
      "record": "0-0",
-     "points": 14,
-     "first": 0
-    },
-    {
-     "espn_id": "277",
-     "key": null,
-     "school": "West Virginia",
-     "record": "0-0",
-     "points": 14,
-     "first": 0
-    },
-    {
-     "espn_id": "2579",
-     "key": null,
-     "school": "South Carolina",
-     "record": "0-0",
-     "points": 9,
+     "points": 31,
      "first": 0
     },
     {
@@ -693,63 +667,7 @@
      "key": null,
      "school": "Iowa State",
      "record": "0-0",
-     "points": 9,
-     "first": 0
-    },
-    {
-     "espn_id": "204",
-     "key": "oregon-state",
-     "school": "Oregon State",
-     "record": "0-0",
-     "points": 8,
-     "first": 0
-    },
-    {
-     "espn_id": "152",
-     "key": null,
-     "school": "NC State",
-     "record": "0-0",
-     "points": 8,
-     "first": 0
-    },
-    {
-     "espn_id": "2724",
-     "key": "wichita-state",
-     "school": "Wichita State",
-     "record": "0-0",
-     "points": 4,
-     "first": 0
-    },
-    {
-     "espn_id": "156",
-     "key": null,
-     "school": "Creighton",
-     "record": "0-0",
-     "points": 4,
-     "first": 0
-    },
-    {
-     "espn_id": "2628",
-     "key": null,
-     "school": "TCU",
-     "record": "0-0",
-     "points": 3,
-     "first": 0
-    },
-    {
-     "espn_id": "2608",
-     "key": "saint-marys",
-     "school": "Saint Mary's",
-     "record": "0-0",
-     "points": 3,
-     "first": 0
-    },
-    {
-     "espn_id": "2272",
-     "key": "high-point",
-     "school": "High Point",
-     "record": "0-0",
-     "points": 3,
+     "points": 21,
      "first": 0
     },
     {
@@ -757,13 +675,61 @@
      "key": null,
      "school": "Cincinnati",
      "record": "0-0",
-     "points": 3,
+     "points": 17,
      "first": 0
     },
     {
-     "espn_id": "130",
+     "espn_id": "2272",
+     "key": "high-point",
+     "school": "High Point",
+     "record": "0-0",
+     "points": 14,
+     "first": 0
+    },
+    {
+     "espn_id": "96",
      "key": null,
-     "school": "Michigan",
+     "school": "Kentucky",
+     "record": "0-0",
+     "points": 13,
+     "first": 0
+    },
+    {
+     "espn_id": "221",
+     "key": null,
+     "school": "Pittsburgh",
+     "record": "0-0",
+     "points": 10,
+     "first": 0
+    },
+    {
+     "espn_id": "204",
+     "key": "oregon-state",
+     "school": "Oregon State",
+     "record": "0-0",
+     "points": 10,
+     "first": 0
+    },
+    {
+     "espn_id": "2628",
+     "key": null,
+     "school": "TCU",
+     "record": "0-0",
+     "points": 7,
+     "first": 0
+    },
+    {
+     "espn_id": "156",
+     "key": null,
+     "school": "Creighton",
+     "record": "0-0",
+     "points": 6,
+     "first": 0
+    },
+    {
+     "espn_id": "152",
+     "key": null,
+     "school": "NC State",
      "record": "0-0",
      "points": 3,
      "first": 0
@@ -773,13 +739,29 @@
      "key": "grand-canyon",
      "school": "Grand Canyon",
      "record": "0-0",
+     "points": 2,
+     "first": 0
+    },
+    {
+     "espn_id": "2250",
+     "key": "gonzaga",
+     "school": "Gonzaga",
+     "record": "0-0",
+     "points": 2,
+     "first": 0
+    },
+    {
+     "espn_id": "2579",
+     "key": null,
+     "school": "South Carolina",
+     "record": "0-0",
      "points": 1,
      "first": 0
     },
     {
-     "espn_id": "96",
+     "espn_id": "2550",
      "key": null,
-     "school": "Kentucky",
+     "school": "Seton Hall",
      "record": "0-0",
      "points": 1,
      "first": 0

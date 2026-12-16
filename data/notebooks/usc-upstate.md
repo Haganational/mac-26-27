@@ -1,6 +1,6 @@
 # Darius Lyles, The Spartanburg Observer
 
-_USC Upstate (Big South). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_USC Upstate (Big South). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -103,3 +103,4 @@ Darius Lyles edits The Spartanburg Observer and calls Spartanburg the Hub City a
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/a10/games/401922287.html <!-- post:401922287:preview -->
 - 2026-12-12: L 62-69 at Davidson Wildcats. Barometer 52 (steady). <!-- g:401922287 -->
 - 2026-12-13: Social recap posted (L 62-69 vs Davidson Wildcats): https://hardwoodbricks.com/a10/games/401922287.html <!-- post:401922287:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401902285.html <!-- post:401902285:preview -->

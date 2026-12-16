@@ -1,6 +1,6 @@
 # Jalen Pierce, The High Point Examiner
 
-_High Point (Big South). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_High Point (Big South). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Jalen Pierce edits The High Point Examiner and reviews Panthers basketball like 
 
 ## Barometer
 
-**92 of 100, giddy.** Record 12-0 (0-0 in conference), streak W12, last five WWWWW.
+**93 of 100, giddy.** Record 13-0 (0-0 in conference), streak W13, last five WWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Jalen editorializes: 86% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Jalen editorializes: 87% of stories right now.
 
 ## School and town
 
@@ -102,3 +102,5 @@ Jalen Pierce edits The High Point Examiner and reviews Panthers basketball like 
 - 2026-12-12: W 92-69 vs (neutral) Miami (OH) RedHawks. Barometer 92 (giddy). <!-- g:401911052 -->
 - 2026-12-12: Social recap posted (W 92-69 vs Miami (OH) RedHawks): https://hardwoodbricks.com/games/401911052.html <!-- post:401911052:recap -->
 - 2026-12-14: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401920418.html <!-- post:401920418:preview -->
+- 2026-12-16: W 86-58 vs North Carolina Central Eagles. Barometer 93 (giddy). <!-- g:401920418 -->
+- 2026-12-16: Social recap posted (W 86-58 vs North Carolina Central Eagles): https://hardwoodbricks.com/bigsouth/games/401920418.html <!-- post:401920418:recap -->

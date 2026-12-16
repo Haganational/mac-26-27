@@ -1,6 +1,6 @@
 # Ray Abernathy, The Athens Clarion
 
-_Ohio (MAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_Ohio (MAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -99,3 +99,4 @@ Ray Abernathy was born in Nelsonville, rolled into Athens in the fall of 1985 wi
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/games/401928846.html <!-- post:401928846:preview -->
 - 2026-12-13: W 113-51 vs Kent State Tuscarawas Golden Eagles. Barometer 62 (steady). <!-- g:401928846 -->
 - 2026-12-14: Social recap posted (W 113-51 vs Kent State Tuscarawas Golden Eagles): https://hardwoodbricks.com/games/401928846.html <!-- post:401928846:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/games/401911054.html <!-- post:401911054:preview -->

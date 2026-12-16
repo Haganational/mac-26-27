@@ -1,6 +1,6 @@
 # Boyd Henley, The Jonesboro Clarion
 
-_Arkansas State (Sun Belt). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_Arkansas State (Sun Belt). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -71,7 +71,7 @@ Boyd Henley farms rice in the Delta outside Jonesboro and guides duck hunters be
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -103,3 +103,4 @@ Boyd Henley farms rice in the Delta outside Jonesboro and guides duck hunters be
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401920853.html <!-- post:401920853:preview -->
 - 2026-12-12: L 84-96 at St. Thomas Tommies. Barometer 65 (buoyant). <!-- g:401920853 -->
 - 2026-12-12: Social recap posted (L 84-96 vs St. Thomas Tommies): https://hardwoodbricks.com/sunbelt/games/401920853.html <!-- post:401920853:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911948.html <!-- post:401911948:preview -->

@@ -1,6 +1,6 @@
 # Enzo Moretti, The Near West Lantern
 
-_UIC (Missouri Valley). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_UIC (Missouri Valley). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Enzo Moretti grew up on Taylor Street in Chicago's Little Italy, a few blocks fr
 
 ## Barometer
 
-**74 of 100, buoyant.** Record 8-3 (1-0 in conference), streak W4, last five LWWWW.
+**80 of 100, giddy.** Record 9-3 (2-0 in conference), streak W5, last five WWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Enzo editorializes: 75% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Enzo editorializes: 79% of stories right now.
 
 ## School and town
 
@@ -99,3 +99,5 @@ Enzo Moretti grew up on Taylor Street in Chicago's Little Italy, a few blocks fr
 - 2026-12-12: W 74-68 at Milwaukee Panthers. Barometer 74 (buoyant). <!-- g:401926871 -->
 - 2026-12-12: Social recap posted (W 74-68 vs Milwaukee Panthers): https://hardwoodbricks.com/horizon/games/401926871.html <!-- post:401926871:recap -->
 - 2026-12-14: Social preview posted: https://hardwoodbricks.com/mvc/games/401922512.html <!-- post:401922512:preview -->
+- 2026-12-16: W 79-64 vs Indiana State. Barometer 80 (giddy). <!-- g:401922512 -->
+- 2026-12-16: Social recap posted (W 79-64 vs Indiana State): https://hardwoodbricks.com/mvc/games/401922512.html <!-- post:401922512:recap -->

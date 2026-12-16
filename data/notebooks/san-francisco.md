@@ -1,6 +1,6 @@
 # Hollis Wexford, The Lone Mountain Mercury
 
-_San Francisco (WCC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_San Francisco (WCC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -101,3 +101,4 @@ Hollis Wexford spent thirty years as maître d' at a grand Nob Hill hotel dining
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/pac12/games/401921068.html <!-- post:401921068:preview -->
 - 2026-12-12: W 64-52 at Fresno State Bulldogs. Barometer 67 (buoyant). <!-- g:401921068 -->
 - 2026-12-13: Social recap posted (W 64-52 vs Fresno State Bulldogs): https://hardwoodbricks.com/pac12/games/401921068.html <!-- post:401921068:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/pac12/games/401921069.html <!-- post:401921069:preview -->

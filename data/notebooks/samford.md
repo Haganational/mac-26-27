@@ -1,6 +1,6 @@
 # Will Ashford, The Homewood Almanac
 
-_Samford (SoCon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_Samford (SoCon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Will Ashford is an insurance claims adjuster in Homewood who has spent more of h
 
 ## Barometer
 
-**50 of 100, steady.** Record 6-4 (0-1 in conference), streak L2, last five WWWLL.
+**57 of 100, steady.** Record 7-4 (0-1 in conference), streak W1, last five WWLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Will editorializes: 60% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Will editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -97,3 +97,5 @@ Will Ashford is an insurance claims adjuster in Homewood who has spent more of h
 - 2026-12-13: L 57-73 at Presbyterian Blue Hose. Barometer 50 (steady). <!-- g:401926118 -->
 - 2026-12-13: Social recap posted (L 57-73 vs Presbyterian Blue Hose): https://hardwoodbricks.com/socon/games/401926118.html <!-- post:401926118:recap -->
 - 2026-12-14: Social preview posted: https://hardwoodbricks.com/socon/games/401926119.html <!-- post:401926119:preview -->
+- 2026-12-15: W 86-51 vs Bryan Lions. Barometer 57 (steady). <!-- g:401926119 -->
+- 2026-12-15: Social recap posted (W 86-51 vs Bryan Lions): https://hardwoodbricks.com/socon/games/401926119.html <!-- post:401926119:recap -->

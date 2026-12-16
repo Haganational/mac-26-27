@@ -1,6 +1,6 @@
 # Fern Whitaker, The Asheville Dispatch
 
-_UNC Asheville (Big South). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_UNC Asheville (Big South). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -100,3 +100,4 @@ Fern Whitaker edits The Asheville Dispatch and reviews Bulldogs basketball like 
 - 2026-12-09: Social preview posted: https://hardwoodbricks.com/summit/games/401920852.html <!-- post:401920852:preview -->
 - 2026-12-11: L 75-82 at St. Thomas Tommies. Barometer 50 (steady). <!-- g:401920852 -->
 - 2026-12-11: Social recap posted (L 75-82 vs St. Thomas Tommies): https://hardwoodbricks.com/summit/games/401920852.html <!-- post:401920852:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/asun/games/401922236.html <!-- post:401922236:preview -->

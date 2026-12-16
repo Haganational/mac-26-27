@@ -1,6 +1,6 @@
 # Roxanne Vega, The Dayton Dispatch
 
-_Dayton (A-10). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_Dayton (A-10). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Roxanne Vega grew up in Dayton's East End, the daughter of a Mexican-American ma
 
 ## Barometer
 
-**45 of 100, steady.** Record 5-6 (0-0 in conference), streak L2, last five LWWLL.
+**53 of 100, steady.** Record 6-6 (0-0 in conference), streak W1, last five WWLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Roxanne editorializes: 63% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Roxanne editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -102,3 +102,5 @@ Roxanne Vega grew up in Dayton's East End, the daughter of a Mexican-American ma
 - 2026-12-13: L 77-81 vs South Florida Bulls. Barometer 45 (steady). <!-- g:401911191 -->
 - 2026-12-13: Social recap posted (L 77-81 vs South Florida Bulls): https://hardwoodbricks.com/a10/games/401911191.html <!-- post:401911191:recap -->
 - 2026-12-14: Social preview posted: https://hardwoodbricks.com/a10/games/401911192.html <!-- post:401911192:preview -->
+- 2026-12-16: W 67-55 vs UT Rio Grande Valley Vaqueros. Barometer 53 (steady). <!-- g:401911192 -->
+- 2026-12-16: Social recap posted (W 67-55 vs UT Rio Grande Valley Vaqueros): https://hardwoodbricks.com/a10/games/401911192.html <!-- post:401911192:recap -->

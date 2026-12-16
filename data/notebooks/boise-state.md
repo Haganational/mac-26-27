@@ -1,6 +1,6 @@
 # Boone Rourke, The Boise Ledger
 
-_Boise State (Pac-12). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_Boise State (Pac-12). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -73,7 +73,7 @@ Boone Rourke spent ten summers as a seasonal ranger in the Idaho backcountry, wh
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -105,3 +105,4 @@ Boone Rourke spent ten summers as a seasonal ranger in the Idaho backcountry, wh
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/pac12/games/401925101.html <!-- post:401925101:preview -->
 - 2026-12-12: W 94-62 vs Texas A&M-Corpus Christi Islanders. Barometer 65 (buoyant). <!-- g:401925101 -->
 - 2026-12-12: Social recap posted (W 94-62 vs Texas A&M-Corpus Christi Islanders): https://hardwoodbricks.com/pac12/games/401925101.html <!-- post:401925101:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/bigwest/games/401920437.html <!-- post:401920437:preview -->

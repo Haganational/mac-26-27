@@ -1,6 +1,6 @@
 # Darla Pruitt, The Tulsa Dispatch
 
-_Tulsa (American). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_Tulsa (American). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Darla Pruitt spent thirty-four years as an aircraft mechanic at the American Air
 
 ## Barometer
 
-**77 of 100, buoyant.** Record 8-3 (0-0 in conference), streak W4, last five LWWWW.
+**83 of 100, giddy.** Record 9-3 (0-0 in conference), streak W5, last five WWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Darla editorializes: 77% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Darla editorializes: 81% of stories right now.
 
 ## School and town
 
@@ -72,7 +72,7 @@ Darla Pruitt spent thirty-four years as an aircraft mechanic at the American Air
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 6
 
 ## Log
 
@@ -104,3 +104,4 @@ Darla Pruitt spent thirty-four years as an aircraft mechanic at the American Air
 - 2026-12-12: W 85-64 vs Florida A&M Rattlers. Barometer 77 (buoyant). <!-- g:401925869 -->
 - 2026-12-12: Social recap posted (W 85-64 vs Florida A&M Rattlers): https://hardwoodbricks.com/american/games/401925869.html <!-- post:401925869:recap -->
 - 2026-12-14: Social preview posted: https://hardwoodbricks.com/american/games/401921039.html <!-- post:401921039:preview -->
+- 2026-12-16: W 86-66 vs Jackson State Tigers. Barometer 83 (giddy). <!-- g:401921039 -->

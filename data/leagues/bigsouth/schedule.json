@@ -4438,21 +4438,21 @@
     "key": "presbyterian",
     "name": "Presbyterian Blue Hose",
     "abbr": "PRES",
-    "score": null,
-    "winner": null
+    "score": 107,
+    "winner": true
    },
    "away": {
     "espn_id": "2019",
     "key": null,
     "name": "Allen Yellow Jackets",
     "abbr": "ALNU",
-    "score": null,
-    "winner": null
+    "score": 65,
+    "winner": false
    },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "status": "STATUS_FINAL",
+   "completed": true,
    "live": false,
-   "detail": ""
+   "detail": "Final"
   },
   {
    "game_id": "401920418",
@@ -4483,21 +4483,21 @@
     "key": "high-point",
     "name": "High Point Panthers",
     "abbr": "HPU",
-    "score": null,
-    "winner": null
+    "score": 86,
+    "winner": true
    },
    "away": {
     "espn_id": "2428",
     "key": null,
     "name": "North Carolina Central Eagles",
     "abbr": "NCCU",
-    "score": null,
-    "winner": null
+    "score": 58,
+    "winner": false
    },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "status": "STATUS_FINAL",
+   "completed": true,
    "live": false,
-   "detail": ""
+   "detail": "Final"
   },
   {
    "game_id": "401922057",
@@ -4528,21 +4528,21 @@
     "key": "radford",
     "name": "Radford Highlanders",
     "abbr": "RAD",
-    "score": null,
-    "winner": null
+    "score": 93,
+    "winner": true
    },
    "away": {
     "espn_id": "495",
     "key": null,
     "name": "Bluefield Ramblin' Rams",
     "abbr": "BLU",
-    "score": null,
-    "winner": null
+    "score": 43,
+    "winner": false
    },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "status": "STATUS_FINAL",
+   "completed": true,
    "live": false,
-   "detail": ""
+   "detail": "Final"
   },
   {
    "game_id": "401909734",
@@ -4573,7 +4573,7 @@
     "key": null,
     "name": "Wake Forest Demon Deacons",
     "abbr": "WAKE",
-    "score": null,
+    "score": 88,
     "winner": null
    },
    "away": {
@@ -4581,13 +4581,13 @@
     "key": "gardner-webb",
     "name": "Gardner-Webb Runnin' Bulldogs",
     "abbr": "GWEB",
-    "score": null,
+    "score": 51,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:52 - 2nd"
   },
   {
    "game_id": "401911385",
@@ -8936,5 +8936,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-15T04:20:22+00:00"
+ "live_at": "2026-12-16T03:47:24+00:00"
 }

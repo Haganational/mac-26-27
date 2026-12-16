@@ -1,6 +1,6 @@
 # Hank Sorensen, The Newark Chronicle
 
-_Delaware (CUSA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_Delaware (CUSA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Hank Sorensen sold poultry feed up and down the Delmarva Peninsula for twenty-ei
 
 ## Barometer
 
-**68 of 100, buoyant.** Record 7-4 (0-0 in conference), streak W3, last five LLWWW.
+**75 of 100, buoyant.** Record 8-4 (0-0 in conference), streak W4, last five LWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Hank editorializes: 71% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Hank editorializes: 76% of stories right now.
 
 ## School and town
 
@@ -98,3 +98,5 @@ Hank Sorensen sold poultry feed up and down the Delmarva Peninsula for twenty-ei
 - 2026-12-11: W 84-69 vs William & Mary Tribe. Barometer 68 (buoyant). <!-- g:401918459 -->
 - 2026-12-11: Social recap posted (W 84-69 vs William & Mary Tribe): https://hardwoodbricks.com/caa/games/401918459.html <!-- post:401918459:recap -->
 - 2026-12-14: Social preview posted: https://hardwoodbricks.com/a10/games/401920909.html <!-- post:401920909:preview -->
+- 2026-12-16: W 71-68 at Duquesne Dukes. Barometer 75 (buoyant). <!-- g:401920909 -->
+- 2026-12-16: Social recap posted (W 71-68 vs Duquesne Dukes): https://hardwoodbricks.com/a10/games/401920909.html <!-- post:401920909:recap -->

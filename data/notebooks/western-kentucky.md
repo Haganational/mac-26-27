@@ -1,6 +1,6 @@
 # Mallory Hayes, The Bowling Green Clarion
 
-_Western Kentucky (CUSA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_Western Kentucky (CUSA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -100,3 +100,4 @@ Mallory Hayes gave campus tours at Western Kentucky for four years and walked up
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/american/games/401919025.html <!-- post:401919025:preview -->
 - 2026-12-13: W 89-68 vs UAB Blazers. Barometer 58 (steady). <!-- g:401919025 -->
 - 2026-12-13: Social recap posted (W 89-68 vs UAB Blazers): https://hardwoodbricks.com/american/games/401919025.html <!-- post:401919025:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/asun/games/401920713.html <!-- post:401920713:preview -->

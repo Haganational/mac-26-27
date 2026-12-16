@@ -1,6 +1,6 @@
 # Gary Mercer, The Bowling Green Mercury
 
-_Bowling Green (MAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_Bowling Green (MAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -96,3 +96,4 @@ Gary Mercer is a third-generation Wood County farmer who sold the soybean ground
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/games/401911040.html <!-- post:401911040:preview -->
 - 2026-12-05: W 84-64 vs Western Michigan. Barometer 51 (steady). <!-- g:401911040 -->
 - 2026-12-05: Social recap posted (W 84-64 vs Western Michigan): https://hardwoodbricks.com/games/401911040.html <!-- post:401911040:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/games/401911055.html <!-- post:401911055:preview -->

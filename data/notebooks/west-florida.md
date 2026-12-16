@@ -1,6 +1,6 @@
 # Brianna Jenkins, The Pensacola Mercury
 
-_West Florida (ASUN). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_West Florida (ASUN). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -102,3 +102,4 @@ Brianna Jenkins grew up in Pensacola's Belmont-DeVilliers neighborhood, the daug
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/asun/games/401921246.html <!-- post:401921246:preview -->
 - 2026-12-13: L 73-76 vs Navy Midshipmen. Barometer 38 (testy). <!-- g:401921246 -->
 - 2026-12-13: Social recap posted (L 73-76 vs Navy Midshipmen): https://hardwoodbricks.com/asun/games/401921246.html <!-- post:401921246:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/asun/games/401922256.html <!-- post:401922256:preview -->

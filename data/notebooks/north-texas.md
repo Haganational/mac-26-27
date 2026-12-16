@@ -1,6 +1,6 @@
 # Wade Kittredge, The Denton Courier
 
-_North Texas (American). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_North Texas (American). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -70,7 +70,7 @@ Wade Kittredge spent twelve years holding a stop-slow sign on I-35 and has opini
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -99,3 +99,4 @@ Wade Kittredge spent twelve years holding a stop-slow sign on I-35 and has opini
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/pac12/games/401921421.html <!-- post:401921421:preview -->
 - 2026-12-13: L 73-83 vs (neutral) Texas State Bobcats. Barometer 55 (steady). <!-- g:401921421 -->
 - 2026-12-14: Social recap posted (L 73-83 vs Texas State Bobcats): https://hardwoodbricks.com/pac12/games/401921421.html <!-- post:401921421:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/american/games/401925834.html <!-- post:401925834:preview -->

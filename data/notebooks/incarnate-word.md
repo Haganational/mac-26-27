@@ -1,6 +1,6 @@
 # Rudy Salinas, The Alamo Heights Almanac
 
-_Incarnate Word (Southland). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_Incarnate Word (Southland). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Rudy Salinas grew up in San Antonio's North Side, worked fifteen years as a phar
 
 ## Barometer
 
-**16 of 100, despondent.** Record 1-10 (0-2 in conference), streak L5, last five LLLLL.
+**13 of 100, despondent.** Record 1-11 (0-2 in conference), streak L6, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Rudy editorializes: 81% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Rudy editorializes: 83% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Rudy Salinas grew up in San Antonio's North Side, worked fifteen years as a phar
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -100,3 +100,5 @@ Rudy Salinas grew up in San Antonio's North Side, worked fifteen years as a phar
 - 2026-12-10: L 55-88 at Gonzaga Bulldogs. Barometer 16 (despondent). <!-- g:401929188 -->
 - 2026-12-10: Social recap posted (L 55-88 vs Gonzaga Bulldogs): https://hardwoodbricks.com/pac12/games/401929188.html <!-- post:401929188:recap -->
 - 2026-12-14: Social preview posted: https://hardwoodbricks.com/southland/games/401921137.html <!-- post:401921137:preview -->
+- 2026-12-16: L 35-79 at Texas Tech Red Raiders. Barometer 13 (despondent). <!-- g:401921137 -->
+- 2026-12-16: Social recap posted (L 35-79 vs Texas Tech Red Raiders): https://hardwoodbricks.com/southland/games/401921137.html <!-- post:401921137:recap -->

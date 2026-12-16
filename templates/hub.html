@@ -42,7 +42,7 @@
     Top to bottom: scores ribbon, the nameplate (Olmsted gym floor fading into Ryors Hall brick, the original logo's idea,
     black paint lettering), the big picture with the Home Desk beside it, the strip of what else could lead,
     three numbers, the finals and Find anything. -#}
-<div class="wall">{{ hub_bar(eds, "", socials=True, mateo=True) }}
+<div class="wall mq-pow">{{ hub_bar(eds, "", socials=True, mateo=True) }}
 <i class="wx" aria-hidden="true"></i>
 {#- The front door (Matthew, Dec 11 2026): a hunter green marquee on the brick wall; the letter board is tonight's slate. -#}
 <div class="mq">
@@ -53,6 +53,7 @@
     {% if marquee %}<div class="mq-board" aria-label="On the board">
       <a class="hd" href="#scores">{{ marquee.head }}{% if marquee.head_more %}<span class="tv"> · {{ marquee.head_more }}</span>{% endif %}</a>
       {% for r in marquee.rows %}<a href="{{ r.href }}" class="mq-row {{ 'live ' if r.live }}{{ 'is-final ' if r.final }}{{ r.fit }}"{% if r.gid %} data-gid="{{ r.gid }}" data-t="{{ r.t }}" data-a="{{ r.away }}" data-h="{{ r.home }}"{% endif %}><b class="mq-l">{{ r.lead }}</b> <span class="mq-t">{{ r.text }}</span>{% if r.more %}<span class="tv"> · {{ r.more }}</span>{% endif %}</a>{% endfor %}
+      {% if marquee.story %}<a class="mq-row story {{ marquee.story.fit }}" href="{{ marquee.story.href }}"><b class="mq-l">{{ marquee.story.lead }}</b> <span class="mq-t">{{ marquee.story.text }}</span></a>{% endif %}
       {% if marquee.show %}<a class="show" href="{{ marquee.show.href }}"><span class="tv">Now showing: </span>{{ marquee.show.text }}</a>{% endif %}
     </div>{% endif %}
   </div></div>
@@ -243,11 +244,21 @@
      changed flip. Reduced-motion readers get the new line with no flip. */
   function mqSet(e,lead,text,live){var l=e.querySelector('.mq-l'),t=e.querySelector('.mq-t');if(!l||!t)return;
     var old=t.dataset.v||t.textContent,tv=e.querySelector('.tv');if(tv)tv.remove();
-    l.textContent=lead;e.classList.toggle('live',live);if(old===text&&t.dataset.v)return;
+    if(l.textContent!==lead){l.textContent=lead;if(window.mqCut)window.mqCut(l);}e.classList.toggle('live',live);if(old===text&&t.dataset.v)return;
     t.dataset.v=text;t.textContent='';var n=0;
-    text.split('').forEach(function(c,i){var s=document.createElement('i');s.textContent=c;if(c!==old.charAt(i)){s.className='flip';s.style.animationDelay=(n++*45)+'ms';}t.appendChild(s);});
+    text.split('').forEach(function(c,i){var s=document.createElement('i');s.textContent=c;if(c===' ')s.className='sp';else if(c!==old.charAt(i)){s.className='flip';s.style.animationDelay=(n++*45)+'ms';}t.appendChild(s);});
     t.setAttribute('aria-label',text);}
   window.mqSet=mqSet;
+  /* Letter tiles (Matthew, Dec 15 2026): one tile per letter on every board line, each with a hair of tilt and sag. */
+  (function(){var bd=document.querySelector('.mq-board');if(!bd)return;var k=7;
+    function rnd(){k=(k*1103515245+12345)&0x7fffffff;return k/0x7fffffff;}
+    function cut(n){[].slice.call(n.childNodes).forEach(function(c){
+      if(c.nodeType===3){var f=document.createDocumentFragment();c.nodeValue.split('').forEach(function(ch){var i=document.createElement('i');i.textContent=ch;
+        if(ch===' '||ch==='\u00a0')i.className='sp';else{i.style.setProperty('--j',((rnd()-.5)*2.4).toFixed(2)+'deg');i.style.setProperty('--y',((rnd()-.5)*1.6).toFixed(1)+'px');}f.appendChild(i);});n.replaceChild(f,c);}
+      else if(c.nodeType===1&&c.tagName!=='I')cut(c);});}
+    [].slice.call(bd.children).forEach(function(a){var t=a.textContent.replace(/\s+/g,' ').trim();a.setAttribute('aria-label',t);
+      [].slice.call(a.querySelectorAll('.mq-t')).forEach(function(m){if(!m.dataset.v)m.dataset.v=m.textContent;});cut(a);});
+    window.mqCut=cut;bd.classList.add('mq-tiles');})();
   /* One slow chase round the sign for a major upset, once per reader per upset. */
   (function(){var b=document.querySelector('.mq-box[data-chase]');if(!b)return;var k='hb-chase',v=b.dataset.chase;
     try{if(localStorage.getItem(k)===v&&!/[?&]chase=1/.test(location.search))return;localStorage.setItem(k,v);}catch(x){}

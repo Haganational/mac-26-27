@@ -1,6 +1,6 @@
 # Curtis Mayes, The Montgomery Beacon
 
-_Alabama State (SWAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_Alabama State (SWAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -70,7 +70,7 @@ Curtis Mayes spent thirty years as an aircraft mechanic at the Air Force base in
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -101,3 +101,4 @@ Curtis Mayes spent thirty years as an aircraft mechanic at the Air Force base in
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/swac/games/401920801.html <!-- post:401920801:preview -->
 - 2026-12-13: L 44-88 at Auburn Tigers. Barometer 26 (despondent). <!-- g:401920801 -->
 - 2026-12-13: Social recap posted (L 44-88 vs Auburn Tigers): https://hardwoodbricks.com/swac/games/401920801.html <!-- post:401920801:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/asun/games/401922256.html <!-- post:401922256:preview -->

@@ -1,6 +1,6 @@
 # Darius Hill, The Lorman Banner
 
-_Alcorn State (SWAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_Alcorn State (SWAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -50,7 +50,7 @@ Darius Hill is a forester who spent twenty years walking the woods around Lorman
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 3
+- Social posts on their games: 4
 
 ## Log
 
@@ -79,3 +79,4 @@ Darius Hill is a forester who spent twenty years walking the woods around Lorman
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/asun/games/401922214.html <!-- post:401922214:preview -->
 - 2026-12-13: L 76-87 at Florida Gulf Coast Eagles. Barometer 8 (despondent). <!-- g:401922214 -->
 - 2026-12-13: Social recap posted (L 76-87 vs Florida Gulf Coast Eagles): https://hardwoodbricks.com/asun/games/401922214.html <!-- post:401922214:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/swac/games/401921725.html <!-- post:401921725:preview -->

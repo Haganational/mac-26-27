@@ -1,6 +1,6 @@
 # Claire Beaumont, The Oxford Spectator
 
-_Miami (OH) (MAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_Miami (OH) (MAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -95,3 +95,4 @@ Claire Beaumont is old Cincinnati money, a third-generation Miami legacy, Phi Be
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/games/401911052.html <!-- post:401911052:preview -->
 - 2026-12-12: L 69-92 vs (neutral) High Point Panthers. Barometer 55 (steady). <!-- g:401911052 -->
 - 2026-12-12: Social recap posted (L 69-92 vs High Point Panthers): https://hardwoodbricks.com/games/401911052.html <!-- post:401911052:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/games/401911055.html <!-- post:401911055:preview -->

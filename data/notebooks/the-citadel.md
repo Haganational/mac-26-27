@@ -1,6 +1,6 @@
 # Col. Avery Lang, The Charleston Courant
 
-_The Citadel (SoCon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_The Citadel (SoCon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -98,3 +98,4 @@ Col. Avery Lang spent twenty-six years in the Army as a logistics officer and re
 - 2026-12-08: Social preview posted: https://hardwoodbricks.com/socon/games/401920312.html <!-- post:401920312:preview -->
 - 2026-12-10: L 62-71 at Georgia Tech Yellow Jackets. Barometer 32 (testy). <!-- g:401920312 -->
 - 2026-12-10: Social recap posted (L 62-71 vs Georgia Tech Yellow Jackets): https://hardwoodbricks.com/socon/games/401920312.html <!-- post:401920312:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/socon/games/401926163.html <!-- post:401926163:preview -->

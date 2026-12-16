@@ -1,6 +1,6 @@
 # Curtis Delchamps, The Mobile Compass
 
-_South Alabama (Sun Belt). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_South Alabama (Sun Belt). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -69,7 +69,7 @@ Curtis Delchamps grew up on Mobile Bay's Eastern Shore and spent fifteen years r
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 2
+- Social posts on their games: 3
 
 ## Log
 
@@ -99,3 +99,4 @@ Curtis Delchamps grew up on Mobile Bay's Eastern Shore and spent fifteen years r
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/american/games/401929621.html <!-- post:401929621:preview -->
 - 2026-12-05: W 75-65 vs UTSA Roadrunners. Barometer 62 (steady). <!-- g:401929621 -->
 - 2026-12-05: Social recap posted (W 75-65 vs UTSA Roadrunners): https://hardwoodbricks.com/american/games/401929621.html <!-- post:401929621:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911948.html <!-- post:401911948:preview -->

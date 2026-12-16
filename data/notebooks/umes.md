@@ -1,6 +1,6 @@
 # Shanice Hall, The Princess Anne Chronicle
 
-_Maryland Eastern Shore (MEAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_Maryland Eastern Shore (MEAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -102,3 +102,4 @@ Shanice Hall edits The Princess Anne Chronicle and is shamelessly loyal to the S
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/patriot/games/401912218.html <!-- post:401912218:preview -->
 - 2026-12-13: L 42-75 vs American University Eagles. Barometer 9 (despondent). <!-- g:401912218 -->
 - 2026-12-13: Social recap posted (L 42-75 vs American University Eagles): https://hardwoodbricks.com/patriot/games/401912218.html <!-- post:401912218:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/a10/games/401920199.html <!-- post:401920199:preview -->

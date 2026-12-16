@@ -1,6 +1,6 @@
 # Marisol Vega, The Tamiami Register
 
-_FIU (CUSA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_FIU (CUSA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -99,3 +99,4 @@ Marisol Vega kept the books at her aunt's Cuban cafeteria in Westchester and wor
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/cusa/games/401909549.html <!-- post:401909549:preview -->
 - 2026-12-12: L 73-92 at Xavier Musketeers. Barometer 45 (steady). <!-- g:401909549 -->
 - 2026-12-13: Social recap posted (L 73-92 vs Xavier Musketeers): https://hardwoodbricks.com/cusa/games/401909549.html <!-- post:401909549:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/cusa/games/401921758.html <!-- post:401921758:preview -->

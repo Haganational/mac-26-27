@@ -1,6 +1,6 @@
 # Hattie Farmer, The Farmville Lantern
 
-_Longwood (Big South). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-15._
+_Longwood (Big South). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-16._
 
 ## Who they are
 
@@ -98,3 +98,4 @@ Hattie Farmer taught fourth grade in Prince Edward County for most of her life a
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401922051.html <!-- post:401922051:preview -->
 - 2026-12-12: L 80-91 at Delaware State Hornets. Barometer 52 (steady). <!-- g:401922051 -->
 - 2026-12-12: Social recap posted (L 80-91 vs Delaware State Hornets): https://hardwoodbricks.com/bigsouth/games/401922051.html <!-- post:401922051:recap -->
+- 2026-12-15: Social preview posted: https://hardwoodbricks.com/caa/games/401921145.html <!-- post:401921145:preview -->
