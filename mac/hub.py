@@ -581,7 +581,7 @@ def json_ld(eds: list[dict[str, Any]], base: str = SITE_BASE, mh: dict[str, Any]
     ]}
 
 
-PRIVACY_UPDATED = "December 6, 2026"
+PRIVACY_UPDATED = "December 16, 2026"
 
 
 def morning_config() -> dict[str, Any] | None:
@@ -989,6 +989,11 @@ def build(site_root: Path | None = None, base: str = SITE_BASE) -> Path:
     # Privacy policy: the Google OAuth consent screen for the YouTube uploader links here.
     (site_root / "privacy.html").write_text(env.get_template("privacy.html").render(
         eds=eds, base=base, noindex=SITE_NOINDEX, mh=mh, updated=PRIVACY_UPDATED, morning=morning))
+    (site_root / "terms.html").write_text(env.get_template("terms.html").render(
+        eds=eds, base=base, noindex=SITE_NOINDEX, mh=mh, updated=PRIVACY_UPDATED))
+    # Where TikTok sends the sign-in code for mac/tiktok.py (the redirect URI registered on the TikTok app).
+    (site_root / "tiktok" / "callback").mkdir(parents=True, exist_ok=True)
+    (site_root / "tiktok" / "callback" / "index.html").write_text(env.get_template("tiktok_callback.html").render())
     if morning:
         (site_root / "morning").mkdir(exist_ok=True)
         (site_root / "morning" / "index.html").write_text(env.get_template("morning.html").render(

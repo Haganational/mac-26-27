@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms of service · Hardwood Bricks</title>
+<meta name="description" content="The terms for reading Hardwood Bricks and watching our videos and shows.">
+{% if noindex %}<meta name="robots" content="noindex, nofollow">
+{% endif %}<link rel="canonical" href="{{ base }}terms.html">
+<meta name="theme-color" content="#1b3b2b">
+<link rel="icon" href="static/og/icon-192.png" type="image/png">
+{% include "_hub_style.html" %}
+</head>
+<body>
+{% from "_hub_bar.html" import hub_bar, hub_foot %}{{ hub_bar(eds, "") }}
+<main class="mast">
+  <section class="hero" style="background:none;border:0;padding:28px 0 0">
+    <h1>Terms of service</h1>
+    <p>Hardwood Bricks is a free, independent college basketball site, with videos and shows on our own social accounts. By reading it or watching them you agree to these terms. Last updated {{ updated }}.</p>
+  </section>
+  <section id="content" aria-labelledby="h-content">
+    <h2 id="h-content">Our content</h2>
+    <ul>
+      <li><b>Our anchors are fictional AI personas.</b> They are not real people and are not affiliated with any school, conference or team. Matthew Hagan is real, and his segments are his own voice.</li>
+      <li><b>Picks are entertainment, not advice.</b> Nothing here is a recommendation to bet. If you do bet, you must be 21 or older where you live and follow its law. Gambling problem? Call 1-800-GAMBLER.</li>
+      <li><b>Scores and stats</b> come from public sources and can be wrong or late. Check an official source before you rely on one.</li>
+      <li>Our words, images, videos and music are ours or used with permission, or are in the public domain. You may link to and share our pages and posts as the networks allow; please don't republish them whole without asking.</li>
+    </ul>
+  </section>
+  <section id="social" aria-labelledby="h-social">
+    <h2 id="h-social">Our posting tools</h2>
+    <p>We post our own videos to our own YouTube, Facebook, Instagram, Threads, Bluesky and TikTok accounts with automated tools we built for that alone. They sign in only to Hardwood Bricks accounts and never act for anyone else. Each network's own terms cover what you do there.</p>
+  </section>
+  <section id="links" aria-labelledby="h-links">
+    <h2 id="h-links">Links, changes and contact</h2>
+    <p>We link to other sites, and their terms apply once you follow a link. The site is provided as is, without warranties, and we aren't liable for how you use it. How we handle information is in our <a href="privacy.html">privacy policy</a>. If these terms change, we'll update this page and its date. Questions go to {% if mh.email %}<a href="mailto:{{ mh.email }}">{{ mh.email }}</a>{% else %}the editor{% endif %}.</p>
+  </section>
+</main>
+{% call hub_foot(eds) %}{% endcall %}
+</body>
+</html>

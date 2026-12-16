@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TikTok sign-in · Hardwood Bricks</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1b3b2b">
+{% include "_hub_style.html" %}
+</head>
+<body>
+<main class="mast">
+  <section class="hero" style="background:none;border:0;padding:28px 0 0">
+    <h1>TikTok sign-in</h1>
+    <p id="msg">This page finishes signing our TikTok poster in. It only shows the code TikTok sent back; nothing is saved or sent anywhere.</p>
+    <p><input id="code" readonly style="width:100%;font:16px monospace;padding:8px"></p>
+    <p><button id="copy" type="button">Copy the code</button></p>
+    <p>Paste it into the "TikTok sign-in" workflow within a few minutes. It works once.</p>
+  </section>
+</main>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), c = q.get("code"), e = q.get("error");
+  var box = document.getElementById("code");
+  if (c) { box.value = c; } else { document.getElementById("msg").textContent = e ? "TikTok said: " + e + " " + (q.get("error_description") || "") : "No code here. Start from the sign-in link."; }
+  document.getElementById("copy").onclick = function () { box.select(); navigator.clipboard && navigator.clipboard.writeText(box.value); };
+})();
+</script>
+</body>
+</html>
