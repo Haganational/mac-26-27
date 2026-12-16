@@ -103,3 +103,4 @@ Dale Pickett has kept a backyard weather station in Pocatello since 1994 and rep
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/bigsky/games/401922025.html <!-- post:401922025:preview -->
 - 2026-12-12: W 97-81 vs Justice Lions. Barometer 50 (steady). <!-- g:401922025 -->
 - 2026-12-13: Social recap posted (W 97-81 vs Justice Lions): https://hardwoodbricks.com/bigsky/games/401922025.html <!-- post:401922025:recap -->
+- 2026-12-16: Social preview posted: https://hardwoodbricks.com/mw/games/401911528.html <!-- post:401911528:preview -->
