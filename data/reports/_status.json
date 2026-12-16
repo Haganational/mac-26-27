@@ -1,5 +1,5 @@
 {
  "writer": "anthropic:claude-haiku-5-5",
- "at": "2026-12-16T05:08:03Z",
- "last_problem": "rejected 401925643: the first line must be a headline of 6 to 12 words, then a blank line"
+ "at": "2026-12-16T06:20:07Z",
+ "last_problem": "rejected 401909734: banned phrasing: /\\b(?:fact )?sheet\\b/; banned phrasing: /\\bnot (?:listed|list|given|available)\\b/"
 }

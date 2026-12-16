@@ -27,9 +27,9 @@ Jace Harmon spent fifteen years hosting a Seattle morning radio show, talking fa
 
 ## Barometer
 
-**77 of 100, buoyant.** Record 8-3 (0-0 in conference), streak W3, last five WLWWW.
+**83 of 100, giddy.** Record 9-3 (0-0 in conference), streak W4, last five LWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Jace editorializes: 77% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Jace editorializes: 81% of stories right now.
 
 ## School and town
 
@@ -101,3 +101,5 @@ Jace Harmon spent fifteen years hosting a Seattle morning radio show, talking fa
 - 2026-12-13: W 85-48 vs Puget Sound Loggers. Barometer 77 (buoyant). <!-- g:401917567 -->
 - 2026-12-13: Social recap posted (W 85-48 vs Puget Sound Loggers): https://hardwoodbricks.com/wcc/games/401917567.html <!-- post:401917567:recap -->
 - 2026-12-14: Social preview posted: https://hardwoodbricks.com/wcc/games/401917574.html <!-- post:401917574:preview -->
+- 2026-12-16: W 81-61 vs Austin Peay Governors. Barometer 83 (giddy). <!-- g:401917574 -->
+- 2026-12-16: Social recap posted (W 81-61 vs Austin Peay Governors): https://hardwoodbricks.com/wcc/games/401917574.html <!-- post:401917574:recap -->

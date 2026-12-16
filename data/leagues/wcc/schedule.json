@@ -5211,21 +5211,21 @@
     "key": "seattle",
     "name": "Seattle U Redhawks",
     "abbr": "SEA",
-    "score": 55,
-    "winner": null
+    "score": 81,
+    "winner": true
    },
    "away": {
     "espn_id": "2046",
     "key": null,
     "name": "Austin Peay Governors",
     "abbr": "APSU",
-    "score": 40,
-    "winner": null
+    "score": 61,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "11:43 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401921069",
@@ -9852,5 +9852,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-16T04:27:39+00:00"
+ "live_at": "2026-12-16T05:37:59+00:00"
 }
