@@ -27,9 +27,9 @@ Heather Takahashi grew up in Arroyo Grande, the daughter of a Japanese-American 
 
 ## Barometer
 
-**32 of 100, testy.** Record 3-6 (0-2 in conference), streak L3, last five LWLLL.
+**24 of 100, despondent.** Record 3-7 (0-2 in conference), streak L4, last five WLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Heather editorializes: 71% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Heather editorializes: 76% of stories right now.
 
 ## School and town
 
@@ -95,3 +95,4 @@ Heather Takahashi grew up in Arroyo Grande, the daughter of a Japanese-American 
 - 2026-12-12: L 60-61 vs Montana Grizzlies. Barometer 32 (testy). <!-- g:401920126 -->
 - 2026-12-13: Social recap posted (L 60-61 vs Montana Grizzlies): https://hardwoodbricks.com/bigwest/games/401920126.html <!-- post:401920126:recap -->
 - 2026-12-14: Social preview posted: https://hardwoodbricks.com/bigwest/games/401909767.html <!-- post:401909767:preview -->
+- 2026-12-16: L 79-99 at Colorado Buffaloes. Barometer 24 (despondent). <!-- g:401909767 -->

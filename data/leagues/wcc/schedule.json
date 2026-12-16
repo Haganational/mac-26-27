@@ -5166,21 +5166,21 @@
     "key": null,
     "name": "New Mexico State Aggies",
     "abbr": "NMSU",
-    "score": 33,
-    "winner": null
+    "score": 55,
+    "winner": true
    },
    "away": {
     "espn_id": "279",
     "key": "pacific",
     "name": "Pacific Tigers",
     "abbr": "PAC",
-    "score": 25,
-    "winner": null
+    "score": 52,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "14:26 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917574",
@@ -5211,7 +5211,7 @@
     "key": "seattle",
     "name": "Seattle U Redhawks",
     "abbr": "SEA",
-    "score": 16,
+    "score": 55,
     "winner": null
    },
    "away": {
@@ -5219,13 +5219,13 @@
     "key": null,
     "name": "Austin Peay Governors",
     "abbr": "APSU",
-    "score": 12,
+    "score": 40,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "11:21 - 1st"
+   "detail": "11:43 - 2nd"
   },
   {
    "game_id": "401921069",
@@ -9852,5 +9852,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-16T03:22:32+00:00"
+ "live_at": "2026-12-16T04:27:39+00:00"
 }

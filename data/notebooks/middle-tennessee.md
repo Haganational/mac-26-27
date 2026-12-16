@@ -102,3 +102,4 @@ Darlene Pruitt spent twenty-five years as a deputy clerk at the county courthous
 - 2026-12-06: Social recap posted (L 65-71 vs Belmont Bruins): https://hardwoodbricks.com/mvc/games/401920763.html <!-- post:401920763:recap -->
 - 2026-12-14: Social preview posted: https://hardwoodbricks.com/cusa/games/401920802.html <!-- post:401920802:preview -->
 - 2026-12-16: W 87-64 vs (neutral) Auburn Tigers. Barometer 59 (steady). <!-- g:401920802 -->
+- 2026-12-16: Social recap posted (W 87-64 vs Auburn Tigers): https://hardwoodbricks.com/cusa/games/401920802.html <!-- post:401920802:recap -->

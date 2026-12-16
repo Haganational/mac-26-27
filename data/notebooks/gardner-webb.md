@@ -27,9 +27,9 @@ Mary Beth Yount runs The Boiling Springs Sentinel out of a back room that smells
 
 ## Barometer
 
-**40 of 100, testy.** Record 3-8 (0-0 in conference), streak L2, last five LWWLL.
+**32 of 100, testy.** Record 3-9 (0-0 in conference), streak L3, last five WWLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Mary editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Mary editorializes: 71% of stories right now.
 
 ## School and town
 
@@ -97,3 +97,4 @@ Mary Beth Yount runs The Boiling Springs Sentinel out of a back room that smells
 - 2026-12-12: L 71-75 vs Campbell Fighting Camels. Barometer 40 (testy). <!-- g:401911398 -->
 - 2026-12-12: Social recap posted (L 71-75 vs Campbell Fighting Camels): https://hardwoodbricks.com/caa/games/401911398.html <!-- post:401911398:recap -->
 - 2026-12-14: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401909734.html <!-- post:401909734:preview -->
+- 2026-12-16: L 61-96 at Wake Forest Demon Deacons. Barometer 32 (testy). <!-- g:401909734 -->

@@ -4919,21 +4919,21 @@
     "key": null,
     "name": "BYU Cougars",
     "abbr": "BYU",
-    "score": 92,
-    "winner": null
+    "score": 106,
+    "winner": true
    },
    "away": {
     "espn_id": "2692",
     "key": "weber-state",
     "name": "Weber State Wildcats",
     "abbr": "WEB",
-    "score": 50,
-    "winner": null
+    "score": 57,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "7:22 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401921770",
@@ -10007,5 +10007,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-16T03:39:43+00:00"
+ "live_at": "2026-12-16T04:44:15+00:00"
 }

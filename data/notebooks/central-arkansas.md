@@ -70,7 +70,7 @@ Dwayne Hollis spent twenty years as a claims adjuster in Conway and trusts rebou
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -101,3 +101,4 @@ Dwayne Hollis spent twenty years as a claims adjuster in Conway and trusts rebou
 - 2026-12-13: Social recap posted (W 72-70 vs Colorado Buffaloes): https://hardwoodbricks.com/uac/games/401909766.html <!-- post:401909766:recap -->
 - 2026-12-14: Social preview posted: https://hardwoodbricks.com/southland/games/401917943.html <!-- post:401917943:preview -->
 - 2026-12-16: W 93-87 vs East Texas A&M Lions. Barometer 70 (buoyant). <!-- g:401917943 -->
+- 2026-12-16: Social recap posted (W 93-87 vs East Texas A&M Lions): https://hardwoodbricks.com/southland/games/401917943.html <!-- post:401917943:recap -->

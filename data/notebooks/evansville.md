@@ -68,7 +68,7 @@ Lord Percival Finch is not a lord. He taught high school drama in Evansville for
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -101,3 +101,4 @@ Lord Percival Finch is not a lord. He taught high school drama in Evansville for
 - 2026-12-11: Social recap posted (W 105-62 vs Brescia Bearcats): https://hardwoodbricks.com/mvc/games/401927372.html <!-- post:401927372:recap -->
 - 2026-12-14: Social preview posted: https://hardwoodbricks.com/mvc/games/401922511.html <!-- post:401922511:preview -->
 - 2026-12-16: L 74-79 vs Drake. Barometer 56 (steady). <!-- g:401922511 -->
+- 2026-12-16: Social recap posted (L 74-79 vs Drake): https://hardwoodbricks.com/mvc/games/401922511.html <!-- post:401922511:recap -->

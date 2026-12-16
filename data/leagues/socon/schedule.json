@@ -5257,21 +5257,21 @@
     "key": null,
     "name": "New Mexico Lobos",
     "abbr": "UNM",
-    "score": 59,
-    "winner": null
+    "score": 92,
+    "winner": true
    },
    "away": {
     "espn_id": "2382",
     "key": "mercer",
     "name": "Mercer Bears",
     "abbr": "MER",
-    "score": 48,
-    "winner": null
+    "score": 77,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "11:27 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401926115",
@@ -10000,5 +10000,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-16T03:37:28+00:00"
+ "live_at": "2026-12-16T04:42:06+00:00"
 }
