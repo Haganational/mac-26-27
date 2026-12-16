@@ -70,7 +70,7 @@ Kiki Takahashi grew up in Normal skating figures at the town rink before school 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -102,3 +102,4 @@ Kiki Takahashi grew up in Normal skating figures at the town rink before school 
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/mvc/games/401927376.html <!-- post:401927376:preview -->
 - 2026-12-13: W 94-73 vs North Dakota State Bison. Barometer 67 (buoyant). <!-- g:401927376 -->
 - 2026-12-14: Social recap posted (W 94-73 vs North Dakota State Bison): https://hardwoodbricks.com/mvc/games/401927376.html <!-- post:401927376:recap -->
+- 2026-12-16: Social preview posted: https://hardwoodbricks.com/mvc/games/401922513.html <!-- post:401922513:preview -->
