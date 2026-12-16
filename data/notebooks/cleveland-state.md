@@ -70,7 +70,7 @@ Dan Kowalski grew up in Slavic Village, son of a steel mill electrician and a pa
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -101,3 +101,4 @@ Dan Kowalski grew up in Slavic Village, son of a steel mill electrician and a pa
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/horizon/games/401921171.html <!-- post:401921171:preview -->
 - 2026-12-13: W 89-56 vs Penn State Altoona Nittany Lions. Barometer 60 (steady). <!-- g:401921171 -->
 - 2026-12-13: Social recap posted (W 89-56 vs Penn State Altoona Nittany Lions): https://hardwoodbricks.com/horizon/games/401921171.html <!-- post:401921171:recap -->
+- 2026-12-16: Social preview posted: https://hardwoodbricks.com/horizon/games/401921172.html <!-- post:401921172:preview -->

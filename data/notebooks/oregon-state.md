@@ -72,7 +72,7 @@ Jasper Hale spent fifteen years crunching numbers for a Willamette Valley grass-
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -104,3 +104,4 @@ Jasper Hale spent fifteen years crunching numbers for a Willamette Valley grass-
 - 2026-12-13: Social preview posted: https://hardwoodbricks.com/pac12/games/401921737.html <!-- post:401921737:preview -->
 - 2026-12-15: W 83-81 vs Arizona State Sun Devils. Barometer 89 (giddy). <!-- g:401921737 -->
 - 2026-12-15: Social recap posted (W 83-81 vs Arizona State Sun Devils): https://hardwoodbricks.com/pac12/games/401921737.html <!-- post:401921737:recap -->
+- 2026-12-16: Social preview posted: https://hardwoodbricks.com/horizon/games/401921172.html <!-- post:401921172:preview -->
