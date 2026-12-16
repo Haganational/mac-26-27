@@ -1,0 +1,33 @@
+name: TikTok sign-in
+# Signs the TikTok poster (mac/tiktok.py) in. Open the link printed by a run with no code, approve as the
+# Hardwood Bricks TikTok account, copy the code shown on hardwoodbricks.com/tiktok/callback/, then run this
+# again with that code within a few minutes. The tokens are stored encrypted on the release tiktok-token.
+on:
+  workflow_dispatch:
+    inputs:
+      code:
+        description: "Code from the TikTok callback page (blank = print the sign-in link)"
+        required: false
+permissions:
+  contents: write
+jobs:
+  signin:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+      TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+      CODE: ${{ inputs.code }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Sign in
+        run: |
+          if [ -z "$CODE" ]; then python -m mac.tiktok authurl; exit 0; fi
+          echo "::add-mask::$CODE"
+          python -m mac.tiktok exchange "$CODE"

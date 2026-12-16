@@ -93,3 +93,14 @@ jobs:
           ALERT_SMTP_PASSWORD: ${{ secrets.ALERT_SMTP_PASSWORD }}
           ALERT_TO: ${{ vars.ALERT_TO }}
         run: python -m mac.reels --out out --show lockclip
+      # TikTok (Matthew, Dec 15 2026). Skips itself until TIKTOK_CLIENT_KEY and TIKTOK_CLIENT_SECRET are saved.
+      - name: Post to TikTok
+        if: ${{ !cancelled() && steps.render.outputs.post == 'yes' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          ALERT_SMTP_USER: ${{ secrets.ALERT_SMTP_USER }}
+          ALERT_SMTP_PASSWORD: ${{ secrets.ALERT_SMTP_PASSWORD }}
+          ALERT_TO: ${{ vars.ALERT_TO }}
+        run: python -m mac.tiktok post --out out --show lockclip

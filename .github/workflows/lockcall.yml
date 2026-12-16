@@ -18,7 +18,7 @@ on:
         default: false
 
 env:
-  YT_LIVE: "false"  # the full episode on YouTube, in the podcast; off until Matthew OKs the hold plate
+  YT_LIVE: "true"  # the full episode on YouTube, in the podcast (Matthew said yes Dec 15 2026)
 
 jobs:
   bluesky:
