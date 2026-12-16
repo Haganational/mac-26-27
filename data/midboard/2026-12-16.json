@@ -1,0 +1,211 @@
+{
+ "date": "2026-12-16",
+ "picked_at": "2026-12-16T08:07-05:00",
+ "ratings_as_of": "2026-12-16T11:41:35+00:00",
+ "base": {
+  "median_em": -2.23,
+  "sd_em": 13.749788242017367,
+  "avg_total": 149.05696202531647,
+  "teams": 365
+ },
+ "bigmid": {
+  "game_id": "401921145",
+  "tip": "2026-12-17T00:00Z",
+  "neutral": false,
+  "matchup": "Longwood at Elon",
+  "home": {
+   "name": "Elon",
+   "rank": 202,
+   "adj_em": -3.93,
+   "conf": "10"
+  },
+  "away": {
+   "name": "Longwood",
+   "rank": 230,
+   "adj_em": -6.99,
+   "conf": "6"
+  },
+  "home_spread": -1.5,
+  "total": 156.5,
+  "from": "line",
+  "model": {
+   "home_margin": 5.8,
+   "total": 154.9
+  },
+  "mid": 0.88,
+  "parts": {
+   "home": -0.12,
+   "away": -0.35,
+   "spread": 0.3,
+   "total": 0.74
+  },
+  "mid_rank": 1
+ },
+ "board": [
+  {
+   "game_id": "401921145",
+   "tip": "2026-12-17T00:00Z",
+   "neutral": false,
+   "matchup": "Longwood at Elon",
+   "home": {
+    "name": "Elon",
+    "rank": 202,
+    "adj_em": -3.93,
+    "conf": "10"
+   },
+   "away": {
+    "name": "Longwood",
+    "rank": 230,
+    "adj_em": -6.99,
+    "conf": "6"
+   },
+   "home_spread": -1.5,
+   "total": 156.5,
+   "from": "line",
+   "model": {
+    "home_margin": 5.8,
+    "total": 154.9
+   },
+   "mid": 0.88,
+   "parts": {
+    "home": -0.12,
+    "away": -0.35,
+    "spread": 0.3,
+    "total": 0.74
+   },
+   "mid_rank": 1
+  },
+  {
+   "game_id": "401911055",
+   "tip": "2026-12-17T00:00Z",
+   "neutral": false,
+   "matchup": "Miami OH at Bowling Green",
+   "home": {
+    "name": "Bowling Green",
+    "rank": 168,
+    "adj_em": -1.16,
+    "conf": "14"
+   },
+   "away": {
+    "name": "Miami OH",
+    "rank": 126,
+    "adj_em": 3.3,
+    "conf": "14"
+   },
+   "home_spread": 1.5,
+   "total": 156.5,
+   "from": "line",
+   "model": {
+    "home_margin": 0.5,
+    "total": 162.0
+   },
+   "mid": 0.9,
+   "parts": {
+    "home": 0.08,
+    "away": 0.4,
+    "spread": 0.3,
+    "total": 0.74
+   },
+   "mid_rank": 2
+  },
+  {
+   "game_id": "401911945",
+   "tip": "2026-12-17T00:00Z",
+   "neutral": false,
+   "matchup": "Coastal at GA Southern",
+   "home": {
+    "name": "GA Southern",
+    "rank": 239,
+    "adj_em": -7.75,
+    "conf": "27"
+   },
+   "away": {
+    "name": "Coastal",
+    "rank": 262,
+    "adj_em": -9.21,
+    "conf": "27"
+   },
+   "home_spread": -2.5,
+   "total": 153.5,
+   "from": "line",
+   "model": {
+    "home_margin": 4.8,
+    "total": 145.7
+   },
+   "mid": 0.93,
+   "parts": {
+    "home": -0.4,
+    "away": -0.51,
+    "spread": 0.5,
+    "total": 0.44
+   },
+   "mid_rank": 3
+  },
+  {
+   "game_id": "401911054",
+   "tip": "2026-12-17T00:00Z",
+   "neutral": false,
+   "matchup": "Ohio at Ball State",
+   "home": {
+    "name": "Ball State",
+    "rank": 280,
+    "adj_em": -10.57,
+    "conf": "14"
+   },
+   "away": {
+    "name": "Ohio",
+    "rank": 167,
+    "adj_em": -1.0,
+    "conf": "14"
+   },
+   "home_spread": 4.5,
+   "total": 150.5,
+   "from": "line",
+   "model": {
+    "home_margin": -3.0,
+    "total": 144.2
+   },
+   "mid": 1.1,
+   "parts": {
+    "home": -0.61,
+    "away": 0.09,
+    "spread": 0.9,
+    "total": 0.14
+   },
+   "mid_rank": 4
+  },
+  {
+   "game_id": "401911947",
+   "tip": "2026-12-17T00:00Z",
+   "neutral": false,
+   "matchup": "Old Dominion at Marshall",
+   "home": {
+    "name": "Marshall",
+    "rank": 130,
+    "adj_em": 2.9,
+    "conf": "27"
+   },
+   "away": {
+    "name": "Old Dominion",
+    "rank": 123,
+    "adj_em": 3.62,
+    "conf": "27"
+   },
+   "home_spread": -2.5,
+   "total": 139.5,
+   "from": "line",
+   "model": {
+    "home_margin": 3.0,
+    "total": 141.6
+   },
+   "mid": 1.22,
+   "parts": {
+    "home": 0.37,
+    "away": 0.43,
+    "spread": 0.5,
+    "total": -0.96
+   },
+   "mid_rank": 5
+  }
+ ]
+}
