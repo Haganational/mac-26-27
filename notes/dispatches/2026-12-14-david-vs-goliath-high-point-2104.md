@@ -5,7 +5,6 @@ league: bigsouth
 game: 401920419
 format: article
 front: yes
-pin_until: 2026-12-19T01:00Z
 photo: 2026-12-14-huey-long-1935.jpg | Huey Long works a room in Washington, 1935. The Kingfish treated LSU like his own team, and Baton Rouge has expected a show ever since.
 photo: 2026-12-14-baton-rouge-capitol-view.jpg | Baton Rouge and the Mississippi from the 27th floor of the State Capitol that Long built. High Point lands here Friday.
 credit: Harris & Ewing (Long) and Carol M. Highsmith (Baton Rouge), Library of Congress
