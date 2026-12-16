@@ -6185,7 +6185,7 @@
     "key": "rice",
     "name": "Rice Owls",
     "abbr": "RICE",
-    "score": null,
+    "score": 74,
     "winner": null
    },
    "away": {
@@ -6193,13 +6193,13 @@
     "key": null,
     "name": "College of Biblical Studies Ambassadors",
     "abbr": "CBS",
-    "score": null,
+    "score": 64,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_END_PERIOD",
    "completed": false,
    "live": true,
-   "detail": "12:05 - 2nd"
+   "detail": "End of 2nd"
   },
   {
    "game_id": "401920242",
@@ -12441,5 +12441,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-16T19:08:02+00:00"
 }
