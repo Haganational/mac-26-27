@@ -27,9 +27,9 @@ Anastasia Volkov grew up in St. Louis's Tower Grove, the daughter of a Russian-b
 
 ## Barometer
 
-**66 of 100, buoyant.** Record 7-4 (0-0 in conference), streak W3, last five WLWWW.
+**74 of 100, buoyant.** Record 8-4 (0-0 in conference), streak W4, last five LWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Anastasia editorializes: 70% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Anastasia editorializes: 75% of stories right now.
 
 ## School and town
 
@@ -100,3 +100,4 @@ Anastasia Volkov grew up in St. Louis's Tower Grove, the daughter of a Russian-b
 - 2026-12-12: W 86-84 vs DePaul Blue Demons. Barometer 66 (buoyant). <!-- g:401909510 -->
 - 2026-12-13: Social recap posted (W 86-84 vs DePaul Blue Demons): https://hardwoodbricks.com/a10/games/401909510.html <!-- post:401909510:recap -->
 - 2026-12-14: Social preview posted: https://hardwoodbricks.com/a10/games/401911258.html <!-- post:401911258:preview -->
+- 2026-12-16: W 93-51 vs Florida A&M Rattlers. Barometer 74 (buoyant). <!-- g:401911258 -->

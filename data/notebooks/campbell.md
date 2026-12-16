@@ -67,7 +67,7 @@ Hamza Vance was an undersized high school power forward who became a physical th
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -98,3 +98,4 @@ Hamza Vance was an undersized high school power forward who became a physical th
 - 2026-12-12: Social recap posted (W 75-71 vs Gardner-Webb Runnin' Bulldogs): https://hardwoodbricks.com/caa/games/401911398.html <!-- post:401911398:recap -->
 - 2026-12-14: Social preview posted: https://hardwoodbricks.com/caa/games/401909570.html <!-- post:401909570:preview -->
 - 2026-12-16: L 69-80 at Duke Blue Devils. Barometer 47 (steady). <!-- g:401909570 -->
+- 2026-12-16: Social recap posted (L 69-80 vs Duke Blue Devils): https://hardwoodbricks.com/caa/games/401909570.html <!-- post:401909570:recap -->

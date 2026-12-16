@@ -38,7 +38,9 @@
     "side": "over",
     "line": 156.0,
     "label": "Over 156",
-    "why": "Model has it 7.3 over the total."
+    "why": "Model has it 7.3 over the total.",
+    "result": "loss",
+    "final": "63-81"
    },
    {
     "kind": "side",
@@ -50,7 +52,9 @@
     "abbr": "SLU",
     "line": -40.0,
     "label": "Saint Louis Billikens -40",
-    "why": "Second-highest scoring team on the board: 88.6 a game."
+    "why": "Second-highest scoring team on the board: 88.6 a game.",
+    "result": "win",
+    "final": "51-93"
    }
   ],
   "brett": [

@@ -4953,7 +4953,7 @@
     "name": "Central Arkansas Bears",
     "abbr": "CARK",
     "score": 93,
-    "winner": null
+    "winner": true
    },
    "away": {
     "espn_id": "2837",
@@ -4961,12 +4961,12 @@
     "name": "East Texas A&M Lions",
     "abbr": "ETAM",
     "score": 87,
-    "winner": null
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:15 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401921137",
@@ -10437,5 +10437,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-16T02:40:11+00:00"
+ "live_at": "2026-12-16T03:41:48+00:00"
 }
