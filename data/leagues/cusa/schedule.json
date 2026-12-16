@@ -4439,7 +4439,7 @@
     "key": null,
     "name": "Duquesne Dukes",
     "abbr": "DUQ",
-    "score": 0,
+    "score": 32,
     "winner": null
    },
    "away": {
@@ -4447,13 +4447,13 @@
     "key": "delaware",
     "name": "Delaware Blue Hens",
     "abbr": "DEL",
-    "score": 0,
+    "score": 35,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "18:36 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401920802",
@@ -9252,5 +9252,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-16T00:05:04+00:00"
+ "live_at": "2026-12-16T01:01:42+00:00"
 }

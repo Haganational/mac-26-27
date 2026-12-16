@@ -5554,21 +5554,21 @@
     "key": null,
     "name": "Monmouth Hawks",
     "abbr": "MONM",
-    "score": 58,
-    "winner": null
+    "score": 77,
+    "winner": false
    },
    "away": {
     "espn_id": "2561",
     "key": "siena",
     "name": "Siena Saints",
     "abbr": "SIE",
-    "score": 61,
-    "winner": null
+    "score": 78,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "9:20 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401921195",
@@ -5599,7 +5599,7 @@
     "key": null,
     "name": "Charlotte 49ers",
     "abbr": "CLT",
-    "score": null,
+    "score": 44,
     "winner": null
    },
    "away": {
@@ -5607,13 +5607,13 @@
     "key": "iona",
     "name": "Iona Gaels",
     "abbr": "IONA",
-    "score": null,
+    "score": 32,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "2:08 - 1st"
   },
   {
    "game_id": "401909499",
@@ -11568,5 +11568,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-15T23:40:17+00:00"
+ "live_at": "2026-12-16T00:40:55+00:00"
 }

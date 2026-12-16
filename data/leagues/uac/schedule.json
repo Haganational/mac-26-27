@@ -4249,7 +4249,7 @@
     "key": "central-arkansas",
     "name": "Central Arkansas Bears",
     "abbr": "CARK",
-    "score": null,
+    "score": 21,
     "winner": null
    },
    "away": {
@@ -4257,13 +4257,13 @@
     "key": null,
     "name": "East Texas A&M Lions",
     "abbr": "ETAM",
-    "score": null,
+    "score": 30,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:47 - 1st"
   },
   {
    "game_id": "401926872",
@@ -4290,7 +4290,7 @@
     "key": "little-rock",
     "name": "Little Rock Trojans",
     "abbr": "LR",
-    "score": null,
+    "score": 8,
     "winner": null
    },
    "away": {
@@ -4298,13 +4298,13 @@
     "key": null,
     "name": "Milwaukee Panthers",
     "abbr": "MILW",
-    "score": null,
+    "score": 6,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "16:31 - 1st"
   },
   {
    "game_id": "401917574",
@@ -9082,5 +9082,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-16T00:14:56+00:00"
+ "live_at": "2026-12-16T01:10:05+00:00"
 }

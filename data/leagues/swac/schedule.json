@@ -5146,7 +5146,7 @@
     "key": null,
     "name": "Mississippi State Bulldogs",
     "abbr": "MSST",
-    "score": null,
+    "score": 45,
     "winner": null
    },
    "away": {
@@ -5154,13 +5154,13 @@
     "key": "mvsu",
     "name": "Mississippi Valley State Delta Devils",
     "abbr": "MVSU",
-    "score": null,
+    "score": 17,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401925643",
@@ -5191,7 +5191,7 @@
     "key": "alabama-am",
     "name": "Alabama A&M Bulldogs",
     "abbr": "AAMU",
-    "score": null,
+    "score": 14,
     "winner": null
    },
    "away": {
@@ -5199,13 +5199,13 @@
     "key": null,
     "name": "LeMoyne-Owen Magicians",
     "abbr": "LEMO",
-    "score": null,
+    "score": 0,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:45 - 1st"
   },
   {
    "game_id": "401921039",
@@ -5236,7 +5236,7 @@
     "key": null,
     "name": "Tulsa Golden Hurricane",
     "abbr": "TLSA",
-    "score": null,
+    "score": 18,
     "winner": null
    },
    "away": {
@@ -5244,13 +5244,13 @@
     "key": "jackson-state",
     "name": "Jackson State Tigers",
     "abbr": "JKST",
-    "score": null,
+    "score": 9,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:40 - 1st"
   },
   {
    "game_id": "401911258",
@@ -5281,7 +5281,7 @@
     "key": null,
     "name": "Saint Louis Billikens",
     "abbr": "SLU",
-    "score": null,
+    "score": 18,
     "winner": null
    },
    "away": {
@@ -5289,13 +5289,13 @@
     "key": "florida-am",
     "name": "Florida A&M Rattlers",
     "abbr": "FAMU",
-    "score": null,
+    "score": 16,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "12:16 - 1st"
   },
   {
    "game_id": "401928400",
@@ -10959,5 +10959,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-16T00:26:59+00:00"
+ "live_at": "2026-12-16T01:19:59+00:00"
 }

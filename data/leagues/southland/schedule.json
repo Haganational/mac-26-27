@@ -4907,7 +4907,7 @@
     "key": null,
     "name": "Dayton Flyers",
     "abbr": "DAY",
-    "score": 3,
+    "score": 26,
     "winner": null
    },
    "away": {
@@ -4915,13 +4915,13 @@
     "key": "utrgv",
     "name": "UT Rio Grande Valley Vaqueros",
     "abbr": "RGV",
-    "score": 8,
+    "score": 41,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "15:49 - 1st"
+   "detail": "18:14 - 2nd"
   },
   {
    "game_id": "401917943",
@@ -4952,7 +4952,7 @@
     "key": null,
     "name": "Central Arkansas Bears",
     "abbr": "CARK",
-    "score": null,
+    "score": 21,
     "winner": null
    },
    "away": {
@@ -4960,13 +4960,13 @@
     "key": "east-texas-am",
     "name": "East Texas A&M Lions",
     "abbr": "ETAM",
-    "score": null,
+    "score": 28,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:47 - 1st"
   },
   {
    "game_id": "401921137",
@@ -4991,7 +4991,7 @@
     "key": null,
     "name": "Texas Tech Red Raiders",
     "abbr": "TTU",
-    "score": null,
+    "score": 23,
     "winner": null
    },
    "away": {
@@ -4999,13 +4999,13 @@
     "key": "incarnate-word",
     "name": "Incarnate Word Cardinals",
     "abbr": "UIW",
-    "score": null,
+    "score": 14,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "4:15 - 1st"
   },
   {
    "game_id": "401924957",
@@ -10437,5 +10437,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-16T00:11:07+00:00"
+ "live_at": "2026-12-16T01:06:52+00:00"
 }

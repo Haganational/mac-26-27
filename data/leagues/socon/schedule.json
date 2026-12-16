@@ -5167,7 +5167,7 @@
     "key": "etsu",
     "name": "East Tennessee State Buccaneers",
     "abbr": "ETSU",
-    "score": 9,
+    "score": 41,
     "winner": null
    },
    "away": {
@@ -5175,13 +5175,13 @@
     "key": null,
     "name": "Northern Kentucky Norse",
     "abbr": "NKU",
-    "score": 3,
+    "score": 23,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "17:30 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401920892",
@@ -5212,7 +5212,7 @@
     "key": null,
     "name": "Seton Hall Pirates",
     "abbr": "HALL",
-    "score": 5,
+    "score": 33,
     "winner": null
    },
    "away": {
@@ -5220,13 +5220,13 @@
     "key": "unc-greensboro",
     "name": "UNC Greensboro Spartans",
     "abbr": "UNCG",
-    "score": 3,
+    "score": 35,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "17:33 - 1st"
+   "detail": "18:35 - 2nd"
   },
   {
    "game_id": "401924900",
@@ -10000,5 +10000,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-16T00:06:54+00:00"
+ "live_at": "2026-12-16T01:03:15+00:00"
 }
