@@ -54,3 +54,9 @@ def test_ladder_counts_only_games_against_other_leagues():
     lad = {c["conf"]: c for c in R.ladder(games, ratings)}
     assert (lad["mac"]["nc_w"], lad["mac"]["nc_l"]) == (0, 1) and (lad["horizon"]["nc_w"], lad["horizon"]["nc_l"]) == (1, 0)
     assert lad["mac"]["best"] == mac[0].short and lad["mac"]["top100"] == 1 and lad["mac"]["rank"] < lad["horizon"]["rank"]
+
+
+def test_tone_flags_colors_that_vanish_on_either_page():
+    assert R.tone("#000000") == "dark" and R.tone("#0F2439") == "dark"
+    assert R.tone("#FFFFFF") == "light" and R.tone("#fff") == "light"
+    assert R.tone("#a8441c") == "" and R.tone("nope") == ""

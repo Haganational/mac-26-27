@@ -32,7 +32,7 @@
   .board ol { list-style: none; margin: 0; padding: 0; }
   .board li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 10px; padding: 7px 0; border-bottom: 1px solid var(--rule); align-items: baseline; }
   .board li a { font: 600 17px/1.2 var(--serif); }
-  .board li .chip, .tbl .chip { display: inline-block; width: 9px; height: 9px; margin-right: 7px; background: var(--c); box-shadow: inset 0 0 0 1px rgba(0,0,0,.15); }
+  .board li .chip, .tbl .chip, .mine .chip { display: inline-block; width: 9px; height: 9px; margin-right: 7px; background: var(--c); box-shadow: inset 0 0 0 1px rgba(0,0,0,.15); }
   .board li .n { font: 700 15px/1 var(--cond); letter-spacing: .04em; font-variant-numeric: tabular-nums; white-space: nowrap; }
   .board li small { grid-column: 1 / -1; font: 600 12px/1.3 var(--cond); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
   .board .none { font: italic 400 15px/1.4 var(--serif); color: var(--muted); padding: 6px 0; }
@@ -72,6 +72,82 @@
     .tbl tr.why-sm b { font: 700 12px/1.3 var(--cond); letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin-right: 6px; }
   }
   @media (min-width: 721px) { .tbl tr.why-sm { display: none !important; } }
+  /* School color chips: a hairline ring where the color would sink into the page (VCU's black at night) */
+  .chip.dark { box-shadow: none; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .chip.dark { box-shadow: 0 0 0 1px rgba(242,237,231,.6); } }
+  :root[data-theme="dark"] .chip.dark { box-shadow: 0 0 0 1px rgba(242,237,231,.6); }
+  .chip.light { box-shadow: 0 0 0 1px rgba(26,20,16,.55); }
+
+  /* Your teams: the starred strip */
+  .mine { margin: 20px 0 0; border-top: 3px solid var(--ink); padding-top: 10px; }
+  .mine .mh { display: flex; align-items: baseline; gap: 10px; margin: 0 0 8px; }
+  .mine h2 { font: 700 14px/1.2 var(--cond); letter-spacing: .1em; text-transform: uppercase; margin: 0; }
+  .mine .mh span { font: italic 400 15px/1.3 var(--serif); letter-spacing: 0; text-transform: none; color: var(--muted); }
+  .mine .strip { display: flex; gap: 10px; overflow-x: auto; padding: 2px 2px 8px; scroll-snap-type: x proximity; }
+  .mine .card { flex: 0 0 auto; min-width: 168px; scroll-snap-align: start; border: 1px solid var(--rule-2); background: var(--surface); padding: 9px 10px 10px; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 6px; align-items: center; }
+  .mine .card a { font: 600 17px/1.15 var(--serif); white-space: nowrap; }
+  .mine .card .ln { grid-column: 1 / -1; display: flex; gap: 10px; align-items: center; font: 600 13.5px/1 var(--cond); letter-spacing: .06em; text-transform: uppercase; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+  .mine .card .ln b { font: 700 19px/1 var(--serif); letter-spacing: 0; color: var(--ink); }
+  .mine .empty { font: italic 400 15.5px/1.45 var(--serif); color: var(--muted); margin: 0; }
+  .mine.picking .card { cursor: pointer; }
+  .star { appearance: none; background: none; border: 0; padding: 0; margin: 0 4px 0 -4px; width: 30px; height: 30px; display: inline-grid; place-items: center; cursor: pointer; color: var(--muted); font: 400 19px/1 var(--sans); vertical-align: -6px; }
+  .star[aria-pressed="true"] { color: #b8862e; }
+  .star:hover { color: var(--ink); } .star[aria-pressed="true"]:hover { color: #b8862e; }
+  .mine .card .star { margin: -4px -4px 0 0; }
+
+  /* Search */
+  .ctl .find { flex: 1 1 220px; max-width: 320px; position: relative; }
+  .ctl .find input { width: 100%; font: 400 17px/1.2 var(--sans); letter-spacing: 0; text-transform: none; color: var(--ink); background: var(--surface); border: 1px solid var(--rule-2); padding: 8px 12px; border-radius: 0; -webkit-appearance: none; }
+  .ctl .find input::placeholder { color: var(--muted); }
+  .ctl .find input:focus { outline: 2px solid #1b3b2b; outline-offset: 1px; }
+  .ctl .sm-sort { display: none; }
+  .nomatch { font: italic 400 16px/1.4 var(--serif); color: var(--muted); padding: 14px 0; margin: 0; }
+
+  /* Sortable headers */
+  .tbl th button { all: unset; cursor: pointer; display: inline-flex; align-items: center; gap: 3px; }
+  .tbl th button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .tbl th button::after { content: "↕"; font-size: 11px; opacity: .3; }
+  .tbl th[aria-sort="ascending"] button::after { content: "↑"; opacity: 1; color: var(--ink); }
+  .tbl th[aria-sort="descending"] button::after { content: "↓"; opacity: 1; color: var(--ink); }
+  .tbl th[aria-sort] { color: var(--ink); }
+
+  /* The GAP tug-of-war: centre line, green pulls right (we're higher), brick pulls left (the NET is) */
+  .gc { display: inline-flex; align-items: center; gap: 7px; justify-content: flex-end; }
+  .tug { position: relative; display: inline-block; width: 46px; height: 8px; background: var(--rule); vertical-align: middle; }
+  .tug::before { content: ""; position: absolute; left: 50%; top: -2px; bottom: -2px; width: 1px; background: var(--rule-2); }
+  .tug i { position: absolute; top: 0; bottom: 0; width: var(--w); }
+  .tug i.up { left: 50%; background: #2f6b3a; } .tug i.dn { right: 50%; background: #a8441c; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .tug i.up { background: #6cb478; } :root:not([data-theme="light"]) .tug i.dn { background: #e3784a; } }
+  :root[data-theme="dark"] .tug i.up { background: #6cb478; } :root[data-theme="dark"] .tug i.dn { background: #e3784a; }
+
+  /* Compare two */
+  .ctl #pick[aria-pressed="true"] { background: #1b3b2b; border-color: #1b3b2b; color: #f6ecd8; }
+  .tbl.picking tbody tr { cursor: pointer; }
+  .tbl tr.picked td { background: color-mix(in srgb, #c9a36a 22%, transparent); }
+  .pickbar { position: fixed; left: 50%; bottom: 14px; transform: translateX(-50%); z-index: 20; display: flex; gap: 12px; align-items: center; background: #1b3b2b; color: #f6ecd8; border-bottom: 3px solid #c9a36a; padding: 11px 14px; font: 600 14px/1.2 var(--cond); letter-spacing: .08em; text-transform: uppercase; box-shadow: 0 6px 24px rgba(0,0,0,.3); max-width: calc(100vw - 20px); }
+  .pickbar[hidden] { display: none; }
+  .pickbar b { font: 600 16px/1 var(--serif); letter-spacing: 0; text-transform: none; color: #fff; }
+  .pickbar button { all: unset; cursor: pointer; color: #e3c27a; padding: 4px 2px; }
+  dialog.rcpt { border: 0; padding: 0; background: transparent; max-width: min(560px, calc(100vw - 20px)); max-height: calc(100dvh - 20px); overflow: auto; }
+  dialog.rcpt::backdrop { background: rgba(10,8,6,.72); }
+  dialog.rcpt img { width: 100%; height: auto; display: block; box-shadow: 0 10px 40px rgba(0,0,0,.35); }
+  dialog.rcpt .acts { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; padding: 12px 0 4px; }
+  dialog.rcpt .acts button { font: 600 13px/1 var(--cond); letter-spacing: .1em; text-transform: uppercase; background: #f6ecd8; color: #1b3b2b; border: 0; padding: 12px 16px; cursor: pointer; }
+  dialog.rcpt .acts button.pri { background: #1b3b2b; color: #f6ecd8; box-shadow: inset 0 -3px 0 #c9a36a; }
+  dialog.rcpt .said { text-align: center; color: #f6ecd8; font: 600 13px/1.3 var(--cond); letter-spacing: .08em; text-transform: uppercase; min-height: 1.3em; margin: 4px 0 0; }
+  @media (max-width: 720px) {
+    .ctl .find { max-width: none; flex-basis: 100%; order: -1; }
+    .ctl .sm-sort { display: inline-flex; gap: 6px; align-items: center; }
+    .tug { width: 26px; height: 7px; }
+    .gc { gap: 4px; }
+    .tbl td.rk { font-size: 17px; }
+    .tbl td.tm { max-width: 0; width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .tbl td.tm a { white-space: nowrap; }
+    .star { width: 24px; height: 28px; margin: 0 1px 0 -3px; font-size: 17px; }
+    .tbl td.tm small { margin-left: 38px; }
+  }
+
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   .rr dl { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 6px 14px; font: 400 16px/1.5 var(--serif); color: var(--ink-2); max-width: 72ch; }
   .rr dt { font: 700 13px/1.6 var(--cond); letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
   .rr dd { margin: 0; }
@@ -85,44 +161,52 @@
   <h1>The Bricks Index</h1>
   <p class="dek">The National Poll (our model) against the {% if net_on %}NET (through {{ net_through }}), {% endif %}AP and coaches polls{% if poll_week %} ({{ poll_week }}){% endif %}.{% if not net_on %} The NET joins as soon as the NCAA publishes it.{% endif %} <a class="how" href="#method">How to read it</a></p>
 
+  <section class="mine" id="mine" aria-labelledby="h-mine" hidden>
+    <div class="mh"><h2 id="h-mine">Your teams</h2><span id="mine-note"></span></div>
+    <div class="strip" id="strip"></div>
+    <p class="empty" id="mine-empty">Tap the ☆ next to any school below and it waits up here for you tomorrow.</p>
+  </section>
+
   <div class="boards">
     {% if net_on %}
     <div class="board"><h3>We like them more than the NET</h3>
-      {% if over %}<ol>{% for r in over %}<li><a href="{{ r.href }}"><span class="chip" style="--c:{{ r.color }}"></span>{{ r.short }}</a><span class="n">{{ r.ours }} vs {{ r.net }}</span><small>{{ r.tag or r.conf_short }}</small></li>{% endfor %}</ol>{% else %}<p class="none">No big gaps this week.</p>{% endif %}</div>
+      {% if over %}<ol>{% for r in over %}<li><a href="{{ r.href }}"><span class="chip{% if r.tone %} {{ r.tone }}{% endif %}" style="--c:{{ r.color }}"></span>{{ r.short }}</a><span class="n">{{ r.ours }} vs {{ r.net }}</span><small>{{ r.tag or r.conf_short }}</small></li>{% endfor %}</ol>{% else %}<p class="none">No big gaps this week.</p>{% endif %}</div>
     <div class="board"><h3>The NET likes them more</h3>
-      {% if under %}<ol>{% for r in under %}<li><a href="{{ r.href }}"><span class="chip" style="--c:{{ r.color }}"></span>{{ r.short }}</a><span class="n">{{ r.ours }} vs {{ r.net }}</span><small>{{ r.tag or r.conf_short }}</small></li>{% endfor %}</ol>{% else %}<p class="none">No big gaps this week.</p>{% endif %}</div>
+      {% if under %}<ol>{% for r in under %}<li><a href="{{ r.href }}"><span class="chip{% if r.tone %} {{ r.tone }}{% endif %}" style="--c:{{ r.color }}"></span>{{ r.short }}</a><span class="n">{{ r.ours }} vs {{ r.net }}</span><small>{{ r.tag or r.conf_short }}</small></li>{% endfor %}</ol>{% else %}<p class="none">No big gaps this week.</p>{% endif %}</div>
     {% endif %}
     <div class="board"><h3>In the polls</h3>
-      {% if voted %}<ol>{% for r in voted %}<li><a href="{{ r.href }}"><span class="chip" style="--c:{{ r.color }}"></span>{{ r.short }}</a><span class="n">{% if r.ap %}AP {{ r.ap }}{% elif r.coaches %}Coaches {{ r.coaches }}{% else %}{{ r.votes }} pts{% endif %}</span><small>Ours {{ r.ours }}{% if r.net %} · NET {{ r.net }}{% endif %}</small></li>{% endfor %}</ol>{% else %}<p class="none">Not one vote for our leagues this week.</p>{% endif %}</div>
+      {% if voted %}<ol>{% for r in voted %}<li><a href="{{ r.href }}"><span class="chip{% if r.tone %} {{ r.tone }}{% endif %}" style="--c:{{ r.color }}"></span>{{ r.short }}</a><span class="n">{% if r.ap %}AP {{ r.ap }}{% elif r.coaches %}Coaches {{ r.coaches }}{% else %}{{ r.votes }} pts{% endif %}</span><small>Ours {{ r.ours }}{% if r.net %} · NET {{ r.net }}{% endif %}</small></li>{% endfor %}</ol>{% else %}<p class="none">Not one vote for our leagues this week.</p>{% endif %}</div>
     <div class="board"><h3>Under the radar</h3>
-      {% if radar %}<ol>{% for r in radar %}<li><a href="{{ r.href }}"><span class="chip" style="--c:{{ r.color }}"></span>{{ r.short }}</a><span class="n">Ours {{ r.ours }}{% if r.net %} · NET {{ r.net }}{% endif %}</span><small>{{ r.conf_short }} · no poll votes</small></li>{% endfor %}</ol>{% else %}<p class="none">No mid-major in the computers' top 40 is being ignored this week.</p>{% endif %}</div>
+      {% if radar %}<ol>{% for r in radar %}<li><a href="{{ r.href }}"><span class="chip{% if r.tone %} {{ r.tone }}{% endif %}" style="--c:{{ r.color }}"></span>{{ r.short }}</a><span class="n">Ours {{ r.ours }}{% if r.net %} · NET {{ r.net }}{% endif %}</span><small>{{ r.conf_short }} · no poll votes</small></li>{% endfor %}</ol>{% else %}<p class="none">No mid-major in the computers' top 40 is being ignored this week.</p>{% endif %}</div>
   </div>
 
   <section id="table" aria-label="Every team">
     <div class="ctl">
+      <label class="find"><span class="sr">Find a school</span><input id="q" type="search" placeholder="Find a school: Ohio, Dayton, Siena…" autocomplete="off" spellcheck="false" enterkeyhint="search"></label>
       <label>League <select id="lg"><option value="">All {{ rows|map(attribute='conf')|unique|list|length }}</option>{% for c in rows|map(attribute='conf_short')|unique|sort %}<option>{{ c }}</option>{% endfor %}</select></label>
-      <button type="button" id="by-ours" aria-pressed="true">Our order</button>
-      <button type="button" id="by-gap" aria-pressed="false">Biggest gaps</button>
+      <label class="sm-sort">Sort <select id="sortsel"><option value="ours">Natl Poll</option>{% if net_on %}<option value="net">NET</option>{% endif %}<option value="ap">AP</option><option value="coaches">Coaches</option><option value="gap">Biggest gaps</option>{% if net_on %}<option value="q1">Quad 1 wins</option>{% endif %}<option value="wab">Wins Above Bubble</option><option value="team">A to Z</option></select></label>
+      <button type="button" id="pick" aria-pressed="false" title="Tap two schools for a side-by-side receipt">Compare two</button>
     </div>
     <table class="tbl" id="tbl">
-      <thead><tr><th title="The National Poll: our model's rank">Natl Poll</th><th class="l">Team</th><th>NET</th><th>AP</th><th class="hide-sm">Coaches</th><th title="Our rank minus the {% if net_on %}NET{% else %}poll{% endif %} rank: green means we have them higher">Gap</th>{% if net_on %}<th class="hide-sm" title="Quad 1 record">Q1</th>{% endif %}<th class="hide-sm" title="Wins Above Bubble: the résumé number">WAB</th><th class="l why">Why</th></tr></thead>
+      <thead><tr><th data-k="ours" aria-sort="ascending" title="The National Poll: our model's rank"><button type="button">Natl Poll</button></th><th class="l" data-k="team"><button type="button">Team</button></th>{% if net_on %}<th data-k="net"><button type="button">NET</button></th>{% else %}<th>NET</th>{% endif %}<th data-k="ap"><button type="button">AP</button></th><th class="hide-sm" data-k="coaches"><button type="button">Coaches</button></th><th data-k="gap" title="Our rank minus the {% if net_on %}NET{% else %}poll{% endif %} rank: green means we have them higher"><button type="button">Gap</button></th>{% if net_on %}<th class="hide-sm" data-k="q1" title="Quad 1 record"><button type="button">Q1</button></th>{% endif %}<th class="hide-sm" data-k="wab" title="Wins Above Bubble: the résumé number"><button type="button">WAB</button></th><th class="l why">Why</th></tr></thead>
       <tbody>
       {% for r in rows %}
-        <tr class="{% if loop.index > 30 %}more {% endif %}{% if r.tag %}has-why{% endif %}" data-lg="{{ r.conf_short }}" data-ours="{{ r.ours }}" data-gap="{{ (r.gap|abs) if r.gap is not none else -1 }}">
+        <tr class="{% if loop.index > 30 %}more {% endif %}{% if r.tag %}has-why{% endif %}" data-key="{{ r.key }}" data-lg="{{ r.conf_short }}">
           <td class="rk">{{ r.ours }}</td>
-          <td class="tm l"><a href="{{ r.href }}"><span class="chip" style="--c:{{ r.color }}"></span>{{ r.short }}</a><small>{{ r.conf_short }}</small></td>
+          <td class="tm l"><button type="button" class="star" aria-pressed="false" aria-label="Star {{ r.short }}" data-star="{{ r.key }}">☆</button><a href="{{ r.href }}"><span class="chip{% if r.tone %} {{ r.tone }}{% endif %}" style="--c:{{ r.color }}"></span>{{ r.short }}</a><small>{{ r.conf_short }}</small></td>
           <td>{{ r.net or "–" }}</td>
           <td>{% if r.ap %}{{ r.ap }}{% elif r.ap_votes %}<span class="dash" title="Receiving votes">RV</span>{% else %}<span class="dash">–</span>{% endif %}</td>
           <td class="hide-sm">{% if r.coaches %}{{ r.coaches }}{% elif r.co_votes %}<span class="dash" title="Receiving votes">RV</span>{% else %}<span class="dash">–</span>{% endif %}</td>
-          <td>{% if r.gap is none %}<span class="dash">–</span>{% elif r.gap < 0 %}<span class="gap up">+{{ -r.gap }}</span>{% elif r.gap > 0 %}<span class="gap dn">−{{ r.gap }}</span>{% else %}0{% endif %}</td>
+          <td>{% if r.gap is none %}<span class="dash">–</span>{% else %}<span class="gc">{% if r.gap < 0 %}<span class="gap up">+{{ -r.gap }}</span>{% elif r.gap > 0 %}<span class="gap dn">−{{ r.gap }}</span>{% else %}<span class="gap">0</span>{% endif %}<span class="tug" aria-hidden="true">{% if r.gap %}<i class="{{ 'up' if r.gap < 0 else 'dn' }}" style="--w:{{ '%.0f'|format([((r.gap|abs) / 150) ** 0.5 * 50, 50]|min) }}%"></i>{% endif %}</span></span>{% endif %}</td>
           {% if net_on %}<td class="hide-sm">{{ r.q1 or "0-0" }}</td>{% endif %}
           <td class="hide-sm">{% if r.wab is not none %}{{ "%+.1f"|format(r.wab) }}{% else %}<span class="dash">–</span>{% endif %}</td>
           <td class="why">{% if r.tag %}<b>{{ r.tag }}</b>{{ r.why }}{% endif %}</td>
         </tr>
-        {% if r.tag %}<tr class="why-sm{% if loop.index > 30 %} more{% endif %}" data-lg="{{ r.conf_short }}" data-ours="{{ r.ours }}" data-gap="{{ (r.gap|abs) if r.gap is not none else -1 }}" data-sub="1"><td></td><td colspan="5"><b>{{ r.tag }}</b>{{ r.why }}</td></tr>{% endif %}
+        {% if r.tag %}<tr class="why-sm{% if loop.index > 30 %} more{% endif %}" data-lg="{{ r.conf_short }}" data-sub="1"><td></td><td colspan="5"><b>{{ r.tag }}</b>{{ r.why }}</td></tr>{% endif %}
       {% endfor %}
       </tbody>
     </table>
+    <p class="nomatch" id="nomatch" hidden>No school by that name in our 27 leagues. Try the city or the nickname.</p>
     <button class="showall" id="more" type="button">Show all {{ rows|length }} teams</button>
   </section>
 
@@ -130,9 +214,9 @@
     <h2 id="h-resume">Résumé against rating</h2>
     <div class="boards">
       <div class="board"><h3>The résumé is ahead of the team</h3>
-        {% if earned %}<ol>{% for r in earned %}<li><a href="{{ r.href }}"><span class="chip" style="--c:{{ r.color }}"></span>{{ r.short }}</a><span class="n">Résumé {{ r.wab_rk }} · Ours {{ r.ours }}</span><small>{{ r.conf_short }} · banked wins the rating doesn't back</small></li>{% endfor %}</ol>{% else %}<p class="none">No big splits this week.</p>{% endif %}</div>
+        {% if earned %}<ol>{% for r in earned %}<li><a href="{{ r.href }}"><span class="chip{% if r.tone %} {{ r.tone }}{% endif %}" style="--c:{{ r.color }}"></span>{{ r.short }}</a><span class="n">Résumé {{ r.wab_rk }} · Ours {{ r.ours }}</span><small>{{ r.conf_short }} · banked wins the rating doesn't back</small></li>{% endfor %}</ol>{% else %}<p class="none">No big splits this week.</p>{% endif %}</div>
       <div class="board"><h3>The team is ahead of the résumé</h3>
-        {% if owed %}<ol>{% for r in owed %}<li><a href="{{ r.href }}"><span class="chip" style="--c:{{ r.color }}"></span>{{ r.short }}</a><span class="n">Ours {{ r.ours }} · Résumé {{ r.wab_rk }}</span><small>{{ r.conf_short }} · good enough, still owed the wins</small></li>{% endfor %}</ol>{% else %}<p class="none">No big splits this week.</p>{% endif %}</div>
+        {% if owed %}<ol>{% for r in owed %}<li><a href="{{ r.href }}"><span class="chip{% if r.tone %} {{ r.tone }}{% endif %}" style="--c:{{ r.color }}"></span>{{ r.short }}</a><span class="n">Ours {{ r.ours }} · Résumé {{ r.wab_rk }}</span><small>{{ r.conf_short }} · good enough, still owed the wins</small></li>{% endfor %}</ol>{% else %}<p class="none">No big splits this week.</p>{% endif %}</div>
     </div>
   </section>
 
@@ -156,31 +240,273 @@
       <dt>Natl Poll</dt><dd>The National Poll, our model's rank: adjusted efficiency rating rank among all {{ n_teams }} D-I teams, from every box score, adjusted for opponent and site. Built to predict, with a short memory: a game's weight halves every 45 days, so how a team is playing now counts most.</dd>
       <dt>NET</dt><dd>The NCAA's own ranking, the committee's main sorting tool. It mixes a team-value index (results, opponent, site) with an efficiency rating that caps margin.</dd>
       <dt>AP, Coaches</dt><dd>The weekly polls. "RV" means receiving votes outside the top 25.</dd>
-      <dt>Gap</dt><dd>Our rank against the NET{% if not net_on %} (the AP or coaches rank until the NET is out){% endif %}. Green: we have them higher. Red: they do. A reason appears at {{ gap }} spots or more.</dd>
+      <dt>Gap</dt><dd>Our rank against the NET{% if not net_on %} (the AP or coaches rank until the NET is out){% endif %}. Green: we have them higher, and the bar pulls right. Red: they do, and it pulls left. A full bar is 150 spots or more. A reason appears at {{ gap }} spots or more.</dd>
       <dt>WAB</dt><dd>Wins Above Bubble, the résumé number the committee now uses too. Each game scores 1 for a win, minus the chance a bubble team (our {{ bubble }}th-rated) would have won the same game at the same site. Win at a good team's gym and you bank most of a win; beat a weak team at home and you bank next to nothing. "Résumé" ranks are WAB ranks across all of D-I.</dd>
       <dt>Ladder</dt><dd>Our 27 leagues by their members' average rating. Non-league counts every D-I game against a team from another conference.</dd>
-            <dt>Why</dt><dd>Built from the games, never a guess: road wins, Quad 1-2 wins, scoring margin, close losses, poll votes, and games played (under {{ small }} is a small sample).</dd>
+      <dt>Stars</dt><dd>Star a school and it sits in Your teams at the top of the page. Stars live in this browser only: no account, nothing sent anywhere.</dd>
+      <dt>Receipt</dt><dd>Tap Compare two, then any two schools, for a side-by-side you can save as a picture or send as a link.</dd>
+      <dt>Why</dt><dd>Built from the games, never a guess: road wins, Quad 1-2 wins, scoring margin, close losses, poll votes, and games played (under {{ small }} is a small sample).</dd>
     </dl>
   </section>
 </main>
 {% call hub_foot(eds) %}Ratings from ESPN box scores{% if net_on %}, NET from NCAA.com{% endif %}, polls from ESPN. Built {{ built }} UTC.{% endcall %}
+<div class="pickbar" id="pickbar" hidden role="status"><span id="pickmsg">Tap two schools</span><button type="button" id="pickx">Cancel</button></div>
+<dialog class="rcpt" id="rcpt" aria-label="Comparison receipt">
+  <img id="rcpt-img" alt="">
+  <div class="acts"><button type="button" class="pri" id="r-save">Save picture</button><button type="button" id="r-share">Share</button><button type="button" id="r-link">Copy link</button><button type="button" id="r-x">Close</button></div>
+  <p class="said" id="r-said" aria-live="polite"></p>
+</dialog>
+<script type="application/json" id="rr-data">{{ data|tojson }}</script>
 <script>
 (function () {
-  var t = document.getElementById('tbl'), body = t.tBodies[0], sel = document.getElementById('lg'),
-      bo = document.getElementById('by-ours'), bg = document.getElementById('by-gap'), more = document.getElementById('more');
+  var D = JSON.parse(document.getElementById('rr-data').textContent);
+  var AS_OF = {{ as_of|tojson }}, NET_ON = {{ 'true' if net_on else 'false' }};
+  var t = document.getElementById('tbl'), body = t.tBodies[0], sel = document.getElementById('lg'), q = document.getElementById('q'),
+      more = document.getElementById('more'), nomatch = document.getElementById('nomatch'), sortsel = document.getElementById('sortsel');
   var rows = Array.prototype.slice.call(body.rows);
-  function groups() { var g = []; rows.forEach(function (r) { if (r.dataset.sub) g[g.length - 1].push(r); else g.push([r]); }); return g; }
-  function sort(key) {
+  var store = { get: function (k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } },
+                set: function (k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
+
+  /* ---------- groups: a team row plus its phone-only "why" row travel together ---------- */
+  function groups() { var g = []; rows.forEach(function (r) { if (r.dataset.sub) { if (g.length) g[g.length - 1].push(r); } else g.push([r]); }); return g; }
+
+  /* ---------- sorting: every header, nulls always last ---------- */
+  function apv(x, r, v) { return x[r] || (x[v] ? 26 + 1 / (1 + x[v]) : null); }
+  var KEYS = {
+    ours: { v: function (x) { return x.o; }, first: 1 },
+    team: { v: function (x) { return x.s; }, first: 1, text: true },
+    net: { v: function (x) { return x.n; }, first: 1 },
+    ap: { v: function (x) { return apv(x, 'a', 'av'); }, first: 1 },
+    coaches: { v: function (x) { return apv(x, 'co', 'cv'); }, first: 1 },
+    gap: { v: function (x) { return x.g == null ? null : Math.abs(x.g); }, first: -1 },
+    q1: { v: function (x) { return x.qw == null ? null : x.qw * 100 - x.ql; }, first: -1 },
+    wab: { v: function (x) { return x.w; }, first: -1 }
+  };
+  var sortKey = 'ours', sortDir = 1;
+  function sort(key, dir) {
+    var k = KEYS[key]; if (!k) return;
+    sortKey = key; sortDir = dir || k.first;
     var g = groups();
-    g.sort(function (a, b) { return key === 'gap' ? (+b[0].dataset.gap - +a[0].dataset.gap) || (+a[0].dataset.ours - +b[0].dataset.ours) : +a[0].dataset.ours - +b[0].dataset.ours; });
-    g.forEach(function (x, i) { x.forEach(function (r) { r.classList.toggle('more', i >= 30); body.appendChild(r); }); });
-    bo.setAttribute('aria-pressed', key !== 'gap'); bg.setAttribute('aria-pressed', key === 'gap');
+    g.sort(function (A, B) {
+      var a = D[A[0].dataset.key], b = D[B[0].dataset.key], va = k.v(a), vb = k.v(b);
+      if (va == null || vb == null) return (va == null) - (vb == null) || a.o - b.o;
+      var c = k.text ? va.localeCompare(vb) : va - vb;
+      return c * sortDir || a.o - b.o;
+    });
+    g.forEach(function (x) { x.forEach(function (r) { body.appendChild(r); }); });
+    rows = Array.prototype.slice.call(body.rows);
+    Array.prototype.forEach.call(t.tHead.rows[0].cells, function (th) {
+      if (th.dataset.k === key) th.setAttribute('aria-sort', sortDir > 0 ? 'ascending' : 'descending'); else th.removeAttribute('aria-sort');
+    });
+    if (sortsel) sortsel.value = key;
+    paint();
   }
-  function filt() { var v = sel.value; rows.forEach(function (r) { r.hidden = !!v && r.dataset.lg !== v; }); if (v) t.classList.add('open'); }
-  sel.addEventListener('change', filt);
-  bo.addEventListener('click', function () { sort('ours'); });
-  bg.addEventListener('click', function () { sort('gap'); });
-  more.addEventListener('click', function () { t.classList.add('open'); more.remove(); });
+  Array.prototype.forEach.call(t.tHead.querySelectorAll('th[data-k] button'), function (b) {
+    b.addEventListener('click', function () { var k = b.parentNode.dataset.k; sort(k, k === sortKey ? -sortDir : 0); });
+  });
+  if (sortsel) sortsel.addEventListener('change', function () { sort(sortsel.value); });
+
+  /* ---------- search + league filter ---------- */
+  function norm(s) {
+    return (s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/['’.]/g, '')
+      .replace(/&/g, ' and ').replace(/\bsaint\b/g, 'st').replace(/\bmount\b/g, 'mt').replace(/[^a-z0-9]+/g, ' ').trim();
+  }
+  Object.keys(D).forEach(function (k) { D[k]._f = ' ' + norm(D[k].f + ' ' + D[k].c) + ' '; });
+  function paint() {
+    var lg = sel.value, needle = norm(q.value), shown = 0, open = t.classList.contains('open') || !!lg || !!needle;
+    groups().forEach(function (g) {
+      var x = D[g[0].dataset.key], ok = (!lg || x.c === lg) && (!needle || x._f.indexOf(' ' + needle) >= 0 || x._f.indexOf(needle) >= 0);
+      if (ok) shown++;
+      g.forEach(function (r) { r.hidden = !ok; r.classList.toggle('more', !open && shown > 30); });
+    });
+    nomatch.hidden = shown > 0;
+    if (more) more.hidden = open;
+  }
+  sel.addEventListener('change', paint);
+  q.addEventListener('input', paint);
+  q.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') { q.value = ''; paint(); }
+    if (e.key === 'Enter') { var r = rows.filter(function (r) { return !r.hidden && !r.dataset.sub; })[0]; if (r) r.scrollIntoView({ block: 'center', behavior: 'smooth' }); q.blur(); }
+  });
+  if (more) more.addEventListener('click', function () { t.classList.add('open'); more.remove(); more = null; paint(); });
+
+  /* ---------- stars: favorites remembered in this browser ---------- */
+  var STARS = 'btb-stars', stars = (store.get(STARS) || []).filter(function (k) { return D[k]; });
+  var strip = document.getElementById('strip'), mine = document.getElementById('mine');
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function gapHtml(x) {
+    if (x.g == null) return '<span class="dash">no NET yet</span>';
+    var w = Math.round(Math.min(Math.sqrt(Math.abs(x.g) / 150) * 50, 50)), cls = x.g < 0 ? 'up' : 'dn',
+        n = x.g < 0 ? '<span class="gap up">+' + (-x.g) + '</span>' : x.g > 0 ? '<span class="gap dn">−' + x.g + '</span>' : '<span class="gap">0</span>';
+    return '<span class="gc">' + n + '<span class="tug" aria-hidden="true">' + (x.g ? '<i class="' + cls + '" style="--w:' + w + '%"></i>' : '') + '</span></span>';
+  }
+  function drawStrip() {
+    mine.hidden = false;
+    var keys = stars.slice().sort(function (a, b) { return D[a].o - D[b].o; });
+    strip.innerHTML = keys.map(function (k) {
+      var x = D[k];
+      return '<div class="card" data-key="' + k + '"><a href="' + esc(x.h) + '"><span class="chip' + (x.t ? ' ' + x.t : '') + '" style="--c:' + esc(x.k) + '"></span>' + esc(x.s) + '</a>' +
+        '<button type="button" class="star" aria-pressed="true" aria-label="Unstar ' + esc(x.s) + '" data-star="' + k + '">★</button>' +
+        '<span class="ln"><span>Natl <b>' + x.o + '</b></span>' + (NET_ON ? '<span>NET <b>' + (x.n || '–') + '</b></span>' : '') + gapHtml(x) + '</span></div>';
+    }).join('');
+    document.getElementById('mine-empty').hidden = keys.length > 0;
+    document.getElementById('mine-note').textContent = keys.length ? 'kept in this browser' : '';
+    Array.prototype.forEach.call(document.querySelectorAll('#tbl .star'), function (b) {
+      var on = stars.indexOf(b.dataset.star) >= 0; b.setAttribute('aria-pressed', on); b.textContent = on ? '★' : '☆';
+      b.setAttribute('aria-label', (on ? 'Unstar ' : 'Star ') + D[b.dataset.star].s);
+    });
+  }
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('[data-star]'); if (!b) return;
+    e.preventDefault(); e.stopPropagation();
+    var k = b.dataset.star, i = stars.indexOf(k);
+    if (i >= 0) stars.splice(i, 1); else stars.push(k);
+    store.set(STARS, stars); drawStrip();
+  }, true);
+  drawStrip();
+
+  /* ---------- compare two: pick mode, then a receipt ---------- */
+  var pickBtn = document.getElementById('pick'), bar = document.getElementById('pickbar'), msg = document.getElementById('pickmsg'), picked = [];
+  function setPick(on) {
+    pickBtn.setAttribute('aria-pressed', on); t.classList.toggle('picking', on); mine.classList.toggle('picking', on); bar.hidden = !on;
+    picked = []; Array.prototype.forEach.call(document.querySelectorAll('.picked'), function (r) { r.classList.remove('picked'); });
+    msg.innerHTML = 'Tap two schools';
+  }
+  pickBtn.addEventListener('click', function () { setPick(pickBtn.getAttribute('aria-pressed') !== 'true'); });
+  document.getElementById('pickx').addEventListener('click', function () { setPick(false); });
+  document.addEventListener('click', function (e) {
+    if (pickBtn.getAttribute('aria-pressed') !== 'true') return;
+    var r = e.target.closest && e.target.closest('#tbl tbody tr[data-key], #strip .card'); if (!r) return;
+    e.preventDefault();
+    var k = r.dataset.key, i = picked.indexOf(k);
+    if (i >= 0) picked.splice(i, 1); else picked.push(k);
+    Array.prototype.forEach.call(document.querySelectorAll('[data-key="' + k + '"]'), function (el) { el.classList.toggle('picked', picked.indexOf(k) >= 0); });
+    msg.innerHTML = picked.length ? '<b>' + esc(D[picked[0]].s) + '</b>&nbsp;vs&nbsp;…' : 'Tap two schools';
+    if (picked.length === 2) { var p = picked.slice(); setPick(false); openReceipt(p[0], p[1]); }
+  });
+
+  /* The receipt: the same picture you see is the one you save or send. */
+  var LINES = [
+    ['National Poll', function (x) { return x.o; }, function (x) { return '#' + x.o; }, 'lo'],
+    ['NET', function (x) { return x.n; }, function (x) { return x.n ? '#' + x.n : '–'; }, 'lo'],
+    ['AP poll', function (x) { return apv(x, 'a', 'av'); }, function (x) { return x.a ? '#' + x.a : x.av ? 'RV' : '–'; }, 'lo'],
+    ['Coaches poll', function (x) { return apv(x, 'co', 'cv'); }, function (x) { return x.co ? '#' + x.co : x.cv ? 'RV' : '–'; }, 'lo'],
+    ['Wins Above Bubble', function (x) { return x.w; }, function (x) { return x.w == null ? '–' : (x.w > 0 ? '+' : '') + x.w.toFixed(1); }, 'hi'],
+    ['Quad 1 wins', function (x) { return x.qw; }, function (x) { return x.q || '0-0'; }, 'hi'],
+    ['Road wins', function (x) { return x.r; }, function (x) { return String(x.r); }, 'hi'],
+    ['Avg. margin', function (x) { return x.m; }, function (x) { return x.m == null ? '–' : (x.m > 0 ? '+' : '') + x.m.toFixed(1); }, 'hi'],
+    ['Schedule rank', function (x) { return x.ss; }, function (x) { return x.ss ? '#' + x.ss : '–'; }, 'lo']
+  ];
+  if (!NET_ON) LINES.splice(1, 1);
+  function score(a, b) {
+    return LINES.map(function (L) {
+      var va = L[1](a), vb = L[1](b), w = 0;
+      if (va != null && vb != null && va !== vb) w = (L[3] === 'lo' ? va < vb : va > vb) ? -1 : 1;
+      else if (va != null && vb == null) w = -1; else if (vb != null && va == null) w = 1;
+      return w;
+    });
+  }
+  function fonts() {
+    if (!document.fonts || !document.fonts.load) return Promise.resolve();
+    return Promise.all(['600 40px "Zilla Slab"', '700 20px "Sofia Sans Extra Condensed"', '500 20px "Sofia Sans"']
+      .map(function (f) { return document.fonts.load(f).catch(function () {}); }));
+  }
+  function draw(a, b) {
+    var W = 540, S = 2, res = score(a, b), H = 262 + LINES.length * 46 + 196;
+    var c = document.createElement('canvas'); c.width = W * S; c.height = H * S;
+    var g = c.getContext('2d'); g.scale(S, S);
+    var SERIF = '"Zilla Slab", Georgia, serif', COND = '"Sofia Sans Extra Condensed", "Arial Narrow", sans-serif', SANS = '"Sofia Sans", Arial, sans-serif';
+    var PAPER = '#fbf6ec', INK = '#1a1410', MUTED = '#8b8075', GREEN = '#1b3b2b', BRASS = '#c9a36a', WIN = '#2f6b3a';
+    g.fillStyle = PAPER; g.fillRect(0, 0, W, H);
+    // hunter green band, brass rule
+    g.fillStyle = GREEN; g.fillRect(0, 0, W, 74); g.fillStyle = BRASS; g.fillRect(0, 74, W, 3);
+    g.textAlign = 'center'; g.textBaseline = 'alphabetic';
+    g.fillStyle = '#e3c27a'; g.font = '600 26px ' + SERIF; g.fillText('Hardwood Bricks', W / 2, 38);
+    g.fillStyle = '#efe3cc'; g.font = '700 13px ' + COND; spaced(g, 'THE BRICKS INDEX  ·  RECEIPT', W / 2, 60, 2.6);
+    g.fillStyle = MUTED; g.font = '600 13px ' + COND; spaced(g, ('RATINGS AS OF ' + AS_OF).toUpperCase(), W / 2, 102, 1.8);
+    // the two schools
+    function head(x, cx, align) {
+      g.font = '600 28px ' + SERIF; var name = fit(g, x.s, 200);
+      var tw = g.measureText(name).width, sx = align === 'left' ? cx : cx - tw;
+      g.fillStyle = x.k; g.fillRect(align === 'left' ? sx : sx - 0, 130, 14, 14);
+      g.strokeStyle = 'rgba(26,20,16,.55)'; g.lineWidth = 1; g.strokeRect(sx + .5, 130.5, 13, 13);
+      g.fillStyle = INK; g.textAlign = 'left'; g.fillText(name, sx, 172);
+      g.fillStyle = MUTED; g.font = '700 13px ' + COND; g.textAlign = align; spaced(g, x.c.toUpperCase(), cx, 194, 1.6, align);
+    }
+    head(a, 34, 'left'); head(b, W - 34, 'right');
+    g.textAlign = 'center'; g.fillStyle = BRASS; g.font = 'italic 500 22px ' + SERIF; g.fillText('vs', W / 2, 168);
+    var y = 222; dashes(g, y, W); y += 34;
+    LINES.forEach(function (L, i) {
+      var w = res[i];
+      g.textAlign = 'center'; g.fillStyle = MUTED; g.font = '700 13px ' + COND; spaced(g, L[0].toUpperCase(), W / 2, y, 1.6);
+      g.font = (w === -1 ? '700 ' : '500 ') + '24px ' + SERIF; g.fillStyle = w === -1 ? INK : w === 1 ? MUTED : INK; g.textAlign = 'left'; g.fillText(L[2](a), 34, y + 2);
+      g.font = (w === 1 ? '700 ' : '500 ') + '24px ' + SERIF; g.fillStyle = w === 1 ? INK : w === -1 ? MUTED : INK; g.textAlign = 'right'; g.fillText(L[2](b), W - 34, y + 2);
+      if (w) { g.fillStyle = WIN; g.beginPath(); var mx = w === -1 ? 20 : W - 20; g.arc(mx, y - 6, 3.5, 0, 7); g.fill(); }
+      g.strokeStyle = 'rgba(26,20,16,.1)'; g.beginPath(); g.moveTo(34, y + 16); g.lineTo(W - 34, y + 16); g.stroke();
+      y += 46;
+    });
+    dashes(g, y - 14, W); y += 26;
+    var la = res.filter(function (r) { return r === -1; }).length, lb = res.filter(function (r) { return r === 1; }).length;
+    g.textAlign = 'center'; g.fillStyle = MUTED; g.font = '700 13px ' + COND; spaced(g, 'THE EDGE', W / 2, y, 2.4); y += 34;
+    g.fillStyle = INK; g.font = '600 30px ' + SERIF;
+    g.fillText(la === lb ? 'Dead even, ' + la + '–' + lb : (la > lb ? a.s : b.s) + ', ' + Math.max(la, lb) + '–' + Math.min(la, lb), W / 2, y); y += 26;
+    g.fillStyle = MUTED; g.font = 'italic 400 15px ' + SERIF;
+    var gapA = a.g, gapB = b.g, said = NET_ON && gapA != null && gapB != null ? 'Our model vs the NET: ' + signed(-gapA) + ' and ' + signed(-gapB) : 'Settle it on the court.';
+    g.fillText(said, W / 2, y); y += 28;
+    // faux barcode, seeded by the matchup
+    var seed = 0, key = a.s + b.s; for (var i = 0; i < key.length; i++) seed = (seed * 31 + key.charCodeAt(i)) >>> 0;
+    g.fillStyle = INK; var bx = W / 2 - 110;
+    while (bx < W / 2 + 110) { seed = (seed * 1103515245 + 12345) >>> 0; var bw = 1 + (seed >>> 16) % 3; g.fillRect(bx, y, bw, 30); bx += bw + 1 + (seed >>> 20) % 3; }
+    y += 50; g.fillStyle = GREEN; g.font = '700 14px ' + COND; spaced(g, 'HARDWOODBRICKS.COM/RANKINGS  ·  KEEP IT MID. KEEP IT REAL.', W / 2, y, 1.4);
+    return { canvas: c, text: a.s + ' vs ' + b.s + ' on The Bricks Index (' + AS_OF + '). ' + LINES.map(function (L) { return L[0] + ' ' + L[2](a) + ' / ' + L[2](b); }).join(' · ') + '. The edge: ' + (la === lb ? 'dead even' : (la > lb ? a.s : b.s) + ' ' + Math.max(la, lb) + '–' + Math.min(la, lb)) + '.' };
+  }
+  function signed(n) { return (n > 0 ? '+' : n < 0 ? '−' : '') + Math.abs(n); }
+  function spaced(g, s, x, y, sp, align) {
+    // letter-spaced caps for canvas, honouring left/center/right
+    var w = 0, i; for (i = 0; i < s.length; i++) w += g.measureText(s[i]).width + sp; w -= sp;
+    var al = align || g.textAlign, sx = al === 'left' ? x : al === 'right' ? x - w : x - w / 2, keep = g.textAlign; g.textAlign = 'left';
+    for (i = 0; i < s.length; i++) { g.fillText(s[i], sx, y); sx += g.measureText(s[i]).width + sp; }
+    g.textAlign = keep;
+  }
+  function fit(g, s, max) { while (g.measureText(s).width > max && s.length > 4) s = s.slice(0, -2) + '…'; return s; }
+  function dashes(g, y, W) { g.strokeStyle = 'rgba(26,20,16,.45)'; g.setLineDash([5, 5]); g.beginPath(); g.moveTo(24, y); g.lineTo(W - 24, y); g.stroke(); g.setLineDash([]); }
+
+  var dlg = document.getElementById('rcpt'), img = document.getElementById('rcpt-img'), said = document.getElementById('r-said'), cur = null;
+  function link() { return location.origin + location.pathname + '#vs=' + cur.a + ',' + cur.b; }
+  function openReceipt(ka, kb) {
+    if (!D[ka] || !D[kb] || ka === kb) return;
+    fonts().then(function () {
+      var r = draw(D[ka], D[kb]); cur = { a: ka, b: kb, canvas: r.canvas, text: r.text };
+      img.src = r.canvas.toDataURL('image/png'); img.alt = r.text; said.textContent = '';
+      if (history.replaceState) history.replaceState(null, '', '#vs=' + ka + ',' + kb);
+      if (dlg.showModal) { if (!dlg.open) dlg.showModal(); } else dlg.setAttribute('open', '');
+    });
+  }
+  function close() { if (dlg.close) dlg.close(); else dlg.removeAttribute('open'); if (history.replaceState) history.replaceState(null, '', location.pathname + location.search); }
+  document.getElementById('r-x').addEventListener('click', close);
+  dlg.addEventListener('click', function (e) { if (e.target === dlg) close(); });
+  function fname() { return 'bricks-index-' + cur.a + '-vs-' + cur.b + '.png'; }
+  document.getElementById('r-save').addEventListener('click', function () {
+    var a = document.createElement('a'); a.href = img.src; a.download = fname(); document.body.appendChild(a); a.click(); a.remove();
+    said.textContent = 'Saved. Drop it in the group chat.';
+  });
+  document.getElementById('r-share').addEventListener('click', function () {
+    cur.canvas.toBlob(function (blob) {
+      var file = blob && window.File ? new File([blob], fname(), { type: 'image/png' }) : null, data = { title: 'The Bricks Index', text: cur.text, url: link() };
+      if (file && navigator.canShare && navigator.canShare({ files: [file] })) data.files = [file];
+      if (navigator.share) navigator.share(data).catch(function () {});
+      else copy(cur.text + ' ' + link(), 'Copied the receipt as text.');
+    }, 'image/png');
+  });
+  document.getElementById('r-link').addEventListener('click', function () { copy(link(), 'Link copied. It opens this exact receipt.'); });
+  function copy(s, ok) {
+    if (navigator.clipboard) navigator.clipboard.writeText(s).then(function () { said.textContent = ok; }, function () { said.textContent = s; });
+    else said.textContent = s;
+  }
+  function fromHash() { var m = /#vs=([a-z0-9-]+),([a-z0-9-]+)/.exec(location.hash); if (m) openReceipt(m[1], m[2]); }
+  window.addEventListener('hashchange', fromHash);
+  fromHash();
+  paint();
 })();
 </script>
 </body>
