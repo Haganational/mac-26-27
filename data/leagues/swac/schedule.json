@@ -5326,7 +5326,7 @@
     "key": "uapb",
     "name": "Arkansas-Pine Bluff Golden Lions",
     "abbr": "UAPB",
-    "score": null,
+    "score": 67,
     "winner": null
    },
    "away": {
@@ -5334,13 +5334,13 @@
     "key": null,
     "name": "Ecclesia Royals",
     "abbr": "ECCL",
-    "score": null,
+    "score": 37,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "0:03 - 1st"
   },
   {
    "game_id": "401922256",
@@ -10959,5 +10959,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-16T03:58:06+00:00"
+ "live_at": "2026-12-16T18:02:21+00:00"
 }
