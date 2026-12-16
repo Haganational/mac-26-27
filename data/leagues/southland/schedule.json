@@ -4907,7 +4907,7 @@
     "key": null,
     "name": "Dayton Flyers",
     "abbr": "DAY",
-    "score": null,
+    "score": 3,
     "winner": null
    },
    "away": {
@@ -4915,13 +4915,13 @@
     "key": "utrgv",
     "name": "UT Rio Grande Valley Vaqueros",
     "abbr": "RGV",
-    "score": null,
+    "score": 8,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:49 - 1st"
   },
   {
    "game_id": "401917943",
@@ -10437,5 +10437,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-15T04:16:01+00:00"
+ "live_at": "2026-12-16T00:11:07+00:00"
 }

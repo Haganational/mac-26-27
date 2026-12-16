@@ -4483,7 +4483,7 @@
     "key": "high-point",
     "name": "High Point Panthers",
     "abbr": "HPU",
-    "score": null,
+    "score": 10,
     "winner": null
    },
    "away": {
@@ -4491,13 +4491,13 @@
     "key": null,
     "name": "North Carolina Central Eagles",
     "abbr": "NCCU",
-    "score": null,
+    "score": 7,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "13:06 - 1st"
   },
   {
    "game_id": "401922057",
@@ -4528,7 +4528,7 @@
     "key": "radford",
     "name": "Radford Highlanders",
     "abbr": "RAD",
-    "score": null,
+    "score": 19,
     "winner": null
    },
    "away": {
@@ -4536,13 +4536,13 @@
     "key": null,
     "name": "Bluefield Ramblin' Rams",
     "abbr": "BLU",
-    "score": null,
+    "score": 0,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:01 - 1st"
   },
   {
    "game_id": "401909734",
@@ -8936,5 +8936,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-15T19:14:22+00:00"
+ "live_at": "2026-12-16T00:16:33+00:00"
 }

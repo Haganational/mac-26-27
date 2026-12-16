@@ -5105,7 +5105,7 @@
     "key": "holy-cross",
     "name": "Holy Cross Crusaders",
     "abbr": "HC",
-    "score": null,
+    "score": 21,
     "winner": null
    },
    "away": {
@@ -5113,13 +5113,13 @@
     "key": null,
     "name": "Lesley Lynx",
     "abbr": "LESL",
-    "score": null,
+    "score": 10,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "9:44 - 1st"
   },
   {
    "game_id": "401920813",
@@ -9572,5 +9572,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-16T00:21:37+00:00"
 }

@@ -6105,7 +6105,7 @@
     "key": "monmouth",
     "name": "Monmouth Hawks",
     "abbr": "MONM",
-    "score": 40,
+    "score": 77,
     "winner": null
    },
    "away": {
@@ -6113,13 +6113,13 @@
     "key": null,
     "name": "Siena Saints",
     "abbr": "SIE",
-    "score": 40,
+    "score": 78,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "1:14 - 2nd"
   },
   {
    "game_id": "401916322",
@@ -6150,7 +6150,7 @@
     "key": null,
     "name": "Ohio State Buckeyes",
     "abbr": "OSU",
-    "score": null,
+    "score": 39,
     "winner": null
    },
    "away": {
@@ -6158,13 +6158,13 @@
     "key": "stony-brook",
     "name": "Stony Brook Seawolves",
     "abbr": "STBK",
-    "score": null,
+    "score": 34,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401909570",
@@ -6240,7 +6240,7 @@
     "key": null,
     "name": "Pittsburgh Panthers",
     "abbr": "PITT",
-    "score": null,
+    "score": 0,
     "winner": null
    },
    "away": {
@@ -6248,13 +6248,13 @@
     "key": "drexel",
     "name": "Drexel Dragons",
     "abbr": "DREX",
-    "score": null,
+    "score": 0,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "19:47 - 1st"
   },
   {
    "game_id": "401921145",
@@ -12087,5 +12087,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-15T22:56:54+00:00"
+ "live_at": "2026-12-16T00:02:15+00:00"
 }

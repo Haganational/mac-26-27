@@ -4534,21 +4534,21 @@
     "key": "morehead-state",
     "name": "Morehead State Eagles",
     "abbr": "MORE",
-    "score": 53,
-    "winner": null
+    "score": 80,
+    "winner": true
    },
    "away": {
     "espn_id": "2453",
     "key": null,
     "name": "North Alabama Lions",
     "abbr": "UNA",
-    "score": 31,
-    "winner": null
+    "score": 69,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "12:25 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401929043",
@@ -4575,7 +4575,7 @@
     "key": "lindenwood",
     "name": "Lindenwood Lions",
     "abbr": "LIN",
-    "score": null,
+    "score": 13,
     "winner": null
    },
    "away": {
@@ -4583,13 +4583,13 @@
     "key": null,
     "name": "Westminster (MO) Blue Jays",
     "abbr": "WCMO",
-    "score": null,
+    "score": 16,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:41 - 1st"
   },
   {
    "game_id": "401917180",
@@ -8555,5 +8555,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-15T23:15:18+00:00"
+ "live_at": "2026-12-16T00:18:11+00:00"
 }

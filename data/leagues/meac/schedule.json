@@ -4023,7 +4023,7 @@
     "key": null,
     "name": "UConn Huskies",
     "abbr": "CONN",
-    "score": null,
+    "score": 29,
     "winner": null
    },
    "away": {
@@ -4031,13 +4031,13 @@
     "key": "delaware-state",
     "name": "Delaware State Hornets",
     "abbr": "DSU",
-    "score": null,
+    "score": 9,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:06 - 1st"
   },
   {
    "game_id": "401920418",
@@ -4068,7 +4068,7 @@
     "key": null,
     "name": "High Point Panthers",
     "abbr": "HPU",
-    "score": null,
+    "score": 21,
     "winner": null
    },
    "away": {
@@ -4076,13 +4076,13 @@
     "key": "nc-central",
     "name": "North Carolina Central Eagles",
     "abbr": "NCCU",
-    "score": null,
+    "score": 14,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "8:27 - 1st"
   },
   {
    "game_id": "401916300",
@@ -7585,5 +7585,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-15T02:37:13+00:00"
+ "live_at": "2026-12-16T00:25:23+00:00"
 }
