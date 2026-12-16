@@ -6186,7 +6186,7 @@
     "name": "Rice Owls",
     "abbr": "RICE",
     "score": 74,
-    "winner": null
+    "winner": true
    },
    "away": {
     "espn_id": "128256",
@@ -6194,12 +6194,12 @@
     "name": "College of Biblical Studies Ambassadors",
     "abbr": "CBS",
     "score": 64,
-    "winner": null
+    "winner": false
    },
-   "status": "STATUS_END_PERIOD",
-   "completed": false,
-   "live": true,
-   "detail": "End of 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920242",
@@ -12442,5 +12442,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-16T19:08:02+00:00"
+ "live_at": "2026-12-16T19:52:18+00:00"
 }
