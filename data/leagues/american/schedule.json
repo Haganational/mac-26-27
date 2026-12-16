@@ -6066,7 +6066,7 @@
     "key": "charlotte",
     "name": "Charlotte 49ers",
     "abbr": "CLT",
-    "score": 46,
+    "score": 72,
     "winner": null
    },
    "away": {
@@ -6074,13 +6074,13 @@
     "key": null,
     "name": "Iona Gaels",
     "abbr": "IONA",
-    "score": 37,
+    "score": 65,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "5:14 - 2nd"
   },
   {
    "game_id": "401929622",
@@ -6111,7 +6111,7 @@
     "key": "utsa",
     "name": "UTSA Roadrunners",
     "abbr": "UTSA",
-    "score": 16,
+    "score": 56,
     "winner": null
    },
    "away": {
@@ -6119,13 +6119,13 @@
     "key": null,
     "name": "Our Lady of the Lake Saints",
     "abbr": "OLLU",
-    "score": 8,
+    "score": 31,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "11:41 - 1st"
+   "detail": "14:53 - 2nd"
   },
   {
    "game_id": "401921039",
@@ -6156,7 +6156,7 @@
     "key": "tulsa",
     "name": "Tulsa Golden Hurricane",
     "abbr": "TLSA",
-    "score": null,
+    "score": 38,
     "winner": null
    },
    "away": {
@@ -6164,13 +6164,13 @@
     "key": null,
     "name": "Jackson State Tigers",
     "abbr": "JKST",
-    "score": null,
+    "score": 25,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:43 - 1st"
   },
   {
    "game_id": "401921101",
@@ -12458,5 +12458,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-16T00:52:42+00:00"
+ "live_at": "2026-12-16T01:40:14+00:00"
 }

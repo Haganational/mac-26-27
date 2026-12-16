@@ -27,9 +27,9 @@ Toya Barnes edits The Durham Courant and roots openly for NC Central, with a rai
 
 ## Barometer
 
-**24 of 100, despondent.** Record 3-10 (0-0 in conference), streak L4, last five WLLLL.
+**17 of 100, despondent.** Record 3-11 (0-0 in conference), streak L5, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Toya editorializes: 76% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Toya editorializes: 81% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Toya Barnes edits The Durham Courant and roots openly for NC Central, with a rai
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 10
+- Social posts on their games: 11
 
 ## Log
 
@@ -105,3 +105,5 @@ Toya Barnes edits The Durham Courant and roots openly for NC Central, with a rai
 - 2026-12-13: L 42-93 at Iowa State Cyclones. Barometer 24 (despondent). <!-- g:401909779 -->
 - 2026-12-14: Social recap posted (L 42-93 vs Iowa State Cyclones): https://hardwoodbricks.com/meac/games/401909779.html <!-- post:401909779:recap -->
 - 2026-12-14: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401920418.html <!-- post:401920418:preview -->
+- 2026-12-16: L 58-86 at High Point Panthers. Barometer 17 (despondent). <!-- g:401920418 -->
+- 2026-12-16: Social recap posted (L 58-86 vs High Point Panthers): https://hardwoodbricks.com/bigsouth/games/401920418.html <!-- post:401920418:recap -->

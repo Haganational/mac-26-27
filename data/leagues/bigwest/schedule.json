@@ -4477,7 +4477,7 @@
     "key": null,
     "name": "St. Thomas Tommies",
     "abbr": "STMN",
-    "score": null,
+    "score": 21,
     "winner": null
    },
    "away": {
@@ -4485,13 +4485,13 @@
     "key": "uc-san-diego",
     "name": "UC San Diego Tritons",
     "abbr": "UCSD",
-    "score": null,
+    "score": 15,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "8:00 - 1st"
   },
   {
    "game_id": "401909767",
@@ -10514,5 +10514,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-15T03:53:48+00:00"
+ "live_at": "2026-12-16T01:33:04+00:00"
 }

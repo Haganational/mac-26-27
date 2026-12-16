@@ -5115,7 +5115,7 @@
     "key": "uic",
     "name": "UIC Flames",
     "abbr": "UIC",
-    "score": 37,
+    "score": 61,
     "winner": null
    },
    "away": {
@@ -5123,13 +5123,13 @@
     "key": "indiana-state",
     "name": "Indiana State Sycamores",
     "abbr": "INST",
-    "score": 28,
+    "score": 52,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "1:42 - 1st"
+   "detail": "8:03 - 2nd"
   },
   {
    "game_id": "401922511",
@@ -5160,7 +5160,7 @@
     "key": "evansville",
     "name": "Evansville Purple Aces",
     "abbr": "EVAN",
-    "score": null,
+    "score": 28,
     "winner": null
    },
    "away": {
@@ -5168,13 +5168,13 @@
     "key": "drake",
     "name": "Drake Bulldogs",
     "abbr": "DRKE",
-    "score": null,
+    "score": 24,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "5:34 - 1st"
   },
   {
    "game_id": "401922513",
@@ -9950,5 +9950,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-16T00:44:54+00:00"
+ "live_at": "2026-12-16T01:34:23+00:00"
 }

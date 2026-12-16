@@ -6566,7 +6566,7 @@
     "key": "dayton",
     "name": "Dayton Flyers",
     "abbr": "DAY",
-    "score": 26,
+    "score": 50,
     "winner": null
    },
    "away": {
@@ -6574,13 +6574,13 @@
     "key": null,
     "name": "UT Rio Grande Valley Vaqueros",
     "abbr": "RGV",
-    "score": 37,
+    "score": 45,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "0:44 - 1st"
+   "detail": "8:37 - 2nd"
   },
   {
    "game_id": "401920909",
@@ -6611,7 +6611,7 @@
     "key": "duquesne",
     "name": "Duquesne Dukes",
     "abbr": "DUQ",
-    "score": 30,
+    "score": 52,
     "winner": null
    },
    "away": {
@@ -6619,13 +6619,13 @@
     "key": null,
     "name": "Delaware Blue Hens",
     "abbr": "DEL",
-    "score": 35,
+    "score": 60,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "0:52 - 1st"
+   "detail": "7:56 - 2nd"
   },
   {
    "game_id": "401920206",
@@ -6661,7 +6661,7 @@
     "key": "vcu",
     "name": "VCU Rams",
     "abbr": "VCU",
-    "score": 27,
+    "score": 55,
     "winner": null
    },
    "away": {
@@ -6669,13 +6669,13 @@
     "key": null,
     "name": "Central Connecticut Blue Devils",
     "abbr": "CCSU",
-    "score": 9,
+    "score": 28,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "0:57 - 1st"
+   "detail": "9:12 - 2nd"
   },
   {
    "game_id": "401911258",
@@ -6706,7 +6706,7 @@
     "key": "saint-louis",
     "name": "Saint Louis Billikens",
     "abbr": "SLU",
-    "score": null,
+    "score": 36,
     "winner": null
    },
    "away": {
@@ -6714,13 +6714,13 @@
     "key": null,
     "name": "Florida A&M Rattlers",
     "abbr": "FAMU",
-    "score": null,
+    "score": 24,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "4:58 - 1st"
   },
   {
    "game_id": "401920199",
@@ -13191,5 +13191,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-16T00:46:46+00:00"
+ "live_at": "2026-12-16T01:35:45+00:00"
 }

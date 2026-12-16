@@ -4439,7 +4439,7 @@
     "key": null,
     "name": "Duquesne Dukes",
     "abbr": "DUQ",
-    "score": 32,
+    "score": 54,
     "winner": null
    },
    "away": {
@@ -4447,13 +4447,13 @@
     "key": "delaware",
     "name": "Delaware Blue Hens",
     "abbr": "DEL",
-    "score": 35,
+    "score": 66,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "3:21 - 2nd"
   },
   {
    "game_id": "401920802",
@@ -4484,7 +4484,7 @@
     "key": null,
     "name": "Auburn Tigers",
     "abbr": "AUB",
-    "score": null,
+    "score": 28,
     "winner": null
    },
    "away": {
@@ -4492,13 +4492,13 @@
     "key": "middle-tennessee",
     "name": "Middle Tennessee Blue Raiders",
     "abbr": "MTSU",
-    "score": null,
+    "score": 56,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "0:38 - 1st"
   },
   {
    "game_id": "401917575",
@@ -9252,5 +9252,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-16T01:01:42+00:00"
+ "live_at": "2026-12-16T01:46:46+00:00"
 }

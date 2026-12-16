@@ -27,9 +27,9 @@ Mike Brandt edits The St. Charles Register and believes every Lions win deserves
 
 ## Barometer
 
-**55 of 100, steady.** Record 5-7 (0-0 in conference), streak W2, last five LWLWW.
+**64 of 100, steady.** Record 6-7 (0-0 in conference), streak W3, last five WLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Mike editorializes: 63% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Mike editorializes: 69% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Mike Brandt edits The St. Charles Register and believes every Lions win deserves
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -101,3 +101,5 @@ Mike Brandt edits The St. Charles Register and believes every Lions win deserves
 - 2026-12-12: W 67-61 vs Northern Illinois Huskies. Barometer 55 (steady). <!-- g:401920918 -->
 - 2026-12-12: Social recap posted (W 67-61 vs Northern Illinois Huskies): https://hardwoodbricks.com/horizon/games/401920918.html <!-- post:401920918:recap -->
 - 2026-12-14: Social preview posted: https://hardwoodbricks.com/ovc/games/401929043.html <!-- post:401929043:preview -->
+- 2026-12-16: W 104-48 vs Westminster (MO) Blue Jays. Barometer 64 (steady). <!-- g:401929043 -->
+- 2026-12-16: Social recap posted (W 104-48 vs Westminster (MO) Blue Jays): https://hardwoodbricks.com/ovc/games/401929043.html <!-- post:401929043:recap -->

@@ -4483,21 +4483,21 @@
     "key": "high-point",
     "name": "High Point Panthers",
     "abbr": "HPU",
-    "score": 53,
-    "winner": null
+    "score": 86,
+    "winner": true
    },
    "away": {
     "espn_id": "2428",
     "key": null,
     "name": "North Carolina Central Eagles",
     "abbr": "NCCU",
-    "score": 25,
-    "winner": null
+    "score": 58,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "15:20 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401922057",
@@ -4528,21 +4528,21 @@
     "key": "radford",
     "name": "Radford Highlanders",
     "abbr": "RAD",
-    "score": 56,
-    "winner": null
+    "score": 93,
+    "winner": true
    },
    "away": {
     "espn_id": "495",
     "key": null,
     "name": "Bluefield Ramblin' Rams",
     "abbr": "BLU",
-    "score": 19,
-    "winner": null
+    "score": 43,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "14:03 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401909734",
@@ -8936,5 +8936,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-16T01:11:27+00:00"
+ "live_at": "2026-12-16T01:53:59+00:00"
 }

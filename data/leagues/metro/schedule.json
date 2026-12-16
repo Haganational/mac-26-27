@@ -5599,7 +5599,7 @@
     "key": null,
     "name": "Charlotte 49ers",
     "abbr": "CLT",
-    "score": 44,
+    "score": 66,
     "winner": null
    },
    "away": {
@@ -5607,13 +5607,13 @@
     "key": "iona",
     "name": "Iona Gaels",
     "abbr": "IONA",
-    "score": 32,
+    "score": 61,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "2:08 - 1st"
+   "detail": "7:56 - 2nd"
   },
   {
    "game_id": "401909499",
@@ -5644,7 +5644,7 @@
     "key": null,
     "name": "Creighton Bluejays",
     "abbr": "CREI",
-    "score": null,
+    "score": 27,
     "winner": null
    },
    "away": {
@@ -5652,13 +5652,13 @@
     "key": "mount-st-marys",
     "name": "Mount St. Mary's Mountaineers",
     "abbr": "MSM",
-    "score": null,
+    "score": 25,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:21 - 1st"
   },
   {
    "game_id": "401909521",
@@ -11568,5 +11568,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-16T00:40:55+00:00"
+ "live_at": "2026-12-16T01:31:28+00:00"
 }
