@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-14T23:07:18+00:00",
+ "fetched_at": "2026-12-16T18:09:54+00:00",
  "season": 2027,
  "games": [
   {
@@ -4010,11 +4010,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/cincinnati-bearcats-mens-basketball-tickets-fifth-third-arena-at-shoemaker-center-12-14-2026--sports-ncaa-basketball/production/7466796?wsUser=717",
-    "low": 6.0,
-    "since": "2026-11-18T23:02:30Z"
-   },
+   "tickets": null,
    "venue": "Fifth Third Arena (OH)",
    "venue_city": "Cincinnati",
    "venue_state": "OH",
@@ -4057,7 +4053,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/florida-state-seminoles-mens-basketball-tickets-donald-tucker-center-at-leon-county-civic-center-12-16-2026--sports-ncaa-basketball/production/7398138?wsUser=717",
-    "low": 7.0,
+    "low": 6.0,
     "since": "2026-11-18T23:02:30Z"
    },
    "venue": "Donald L. Tucker Center",
@@ -4192,7 +4188,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/wright-state-raiders-mens-basketball-tickets-nutter-center-12-16-2026--sports-ncaa-basketball/production/7676473?wsUser=717",
-    "low": 25.0,
+    "low": 26.0,
     "since": "2026-11-18T23:02:30Z"
    },
    "venue": "Nutter Center",
@@ -4548,7 +4544,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/north-alabama-lions-mens-basketball-tickets-university-of-north-alabama---flowers-hall-12-19-2026--sports-ncaa-basketball/production/7856657?wsUser=717",
-    "low": 15.0,
+    "low": 10.0,
     "since": "2026-11-18T23:02:30Z"
    },
    "venue": "CB&S Bank Arena at Flowers Hall",
@@ -4629,10 +4625,16 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/lipscomb-university-bison-mens-basketball-tickets-allen-arena-12-19-2026--sports-ncaa-basketball/production/7804439?wsUser=717",
-    "low": 15.0,
+    "low": 10.0,
     "since": "2026-11-18T23:02:30Z"
    },
    "venue": "Allen Arena",
@@ -4943,7 +4945,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/north-alabama-lions-mens-basketball-tickets-university-of-north-alabama---flowers-hall-12-21-2026--sports-ncaa-basketball/production/7856665?wsUser=717",
-    "low": 15.0,
+    "low": 20.0,
     "since": "2026-11-18T23:02:30Z"
    },
    "venue": "CB&S Bank Arena at Flowers Hall",
@@ -5545,7 +5547,7 @@
   },
   {
    "game_id": "401922259",
-   "date": "2027-01-01T00:00Z",
+   "date": "2026-12-31T21:00Z",
    "name": "Eastern Kentucky Colonels at West Florida Argonauts",
    "short_name": "EKU @ UWF",
    "season_type": "reg",
@@ -8103,7 +8105,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/florida-gulf-coast-eagles-mens-basketball-tickets-alico-arena-2-25-2027--sports-ncaa-basketball/production/7604045?wsUser=717",
-    "low": 47.0,
+    "low": 42.0,
     "since": "2026-11-18T23:02:30Z"
    },
    "venue": "Alico Arena",
@@ -8364,6 +8366,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-15T02:49:57+00:00"
+ ]
 }

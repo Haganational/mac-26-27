@@ -27,7 +27,7 @@ Darlene Pruitt spent twenty-five years as a deputy clerk at the county courthous
 
 ## Barometer
 
-**59 of 100, steady.** Record 8-4 (0-0 in conference), streak W1, last five WWLLW.
+**40 of 100, testy.** Record 7-5 (0-0 in conference), streak L3, last five WWLLL.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Darlene editorializes: 66% of stories right now.
 

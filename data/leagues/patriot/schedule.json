@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-14T23:59:02+00:00",
+ "fetched_at": "2026-12-16T18:43:31+00:00",
  "season": 2027,
  "games": [
   {
@@ -5092,11 +5092,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/holy-cross-crusaders-mens-basketball-tickets-hart-center-12-15-2026--sports-ncaa-basketball/production/7584105?wsUser=717",
-    "low": 33.0,
-    "since": "2026-11-18T23:20:39Z"
-   },
+   "tickets": null,
    "venue": "Hart Center Arena",
    "venue_city": "Worcester",
    "venue_state": "MA",
@@ -5184,7 +5180,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/bucknell-bison-mens-basketball-tickets-sojka-pavilion-12-18-2026--sports-ncaa-basketball/production/7581610?wsUser=717",
-    "low": 34.0,
+    "low": 42.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Sojka Pavilion",
@@ -5325,7 +5321,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/penn-state-nittany-lions-mens-basketball-tickets-bryce-jordan-center-12-19-2026--sports-ncaa-basketball/production/7436711?wsUser=717",
-    "low": 15.0,
+    "low": 16.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Rec Hall",
@@ -5550,7 +5546,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/florida-international-panthers-mens-basketball-tickets-ocean-bank-convocation-center-12-20-2026--sports-ncaa-basketball/production/7745950?wsUser=717",
-    "low": 22.0,
+    "low": 11.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Ocean Bank Convocation Center",
@@ -5640,7 +5636,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/richmond-spiders-mens-basketball-tickets-robins-center-12-21-2026--sports-ncaa-basketball/production/7290639?wsUser=717",
-    "low": 12.0,
+    "low": 11.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Robins Center",
@@ -5735,7 +5731,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/clemson-tigers-mens-basketball-tickets-littlejohn-coliseum-12-22-2026--sports-ncaa-basketball/production/7350054?wsUser=717",
-    "low": 5.0,
+    "low": 7.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Littlejohn Coliseum",
@@ -5780,7 +5776,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/penn-quakers-mens-basketball-tickets-palestra-12-22-2026--sports-ncaa-basketball/production/7546517?wsUser=717",
-    "low": 23.0,
+    "low": 18.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "The Palestra",
@@ -5911,6 +5907,11 @@
      "name": "ESPN+",
      "kind": "Streaming",
      "market": "National"
+    },
+    {
+     "name": "Patriot League TV",
+     "kind": "Streaming",
+     "market": "Home"
     }
    ],
    "tickets": null,
@@ -5952,6 +5953,11 @@
      "name": "ESPN+",
      "kind": "Streaming",
      "market": "National"
+    },
+    {
+     "name": "Patriot League TV",
+     "kind": "Streaming",
+     "market": "Home"
     }
    ],
    "tickets": {
@@ -6527,7 +6533,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/boston-university-terriers-mens-basketball-tickets-case-gymnasium-1-9-2027--sports-ncaa-basketball/production/7710502?wsUser=717",
-    "low": 12.0,
+    "low": 11.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Case Gym",
@@ -8153,7 +8159,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/bucknell-bison-mens-basketball-tickets-sojka-pavilion-2-3-2027--sports-ncaa-basketball/production/7581622?wsUser=717",
-    "low": 34.0,
+    "low": 43.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Sojka Pavilion",
@@ -9572,6 +9578,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-16T01:57:15+00:00"
+ ]
 }

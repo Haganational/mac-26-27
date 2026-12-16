@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-15T00:05:03+00:00",
+ "fetched_at": "2026-12-16T18:47:21+00:00",
  "season": 2027,
  "games": [
   {
@@ -5133,11 +5133,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/mississippi-state-bulldogs-mens-basketball-tickets-humphrey-coliseum-12-15-2026--sports-ncaa-basketball/production/7369252?wsUser=717",
-    "low": 7.0,
-    "since": "2026-11-18T23:22:50Z"
-   },
+   "tickets": null,
    "venue": "Humphrey Coliseum",
    "venue_city": "Starkville",
    "venue_state": "MS",
@@ -5178,11 +5174,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/alabama-am-bulldogs-mens-basketball-tickets-alabama-am-event-center-12-15-2026--sports-ncaa-basketball/production/8025276?wsUser=717",
-    "low": 31.0,
-    "since": "2026-12-10T23:42:14Z"
-   },
+   "tickets": null,
    "venue": "Event Center",
    "venue_city": "Huntsville",
    "venue_state": "AL",
@@ -5223,11 +5215,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/tulsa-golden-hurricane-mens-basketball-tickets-reynolds-center-12-15-2026--sports-ncaa-basketball/production/7630477?wsUser=717",
-    "low": 9.0,
-    "since": "2026-11-18T23:22:50Z"
-   },
+   "tickets": null,
    "venue": "Reynolds Center",
    "venue_city": "Tulsa",
    "venue_state": "OK",
@@ -5268,11 +5256,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/st-louis-billikens-mens-basketball-tickets-chaifetz-arena-12-15-2026--sports-ncaa-basketball/production/7400627?wsUser=717",
-    "low": 7.0,
-    "since": "2026-11-18T23:22:50Z"
-   },
+   "tickets": null,
    "venue": "Chaifetz Arena",
    "venue_city": "St. Louis",
    "venue_state": "MO",
@@ -5326,7 +5310,7 @@
     "key": "uapb",
     "name": "Arkansas-Pine Bluff Golden Lions",
     "abbr": "UAPB",
-    "score": 67,
+    "score": null,
     "winner": null
    },
    "away": {
@@ -5334,13 +5318,13 @@
     "key": null,
     "name": "Ecclesia Royals",
     "abbr": "ECCL",
-    "score": 37,
+    "score": null,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "0:03 - 1st"
+   "detail": "5:30 - 2nd"
   },
   {
    "game_id": "401922256",
@@ -5450,7 +5434,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/minnesota-golden-gophers-mens-basketball-tickets-the-barn-by-blue-cross-and-blue-shield-of-minnesota-12-16-2026--sports-ncaa-basketball/production/7493003?wsUser=717",
-    "low": 8.0,
+    "low": 7.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "The Barn by Blue Cross and Blue Shield of Minnesota",
@@ -5495,7 +5479,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/oregon-ducks-mens-basketball-tickets-matthew-knight-arena-12-16-2026--sports-ncaa-basketball/production/7634533?wsUser=717",
-    "low": 7.0,
+    "low": 6.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Matthew Knight Arena",
@@ -5540,7 +5524,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/duke-blue-devils-mens-basketball-tickets-cameron-indoor-stadium-12-17-2026--sports-ncaa-basketball/production/7401255?wsUser=717",
-    "low": 70.0,
+    "low": 59.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Cameron Indoor Stadium",
@@ -5986,7 +5970,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/st-louis-billikens-mens-basketball-tickets-chaifetz-arena-12-20-2026--sports-ncaa-basketball/production/7400629?wsUser=717",
-    "low": 11.0,
+    "low": 9.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Chaifetz Arena",
@@ -6291,7 +6275,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/rice-owls-mens-basketball-tickets-tudor-fieldhouse-12-22-2026--sports-ncaa-basketball/production/7663537?wsUser=717",
-    "low": 30.0,
+    "low": 31.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Tudor Fieldhouse",
@@ -6471,7 +6455,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/hawaii-rainbow-warriors-mens-basketball-tickets-bankoh-arena-at-stan-sheriff-center-12-22-2026--sports-ncaa-basketball/production/7638901?wsUser=717",
-    "low": 15.0,
+    "low": 14.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Stan Sheriff Center",
@@ -6542,7 +6526,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "SWAC TV",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": null,
    "venue": "F.G. Clark Activity Center",
    "venue_city": "Baton Rouge",
@@ -6882,7 +6872,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "SWAC TV",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": null,
    "venue": "Dunn-Oliver Acadome",
    "venue_city": "Montgomery",
@@ -6917,7 +6913,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "SWAC TV",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/alabama-am-bulldogs-mens-basketball-tickets-alabama-am-event-center-12-30-2026--sports-ncaa-basketball/production/8025286?wsUser=717",
     "low": 31.0,
@@ -6956,7 +6958,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "SWAC TV",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/florida-am-rattlers-mens-basketball-tickets-famu-al-lawson-jr-multipurpose-center-12-30-2026/production/7978339?wsUser=717",
     "low": 72.0,
@@ -7952,7 +7960,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/alabama-am-bulldogs-mens-basketball-tickets-alabama-am-event-center-1-16-2027--sports-ncaa-basketball/production/8025318?wsUser=717",
-    "low": 31.0,
+    "low": 61.0,
     "since": "2026-12-10T23:42:14Z"
    },
    "venue": "Event Center",
@@ -8098,7 +8106,11 @@
    "conference_game": true,
    "time_tba": true,
    "broadcasts": [],
-   "tickets": null,
+   "tickets": {
+    "url": "https://www.vividseats.com/bethune-cookman-wildcats-mens-basketball-tickets-moore-gymnasium-1-18-2027--sports-ncaa-basketball/production/7931607?wsUser=717",
+    "low": 21.0,
+    "since": "2026-12-16T18:47:21Z"
+   },
    "venue": "Moore Gymnasium (FL)",
    "venue_city": "Daytona Beach",
    "venue_state": "FL",
@@ -10958,6 +10970,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-16T18:02:21+00:00"
+ ]
 }

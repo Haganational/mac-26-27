@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-14T23:47:27+00:00",
+ "fetched_at": "2026-12-16T18:36:08+00:00",
  "season": 2027,
  "games": [
   {
@@ -4894,11 +4894,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/dayton-flyers-mens-basketball-tickets-university-of-dayton-arena-12-15-2026--sports-ncaa-basketball/production/7413793?wsUser=717",
-    "low": 10.0,
-    "since": "2026-11-18T23:16:26Z"
-   },
+   "tickets": null,
    "venue": "UD Arena",
    "venue_city": "Dayton",
    "venue_state": "OH",
@@ -4939,11 +4935,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/central-arkansas-bears-mens-basketball-tickets-farris-center-12-15-2026--sports-ncaa-basketball/production/7890502?wsUser=717",
-    "low": 24.0,
-    "since": "2026-11-20T12:14:36Z"
-   },
+   "tickets": null,
    "venue": "Farris Center",
    "venue_city": "Conway",
    "venue_state": "AR",
@@ -4977,12 +4969,14 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
-   "tickets": {
-    "url": "https://www.vividseats.com/texas-tech-red-raiders-mens-basketball-tickets-united-supermarkets-arena-12-15-2026--sports-ncaa-basketball/production/7436703?wsUser=717",
-    "low": 8.0,
-    "since": "2026-11-18T23:16:26Z"
-   },
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
+   "tickets": null,
    "venue": "United Supermarkets Arena",
    "venue_city": "Lubbock",
    "venue_state": "TX",
@@ -5998,7 +5992,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "YouTube",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/boise-state-broncos-mens-basketball-tickets-extramile-arena-12-29-2026--sports-ncaa-basketball/production/7558456?wsUser=717",
     "low": 6.0,
@@ -6085,7 +6085,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/northwestern-state-demons-mens-basketball-tickets-prather-coliseum-1-2-2027--sports-ncaa-basketball/production/7877500?wsUser=717",
-    "low": 27.0,
+    "low": 13.0,
     "since": "2026-11-18T23:16:26Z"
    },
    "venue": "Prather Coliseum",
@@ -6425,7 +6425,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/mcneese-state-cowboys-mens-basketball-tickets-townsley-law-arena-1-4-2027--sports-ncaa-basketball/production/7805171?wsUser=717",
-    "low": 50.0,
+    "low": 44.0,
     "since": "2026-11-18T23:16:26Z"
    },
    "venue": "Townsley Law Arena",
@@ -6509,7 +6509,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/texas-am-corpus-christi-islanders-mens-basketball-tickets-hilliard-center-1-4-2027--sports-ncaa-basketball/production/7692332?wsUser=717",
-    "low": 23.0,
+    "low": 22.0,
     "since": "2026-11-18T23:16:26Z"
    },
    "venue": "Hilliard Center",
@@ -7074,7 +7074,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/northwestern-state-demons-mens-basketball-tickets-prather-coliseum-1-16-2027--sports-ncaa-basketball/production/7877502?wsUser=717",
-    "low": 27.0,
+    "low": 13.0,
     "since": "2026-11-18T23:16:26Z"
    },
    "venue": "Prather Coliseum",
@@ -7479,7 +7479,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/northwestern-state-demons-mens-basketball-tickets-prather-coliseum-1-18-2027--sports-ncaa-basketball/production/7877504?wsUser=717",
-    "low": 27.0,
+    "low": 13.0,
     "since": "2026-11-18T23:16:26Z"
    },
    "venue": "Prather Coliseum",
@@ -7743,7 +7743,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/northwestern-state-demons-mens-basketball-tickets-prather-coliseum-1-23-2027--sports-ncaa-basketball/production/7877506?wsUser=717",
-    "low": 27.0,
+    "low": 13.0,
     "since": "2026-11-18T23:16:26Z"
    },
    "venue": "Prather Coliseum",
@@ -8159,7 +8159,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/northwestern-state-demons-mens-basketball-tickets-prather-coliseum-1-30-2027--sports-ncaa-basketball/production/7877508?wsUser=717",
-    "low": 27.0,
+    "low": 13.0,
     "since": "2026-11-18T23:16:26Z"
    },
    "venue": "Prather Coliseum",
@@ -8530,7 +8530,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/northwestern-state-demons-mens-basketball-tickets-prather-coliseum-2-1-2027--sports-ncaa-basketball/production/7877510?wsUser=717",
-    "low": 27.0,
+    "low": 13.0,
     "since": "2026-11-18T23:16:26Z"
    },
    "venue": "Prather Coliseum",
@@ -8916,7 +8916,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/northwestern-state-demons-mens-basketball-tickets-prather-coliseum-2-8-2027--sports-ncaa-basketball/production/7877512?wsUser=717",
-    "low": 27.0,
+    "low": 13.0,
     "since": "2026-11-18T23:16:26Z"
    },
    "venue": "Prather Coliseum",
@@ -10409,7 +10409,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/northwestern-state-demons-mens-basketball-tickets-prather-coliseum-3-1-2027--sports-ncaa-basketball/production/7877516?wsUser=717",
-    "low": 27.0,
+    "low": 13.0,
     "since": "2026-11-18T23:16:26Z"
    },
    "venue": "Prather Coliseum",
@@ -10436,6 +10436,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-16T03:41:48+00:00"
+ ]
 }

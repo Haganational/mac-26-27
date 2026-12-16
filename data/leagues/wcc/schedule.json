@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-14T23:26:52+00:00",
+ "fetched_at": "2026-12-16T18:22:56+00:00",
  "season": 2027,
  "games": [
   {
@@ -5071,11 +5071,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/utah-tech-trailblazers-mens-basketball-tickets-burns-arena-12-14-2026--sports-ncaa-basketball/production/7919407?wsUser=717",
-    "low": 22.0,
-    "since": "2026-11-25T12:15:41Z"
-   },
+   "tickets": null,
    "venue": "Burns Arena",
    "venue_city": "St. George",
    "venue_state": "UT",
@@ -5143,7 +5139,7 @@
   },
   {
    "game_id": "401917575",
-   "date": "2026-12-16T01:30Z",
+   "date": "2026-12-16T02:00Z",
    "name": "Pacific Tigers at New Mexico State Aggies",
    "short_name": "PAC @ NMSU",
    "season_type": "reg",
@@ -5198,11 +5194,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/seattle-university-redhawks-mens-basketball-tickets-seattle-university-redhawk-center-12-15-2026--sports-ncaa-basketball/production/7662434?wsUser=717",
-    "low": 39.0,
-    "since": "2026-11-18T23:09:25Z"
-   },
+   "tickets": null,
    "venue": "Redhawk Center",
    "venue_city": "Seattle",
    "venue_state": "WA",
@@ -5335,7 +5327,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/utah-utes-mens-basketball-tickets-huntsman-center-12-16-2026--sports-ncaa-basketball/production/7418535?wsUser=717",
-    "low": 8.0,
+    "low": 7.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Jon M. Huntsman Center",
@@ -5425,7 +5417,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/st-marys-gaels-mens-basketball-tickets-university-credit-union-pavilion-12-18-2026--sports-ncaa-basketball/production/7686825?wsUser=717",
-    "low": 34.0,
+    "low": 25.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "University Credit Union Pavilion",
@@ -5806,7 +5798,7 @@
   },
   {
    "game_id": "401917583",
-   "date": "2026-12-21T22:00Z",
+   "date": "2026-12-21T22:30Z",
    "name": "Santa Clara Broncos at Boise State Broncos",
    "short_name": "SCU VS BOIS",
    "season_type": "reg",
@@ -5953,7 +5945,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/long-beach-state-beach-mens-basketball-tickets-lbs-financial-credit-union-pyramid-12-22-2026--sports-ncaa-basketball/production/7608578?wsUser=717",
-    "low": 15.0,
+    "low": 14.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "LBS Financial Credit Union Pyramid",
@@ -6133,7 +6125,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/seattle-university-redhawks-mens-basketball-tickets-seattle-university-redhawk-center-12-22-2026--sports-ncaa-basketball/production/7662436?wsUser=717",
-    "low": 26.0,
+    "low": 20.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Redhawk Center",
@@ -6169,7 +6161,13 @@
    "neutral_site": true,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "USA Net",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Pavilion (CA)",
    "venue_city": "San Juan Capistrano",
@@ -6258,7 +6256,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/illinois-fighting-illini-mens-basketball-tickets-state-farm-center-12-29-2026--sports-ncaa-basketball/production/7466254?wsUser=717",
-    "low": 84.0,
+    "low": 112.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "State Farm Center",
@@ -6303,7 +6301,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/colorado-buffaloes-mens-basketball-tickets-cu-events-center-12-29-2026--sports-ncaa-basketball/production/7418339?wsUser=717",
-    "low": 11.0,
+    "low": 10.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "CU Events Center",
@@ -6384,7 +6382,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "YouTube",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/utah-state-aggies-mens-basketball-tickets-dee-glen-smith-spectrum-12-29-2026--sports-ncaa-basketball/production/7382798?wsUser=717",
     "low": 28.0,
@@ -6475,11 +6479,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/st-marys-gaels-mens-basketball-tickets-university-credit-union-pavilion-12-29-2026--sports-ncaa-basketball/production/7686926?wsUser=717",
-    "low": 91.0,
-    "since": "2026-11-18T23:09:25Z"
-   },
+   "tickets": null,
    "venue": "University Credit Union Pavilion",
    "venue_city": "Moraga",
    "venue_state": "CA",
@@ -6915,7 +6915,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/seattle-university-redhawks-mens-basketball-tickets-seattle-university-redhawk-center-2-6-2027--sports-ncaa-basketball/production/7682892?wsUser=717",
-    "low": 39.0,
+    "low": 36.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Redhawk Center",
@@ -7050,7 +7050,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/denver-pioneers-mens-basketball-tickets-hamilton-gym---denver-1-9-2027--sports-ncaa-basketball/production/7662378?wsUser=717",
-    "low": 31.0,
+    "low": 26.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Hamilton Gymnasium",
@@ -8623,7 +8623,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/san-francisco-dons-mens-basketball-tickets-colonial-life-arena-2-6-2027--sports-ncaa-basketball/production/7581851?wsUser=717",
-    "low": 39.0,
+    "low": 46.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "The Sobrato Center",
@@ -8701,7 +8701,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/st-marys-gaels-mens-basketball-tickets-university-credit-union-pavilion-2-9-2027--sports-ncaa-basketball/production/7686924?wsUser=717",
-    "low": 62.0,
+    "low": 61.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "University Credit Union Pavilion",
@@ -9438,7 +9438,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/st-marys-gaels-mens-basketball-tickets-university-credit-union-pavilion-2-21-2027--sports-ncaa-basketball/production/7686807?wsUser=717",
-    "low": 62.0,
+    "low": 61.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "University Credit Union Pavilion",
@@ -9851,6 +9851,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-16T05:37:59+00:00"
+ ]
 }

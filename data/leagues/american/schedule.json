@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-14T23:29:09+00:00",
+ "fetched_at": "2026-12-16T18:24:25+00:00",
  "season": 2027,
  "games": [
   {
@@ -6008,11 +6008,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/wichita-state-shockers-mens-basketball-tickets-charles-koch-arena-12-14-2026--sports-ncaa-basketball/production/7519351?wsUser=717",
-    "low": 26.0,
-    "since": "2026-11-18T23:10:13Z"
-   },
+   "tickets": null,
    "venue": "Charles Koch Arena",
    "venue_city": "Wichita",
    "venue_state": "KS",
@@ -6053,11 +6049,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/unc-charlotte-49ers-mens-basketball-tickets-halton-arena-12-15-2026--sports-ncaa-basketball/production/7630787?wsUser=717",
-    "low": 23.0,
-    "since": "2026-11-18T23:10:13Z"
-   },
+   "tickets": null,
    "venue": "Halton Arena",
    "venue_city": "Charlotte",
    "venue_state": "NC",
@@ -6098,11 +6090,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/utsa-roadrunners-mens-basketball-tickets-utsa-convocation-center-12-15-2026--sports-ncaa-basketball/production/7707452?wsUser=717",
-    "low": 20.0,
-    "since": "2026-11-18T23:10:13Z"
-   },
+   "tickets": null,
    "venue": "UTSA Convocation Center",
    "venue_city": "San Antonio",
    "venue_state": "TX",
@@ -6143,11 +6131,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/tulsa-golden-hurricane-mens-basketball-tickets-reynolds-center-12-15-2026--sports-ncaa-basketball/production/7630477?wsUser=717",
-    "low": 9.0,
-    "since": "2026-11-18T23:10:13Z"
-   },
+   "tickets": null,
    "venue": "Reynolds Center",
    "venue_city": "Tulsa",
    "venue_state": "OK",
@@ -6190,7 +6174,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/rice-owls-mens-basketball-tickets-tudor-fieldhouse-12-16-2026--sports-ncaa-basketball/production/7663535?wsUser=717",
-    "low": 26.0,
+    "low": 18.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Tudor Fieldhouse",
@@ -6201,7 +6185,7 @@
     "key": "rice",
     "name": "Rice Owls",
     "abbr": "RICE",
-    "score": 27,
+    "score": null,
     "winner": null
    },
    "away": {
@@ -6209,13 +6193,13 @@
     "key": null,
     "name": "College of Biblical Studies Ambassadors",
     "abbr": "CBS",
-    "score": 14,
+    "score": null,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "5:17 - 1st"
+   "detail": "12:05 - 2nd"
   },
   {
    "game_id": "401920242",
@@ -6235,7 +6219,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/temple-owls-mens-basketball-tickets-liacouras-center-12-16-2026--sports-ncaa-basketball/production/7627311?wsUser=717",
-    "low": 21.0,
+    "low": 22.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Liacouras Center",
@@ -6325,7 +6309,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/north-texas-mean-green-mens-basketball-tickets-super-pit-at-unt-coliseum-12-16-2026--sports-ncaa-basketball/production/7589650?wsUser=717",
-    "low": 8.0,
+    "low": 7.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "The Super Pit",
@@ -6370,7 +6354,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/texas-longhorns-mens-basketball-tickets-moody-center-atx-12-16-2026--sports-ncaa-basketball/production/7276169?wsUser=717",
-    "low": 19.0,
+    "low": 10.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Moody Center",
@@ -6550,7 +6534,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/east-carolina-pirates-mens-basketball-tickets-williams-arena-at-minges-coliseum-12-18-2026--sports-ncaa-basketball/production/7387453?wsUser=717",
-    "low": 20.0,
+    "low": 16.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Williams Arena at Minges Coliseum",
@@ -6640,7 +6624,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/wichita-state-shockers-mens-basketball-tickets-charles-koch-arena-12-18-2026--sports-ncaa-basketball/production/7519357?wsUser=717",
-    "low": 37.0,
+    "low": 21.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Charles Koch Arena",
@@ -6685,7 +6669,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/south-florida-bulls-mens-basketball-tickets-yuengling-center-12-19-2026--sports-ncaa-basketball/production/7413183?wsUser=717",
-    "low": 16.0,
+    "low": 9.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Yuengling Center",
@@ -6730,7 +6714,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/temple-owls-mens-basketball-tickets-liacouras-center-12-19-2026--sports-ncaa-basketball/production/7627313?wsUser=717",
-    "low": 27.0,
+    "low": 24.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Liacouras Center",
@@ -7254,7 +7238,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/rice-owls-mens-basketball-tickets-tudor-fieldhouse-12-22-2026--sports-ncaa-basketball/production/7663537?wsUser=717",
-    "low": 30.0,
+    "low": 31.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Tudor Fieldhouse",
@@ -7344,7 +7328,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/charleston-cougars-mens-basketball-tickets-td-arena-12-22-2026--sports-ncaa-basketball/production/7604200?wsUser=717",
-    "low": 39.0,
+    "low": 35.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "TD Arena",
@@ -7489,7 +7473,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/florida-atlantic-owls-mens-basketball-tickets-eleanor-r-baldwin-arena-12-27-2026--sports-ncaa-basketball/production/7612571?wsUser=717",
-    "low": 30.0,
+    "low": 23.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Abessinio Court at Eleanor R. Baldwin Arena",
@@ -7624,7 +7608,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/uab-blazers-mens-basketball-tickets-bartow-arena-10-4-2026--sports-ncaa-basketball/production/7405208?wsUser=717",
-    "low": 30.0,
+    "low": 26.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Bartow Arena",
@@ -7759,7 +7743,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/florida-atlantic-owls-mens-basketball-tickets-eleanor-r-baldwin-arena-10-6-2026--sports-ncaa-basketball/production/7613232?wsUser=717",
-    "low": 32.0,
+    "low": 30.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Abessinio Court at Eleanor R. Baldwin Arena",
@@ -8107,7 +8091,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/temple-owls-mens-basketball-tickets-liacouras-center-1-5-2027--sports-ncaa-basketball/production/7631195?wsUser=717",
-    "low": 27.0,
+    "low": 29.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Liacouras Center",
@@ -8236,7 +8220,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/south-florida-bulls-mens-basketball-tickets-yuengling-center-10-1-2026--sports-ncaa-basketball/production/7581800?wsUser=717",
-    "low": 15.0,
+    "low": 14.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Yuengling Center",
@@ -8275,7 +8259,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/east-carolina-pirates-mens-basketball-tickets-williams-arena-at-minges-coliseum-1-7-2027--sports-ncaa-basketball/production/7631833?wsUser=717",
-    "low": 21.0,
+    "low": 14.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Williams Arena at Minges Coliseum",
@@ -8455,7 +8439,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/east-carolina-pirates-mens-basketball-tickets-williams-arena-at-minges-coliseum-1-10-2027--sports-ncaa-basketball/production/7631835?wsUser=717",
-    "low": 28.0,
+    "low": 19.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Williams Arena at Minges Coliseum",
@@ -8674,7 +8658,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/temple-owls-mens-basketball-tickets-liacouras-center-1-14-2027--sports-ncaa-basketball/production/7631208?wsUser=717",
-    "low": 34.0,
+    "low": 35.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Liacouras Center",
@@ -8764,7 +8748,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/tulsa-golden-hurricane-mens-basketball-tickets-reynolds-center-1-14-2027--sports-ncaa-basketball/production/7630517?wsUser=717",
-    "low": 12.0,
+    "low": 11.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Reynolds Center",
@@ -9433,7 +9417,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/east-carolina-pirates-mens-basketball-tickets-williams-arena-at-minges-coliseum-1-23-2027--sports-ncaa-basketball/production/7631837?wsUser=717",
-    "low": 30.0,
+    "low": 19.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Williams Arena at Minges Coliseum",
@@ -9775,7 +9759,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/east-carolina-pirates-mens-basketball-tickets-williams-arena-at-minges-coliseum-1-28-2027--sports-ncaa-basketball/production/7631845?wsUser=717",
-    "low": 22.0,
+    "low": 14.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Williams Arena at Minges Coliseum",
@@ -10084,7 +10068,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/east-carolina-pirates-mens-basketball-tickets-williams-arena-at-minges-coliseum-1-31-2027--sports-ncaa-basketball/production/7631855?wsUser=717",
-    "low": 28.0,
+    "low": 18.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Williams Arena at Minges Coliseum",
@@ -10363,7 +10347,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/tulsa-golden-hurricane-mens-basketball-tickets-reynolds-center-2-4-2027--sports-ncaa-basketball/production/7630724?wsUser=717",
-    "low": 12.0,
+    "low": 11.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Reynolds Center",
@@ -10597,7 +10581,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/tulsa-golden-hurricane-mens-basketball-tickets-reynolds-center-2-7-2027--sports-ncaa-basketball/production/7630738?wsUser=717",
-    "low": 13.0,
+    "low": 12.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Reynolds Center",
@@ -10636,7 +10620,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/east-carolina-pirates-mens-basketball-tickets-williams-arena-at-minges-coliseum-2-10-2027--sports-ncaa-basketball/production/7631871?wsUser=717",
-    "low": 22.0,
+    "low": 14.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Williams Arena at Minges Coliseum",
@@ -11143,7 +11127,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/east-carolina-pirates-mens-basketball-tickets-williams-arena-at-minges-coliseum-2-17-2027--sports-ncaa-basketball/production/7631891?wsUser=717",
-    "low": 22.0,
+    "low": 15.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Williams Arena at Minges Coliseum",
@@ -11767,7 +11751,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/east-carolina-pirates-mens-basketball-tickets-williams-arena-at-minges-coliseum-2-27-2027--sports-ncaa-basketball/production/7631915?wsUser=717",
-    "low": 30.0,
+    "low": 22.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Williams Arena at Minges Coliseum",
@@ -12001,7 +11985,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/east-carolina-pirates-mens-basketball-tickets-williams-arena-at-minges-coliseum-3-2-2027--sports-ncaa-basketball/production/7631925?wsUser=717",
-    "low": 22.0,
+    "low": 15.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Williams Arena at Minges Coliseum",
@@ -12457,6 +12441,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-16T17:37:28+00:00"
+ ]
 }

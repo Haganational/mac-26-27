@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-14T23:11:29+00:00",
+ "fetched_at": "2026-12-16T18:12:41+00:00",
  "season": 2027,
  "games": [
   {
@@ -4321,11 +4321,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/wyoming-cowboys-mens-basketball-tickets-arena-auditorium-12-14-2026--sports-ncaa-basketball/production/7699982?wsUser=717",
-    "low": 29.0,
-    "since": "2026-11-18T23:04:04Z"
-   },
+   "tickets": null,
    "venue": "Arena-Auditorium",
    "venue_city": "Laramie",
    "venue_state": "WY",
@@ -4366,11 +4362,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/uc-davis-aggies-mens-basketball-tickets-university-credit-union-center-12-14-2026--sports-ncaa-basketball/production/7656412?wsUser=717",
-    "low": 14.0,
-    "since": "2026-11-18T23:04:04Z"
-   },
+   "tickets": null,
    "venue": "University Credit Union Center",
    "venue_city": "Davis",
    "venue_state": "CA",
@@ -4411,11 +4403,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/new-mexico-lobos-mens-basketball-tickets-the-pit---university-arena-12-15-2026--sports-ncaa-basketball/production/7655487?wsUser=717",
-    "low": 11.0,
-    "since": "2026-11-18T23:04:04Z"
-   },
+   "tickets": null,
    "venue": "The Pit",
    "venue_city": "Albuquerque",
    "venue_state": "NM",
@@ -4458,7 +4446,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/utep-miners-mens-basketball-tickets-don-haskins-center-12-16-2026--sports-ncaa-basketball/production/7660724?wsUser=717",
-    "low": 12.0,
+    "low": 15.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Don Haskins Center",
@@ -4949,7 +4937,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/hawaii-rainbow-warriors-mens-basketball-tickets-bankoh-arena-at-stan-sheriff-center-12-20-2026--sports-ncaa-basketball/production/7638795?wsUser=717",
-    "low": 21.0,
+    "low": 14.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Stan Sheriff Center",
@@ -5032,7 +5020,7 @@
    "time_tba": false,
    "broadcasts": [
     {
-     "name": "YouTube",
+     "name": "MW+",
      "kind": "Streaming",
      "market": "National"
     }
@@ -5125,7 +5113,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/san-jose-state-spartans-mens-basketball-tickets-provident-credit-union-event-center-12-22-2026--sports-ncaa-basketball/production/7785769?wsUser=717",
-    "low": 707.0,
+    "low": 73.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Provident Credit Union Event Center",
@@ -5215,7 +5203,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/seattle-university-redhawks-mens-basketball-tickets-seattle-university-redhawk-center-12-22-2026--sports-ncaa-basketball/production/7662436?wsUser=717",
-    "low": 26.0,
+    "low": 20.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Redhawk Center",
@@ -5260,7 +5248,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/unlv-rebels-mens-basketball-tickets-thomas-and-mack-center-12-22-2026--sports-ncaa-basketball/production/7419567?wsUser=717",
-    "low": 7.0,
+    "low": 6.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Thomas & Mack Center",
@@ -5305,7 +5293,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/hawaii-rainbow-warriors-mens-basketball-tickets-bankoh-arena-at-stan-sheriff-center-12-22-2026--sports-ncaa-basketball/production/7638901?wsUser=717",
-    "low": 15.0,
+    "low": 14.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Stan Sheriff Center",
@@ -5341,7 +5329,13 @@
    "neutral_site": true,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "USA Net",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Pavilion (CA)",
    "venue_city": "San Juan Capistrano",
@@ -5376,7 +5370,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "MW+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/uc-davis-aggies-mens-basketball-tickets-university-credit-union-center-12-28-2026--sports-ncaa-basketball/production/7656416?wsUser=717",
     "low": 26.0,
@@ -5415,7 +5415,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "MW+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/unlv-rebels-mens-basketball-tickets-thomas-and-mack-center-12-29-2026--sports-ncaa-basketball/production/7419573?wsUser=717",
     "low": 11.0,
@@ -5454,7 +5460,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "MW+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/san-jose-state-spartans-mens-basketball-tickets-provident-credit-union-event-center-12-29-2026--sports-ncaa-basketball/production/7785773?wsUser=717",
     "low": 35.0,
@@ -5493,7 +5505,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "MW+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/grand-canyon-university-lopes-mens-basketball-tickets-global-credit-union-arena-12-29-2026--sports-ncaa-basketball/production/7436861?wsUser=717",
     "low": 7.0,
@@ -5524,6 +5542,51 @@
    "detail": ""
   },
   {
+   "game_id": "401944365",
+   "date": "2026-12-30T02:00Z",
+   "name": "Northern New Mexico Eagles at New Mexico Lobos",
+   "short_name": "NNMC @ UNM",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": false,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "MW+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
+   "tickets": {
+    "url": "https://www.vividseats.com/new-mexico-lobos-mens-basketball-tickets-the-pit---university-arena-12-29-2026--sports-ncaa-basketball/production/7712270?wsUser=717",
+    "low": 59.0,
+    "since": "2026-12-16T18:12:41Z"
+   },
+   "venue": "The Pit",
+   "venue_city": "Albuquerque",
+   "venue_state": "NM",
+   "home": {
+    "espn_id": "167",
+    "key": "new-mexico",
+    "name": "New Mexico Lobos",
+    "abbr": "UNM",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "3141",
+    "key": null,
+    "name": "Northern New Mexico Eagles",
+    "abbr": "NNMC",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
    "game_id": "401929618",
    "date": "2026-12-30T02:00Z",
    "name": "New Mexico Highlands Cowboys at UTEP Miners",
@@ -5532,7 +5595,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "MW+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/utep-miners-mens-basketball-tickets-don-haskins-center-12-29-2026--sports-ncaa-basketball/production/7660730?wsUser=717",
     "low": 13.0,
@@ -5616,10 +5685,16 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "MW+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/nevada-wolf-pack-mens-basketball-tickets-lawlor-events-center-12-29-2026--sports-ncaa-basketball/production/7459092?wsUser=717",
-    "low": 24.0,
+    "low": 25.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Lawlor Events Center",
@@ -6015,7 +6090,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/grand-canyon-university-lopes-mens-basketball-tickets-global-credit-union-arena-1-5-2027--sports-ncaa-basketball/production/7436865?wsUser=717",
-    "low": 11.0,
+    "low": 10.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Global Credit Union Arena",
@@ -6177,7 +6252,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/grand-canyon-university-lopes-mens-basketball-tickets-global-credit-union-arena-1-9-2027--sports-ncaa-basketball/production/7436873?wsUser=717",
-    "low": 20.0,
+    "low": 19.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Global Credit Union Arena",
@@ -6222,7 +6297,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/new-mexico-lobos-mens-basketball-tickets-the-pit---university-arena-1-9-2027--sports-ncaa-basketball/production/7422142?wsUser=717",
-    "low": 29.0,
+    "low": 28.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "The Pit",
@@ -6339,7 +6414,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/unlv-rebels-mens-basketball-tickets-thomas-and-mack-center-1-12-2027--sports-ncaa-basketball/production/7419585?wsUser=717",
-    "low": 17.0,
+    "low": 14.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Thomas & Mack Center",
@@ -6540,7 +6615,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/nevada-wolf-pack-mens-basketball-tickets-lawlor-events-center-1-16-2027--sports-ncaa-basketball/production/7459110?wsUser=717",
-    "low": 31.0,
+    "low": 29.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Lawlor Events Center",
@@ -6819,7 +6894,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/new-mexico-lobos-mens-basketball-tickets-the-pit---university-arena-1-19-2027--sports-ncaa-basketball/production/7422144?wsUser=717",
-    "low": 35.0,
+    "low": 32.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "The Pit",
@@ -6942,7 +7017,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/new-mexico-lobos-mens-basketball-tickets-the-pit---university-arena-1-23-2027--sports-ncaa-basketball/production/7422146?wsUser=717",
-    "low": 36.0,
+    "low": 34.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "The Pit",
@@ -7087,45 +7162,6 @@
    "detail": ""
   },
   {
-   "game_id": "401911363",
-   "date": "2027-01-27T03:30Z",
-   "name": "Air Force Falcons at Grand Canyon Lopes",
-   "short_name": "AF @ GCU",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": false,
-   "broadcasts": [],
-   "tickets": {
-    "url": "https://www.vividseats.com/grand-canyon-university-lopes-mens-basketball-tickets-global-credit-union-arena-1-26-2027--sports-ncaa-basketball/production/7436879?wsUser=717",
-    "low": 18.0,
-    "since": "2026-11-18T23:04:04Z"
-   },
-   "venue": "Global Credit Union Arena",
-   "venue_city": "Phoenix",
-   "venue_state": "AZ",
-   "home": {
-    "espn_id": "2253",
-    "key": "grand-canyon",
-    "name": "Grand Canyon Lopes",
-    "abbr": "GCU",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2005",
-    "key": "air-force",
-    "name": "Air Force Falcons",
-    "abbr": "AF",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401911443",
    "date": "2027-01-27T04:00Z",
    "name": "UTEP Miners at Nevada Wolf Pack",
@@ -7137,7 +7173,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/nevada-wolf-pack-mens-basketball-tickets-lawlor-events-center-1-26-2027--sports-ncaa-basketball/production/7459136?wsUser=717",
-    "low": 23.0,
+    "low": 21.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Lawlor Events Center",
@@ -7204,6 +7240,45 @@
    "detail": ""
   },
   {
+   "game_id": "401911363",
+   "date": "2027-01-28T03:30Z",
+   "name": "Air Force Falcons at Grand Canyon Lopes",
+   "short_name": "AF @ GCU",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [],
+   "tickets": {
+    "url": "https://www.vividseats.com/grand-canyon-university-lopes-mens-basketball-tickets-global-credit-union-arena-1-26-2027--sports-ncaa-basketball/production/7436879?wsUser=717",
+    "low": 18.0,
+    "since": "2026-11-18T23:04:04Z"
+   },
+   "venue": "Global Credit Union Arena",
+   "venue_city": "Phoenix",
+   "venue_state": "AZ",
+   "home": {
+    "espn_id": "2253",
+    "key": "grand-canyon",
+    "name": "Grand Canyon Lopes",
+    "abbr": "GCU",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2005",
+    "key": "air-force",
+    "name": "Air Force Falcons",
+    "abbr": "AF",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
    "game_id": "401924888",
    "date": "2027-01-31T01:30Z",
    "name": "Air Force Falcons at New Mexico Lobos",
@@ -7215,7 +7290,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/new-mexico-lobos-mens-basketball-tickets-the-pit---university-arena-1-30-2027--sports-ncaa-basketball/production/7422148?wsUser=717",
-    "low": 25.0,
+    "low": 23.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "The Pit",
@@ -7338,7 +7413,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/unlv-rebels-mens-basketball-tickets-thomas-and-mack-center-1-30-2027--sports-ncaa-basketball/production/7419612?wsUser=717",
-    "low": 31.0,
+    "low": 29.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Thomas & Mack Center",
@@ -7522,45 +7597,6 @@
    "detail": ""
   },
   {
-   "game_id": "401911365",
-   "date": "2027-02-06T05:00Z",
-   "name": "New Mexico Lobos at Grand Canyon Lopes",
-   "short_name": "UNM @ GCU",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": true,
-   "broadcasts": [],
-   "tickets": {
-    "url": "https://www.vividseats.com/grand-canyon-university-lopes-mens-basketball-tickets-global-credit-union-arena-2-6-2027--sports-ncaa-basketball/production/7436903?wsUser=717",
-    "low": 35.0,
-    "since": "2026-11-18T23:04:04Z"
-   },
-   "venue": "Global Credit Union Arena",
-   "venue_city": "Phoenix",
-   "venue_state": "AZ",
-   "home": {
-    "espn_id": "2253",
-    "key": "grand-canyon",
-    "name": "Grand Canyon Lopes",
-    "abbr": "GCU",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "167",
-    "key": "new-mexico",
-    "name": "New Mexico Lobos",
-    "abbr": "UNM",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401911446",
    "date": "2027-02-06T21:30Z",
    "name": "Wyoming Cowboys at Nevada Wolf Pack",
@@ -7630,6 +7666,45 @@
     "key": "san-jose-state",
     "name": "San Jos\u00e9 State Spartans",
     "abbr": "SJSU",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401911365",
+   "date": "2027-02-06T23:30Z",
+   "name": "New Mexico Lobos at Grand Canyon Lopes",
+   "short_name": "UNM @ GCU",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [],
+   "tickets": {
+    "url": "https://www.vividseats.com/grand-canyon-university-lopes-mens-basketball-tickets-global-credit-union-arena-2-6-2027--sports-ncaa-basketball/production/7436903?wsUser=717",
+    "low": 35.0,
+    "since": "2026-11-18T23:04:04Z"
+   },
+   "venue": "Global Credit Union Arena",
+   "venue_city": "Phoenix",
+   "venue_state": "AZ",
+   "home": {
+    "espn_id": "2253",
+    "key": "grand-canyon",
+    "name": "Grand Canyon Lopes",
+    "abbr": "GCU",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "167",
+    "key": "new-mexico",
+    "name": "New Mexico Lobos",
+    "abbr": "UNM",
     "score": null,
     "winner": null
    },
@@ -7728,7 +7803,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/utep-miners-mens-basketball-tickets-don-haskins-center-2-9-2027--sports-ncaa-basketball/production/7661783?wsUser=717",
-    "low": 12.0,
+    "low": 14.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Don Haskins Center",
@@ -8255,45 +8330,6 @@
    "detail": ""
   },
   {
-   "game_id": "401911408",
-   "date": "2027-02-20T05:00Z",
-   "name": "Grand Canyon Lopes at UNLV Rebels",
-   "short_name": "GCU @ UNLV",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": true,
-   "broadcasts": [],
-   "tickets": {
-    "url": "https://www.vividseats.com/unlv-rebels-mens-basketball-tickets-thomas-and-mack-center-2-20-2027--sports-ncaa-basketball/production/7419642?wsUser=717",
-    "low": 28.0,
-    "since": "2026-11-18T23:04:04Z"
-   },
-   "venue": "Thomas & Mack Center",
-   "venue_city": "Las Vegas",
-   "venue_state": "NV",
-   "home": {
-    "espn_id": "2439",
-    "key": "unlv",
-    "name": "UNLV Rebels",
-    "abbr": "UNLV",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2253",
-    "key": "grand-canyon",
-    "name": "Grand Canyon Lopes",
-    "abbr": "GCU",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401911489",
    "date": "2027-02-20T05:00Z",
    "name": "Wyoming Cowboys at San Jos\u00e9 State Spartans",
@@ -8372,6 +8408,45 @@
    "detail": ""
   },
   {
+   "game_id": "401911408",
+   "date": "2027-02-21T01:00Z",
+   "name": "Grand Canyon Lopes at UNLV Rebels",
+   "short_name": "GCU @ UNLV",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [],
+   "tickets": {
+    "url": "https://www.vividseats.com/unlv-rebels-mens-basketball-tickets-thomas-and-mack-center-2-20-2027--sports-ncaa-basketball/production/7419642?wsUser=717",
+    "low": 28.0,
+    "since": "2026-11-18T23:04:04Z"
+   },
+   "venue": "Thomas & Mack Center",
+   "venue_city": "Las Vegas",
+   "venue_state": "NV",
+   "home": {
+    "espn_id": "2439",
+    "key": "unlv",
+    "name": "UNLV Rebels",
+    "abbr": "UNLV",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2253",
+    "key": "grand-canyon",
+    "name": "Grand Canyon Lopes",
+    "abbr": "GCU",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
    "game_id": "401911434",
    "date": "2027-02-21T01:30Z",
    "name": "Nevada Wolf Pack at Hawai'i Rainbow Warriors",
@@ -8422,7 +8497,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/new-mexico-lobos-mens-basketball-tickets-the-pit---university-arena-2-20-2027--sports-ncaa-basketball/production/7422224?wsUser=717",
-    "low": 35.0,
+    "low": 34.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "The Pit",
@@ -8539,7 +8614,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/nevada-wolf-pack-mens-basketball-tickets-lawlor-events-center-2-23-2027--sports-ncaa-basketball/production/7459175?wsUser=717",
-    "low": 33.0,
+    "low": 29.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "Lawlor Events Center",
@@ -8578,7 +8653,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/new-mexico-lobos-mens-basketball-tickets-the-pit---university-arena-2-24-2027--sports-ncaa-basketball/production/7422228?wsUser=717",
-    "low": 40.0,
+    "low": 37.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "The Pit",
@@ -8929,7 +9004,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/new-mexico-lobos-mens-basketball-tickets-the-pit---university-arena-3-2-2027--sports-ncaa-basketball/production/7422230?wsUser=717",
-    "low": 34.0,
+    "low": 32.0,
     "since": "2026-11-18T23:04:04Z"
    },
    "venue": "The Pit",
@@ -9229,6 +9304,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-16T04:13:40+00:00"
+ ]
 }

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-14T23:55:12+00:00",
+ "fetched_at": "2026-12-16T18:41:06+00:00",
  "season": 2027,
  "games": [
   {
@@ -4521,11 +4521,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/morehead-state-eagles-mens-basketball-tickets-ellis-t-johnson-arena-12-15-2026--sports-ncaa-basketball/production/7606332?wsUser=717",
-    "low": 30.0,
-    "since": "2026-11-18T23:19:12Z"
-   },
+   "tickets": null,
    "venue": "Ellis T. Johnson Arena",
    "venue_city": "Morehead",
    "venue_state": "KY",
@@ -5043,10 +5039,16 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/lipscomb-university-bison-mens-basketball-tickets-allen-arena-12-19-2026--sports-ncaa-basketball/production/7804439?wsUser=717",
-    "low": 15.0,
+    "low": 10.0,
     "since": "2026-11-18T23:19:12Z"
    },
    "venue": "Allen Arena",
@@ -8554,6 +8556,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-16T01:55:03+00:00"
+ ]
 }
