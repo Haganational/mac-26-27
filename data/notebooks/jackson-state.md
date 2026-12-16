@@ -68,7 +68,7 @@ Brianna Coleman grew up in west Jackson, a few blocks from campus, braiding her 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -92,3 +92,4 @@ Brianna Coleman grew up in west Jackson, a few blocks from campus, braiding her 
 - 2026-12-14: Social preview posted: https://hardwoodbricks.com/american/games/401921039.html <!-- post:401921039:preview -->
 - 2026-12-16: L 66-86 at Tulsa Golden Hurricane. Barometer 13 (despondent). <!-- g:401921039 -->
 - 2026-12-16: Social recap posted (L 66-86 vs Tulsa Golden Hurricane): https://hardwoodbricks.com/american/games/401921039.html <!-- post:401921039:recap -->
+- 2026-12-16: Social preview posted: https://hardwoodbricks.com/swac/games/401906812.html <!-- post:401906812:preview -->

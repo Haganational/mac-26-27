@@ -96,3 +96,4 @@ Remy Thibodeaux grew up on Bayou Lafourche and drove a shrimp boat for his uncle
 - 2026-12-09: Social preview posted: https://hardwoodbricks.com/american/games/401921100.html <!-- post:401921100:preview -->
 - 2026-12-11: L 59-88 at Rice Owls. Barometer 12 (despondent). <!-- g:401921100 -->
 - 2026-12-11: Social recap posted (L 59-88 vs Rice Owls): https://hardwoodbricks.com/american/games/401921100.html <!-- post:401921100:recap -->
+- 2026-12-16: Social preview posted: https://hardwoodbricks.com/southland/games/401924957.html <!-- post:401924957:preview -->
