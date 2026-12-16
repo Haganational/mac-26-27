@@ -162,7 +162,8 @@ def top_notes(day: Date, now: datetime) -> list[dict[str, Any]]:
         lg = ALL.get((meta.get("league") or "mac").lower())
         if lg is None:
             continue
-        plain = re.sub(r"\s+", " ", re.sub(r"[*_>#\[\]]|\(https?://[^)]*\)", "", body)).strip()
+        unlinked = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", body)  # keep link words, drop any target (site-relative too)
+        plain = re.sub(r"\s+", " ", re.sub(r"[*_>#\[\]]|\(https?://[^)]*\)", "", unlinked)).strip()
         column = (meta.get("mornin") or "").strip().lower() in COLUMN
         out.append({"title": meta.get("title") or "From the fieldhouse", "author": notes.byline_of(meta),
                     "league": "" if notes.unfiled(meta) else lg.short, "column": column,
