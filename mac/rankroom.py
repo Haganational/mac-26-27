@@ -144,6 +144,24 @@ def reason(row: dict[str, Any]) -> tuple[str, str] | None:
     return None
 
 
+def tone(hex_color: str) -> str:
+    """'dark' or 'light' when a school color would sink into the dark or the light page; '' otherwise.
+
+    Uses WCAG relative luminance: VCU's black or Utah State's navy get a thin light outline on the
+    dark page, Wyoming's gold or a white get a thin dark outline on the light page.
+    """
+    h = (hex_color or "").lstrip("#")
+    if len(h) == 3:
+        h = "".join(c * 2 for c in h)
+    try:
+        rgb = [int(h[i:i + 2], 16) / 255 for i in (0, 2, 4)]
+    except ValueError:
+        return ""
+    lin = [c / 12.92 if c <= 0.03928 else ((c + 0.055) / 1.055) ** 2.4 for c in rgb]
+    lum = 0.2126 * lin[0] + 0.7152 * lin[1] + 0.0722 * lin[2]
+    return "dark" if lum < 0.05 else "light" if lum > 0.6 else ""
+
+
 def _day(iso: str) -> str:
     from datetime import date
     try:
@@ -179,12 +197,12 @@ def page_context(root: Path = SHARED_DIR, now: int = SEASON) -> dict[str, Any] |
             p = prof.get(t.espn_id, {"road_w": 0, "close_l": 0, "games": r.get("games", 0)})
             q = quads.get(t.espn_id)
             a, c = ap.get(t.key, {}), co.get(t.key, {})
-            row = {"key": t.key, "short": t.short, "conf": key, "conf_short": lg.short, "color": t.color,
+            row = {"key": t.key, "short": t.short, "name": t.name, "tone": tone(t.color), "conf": key, "conf_short": lg.short, "color": t.color,
                    "href": f"{lg.path}teams/{t.key}.html", "ours": r.get("rk_poll") or r["rk_adj_em"], "net": net.get(t.key),
                    "ap": a.get("rank"), "coaches": c.get("rank"), "votes": a.get("points", 0) + c.get("points", 0), "ap_votes": a.get("points", 0), "co_votes": c.get("points", 0),
                    "games": p["games"], "road_w": p["road_w"], "close_l": p["close_l"],
                    "margin": (r["raw_margin"] * r["raw_poss"] / 100) if r.get("raw_margin") is not None and r.get("raw_poss") else None, "sos_rk": r.get("rk_sos"),
-                   "q1": f"{q[0][0]}-{q[0][1]}" if q else None,
+                   "q1": f"{q[0][0]}-{q[0][1]}" if q else None, "q1_w": q[0][0] if q else None, "q1_l": q[0][1] if q else None,
                    "wab": round(wabs[t.espn_id], 1) if t.espn_id in wabs else None, "wab_rk": wab_rank.get(t.espn_id), "q12_w": (q[0][0] + q[1][0]) if q else 0}
             ref = row["net"] or row["ap"] or row["coaches"]
             row["gap"] = (row["ours"] - ref) if ref else None  # positive = they rank us lower than the other side
@@ -209,8 +227,15 @@ def page_context(root: Path = SHARED_DIR, now: int = SEASON) -> dict[str, Any] |
     owed = sorted(best(lambda x: x["wab_rk"] and x["wab_rk"] - x["ours"] >= GAP and x["ours"] <= TOP),
                   key=lambda x: x["ours"] - x["wab_rk"])
     ap_p = (snap or {}).get("polls", {}).get("ap", {})
+    # One compact record per school for the page's script: the favorites strip, header sorts, search
+    # and the two-team receipt all read this instead of scraping the table.
+    data = {x["key"]: {"s": x["short"], "c": x["conf_short"], "k": x["color"], "t": x["tone"], "h": x["href"],
+                       "o": x["ours"], "n": x["net"], "a": x["ap"], "av": x["ap_votes"], "co": x["coaches"], "cv": x["co_votes"],
+                       "g": x["gap"], "q": x["q1"], "qw": x["q1_w"], "ql": x["q1_l"], "w": x["wab"], "wr": x["wab_rk"],
+                       "gm": x["games"], "r": x["road_w"], "ss": x["sos_rk"], "m": round(x["margin"], 1) if x["margin"] is not None else None,
+                       "f": " ".join(dict.fromkeys([x["short"], x["name"], x["key"].replace("-", " ")]))} for x in rows}
     return {
-        "rows": rows, "n_teams": len(ratings.get("teams", [])), "net_on": bool(net),
+        "rows": rows, "data": data, "n_teams": len(ratings.get("teams", [])), "net_on": bool(net),
         "net_through": _day((raw_net or {}).get("through", "")) if net else "",
         "poll_week": ap_p.get("headline", "").split(" - ")[-1] if ap_p else "", "poll_date": (snap or {}).get("date", ""),
         "over": over[:4], "earned": earned[:4], "owed": owed[:4], "ladder": ladder(games, ratings), "bubble": BUBBLE, "under": under[:4], "voted": voted[:6], "radar": radar[:6], "gap": GAP, "small": SMALL,
