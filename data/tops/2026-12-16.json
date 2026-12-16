@@ -1,0 +1,141 @@
+{
+ "date": "2026-12-16",
+ "locked_at": "2026-12-16T12:42+00:00",
+ "board": 44,
+ "picks": {
+  "merv": [
+   {
+    "kind": "total",
+    "game": "401911945",
+    "tip": "2026-12-17T00:00Z",
+    "matchup": "Coastal Carolina Chanticleers at Georgia Southern Eagles",
+    "side": "under",
+    "line": 153.5,
+    "label": "Under 153.5",
+    "why": "Model has it 7.9 under the total."
+   },
+   {
+    "kind": "side",
+    "game": "401911949",
+    "tip": "2026-12-17T01:00Z",
+    "matchup": "UL Monroe Warhawks at Louisiana Ragin' Cajuns",
+    "side": "home",
+    "team": "Louisiana Ragin' Cajuns",
+    "abbr": "UL",
+    "line": -9.0,
+    "label": "Louisiana Ragin' Cajuns -9",
+    "why": "Third-stingiest defense on the board: 62.7 allowed a game."
+   }
+  ],
+  "leslie": [
+   {
+    "kind": "total",
+    "game": "401920242",
+    "tip": "2026-12-16T23:30Z",
+    "matchup": "Dartmouth Big Green at Temple Owls",
+    "side": "over",
+    "line": 150.5,
+    "label": "Over 150.5",
+    "why": "Model has it 10.8 over the total."
+   },
+   {
+    "kind": "side",
+    "game": "401911948",
+    "tip": "2026-12-17T01:00Z",
+    "matchup": "South Alabama Jaguars at Arkansas State Red Wolves",
+    "side": "home",
+    "team": "Arkansas State Red Wolves",
+    "abbr": "ARST",
+    "line": -7.0,
+    "label": "Arkansas State Red Wolves -7",
+    "why": "Second-highest scoring team on the board: 91.8 a game."
+   }
+  ],
+  "brett": [
+   {
+    "kind": "side",
+    "game": "401922256",
+    "tip": "2026-12-17T00:00Z",
+    "matchup": "Alabama State Hornets at West Florida Argonauts",
+    "side": "home",
+    "team": "West Florida Argonauts",
+    "abbr": "UWF",
+    "line": -3.5,
+    "label": "West Florida Argonauts -3.5",
+    "why": "Model is 9.7 points off the number."
+   },
+   {
+    "kind": "side",
+    "game": "401926075",
+    "tip": "2026-12-17T03:30Z",
+    "matchup": "Southern Jaguars at Oregon Ducks",
+    "side": "away",
+    "team": "Southern Jaguars",
+    "abbr": "SOU",
+    "line": 29.5,
+    "label": "Southern Jaguars +29.5",
+    "why": "Model is 8.2 points off the number."
+   }
+  ],
+  "shark": [
+   {
+    "kind": "side",
+    "game": "401911054",
+    "tip": "2026-12-17T00:00Z",
+    "matchup": "Ohio Bobcats at Ball State Cardinals",
+    "side": "home",
+    "team": "Ball State Cardinals",
+    "abbr": "BALL",
+    "line": 5.0,
+    "label": "Ball State Cardinals +5",
+    "why": "Home dog in the window. I like a building that owes me money."
+   },
+   {
+    "kind": "total",
+    "game": "401911054",
+    "tip": "2026-12-17T00:00Z",
+    "matchup": "Ohio Bobcats at Ball State Cardinals",
+    "side": "under",
+    "line": 150.5,
+    "label": "Under 150.5",
+    "why": "The night manager at a motel I won't name just bought a jet ski. In November. Under. Don't ask."
+   }
+  ]
+ },
+ "column": {
+  "byline": "brett",
+  "by": "Brett Busberger",
+  "head": "Tops: Leslie. Bottoms: Brett.",
+  "paras": [
+   "I don't have feelings about games. I have deltas.",
+   "Leslie took the top of the board last night at 1-1, -0.09 units.",
+   "Brett brought up the rear at 0-2, -2.00 units. It happens. It happens to Brett a lot.",
+   "I'm not going to talk about my night. I'm going to talk about tonight.",
+   "Delaware State Hornets +42.5 lost with 1:02 left on a free throw. The machine calls that variance. I call it rude.",
+   "Leslie got Saint Louis Billikens -40 home with 36 seconds left, on Sheek Pearson's dunk."
+  ],
+  "lines": [
+   {
+    "key": "merv",
+    "who": "Merv",
+    "text": "Under 153.5. Model has it 7.9 under the total. Nobody's scoring on anybody in my world. Louisiana Ragin' Cajuns -9. Third-stingiest defense on the board: 62.7 allowed a game. I've seen that team guard a man into retirement."
+   },
+   {
+    "key": "leslie",
+    "who": "Leslie",
+    "text": "Over 150.5. Model has it 10.8 over the total. Turn the scoreboard up, honey. Arkansas State Red Wolves -7. Second-highest scoring team on the board: 91.8 a game. I want the team that brings the buckets."
+   },
+   {
+    "key": "brett",
+    "who": "Brett",
+    "text": "West Florida Argonauts -3.5. Model is 9.7 points off the number. Big number, big hair, big night. Southern Jaguars +29.5. Model is 8.2 points off the number. Big number, big hair, big night."
+   },
+   {
+    "key": "shark",
+    "who": "The Shark",
+    "text": "Ball State Cardinals +5. Home dog in the window. I like a building that owes me money. Under 150.5. The night manager at a motel I won't name just bought a jet ski. In November. Under. Don't ask."
+   }
+  ],
+  "close": "Season ledger: Brett leads at 29-23-2, +3.39 units."
+ }
+}

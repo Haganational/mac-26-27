@@ -70,7 +70,7 @@ Frank Moriarty edits The Worcester Clarion and believes every Crusaders win dese
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -103,3 +103,4 @@ Frank Moriarty edits The Worcester Clarion and believes every Crusaders win dese
 - 2026-12-14: Social preview posted: https://hardwoodbricks.com/patriot/games/401921290.html <!-- post:401921290:preview -->
 - 2026-12-16: W 90-42 vs Lesley Lynx. Barometer 51 (steady). <!-- g:401921290 -->
 - 2026-12-16: Social recap posted (W 90-42 vs Lesley Lynx): https://hardwoodbricks.com/patriot/games/401921290.html <!-- post:401921290:recap -->
+- 2026-12-16: Social preview posted: https://hardwoodbricks.com/patriot/games/401920813.html <!-- post:401920813:preview -->

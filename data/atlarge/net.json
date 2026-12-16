@@ -1,5 +1,5 @@
 {
- "through": "2026-12-13",
+ "through": "2026-12-14",
  "teams": [
   {
    "rank": 1,
@@ -33,27 +33,27 @@
   },
   {
    "rank": 6,
+   "school": "LSU",
+   "record": "10-0",
+   "conf": "SEC"
+  },
+  {
+   "rank": 7,
    "school": "West Virginia",
    "record": "9-2",
    "conf": "Big 12"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "school": "Kansas",
    "record": "9-2",
    "conf": "Big 12"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "school": "Arizona",
    "record": "9-2",
    "conf": "Big 12"
-  },
-  {
-   "rank": 9,
-   "school": "LSU",
-   "record": "11-0",
-   "conf": "SEC"
   },
   {
    "rank": 10,
@@ -177,15 +177,15 @@
   },
   {
    "rank": 30,
-   "school": "Cincinnati",
-   "record": "9-1",
-   "conf": "Big 12"
-  },
-  {
-   "rank": 31,
    "school": "Gonzaga",
    "record": "6-4",
    "conf": "Pac-12"
+  },
+  {
+   "rank": 31,
+   "school": "Cincinnati",
+   "record": "10-1",
+   "conf": "Big 12"
   },
   {
    "rank": 32,
@@ -213,15 +213,15 @@
   },
   {
    "rank": 36,
-   "school": "Louisville",
-   "record": "7-4",
-   "conf": "ACC"
-  },
-  {
-   "rank": 37,
    "school": "Baylor",
    "record": "7-3",
    "conf": "Big 12"
+  },
+  {
+   "rank": 37,
+   "school": "Louisville",
+   "record": "7-4",
+   "conf": "ACC"
   },
   {
    "rank": 38,
@@ -250,7 +250,7 @@
   {
    "rank": 42,
    "school": "Oregon St.",
-   "record": "11-0",
+   "record": "12-0",
    "conf": "Pac-12"
   },
   {
@@ -321,14 +321,14 @@
   },
   {
    "rank": 54,
-   "school": "South Carolina",
-   "record": "9-1",
+   "school": "Missouri",
+   "record": "7-4",
    "conf": "SEC"
   },
   {
    "rank": 55,
-   "school": "Missouri",
-   "record": "7-4",
+   "school": "South Carolina",
+   "record": "9-1",
    "conf": "SEC"
   },
   {
@@ -339,9 +339,9 @@
   },
   {
    "rank": 57,
-   "school": "DePaul",
-   "record": "8-3",
-   "conf": "Big East"
+   "school": "Mississippi St.",
+   "record": "7-4",
+   "conf": "SEC"
   },
   {
    "rank": 58,
@@ -351,9 +351,9 @@
   },
   {
    "rank": 59,
-   "school": "Mississippi St.",
-   "record": "7-4",
-   "conf": "SEC"
+   "school": "DePaul",
+   "record": "8-3",
+   "conf": "Big East"
   },
   {
    "rank": 60,
@@ -375,21 +375,21 @@
   },
   {
    "rank": 63,
-   "school": "Nevada",
-   "record": "8-2",
-   "conf": "Mountain West"
-  },
-  {
-   "rank": 64,
    "school": "George Washington",
    "record": "9-2",
    "conf": "Atlantic 10"
   },
   {
-   "rank": 65,
+   "rank": 64,
    "school": "Ohio St.",
    "record": "6-5",
    "conf": "Big Ten"
+  },
+  {
+   "rank": 65,
+   "school": "Nevada",
+   "record": "8-2",
+   "conf": "Mountain West"
   },
   {
    "rank": 66,
@@ -399,81 +399,81 @@
   },
   {
    "rank": 67,
-   "school": "Providence",
-   "record": "8-4",
-   "conf": "Big East"
-  },
-  {
-   "rank": 68,
    "school": "Wake Forest",
    "record": "8-3",
    "conf": "ACC"
   },
   {
-   "rank": 69,
-   "school": "UC Santa Barbara",
-   "record": "7-1",
-   "conf": "Big West"
+   "rank": 68,
+   "school": "Providence",
+   "record": "8-4",
+   "conf": "Big East"
   },
   {
-   "rank": 70,
+   "rank": 69,
    "school": "Florida St.",
    "record": "8-3",
    "conf": "ACC"
   },
   {
-   "rank": 71,
-   "school": "Wyoming",
-   "record": "7-3",
-   "conf": "Mountain West"
+   "rank": 70,
+   "school": "UC Santa Barbara",
+   "record": "7-1",
+   "conf": "Big West"
   },
   {
-   "rank": 72,
+   "rank": 71,
    "school": "Saint Louis",
    "record": "7-4",
    "conf": "Atlantic 10"
   },
   {
-   "rank": 73,
+   "rank": 72,
    "school": "Michigan",
    "record": "7-5",
    "conf": "Big Ten"
   },
   {
-   "rank": 74,
-   "school": "Arizona St.",
-   "record": "8-2",
-   "conf": "Big 12"
-  },
-  {
-   "rank": 75,
-   "school": "Memphis",
-   "record": "7-4",
-   "conf": "American"
-  },
-  {
-   "rank": 76,
+   "rank": 73,
    "school": "California",
    "record": "8-3",
    "conf": "ACC"
   },
   {
-   "rank": 77,
+   "rank": 74,
+   "school": "Memphis",
+   "record": "7-4",
+   "conf": "American"
+  },
+  {
+   "rank": 75,
+   "school": "Arizona St.",
+   "record": "8-3",
+   "conf": "Big 12"
+  },
+  {
+   "rank": 76,
    "school": "Oregon",
    "record": "5-5",
    "conf": "Big Ten"
   },
   {
-   "rank": 78,
+   "rank": 77,
    "school": "VCU",
    "record": "8-2",
    "conf": "Atlantic 10"
   },
   {
-   "rank": 79,
+   "rank": 78,
    "school": "North Carolina",
    "record": "7-3",
    "conf": "ACC"
+  },
+  {
+   "rank": 79,
+   "school": "Wyoming",
+   "record": "8-3",
+   "conf": "Mountain West"
   },
   {
    "rank": 80,
@@ -531,21 +531,21 @@
   },
   {
    "rank": 89,
-   "school": "Boston College",
-   "record": "9-3",
-   "conf": "ACC"
-  },
-  {
-   "rank": 90,
    "school": "Western Ky.",
    "record": "5-4",
    "conf": "CUSA"
   },
   {
-   "rank": 91,
+   "rank": 90,
    "school": "George Mason",
    "record": "9-2",
    "conf": "Atlantic 10"
+  },
+  {
+   "rank": 91,
+   "school": "Boston College",
+   "record": "9-3",
+   "conf": "ACC"
   },
   {
    "rank": 92,
@@ -555,15 +555,15 @@
   },
   {
    "rank": 93,
-   "school": "San Diego",
-   "record": "8-3",
-   "conf": "WCC"
-  },
-  {
-   "rank": 94,
    "school": "Butler",
    "record": "6-5",
    "conf": "Big East"
+  },
+  {
+   "rank": 94,
+   "school": "San Diego",
+   "record": "8-3",
+   "conf": "WCC"
   },
   {
    "rank": 95,
@@ -573,21 +573,21 @@
   },
   {
    "rank": 96,
-   "school": "Santa Clara",
-   "record": "8-4",
-   "conf": "WCC"
-  },
-  {
-   "rank": 97,
    "school": "Charlotte",
    "record": "8-2",
    "conf": "American"
   },
   {
-   "rank": 98,
-   "school": "Seattle U",
-   "record": "7-3",
+   "rank": 97,
+   "school": "Santa Clara",
+   "record": "8-5",
    "conf": "WCC"
+  },
+  {
+   "rank": 98,
+   "school": "McNeese",
+   "record": "7-2",
+   "conf": "Southland"
   },
   {
    "rank": 99,
@@ -597,57 +597,57 @@
   },
   {
    "rank": 100,
+   "school": "Seattle U",
+   "record": "7-3",
+   "conf": "WCC"
+  },
+  {
+   "rank": 101,
    "school": "Tulsa",
    "record": "6-3",
    "conf": "American"
   },
   {
-   "rank": 101,
+   "rank": 102,
    "school": "Old Dominion",
    "record": "7-3",
    "conf": "Sun Belt"
   },
   {
-   "rank": 102,
-   "school": "Stanford",
-   "record": "7-4",
-   "conf": "ACC"
-  },
-  {
    "rank": 103,
-   "school": "Miami (OH)",
-   "record": "6-2",
-   "conf": "MAC"
-  },
-  {
-   "rank": 104,
    "school": "St. Bonaventure",
    "record": "8-3",
    "conf": "Atlantic 10"
   },
   {
-   "rank": 105,
-   "school": "Central Ark.",
-   "record": "4-4",
-   "conf": "UAC"
-  },
-  {
-   "rank": 106,
+   "rank": 104,
    "school": "Georgetown",
    "record": "8-3",
    "conf": "Big East"
   },
   {
+   "rank": 105,
+   "school": "Miami (OH)",
+   "record": "6-2",
+   "conf": "MAC"
+  },
+  {
+   "rank": 106,
+   "school": "Central Ark.",
+   "record": "4-4",
+   "conf": "UAC"
+  },
+  {
    "rank": 107,
-   "school": "Sam Houston",
-   "record": "3-6",
-   "conf": "CUSA"
+   "school": "Stanford",
+   "record": "8-4",
+   "conf": "ACC"
   },
   {
    "rank": 108,
-   "school": "McNeese",
-   "record": "6-2",
-   "conf": "Southland"
+   "school": "Sam Houston",
+   "record": "3-6",
+   "conf": "CUSA"
   },
   {
    "rank": 109,
@@ -663,51 +663,51 @@
   },
   {
    "rank": 111,
-   "school": "Loyola Chicago",
-   "record": "6-4",
-   "conf": "Atlantic 10"
-  },
-  {
-   "rank": 112,
-   "school": "UT Martin",
-   "record": "5-4",
-   "conf": "OVC"
-  },
-  {
-   "rank": 113,
    "school": "Saint Joseph's",
    "record": "7-2",
    "conf": "Atlantic 10"
   },
   {
-   "rank": 114,
-   "school": "NIU",
-   "record": "7-4",
-   "conf": "Horizon"
-  },
-  {
-   "rank": 115,
+   "rank": 112,
    "school": "UNLV",
    "record": "6-5",
    "conf": "Mountain West"
   },
   {
-   "rank": 116,
+   "rank": 113,
+   "school": "NIU",
+   "record": "7-4",
+   "conf": "Horizon"
+  },
+  {
+   "rank": 114,
    "school": "Richmond",
    "record": "7-4",
    "conf": "Atlantic 10"
   },
   {
-   "rank": 117,
+   "rank": 115,
    "school": "Penn St.",
    "record": "7-4",
    "conf": "Big Ten"
   },
   {
-   "rank": 118,
+   "rank": 116,
+   "school": "Loyola Chicago",
+   "record": "6-4",
+   "conf": "Atlantic 10"
+  },
+  {
+   "rank": 117,
    "school": "Colorado St.",
    "record": "8-4",
    "conf": "Pac-12"
+  },
+  {
+   "rank": 118,
+   "school": "James Madison",
+   "record": "6-4",
+   "conf": "Sun Belt"
   },
   {
    "rank": 119,
@@ -717,45 +717,45 @@
   },
   {
    "rank": 120,
-   "school": "James Madison",
-   "record": "6-4",
-   "conf": "Sun Belt"
-  },
-  {
-   "rank": 121,
    "school": "Rhode Island",
    "record": "8-2",
    "conf": "Atlantic 10"
   },
   {
-   "rank": 122,
+   "rank": 121,
    "school": "SFA",
    "record": "6-3",
    "conf": "Southland"
   },
   {
-   "rank": 123,
+   "rank": 122,
    "school": "Akron",
    "record": "4-3",
    "conf": "MAC"
   },
   {
-   "rank": 124,
-   "school": "Rice",
-   "record": "7-3",
-   "conf": "American"
-  },
-  {
-   "rank": 125,
+   "rank": 123,
    "school": "Furman",
    "record": "8-2",
    "conf": "SoCon"
   },
   {
-   "rank": 126,
+   "rank": 124,
+   "school": "Towson",
+   "record": "6-4",
+   "conf": "CAA"
+  },
+  {
+   "rank": 125,
    "school": "Cal St. Fullerton",
    "record": "5-4",
    "conf": "Big West"
+  },
+  {
+   "rank": 126,
+   "school": "Rice",
+   "record": "7-3",
+   "conf": "American"
   },
   {
    "rank": 127,
@@ -771,15 +771,15 @@
   },
   {
    "rank": 129,
-   "school": "Delaware",
-   "record": "5-4",
-   "conf": "CUSA"
-  },
-  {
-   "rank": 130,
    "school": "Washington",
    "record": "6-5",
    "conf": "Big Ten"
+  },
+  {
+   "rank": 130,
+   "school": "Delaware",
+   "record": "5-4",
+   "conf": "CUSA"
   },
   {
    "rank": 131,
@@ -819,9 +819,9 @@
   },
   {
    "rank": 137,
-   "school": "Kent St.",
-   "record": "6-3",
-   "conf": "MAC"
+   "school": "UT Martin",
+   "record": "5-5",
+   "conf": "OVC"
   },
   {
    "rank": 138,
@@ -831,9 +831,9 @@
   },
   {
    "rank": 139,
-   "school": "Stony Brook",
-   "record": "6-2",
-   "conf": "CAA"
+   "school": "Kent St.",
+   "record": "6-3",
+   "conf": "MAC"
   },
   {
    "rank": 140,
@@ -843,27 +843,27 @@
   },
   {
    "rank": 141,
+   "school": "Stony Brook",
+   "record": "6-2",
+   "conf": "CAA"
+  },
+  {
+   "rank": 142,
    "school": "Clemson",
    "record": "5-6",
    "conf": "ACC"
   },
   {
-   "rank": 142,
+   "rank": 143,
    "school": "Tennessee St.",
    "record": "3-4",
    "conf": "OVC"
   },
   {
-   "rank": 143,
+   "rank": 144,
    "school": "Penn",
    "record": "6-4",
    "conf": "Ivy League"
-  },
-  {
-   "rank": 144,
-   "school": "Pacific",
-   "record": "6-4",
-   "conf": "WCC"
   },
   {
    "rank": 145,
@@ -873,21 +873,21 @@
   },
   {
    "rank": 146,
+   "school": "Pacific",
+   "record": "6-4",
+   "conf": "WCC"
+  },
+  {
+   "rank": 147,
    "school": "Kansas St.",
    "record": "5-6",
    "conf": "Big 12"
   },
   {
-   "rank": 147,
+   "rank": 148,
    "school": "Fla. Atlantic",
    "record": "5-4",
    "conf": "American"
-  },
-  {
-   "rank": 148,
-   "school": "Towson",
-   "record": "5-4",
-   "conf": "CAA"
   },
   {
    "rank": 149,
@@ -909,21 +909,21 @@
   },
   {
    "rank": 152,
+   "school": "San Francisco",
+   "record": "7-4",
+   "conf": "WCC"
+  },
+  {
+   "rank": 153,
    "school": "Pepperdine",
    "record": "6-4",
    "conf": "WCC"
   },
   {
-   "rank": 153,
+   "rank": 154,
    "school": "Valparaiso",
    "record": "5-4",
    "conf": "MVC"
-  },
-  {
-   "rank": 154,
-   "school": "San Francisco",
-   "record": "7-4",
-   "conf": "WCC"
   },
   {
    "rank": 155,
@@ -933,15 +933,15 @@
   },
   {
    "rank": 156,
-   "school": "Southern Ill.",
-   "record": "5-5",
-   "conf": "MVC"
-  },
-  {
-   "rank": 157,
    "school": "Northwestern",
    "record": "5-6",
    "conf": "Big Ten"
+  },
+  {
+   "rank": 157,
+   "school": "Southern Ill.",
+   "record": "5-5",
+   "conf": "MVC"
   },
   {
    "rank": 158,
@@ -951,39 +951,39 @@
   },
   {
    "rank": 159,
-   "school": "Ohio",
-   "record": "5-3",
-   "conf": "MAC"
-  },
-  {
-   "rank": 160,
    "school": "Columbia",
    "record": "7-4",
    "conf": "Ivy League"
   },
   {
+   "rank": 160,
+   "school": "Ohio",
+   "record": "5-3",
+   "conf": "MAC"
+  },
+  {
    "rank": 161,
+   "school": "Lamar University",
+   "record": "4-5",
+   "conf": "Southland"
+  },
+  {
+   "rank": 162,
    "school": "Bowling Green",
    "record": "5-4",
    "conf": "MAC"
   },
   {
-   "rank": 162,
-   "school": "Duquesne",
-   "record": "7-3",
-   "conf": "Atlantic 10"
-  },
-  {
    "rank": 163,
-   "school": "Evansville",
-   "record": "5-4",
+   "school": "Belmont",
+   "record": "6-4",
    "conf": "MVC"
   },
   {
    "rank": 164,
-   "school": "Arkansas St.",
-   "record": "8-3",
-   "conf": "Sun Belt"
+   "school": "Evansville",
+   "record": "5-4",
+   "conf": "MVC"
   },
   {
    "rank": 165,
@@ -993,21 +993,21 @@
   },
   {
    "rank": 166,
-   "school": "Lamar University",
-   "record": "4-5",
-   "conf": "Southland"
+   "school": "Duquesne",
+   "record": "7-3",
+   "conf": "Atlantic 10"
   },
   {
    "rank": 167,
-   "school": "Belmont",
-   "record": "5-4",
-   "conf": "MVC"
+   "school": "American",
+   "record": "6-6",
+   "conf": "Patriot"
   },
   {
    "rank": 168,
-   "school": "Princeton",
-   "record": "6-5",
-   "conf": "Ivy League"
+   "school": "Arkansas St.",
+   "record": "8-3",
+   "conf": "Sun Belt"
   },
   {
    "rank": 169,
@@ -1017,33 +1017,33 @@
   },
   {
    "rank": 170,
+   "school": "Princeton",
+   "record": "6-5",
+   "conf": "Ivy League"
+  },
+  {
+   "rank": 171,
    "school": "Elon",
    "record": "4-6",
    "conf": "CAA"
   },
   {
-   "rank": 171,
-   "school": "San Jose St.",
-   "record": "7-4",
-   "conf": "Mountain West"
-  },
-  {
    "rank": 172,
-   "school": "Utah Valley",
-   "record": "5-4",
-   "conf": "Big West"
+   "school": "Buffalo",
+   "record": "3-5",
+   "conf": "MAC"
   },
   {
    "rank": 173,
-   "school": "American",
-   "record": "6-6",
-   "conf": "Patriot"
-  },
-  {
-   "rank": 174,
    "school": "St. Thomas (MN)",
    "record": "6-7",
    "conf": "Summit League"
+  },
+  {
+   "rank": 174,
+   "school": "San Jose St.",
+   "record": "7-4",
+   "conf": "Mountain West"
   },
   {
    "rank": 175,
@@ -1059,21 +1059,21 @@
   },
   {
    "rank": 177,
-   "school": "Buffalo",
-   "record": "3-5",
-   "conf": "MAC"
+   "school": "Utah Valley",
+   "record": "5-4",
+   "conf": "Big West"
   },
   {
    "rank": 178,
-   "school": "UTEP",
-   "record": "6-3",
-   "conf": "Mountain West"
-  },
-  {
-   "rank": 179,
    "school": "CSUN",
    "record": "4-5",
    "conf": "Big West"
+  },
+  {
+   "rank": 179,
+   "school": "UTEP",
+   "record": "6-3",
+   "conf": "Mountain West"
   },
   {
    "rank": 180,
@@ -1083,99 +1083,99 @@
   },
   {
    "rank": 181,
-   "school": "Eastern Mich.",
-   "record": "6-4",
-   "conf": "MAC"
-  },
-  {
-   "rank": 182,
    "school": "UTRGV",
    "record": "4-4",
    "conf": "Southland"
   },
   {
+   "rank": 182,
+   "school": "Eastern Mich.",
+   "record": "6-4",
+   "conf": "MAC"
+  },
+  {
    "rank": 183,
-   "school": "Col. of Charleston",
-   "record": "4-4",
-   "conf": "CAA"
-  },
-  {
-   "rank": 184,
-   "school": "Yale",
-   "record": "5-6",
-   "conf": "Ivy League"
-  },
-  {
-   "rank": 185,
    "school": "CSU Bakersfield",
    "record": "4-4",
    "conf": "Big West"
   },
   {
-   "rank": 186,
+   "rank": 184,
    "school": "Colgate",
    "record": "4-6",
    "conf": "Patriot"
   },
   {
-   "rank": 187,
+   "rank": 185,
    "school": "A&M-Corpus Christi",
    "record": "3-6",
    "conf": "Southland"
   },
   {
-   "rank": 188,
+   "rank": 186,
+   "school": "Yale",
+   "record": "5-6",
+   "conf": "Ivy League"
+  },
+  {
+   "rank": 187,
    "school": "Georgia Tech",
    "record": "7-5",
    "conf": "ACC"
   },
   {
-   "rank": 189,
-   "school": "Temple",
-   "record": "4-6",
-   "conf": "American"
-  },
-  {
-   "rank": 190,
+   "rank": 188,
    "school": "Fresno St.",
    "record": "7-4",
    "conf": "Pac-12"
   },
   {
-   "rank": 191,
-   "school": "Denver",
-   "record": "3-8",
-   "conf": "WCC"
-  },
-  {
-   "rank": 192,
+   "rank": 189,
    "school": "Houston Christian",
    "record": "5-3",
    "conf": "Southland"
   },
   {
-   "rank": 193,
-   "school": "Toledo",
-   "record": "5-6",
-   "conf": "MAC"
-  },
-  {
-   "rank": 194,
+   "rank": 190,
    "school": "Middle Tenn.",
    "record": "5-4",
    "conf": "CUSA"
   },
   {
-   "rank": 195,
-   "school": "Samford",
+   "rank": 191,
+   "school": "Toledo",
+   "record": "5-6",
+   "conf": "MAC"
+  },
+  {
+   "rank": 192,
+   "school": "Chattanooga",
    "record": "4-4",
    "conf": "SoCon"
   },
   {
+   "rank": 193,
+   "school": "Temple",
+   "record": "4-6",
+   "conf": "American"
+  },
+  {
+   "rank": 194,
+   "school": "Col. of Charleston",
+   "record": "4-5",
+   "conf": "CAA"
+  },
+  {
+   "rank": 195,
+   "school": "Queens (NC)",
+   "record": "6-7",
+   "conf": "ASUN"
+  },
+  {
    "rank": 196,
-   "school": "UMass Lowell",
-   "record": "6-6",
-   "conf": "America East"
+   "school": "Samford",
+   "record": "4-4",
+   "conf": "SoCon"
   },
   {
    "rank": 197,
@@ -1185,9 +1185,9 @@
   },
   {
    "rank": 198,
-   "school": "Chattanooga",
-   "record": "4-4",
-   "conf": "SoCon"
+   "school": "UMass Lowell",
+   "record": "6-6",
+   "conf": "America East"
   },
   {
    "rank": 199,
@@ -1203,45 +1203,45 @@
   },
   {
    "rank": 201,
+   "school": "UT Arlington",
+   "record": "4-5",
+   "conf": "UAC"
+  },
+  {
+   "rank": 202,
    "school": "Drexel",
    "record": "5-5",
    "conf": "CAA"
   },
   {
-   "rank": 202,
+   "rank": 203,
    "school": "ETSU",
    "record": "5-5",
    "conf": "SoCon"
   },
   {
-   "rank": 203,
-   "school": "Howard",
-   "record": "5-5",
-   "conf": "MEAC"
+   "rank": 204,
+   "school": "Northwestern St.",
+   "record": "3-6",
+   "conf": "Southland"
   },
   {
-   "rank": 204,
+   "rank": 205,
    "school": "Tarleton St.",
    "record": "4-4",
    "conf": "UAC"
   },
   {
-   "rank": 205,
+   "rank": 206,
    "school": "Mercer",
    "record": "4-6",
    "conf": "SoCon"
   },
   {
-   "rank": 206,
+   "rank": 207,
    "school": "Northeastern",
    "record": "5-7",
    "conf": "CAA"
-  },
-  {
-   "rank": 207,
-   "school": "Queens (NC)",
-   "record": "5-7",
-   "conf": "ASUN"
   },
   {
    "rank": 208,
@@ -1251,9 +1251,9 @@
   },
   {
    "rank": 209,
-   "school": "UT Arlington",
-   "record": "4-5",
-   "conf": "UAC"
+   "school": "Denver",
+   "record": "3-9",
+   "conf": "WCC"
   },
   {
    "rank": 210,
@@ -1263,33 +1263,33 @@
   },
   {
    "rank": 211,
-   "school": "Drake",
-   "record": "5-5",
-   "conf": "MVC"
-  },
-  {
-   "rank": 212,
    "school": "N.C. A&T",
    "record": "4-4",
    "conf": "CAA"
   },
   {
+   "rank": 212,
+   "school": "UAB",
+   "record": "5-6",
+   "conf": "American"
+  },
+  {
    "rank": 213,
+   "school": "Drake",
+   "record": "5-5",
+   "conf": "MVC"
+  },
+  {
+   "rank": 214,
    "school": "Bellarmine",
    "record": "5-6",
    "conf": "ASUN"
   },
   {
-   "rank": 214,
+   "rank": 215,
    "school": "Western Caro.",
    "record": "2-6",
    "conf": "SoCon"
-  },
-  {
-   "rank": 215,
-   "school": "UAB",
-   "record": "5-6",
-   "conf": "American"
   },
   {
    "rank": 216,
@@ -1311,63 +1311,63 @@
   },
   {
    "rank": 219,
-   "school": "Tulane",
-   "record": "5-6",
-   "conf": "American"
-  },
-  {
-   "rank": 220,
-   "school": "North Ala.",
-   "record": "2-5",
-   "conf": "UAC"
-  },
-  {
-   "rank": 221,
-   "school": "Grambling",
-   "record": "4-5",
-   "conf": "SWAC"
-  },
-  {
-   "rank": 222,
    "school": "Utah",
    "record": "5-5",
    "conf": "Big 12"
   },
   {
+   "rank": 220,
+   "school": "Tulane",
+   "record": "5-6",
+   "conf": "American"
+  },
+  {
+   "rank": 221,
+   "school": "Utah Tech",
+   "record": "3-6",
+   "conf": "Big Sky"
+  },
+  {
+   "rank": 222,
+   "school": "North Ala.",
+   "record": "2-5",
+   "conf": "UAC"
+  },
+  {
    "rank": 223,
-   "school": "New Mexico St.",
-   "record": "1-8",
-   "conf": "CUSA"
-  },
-  {
-   "rank": 224,
-   "school": "Long Beach St.",
-   "record": "4-7",
-   "conf": "Big West"
-  },
-  {
-   "rank": 225,
    "school": "FIU",
    "record": "5-4",
    "conf": "CUSA"
   },
   {
-   "rank": 226,
-   "school": "FGCU",
-   "record": "3-7",
-   "conf": "ASUN"
-  },
-  {
-   "rank": 227,
+   "rank": 224,
    "school": "Idaho",
    "record": "2-7",
    "conf": "Big Sky"
   },
   {
-   "rank": 228,
+   "rank": 225,
+   "school": "Grambling",
+   "record": "4-5",
+   "conf": "SWAC"
+  },
+  {
+   "rank": 226,
+   "school": "Long Beach St.",
+   "record": "4-7",
+   "conf": "Big West"
+  },
+  {
+   "rank": 227,
    "school": "Longwood",
    "record": "5-5",
    "conf": "Big South"
+  },
+  {
+   "rank": 228,
+   "school": "FGCU",
+   "record": "3-7",
+   "conf": "ASUN"
   },
   {
    "rank": 229,
@@ -1377,27 +1377,27 @@
   },
   {
    "rank": 230,
+   "school": "New Mexico St.",
+   "record": "1-8",
+   "conf": "CUSA"
+  },
+  {
+   "rank": 231,
    "school": "FDU",
    "record": "5-4",
    "conf": "NEC"
   },
   {
-   "rank": 231,
+   "rank": 232,
    "school": "Eastern Wash.",
    "record": "2-8",
    "conf": "Big Sky"
   },
   {
-   "rank": 232,
+   "rank": 233,
    "school": "Portland",
    "record": "4-6",
    "conf": "WCC"
-  },
-  {
-   "rank": 233,
-   "school": "UC Riverside",
-   "record": "2-6",
-   "conf": "Big West"
   },
   {
    "rank": 234,
@@ -1407,9 +1407,9 @@
   },
   {
    "rank": 235,
-   "school": "Georgia St.",
-   "record": "4-7",
-   "conf": "Sun Belt"
+   "school": "Howard",
+   "record": "5-6",
+   "conf": "MEAC"
   },
   {
    "rank": 236,
@@ -1419,63 +1419,63 @@
   },
   {
    "rank": 237,
-   "school": "Kansas City",
-   "record": "5-7",
-   "conf": "Summit League"
-  },
-  {
-   "rank": 238,
    "school": "Merrimack",
    "record": "4-8",
    "conf": "Metro"
   },
   {
+   "rank": 238,
+   "school": "Georgia St.",
+   "record": "4-7",
+   "conf": "Sun Belt"
+  },
+  {
    "rank": 239,
-   "school": "Lafayette",
-   "record": "3-7",
-   "conf": "Patriot"
-  },
-  {
-   "rank": 240,
-   "school": "East Texas A&M",
-   "record": "3-6",
-   "conf": "Southland"
-  },
-  {
-   "rank": 241,
    "school": "Charleston So.",
    "record": "4-6",
    "conf": "Big South"
   },
   {
+   "rank": 240,
+   "school": "Kansas City",
+   "record": "5-7",
+   "conf": "Summit League"
+  },
+  {
+   "rank": 241,
+   "school": "Lafayette",
+   "record": "3-7",
+   "conf": "Patriot"
+  },
+  {
    "rank": 242,
+   "school": "East Texas A&M",
+   "record": "3-6",
+   "conf": "Southland"
+  },
+  {
+   "rank": 243,
    "school": "Hofstra",
    "record": "3-8",
    "conf": "CAA"
   },
   {
-   "rank": 243,
-   "school": "Northwestern St.",
-   "record": "2-6",
-   "conf": "Southland"
-  },
-  {
    "rank": 244,
-   "school": "Ga. Southern",
-   "record": "4-8",
-   "conf": "Sun Belt"
+   "school": "UC Riverside",
+   "record": "2-6",
+   "conf": "Big West"
   },
   {
    "rank": 245,
-   "school": "Utah Tech",
-   "record": "2-6",
-   "conf": "Big Sky"
+   "school": "UC Davis",
+   "record": "6-4",
+   "conf": "Mountain West"
   },
   {
    "rank": 246,
-   "school": "Central Mich.",
-   "record": "3-7",
-   "conf": "MAC"
+   "school": "Ga. Southern",
+   "record": "4-8",
+   "conf": "Sun Belt"
   },
   {
    "rank": 247,
@@ -1485,51 +1485,51 @@
   },
   {
    "rank": 248,
-   "school": "UNC Asheville",
-   "record": "3-7",
-   "conf": "Big South"
-  },
-  {
-   "rank": 249,
-   "school": "North Florida",
-   "record": "4-5",
-   "conf": "ASUN"
-  },
-  {
-   "rank": 250,
    "school": "Troy",
    "record": "4-6",
    "conf": "Sun Belt"
   },
   {
-   "rank": 251,
+   "rank": 249,
+   "school": "UNC Asheville",
+   "record": "3-7",
+   "conf": "Big South"
+  },
+  {
+   "rank": 250,
    "school": "La Salle",
    "record": "6-5",
    "conf": "Atlantic 10"
   },
   {
-   "rank": 252,
-   "school": "IU Indy",
-   "record": "5-6",
-   "conf": "Horizon"
+   "rank": 251,
+   "school": "North Florida",
+   "record": "4-5",
+   "conf": "ASUN"
   },
   {
-   "rank": 253,
+   "rank": 252,
    "school": "Abilene Christian",
    "record": "3-5",
    "conf": "UAC"
   },
   {
-   "rank": 254,
-   "school": "Eastern Ky.",
-   "record": "2-6",
-   "conf": "UAC"
+   "rank": 253,
+   "school": "Central Mich.",
+   "record": "3-7",
+   "conf": "MAC"
   },
   {
-   "rank": 255,
+   "rank": 254,
    "school": "Milwaukee",
    "record": "1-10",
    "conf": "Horizon"
+  },
+  {
+   "rank": 255,
+   "school": "Omaha",
+   "record": "3-6",
+   "conf": "Summit League"
   },
   {
    "rank": 256,
@@ -1539,39 +1539,39 @@
   },
   {
    "rank": 257,
-   "school": "Presbyterian",
-   "record": "3-7",
-   "conf": "Big South"
-  },
-  {
-   "rank": 258,
-   "school": "UC San Diego",
-   "record": "3-5",
-   "conf": "Big West"
-  },
-  {
-   "rank": 259,
-   "school": "Omaha",
-   "record": "3-6",
-   "conf": "Summit League"
-  },
-  {
-   "rank": 260,
    "school": "Jacksonville St.",
    "record": "5-6",
    "conf": "CUSA"
   },
   {
-   "rank": 261,
-   "school": "North Dakota",
+   "rank": 258,
+   "school": "Presbyterian",
+   "record": "3-7",
+   "conf": "Big South"
+  },
+  {
+   "rank": 259,
+   "school": "IU Indy",
    "record": "5-6",
-   "conf": "Summit League"
+   "conf": "Horizon"
+  },
+  {
+   "rank": 260,
+   "school": "Eastern Ky.",
+   "record": "2-6",
+   "conf": "UAC"
+  },
+  {
+   "rank": 261,
+   "school": "UC San Diego",
+   "record": "3-5",
+   "conf": "Big West"
   },
   {
    "rank": 262,
-   "school": "Lindenwood",
-   "record": "2-7",
-   "conf": "OVC"
+   "school": "North Dakota",
+   "record": "5-6",
+   "conf": "Summit League"
   },
   {
    "rank": 263,
@@ -1581,15 +1581,15 @@
   },
   {
    "rank": 264,
-   "school": "Austin Peay",
-   "record": "1-6",
-   "conf": "UAC"
+   "school": "Lindenwood",
+   "record": "2-7",
+   "conf": "OVC"
   },
   {
    "rank": 265,
-   "school": "UC Davis",
-   "record": "5-4",
-   "conf": "Mountain West"
+   "school": "Austin Peay",
+   "record": "1-6",
+   "conf": "UAC"
   },
   {
    "rank": 266,
@@ -1635,27 +1635,27 @@
   },
   {
    "rank": 273,
-   "school": "SIUE",
-   "record": "3-6",
-   "conf": "OVC"
-  },
-  {
-   "rank": 274,
    "school": "VMI",
    "record": "4-5",
    "conf": "SoCon"
   },
   {
-   "rank": 275,
+   "rank": 274,
    "school": "Harvard",
    "record": "1-8",
    "conf": "Ivy League"
   },
   {
+   "rank": 275,
+   "school": "Wofford",
+   "record": "3-7",
+   "conf": "SoCon"
+  },
+  {
    "rank": 276,
-   "school": "Air Force",
-   "record": "5-5",
-   "conf": "Mountain West"
+   "school": "SIUE",
+   "record": "3-6",
+   "conf": "OVC"
   },
   {
    "rank": 277,
@@ -1671,9 +1671,9 @@
   },
   {
    "rank": 279,
-   "school": "Wofford",
-   "record": "3-7",
-   "conf": "SoCon"
+   "school": "Air Force",
+   "record": "5-5",
+   "conf": "Mountain West"
   },
   {
    "rank": 280,
@@ -1701,9 +1701,9 @@
   },
   {
    "rank": 284,
-   "school": "Binghamton",
-   "record": "5-5",
-   "conf": "America East"
+   "school": "Little Rock",
+   "record": "2-7",
+   "conf": "UAC"
   },
   {
    "rank": 285,
@@ -1719,21 +1719,21 @@
   },
   {
    "rank": 287,
+   "school": "Binghamton",
+   "record": "5-5",
+   "conf": "America East"
+  },
+  {
+   "rank": 288,
    "school": "Lehigh",
    "record": "4-5",
    "conf": "Patriot"
   },
   {
-   "rank": 288,
+   "rank": 289,
    "school": "Ball St.",
    "record": "2-6",
    "conf": "MAC"
-  },
-  {
-   "rank": 289,
-   "school": "Little Rock",
-   "record": "2-7",
-   "conf": "UAC"
   },
   {
    "rank": 290,
@@ -1743,15 +1743,15 @@
   },
   {
    "rank": 291,
-   "school": "UNC Greensboro",
-   "record": "2-7",
-   "conf": "SoCon"
+   "school": "Northern Colo.",
+   "record": "3-6",
+   "conf": "Big Sky"
   },
   {
    "rank": 292,
-   "school": "California Baptist",
-   "record": "5-5",
-   "conf": "Big West"
+   "school": "UNC Greensboro",
+   "record": "2-7",
+   "conf": "SoCon"
   },
   {
    "rank": 293,
@@ -1761,75 +1761,75 @@
   },
   {
    "rank": 294,
-   "school": "Stonehill",
-   "record": "3-6",
-   "conf": "NEC"
-  },
-  {
-   "rank": 295,
    "school": "Louisiana",
    "record": "1-7",
    "conf": "Sun Belt"
   },
   {
+   "rank": 295,
+   "school": "Stonehill",
+   "record": "3-6",
+   "conf": "NEC"
+  },
+  {
    "rank": 296,
-   "school": "Jacksonville",
-   "record": "1-8",
-   "conf": "ASUN"
-  },
-  {
-   "rank": 297,
-   "school": "Northern Ky.",
-   "record": "5-5",
-   "conf": "Horizon"
-  },
-  {
-   "rank": 298,
    "school": "Jackson St.",
    "record": "2-7",
    "conf": "SWAC"
   },
   {
-   "rank": 299,
+   "rank": 297,
+   "school": "Jacksonville",
+   "record": "1-8",
+   "conf": "ASUN"
+  },
+  {
+   "rank": 298,
    "school": "North Dakota St.",
    "record": "2-11",
    "conf": "Summit League"
   },
   {
-   "rank": 300,
+   "rank": 299,
    "school": "Bucknell",
    "record": "3-9",
    "conf": "Patriot"
   },
   {
+   "rank": 300,
+   "school": "Northern Ky.",
+   "record": "5-5",
+   "conf": "Horizon"
+  },
+  {
    "rank": 301,
-   "school": "Northern Colo.",
-   "record": "3-5",
-   "conf": "Big Sky"
-  },
-  {
-   "rank": 302,
-   "school": "UTSA",
-   "record": "4-7",
-   "conf": "American"
-  },
-  {
-   "rank": 303,
    "school": "LIU",
    "record": "2-10",
    "conf": "NEC"
   },
   {
-   "rank": 304,
+   "rank": 302,
    "school": "Prairie View",
    "record": "0-8",
    "conf": "SWAC"
   },
   {
-   "rank": 305,
+   "rank": 303,
+   "school": "UTSA",
+   "record": "4-7",
+   "conf": "American"
+  },
+  {
+   "rank": 304,
    "school": "Delaware St.",
    "record": "3-7",
    "conf": "MEAC"
+  },
+  {
+   "rank": 305,
+   "school": "California Baptist",
+   "record": "5-6",
+   "conf": "Big West"
   },
   {
    "rank": 306,
@@ -1852,80 +1852,80 @@
   {
    "rank": 309,
    "school": "Sacred Heart",
-   "record": "3-6",
+   "record": "3-7",
    "conf": "Metro"
   },
   {
    "rank": 310,
+   "school": "Winthrop",
+   "record": "1-10",
+   "conf": "Big South"
+  },
+  {
+   "rank": 311,
    "school": "Morehead St.",
    "record": "2-7",
    "conf": "OVC"
   },
   {
-   "rank": 311,
+   "rank": 312,
    "school": "Stetson",
-   "record": "0-7",
+   "record": "0-8",
    "conf": "ASUN"
   },
   {
-   "rank": 312,
+   "rank": 313,
    "school": "Brown",
    "record": "3-8",
    "conf": "Ivy League"
   },
   {
-   "rank": 313,
+   "rank": 314,
    "school": "Quinnipiac",
    "record": "3-7",
    "conf": "Metro"
   },
   {
-   "rank": 314,
-   "school": "Southern Ind.",
-   "record": "1-8",
-   "conf": "OVC"
-  },
-  {
    "rank": 315,
-   "school": "Oakland",
-   "record": "1-11",
-   "conf": "Horizon"
-  },
-  {
-   "rank": 316,
-   "school": "Maine",
-   "record": "4-9",
-   "conf": "America East"
-  },
-  {
-   "rank": 317,
-   "school": "Bradley",
-   "record": "2-7",
-   "conf": "MVC"
-  },
-  {
-   "rank": 318,
-   "school": "Robert Morris",
-   "record": "2-9",
-   "conf": "Horizon"
-  },
-  {
-   "rank": 319,
    "school": "West Florida",
    "record": "1-8",
    "conf": "ASUN"
   },
   {
+   "rank": 316,
+   "school": "Southern Ind.",
+   "record": "1-8",
+   "conf": "OVC"
+  },
+  {
+   "rank": 317,
+   "school": "Oakland",
+   "record": "1-11",
+   "conf": "Horizon"
+  },
+  {
+   "rank": 318,
+   "school": "Bradley",
+   "record": "2-7",
+   "conf": "MVC"
+  },
+  {
+   "rank": 319,
+   "school": "Maine",
+   "record": "4-9",
+   "conf": "America East"
+  },
+  {
    "rank": 320,
-   "school": "New Haven",
-   "record": "3-6",
-   "conf": "NEC"
+   "school": "Robert Morris",
+   "record": "2-9",
+   "conf": "Horizon"
   },
   {
    "rank": 321,
-   "school": "Southeast Mo. St.",
-   "record": "2-8",
-   "conf": "OVC"
+   "school": "New Haven",
+   "record": "3-6",
+   "conf": "NEC"
   },
   {
    "rank": 322,
@@ -1947,63 +1947,63 @@
   },
   {
    "rank": 325,
-   "school": "Manhattan",
-   "record": "4-7",
-   "conf": "Metro"
+   "school": "Southeast Mo. St.",
+   "record": "2-8",
+   "conf": "OVC"
   },
   {
    "rank": 326,
-   "school": "Purdue Fort Wayne",
-   "record": "4-6",
-   "conf": "Horizon"
-  },
-  {
-   "rank": 327,
-   "school": "Missouri St.",
-   "record": "2-5",
-   "conf": "CUSA"
-  },
-  {
-   "rank": 328,
-   "school": "Army West Point",
-   "record": "4-7",
-   "conf": "Patriot"
-  },
-  {
-   "rank": 329,
    "school": "LSU New Orleans",
    "record": "1-8",
    "conf": "Southland"
   },
   {
-   "rank": 330,
-   "school": "Le Moyne",
-   "record": "2-9",
-   "conf": "NEC"
-  },
-  {
-   "rank": 331,
+   "rank": 327,
    "school": "UMBC",
    "record": "4-8",
    "conf": "America East"
   },
   {
-   "rank": 332,
+   "rank": 328,
+   "school": "Manhattan",
+   "record": "4-7",
+   "conf": "Metro"
+  },
+  {
+   "rank": 329,
+   "school": "Purdue Fort Wayne",
+   "record": "4-6",
+   "conf": "Horizon"
+  },
+  {
+   "rank": 330,
+   "school": "Missouri St.",
+   "record": "2-5",
+   "conf": "CUSA"
+  },
+  {
+   "rank": 331,
    "school": "Sacramento St.",
    "record": "0-7",
    "conf": "Big West"
   },
   {
+   "rank": 332,
+   "school": "Army West Point",
+   "record": "4-7",
+   "conf": "Patriot"
+  },
+  {
    "rank": 333,
-   "school": "Central Conn. St.",
-   "record": "4-5",
+   "school": "Le Moyne",
+   "record": "2-9",
    "conf": "NEC"
   },
   {
    "rank": 334,
-   "school": "Winthrop",
-   "record": "1-9",
-   "conf": "Big South"
+   "school": "Central Conn. St.",
+   "record": "4-5",
+   "conf": "NEC"
   },
   {
    "rank": 335,
@@ -2019,27 +2019,27 @@
   },
   {
    "rank": 337,
-   "school": "Southern U.",
-   "record": "0-8",
-   "conf": "SWAC"
-  },
-  {
-   "rank": 338,
    "school": "UIW",
    "record": "0-10",
    "conf": "Southland"
   },
   {
-   "rank": 339,
-   "school": "West Ga.",
-   "record": "1-7",
-   "conf": "UAC"
+   "rank": 338,
+   "school": "Southern U.",
+   "record": "0-8",
+   "conf": "SWAC"
   },
   {
-   "rank": 340,
+   "rank": 339,
    "school": "Alabama St.",
    "record": "1-7",
    "conf": "SWAC"
+  },
+  {
+   "rank": 340,
+   "school": "West Ga.",
+   "record": "1-7",
+   "conf": "UAC"
   },
   {
    "rank": 341,
@@ -2049,51 +2049,51 @@
   },
   {
    "rank": 342,
-   "school": "Hampton",
-   "record": "1-9",
-   "conf": "CAA"
-  },
-  {
-   "rank": 343,
    "school": "USC Upstate",
    "record": "3-8",
    "conf": "Big South"
   },
   {
-   "rank": 344,
-   "school": "ULM",
-   "record": "0-11",
-   "conf": "Sun Belt"
+   "rank": 343,
+   "school": "Hampton",
+   "record": "1-9",
+   "conf": "CAA"
   },
   {
-   "rank": 345,
+   "rank": 344,
    "school": "Southern Utah",
    "record": "0-10",
    "conf": "Big Sky"
   },
   {
-   "rank": 346,
+   "rank": 345,
    "school": "Western Ill.",
    "record": "1-11",
    "conf": "OVC"
   },
   {
-   "rank": 347,
+   "rank": 346,
    "school": "Gardner-Webb",
    "record": "1-8",
    "conf": "Big South"
   },
   {
-   "rank": 348,
+   "rank": 347,
    "school": "Texas Southern",
    "record": "0-9",
    "conf": "SWAC"
   },
   {
-   "rank": 349,
+   "rank": 348,
    "school": "Mount St. Mary's",
    "record": "3-7",
    "conf": "Metro"
+  },
+  {
+   "rank": 349,
+   "school": "ULM",
+   "record": "0-11",
+   "conf": "Sun Belt"
   },
   {
    "rank": 350,
@@ -2192,6 +2192,6 @@
    "conf": "SWAC"
   }
  ],
- "fetched": "2026-12-15T12:42+00:00",
+ "fetched": "2026-12-16T12:42+00:00",
  "season": 2027
 }
