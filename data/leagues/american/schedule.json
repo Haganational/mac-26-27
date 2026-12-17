@@ -6230,7 +6230,7 @@
     "key": "temple",
     "name": "Temple Owls",
     "abbr": "TEM",
-    "score": null,
+    "score": 34,
     "winner": null
    },
    "away": {
@@ -6238,13 +6238,13 @@
     "key": null,
     "name": "Dartmouth Big Green",
     "abbr": "DART",
-    "score": null,
+    "score": 26,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:50 - 1st"
   },
   {
    "game_id": "401906766",
@@ -6275,7 +6275,7 @@
     "key": "south-florida",
     "name": "South Florida Bulls",
     "abbr": "USF",
-    "score": null,
+    "score": 4,
     "winner": null
    },
    "away": {
@@ -6283,13 +6283,13 @@
     "key": null,
     "name": "Alabama Crimson Tide",
     "abbr": "ALA",
-    "score": null,
+    "score": 6,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:34 - 1st"
   },
   {
    "game_id": "401925834",
@@ -12442,5 +12442,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-16T19:52:18+00:00"
+ "live_at": "2026-12-17T00:08:21+00:00"
 }

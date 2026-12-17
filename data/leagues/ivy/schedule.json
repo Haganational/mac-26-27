@@ -4045,7 +4045,7 @@
     "key": "columbia",
     "name": "Columbia Lions",
     "abbr": "COLU",
-    "score": 17,
+    "score": 51,
     "winner": null
    },
    "away": {
@@ -4053,13 +4053,13 @@
     "key": null,
     "name": "Norfolk State Spartans",
     "abbr": "NORF",
-    "score": 15,
+    "score": 46,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "9:45 - 1st"
+   "detail": "14:22 - 2nd"
   },
   {
    "game_id": "401920242",
@@ -4090,7 +4090,7 @@
     "key": null,
     "name": "Temple Owls",
     "abbr": "TEM",
-    "score": null,
+    "score": 37,
     "winner": null
    },
    "away": {
@@ -4098,13 +4098,13 @@
     "key": "dartmouth",
     "name": "Dartmouth Big Green",
     "abbr": "DART",
-    "score": null,
+    "score": 32,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "2:04 - 1st"
   },
   {
    "game_id": "401921189",
@@ -7354,5 +7354,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-16T23:20:40+00:00"
+ "live_at": "2026-12-17T00:13:08+00:00"
 }

@@ -4142,7 +4142,7 @@
     "key": null,
     "name": "Columbia Lions",
     "abbr": "COLU",
-    "score": 41,
+    "score": 70,
     "winner": null
    },
    "away": {
@@ -4150,13 +4150,13 @@
     "key": "norfolk-state",
     "name": "Norfolk State Spartans",
     "abbr": "NORF",
-    "score": 35,
+    "score": 57,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "7:28 - 2nd"
   },
   {
    "game_id": "401920199",
@@ -4187,7 +4187,7 @@
     "key": null,
     "name": "Saint Joseph's Hawks",
     "abbr": "JOES",
-    "score": null,
+    "score": 26,
     "winner": null
    },
    "away": {
@@ -4195,13 +4195,13 @@
     "key": "umes",
     "name": "Maryland Eastern Shore Hawks",
     "abbr": "UMES",
-    "score": null,
+    "score": 19,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "6:00 - 1st"
   },
   {
    "game_id": "401920981",
@@ -7569,5 +7569,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-16T23:43:38+00:00"
+ "live_at": "2026-12-17T00:32:53+00:00"
 }

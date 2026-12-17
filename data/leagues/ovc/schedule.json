@@ -4616,7 +4616,7 @@
     "key": null,
     "name": "Penn State Nittany Lions",
     "abbr": "PSU",
-    "score": 7,
+    "score": 41,
     "winner": null
    },
    "away": {
@@ -4624,13 +4624,13 @@
     "key": "ut-martin",
     "name": "UT Martin Skyhawks",
     "abbr": "UTM",
-    "score": 5,
+    "score": 28,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "15:57 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401906857",
@@ -8557,5 +8557,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-16T23:37:14+00:00"
+ "live_at": "2026-12-17T00:27:15+00:00"
 }

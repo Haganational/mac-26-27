@@ -5355,7 +5355,7 @@
     "key": null,
     "name": "West Florida Argonauts",
     "abbr": "UWF",
-    "score": null,
+    "score": 19,
     "winner": null
    },
    "away": {
@@ -5363,13 +5363,13 @@
     "key": "alabama-state",
     "name": "Alabama State Hornets",
     "abbr": "ALST",
-    "score": null,
+    "score": 23,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "4:30 - 1st"
   },
   {
    "game_id": "401921725",
@@ -5400,7 +5400,7 @@
     "key": null,
     "name": "Miami Hurricanes",
     "abbr": "MIA",
-    "score": null,
+    "score": 22,
     "winner": null
    },
    "away": {
@@ -5408,13 +5408,13 @@
     "key": "alcorn",
     "name": "Alcorn State Braves",
     "abbr": "ALCN",
-    "score": null,
+    "score": 12,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "8:35 - 1st"
   },
   {
    "game_id": "401916310",
@@ -10971,5 +10971,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-16T19:31:26+00:00"
+ "live_at": "2026-12-17T00:34:08+00:00"
 }

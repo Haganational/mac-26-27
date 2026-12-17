@@ -5284,7 +5284,7 @@
     "key": "furman",
     "name": "Furman Paladins",
     "abbr": "FUR",
-    "score": null,
+    "score": 51,
     "winner": null
    },
    "away": {
@@ -5292,13 +5292,13 @@
     "key": null,
     "name": "Tennessee Wesleyan Bulldogs",
     "abbr": "TWU",
-    "score": null,
+    "score": 23,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401926163",
@@ -5329,7 +5329,7 @@
     "key": "the-citadel",
     "name": "The Citadel Bulldogs",
     "abbr": "CIT",
-    "score": null,
+    "score": 14,
     "winner": null
    },
    "away": {
@@ -5337,13 +5337,13 @@
     "key": null,
     "name": "Toccoa Falls Eagles",
     "abbr": "TOCC",
-    "score": null,
+    "score": 14,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:55 - 1st"
   },
   {
    "game_id": "401920981",
@@ -9991,5 +9991,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-17T00:18:08+00:00"
 }

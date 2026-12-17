@@ -6261,7 +6261,7 @@
     "key": "elon",
     "name": "Elon Phoenix",
     "abbr": "ELON",
-    "score": null,
+    "score": 14,
     "winner": null
    },
    "away": {
@@ -6269,13 +6269,13 @@
     "key": null,
     "name": "Longwood Lancers",
     "abbr": "LONG",
-    "score": null,
+    "score": 15,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "13:53 - 1st"
   },
   {
    "game_id": "401926828",
@@ -6306,7 +6306,7 @@
     "key": "hampton",
     "name": "Hampton Pirates",
     "abbr": "HAMP",
-    "score": null,
+    "score": 16,
     "winner": null
    },
    "away": {
@@ -6314,13 +6314,13 @@
     "key": null,
     "name": "Mid Atlantic Christian Mustangs",
     "abbr": "MATC",
-    "score": null,
+    "score": 10,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "14:10 - 1st"
   },
   {
    "game_id": "401921163",
@@ -12132,5 +12132,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-17T00:14:26+00:00"
 }

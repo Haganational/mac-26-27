@@ -4598,7 +4598,7 @@
     "key": null,
     "name": "North Florida Ospreys",
     "abbr": "UNF",
-    "score": null,
+    "score": 24,
     "winner": null
    },
    "away": {
@@ -4606,13 +4606,13 @@
     "key": "charleston-southern",
     "name": "Charleston Southern Buccaneers",
     "abbr": "CHSO",
-    "score": null,
+    "score": 26,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "9:07 - 1st"
   },
   {
    "game_id": "401921145",
@@ -4643,7 +4643,7 @@
     "key": null,
     "name": "Elon Phoenix",
     "abbr": "ELON",
-    "score": null,
+    "score": 20,
     "winner": null
    },
    "away": {
@@ -4651,13 +4651,13 @@
     "key": "longwood",
     "name": "Longwood Lancers",
     "abbr": "LONG",
-    "score": null,
+    "score": 25,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "8:58 - 1st"
   },
   {
    "game_id": "401902285",
@@ -4688,7 +4688,7 @@
     "key": null,
     "name": "Butler Bulldogs",
     "abbr": "BTLR",
-    "score": null,
+    "score": 21,
     "winner": null
    },
    "away": {
@@ -4696,13 +4696,13 @@
     "key": "usc-upstate",
     "name": "South Carolina Upstate Spartans",
     "abbr": "UPST",
-    "score": null,
+    "score": 10,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "10:02 - 1st"
   },
   {
    "game_id": "401922236",
@@ -4733,7 +4733,7 @@
     "key": null,
     "name": "Queens University Royals",
     "abbr": "QUC",
-    "score": null,
+    "score": 13,
     "winner": null
    },
    "away": {
@@ -4741,13 +4741,13 @@
     "key": "unc-asheville",
     "name": "UNC Asheville Bulldogs",
     "abbr": "UNCA",
-    "score": null,
+    "score": 22,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "10:13 - 1st"
   },
   {
    "game_id": "401925834",
@@ -8915,5 +8915,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-17T00:25:54+00:00"
 }
