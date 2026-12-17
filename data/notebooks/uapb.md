@@ -67,7 +67,7 @@ Tamika Jordan grew up in Pine Bluff fishing the Arkansas River with her grandmot
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -104,3 +104,4 @@ Tamika Jordan grew up in Pine Bluff fishing the Arkansas River with her grandmot
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/swac/games/401928400.html <!-- post:401928400:preview -->
 - 2026-12-16: W 128-70 vs Ecclesia Royals. Barometer 30 (testy). <!-- g:401928400 -->
 - 2026-12-16: Social recap posted (W 128-70 vs Ecclesia Royals): https://hardwoodbricks.com/swac/games/401928400.html <!-- post:401928400:recap -->
+- 2026-12-17: Social preview posted: https://hardwoodbricks.com/swac/games/401928401.html <!-- post:401928401:preview -->
