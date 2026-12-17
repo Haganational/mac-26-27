@@ -71,7 +71,7 @@ Brody Haskins was a Malibu lifeguard for twenty summers and taught surf lessons 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -107,3 +107,4 @@ Brody Haskins was a Malibu lifeguard for twenty summers and taught surf lessons 
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/bigwest/games/401920352.html <!-- post:401920352:preview -->
 - 2026-12-13: W 76-63 at Sacramento State Hornets. Barometer 72 (buoyant). <!-- g:401920352 -->
 - 2026-12-14: Social recap posted (W 76-63 vs Sacramento State Hornets): https://hardwoodbricks.com/bigwest/games/401920352.html <!-- post:401920352:recap -->
+- 2026-12-17: Social preview posted: https://hardwoodbricks.com/wcc/games/401922035.html <!-- post:401922035:preview -->
