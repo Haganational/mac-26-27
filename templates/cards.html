@@ -1,0 +1,586 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anchor Cards: open a pack, collect all 27 conferences · Hardwood Bricks</title>
+<meta name="description" content="Trading cards of all {{ total }} Hardwood Bricks anchors. Open a free pack every day, fill the binder, and pull one anchor from each of the 27 conferences for the Golden Brick.">
+{% if noindex %}<meta name="robots" content="noindex, nofollow">
+{% else %}<meta name="robots" content="max-image-preview:large">
+{% endif %}<link rel="canonical" href="{{ base }}cards.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hardwood Bricks">
+<meta property="og:title" content="Anchor Cards · Hardwood Bricks">
+<meta property="og:description" content="One pack a day. 284 anchors. Pull one from every conference and the Golden Brick is yours.">
+<meta property="og:url" content="{{ base }}cards.html">
+<meta property="og:image" content="{{ base }}static/og/site.png">
+<meta name="theme-color" content="#1b3b2b">
+<link rel="icon" href="static/og/icon-192.png" type="image/png">
+{% include "_hub_style.html" %}
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Limelight&display=swap">
+<style>
+  /* Anchor Cards (Dec 14 2026). Elegant first: cream card stock, a brass hairline, a holo field in team colors behind
+     the cut-out portrait, and gloss that follows your finger. Everything on a card is sized in container units,
+     so one card markup serves the binder pocket, the pack and the big viewer. */
+  :root { --hunter: #1b3b2b; --hunter-ink: #0f2d22; --brass: #c9a36a; --cream: #f8f3e3; --stock: #f6efdf; }
+  .cs { max-width: 1160px; }
+  .cs-head { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px 24px; align-items: end; padding: 22px 0 14px; border-bottom: 3px double var(--rule-2); }
+  .cs .kick { font: 700 12.5px/1.2 var(--cond); letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin: 0; }
+  .cs h1 { font: 400 clamp(40px, 6vw, 68px)/1 'Limelight', var(--serif); letter-spacing: .01em; margin: 6px 0 8px; }
+  .cs .dek { font: 400 clamp(17px, 2vw, 19px)/1.45 var(--serif); color: var(--ink-2); margin: 0; max-width: 60ch; }
+  .tallies { display: flex; gap: 22px; }
+  .tally { text-align: right; }
+  .tally b { display: block; font: 600 34px/1 var(--serif); font-variant-numeric: tabular-nums; }
+  .tally b small { font-size: 17px; color: var(--muted); font-weight: 400; }
+  .tally span { font: 700 11.5px/1.2 var(--cond); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+
+  /* ---------- the card ---------- */
+  .tc { --mx: 50%; --my: 38%; --rx: 0deg; --ry: 0deg; --flip: 0deg; --glow: 0;
+    position: relative; width: 100%; aspect-ratio: 63 / 88; container-type: inline-size; perspective: 1200px; -webkit-tap-highlight-color: transparent; }
+  .tc-in { position: absolute; inset: 0; transform-style: preserve-3d; transform: rotateY(calc(var(--flip) + var(--ry))) rotateX(var(--rx));
+    transition: transform .55s cubic-bezier(.2, .8, .2, 1); will-change: transform; }
+  .tc.live .tc-in { transition: transform .08s linear; }
+  .tc.flipped { --flip: 180deg; }
+  .tc-face { position: absolute; inset: 0; border-radius: 4.6cqi; overflow: hidden; backface-visibility: hidden; -webkit-backface-visibility: hidden;
+    background: var(--stock); box-shadow: 0 1.2cqi 3cqi rgba(20, 12, 4, .28), 0 0 0 .35cqi rgba(60, 40, 20, .18); }
+  .tc-back { transform: rotateY(180deg); }
+
+  /* front */
+  .tc-field { position: absolute; left: 4.6cqi; right: 4.6cqi; top: 4.6cqi; bottom: 27cqi; overflow: hidden; border-radius: 1.6cqi;
+    background: radial-gradient(120% 80% at 50% 18%, color-mix(in srgb, var(--c) 78%, #fff) 0%, var(--c) 46%, color-mix(in srgb, var(--c) 62%, #000) 100%); }
+  .tc-field::before { content: ""; position: absolute; inset: 0; opacity: .16;
+    background: repeating-linear-gradient(135deg, var(--c2) 0 .5cqi, transparent .5cqi 4.2cqi); }
+  .tc-holo { position: absolute; inset: 0; mix-blend-mode: color-dodge; opacity: calc(.20 + var(--glow) * .22);
+    background: repeating-linear-gradient(115deg, #ff8a8a 0%, #ffd77a 7%, #8affc1 14%, #7ad0ff 21%, #c79bff 28%, #ff8a8a 35%);
+    background-size: 260% 260%; background-position: var(--mx) var(--my); transition: opacity .3s; }
+  .tc-pic { position: absolute; left: -7%; width: 114%; max-width: none; top: 5%; height: auto; filter: drop-shadow(0 1.4cqi 1.6cqi rgba(0, 0, 0, .35)); pointer-events: none; user-select: none; }
+  .tc-top { position: absolute; left: 7.5cqi; right: 7.5cqi; top: 7.2cqi; display: flex; justify-content: space-between; align-items: center; gap: 2cqi; z-index: 2; }
+  .tc-series { font: 400 3.4cqi/1 'Limelight', var(--serif); color: var(--i); letter-spacing: .06em; text-shadow: 0 .3cqi .8cqi rgba(0, 0, 0, .35); white-space: nowrap; }
+  .tc-lg { font: 800 3.5cqi/1 var(--cond); letter-spacing: .1em; text-transform: uppercase; background: var(--stock); color: #1d1611; padding: 1.3cqi 2.2cqi 1.1cqi; border-radius: 99px; white-space: nowrap; box-shadow: 0 .4cqi 1cqi rgba(0, 0, 0, .25); }
+  .tc-plate { position: absolute; left: 4.6cqi; right: 4.6cqi; bottom: 4.6cqi; height: 21cqi; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-content: center; gap: .6cqi 2cqi; padding: 0 3.2cqi; border-top: 1.2cqi solid var(--c); }
+  .tc-name { font: 600 7.4cqi/1.02 var(--serif); color: #1d1611; letter-spacing: -.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .tc-no { grid-row: span 2; align-self: center; font: 700 2.9cqi/1.1 var(--cond); letter-spacing: .14em; text-transform: uppercase; color: #6b5a44; text-align: right; }
+  .tc-no b { display: block; font: 700 6.6cqi/1 var(--serif); color: #1d1611; font-variant-numeric: lining-nums; letter-spacing: .02em; }
+  .tc-sch { font: 700 3.8cqi/1.1 var(--cond); letter-spacing: .12em; text-transform: uppercase; color: #6b5a44; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .tc-frame { position: absolute; inset: 2.4cqi; border: .35cqi solid var(--brass); border-radius: 3cqi; pointer-events: none; box-shadow: inset 0 0 0 .7cqi var(--stock), inset 0 0 0 .95cqi rgba(201, 163, 106, .55); }
+  .tc-gloss, .tc-glare { position: absolute; inset: 0; pointer-events: none; z-index: 3; }
+  .tc-gloss { mix-blend-mode: soft-light; opacity: .85;
+    background: linear-gradient(115deg, transparent 22%, rgba(255, 255, 255, .55) calc(var(--mx) - 6%), rgba(255, 255, 255, .0) calc(var(--mx) + 14%), transparent 100%); }
+  .tc-glare { opacity: calc(.18 + var(--glow) * .5); transition: opacity .3s; background: radial-gradient(farthest-corner circle at var(--mx) var(--my), rgba(255, 255, 255, .55) 0%, rgba(255, 255, 255, .12) 22%, transparent 52%); mix-blend-mode: overlay; }
+
+  /* Rhinestone parallel: team-colored stones around the frame, a stronger holo, and a quiet stamp */
+  .tc.rh .tc-frame { border: 0; inset: 1.4cqi; border-radius: 3.6cqi;
+    background: radial-gradient(circle, #fff 0 .45cqi, var(--c2) .7cqi 1.05cqi, transparent 1.3cqi) 0 0 / 3.3cqi 3.3cqi;
+    -webkit-mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor; padding: 2.6cqi; box-shadow: none; filter: drop-shadow(0 0 .5cqi rgba(255, 255, 255, .7)); }
+  .tc.rh .tc-holo { opacity: calc(.34 + var(--glow) * .3); }
+  .tc-stamp { display: none; position: absolute; right: 7.4cqi; bottom: 27.8cqi; z-index: 2; font: 800 3cqi/1 var(--cond); letter-spacing: .16em; text-transform: uppercase; color: var(--i);
+    border: .3cqi solid currentColor; padding: 1cqi 1.6cqi .8cqi; border-radius: 1cqi; background: color-mix(in srgb, var(--c) 70%, transparent); }
+  .tc.rh .tc-stamp { display: block; }
+
+  /* back */
+  .tc-back { background: linear-gradient(180deg, color-mix(in srgb, var(--c) 7%, var(--stock)), var(--stock) 40%); color: #1d1611; display: flex; flex-direction: column; }
+  .tb-top { background: var(--c); color: var(--i); padding: 6.4cqi 6.4cqi 4.2cqi; display: grid; grid-template-columns: 15cqi minmax(0, 1fr); gap: 3.4cqi; align-items: center; border-bottom: 1cqi solid var(--c2); }
+  .tb-top img { width: 15cqi; height: 15cqi; border-radius: 50%; object-fit: cover; background: var(--stock); box-shadow: 0 0 0 .6cqi var(--stock); }
+  .tb-top b { display: block; font: 600 6.6cqi/1.02 var(--serif); letter-spacing: -.01em; }
+  .tb-top span { font: 700 3.4cqi/1.2 var(--cond); letter-spacing: .12em; text-transform: uppercase; opacity: .85; }
+  .tb-body { padding: 3.6cqi 6.4cqi 0; display: flex; flex-direction: column; gap: 2.6cqi; flex: 1; min-height: 0; }
+  .tb-facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 2.4cqi; border-bottom: .3cqi solid rgba(29, 22, 17, .2); padding-bottom: 2.4cqi; }
+  .tb-facts i { display: block; font: normal 700 2.7cqi/1.2 var(--cond); letter-spacing: .12em; text-transform: uppercase; color: #857a70; }
+  .tb-facts span { font: 600 3.6cqi/1.2 var(--serif); }
+  .tb-catch { font: italic 500 4.3cqi/1.25 var(--serif); margin: 0; padding-left: 2.6cqi; border-left: 1cqi solid var(--c); }
+  .tb-bio { font: 400 3.3cqi/1.36 var(--serif); color: #3f362f; margin: 0; }
+  .tb-take { font: 400 3.3cqi/1.3 var(--serif); margin: 0; }
+  .tb-take i { font: normal 800 2.8cqi/1 var(--cond); letter-spacing: .12em; text-transform: uppercase; color: var(--c); filter: brightness(.85); margin-right: 1.2cqi; }
+  .tb-stats { margin-top: auto; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0 4cqi; align-items: start; border-top: .3cqi solid rgba(29, 22, 17, .2); border-bottom: .3cqi solid rgba(29, 22, 17, .2); padding: 2.4cqi 0; }
+  .tb-stats i { display: block; font: normal 700 2.7cqi/1.2 var(--cond); letter-spacing: .12em; text-transform: uppercase; color: #857a70; }
+  .tb-stats b { display: block; font: 700 7cqi/1 var(--serif); margin: .8cqi 0 .4cqi; font-variant-numeric: tabular-nums; }
+  .tb-stats span { font: 600 2.7cqi/1.25 var(--cond); letter-spacing: .06em; text-transform: uppercase; color: #6b5a44; }
+  .tb-stats span.so { display: block; margin-top: .8cqi; font: italic 500 3.5cqi/1.3 var(--serif); letter-spacing: 0; text-transform: none; color: #1d1611; }
+  .tb-foot { margin-top: 0; display: flex; justify-content: space-between; align-items: center; gap: 2cqi; padding: 2.6cqi 6.4cqi 5cqi; font: 600 2.5cqi/1.3 var(--cond); letter-spacing: .06em; text-transform: uppercase; color: #857a70; }
+  .tb-foot a { color: #1d1611; border-bottom: .25cqi solid var(--c); white-space: nowrap; }
+
+  /* Sealed (in the pack, before the reveal): the series wrapper sits over the front */
+  .tc-seal { position: absolute; inset: 0; z-index: 5; display: none; place-items: center; text-align: center; border-radius: 4.6cqi;
+    background: radial-gradient(90% 60% at 50% 40%, #2a5a43, var(--hunter-ink)); color: var(--cream); box-shadow: inset 0 0 0 2.4cqi var(--hunter-ink), inset 0 0 0 2.75cqi var(--brass); }
+  .tc-seal b { display: block; font: 400 9cqi/1 'Limelight', var(--serif); letter-spacing: .03em; text-shadow: 0 0 3cqi rgba(255, 236, 170, .45); }
+  .tc-seal span { display: block; margin-top: 3cqi; font: 700 3.6cqi/1.3 var(--cond); letter-spacing: .18em; text-transform: uppercase; color: var(--brass); }
+  .tc.sealed .tc-seal { display: grid; }
+  .tc.sealed { cursor: pointer; }
+  .tc-badge { position: absolute; z-index: 6; top: -2.6cqi; left: 50%; transform: translateX(-50%) translateZ(1px); font: 800 3.8cqi/1 var(--cond); letter-spacing: .14em; text-transform: uppercase;
+    padding: 1.6cqi 3cqi 1.3cqi; border-radius: 99px; background: var(--brass); color: var(--hunter-ink); white-space: nowrap; box-shadow: 0 .6cqi 1.6cqi rgba(0, 0, 0, .3); }
+  .tc-badge.dup { background: #e6dccb; color: #5c5046; }
+
+  @keyframes spinIn { 0% { transform: rotateY(-900deg) scale(.55); opacity: 0; } 18% { opacity: 1; } 100% { transform: rotateY(0) scale(1); } }
+  @keyframes dealIn { from { transform: translateY(40px) rotate(-4deg); opacity: 0; } to { transform: none; opacity: 1; } }
+  .tc.spin .tc-in { animation: spinIn 1.25s cubic-bezier(.16, .84, .3, 1) both; }
+  .tc.dealt { animation: dealIn .5s cubic-bezier(.2, .8, .2, 1) both; }
+
+  /* ---------- the stage: pack or today's pulls ---------- */
+  .stage { position: relative; margin: 22px 0 0; padding: 26px clamp(14px, 3vw, 34px) 30px; border-radius: 6px; color: var(--cream); overflow: hidden;
+    background: radial-gradient(70% 90% at 50% 0%, rgba(233, 196, 106, .16), transparent 60%), radial-gradient(120% 120% at 50% 100%, #15382a, var(--hunter-ink)); box-shadow: inset 0 0 0 1px rgba(201, 163, 106, .35); }
+  .stage::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 10px; background: var(--bricks) 0 -1px / 60px 20px repeat-x; opacity: .8; }
+  .stage-hd { display: flex; justify-content: space-between; align-items: baseline; gap: 8px 18px; flex-wrap: wrap; margin-bottom: 18px; }
+  .stage-hd h2 { font: 400 clamp(22px, 3vw, 30px)/1.1 'Limelight', var(--serif); margin: 0; color: var(--cream); }
+  .stage-hd p { margin: 0; font: 600 13px/1.3 var(--cond); letter-spacing: .12em; text-transform: uppercase; color: var(--brass); }
+  .packwrap { display: grid; place-items: center; min-height: 360px; }
+  .pack { position: relative; width: min(250px, 64vw); aspect-ratio: 5 / 8; border: 0; padding: 0; cursor: pointer; background: none; color: var(--cream); perspective: 900px; }
+  .pack-body { position: absolute; inset: 7% 0; border-radius: 6px; display: grid; place-items: center; text-align: center; overflow: hidden;
+    background: linear-gradient(160deg, #2b5d45, #123326 70%); box-shadow: 0 18px 40px rgba(0, 0, 0, .45), inset 0 0 0 6px #11301f, inset 0 0 0 7px var(--brass); }
+  .pack-body::before { content: ""; position: absolute; inset: 0; background: var(--bricks) 0 0 / 72px 24px; opacity: .13; }
+  .pack-body::after { content: ""; position: absolute; inset: 0; mix-blend-mode: color-dodge; opacity: .13; background: repeating-linear-gradient(115deg, #ff8a8a 0%, #ffd77a 7%, #8affc1 14%, #7ad0ff 21%, #c79bff 28%, #ff8a8a 35%); background-size: 260% 260%; animation: packShine 5s linear infinite; }
+  @keyframes packShine { to { background-position: 260% 0; } }
+  .pack-copy { position: relative; z-index: 1; padding: 0 18px; }
+  .pack-copy small { display: block; font: 700 12px/1.3 var(--cond); letter-spacing: .2em; text-transform: uppercase; color: var(--brass); }
+  .pack-copy b { display: block; font: 400 34px/1 'Limelight', var(--serif); margin: 10px 0; text-shadow: 0 0 18px rgba(255, 236, 170, .45); }
+  .pack-copy em { display: block; font: italic 400 15px/1.35 var(--serif); color: #e9dfc4; }
+  .crimp { position: absolute; left: 0; right: 0; height: 8%; background: repeating-linear-gradient(90deg, #a88550 0 4px, #d9bd86 4px 8px); border-radius: 3px; box-shadow: 0 2px 6px rgba(0, 0, 0, .35); }
+  .crimp.t { top: 0; transform-origin: 0 100%; } .crimp.b { bottom: 0; }
+  .pack:hover .pack-body, .pack:focus-visible .pack-body { transform: translateY(-4px) rotate(-1deg); }
+  .pack-body { transition: transform .3s; }
+  .pack.tear .crimp.t { animation: tear .55s ease-in forwards; }
+  .pack.tear .pack-body, .pack.tear .crimp.b { animation: drop .5s .35s ease-in forwards; }
+  @keyframes tear { to { transform: translate(40px, -80px) rotate(28deg); opacity: 0; } }
+  @keyframes drop { to { transform: translateY(70px); opacity: 0; } }
+  .open-btn, .btn { display: inline-flex; align-items: center; gap: 8px; border: 0; cursor: pointer; font: 700 14px/1 var(--cond); letter-spacing: .14em; text-transform: uppercase; padding: 13px 18px 12px; border-radius: 3px; }
+  .open-btn { background: var(--brass); color: var(--hunter-ink); margin-top: 18px; }
+  .btn { background: transparent; color: inherit; box-shadow: inset 0 0 0 1px currentColor; }
+  .btn[disabled] { opacity: .45; cursor: default; }
+  .deal { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: clamp(10px, 1.6vw, 20px); max-width: 1000px; margin: 0 auto; padding-top: 10px; }
+  .deal .tc { cursor: pointer; }
+  .stage-ft { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px 16px; margin-top: 22px; align-items: center; font: 400 15px/1.4 var(--serif); color: #e9dfc4; text-align: center; }
+  .stage-ft .btn { color: var(--cream); }
+
+  /* ---------- The 27 ---------- */
+  .the27 { margin: 30px 0 0; }
+  .sec-hd { display: flex; justify-content: space-between; align-items: baseline; gap: 6px 18px; flex-wrap: wrap; border-top: 3px solid var(--rule-2); padding-top: 12px; }
+  .sec-hd h2 { font: 600 26px/1.1 var(--serif); letter-spacing: -.01em; margin: 0; }
+  .sec-hd p { margin: 0; font: 400 16px/1.45 var(--serif); color: var(--ink-2); max-width: 62ch; }
+  .meter { height: 8px; background: var(--rule); margin: 14px 0 0; position: relative; overflow: hidden; }
+  .meter i { position: absolute; inset: 0 auto 0 0; background: linear-gradient(90deg, var(--brass), #e9c46a); transition: width .6s; }
+  .slots { list-style: none; padding: 0; margin: 14px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 8px; }
+  .slots li { position: relative; display: grid; grid-template-columns: 30px minmax(0, 1fr); gap: 7px; align-items: center; padding: 6px 8px 6px 6px; border: 1px dashed var(--rule-2); border-radius: 3px; min-height: 44px; }
+  .slots li .h { width: 30px; height: 30px; border-radius: 50%; background: var(--rule); overflow: hidden; }
+  .slots li .h img { width: 100%; height: 100%; object-fit: cover; }
+  .slots li b { font: 700 13px/1.1 var(--cond); letter-spacing: .06em; text-transform: uppercase; }
+  .slots li small { display: block; font: 400 11.5px/1.2 var(--sans); color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .slots li.got { border: 1px solid var(--c, var(--brass)); background: color-mix(in srgb, var(--c, var(--brass)) 10%, transparent); }
+  .slots li.got.full::after { content: "Set"; position: absolute; top: -7px; right: 6px; font: 800 9.5px/1 var(--cond); letter-spacing: .14em; text-transform: uppercase; background: var(--brass); color: var(--hunter-ink); padding: 3px 5px 2px; border-radius: 2px; }
+  .gold-cta { margin: 16px 0 0; display: none; }
+  .gold-cta.on { display: block; }
+
+  /* ---------- binder ---------- */
+  .binder { margin: 34px 0 0; }
+  .tools { display: flex; flex-wrap: wrap; gap: 8px 10px; align-items: center; margin: 14px 0 0; }
+  .chip { font: 700 12.5px/1 var(--cond); letter-spacing: .12em; text-transform: uppercase; padding: 9px 12px 8px; border: 1px solid var(--rule-2); background: transparent; color: var(--ink); cursor: pointer; border-radius: 99px; }
+  .chip[aria-pressed="true"] { background: var(--ink); color: var(--page); }
+  .tools select { font: 600 14px/1 var(--sans); padding: 8px 10px; background: var(--surface); color: var(--ink); border: 1px solid var(--rule-2); border-radius: 3px; }
+  .tools .wild { margin-left: auto; }
+  .page { margin: 22px 0 0; }
+  .page h3 { display: flex; align-items: baseline; gap: 10px; font: 600 20px/1.2 var(--serif); margin: 0 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--rule); }
+  .page h3 small { font: 700 12px/1 var(--cond); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+  .page h3 .done { color: var(--accent); }
+  .pockets { display: grid; grid-template-columns: repeat(auto-fill, minmax(128px, 1fr)); gap: 14px; }
+  .pocket { position: relative; border: 0; padding: 0; background: none; text-align: left; color: inherit; cursor: pointer; font: inherit; }
+  .pocket.empty { cursor: default; aspect-ratio: 63 / 88; border: 1.5px dashed var(--rule-2); border-radius: 6px; display: grid; place-items: center; text-align: center; padding: 10px; opacity: .7; }
+  .pocket.empty b { display: block; font: 600 16px/1 var(--serif); color: var(--muted); }
+  .pocket.empty span { display: block; margin-top: 6px; font: 700 11.5px/1.2 var(--cond); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+  .pocket .ct { position: absolute; z-index: 4; right: -4px; top: -6px; font: 800 11px/1 var(--cond); letter-spacing: .06em; background: var(--ink); color: var(--page); padding: 4px 6px 3px; border-radius: 99px; }
+  .pocket .rhn { position: absolute; z-index: 4; left: -4px; top: -6px; font: 800 10px/1 var(--cond); letter-spacing: .12em; text-transform: uppercase; background: var(--brass); color: var(--hunter-ink); padding: 4px 6px 3px; border-radius: 99px; }
+  .binder.mine .pocket.empty, .binder.missing .pocket.owned { display: none; }
+  .note { margin: 34px 0 0; font: 400 14.5px/1.55 var(--serif); color: var(--muted); max-width: 74ch; }
+  .note b { color: var(--ink-2); }
+
+  /* ---------- big viewer ---------- */
+  .viewer { position: fixed; inset: 0; z-index: 80; display: grid; place-items: center; padding: 20px; background: radial-gradient(60% 60% at 50% 42%, rgba(33, 74, 55, .9), rgba(6, 18, 13, .97)); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+  .viewer[hidden] { display: none; }
+  .vw-card { width: min(380px, 78vw, calc((100vh - 150px) * .716)); touch-action: none; }
+  .vw-bar { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 18px; color: var(--cream); }
+  .vw-bar .btn { color: var(--cream); }
+  .vw-x { position: absolute; top: 14px; right: 16px; color: var(--cream); background: none; border: 0; font: 400 32px/1 var(--serif); cursor: pointer; padding: 6px 10px; }
+  .vw-hint { margin-top: 10px; text-align: center; font: 600 12px/1.3 var(--cond); letter-spacing: .12em; text-transform: uppercase; color: rgba(248, 243, 227, .6); }
+  .vw-form { margin-top: 14px; display: flex; gap: 8px; justify-content: center; }
+  .vw-form input { font: 500 16px/1 var(--serif); padding: 10px 12px; border: 1px solid var(--brass); background: rgba(0, 0, 0, .25); color: var(--cream); border-radius: 3px; width: min(260px, 60vw); }
+  .wild-pick { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 8px; width: min(640px, 92vw); max-height: 60vh; overflow: auto; }
+  .wild-pick button { font: 700 13px/1.1 var(--cond); letter-spacing: .08em; text-transform: uppercase; padding: 12px 8px; border: 1px solid var(--brass); color: var(--cream); background: rgba(0, 0, 0, .25); cursor: pointer; border-radius: 3px; }
+  .wild-pick button:hover { background: var(--brass); color: var(--hunter-ink); }
+  .vw-title { color: var(--cream); font: 400 28px/1.1 'Limelight', var(--serif); text-align: center; margin: 0 0 6px; }
+  .vw-sub { color: #e9dfc4; font: 400 16px/1.45 var(--serif); text-align: center; margin: 0 0 16px; max-width: 46ch; }
+
+  /* The Golden Brick, card No. 0 */
+  .tc.gold .tc-field { background: linear-gradient(160deg, #3a2a10, #1b1308); }
+  .tc.gold .tc-field::before { opacity: 1; background: var(--bricks-gold) 0 0 / 54cqi 18cqi; }
+  .tc.gold .tc-field::after { content: ""; position: absolute; inset: 0; background: radial-gradient(70% 50% at 50% 46%, rgba(20, 12, 2, .62), rgba(20, 12, 2, .1) 75%); }
+  .tc.gold .tc-name { font-size: 6.2cqi; }
+  .tc.gold .tc-holo { mix-blend-mode: overlay; opacity: calc(.22 + var(--glow) * .25); }
+  .tc.gold .tc-plate { border-top-color: #c9a36a; }
+  .gb-mark { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; z-index: 2; padding: 0 8cqi 6cqi; }
+  .gb-mark b { display: block; font: 400 13cqi/.95 'Limelight', var(--serif); color: #fff3cf; text-shadow: 0 0 4cqi rgba(255, 214, 120, .6), 0 .5cqi 0 #3a2606, 0 0 1.5cqi rgba(0, 0, 0, .6); }
+  .gb-mark span { display: block; margin-top: 4cqi; font: italic 500 4.6cqi/1.3 var(--serif); color: #fff1c4; text-shadow: 0 .3cqi 1cqi rgba(0, 0, 0, .8); }
+  .gb-coin { width: 15cqi; height: 15cqi; border-radius: 50%; background: var(--bricks-gold) 0 0 / 20cqi 6.7cqi; box-shadow: 0 0 0 .6cqi #c9a36a, inset 0 0 2cqi rgba(0, 0, 0, .4); }
+  .gb-27 { list-style: none; margin: 0; padding: 2.4cqi 0 0; border-top: .3cqi solid rgba(29, 22, 17, .2); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.1cqi 2.4cqi; }
+  .gb-27 li { font: 400 2.5cqi/1.15 var(--serif); color: #5c5046; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .gb-27 b { display: block; font: 800 2.5cqi/1.1 var(--cond); letter-spacing: .1em; text-transform: uppercase; color: #8a6420; }
+  :root { --bricks-gold: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='144' height='48'%3E%3Crect width='144' height='48' fill='%233a2708'/%3E%3Crect x='1' y='1' width='70' height='22' rx='2' fill='%23b8892f'/%3E%3Crect x='73' y='1' width='70' height='22' rx='2' fill='%23a3761f'/%3E%3Crect x='-35' y='25' width='70' height='22' rx='2' fill='%23c99a3e'/%3E%3Crect x='37' y='25' width='70' height='22' rx='2' fill='%238f6519'/%3E%3Crect x='109' y='25' width='70' height='22' rx='2' fill='%23b8892f'/%3E%3C/svg%3E"); }
+
+  @media (max-width: 760px) {
+    .cs-head { grid-template-columns: minmax(0, 1fr); }
+    .tallies { justify-content: flex-start; } .tally { text-align: left; }
+    .deal { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px; padding: 16px 12vw 8px; margin: 0 calc(-1 * clamp(14px, 3vw, 34px)); }
+    .deal .tc { flex: 0 0 66vw; scroll-snap-align: center; }
+    .pockets { grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 10px; }
+    .tools .wild { margin-left: 0; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .tc-in, .tc.live .tc-in { transition: none; }
+    .tc.spin .tc-in, .tc.dealt, .pack-body::after, .pack.tear .crimp.t, .pack.tear .pack-body, .pack.tear .crimp.b { animation: none; }
+    .tc.flipped .tc-front { visibility: hidden; }
+  }
+</style>
+</head>
+<body>
+{% from "_hub_bar.html" import hub_bar, hub_foot %}{{ hub_bar(eds, "cards.html") }}
+<div class="bricks" aria-hidden="true"></div>
+<main class="cs" id="cs">
+  <header class="cs-head">
+    <div>
+      <p class="kick">The Den · Free to play</p>
+      <h1>Anchor Cards</h1>
+      <p class="dek">{{ total }} anchors. 27 conferences. One pack a day. Pull an anchor from every conference and the Golden Brick is yours.</p>
+    </div>
+    <div class="tallies" aria-live="polite">
+      <p class="tally"><b data-t="confs">0<small>/{{ confs|length }}</small></b><span>The 27</span></p>
+      <p class="tally"><b data-t="own">0<small>/{{ total }}</small></b><span>Binder</span></p>
+    </div>
+  </header>
+
+  <section class="stage" aria-labelledby="stage-h">
+    <div class="stage-hd"><h2 id="stage-h">Today's pack</h2><p data-next></p></div>
+    <div data-stage></div>
+    <div class="stage-ft" data-stage-ft></div>
+  </section>
+
+  <section class="the27" aria-labelledby="t27-h">
+    <div class="sec-hd"><h2 id="t27-h">The 27</h2><p>One anchor from each conference completes the set. Every pack carries at least one conference you're missing.</p></div>
+    <div class="meter" aria-hidden="true"><i data-meter style="width:0"></i></div>
+    <ul class="slots" data-slots></ul>
+    <p class="gold-cta" data-gold-cta><button class="open-btn" type="button" data-gold-open>Claim the Golden Brick</button></p>
+  </section>
+
+  <section class="binder" id="binder" aria-labelledby="bd-h">
+    <div class="sec-hd"><h2 id="bd-h">The binder</h2><p>Tap any card you own to hold it up to the light. Tap again to flip it.</p></div>
+    <div class="tools">
+      <button class="chip" type="button" data-f="all" aria-pressed="true">All</button>
+      <button class="chip" type="button" data-f="mine" aria-pressed="false">Mine</button>
+      <button class="chip" type="button" data-f="missing" aria-pressed="false">Missing</button>
+      <select data-jump aria-label="Jump to a conference"><option value="">Jump to a conference…</option>{% for c in confs %}<option value="{{ c.k }}">{{ c.short }}</option>{% endfor %}</select>
+      <button class="btn wild" type="button" data-wild disabled>Wildcard · 3 doubles</button>
+    </div>
+    <div data-pages></div>
+  </section>
+
+  <p class="note"><b>How it works.</b> One pack of five a day, new at midnight Eastern; your first visit gets two. About one card in ten comes bedazzled as a Rhinestone parallel. Trade three doubles for a wildcard: you name the conference, we pick the anchor. Your binder lives in this browser, so clearing your browser data clears the binder too, same as a shoebox in a flood. {{ disclosure }}</p>
+</main>
+
+<div class="viewer" data-viewer hidden role="dialog" aria-modal="true" aria-label="Card">
+  <button class="vw-x" type="button" data-vw-close aria-label="Close">×</button>
+  <div data-vw-body></div>
+</div>
+
+<script type="application/json" id="cards-data">{{ set_json|safe }}</script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('cards-data').textContent), CARDS = D.cards, CONFS = D.confs;
+  var BY = {}, BYLG = {}; CARDS.forEach(function (c) { BY[c.k] = c; (BYLG[c.lg] = BYLG[c.lg] || []).push(c); });
+  var CONF = {}; CONFS.forEach(function (c) { CONF[c.k] = c; });
+  var KEY = 'hb-cards-v1', PACK = 5, RH = 0.1, WILD = 3;
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var q = new URLSearchParams(location.search), demo = q.get('demo');
+  var $ = function (s, r) { return (r || document).querySelector(s); }, $$ = function (s, r) { return [].slice.call((r || document).querySelectorAll(s)); };
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (m) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[m]; }); }
+  function today() { return new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York' }).format(new Date()); }
+  function pad(n) { return ('00' + n).slice(-3); }
+
+  /* ---------- state (this browser only) ---------- */
+  var S;
+  function load() { try { S = JSON.parse(localStorage.getItem(KEY)) || null; } catch (e) { S = null; } S = S || { own: {}, last: '', first: '', used: 0, packs: 0, gold: null, pulls: [] }; }
+  function save() { if (demo) return; try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+  load();
+  if (demo) {  /* ?demo=40 fills a pretend binder for a look (never saved); ?demo=all fills it and hands over the Golden Brick */
+    S = { own: {}, last: '', first: '', used: 0, packs: 0, gold: null, pulls: [] };
+    var pool = CARDS.slice().sort(function () { return Math.random() - .5; }), n = demo === 'all' ? CARDS.length : Math.min(+demo || 40, CARDS.length);
+    pool.slice(0, n).forEach(function (c, i) { S.own[c.k] = { n: 1 + (i % 7 === 0 ? 2 : 0), r: i % 9 === 0 ? 1 : 0 }; });
+    if (demo === 'all') S.gold = { name: 'Matthew', date: today() };
+  }
+  function owned(k) { return S.own[k] && S.own[k].n > 0; }
+  function confsHeld() { return CONFS.filter(function (c) { return (BYLG[c.k] || []).some(function (x) { return owned(x.k); }); }); }
+  function extras() { var t = 0; for (var k in S.own) t += Math.max(0, S.own[k].n - 1); return t; }
+  function doubles() { return Math.max(0, extras() - S.used); }
+  function packsDue() { var d = today(); if (S.last === d) return 0; return S.first ? 1 : 2; }
+
+  /* ---------- card markup ---------- */
+  function cardHTML(c, opt) {
+    opt = opt || {};
+    var lg = CONF[c.lg] || { short: '' };
+    var cls = 'tc' + (opt.rh ? ' rh' : '') + (opt.sealed ? ' sealed' : '');
+    return '<div class="' + cls + '" data-k="' + c.k + '" style="--c:' + c.c + ';--c2:' + c.c2 + ';--i:' + c.i + '">' +
+      (opt.badge ? '<span class="tc-badge' + (opt.badge === 'Double' ? ' dup' : '') + '">' + opt.badge + '</span>' : '') +
+      '<div class="tc-in">' +
+        '<div class="tc-face tc-front">' +
+          '<div class="tc-field"><i class="tc-holo"></i><img class="tc-pic" src="den/anchors/' + c.k + '.webp" alt="' + esc(c.n) + ', the ' + esc(c.s) + ' anchor" loading="' + (opt.eager ? 'eager' : 'lazy') + '" decoding="async"></div>' +
+          '<div class="tc-top"><span class="tc-series">Hardwood Bricks</span><span class="tc-lg">' + esc(lg.short) + '</span></div>' +
+          '<span class="tc-stamp">Rhinestone</span>' +
+          '<div class="tc-plate"><b class="tc-name">' + esc(c.n) + '</b><span class="tc-no">No.<b>' + pad(c.no) + '</b></span><span class="tc-sch">' + esc(c.s) + '</span></div>' +
+          '<i class="tc-frame"></i><i class="tc-gloss"></i><i class="tc-glare"></i>' +
+          '<div class="tc-seal"><div><b>Hardwood<br>Bricks</b><span>Tap to reveal</span></div></div>' +
+        '</div>' +
+        '<div class="tc-face tc-back">' +
+          '<div class="tb-top"><img src="den/anchors/heads/' + c.k + '.webp" alt="" loading="lazy"><div><b>' + esc(c.n) + '</b><span>No. ' + pad(c.no) + ' · ' + esc(lg.short) + '</span></div></div>' +
+          '<div class="tb-body">' +
+            '<div class="tb-facts"><div><i>School</i><span>' + esc(c.s) + '</span></div><div><i>Age</i><span>' + esc(c.age) + '</span></div><div><i>Rival desk</i><span>' + esc(c.rival || '—') + '</span></div></div>' +
+            (c['catch'] ? '<p class="tb-catch">“' + esc(c['catch']) + '”</p>' : '') +
+            '<p class="tb-bio">' + esc(c.bio) + '</p>' +
+            (c.take ? '<p class="tb-take"><i>Hot take</i>' + esc(c.take) + '</p>' : '') +
+            '<div class="tb-stats">' +
+              '<div><i>Homer picks</i><b>' + (c.hw != null ? c.hw + '–' + c.hl : '0–0') + '</b><span>' + (c.hw != null ? 'backing ' + esc(c.s) + ' every night' : 'rookie season') + '</span></div>' +
+              (c.off ? '<div><i>Sign-off</i><span class="so">' + esc(c.off) + '</span></div>' : '') +
+            '</div>' +
+          '</div>' +
+          '<div class="tb-foot"><span>{{ series }} · AI persona</span><a href="anchors/' + c.k + '.html">Anchor page</a></div>' +
+        '</div>' +
+      '</div></div>';
+  }
+  function goldHTML() {
+    var g = S.gold || {};
+    return '<div class="tc gold" data-gold style="--c:#8a6420;--c2:#f3d68a;--i:#fff3cf">' +
+      '<div class="tc-in"><div class="tc-face tc-front">' +
+        '<div class="tc-field"><i class="tc-holo"></i><div class="gb-mark"><div><b>The<br>Golden<br>Brick</b><span>Keep it mid. Keep it real.</span></div></div></div>' +
+        '<div class="tc-top"><span class="tc-series">Hardwood Bricks</span><span class="tc-lg">1 of 1</span></div>' +
+        '<div class="tc-plate"><b class="tc-name">The Commissioner</b><span class="tc-no">No.<b>000</b></span><span class="tc-sch">All 27 conferences</span></div>' +
+        '<i class="tc-frame"></i><i class="tc-gloss"></i><i class="tc-glare"></i>' +
+      '</div><div class="tc-face tc-back">' +
+        '<div class="tb-top" style="--c:#2a1d08;--i:#f6e2a8;--c2:#c9a36a"><span class="gb-coin" aria-hidden="true"></span><div><b>The Golden Brick</b><span>No. 000 · One of one</span></div></div>' +
+        '<div class="tb-body"><p class="tb-catch" style="--c:#c9a36a">“If you’re gonna be mid, be the best.”</p>' +
+        '<p class="tb-bio">Issued to <b>' + esc(g.name || 'a reader with taste') + '</b> on ' + esc(g.date || today()) + ', for pulling an anchor from all 27 conferences. The bearer may call any game a Big Mid, overrule one hot take a week, and sit wherever they like at the desk.</p>' +
+        '<p class="tb-take"><i style="--c:#8a6420">Rarity</i>There is one in this browser, and it is yours.</p>' +
+        '<ul class="gb-27">' + CONFS.map(function (c) { var f = (BYLG[c.k] || []).filter(function (x) { return owned(x.k); })[0]; return '<li><b>' + esc(c.short) + '</b>' + (f ? esc(f.n) : '') + '</li>'; }).join('') + '</ul></div>' +
+        '<div class="tb-foot"><span>{{ series }}</span><span>Midmaxxing</span></div>' +
+      '</div></div></div>';
+  }
+
+  /* ---------- light and motion: tilt follows the pointer, gloss follows the tilt ---------- */
+  function tilt(el, opts) {
+    opts = opts || {};
+    var idle = null, t0 = 0, raf = 0;
+    function set(px, py) {
+      el.style.setProperty('--mx', (px * 100).toFixed(1) + '%'); el.style.setProperty('--my', (py * 100).toFixed(1) + '%');
+      el.style.setProperty('--rx', ((.5 - py) * (opts.max || 16)).toFixed(2) + 'deg'); el.style.setProperty('--ry', ((px - .5) * (opts.max || 16) * 1.3).toFixed(2) + 'deg');
+    }
+    function rest() { el.classList.remove('live'); el.style.setProperty('--glow', 0); set(.5, .38); el.style.setProperty('--rx', '0deg'); el.style.setProperty('--ry', '0deg'); }
+    el.addEventListener('pointermove', function (e) {
+      if (reduce) return;
+      var r = el.getBoundingClientRect(); el.classList.add('live'); el.style.setProperty('--glow', 1);
+      set(Math.min(1, Math.max(0, (e.clientX - r.left) / r.width)), Math.min(1, Math.max(0, (e.clientY - r.top) / r.height)));
+      stopIdle(); clearTimeout(idle); if (opts.sway) idle = setTimeout(startIdle, 1600);
+    });
+    el.addEventListener('pointerleave', function () { rest(); if (opts.sway) { clearTimeout(idle); idle = setTimeout(startIdle, 900); } });
+    function startIdle() {  /* the slow showroom turn, only in the viewer */
+      if (reduce || !el.isConnected) return; t0 = performance.now(); el.classList.add('live');
+      (function step(now) { var t = (now - t0) / 1000, px = .5 + Math.sin(t * .9) * .42, py = .4 + Math.sin(t * .6) * .12;
+        set(px, py); el.style.setProperty('--glow', .55); raf = requestAnimationFrame(step); })(t0);
+    }
+    function stopIdle() { cancelAnimationFrame(raf); }
+    if (opts.sway) idle = setTimeout(startIdle, 700);
+    return { stop: function () { stopIdle(); clearTimeout(idle); } };
+  }
+
+  /* ---------- the viewer ---------- */
+  var V = $('[data-viewer]'), VB = $('[data-vw-body]'), vt = null, vList = [], vAt = 0, lastFocus = null;
+  function openViewer(html, bar, list, at) {
+    if (vt) vt.stop();
+    lastFocus = lastFocus || document.activeElement;
+    vList = list || []; vAt = at || 0;
+    VB.innerHTML = '<div class="vw-card">' + html + '</div>' + (bar || '');
+    var card = $('.tc', VB); card.classList.add('spin');
+    card.addEventListener('animationend', function () { card.classList.remove('spin'); }, { once: true });
+    card.addEventListener('click', function (e) { if (e.target.closest('a')) return; card.classList.toggle('flipped'); });
+    vt = tilt(card, { sway: true, max: 18 });
+    V.hidden = false; document.body.style.overflow = 'hidden';
+    var b = $('[data-vw-flip]', VB); if (b) b.addEventListener('click', function () { card.classList.toggle('flipped'); });
+    var p = $('[data-vw-prev]', VB), n = $('[data-vw-next]', VB);
+    if (p) p.addEventListener('click', function () { step(-1); }); if (n) n.addEventListener('click', function () { step(1); });
+    $('[data-vw-close]').focus();
+  }
+  function showCard(k, list) {
+    var c = BY[k], at = list ? list.indexOf(k) : -1;
+    var nav = list && list.length > 1 ? '<button class="btn" type="button" data-vw-prev aria-label="Previous card">‹</button>' : '';
+    var nxt = list && list.length > 1 ? '<button class="btn" type="button" data-vw-next aria-label="Next card">›</button>' : '';
+    var o = S.own[k] || {};
+    var bar = '<div class="vw-bar">' + nav + '<button class="btn" type="button" data-vw-flip>Flip</button><a class="btn" href="anchors/' + k + '.html">Anchor page</a>' + nxt + '</div>' +
+      '<p class="vw-hint">' + (o.n > 1 ? 'You hold ' + o.n + ' · ' : '') + (o.r ? 'Rhinestone in the binder · ' : '') + 'drag to tilt, tap to flip</p>';
+    openViewer(cardHTML(c, { rh: !!o.r, eager: true }), bar, list, at);
+  }
+  function step(d) { if (!vList.length) return; vAt = (vAt + d + vList.length) % vList.length; showCard(vList[vAt], vList); }
+  function closeViewer() { if (vt) vt.stop(); V.hidden = true; VB.innerHTML = ''; document.body.style.overflow = ''; if (lastFocus) { try { lastFocus.focus(); } catch (e) {} lastFocus = null; } }
+  $('[data-vw-close]').addEventListener('click', closeViewer);
+  V.addEventListener('click', function (e) { if (e.target === V) closeViewer(); });
+  document.addEventListener('keydown', function (e) {
+    if (V.hidden) return;
+    if (e.key === 'Escape') closeViewer();
+    else if (e.key === 'ArrowLeft') step(-1); else if (e.key === 'ArrowRight') step(1);
+    else if ((e.key === 'f' || e.key === ' ') && !e.target.closest('input')) { var c = $('.tc', VB); if (c) { e.preventDefault(); c.classList.toggle('flipped'); } }
+  });
+
+  /* ---------- packs ---------- */
+  function rnd(a) { return a[Math.floor(Math.random() * a.length)]; }
+  function makePack() {
+    var out = [], missing = CONFS.filter(function (c) { return confsHeld().indexOf(c) < 0; });
+    if (missing.length) out.push(rnd(BYLG[rnd(missing).k]));  /* the promise: one conference you don't have yet */
+    while (out.length < PACK) { var c = rnd(CARDS); if (out.indexOf(c) < 0) out.push(c); }
+    out.sort(function () { return Math.random() - .5; });
+    return out.map(function (c) { return { k: c.k, r: Math.random() < RH ? 1 : 0 }; });
+  }
+  function grant(p) {
+    var o = S.own[p.k] = S.own[p.k] || { n: 0, r: 0 }, fresh = o.n === 0, newConf = fresh && !(BYLG[BY[p.k].lg] || []).some(function (x) { return x.k !== p.k && owned(x.k); });
+    o.n += 1; if (p.r) o.r = (o.r || 0) + 1;
+    return { fresh: fresh, newConf: newConf };
+  }
+  function openPack() {
+    var due = packsDue(); if (!due) return;
+    var pulls = makePack(); if (due > 1) pulls = pulls.concat(makePack());
+    var shown = pulls.map(function (p) { var g = grant(p); return { k: p.k, r: p.r, badge: g.newConf ? 'New conference' : g.fresh ? 'New' : 'Double' }; });
+    S.last = today(); S.first = S.first || S.last; S.packs += due; S.pulls = shown; save();
+    $('#stage-h').textContent = 'Today’s pull'; tick();
+    var pk = $('.pack');
+    if (pk && !reduce) { pk.classList.add('tear'); setTimeout(function () { deal(shown, true); }, 800); } else deal(shown, true);
+    /* the tallies and binder catch up once the last card is face up, so nothing spoils the reveal */
+  }
+  function deal(shown, sealed) {
+    var st = $('[data-stage]');
+    st.innerHTML = '<div class="deal">' + shown.map(function (p) { return cardHTML(BY[p.k], { rh: !!p.r, sealed: sealed, badge: sealed ? '' : p.badge, eager: true }); }).join('') + '</div>';
+    $$('.deal .tc', st).forEach(function (el, i) {
+      var p = shown[i]; el.style.animationDelay = (i * 90) + 'ms'; el.classList.add('dealt');
+      el.addEventListener('animationend', function a(e) { if (e.animationName === 'dealIn') { el.classList.remove('dealt'); el.style.animationDelay = ''; } });
+      tilt(el, { max: 12 });
+      el.addEventListener('click', function (e) {
+        if (e.target.closest('a')) return;
+        if (el.classList.contains('sealed')) { reveal(el, p); return; }
+        showCard(p.k, shown.map(function (x) { return x.k; }));
+      });
+    });
+    var ft = $('[data-stage-ft]');
+    ft.innerHTML = sealed ? '<button class="btn" type="button" data-reveal-all>Reveal all</button>' : '<span>That’s the day’s pull. Tap a card to hold it up to the light.</span><a class="btn" href="#binder">To the binder</a>';
+    var ra = $('[data-reveal-all]', ft);
+    if (ra) ra.addEventListener('click', function () { $$('.deal .tc.sealed').forEach(function (el, i) { setTimeout(function () { reveal(el, shown[$$('.deal .tc').indexOf(el)]); }, i * 180); }); });
+  }
+  function reveal(el, p) {
+    if (!el.classList.contains('sealed')) return;
+    var done = function () {
+      if (p.badge) el.insertAdjacentHTML('afterbegin', '<span class="tc-badge' + (p.badge === 'Double' ? ' dup' : '') + '">' + (p.r ? 'Rhinestone · ' : '') + p.badge + '</span>');
+      if (!$$('.deal .tc.sealed').length) { paint(); bump(); }
+      if (!$$('.deal .tc.sealed').length) $('[data-stage-ft]').innerHTML = '<span>That’s the day’s pull. Tap a card to hold it up to the light.</span><a class="btn" href="#binder">To the binder</a>';
+    };
+    if (reduce) { el.classList.remove('sealed'); done(); return; }
+    el.classList.add('spin');
+    setTimeout(function () { el.classList.remove('sealed'); }, 260);  /* the wrapper comes off mid-spin */
+    el.addEventListener('animationend', function () { el.classList.remove('spin'); done(); }, { once: true });
+  }
+  function bump() {  /* the moment The 27 is done, the Golden Brick steps forward */
+    if (confsHeld().length === CONFS.length && !S.gold) setTimeout(function () { $('[data-gold-cta]').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' }); }, 900);
+  }
+  function paintStage() {
+    var st = $('[data-stage]'), ft = $('[data-stage-ft]'), due = packsDue(), h = $('#stage-h');
+    if (due) {
+      h.textContent = due > 1 ? 'Opening night: two packs' : 'Today’s pack';
+      st.innerHTML = '<div class="packwrap"><div style="text-align:center"><button class="pack" type="button" aria-label="Open today’s pack"><span class="crimp t"></span><span class="pack-body"><span class="pack-copy"><small>{{ series }}</small><b>Anchor<br>Cards</b><em>' + (due > 1 ? 'Ten cards, two packs, no gum.' : 'Five cards. No gum.') + '</em></span></span><span class="crimp b"></span></button><br><button class="open-btn" type="button" data-open>Tear it open</button></div></div>';
+      ft.innerHTML = '';
+      $('.pack', st).addEventListener('click', openPack); $('[data-open]', st).addEventListener('click', openPack);
+    } else if (S.pulls && S.pulls.length) {
+      h.textContent = 'Today’s pull'; deal(S.pulls, false);
+    }
+  }
+  function tick() {
+    var el = $('[data-next]'); if (!el) return;
+    if (packsDue()) { el.textContent = 'Fresh pack waiting'; return; }
+    var now = new Date(), et = new Date(now.toLocaleString('en-US', { timeZone: 'America/New_York' })), mid = new Date(et); mid.setHours(24, 0, 0, 0);
+    var m = Math.max(0, Math.round((mid - et) / 60000)), h = Math.floor(m / 60);
+    el.textContent = 'Next pack in ' + (h ? h + 'h ' : '') + (m % 60) + 'm';
+    if (m === 0) paintStage();
+  }
+
+  /* ---------- The 27, binder, wildcard, Golden Brick ---------- */
+  function paint() {
+    var held = confsHeld(), nOwn = CARDS.filter(function (c) { return owned(c.k); }).length;
+    $('[data-t="confs"]').innerHTML = held.length + '<small>/' + CONFS.length + '</small>';
+    $('[data-t="own"]').innerHTML = nOwn + '<small>/' + CARDS.length + '</small>';
+    $('[data-meter]').style.width = (held.length / CONFS.length * 100) + '%';
+    $('[data-slots]').innerHTML = CONFS.map(function (c) {
+      var mine = (BYLG[c.k] || []).filter(function (x) { return owned(x.k); }), f = mine[0];
+      return '<li class="' + (f ? 'got' : '') + (mine.length === c.n ? ' full' : '') + '"' + (f ? ' style="--c:' + f.c + '"' : '') + '><span class="h">' + (f ? '<img src="den/anchors/heads/' + f.k + '.webp" alt="" loading="lazy">' : '') + '</span><span><b>' + esc(c.short) + '</b><small>' + (f ? esc(f.n) : mine.length + ' of ' + c.n) + '</small></span></li>';
+    }).join('');
+    var full = held.length === CONFS.length;
+    $('[data-gold-cta]').classList.toggle('on', full);
+    $('[data-gold-open]').textContent = S.gold ? 'Hold up the Golden Brick' : 'Claim the Golden Brick';
+    var w = $('[data-wild]'), d = doubles();
+    w.disabled = d < WILD || full && CARDS.every(function (c) { return owned(c.k); });
+    w.textContent = 'Wildcard · ' + d + ' of ' + WILD + ' doubles';
+    var pages = CONFS.map(function (c) {
+      var list = BYLG[c.k] || [], mine = list.filter(function (x) { return owned(x.k); }).length;
+      return '<div class="page" id="pg-' + c.k + '"><h3>' + esc(c.name) + ' <small>' + mine + ' of ' + list.length + '</small>' + (mine === list.length ? ' <small class="done">Set complete</small>' : '') + '</h3><div class="pockets">' +
+        list.map(function (x) {
+          var o = S.own[x.k];
+          if (!owned(x.k)) return '<div class="pocket empty"><div><b>No. ' + pad(x.no) + '</b><span>' + esc(x.s) + '</span></div></div>';
+          return '<button class="pocket owned" type="button" data-show="' + x.k + '" aria-label="' + esc(x.n) + ', ' + esc(x.s) + '">' + (o.n > 1 ? '<span class="ct">×' + o.n + '</span>' : '') + (o.r ? '<span class="rhn">Rh</span>' : '') + cardHTML(x, { rh: !!o.r }) + '</button>';
+        }).join('') + '</div></div>';
+    }).join('');
+    var gold = S.gold ? '<div class="page"><h3>The Golden Brick <small>1 of 1</small></h3><div class="pockets"><button class="pocket owned" type="button" data-gold-show>' + goldHTML() + '</button></div></div>' : '';
+    $('[data-pages]').innerHTML = gold + pages;
+    $$('[data-pages] .pocket.owned .tc').forEach(function (el) { if (matchMedia('(hover: hover)').matches) tilt(el, { max: 14 }); });
+  }
+  $('[data-pages]').addEventListener('click', function (e) {
+    var b = e.target.closest('[data-show]');
+    if (b) { e.preventDefault(); showCard(b.dataset.show, CARDS.filter(function (c) { return owned(c.k); }).map(function (c) { return c.k; })); return; }
+    if (e.target.closest('[data-gold-show]')) { e.preventDefault(); showGold(); }
+  });
+  $$('.chip[data-f]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      $$('.chip[data-f]').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      var bd = $('#binder'); bd.classList.toggle('mine', b.dataset.f === 'mine'); bd.classList.toggle('missing', b.dataset.f === 'missing');
+    });
+  });
+  $('[data-jump]').addEventListener('change', function (e) { var p = document.getElementById('pg-' + e.target.value); if (p) p.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' }); });
+  $('[data-wild]').addEventListener('click', function () {
+    if (doubles() < WILD) return;
+    var held = confsHeld(), opts = CONFS.filter(function (c) { return (BYLG[c.k] || []).some(function (x) { return !owned(x.k); }); });
+    opts.sort(function (a, b) { return (held.indexOf(a) >= 0) - (held.indexOf(b) >= 0) || a.short.localeCompare(b.short); });
+    lastFocus = document.activeElement;
+    VB.innerHTML = '<p class="vw-title">Wildcard</p><p class="vw-sub">Three doubles go back in the box. Name a conference and we pull an anchor you don’t have yet.</p><div class="wild-pick">' +
+      opts.map(function (c) { return '<button type="button" data-wc="' + c.k + '">' + esc(c.short) + (held.indexOf(c) < 0 ? ' ★' : '') + '</button>'; }).join('') + '</div>';
+    V.hidden = false; document.body.style.overflow = 'hidden';
+    $$('[data-wc]', VB).forEach(function (b) {
+      b.addEventListener('click', function () {
+        var pool = (BYLG[b.dataset.wc] || []).filter(function (x) { return !owned(x.k); }), c = rnd(pool), r = Math.random() < RH ? 1 : 0;
+        S.used += WILD; grant({ k: c.k, r: r }); save(); paint();
+        showCard(c.k, null);
+      });
+    });
+  });
+  function showGold() {
+    var form = S.gold && S.gold.name ? '' : '<form class="vw-form" data-gname><input name="n" maxlength="32" placeholder="Name on the card" aria-label="Name on the card" autocomplete="nickname"><button class="open-btn" style="margin:0" type="submit">Engrave</button></form>';
+    openViewer(goldHTML(), '<div class="vw-bar"><button class="btn" type="button" data-vw-flip>Flip</button></div>' + form + '<p class="vw-hint">One of one. Midmaxxing.</p>');
+    var f = $('[data-gname]', VB);
+    if (f) f.addEventListener('submit', function (e) { e.preventDefault(); S.gold.name = f.n.value.trim().slice(0, 32); save(); showGold(); $('.tc', VB).classList.add('flipped'); paint(); });
+  }
+  $('[data-gold-open]').addEventListener('click', function () {
+    if (!S.gold) { S.gold = { name: '', date: today() }; save(); paint(); }
+    showGold();
+  });
+
+  paint(); paintStage(); tick(); setInterval(tick, 30000);
+  if (q.get('card') && BY[q.get('card')]) showCard(q.get('card'), null);  /* a shared link opens that card */
+})();
+</script>
+{% call hub_foot(eds) %}Portraits and personas are Hardwood Bricks originals. Binder kept in your browser only.{% endcall %}
+</body>
+</html>
