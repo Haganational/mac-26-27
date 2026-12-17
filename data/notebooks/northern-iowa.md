@@ -100,3 +100,4 @@ Magnus Lindstrom is a Cedar Falls hog farmer's son who learned the old Norse sag
 - 2026-12-10: Social preview posted: https://hardwoodbricks.com/bigwest/games/401927391.html <!-- post:401927391:preview -->
 - 2026-12-12: L 79-89 at UC Irvine Anteaters. Barometer 43 (testy). <!-- g:401927391 -->
 - 2026-12-12: Social recap posted (L 79-89 vs UC Irvine Anteaters): https://hardwoodbricks.com/bigwest/games/401927391.html <!-- post:401927391:recap -->
+- 2026-12-17: Social preview posted: https://hardwoodbricks.com/mvc/games/401922515.html <!-- post:401922515:preview -->
