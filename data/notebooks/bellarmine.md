@@ -27,9 +27,9 @@ Craig Halvorsen grew up in Louisville's Germantown, the son of a church organist
 
 ## Barometer
 
-**71 of 100, buoyant.** Record 7-6 (0-0 in conference), streak W3, last five WLWWW.
+**58 of 100, steady.** Record 7-7 (0-0 in conference), streak L1, last five LWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Craig editorializes: 73% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Craig editorializes: 65% of stories right now.
 
 ## School and town
 
@@ -107,3 +107,4 @@ Craig Halvorsen grew up in Louisville's Germantown, the son of a church organist
 - 2026-12-11: W 80-44 vs Spalding Pelicans. Barometer 71 (buoyant). <!-- g:401921110 -->
 - 2026-12-11: Social recap posted (W 80-44 vs Spalding Pelicans): https://hardwoodbricks.com/asun/games/401921110.html <!-- post:401921110:recap -->
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/asun/games/401921111.html <!-- post:401921111:preview -->
+- 2026-12-17: L 67-74 at Southern Indiana Screaming Eagles. Barometer 58 (steady). <!-- g:401921111 -->

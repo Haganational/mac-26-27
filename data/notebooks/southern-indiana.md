@@ -27,9 +27,9 @@ Clint Mattingly edits The Evansville Lantern and is as proud of the Screaming Ea
 
 ## Barometer
 
-**39 of 100, testy.** Record 3-8 (0-0 in conference), streak W1, last five LLLLW.
+**46 of 100, steady.** Record 4-8 (0-0 in conference), streak W2, last five LLLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Clint editorializes: 67% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Clint editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -99,3 +99,4 @@ Clint Mattingly edits The Evansville Lantern and is as proud of the Screaming Ea
 - 2026-12-06: W 65-64 at Indiana State Sycamores. Barometer 39 (testy). <!-- g:401923396 -->
 - 2026-12-07: Social recap posted (W 65-64 vs Indiana State Sycamores): https://hardwoodbricks.com/mvc/games/401923396.html <!-- post:401923396:recap -->
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/asun/games/401921111.html <!-- post:401921111:preview -->
+- 2026-12-17: W 74-67 vs Bellarmine Knights. Barometer 46 (steady). <!-- g:401921111 -->

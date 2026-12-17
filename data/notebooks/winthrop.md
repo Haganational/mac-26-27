@@ -27,9 +27,9 @@ Royce Bynum edits The Rock Hill Courant and treats every Winthrop game like Sund
 
 ## Barometer
 
-**39 of 100, testy.** Record 3-10 (0-0 in conference), streak L2, last five WLWLL.
+**32 of 100, testy.** Record 3-11 (0-0 in conference), streak L3, last five LWLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Royce editorializes: 67% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Royce editorializes: 71% of stories right now.
 
 ## School and town
 
@@ -105,3 +105,4 @@ Royce Bynum edits The Rock Hill Courant and treats every Winthrop game like Sund
 - 2026-12-15: L 79-88 at Wyoming Cowboys. Barometer 39 (testy). <!-- g:401924924 -->
 - 2026-12-15: Social recap posted (L 79-88 vs Wyoming Cowboys): https://hardwoodbricks.com/mw/games/401924924.html <!-- post:401924924:recap -->
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/american/games/401925834.html <!-- post:401925834:preview -->
+- 2026-12-17: L 67-74 at North Texas Mean Green. Barometer 32 (testy). <!-- g:401925834 -->

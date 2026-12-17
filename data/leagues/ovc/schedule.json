@@ -4661,21 +4661,21 @@
     "key": null,
     "name": "Tennessee Volunteers",
     "abbr": "TENN",
-    "score": 78,
-    "winner": null
+    "score": 82,
+    "winner": true
    },
    "away": {
     "espn_id": "2413",
     "key": "morehead-state",
     "name": "Morehead State Eagles",
     "abbr": "MORE",
-    "score": 38,
-    "winner": null
+    "score": 41,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "2:25 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401921111",
@@ -4706,21 +4706,21 @@
     "key": "southern-indiana",
     "name": "Southern Indiana Screaming Eagles",
     "abbr": "USI",
-    "score": 67,
-    "winner": null
+    "score": 74,
+    "winner": true
    },
    "away": {
     "espn_id": "91",
     "key": null,
     "name": "Bellarmine Knights",
     "abbr": "BELL",
-    "score": 65,
-    "winner": null
+    "score": 67,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "1:25 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401921828",
@@ -8557,5 +8557,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-17T02:48:29+00:00"
+ "live_at": "2026-12-17T03:50:12+00:00"
 }

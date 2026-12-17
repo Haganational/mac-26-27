@@ -4329,7 +4329,7 @@
     "key": "texas-state",
     "name": "Texas State Bobcats",
     "abbr": "TXST",
-    "score": 28,
+    "score": 51,
     "winner": null
    },
    "away": {
@@ -4337,13 +4337,13 @@
     "key": null,
     "name": "San Francisco Dons",
     "abbr": "SF",
-    "score": 27,
+    "score": 59,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "0:58 - 2nd"
   },
   {
    "game_id": "401920437",
@@ -4374,7 +4374,7 @@
     "key": "boise-state",
     "name": "Boise State Broncos",
     "abbr": "BOIS",
-    "score": 22,
+    "score": 60,
     "winner": null
    },
    "away": {
@@ -4382,13 +4382,13 @@
     "key": null,
     "name": "Utah Valley Wolverines",
     "abbr": "UVU",
-    "score": 13,
+    "score": 32,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "8:20 - 1st"
+   "detail": "12:13 - 2nd"
   },
   {
    "game_id": "401921172",
@@ -8528,5 +8528,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-17T02:29:22+00:00"
+ "live_at": "2026-12-17T03:24:25+00:00"
 }

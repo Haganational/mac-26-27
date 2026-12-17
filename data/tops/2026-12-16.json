@@ -26,7 +26,9 @@
     "abbr": "UL",
     "line": -9.0,
     "label": "Louisiana Ragin' Cajuns -9",
-    "why": "Third-stingiest defense on the board: 62.7 allowed a game."
+    "why": "Third-stingiest defense on the board: 62.7 allowed a game.",
+    "result": "loss",
+    "final": "58-56"
    }
   ],
   "leslie": [
@@ -52,7 +54,9 @@
     "abbr": "ARST",
     "line": -7.0,
     "label": "Arkansas State Red Wolves -7",
-    "why": "Second-highest scoring team on the board: 91.8 a game."
+    "why": "Second-highest scoring team on the board: 91.8 a game.",
+    "result": "win",
+    "final": "53-83"
    }
   ],
   "brett": [
@@ -94,7 +98,9 @@
     "abbr": "BALL",
     "line": 5.0,
     "label": "Ball State Cardinals +5",
-    "why": "Home dog in the window. I like a building that owes me money."
+    "why": "Home dog in the window. I like a building that owes me money.",
+    "result": "push",
+    "final": "83-78"
    },
    {
     "kind": "total",
@@ -104,7 +110,9 @@
     "side": "under",
     "line": 150.5,
     "label": "Under 150.5",
-    "why": "The night manager at a motel I won't name just bought a jet ski. In November. Under. Don't ask."
+    "why": "The night manager at a motel I won't name just bought a jet ski. In November. Under. Don't ask.",
+    "result": "loss",
+    "final": "83-78"
    }
   ]
  },

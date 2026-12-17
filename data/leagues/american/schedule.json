@@ -6320,21 +6320,21 @@
     "key": "north-texas",
     "name": "North Texas Mean Green",
     "abbr": "UNT",
-    "score": 50,
-    "winner": null
+    "score": 74,
+    "winner": true
    },
    "away": {
     "espn_id": "2737",
     "key": null,
     "name": "Winthrop Eagles",
     "abbr": "WIN",
-    "score": 44,
-    "winner": null
+    "score": 67,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "9:50 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401906873",
@@ -6365,7 +6365,7 @@
     "key": null,
     "name": "Texas Longhorns",
     "abbr": "TEX",
-    "score": 14,
+    "score": 45,
     "winner": null
    },
    "away": {
@@ -6373,13 +6373,13 @@
     "key": "memphis",
     "name": "Memphis Tigers",
     "abbr": "MEM",
-    "score": 20,
+    "score": 39,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "11:48 - 1st"
+   "detail": "17:46 - 2nd"
   },
   {
    "game_id": "401919026",
@@ -12442,5 +12442,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-17T02:32:02+00:00"
+ "live_at": "2026-12-17T03:27:43+00:00"
 }

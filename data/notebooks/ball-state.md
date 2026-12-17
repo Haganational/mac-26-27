@@ -27,9 +27,9 @@ Hannah Lindqvist grew up in a Muncie apartment over a tire shop, keeping a color
 
 ## Barometer
 
-**45 of 100, steady.** Record 4-6 (1-1 in conference), streak L1, last five WWLWL.
+**41 of 100, testy.** Record 4-7 (1-2 in conference), streak L2, last five WLWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Hannah editorializes: 63% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Hannah editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -71,7 +71,7 @@ Hannah Lindqvist grew up in a Muncie apartment over a tire shop, keeping a color
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 5
 
 ## Log
 
@@ -100,3 +100,4 @@ Hannah Lindqvist grew up in a Muncie apartment over a tire shop, keeping a color
 - 2026-12-09: L 67-76 vs Evansville Purple Aces. Barometer 45 (steady). <!-- g:401927371 -->
 - 2026-12-09: Social recap posted (L 67-76 vs Evansville Purple Aces): https://hardwoodbricks.com/games/401927371.html <!-- post:401927371:recap -->
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/games/401911054.html <!-- post:401911054:preview -->
+- 2026-12-17: L 78-83 vs Ohio. Barometer 41 (testy). <!-- g:401911054 -->

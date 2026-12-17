@@ -100,3 +100,4 @@ Nico Albrecht grew up in Seminole Heights and spent his early twenties renting k
 - 2026-12-13: Social recap posted (W 81-77 vs Dayton Flyers): https://hardwoodbricks.com/a10/games/401911191.html <!-- post:401911191:recap -->
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/american/games/401906766.html <!-- post:401906766:preview -->
 - 2026-12-17: L 91-102 vs Alabama Crimson Tide. Barometer 60 (steady). <!-- g:401906766 -->
+- 2026-12-17: Social recap posted (L 91-102 vs Alabama Crimson Tide): https://hardwoodbricks.com/american/games/401906766.html <!-- post:401906766:recap -->

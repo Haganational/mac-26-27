@@ -67,7 +67,7 @@ Paulie Brennan drove a Buffalo snowplow for most of his working life and tended 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -103,3 +103,4 @@ Paulie Brennan drove a Buffalo snowplow for most of his working life and tended 
 - 2026-12-13: Social recap posted (L 67-85 vs Duquesne Dukes): https://hardwoodbricks.com/metro/games/401920283.html <!-- post:401920283:recap -->
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/metro/games/401909723.html <!-- post:401909723:preview -->
 - 2026-12-17: L 47-104 at Syracuse Orange. Barometer 16 (despondent). <!-- g:401909723 -->
+- 2026-12-17: Social recap posted (L 47-104 vs Syracuse Orange): https://hardwoodbricks.com/metro/games/401909723.html <!-- post:401909723:recap -->
