@@ -27,9 +27,9 @@ Claire Beaumont is old Cincinnati money, a third-generation Miami legacy, Phi Be
 
 ## Barometer
 
-**55 of 100, steady.** Record 7-2 (1-1 in conference), streak L2, last five WWWLL.
+**59 of 100, steady.** Record 8-2 (2-1 in conference), streak W1, last five WWLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Claire editorializes: 63% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Claire editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Claire Beaumont is old Cincinnati money, a third-generation Miami legacy, Phi Be
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -96,3 +96,5 @@ Claire Beaumont is old Cincinnati money, a third-generation Miami legacy, Phi Be
 - 2026-12-12: L 69-92 vs (neutral) High Point Panthers. Barometer 55 (steady). <!-- g:401911052 -->
 - 2026-12-12: Social recap posted (L 69-92 vs High Point Panthers): https://hardwoodbricks.com/games/401911052.html <!-- post:401911052:recap -->
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/games/401911055.html <!-- post:401911055:preview -->
+- 2026-12-17: W 86-83 at Bowling Green. Barometer 59 (steady). <!-- g:401911055 -->
+- 2026-12-17: Social recap posted (W 86-83 vs Bowling Green): https://hardwoodbricks.com/games/401911055.html <!-- post:401911055:recap -->

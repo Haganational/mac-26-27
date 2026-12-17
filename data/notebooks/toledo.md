@@ -27,7 +27,7 @@ Tessa Morales grew up in Toledo's Old South End and is the first in her family t
 
 ## Barometer
 
-**47 of 100, steady.** Record 5-6 (2-2 in conference), streak L1, last five LWLWL.
+**53 of 100, steady.** Record 6-6 (2-2 in conference), streak W1, last five WLWLW.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Tessa editorializes: 62% of stories right now.
 
@@ -68,7 +68,7 @@ Tessa Morales grew up in Toledo's Old South End and is the first in her family t
 ## What we've made about them
 
 - Film: *A Hundred Dollars to Fumble* (https://youtu.be/S7vx_vBG8qk). Our film on Toledo's point-shaving scandal of the mid-2000s, and the betting business that followed it.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -99,3 +99,5 @@ Tessa Morales grew up in Toledo's Old South End and is the first in her family t
 - 2026-12-12: L 66-75 at Western Michigan. Barometer 47 (steady). <!-- g:401911050 -->
 - 2026-12-12: Social recap posted (L 66-75 vs Western Michigan): https://hardwoodbricks.com/games/401911050.html <!-- post:401911050:recap -->
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/games/401928816.html <!-- post:401928816:preview -->
+- 2026-12-17: W 84-83 vs Oakland Golden Grizzlies. Barometer 53 (steady). <!-- g:401928816 -->
+- 2026-12-17: Social recap posted (W 84-83 vs Oakland Golden Grizzlies): https://hardwoodbricks.com/games/401928816.html <!-- post:401928816:recap -->

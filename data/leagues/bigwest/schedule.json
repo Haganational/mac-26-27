@@ -4555,7 +4555,7 @@
     "key": null,
     "name": "Boise State Broncos",
     "abbr": "BOIS",
-    "score": null,
+    "score": 12,
     "winner": null
    },
    "away": {
@@ -4563,13 +4563,13 @@
     "key": "utah-valley",
     "name": "Utah Valley Wolverines",
     "abbr": "UVU",
-    "score": null,
+    "score": 10,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "10:28 - 1st"
   },
   {
    "game_id": "401925946",
@@ -10501,5 +10501,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-17T02:23:57+00:00"
 }

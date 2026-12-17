@@ -6275,21 +6275,21 @@
     "key": "south-florida",
     "name": "South Florida Bulls",
     "abbr": "USF",
-    "score": 66,
-    "winner": null
+    "score": 91,
+    "winner": false
    },
    "away": {
     "espn_id": "333",
     "key": null,
     "name": "Alabama Crimson Tide",
     "abbr": "ALA",
-    "score": 81,
-    "winner": null
+    "score": 102,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "7:46 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401925834",
@@ -6320,7 +6320,7 @@
     "key": "north-texas",
     "name": "North Texas Mean Green",
     "abbr": "UNT",
-    "score": 28,
+    "score": 50,
     "winner": null
    },
    "away": {
@@ -6328,13 +6328,13 @@
     "key": null,
     "name": "Winthrop Eagles",
     "abbr": "WIN",
-    "score": 31,
+    "score": 44,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "2:10 - 1st"
+   "detail": "9:50 - 2nd"
   },
   {
    "game_id": "401906873",
@@ -6365,7 +6365,7 @@
     "key": null,
     "name": "Texas Longhorns",
     "abbr": "TEX",
-    "score": null,
+    "score": 14,
     "winner": null
    },
    "away": {
@@ -6373,13 +6373,13 @@
     "key": "memphis",
     "name": "Memphis Tigers",
     "abbr": "MEM",
-    "score": null,
+    "score": 20,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:48 - 1st"
   },
   {
    "game_id": "401919026",
@@ -12442,5 +12442,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-17T01:42:38+00:00"
+ "live_at": "2026-12-17T02:32:02+00:00"
 }

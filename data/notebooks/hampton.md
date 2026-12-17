@@ -27,9 +27,9 @@ Capt. Kendra Shaw earned her title on the water, working as a merchant deck offi
 
 ## Barometer
 
-**35 of 100, testy.** Record 2-9 (0-0 in conference), streak W1, last five LLLLW.
+**47 of 100, steady.** Record 3-9 (0-0 in conference), streak W2, last five LLLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Capt. editorializes: 69% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Capt. editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -98,3 +98,4 @@ Capt. Kendra Shaw earned her title on the water, working as a merchant deck offi
 - 2026-12-12: W 86-73 vs Norfolk State Spartans. Barometer 35 (testy). <!-- g:401925901 -->
 - 2026-12-13: Social recap posted (W 86-73 vs Norfolk State Spartans): https://hardwoodbricks.com/caa/games/401925901.html <!-- post:401925901:recap -->
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/caa/games/401926828.html <!-- post:401926828:preview -->
+- 2026-12-17: W 122-59 vs Mid Atlantic Christian Mustangs. Barometer 47 (steady). <!-- g:401926828 -->

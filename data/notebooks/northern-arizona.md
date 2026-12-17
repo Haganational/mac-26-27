@@ -27,9 +27,9 @@ Rita Yazzie spent twenty-five years running the visitor programs at an observato
 
 ## Barometer
 
-**67 of 100, buoyant.** Record 5-6 (1-1 in conference), streak W3, last five WLWWW.
+**54 of 100, steady.** Record 5-7 (1-1 in conference), streak L1, last five LWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Rita editorializes: 71% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Rita editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -101,3 +101,4 @@ Rita Yazzie spent twenty-five years running the visitor programs at an observato
 - 2026-12-14: W 93-65 vs Justice Lions. Barometer 67 (buoyant). <!-- g:401927869 -->
 - 2026-12-14: Social recap posted (W 93-65 vs Justice Lions): https://hardwoodbricks.com/bigsky/games/401927869.html <!-- post:401927869:recap -->
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/bigsky/games/401921770.html <!-- post:401921770:preview -->
+- 2026-12-17: L 65-82 at West Virginia Mountaineers. Barometer 54 (steady). <!-- g:401921770 -->

@@ -27,9 +27,9 @@ Hattie Farmer taught fourth grade in Prince Edward County for most of her life a
 
 ## Barometer
 
-**52 of 100, steady.** Record 7-5 (0-0 in conference), streak L1, last five LWWWL.
+**45 of 100, steady.** Record 7-6 (0-0 in conference), streak L2, last five WWWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Hattie editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Hattie editorializes: 63% of stories right now.
 
 ## School and town
 
@@ -99,3 +99,4 @@ Hattie Farmer taught fourth grade in Prince Edward County for most of her life a
 - 2026-12-12: L 80-91 at Delaware State Hornets. Barometer 52 (steady). <!-- g:401922051 -->
 - 2026-12-12: Social recap posted (L 80-91 vs Delaware State Hornets): https://hardwoodbricks.com/bigsouth/games/401922051.html <!-- post:401922051:recap -->
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/caa/games/401921145.html <!-- post:401921145:preview -->
+- 2026-12-17: L 85-90 at Elon Phoenix. Barometer 45 (steady). <!-- g:401921145 -->

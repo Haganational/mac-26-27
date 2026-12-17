@@ -27,9 +27,9 @@ Marcus Vance grew up in North Hill, the grandson of a Goodyear tire builder, and
 
 ## Barometer
 
-**66 of 100, buoyant.** Record 7-3 (1-0 in conference), streak W2, last five LWLWW.
+**72 of 100, buoyant.** Record 8-3 (2-0 in conference), streak W3, last five WLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Marcus editorializes: 70% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Marcus editorializes: 74% of stories right now.
 
 ## School and town
 
@@ -71,7 +71,7 @@ Marcus Vance grew up in North Hill, the grandson of a Goodyear tire builder, and
 ## What we've made about them
 
 - Film: *The Magnet in the Nose* (https://youtu.be/IK-7KOKkbv0). Our film on the 1973 Soap Box Derby scandal in Akron, and who the real cheater was.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -103,3 +103,5 @@ Marcus Vance grew up in North Hill, the grandson of a Goodyear tire builder, and
 - 2026-12-13: W 124-54 vs Frostburg State Bobcats. Barometer 66 (buoyant). <!-- g:401928837 -->
 - 2026-12-13: Social recap posted (W 124-54 vs Frostburg State Bobcats): https://hardwoodbricks.com/games/401928837.html <!-- post:401928837:recap -->
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/games/401911053.html <!-- post:401911053:preview -->
+- 2026-12-16: W 85-73 at Buffalo. Barometer 72 (buoyant). <!-- g:401911053 -->
+- 2026-12-17: Social recap posted (W 85-73 vs Buffalo): https://hardwoodbricks.com/games/401911053.html <!-- post:401911053:recap -->

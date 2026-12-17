@@ -27,9 +27,9 @@ Marisol Vega kept the books at her aunt's Cuban cafeteria in Westchester and wor
 
 ## Barometer
 
-**45 of 100, steady.** Record 6-4 (0-0 in conference), streak L1, last five WLLWL.
+**52 of 100, steady.** Record 7-4 (0-0 in conference), streak W1, last five LLWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Marisol editorializes: 63% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Marisol editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -100,3 +100,4 @@ Marisol Vega kept the books at her aunt's Cuban cafeteria in Westchester and wor
 - 2026-12-12: L 73-92 at Xavier Musketeers. Barometer 45 (steady). <!-- g:401909549 -->
 - 2026-12-13: Social recap posted (L 73-92 vs Xavier Musketeers): https://hardwoodbricks.com/cusa/games/401909549.html <!-- post:401909549:recap -->
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/cusa/games/401921758.html <!-- post:401921758:preview -->
+- 2026-12-17: W 85-76 at UCF Knights. Barometer 52 (steady). <!-- g:401921758 -->

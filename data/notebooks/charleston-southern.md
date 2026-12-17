@@ -27,9 +27,9 @@ Lowell Grimes edits The North Charleston Compass and covers Charleston Southern 
 
 ## Barometer
 
-**58 of 100, steady.** Record 6-6 (0-0 in conference), streak W1, last five WWWLW.
+**51 of 100, steady.** Record 6-7 (0-0 in conference), streak L1, last five WWLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Lowell editorializes: 65% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Lowell editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -64,7 +64,7 @@ Lowell Grimes edits The North Charleston Compass and covers Charleston Southern 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -97,3 +97,5 @@ Lowell Grimes edits The North Charleston Compass and covers Charleston Southern 
 - 2026-12-08: W 112-76 vs Warren Wilson Owls. Barometer 58 (steady). <!-- g:401911384 -->
 - 2026-12-08: Social recap posted (W 112-76 vs Warren Wilson Owls): https://hardwoodbricks.com/bigsouth/games/401911384.html <!-- post:401911384:recap -->
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/asun/games/401911385.html <!-- post:401911385:preview -->
+- 2026-12-17: L 86-91 at North Florida Ospreys. Barometer 51 (steady). <!-- g:401911385 -->
+- 2026-12-17: Social recap posted (L 86-91 vs North Florida Ospreys): https://hardwoodbricks.com/asun/games/401911385.html <!-- post:401911385:recap -->

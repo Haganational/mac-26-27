@@ -27,9 +27,9 @@ Fern Whitaker edits The Asheville Dispatch and reviews Bulldogs basketball like 
 
 ## Barometer
 
-**50 of 100, steady.** Record 5-7 (0-0 in conference), streak L1, last five LWWWL.
+**43 of 100, testy.** Record 5-8 (0-0 in conference), streak L2, last five WWWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Fern editorializes: 60% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Fern editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Fern Whitaker edits The Asheville Dispatch and reviews Bulldogs basketball like 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -101,3 +101,5 @@ Fern Whitaker edits The Asheville Dispatch and reviews Bulldogs basketball like 
 - 2026-12-11: L 75-82 at St. Thomas Tommies. Barometer 50 (steady). <!-- g:401920852 -->
 - 2026-12-11: Social recap posted (L 75-82 vs St. Thomas Tommies): https://hardwoodbricks.com/summit/games/401920852.html <!-- post:401920852:recap -->
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/asun/games/401922236.html <!-- post:401922236:preview -->
+- 2026-12-17: L 58-76 at Queens University Royals. Barometer 43 (testy). <!-- g:401922236 -->
+- 2026-12-17: Social recap posted (L 58-76 vs Queens University Royals): https://hardwoodbricks.com/asun/games/401922236.html <!-- post:401922236:recap -->

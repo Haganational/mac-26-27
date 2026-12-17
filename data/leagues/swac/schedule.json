@@ -5400,21 +5400,21 @@
     "key": null,
     "name": "Miami Hurricanes",
     "abbr": "MIA",
-    "score": 107,
-    "winner": null
+    "score": 119,
+    "winner": true
    },
    "away": {
     "espn_id": "2016",
     "key": "alcorn",
     "name": "Alcorn State Braves",
     "abbr": "ALCN",
-    "score": 48,
-    "winner": null
+    "score": 56,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "4:12 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401916310",
@@ -5445,7 +5445,7 @@
     "key": null,
     "name": "Minnesota Golden Gophers",
     "abbr": "MINN",
-    "score": 18,
+    "score": 38,
     "winner": null
    },
    "away": {
@@ -5453,13 +5453,13 @@
     "key": "texas-southern",
     "name": "Texas Southern Tigers",
     "abbr": "TXSO",
-    "score": 20,
+    "score": 41,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "6:34 - 1st"
+   "detail": "15:33 - 2nd"
   },
   {
    "game_id": "401926075",
@@ -10971,5 +10971,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-17T02:08:59+00:00"
+ "live_at": "2026-12-17T02:54:29+00:00"
 }

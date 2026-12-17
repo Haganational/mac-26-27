@@ -4661,7 +4661,7 @@
     "key": null,
     "name": "Tennessee Volunteers",
     "abbr": "TENN",
-    "score": 47,
+    "score": 78,
     "winner": null
    },
    "away": {
@@ -4669,13 +4669,13 @@
     "key": "morehead-state",
     "name": "Morehead State Eagles",
     "abbr": "MORE",
-    "score": 16,
+    "score": 38,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "2:25 - 2nd"
   },
   {
    "game_id": "401921111",
@@ -4706,7 +4706,7 @@
     "key": "southern-indiana",
     "name": "Southern Indiana Screaming Eagles",
     "abbr": "USI",
-    "score": 29,
+    "score": 67,
     "winner": null
    },
    "away": {
@@ -4714,13 +4714,13 @@
     "key": null,
     "name": "Bellarmine Knights",
     "abbr": "BELL",
-    "score": 26,
+    "score": 65,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "1:25 - 2nd"
   },
   {
    "game_id": "401921828",
@@ -8557,5 +8557,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-17T02:01:44+00:00"
+ "live_at": "2026-12-17T02:48:29+00:00"
 }

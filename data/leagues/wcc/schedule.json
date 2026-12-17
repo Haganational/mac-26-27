@@ -5248,7 +5248,7 @@
     "key": null,
     "name": "Texas State Bobcats",
     "abbr": "TXST",
-    "score": 9,
+    "score": 28,
     "winner": null
    },
    "away": {
@@ -5256,13 +5256,13 @@
     "key": "san-francisco",
     "name": "San Francisco Dons",
     "abbr": "SF",
-    "score": 6,
+    "score": 27,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "15:18 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401926232",
@@ -5293,7 +5293,7 @@
     "key": "denver",
     "name": "Denver Pioneers",
     "abbr": "DEN",
-    "score": null,
+    "score": 32,
     "winner": null
    },
    "away": {
@@ -5301,13 +5301,13 @@
     "key": null,
     "name": "Colorado Christian Cougars",
     "abbr": "COCU",
-    "score": null,
+    "score": 18,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:59 - 1st"
   },
   {
    "game_id": "401917576",
@@ -5338,7 +5338,7 @@
     "key": null,
     "name": "Utah Utes",
     "abbr": "UTAH",
-    "score": null,
+    "score": 24,
     "winner": null
    },
    "away": {
@@ -5346,13 +5346,13 @@
     "key": "portland",
     "name": "Portland Pilots",
     "abbr": "PORT",
-    "score": null,
+    "score": 17,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:22 - 1st"
   },
   {
    "game_id": "401922035",
@@ -9852,5 +9852,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-17T01:41:00+00:00"
+ "live_at": "2026-12-17T02:30:36+00:00"
 }

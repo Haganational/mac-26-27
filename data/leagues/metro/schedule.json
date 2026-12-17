@@ -5678,7 +5678,7 @@
     "name": "Georgetown Hoyas",
     "abbr": "GTWN",
     "score": 97,
-    "winner": null
+    "winner": true
    },
    "away": {
     "espn_id": "2529",
@@ -5686,12 +5686,12 @@
     "name": "Sacred Heart Pioneers",
     "abbr": "SHU",
     "score": 79,
-    "winner": null
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:03 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401926136",
@@ -5722,21 +5722,21 @@
     "key": null,
     "name": "Rutgers Scarlet Knights",
     "abbr": "RUTG",
-    "score": 83,
-    "winner": null
+    "score": 85,
+    "winner": true
    },
    "away": {
     "espn_id": "2612",
     "key": "saint-peters",
     "name": "Saint Peter's Peacocks",
     "abbr": "SPU",
-    "score": 61,
-    "winner": null
+    "score": 67,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "1:12 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401909723",
@@ -5767,21 +5767,21 @@
     "key": null,
     "name": "Syracuse Orange",
     "abbr": "SYR",
-    "score": 84,
-    "winner": null
+    "score": 104,
+    "winner": true
    },
    "away": {
     "espn_id": "2099",
     "key": "canisius",
     "name": "Canisius Golden Griffins",
     "abbr": "CAN",
-    "score": 31,
-    "winner": null
+    "score": 47,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "9:09 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401924782",
@@ -11556,5 +11556,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-17T01:31:27+00:00"
+ "live_at": "2026-12-17T02:22:07+00:00"
 }
