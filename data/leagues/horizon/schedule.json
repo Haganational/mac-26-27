@@ -5477,7 +5477,7 @@
     "key": "iu-indy",
     "name": "IU Indianapolis Jaguars",
     "abbr": "IUIN",
-    "score": null,
+    "score": 22,
     "winner": null
    },
    "away": {
@@ -5485,13 +5485,13 @@
     "key": null,
     "name": "Judson Eagles",
     "abbr": "JUDU",
-    "score": null,
+    "score": 8,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "13:00 - 1st"
   },
   {
    "game_id": "401928809",
@@ -10827,5 +10827,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-17T19:18:18+00:00"
 }
