@@ -27,9 +27,9 @@ Winnie Hollis taught skiing and led trail crews around Hanover before she ever p
 
 ## Barometer
 
-**56 of 100, steady.** Record 6-5 (0-0 in conference), streak W2, last five LLLWW.
+**47 of 100, steady.** Record 6-6 (0-0 in conference), streak L1, last five LLWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Winnie editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Winnie editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Winnie Hollis taught skiing and led trail crews around Hanover before she ever p
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -99,3 +99,5 @@ Winnie Hollis taught skiing and led trail crews around Hanover before she ever p
 - 2026-12-12: W 87-75 at New Hampshire Wildcats. Barometer 56 (steady). <!-- g:401920241 -->
 - 2026-12-12: Social recap posted (W 87-75 vs New Hampshire Wildcats): https://hardwoodbricks.com/ivy/games/401920241.html <!-- post:401920241:recap -->
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/american/games/401920242.html <!-- post:401920242:preview -->
+- 2026-12-16: L 66-81 at Temple Owls. Barometer 47 (steady). <!-- g:401920242 -->
+- 2026-12-17: Social recap posted (L 66-81 vs Temple Owls): https://hardwoodbricks.com/american/games/401920242.html <!-- post:401920242:recap -->

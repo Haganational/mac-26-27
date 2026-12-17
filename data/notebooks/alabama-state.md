@@ -27,9 +27,9 @@ Curtis Mayes spent thirty years as an aircraft mechanic at the Air Force base in
 
 ## Barometer
 
-**26 of 100, despondent.** Record 3-8 (0-0 in conference), streak L3, last five LWLLL.
+**39 of 100, testy.** Record 4-8 (0-0 in conference), streak W1, last five WLLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Curtis editorializes: 75% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Curtis editorializes: 67% of stories right now.
 
 ## School and town
 
@@ -102,3 +102,4 @@ Curtis Mayes spent thirty years as an aircraft mechanic at the Air Force base in
 - 2026-12-13: L 44-88 at Auburn Tigers. Barometer 26 (despondent). <!-- g:401920801 -->
 - 2026-12-13: Social recap posted (L 44-88 vs Auburn Tigers): https://hardwoodbricks.com/swac/games/401920801.html <!-- post:401920801:recap -->
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/asun/games/401922256.html <!-- post:401922256:preview -->
+- 2026-12-17: W 58-57 at West Florida Argonauts. Barometer 39 (testy). <!-- g:401922256 -->

@@ -27,9 +27,9 @@ Gina Falcone drove a SEPTA bus up and down Broad Street for twenty-six years and
 
 ## Barometer
 
-**52 of 100, steady.** Record 5-6 (0-0 in conference), streak W2, last five LLLWW.
+**63 of 100, steady.** Record 6-6 (0-0 in conference), streak W3, last five LLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Gina editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Gina editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -73,7 +73,7 @@ Gina Falcone drove a SEPTA bus up and down Broad Street for twenty-six years and
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -105,3 +105,5 @@ Gina Falcone drove a SEPTA bus up and down Broad Street for twenty-six years and
 - 2026-12-12: W 72-68 vs (neutral) St. Bonaventure Bonnies. Barometer 52 (steady). <!-- g:401925860 -->
 - 2026-12-12: Social recap posted (W 72-68 vs St. Bonaventure Bonnies): https://hardwoodbricks.com/a10/games/401925860.html <!-- post:401925860:recap -->
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/american/games/401920242.html <!-- post:401920242:preview -->
+- 2026-12-16: W 81-66 vs Dartmouth Big Green. Barometer 63 (steady). <!-- g:401920242 -->
+- 2026-12-17: Social recap posted (W 81-66 vs Dartmouth Big Green): https://hardwoodbricks.com/american/games/401920242.html <!-- post:401920242:recap -->

@@ -4598,7 +4598,7 @@
     "key": null,
     "name": "North Florida Ospreys",
     "abbr": "UNF",
-    "score": 52,
+    "score": 85,
     "winner": null
    },
    "away": {
@@ -4606,13 +4606,13 @@
     "key": "charleston-southern",
     "name": "Charleston Southern Buccaneers",
     "abbr": "CHSO",
-    "score": 50,
+    "score": 79,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "17:18 - 2nd"
+   "detail": "0:43 - 2nd"
   },
   {
    "game_id": "401921145",
@@ -4643,7 +4643,7 @@
     "key": null,
     "name": "Elon Phoenix",
     "abbr": "ELON",
-    "score": 54,
+    "score": 85,
     "winner": null
    },
    "away": {
@@ -4651,13 +4651,13 @@
     "key": "longwood",
     "name": "Longwood Lancers",
     "abbr": "LONG",
-    "score": 46,
+    "score": 83,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "16:29 - 2nd"
+   "detail": "0:46 - 2nd"
   },
   {
    "game_id": "401902285",
@@ -4688,21 +4688,21 @@
     "key": null,
     "name": "Butler Bulldogs",
     "abbr": "BTLR",
-    "score": 41,
-    "winner": null
+    "score": 88,
+    "winner": true
    },
    "away": {
     "espn_id": "2908",
     "key": "usc-upstate",
     "name": "South Carolina Upstate Spartans",
     "abbr": "UPST",
-    "score": 25,
-    "winner": null
+    "score": 48,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "18:23 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401922236",
@@ -4733,7 +4733,7 @@
     "key": null,
     "name": "Queens University Royals",
     "abbr": "QUC",
-    "score": 39,
+    "score": 75,
     "winner": null
    },
    "away": {
@@ -4741,13 +4741,13 @@
     "key": "unc-asheville",
     "name": "UNC Asheville Bulldogs",
     "abbr": "UNCA",
-    "score": 35,
+    "score": 55,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "18:49 - 2nd"
+   "detail": "0:35 - 2nd"
   },
   {
    "game_id": "401925834",
@@ -4778,7 +4778,7 @@
     "key": null,
     "name": "North Texas Mean Green",
     "abbr": "UNT",
-    "score": 10,
+    "score": 35,
     "winner": null
    },
    "away": {
@@ -4786,13 +4786,13 @@
     "key": "winthrop",
     "name": "Winthrop Eagles",
     "abbr": "WIN",
-    "score": 6,
+    "score": 33,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "15:18 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401911386",
@@ -8916,5 +8916,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-17T01:11:22+00:00"
+ "live_at": "2026-12-17T02:00:21+00:00"
 }

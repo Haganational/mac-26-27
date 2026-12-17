@@ -6791,7 +6791,7 @@
     "key": "georgia-southern",
     "name": "Georgia Southern Eagles",
     "abbr": "GASO",
-    "score": 32,
+    "score": 63,
     "winner": null
    },
    "away": {
@@ -6799,13 +6799,13 @@
     "key": "coastal-carolina",
     "name": "Coastal Carolina Chanticleers",
     "abbr": "CCU",
-    "score": 43,
+    "score": 81,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "14:17 - 1st"
+   "detail": "5:43 - 2nd"
   },
   {
    "game_id": "401911946",
@@ -6836,7 +6836,7 @@
     "key": "james-madison",
     "name": "James Madison Dukes",
     "abbr": "JMU",
-    "score": 47,
+    "score": 69,
     "winner": null
    },
    "away": {
@@ -6844,13 +6844,13 @@
     "key": "georgia-state",
     "name": "Georgia State Panthers",
     "abbr": "GAST",
-    "score": 30,
+    "score": 63,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "0:40 - 2nd"
   },
   {
    "game_id": "401911947",
@@ -6881,7 +6881,7 @@
     "key": "marshall",
     "name": "Marshall Thundering Herd",
     "abbr": "MRSH",
-    "score": 42,
+    "score": 65,
     "winner": null
    },
    "away": {
@@ -6889,13 +6889,13 @@
     "key": "old-dominion",
     "name": "Old Dominion Monarchs",
     "abbr": "ODU",
-    "score": 27,
+    "score": 51,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "7:47 - 2nd"
   },
   {
    "game_id": "401911948",
@@ -6926,7 +6926,7 @@
     "key": "arkansas-state",
     "name": "Arkansas State Red Wolves",
     "abbr": "ARST",
-    "score": null,
+    "score": 35,
     "winner": null
    },
    "away": {
@@ -6934,13 +6934,13 @@
     "key": "south-alabama",
     "name": "South Alabama Jaguars",
     "abbr": "USA",
-    "score": null,
+    "score": 25,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401911949",
@@ -6971,7 +6971,7 @@
     "key": "louisiana",
     "name": "Louisiana Ragin' Cajuns",
     "abbr": "UL",
-    "score": null,
+    "score": 26,
     "winner": null
    },
    "away": {
@@ -6979,13 +6979,13 @@
     "key": "ul-monroe",
     "name": "UL Monroe Warhawks",
     "abbr": "ULM",
-    "score": null,
+    "score": 29,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401911950",
@@ -12782,5 +12782,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-17T00:58:47+00:00"
+ "live_at": "2026-12-17T01:44:54+00:00"
 }
