@@ -1,8 +1,8 @@
 {
-"as_of": "2026-12-17T11:31:22+00:00",
-"mu": 106.92984430514412,
-"tau": 69.04856258644071,
-"hca": 2.5710386967071717,
+"as_of": "2026-12-17T12:16:13+00:00",
+"mu": 106.92984796659645,
+"tau": 69.04856307115975,
+"hca": 2.5710811120643857,
 "params": {
 "half_life": 90.0,
 "cap": 45.0,
@@ -40,7 +40,7 @@
 "rk_adj_d": 14,
 "rk_adj_t": 11,
 "rk_sos": 22,
-"poll_em": 44.21,
+"poll_em": 44.2,
 "rk_poll": 1
 },
 {
@@ -109,7 +109,7 @@
 "rk_adj_d": 28,
 "rk_adj_t": 70,
 "rk_sos": 91,
-"poll_em": 32.99,
+"poll_em": 32.98,
 "rk_poll": 4
 },
 {
@@ -212,7 +212,7 @@
 "games": 10,
 "adj_o": 124.58,
 "adj_d": 96.3,
-"adj_em": 28.28,
+"adj_em": 28.27,
 "adj_t": 67.89,
 "net_pts": 19.52,
 "raw_margin": 12.8,
@@ -339,7 +339,7 @@
 "rk_adj_d": 17,
 "rk_adj_t": 341,
 "rk_sos": 43,
-"poll_em": 26.86,
+"poll_em": 26.85,
 "rk_poll": 14
 },
 {
@@ -385,7 +385,7 @@
 "rk_adj_d": 1,
 "rk_adj_t": 305,
 "rk_sos": 54,
-"poll_em": 26.41,
+"poll_em": 26.4,
 "rk_poll": 15
 },
 {
@@ -454,7 +454,7 @@
 "rk_adj_d": 10,
 "rk_adj_t": 292,
 "rk_sos": 60,
-"poll_em": 25.88,
+"poll_em": 25.87,
 "rk_poll": 19
 },
 {
@@ -546,7 +546,7 @@
 "rk_adj_d": 7,
 "rk_adj_t": 141,
 "rk_sos": 97,
-"poll_em": 24.55,
+"poll_em": 24.54,
 "rk_poll": 23
 },
 {
@@ -569,7 +569,7 @@
 "rk_adj_d": 31,
 "rk_adj_t": 103,
 "rk_sos": 34,
-"poll_em": 24.08,
+"poll_em": 24.07,
 "rk_poll": 24
 },
 {
@@ -625,7 +625,7 @@
 "abbr": "TA&M",
 "games": 11,
 "adj_o": 117.46,
-"adj_d": 94.47,
+"adj_d": 94.48,
 "adj_em": 22.98,
 "adj_t": 76.44,
 "net_pts": 15.87,
@@ -693,7 +693,7 @@
 "short": "TCU",
 "abbr": "TCU",
 "games": 11,
-"adj_o": 118.72,
+"adj_o": 118.71,
 "adj_d": 96.88,
 "adj_em": 21.84,
 "adj_t": 69.42,
@@ -762,7 +762,7 @@
 "short": "San Diego St",
 "abbr": "SDSU",
 "games": 10,
-"adj_o": 118.19,
+"adj_o": 118.18,
 "adj_d": 97.2,
 "adj_em": 20.99,
 "adj_t": 69.66,
@@ -1157,7 +1157,7 @@
 "adj_d": 98.11,
 "adj_em": 16.81,
 "adj_t": 65.23,
-"net_pts": 11.61,
+"net_pts": 11.6,
 "raw_margin": 10.25,
 "raw_total": 144.75,
 "raw_poss": 66.31,
@@ -1202,7 +1202,7 @@
 "adj_o": 118.13,
 "adj_d": 101.37,
 "adj_em": 16.76,
-"adj_t": 67.35,
+"adj_t": 67.36,
 "net_pts": 11.57,
 "raw_margin": 14.55,
 "raw_total": 150.0,
@@ -1397,7 +1397,7 @@
 "rk_adj_d": 52,
 "rk_adj_t": 193,
 "rk_sos": 68,
-"poll_em": 14.86,
+"poll_em": 14.85,
 "rk_poll": 63
 },
 {
@@ -1466,7 +1466,7 @@
 "rk_adj_d": 40,
 "rk_adj_t": 19,
 "rk_sos": 168,
-"poll_em": 15.01,
+"poll_em": 15.0,
 "rk_poll": 62
 },
 {
@@ -1650,7 +1650,7 @@
 "rk_adj_d": 100,
 "rk_adj_t": 112,
 "rk_sos": 53,
-"poll_em": 13.33,
+"poll_em": 13.32,
 "rk_poll": 71
 },
 {
@@ -1821,7 +1821,7 @@
 "abbr": "WYO",
 "games": 12,
 "adj_o": 115.12,
-"adj_d": 102.51,
+"adj_d": 102.52,
 "adj_em": 12.6,
 "adj_t": 66.41,
 "net_pts": 8.7,
@@ -2648,7 +2648,7 @@
 "short": "Penn State",
 "abbr": "PSU",
 "games": 12,
-"adj_o": 113.33,
+"adj_o": 113.32,
 "adj_d": 108.48,
 "adj_em": 4.85,
 "adj_t": 69.53,
@@ -2856,7 +2856,7 @@
 "abbr": "LIB",
 "games": 11,
 "adj_o": 113.4,
-"adj_d": 109.73,
+"adj_d": 109.74,
 "adj_em": 3.66,
 "adj_t": 66.0,
 "net_pts": 2.53,
@@ -2915,7 +2915,7 @@
 "rk_adj_d": 250,
 "rk_adj_t": 2,
 "rk_sos": 136,
-"poll_em": 4.02,
+"poll_em": 4.03,
 "rk_poll": 121
 },
 {
@@ -3053,7 +3053,7 @@
 "rk_adj_d": 179,
 "rk_adj_t": 6,
 "rk_sos": 225,
-"poll_em": 3.28,
+"poll_em": 3.29,
 "rk_poll": 128
 },
 {
@@ -3065,7 +3065,7 @@
 "adj_o": 108.27,
 "adj_d": 105.69,
 "adj_em": 2.58,
-"adj_t": 65.48,
+"adj_t": 65.49,
 "net_pts": 1.78,
 "raw_margin": 5.92,
 "raw_total": 137.08,
@@ -3202,7 +3202,7 @@
 "games": 12,
 "adj_o": 105.7,
 "adj_d": 103.53,
-"adj_em": 2.18,
+"adj_em": 2.17,
 "adj_t": 67.34,
 "net_pts": 1.5,
 "raw_margin": 9.83,
@@ -4261,7 +4261,7 @@
 "adj_o": 105.75,
 "adj_d": 108.18,
 "adj_em": -2.43,
-"adj_t": 65.65,
+"adj_t": 65.66,
 "net_pts": -1.68,
 "raw_margin": 3.17,
 "raw_total": 138.33,
@@ -4814,7 +4814,7 @@
 "adj_d": 104.81,
 "adj_em": -4.57,
 "adj_t": 67.7,
-"net_pts": -3.16,
+"net_pts": -3.15,
 "raw_margin": -6.09,
 "raw_total": 139.36,
 "raw_poss": 67.13,
@@ -5205,7 +5205,7 @@
 "adj_d": 113.63,
 "adj_em": -6.86,
 "adj_t": 68.7,
-"net_pts": -4.74,
+"net_pts": -4.73,
 "raw_margin": -3.58,
 "raw_total": 156.25,
 "raw_poss": 70.91,
@@ -5477,7 +5477,7 @@
 "short": "Iona",
 "abbr": "IONA",
 "games": 13,
-"adj_o": 98.58,
+"adj_o": 98.59,
 "adj_d": 106.21,
 "adj_em": -7.62,
 "adj_t": 66.62,
@@ -5583,8 +5583,8 @@
 "rk_adj_d": 233,
 "rk_adj_t": 160,
 "rk_sos": 279,
-"poll_em": -7.99,
-"rk_poll": 245
+"poll_em": -8.0,
+"rk_poll": 246
 },
 {
 "id": "2464",
@@ -5722,7 +5722,7 @@
 "rk_adj_t": 143,
 "rk_sos": 364,
 "poll_em": -7.99,
-"rk_poll": 246
+"rk_poll": 245
 },
 {
 "id": "108",
@@ -5801,7 +5801,7 @@
 "games": 14,
 "adj_o": 106.97,
 "adj_d": 115.46,
-"adj_em": -8.49,
+"adj_em": -8.48,
 "adj_t": 64.22,
 "net_pts": -5.86,
 "raw_margin": -3.14,
@@ -5893,7 +5893,7 @@
 "games": 14,
 "adj_o": 109.35,
 "adj_d": 118.21,
-"adj_em": -8.86,
+"adj_em": -8.85,
 "adj_t": 73.67,
 "net_pts": -6.11,
 "raw_margin": -5.29,
@@ -6043,7 +6043,7 @@
 "rk_adj_d": 214,
 "rk_adj_t": 110,
 "rk_sos": 207,
-"poll_em": -9.49,
+"poll_em": -9.48,
 "rk_poll": 267
 },
 {
@@ -6388,7 +6388,7 @@
 "rk_adj_d": 334,
 "rk_adj_t": 252,
 "rk_sos": 205,
-"poll_em": -10.7,
+"poll_em": -10.69,
 "rk_poll": 282
 },
 {
@@ -6714,29 +6714,6 @@
 "rk_poll": 293
 },
 {
-"id": "2678",
-"name": "VMI Keydets",
-"short": "VMI",
-"abbr": "VMI",
-"games": 13,
-"adj_o": 99.09,
-"adj_d": 110.68,
-"adj_em": -11.59,
-"adj_t": 69.23,
-"net_pts": -8.0,
-"raw_margin": 9.92,
-"raw_total": 150.08,
-"raw_poss": 71.62,
-"sos": -21.72,
-"rk_adj_em": 292,
-"rk_adj_o": 297,
-"rk_adj_d": 245,
-"rk_adj_t": 149,
-"rk_sos": 365,
-"poll_em": -11.74,
-"rk_poll": 297
-},
-{
 "id": "71",
 "name": "Bradley Braves",
 "short": "Bradley",
@@ -6751,13 +6728,36 @@
 "raw_total": 122.55,
 "raw_poss": 64.25,
 "sos": -11.92,
-"rk_adj_em": 293,
+"rk_adj_em": 292,
 "rk_adj_o": 340,
 "rk_adj_d": 143,
 "rk_adj_t": 330,
 "rk_sos": 299,
 "poll_em": -11.52,
 "rk_poll": 294
+},
+{
+"id": "2678",
+"name": "VMI Keydets",
+"short": "VMI",
+"abbr": "VMI",
+"games": 13,
+"adj_o": 99.09,
+"adj_d": 110.68,
+"adj_em": -11.59,
+"adj_t": 69.23,
+"net_pts": -8.0,
+"raw_margin": 9.92,
+"raw_total": 150.08,
+"raw_poss": 71.62,
+"sos": -21.72,
+"rk_adj_em": 293,
+"rk_adj_o": 297,
+"rk_adj_d": 245,
+"rk_adj_t": 149,
+"rk_sos": 365,
+"poll_em": -11.74,
+"rk_poll": 297
 },
 {
 "id": "112358",
@@ -6834,7 +6834,7 @@
 "short": "N Kentucky",
 "abbr": "NKU",
 "games": 13,
-"adj_o": 98.69,
+"adj_o": 98.7,
 "adj_d": 110.61,
 "adj_em": -11.92,
 "adj_t": 70.99,
@@ -6903,7 +6903,7 @@
 "short": "Missouri St",
 "abbr": "MOST",
 "games": 9,
-"adj_o": 97.62,
+"adj_o": 97.63,
 "adj_d": 109.78,
 "adj_em": -12.16,
 "adj_t": 66.75,
@@ -7068,7 +7068,7 @@
 "adj_d": 107.96,
 "adj_em": -12.98,
 "adj_t": 66.9,
-"net_pts": -8.97,
+"net_pts": -8.96,
 "raw_margin": -7.58,
 "raw_total": 137.08,
 "raw_poss": 67.52,
@@ -7114,7 +7114,7 @@
 "adj_d": 115.24,
 "adj_em": -13.53,
 "adj_t": 71.16,
-"net_pts": -9.35,
+"net_pts": -9.34,
 "raw_margin": -9.18,
 "raw_total": 158.27,
 "raw_poss": 72.75,
@@ -7758,7 +7758,7 @@
 "adj_d": 109.09,
 "adj_em": -16.18,
 "adj_t": 65.66,
-"net_pts": -11.18,
+"net_pts": -11.17,
 "raw_margin": -1.83,
 "raw_total": 132.67,
 "raw_poss": 65.55,
@@ -8080,7 +8080,7 @@
 "adj_d": 110.19,
 "adj_em": -19.75,
 "adj_t": 69.97,
-"net_pts": -13.64,
+"net_pts": -13.63,
 "raw_margin": -14.86,
 "raw_total": 136.57,
 "raw_poss": 68.24,
@@ -8159,7 +8159,7 @@
 "rk_adj_d": 350,
 "rk_adj_t": 123,
 "rk_sos": 173,
-"poll_em": -18.99,
+"poll_em": -18.98,
 "rk_poll": 350
 },
 {
@@ -8308,7 +8308,7 @@
 "games": 13,
 "adj_o": 92.16,
 "adj_d": 119.3,
-"adj_em": -27.15,
+"adj_em": -27.14,
 "adj_t": 68.67,
 "net_pts": -18.74,
 "raw_margin": -11.54,

@@ -1,0 +1,140 @@
+{
+ "date": "2026-12-17",
+ "locked_at": "2026-12-17T12:44+00:00",
+ "board": 14,
+ "picks": {
+  "merv": [
+   {
+    "kind": "total",
+    "game": "401909691",
+    "tip": "2026-12-18T01:00Z",
+    "matchup": "Grambling Tigers at Duke Blue Devils",
+    "side": "under",
+    "line": 147.5,
+    "label": "Under 147.5",
+    "why": "Model has it 7.2 under the total."
+   },
+   {
+    "kind": "side",
+    "game": "401906812",
+    "tip": "2026-12-18T02:00Z",
+    "matchup": "Jackson State Tigers at Oklahoma Sooners",
+    "side": "home",
+    "team": "Oklahoma Sooners",
+    "abbr": "OU",
+    "line": -27.0,
+    "label": "Oklahoma Sooners -27",
+    "why": "Third-stingiest defense on the board: 65.5 allowed a game."
+   }
+  ],
+  "leslie": [
+   {
+    "kind": "total",
+    "game": "401924957",
+    "tip": "2026-12-18T01:30Z",
+    "matchup": "Nicholls Colonels at Houston Christian Huskies",
+    "side": "over",
+    "line": 144.5,
+    "label": "Over 144.5",
+    "why": "Model has it 7.4 over the total."
+   },
+   {
+    "kind": "side",
+    "game": "401921172",
+    "tip": "2026-12-18T02:30Z",
+    "matchup": "Cleveland State Vikings at Oregon State Beavers",
+    "side": "home",
+    "team": "Oregon State Beavers",
+    "abbr": "ORST",
+    "line": -22.0,
+    "label": "Oregon State Beavers -22",
+    "why": "Second-highest scoring team on the board: 92.0 a game."
+   }
+  ],
+  "brett": [
+   {
+    "kind": "side",
+    "game": "401920730",
+    "tip": "2026-12-18T02:00Z",
+    "matchup": "Bethune-Cookman Wildcats at Iowa Hawkeyes",
+    "side": "away",
+    "team": "Bethune-Cookman Wildcats",
+    "abbr": "BCU",
+    "line": 26.5,
+    "label": "Bethune-Cookman Wildcats +26.5",
+    "why": "Model is 7.4 points off the number."
+   },
+   {
+    "kind": "side",
+    "game": "401909691",
+    "tip": "2026-12-18T01:00Z",
+    "matchup": "Grambling Tigers at Duke Blue Devils",
+    "side": "away",
+    "team": "Grambling Tigers",
+    "abbr": "GRAM",
+    "line": 35.5,
+    "label": "Grambling Tigers +35.5",
+    "why": "Model is 4.9 points off the number."
+   }
+  ],
+  "shark": [
+   {
+    "kind": "side",
+    "game": "401928809",
+    "tip": "2026-12-18T01:00Z",
+    "matchup": "Green Bay Phoenix at North Dakota Fighting Hawks",
+    "side": "home",
+    "team": "North Dakota Fighting Hawks",
+    "abbr": "UND",
+    "line": -1.0,
+    "label": "North Dakota Fighting Hawks -1",
+    "why": "Closest thing to a home dog in my window tonight. A building that owes me money is a building that owes me money."
+   },
+   {
+    "kind": "total",
+    "game": "401928809",
+    "tip": "2026-12-18T01:00Z",
+    "matchup": "Green Bay Phoenix at North Dakota Fighting Hawks",
+    "side": "over",
+    "line": 148.0,
+    "label": "Over 148",
+    "why": "My bookkeeper Lorraine went to Delaware for the weekend and came back with a different accent. I'm on the over. You didn't hear it from me."
+   }
+  ]
+ },
+ "column": {
+  "byline": "shark",
+  "by": "Edwin \u201cThe Shark\u201d Sinclair",
+  "head": "Tops: Brett. Bottoms: Merv.",
+  "paras": [
+   "The sun's up over the boardwalk and so are my associates.",
+   "Brett took the top of the board last night at 1-1, -0.09 units.",
+   "Merv brought up the rear at 0-2, -2.00 units. It happens. It happens to Merv a lot.",
+   "Bad beat for Brett: West Florida Argonauts -3.5 was cashing until Mike James's three-pointer with 1:41 left.",
+   "Under 150.5 went sideways with 2:45 left on a free throw. My associates are looking into it."
+  ],
+  "lines": [
+   {
+    "key": "merv",
+    "who": "Merv",
+    "text": "Under 147.5. Model has it 7.2 under the total. Nobody's scoring on anybody in my world. Oklahoma Sooners -27. Third-stingiest defense on the board: 65.5 allowed a game. Defense travels."
+   },
+   {
+    "key": "leslie",
+    "who": "Leslie",
+    "text": "Over 144.5. Model has it 7.4 over the total. Turn the scoreboard up, honey. Oregon State Beavers -22. Second-highest scoring team on the board: 92.0 a game. I want the team that brings the buckets."
+   },
+   {
+    "key": "brett",
+    "who": "Brett",
+    "text": "Bethune-Cookman Wildcats +26.5. Model is 7.4 points off the number. The spreadsheet has spoken. Grambling Tigers +35.5. Model is 4.9 points off the number. Big number, big hair, big night."
+   },
+   {
+    "key": "shark",
+    "who": "The Shark",
+    "text": "North Dakota Fighting Hawks -1. Closest thing to a home dog in my window tonight. A building that owes me money is a building that owes me money. Over 148. My bookkeeper Lorraine went to Delaware for the weekend and came back with a different accent. I'm on the over. You didn't hear it from me."
+   }
+  ],
+  "close": "Season ledger: Brett leads at 30-24-2, +3.30 units."
+ }
+}

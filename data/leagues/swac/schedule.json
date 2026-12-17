@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T18:47:21+00:00",
+ "fetched_at": "2026-12-17T12:42:22+00:00",
  "season": 2027,
  "games": [
   {
@@ -5297,11 +5297,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/arkansas-pine-bluff-golden-lions-mens-basketball-tickets-ho-clemmons-arena-12-16-2026--sports-ncaa-basketball/production/7919059?wsUser=717",
-    "low": 36.0,
-    "since": "2026-11-25T12:30:54Z"
-   },
+   "tickets": null,
    "venue": "H.O. Clemmons Arena",
    "venue_city": "Pine Bluff",
    "venue_state": "AR",
@@ -5342,11 +5338,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/west-florida-argonauts-mens-basketball-tickets-uwf-field-house-12-16-2026--sports-basketball/production/7367705?wsUser=717",
-    "low": 28.0,
-    "since": "2026-11-18T23:22:50Z"
-   },
+   "tickets": null,
    "venue": "UWF Field House",
    "venue_city": "Pensacola",
    "venue_state": "FL",
@@ -5387,11 +5379,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/miami-hurricanes-mens-basketball-tickets-watsco-center-12-16-2026--sports-ncaa-basketball/production/7339389?wsUser=717",
-    "low": 7.0,
-    "since": "2026-11-18T23:22:50Z"
-   },
+   "tickets": null,
    "venue": "Watsco Center",
    "venue_city": "Coral Gables",
    "venue_state": "FL",
@@ -5432,11 +5420,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/minnesota-golden-gophers-mens-basketball-tickets-the-barn-by-blue-cross-and-blue-shield-of-minnesota-12-16-2026--sports-ncaa-basketball/production/7493003?wsUser=717",
-    "low": 7.0,
-    "since": "2026-11-18T23:22:50Z"
-   },
+   "tickets": null,
    "venue": "The Barn by Blue Cross and Blue Shield of Minnesota",
    "venue_city": "Minneapolis",
    "venue_state": "MN",
@@ -5477,11 +5461,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/oregon-ducks-mens-basketball-tickets-matthew-knight-arena-12-16-2026--sports-ncaa-basketball/production/7634533?wsUser=717",
-    "low": 6.0,
-    "since": "2026-11-18T23:22:50Z"
-   },
+   "tickets": null,
    "venue": "Matthew Knight Arena",
    "venue_city": "Eugene",
    "venue_state": "OR",
@@ -5524,7 +5504,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/duke-blue-devils-mens-basketball-tickets-cameron-indoor-stadium-12-17-2026--sports-ncaa-basketball/production/7401255?wsUser=717",
-    "low": 59.0,
+    "low": 54.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Cameron Indoor Stadium",
@@ -5569,7 +5549,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/oklahoma-sooners-mens-basketball-tickets-lloyd-noble-center-12-17-2026--sports-ncaa-basketball/production/7350103?wsUser=717",
-    "low": 7.0,
+    "low": 6.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Lloyd Noble Center",
@@ -5749,7 +5729,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/air-force-academy-falcons-mens-basketball-tickets-clune-arena-12-18-2026--sports-ncaa-basketball/production/7383952?wsUser=717",
-    "low": 14.0,
+    "low": 13.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Clune Arena",
@@ -5970,7 +5950,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/st-louis-billikens-mens-basketball-tickets-chaifetz-arena-12-20-2026--sports-ncaa-basketball/production/7400629?wsUser=717",
-    "low": 9.0,
+    "low": 8.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Chaifetz Arena",
@@ -6455,7 +6435,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/hawaii-rainbow-warriors-mens-basketball-tickets-bankoh-arena-at-stan-sheriff-center-12-22-2026--sports-ncaa-basketball/production/7638901?wsUser=717",
-    "low": 14.0,
+    "low": 48.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Stan Sheriff Center",
@@ -6621,7 +6601,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/texas-tech-red-raiders-mens-basketball-tickets-united-supermarkets-arena-12-28-2026--sports-ncaa-basketball/production/7436705?wsUser=717",
-    "low": 8.0,
+    "low": 19.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "United Supermarkets Arena",
@@ -6632,51 +6612,6 @@
     "key": null,
     "name": "Texas Tech Red Raiders",
     "abbr": "TTU",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2400",
-    "key": "mvsu",
-    "name": "Mississippi Valley State Delta Devils",
-    "abbr": "MVSU",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
-   "game_id": "401909758",
-   "date": "2026-12-29T21:00Z",
-   "name": "Mississippi Valley State Delta Devils at Baylor Bears",
-   "short_name": "MVSU @ BAY",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": false,
-   "time_tba": false,
-   "broadcasts": [
-    {
-     "name": "ESPN+",
-     "kind": "Streaming",
-     "market": "National"
-    }
-   ],
-   "tickets": {
-    "url": "https://www.vividseats.com/baylor-bears-mens-basketball-tickets-foster-pavilion-12-29-2026--sports-ncaa-basketball/production/7365210?wsUser=717",
-    "low": 8.0,
-    "since": "2026-11-18T23:22:50Z"
-   },
-   "venue": "Foster Pavilion",
-   "venue_city": "Waco",
-   "venue_state": "TX",
-   "home": {
-    "espn_id": "239",
-    "key": null,
-    "name": "Baylor Bears",
-    "abbr": "BAY",
     "score": null,
     "winner": null
    },
@@ -6774,6 +6709,51 @@
    "detail": ""
   },
   {
+   "game_id": "401909758",
+   "date": "2026-12-30T00:00Z",
+   "name": "Mississippi Valley State Delta Devils at Baylor Bears",
+   "short_name": "MVSU @ BAY",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": false,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
+   "tickets": {
+    "url": "https://www.vividseats.com/baylor-bears-mens-basketball-tickets-foster-pavilion-12-29-2026--sports-ncaa-basketball/production/7365210?wsUser=717",
+    "low": 8.0,
+    "since": "2026-11-18T23:22:50Z"
+   },
+   "venue": "Foster Pavilion",
+   "venue_city": "Waco",
+   "venue_state": "TX",
+   "home": {
+    "espn_id": "239",
+    "key": null,
+    "name": "Baylor Bears",
+    "abbr": "BAY",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2400",
+    "key": "mvsu",
+    "name": "Mississippi Valley State Delta Devils",
+    "abbr": "MVSU",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
    "game_id": "401920815",
    "date": "2026-12-30T01:00Z",
    "name": "Prairie View A&M Panthers at Texas A&M Aggies",
@@ -6836,7 +6816,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/vanderbilt-commodores-mens-basketball-tickets-vanderbilt-memorial-gym-12-29-2026--sports-ncaa-basketball/production/7457183?wsUser=717",
-    "low": 14.0,
+    "low": 12.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Memorial Gymnasium (TN)",
@@ -8108,7 +8088,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/bethune-cookman-wildcats-mens-basketball-tickets-moore-gymnasium-1-18-2027--sports-ncaa-basketball/production/7931607?wsUser=717",
-    "low": 21.0,
+    "low": 49.0,
     "since": "2026-12-16T18:47:21Z"
    },
    "venue": "Moore Gymnasium (FL)",
@@ -10970,6 +10950,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-17T06:27:16+00:00"
+ ]
 }

@@ -69,7 +69,7 @@ Greta Von Berg grew up on a dairy farm outside Valparaiso and spent thirty years
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -100,3 +100,4 @@ Greta Von Berg grew up on a dairy farm outside Valparaiso and spent thirty years
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/mvc/games/401919740.html <!-- post:401919740:preview -->
 - 2026-12-12: W 87-57 vs Chicago State Cougars. Barometer 60 (steady). <!-- g:401919740 -->
 - 2026-12-13: Social recap posted (W 87-57 vs Chicago State Cougars): https://hardwoodbricks.com/mvc/games/401919740.html <!-- post:401919740:recap -->
+- 2026-12-17: Social preview posted: https://hardwoodbricks.com/mvc/games/401926150.html <!-- post:401926150:preview -->

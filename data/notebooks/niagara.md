@@ -96,3 +96,4 @@ Alicia Kowalczyk grew up within earshot of the Falls and spent years narrating t
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/metro/games/401924847.html <!-- post:401924847:preview -->
 - 2026-12-13: W 96-70 vs Mansfield Mountaineers. Barometer 68 (buoyant). <!-- g:401924847 -->
 - 2026-12-13: Social recap posted (W 96-70 vs Mansfield Mountaineers): https://hardwoodbricks.com/metro/games/401924847.html <!-- post:401924847:recap -->
+- 2026-12-17: Social preview posted: https://hardwoodbricks.com/metro/games/401911284.html <!-- post:401911284:preview -->

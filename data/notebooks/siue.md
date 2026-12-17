@@ -68,7 +68,7 @@ Andre Whitlow edits The Edwardsville Observer and covers the Cougars with a lapt
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -101,3 +101,4 @@ Andre Whitlow edits The Edwardsville Observer and covers the Cougars with a lapt
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/ovc/games/401926149.html <!-- post:401926149:preview -->
 - 2026-12-13: W 109-38 vs Missouri Baptist Spartans. Barometer 66 (buoyant). <!-- g:401926149 -->
 - 2026-12-13: Social recap posted (W 109-38 vs Missouri Baptist Spartans): https://hardwoodbricks.com/ovc/games/401926149.html <!-- post:401926149:recap -->
+- 2026-12-17: Social preview posted: https://hardwoodbricks.com/mvc/games/401926150.html <!-- post:401926150:preview -->

@@ -68,7 +68,7 @@ Yvette Moreau grew up in Philadelphia's Germantown, the daughter of a Haitian-bo
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -102,3 +102,4 @@ Yvette Moreau grew up in Philadelphia's Germantown, the daughter of a Haitian-bo
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/a10/games/401925816.html <!-- post:401925816:preview -->
 - 2026-12-12: L 51-77 at Stony Brook Seawolves. Barometer 56 (steady). <!-- g:401925816 -->
 - 2026-12-12: Social recap posted (L 51-77 vs Stony Brook Seawolves): https://hardwoodbricks.com/a10/games/401925816.html <!-- post:401925816:recap -->
+- 2026-12-17: Social preview posted: https://hardwoodbricks.com/a10/games/401925817.html <!-- post:401925817:preview -->

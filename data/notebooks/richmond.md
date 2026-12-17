@@ -68,7 +68,7 @@ Savannah Beaumont grew up in Richmond's Fan District, the daughter of a jazz tru
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -100,3 +100,4 @@ Savannah Beaumont grew up in Richmond's Fan District, the daughter of a jazz tru
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/a10/games/401911245.html <!-- post:401911245:preview -->
 - 2026-12-12: W 87-68 vs Elon Phoenix. Barometer 60 (steady). <!-- g:401911245 -->
 - 2026-12-13: Social recap posted (W 87-68 vs Elon Phoenix): https://hardwoodbricks.com/a10/games/401911245.html <!-- post:401911245:recap -->
+- 2026-12-17: Social preview posted: https://hardwoodbricks.com/a10/games/401911246.html <!-- post:401911246:preview -->
