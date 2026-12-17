@@ -1,0 +1,29 @@
+name: Delete duplicate YouTube upload (one-shot)
+# Matthew chose "Delete the duplicate" (Dec 16 2026): removes the second Airship Al upload only if its title matches.
+on:
+  push:
+    branches: ["claude/project-thread-mmifpd"]
+    paths: [".github/workflows/yt_delete.yml"]
+jobs:
+  delete:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          PYTHONPATH=. python - <<'PY'
+          import os
+          from mac import youtube as Y
+          tok = Y.access_token(*(os.environ[k].strip() for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN")))
+          dup, keep = "puWsSAcP-Lo", "LZqReQA_wIo"
+          items = Y._call(f"{Y.API}/videos?part=snippet&id={dup},{keep}", tok)[0].get("items", [])
+          t = {i["id"]: i["snippet"]["title"] for i in items}
+          print(t)
+          assert keep in t and dup in t and t[dup] == t[keep] and "Airship Al" in t[dup], "titles do not match; nothing deleted"
+          Y._call(f"{Y.API}/videos?id={dup}", tok, method="DELETE")
+          print("deleted", dup)
+          PY
