@@ -27,9 +27,9 @@ Monique Batiste grew up in Scotlandville, just below the bluff, in a Black Creol
 
 ## Barometer
 
-**35 of 100, testy.** Record 2-8 (0-0 in conference), streak L1, last five WLLWL.
+**31 of 100, testy.** Record 2-9 (0-0 in conference), streak L2, last five LLWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Monique editorializes: 69% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Monique editorializes: 72% of stories right now.
 
 ## School and town
 
@@ -90,3 +90,4 @@ Monique Batiste grew up in Scotlandville, just below the bluff, in a Black Creol
 - 2026-12-05: L 69-87 at Fresno State Bulldogs. Barometer 35 (testy). <!-- g:401928362 -->
 - 2026-12-05: Social recap posted (L 69-87 vs Fresno State Bulldogs): https://hardwoodbricks.com/pac12/games/401928362.html <!-- post:401928362:recap -->
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/swac/games/401926075.html <!-- post:401926075:preview -->
+- 2026-12-17: L 85-100 at Oregon Ducks. Barometer 31 (testy). <!-- g:401926075 -->

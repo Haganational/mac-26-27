@@ -69,7 +69,7 @@ Simone Okafor grew up in Houston's Third Ward, the daughter of Nigerian-born par
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 3
+- Social posts on their games: 4
 
 ## Log
 
@@ -97,3 +97,4 @@ Simone Okafor grew up in Houston's Third Ward, the daughter of Nigerian-born par
 - 2026-12-13: Social recap posted (L 80-85 vs Georgia State Panthers): https://hardwoodbricks.com/sunbelt/games/401929415.html <!-- post:401929415:recap -->
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/swac/games/401916310.html <!-- post:401916310:preview -->
 - 2026-12-17: L 55-72 at Minnesota Golden Gophers. Barometer 12 (despondent). <!-- g:401916310 -->
+- 2026-12-17: Social recap posted (L 55-72 vs Minnesota Golden Gophers): https://hardwoodbricks.com/swac/games/401916310.html <!-- post:401916310:recap -->
