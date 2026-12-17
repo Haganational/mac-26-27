@@ -69,7 +69,7 @@ Mateo Sandoval grew up in the South Valley, roasting green chile with his uncles
 ## What we've made about them
 
 - On MIDnight Weave, 2026-11-16: *She's Over There (Pilot)* (https://youtu.be/P8L3A3wDqgM)
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -98,3 +98,4 @@ Mateo Sandoval grew up in the South Valley, roasting green chile with his uncles
 - 2026-12-14: Social preview posted: https://hardwoodbricks.com/mw/games/401924900.html <!-- post:401924900:preview -->
 - 2026-12-16: W 92-77 vs Mercer Bears. Barometer 80 (giddy). <!-- g:401924900 -->
 - 2026-12-16: Social recap posted (W 92-77 vs Mercer Bears): https://hardwoodbricks.com/mw/games/401924900.html <!-- post:401924900:recap -->
+- 2026-12-17: Social preview posted: https://hardwoodbricks.com/mw/games/401929626.html <!-- post:401929626:preview -->
