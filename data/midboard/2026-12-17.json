@@ -1,0 +1,211 @@
+{
+ "date": "2026-12-17",
+ "picked_at": "2026-12-17T08:07-05:00",
+ "ratings_as_of": "2026-12-17T11:58:42+00:00",
+ "base": {
+  "median_em": -2.35,
+  "sd_em": 13.746324858677145,
+  "avg_total": 149.0917525773196,
+  "teams": 365
+ },
+ "bigmid": {
+  "game_id": "401928809",
+  "tip": "2026-12-18T01:00Z",
+  "neutral": false,
+  "matchup": "Green Bay at North Dakota",
+  "home": {
+   "name": "North Dakota",
+   "rank": 265,
+   "adj_em": -9.38,
+   "conf": "49"
+  },
+  "away": {
+   "name": "Green Bay",
+   "rank": 216,
+   "adj_em": -4.96,
+   "conf": "45"
+  },
+  "home_spread": -1.5,
+  "total": 148.5,
+  "from": "line",
+  "model": {
+   "home_margin": 0.5,
+   "total": 150.1
+  },
+  "mid": 0.63,
+  "parts": {
+   "home": -0.51,
+   "away": -0.19,
+   "spread": 0.3,
+   "total": -0.06
+  },
+  "mid_rank": 1
+ },
+ "board": [
+  {
+   "game_id": "401928809",
+   "tip": "2026-12-18T01:00Z",
+   "neutral": false,
+   "matchup": "Green Bay at North Dakota",
+   "home": {
+    "name": "North Dakota",
+    "rank": 265,
+    "adj_em": -9.38,
+    "conf": "49"
+   },
+   "away": {
+    "name": "Green Bay",
+    "rank": 216,
+    "adj_em": -4.96,
+    "conf": "45"
+   },
+   "home_spread": -1.5,
+   "total": 148.5,
+   "from": "line",
+   "model": {
+    "home_margin": 0.5,
+    "total": 150.1
+   },
+   "mid": 0.63,
+   "parts": {
+    "home": -0.51,
+    "away": -0.19,
+    "spread": 0.3,
+    "total": -0.06
+   },
+   "mid_rank": 1
+  },
+  {
+   "game_id": "401919026",
+   "tip": "2026-12-18T00:30Z",
+   "neutral": false,
+   "matchup": "MTSU at UAB",
+   "home": {
+    "name": "UAB",
+    "rank": 215,
+    "adj_em": -4.89,
+    "conf": "62"
+   },
+   "away": {
+    "name": "MTSU",
+    "rank": 194,
+    "adj_em": -3.44,
+    "conf": "11"
+   },
+   "home_spread": -5.5,
+   "total": 149.5,
+   "from": "line",
+   "model": {
+    "home_margin": 2.5,
+    "total": 151.2
+   },
+   "mid": 1.12,
+   "parts": {
+    "home": -0.18,
+    "away": -0.08,
+    "spread": 1.1,
+    "total": 0.04
+   },
+   "mid_rank": 2
+  },
+  {
+   "game_id": "401911528",
+   "tip": "2026-12-18T02:00Z",
+   "neutral": false,
+   "matchup": "Idaho St at UC Davis",
+   "home": {
+    "name": "UC Davis",
+    "rank": 255,
+    "adj_em": -8.76,
+    "conf": "44"
+   },
+   "away": {
+    "name": "Idaho St",
+    "rank": 277,
+    "adj_em": -10.39,
+    "conf": "5"
+   },
+   "home_spread": -5.5,
+   "total": 146.5,
+   "from": "line",
+   "model": {
+    "home_margin": 4.6,
+    "total": 146.0
+   },
+   "mid": 1.36,
+   "parts": {
+    "home": -0.47,
+    "away": -0.58,
+    "spread": 1.1,
+    "total": -0.26
+   },
+   "mid_rank": 3
+  },
+  {
+   "game_id": "401921163",
+   "tip": "2026-12-18T01:00Z",
+   "neutral": false,
+   "matchup": "NC A&T at Howard",
+   "home": {
+    "name": "Howard",
+    "rank": 240,
+    "adj_em": -7.8,
+    "conf": "16"
+   },
+   "away": {
+    "name": "NC A&T",
+    "rank": 245,
+    "adj_em": -8.17,
+    "conf": "10"
+   },
+   "home_spread": -6.5,
+   "total": 144.5,
+   "from": "line",
+   "model": {
+    "home_margin": 3.9,
+    "total": 143.6
+   },
+   "mid": 1.5,
+   "parts": {
+    "home": -0.4,
+    "away": -0.42,
+    "spread": 1.3,
+    "total": -0.46
+   },
+   "mid_rank": 4
+  },
+  {
+   "game_id": "401924782",
+   "tip": "2026-12-18T00:00Z",
+   "neutral": false,
+   "matchup": "Manhattan at Wagner",
+   "home": {
+    "name": "Wagner",
+    "rank": 289,
+    "adj_em": -11.52,
+    "conf": "19"
+   },
+   "away": {
+    "name": "Manhattan",
+    "rank": 323,
+    "adj_em": -14.99,
+    "conf": "13"
+   },
+   "home_spread": -1.5,
+   "total": 136.5,
+   "from": "line",
+   "model": {
+    "home_margin": 5.8,
+    "total": 136.3
+   },
+   "mid": 1.72,
+   "parts": {
+    "home": -0.67,
+    "away": -0.92,
+    "spread": 0.3,
+    "total": -1.26
+   },
+   "mid_rank": 5
+  }
+ ]
+}
