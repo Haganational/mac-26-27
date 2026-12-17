@@ -65,7 +65,7 @@ Alina Petrova edits The Teaneck Mercury and watches basketball like a chess matc
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 3
+- Social posts on their games: 4
 
 ## Log
 
@@ -92,3 +92,4 @@ Alina Petrova edits The Teaneck Mercury and watches basketball like a chess matc
 - 2026-12-06: Social preview posted: https://hardwoodbricks.com/a10/games/401911205.html <!-- post:401911205:preview -->
 - 2026-12-08: L 88-89 at Fordham Rams. Barometer 61 (steady). <!-- g:401911205 -->
 - 2026-12-08: Social recap posted (L 88-89 vs Fordham Rams): https://hardwoodbricks.com/a10/games/401911205.html <!-- post:401911205:recap -->
+- 2026-12-17: Social preview posted: https://hardwoodbricks.com/patriot/games/401919765.html <!-- post:401919765:preview -->

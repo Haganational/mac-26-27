@@ -62,7 +62,7 @@ Lorraine Pickett grew up on her family's farm near Itta Bena and teaches high sc
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -88,3 +88,4 @@ Lorraine Pickett grew up on her family's farm near Itta Bena and teaches high sc
 - 2026-12-14: Social preview posted: https://hardwoodbricks.com/swac/games/401906798.html <!-- post:401906798:preview -->
 - 2026-12-16: L 47-85 at Mississippi State Bulldogs. Barometer 8 (despondent). <!-- g:401906798 -->
 - 2026-12-16: Social recap posted (L 47-85 vs Mississippi State Bulldogs): https://hardwoodbricks.com/swac/games/401906798.html <!-- post:401906798:recap -->
+- 2026-12-17: Social preview posted: https://hardwoodbricks.com/american/games/401919012.html <!-- post:401919012:preview -->
