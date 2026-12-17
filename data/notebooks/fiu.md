@@ -101,3 +101,4 @@ Marisol Vega kept the books at her aunt's Cuban cafeteria in Westchester and wor
 - 2026-12-13: Social recap posted (L 73-92 vs Xavier Musketeers): https://hardwoodbricks.com/cusa/games/401909549.html <!-- post:401909549:recap -->
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/cusa/games/401921758.html <!-- post:401921758:preview -->
 - 2026-12-17: W 85-76 at UCF Knights. Barometer 52 (steady). <!-- g:401921758 -->
+- 2026-12-17: Social recap posted (W 85-76 vs UCF Knights): https://hardwoodbricks.com/cusa/games/401921758.html <!-- post:401921758:recap -->

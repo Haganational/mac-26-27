@@ -4457,21 +4457,21 @@
     "key": "utep",
     "name": "UTEP Miners",
     "abbr": "UTEP",
-    "score": 41,
-    "winner": null
+    "score": 87,
+    "winner": true
    },
    "away": {
     "espn_id": "3081",
     "key": null,
     "name": "UT Permian Basin Falcons",
     "abbr": "UTPB",
-    "score": 34,
-    "winner": null
+    "score": 63,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911528",
@@ -9305,5 +9305,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-17T03:13:27+00:00"
+ "live_at": "2026-12-17T04:10:51+00:00"
 }

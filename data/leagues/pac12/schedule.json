@@ -4329,21 +4329,21 @@
     "key": "texas-state",
     "name": "Texas State Bobcats",
     "abbr": "TXST",
-    "score": 51,
-    "winner": null
+    "score": 52,
+    "winner": false
    },
    "away": {
     "espn_id": "2539",
     "key": null,
     "name": "San Francisco Dons",
     "abbr": "SF",
-    "score": 59,
-    "winner": null
+    "score": 64,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:58 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920437",
@@ -4374,21 +4374,21 @@
     "key": "boise-state",
     "name": "Boise State Broncos",
     "abbr": "BOIS",
-    "score": 60,
-    "winner": null
+    "score": 87,
+    "winner": true
    },
    "away": {
     "espn_id": "3084",
     "key": null,
     "name": "Utah Valley Wolverines",
     "abbr": "UVU",
-    "score": 32,
-    "winner": null
+    "score": 53,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "12:13 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401921172",
@@ -8528,5 +8528,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-17T03:24:25+00:00"
+ "live_at": "2026-12-17T04:19:38+00:00"
 }

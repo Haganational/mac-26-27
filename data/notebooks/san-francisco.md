@@ -27,9 +27,9 @@ Hollis Wexford spent thirty years as maître d' at a grand Nob Hill hotel dining
 
 ## Barometer
 
-**67 of 100, buoyant.** Record 8-4 (0-0 in conference), streak W3, last five WLWWW.
+**73 of 100, buoyant.** Record 9-4 (0-0 in conference), streak W4, last five LWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Hollis editorializes: 71% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Hollis editorializes: 74% of stories right now.
 
 ## School and town
 
@@ -102,3 +102,4 @@ Hollis Wexford spent thirty years as maître d' at a grand Nob Hill hotel dining
 - 2026-12-12: W 64-52 at Fresno State Bulldogs. Barometer 67 (buoyant). <!-- g:401921068 -->
 - 2026-12-13: Social recap posted (W 64-52 vs Fresno State Bulldogs): https://hardwoodbricks.com/pac12/games/401921068.html <!-- post:401921068:recap -->
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/pac12/games/401921069.html <!-- post:401921069:preview -->
+- 2026-12-17: W 64-52 at Texas State Bobcats. Barometer 73 (buoyant). <!-- g:401921069 -->

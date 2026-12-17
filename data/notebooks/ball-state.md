@@ -71,7 +71,7 @@ Hannah Lindqvist grew up in a Muncie apartment over a tire shop, keeping a color
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -101,3 +101,4 @@ Hannah Lindqvist grew up in a Muncie apartment over a tire shop, keeping a color
 - 2026-12-09: Social recap posted (L 67-76 vs Evansville Purple Aces): https://hardwoodbricks.com/games/401927371.html <!-- post:401927371:recap -->
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/games/401911054.html <!-- post:401911054:preview -->
 - 2026-12-17: L 78-83 vs Ohio. Barometer 41 (testy). <!-- g:401911054 -->
+- 2026-12-17: Social recap posted (L 78-83 vs Ohio): https://hardwoodbricks.com/games/401911054.html <!-- post:401911054:recap -->

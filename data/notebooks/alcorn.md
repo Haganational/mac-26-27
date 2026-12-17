@@ -50,7 +50,7 @@ Darius Hill is a forester who spent twenty years walking the woods around Lorman
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 3
+- Social posts on their games: 4
 
 ## Log
 
@@ -81,3 +81,4 @@ Darius Hill is a forester who spent twenty years walking the woods around Lorman
 - 2026-12-13: Social recap posted (L 76-87 vs Florida Gulf Coast Eagles): https://hardwoodbricks.com/asun/games/401922214.html <!-- post:401922214:recap -->
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/swac/games/401921725.html <!-- post:401921725:preview -->
 - 2026-12-17: L 56-119 at Miami Hurricanes. Barometer 7 (despondent). <!-- g:401921725 -->
+- 2026-12-17: Social recap posted (L 56-119 vs Miami Hurricanes): https://hardwoodbricks.com/swac/games/401921725.html <!-- post:401921725:recap -->

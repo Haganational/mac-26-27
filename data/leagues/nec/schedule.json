@@ -4575,21 +4575,21 @@
     "key": null,
     "name": "Louisville Cardinals",
     "abbr": "LOU",
-    "score": 71,
-    "winner": null
+    "score": 73,
+    "winner": true
    },
    "away": {
     "espn_id": "112358",
     "key": "liu",
     "name": "Long Island University Sharks",
     "abbr": "LIU",
-    "score": 54,
-    "winner": null
+    "score": 57,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "5:03 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401924782",
@@ -8448,5 +8448,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-17T03:55:07+00:00"
+ "live_at": "2026-12-17T04:43:26+00:00"
 }
