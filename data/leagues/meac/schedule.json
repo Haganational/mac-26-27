@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T12:41:04+00:00",
+ "fetched_at": "2026-12-17T23:35:43+00:00",
  "season": 2027,
  "games": [
   {
@@ -4659,7 +4659,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/west-virginia-mountaineers-mens-basketball-tickets-hope-coliseum-12-21-2026--sports-ncaa-basketball/production/7533760?wsUser=717",
-    "low": 16.0,
+    "low": 15.0,
     "since": "2026-11-18T23:22:09Z"
    },
    "venue": "Hope Coliseum",
@@ -4749,7 +4749,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/liberty-flames-mens-basketball-tickets-liberty-arena-12-22-2026--sports-ncaa-basketball/production/7558863?wsUser=717",
-    "low": 30.0,
+    "low": 45.0,
     "since": "2026-11-18T23:22:09Z"
    },
    "venue": "Liberty Arena (VA)",
@@ -5018,7 +5018,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/rutgers-scarlet-knights-mens-basketball-tickets-jersey-mikes-arena-12-29-2026--sports-ncaa-basketball/production/7463055?wsUser=717",
-    "low": 14.0,
+    "low": 13.0,
     "since": "2026-11-18T23:22:09Z"
    },
    "venue": "Jersey Mike\u2019s Arena",
@@ -5063,7 +5063,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/umbc-retrievers-mens-basketball-tickets-chesapeake-employers-insurance-arena-12-29-2026--sports-ncaa-basketball/production/7748250?wsUser=717",
-    "low": 25.0,
+    "low": 39.0,
     "since": "2026-11-18T23:22:09Z"
    },
    "venue": "Chesapeake Employers Insurance Arena",
@@ -5229,7 +5229,11 @@
    "conference_game": true,
    "time_tba": true,
    "broadcasts": [],
-   "tickets": null,
+   "tickets": {
+    "url": "https://www.vividseats.com/morgan-state-bears-mens-basketball-tickets-hill-field-house-1-2-2027--sports-ncaa-basketball/production/7852735?wsUser=717",
+    "low": 50.0,
+    "since": "2026-12-17T23:35:43Z"
+   },
    "venue": "Hill Field House",
    "venue_city": "Baltimore",
    "venue_state": "MD",
@@ -6961,7 +6965,13 @@
    "neutral_site": true,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPNEWS",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Phoenix Convention Center",
    "venue_city": "Phoenix",

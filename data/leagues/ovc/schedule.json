@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T12:35:09+00:00",
+ "fetched_at": "2026-12-17T23:30:42+00:00",
  "season": 2027,
  "games": [
   {
@@ -5307,7 +5307,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/southeast-missouri-state-redhawks-mens-basketball-tickets-show-me-center-12-22-2026--sports-ncaa-basketball/production/7987090?wsUser=717",
-    "low": 28.0,
+    "low": 30.0,
     "since": "2026-12-07T23:53:01Z"
    },
    "venue": "Show Me Center",
@@ -5517,8 +5517,8 @@
    "time_tba": false,
    "broadcasts": [
     {
-     "name": "ESPN+",
-     "kind": "Streaming",
+     "name": "ESPNU",
+     "kind": "TV",
      "market": "National"
     }
    ],
@@ -8097,7 +8097,13 @@
    "neutral_site": true,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPNEWS",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Phoenix Convention Center",
    "venue_city": "Phoenix",

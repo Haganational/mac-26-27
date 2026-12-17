@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T12:00:45+00:00",
+ "fetched_at": "2026-12-17T23:01:33+00:00",
  "season": 2027,
  "games": [
   {
@@ -4471,7 +4471,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/austin-peay-governors-mens-basketball-tickets-fm-bank-arena-12-19-2026--sports-ncaa-basketball/production/7667548?wsUser=717",
-    "low": 12.0,
+    "low": 15.0,
     "since": "2026-11-18T23:02:30Z"
    },
    "venue": "F&M Bank Arena",
@@ -4962,7 +4962,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/austin-peay-governors-mens-basketball-tickets-fm-bank-arena-12-21-2026--sports-ncaa-basketball/production/7667255?wsUser=717",
-    "low": 14.0,
+    "low": 15.0,
     "since": "2026-11-18T23:02:30Z"
    },
    "venue": "F&M Bank Arena",
@@ -6856,51 +6856,6 @@
    "detail": ""
   },
   {
-   "game_id": "401905423",
-   "date": "2027-01-28T05:00Z",
-   "name": "Florida Gulf Coast Eagles at Jacksonville Dolphins",
-   "short_name": "FGCU @ JAX",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": true,
-   "broadcasts": [
-    {
-     "name": "ESPN+",
-     "kind": "Streaming",
-     "market": "National"
-    }
-   ],
-   "tickets": {
-    "url": "https://www.vividseats.com/jacksonville-dolphins-mens-basketball-tickets-historic-swisher-gym-1-28-2027--sports-ncaa-basketball/production/7595620?wsUser=717",
-    "low": 26.0,
-    "since": "2026-11-18T23:02:30Z"
-   },
-   "venue": "Swisher Gymnasium",
-   "venue_city": "Jacksonville",
-   "venue_state": "FL",
-   "home": {
-    "espn_id": "294",
-    "key": "jacksonville",
-    "name": "Jacksonville Dolphins",
-    "abbr": "JAX",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "526",
-    "key": "fgcu",
-    "name": "Florida Gulf Coast Eagles",
-    "abbr": "FGCU",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401905422",
    "date": "2027-01-28T23:00Z",
    "name": "Lipscomb Bisons at West Florida Argonauts",
@@ -6982,6 +6937,51 @@
     "key": "bellarmine",
     "name": "Bellarmine Knights",
     "abbr": "BELL",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401905423",
+   "date": "2027-01-29T01:00Z",
+   "name": "Florida Gulf Coast Eagles at Jacksonville Dolphins",
+   "short_name": "FGCU @ JAX",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
+   "tickets": {
+    "url": "https://www.vividseats.com/jacksonville-dolphins-mens-basketball-tickets-historic-swisher-gym-1-28-2027--sports-ncaa-basketball/production/7595620?wsUser=717",
+    "low": 26.0,
+    "since": "2026-11-18T23:02:30Z"
+   },
+   "venue": "Swisher Gymnasium",
+   "venue_city": "Jacksonville",
+   "venue_state": "FL",
+   "home": {
+    "espn_id": "294",
+    "key": "jacksonville",
+    "name": "Jacksonville Dolphins",
+    "abbr": "JAX",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "526",
+    "key": "fgcu",
+    "name": "Florida Gulf Coast Eagles",
+    "abbr": "FGCU",
     "score": null,
     "winner": null
    },

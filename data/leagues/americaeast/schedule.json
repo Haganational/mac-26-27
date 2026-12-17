@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T12:36:42+00:00",
+ "fetched_at": "2026-12-17T23:31:54+00:00",
  "season": 2027,
  "games": [
   {
@@ -5440,7 +5440,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/george-mason-patriots-mens-basketball-tickets-eaglebank-arena-12-22-2026--sports-ncaa-basketball/production/7627391?wsUser=717",
-    "low": 10.0,
+    "low": 9.0,
     "since": "2026-11-18T23:19:56Z"
    },
    "venue": "EagleBank Arena",
@@ -5792,7 +5792,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/umbc-retrievers-mens-basketball-tickets-chesapeake-employers-insurance-arena-12-29-2026--sports-ncaa-basketball/production/7748250?wsUser=717",
-    "low": 25.0,
+    "low": 39.0,
     "since": "2026-11-18T23:19:56Z"
    },
    "venue": "Chesapeake Employers Insurance Arena",
@@ -5955,6 +5955,51 @@
    "detail": ""
   },
   {
+   "game_id": "401913273",
+   "date": "2027-01-02T17:00Z",
+   "name": "New Hampshire Wildcats at UMass Lowell River Hawks",
+   "short_name": "UNH @ UML",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPNU",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
+   "tickets": {
+    "url": "https://www.vividseats.com/umass-lowell-river-hawks-mens-basketball-tickets-tsongas-center-1-2-2027--sports-ncaa-basketball/production/7776496?wsUser=717",
+    "low": 12.0,
+    "since": "2026-11-18T23:19:56Z"
+   },
+   "venue": "Kennedy Family Athletic Complex",
+   "venue_city": "Lowell",
+   "venue_state": "MA",
+   "home": {
+    "espn_id": "2349",
+    "key": "umass-lowell",
+    "name": "UMass Lowell River Hawks",
+    "abbr": "UML",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "160",
+    "key": "new-hampshire",
+    "name": "New Hampshire Wildcats",
+    "abbr": "UNH",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
    "game_id": "401913274",
    "date": "2027-01-02T18:00Z",
    "name": "NJIT Highlanders at UMBC Retrievers",
@@ -6026,51 +6071,6 @@
     "key": "vermont",
     "name": "Vermont Catamounts",
     "abbr": "UVM",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
-   "game_id": "401913273",
-   "date": "2027-01-02T19:00Z",
-   "name": "New Hampshire Wildcats at UMass Lowell River Hawks",
-   "short_name": "UNH @ UML",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": false,
-   "broadcasts": [
-    {
-     "name": "ESPNU",
-     "kind": "TV",
-     "market": "National"
-    }
-   ],
-   "tickets": {
-    "url": "https://www.vividseats.com/umass-lowell-river-hawks-mens-basketball-tickets-tsongas-center-1-2-2027--sports-ncaa-basketball/production/7776496?wsUser=717",
-    "low": 12.0,
-    "since": "2026-11-18T23:19:56Z"
-   },
-   "venue": "Kennedy Family Athletic Complex",
-   "venue_city": "Lowell",
-   "venue_state": "MA",
-   "home": {
-    "espn_id": "2349",
-    "key": "umass-lowell",
-    "name": "UMass Lowell River Hawks",
-    "abbr": "UML",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "160",
-    "key": "new-hampshire",
-    "name": "New Hampshire Wildcats",
-    "abbr": "UNH",
     "score": null,
     "winner": null
    },
@@ -8158,7 +8158,11 @@
    "conference_game": true,
    "time_tba": false,
    "broadcasts": [],
-   "tickets": null,
+   "tickets": {
+    "url": "https://www.vividseats.com/maine-black-bears-mens-basketball-tickets-memorial-gymnasium---university-of-maine-2-17-2027--sports-ncaa-basketball/production/7593954?wsUser=717",
+    "low": 26.0,
+    "since": "2026-12-17T23:31:54Z"
+   },
    "venue": "Skip Chappelle Court in Memorial Gymnasium",
    "venue_city": "Orono",
    "venue_state": "ME",

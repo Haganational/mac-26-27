@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T12:01:59+00:00",
+ "fetched_at": "2026-12-17T23:02:39+00:00",
  "season": 2027,
  "games": [
   {
@@ -5464,11 +5464,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/iu-indy-jaguars-mens-basketball-tickets-james-t-morris-arena-12-17-2026--sports-ncaa-basketball/production/7469218?wsUser=717",
-    "low": 27.0,
-    "since": "2026-11-18T23:03:11Z"
-   },
+   "tickets": null,
    "venue": "James T. Morris Arena",
    "venue_city": "Indianapolis",
    "venue_state": "IN",
@@ -5688,7 +5684,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/temple-owls-mens-basketball-tickets-liacouras-center-12-19-2026--sports-ncaa-basketball/production/7627313?wsUser=717",
-    "low": 24.0,
+    "low": 20.0,
     "since": "2026-11-18T23:03:11Z"
    },
    "venue": "Liacouras Center",
@@ -5909,7 +5905,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/michigan-wolverines-mens-basketball-tickets-crisler-center-12-21-2026--sports-ncaa-basketball/production/7522605?wsUser=717",
-    "low": 11.0,
+    "low": 9.0,
     "since": "2026-11-18T23:03:11Z"
    },
    "venue": "Crisler Center",
@@ -6173,7 +6169,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/michigan-state-spartans-mens-basketball-tickets-jack-breslin-student-events-center-12-22-2026--sports-ncaa-basketball/production/7603598?wsUser=717",
-    "low": 26.0,
+    "low": 25.0,
     "since": "2026-11-18T23:03:11Z"
    },
    "venue": "Breslin Center",
@@ -6218,7 +6214,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/miami-redhawks-mens-basketball-tickets-millett-hall-12-22-2026--sports-ncaa-basketball/production/7639761?wsUser=717",
-    "low": 31.0,
+    "low": 28.0,
     "since": "2026-11-18T23:03:11Z"
    },
    "venue": "Millett Hall",
@@ -6337,7 +6333,7 @@
   },
   {
    "game_id": "401919216",
-   "date": "2026-12-30T21:00Z",
+   "date": "2026-12-30T23:00Z",
    "name": "Northern Illinois Huskies at Youngstown State Penguins",
    "short_name": "NIU @ YSU",
    "season_type": "reg",
@@ -6346,8 +6342,8 @@
    "time_tba": false,
    "broadcasts": [
     {
-     "name": "ESPN+",
-     "kind": "Streaming",
+     "name": "ESPN2",
+     "kind": "TV",
      "market": "National"
     }
    ],
@@ -9564,7 +9560,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/wright-state-raiders-mens-basketball-tickets-nutter-center-2-11-2027--sports-ncaa-basketball/production/7676457?wsUser=717",
-    "low": 25.0,
+    "low": 26.0,
     "since": "2026-11-18T23:03:11Z"
    },
    "venue": "Nutter Center",
@@ -10827,6 +10823,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-17T21:16:23+00:00"
+ ]
 }
