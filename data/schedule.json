@@ -4304,7 +4304,7 @@
     "key": "buffalo",
     "name": "Buffalo Bulls",
     "abbr": "BUF",
-    "score": 13,
+    "score": 38,
     "winner": null
    },
    "away": {
@@ -4312,13 +4312,13 @@
     "key": "akron",
     "name": "Akron Zips",
     "abbr": "AKR",
-    "score": 10,
+    "score": 46,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "11:16 - 1st"
+   "detail": "17:21 - 2nd"
   },
   {
    "game_id": "401911054",
@@ -4349,7 +4349,7 @@
     "key": "ball-state",
     "name": "Ball State Cardinals",
     "abbr": "BALL",
-    "score": null,
+    "score": 23,
     "winner": null
    },
    "away": {
@@ -4357,13 +4357,13 @@
     "key": "ohio",
     "name": "Ohio Bobcats",
     "abbr": "OHIO",
-    "score": null,
+    "score": 36,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:50 - 1st"
   },
   {
    "game_id": "401911055",
@@ -4394,7 +4394,7 @@
     "key": "bowling-green",
     "name": "Bowling Green Falcons",
     "abbr": "BGSU",
-    "score": null,
+    "score": 30,
     "winner": null
    },
    "away": {
@@ -4402,13 +4402,13 @@
     "key": "miami-oh",
     "name": "Miami (OH) RedHawks",
     "abbr": "M-OH",
-    "score": null,
+    "score": 26,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "5:17 - 1st"
   },
   {
    "game_id": "401928816",
@@ -4439,7 +4439,7 @@
     "key": "toledo",
     "name": "Toledo Rockets",
     "abbr": "TOL",
-    "score": null,
+    "score": 37,
     "winner": null
    },
    "away": {
@@ -4447,13 +4447,13 @@
     "key": null,
     "name": "Oakland Golden Grizzlies",
     "abbr": "OAK",
-    "score": null,
+    "score": 31,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "2:46 - 1st"
   },
   {
    "game_id": "401928851",
@@ -9884,5 +9884,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-16T23:50:42+00:00"
+ "live_at": "2026-12-17T00:40:12+00:00"
 }

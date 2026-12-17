@@ -27,9 +27,9 @@ Henrietta Morningside grew up backstage, the daughter of a stagehand and a piano
 
 ## Barometer
 
-**57 of 100, steady.** Record 8-4 (0-0 in conference), streak W1, last five LLWLW.
+**62 of 100, steady.** Record 9-4 (0-0 in conference), streak W2, last five LWLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Henrietta editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Henrietta editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -67,7 +67,7 @@ Henrietta Morningside grew up backstage, the daughter of a stagehand and a piano
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -100,3 +100,5 @@ Henrietta Morningside grew up backstage, the daughter of a stagehand and a piano
 - 2026-12-12: W 88-82 vs Army Black Knights. Barometer 57 (steady). <!-- g:401912236 -->
 - 2026-12-12: Social recap posted (W 88-82 vs Army Black Knights): https://hardwoodbricks.com/ivy/games/401912236.html <!-- post:401912236:recap -->
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/ivy/games/401924708.html <!-- post:401924708:preview -->
+- 2026-12-16: W 89-77 vs Norfolk State Spartans. Barometer 62 (steady). <!-- g:401924708 -->
+- 2026-12-17: Social recap posted (W 89-77 vs Norfolk State Spartans): https://hardwoodbricks.com/ivy/games/401924708.html <!-- post:401924708:recap -->

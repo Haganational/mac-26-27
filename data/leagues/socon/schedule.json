@@ -5284,21 +5284,21 @@
     "key": "furman",
     "name": "Furman Paladins",
     "abbr": "FUR",
-    "score": 51,
-    "winner": null
+    "score": 106,
+    "winner": true
    },
    "away": {
     "espn_id": "2632",
     "key": null,
     "name": "Tennessee Wesleyan Bulldogs",
     "abbr": "TWU",
-    "score": 23,
-    "winner": null
+    "score": 67,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401926163",
@@ -5329,7 +5329,7 @@
     "key": "the-citadel",
     "name": "The Citadel Bulldogs",
     "abbr": "CIT",
-    "score": 14,
+    "score": 52,
     "winner": null
    },
    "away": {
@@ -5337,13 +5337,13 @@
     "key": null,
     "name": "Toccoa Falls Eagles",
     "abbr": "TOCC",
-    "score": 14,
+    "score": 32,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "11:55 - 1st"
+   "detail": "16:58 - 2nd"
   },
   {
    "game_id": "401920981",
@@ -5374,7 +5374,7 @@
     "key": "chattanooga",
     "name": "Chattanooga Mocs",
     "abbr": "UTC",
-    "score": null,
+    "score": 16,
     "winner": null
    },
    "away": {
@@ -5382,13 +5382,13 @@
     "key": null,
     "name": "South Carolina State Bulldogs",
     "abbr": "SCST",
-    "score": null,
+    "score": 13,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:41 - 1st"
   },
   {
    "game_id": "401911825",
@@ -9992,5 +9992,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-17T00:18:08+00:00"
+ "live_at": "2026-12-17T01:04:46+00:00"
 }

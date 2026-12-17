@@ -4616,7 +4616,7 @@
     "key": null,
     "name": "Penn State Nittany Lions",
     "abbr": "PSU",
-    "score": 41,
+    "score": 74,
     "winner": null
    },
    "away": {
@@ -4624,13 +4624,13 @@
     "key": "ut-martin",
     "name": "UT Martin Skyhawks",
     "abbr": "UTM",
-    "score": 28,
+    "score": 60,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "5:32 - 2nd"
   },
   {
    "game_id": "401906857",
@@ -4661,7 +4661,7 @@
     "key": null,
     "name": "Tennessee Volunteers",
     "abbr": "TENN",
-    "score": null,
+    "score": 11,
     "winner": null
    },
    "away": {
@@ -4669,13 +4669,13 @@
     "key": "morehead-state",
     "name": "Morehead State Eagles",
     "abbr": "MORE",
-    "score": null,
+    "score": 2,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:29 - 1st"
   },
   {
    "game_id": "401921111",
@@ -4706,7 +4706,7 @@
     "key": "southern-indiana",
     "name": "Southern Indiana Screaming Eagles",
     "abbr": "USI",
-    "score": null,
+    "score": 8,
     "winner": null
    },
    "away": {
@@ -4714,13 +4714,13 @@
     "key": null,
     "name": "Bellarmine Knights",
     "abbr": "BELL",
-    "score": null,
+    "score": 12,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "14:23 - 1st"
   },
   {
    "game_id": "401921828",
@@ -8557,5 +8557,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-17T00:27:15+00:00"
+ "live_at": "2026-12-17T01:12:32+00:00"
 }

@@ -4649,7 +4649,7 @@
     "key": null,
     "name": "UCF Knights",
     "abbr": "UCF",
-    "score": 14,
+    "score": 52,
     "winner": null
    },
    "away": {
@@ -4657,13 +4657,13 @@
     "key": "fiu",
     "name": "Florida International Panthers",
     "abbr": "FIU",
-    "score": 16,
+    "score": 52,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "14:14 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401920713",
@@ -4694,7 +4694,7 @@
     "key": "western-kentucky",
     "name": "Western Kentucky Hilltoppers",
     "abbr": "WKU",
-    "score": null,
+    "score": 40,
     "winner": null
    },
    "away": {
@@ -4702,13 +4702,13 @@
     "key": null,
     "name": "Lipscomb Bisons",
     "abbr": "LIP",
-    "score": null,
+    "score": 27,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "5:50 - 1st"
   },
   {
    "game_id": "401925634",
@@ -9240,5 +9240,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-17T00:16:39+00:00"
+ "live_at": "2026-12-17T01:03:36+00:00"
 }

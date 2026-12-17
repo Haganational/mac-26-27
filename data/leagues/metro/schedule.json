@@ -5677,7 +5677,7 @@
     "key": null,
     "name": "Georgetown Hoyas",
     "abbr": "GTWN",
-    "score": 28,
+    "score": 49,
     "winner": null
    },
    "away": {
@@ -5685,13 +5685,13 @@
     "key": "sacred-heart",
     "name": "Sacred Heart Pioneers",
     "abbr": "SHU",
-    "score": 31,
+    "score": 50,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "7:53 - 1st"
+   "detail": "16:25 - 2nd"
   },
   {
    "game_id": "401926136",
@@ -5722,7 +5722,7 @@
     "key": null,
     "name": "Rutgers Scarlet Knights",
     "abbr": "RUTG",
-    "score": 21,
+    "score": 43,
     "winner": null
    },
    "away": {
@@ -5730,13 +5730,13 @@
     "key": "saint-peters",
     "name": "Saint Peter's Peacocks",
     "abbr": "SPU",
-    "score": 16,
+    "score": 31,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "8:41 - 1st"
+   "detail": "16:21 - 2nd"
   },
   {
    "game_id": "401909723",
@@ -5767,7 +5767,7 @@
     "key": null,
     "name": "Syracuse Orange",
     "abbr": "SYR",
-    "score": null,
+    "score": 47,
     "winner": null
    },
    "away": {
@@ -5775,13 +5775,13 @@
     "key": "canisius",
     "name": "Canisius Golden Griffins",
     "abbr": "CAN",
-    "score": null,
+    "score": 24,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401924782",
@@ -11556,5 +11556,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-16T23:57:20+00:00"
+ "live_at": "2026-12-17T00:46:44+00:00"
 }

@@ -27,9 +27,9 @@ Terrence Boyd edits The Norfolk Spectator and reads Spartans games like tides, w
 
 ## Barometer
 
-**37 of 100, testy.** Record 4-10 (0-0 in conference), streak L1, last five LWLWL.
+**34 of 100, testy.** Record 4-11 (0-0 in conference), streak L2, last five WLWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Terrence editorializes: 68% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Terrence editorializes: 70% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Terrence Boyd edits The Norfolk Spectator and reads Spartans games like tides, w
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -108,3 +108,5 @@ Terrence Boyd edits The Norfolk Spectator and reads Spartans games like tides, w
 - 2026-12-12: L 73-86 at Hampton Pirates. Barometer 37 (testy). <!-- g:401925901 -->
 - 2026-12-13: Social recap posted (L 73-86 vs Hampton Pirates): https://hardwoodbricks.com/caa/games/401925901.html <!-- post:401925901:recap -->
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/ivy/games/401924708.html <!-- post:401924708:preview -->
+- 2026-12-16: L 77-89 at Columbia Lions. Barometer 34 (testy). <!-- g:401924708 -->
+- 2026-12-17: Social recap posted (L 77-89 vs Columbia Lions): https://hardwoodbricks.com/ivy/games/401924708.html <!-- post:401924708:recap -->

@@ -5395,7 +5395,7 @@
     "key": null,
     "name": "Toledo Rockets",
     "abbr": "TOL",
-    "score": null,
+    "score": 42,
     "winner": null
    },
    "away": {
@@ -5403,13 +5403,13 @@
     "key": "oakland",
     "name": "Oakland Golden Grizzlies",
     "abbr": "OAK",
-    "score": null,
+    "score": 34,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "0:39 - 1st"
   },
   {
    "game_id": "401922243",
@@ -5440,7 +5440,7 @@
     "key": "wright-state",
     "name": "Wright State Raiders",
     "abbr": "WRST",
-    "score": null,
+    "score": 37,
     "winner": null
    },
    "away": {
@@ -5448,13 +5448,13 @@
     "key": null,
     "name": "Stetson Hatters",
     "abbr": "STET",
-    "score": null,
+    "score": 38,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:51 - 1st"
   },
   {
    "game_id": "401921179",
@@ -10835,5 +10835,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-17T00:43:28+00:00"
 }

@@ -4364,21 +4364,21 @@
     "key": null,
     "name": "Georgia Bulldogs",
     "abbr": "UGA",
-    "score": 41,
-    "winner": null
+    "score": 90,
+    "winner": true
    },
    "away": {
     "espn_id": "2698",
     "key": "west-georgia",
     "name": "West Georgia Wolves",
     "abbr": "WGA",
-    "score": 34,
-    "winner": null
+    "score": 71,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917944",
@@ -9066,5 +9066,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-17T00:24:35+00:00"
+ "live_at": "2026-12-17T01:10:16+00:00"
 }

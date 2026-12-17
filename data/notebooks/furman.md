@@ -27,9 +27,9 @@ Grady Pinckney supervised a textile mill shift in Greenville for twenty years an
 
 ## Barometer
 
-**69 of 100, buoyant.** Record 10-2 (1-0 in conference), streak W2, last five WWLWW.
+**76 of 100, buoyant.** Record 11-2 (1-0 in conference), streak W3, last five WLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Grady editorializes: 72% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Grady editorializes: 76% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Grady Pinckney supervised a textile mill shift in Greenville for twenty years an
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -101,3 +101,5 @@ Grady Pinckney supervised a textile mill shift in Greenville for twenty years an
 - 2026-12-12: W 91-76 vs North Carolina A&T Aggies. Barometer 69 (buoyant). <!-- g:401921162 -->
 - 2026-12-13: Social recap posted (W 91-76 vs North Carolina A&T Aggies): https://hardwoodbricks.com/caa/games/401921162.html <!-- post:401921162:recap -->
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/socon/games/401926115.html <!-- post:401926115:preview -->
+- 2026-12-16: W 106-67 vs Tennessee Wesleyan Bulldogs. Barometer 76 (buoyant). <!-- g:401926115 -->
+- 2026-12-17: Social recap posted (W 106-67 vs Tennessee Wesleyan Bulldogs): https://hardwoodbricks.com/socon/games/401926115.html <!-- post:401926115:recap -->

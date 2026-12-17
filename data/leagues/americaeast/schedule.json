@@ -4964,21 +4964,21 @@
     "key": "umass-lowell",
     "name": "UMass Lowell River Hawks",
     "abbr": "UML",
-    "score": 126,
-    "winner": null
+    "score": 133,
+    "winner": true
    },
    "away": {
     "espn_id": "524",
     "key": null,
     "name": "Fisher Eagles",
     "abbr": "FISH",
-    "score": 48,
-    "winner": null
+    "score": 56,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "2:19 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911267",
@@ -5009,7 +5009,7 @@
     "key": null,
     "name": "St. Bonaventure Bonnies",
     "abbr": "SBU",
-    "score": 19,
+    "score": 44,
     "winner": null
    },
    "away": {
@@ -5017,13 +5017,13 @@
     "key": "ualbany",
     "name": "UAlbany Great Danes",
     "abbr": "UALB",
-    "score": 14,
+    "score": 27,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "7:02 - 1st"
+   "detail": "14:18 - 2nd"
   },
   {
    "game_id": "401911284",
@@ -8909,5 +8909,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-17T00:28:37+00:00"
+ "live_at": "2026-12-17T01:13:45+00:00"
 }

@@ -6791,7 +6791,7 @@
     "key": "georgia-southern",
     "name": "Georgia Southern Eagles",
     "abbr": "GASO",
-    "score": 3,
+    "score": 32,
     "winner": null
    },
    "away": {
@@ -6799,13 +6799,13 @@
     "key": "coastal-carolina",
     "name": "Coastal Carolina Chanticleers",
     "abbr": "CCU",
-    "score": 12,
+    "score": 43,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "15:32 - 1st"
+   "detail": "14:17 - 1st"
   },
   {
    "game_id": "401911946",
@@ -6836,7 +6836,7 @@
     "key": "james-madison",
     "name": "James Madison Dukes",
     "abbr": "JMU",
-    "score": 7,
+    "score": 47,
     "winner": null
    },
    "away": {
@@ -6844,13 +6844,13 @@
     "key": "georgia-state",
     "name": "Georgia State Panthers",
     "abbr": "GAST",
-    "score": 6,
+    "score": 30,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "15:52 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401911947",
@@ -6881,7 +6881,7 @@
     "key": "marshall",
     "name": "Marshall Thundering Herd",
     "abbr": "MRSH",
-    "score": 11,
+    "score": 42,
     "winner": null
    },
    "away": {
@@ -6889,13 +6889,13 @@
     "key": "old-dominion",
     "name": "Old Dominion Monarchs",
     "abbr": "ODU",
-    "score": 2,
+    "score": 27,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "15:47 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401911948",
@@ -12782,5 +12782,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-17T00:10:37+00:00"
+ "live_at": "2026-12-17T00:58:47+00:00"
 }
