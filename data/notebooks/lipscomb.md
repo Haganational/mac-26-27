@@ -107,3 +107,4 @@ Susan Whitaker was born in Franklin, Tennessee, and taught high school English f
 - 2026-12-14: Social recap posted (L 103-105 vs Eastern Kentucky Colonels): https://hardwoodbricks.com/asun/games/401920712.html <!-- post:401920712:recap -->
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/asun/games/401920713.html <!-- post:401920713:preview -->
 - 2026-12-17: L 81-97 at Western Kentucky Hilltoppers. Barometer 34 (testy). <!-- g:401920713 -->
+- 2026-12-17: Social recap posted (L 81-97 vs Western Kentucky Hilltoppers): https://hardwoodbricks.com/asun/games/401920713.html <!-- post:401920713:recap -->

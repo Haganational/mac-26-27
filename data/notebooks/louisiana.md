@@ -103,3 +103,4 @@ Remy Fontenot repairs accordions for a living and plays rubboard in a zydeco ban
 - 2026-12-13: Social recap posted (L 67-68 vs Oral Roberts Golden Eagles): https://hardwoodbricks.com/sunbelt/games/401929401.html <!-- post:401929401:recap -->
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911949.html <!-- post:401911949:preview -->
 - 2026-12-17: L 56-58 vs UL Monroe. Barometer 39 (testy). <!-- g:401911949 -->
+- 2026-12-17: Social recap posted (L 56-58 vs UL Monroe): https://hardwoodbricks.com/sunbelt/games/401911949.html <!-- post:401911949:recap -->

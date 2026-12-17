@@ -108,3 +108,4 @@ Craig Halvorsen grew up in Louisville's Germantown, the son of a church organist
 - 2026-12-11: Social recap posted (W 80-44 vs Spalding Pelicans): https://hardwoodbricks.com/asun/games/401921110.html <!-- post:401921110:recap -->
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/asun/games/401921111.html <!-- post:401921111:preview -->
 - 2026-12-17: L 67-74 at Southern Indiana Screaming Eagles. Barometer 58 (steady). <!-- g:401921111 -->
+- 2026-12-17: Social recap posted (L 67-74 vs Southern Indiana Screaming Eagles): https://hardwoodbricks.com/asun/games/401921111.html <!-- post:401921111:recap -->

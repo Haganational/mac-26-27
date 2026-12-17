@@ -27,9 +27,9 @@ Calvin Booker played bass in Midtown bar bands for twenty years and tuned pianos
 
 ## Barometer
 
-**48 of 100, steady.** Record 7-4 (0-0 in conference), streak L2, last five WLWLL.
+**38 of 100, testy.** Record 7-5 (0-0 in conference), streak L3, last five LWLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Calvin editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Calvin editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -105,3 +105,4 @@ Calvin Booker played bass in Midtown bar bands for twenty years and tuned pianos
 - 2026-12-12: L 78-84 vs Grand Canyon Lopes. Barometer 48 (steady). <!-- g:401911402 -->
 - 2026-12-12: Social recap posted (L 78-84 vs Grand Canyon Lopes): https://hardwoodbricks.com/mw/games/401911402.html <!-- post:401911402:recap -->
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/american/games/401906873.html <!-- post:401906873:preview -->
+- 2026-12-17: L 76-88 at Texas Longhorns. Barometer 38 (testy). <!-- g:401906873 -->

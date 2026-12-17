@@ -105,3 +105,4 @@ Celeste Broussard dispatched barges on the Ouachita River for twelve years and l
 - 2026-12-12: Social recap posted (L 58-85 vs Ole Miss Rebels): https://hardwoodbricks.com/sunbelt/games/401917986.html <!-- post:401917986:recap -->
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911949.html <!-- post:401911949:preview -->
 - 2026-12-17: W 58-56 at Louisiana. Barometer 32 (testy). <!-- g:401911949 -->
+- 2026-12-17: Social recap posted (W 58-56 vs Louisiana): https://hardwoodbricks.com/sunbelt/games/401911949.html <!-- post:401911949:recap -->
