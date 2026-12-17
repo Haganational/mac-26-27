@@ -99,3 +99,4 @@ Luis Ortega edits The West Haven Beacon and covers the Chargers like a new kid o
 - 2026-12-08: Social preview posted: https://hardwoodbricks.com/americaeast/games/401920872.html <!-- post:401920872:preview -->
 - 2026-12-10: L 60-63 vs NJIT Highlanders. Barometer 51 (steady). <!-- g:401920872 -->
 - 2026-12-10: Social recap posted (L 60-63 vs NJIT Highlanders): https://hardwoodbricks.com/americaeast/games/401920872.html <!-- post:401920872:recap -->
+- 2026-12-17: Social preview posted: https://hardwoodbricks.com/caa/games/401926837.html <!-- post:401926837:preview -->
