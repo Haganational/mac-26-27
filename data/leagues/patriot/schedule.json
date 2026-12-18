@@ -5146,7 +5146,7 @@
     "key": null,
     "name": "Texas A&M Aggies",
     "abbr": "TA&M",
-    "score": null,
+    "score": 11,
     "winner": null
    },
    "away": {
@@ -5154,13 +5154,13 @@
     "key": "holy-cross",
     "name": "Holy Cross Crusaders",
     "abbr": "HC",
-    "score": null,
+    "score": 6,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "14:53 - 1st"
   },
   {
    "game_id": "401924942",
@@ -9578,5 +9578,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-18T00:12:54+00:00"
 }
