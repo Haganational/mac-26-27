@@ -16,7 +16,7 @@
     merv: ['Merv Crutch', 'MC', '#2f4f7f'], edwin: ['Edwin Sinclair', 'E', '#8a1c1c'], patty: ['Patty Gallagher', 'P', '#5a6b3a'],
   };
   const STOP = new Set('a an and are about any at be best by can could did do does for from get go how i in is it its me my of on or our should tell that the their there this to was we what whats when where which who why will with you your yall'.split(' '));
-  const PROMPTS = ['Who is the most mid team tonight?', 'Where are the odds?', 'What is the Lock Call?', 'Find me a game on TV tonight'];
+  const PROMPTS = ['Who is the most mid team tonight?', "What's the best game tomorrow night?", 'What is the Lock Call?', 'Find me a game on TV tonight'];
   const esc = (s) => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const fold = (s) => String(s).normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   const history = [];
@@ -65,6 +65,51 @@
       if (out.length >= 12) break;
     }
     return out;
+  }
+
+  // The slate: every edition's games for the next few days (site/crew.json, rebuilt with the site).
+  const SLATE = location.protocol === 'file:' ? null : location.origin + '/crew.json';
+  let slate = null, slateLoading = null;
+  function loadSlate() {
+    if (slate || !SLATE) return Promise.resolve(slate);
+    if (!slateLoading) slateLoading = fetch(SLATE).then(r => r.ok ? r.json() : null).then(j => (slate = j))
+      .catch(() => { slateLoading = null; return null; });
+    return slateLoading;
+  }
+  const ET = (d, o) => new Intl.DateTimeFormat(o ? 'en-US' : 'en-CA', { timeZone: 'America/New_York', ...(o || {}) }).format(d);
+  const WD = ['sunday', 'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday'];
+  const GSTOP = new Set('game games night tonight today tomorrow weekend watch play plays playing team teams good close best biggest upset line lines spread odds schedule slate matchup matchups worth tune time whos tv'.split(' '));
+  const SCHED = /\b(tonight|today|tomorrow|weekend|game|games|play|plays|playing|watch|tv|schedule|slate|matchup|tip|on tonight|upset|spread|line|sunday|monday|tuesday|wednesday|thursday|friday|saturday)\b/;
+  async function gamesFor(q) {
+    const s = await loadSlate();
+    if (!s || !Array.isArray(s.games) || !s.games.length) return null;
+    const now = new Date(), days = [0, 1, 2, 3].map(k => ET(new Date(now.getTime() + k * 864e5)));
+    const wd = (d) => new Date(d + 'T12:00:00Z').getUTCDay();
+    const f = fold(q);
+    const want = new Set();
+    if (/\b(tonight|today)\b/.test(f)) want.add(days[0]);
+    if (/\btomorrow\b/.test(f)) want.add(days[1]);
+    if (/\bweekend\b/.test(f)) days.forEach(d => { if (wd(d) === 0 || wd(d) === 6) want.add(d); });
+    days.forEach(d => { const n = WD[wd(d)]; if (new RegExp(`\\b(${n}|${n.slice(0, 3)})\\b`).test(f)) want.add(d); });
+    const toks = f.replace(/[^a-z0-9 ]+/g, ' ').split(/\s+/).filter(w => w.length >= 3 && !STOP.has(w) && !GSTOP.has(w));
+    const live = s.games.filter(g => g.day >= days[0]);
+    const leagues = new Set(live.map(g => fold(g.league)).filter(l => toks.includes(l)));
+    const named = (g) => toks.some(t => t.length >= 4 && new RegExp(`\\b${t}`).test(fold(g.away + ' ' + g.home)));
+    const team = live.filter(named);
+    if (!want.size && !team.length && !leagues.size && !SCHED.test(f)) return null;
+    const teamDays = team.map(g => g.day).sort().slice(0, 1);  // a team's next game: show that whole day's board too
+    const dayset = want.size ? want : new Set(team.length ? teamDays : days.slice(0, 2));
+    const pool = live.filter(g => dayset.has(g.day) && (!leagues.size || leagues.has(fold(g.league))))
+      .sort((a, b) => (a.day < b.day ? -1 : a.day > b.day ? 1 : b.watch - a.watch));
+    const rows = team.filter(g => !want.size || want.has(g.day)).slice(0, 10);
+    for (const g of pool) { if (rows.length >= 30) break; if (!rows.includes(g)) rows.push(g); }
+    const label = (d) => (d === days[0] ? 'Today ' : d === days[1] ? 'Tomorrow ' : '') +
+      new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { timeZone: 'UTC', weekday: 'short', month: 'short', day: 'numeric' });
+    return {
+      today_label: ET(now, { weekday: 'long', month: 'long', day: 'numeric' }),
+      games: rows.map(g => ({ ...g, d: label(g.day) })),
+      hits: rows.slice(0, 5).map(g => ({ t: `${g.away} ${g.neutral ? 'vs' : 'at'} ${g.home}`, u: g.u, k: 'Game', s: `${label(g.day)} ${g.when}` })),
+    };
   }
 
   function style() {
@@ -132,10 +177,13 @@
     log.insertAdjacentHTML('beforeend', `<div class="crew-q">${esc(q)}</div><div class="crew-dots">The crew is huddling…</div>`);
     log.scrollTop = log.scrollHeight;
     let res;
-    const hits = await hitsFor(q).catch(() => []);
+    const [found, sched] = await Promise.all([hitsFor(q).catch(() => []), gamesFor(q).catch(() => null)]);
+    const hits = [];
+    for (const h of (sched ? sched.hits : []).concat(found)) if (hits.length < 16 && !hits.some(x => x.u === h.u)) hits.push(h);
+    const slatePart = sched ? { today_label: sched.today_label, games: sched.games.map(({ hits: _, ...g }) => g) } : undefined;
     try {
       const r = await fetch(API, { method: 'POST', headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ q, hits, page: document.title.slice(0, 140), history: history.slice(-3) }) });
+        body: JSON.stringify({ q, hits, page: document.title.slice(0, 140), history: history.slice(-3), slate: slatePart }) });
       res = await r.json();
     } catch (e) {
       res = { lines: [{ who: 'brett', text: "Can't reach the crew right now. Plain search still works." }], links: [] };

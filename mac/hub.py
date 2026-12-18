@@ -862,6 +862,11 @@ def build(site_root: Path | None = None, base: str = SITE_BASE) -> Path:
     except Exception as e:  # noqa: BLE001 - search must never take the front page down
         print(f"find: skipped ({e})")
         n_find, n_players = 0, 0
+    try:  # crew.json: the slate the Ask the Crew box talks about (mac.crewslate)
+        from . import crewslate
+        print(f"crew slate: {crewslate.write(site_root)} games")
+    except Exception as e:  # noqa: BLE001 - the chat box must never take the front page down
+        print(f"crew slate: skipped ({e})")
     morning = morning_config()
     # Mid-Major Mid-Mornin' (Matthew, Dec 11 2026): each morning's issue is posted as a page, catalogued, and leads
     # the front page from press (7:52 AM ET) until 7:30 PM ET.
