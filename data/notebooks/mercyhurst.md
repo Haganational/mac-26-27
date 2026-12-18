@@ -66,7 +66,7 @@ Brian Kowalczyk edits The Erie Lantern and is still pinching himself that Mercyh
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 10
+- Social posts on their games: 11
 
 ## Log
 
@@ -107,3 +107,4 @@ Brian Kowalczyk edits The Erie Lantern and is still pinching himself that Mercyh
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/nec/games/401919834.html <!-- post:401919834:preview -->
 - 2026-12-17: L 67-75 at Northwestern Wildcats. Barometer 51 (steady). <!-- g:401919834 -->
 - 2026-12-17: Social recap posted (L 67-75 vs Northwestern Wildcats): https://hardwoodbricks.com/nec/games/401919834.html <!-- post:401919834:recap -->
+- 2026-12-18: Social preview posted: https://hardwoodbricks.com/a10/games/401911268.html <!-- post:401911268:preview -->

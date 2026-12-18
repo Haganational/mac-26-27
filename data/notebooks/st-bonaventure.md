@@ -67,7 +67,7 @@ Jasper Whitmore grew up in Olean, New York, the son of a machinist and a high sc
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -101,3 +101,4 @@ Jasper Whitmore grew up in Olean, New York, the son of a machinist and a high sc
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/a10/games/401911267.html <!-- post:401911267:preview -->
 - 2026-12-17: W 77-60 vs UAlbany Great Danes. Barometer 62 (steady). <!-- g:401911267 -->
 - 2026-12-17: Social recap posted (W 77-60 vs UAlbany Great Danes): https://hardwoodbricks.com/a10/games/401911267.html <!-- post:401911267:recap -->
+- 2026-12-18: Social preview posted: https://hardwoodbricks.com/a10/games/401911268.html <!-- post:401911268:preview -->

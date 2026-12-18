@@ -4411,21 +4411,21 @@
     "key": "oregon-state",
     "name": "Oregon State Beavers",
     "abbr": "ORST",
-    "score": 82,
-    "winner": null
+    "score": 107,
+    "winner": true
    },
    "away": {
     "espn_id": "325",
     "key": null,
     "name": "Cleveland State Vikings",
     "abbr": "CLE",
-    "score": 56,
-    "winner": null
+    "score": 76,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "7:40 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911463",
@@ -8520,5 +8520,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-18T04:16:17+00:00"
+ "live_at": "2026-12-18T05:08:08+00:00"
 }
