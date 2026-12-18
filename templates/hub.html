@@ -155,6 +155,7 @@
   </section>
   {% endif %}
   <script src="static/livenotes.js" defer></script>
+  <script src="static/crew.js?v={{ crew_v }}" defer data-index="find.json"></script>
 </div>
 
   {#- Newsstand right under Fieldhouse Notes (Matthew, Dec 12 2026: "elevate newstand under the notes, and the rest
@@ -210,6 +211,8 @@
       <div class="hits" id="fhits" hidden aria-live="polite"></div>
       <div id="fchips" hidden></div>
       <p>{{ n_schools }} schools · {{ n_conf }} conferences · {% if find_players %}{{ find_players }}{% else %}all under Conferences up top{% endif %}</p>
+      {#- Dual search (Matthew, Dec 17 2026): plain Find above, the crew's chat box below (static/crew.js). -#}
+      <div class="crew-box" data-crew-inline></div>
     </div>
   </section>
 
