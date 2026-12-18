@@ -112,3 +112,26 @@ def test_pod_picks_the_newest_show_up_to_the_day():
     p = mornin.pod(date(2026, 12, 11))
     assert p and p["title"].endswith("December 11") and not p["title"].startswith("JuiceBox Bi-Daily") and p["length"] == "3:30"
     assert mornin.pod(date(2026, 11, 1)) is None
+
+
+def test_email_and_record_use_the_pressed_card(tmp_path, monkeypatch):
+    """One card a day: after press, the email reuses the frozen card, and yesterday is graded from the frozen one."""
+    import json
+    from datetime import date, datetime, timezone
+    monkeypatch.setattr(mornin, "ISSUES", tmp_path)
+    card = {"day": "2026-12-16", "as_of": "2026-12-16T12:52:00+00:00", "games": 1, "priced": 1,
+            "plays": [{"kind": "total", "game": "g1", "side": "under", "line": 150.5, "label": "Under 150.5",
+                       "matchup": "A at B", "result": "loss", "final": "1-2"}]}
+    (tmp_path / "2026-12-16.json").write_text(json.dumps({"card": card}))
+    assert mornin.pressed_card(date(2026, 12, 16))["plays"][0]["label"] == "Under 150.5"
+    assert mornin.pressed_card(date(2026, 12, 15)) is None
+    printed = mornin._printed(date(2026, 12, 16))
+    assert printed["plays"][0]["label"] == "Under 150.5" and "result" not in printed["plays"][0]
+    monkeypatch.setattr(mornin.plays, "card", lambda *a, **k: {"day": a[0], "as_of": "x", "plays": []})
+    monkeypatch.setattr(mornin.tops, "final_scores", lambda: {})
+    for name in ("ledger", "papers", "top_notes", "pod"):
+        monkeypatch.setattr(mornin, name, lambda *a, **k: [])
+    after = mornin.build_data("2026-12-16", datetime(2026, 12, 16, 14, 32, tzinfo=timezone.utc))
+    assert after["card"]["as_of"] == "2026-12-16T12:52:00+00:00"
+    at_press = mornin.build_data("2026-12-16", mornin.press_time(date(2026, 12, 16)))
+    assert at_press["card"]["as_of"] == "x"
