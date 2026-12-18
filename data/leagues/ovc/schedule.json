@@ -4739,7 +4739,7 @@
     "key": null,
     "name": "Vanderbilt Commodores",
     "abbr": "VAN",
-    "score": null,
+    "score": 11,
     "winner": null
    },
    "away": {
@@ -4747,13 +4747,13 @@
     "key": "southern-indiana",
     "name": "Southern Indiana Screaming Eagles",
     "abbr": "USI",
-    "score": null,
+    "score": 12,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "13:27 - 1st"
   },
   {
    "game_id": "401926150",
@@ -8550,5 +8550,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-18T22:14:00+00:00"
 }

@@ -6817,21 +6817,21 @@
     "key": "loyola-chicago",
     "name": "Loyola Chicago Ramblers",
     "abbr": "LUC",
-    "score": 59,
-    "winner": null
+    "score": 72,
+    "winner": true
    },
    "away": {
     "espn_id": "2226",
     "key": null,
     "name": "Florida Atlantic Owls",
     "abbr": "FAU",
-    "score": 46,
-    "winner": null
+    "score": 50,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "4:15 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401925777",
@@ -13178,5 +13178,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-18T20:50:07+00:00"
+ "live_at": "2026-12-18T21:40:38+00:00"
 }

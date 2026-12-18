@@ -16,9 +16,9 @@ _FAU (American). Anchors are fictional AI personas, not affiliated with any scho
 
 ## Barometer
 
-**53 of 100, steady.** Record 7-4 (0-0 in conference), streak L1, last five LWLWL.
+**45 of 100, steady.** Record 7-5 (0-0 in conference), streak L2, last five WLWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often the editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often the editorializes: 63% of stories right now.
 
 ## School and town
 
@@ -60,7 +60,7 @@ _FAU (American). Anchors are fictional AI personas, not affiliated with any scho
 ## What we've made about them
 
 - Film: *Owlcatraz (Part I)* (https://youtu.be/EWtQcKFFuto). Our film on the 2013 fight over a private prison company's name on FAU's stadium. Part one of two.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -91,3 +91,5 @@ _FAU (American). Anchors are fictional AI personas, not affiliated with any scho
 - 2026-12-12: W 82-71 vs (neutral) VCU Rams. Barometer 66 (buoyant). <!-- g:401920205 -->
 - 2026-12-12: Social recap posted (W 82-71 vs VCU Rams): https://hardwoodbricks.com/a10/games/401920205.html <!-- post:401920205:recap -->
 - 2026-12-17: Social preview posted: https://hardwoodbricks.com/a10/games/401911235.html <!-- post:401911235:preview -->
+- 2026-12-18: L 50-72 vs (neutral) Loyola Chicago Ramblers. Barometer 45 (steady). <!-- g:401911235 -->
+- 2026-12-18: Social recap posted (L 50-72 vs Loyola Chicago Ramblers): https://hardwoodbricks.com/a10/games/401911235.html <!-- post:401911235:recap -->
