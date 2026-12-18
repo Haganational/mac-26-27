@@ -5238,7 +5238,7 @@
     "key": "uic",
     "name": "UIC Flames",
     "abbr": "UIC",
-    "score": null,
+    "score": 20,
     "winner": null
    },
    "away": {
@@ -5246,13 +5246,13 @@
     "key": null,
     "name": "Charlotte 49ers",
     "abbr": "CLT",
-    "score": null,
+    "score": 12,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "6:43 - 1st"
   },
   {
    "game_id": "401925777",
@@ -9938,5 +9938,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-18T01:25:42+00:00"
+ "live_at": "2026-12-18T17:31:32+00:00"
 }
