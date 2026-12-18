@@ -5030,7 +5030,7 @@
     "key": "houston-christian",
     "name": "Houston Christian Huskies",
     "abbr": "HCU",
-    "score": null,
+    "score": 19,
     "winner": null
    },
    "away": {
@@ -5038,13 +5038,13 @@
     "key": "nicholls",
     "name": "Nicholls Colonels",
     "abbr": "NICH",
-    "score": null,
+    "score": 15,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "12:08 - 1st"
   },
   {
    "game_id": "401924958",
@@ -10436,5 +10436,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-18T01:48:27+00:00"
 }

@@ -6343,7 +6343,7 @@
     "key": null,
     "name": "Howard Bison",
     "abbr": "HOW",
-    "score": null,
+    "score": 27,
     "winner": null
    },
    "away": {
@@ -6351,13 +6351,13 @@
     "key": "nc-at",
     "name": "North Carolina A&T Aggies",
     "abbr": "NCAT",
-    "score": null,
+    "score": 24,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "4:18 - 1st"
   },
   {
    "game_id": "401926837",
@@ -12124,5 +12124,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-18T01:40:47+00:00"
 }
