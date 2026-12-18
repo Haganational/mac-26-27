@@ -98,3 +98,4 @@ Megan Costa edits The Easton Chronicle and grades every Skyhawks performance lik
 - 2026-12-14: Social preview posted: https://hardwoodbricks.com/nec/games/401919854.html <!-- post:401919854:preview -->
 - 2026-12-15: W 100-46 vs Regis College Pride. Barometer 63 (steady). <!-- g:401919854 -->
 - 2026-12-15: Social recap posted (W 100-46 vs Regis College Pride): https://hardwoodbricks.com/nec/games/401919854.html <!-- post:401919854:recap -->
+- 2026-12-18: Social preview posted: https://hardwoodbricks.com/games/401911059.html <!-- post:401911059:preview -->

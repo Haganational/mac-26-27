@@ -102,3 +102,4 @@ Hannah Lindqvist grew up in a Muncie apartment over a tire shop, keeping a color
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/games/401911054.html <!-- post:401911054:preview -->
 - 2026-12-17: L 78-83 vs Ohio. Barometer 41 (testy). <!-- g:401911054 -->
 - 2026-12-17: Social recap posted (L 78-83 vs Ohio): https://hardwoodbricks.com/games/401911054.html <!-- post:401911054:recap -->
+- 2026-12-18: Social preview posted: https://hardwoodbricks.com/games/401911058.html <!-- post:401911058:preview -->
