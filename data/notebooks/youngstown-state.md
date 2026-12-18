@@ -27,9 +27,9 @@ Brett Callahan grew up in Struthers, Ohio, the son of a steelworker and a lunch 
 
 ## Barometer
 
-**46 of 100, steady.** Record 6-6 (2-0 in conference), streak L2, last five WWWLL.
+**56 of 100, steady.** Record 7-6 (2-0 in conference), streak W1, last five WWLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Brett editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Brett editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -74,7 +74,7 @@ Brett Callahan grew up in Struthers, Ohio, the son of a steelworker and a lunch 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -109,3 +109,5 @@ Brett Callahan grew up in Struthers, Ohio, the son of a steelworker and a lunch 
 - 2026-12-16: L 64-94 at Ole Miss Rebels. Barometer 46 (steady). <!-- g:401920754 -->
 - 2026-12-16: Social recap posted (L 64-94 vs Ole Miss Rebels): https://hardwoodbricks.com/horizon/games/401920754.html <!-- post:401920754:recap -->
 - 2026-12-17: Social preview posted: https://hardwoodbricks.com/horizon/games/401920755.html <!-- post:401920755:preview -->
+- 2026-12-18: W 127-56 vs Penn State Shenango Nittany Lions. Barometer 56 (steady). <!-- g:401920755 -->
+- 2026-12-18: Social recap posted (W 127-56 vs Penn State Shenango Nittany Lions): https://hardwoodbricks.com/horizon/games/401920755.html <!-- post:401920755:recap -->
