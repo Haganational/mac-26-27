@@ -708,7 +708,9 @@ def render_site() -> str:
             x["age"] = hub._age(datetime.fromisoformat(x["published"].replace("Z", "+00:00")), now_utc)
         except ValueError:
             x["age"] = ""
-    write_front(index.render(d=data, desk=desk[:6], around=around, scene=scene, window=window_rows, house=house, data_json=json.dumps(data).replace("</", "<\\/")))
+    # The AAO News Service wire (Dec 18 2026): this conference's newest wire stories get their own red strip.
+    wire_front = [n for n in dispatches if n.get("wire")][:4]
+    write_front(index.render(d=data, desk=desk[:6], wire=wire_front, around=around, scene=scene, window=window_rows, house=house, data_json=json.dumps(data).replace("</", "<\\/")))
     # Schedule & TV: this week's grid plus every game, with lines, model and rest/travel for the next 8 days.
     (SITE_DIR / "tv.html").write_text(env.get_template("tv.html").render(
         d=data, weeks=schedule_view.group_by_week(season), counts=schedule_view.tv_counts(season, TEAMS),
@@ -948,6 +950,8 @@ def render_notes(env: Environment, data: dict[str, Any], season: list[dict[str, 
         if n.get("video") and n.get("clip") and not n.get("photos"):
             continue
         kick = {"elevators": "Elevators", "watch": "All-Conference Watch"}.get((n.get("box") or {}).get("kind", ""), "Fieldhouse Notes")
+        if n.get("wire"):
+            kick = "AAO News Service"
         kicker, title = f"{kick} · {LEAGUE.short}", n.get("title") or dispatch_title(n) or "Fieldhouse Notes"
         deck, by = (n.get("text") or "")[:220], n.get("author") or ""
         try:
@@ -956,7 +960,7 @@ def render_notes(env: Environment, data: dict[str, Any], season: list[dict[str, 
                 site_chrome.photo_card(SITE_DIR / "static" / "og" / f"note-{n['slug']}.jpg", photo, kicker, title, deck, by)
                 n["card"] = f"static/og/note-{n['slug']}.jpg"
             elif not n.get("photos"):
-                color = next((team_color[k] for k in n.get("teams") or [] if team_color.get(k)), site_chrome.BRAND)
+                color = "#9f1820" if n.get("wire") else next((team_color[k] for k in n.get("teams") or [] if team_color.get(k)), site_chrome.BRAND)
                 site_chrome.poster_card(SITE_DIR / "static" / "og" / f"note-{n['slug']}.png", kicker, title, deck, by, color)
                 n["card"] = f"static/og/note-{n['slug']}.png"
         except Exception as exc:  # noqa: BLE001 - a preview image must never stop the page
@@ -984,11 +988,13 @@ def render_notes(env: Environment, data: dict[str, Any], season: list[dict[str, 
                   "datePublished": n["published"], "dateModified": n["published"],
                   "mainEntityOfPage": f"{site_chrome.SITE_URL}articles/{n['slug']}.html",
                   "description": n["text"][:200],
-                  "author": ({"@type": "Person", "name": n["author"]} if n.get("author")
+                  "author": ({"@type": "Organization" if n.get("wire") else "Person", "name": n["author"]} if n.get("author")
                              else {"@type": "Organization", "name": "Hardwood Bricks", "url": "https://hardwoodbricks.com/"}),
                   "publisher": {"@type": "Organization", "name": "Hardwood Bricks", "url": "https://hardwoodbricks.com/"}}
             if n["photos"]:
                 ld["image"] = [f"{site_chrome.SITE_URL}{ph['src']}" for ph in n["photos"][:3]]
+            if n.get("dateline"):
+                ld["dateline"] = n["dateline"]
             about = [t for t in data["teams"] if t["key"] in n["teams"]]
             if n.get("tags"):
                 ld["keywords"] = ", ".join(t["name"] for t in n["tags"])

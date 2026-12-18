@@ -72,7 +72,7 @@ class Drive:
     def list(self, q: str) -> list[dict]:
         out, page = [], None
         while True:
-            p = {"q": q, "fields": "nextPageToken,files(id,name,mimeType,modifiedTime,size,parents)", "pageSize": 100,
+            p = {"q": q, "fields": "nextPageToken,files(id,name,mimeType,modifiedTime,createdTime,size,parents)", "pageSize": 100,
                  "includeItemsFromAllDrives": "true"}
             if page:
                 p["pageToken"] = page
@@ -208,6 +208,12 @@ def main() -> int:
         else:
             print(f'No "{BOX_NAME}" folder is shared with the service account yet.')
     filed = inbox.run()
+    if drive:  # the AAO News Service wire (mac.wire, Dec 18 2026): its own Drive folder, same service account
+        from . import wire
+        try:
+            filed = list(filed) + wire.run_drive(drive)
+        except Exception as e:  # a wire problem never blocks Matthew's own stories
+            print(f"wire failed: {e}")
     if got and drive and box:
         posted = drive.posted_folder(box)
         for fid, name in got:

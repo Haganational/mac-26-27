@@ -175,6 +175,14 @@
   </section>
   {% endif %}
 
+  {% if wire %}
+  <section id="wire" class="wirestrip">
+    <div class="sechead"><h2>From the wire</h2><span class="dim">AAO News Service, filed for Hardwood Bricks</span><a class="more" href="notes.html">All Fieldhouse Notes →</a></div>
+    <div class="wire-grid">{% for n in wire %}<a class="dispatch k-wire wire-card" href="{{ n.href }}"><span class="wire-slug">AAO · {% if n.dateline %}{{ n.dateline.split('·')[0].strip() }}{% else %}{{ n.date }}{% endif %}</span><b>{{ n.title }}</b><span class="wire-dek">{{ n.text|truncate(150) }}</span></a>{% endfor %}</div>
+    <style>.wire-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}.wire-card{display:flex;flex-direction:column;gap:6px;text-decoration:none!important}.wire-card b{font-size:17px;line-height:1.25}.wire-card .wire-slug{margin:0;font-size:11px}.wire-dek{font-size:13.5px;line-height:1.45;opacity:.9}</style>
+  </section>
+  {% endif %}
+
   {% if scene %}
   <section id="scene" class="scene">
     <div class="sechead"><h2>Setting the scene</h2><span class="dim">From the research desk, one note per game</span></div>
