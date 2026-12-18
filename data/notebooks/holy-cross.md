@@ -70,7 +70,7 @@ Frank Moriarty edits The Worcester Clarion and believes every Crusaders win dese
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -106,3 +106,4 @@ Frank Moriarty edits The Worcester Clarion and believes every Crusaders win dese
 - 2026-12-16: Social preview posted: https://hardwoodbricks.com/patriot/games/401920813.html <!-- post:401920813:preview -->
 - 2026-12-18: L 70-86 at Texas A&M Aggies. Barometer 44 (testy). <!-- g:401920813 -->
 - 2026-12-18: Social recap posted (L 70-86 vs Texas A&M Aggies): https://hardwoodbricks.com/patriot/games/401920813.html <!-- post:401920813:recap -->
+- 2026-12-18: Social preview posted: https://hardwoodbricks.com/patriot/games/401919053.html <!-- post:401919053:preview -->
