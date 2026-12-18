@@ -71,7 +71,7 @@ Lance Montgomery spent ten years as the warm-up comic for television game shows 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -106,3 +106,4 @@ Lance Montgomery spent ten years as the warm-up comic for television game shows 
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/wcc/games/401917571.html <!-- post:401917571:preview -->
 - 2026-12-14: W 75-56 vs (neutral) McNeese Cowboys. Barometer 56 (steady). <!-- g:401917571 -->
 - 2026-12-14: Social recap posted (W 75-56 vs McNeese Cowboys): https://hardwoodbricks.com/wcc/games/401917571.html <!-- post:401917571:recap -->
+- 2026-12-18: Social preview posted: https://hardwoodbricks.com/bigwest/games/401917581.html <!-- post:401917581:preview -->

@@ -66,7 +66,7 @@ Ramon Cisneros grew up in East Bakersfield, the son of farmworkers, and spent tw
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 3
+- Social posts on their games: 4
 
 ## Log
 
@@ -96,3 +96,4 @@ Ramon Cisneros grew up in East Bakersfield, the son of farmworkers, and spent tw
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/bigwest/games/401920140.html <!-- post:401920140:preview -->
 - 2026-12-13: W 101-70 vs Whittier Poets. Barometer 55 (steady). <!-- g:401920140 -->
 - 2026-12-13: Social recap posted (W 101-70 vs Whittier Poets): https://hardwoodbricks.com/bigwest/games/401920140.html <!-- post:401920140:recap -->
+- 2026-12-18: Social preview posted: https://hardwoodbricks.com/bigwest/games/401917581.html <!-- post:401917581:preview -->

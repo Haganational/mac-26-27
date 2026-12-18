@@ -68,7 +68,7 @@ Darlene Pickett ran cattle outside Laramie for forty years, raised three kids an
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -102,3 +102,4 @@ Darlene Pickett ran cattle outside Laramie for forty years, raised three kids an
 - 2026-12-13: Social preview posted: https://hardwoodbricks.com/mw/games/401924924.html <!-- post:401924924:preview -->
 - 2026-12-15: W 88-79 vs Winthrop Eagles. Barometer 65 (buoyant). <!-- g:401924924 -->
 - 2026-12-15: Social recap posted (W 88-79 vs Winthrop Eagles): https://hardwoodbricks.com/mw/games/401924924.html <!-- post:401924924:recap -->
+- 2026-12-18: Social preview posted: https://hardwoodbricks.com/mw/games/401917580.html <!-- post:401917580:preview -->

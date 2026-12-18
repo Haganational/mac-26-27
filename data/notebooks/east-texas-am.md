@@ -99,3 +99,4 @@ Earl Whitlock has lived in Commerce all his life and ran the feed store on the s
 - 2026-12-14: Social preview posted: https://hardwoodbricks.com/southland/games/401917943.html <!-- post:401917943:preview -->
 - 2026-12-16: L 87-93 at Central Arkansas Bears. Barometer 24 (despondent). <!-- g:401917943 -->
 - 2026-12-16: Social recap posted (L 87-93 vs Central Arkansas Bears): https://hardwoodbricks.com/southland/games/401917943.html <!-- post:401917943:recap -->
+- 2026-12-18: Social preview posted: https://hardwoodbricks.com/southland/games/401920822.html <!-- post:401920822:preview -->

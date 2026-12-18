@@ -70,7 +70,7 @@ Travis Kell taught high school history in Huntsville for thirty-four years and s
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -102,3 +102,4 @@ Travis Kell taught high school history in Huntsville for thirty-four years and s
 - 2026-12-14: Social preview posted: https://hardwoodbricks.com/cusa/games/401928798.html <!-- post:401928798:preview -->
 - 2026-12-16: W 71-67 at Omaha Mavericks. Barometer 52 (steady). <!-- g:401928798 -->
 - 2026-12-16: Social recap posted (W 71-67 vs Omaha Mavericks): https://hardwoodbricks.com/cusa/games/401928798.html <!-- post:401928798:recap -->
+- 2026-12-18: Social preview posted: https://hardwoodbricks.com/cusa/games/401921761.html <!-- post:401921761:preview -->
