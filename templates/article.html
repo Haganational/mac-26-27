@@ -25,8 +25,9 @@
 <body>
 {{ L.topbar(root="../", active="notes.html") }}
 <main id="main">
-  <nav class="crumbs"><a href="../{{ home }}">{{ site_name }}</a> <span class="dim">/</span> <a href="../notes.html">Fieldhouse Notes</a> <span class="dim">/</span> {{ 'Article' if n.article else 'Dispatch' }}</nav>
+  <nav class="crumbs"><a href="../{{ home }}">{{ site_name }}</a> <span class="dim">/</span> <a href="../notes.html">Fieldhouse Notes</a> <span class="dim">/</span> {{ 'Wire' if n.wire else ('Article' if n.article else 'Dispatch') }}</nav>
   <article class="article dispatch k-{{ n.kind }}" id="n-{{ n.slug }}">
+    {% if n.wire %}<div class="wire-slug">AAO News Service · Wire</div>{% endif %}
     <div class="meta"><span class="fh-kind">{{ L.kind_icon(n.kind, 15) }} {{ n.kind_label }}</span> · {{ n.date }}
       {%- for t in n.teams %}{% set tm = nav_teams|selectattr('key', 'equalto', t)|first %}{% if tm %} · <a href="../teams/{{ t }}.html">{{ tm.short }}</a>{% endif %}{% endfor %}
       <a class="author-only edit" href="../desk.html?edit={{ n.file|urlencode }}">edit</a>
@@ -38,6 +39,7 @@
       {%- for t in n.game.teams %}{% set tm = nav_teams|selectattr('key', 'equalto', t)|first %}{% if tm %} · <a href="../teams/{{ t }}.html">{{ tm.short }}</a>{% endif %}{% endfor %}</p>{% endif %}
     {% if n.author %}{{ L.byline(n, "../") }}{% endif %}
     {% if n.box %}{{ BX.box(n.box, "../") }}{% endif %}
+    {% if n.wire and n.dateline %}<p class="dateline">{{ n.dateline }}</p>{% endif %}
     <div class="body">{{ n.html|safe }}</div>
     {% if n.video and n.clip %}<figure class="clip clip-{{ n.clip_shape }}"><iframe src="https://www.youtube-nocookie.com/embed/{{ n.video.id }}?rel=0&amp;playsinline=1" title="{{ n.title or 'Video' }}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></figure><style>.clip{margin:12px 0;max-width:640px}.clip iframe{width:100%;aspect-ratio:16/9;border:0;display:block;background:#000}.clip-vertical{max-width:340px}.clip-vertical iframe{aspect-ratio:9/16}</style>
   {% elif n.video %}<p class="on-video"><a href="{{ n.video.url }}" target="_blank" rel="noopener">▶ On the video: {{ n.video.title }}</a></p>{% endif %}

@@ -1,4 +1,5 @@
 @import url("https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@400;500;600;700&family=Sofia+Sans+Extra+Condensed:wght@500;600;700;800&family=Zilla+Slab:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&display=swap"); /* AAO wire face */
 :root {
   color-scheme: light;
   --page: #f9f9f7; --surface: #fcfcfb; --ink: #0b0b0b; --ink-2: #52514e; --muted: #898781;
@@ -1705,3 +1706,23 @@ section h2 a { color: inherit; }
 .wall .tb-nav > a, .wall .tb-teams > summary { color: #e8dcc0; }
 .wall .tb-nav > a:hover, .wall .tb-teams > summary:hover, .wall .tb-nav > a.on, .wall .tb-teams.on > summary { color: #fbf3dc; }
 .rib { background: var(--hunter); } .rib-hd { background: var(--hunter-ink); box-shadow: 0 0 0 100vmax var(--hunter-ink); } .rib .g { border-right-color: rgba(201,163,106,.35); }
+
+/* AAO News Service wire stories (Dec 18 2026, Matthew: "use a red background and its own font"): a wire-red sheet
+   set in Courier Prime, the teletype face, wherever the story runs (team, player, conference, tag and article pages). */
+.dispatch.k-wire { --wire-red: #9f1820; --wire-ink: #fbf1e2; background: var(--wire-red); color: var(--wire-ink);
+  font-family: "Courier Prime", "Courier New", ui-monospace, monospace; padding: 14px 18px 16px; border-radius: 0;
+  border: 0; border-top: 4px double rgba(251, 241, 226, .55); }
+.dispatch.k-wire a { color: var(--wire-ink); text-decoration: underline; text-decoration-color: rgba(251, 241, 226, .55); text-underline-offset: 3px; }
+.dispatch.k-wire a:hover { text-decoration-color: var(--wire-ink); }
+.dispatch.k-wire h1, .dispatch.k-wire h3, .dispatch.k-wire .body, .dispatch.k-wire .byline { font-family: inherit; color: var(--wire-ink); }
+.dispatch.k-wire h1, .dispatch.k-wire h3 { font-weight: 700; letter-spacing: -.01em; }
+.dispatch.k-wire .meta, .dispatch.k-wire .dim, .dispatch.k-wire .by-title, .dispatch.k-wire .read-on { color: rgba(251, 241, 226, .78); }
+.dispatch.k-wire .wire-slug { font-size: 12px; letter-spacing: .18em; text-transform: uppercase; font-weight: 700;
+  border-bottom: 1px solid rgba(251, 241, 226, .4); padding-bottom: 6px; margin-bottom: 8px; }
+.dispatch.k-wire .dateline { font-weight: 700; text-transform: uppercase; letter-spacing: .04em; }
+.dispatch.k-wire .tagrow a { color: var(--wire-ink); }
+.dispatch.k-wire .send, .dispatch.k-wire .send * { color: var(--wire-ink); border-color: rgba(251, 241, 226, .5); }
+article.article.k-wire { max-width: 760px; padding: 22px 26px 26px; }
+article.article.k-wire .body { font-size: 16.5px; line-height: 1.7; }
+@media print { .dispatch.k-wire { background: none; color: #000; } .dispatch.k-wire * { color: #000 !important; } }
+.dispatch.k-wire .fh-kind, .dispatch.k-wire .fh-kind svg { color: rgba(251, 241, 226, .85); }

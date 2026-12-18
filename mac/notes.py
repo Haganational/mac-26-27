@@ -157,12 +157,13 @@ KINDS: dict[str, tuple[str, str]] = {
     "paper": ("Newspaper", '<path d="M3 4h11v11.5a1.5 1.5 0 0 0 1.5 1.5H4.5A1.5 1.5 0 0 1 3 15.5zM14 7h3v8.5a1.5 1.5 0 0 1-1.5 1.5M5.5 7h6M5.5 10h6M5.5 13h4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>'),
     "tv": ("Television", '<path d="M2.5 6h15v9h-15zM7 18h6M7 2.5 10 6l3-3.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>'),
     "computer": ("Computer", '<path d="M4 4.5h12v8H4zM2 15.5h16l-1.5-3h-13zM8.5 14h3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>'),
+    "wire": ("Wire", '<path d="M3 5h14v9H3zM6 17h8M5.5 8h3M10 8h4.5M5.5 11h6M13 11h1.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>'),
     "arena": ("Arena, in person", '<path d="M2 16h16M3 16V9.5C3 7 6.1 5 10 5s7 2 7 4.5V16M6 16v-4.5M10 16v-5M14 16v-4.5M3 10h14M10 5V2.5l3 1-3 1" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>'),
 }
 ALIASES = {"telephone": "phone", "call": "phone", "phone": "phone", "newspaper": "paper", "paper": "paper", "print": "paper",
            "television": "tv", "tv": "tv", "broadcast": "tv", "arena": "arena", "in person": "arena", "in-person": "arena",
            "inperson": "arena", "live": "arena", "fieldhouse": "arena",
-           "computer": "computer", "laptop": "computer", "desk": "computer", "online": "computer"}
+           "computer": "computer", "laptop": "computer", "desk": "computer", "online": "computer", "wire": "wire"}
 
 
 def unfiled(meta: dict[str, str]) -> bool:
@@ -323,6 +324,9 @@ def load(notes_dir: Path | None = None, include_drafts: bool = False,
             "ref": ref_of(meta.get("ref")),
             "tags": _tags(meta, body),
             "article": (meta.get("format") or "").lower() == "article",
+            # A wire service story (wire: aao, Dec 18 2026): its own look (red sheet, Courier Prime) and its dateline.
+            "wire": (meta.get("wire") or "").strip().lower() or None,
+            "dateline": meta.get("dateline") or "",
             "href": href_of(meta, path.stem),
             "front": front_flag(meta),
             "box": _box(meta.get("box")),
@@ -409,10 +413,17 @@ def for_team(dispatches: list[dict[str, Any]], team_key: str) -> list[dict[str, 
 
 
 def by_player(dispatches: list[dict[str, Any]]) -> dict[str, list[dict[str, Any]]]:
+    """Player id -> the dispatches filed with that player, plus (Dec 18 2026) every story whose tags name them, so a
+    wire story or article that turns on a player runs on the player's page too."""
     out: dict[str, list[dict[str, Any]]] = {}
     for d in dispatches:
-        if d["player"]:
-            out.setdefault(str(d["player"]), []).append(d)
+        ids = [str(d["player"])] if d["player"] else []
+        for t in d.get("tags") or []:
+            m = re.search(r"players/(?:[\w-]*?-)?(\d+)\.html$", t.get("href") or "") if t.get("kind") == "Player" else None
+            if m and m.group(1) not in ids:
+                ids.append(m.group(1))
+        for pid in ids:
+            out.setdefault(pid, []).append(d)
     return out
 
 
