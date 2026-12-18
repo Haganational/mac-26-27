@@ -123,11 +123,12 @@
       <div class="sd-in"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13 13l4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
       <input type="search" placeholder="Team, player, coach, game, page…" aria-label="Search" autocomplete="off" spellcheck="false"><kbd>Esc</kbd></div>
       <ul class="sd-res" role="listbox"></ul>
-      <div class="sd-foot"><span><kbd>↑</kbd><kbd>↓</kbd> move</span><span><kbd>Enter</kbd> open</span><span>Try “Toledo”, “ESPN+”, “odds”, a player or a jersey like “#5”</span></div></div>`;
+      <div class="sd-foot"><span><kbd>↑</kbd><kbd>↓</kbd> move</span><span><kbd>Enter</kbd> open</span><span>Try “Toledo”, “ESPN+”, “odds”, a player or a jersey like “#5”</span><button type="button" class="sd-crew">Ask the Crew instead</button></div></div>`;
     document.body.appendChild(m);
     const input = $('input', m), list = $('.sd-res', m);
     m.addEventListener('click', (e) => { if (e.target === m) close(); });
     input.addEventListener('input', () => render(input.value));
+    $('.sd-crew', m).addEventListener('click', () => { const v = input.value; close(); if (window.HBCrew) window.HBCrew.open(v); });
     input.addEventListener('keydown', (e) => {
       if (e.key === 'ArrowDown') { e.preventDefault(); sel = Math.min(sel + 1, results.length - 1); paint(); }
       else if (e.key === 'ArrowUp') { e.preventDefault(); sel = Math.max(sel - 1, 0); paint(); }
@@ -163,7 +164,7 @@
     }
     sel = 0;
     list.innerHTML = results.length ? results.map((r, i) => `<li data-i="${i}" role="option"><a href="${esc(ROOT + r.u)}" class="${r.c ? 't-' + esc(r.c) : ''}"><span class="sd-k k-${esc(r.k)}">${esc(r.k)}</span><span class="sd-t">${esc(r.t)}${r.s ? `<small>${esc(r.s)}</small>` : ''}</span>${r.c ? '<i class="sd-dot"></i>' : ''}</a></li>`).join('')
-      : `<li class="sd-empty">Nothing matches “${esc(qraw)}”.</li>`;
+      : `<li class="sd-empty">Nothing matches “${esc(qraw)}”.${window.HBCrew ? ' <a href="#" data-crew data-crew-q="' + esc(qraw) + '">Ask the Crew</a>' : ''}</li>`;
     $$('li[data-i] a', list).forEach((a, i) => a.addEventListener('click', (e) => { e.preventDefault(); go(results[i]); }));
     paint();
   }

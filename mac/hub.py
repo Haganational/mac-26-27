@@ -818,6 +818,7 @@ def build(site_root: Path | None = None, base: str = SITE_BASE) -> Path:
     import hashlib
     env.globals["specs_v"] = hashlib.sha1((TEMPLATES_DIR / "static" / "specs.js").read_bytes()).hexdigest()[:8]
     env.globals["desk_v"] = hashlib.sha1((TEMPLATES_DIR / "static" / "desk.js").read_bytes()).hexdigest()[:8]
+    env.globals["crew_v"] = hashlib.sha1((TEMPLATES_DIR / "static" / "crew.js").read_bytes()).hexdigest()[:8]
     env.globals["game_link"] = game_links(site_root)  # every game name on a hub page links its game page
     env.globals.update(n_conf=len(eds), n_schools=sum(len(LEAGUES[e["key"]].teams) for e in eds if e["key"] in LEAGUES))
     now = datetime.now(timezone.utc)
