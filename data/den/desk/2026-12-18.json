@@ -13,7 +13,7 @@
    "school": "Montana",
    "tag": "AI anchor"
   },
-  "max": 177,
+  "max": 178,
   "picks": [
    {
     "abbr": "MONT",
@@ -34,19 +34,8 @@
     "side": "home",
     "team_id": "2166",
     "tip": "2026-12-19T00:00Z",
-    "why": "Our ratings 82%, pregame win chance 63%.",
-    "worth": 37
-   },
-   {
-    "abbr": "LUC",
-    "game_id": "401911235",
-    "kind": "ratings",
-    "short": "Loyola Chicago",
-    "side": "home",
-    "team_id": "2350",
-    "tip": "2026-12-18T19:00Z",
-    "why": "Our ratings 66%, pregame win chance 56%.",
-    "worth": 44
+    "why": "Our ratings 82%, pregame win chance 62%.",
+    "worth": 38
    },
    {
     "abbr": "NEV",
@@ -58,6 +47,17 @@
     "tip": "2026-12-18T21:30Z",
     "why": "Our ratings 76%, pregame win chance 65%.",
     "worth": 35
+   },
+   {
+    "abbr": "LUC",
+    "game_id": "401911235",
+    "kind": "ratings",
+    "short": "Loyola Chicago",
+    "side": "home",
+    "team_id": "2350",
+    "tip": "2026-12-18T19:00Z",
+    "why": "Our ratings 66%, pregame win chance 56%.",
+    "worth": 44
    }
   ],
   "rule": "Pick 1 is the anchor's own school. Picks 2 to 4 are where our ratings disagree most with the pregame win chance, on our ratings' side."
@@ -157,7 +157,7 @@
    "team_id": "315",
    "tip": "2026-12-18T23:30Z",
    "why": "Homer pick.",
-   "worth": 48
+   "worth": 45
   },
   {
    "abbr": "BING",
@@ -169,7 +169,7 @@
    "team_id": "2066",
    "tip": "2026-12-18T23:30Z",
    "why": "Homer pick.",
-   "worth": 52
+   "worth": 55
   },
   {
    "abbr": "STBK",
@@ -205,7 +205,7 @@
    "team_id": "2247",
    "tip": "2026-12-19T00:00Z",
    "why": "Homer pick.",
-   "worth": 94
+   "worth": 95
   },
   {
    "abbr": "RICH",
@@ -217,7 +217,7 @@
    "team_id": "257",
    "tip": "2026-12-19T00:00Z",
    "why": "Homer pick.",
-   "worth": 29
+   "worth": 30
   },
   {
    "abbr": "W&M",
@@ -229,7 +229,7 @@
    "team_id": "2729",
    "tip": "2026-12-19T00:00Z",
    "why": "Homer pick.",
-   "worth": 71
+   "worth": 70
   },
   {
    "abbr": "ECU",
@@ -265,7 +265,7 @@
    "team_id": "2352",
    "tip": "2026-12-19T00:00Z",
    "why": "Homer pick.",
-   "worth": 57
+   "worth": 56
   },
   {
    "abbr": "FDU",
@@ -277,7 +277,7 @@
    "team_id": "161",
    "tip": "2026-12-19T00:00Z",
    "why": "Homer pick.",
-   "worth": 43
+   "worth": 44
   },
   {
    "abbr": "SPU",
@@ -313,7 +313,7 @@
    "team_id": "232",
    "tip": "2026-12-19T00:00Z",
    "why": "Homer pick.",
-   "worth": 14
+   "worth": 15
   },
   {
    "abbr": "UNCO",
@@ -337,7 +337,7 @@
    "team_id": "2166",
    "tip": "2026-12-19T00:00Z",
    "why": "Homer pick.",
-   "worth": 37
+   "worth": 38
   },
   {
    "abbr": "DRKE",
@@ -349,7 +349,7 @@
    "team_id": "2181",
    "tip": "2026-12-19T00:00Z",
    "why": "Homer pick.",
-   "worth": 63
+   "worth": 62
   },
   {
    "abbr": "VAL",
@@ -385,7 +385,7 @@
    "team_id": "2571",
    "tip": "2026-12-19T00:00Z",
    "why": "Homer pick.",
-   "worth": 40
+   "worth": 39
   },
   {
    "abbr": "TULN",
@@ -397,7 +397,7 @@
    "team_id": "2655",
    "tip": "2026-12-19T00:30Z",
    "why": "Homer pick.",
-   "worth": 11
+   "worth": 12
   },
   {
    "abbr": "MVSU",
@@ -469,7 +469,7 @@
    "team_id": "71",
    "tip": "2026-12-19T01:00Z",
    "why": "Homer pick.",
-   "worth": 56
+   "worth": 57
   },
   {
    "abbr": "BEL",
@@ -481,7 +481,7 @@
    "team_id": "2057",
    "tip": "2026-12-19T01:00Z",
    "why": "Homer pick.",
-   "worth": 44
+   "worth": 43
   },
   {
    "abbr": "SIU",
@@ -505,7 +505,7 @@
    "team_id": "2460",
    "tip": "2026-12-19T01:00Z",
    "why": "Homer pick.",
-   "worth": 76
+   "worth": 75
   },
   {
    "abbr": "UCR",
@@ -541,7 +541,7 @@
    "team_id": "2005",
    "tip": "2026-12-19T01:30Z",
    "why": "Homer pick.",
-   "worth": 22
+   "worth": 21
   },
   {
    "abbr": "ALST",
@@ -553,7 +553,7 @@
    "team_id": "2011",
    "tip": "2026-12-19T01:30Z",
    "why": "Homer pick.",
-   "worth": 78
+   "worth": 79
   },
   {
    "abbr": "MONT",
@@ -661,7 +661,7 @@
    "team_id": "300",
    "tip": "2026-12-19T03:00Z",
    "why": "Homer pick.",
-   "worth": 63
+   "worth": 64
   },
   {
    "abbr": "UNM",
