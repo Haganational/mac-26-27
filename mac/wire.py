@@ -206,7 +206,7 @@ def run_drive(drive: Any, notes_dir: Path = NOTES, root: str = "") -> list[str]:
         print(f'No "{FOLDER_NAME}" folder is shared with the service account yet: the wire is off.')
         return []
     ledger, held = _read(LEDGER), _read(HELD)
-    done, queue, seen_dirs = [], [root], set()
+    done, queue, seen_dirs, stories = [], [root], set(), 0
     while queue:
         d = queue.pop()
         if d in seen_dirs:
@@ -219,6 +219,7 @@ def run_drive(drive: Any, notes_dir: Path = NOTES, root: str = "") -> list[str]:
                 continue
             if not NAME_RE.match(f["name"]):
                 continue
+            stories += 1
             mod = datetime.fromisoformat(f["modifiedTime"].replace("Z", "+00:00"))
             if (now - mod).total_seconds() < 120:
                 continue
@@ -230,6 +231,7 @@ def run_drive(drive: Any, notes_dir: Path = NOTES, root: str = "") -> list[str]:
             if stem:
                 done.append(stem)
     save(ledger, held)
+    print(f"wire: {len(seen_dirs)} folder(s), {stories} wire file(s) seen, {len(done)} new or changed, {len(held)} held")
     return done
 
 
