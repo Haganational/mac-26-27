@@ -361,7 +361,7 @@ def publish(script_path: Path, mp3: Path, now: datetime | None = None) -> dict[s
            "seconds": round(secs), "script": f"data/podcast/{script_path.name}"}
     if ep_id != day:
         row["bonus"] = True
-    for k in ("cover", "plate", "disclosure"):  # per-episode art and fine print, when the script brings them
+    for k in ("cover", "plate", "disclosure", "comment"):  # per-episode art, fine print and a first YouTube comment, when the script brings them
         if script.get(k):
             row[k] = script[k]
     if script.get("explicit"):  # strong language (Matthew's own recordings): the feed flags that episode, not the show

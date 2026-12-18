@@ -214,12 +214,22 @@ def upload(ep: dict, mp4: Path, token: str, privacy: str) -> str | None:
     print(f"youtube: uploaded https://youtu.be/{vid}")
     for label, step in (("thumbnail", lambda: yt._call(f"{yt.UPLOAD}/thumbnails/set?videoId={vid}&uploadType=media", token,
                                                         mp4.with_name(mp4.stem + "-thumb.png").read_bytes(), "image/png")),
-                        ("podcast playlist", lambda: _add(token, vid))):
+                        ("podcast playlist", lambda: _add(token, vid)),
+                        ("comment", lambda: _comment(token, vid, ep.get("comment", "")))):
         try:
             step()
         except Exception as e:  # noqa: BLE001  extras must not fail the upload
             print(f"::warning::youtube: {label} not set ({e})")
     return vid
+
+
+def _comment(token: str, vid: str, text: str) -> None:
+    """The channel's own first comment under the video (Matthew, Dec 17 2026), when the episode brings one."""
+    if not text:
+        return
+    yt._call(f"{yt.API}/commentThreads?part=snippet", token, json.dumps(
+        {"snippet": {"videoId": vid, "topLevelComment": {"snippet": {"textOriginal": text[:9000]}}}}).encode())
+    print("youtube: comment posted")
 
 
 def _add(token: str, vid: str) -> None:
