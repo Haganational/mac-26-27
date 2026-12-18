@@ -6390,7 +6390,7 @@
     "key": "uab",
     "name": "UAB Blazers",
     "abbr": "UAB",
-    "score": null,
+    "score": 5,
     "winner": null
    },
    "away": {
@@ -6398,13 +6398,13 @@
     "key": null,
     "name": "Middle Tennessee Blue Raiders",
     "abbr": "MTSU",
-    "score": null,
+    "score": 9,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "14:34 - 1st"
   },
   {
    "game_id": "401925825",
@@ -12421,5 +12421,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-18T00:40:12+00:00"
 }

@@ -5800,7 +5800,7 @@
     "key": null,
     "name": "Wagner Seahawks",
     "abbr": "WAG",
-    "score": null,
+    "score": 21,
     "winner": null
    },
    "away": {
@@ -5808,13 +5808,13 @@
     "key": "manhattan",
     "name": "Manhattan Jaspers",
     "abbr": "MAN",
-    "score": null,
+    "score": 24,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "6:45 - 1st"
   },
   {
    "game_id": "401920927",
@@ -5845,7 +5845,7 @@
     "key": null,
     "name": "Nebraska Cornhuskers",
     "abbr": "NEB",
-    "score": null,
+    "score": 35,
     "winner": null
    },
    "away": {
@@ -5853,13 +5853,13 @@
     "key": "mount-st-marys",
     "name": "Mount St. Mary's Mountaineers",
     "abbr": "MSM",
-    "score": null,
+    "score": 14,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "6:55 - 1st"
   },
   {
    "game_id": "401911284",
@@ -11543,5 +11543,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-18T00:28:35+00:00"
 }
