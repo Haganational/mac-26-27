@@ -27,9 +27,9 @@ Tamika Jordan grew up in Pine Bluff fishing the Arkansas River with her grandmot
 
 ## Barometer
 
-**30 of 100, testy.** Record 1-12 (0-0 in conference), streak W1, last five LLLLW.
+**43 of 100, testy.** Record 2-12 (0-0 in conference), streak W2, last five LLLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Tamika editorializes: 72% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Tamika editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -67,7 +67,7 @@ Tamika Jordan grew up in Pine Bluff fishing the Arkansas River with her grandmot
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -105,3 +105,5 @@ Tamika Jordan grew up in Pine Bluff fishing the Arkansas River with her grandmot
 - 2026-12-16: W 128-70 vs Ecclesia Royals. Barometer 30 (testy). <!-- g:401928400 -->
 - 2026-12-16: Social recap posted (W 128-70 vs Ecclesia Royals): https://hardwoodbricks.com/swac/games/401928400.html <!-- post:401928400:recap -->
 - 2026-12-17: Social preview posted: https://hardwoodbricks.com/swac/games/401928401.html <!-- post:401928401:preview -->
+- 2026-12-18: W 109-56 vs Champion Christian Tigers. Barometer 43 (testy). <!-- g:401928401 -->
+- 2026-12-18: Social recap posted (W 109-56 vs Champion Christian Tigers): https://hardwoodbricks.com/swac/games/401928401.html <!-- post:401928401:recap -->
