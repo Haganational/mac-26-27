@@ -39,6 +39,9 @@ from .config import ROOT
 WIRE = "aao"
 CREDIT = "AAO News Service"
 FOLDER_NAME = "AAO News Service"
+# Matthew's "AAO News Service" folder (shared Viewer with the service account Dec 18 2026). A search by name can miss a
+# folder shared with a service account, so the id is the default; the AAO_WIRE_ID variable overrides it.
+DEFAULT_ID = "1Q4RPxewD95zaVh6giFWLyRE_PvgL_nXZ"
 DIR_MIME = "application/vnd.google-apps.folder"
 LEDGER = ROOT / "data" / "wire" / "ledger.json"
 HELD = ROOT / "data" / "wire" / "held.json"
@@ -195,7 +198,7 @@ def run_local(folder: Path, notes_dir: Path = NOTES) -> list[str]:
 def run_drive(drive: Any, notes_dir: Path = NOTES, root: str = "") -> list[str]:
     """Every wire story under the AAO folder (its nightly folders included). Skips files touched in the last 2 minutes."""
     now = datetime.now(timezone.utc)
-    root = root or os.environ.get("AAO_WIRE_ID", "").strip()
+    root = root or os.environ.get("AAO_WIRE_ID", "").strip() or DEFAULT_ID
     if not root:
         hits = drive.list(f"name = '{FOLDER_NAME}' and mimeType = '{DIR_MIME}' and trashed = false")
         root = hits[0]["id"] if hits else ""
