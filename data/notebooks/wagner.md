@@ -62,7 +62,7 @@ Kate Brennan edits The Staten Island Pilot and stands up for the forgotten borou
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -93,3 +93,4 @@ Kate Brennan edits The Staten Island Pilot and stands up for the forgotten borou
 - 2026-12-12: Social recap posted (W 62-51 vs UMBC Retrievers): https://hardwoodbricks.com/americaeast/games/401921091.html <!-- post:401921091:recap -->
 - 2026-12-16: Social preview posted: https://hardwoodbricks.com/metro/games/401924782.html <!-- post:401924782:preview -->
 - 2026-12-18: L 71-81 vs Manhattan Jaspers. Barometer 36 (testy). <!-- g:401924782 -->
+- 2026-12-18: Social recap posted (L 71-81 vs Manhattan Jaspers): https://hardwoodbricks.com/metro/games/401924782.html <!-- post:401924782:recap -->

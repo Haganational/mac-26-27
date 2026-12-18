@@ -27,9 +27,9 @@ Malcolm Reed edits The Shaw Courier and talks about Howard basketball with the p
 
 ## Barometer
 
-**44 of 100, testy.** Record 6-6 (0-0 in conference), streak L2, last five LWWLL.
+**54 of 100, steady.** Record 7-6 (0-0 in conference), streak W1, last five WWLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Malcolm editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Malcolm editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -100,3 +100,5 @@ Malcolm Reed edits The Shaw Courier and talks about Howard basketball with the p
 - 2026-12-15: L 49-78 vs Towson Tigers. Barometer 44 (testy). <!-- g:401926860 -->
 - 2026-12-15: Social recap posted (L 49-78 vs Towson Tigers): https://hardwoodbricks.com/caa/games/401926860.html <!-- post:401926860:recap -->
 - 2026-12-16: Social preview posted: https://hardwoodbricks.com/caa/games/401921163.html <!-- post:401921163:preview -->
+- 2026-12-18: W 82-56 vs North Carolina A&T Aggies. Barometer 54 (steady). <!-- g:401921163 -->
+- 2026-12-18: Social recap posted (W 82-56 vs North Carolina A&T Aggies): https://hardwoodbricks.com/caa/games/401921163.html <!-- post:401921163:recap -->

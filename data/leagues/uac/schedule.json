@@ -4405,21 +4405,21 @@
     "key": "central-arkansas",
     "name": "Central Arkansas Bears",
     "abbr": "CARK",
-    "score": 106,
-    "winner": null
+    "score": 123,
+    "winner": true
    },
    "away": {
     "espn_id": "3134",
     "key": null,
     "name": "Champion Christian Tigers",
     "abbr": "CHCC",
-    "score": 44,
-    "winner": null
+    "score": 54,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "5:27 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401929388",
@@ -9062,5 +9062,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-18T02:54:47+00:00"
+ "live_at": "2026-12-18T03:47:43+00:00"
 }

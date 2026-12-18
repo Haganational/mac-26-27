@@ -4817,21 +4817,21 @@
     "key": "new-mexico-state",
     "name": "New Mexico State Aggies",
     "abbr": "NMSU",
-    "score": 78,
-    "winner": null
+    "score": 115,
+    "winner": true
    },
    "away": {
     "espn_id": "3154",
     "key": null,
     "name": "Southwest Mustangs",
     "abbr": "USW",
-    "score": 27,
-    "winner": null
+    "score": 55,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "13:40 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401909780",
@@ -9232,5 +9232,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-18T02:43:55+00:00"
+ "live_at": "2026-12-18T03:40:14+00:00"
 }
