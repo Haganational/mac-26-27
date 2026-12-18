@@ -5609,7 +5609,7 @@
     "key": "youngstown-state",
     "name": "Youngstown State Penguins",
     "abbr": "YSU",
-    "score": null,
+    "score": 48,
     "winner": null
    },
    "away": {
@@ -5617,13 +5617,13 @@
     "key": null,
     "name": "Penn State Shenango Nittany Lions",
     "abbr": "PSSH",
-    "score": null,
+    "score": 22,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:14 - 1st"
   },
   {
    "game_id": "401928820",
@@ -10824,5 +10824,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-18T04:52:11+00:00"
+ "live_at": "2026-12-18T16:38:31+00:00"
 }
