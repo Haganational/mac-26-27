@@ -1,0 +1,526 @@
+{
+ "kind": "elevators",
+ "date": "2026-12-18",
+ "through": "Dec 17",
+ "built_utc": "2026-12-18T01:44+00:00",
+ "sat_out": [
+  "chicago-state",
+  "high-point",
+  "kent-state",
+  "northwestern-state",
+  "oregon-state"
+ ],
+ "teams": [
+  {
+   "key": "charlotte",
+   "team": "Charlotte",
+   "conf": "American",
+   "conf_key": "american",
+   "color": "#005035",
+   "href": "american/teams/charlotte.html",
+   "record": "10-2",
+   "conf_record": "0-0",
+   "cw": 0,
+   "cl": 0,
+   "w": 10,
+   "l": 2,
+   "streak": "W8",
+   "streak_n": 8,
+   "streak_w": true,
+   "floor": 113,
+   "floor_last_week": 107,
+   "net_per_100": 5.7,
+   "last4": [
+    {
+     "date_et": "Dec 2",
+     "opp": "Charleston Cougars",
+     "site": "vs",
+     "score": "75-65",
+     "won": true,
+     "margin": 10,
+     "model_margin": 7.8,
+     "beat_by": 2.2
+    },
+    {
+     "date_et": "Dec 6",
+     "opp": "North Alabama Lions",
+     "site": "vs",
+     "score": "89-78",
+     "won": true,
+     "margin": 11,
+     "model_margin": 18.3,
+     "beat_by": -7.3
+    },
+    {
+     "date_et": "Dec 13",
+     "opp": "Johnson C. Smith Golden Bulls",
+     "site": "vs",
+     "score": "102-51",
+     "won": true,
+     "margin": 51,
+     "model_margin": 46.3,
+     "beat_by": 4.7
+    },
+    {
+     "date_et": "Dec 15",
+     "opp": "Iona Gaels",
+     "site": "vs",
+     "score": "84-71",
+     "won": true,
+     "margin": 13,
+     "model_margin": 12.0,
+     "beat_by": 1.0
+    }
+   ],
+   "beat_total": 0.6,
+   "proj_place": 5,
+   "proj_place_last_week": 6,
+   "lane": "streak",
+   "lane_label": "Streaking",
+   "move": "8 straight wins"
+  },
+  {
+   "key": "san-francisco",
+   "team": "San Francisco",
+   "conf": "WCC",
+   "conf_key": "wcc",
+   "color": "#00543C",
+   "href": "wcc/teams/san-francisco.html",
+   "record": "9-4",
+   "conf_record": "0-0",
+   "cw": 0,
+   "cl": 0,
+   "w": 9,
+   "l": 4,
+   "streak": "W4",
+   "streak_n": 4,
+   "streak_w": true,
+   "floor": 117,
+   "floor_last_week": 170,
+   "net_per_100": 3.6,
+   "last4": [
+    {
+     "date_et": "Dec 5",
+     "opp": "South Dakota Coyotes",
+     "site": "vs",
+     "score": "79-58",
+     "won": true,
+     "margin": 21,
+     "model_margin": 6.7,
+     "beat_by": 14.3
+    },
+    {
+     "date_et": "Dec 8",
+     "opp": "Grace (CA) Talons",
+     "site": "vs",
+     "score": "111-50",
+     "won": true,
+     "margin": 61,
+     "model_margin": 41.1,
+     "beat_by": 19.9
+    },
+    {
+     "date_et": "Dec 12",
+     "opp": "Fresno State Bulldogs",
+     "site": "at",
+     "score": "64-52",
+     "won": true,
+     "margin": 12,
+     "model_margin": -2.5,
+     "beat_by": 14.5
+    },
+    {
+     "date_et": "Dec 16",
+     "opp": "Texas State Bobcats",
+     "site": "at",
+     "score": "64-52",
+     "won": true,
+     "margin": 12,
+     "model_margin": -12.4,
+     "beat_by": 24.4
+    }
+   ],
+   "beat_total": 73.1,
+   "proj_place": 5,
+   "proj_place_last_week": 8,
+   "lane": "national",
+   "lane_label": "Rising nationally",
+   "move": "up from 170 to 117 among all D-I teams"
+  },
+  {
+   "key": "fairleigh-dickinson",
+   "team": "Fairleigh Dickinson",
+   "conf": "NEC",
+   "conf_key": "nec",
+   "color": "#002D62",
+   "href": "nec/teams/fairleigh-dickinson.html",
+   "record": "7-4",
+   "conf_record": "0-0",
+   "cw": 0,
+   "cl": 0,
+   "w": 7,
+   "l": 4,
+   "streak": "L1",
+   "streak_n": 1,
+   "streak_w": false,
+   "floor": 249,
+   "floor_last_week": 255,
+   "net_per_100": -8.6,
+   "last4": [
+    {
+     "date_et": "Nov 25",
+     "opp": "Vermont State Randolph Knights",
+     "site": "vs",
+     "score": "123-48",
+     "won": true,
+     "margin": 75,
+     "model_margin": 30.0,
+     "beat_by": 45.0
+    },
+    {
+     "date_et": "Nov 30",
+     "opp": "Binghamton Bearcats",
+     "site": "vs",
+     "score": "76-70",
+     "won": true,
+     "margin": 6,
+     "model_margin": 3.0,
+     "beat_by": 3.0
+    },
+    {
+     "date_et": "Dec 4",
+     "opp": "Lafayette Leopards",
+     "site": "vs",
+     "score": "78-74",
+     "won": true,
+     "margin": 4,
+     "model_margin": 0.5,
+     "beat_by": 3.5
+    },
+    {
+     "date_et": "Dec 7",
+     "opp": "Fordham Rams",
+     "site": "at",
+     "score": "89-88",
+     "won": false,
+     "margin": -1,
+     "model_margin": -12.4,
+     "beat_by": 11.4
+    }
+   ],
+   "beat_total": 62.9,
+   "proj_place": 1,
+   "proj_place_last_week": 1,
+   "lane": "beat",
+   "lane_label": "Above expectation",
+   "move": "beat our model by 62.9 points over its last 4 games"
+  },
+  {
+   "key": "stonehill",
+   "team": "Stonehill",
+   "conf": "NEC",
+   "conf_key": "nec",
+   "color": "#2F2975",
+   "href": "nec/teams/stonehill.html",
+   "record": "6-6",
+   "conf_record": "0-0",
+   "cw": 0,
+   "cl": 0,
+   "w": 6,
+   "l": 6,
+   "streak": "W3",
+   "streak_n": 3,
+   "streak_w": true,
+   "floor": 288,
+   "floor_last_week": 336,
+   "net_per_100": -12.1,
+   "last4": [
+    {
+     "date_et": "Dec 1",
+     "opp": "Providence Friars",
+     "site": "at",
+     "score": "61-52",
+     "won": false,
+     "margin": -9,
+     "model_margin": -24.8,
+     "beat_by": 15.8
+    },
+    {
+     "date_et": "Dec 5",
+     "opp": "Holy Cross Crusaders",
+     "site": "vs",
+     "score": "70-68",
+     "won": true,
+     "margin": 2,
+     "model_margin": 10.4,
+     "beat_by": -8.4
+    },
+    {
+     "date_et": "Dec 12",
+     "opp": "UMass Lowell River Hawks",
+     "site": "at",
+     "score": "72-66",
+     "won": true,
+     "margin": 6,
+     "model_margin": -13.3,
+     "beat_by": 19.3
+    },
+    {
+     "date_et": "Dec 15",
+     "opp": "Regis College Pride",
+     "site": "vs",
+     "score": "100-46",
+     "won": true,
+     "margin": 54,
+     "model_margin": 32.4,
+     "beat_by": 21.6
+    }
+   ],
+   "beat_total": 48.3,
+   "proj_place": 4,
+   "proj_place_last_week": 9,
+   "lane": "league",
+   "lane_label": "Rising in the league",
+   "move": "projected league finish up from 9 to 4"
+  },
+  {
+   "key": "nevada",
+   "team": "Nevada",
+   "conf": "Mountain West",
+   "conf_key": "mw",
+   "color": "#041E42",
+   "href": "mw/teams/nevada.html",
+   "record": "9-2",
+   "conf_record": "0-0",
+   "cw": 0,
+   "cl": 0,
+   "w": 9,
+   "l": 2,
+   "streak": "W7",
+   "streak_n": 7,
+   "streak_w": true,
+   "floor": 75,
+   "floor_last_week": 84,
+   "net_per_100": 12.8,
+   "last4": [
+    {
+     "date_et": "Nov 28",
+     "opp": "Cal Poly Humboldt Lumberjacks",
+     "site": "vs",
+     "score": "87-51",
+     "won": true,
+     "margin": 36,
+     "model_margin": 53.6,
+     "beat_by": -17.6
+    },
+    {
+     "date_et": "Dec 2",
+     "opp": "Pacific Tigers",
+     "site": "vs",
+     "score": "79-64",
+     "won": true,
+     "margin": 15,
+     "model_margin": 9.9,
+     "beat_by": 5.1
+    },
+    {
+     "date_et": "Dec 9",
+     "opp": "Loyola Marymount Lions",
+     "site": "vs",
+     "score": "78-68",
+     "won": true,
+     "margin": 10,
+     "model_margin": 14.3,
+     "beat_by": -4.3
+    },
+    {
+     "date_et": "Dec 12",
+     "opp": "Sam Houston Bearkats",
+     "site": "vs",
+     "score": "79-64",
+     "won": true,
+     "margin": 15,
+     "model_margin": 8.5,
+     "beat_by": 6.5
+    }
+   ],
+   "beat_total": -10.3,
+   "proj_place": 3,
+   "proj_place_last_week": 4,
+   "lane": "streak",
+   "lane_label": "Streaking",
+   "move": "7 straight wins"
+  }
+ ],
+ "also_qualified": {
+  "streak": [
+   {
+    "team": "Charlotte",
+    "conf": "American",
+    "move": "8 straight wins"
+   },
+   {
+    "team": "Nevada",
+    "conf": "Mountain West",
+    "move": "7 straight wins"
+   },
+   {
+    "team": "Davidson",
+    "conf": "A-10",
+    "move": "7 straight wins"
+   },
+   {
+    "team": "UNC Wilmington",
+    "conf": "CAA",
+    "move": "7 straight wins"
+   },
+   {
+    "team": "McNeese",
+    "conf": "Southland",
+    "move": "7 straight wins"
+   },
+   {
+    "team": "VCU",
+    "conf": "A-10",
+    "move": "6 straight wins"
+   },
+   {
+    "team": "Murray State",
+    "conf": "Missouri Valley",
+    "move": "6 straight wins"
+   },
+   {
+    "team": "Portland State",
+    "conf": "Big Sky",
+    "move": "6 straight wins"
+   }
+  ],
+  "beat": [
+   {
+    "team": "San Francisco",
+    "conf": "WCC",
+    "move": "beat our model by 73.1 points over its last 4 games"
+   },
+   {
+    "team": "Fairleigh Dickinson",
+    "conf": "NEC",
+    "move": "beat our model by 62.9 points over its last 4 games"
+   },
+   {
+    "team": "Temple",
+    "conf": "American",
+    "move": "beat our model by 62.2 points over its last 4 games"
+   },
+   {
+    "team": "UIC",
+    "conf": "Missouri Valley",
+    "move": "beat our model by 59.6 points over its last 4 games"
+   },
+   {
+    "team": "Jacksonville",
+    "conf": "ASUN",
+    "move": "beat our model by 57.3 points over its last 4 games"
+   },
+   {
+    "team": "Stonehill",
+    "conf": "NEC",
+    "move": "beat our model by 48.3 points over its last 4 games"
+   },
+   {
+    "team": "New Mexico State",
+    "conf": "CUSA",
+    "move": "beat our model by 46.7 points over its last 4 games"
+   },
+   {
+    "team": "Delaware",
+    "conf": "CUSA",
+    "move": "beat our model by 42.9 points over its last 4 games"
+   }
+  ],
+  "league": [
+   {
+    "team": "Stonehill",
+    "conf": "NEC",
+    "move": "projected league finish up from 9 to 4"
+   },
+   {
+    "team": "Coastal Carolina",
+    "conf": "Sun Belt",
+    "move": "projected league finish up from 13 to 9"
+   },
+   {
+    "team": "Presbyterian",
+    "conf": "Big South",
+    "move": "projected league finish up from 6 to 3"
+   },
+   {
+    "team": "San Francisco",
+    "conf": "WCC",
+    "move": "projected league finish up from 8 to 5"
+   },
+   {
+    "team": "Grand Canyon",
+    "conf": "Mountain West",
+    "move": "projected league finish up from 3 to 1"
+   },
+   {
+    "team": "Arkansas State",
+    "conf": "Sun Belt",
+    "move": "projected league finish up from 3 to 1"
+   },
+   {
+    "team": "South Carolina State",
+    "conf": "MEAC",
+    "move": "projected league finish up from 4 to 2"
+   },
+   {
+    "team": "Jacksonville",
+    "conf": "ASUN",
+    "move": "projected league finish up from 5 to 3"
+   }
+  ],
+  "national": [
+   {
+    "team": "San Francisco",
+    "conf": "WCC",
+    "move": "up from 170 to 117 among all D-I teams"
+   },
+   {
+    "team": "Iona",
+    "conf": "Metro",
+    "move": "up from 282 to 232 among all D-I teams"
+   },
+   {
+    "team": "Stonehill",
+    "conf": "NEC",
+    "move": "up from 336 to 288 among all D-I teams"
+   },
+   {
+    "team": "Lindenwood",
+    "conf": "OVC",
+    "move": "up from 290 to 244 among all D-I teams"
+   },
+   {
+    "team": "FIU",
+    "conf": "CUSA",
+    "move": "up from 210 to 166 among all D-I teams"
+   },
+   {
+    "team": "Towson",
+    "conf": "CAA",
+    "move": "up from 157 to 114 among all D-I teams"
+   },
+   {
+    "team": "Boston University",
+    "conf": "Patriot",
+    "move": "up from 211 to 168 among all D-I teams"
+   },
+   {
+    "team": "Eastern Washington",
+    "conf": "Big Sky",
+    "move": "up from 280 to 238 among all D-I teams"
+   }
+  ]
+ },
+ "note": "floor = rank among all D-I teams in The National Poll (rk_poll). beat = final margin minus our model's pregame margin, last 4 D-I games. league = projected finish from the league sim, now vs 7 days ago."
+}
