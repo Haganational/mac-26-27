@@ -27,9 +27,9 @@ Isaiah Grant spent fifteen years changing tires on a regional stock-car pit crew
 
 ## Barometer
 
-**16 of 100, despondent.** Record 1-9 (0-0 in conference), streak L5, last five LLLLL.
+**15 of 100, despondent.** Record 1-10 (0-0 in conference), streak L6, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Isaiah editorializes: 81% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Isaiah editorializes: 82% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Isaiah Grant spent fifteen years changing tires on a regional stock-car pit crew
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -96,3 +96,5 @@ Isaiah Grant spent fifteen years changing tires on a regional stock-car pit crew
 - 2026-12-09: L 42-70 at Virginia Cavaliers. Barometer 16 (despondent). <!-- g:401920431 -->
 - 2026-12-09: Social recap posted (L 42-70 vs Virginia Cavaliers): https://hardwoodbricks.com/swac/games/401920431.html <!-- post:401920431:recap -->
 - 2026-12-16: Social preview posted: https://hardwoodbricks.com/swac/games/401920730.html <!-- post:401920730:preview -->
+- 2026-12-18: L 58-66 at Iowa Hawkeyes. Barometer 15 (despondent). <!-- g:401920730 -->
+- 2026-12-18: Social recap posted (L 58-66 vs Iowa Hawkeyes): https://hardwoodbricks.com/swac/games/401920730.html <!-- post:401920730:recap -->

@@ -5523,8 +5523,8 @@
     "key": null,
     "name": "North Dakota Fighting Hawks",
     "abbr": "UND",
-    "score": 83,
-    "winner": null
+    "score": 87,
+    "winner": true
    },
    "away": {
     "espn_id": "2739",
@@ -5532,12 +5532,12 @@
     "name": "Green Bay Phoenix",
     "abbr": "GB",
     "score": 80,
-    "winner": null
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "1:45 - OT"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final/OT"
   },
   {
    "game_id": "401921172",
@@ -5568,7 +5568,7 @@
     "key": null,
     "name": "Oregon State Beavers",
     "abbr": "ORST",
-    "score": 41,
+    "score": 74,
     "winner": null
    },
    "away": {
@@ -5576,13 +5576,13 @@
     "key": "cleveland-state",
     "name": "Cleveland State Vikings",
     "abbr": "CLE",
-    "score": 24,
+    "score": 52,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "2:55 - 1st"
+   "detail": "9:32 - 2nd"
   },
   {
    "game_id": "401920755",
@@ -10824,5 +10824,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-18T03:18:32+00:00"
+ "live_at": "2026-12-18T04:06:27+00:00"
 }
