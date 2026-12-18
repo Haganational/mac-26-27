@@ -68,7 +68,7 @@ Capt. Kendra Shaw earned her title on the water, working as a merchant deck offi
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -100,3 +100,4 @@ Capt. Kendra Shaw earned her title on the water, working as a merchant deck offi
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/caa/games/401926828.html <!-- post:401926828:preview -->
 - 2026-12-17: W 122-59 vs Mid Atlantic Christian Mustangs. Barometer 47 (steady). <!-- g:401926828 -->
 - 2026-12-17: Social recap posted (W 122-59 vs Mid Atlantic Christian Mustangs): https://hardwoodbricks.com/caa/games/401926828.html <!-- post:401926828:recap -->
+- 2026-12-18: Social preview posted: https://hardwoodbricks.com/caa/games/401925843.html <!-- post:401925843:preview -->

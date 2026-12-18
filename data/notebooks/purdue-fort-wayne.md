@@ -104,3 +104,4 @@ Samir Patel grew up in Fort Wayne's southwest side, the son of Gujarati motel ow
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/games/401911048.html <!-- post:401911048:preview -->
 - 2026-12-12: L 45-73 at Buffalo Bulls. Barometer 31 (testy). <!-- g:401911048 -->
 - 2026-12-12: Social recap posted (L 45-73 vs Buffalo Bulls): https://hardwoodbricks.com/games/401911048.html <!-- post:401911048:recap -->
+- 2026-12-18: Social preview posted: https://hardwoodbricks.com/horizon/games/401928820.html <!-- post:401928820:preview -->

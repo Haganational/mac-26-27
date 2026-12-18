@@ -107,3 +107,4 @@ Maya Delgado grew up in Fairborn, right outside the base, the daughter of an Air
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/asun/games/401922243.html <!-- post:401922243:preview -->
 - 2026-12-17: W 94-79 vs Stetson Hatters. Barometer 65 (buoyant). <!-- g:401922243 -->
 - 2026-12-17: Social recap posted (W 94-79 vs Stetson Hatters): https://hardwoodbricks.com/asun/games/401922243.html <!-- post:401922243:recap -->
+- 2026-12-18: Social preview posted: https://hardwoodbricks.com/horizon/games/401925861.html <!-- post:401925861:preview -->

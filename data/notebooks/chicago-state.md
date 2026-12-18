@@ -68,7 +68,7 @@ Andre Whitfield edits The Roseland Clarion and treats every Cougars game as proo
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -101,3 +101,4 @@ Andre Whitfield edits The Roseland Clarion and treats every Cougars game as proo
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/mvc/games/401919740.html <!-- post:401919740:preview -->
 - 2026-12-12: L 57-87 at Valparaiso Beacons. Barometer 35 (testy). <!-- g:401919740 -->
 - 2026-12-13: Social recap posted (L 57-87 vs Valparaiso Beacons): https://hardwoodbricks.com/mvc/games/401919740.html <!-- post:401919740:recap -->
+- 2026-12-18: Social preview posted: https://hardwoodbricks.com/summit/games/401919741.html <!-- post:401919741:preview -->

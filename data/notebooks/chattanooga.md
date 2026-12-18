@@ -101,3 +101,4 @@ Rhett Caldwell spent eighteen years as a conductor on a vintage excursion railro
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/socon/games/401920981.html <!-- post:401920981:preview -->
 - 2026-12-17: W 74-63 vs South Carolina State Bulldogs. Barometer 75 (buoyant). <!-- g:401920981 -->
 - 2026-12-17: Social recap posted (W 74-63 vs South Carolina State Bulldogs): https://hardwoodbricks.com/socon/games/401920981.html <!-- post:401920981:recap -->
+- 2026-12-18: Social preview posted: https://hardwoodbricks.com/socon/games/401911828.html <!-- post:401911828:preview -->
