@@ -66,7 +66,7 @@ Cedric Ward edits The Northwood Clarion and believes in defense, fundamentals an
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -96,3 +96,4 @@ Cedric Ward edits The Northwood Clarion and believes in defense, fundamentals an
 - 2026-12-14: Social preview posted: https://hardwoodbricks.com/meac/games/401916300.html <!-- post:401916300:preview -->
 - 2026-12-16: L 51-95 at Maryland Terrapins. Barometer 13 (despondent). <!-- g:401916300 -->
 - 2026-12-16: Social recap posted (L 51-95 vs Maryland Terrapins): https://hardwoodbricks.com/meac/games/401916300.html <!-- post:401916300:recap -->
+- 2026-12-18: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401922052.html <!-- post:401922052:preview -->
