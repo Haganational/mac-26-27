@@ -1,0 +1,211 @@
+{
+ "date": "2026-12-18",
+ "picked_at": "2026-12-18T08:06-05:00",
+ "ratings_as_of": "2026-12-18T11:52:30+00:00",
+ "base": {
+  "median_em": -2.28,
+  "sd_em": 13.749281544381752,
+  "avg_total": 149.11873080859775,
+  "teams": 365
+ },
+ "bigmid": {
+  "game_id": "401911235",
+  "tip": "2026-12-18T19:00Z",
+  "neutral": true,
+  "matchup": "FAU vs Loyola Chicago",
+  "home": {
+   "name": "Loyola Chicago",
+   "rank": 146,
+   "adj_em": 1.55,
+   "conf": "3"
+  },
+  "away": {
+   "name": "FAU",
+   "rank": 161,
+   "adj_em": -0.57,
+   "conf": "62"
+  },
+  "home_spread": -2.5,
+  "total": 149.5,
+  "from": "line",
+  "model": {
+   "home_margin": 1.5,
+   "total": 147.7
+  },
+  "mid": 0.59,
+  "parts": {
+   "home": 0.28,
+   "away": 0.12,
+   "spread": 0.5,
+   "total": 0.04
+  },
+  "mid_rank": 1
+ },
+ "board": [
+  {
+   "game_id": "401911235",
+   "tip": "2026-12-18T19:00Z",
+   "neutral": true,
+   "matchup": "FAU vs Loyola Chicago",
+   "home": {
+    "name": "Loyola Chicago",
+    "rank": 146,
+    "adj_em": 1.55,
+    "conf": "3"
+   },
+   "away": {
+    "name": "FAU",
+    "rank": 161,
+    "adj_em": -0.57,
+    "conf": "62"
+   },
+   "home_spread": -2.5,
+   "total": 149.5,
+   "from": "line",
+   "model": {
+    "home_margin": 1.5,
+    "total": 147.7
+   },
+   "mid": 0.59,
+   "parts": {
+    "home": 0.28,
+    "away": 0.12,
+    "spread": 0.5,
+    "total": 0.04
+   },
+   "mid_rank": 1
+  },
+  {
+   "game_id": "401918984",
+   "tip": "2026-12-19T00:00Z",
+   "neutral": false,
+   "matchup": "Campbell at East Carolina",
+   "home": {
+    "name": "East Carolina",
+    "rank": 265,
+    "adj_em": -9.29,
+    "conf": "62"
+   },
+   "away": {
+    "name": "Campbell",
+    "rank": 162,
+    "adj_em": -0.65,
+    "conf": "10"
+   },
+   "home_spread": 1.5,
+   "total": 148.5,
+   "from": "line",
+   "model": {
+    "home_margin": -2.4,
+    "total": 151.8
+   },
+   "mid": 0.61,
+   "parts": {
+    "home": -0.51,
+    "away": 0.12,
+    "spread": 0.3,
+    "total": -0.06
+   },
+   "mid_rank": 2
+  },
+  {
+   "game_id": "401929388",
+   "tip": "2026-12-19T00:00Z",
+   "neutral": false,
+   "matchup": "S Dakota St at E Kentucky",
+   "home": {
+    "name": "E Kentucky",
+    "rank": 277,
+    "adj_em": -10.73,
+    "conf": "30"
+   },
+   "away": {
+    "name": "S Dakota St",
+    "rank": 179,
+    "adj_em": -2.2,
+    "conf": "49"
+   },
+   "home_spread": 3.5,
+   "total": 150.5,
+   "from": "line",
+   "model": {
+    "home_margin": -2.3,
+    "total": 153.1
+   },
+   "mid": 0.94,
+   "parts": {
+    "home": -0.61,
+    "away": 0.01,
+    "spread": 0.7,
+    "total": 0.14
+   },
+   "mid_rank": 3
+  },
+  {
+   "game_id": "401925825",
+   "tip": "2026-12-18T17:00Z",
+   "neutral": false,
+   "matchup": "Charlotte at UIC",
+   "home": {
+    "name": "UIC",
+    "rank": 144,
+    "adj_em": 1.79,
+    "conf": "18"
+   },
+   "away": {
+    "name": "Charlotte",
+    "rank": 109,
+    "adj_em": 5.73,
+    "conf": "62"
+   },
+   "home_spread": -1.5,
+   "total": 141.5,
+   "from": "line",
+   "model": {
+    "home_margin": 0.8,
+    "total": 142.4
+   },
+   "mid": 1.05,
+   "parts": {
+    "home": 0.3,
+    "away": 0.58,
+    "spread": 0.3,
+    "total": -0.76
+   },
+   "mid_rank": 4
+  },
+  {
+   "game_id": "401925946",
+   "tip": "2026-12-19T01:00Z",
+   "neutral": false,
+   "matchup": "Utah Tech at UC Riverside",
+   "home": {
+    "name": "UC Riverside",
+    "rank": 239,
+    "adj_em": -7.6,
+    "conf": "9"
+   },
+   "away": {
+    "name": "Utah Tech",
+    "rank": 220,
+    "adj_em": -6.28,
+    "conf": "5"
+   },
+   "home_spread": -4.5,
+   "total": 154.5,
+   "from": "line",
+   "model": {
+    "home_margin": 2.8,
+    "total": 153.9
+   },
+   "mid": 1.15,
+   "parts": {
+    "home": -0.39,
+    "away": -0.29,
+    "spread": 0.9,
+    "total": 0.54
+   },
+   "mid_rank": 5
+  }
+ ]
+}
