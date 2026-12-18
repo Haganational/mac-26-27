@@ -69,7 +69,7 @@ Luke Bramlett spent ten years as a pest-control technician in Bulloch County, wh
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -107,3 +107,4 @@ Luke Bramlett spent ten years as a pest-control technician in Bulloch County, wh
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911945.html <!-- post:401911945:preview -->
 - 2026-12-17: L 77-90 vs Coastal Carolina. Barometer 41 (testy). <!-- g:401911945 -->
 - 2026-12-17: Social recap posted (L 77-90 vs Coastal Carolina): https://hardwoodbricks.com/sunbelt/games/401911945.html <!-- post:401911945:recap -->
+- 2026-12-18: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911953.html <!-- post:401911953:preview -->

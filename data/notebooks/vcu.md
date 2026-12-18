@@ -68,7 +68,7 @@ Diamond Brooks grew up in Richmond's Jackson Ward, the daughter of a gospel orga
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -99,3 +99,4 @@ Diamond Brooks grew up in Richmond's Jackson Ward, the daughter of a gospel orga
 - 2026-12-14: Social preview posted: https://hardwoodbricks.com/a10/games/401920206.html <!-- post:401920206:preview -->
 - 2026-12-16: W 67-38 vs Central Connecticut Blue Devils. Barometer 86 (giddy). <!-- g:401920206 -->
 - 2026-12-16: Social recap posted (W 67-38 vs Central Connecticut Blue Devils): https://hardwoodbricks.com/a10/games/401920206.html <!-- post:401920206:recap -->
+- 2026-12-18: Social preview posted: https://hardwoodbricks.com/a10/games/401920207.html <!-- post:401920207:preview -->
