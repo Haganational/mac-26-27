@@ -106,3 +106,4 @@ Jada Pinckney managed a surf shop in Myrtle Beach and scouted rec-league talent 
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911945.html <!-- post:401911945:preview -->
 - 2026-12-17: W 90-77 at Georgia Southern. Barometer 72 (buoyant). <!-- g:401911945 -->
 - 2026-12-17: Social recap posted (W 90-77 vs Georgia Southern): https://hardwoodbricks.com/sunbelt/games/401911945.html <!-- post:401911945:recap -->
+- 2026-12-18: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911952.html <!-- post:401911952:preview -->

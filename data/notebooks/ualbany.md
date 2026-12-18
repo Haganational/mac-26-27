@@ -71,7 +71,7 @@ Renee Castillo worked as a legislative aide in Albany, counting votes in the hal
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -108,3 +108,4 @@ Renee Castillo worked as a legislative aide in Albany, counting votes in the hal
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/a10/games/401911267.html <!-- post:401911267:preview -->
 - 2026-12-17: L 60-77 at St. Bonaventure Bonnies. Barometer 11 (despondent). <!-- g:401911267 -->
 - 2026-12-17: Social recap posted (L 60-77 vs St. Bonaventure Bonnies): https://hardwoodbricks.com/a10/games/401911267.html <!-- post:401911267:recap -->
+- 2026-12-18: Social preview posted: https://hardwoodbricks.com/caa/games/401923320.html <!-- post:401923320:preview -->

@@ -67,7 +67,7 @@ Tamika Batiste played trumpet in a high school marching band, taught music in Ge
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -98,3 +98,4 @@ Tamika Batiste played trumpet in a high school marching band, taught music in Ge
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/southland/games/401925053.html <!-- post:401925053:preview -->
 - 2026-12-13: L 80-81 at Grambling Tigers. Barometer 21 (despondent). <!-- g:401925053 -->
 - 2026-12-13: Social recap posted (L 80-81 vs Grambling Tigers): https://hardwoodbricks.com/southland/games/401925053.html <!-- post:401925053:recap -->
+- 2026-12-18: Social preview posted: https://hardwoodbricks.com/southland/games/401924958.html <!-- post:401924958:preview -->

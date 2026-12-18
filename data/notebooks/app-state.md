@@ -70,7 +70,7 @@ Ruthie Calloway spent sixteen winters on ski patrol in the High Country and is t
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 3
+- Social posts on their games: 4
 
 ## Log
 
@@ -102,3 +102,4 @@ Ruthie Calloway spent sixteen winters on ski patrol in the High Country and is t
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/american/games/401918983.html <!-- post:401918983:preview -->
 - 2026-12-13: W 89-62 vs East Carolina Pirates. Barometer 61 (steady). <!-- g:401918983 -->
 - 2026-12-13: Social recap posted (W 89-62 vs East Carolina Pirates): https://hardwoodbricks.com/american/games/401918983.html <!-- post:401918983:recap -->
+- 2026-12-18: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911951.html <!-- post:401911951:preview -->

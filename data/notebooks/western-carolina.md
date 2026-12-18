@@ -65,7 +65,7 @@ Laurel Queen was a county librarian in Jackson County for fifteen years and stil
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -99,3 +99,4 @@ Laurel Queen was a county librarian in Jackson County for fifteen years and stil
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/socon/games/401920432.html <!-- post:401920432:preview -->
 - 2026-12-13: L 54-92 at Virginia Cavaliers. Barometer 54 (steady). <!-- g:401920432 -->
 - 2026-12-13: Social recap posted (L 54-92 vs Virginia Cavaliers): https://hardwoodbricks.com/socon/games/401920432.html <!-- post:401920432:recap -->
+- 2026-12-18: Social preview posted: https://hardwoodbricks.com/socon/games/401911827.html <!-- post:401911827:preview -->
