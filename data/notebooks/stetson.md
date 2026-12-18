@@ -68,7 +68,7 @@ Frankie Castellano grew up in Sanford, Florida, the son of a citrus grower and a
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -101,3 +101,4 @@ Frankie Castellano grew up in Sanford, Florida, the son of a citrus grower and a
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/asun/games/401922243.html <!-- post:401922243:preview -->
 - 2026-12-17: L 79-94 at Wright State Raiders. Barometer 31 (testy). <!-- g:401922243 -->
 - 2026-12-17: Social recap posted (L 79-94 vs Wright State Raiders): https://hardwoodbricks.com/asun/games/401922243.html <!-- post:401922243:recap -->
+- 2026-12-18: Social preview posted: https://hardwoodbricks.com/asun/games/401917973.html <!-- post:401917973:preview -->

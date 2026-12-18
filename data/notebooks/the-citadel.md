@@ -101,3 +101,4 @@ Col. Avery Lang spent twenty-six years in the Army as a logistics officer and re
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/socon/games/401926163.html <!-- post:401926163:preview -->
 - 2026-12-17: W 96-57 vs Toccoa Falls Eagles. Barometer 47 (steady). <!-- g:401926163 -->
 - 2026-12-17: Social recap posted (W 96-57 vs Toccoa Falls Eagles): https://hardwoodbricks.com/socon/games/401926163.html <!-- post:401926163:recap -->
+- 2026-12-18: Social preview posted: https://hardwoodbricks.com/socon/games/401911825.html <!-- post:401911825:preview -->

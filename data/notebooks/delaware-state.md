@@ -70,7 +70,7 @@ Alicia Grant edits The Dover Register and brings small-state pride and a big per
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -105,3 +105,4 @@ Alicia Grant edits The Dover Register and brings small-state pride and a big per
 - 2026-12-14: Social preview posted: https://hardwoodbricks.com/meac/games/401920689.html <!-- post:401920689:preview -->
 - 2026-12-16: L 54-97 at UConn Huskies. Barometer 47 (steady). <!-- g:401920689 -->
 - 2026-12-16: Social recap posted (L 54-97 vs UConn Huskies): https://hardwoodbricks.com/meac/games/401920689.html <!-- post:401920689:recap -->
+- 2026-12-18: Social preview posted: https://hardwoodbricks.com/meac/games/401927344.html <!-- post:401927344:preview -->
