@@ -117,12 +117,32 @@ def first_sentence(text: str, n: int = 1) -> str:
     return " ".join(out)
 
 
+def pressed_card(day: Date) -> dict[str, Any] | None:
+    """The card the site froze for that morning, if it has gone to press."""
+    f = ISSUES / f"{day.isoformat()}.json"
+    try:
+        return json.loads(f.read_text())["card"] if f.exists() else None
+    except (ValueError, KeyError):
+        return None
+
+
+def _printed(day: Date) -> dict[str, Any]:
+    """The card readers saw that morning: the pressed one, else a rebuild by the same rules. One card a day,
+    so the site, the email and the record all grade the same three plays (Matthew, Dec 18 2026)."""
+    c = pressed_card(day)
+    if c is None:
+        return plays.card(day.isoformat(), plays.send_time(day.isoformat()), replay=True)
+    for p in c["plays"]:  # grade afresh
+        p.pop("result", None)
+        p.pop("final", None)
+    return c
+
+
 def ledger(day: Date, scores: dict[str, dict[str, Any]]) -> list[dict[str, Any]]:
     """Every graded play since the first send, rebuilt from the same rules as each morning's card."""
     out, d = [], FIRST_SEND
     while d < day:
-        c = plays.grade(plays.card(d.isoformat(), plays.send_time(d.isoformat()), replay=True), scores)
-        out += c["plays"]
+        out += plays.grade(_printed(d), scores)["plays"]
         d += timedelta(days=1)
     return out
 
@@ -197,9 +217,8 @@ def pod(day: Date) -> dict[str, Any] | None:
 def build_data(day: str, now: datetime) -> dict[str, Any]:
     d0 = Date.fromisoformat(day)
     scores = tops.final_scores()
-    card = plays.card(day, now)
-    yday = (d0 - timedelta(days=1)).isoformat()
-    y = plays.grade(plays.card(yday, plays.send_time(yday), replay=True), scores)
+    card = (pressed_card(d0) if now > press_time(d0) else None) or plays.card(day, now)
+    y = plays.grade(_printed(d0 - timedelta(days=1)), scores)
     led = ledger(d0, scores)
     names = _shorts()
     for p in card["plays"] + y["plays"]:
