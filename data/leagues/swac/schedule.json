@@ -5515,7 +5515,7 @@
     "key": null,
     "name": "Duke Blue Devils",
     "abbr": "DUKE",
-    "score": 49,
+    "score": 98,
     "winner": null
    },
    "away": {
@@ -5523,13 +5523,13 @@
     "key": "grambling",
     "name": "Grambling Tigers",
     "abbr": "GRAM",
-    "score": 32,
+    "score": 64,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "0:27 - 2nd"
   },
   {
    "game_id": "401906812",
@@ -5560,7 +5560,7 @@
     "key": null,
     "name": "Oklahoma Sooners",
     "abbr": "OU",
-    "score": null,
+    "score": 59,
     "winner": null
    },
    "away": {
@@ -5568,13 +5568,13 @@
     "key": "jackson-state",
     "name": "Jackson State Tigers",
     "abbr": "JKST",
-    "score": null,
+    "score": 30,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "18:21 - 2nd"
   },
   {
    "game_id": "401920730",
@@ -5605,7 +5605,7 @@
     "key": null,
     "name": "Iowa Hawkeyes",
     "abbr": "IOWA",
-    "score": null,
+    "score": 35,
     "winner": null
    },
    "away": {
@@ -5613,13 +5613,13 @@
     "key": "bethune-cookman",
     "name": "Bethune-Cookman Wildcats",
     "abbr": "BCU",
-    "score": null,
+    "score": 21,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "20:00 - 2nd"
   },
   {
    "game_id": "401928401",
@@ -10951,5 +10951,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-18T02:01:57+00:00"
+ "live_at": "2026-12-18T03:07:47+00:00"
 }

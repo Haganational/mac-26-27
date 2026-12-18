@@ -4993,7 +4993,7 @@
     "key": "eastern-washington",
     "name": "Eastern Washington Eagles",
     "abbr": "EWU",
-    "score": null,
+    "score": 51,
     "winner": null
    },
    "away": {
@@ -5001,13 +5001,13 @@
     "key": null,
     "name": "Seattle Pacific Falcons",
     "abbr": "SEAP",
-    "score": null,
+    "score": 25,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "0:18 - 1st"
   },
   {
    "game_id": "401911528",
@@ -5038,7 +5038,7 @@
     "key": null,
     "name": "UC Davis Aggies",
     "abbr": "UCD",
-    "score": null,
+    "score": 46,
     "winner": null
    },
    "away": {
@@ -5046,13 +5046,13 @@
     "key": "idaho-state",
     "name": "Idaho State Bengals",
     "abbr": "IDST",
-    "score": null,
+    "score": 22,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "0:00 - 1st"
   },
   {
    "game_id": "401920562",
@@ -9990,5 +9990,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-18T02:48:24+00:00"
 }

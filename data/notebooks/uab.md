@@ -27,9 +27,9 @@ Terrence Mabry welded beams in a Birmingham fabrication shop for twelve years, l
 
 ## Barometer
 
-**43 of 100, testy.** Record 6-6 (0-0 in conference), streak L2, last five WLWLL.
+**33 of 100, testy.** Record 6-7 (0-0 in conference), streak L3, last five LWLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Terrence editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Terrence editorializes: 71% of stories right now.
 
 ## School and town
 
@@ -73,7 +73,7 @@ Terrence Mabry welded beams in a Birmingham fabrication shop for twelve years, l
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -106,3 +106,5 @@ Terrence Mabry welded beams in a Birmingham fabrication shop for twelve years, l
 - 2026-12-13: L 68-89 at Western Kentucky Hilltoppers. Barometer 43 (testy). <!-- g:401919025 -->
 - 2026-12-13: Social recap posted (L 68-89 vs Western Kentucky Hilltoppers): https://hardwoodbricks.com/american/games/401919025.html <!-- post:401919025:recap -->
 - 2026-12-16: Social preview posted: https://hardwoodbricks.com/american/games/401919026.html <!-- post:401919026:preview -->
+- 2026-12-18: L 70-83 vs Middle Tennessee Blue Raiders. Barometer 33 (testy). <!-- g:401919026 -->
+- 2026-12-18: Social recap posted (L 70-83 vs Middle Tennessee Blue Raiders): https://hardwoodbricks.com/american/games/401919026.html <!-- post:401919026:recap -->

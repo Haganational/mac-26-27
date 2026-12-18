@@ -27,9 +27,9 @@ Kate Brennan edits The Staten Island Pilot and stands up for the forgotten borou
 
 ## Barometer
 
-**39 of 100, testy.** Record 3-8 (0-0 in conference), streak W1, last five WLLLW.
+**36 of 100, testy.** Record 3-9 (0-0 in conference), streak L1, last five LLLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Kate editorializes: 67% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Kate editorializes: 69% of stories right now.
 
 ## School and town
 
@@ -92,3 +92,4 @@ Kate Brennan edits The Staten Island Pilot and stands up for the forgotten borou
 - 2026-12-12: W 62-51 vs UMBC Retrievers. Barometer 39 (testy). <!-- g:401921091 -->
 - 2026-12-12: Social recap posted (W 62-51 vs UMBC Retrievers): https://hardwoodbricks.com/americaeast/games/401921091.html <!-- post:401921091:recap -->
 - 2026-12-16: Social preview posted: https://hardwoodbricks.com/metro/games/401924782.html <!-- post:401924782:preview -->
+- 2026-12-18: L 71-81 vs Manhattan Jaspers. Barometer 36 (testy). <!-- g:401924782 -->

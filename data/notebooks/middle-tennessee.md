@@ -27,9 +27,9 @@ Darlene Pruitt spent twenty-five years as a deputy clerk at the county courthous
 
 ## Barometer
 
-**40 of 100, testy.** Record 7-5 (0-0 in conference), streak L3, last five WWLLL.
+**51 of 100, steady.** Record 8-5 (0-0 in conference), streak W1, last five WLLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Darlene editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Darlene editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -71,7 +71,7 @@ Darlene Pruitt spent twenty-five years as a deputy clerk at the county courthous
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -104,3 +104,5 @@ Darlene Pruitt spent twenty-five years as a deputy clerk at the county courthous
 - 2026-12-16: W 87-64 vs (neutral) Auburn Tigers. Barometer 59 (steady). <!-- g:401920802 -->
 - 2026-12-16: Social recap posted (W 87-64 vs Auburn Tigers): https://hardwoodbricks.com/cusa/games/401920802.html <!-- post:401920802:recap -->
 - 2026-12-16: Social preview posted: https://hardwoodbricks.com/american/games/401919026.html <!-- post:401919026:preview -->
+- 2026-12-18: W 83-70 at UAB Blazers. Barometer 51 (steady). <!-- g:401919026 -->
+- 2026-12-18: Social recap posted (W 83-70 vs UAB Blazers): https://hardwoodbricks.com/american/games/401919026.html <!-- post:401919026:recap -->

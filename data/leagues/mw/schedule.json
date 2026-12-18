@@ -4498,7 +4498,7 @@
     "key": "uc-davis",
     "name": "UC Davis Aggies",
     "abbr": "UCD",
-    "score": null,
+    "score": 7,
     "winner": null
    },
    "away": {
@@ -4506,13 +4506,13 @@
     "key": null,
     "name": "Idaho State Bengals",
     "abbr": "IDST",
-    "score": null,
+    "score": 6,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:03 - 1st"
   },
   {
    "game_id": "401911463",
@@ -9300,5 +9300,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-18T02:15:02+00:00"
 }

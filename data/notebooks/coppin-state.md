@@ -101,3 +101,4 @@ Derrick Fields edits The Mondawmin Courant and carries a West Baltimore chip on 
 - 2026-12-13: Social recap posted (L 47-89 vs West Virginia Mountaineers): https://hardwoodbricks.com/meac/games/401921769.html <!-- post:401921769:recap -->
 - 2026-12-16: Social preview posted: https://hardwoodbricks.com/cusa/games/401925634.html <!-- post:401925634:preview -->
 - 2026-12-18: L 62-81 at Liberty Flames. Barometer 29 (despondent). <!-- g:401925634 -->
+- 2026-12-18: Social recap posted (L 62-81 vs Liberty Flames): https://hardwoodbricks.com/cusa/games/401925634.html <!-- post:401925634:recap -->
