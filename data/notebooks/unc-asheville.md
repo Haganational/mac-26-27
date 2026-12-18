@@ -70,7 +70,7 @@ Fern Whitaker edits The Asheville Dispatch and reviews Bulldogs basketball like 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -103,3 +103,4 @@ Fern Whitaker edits The Asheville Dispatch and reviews Bulldogs basketball like 
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/asun/games/401922236.html <!-- post:401922236:preview -->
 - 2026-12-17: L 58-76 at Queens University Royals. Barometer 43 (testy). <!-- g:401922236 -->
 - 2026-12-17: Social recap posted (L 58-76 vs Queens University Royals): https://hardwoodbricks.com/asun/games/401922236.html <!-- post:401922236:recap -->
+- 2026-12-18: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401920969.html <!-- post:401920969:preview -->

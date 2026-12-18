@@ -69,7 +69,7 @@ Stan Crosswell taught high school biology in Spokane for twenty years and guided
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -102,3 +102,4 @@ Stan Crosswell taught high school biology in Spokane for twenty years and guided
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/pac12/games/401909498.html <!-- post:401909498:preview -->
 - 2026-12-13: L 69-73 at Creighton Bluejays. Barometer 54 (steady). <!-- g:401909498 -->
 - 2026-12-13: Social recap posted (L 69-73 vs Creighton Bluejays): https://hardwoodbricks.com/pac12/games/401909498.html <!-- post:401909498:recap -->
+- 2026-12-18: Social preview posted: https://hardwoodbricks.com/pac12/games/401921675.html <!-- post:401921675:preview -->

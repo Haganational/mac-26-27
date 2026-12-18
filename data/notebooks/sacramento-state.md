@@ -71,7 +71,7 @@ Connor Briggs grew up in West Sacramento, the son of a state worker and a dental
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -98,3 +98,4 @@ Connor Briggs grew up in West Sacramento, the son of a state worker and a dental
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/bigwest/games/401920352.html <!-- post:401920352:preview -->
 - 2026-12-13: L 63-76 vs Pepperdine Waves. Barometer 35 (testy). <!-- g:401920352 -->
 - 2026-12-14: Social recap posted (L 63-76 vs Pepperdine Waves): https://hardwoodbricks.com/bigwest/games/401920352.html <!-- post:401920352:recap -->
+- 2026-12-18: Social preview posted: https://hardwoodbricks.com/bigwest/games/401920353.html <!-- post:401920353:preview -->

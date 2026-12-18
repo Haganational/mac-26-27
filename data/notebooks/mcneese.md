@@ -99,3 +99,4 @@ Jean-Luc Fontenot has measured every season of his life in crawfish boils. He ra
 - 2026-12-14: Social recap posted (L 56-75 vs Loyola Marymount Lions): https://hardwoodbricks.com/wcc/games/401917571.html <!-- post:401917571:recap -->
 - 2026-12-15: W 86-84 vs (neutral) Santa Clara Broncos. Barometer 84 (giddy). <!-- g:401917573 -->
 - 2026-12-15: Social recap posted (W 86-84 vs Santa Clara Broncos): https://hardwoodbricks.com/wcc/games/401917573.html <!-- post:401917573:recap -->
+- 2026-12-18: Social preview posted: https://hardwoodbricks.com/southland/games/401925035.html <!-- post:401925035:preview -->
