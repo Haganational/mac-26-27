@@ -1,0 +1,142 @@
+{
+ "date": "2026-12-19",
+ "locked_at": "2026-12-19T13:18+00:00",
+ "board": 66,
+ "picks": {
+  "merv": [
+   {
+    "kind": "total",
+    "game": "401911059",
+    "tip": "2026-12-19T18:00Z",
+    "matchup": "Stonehill Skyhawks at Massachusetts Minutemen",
+    "side": "under",
+    "line": 143.5,
+    "label": "Under 143.5",
+    "why": "Model has it 7.6 under the total."
+   },
+   {
+    "kind": "side",
+    "game": "401911955",
+    "tip": "2026-12-19T21:00Z",
+    "matchup": "Marshall Thundering Herd at Louisiana Ragin' Cajuns",
+    "side": "home",
+    "team": "Louisiana Ragin' Cajuns",
+    "abbr": "UL",
+    "line": 3.0,
+    "label": "Louisiana Ragin' Cajuns +3",
+    "why": "Third-stingiest defense on the board: 62.3 allowed a game."
+   }
+  ],
+  "leslie": [
+   {
+    "kind": "total",
+    "game": "401924958",
+    "tip": "2026-12-19T21:30Z",
+    "matchup": "LSU New Orleans Privateers at Houston Christian Huskies",
+    "side": "over",
+    "line": 151.5,
+    "label": "Over 151.5",
+    "why": "Model has it 7.2 over the total."
+   },
+   {
+    "kind": "side",
+    "game": "401925870",
+    "tip": "2026-12-20T01:30Z",
+    "matchup": "Utah State Aggies vs. Tulsa Golden Hurricane",
+    "side": "away",
+    "team": "Utah State Aggies",
+    "abbr": "USU",
+    "line": -12.0,
+    "label": "Utah State Aggies -12",
+    "why": "Second-highest scoring team on the board: 98.5 a game."
+   }
+  ],
+  "brett": [
+   {
+    "kind": "side",
+    "game": "401920969",
+    "tip": "2026-12-19T21:30Z",
+    "matchup": "Morehead State Eagles at UNC Asheville Bulldogs",
+    "side": "home",
+    "team": "UNC Asheville Bulldogs",
+    "abbr": "UNCA",
+    "line": 5.5,
+    "label": "UNC Asheville Bulldogs +5.5",
+    "why": "Model is 12.3 points off the number."
+   },
+   {
+    "kind": "side",
+    "game": "401921761",
+    "tip": "2026-12-20T00:00Z",
+    "matchup": "Sam Houston Bearkats at Utah Utes",
+    "side": "away",
+    "team": "Sam Houston Bearkats",
+    "abbr": "SHSU",
+    "line": 4.5,
+    "label": "Sam Houston Bearkats +4.5",
+    "why": "Model is 6.9 points off the number."
+   }
+  ],
+  "shark": [
+   {
+    "kind": "side",
+    "game": "401925035",
+    "tip": "2026-12-19T21:30Z",
+    "matchup": "McNeese Cowboys at Northwestern State Demons",
+    "side": "home",
+    "team": "Northwestern State Demons",
+    "abbr": "NWST",
+    "line": 8.5,
+    "label": "Northwestern State Demons +8.5",
+    "why": "Home dog in the window. I like a building that owes me money."
+   },
+   {
+    "kind": "total",
+    "game": "401925035",
+    "tip": "2026-12-19T21:30Z",
+    "matchup": "McNeese Cowboys at Northwestern State Demons",
+    "side": "under",
+    "line": 135.5,
+    "label": "Under 135.5",
+    "why": "The ice machine on the fourth floor has been humming in Morse code. I don't know Morse code. My associate does. Under. Don't ask."
+   }
+  ]
+ },
+ "column": {
+  "byline": "leslie",
+  "by": "Leslie Phyllis",
+  "head": "Tops: Brett. Bottoms: The Shark.",
+  "paras": [
+   "Mama said points are the only thing nobody can take back.",
+   "Brett took the top of the board last night at 2-0, +1.82 units.",
+   "Bottom of the barrel: The Shark, 1-1, -0.09 units.",
+   "Brett went 2-0. A clean sweep.",
+   "Leslie went 2-0. A clean sweep.",
+   "The Shark's Under 150.5 died with 47 seconds left, on Tama Isaac's free throw.",
+   "Merv had Under 131.5 in the bag until with 1:33 left in overtime. Then Trevor Roe hit a layup."
+  ],
+  "lines": [
+   {
+    "key": "merv",
+    "who": "Merv",
+    "text": "Under 143.5. Model has it 7.6 under the total. Nobody's scoring on anybody in my world. Louisiana Ragin' Cajuns +3. Third-stingiest defense on the board: 62.3 allowed a game. I've seen that team guard a man into retirement."
+   },
+   {
+    "key": "leslie",
+    "who": "Leslie",
+    "text": "Over 151.5. Model has it 7.2 over the total. Turn the scoreboard up, honey. Utah State Aggies -12. Second-highest scoring team on the board: 98.5 a game. I want the team that brings the buckets."
+   },
+   {
+    "key": "brett",
+    "who": "Brett",
+    "text": "UNC Asheville Bulldogs +5.5. Model is 12.3 points off the number. Big number, big hair, big night. Sam Houston Bearkats +4.5. Model is 6.9 points off the number. Big number, big hair, big night."
+   },
+   {
+    "key": "shark",
+    "who": "The Shark",
+    "text": "Northwestern State Demons +8.5. Home dog in the window. I like a building that owes me money. Under 135.5. The ice machine on the fourth floor has been humming in Morse code. I don't know Morse code. My associate does. Under. Don't ask."
+   }
+  ],
+  "close": "Season ledger: Brett leads at 34-24-2, +6.94 units."
+ }
+}
