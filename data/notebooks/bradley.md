@@ -27,9 +27,9 @@ Clyde Hargrove ran a riverboat gift shop on the Peoria waterfront for twenty yea
 
 ## Barometer
 
-**36 of 100, testy.** Record 4-7 (0-0 in conference), streak L2, last five LLWLL.
+**30 of 100, testy.** Record 4-8 (0-1 in conference), streak L3, last five LWLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Clyde editorializes: 69% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Clyde editorializes: 72% of stories right now.
 
 ## School and town
 
@@ -100,3 +100,5 @@ Clyde Hargrove ran a riverboat gift shop on the Peoria waterfront for twenty yea
 - 2026-12-09: L 60-70 vs Green Bay Phoenix. Barometer 36 (testy). <!-- g:401927359 -->
 - 2026-12-09: Social recap posted (L 60-70 vs Green Bay Phoenix): https://hardwoodbricks.com/horizon/games/401927359.html <!-- post:401927359:recap -->
 - 2026-12-17: Social preview posted: https://hardwoodbricks.com/mvc/games/401922514.html <!-- post:401922514:preview -->
+- 2026-12-19: L 68-75 vs Belmont. Barometer 30 (testy). <!-- g:401922514 -->
+- 2026-12-19: Social recap posted (L 68-75 vs Belmont): https://hardwoodbricks.com/mvc/games/401922514.html <!-- post:401922514:recap -->

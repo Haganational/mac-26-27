@@ -5740,21 +5740,21 @@
     "key": null,
     "name": "Air Force Falcons",
     "abbr": "AF",
-    "score": 77,
-    "winner": null
+    "score": 114,
+    "winner": true
    },
    "away": {
     "espn_id": "2011",
     "key": "alabama-state",
     "name": "Alabama State Hornets",
     "abbr": "ALST",
-    "score": 57,
-    "winner": null
+    "score": 81,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "11:23 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917578",
@@ -5785,7 +5785,7 @@
     "key": null,
     "name": "Pacific Tigers",
     "abbr": "PAC",
-    "score": null,
+    "score": 2,
     "winner": null
    },
    "away": {
@@ -5793,13 +5793,13 @@
     "key": "southern-u",
     "name": "Southern Jaguars",
     "abbr": "SOU",
-    "score": null,
+    "score": 0,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "19:11 - 1st"
   },
   {
    "game_id": "401929203",
@@ -10951,5 +10951,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T03:11:47+00:00"
+ "live_at": "2026-12-19T04:03:35+00:00"
 }

@@ -5371,7 +5371,7 @@
     "key": null,
     "name": "Montana Grizzlies",
     "abbr": "MONT",
-    "score": 17,
+    "score": 56,
     "winner": null
    },
    "away": {
@@ -5379,13 +5379,13 @@
     "key": "pepperdine",
     "name": "Pepperdine Waves",
     "abbr": "PEPP",
-    "score": 29,
+    "score": 60,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "5:06 - 1st"
+   "detail": "4:34 - 2nd"
   },
   {
    "game_id": "401917577",
@@ -5416,7 +5416,7 @@
     "key": "saint-marys",
     "name": "Saint Mary's Gaels",
     "abbr": "SMC",
-    "score": null,
+    "score": 33,
     "winner": null
    },
    "away": {
@@ -5424,13 +5424,13 @@
     "key": null,
     "name": "Iona Gaels",
     "abbr": "IONA",
-    "score": null,
+    "score": 34,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:37 - 1st"
   },
   {
    "game_id": "401917578",
@@ -9840,5 +9840,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T02:34:28+00:00"
+ "live_at": "2026-12-19T03:39:19+00:00"
 }

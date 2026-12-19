@@ -6952,8 +6952,8 @@
     "key": "richmond",
     "name": "Richmond Spiders",
     "abbr": "RICH",
-    "score": 84,
-    "winner": null
+    "score": 87,
+    "winner": false
    },
    "away": {
     "espn_id": "2729",
@@ -6961,12 +6961,12 @@
     "name": "William & Mary Tribe",
     "abbr": "W&M",
     "score": 96,
-    "winner": null
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:16 - OT"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final/OT"
   },
   {
    "game_id": "401911268",
@@ -13178,5 +13178,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T02:28:56+00:00"
+ "live_at": "2026-12-19T03:35:26+00:00"
 }

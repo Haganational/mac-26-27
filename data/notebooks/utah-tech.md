@@ -27,9 +27,9 @@ Kenzie Larsen grew up in St. George watching the college move up a level at a ti
 
 ## Barometer
 
-**71 of 100, buoyant.** Record 6-6 (2-0 in conference), streak W4, last five LWWWW.
+**77 of 100, buoyant.** Record 7-6 (2-0 in conference), streak W5, last five WWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Kenzie editorializes: 73% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Kenzie editorializes: 77% of stories right now.
 
 ## School and town
 
@@ -72,7 +72,7 @@ Kenzie Larsen grew up in St. George watching the college move up a level at a ti
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -105,3 +105,5 @@ Kenzie Larsen grew up in St. George watching the college move up a level at a ti
 - 2026-12-15: W 89-78 vs Denver Pioneers. Barometer 71 (buoyant). <!-- g:401925945 -->
 - 2026-12-15: Social recap posted (W 89-78 vs Denver Pioneers): https://hardwoodbricks.com/wcc/games/401925945.html <!-- post:401925945:recap -->
 - 2026-12-17: Social preview posted: https://hardwoodbricks.com/bigwest/games/401925946.html <!-- post:401925946:preview -->
+- 2026-12-19: W 97-93 at UC Riverside Highlanders. Barometer 77 (buoyant). <!-- g:401925946 -->
+- 2026-12-19: Social recap posted (W 97-93 vs UC Riverside Highlanders): https://hardwoodbricks.com/bigwest/games/401925946.html <!-- post:401925946:recap -->

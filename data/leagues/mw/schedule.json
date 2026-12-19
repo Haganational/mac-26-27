@@ -4633,7 +4633,7 @@
     "key": "air-force",
     "name": "Air Force Falcons",
     "abbr": "AF",
-    "score": 43,
+    "score": 103,
     "winner": null
    },
    "away": {
@@ -4641,13 +4641,13 @@
     "key": null,
     "name": "Alabama State Hornets",
     "abbr": "ALST",
-    "score": 37,
+    "score": 78,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "3:47 - 1st"
+   "detail": "2:53 - 2nd"
   },
   {
    "game_id": "401929626",
@@ -4678,7 +4678,7 @@
     "key": null,
     "name": "UC Irvine Anteaters",
     "abbr": "UCI",
-    "score": null,
+    "score": 22,
     "winner": null
    },
    "away": {
@@ -4686,13 +4686,13 @@
     "key": "new-mexico",
     "name": "New Mexico Lobos",
     "abbr": "UNM",
-    "score": null,
+    "score": 19,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:46 - 1st"
   },
   {
    "game_id": "401911477",
@@ -4723,7 +4723,7 @@
     "key": null,
     "name": "Stanford Cardinal",
     "abbr": "STAN",
-    "score": null,
+    "score": 20,
     "winner": null
    },
    "away": {
@@ -4731,13 +4731,13 @@
     "key": "san-jose-state",
     "name": "San Jos\u00e9 State Spartans",
     "abbr": "SJSU",
-    "score": null,
+    "score": 12,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "9:17 - 1st"
   },
   {
    "game_id": "401918975",
@@ -9301,5 +9301,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T02:19:29+00:00"
+ "live_at": "2026-12-19T03:28:35+00:00"
 }
