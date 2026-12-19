@@ -4450,7 +4450,7 @@
     "key": "eastern-kentucky",
     "name": "Eastern Kentucky Colonels",
     "abbr": "EKU",
-    "score": 34,
+    "score": 62,
     "winner": null
    },
    "away": {
@@ -4458,13 +4458,13 @@
     "key": null,
     "name": "South Dakota State Jackrabbits",
     "abbr": "SDST",
-    "score": 39,
+    "score": 67,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "0:55 - 2nd"
   },
   {
    "game_id": "401909804",
@@ -4495,7 +4495,7 @@
     "key": null,
     "name": "Kansas State Wildcats",
     "abbr": "KSU",
-    "score": null,
+    "score": 41,
     "winner": null
    },
    "away": {
@@ -4503,13 +4503,13 @@
     "key": "little-rock",
     "name": "Little Rock Trojans",
     "abbr": "LR",
-    "score": null,
+    "score": 30,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401917973",
@@ -9062,5 +9062,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T01:01:09+00:00"
+ "live_at": "2026-12-19T01:51:37+00:00"
 }

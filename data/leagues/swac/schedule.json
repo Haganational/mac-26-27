@@ -5695,7 +5695,7 @@
     "key": null,
     "name": "Tulane Green Wave",
     "abbr": "TULN",
-    "score": 32,
+    "score": 56,
     "winner": null
    },
    "away": {
@@ -5703,13 +5703,13 @@
     "key": "mvsu",
     "name": "Mississippi Valley State Delta Devils",
     "abbr": "MVSU",
-    "score": 27,
+    "score": 49,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "0:58 - 1st"
+   "detail": "7:49 - 2nd"
   },
   {
    "game_id": "401911342",
@@ -5740,7 +5740,7 @@
     "key": null,
     "name": "Air Force Falcons",
     "abbr": "AF",
-    "score": null,
+    "score": 21,
     "winner": null
    },
    "away": {
@@ -5748,13 +5748,13 @@
     "key": "alabama-state",
     "name": "Alabama State Hornets",
     "abbr": "ALST",
-    "score": null,
+    "score": 20,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "10:38 - 1st"
   },
   {
    "game_id": "401917578",
@@ -10951,5 +10951,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T01:11:33+00:00"
+ "live_at": "2026-12-19T02:00:29+00:00"
 }

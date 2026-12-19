@@ -5083,7 +5083,7 @@
     "key": null,
     "name": "Charleston Cougars",
     "abbr": "COFC",
-    "score": 49,
+    "score": 80,
     "winner": null
    },
    "away": {
@@ -5091,13 +5091,13 @@
     "key": "northern-colorado",
     "name": "Northern Colorado Bears",
     "abbr": "UNCO",
-    "score": 28,
+    "score": 72,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "3:31 - 2nd"
   },
   {
    "game_id": "401925946",
@@ -5128,7 +5128,7 @@
     "key": null,
     "name": "UC Riverside Highlanders",
     "abbr": "UCR",
-    "score": null,
+    "score": 33,
     "winner": null
    },
    "away": {
@@ -5136,13 +5136,13 @@
     "key": "utah-tech",
     "name": "Utah Tech Trailblazers",
     "abbr": "UTU",
-    "score": null,
+    "score": 25,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "1:02 - 1st"
   },
   {
    "game_id": "401922267",
@@ -9991,5 +9991,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T00:56:02+00:00"
+ "live_at": "2026-12-19T01:47:26+00:00"
 }

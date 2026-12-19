@@ -5283,7 +5283,7 @@
     "key": null,
     "name": "Davidson Wildcats",
     "abbr": "DAV",
-    "score": 19,
+    "score": 42,
     "winner": null
    },
    "away": {
@@ -5291,13 +5291,13 @@
     "key": "drake",
     "name": "Drake Bulldogs",
     "abbr": "DRKE",
-    "score": 18,
+    "score": 35,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "5:47 - 1st"
+   "detail": "8:36 - 2nd"
   },
   {
    "game_id": "401926150",
@@ -5328,7 +5328,7 @@
     "key": "valparaiso",
     "name": "Valparaiso Beacons",
     "abbr": "VAL",
-    "score": 22,
+    "score": 53,
     "winner": null
    },
    "away": {
@@ -5336,13 +5336,13 @@
     "key": null,
     "name": "SIU Edwardsville Cougars",
     "abbr": "SIUE",
-    "score": 19,
+    "score": 45,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "7:08 - 1st"
+   "detail": "12:39 - 2nd"
   },
   {
    "game_id": "401922514",
@@ -5373,7 +5373,7 @@
     "key": "bradley",
     "name": "Bradley Braves",
     "abbr": "BRAD",
-    "score": null,
+    "score": 30,
     "winner": null
    },
    "away": {
@@ -5381,13 +5381,13 @@
     "key": "belmont",
     "name": "Belmont Bruins",
     "abbr": "BEL",
-    "score": null,
+    "score": 26,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:02 - 1st"
   },
   {
    "game_id": "401922515",
@@ -5418,7 +5418,7 @@
     "key": "southern-illinois",
     "name": "Southern Illinois Salukis",
     "abbr": "SIU",
-    "score": null,
+    "score": 18,
     "winner": null
    },
    "away": {
@@ -5426,13 +5426,13 @@
     "key": "northern-iowa",
     "name": "Northern Iowa Panthers",
     "abbr": "UNI",
-    "score": null,
+    "score": 14,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:38 - 1st"
   },
   {
    "game_id": "401922516",
@@ -9938,5 +9938,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T00:35:09+00:00"
+ "live_at": "2026-12-19T01:29:49+00:00"
 }

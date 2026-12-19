@@ -27,9 +27,9 @@ Skipper Callahan captained a Long Island Sound ferry for decades and spent his s
 
 ## Barometer
 
-**66 of 100, buoyant.** Record 9-3 (0-0 in conference), streak L1, last five WWWWL.
+**71 of 100, buoyant.** Record 10-3 (0-0 in conference), streak W1, last five WWWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Skipper editorializes: 70% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Skipper editorializes: 73% of stories right now.
 
 ## School and town
 
@@ -65,7 +65,7 @@ Skipper Callahan captained a Long Island Sound ferry for decades and spent his s
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -100,3 +100,5 @@ Skipper Callahan captained a Long Island Sound ferry for decades and spent his s
 - 2026-12-15: L 76-99 at Ohio State Buckeyes. Barometer 66 (buoyant). <!-- g:401916322 -->
 - 2026-12-16: Social recap posted (L 76-99 vs Ohio State Buckeyes): https://hardwoodbricks.com/caa/games/401916322.html <!-- post:401916322:recap -->
 - 2026-12-17: Social preview posted: https://hardwoodbricks.com/caa/games/401926837.html <!-- post:401926837:preview -->
+- 2026-12-18: W 86-53 vs New Haven Chargers. Barometer 71 (buoyant). <!-- g:401926837 -->
+- 2026-12-19: Social recap posted (W 86-53 vs New Haven Chargers): https://hardwoodbricks.com/caa/games/401926837.html <!-- post:401926837:recap -->

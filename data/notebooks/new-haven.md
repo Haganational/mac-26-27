@@ -27,9 +27,9 @@ Luis Ortega edits The West Haven Beacon and covers the Chargers like a new kid o
 
 ## Barometer
 
-**51 of 100, steady.** Record 6-6 (0-0 in conference), streak L1, last five WLLWL.
+**42 of 100, testy.** Record 6-7 (0-0 in conference), streak L2, last five LLWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Luis editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Luis editorializes: 65% of stories right now.
 
 ## School and town
 
@@ -100,3 +100,5 @@ Luis Ortega edits The West Haven Beacon and covers the Chargers like a new kid o
 - 2026-12-10: L 60-63 vs NJIT Highlanders. Barometer 51 (steady). <!-- g:401920872 -->
 - 2026-12-10: Social recap posted (L 60-63 vs NJIT Highlanders): https://hardwoodbricks.com/americaeast/games/401920872.html <!-- post:401920872:recap -->
 - 2026-12-17: Social preview posted: https://hardwoodbricks.com/caa/games/401926837.html <!-- post:401926837:preview -->
+- 2026-12-18: L 53-86 at Stony Brook Seawolves. Barometer 42 (testy). <!-- g:401926837 -->
+- 2026-12-19: Social recap posted (L 53-86 vs Stony Brook Seawolves): https://hardwoodbricks.com/caa/games/401926837.html <!-- post:401926837:recap -->
