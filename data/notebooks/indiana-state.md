@@ -27,9 +27,9 @@ Boone Callahan sang lounge standards at a supper club on Wabash Avenue for ten y
 
 ## Barometer
 
-**37 of 100, testy.** Record 5-7 (0-1 in conference), streak L3, last five WWLLL.
+**28 of 100, despondent.** Record 5-8 (0-2 in conference), streak L4, last five WLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Boone editorializes: 68% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Boone editorializes: 74% of stories right now.
 
 ## School and town
 
@@ -104,3 +104,4 @@ Boone Callahan sang lounge standards at a supper club on Wabash Avenue for ten y
 - 2026-12-16: L 64-79 at UIC. Barometer 37 (testy). <!-- g:401922512 -->
 - 2026-12-16: Social recap posted (L 64-79 vs UIC): https://hardwoodbricks.com/mvc/games/401922512.html <!-- post:401922512:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/mvc/games/401922516.html <!-- post:401922516:preview -->
+- 2026-12-19: L 72-99 vs Murray State. Barometer 28 (despondent). <!-- g:401922516 -->

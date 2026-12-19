@@ -27,9 +27,9 @@ Ainsley MacRae edits The Radford Register and covers Highlanders basketball with
 
 ## Barometer
 
-**57 of 100, steady.** Record 6-7 (0-0 in conference), streak W1, last five WWLLW.
+**47 of 100, steady.** Record 6-8 (0-0 in conference), streak L1, last five WLLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Ainsley editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Ainsley editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -101,3 +101,4 @@ Ainsley MacRae edits The Radford Register and covers Highlanders basketball with
 - 2026-12-16: W 93-43 vs Bluefield Ramblin' Rams. Barometer 57 (steady). <!-- g:401922057 -->
 - 2026-12-16: Social recap posted (W 93-43 vs Bluefield Ramblin' Rams): https://hardwoodbricks.com/bigsouth/games/401922057.html <!-- post:401922057:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/caa/games/401922058.html <!-- post:401922058:preview -->
+- 2026-12-19: L 64-92 at UNC Wilmington Seahawks. Barometer 47 (steady). <!-- g:401922058 -->

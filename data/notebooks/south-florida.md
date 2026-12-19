@@ -27,9 +27,9 @@ Nico Albrecht grew up in Seminole Heights and spent his early twenties renting k
 
 ## Barometer
 
-**60 of 100, steady.** Record 8-4 (0-0 in conference), streak L1, last five WWWWL.
+**53 of 100, steady.** Record 8-5 (0-0 in conference), streak L2, last five WWWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Nico editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Nico editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -102,3 +102,4 @@ Nico Albrecht grew up in Seminole Heights and spent his early twenties renting k
 - 2026-12-17: L 91-102 vs Alabama Crimson Tide. Barometer 60 (steady). <!-- g:401906766 -->
 - 2026-12-17: Social recap posted (L 91-102 vs Alabama Crimson Tide): https://hardwoodbricks.com/american/games/401906766.html <!-- post:401906766:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/american/games/401918999.html <!-- post:401918999:preview -->
+- 2026-12-19: L 82-90 vs Kennesaw State Owls. Barometer 53 (steady). <!-- g:401918999 -->

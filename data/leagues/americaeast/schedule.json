@@ -5091,7 +5091,7 @@
     "key": null,
     "name": "Drexel Dragons",
     "abbr": "DREX",
-    "score": null,
+    "score": 14,
     "winner": null
    },
    "away": {
@@ -5099,13 +5099,13 @@
     "key": "ualbany",
     "name": "UAlbany Great Danes",
     "abbr": "UALB",
-    "score": null,
+    "score": 24,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "6:42 - 1st"
   },
   {
    "game_id": "401920910",
@@ -8905,5 +8905,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T01:55:14+00:00"
+ "live_at": "2026-12-19T21:43:36+00:00"
 }

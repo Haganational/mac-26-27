@@ -27,9 +27,9 @@ Simone Okafor grew up in Houston's Third Ward, the daughter of Nigerian-born par
 
 ## Barometer
 
-**12 of 100, despondent.** Record 1-10 (0-0 in conference), streak L8, last five LLLLL.
+**10 of 100, despondent.** Record 1-11 (0-0 in conference), streak L9, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Simone editorializes: 84% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Simone editorializes: 85% of stories right now.
 
 ## School and town
 
@@ -99,3 +99,4 @@ Simone Okafor grew up in Houston's Third Ward, the daughter of Nigerian-born par
 - 2026-12-17: L 55-72 at Minnesota Golden Gophers. Barometer 12 (despondent). <!-- g:401916310 -->
 - 2026-12-17: Social recap posted (L 55-72 vs Minnesota Golden Gophers): https://hardwoodbricks.com/swac/games/401916310.html <!-- post:401916310:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/pac12/games/401929203.html <!-- post:401929203:preview -->
+- 2026-12-19: L 55-102 at Texas State Bobcats. Barometer 10 (despondent). <!-- g:401929203 -->

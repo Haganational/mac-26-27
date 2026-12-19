@@ -27,9 +27,9 @@ Maya Delgado grew up in Fairborn, right outside the base, the daughter of an Air
 
 ## Barometer
 
-**65 of 100, buoyant.** Record 9-3 (1-1 in conference), streak W2, last five LWLWW.
+**56 of 100, steady.** Record 9-4 (1-1 in conference), streak L1, last five WLWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Maya editorializes: 69% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Maya editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -73,7 +73,7 @@ Maya Delgado grew up in Fairborn, right outside the base, the daughter of an Air
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -108,3 +108,5 @@ Maya Delgado grew up in Fairborn, right outside the base, the daughter of an Air
 - 2026-12-17: W 94-79 vs Stetson Hatters. Barometer 65 (buoyant). <!-- g:401922243 -->
 - 2026-12-17: Social recap posted (W 94-79 vs Stetson Hatters): https://hardwoodbricks.com/asun/games/401922243.html <!-- post:401922243:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/horizon/games/401925861.html <!-- post:401925861:preview -->
+- 2026-12-19: L 78-85 at Temple Owls. Barometer 56 (steady). <!-- g:401925861 -->
+- 2026-12-19: Social recap posted (L 78-85 vs Temple Owls): https://hardwoodbricks.com/horizon/games/401925861.html <!-- post:401925861:recap -->

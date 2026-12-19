@@ -27,9 +27,9 @@ Elena Navarro grew up in Cape Coral, the daughter of a Cuban-American charter bo
 
 ## Barometer
 
-**50 of 100, steady.** Record 5-7 (0-0 in conference), streak W1, last five WWLLW.
+**59 of 100, steady.** Record 6-7 (0-0 in conference), streak W2, last five WLLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Elena editorializes: 60% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Elena editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Elena Navarro grew up in Cape Coral, the daughter of a Cuban-American charter bo
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -104,3 +104,5 @@ Elena Navarro grew up in Cape Coral, the daughter of a Cuban-American charter bo
 - 2026-12-13: W 87-76 vs Alcorn State Braves. Barometer 50 (steady). <!-- g:401922214 -->
 - 2026-12-13: Social recap posted (W 87-76 vs Alcorn State Braves): https://hardwoodbricks.com/asun/games/401922214.html <!-- post:401922214:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/asun/games/401922215.html <!-- post:401922215:preview -->
+- 2026-12-19: W 99-68 vs Tarleton State Texans. Barometer 59 (steady). <!-- g:401922215 -->
+- 2026-12-19: Social recap posted (W 99-68 vs Tarleton State Texans): https://hardwoodbricks.com/asun/games/401922215.html <!-- post:401922215:recap -->

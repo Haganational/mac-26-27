@@ -7082,7 +7082,7 @@
     "key": "arkansas-state",
     "name": "Arkansas State Red Wolves",
     "abbr": "ARST",
-    "score": 24,
+    "score": 67,
     "winner": null
    },
    "away": {
@@ -7090,13 +7090,13 @@
     "key": "georgia-southern",
     "name": "Georgia Southern Eagles",
     "abbr": "GASO",
-    "score": 20,
+    "score": 39,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "11:49 - 1st"
+   "detail": "13:05 - 2nd"
   },
   {
    "game_id": "401911954",
@@ -7127,7 +7127,7 @@
     "key": "southern-miss",
     "name": "Southern Miss Golden Eagles",
     "abbr": "USM",
-    "score": 8,
+    "score": 40,
     "winner": null
    },
    "away": {
@@ -7135,13 +7135,13 @@
     "key": "james-madison",
     "name": "James Madison Dukes",
     "abbr": "JMU",
-    "score": 14,
+    "score": 59,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "10:40 - 1st"
+   "detail": "9:45 - 2nd"
   },
   {
    "game_id": "401911951",
@@ -7172,7 +7172,7 @@
     "key": "louisiana-tech",
     "name": "Louisiana Tech Bulldogs",
     "abbr": "LT",
-    "score": null,
+    "score": 16,
     "winner": null
    },
    "away": {
@@ -7180,13 +7180,13 @@
     "key": "app-state",
     "name": "App State Mountaineers",
     "abbr": "APP",
-    "score": null,
+    "score": 10,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:48 - 1st"
   },
   {
    "game_id": "401911955",
@@ -7217,7 +7217,7 @@
     "key": "louisiana",
     "name": "Louisiana Ragin' Cajuns",
     "abbr": "UL",
-    "score": null,
+    "score": 12,
     "winner": null
    },
    "away": {
@@ -7225,13 +7225,13 @@
     "key": "marshall",
     "name": "Marshall Thundering Herd",
     "abbr": "MRSH",
-    "score": null,
+    "score": 7,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:42 - 1st"
   },
   {
    "game_id": "401911952",
@@ -12758,5 +12758,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T20:21:46+00:00"
+ "live_at": "2026-12-19T21:27:03+00:00"
 }

@@ -27,9 +27,9 @@ Gary Mercer is a third-generation Wood County farmer who sold the soybean ground
 
 ## Barometer
 
-**46 of 100, steady.** Record 5-5 (1-2 in conference), streak L1, last five WLLWL.
+**39 of 100, testy.** Record 5-6 (1-3 in conference), streak L2, last five LLWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Gary editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Gary editorializes: 67% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Gary Mercer is a third-generation Wood County farmer who sold the soybean ground
 ## What we've made about them
 
 - Film: *The Lightest Banner in Basketball* (https://youtu.be/yg-gdhcFoP8). Our film on Nate Thurmond, the 31 rebounds that are still Bowling Green's record, and the Cleveland banner that weighs the least.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -100,3 +100,5 @@ Gary Mercer is a third-generation Wood County farmer who sold the soybean ground
 - 2026-12-17: L 83-86 vs Miami (OH). Barometer 46 (steady). <!-- g:401911055 -->
 - 2026-12-17: Social recap posted (L 83-86 vs Miami (OH)): https://hardwoodbricks.com/games/401911055.html <!-- post:401911055:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/games/401911056.html <!-- post:401911056:preview -->
+- 2026-12-19: L 77-91 at Akron. Barometer 39 (testy). <!-- g:401911056 -->
+- 2026-12-19: Social recap posted (L 77-91 vs Akron): https://hardwoodbricks.com/games/401911056.html <!-- post:401911056:recap -->

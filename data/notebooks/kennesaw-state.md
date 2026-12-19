@@ -27,9 +27,9 @@ Tasha Greer spent twenty years as a construction project manager in Cobb County,
 
 ## Barometer
 
-**67 of 100, buoyant.** Record 8-3 (0-0 in conference), streak W3, last five LLWWW.
+**73 of 100, buoyant.** Record 9-3 (0-0 in conference), streak W4, last five LWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Tasha editorializes: 71% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Tasha editorializes: 74% of stories right now.
 
 ## School and town
 
@@ -95,3 +95,4 @@ Tasha Greer spent twenty years as a construction project manager in Cobb County,
 - 2026-12-10: W 75-73 at Georgia State Panthers. Barometer 67 (buoyant). <!-- g:401926790 -->
 - 2026-12-10: Social recap posted (W 75-73 vs Georgia State Panthers): https://hardwoodbricks.com/sunbelt/games/401926790.html <!-- post:401926790:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/american/games/401918999.html <!-- post:401918999:preview -->
+- 2026-12-19: W 90-82 at South Florida Bulls. Barometer 73 (buoyant). <!-- g:401918999 -->

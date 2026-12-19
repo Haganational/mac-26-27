@@ -27,9 +27,9 @@ Surfer Sid was born on Oahu to a Samoan-Hawaiian family, moved to Wrightsville B
 
 ## Barometer
 
-**85 of 100, giddy.** Record 11-1 (0-0 in conference), streak W7, last five WWWWW.
+**87 of 100, giddy.** Record 12-1 (0-0 in conference), streak W8, last five WWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Surfer editorializes: 82% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Surfer editorializes: 83% of stories right now.
 
 ## School and town
 
@@ -107,3 +107,4 @@ Surfer Sid was born on Oahu to a Samoan-Hawaiian family, moved to Wrightsville B
 - 2026-12-12: W 78-68 at Georgia Southern Eagles. Barometer 85 (giddy). <!-- g:401921035 -->
 - 2026-12-13: Social recap posted (W 78-68 vs Georgia Southern Eagles): https://hardwoodbricks.com/sunbelt/games/401921035.html <!-- post:401921035:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/caa/games/401922058.html <!-- post:401922058:preview -->
+- 2026-12-19: W 92-64 vs Radford Highlanders. Barometer 87 (giddy). <!-- g:401922058 -->

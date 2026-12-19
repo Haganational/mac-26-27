@@ -27,9 +27,9 @@ Nadia Brooks edits The Easton Register and counts the days until the next Lehigh
 
 ## Barometer
 
-**43 of 100, testy.** Record 5-7 (0-0 in conference), streak L2, last five WLWLL.
+**34 of 100, testy.** Record 5-8 (0-0 in conference), streak L3, last five LWLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Nadia editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Nadia editorializes: 70% of stories right now.
 
 ## School and town
 
@@ -100,3 +100,4 @@ Nadia Brooks edits The Easton Register and counts the days until the next Lehigh
 - 2026-12-08: L 75-82 vs Pennsylvania Quakers. Barometer 43 (testy). <!-- g:401921188 -->
 - 2026-12-08: Social recap posted (L 75-82 vs Pennsylvania Quakers): https://hardwoodbricks.com/ivy/games/401921188.html <!-- post:401921188:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/patriot/games/401917174.html <!-- post:401917174:preview -->
+- 2026-12-19: L 45-68 at Penn State Nittany Lions. Barometer 34 (testy). <!-- g:401917174 -->

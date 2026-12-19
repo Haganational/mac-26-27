@@ -27,9 +27,9 @@ Marcus Vance grew up in North Hill, the grandson of a Goodyear tire builder, and
 
 ## Barometer
 
-**72 of 100, buoyant.** Record 8-3 (2-0 in conference), streak W3, last five WLWWW.
+**78 of 100, buoyant.** Record 9-3 (3-0 in conference), streak W4, last five LWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Marcus editorializes: 74% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Marcus editorializes: 78% of stories right now.
 
 ## School and town
 
@@ -72,7 +72,7 @@ Marcus Vance grew up in North Hill, the grandson of a Goodyear tire builder, and
 
 - Film: *Before He Robbed *NSYNC, He Sold Blimps* (https://youtu.be/LZqReQA_wIo). Lou Pearlman sold blimps before the boy bands. Matthew emptied Airship Al's Queens apartment in 2018, and the 100 boxes are in the University of Akron Archives now.
 - Film: *The Magnet in the Nose* (https://youtu.be/IK-7KOKkbv0). Our film on the 1973 Soap Box Derby scandal in Akron, and who the real cheater was.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -108,3 +108,5 @@ Marcus Vance grew up in North Hill, the grandson of a Goodyear tire builder, and
 - 2026-12-17: Social recap posted (W 85-73 vs Buffalo): https://hardwoodbricks.com/games/401911053.html <!-- post:401911053:recap -->
 - 2026-12-17: Film: *Before He Robbed *NSYNC, He Sold Blimps* (https://youtu.be/LZqReQA_wIo). Lou Pearlman sold blimps before the boy bands. Matthew emptied Airship Al's Queens apartment in 2018, and the 100 boxes are in the University of Akron Archives now. <!-- film:LZqReQA_wIo -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/games/401911056.html <!-- post:401911056:preview -->
+- 2026-12-19: W 91-77 vs Bowling Green. Barometer 78 (buoyant). <!-- g:401911056 -->
+- 2026-12-19: Social recap posted (W 91-77 vs Bowling Green): https://hardwoodbricks.com/games/401911056.html <!-- post:401911056:recap -->

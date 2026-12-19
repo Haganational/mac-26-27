@@ -5830,21 +5830,21 @@
     "key": null,
     "name": "Texas State Bobcats",
     "abbr": "TXST",
-    "score": 73,
-    "winner": null
+    "score": 102,
+    "winner": true
    },
    "away": {
     "espn_id": "2640",
     "key": "texas-southern",
     "name": "Texas Southern Tigers",
     "abbr": "TXSO",
-    "score": 32,
-    "winner": null
+    "score": 55,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "14:22 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920768",
@@ -5871,7 +5871,7 @@
     "key": null,
     "name": "Tennessee State Tigers",
     "abbr": "TNST",
-    "score": null,
+    "score": 15,
     "winner": null
    },
    "away": {
@@ -5879,13 +5879,13 @@
     "key": "alabama-am",
     "name": "Alabama A&M Bulldogs",
     "abbr": "AAMU",
-    "score": null,
+    "score": 5,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "12:31 - 1st"
   },
   {
    "game_id": "401916311",
@@ -10951,5 +10951,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T20:55:06+00:00"
+ "live_at": "2026-12-19T21:49:02+00:00"
 }

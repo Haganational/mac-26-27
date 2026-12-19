@@ -5650,21 +5650,21 @@
     "key": "purdue-fort-wayne",
     "name": "Purdue Fort Wayne Mastodons",
     "abbr": "PFW",
-    "score": 61,
-    "winner": null
+    "score": 96,
+    "winner": true
    },
    "away": {
     "espn_id": "131630",
     "key": null,
     "name": "Kuyper Cougars",
     "abbr": "KUY",
-    "score": 16,
-    "winner": null
+    "score": 44,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401925861",
@@ -5695,21 +5695,21 @@
     "key": null,
     "name": "Temple Owls",
     "abbr": "TEM",
-    "score": 38,
-    "winner": null
+    "score": 85,
+    "winner": true
    },
    "away": {
     "espn_id": "2750",
     "key": "wright-state",
     "name": "Wright State Raiders",
     "abbr": "WRST",
-    "score": 33,
-    "winner": null
+    "score": 78,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920919",
@@ -5736,7 +5736,7 @@
     "key": "northern-illinois",
     "name": "Northern Illinois Huskies",
     "abbr": "NIU",
-    "score": null,
+    "score": 41,
     "winner": null
    },
    "away": {
@@ -5744,13 +5744,13 @@
     "key": null,
     "name": "Eastern Illinois Panthers",
     "abbr": "EIU",
-    "score": null,
+    "score": 26,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:26 - 2nd"
   },
   {
    "game_id": "401920699",
@@ -10834,5 +10834,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T19:57:27+00:00"
+ "live_at": "2026-12-19T21:11:53+00:00"
 }

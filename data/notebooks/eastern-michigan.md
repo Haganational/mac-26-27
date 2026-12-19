@@ -27,9 +27,9 @@ Diane Okafor was born in Detroit to Nigerian parents and taught high school civi
 
 ## Barometer
 
-**54 of 100, steady.** Record 7-4 (2-2 in conference), streak W1, last five LWLLW.
+**48 of 100, steady.** Record 7-5 (2-2 in conference), streak L1, last five WLLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Diane editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Diane editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Diane Okafor was born in Detroit to Nigerian parents and taught high school civi
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -101,3 +101,5 @@ Diane Okafor was born in Detroit to Nigerian parents and taught high school civi
 - 2026-12-12: W 67-44 vs Central Michigan. Barometer 54 (steady). <!-- g:401911049 -->
 - 2026-12-12: Social recap posted (W 67-44 vs Central Michigan): https://hardwoodbricks.com/games/401911049.html <!-- post:401911049:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/games/401918954.html <!-- post:401918954:preview -->
+- 2026-12-19: L 55-61 at Louisville Cardinals. Barometer 48 (steady). <!-- g:401918954 -->
+- 2026-12-19: Social recap posted (L 55-61 vs Louisville Cardinals): https://hardwoodbricks.com/games/401918954.html <!-- post:401918954:recap -->

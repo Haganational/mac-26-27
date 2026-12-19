@@ -4825,7 +4825,7 @@
     "key": null,
     "name": "Northern Illinois Huskies",
     "abbr": "NIU",
-    "score": 31,
+    "score": 62,
     "winner": null
    },
    "away": {
@@ -4833,13 +4833,13 @@
     "key": "eastern-illinois",
     "name": "Eastern Illinois Panthers",
     "abbr": "EIU",
-    "score": 23,
+    "score": 49,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "1:30 - 1st"
+   "detail": "4:25 - 2nd"
   },
   {
    "game_id": "401921015",
@@ -4875,7 +4875,7 @@
     "key": null,
     "name": "Kansas City Roos",
     "abbr": "KC",
-    "score": 37,
+    "score": 58,
     "winner": null
    },
    "away": {
@@ -4883,13 +4883,13 @@
     "key": "lindenwood",
     "name": "Lindenwood Lions",
     "abbr": "LIN",
-    "score": 20,
+    "score": 57,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "4:19 - 1st"
+   "detail": "6:05 - 2nd"
   },
   {
    "game_id": "401926738",
@@ -4916,21 +4916,21 @@
     "key": "ut-martin",
     "name": "UT Martin Skyhawks",
     "abbr": "UTM",
-    "score": 62,
-    "winner": null
+    "score": 125,
+    "winner": true
    },
    "away": {
     "espn_id": "3134",
     "key": null,
     "name": "Champion Christian Tigers",
     "abbr": "CHCC",
-    "score": 18,
-    "winner": null
+    "score": 35,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920768",
@@ -4957,7 +4957,7 @@
     "key": "tennessee-state",
     "name": "Tennessee State Tigers",
     "abbr": "TNST",
-    "score": null,
+    "score": 9,
     "winner": null
    },
    "away": {
@@ -4965,13 +4965,13 @@
     "key": null,
     "name": "Alabama A&M Bulldogs",
     "abbr": "AAMU",
-    "score": null,
+    "score": 2,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:59 - 1st"
   },
   {
    "game_id": "401920969",
@@ -5002,7 +5002,7 @@
     "key": null,
     "name": "UNC Asheville Bulldogs",
     "abbr": "UNCA",
-    "score": null,
+    "score": 3,
     "winner": null
    },
    "away": {
@@ -5010,13 +5010,13 @@
     "key": "morehead-state",
     "name": "Morehead State Eagles",
     "abbr": "MORE",
-    "score": null,
+    "score": 11,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:02 - 1st"
   },
   {
    "game_id": "401920714",
@@ -8551,5 +8551,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T20:45:08+00:00"
+ "live_at": "2026-12-19T21:42:21+00:00"
 }

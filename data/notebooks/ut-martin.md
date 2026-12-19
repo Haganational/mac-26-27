@@ -27,9 +27,9 @@ Buck Tolley edits The Martin Argus and believes every Skyhawks win belongs on a 
 
 ## Barometer
 
-**47 of 100, steady.** Record 8-6 (0-0 in conference), streak L2, last five WLWLL.
+**55 of 100, steady.** Record 9-6 (0-0 in conference), streak W1, last five LWLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Buck editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Buck editorializes: 63% of stories right now.
 
 ## School and town
 
@@ -109,3 +109,4 @@ Buck Tolley edits The Martin Argus and believes every Skyhawks win belongs on a 
 - 2026-12-16: L 67-85 at Penn State Nittany Lions. Barometer 47 (steady). <!-- g:401917180 -->
 - 2026-12-17: Social recap posted (L 67-85 vs Penn State Nittany Lions): https://hardwoodbricks.com/ovc/games/401917180.html <!-- post:401917180:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/ovc/games/401926738.html <!-- post:401926738:preview -->
+- 2026-12-19: W 125-35 vs Champion Christian Tigers. Barometer 55 (steady). <!-- g:401926738 -->

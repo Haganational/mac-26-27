@@ -27,9 +27,9 @@ Capt. Declan O'Malley grew up in Narragansett, the son of a fishing boat captain
 
 ## Barometer
 
-**62 of 100, steady.** Record 9-2 (0-0 in conference), streak L1, last five WWWWL.
+**65 of 100, buoyant.** Record 10-2 (0-0 in conference), streak W1, last five WWWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Capt. editorializes: 68% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Capt. editorializes: 69% of stories right now.
 
 ## School and town
 
@@ -101,3 +101,4 @@ Capt. Declan O'Malley grew up in Narragansett, the son of a fishing boat captain
 - 2026-12-12: L 65-79 at Tulane Green Wave. Barometer 62 (steady). <!-- g:401919011 -->
 - 2026-12-12: Social recap posted (L 65-79 vs Tulane Green Wave): https://hardwoodbricks.com/a10/games/401919011.html <!-- post:401919011:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/a10/games/401920068.html <!-- post:401920068:preview -->
+- 2026-12-19: W 87-76 at Northeastern Huskies. Barometer 65 (buoyant). <!-- g:401920068 -->
