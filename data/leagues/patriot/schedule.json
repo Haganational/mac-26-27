@@ -5287,7 +5287,7 @@
     "key": "navy",
     "name": "Navy Midshipmen",
     "abbr": "NAVY",
-    "score": null,
+    "score": 25,
     "winner": null
    },
    "away": {
@@ -5295,13 +5295,13 @@
     "key": null,
     "name": "Presbyterian Blue Hose",
     "abbr": "PRES",
-    "score": null,
+    "score": 23,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:05 - 1st"
   },
   {
    "game_id": "401917174",
@@ -5332,7 +5332,7 @@
     "key": null,
     "name": "Penn State Nittany Lions",
     "abbr": "PSU",
-    "score": null,
+    "score": 10,
     "winner": null
    },
    "away": {
@@ -5340,13 +5340,13 @@
     "key": "lafayette",
     "name": "Lafayette Leopards",
     "abbr": "LAF",
-    "score": null,
+    "score": 7,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "14:42 - 1st"
   },
   {
    "game_id": "401919053",
@@ -9579,5 +9579,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T01:56:30+00:00"
+ "live_at": "2026-12-19T19:39:16+00:00"
 }

@@ -4943,7 +4943,7 @@
     "key": null,
     "name": "Navy Midshipmen",
     "abbr": "NAVY",
-    "score": null,
+    "score": 22,
     "winner": null
    },
    "away": {
@@ -4951,13 +4951,13 @@
     "key": "presbyterian",
     "name": "Presbyterian Blue Hose",
     "abbr": "PRES",
-    "score": null,
+    "score": 20,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "4:55 - 1st"
   },
   {
    "game_id": "401922058",
@@ -4988,7 +4988,7 @@
     "key": null,
     "name": "UNC Wilmington Seahawks",
     "abbr": "UNCW",
-    "score": null,
+    "score": 30,
     "winner": null
    },
    "away": {
@@ -4996,13 +4996,13 @@
     "key": "radford",
     "name": "Radford Highlanders",
     "abbr": "RAD",
-    "score": null,
+    "score": 16,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "9:15 - 1st"
   },
   {
    "game_id": "401922052",
@@ -8896,5 +8896,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T03:56:10+00:00"
+ "live_at": "2026-12-19T19:33:36+00:00"
 }

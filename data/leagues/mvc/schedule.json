@@ -5463,7 +5463,7 @@
     "key": "indiana-state",
     "name": "Indiana State Sycamores",
     "abbr": "INST",
-    "score": null,
+    "score": 28,
     "winner": null
    },
    "away": {
@@ -5471,13 +5471,13 @@
     "key": "murray-state",
     "name": "Murray State Racers",
     "abbr": "MUR",
-    "score": null,
+    "score": 48,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "0:44 - 1st"
   },
   {
    "game_id": "401928628",
@@ -9938,5 +9938,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T03:33:47+00:00"
+ "live_at": "2026-12-19T18:57:47+00:00"
 }

@@ -4907,7 +4907,7 @@
     "key": null,
     "name": "South Florida Bulls",
     "abbr": "USF",
-    "score": null,
+    "score": 18,
     "winner": null
    },
    "away": {
@@ -4915,13 +4915,13 @@
     "key": "kennesaw-state",
     "name": "Kennesaw State Owls",
     "abbr": "KENN",
-    "score": null,
+    "score": 18,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:25 - 1st"
   },
   {
    "game_id": "401911193",
@@ -9232,5 +9232,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T04:47:00+00:00"
+ "live_at": "2026-12-19T19:20:49+00:00"
 }

@@ -4540,7 +4540,7 @@
     "key": null,
     "name": "Stetson Hatters",
     "abbr": "STET",
-    "score": null,
+    "score": 22,
     "winner": null
    },
    "away": {
@@ -4548,13 +4548,13 @@
     "key": "abilene-christian",
     "name": "Abilene Christian Wildcats",
     "abbr": "ACU",
-    "score": null,
+    "score": 24,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:36 - 1st"
   },
   {
    "game_id": "401922215",
@@ -4585,7 +4585,7 @@
     "key": null,
     "name": "Florida Gulf Coast Eagles",
     "abbr": "FGCU",
-    "score": null,
+    "score": 30,
     "winner": null
    },
    "away": {
@@ -4593,13 +4593,13 @@
     "key": "tarleton-state",
     "name": "Tarleton State Texans",
     "abbr": "TAR",
-    "score": null,
+    "score": 21,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "6:14 - 1st"
   },
   {
    "game_id": "401917909",
@@ -4626,7 +4626,7 @@
     "key": "west-georgia",
     "name": "West Georgia Wolves",
     "abbr": "WGA",
-    "score": null,
+    "score": 28,
     "winner": null
    },
    "away": {
@@ -4634,13 +4634,13 @@
     "key": null,
     "name": "West Florida Argonauts",
     "abbr": "UWF",
-    "score": null,
+    "score": 14,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "8:37 - 1st"
   },
   {
    "game_id": "401917957",
@@ -9062,5 +9062,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T03:55:03+00:00"
+ "live_at": "2026-12-19T19:31:45+00:00"
 }

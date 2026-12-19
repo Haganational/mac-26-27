@@ -4803,21 +4803,21 @@
     "key": null,
     "name": "St. Bonaventure Bonnies",
     "abbr": "SBU",
-    "score": 55,
-    "winner": null
+    "score": 64,
+    "winner": false
    },
    "away": {
     "espn_id": "2385",
     "key": "mercyhurst",
     "name": "Mercyhurst Lakers",
     "abbr": "MERC",
-    "score": 51,
-    "winner": null
+    "score": 67,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "4:39 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911059",
@@ -4848,7 +4848,7 @@
     "key": null,
     "name": "Massachusetts Minutemen",
     "abbr": "MASS",
-    "score": 24,
+    "score": 67,
     "winner": null
    },
    "away": {
@@ -4856,13 +4856,13 @@
     "key": "stonehill",
     "name": "Stonehill Skyhawks",
     "abbr": "STO",
-    "score": 22,
+    "score": 48,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "6:37 - 1st"
+   "detail": "2:41 - 2nd"
   },
   {
    "game_id": "401919741",
@@ -4898,21 +4898,21 @@
     "key": null,
     "name": "South Dakota Coyotes",
     "abbr": "SDAK",
-    "score": null,
-    "winner": null
+    "score": 71,
+    "winner": true
    },
    "away": {
     "espn_id": "2130",
     "key": "chicago-state",
     "name": "Chicago State Cougars",
     "abbr": "CHST",
-    "score": null,
-    "winner": null
+    "score": 53,
+    "winner": false
    },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "status": "STATUS_FINAL",
+   "completed": true,
    "live": false,
-   "detail": ""
+   "detail": "Final"
   },
   {
    "game_id": "401909560",
@@ -8446,5 +8446,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T18:31:46+00:00"
+ "live_at": "2026-12-19T19:41:27+00:00"
 }

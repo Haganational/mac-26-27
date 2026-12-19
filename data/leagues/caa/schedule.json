@@ -6573,7 +6573,7 @@
     "key": null,
     "name": "Pennsylvania Quakers",
     "abbr": "PENN",
-    "score": null,
+    "score": 44,
     "winner": null
    },
    "away": {
@@ -6581,13 +6581,13 @@
     "key": "monmouth",
     "name": "Monmouth Hawks",
     "abbr": "MONM",
-    "score": null,
+    "score": 37,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:14 - 2nd"
   },
   {
    "game_id": "401920068",
@@ -6614,7 +6614,7 @@
     "key": "northeastern",
     "name": "Northeastern Huskies",
     "abbr": "NE",
-    "score": null,
+    "score": 38,
     "winner": null
    },
    "away": {
@@ -6622,13 +6622,13 @@
     "key": null,
     "name": "Rhode Island Rams",
     "abbr": "URI",
-    "score": null,
+    "score": 47,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "16:17 - 2nd"
   },
   {
    "game_id": "401925843",
@@ -6659,7 +6659,7 @@
     "key": "hampton",
     "name": "Hampton Pirates",
     "abbr": "HAMP",
-    "score": null,
+    "score": 6,
     "winner": null
    },
    "away": {
@@ -6667,13 +6667,13 @@
     "key": null,
     "name": "Maryland Eastern Shore Hawks",
     "abbr": "UMES",
-    "score": null,
+    "score": 12,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "12:08 - 1st"
   },
   {
    "game_id": "401922058",
@@ -6704,7 +6704,7 @@
     "key": "uncw",
     "name": "UNC Wilmington Seahawks",
     "abbr": "UNCW",
-    "score": null,
+    "score": 9,
     "winner": null
    },
    "away": {
@@ -6712,13 +6712,13 @@
     "key": null,
     "name": "Radford Highlanders",
     "abbr": "RAD",
-    "score": null,
+    "score": 6,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:50 - 1st"
   },
   {
    "game_id": "401920081",
@@ -12125,5 +12125,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T02:44:59+00:00"
+ "live_at": "2026-12-19T19:17:30+00:00"
 }

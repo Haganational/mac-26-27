@@ -5407,7 +5407,7 @@
     "key": "the-citadel",
     "name": "The Citadel Bulldogs",
     "abbr": "CIT",
-    "score": 0,
+    "score": 37,
     "winner": null
    },
    "away": {
@@ -5415,13 +5415,13 @@
     "key": "tennessee-tech",
     "name": "Tennessee Tech Golden Eagles",
     "abbr": "TNTC",
-    "score": 2,
+    "score": 69,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "19:05 - 1st"
+   "detail": "15:27 - 2nd"
   },
   {
    "game_id": "401911828",
@@ -5452,7 +5452,7 @@
     "key": "chattanooga",
     "name": "Chattanooga Mocs",
     "abbr": "UTC",
-    "score": null,
+    "score": 20,
     "winner": null
    },
    "away": {
@@ -5460,13 +5460,13 @@
     "key": "mercer",
     "name": "Mercer Bears",
     "abbr": "MER",
-    "score": null,
+    "score": 21,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "9:26 - 1st"
   },
   {
    "game_id": "401911826",
@@ -9980,5 +9980,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T18:08:42+00:00"
+ "live_at": "2026-12-19T19:22:52+00:00"
 }

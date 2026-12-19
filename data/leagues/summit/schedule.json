@@ -4906,21 +4906,21 @@
     "key": "south-dakota",
     "name": "South Dakota Coyotes",
     "abbr": "SDAK",
-    "score": null,
-    "winner": null
+    "score": 71,
+    "winner": true
    },
    "away": {
     "espn_id": "2130",
     "key": null,
     "name": "Chicago State Cougars",
     "abbr": "CHST",
-    "score": null,
-    "winner": null
+    "score": 53,
+    "winner": false
    },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "status": "STATUS_FINAL",
+   "completed": true,
    "live": false,
-   "detail": ""
+   "detail": "Final"
   },
   {
    "game_id": "401921015",
@@ -8214,5 +8214,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T02:57:02+00:00"
+ "live_at": "2026-12-19T19:29:58+00:00"
 }

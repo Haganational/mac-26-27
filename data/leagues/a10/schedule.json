@@ -7002,21 +7002,21 @@
     "key": "st-bonaventure",
     "name": "St. Bonaventure Bonnies",
     "abbr": "SBU",
-    "score": 30,
-    "winner": null
+    "score": 64,
+    "winner": false
    },
    "away": {
     "espn_id": "2385",
     "key": null,
     "name": "Mercyhurst Lakers",
     "abbr": "MERC",
-    "score": 26,
-    "winner": null
+    "score": 67,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "1:12 - 1st"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920068",
@@ -7043,7 +7043,7 @@
     "key": null,
     "name": "Northeastern Huskies",
     "abbr": "NE",
-    "score": null,
+    "score": 32,
     "winner": null
    },
    "away": {
@@ -7051,13 +7051,13 @@
     "key": "rhode-island",
     "name": "Rhode Island Rams",
     "abbr": "URI",
-    "score": null,
+    "score": 36,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401920200",
@@ -13178,5 +13178,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T17:39:02+00:00"
+ "live_at": "2026-12-19T19:00:23+00:00"
 }
