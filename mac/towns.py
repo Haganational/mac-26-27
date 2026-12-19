@@ -105,6 +105,14 @@ def home_arena(team_key: str, games: list[dict[str, Any]]) -> dict[str, str]:
     return {"name": name, "city": city, "state": state}
 
 
+def _named_floor(arena: dict[str, str], floor: str) -> dict[str, str]:
+    """ESPN's venue name, or the desk's fuller name for the same building ("The Mountain at Mullin Park" -> "Waves Arena
+    at The Mountain at Mullin Park"), so a town page shows the current floor once, not as an alias of itself."""
+    if arena.get("name") and floor and arena["name"].lower() in floor.lower():
+        return {**arena, "name": floor}
+    return arena
+
+
 def home_games(team_key: str, games: list[dict[str, Any]], prefix: str, site_root: Path, now: datetime,
                ahead: int = 8, back: int = 3) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
     """Home dates left (soonest first) and the last few home results (newest first). Neutral sites aren't home."""
@@ -159,7 +167,8 @@ def collect(site_root: Path | None = None, now: datetime | None = None) -> list[
                 "league": lg.key, "conf": lg.short, "conf_name": lg.name, "edition": lg.path + ("index.html" if lg.path else ""),
                 "team_href": f"{lg.path}teams/{t.key}.html", "weekly_href": f"{lg.path}weekly.html",
                 "weekly_paper": paper["plain"] if paper else "BricksIt Weekly",
-                "arena": home_arena(t.key, games), "floor": (flavor.get("teams", {}).get(t.key) or {}).get("home_floor") or "",
+                "arena": _named_floor(home_arena(t.key, games), (flavor.get("teams", {}).get(t.key) or {}).get("home_floor") or ""),
+                "floor": (flavor.get("teams", {}).get(t.key) or {}).get("home_floor") or "",
                 "upcoming": up, "recent": done,
                 "paper": pd.get("paper") or "", "anchor": pd.get("name") or "",
                 "anchor_href": f"anchors/{t.key}.html" if pd.get("name") else "",
