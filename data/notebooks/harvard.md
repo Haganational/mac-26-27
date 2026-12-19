@@ -69,7 +69,7 @@ Prudence Ashworth grew up in Somerville, argued her way through a legal aid care
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 0
+- Social posts on their games: 1
 
 ## Log
 
@@ -98,3 +98,4 @@ Prudence Ashworth grew up in Somerville, argued her way through a legal aid care
 - 2026-12-03: Social preview posted: https://hardwoodbricks.com/ivy/games/401909569.html <!-- post:401909569:preview -->
 - 2026-12-05: L 46-78 at Duke Blue Devils. Barometer 23 (despondent). <!-- g:401909569 -->
 - 2026-12-05: Social recap posted (L 46-78 vs Duke Blue Devils): https://hardwoodbricks.com/ivy/games/401909569.html <!-- post:401909569:recap -->
+- 2026-12-19: Social preview posted: https://hardwoodbricks.com/horizon/games/401920360.html <!-- post:401920360:preview -->

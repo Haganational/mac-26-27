@@ -102,3 +102,4 @@ Wade Kittredge spent twelve years holding a stop-slow sign on I-35 and has opini
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/american/games/401925834.html <!-- post:401925834:preview -->
 - 2026-12-17: W 74-67 vs Winthrop Eagles. Barometer 60 (steady). <!-- g:401925834 -->
 - 2026-12-17: Social recap posted (W 74-67 vs Winthrop Eagles): https://hardwoodbricks.com/american/games/401925834.html <!-- post:401925834:recap -->
+- 2026-12-19: Social preview posted: https://hardwoodbricks.com/american/games/401925835.html <!-- post:401925835:preview -->
