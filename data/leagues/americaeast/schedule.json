@@ -5046,7 +5046,7 @@
     "key": null,
     "name": "Niagara Purple Eagles",
     "abbr": "NIA",
-    "score": null,
+    "score": 39,
     "winner": null
    },
    "away": {
@@ -5054,13 +5054,13 @@
     "key": "binghamton",
     "name": "Binghamton Bearcats",
     "abbr": "BING",
-    "score": null,
+    "score": 39,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "4:08 - 1st"
   },
   {
    "game_id": "401923320",
@@ -8904,5 +8904,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-19T00:09:59+00:00"
 }

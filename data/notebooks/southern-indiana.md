@@ -1,6 +1,6 @@
 # Clint Mattingly, The Evansville Lantern
 
-_Southern Indiana (OVC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-18._
+_Southern Indiana (OVC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-19._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Clint Mattingly edits The Evansville Lantern and is as proud of the Screaming Ea
 
 ## Barometer
 
-**46 of 100, steady.** Record 4-8 (0-0 in conference), streak W2, last five LLLWW.
+**39 of 100, testy.** Record 4-9 (0-0 in conference), streak L1, last five LLWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Clint editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Clint editorializes: 67% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Clint Mattingly edits The Evansville Lantern and is as proud of the Screaming Ea
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -102,3 +102,5 @@ Clint Mattingly edits The Evansville Lantern and is as proud of the Screaming Ea
 - 2026-12-17: W 74-67 vs Bellarmine Knights. Barometer 46 (steady). <!-- g:401921111 -->
 - 2026-12-17: Social recap posted (W 74-67 vs Bellarmine Knights): https://hardwoodbricks.com/asun/games/401921111.html <!-- post:401921111:recap -->
 - 2026-12-17: Social preview posted: https://hardwoodbricks.com/ovc/games/401921828.html <!-- post:401921828:preview -->
+- 2026-12-18: L 66-93 at Vanderbilt Commodores. Barometer 39 (testy). <!-- g:401921828 -->
+- 2026-12-19: Social recap posted (L 66-93 vs Vanderbilt Commodores): https://hardwoodbricks.com/ovc/games/401921828.html <!-- post:401921828:recap -->

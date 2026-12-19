@@ -4848,7 +4848,7 @@
     "key": "gardner-webb",
     "name": "Gardner-Webb Runnin' Bulldogs",
     "abbr": "GWEB",
-    "score": null,
+    "score": 47,
     "winner": null
    },
    "away": {
@@ -4856,13 +4856,13 @@
     "key": null,
     "name": "Toccoa Falls Eagles",
     "abbr": "TOCC",
-    "score": null,
+    "score": 35,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401920419",
@@ -8896,5 +8896,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-18T21:10:40+00:00"
+ "live_at": "2026-12-19T00:06:22+00:00"
 }

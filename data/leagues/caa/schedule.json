@@ -6393,7 +6393,7 @@
     "key": "stony-brook",
     "name": "Stony Brook Seawolves",
     "abbr": "STBK",
-    "score": null,
+    "score": 20,
     "winner": null
    },
    "away": {
@@ -6401,13 +6401,13 @@
     "key": null,
     "name": "New Haven Chargers",
     "abbr": "NHVN",
-    "score": null,
+    "score": 16,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "10:08 - 1st"
   },
   {
    "game_id": "401918984",
@@ -12125,5 +12125,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-18T03:38:05+00:00"
+ "live_at": "2026-12-18T23:51:00+00:00"
 }

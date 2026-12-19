@@ -5191,7 +5191,7 @@
     "key": "bucknell",
     "name": "Bucknell Bison",
     "abbr": "BUCK",
-    "score": null,
+    "score": 16,
     "winner": null
    },
    "away": {
@@ -5199,13 +5199,13 @@
     "key": null,
     "name": "Immaculata Mighty Macs",
     "abbr": "IMCU",
-    "score": null,
+    "score": 8,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:07 - 1st"
   },
   {
    "game_id": "401919765",
@@ -5237,7 +5237,7 @@
     "key": "loyola-md",
     "name": "Loyola Maryland Greyhounds",
     "abbr": "L-MD",
-    "score": null,
+    "score": 2,
     "winner": null
    },
    "away": {
@@ -5245,13 +5245,13 @@
     "key": null,
     "name": "Fairleigh Dickinson Knights",
     "abbr": "FDU",
-    "score": null,
+    "score": 5,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:17 - 1st"
   },
   {
    "game_id": "401921247",
@@ -9579,5 +9579,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-18T03:02:06+00:00"
+ "live_at": "2026-12-19T00:11:47+00:00"
 }

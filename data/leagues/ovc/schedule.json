@@ -4739,21 +4739,21 @@
     "key": null,
     "name": "Vanderbilt Commodores",
     "abbr": "VAN",
-    "score": 11,
-    "winner": null
+    "score": 93,
+    "winner": true
    },
    "away": {
     "espn_id": "88",
     "key": "southern-indiana",
     "name": "Southern Indiana Screaming Eagles",
     "abbr": "USI",
-    "score": 12,
-    "winner": null
+    "score": 66,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "13:27 - 1st"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401926150",
@@ -4784,7 +4784,7 @@
     "key": null,
     "name": "Valparaiso Beacons",
     "abbr": "VAL",
-    "score": null,
+    "score": 2,
     "winner": null
    },
    "away": {
@@ -4792,13 +4792,13 @@
     "key": "siue",
     "name": "SIU Edwardsville Cougars",
     "abbr": "SIUE",
-    "score": null,
+    "score": 2,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "17:56 - 1st"
   },
   {
    "game_id": "401920919",
@@ -8551,5 +8551,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-18T22:14:00+00:00"
+ "live_at": "2026-12-19T00:08:10+00:00"
 }

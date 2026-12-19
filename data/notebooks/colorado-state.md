@@ -1,6 +1,6 @@
 # Hank Ramsey, The Fort Collins Sentinel
 
-_Colorado St (Pac-12). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-18._
+_Colorado St (Pac-12). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-19._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Hank Ramsey was a county agricultural extension agent around Fort Collins for tw
 
 ## Barometer
 
-**59 of 100, steady.** Record 8-4 (0-0 in conference), streak W2, last five WWLWW.
+**49 of 100, steady.** Record 8-5 (0-0 in conference), streak L1, last five WLWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Hank editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Hank editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -108,3 +108,4 @@ Hank Ramsey was a county agricultural extension agent around Fort Collins for tw
 - 2026-12-12: W 88-84 vs Wyoming Cowboys. Barometer 59 (steady). <!-- g:401924923 -->
 - 2026-12-12: Social recap posted (W 88-84 vs Wyoming Cowboys): https://hardwoodbricks.com/mw/games/401924923.html <!-- post:401924923:recap -->
 - 2026-12-17: Social preview posted: https://hardwoodbricks.com/mw/games/401911463.html <!-- post:401911463:preview -->
+- 2026-12-18: L 83-96 vs (neutral) Nevada Wolf Pack. Barometer 49 (steady). <!-- g:401911463 -->

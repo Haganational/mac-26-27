@@ -4456,21 +4456,21 @@
     "key": null,
     "name": "Nevada Wolf Pack",
     "abbr": "NEV",
-    "score": 10,
-    "winner": null
+    "score": 96,
+    "winner": true
    },
    "away": {
     "espn_id": "36",
     "key": "colorado-state",
     "name": "Colorado State Rams",
     "abbr": "CSU",
-    "score": 13,
-    "winner": null
+    "score": 83,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "14:50 - 1st"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401929203",
@@ -8520,5 +8520,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-18T21:44:17+00:00"
+ "live_at": "2026-12-18T23:38:38+00:00"
 }

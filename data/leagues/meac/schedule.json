@@ -4355,7 +4355,7 @@
     "key": "norfolk-state",
     "name": "Norfolk State Spartans",
     "abbr": "NORF",
-    "score": null,
+    "score": 9,
     "winner": null
    },
    "away": {
@@ -4363,13 +4363,13 @@
     "key": null,
     "name": "Virginia Lynchburg Dragons",
     "abbr": "VUL",
-    "score": null,
+    "score": 12,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "13:22 - 1st"
   },
   {
    "game_id": "401919037",
@@ -7567,5 +7567,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-18T03:55:44+00:00"
+ "live_at": "2026-12-19T00:15:45+00:00"
 }

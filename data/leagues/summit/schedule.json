@@ -4856,7 +4856,7 @@
     "key": null,
     "name": "Eastern Kentucky Colonels",
     "abbr": "EKU",
-    "score": null,
+    "score": 0,
     "winner": null
    },
    "away": {
@@ -4864,13 +4864,13 @@
     "key": "south-dakota-state",
     "name": "South Dakota State Jackrabbits",
     "abbr": "SDST",
-    "score": null,
+    "score": 0,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "19:58 - 1st"
   },
   {
    "game_id": "401919741",
@@ -8214,5 +8214,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-18T03:46:29+00:00"
+ "live_at": "2026-12-19T00:02:51+00:00"
 }
