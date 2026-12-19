@@ -4803,7 +4803,7 @@
     "key": null,
     "name": "St. Bonaventure Bonnies",
     "abbr": "SBU",
-    "score": 4,
+    "score": 55,
     "winner": null
    },
    "away": {
@@ -4811,13 +4811,13 @@
     "key": "mercyhurst",
     "name": "Mercyhurst Lakers",
     "abbr": "MERC",
-    "score": 6,
+    "score": 51,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "15:53 - 1st"
+   "detail": "4:39 - 2nd"
   },
   {
    "game_id": "401911059",
@@ -4848,7 +4848,7 @@
     "key": null,
     "name": "Massachusetts Minutemen",
     "abbr": "MASS",
-    "score": null,
+    "score": 24,
     "winner": null
    },
    "away": {
@@ -4856,13 +4856,13 @@
     "key": "stonehill",
     "name": "Stonehill Skyhawks",
     "abbr": "STO",
-    "score": null,
+    "score": 22,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "6:37 - 1st"
   },
   {
    "game_id": "401919741",
@@ -8446,5 +8446,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T17:11:33+00:00"
+ "live_at": "2026-12-19T18:31:46+00:00"
 }

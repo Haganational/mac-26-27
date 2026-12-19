@@ -4445,7 +4445,7 @@
     "key": "delaware-state",
     "name": "Delaware State Hornets",
     "abbr": "DSU",
-    "score": null,
+    "score": 39,
     "winner": null
    },
    "away": {
@@ -4453,13 +4453,13 @@
     "key": null,
     "name": "Franklin Pierce Ravens",
     "abbr": "FP",
-    "score": null,
+    "score": 26,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:22 - 1st"
   },
   {
    "game_id": "401925843",
@@ -7567,5 +7567,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T03:10:03+00:00"
+ "live_at": "2026-12-19T18:34:25+00:00"
 }
