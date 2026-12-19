@@ -27,9 +27,9 @@ Jace Thorson grew up in Brookings, worked the campus dairy bar through college a
 
 ## Barometer
 
-**72 of 100, buoyant.** Record 9-4 (0-0 in conference), streak W4, last five LWWWW.
+**77 of 100, buoyant.** Record 10-4 (0-0 in conference), streak W5, last five WWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Jace editorializes: 74% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Jace editorializes: 77% of stories right now.
 
 ## School and town
 
@@ -104,3 +104,4 @@ Jace Thorson grew up in Brookings, worked the campus dairy bar through college a
 - 2026-12-15: W 93-39 vs Buena Vista Beavers. Barometer 72 (buoyant). <!-- g:401929435 -->
 - 2026-12-15: Social recap posted (W 93-39 vs Buena Vista Beavers): https://hardwoodbricks.com/summit/games/401929435.html <!-- post:401929435:recap -->
 - 2026-12-17: Social preview posted: https://hardwoodbricks.com/summit/games/401929388.html <!-- post:401929388:preview -->
+- 2026-12-19: W 69-62 at Eastern Kentucky Colonels. Barometer 77 (buoyant). <!-- g:401929388 -->

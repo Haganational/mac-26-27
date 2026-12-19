@@ -4596,7 +4596,7 @@
     "key": "uc-riverside",
     "name": "UC Riverside Highlanders",
     "abbr": "UCR",
-    "score": 20,
+    "score": 41,
     "winner": null
    },
    "away": {
@@ -4604,13 +4604,13 @@
     "key": null,
     "name": "Utah Tech Trailblazers",
     "abbr": "UTU",
-    "score": 19,
+    "score": 52,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "7:33 - 1st"
+   "detail": "12:22 - 2nd"
   },
   {
    "game_id": "401925952",
@@ -4641,7 +4641,7 @@
     "key": "uc-santa-barbara",
     "name": "UC Santa Barbara Gauchos",
     "abbr": "UCSB",
-    "score": null,
+    "score": 23,
     "winner": null
    },
    "away": {
@@ -4649,13 +4649,13 @@
     "key": null,
     "name": "Weber State Wildcats",
     "abbr": "WEB",
-    "score": null,
+    "score": 10,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:34 - 1st"
   },
   {
    "game_id": "401929626",
@@ -10498,5 +10498,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T01:28:16+00:00"
+ "live_at": "2026-12-19T02:24:22+00:00"
 }

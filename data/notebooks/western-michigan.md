@@ -27,9 +27,9 @@ Patty Gallagher is a Kalamazoo native and a retired Western Michigan math profes
 
 ## Barometer
 
-**61 of 100, steady.** Record 8-3 (2-2 in conference), streak W1, last five WWLLW.
+**66 of 100, buoyant.** Record 9-3 (2-2 in conference), streak W2, last five WLLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Patty editorializes: 67% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Patty editorializes: 70% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Patty Gallagher is a Kalamazoo native and a retired Western Michigan math profes
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -99,3 +99,5 @@ Patty Gallagher is a Kalamazoo native and a retired Western Michigan math profes
 - 2026-12-12: W 75-66 vs Toledo. Barometer 61 (steady). <!-- g:401911050 -->
 - 2026-12-12: Social recap posted (W 75-66 vs Toledo): https://hardwoodbricks.com/games/401911050.html <!-- post:401911050:recap -->
 - 2026-12-17: Social preview posted: https://hardwoodbricks.com/games/401928851.html <!-- post:401928851:preview -->
+- 2026-12-19: W 94-50 vs Great Lakes Christian Crusaders. Barometer 66 (buoyant). <!-- g:401928851 -->
+- 2026-12-19: Social recap posted (W 94-50 vs Great Lakes Christian Crusaders): https://hardwoodbricks.com/games/401928851.html <!-- post:401928851:recap -->

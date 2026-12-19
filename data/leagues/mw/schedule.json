@@ -4588,21 +4588,21 @@
     "key": null,
     "name": "Florida Gators",
     "abbr": "FLA",
-    "score": 86,
-    "winner": null
+    "score": 92,
+    "winner": true
    },
    "away": {
     "espn_id": "2253",
     "key": "grand-canyon",
     "name": "Grand Canyon Lopes",
     "abbr": "GCU",
-    "score": 80,
-    "winner": null
+    "score": 88,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:28 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911342",
@@ -4633,7 +4633,7 @@
     "key": "air-force",
     "name": "Air Force Falcons",
     "abbr": "AF",
-    "score": null,
+    "score": 43,
     "winner": null
    },
    "away": {
@@ -4641,13 +4641,13 @@
     "key": null,
     "name": "Alabama State Hornets",
     "abbr": "ALST",
-    "score": null,
+    "score": 37,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:47 - 1st"
   },
   {
    "game_id": "401929626",
@@ -9301,5 +9301,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T01:24:53+00:00"
+ "live_at": "2026-12-19T02:19:29+00:00"
 }

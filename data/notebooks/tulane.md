@@ -27,9 +27,9 @@ Beau Thibodeaux worked the fryer at a Magazine Street po'boy shop for fifteen ye
 
 ## Barometer
 
-**61 of 100, steady.** Record 6-6 (0-0 in conference), streak W2, last five WWLWW.
+**68 of 100, buoyant.** Record 7-6 (0-0 in conference), streak W3, last five WLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Beau editorializes: 67% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Beau editorializes: 71% of stories right now.
 
 ## School and town
 
@@ -66,7 +66,7 @@ Beau Thibodeaux worked the fryer at a Magazine Street po'boy shop for fifteen ye
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -101,3 +101,5 @@ Beau Thibodeaux worked the fryer at a Magazine Street po'boy shop for fifteen ye
 - 2026-12-12: W 79-65 vs Rhode Island Rams. Barometer 61 (steady). <!-- g:401919011 -->
 - 2026-12-12: Social recap posted (W 79-65 vs Rhode Island Rams): https://hardwoodbricks.com/a10/games/401919011.html <!-- post:401919011:recap -->
 - 2026-12-17: Social preview posted: https://hardwoodbricks.com/american/games/401919012.html <!-- post:401919012:preview -->
+- 2026-12-19: W 69-60 vs Mississippi Valley State Delta Devils. Barometer 68 (buoyant). <!-- g:401919012 -->
+- 2026-12-19: Social recap posted (W 69-60 vs Mississippi Valley State Delta Devils): https://hardwoodbricks.com/american/games/401919012.html <!-- post:401919012:recap -->

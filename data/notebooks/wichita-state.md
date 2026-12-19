@@ -27,9 +27,9 @@ Hank Dreiling sold combines and grain carts across south-central Kansas for twen
 
 ## Barometer
 
-**73 of 100, buoyant.** Record 10-2 (0-0 in conference), streak W1, last five WWWLW.
+**76 of 100, buoyant.** Record 11-2 (0-0 in conference), streak W2, last five WWLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Hank editorializes: 74% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Hank editorializes: 76% of stories right now.
 
 ## School and town
 
@@ -105,3 +105,4 @@ Hank Dreiling sold combines and grain carts across south-central Kansas for twen
 - 2026-12-15: W 102-65 vs Cameron Aggies. Barometer 73 (buoyant). <!-- g:401919036 -->
 - 2026-12-15: Social recap posted (W 102-65 vs Cameron Aggies): https://hardwoodbricks.com/american/games/401919036.html <!-- post:401919036:recap -->
 - 2026-12-17: Social preview posted: https://hardwoodbricks.com/american/games/401919037.html <!-- post:401919037:preview -->
+- 2026-12-19: W 91-65 vs South Carolina State Bulldogs. Barometer 76 (buoyant). <!-- g:401919037 -->

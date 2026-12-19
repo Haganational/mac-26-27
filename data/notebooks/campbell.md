@@ -27,9 +27,9 @@ Hamza Vance was an undersized high school power forward who became a physical th
 
 ## Barometer
 
-**47 of 100, steady.** Record 5-7 (0-0 in conference), streak L1, last five LWLWL.
+**55 of 100, steady.** Record 6-7 (0-0 in conference), streak W1, last five WLWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Hamza editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Hamza editorializes: 63% of stories right now.
 
 ## School and town
 
@@ -67,7 +67,7 @@ Hamza Vance was an undersized high school power forward who became a physical th
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -100,3 +100,5 @@ Hamza Vance was an undersized high school power forward who became a physical th
 - 2026-12-16: L 69-80 at Duke Blue Devils. Barometer 47 (steady). <!-- g:401909570 -->
 - 2026-12-16: Social recap posted (L 69-80 vs Duke Blue Devils): https://hardwoodbricks.com/caa/games/401909570.html <!-- post:401909570:recap -->
 - 2026-12-17: Social preview posted: https://hardwoodbricks.com/american/games/401918984.html <!-- post:401918984:preview -->
+- 2026-12-19: W 89-80 at East Carolina Pirates. Barometer 55 (steady). <!-- g:401918984 -->
+- 2026-12-19: Social recap posted (W 89-80 vs East Carolina Pirates): https://hardwoodbricks.com/american/games/401918984.html <!-- post:401918984:recap -->

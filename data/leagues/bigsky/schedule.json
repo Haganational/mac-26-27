@@ -5083,21 +5083,21 @@
     "key": null,
     "name": "Charleston Cougars",
     "abbr": "COFC",
-    "score": 80,
-    "winner": null
+    "score": 87,
+    "winner": true
    },
    "away": {
     "espn_id": "2458",
     "key": "northern-colorado",
     "name": "Northern Colorado Bears",
     "abbr": "UNCO",
-    "score": 72,
-    "winner": null
+    "score": 80,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "3:31 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401925946",
@@ -5128,7 +5128,7 @@
     "key": null,
     "name": "UC Riverside Highlanders",
     "abbr": "UCR",
-    "score": 33,
+    "score": 72,
     "winner": null
    },
    "away": {
@@ -5136,13 +5136,13 @@
     "key": "utah-tech",
     "name": "Utah Tech Trailblazers",
     "abbr": "UTU",
-    "score": 25,
+    "score": 75,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "1:02 - 1st"
+   "detail": "1:42 - 2nd"
   },
   {
    "game_id": "401922267",
@@ -5173,7 +5173,7 @@
     "key": "idaho",
     "name": "Idaho Vandals",
     "abbr": "IDHO",
-    "score": null,
+    "score": 52,
     "winner": null
    },
    "away": {
@@ -5181,13 +5181,13 @@
     "key": null,
     "name": "Northwest Indian RedHawks",
     "abbr": "NWIC",
-    "score": null,
+    "score": 21,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401922035",
@@ -5218,7 +5218,7 @@
     "key": "montana",
     "name": "Montana Grizzlies",
     "abbr": "MONT",
-    "score": null,
+    "score": 28,
     "winner": null
    },
    "away": {
@@ -5226,13 +5226,13 @@
     "key": null,
     "name": "Pepperdine Waves",
     "abbr": "PEPP",
-    "score": null,
+    "score": 32,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401925952",
@@ -5263,7 +5263,7 @@
     "key": null,
     "name": "UC Santa Barbara Gauchos",
     "abbr": "UCSB",
-    "score": null,
+    "score": 51,
     "winner": null
    },
    "away": {
@@ -5271,13 +5271,13 @@
     "key": "weber-state",
     "name": "Weber State Wildcats",
     "abbr": "WEB",
-    "score": null,
+    "score": 38,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "0:28 - 1st"
   },
   {
    "game_id": "401922026",
@@ -9991,5 +9991,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T01:47:26+00:00"
+ "live_at": "2026-12-19T02:52:27+00:00"
 }

@@ -27,9 +27,9 @@ Carmen Rosario spent her whole career as a public school guidance counselor in J
 
 ## Barometer
 
-**38 of 100, testy.** Record 2-8 (2-0 in conference), streak L1, last five LLWWL.
+**34 of 100, testy.** Record 2-9 (2-0 in conference), streak L2, last five LWWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Carmen editorializes: 68% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Carmen editorializes: 70% of stories right now.
 
 ## School and town
 
@@ -64,7 +64,7 @@ Carmen Rosario spent her whole career as a public school guidance counselor in J
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -91,3 +91,5 @@ Carmen Rosario spent her whole career as a public school guidance counselor in J
 - 2026-12-16: L 67-85 at Rutgers Scarlet Knights. Barometer 38 (testy). <!-- g:401926136 -->
 - 2026-12-17: Social recap posted (L 67-85 vs Rutgers Scarlet Knights): https://hardwoodbricks.com/metro/games/401926136.html <!-- post:401926136:recap -->
 - 2026-12-17: Social preview posted: https://hardwoodbricks.com/metro/games/401919790.html <!-- post:401919790:preview -->
+- 2026-12-19: L 67-77 vs Le Moyne Dolphins. Barometer 34 (testy). <!-- g:401919790 -->
+- 2026-12-19: Social recap posted (L 67-77 vs Le Moyne Dolphins): https://hardwoodbricks.com/metro/games/401919790.html <!-- post:401919790:recap -->

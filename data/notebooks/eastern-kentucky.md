@@ -16,9 +16,9 @@ _Eastern Kentucky (UAC). Anchors are fictional AI personas, not affiliated with 
 
 ## Barometer
 
-**41 of 100, testy.** Record 6-6 (0-0 in conference), streak W1, last five LLLLW.
+**38 of 100, testy.** Record 6-7 (0-0 in conference), streak L1, last five LLLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often the editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often the editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -91,3 +91,4 @@ _Eastern Kentucky (UAC). Anchors are fictional AI personas, not affiliated with 
 - 2026-12-13: W 105-103 vs Lipscomb Bisons. Barometer 41 (testy). <!-- g:401920712 -->
 - 2026-12-14: Social recap posted (W 105-103 vs Lipscomb Bisons): https://hardwoodbricks.com/asun/games/401920712.html <!-- post:401920712:recap -->
 - 2026-12-17: Social preview posted: https://hardwoodbricks.com/summit/games/401929388.html <!-- post:401929388:preview -->
+- 2026-12-19: L 62-69 vs South Dakota State Jackrabbits. Barometer 38 (testy). <!-- g:401929388 -->

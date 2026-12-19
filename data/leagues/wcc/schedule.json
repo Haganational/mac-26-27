@@ -5371,7 +5371,7 @@
     "key": null,
     "name": "Montana Grizzlies",
     "abbr": "MONT",
-    "score": null,
+    "score": 17,
     "winner": null
    },
    "away": {
@@ -5379,13 +5379,13 @@
     "key": "pepperdine",
     "name": "Pepperdine Waves",
     "abbr": "PEPP",
-    "score": null,
+    "score": 29,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "5:06 - 1st"
   },
   {
    "game_id": "401917577",
@@ -9839,5 +9839,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-19T02:34:28+00:00"
 }

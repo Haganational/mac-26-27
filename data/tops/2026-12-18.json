@@ -12,7 +12,9 @@
     "side": "under",
     "line": 131.5,
     "label": "Under 131.5",
-    "why": "Model has it 5.7 under the total."
+    "why": "Model has it 5.7 under the total.",
+    "result": "loss",
+    "final": "77-67"
    },
    {
     "kind": "side",
@@ -36,7 +38,9 @@
     "side": "over",
     "line": 149.5,
     "label": "Over 149.5",
-    "why": "Model has it 2.9 over the total."
+    "why": "Model has it 2.9 over the total.",
+    "result": "win",
+    "final": "88-92"
    },
    {
     "kind": "side",
@@ -74,7 +78,9 @@
     "abbr": "DAV",
     "line": -3.5,
     "label": "Davidson Wildcats -3.5",
-    "why": "Model is 4.0 points off the number."
+    "why": "Model is 4.0 points off the number.",
+    "result": "win",
+    "final": "45-56"
    }
   ],
   "shark": [

@@ -4480,21 +4480,21 @@
     "key": "western-michigan",
     "name": "Western Michigan Broncos",
     "abbr": "WMU",
-    "score": 59,
-    "winner": null
+    "score": 94,
+    "winner": true
    },
    "away": {
     "espn_id": "131625",
     "key": null,
     "name": "Great Lakes Christian Crusaders",
     "abbr": "GLCC",
-    "score": 30,
-    "winner": null
+    "score": 50,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "14:37 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911058",
@@ -9884,5 +9884,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T01:20:03+00:00"
+ "live_at": "2026-12-19T02:12:26+00:00"
 }

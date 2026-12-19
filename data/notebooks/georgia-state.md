@@ -27,9 +27,9 @@ Keisha Barnes drove MARTA trains on the downtown line for twelve years, which me
 
 ## Barometer
 
-**46 of 100, steady.** Record 5-8 (1-1 in conference), streak L1, last five LWLWL.
+**41 of 100, testy.** Record 5-9 (1-1 in conference), streak L2, last five WLWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Keisha editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Keisha editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -107,3 +107,4 @@ Keisha Barnes drove MARTA trains on the downtown line for twelve years, which me
 - 2026-12-17: L 66-71 at James Madison. Barometer 46 (steady). <!-- g:401911946 -->
 - 2026-12-17: Social recap posted (L 66-71 vs James Madison): https://hardwoodbricks.com/sunbelt/games/401911946.html <!-- post:401911946:recap -->
 - 2026-12-17: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401909714.html <!-- post:401909714:preview -->
+- 2026-12-19: L 70-77 at Pittsburgh Panthers. Barometer 41 (testy). <!-- g:401909714 -->
