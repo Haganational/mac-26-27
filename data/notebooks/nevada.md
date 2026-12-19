@@ -27,9 +27,9 @@ Megan Sorensen grew up in a ski-patrol family in Truckee and has checked the cha
 
 ## Barometer
 
-**86 of 100, giddy.** Record 9-2 (0-0 in conference), streak W7, last five WWWWW.
+**87 of 100, giddy.** Record 10-2 (0-0 in conference), streak W8, last five WWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Megan editorializes: 82% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Megan editorializes: 83% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Megan Sorensen grew up in a ski-patrol family in Truckee and has checked the cha
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -102,3 +102,5 @@ Megan Sorensen grew up in a ski-patrol family in Truckee and has checked the cha
 - 2026-12-13: W 79-64 vs Sam Houston Bearkats. Barometer 86 (giddy). <!-- g:401911462 -->
 - 2026-12-13: Social recap posted (W 79-64 vs Sam Houston Bearkats): https://hardwoodbricks.com/mw/games/401911462.html <!-- post:401911462:recap -->
 - 2026-12-17: Social preview posted: https://hardwoodbricks.com/mw/games/401911463.html <!-- post:401911463:preview -->
+- 2026-12-18: W 96-83 vs (neutral) Colorado State Rams. Barometer 87 (giddy). <!-- g:401911463 -->
+- 2026-12-19: Social recap posted (W 96-83 vs Colorado State Rams): https://hardwoodbricks.com/mw/games/401911463.html <!-- post:401911463:recap -->

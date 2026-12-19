@@ -6525,7 +6525,7 @@
     "key": "east-carolina",
     "name": "East Carolina Pirates",
     "abbr": "ECU",
-    "score": null,
+    "score": 28,
     "winner": null
    },
    "away": {
@@ -6533,13 +6533,13 @@
     "key": null,
     "name": "Campbell Fighting Camels",
     "abbr": "CAM",
-    "score": null,
+    "score": 33,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "1:28 - 1st"
   },
   {
    "game_id": "401919012",
@@ -6570,7 +6570,7 @@
     "key": "tulane",
     "name": "Tulane Green Wave",
     "abbr": "TULN",
-    "score": null,
+    "score": 9,
     "winner": null
    },
    "away": {
@@ -6578,13 +6578,13 @@
     "key": null,
     "name": "Mississippi Valley State Delta Devils",
     "abbr": "MVSU",
-    "score": null,
+    "score": 6,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:10 - 1st"
   },
   {
    "game_id": "401919037",
@@ -6615,7 +6615,7 @@
     "key": "wichita-state",
     "name": "Wichita State Shockers",
     "abbr": "WICH",
-    "score": null,
+    "score": 9,
     "winner": null
    },
    "away": {
@@ -6623,13 +6623,13 @@
     "key": null,
     "name": "South Carolina State Bulldogs",
     "abbr": "SCST",
-    "score": null,
+    "score": 10,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:07 - 1st"
   },
   {
    "game_id": "401918999",
@@ -12422,5 +12422,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-18T21:48:22+00:00"
+ "live_at": "2026-12-19T00:43:05+00:00"
 }

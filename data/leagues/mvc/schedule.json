@@ -5283,7 +5283,7 @@
     "key": null,
     "name": "Davidson Wildcats",
     "abbr": "DAV",
-    "score": null,
+    "score": 19,
     "winner": null
    },
    "away": {
@@ -5291,13 +5291,13 @@
     "key": "drake",
     "name": "Drake Bulldogs",
     "abbr": "DRKE",
-    "score": null,
+    "score": 18,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "5:47 - 1st"
   },
   {
    "game_id": "401926150",
@@ -5328,7 +5328,7 @@
     "key": "valparaiso",
     "name": "Valparaiso Beacons",
     "abbr": "VAL",
-    "score": null,
+    "score": 22,
     "winner": null
    },
    "away": {
@@ -5336,13 +5336,13 @@
     "key": null,
     "name": "SIU Edwardsville Cougars",
     "abbr": "SIUE",
-    "score": null,
+    "score": 19,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:08 - 1st"
   },
   {
    "game_id": "401922514",
@@ -9938,5 +9938,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-18T19:10:32+00:00"
+ "live_at": "2026-12-19T00:35:09+00:00"
 }

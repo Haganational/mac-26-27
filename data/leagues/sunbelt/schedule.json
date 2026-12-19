@@ -7037,7 +7037,7 @@
     "key": null,
     "name": "Pittsburgh Panthers",
     "abbr": "PITT",
-    "score": null,
+    "score": 40,
     "winner": null
    },
    "away": {
@@ -7045,13 +7045,13 @@
     "key": "georgia-state",
     "name": "Georgia State Panthers",
     "abbr": "GAST",
-    "score": null,
+    "score": 32,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401911953",
@@ -12757,5 +12757,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-19T00:45:44+00:00"
 }

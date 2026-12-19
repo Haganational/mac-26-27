@@ -5695,7 +5695,7 @@
     "key": null,
     "name": "Tulane Green Wave",
     "abbr": "TULN",
-    "score": null,
+    "score": 32,
     "winner": null
    },
    "away": {
@@ -5703,13 +5703,13 @@
     "key": "mvsu",
     "name": "Mississippi Valley State Delta Devils",
     "abbr": "MVSU",
-    "score": null,
+    "score": 27,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "0:58 - 1st"
   },
   {
    "game_id": "401911342",
@@ -10951,5 +10951,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-18T19:38:01+00:00"
+ "live_at": "2026-12-19T01:11:33+00:00"
 }

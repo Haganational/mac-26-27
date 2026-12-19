@@ -4355,7 +4355,7 @@
     "key": "norfolk-state",
     "name": "Norfolk State Spartans",
     "abbr": "NORF",
-    "score": 9,
+    "score": 75,
     "winner": null
    },
    "away": {
@@ -4363,13 +4363,13 @@
     "key": null,
     "name": "Virginia Lynchburg Dragons",
     "abbr": "VUL",
-    "score": 12,
+    "score": 45,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "13:22 - 1st"
+   "detail": "14:06 - 2nd"
   },
   {
    "game_id": "401919037",
@@ -4400,7 +4400,7 @@
     "key": null,
     "name": "Wichita State Shockers",
     "abbr": "WICH",
-    "score": null,
+    "score": 36,
     "winner": null
    },
    "away": {
@@ -4408,13 +4408,13 @@
     "key": "south-carolina-state",
     "name": "South Carolina State Bulldogs",
     "abbr": "SCST",
-    "score": null,
+    "score": 18,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "2:55 - 1st"
   },
   {
    "game_id": "401927344",
@@ -7567,5 +7567,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T00:15:45+00:00"
+ "live_at": "2026-12-19T01:10:09+00:00"
 }

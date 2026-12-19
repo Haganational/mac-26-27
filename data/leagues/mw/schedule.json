@@ -4543,21 +4543,21 @@
     "key": "nevada",
     "name": "Nevada Wolf Pack",
     "abbr": "NEV",
-    "score": 91,
-    "winner": null
+    "score": 96,
+    "winner": true
    },
    "away": {
     "espn_id": "36",
     "key": null,
     "name": "Colorado State Rams",
     "abbr": "CSU",
-    "score": 74,
-    "winner": null
+    "score": 83,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "2:59 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911353",
@@ -4588,7 +4588,7 @@
     "key": null,
     "name": "Florida Gators",
     "abbr": "FLA",
-    "score": 16,
+    "score": 50,
     "winner": null
    },
    "away": {
@@ -4596,13 +4596,13 @@
     "key": "grand-canyon",
     "name": "Grand Canyon Lopes",
     "abbr": "GCU",
-    "score": 18,
+    "score": 44,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "10:08 - 1st"
+   "detail": "15:02 - 2nd"
   },
   {
    "game_id": "401911342",
@@ -9301,5 +9301,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-18T23:25:20+00:00"
+ "live_at": "2026-12-19T00:29:19+00:00"
 }

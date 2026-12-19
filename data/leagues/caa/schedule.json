@@ -6393,7 +6393,7 @@
     "key": "stony-brook",
     "name": "Stony Brook Seawolves",
     "abbr": "STBK",
-    "score": 20,
+    "score": 60,
     "winner": null
    },
    "away": {
@@ -6401,13 +6401,13 @@
     "key": null,
     "name": "New Haven Chargers",
     "abbr": "NHVN",
-    "score": 16,
+    "score": 41,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "10:08 - 1st"
+   "detail": "12:29 - 2nd"
   },
   {
    "game_id": "401918984",
@@ -6438,7 +6438,7 @@
     "key": null,
     "name": "East Carolina Pirates",
     "abbr": "ECU",
-    "score": null,
+    "score": 28,
     "winner": null
    },
    "away": {
@@ -6446,13 +6446,13 @@
     "key": "campbell",
     "name": "Campbell Fighting Camels",
     "abbr": "CAM",
-    "score": null,
+    "score": 36,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401920562",
@@ -6483,7 +6483,7 @@
     "key": "charleston",
     "name": "Charleston Cougars",
     "abbr": "COFC",
-    "score": null,
+    "score": 49,
     "winner": null
    },
    "away": {
@@ -6491,13 +6491,13 @@
     "key": null,
     "name": "Northern Colorado Bears",
     "abbr": "UNCO",
-    "score": null,
+    "score": 28,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "0:39 - 1st"
   },
   {
    "game_id": "401911246",
@@ -6528,7 +6528,7 @@
     "key": null,
     "name": "Richmond Spiders",
     "abbr": "RICH",
-    "score": null,
+    "score": 23,
     "winner": null
    },
    "away": {
@@ -6536,13 +6536,13 @@
     "key": "william-mary",
     "name": "William & Mary Tribe",
     "abbr": "W&M",
-    "score": null,
+    "score": 35,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "1:51 - 1st"
   },
   {
    "game_id": "401921189",
@@ -12125,5 +12125,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-18T23:51:00+00:00"
+ "live_at": "2026-12-19T00:49:58+00:00"
 }
