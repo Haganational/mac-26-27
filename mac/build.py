@@ -709,7 +709,9 @@ def render_site() -> str:
         except ValueError:
             x["age"] = ""
     # The AAO News Service wire (Dec 18 2026): this conference's newest wire stories get their own red strip.
-    wire_front = [n for n in dispatches if n.get("wire")][:4]
+    # The "From the wire" strip shows a plain-text dek: drop link targets left over from the story's Markdown.
+    wire_front = [{**n, "text": re.sub(r"\]?\((?:https?://|/|\.\./)[^)\s]*\)", "", (n.get("text") or "").replace("[", ""))}
+                  for n in dispatches if n.get("wire")][:4]
     write_front(index.render(d=data, desk=desk[:6], wire=wire_front, around=around, scene=scene, window=window_rows, house=house, data_json=json.dumps(data).replace("</", "<\\/")))
     # Schedule & TV: this week's grid plus every game, with lines, model and rest/travel for the next 8 days.
     (SITE_DIR / "tv.html").write_text(env.get_template("tv.html").render(
