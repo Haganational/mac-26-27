@@ -4956,21 +4956,21 @@
     "key": "kansas-city",
     "name": "Kansas City Roos",
     "abbr": "KC",
-    "score": 56,
-    "winner": null
+    "score": 80,
+    "winner": true
    },
    "away": {
     "espn_id": "2815",
     "key": null,
     "name": "Lindenwood Lions",
     "abbr": "LIN",
-    "score": 54,
-    "winner": null
+    "score": 75,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "7:14 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final/OT"
   },
   {
    "game_id": "401917945",
@@ -8224,5 +8224,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T21:38:42+00:00"
+ "live_at": "2026-12-19T22:48:41+00:00"
 }

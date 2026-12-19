@@ -5506,21 +5506,21 @@
     "key": "denver",
     "name": "Denver Pioneers",
     "abbr": "DEN",
-    "score": 61,
-    "winner": null
+    "score": 83,
+    "winner": true
    },
    "away": {
     "espn_id": "242",
     "key": null,
     "name": "Rice Owls",
     "abbr": "RICE",
-    "score": 60,
-    "winner": null
+    "score": 81,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "10:39 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911215",
@@ -9840,5 +9840,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T21:23:24+00:00"
+ "live_at": "2026-12-19T22:31:36+00:00"
 }

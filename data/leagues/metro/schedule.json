@@ -6025,7 +6025,7 @@
     "key": null,
     "name": "UCLA Bruins",
     "abbr": "UCLA",
-    "score": null,
+    "score": 54,
     "winner": null
    },
    "away": {
@@ -6033,13 +6033,13 @@
     "key": "quinnipiac",
     "name": "Quinnipiac Bobcats",
     "abbr": "QUIN",
-    "score": null,
+    "score": 20,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401920928",
@@ -11544,5 +11544,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T05:26:26+00:00"
+ "live_at": "2026-12-19T22:21:52+00:00"
 }

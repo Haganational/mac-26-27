@@ -5491,7 +5491,7 @@
     "key": "etsu",
     "name": "East Tennessee State Buccaneers",
     "abbr": "ETSU",
-    "score": 27,
+    "score": 52,
     "winner": null
    },
    "away": {
@@ -5499,13 +5499,13 @@
     "key": "unc-greensboro",
     "name": "UNC Greensboro Spartans",
     "abbr": "UNCG",
-    "score": 18,
+    "score": 48,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "7:53 - 1st"
+   "detail": "6:21 - 2nd"
   },
   {
    "game_id": "401911827",
@@ -5536,7 +5536,7 @@
     "key": "furman",
     "name": "Furman Paladins",
     "abbr": "FUR",
-    "score": 29,
+    "score": 69,
     "winner": null
    },
    "away": {
@@ -5544,13 +5544,13 @@
     "key": "western-carolina",
     "name": "Western Carolina Catamounts",
     "abbr": "WCU",
-    "score": 23,
+    "score": 47,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "7:20 - 1st"
+   "detail": "6:43 - 2nd"
   },
   {
    "game_id": "401911829",
@@ -5581,7 +5581,7 @@
     "key": "samford",
     "name": "Samford Bulldogs",
     "abbr": "SAM",
-    "score": null,
+    "score": 36,
     "winner": null
    },
    "away": {
@@ -5589,13 +5589,13 @@
     "key": "wofford",
     "name": "Wofford Terriers",
     "abbr": "WOF",
-    "score": null,
+    "score": 31,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "1:13 - 1st"
   },
   {
    "game_id": "401926185",
@@ -9980,5 +9980,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T21:34:04+00:00"
+ "live_at": "2026-12-19T22:43:29+00:00"
 }

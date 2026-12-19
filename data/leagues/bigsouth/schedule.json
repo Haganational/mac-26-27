@@ -5033,21 +5033,21 @@
     "key": "longwood",
     "name": "Longwood Lancers",
     "abbr": "LONG",
-    "score": 74,
-    "winner": null
+    "score": 90,
+    "winner": true
    },
    "away": {
     "espn_id": "2415",
     "key": null,
     "name": "Morgan State Bears",
     "abbr": "MORG",
-    "score": 50,
-    "winner": null
+    "score": 68,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "7:51 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920969",
@@ -5078,7 +5078,7 @@
     "key": "unc-asheville",
     "name": "UNC Asheville Bulldogs",
     "abbr": "UNCA",
-    "score": 3,
+    "score": 37,
     "winner": null
    },
    "away": {
@@ -5086,13 +5086,13 @@
     "key": null,
     "name": "Morehead State Eagles",
     "abbr": "MORE",
-    "score": 11,
+    "score": 48,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "15:02 - 1st"
+   "detail": "16:32 - 2nd"
   },
   {
    "game_id": "401906789",
@@ -8896,5 +8896,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T21:41:04+00:00"
+ "live_at": "2026-12-19T22:51:23+00:00"
 }

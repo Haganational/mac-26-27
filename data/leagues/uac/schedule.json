@@ -4671,21 +4671,21 @@
     "key": "austin-peay",
     "name": "Austin Peay Governors",
     "abbr": "APSU",
-    "score": 45,
-    "winner": null
+    "score": 65,
+    "winner": false
    },
    "away": {
     "espn_id": "91",
     "key": null,
     "name": "Bellarmine Knights",
     "abbr": "BELL",
-    "score": 54,
-    "winner": null
+    "score": 72,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "7:15 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401922237",
@@ -4716,7 +4716,7 @@
     "key": "north-alabama",
     "name": "North Alabama Lions",
     "abbr": "UNA",
-    "score": 27,
+    "score": 59,
     "winner": null
    },
    "away": {
@@ -4724,13 +4724,13 @@
     "key": null,
     "name": "Queens University Royals",
     "abbr": "QUC",
-    "score": 23,
+    "score": 67,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "6:05 - 1st"
+   "detail": "7:57 - 2nd"
   },
   {
    "game_id": "401922228",
@@ -9062,5 +9062,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T21:39:52+00:00"
+ "live_at": "2026-12-19T22:50:02+00:00"
 }

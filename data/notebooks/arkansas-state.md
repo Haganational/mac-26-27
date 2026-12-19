@@ -27,9 +27,9 @@ Boyd Henley farms rice in the Delta outside Jonesboro and guides duck hunters be
 
 ## Barometer
 
-**71 of 100, buoyant.** Record 10-3 (1-0 in conference), streak W1, last five WWWLW.
+**74 of 100, buoyant.** Record 11-3 (2-0 in conference), streak W2, last five WWLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Boyd editorializes: 73% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Boyd editorializes: 75% of stories right now.
 
 ## School and town
 
@@ -107,3 +107,4 @@ Boyd Henley farms rice in the Delta outside Jonesboro and guides duck hunters be
 - 2026-12-17: W 83-53 vs South Alabama. Barometer 71 (buoyant). <!-- g:401911948 -->
 - 2026-12-17: Social recap posted (W 83-53 vs South Alabama): https://hardwoodbricks.com/sunbelt/games/401911948.html <!-- post:401911948:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911953.html <!-- post:401911953:preview -->
+- 2026-12-19: W 93-69 vs Georgia Southern. Barometer 74 (buoyant). <!-- g:401911953 -->

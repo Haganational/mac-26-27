@@ -4731,7 +4731,7 @@
     "key": null,
     "name": "Fresno State Bulldogs",
     "abbr": "FRES",
-    "score": null,
+    "score": 40,
     "winner": null
    },
    "away": {
@@ -4739,13 +4739,13 @@
     "key": "sacramento-state",
     "name": "Sacramento State Hornets",
     "abbr": "SAC",
-    "score": null,
+    "score": 40,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401917581",
@@ -10498,5 +10498,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T05:28:48+00:00"
+ "live_at": "2026-12-19T22:24:00+00:00"
 }

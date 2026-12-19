@@ -4397,7 +4397,7 @@
     "name": "Stetson Hatters",
     "abbr": "STET",
     "score": 87,
-    "winner": null
+    "winner": true
    },
    "away": {
     "espn_id": "2000",
@@ -4405,12 +4405,12 @@
     "name": "Abilene Christian Wildcats",
     "abbr": "ACU",
     "score": 84,
-    "winner": null
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:01 - OT"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final/OT"
   },
   {
    "game_id": "401917909",
@@ -4482,21 +4482,21 @@
     "key": null,
     "name": "Austin Peay Governors",
     "abbr": "APSU",
-    "score": 35,
-    "winner": null
+    "score": 65,
+    "winner": false
    },
    "away": {
     "espn_id": "91",
     "key": "bellarmine",
     "name": "Bellarmine Knights",
     "abbr": "BELL",
-    "score": 40,
-    "winner": null
+    "score": 72,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "15:59 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401922237",
@@ -4527,7 +4527,7 @@
     "key": null,
     "name": "North Alabama Lions",
     "abbr": "UNA",
-    "score": 12,
+    "score": 39,
     "winner": null
    },
    "away": {
@@ -4535,13 +4535,13 @@
     "key": "queens",
     "name": "Queens University Royals",
     "abbr": "QUC",
-    "score": 2,
+    "score": 42,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "15:57 - 1st"
+   "detail": "18:00 - 2nd"
   },
   {
    "game_id": "401920883",
@@ -4572,7 +4572,7 @@
     "key": null,
     "name": "USC Trojans",
     "abbr": "USC",
-    "score": null,
+    "score": 43,
     "winner": null
    },
    "away": {
@@ -4580,13 +4580,13 @@
     "key": "jacksonville",
     "name": "Jacksonville Dolphins",
     "abbr": "JAX",
-    "score": null,
+    "score": 21,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "2:08 - 1st"
   },
   {
    "game_id": "401920714",
@@ -4617,7 +4617,7 @@
     "key": "lipscomb",
     "name": "Lipscomb Bisons",
     "abbr": "LIP",
-    "score": null,
+    "score": 2,
     "winner": null
    },
    "away": {
@@ -4625,13 +4625,13 @@
     "key": null,
     "name": "Southeast Missouri State Redhawks",
     "abbr": "SEMO",
-    "score": null,
+    "score": 0,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "18:27 - 1st"
   },
   {
    "game_id": "401922228",
@@ -8339,5 +8339,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T21:10:44+00:00"
+ "live_at": "2026-12-19T22:16:59+00:00"
 }

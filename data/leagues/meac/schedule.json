@@ -4580,21 +4580,21 @@
     "key": null,
     "name": "Longwood Lancers",
     "abbr": "LONG",
-    "score": 80,
-    "winner": null
+    "score": 90,
+    "winner": true
    },
    "away": {
     "espn_id": "2415",
     "key": "morgan-state",
     "name": "Morgan State Bears",
     "abbr": "MORG",
-    "score": 55,
-    "winner": null
+    "score": 68,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "5:49 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401930158",
@@ -7567,5 +7567,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T21:47:33+00:00"
+ "live_at": "2026-12-19T22:58:49+00:00"
 }
