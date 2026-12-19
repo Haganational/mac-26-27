@@ -84,14 +84,17 @@ def test_front_lead_window_is_press_to_half_past_seven(tmp_path, monkeypatch):
     assert mornin.front_lead(at(0, 31).replace(day=12)) is None
 
 
-def test_front_rotation_puts_the_issue_first():
+def test_front_rotation_puts_his_pin_then_the_issue_first():
     from datetime import datetime, timezone
     from mac import hub
     mm = {"title": "T", "dek": "D", "href": "morning/2026-12-11.html", "plate": "<div></div>", "no": 3}
     pin = {"label": "Article", "title": "P", "href": "articles/p.html", "league": "", "photo": "", "dek": "", "author": "",
            "until_ms": 0, "article": True}
     r = hub.front_rotation(pin, None, [], [], datetime(2026, 12, 11, 15, tzinfo=timezone.utc), mornin=mm)
-    assert r[0]["href"] == "morning/2026-12-11.html" and r[0]["plate"] and r[1]["href"] == "articles/p.html"
+    # Dec 19 2026: his pin ("above the fold") leads even over the morning issue; the issue is next.
+    assert r[0]["href"] == "articles/p.html" and r[1]["href"] == "morning/2026-12-11.html" and r[1]["plate"]
+    r = hub.front_rotation(None, None, [], [], datetime(2026, 12, 11, 15, tzinfo=timezone.utc), mornin=mm)
+    assert r[0]["href"] == "morning/2026-12-11.html"
 
 
 def test_on_the_air_block_links_the_daily_show():

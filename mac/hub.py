@@ -779,12 +779,12 @@ def front_rotation(pin: dict[str, Any] | None, lead: dict[str, Any] | None, home
     def note(d: dict[str, Any]) -> None:
         add("Fieldhouse Notes", d["title"], d["href"], league=d.get("league", ""), photo=d["photo"], age=d.get("date_label", ""), go="Read the note")
 
+    if pin:  # his pin leads even over the morning issue (Matthew, Dec 19 2026: "this gets the front page treatment")
+        add(pin["label"], pin["title"], pin["href"], league=pin["league"], photo=pin["photo"], dek=pin["dek"] if pin["photo"] else "",
+            author=pin["author"], until_ms=pin["until_ms"], go="Read the article" if pin["article"] else "Read the dispatch")
     if mornin:  # the morning issue owns the front page from press until 7:30 PM ET (Matthew, Dec 11 2026)
         add("This morning's paper", mornin["title"], mornin["href"], dek=mornin["dek"], plate=mornin["plate"],
             age=f"No. {mornin['no']}", go="Read today's issue")
-    if pin:
-        add(pin["label"], pin["title"], pin["href"], league=pin["league"], photo=pin["photo"], dek=pin["dek"] if pin["photo"] else "",
-            author=pin["author"], until_ms=pin["until_ms"], go="Read the article" if pin["article"] else "Read the dispatch")
     if brick:  # a new Big Brick leads the front page while it is fresh (Matthew, Dec 6 2026: old article off the cover)
         add("The Big Brick", brick["title"], brick["href"], photo=brick.get("photo", ""), dek=brick.get("dek", ""), go="Read the issue")
     if lead and (lead["photo"] or lead["clip"]):
