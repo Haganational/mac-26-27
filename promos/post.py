@@ -98,7 +98,7 @@ def yt_short(token: str, mp4: Path, thumb: Path, title: str, text: str, film: st
     if Y.already_up(token, title):
         return "already on the channel" + rethumb(token, title, thumb, m)
     meta = {"snippet": {"title": title[:100], "categoryId": "27", "defaultLanguage": "en", "defaultAudioLanguage": "en",
-                        "description": f"{text}\n\nWatch the full film: {film}\n\nLocal history... and college basketball. See more at {R.SITE}\n\n{m.get('disclosure', DISCLOSURE)}\n\n{tag_line(m, ('#Shorts',))}",
+                        "description": f"{text}\n\n{m.get('link_label', 'Watch the full film')}: {film}\n\n{m.get('blurb', 'Local history... and college basketball.')} See more at {R.SITE}\n\n{m.get('disclosure', DISCLOSURE)}\n\n{tag_line(m, ('#Shorts',))}",
                         "tags": m.get("yt_tags", ["Athens Ohio", "Ohio University", "history", "documentary", "Hardwood Bricks"])},
             "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}, **place(m)}
     _, head = Y._call(f"{Y.UPLOAD}/videos?uploadType=resumable&part={parts(m)}", token, json.dumps(meta).encode())
@@ -148,12 +148,12 @@ def main() -> None:
     failed = 0
     for r in m["reels"]:
         mp4 = path.parent / r["file"]
-        long_text = f"{r['title']}\n\n{r['text']}\n\nWatch the full film: {film}\n\n{tag_line(m)}\n\n{m.get('disclosure', DISCLOSURE)}"
+        long_text = f"{r['title']}\n\n{r['text']}\n\n{m.get('link_label', 'Watch the full film')}: {film}\n\n{tag_line(m)}\n\n{m.get('disclosure', DISCLOSURE)}"
         short_tags = tag_line(m) if m.get("city_tags") and T else m.get("short_tags", "#Athens #Ohio #History")
-        short_text = f"{r['title']}\n\nFull film: {film}\n\n{short_tags}"
+        short_text = f"{r['title']}\n\n{m.get('short_label', 'Full film')}: {film}\n\n{short_tags}"
         while len(short_text) > 300 and " " in short_tags:  # Bluesky's limit: drop tags from the end, never the link
             short_tags = short_tags.rsplit(" ", 1)[0]
-            short_text = f"{r['title']}\n\nFull film: {film}\n\n{short_tags}"
+            short_text = f"{r['title']}\n\n{m.get('short_label', 'Full film')}: {film}\n\n{short_tags}"
         assert len(short_text) <= 300, len(short_text)
         url = f"https://github.com/{repo}/releases/download/{m['release']}/{r['file']}"
         nets = R.networks("midmaxx60")
