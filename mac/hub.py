@@ -9,6 +9,7 @@ which is the only robots.txt search engines read, listing every edition's sitema
 """
 from __future__ import annotations
 
+import functools
 import html
 import os
 import json
@@ -486,6 +487,10 @@ def game_night(eds: list[dict[str, Any]], now: datetime) -> dict[str, Any] | Non
     finals = sorted((g for g in games if g["completed"]), key=lambda g: g["date"], reverse=True)
     finals.sort(key=lambda g: -weight(g))
     order = sorted(live, key=lambda g: (-weight(g), g["date"])) + upcoming + finals
+    # The night's main event leads the scores ribbon as well as the marquee (Matthew, Dec 18 2026: "above the fold").
+    top = main_event(order, load_main_event(et.date().isoformat())) or pick_main_event(order, our_ranks())
+    if top:
+        order = [top] + [g for g in order if g is not top]
     return {"games": order[:SLATE_SHOWN], "more": order[SLATE_SHOWN:], "n": len(order), "live": len(live),
             "left": len(upcoming), "finals": len(finals), "label": datetime.fromisoformat(day).strftime("%A, %B %-d")}
 
@@ -848,6 +853,7 @@ def players_line(n: int) -> str:
     return f"{n // 100 * 100:,}+ players" if n >= 100 else ""
 
 
+@functools.lru_cache(maxsize=1)
 def our_ranks() -> dict[str, int]:
     """Team key to its place in all of D-I by our rating (for the marquee's main event pick)."""
     from . import rankroom
