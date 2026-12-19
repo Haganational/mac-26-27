@@ -4803,7 +4803,7 @@
     "key": null,
     "name": "St. Bonaventure Bonnies",
     "abbr": "SBU",
-    "score": null,
+    "score": 4,
     "winner": null
    },
    "away": {
@@ -4811,13 +4811,13 @@
     "key": "mercyhurst",
     "name": "Mercyhurst Lakers",
     "abbr": "MERC",
-    "score": null,
+    "score": 6,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:53 - 1st"
   },
   {
    "game_id": "401911059",
@@ -8446,5 +8446,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T03:08:08+00:00"
+ "live_at": "2026-12-19T17:11:33+00:00"
 }
