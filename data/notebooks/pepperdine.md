@@ -27,9 +27,9 @@ Brody Haskins was a Malibu lifeguard for twenty summers and taught surf lessons 
 
 ## Barometer
 
-**72 of 100, buoyant.** Record 9-4 (0-0 in conference), streak W3, last five WLWWW.
+**78 of 100, buoyant.** Record 10-4 (0-0 in conference), streak W4, last five LWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Brody editorializes: 74% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Brody editorializes: 78% of stories right now.
 
 ## School and town
 
@@ -71,7 +71,7 @@ Brody Haskins was a Malibu lifeguard for twenty summers and taught surf lessons 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -108,3 +108,5 @@ Brody Haskins was a Malibu lifeguard for twenty summers and taught surf lessons 
 - 2026-12-13: W 76-63 at Sacramento State Hornets. Barometer 72 (buoyant). <!-- g:401920352 -->
 - 2026-12-14: Social recap posted (W 76-63 vs Sacramento State Hornets): https://hardwoodbricks.com/bigwest/games/401920352.html <!-- post:401920352:recap -->
 - 2026-12-17: Social preview posted: https://hardwoodbricks.com/wcc/games/401922035.html <!-- post:401922035:preview -->
+- 2026-12-19: W 71-64 at Montana Grizzlies. Barometer 78 (buoyant). <!-- g:401922035 -->
+- 2026-12-19: Social recap posted (W 71-64 vs Montana Grizzlies): https://hardwoodbricks.com/wcc/games/401922035.html <!-- post:401922035:recap -->

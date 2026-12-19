@@ -27,9 +27,9 @@ Wren Halvorsen grew up fishing the Clark Fork with her father and spent fifteen 
 
 ## Barometer
 
-**48 of 100, steady.** Record 5-6 (1-0 in conference), streak W1, last five LWLLW.
+**42 of 100, testy.** Record 5-7 (1-0 in conference), streak L1, last five WLLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Wren editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Wren editorializes: 65% of stories right now.
 
 ## School and town
 
@@ -71,7 +71,7 @@ Wren Halvorsen grew up fishing the Clark Fork with her father and spent fifteen 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -101,3 +101,5 @@ Wren Halvorsen grew up fishing the Clark Fork with her father and spent fifteen 
 - 2026-12-12: W 61-60 at Cal Poly Mustangs. Barometer 48 (steady). <!-- g:401920126 -->
 - 2026-12-13: Social recap posted (W 61-60 vs Cal Poly Mustangs): https://hardwoodbricks.com/bigwest/games/401920126.html <!-- post:401920126:recap -->
 - 2026-12-17: Social preview posted: https://hardwoodbricks.com/wcc/games/401922035.html <!-- post:401922035:preview -->
+- 2026-12-19: L 64-71 vs Pepperdine Waves. Barometer 42 (testy). <!-- g:401922035 -->
+- 2026-12-19: Social recap posted (L 64-71 vs Pepperdine Waves): https://hardwoodbricks.com/wcc/games/401922035.html <!-- post:401922035:recap -->

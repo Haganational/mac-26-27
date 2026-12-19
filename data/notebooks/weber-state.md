@@ -27,9 +27,9 @@ Mitch Ogden spent eighteen years as a tax preparer in Ogden and two weeks of eve
 
 ## Barometer
 
-**41 of 100, testy.** Record 4-8 (1-1 in conference), streak L1, last five LLWWL.
+**35 of 100, testy.** Record 4-9 (1-1 in conference), streak L2, last five LWWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Mitch editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Mitch editorializes: 69% of stories right now.
 
 ## School and town
 
@@ -72,7 +72,7 @@ Mitch Ogden spent eighteen years as a tax preparer in Ogden and two weeks of eve
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -105,3 +105,5 @@ Mitch Ogden spent eighteen years as a tax preparer in Ogden and two weeks of eve
 - 2026-12-16: L 57-106 at BYU Cougars. Barometer 41 (testy). <!-- g:401921744 -->
 - 2026-12-16: Social recap posted (L 57-106 vs BYU Cougars): https://hardwoodbricks.com/bigsky/games/401921744.html <!-- post:401921744:recap -->
 - 2026-12-17: Social preview posted: https://hardwoodbricks.com/bigwest/games/401925952.html <!-- post:401925952:preview -->
+- 2026-12-19: L 79-103 at UC Santa Barbara Gauchos. Barometer 35 (testy). <!-- g:401925952 -->
+- 2026-12-19: Social recap posted (L 79-103 vs UC Santa Barbara Gauchos): https://hardwoodbricks.com/bigwest/games/401925952.html <!-- post:401925952:recap -->

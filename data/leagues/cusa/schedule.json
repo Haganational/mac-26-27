@@ -4862,21 +4862,21 @@
     "key": "missouri-state",
     "name": "Missouri State Bears",
     "abbr": "MOST",
-    "score": 35,
-    "winner": null
+    "score": 69,
+    "winner": true
    },
    "away": {
     "espn_id": "66",
     "key": null,
     "name": "Iowa State Cyclones",
     "abbr": "ISU",
-    "score": 35,
-    "winner": null
+    "score": 55,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "18:02 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401918999",
@@ -9232,5 +9232,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T03:48:12+00:00"
+ "live_at": "2026-12-19T04:47:00+00:00"
 }
