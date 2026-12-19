@@ -1707,22 +1707,29 @@ section h2 a { color: inherit; }
 .wall .tb-nav > a:hover, .wall .tb-teams > summary:hover, .wall .tb-nav > a.on, .wall .tb-teams.on > summary { color: #fbf3dc; }
 .rib { background: var(--hunter); } .rib-hd { background: var(--hunter-ink); box-shadow: 0 0 0 100vmax var(--hunter-ink); } .rib .g { border-right-color: rgba(201,163,106,.35); }
 
-/* AAO News Service wire stories (Dec 18 2026, Matthew: "use a red background and its own font"): a wire-red sheet
-   set in Courier Prime, the teletype face, wherever the story runs (team, player, conference, tag and article pages). */
-.dispatch.k-wire { --wire-red: #9f1820; --wire-ink: #fbf1e2; background: var(--wire-red); color: var(--wire-ink);
+/* AAO News Service wire stories (Dec 18 2026, Matthew: "use a red background and its own font"): a wire sheet set in
+   Courier Prime, the teletype face, wherever the story runs (team, player, conference, tag and article pages).
+   Dec 19 2026, Matthew: "a little lighter red. as if left in the wash with a red sock": washed-out pink, faded unevenly,
+   with the type in the deep wire red. */
+.dispatch.k-wire { --wire-red: #f3cbc5; --wire-ink: #7d1d24; --wire-soft: rgba(125, 29, 36, .72); --wire-rule: rgba(125, 29, 36, .35);
+  background-color: var(--wire-red);
+  background-image: radial-gradient(ellipse 60% 45% at 18% 22%, rgba(255, 246, 242, .55), transparent 70%),
+    radial-gradient(ellipse 55% 50% at 85% 80%, rgba(226, 150, 148, .35), transparent 72%),
+    radial-gradient(ellipse 40% 35% at 70% 15%, rgba(236, 176, 170, .3), transparent 70%);
+  color: var(--wire-ink);
   font-family: "Courier Prime", "Courier New", ui-monospace, monospace; padding: 14px 18px 16px; border-radius: 0;
-  border: 0; border-top: 4px double rgba(251, 241, 226, .55); }
-.dispatch.k-wire a { color: var(--wire-ink); text-decoration: underline; text-decoration-color: rgba(251, 241, 226, .55); text-underline-offset: 3px; }
+  border: 0; border-top: 4px double var(--wire-rule); }
+.dispatch.k-wire a { color: var(--wire-ink); text-decoration: underline; text-decoration-color: var(--wire-rule); text-underline-offset: 3px; }
 .dispatch.k-wire a:hover { text-decoration-color: var(--wire-ink); }
 .dispatch.k-wire h1, .dispatch.k-wire h3, .dispatch.k-wire .body, .dispatch.k-wire .byline { font-family: inherit; color: var(--wire-ink); }
 .dispatch.k-wire h1, .dispatch.k-wire h3 { font-weight: 700; letter-spacing: -.01em; }
-.dispatch.k-wire .meta, .dispatch.k-wire .dim, .dispatch.k-wire .by-title, .dispatch.k-wire .read-on { color: rgba(251, 241, 226, .78); }
+.dispatch.k-wire .meta, .dispatch.k-wire .dim, .dispatch.k-wire .by-title, .dispatch.k-wire .read-on { color: var(--wire-soft); }
 .dispatch.k-wire .wire-slug { font-size: 12px; letter-spacing: .18em; text-transform: uppercase; font-weight: 700;
-  border-bottom: 1px solid rgba(251, 241, 226, .4); padding-bottom: 6px; margin-bottom: 8px; }
+  border-bottom: 1px solid var(--wire-rule); padding-bottom: 6px; margin-bottom: 8px; }
 .dispatch.k-wire .dateline { font-weight: 700; text-transform: uppercase; letter-spacing: .04em; }
 .dispatch.k-wire .tagrow a { color: var(--wire-ink); }
-.dispatch.k-wire .send, .dispatch.k-wire .send * { color: var(--wire-ink); border-color: rgba(251, 241, 226, .5); }
+.dispatch.k-wire .send, .dispatch.k-wire .send * { color: var(--wire-ink); border-color: var(--wire-rule); }
 article.article.k-wire { max-width: 760px; padding: 22px 26px 26px; }
 article.article.k-wire .body { font-size: 16.5px; line-height: 1.7; }
 @media print { .dispatch.k-wire { background: none; color: #000; } .dispatch.k-wire * { color: #000 !important; } }
-.dispatch.k-wire .fh-kind, .dispatch.k-wire .fh-kind svg { color: rgba(251, 241, 226, .85); }
+.dispatch.k-wire .fh-kind, .dispatch.k-wire .fh-kind svg { color: var(--wire-soft); }
