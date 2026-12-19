@@ -115,6 +115,8 @@
       <label class="artchk author-pin"><input type="checkbox" id="mornin"> <span><b>Mid-Mornin&rsquo; column</b>: runs in full at the top of the next 7:52 AM issue (email and site). Any note you file still gets a bite up top.</span></label>
       <label class="artchk pinchk author-pin" for="pin"><span><b>Above the fold</b>: lead the front page in place of the lead game card, counted from when you save.</span>
         <select id="pin"><option value="">Off</option><option value="12">12 hours</option><option value="24">24 hours</option></select></label>
+      <div class="artchk pinchk author-pin"><span><b>Main event</b>: put the game picked above on the top line of the front-door marquee for its night, over the site&rsquo;s own pick.</span>
+        <button class="btn" type="button" id="mainev">&#9733; Make it the main event</button></div>
       <div class="bodyhead"><label for="body">Dispatch</label><span class="snap"><label class="btn" for="storyin" title="A Word file (Google Docs: File, Download, Word), a text or a Markdown file">📄 Bring in a story</label><input type="file" id="storyin" accept=".docx,.txt,.md,.markdown,.html,.htm"><button class="btn" id="dictate" type="button" aria-pressed="false" hidden>🎙 Dictate</button></span></div>
       <textarea id="body" placeholder="Blank line between paragraphs. A contributor's emailed dispatch can be pasted here whole and it fills the form. **bold**, *italic*, [link](https://…), - lists, > quotes."></textarea>
       <div class="hint" id="heard" aria-live="polite"></div>
@@ -541,6 +543,28 @@
       } catch (e) {}
     }, 30000);
   }
+
+  // The marquee's main event (Matthew, Dec 18 2026: "Let the site pick it and i can overrule"). One small
+  // file on main names the game; the front page reads it on its next build.
+  async function mainEvent() {
+    const g = gameByLabel.get($('#game').value);
+    if (!g) return say('Pick the game first (the Game box above), then press Main event.', true);
+    const b = $('#mainev'); b.disabled = true; say('Setting the main event…');
+    try {
+      const path = 'data/main_event.json', branch = 'desk/main-event-' + Math.random().toString(36).slice(2, 8);
+      const body = JSON.stringify({ day: g.day, game_id: g.id, label: g.short || g.label }) + '\n';
+      const main = await gh('/git/ref/heads/main');
+      await gh('/git/refs', { method: 'POST', body: JSON.stringify({ ref: 'refs/heads/' + branch, sha: main.object.sha }) });
+      const put = { message: 'Main event: ' + (g.short || g.label), content: b64(body), branch };
+      try { put.sha = (await gh(`/contents/${path}?ref=main`)).sha; } catch (e) {}
+      await gh(`/contents/${path}`, { method: 'PUT', body: JSON.stringify(put) });
+      const pr = await gh('/pulls', { method: 'POST', body: JSON.stringify({ title: 'Main event: ' + (g.short || g.label), head: branch, base: 'main', body: 'Set from the author desk. The marquee shows it on the next site build.' }) });
+      await merge(pr.number, branch);
+      say('Main event set: ' + esc(g.short || g.label) + '. The marquee picks it up on the next site build (usually within the hour).');
+    } catch (e) { say('Could not set the main event: ' + esc(e.message), true); }
+    b.disabled = false;
+  }
+  $('#mainev').addEventListener('click', mainEvent);
 
   async function publishNow() {
     if (!(await save(true))) return;

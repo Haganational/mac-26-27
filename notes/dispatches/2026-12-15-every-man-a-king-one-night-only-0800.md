@@ -5,7 +5,7 @@ league: bigsouth
 game: 401920419
 format: article
 front: yes
-pin_until: 2026-12-19T01:00Z
+pin_until: 2026-12-19T04:00Z
 title: Every Man a King, One Night Only
 photo: 2026-12-15-huey-long-desk-1935.jpg | Huey Long in Washington, January 1935. The Kingfish ran LSU like a campaign.
 photo: 2026-12-15-huey-long-statue-capitol.jpg | Long's statue and grave face the Capitol he built in Baton Rouge. High Point plays Friday night a few miles south.

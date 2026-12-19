@@ -9,6 +9,7 @@ which is the only robots.txt search engines read, listing every edition's sitema
 """
 from __future__ import annotations
 
+import functools
 import html
 import os
 import json
@@ -486,6 +487,10 @@ def game_night(eds: list[dict[str, Any]], now: datetime) -> dict[str, Any] | Non
     finals = sorted((g for g in games if g["completed"]), key=lambda g: g["date"], reverse=True)
     finals.sort(key=lambda g: -weight(g))
     order = sorted(live, key=lambda g: (-weight(g), g["date"])) + upcoming + finals
+    # The night's main event leads the scores ribbon as well as the marquee (Matthew, Dec 18 2026: "above the fold").
+    top = main_event(order, load_main_event(et.date().isoformat())) or pick_main_event(order, our_ranks())
+    if top:
+        order = [top] + [g for g in order if g is not top]
     return {"games": order[:SLATE_SHOWN], "more": order[SLATE_SHOWN:], "n": len(order), "live": len(live),
             "left": len(upcoming), "finals": len(finals), "label": datetime.fromisoformat(day).strftime("%A, %B %-d")}
 
@@ -640,12 +645,43 @@ def load_main_event(today_et: str) -> dict[str, Any] | None:
         return None
     day = str(m.get("day") or "")
     ok = day and day <= today_et <= (datetime.fromisoformat(day).date() + timedelta(days=1)).isoformat()
-    return m if ok and len(m.get("teams") or []) == 2 else None
+    return m if ok and (m.get("game_id") or len(m.get("teams") or []) == 2) else None
+
+
+BIG_TV = ("espn", "espn2", "abc", "cbs", "fox", "nbc", "tnt")  # the whole country can find these
+CABLE_TV = ("espnu", "fs1", "fs2", "cbssn", "secn", "sec network", "accn", "acc network", "btn", "big ten", "trutv", "peacock", "usa")
+
+
+def stage_score(g: dict[str, Any], ranks: dict[str, int]) -> float:
+    """How big a stage a game is for our schools. A top team of ours counts most; one of ours against a
+    school from outside the 27 leagues (a power program) is a showcase; two good teams of ours is a bout;
+    a channel the whole country gets adds a little."""
+    rk = sorted(ranks.get(k, 400) for k in g.get("keys") or [])
+    if not rk:
+        return -1.0
+    s = max(0, 120 - rk[0]) / 10
+    s += max(0, 120 - rk[1]) / 10 if len(rk) > 1 else min(8.0, s + 2)
+    tv = (g.get("tv") or "").lower().strip()
+    return s + (3 if tv in BIG_TV else 2 if any(tv.startswith(c) for c in CABLE_TV) else 0)
+
+
+def pick_main_event(games: list[dict[str, Any]], ranks: dict[str, int] | None) -> dict[str, Any] | None:
+    """The site's own pick for the night (Matthew, Dec 18 2026: "Let the site pick it and i can overrule").
+    Scored on things that do not change once the night starts, so the pick holds from first tip to last final."""
+    if not ranks or not games:
+        return None
+    best = min(games, key=lambda g: (-stage_score(g, ranks), g.get("date") or "", str(g.get("game_id") or "")))
+    return best if stage_score(best, ranks) > 0 else None
 
 
 def main_event(games: list[dict[str, Any]], main: dict[str, Any] | None) -> dict[str, Any] | None:
-    """The ribbon game both named teams are playing in, if it is on the slate."""
+    """The ribbon game Matthew named (by game id, or by both teams), if it is on the slate."""
     if not main:
+        return None
+    for g in games:
+        if main.get("game_id") and str(g.get("game_id")) == str(main["game_id"]):
+            return g
+    if len(main.get("teams") or []) != 2:
         return None
     a, b = (t.lower() for t in main["teams"])
     for g in games:
@@ -660,11 +696,11 @@ BOARD_STORY = 38  # letters a story line gets on the board before it trails off
 
 def marquee(night: dict[str, Any] | None, rib: dict[str, Any] | None, issues: list[dict[str, Any]],
             chase: str = "", story: dict[str, Any] | None = None,
-            main: dict[str, Any] | None = None) -> dict[str, Any] | None:
+            main: dict[str, Any] | None = None, ranks: dict[str, int] | None = None) -> dict[str, Any] | None:
     """The letter board on the front-door marquee (Matthew, Dec 11 2026): tonight's count, the first three games
     of the ribbon's own order (live, then the biggest still to tip, then finals), and the morning issue."""
     games = (rib or {}).get("games") or []
-    top = main_event(games, main)
+    top = main_event(games, main) or (pick_main_event(games, ranks) if night else None)
     if top:  # the night's main event tops the board from the moment he names it (Matthew, Dec 18 2026)
         games = [top] + [g for g in games if g is not top]
     elif not night and games and games[0].get("completed"):
@@ -817,6 +853,17 @@ def players_line(n: int) -> str:
     return f"{n // 100 * 100:,}+ players" if n >= 100 else ""
 
 
+@functools.lru_cache(maxsize=1)
+def our_ranks() -> dict[str, int]:
+    """Team key to its place in all of D-I by our rating (for the marquee's main event pick)."""
+    from . import rankroom
+    try:
+        rr = rankroom.page_context()
+    except Exception:  # noqa: BLE001
+        return {}
+    return {r["key"]: r["ours"] for r in (rr or {}).get("rows", []) if r.get("ours")}
+
+
 def top_hundred() -> int | None:
     """How many of our schools sit in the top 100 of all of D-I by our rating (the number band's third number)."""
     from . import rankroom
@@ -943,7 +990,7 @@ def build(site_root: Path | None = None, base: str = SITE_BASE) -> Path:
     rotation = front_rotation(pin, lead, home, dispatches, now, brick=bigbrick.front_lead(bb, now.astimezone(ET).date()), mornin=mm_lead)
     html = env.get_template("hub.html").render(bigbrick=bb, morning=morning, stand_faces=weekly.face_css_url([e["key"] for e in eds]), den=den, tb=tb, weave=weave_billing(now), night=night, pin=pin,
         eds=eds, names=names, base=base, season=SEASON_LABEL, noindex=SITE_NOINDEX,
-        mm_plate_css=mornin.PLATE_CSS, rotation=rotation, ribbon=(rib := ribbon(eds, night)), marquee=marquee(night, rib, mm_list, chase_key(ranked, today_et), story=next((r for r in rotation if "morning" not in r["label"].lower()), None), main=load_main_event(str(today_et)[:10])), top100=top_hundred(), n_find=n_find, find_players=players_line(n_players),
+        mm_plate_css=mornin.PLATE_CSS, rotation=rotation, ribbon=(rib := ribbon(eds, night)), marquee=marquee(night, rib, mm_list, chase_key(ranked, today_et), story=next((r for r in rotation if "morning" not in r["label"].lower()), None), main=load_main_event(str(today_et)[:10]), ranks=our_ranks()), top100=top_hundred(), n_find=n_find, find_players=players_line(n_players),
         lead=lead, river=[x for x in ranked if not any(r["href"] == x["href"] for r in rotation[:1])][:7], n_recaps=len(recaps), home=home, tops=tops,
         tonight=tonight_across(eds), dispatches=dispatches, shelf=shelf, known_dispatches=known_dispatches, editor=editor,
         today=now.astimezone(ET).strftime("%A, %B %-d, %Y"), weekday=now.astimezone(ET).strftime("%A"),
