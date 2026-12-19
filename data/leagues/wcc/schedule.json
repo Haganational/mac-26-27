@@ -5461,21 +5461,21 @@
     "key": "pacific",
     "name": "Pacific Tigers",
     "abbr": "PAC",
-    "score": 76,
-    "winner": null
+    "score": 88,
+    "winner": true
    },
    "away": {
     "espn_id": "2582",
     "key": null,
     "name": "Southern Jaguars",
     "abbr": "SOU",
-    "score": 71,
-    "winner": null
+    "score": 83,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "4:35 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401921102",
@@ -9840,5 +9840,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T05:36:58+00:00"
+ "live_at": "2026-12-19T06:34:20+00:00"
 }
