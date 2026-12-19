@@ -398,3 +398,26 @@ def test_main_event_tops_the_marquee(tmp_path, monkeypatch):
     monkeypatch.setattr(hub, "MAIN_EVENT", f)
     assert hub.load_main_event("2026-12-18") and hub.load_main_event("2026-12-19")
     assert hub.load_main_event("2026-12-20") is None and hub.load_main_event("2026-12-17") is None
+
+
+def test_site_picks_a_main_event_and_the_desk_overrules(tmp_path, monkeypatch):
+    import json
+    from mac import hub
+    g = lambda i, a, h, keys, tv="", **k: {"game_id": str(i), "away_name": a, "home_name": h, "href": f"g/{i}.html", "keys": keys,  # noqa: E731
+                                           "tv": tv, "when": "Fri 7 PM ET", "date": "2026-12-19T00:00Z", **k}
+    ranks = {"hp": 60, "akron": 50, "kent": 90, "x": 300, "y": 280}
+    games = [g(1, "X", "Y", ["x", "y"]), g(2, "Akron", "Kent State", ["akron", "kent"], "ESPN+"),
+             g(3, "High Point", "LSU", ["hp"], "SECN"), g(4, "X", "Duke", ["x"], "ESPN")]
+    assert hub.pick_main_event(games, ranks)["game_id"] == "3"  # a good team of ours on a power floor
+    assert hub.pick_main_event(games[:2] + games[3:], ranks)["game_id"] == "2"  # else our best pairing, not a 300 on ESPN
+    assert hub.pick_main_event(games, {}) is None and hub.pick_main_event([], ranks) is None
+    night = {"n": 4, "live": 0, "left": 4}
+    auto = hub.marquee(night, {"games": games}, [], ranks=ranks)
+    assert auto["rows"][0]["gid"] == "3" and auto["rows"][0]["main"] and auto["rows"][0]["more"] == "Main event"
+    his = hub.marquee(night, {"games": games}, [], ranks=ranks, main={"day": "2026-12-18", "game_id": "2"})
+    assert his["rows"][0]["gid"] == "2" and his["rows"][0]["main"]
+    assert not any(r.get("main") for r in hub.marquee(None, {"games": games}, [], ranks=ranks)["rows"])  # no pick off-night
+    f = tmp_path / "main_event.json"
+    f.write_text(json.dumps({"day": "2026-12-18", "game_id": "2", "label": "Akron at Kent State"}))
+    monkeypatch.setattr(hub, "MAIN_EVENT", f)
+    assert hub.load_main_event("2026-12-18")["game_id"] == "2"
