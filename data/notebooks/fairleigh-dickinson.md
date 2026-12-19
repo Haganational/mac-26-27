@@ -65,7 +65,7 @@ Alina Petrova edits The Teaneck Mercury and watches basketball like a chess matc
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -95,3 +95,4 @@ Alina Petrova edits The Teaneck Mercury and watches basketball like a chess matc
 - 2026-12-17: Social preview posted: https://hardwoodbricks.com/patriot/games/401919765.html <!-- post:401919765:preview -->
 - 2026-12-19: W 68-60 at Loyola Maryland Greyhounds. Barometer 66 (buoyant). <!-- g:401919765 -->
 - 2026-12-19: Social recap posted (W 68-60 vs Loyola Maryland Greyhounds): https://hardwoodbricks.com/patriot/games/401919765.html <!-- post:401919765:recap -->
+- 2026-12-19: Social preview posted: https://hardwoodbricks.com/nec/games/401919766.html <!-- post:401919766:preview -->
