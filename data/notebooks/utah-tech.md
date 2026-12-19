@@ -72,7 +72,7 @@ Kenzie Larsen grew up in St. George watching the college move up a level at a ti
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -107,3 +107,4 @@ Kenzie Larsen grew up in St. George watching the college move up a level at a ti
 - 2026-12-17: Social preview posted: https://hardwoodbricks.com/bigwest/games/401925946.html <!-- post:401925946:preview -->
 - 2026-12-19: W 97-93 at UC Riverside Highlanders. Barometer 77 (buoyant). <!-- g:401925946 -->
 - 2026-12-19: Social recap posted (W 97-93 vs UC Riverside Highlanders): https://hardwoodbricks.com/bigwest/games/401925946.html <!-- post:401925946:recap -->
+- 2026-12-19: Social preview posted: https://hardwoodbricks.com/bigwest/games/401920163.html <!-- post:401920163:preview -->
