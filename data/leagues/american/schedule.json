@@ -6660,7 +6660,7 @@
     "key": "south-florida",
     "name": "South Florida Bulls",
     "abbr": "USF",
-    "score": 8,
+    "score": 50,
     "winner": null
    },
    "away": {
@@ -6668,13 +6668,13 @@
     "key": null,
     "name": "Kennesaw State Owls",
     "abbr": "KENN",
-    "score": 7,
+    "score": 47,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "15:53 - 1st"
+   "detail": "17:08 - 2nd"
   },
   {
    "game_id": "401925861",
@@ -6705,7 +6705,7 @@
     "key": "temple",
     "name": "Temple Owls",
     "abbr": "TEM",
-    "score": 5,
+    "score": 51,
     "winner": null
    },
    "away": {
@@ -6713,13 +6713,13 @@
     "key": null,
     "name": "Wright State Raiders",
     "abbr": "WRST",
-    "score": 4,
+    "score": 50,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "14:35 - 1st"
+   "detail": "13:25 - 2nd"
   },
   {
    "game_id": "401921102",
@@ -6750,7 +6750,7 @@
     "key": null,
     "name": "Denver Pioneers",
     "abbr": "DEN",
-    "score": null,
+    "score": 18,
     "winner": null
    },
    "away": {
@@ -6758,13 +6758,13 @@
     "key": "rice",
     "name": "Rice Owls",
     "abbr": "RICE",
-    "score": null,
+    "score": 14,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:44 - 1st"
   },
   {
    "game_id": "401925870",
@@ -12422,5 +12422,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T19:08:31+00:00"
+ "live_at": "2026-12-19T20:18:32+00:00"
 }

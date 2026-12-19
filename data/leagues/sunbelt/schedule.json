@@ -7082,7 +7082,7 @@
     "key": "arkansas-state",
     "name": "Arkansas State Red Wolves",
     "abbr": "ARST",
-    "score": null,
+    "score": 24,
     "winner": null
    },
    "away": {
@@ -7090,13 +7090,13 @@
     "key": "georgia-southern",
     "name": "Georgia Southern Eagles",
     "abbr": "GASO",
-    "score": null,
+    "score": 20,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:49 - 1st"
   },
   {
    "game_id": "401911954",
@@ -7127,7 +7127,7 @@
     "key": "southern-miss",
     "name": "Southern Miss Golden Eagles",
     "abbr": "USM",
-    "score": null,
+    "score": 8,
     "winner": null
    },
    "away": {
@@ -7135,13 +7135,13 @@
     "key": "james-madison",
     "name": "James Madison Dukes",
     "abbr": "JMU",
-    "score": null,
+    "score": 14,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "10:40 - 1st"
   },
   {
    "game_id": "401911951",
@@ -12758,5 +12758,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T02:39:49+00:00"
+ "live_at": "2026-12-19T20:21:46+00:00"
 }

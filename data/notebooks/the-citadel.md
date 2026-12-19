@@ -27,9 +27,9 @@ Col. Avery Lang spent twenty-six years in the Army as a logistics officer and re
 
 ## Barometer
 
-**47 of 100, steady.** Record 6-6 (0-1 in conference), streak W1, last five LLLLW.
+**39 of 100, testy.** Record 6-7 (0-2 in conference), streak L1, last five LLLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Col. editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Col. editorializes: 67% of stories right now.
 
 ## School and town
 
@@ -102,3 +102,5 @@ Col. Avery Lang spent twenty-six years in the Army as a logistics officer and re
 - 2026-12-17: W 96-57 vs Toccoa Falls Eagles. Barometer 47 (steady). <!-- g:401926163 -->
 - 2026-12-17: Social recap posted (W 96-57 vs Toccoa Falls Eagles): https://hardwoodbricks.com/socon/games/401926163.html <!-- post:401926163:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/socon/games/401911825.html <!-- post:401911825:preview -->
+- 2026-12-19: L 57-109 vs Tennessee Tech. Barometer 39 (testy). <!-- g:401911825 -->
+- 2026-12-19: Social recap posted (L 57-109 vs Tennessee Tech): https://hardwoodbricks.com/socon/games/401911825.html <!-- post:401911825:recap -->

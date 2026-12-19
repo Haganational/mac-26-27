@@ -7043,7 +7043,7 @@
     "key": null,
     "name": "Northeastern Huskies",
     "abbr": "NE",
-    "score": 32,
+    "score": 76,
     "winner": null
    },
    "away": {
@@ -7051,13 +7051,13 @@
     "key": "rhode-island",
     "name": "Rhode Island Rams",
     "abbr": "URI",
-    "score": 36,
+    "score": 85,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "0:18 - 2nd"
   },
   {
    "game_id": "401920200",
@@ -7088,7 +7088,7 @@
     "key": "saint-josephs",
     "name": "Saint Joseph's Hawks",
     "abbr": "JOES",
-    "score": null,
+    "score": 32,
     "winner": null
    },
    "away": {
@@ -7096,13 +7096,13 @@
     "key": null,
     "name": "Coppin State Eagles",
     "abbr": "COPP",
-    "score": null,
+    "score": 30,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "18:53 - 2nd"
   },
   {
    "game_id": "401920207",
@@ -7133,7 +7133,7 @@
     "key": null,
     "name": "Mississippi State Bulldogs",
     "abbr": "MSST",
-    "score": null,
+    "score": 12,
     "winner": null
    },
    "away": {
@@ -7141,13 +7141,13 @@
     "key": "vcu",
     "name": "VCU Rams",
     "abbr": "VCU",
-    "score": null,
+    "score": 8,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "16:20 - 1st"
   },
   {
    "game_id": "401920081",
@@ -13178,5 +13178,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T19:00:23+00:00"
+ "live_at": "2026-12-19T20:09:58+00:00"
 }

@@ -5506,7 +5506,7 @@
     "key": "denver",
     "name": "Denver Pioneers",
     "abbr": "DEN",
-    "score": null,
+    "score": 18,
     "winner": null
    },
    "away": {
@@ -5514,13 +5514,13 @@
     "key": null,
     "name": "Rice Owls",
     "abbr": "RICE",
-    "score": null,
+    "score": 12,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "12:05 - 1st"
   },
   {
    "game_id": "401911215",
@@ -9840,5 +9840,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T06:34:20+00:00"
+ "live_at": "2026-12-19T20:16:13+00:00"
 }

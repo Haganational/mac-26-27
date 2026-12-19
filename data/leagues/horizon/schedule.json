@@ -5650,7 +5650,7 @@
     "key": "purdue-fort-wayne",
     "name": "Purdue Fort Wayne Mastodons",
     "abbr": "PFW",
-    "score": null,
+    "score": 61,
     "winner": null
    },
    "away": {
@@ -5658,13 +5658,13 @@
     "key": null,
     "name": "Kuyper Cougars",
     "abbr": "KUY",
-    "score": null,
+    "score": 16,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401925861",
@@ -5695,7 +5695,7 @@
     "key": null,
     "name": "Temple Owls",
     "abbr": "TEM",
-    "score": null,
+    "score": 38,
     "winner": null
    },
    "away": {
@@ -5703,13 +5703,13 @@
     "key": "wright-state",
     "name": "Wright State Raiders",
     "abbr": "WRST",
-    "score": null,
+    "score": 33,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401920919",
@@ -10824,5 +10824,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-18T18:20:09+00:00"
+ "live_at": "2026-12-19T19:57:27+00:00"
 }
