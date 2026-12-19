@@ -27,9 +27,9 @@ Vinnie Moretti sold restaurant supplies across Westchester for decades and calle
 
 ## Barometer
 
-**50 of 100, steady.** Record 6-7 (2-0 in conference), streak L1, last five LWWWL.
+**44 of 100, testy.** Record 6-8 (2-0 in conference), streak L2, last five WWWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Vinnie editorializes: 60% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Vinnie editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -63,7 +63,7 @@ Vinnie Moretti sold restaurant supplies across Westchester for decades and calle
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -99,3 +99,5 @@ Vinnie Moretti sold restaurant supplies across Westchester for decades and calle
 - 2026-12-16: L 71-84 at Charlotte 49ers. Barometer 50 (steady). <!-- g:401921195 -->
 - 2026-12-16: Social recap posted (L 71-84 vs Charlotte 49ers): https://hardwoodbricks.com/metro/games/401921195.html <!-- post:401921195:recap -->
 - 2026-12-17: Social preview posted: https://hardwoodbricks.com/metro/games/401917577.html <!-- post:401917577:preview -->
+- 2026-12-19: L 75-83 at Saint Mary's Gaels. Barometer 44 (testy). <!-- g:401917577 -->
+- 2026-12-19: Social recap posted (L 75-83 vs Saint Mary's Gaels): https://hardwoodbricks.com/metro/games/401917577.html <!-- post:401917577:recap -->

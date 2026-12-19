@@ -65,7 +65,7 @@ Grant Holloway edits The West Point Dispatch and grades every Black Knights game
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -100,3 +100,4 @@ Grant Holloway edits The West Point Dispatch and grades every Black Knights game
 - 2026-12-10: Social preview posted: https://hardwoodbricks.com/ivy/games/401912236.html <!-- post:401912236:preview -->
 - 2026-12-12: L 82-88 at Columbia Lions. Barometer 52 (steady). <!-- g:401912236 -->
 - 2026-12-12: Social recap posted (L 82-88 vs Columbia Lions): https://hardwoodbricks.com/ivy/games/401912236.html <!-- post:401912236:recap -->
+- 2026-12-19: Social preview posted: https://hardwoodbricks.com/patriot/games/401912237.html <!-- post:401912237:preview -->

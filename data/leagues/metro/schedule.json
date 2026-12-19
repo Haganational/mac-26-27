@@ -5980,21 +5980,21 @@
     "key": null,
     "name": "Saint Mary's Gaels",
     "abbr": "SMC",
-    "score": 60,
-    "winner": null
+    "score": 83,
+    "winner": true
    },
    "away": {
     "espn_id": "314",
     "key": "iona",
     "name": "Iona Gaels",
     "abbr": "IONA",
-    "score": 51,
-    "winner": null
+    "score": 75,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "14:32 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401924862",
@@ -11544,5 +11544,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T04:20:21+00:00"
+ "live_at": "2026-12-19T05:26:26+00:00"
 }
