@@ -70,7 +70,7 @@ Kaleo Kekoa grew up in Kaimuki, kept bees on his grandfather's lot in Manoa, and
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -96,3 +96,4 @@ Kaleo Kekoa grew up in Kaimuki, kept bees on his grandfather's lot in Manoa, and
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/mw/games/401929007.html <!-- post:401929007:preview -->
 - 2026-12-13: W 81-55 vs SE Louisiana Lions. Barometer 70 (buoyant). <!-- g:401929007 -->
 - 2026-12-13: Social recap posted (W 81-55 vs SE Louisiana Lions): https://hardwoodbricks.com/mw/games/401929007.html <!-- post:401929007:recap -->
+- 2026-12-19: Social preview posted: https://hardwoodbricks.com/mw/games/401929008.html <!-- post:401929008:preview -->
