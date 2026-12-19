@@ -69,7 +69,7 @@ Megan Sorensen grew up in a ski-patrol family in Truckee and has checked the cha
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -104,3 +104,4 @@ Megan Sorensen grew up in a ski-patrol family in Truckee and has checked the cha
 - 2026-12-17: Social preview posted: https://hardwoodbricks.com/mw/games/401911463.html <!-- post:401911463:preview -->
 - 2026-12-18: W 96-83 vs (neutral) Colorado State Rams. Barometer 87 (giddy). <!-- g:401911463 -->
 - 2026-12-19: Social recap posted (W 96-83 vs Colorado State Rams): https://hardwoodbricks.com/mw/games/401911463.html <!-- post:401911463:recap -->
+- 2026-12-19: Social preview posted: https://hardwoodbricks.com/mw/games/401911236.html <!-- post:401911236:preview -->
