@@ -65,7 +65,7 @@ Carl Brenner edits The Bethlehem Mercury and compares every Mountain Hawks team 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 1
+- Social posts on their games: 2
 
 ## Log
 
@@ -96,3 +96,4 @@ Carl Brenner edits The Bethlehem Mercury and compares every Mountain Hawks team 
 - 2026-12-04: Social preview posted: https://hardwoodbricks.com/caa/games/401926759.html <!-- post:401926759:preview -->
 - 2026-12-05: W 74-71 vs Monmouth Hawks. Barometer 57 (steady). <!-- g:401926759 -->
 - 2026-12-06: Social recap posted (W 74-71 vs Monmouth Hawks): https://hardwoodbricks.com/caa/games/401926759.html <!-- post:401926759:recap -->
+- 2026-12-19: Social preview posted: https://hardwoodbricks.com/cusa/games/401926760.html <!-- post:401926760:preview -->

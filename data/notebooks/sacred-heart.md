@@ -99,3 +99,4 @@ Tommy DiNapoli was a personal trainer in Bridgeport who posted Sacred Heart reac
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/metro/games/401909521.html <!-- post:401909521:preview -->
 - 2026-12-16: L 79-97 at Georgetown Hoyas. Barometer 25 (despondent). <!-- g:401909521 -->
 - 2026-12-17: Social recap posted (L 79-97 vs Georgetown Hoyas): https://hardwoodbricks.com/metro/games/401909521.html <!-- post:401909521:recap -->
+- 2026-12-19: Social preview posted: https://hardwoodbricks.com/metro/games/401920243.html <!-- post:401920243:preview -->

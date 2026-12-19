@@ -99,3 +99,4 @@ Alicia Kowalczyk grew up within earshot of the Falls and spent years narrating t
 - 2026-12-17: Social preview posted: https://hardwoodbricks.com/metro/games/401911284.html <!-- post:401911284:preview -->
 - 2026-12-18: L 82-91 vs Binghamton Bearcats. Barometer 54 (steady). <!-- g:401911284 -->
 - 2026-12-19: Social recap posted (L 82-91 vs Binghamton Bearcats): https://hardwoodbricks.com/metro/games/401911284.html <!-- post:401911284:recap -->
+- 2026-12-19: Social preview posted: https://hardwoodbricks.com/metro/games/401924848.html <!-- post:401924848:preview -->
