@@ -52,7 +52,7 @@
     {#- Every line is a link: the marquee is the front door, not decoration (his notes, Dec 12 2026). -#}
     {% if marquee %}<div class="mq-board" aria-label="On the board">
       <a class="hd" href="#scores">{{ marquee.head }}{% if marquee.head_more %}<span class="tv"> · {{ marquee.head_more }}</span>{% endif %}</a>
-      {% for r in marquee.rows %}<a href="{{ r.href }}" class="mq-row {{ 'live ' if r.live }}{{ 'is-final ' if r.final }}{{ r.fit }}"{% if r.gid %} data-gid="{{ r.gid }}" data-t="{{ r.t }}" data-a="{{ r.away }}" data-h="{{ r.home }}"{% endif %}><b class="mq-l">{{ r.lead }}</b> <span class="mq-t">{{ r.text }}</span>{% if r.more %}<span class="tv"> · {{ r.more }}</span>{% endif %}</a>{% endfor %}
+      {% for r in marquee.rows %}<a href="{{ r.href }}" class="mq-row {{ 'main ' if r.main }}{{ 'live ' if r.live }}{{ 'is-final ' if r.final }}{{ r.fit }}"{% if r.gid %} data-gid="{{ r.gid }}" data-t="{{ r.t }}" data-a="{{ r.away }}" data-h="{{ r.home }}"{% endif %}><b class="mq-l">{{ r.lead }}</b> <span class="mq-t">{{ r.text }}</span>{% if r.more %}<span class="tv"> · {{ r.more }}</span>{% endif %}</a>{% endfor %}
       {% if marquee.story %}<a class="mq-row story {{ marquee.story.fit }}" href="{{ marquee.story.href }}"><b class="mq-l">{{ marquee.story.lead }}</b> <span class="mq-t">{{ marquee.story.text }}</span></a>{% endif %}
       {% if marquee.show %}<a class="show" href="{{ marquee.show.href }}"><span class="tv">Now showing: </span>{{ marquee.show.text }}</a>{% endif %}
     </div>{% endif %}

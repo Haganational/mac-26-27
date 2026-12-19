@@ -628,15 +628,46 @@ def chase_key(ranked: list[dict[str, Any]], today_et: str) -> str:
     return ""
 
 
+MAIN_EVENT = SHARED_DIR / "main_event.json"  # {"day": "YYYY-MM-DD" (ET), "teams": ["High Point", "LSU"]}
+
+
+def load_main_event(today_et: str) -> dict[str, Any] | None:
+    """The game Matthew named the night's main event. It holds the top of the board through its own night
+    and the morning after, then steps down by itself."""
+    try:
+        m = json.loads(MAIN_EVENT.read_text())
+    except (OSError, ValueError):
+        return None
+    day = str(m.get("day") or "")
+    ok = day and day <= today_et <= (datetime.fromisoformat(day).date() + timedelta(days=1)).isoformat()
+    return m if ok and len(m.get("teams") or []) == 2 else None
+
+
+def main_event(games: list[dict[str, Any]], main: dict[str, Any] | None) -> dict[str, Any] | None:
+    """The ribbon game both named teams are playing in, if it is on the slate."""
+    if not main:
+        return None
+    a, b = (t.lower() for t in main["teams"])
+    for g in games:
+        names = (str(g.get("away_name", "")).lower(), str(g.get("home_name", "")).lower())
+        if (a in names[0] and b in names[1]) or (b in names[0] and a in names[1]):
+            return g
+    return None
+
+
 BOARD_STORY = 38  # letters a story line gets on the board before it trails off
 
 
 def marquee(night: dict[str, Any] | None, rib: dict[str, Any] | None, issues: list[dict[str, Any]],
-            chase: str = "", story: dict[str, Any] | None = None) -> dict[str, Any] | None:
+            chase: str = "", story: dict[str, Any] | None = None,
+            main: dict[str, Any] | None = None) -> dict[str, Any] | None:
     """The letter board on the front-door marquee (Matthew, Dec 11 2026): tonight's count, the first three games
     of the ribbon's own order (live, then the biggest still to tip, then finals), and the morning issue."""
     games = (rib or {}).get("games") or []
-    if not night and games and games[0].get("completed"):
+    top = main_event(games, main)
+    if top:  # the night's main event tops the board from the moment he names it (Matthew, Dec 18 2026)
+        games = [top] + [g for g in games if g is not top]
+    elif not night and games and games[0].get("completed"):
         # The morning board (Matthew, Dec 15 2026): two of last night's finals, then today's biggest tip,
         # so the sign never looks all the way backward.
         ahead = [g for g in games if not g.get("completed") and not g.get("live")][:1]
@@ -655,10 +686,13 @@ def marquee(night: dict[str, Any] | None, rib: dict[str, Any] | None, issues: li
                          "text": f"{g['away_name']} at {g['home_name']}", "more": g.get("tv") or g.get("league", "")})
     for r, g in zip(rows, games):  # what the reader's browser needs to flip a live score into place (hub.html)
         r.update(gid=g.get("game_id", ""), t=g.get("date", ""), away=g.get("away_name", ""), home=g.get("home_name", ""))
+    if top and rows:
+        rows[0]["main"] = True
+        rows[0]["more"] = "Main event"
     for r in rows:  # a letter board has only so many letters: long lines drop the TV and tighten up
         n = len(f"{r['lead']} {r['text']}")
         r["fit"] = "xxl" if n > 46 else "xl" if n > 40 else "long" if n > 31 else ""
-        if n + len(r["more"]) > 38:
+        if n + len(r["more"]) > 38 and not r.get("main"):
             r["more"] = ""
     show = {"href": issues[0]["href"], "text": f"Mid-Mornin\u2019 No. {issues[0]['no']}"} if issues else None
     if story and story.get("href") and story.get("title"):  # the fifth line: one story, never more (Matthew, Dec 15 2026)
@@ -909,7 +943,7 @@ def build(site_root: Path | None = None, base: str = SITE_BASE) -> Path:
     rotation = front_rotation(pin, lead, home, dispatches, now, brick=bigbrick.front_lead(bb, now.astimezone(ET).date()), mornin=mm_lead)
     html = env.get_template("hub.html").render(bigbrick=bb, morning=morning, stand_faces=weekly.face_css_url([e["key"] for e in eds]), den=den, tb=tb, weave=weave_billing(now), night=night, pin=pin,
         eds=eds, names=names, base=base, season=SEASON_LABEL, noindex=SITE_NOINDEX,
-        mm_plate_css=mornin.PLATE_CSS, rotation=rotation, ribbon=(rib := ribbon(eds, night)), marquee=marquee(night, rib, mm_list, chase_key(ranked, today_et), story=next((r for r in rotation if "morning" not in r["label"].lower()), None)), top100=top_hundred(), n_find=n_find, find_players=players_line(n_players),
+        mm_plate_css=mornin.PLATE_CSS, rotation=rotation, ribbon=(rib := ribbon(eds, night)), marquee=marquee(night, rib, mm_list, chase_key(ranked, today_et), story=next((r for r in rotation if "morning" not in r["label"].lower()), None), main=load_main_event(str(today_et)[:10])), top100=top_hundred(), n_find=n_find, find_players=players_line(n_players),
         lead=lead, river=[x for x in ranked if not any(r["href"] == x["href"] for r in rotation[:1])][:7], n_recaps=len(recaps), home=home, tops=tops,
         tonight=tonight_across(eds), dispatches=dispatches, shelf=shelf, known_dispatches=known_dispatches, editor=editor,
         today=now.astimezone(ET).strftime("%A, %B %-d, %Y"), weekday=now.astimezone(ET).strftime("%A"),

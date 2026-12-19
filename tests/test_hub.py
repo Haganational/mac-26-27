@@ -377,3 +377,24 @@ def test_marquee_letter_board_rows():
     am = hub.marquee(None, {"games": fin + [g(href="up.html")]}, [])
     assert [r["lead"] for r in am["rows"]] == ["Final", "Final", "7 PM"] and am["rows"][2]["href"] == "up.html" and am["story"] is None
     assert hub.GAME_NIGHT_FROM == 10
+
+
+def test_main_event_tops_the_marquee(tmp_path, monkeypatch):
+    import json
+    from mac import hub
+    g = lambda i, a, h, **k: {"game_id": str(i), "away_name": a, "home_name": h, "href": f"g/{i}.html", "when": "Fri 7 PM ET", "date": "t", **k}  # noqa: E731
+    games = [g(1, "Akron", "Kent State", live=True, away_score=3, home_score=2), g(2, "Ohio", "Toledo"),
+             g(3, "Ball State", "Miami"), g(4, "High Point", "LSU", tv="SECN")]
+    night = {"n": 4, "live": 1, "left": 3}
+    plain = hub.marquee(night, {"games": games}, [])
+    assert [r["gid"] for r in plain["rows"]] == ["1", "2", "3"] and not any(r.get("main") for r in plain["rows"])
+    m = hub.marquee(night, {"games": games}, [], main={"day": "2026-12-18", "teams": ["High Point", "LSU"]})
+    assert [r["gid"] for r in m["rows"]] == ["4", "1", "2"]
+    assert m["rows"][0]["main"] and m["rows"][0]["more"] == "Main event" and m["rows"][0]["text"] == "High Point at LSU"
+    assert hub.main_event(games, {"teams": ["LSU", "High Point"]})["game_id"] == "4"
+    assert hub.main_event(games[:3], {"teams": ["High Point", "LSU"]}) is None
+    f = tmp_path / "main_event.json"
+    f.write_text(json.dumps({"day": "2026-12-18", "teams": ["High Point", "LSU"]}))
+    monkeypatch.setattr(hub, "MAIN_EVENT", f)
+    assert hub.load_main_event("2026-12-18") and hub.load_main_event("2026-12-19")
+    assert hub.load_main_event("2026-12-20") is None and hub.load_main_event("2026-12-17") is None
