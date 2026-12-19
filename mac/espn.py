@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 from datetime import datetime, timedelta, timezone
+from pathlib import Path
 from typing import Any
 from zoneinfo import ZoneInfo
 
@@ -59,8 +60,37 @@ def parse_tickets(comp: dict[str, Any]) -> dict[str, Any] | None:
     return None
 
 
+GAME_CORRECTIONS = Path(__file__).resolve().parents[1] / "data" / "corrections" / "games.json"  # one file for all 27 editions
+
+
+def game_corrections() -> dict[str, dict[str, Any]]:
+    """The desk's fixes to ESPN game records (data/corrections/games.json): a wrong venue, a missing stream."""
+    try:
+        return {k: v for k, v in json.loads(GAME_CORRECTIONS.read_text()).items() if not k.startswith("_")}
+    except (OSError, ValueError):
+        return {}
+
+
+def corrected(game: dict[str, Any], fixes: dict[str, dict[str, Any]] | None = None) -> dict[str, Any]:
+    """One game record with the desk's correction for it applied (venue, city, state, neutral site, added streams)."""
+    fix = (game_corrections() if fixes is None else fixes).get(str(game.get("game_id")))
+    if not fix:
+        return game
+    for k in ("venue", "venue_city", "venue_state", "neutral_site"):
+        if k in fix:
+            game[k] = fix[k]
+    have = {b.get("name") for b in game.get("broadcasts") or []}
+    game["broadcasts"] = list(game.get("broadcasts") or []) + [b for b in fix.get("add_broadcasts") or [] if b.get("name") not in have]
+    game["corrected"] = {"why": fix.get("why", ""), "source": fix.get("source", "")}
+    return game
+
+
 def parse_event(event: dict[str, Any]) -> dict[str, Any]:
-    """Flatten one ESPN event into our game record."""
+    """Flatten one ESPN event into our game record (with any desk correction for it applied)."""
+    return corrected(_parse_event(event))
+
+
+def _parse_event(event: dict[str, Any]) -> dict[str, Any]:
     comp = event["competitions"][0]
     home = next(c for c in comp["competitors"] if c["homeAway"] == "home")
     away = next(c for c in comp["competitors"] if c["homeAway"] == "away")

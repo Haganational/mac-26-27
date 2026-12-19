@@ -1,0 +1,30 @@
+{
+ "1De2D0q63J7KbygJhuneAluWaZKO2IpiH#0": {
+  "file": "Malibu",
+  "note": "On the [Pepperdine team page](https://hardwoodbricks.com/wcc/teams/pepperdine.html) and [Malibu town page](https://hardwoodbricks.com/towns/malibu-ca.html), set the current home floor to **Waves Arena at The Mountain at Mullin Park**. The team label still says Firestone; the town label combines the separate buildings. Make the change only in the current venue fields and verify both rendered pages.",
+  "seen": "2026-12-19T21:24:07+00:00",
+  "status": "fixed Dec 19: Pepperdine home floor is Waves Arena at The Mountain at Mullin Park (wcc flavor), Firestone kept as history; ESPN lists the same venue for Dec. 21",
+  "story": "Two and a half seconds at The Mountain"
+ },
+ "1De2D0q63J7KbygJhuneAluWaZKO2IpiH#1": {
+  "file": "Malibu",
+  "note": "Preserve Firestone in historical results and the Ford feature. The [Quinnipiac game page](https://hardwoodbricks.com/metro/games/401924863.html) already lists the correct venue. Pepperdine’s [official schedule announcement](https://pepperdinewaves.com/news/2026/10/23/general-pepperdine-basketball-announces-home-game-times-for-2026-27-season) and the site agree on Dec. 21, 4 p.m. Pacific / 7 p.m. Eastern. Do not replace the venue in old games. This piece itself works before or after Monday.",
+  "seen": "2026-12-19T21:24:07+00:00",
+  "status": "note only: keep Firestone in old results (done: only current-venue fields changed)",
+  "story": "Two and a half seconds at The Mountain"
+ },
+ "1HyU9HkLRvjldNIG-5C11Cv-TytGChvHx#0": {
+  "file": "Sioux Falls",
+  "note": "**Before posting:** Correct the venue and stream on the [Hardwood Bricks game page](https://hardwoodbricks.com/summit/games/401928810.html); it listed First Bank & Trust Arena in Brookings and no stream when checked. The [Green Bay schedule](https://greenbayphoenix.com/sports/mens-basketball/schedule) names the Pentagon but also says Brookings. Use the official event page and SDSU’s schedule for the location, and SDSU’s schedule link for Midco Sports Plus. Check the [Brookings town page](https://hardwoodbricks.com/towns/brookings-sd.html) for the same game listed among in-town dates.",
+  "seen": "2026-12-19T21:24:07+00:00",
+  "status": "fixed Dec 19: data/corrections/games.json moves game 401928810 to the Sanford Pentagon, Sioux Falls (neutral site) and adds Midco Sports Plus; checked against sanfordsports.com and the ticket listing",
+  "story": "The Jackrabbits’ home game is not in Brookings"
+ },
+ "1WwyXpRujHKjI_RzwhK2zrjysjwmi9PKB#0": {
+  "file": "Lorman",
+  "note": "**Correction for the site desk:** The [Alcorn team page](https://hardwoodbricks.com/swac/teams/alcorn.html) and [this game note](https://hardwoodbricks.com/swac/games/401925688.html) give the Indiana score as 72–68. The [Indiana schedule](https://iuhoosiers.com/sports/mens-basketball/schedule/1978-79), [SWAC postseason book](https://s3.amazonaws.com/swac.org/documents/2026/3/7/2026SWACbball_WEB.pdf#page=23), and [contemporary UPI wire](https://mdh.contentdm.oclc.org/digital/api/collection/colmo7/id/174655/download#page=1) agree on **Indiana 73, Alcorn 69**. No site edits made. Avoid calling Alcorn the first HBCU to get an NIT invitation; the NCAA milestone above is a different claim.",
+  "seen": "2026-12-19T21:24:07+00:00",
+  "status": "fixed Dec 19: Indiana 73, Alcorn State 69 (1979 NIT) in swac flavor + previews; checked against Sports Reference",
+  "story": "The last shot Mississippi State didn’t get"
+ }
+}

@@ -45,6 +45,11 @@ DEFAULT_ID = "1Q4RPxewD95zaVh6giFWLyRE_PvgL_nXZ"
 DIR_MIME = "application/vnd.google-apps.folder"
 LEDGER = ROOT / "data" / "wire" / "ledger.json"
 HELD = ROOT / "data" / "wire" / "held.json"
+# The corrections monitor (Matthew, Dec 19 2026: "AAO can serve as a corrections monitor for us"): AAO checks our pages
+# against official sources as it reports and leaves "correction" notes for the desk. Each one is listed here, open until
+# the desk checks it against the source it cites and fixes (or rejects) it. Nothing on the site changes on AAO's word alone.
+CORRECTIONS = ROOT / "data" / "wire" / "corrections.json"
+CORRECTION_RE = re.compile(r"\bcorrect(?:ion|ed|s)?\b|\bwrong\b|\bnot \d+[–-]\d+\b|still says|still lists", re.I)
 NOTES = ROOT / "notes" / "dispatches"
 MIN_WORDS = 150
 MIN_SOURCES = 2
@@ -63,7 +68,9 @@ def teams_by_espn() -> dict[str, tuple[str, str]]:
     return out
 
 
-def team_of(espn_id: str, team_name: str) -> tuple[str, str]:
+def team_of(espn_id: str, team_name: str, body: str = "") -> tuple[str, str]:
+    """The team a story is filed with: the ESPN id in its file name, else the team named there, else the first of our team
+    pages the story links, else the one school in the town the file is named for (the sprint names files by place)."""
     by = teams_by_espn()
     if espn_id and espn_id in by:
         return by[espn_id]
@@ -72,33 +79,115 @@ def team_of(espn_id: str, team_name: str) -> tuple[str, str]:
         for t in lg.teams:
             if team_name and team_name.strip().lower() in (t.name.lower(), t.short.lower()):
                 return t.key, lg.key
+    m = re.search(r"\]\((?:https?://(?:www\.)?hardwoodbricks\.com)?/(?:([a-z0-9]+)/)?teams/([a-z0-9-]+)\.html\)", body or "")
+    if m:
+        lk, tk = m.group(1) or "mac", m.group(2)
+        if lk in LEAGUES and any(t.key == tk for t in LEAGUES[lk].teams):
+            return tk, lk
+    if team_name:
+        from .towns import _facts
+        town = team_name.split(" and ")[0].strip().lower()
+        hits = [k for k, f in _facts().items() if str(f.get("town") or "").lower() == town]
+        if len(hits) == 1:
+            for lg in LEAGUES.values():
+                if any(t.key == hits[0] for t in lg.teams):
+                    return hits[0], lg.key
     return "", ""
 
 
+EDITOR_CUT = re.compile(r"^(?:#{2,3}\s*(?:Editor|Visuals)\b.*|\*\*Art for layout:?\*\*.*)$", re.I | re.M)
+CREDIT_LINE = re.compile(r"^\**\s*AAO News Service\b(.*?)\**\s*\\?$", re.I)
+SKIP_NAME = re.compile(r"\breceipt\b|night review|\bshift \d{3,4}\b", re.I)  # the desk's shift receipts, not stories
+
+
+def _place(s: str) -> str:
+    """'POCATELLO, Idaho' -> 'Pocatello, Idaho' (a dateline set in capitals reads as a shout on the sheet)."""
+    head, _, rest = s.partition(",")
+    if head.isupper():
+        head = " ".join(w if len(w) <= 3 and w.endswith(".") else w.capitalize() for w in head.split())
+    return head + ("," + rest if rest else "")
+
+
+def _pretty_date(date: str) -> str:
+    try:
+        d = datetime.strptime(date, "%Y-%m-%d")
+    except ValueError:
+        return ""
+    mon = d.strftime("%B")
+    mon = mon if len(mon) <= 5 else d.strftime("%b") + "."
+    return f"{mon} {d.day}, {d.year}"
+
+
+def desk_notes(text: str) -> list[str]:
+    """AAO's notes to the desk that say one of our pages is wrong: bullets or paragraphs in its editor-only sections."""
+    m = EDITOR_CUT.search(text)
+    tail = text[m.start():] if m else ""
+    out = []
+    for chunk in re.split(r"\n\s*(?:[-*]\s+|\n)", tail):
+        c = re.sub(r"\s+", " ", chunk).strip()
+        if c and CORRECTION_RE.search(c) and "hardwoodbricks.com" in c:
+            out.append(c[:1200])
+    return out
+
+
+def editor_cut(body: str) -> str:
+    """Drop what AAO writes for the editor, not the reader: art notes after a closing rule, "Editor's file" and "Editor
+    only" sections, and any paragraph that links a private Drive file (photo notes; the site keeps its own copy)."""
+    m = EDITOR_CUT.search(body)
+    if m:
+        body = body[:m.start()]
+        body = re.sub(r"\n\s*---\s*$", "", body.rstrip())
+    paras = [p for p in re.split(r"\n\s*\n", body) if "drive.google.com" not in p and "docs.google.com" not in p]
+    return "\n\n".join(paras).strip()
+
+
 def parse_story(name: str, text: str) -> dict[str, Any]:
-    """One wire file -> {title, dateline, date, espn_id, team_name, body, problems}."""
+    """One wire file -> {title, dateline, date, espn_id, team_name, body, problems}.
+
+    Two layouts are read. The pilot's: "# Headline", "**AAO News Service**", "Cheney, Washington · Dec. 17, 2026".
+    The sprint's (Dec 19 2026): "# Headline", an optional italic dek, then "AAO News Service" alone or as
+    "**AAO News Service | Hardwood Bricks | Big Sky**" / "**AAO News Service | Malibu, California | WCC**", often
+    followed by a bold dateline ("**POCATELLO, Idaho**"). The dek stays at the top of the story."""
     m = NAME_RE.match(name)
     date, espn_id, team_name = (m.group(1), m.group(2) or "", m.group(3)) if m else ("", "", "")
     text = text.replace("\r\n", "\n").lstrip("\ufeff")
     lines = text.split("\n")
-    title, credit, dateline, start = "", False, "", 0
-    for i, ln in enumerate(lines):
-        s = ln.strip()
+    title, credit, dateline, dek, start = "", False, "", "", 0
+    i = 0
+    while i < len(lines):
+        s = lines[i].strip().rstrip("\\").strip()
+        i += 1
         if not s:
             continue
         if not title and s.startswith("# "):
             title = s[2:].strip()
+            start = i
             continue
-        if not credit and re.fullmatch(r"\*\*\s*AAO News Service\s*\*\*\\?", s.rstrip()):
+        cm = CREDIT_LINE.match(s) if not credit else None
+        if cm:
             credit = True
+            parts = [x.strip(" *") for x in cm.group(1).split("|") if x.strip(" *")]
+            if parts and parts[0].lower() != "hardwood bricks" and ("," in parts[0] or len(parts) >= 2):
+                dateline = _place(parts[0])
+            start = i
+            continue
+        if title and not credit and not dek and re.fullmatch(r"\*[^*].*[^*]\*", s):
+            dek = s
+            start = i
             continue
         if credit and not dateline and "·" in s and len(s) < 120:
             dateline = s
-            start = i + 1
+            start = i
             break
-        start = i
+        if credit and not dateline and re.fullmatch(r"\*\*[^*]{2,60}\*\*", s):
+            dateline = _place(s.strip("* "))
+            start = i
+            break
         break
     body = "\n".join(lines[start:]).strip()
+    body = editor_cut(body)
+    if dek:
+        body = dek + "\n\n" + body
     body = SITE.sub(r"](\1)", body)  # our own pages: site-root links, opened in the same tab
     problems = []
     if not credit:
@@ -120,8 +209,10 @@ def parse_story(name: str, text: str) -> dict[str, Any]:
                     break
                 except ValueError:
                     pass
+    if dateline and "·" not in dateline and date:
+        dateline = f"{dateline} · {_pretty_date(date)}"
     return {"title": title, "dateline": dateline, "date": date, "espn_id": espn_id, "team_name": team_name,
-            "body": body, "words": words, "problems": problems}
+            "body": body, "words": words, "problems": problems, "corrections": desk_notes(text)}
 
 
 def slug_for(date: str, title: str, filed: datetime) -> str:
@@ -158,7 +249,8 @@ def file_one(name: str, text: str, key: str, modified: str, ledger: dict[str, An
     if seen and seen.get("modified") == modified:
         return None
     story = parse_story(name, text)
-    team, league = team_of(story["espn_id"], story["team_name"])
+    note_corrections(key, name, story)
+    team, league = team_of(story["espn_id"], story["team_name"], story["body"])
     if not team:
         story["problems"].append(f"no team we cover for '{story['team_name'] or name}'")
     if story["problems"]:
@@ -175,10 +267,28 @@ def file_one(name: str, text: str, key: str, modified: str, ledger: dict[str, An
     return stem
 
 
+_CORR: dict[str, Any] | None = None
+
+
+def note_corrections(key: str, name: str, story: dict[str, Any]) -> None:
+    """Add AAO's correction notes from one story to the open list (a note already listed keeps its status)."""
+    global _CORR
+    if _CORR is None:
+        _CORR = _read(CORRECTIONS)
+    for i, note in enumerate(story.get("corrections") or []):
+        cid = f"{key}#{i}"
+        if cid not in _CORR:
+            _CORR[cid] = {"file": name, "story": story.get("title", ""), "note": note, "status": "open",
+                          "seen": datetime.now(timezone.utc).isoformat(timespec="seconds")}
+            print(f"correction flagged by AAO ({name}): {note[:160]}")
+
+
 def save(ledger: dict[str, Any], held: dict[str, Any]) -> None:
     LEDGER.parent.mkdir(parents=True, exist_ok=True)
     LEDGER.write_text(json.dumps(ledger, indent=1, sort_keys=True) + "\n")
     HELD.write_text(json.dumps(held, indent=1, sort_keys=True) + "\n")
+    if _CORR is not None:
+        CORRECTIONS.write_text(json.dumps(_CORR, indent=1, sort_keys=True, ensure_ascii=False) + "\n")
 
 
 def run_local(folder: Path, notes_dir: Path = NOTES) -> list[str]:
@@ -186,7 +296,7 @@ def run_local(folder: Path, notes_dir: Path = NOTES) -> list[str]:
     ledger, held = _read(LEDGER), _read(HELD)
     done = []
     for p in sorted(folder.rglob("*")):
-        if p.is_file() and p.suffix.lower() in (".md", ".txt", ".markdown"):
+        if p.is_file() and p.suffix.lower() in (".md", ".txt", ".markdown") and not SKIP_NAME.search(p.name):
             stem = file_one(p.name, p.read_text(encoding="utf-8"), f"local:{p.name}",
                             str(int(p.stat().st_mtime)), ledger, held, notes_dir, now)
             if stem:
@@ -217,8 +327,10 @@ def run_drive(drive: Any, notes_dir: Path = NOTES, root: str = "") -> list[str]:
                 if not re.search(r"editorial|program", f["name"], re.I):  # the desk's guide and program, not stories
                     queue.append(f["id"])
                 continue
-            if not NAME_RE.match(f["name"]):
+            if not NAME_RE.match(f["name"]) or SKIP_NAME.search(f["name"]):
                 continue
+            if (ledger.get(f["id"]) or {}).get("hold"):
+                continue  # the editor held it (or filed it by hand): the desk decides, not the next run
             stories += 1
             mod = datetime.fromisoformat(f["modifiedTime"].replace("Z", "+00:00"))
             if (now - mod).total_seconds() < 120:

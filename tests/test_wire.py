@@ -44,3 +44,37 @@ def test_file_one_writes_wire_article(tmp_path):
 def test_by_player_follows_player_tags():
     d = {"player": None, "tags": [{"kind": "Player", "href": "bigsky/players/jane-doe-5105471.html"}]}
     assert notes.by_player([d]) == {"5105471": [d]}
+
+
+SPRINT = """# The students bought the roof
+
+*A dek that stays on top.*
+
+**AAO News Service | Hardwood Bricks | Big Sky**  
+**POCATELLO, Idaho**
+
+""" + " ".join(["Word"] * 160) + """ The [Bengals](https://hardwoodbricks.com/bigsky/teams/idaho-state.html) and
+[ISU](https://www.isu.edu/a) and [the paper](https://objects.lib.uidaho.edu/b).
+
+*[File photo: campus.](https://drive.google.com/file/d/abc/view) Credit.*
+
+### Editor’s file
+
+- **Correction for the site desk:** The [Idaho State page](https://hardwoodbricks.com/bigsky/teams/idaho-state.html) says 1974; it is 1970.
+- **File photo:** [Download](https://drive.google.com/file/d/x/view).
+"""
+
+
+def test_sprint_layout_cuts_editor_notes_and_flags_corrections():
+    s = wire.parse_story("2026-12-19 - Pocatello - The students bought the roof.md", SPRINT)
+    assert not s["problems"]
+    assert s["dateline"] == "Pocatello, Idaho · Dec. 19, 2026"
+    assert s["body"].startswith("*A dek that stays on top.*")
+    assert "Editor" not in s["body"] and "drive.google.com" not in s["body"]
+    assert len(s["corrections"]) == 1 and "1970" in s["corrections"][0]
+    assert wire.team_of("", "Pocatello", s["body"]) == ("idaho-state", "bigsky")
+
+
+def test_shift_receipts_are_not_stories():
+    assert wire.SKIP_NAME.search("2026-12-19 - Shift 1515 - Lehigh FIU and Miami receipt.md")
+    assert not wire.SKIP_NAME.search("2026-12-19 - Pocatello - The students bought the roof.md")

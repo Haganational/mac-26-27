@@ -1,0 +1,12 @@
+{
+ "_help": "Desk corrections to ESPN's game records, applied every time a game is read (mac.espn.parse_event). Each key is an ESPN game id; set only the fields that are wrong. 'add_broadcasts' adds streams ESPN leaves out. Every entry says why and cites the official source. Started Dec 19 2026 from the AAO News Service corrections monitor.",
+ "401928810": {
+  "venue": "Sanford Pentagon",
+  "venue_city": "Sioux Falls",
+  "venue_state": "SD",
+  "neutral_site": true,
+  "add_broadcasts": [{"name": "Midco Sports Plus", "kind": "Streaming", "market": ""}],
+  "why": "Green Bay at South Dakota State, Dec. 21, 2026, is played at the Sanford Pentagon in Sioux Falls, not First Bank & Trust Arena in Brookings. Flagged by AAO News Service, Dec. 19.",
+  "source": "https://www.sanfordsports.com/events/sdsu-vs-green-bay-mbb"
+ }
+}
