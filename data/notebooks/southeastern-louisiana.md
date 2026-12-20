@@ -66,7 +66,7 @@ Bryce Guidry grew up on his family's strawberry farm outside Ponchatoula and sti
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -103,3 +103,4 @@ Bryce Guidry grew up on his family's strawberry farm outside Ponchatoula and sti
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/southland/games/401920822.html <!-- post:401920822:preview -->
 - 2026-12-19: W 96-79 at East Texas A&M. Barometer 50 (steady). <!-- g:401920822 -->
 - 2026-12-20: Social recap posted (W 96-79 vs East Texas A&M): https://hardwoodbricks.com/southland/games/401920822.html <!-- post:401920822:recap -->
+- 2026-12-20: Social preview posted: https://hardwoodbricks.com/southland/games/401920823.html <!-- post:401920823:preview -->
