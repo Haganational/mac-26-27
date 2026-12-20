@@ -23,6 +23,3 @@ In the next round against No. 5 Pittsburgh, O’Bryant scored 28. It was his car
 The label “Cinderella” tends to make these teams sound smaller and more fragile than they were. Bradley had the Missouri Valley’s Defensive Player of the Year at center and a forward who could score across the floor. The Braves got two games against nationally ranked opponents and didn’t have to play the same game twice.
 
 Memphis ended the run in the next round. By then Bradley had made its first Sweet 16 since 1954–55. That’s a heck of a shelf life for two wins that barely resembled each other. [Bradley’s anniversary review](https://bradleybraves.com/news/2025/12/17/mens-basketball-bradley-basketball-to-celebrate-20-30-40-year-anniversaries-of-three-teams.aspx?path=general).
-
----
-**Editor notes:** Evergreen Missouri Valley dispatch. Text ready; no cleared game image supplied. A “5 threes / 28 points” type card makes the contrast legible without archival photography.

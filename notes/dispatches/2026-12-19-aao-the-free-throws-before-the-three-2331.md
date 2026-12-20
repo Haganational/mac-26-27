@@ -21,6 +21,3 @@ At 6:58, Homesley made two foul shots. Liberty had gone cold. The points don’t
 Homesley finished with 30. He made five threes, which can make it sound like he put the upset together from behind the line all night. He actually made five shots inside the arc, too, and went 5-for-6 at the stripe. Lovell Cabbil scored 18; seven came on free throws. As a team Liberty went 5-for-9 from three in the second half, after going 7-for-16 before halftime. [Official box score](https://libertyflames.com/sports/mens-basketball/stats/2018/mississippi-st-/boxscore/8767).
 
 Virginia Tech ended Liberty’s run two days later. The brief stay is part of the appeal of revisiting that first win: nobody was going to get another chance to make those free throws mean more. A shooter remembers the one that went in to take the lead. Go back a few minutes and the rest of the story is there. [Second-round account](https://libertyflames.com/news/2019/3/24/hokies-need-late-burst-to-end-flames-ncaa-tourney-run).
-
----
-**Editor notes:** Evergreen; for the CUSA edition or national archives. Liberty was in the ASUN at the time. Text ready; no game photo cleared or required.

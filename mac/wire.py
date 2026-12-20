@@ -126,7 +126,7 @@ def named_team(text: str) -> tuple[str, str]:
     return ranked[0][0]
 
 
-EDITOR_CUT = re.compile(r"^(?:#{2,3}\s*(?:Editor|Visuals)\b.*|\*\*Art for layout:?\*\*.*|\*\*Desk notes\b.*)$", re.I | re.M)
+EDITOR_CUT = re.compile(r"^(?:#{2,3}\s*(?:Editor|Visuals|Art for layout)\b.*|\*\*Art for layout:?\*\*.*|\*\*(?:Desk|Editor) notes\b.*)$", re.I | re.M)
 CREDIT_LINE = re.compile(r"^\**\s*(?:By [^|*]{1,40}\|\s*|By\s+)?AAO News Service\b(.*?)\**\s*\\?$", re.I)
 SKIP_NAME = re.compile(r"\breceipt\b|night review|\bshift \d{3,4}\b", re.I)  # the desk's shift receipts, not stories
 
@@ -198,7 +198,7 @@ def parse_story(name: str, text: str) -> dict[str, Any]:
         if cm:
             credit = True
             parts = [x.strip(" *") for x in cm.group(1).split("|") if x.strip(" *")]
-            if parts and parts[0].lower() != "hardwood bricks" and ("," in parts[0] or len(parts) >= 2):
+            if parts and parts[0].lower() != "hardwood bricks" and not parts[0].startswith("·") and ("," in parts[0] or len(parts) >= 2):
                 dateline = _place(parts[0])
             start = i
             continue

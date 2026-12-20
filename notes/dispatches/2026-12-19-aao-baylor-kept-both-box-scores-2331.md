@@ -25,6 +25,3 @@ In May 2018 Mason graduated from Yale with a political science degree. That fall
 Then TCU came to Waco on Feb. 2, 2019. There was no upset script to carry. Baylor won 90–64 and Mason, this time, couldn't miss from outside. He made nine of 12 threes and scored 40 in 33 minutes. Baylor [credited him with 22 points in the first seven and a half minutes after halftime](https://baylorbears.com/news/2019/2/2/mens-basketball-mason-mbb-roll-past-tcu). His ninth three tied a school mark for makes in a Big 12 game. The player who had sunk Baylor with perfect foul shooting set a Baylor mark with a shot he’d missed six times in Providence.
 
 The familiar version of a March upset ends with the favorite going home and the smaller school spending the next few decades displaying the score. Yale had every reason to keep its box score. The neat thing in this case is that the other school kept it, too, then put it in the new guy’s bio. A bad afternoon in Providence turned into something Baylor was proud to print.
-
----
-**Editor notes:** Evergreen Ivy feature. Text ready; no verified subject photo supplied. Use a text card with “31 for Yale vs. Baylor / 40 for Baylor vs. TCU” if illustration is needed. Do not use university photos without rights clearance.
