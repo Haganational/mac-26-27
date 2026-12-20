@@ -23,6 +23,3 @@ There is a tendency to tell these stories backward: hanging the word “champion
 The national final was lopsided enough to show up in the language of a North Carolina Senate resolution. The lawmakers noted the margin: 27 points. A local team had won something worth a line in the state record, and the number they chose to put in was the distance between the teams. [1989 North Carolina Senate resolution text](https://www.ncleg.gov/Sessions/1989/Bills/Senate/HTML/S722v1.html).
 
 That’s one way to see the game. The other is to start with 56, then watch the Eagles take ten more points away.
-
----
-**Editor notes:** Evergreen MEAC/Division II history. No game photography cleared. The school’s [title-game video](https://www.youtube.com/watch?v=RPo_qM0pb34) is a reference link, not permission to republish clips.

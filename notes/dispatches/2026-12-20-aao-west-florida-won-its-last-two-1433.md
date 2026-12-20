@@ -20,7 +20,3 @@ The Argonauts just got a look at another former Gulf South opponent. They lost 7
 For West Florida, a win would be its first on the road in its new division. For North Alabama, it would be the first over the Argonauts since 2016. A lot has changed since those last two trips to Florence. The Lions still have to win one.
 
 **Tip:** Monday, Dec. 21, 6 p.m. CT (7 p.m. ET) at CB&S Bank Arena at Flowers Hall. ESPN+. [North Alabama schedule](https://roarlions.com/schedule.aspx?path=mbball&season=2026-27)
-
----
-
-**Editor notes:** Publish before tip; recheck the watch link. Bricks' UAC notes already list the fixture; this is the former Gulf South series angle. No matching cleared file photo.

@@ -107,3 +107,10 @@ def test_by_aao_credit_and_ap_dateline():
     assert st["dateline"].startswith("Ruston, La. ")
     assert st["body"].splitlines()[2].startswith("App State shot")
     assert "Desk notes" not in st["body"]
+
+
+def test_editor_notes_and_art_sections_are_cut():
+    body = "Story text.\n\n---\n\n**Editor notes:** Evergreen.\n"
+    assert wire.editor_cut(body) == "Story text."
+    body2 = "Story text.\n\n---\n\n## Art for layout\n\n**Infographic:** x\n"
+    assert wire.editor_cut(body2) == "Story text."

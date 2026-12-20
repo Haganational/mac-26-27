@@ -20,7 +20,3 @@ In a 2011 Portland State Athletics essay, sports information director Mike Lund 
 Lund also published a number that helps put the night in context. Portland State averaged 79.9 field-goal attempts over Williams's four seasons. Over a four-season stretch from 2007 to 2011, the Vikings averaged 56.9. That's 23 more shots per game in Williams's era, even though the two groups made almost the same share of them. It's not a comparison that tells you who was better. It does tell you how much of the old game disappears if all you add back is a painted arc.
 
 Williams led the nation in scoring twice, at 38.8 points a game as a junior and 35.9 as a senior. The 81 would stand out if he'd done it once and vanished. What makes it worth another look is how often he made a normal night look a little like that one. You don't have to give him any points the rules didn't. [Portland State Hall of Fame](https://goviks.com/honors/portland-state-athletics-hall-of-fame/freeman-williams/82)
-
----
-
-**Editor notes:** Evergreen. Indexed Bricks search and Portland State hub surfaced no standalone Williams feature. Don't assign a hypothetical modern scoring total or imply verified shot locations from the Rocky Mountain game. No photo cleared.
