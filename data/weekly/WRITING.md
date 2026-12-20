@@ -54,3 +54,4 @@ today's conferences (Eastern date).
   conference's first team as a default. The card is an asset, not a source: don't take stats for the story from it.
   A card dated after the issue, or more than 8 days before it, is held automatically and `check` flags a named one.
   All of a conference's cards live on `weekly/cards.html`, linked from the foot of the issue.
+  The cards for the day's conferences are rebuilt around 3:30 AM ET (workflow weekly_art.yml); pull main before writing.
