@@ -69,7 +69,7 @@ Royce Bynum edits The Rock Hill Courant and treats every Winthrop game like Sund
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -107,3 +107,4 @@ Royce Bynum edits The Rock Hill Courant and treats every Winthrop game like Sund
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/american/games/401925834.html <!-- post:401925834:preview -->
 - 2026-12-17: L 67-74 at North Texas Mean Green. Barometer 32 (testy). <!-- g:401925834 -->
 - 2026-12-17: Social recap posted (L 67-74 vs North Texas Mean Green): https://hardwoodbricks.com/american/games/401925834.html <!-- post:401925834:recap -->
+- 2026-12-20: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401925715.html <!-- post:401925715:preview -->

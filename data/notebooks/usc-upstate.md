@@ -70,7 +70,7 @@ Darius Lyles edits The Spartanburg Observer and calls Spartanburg the Hub City a
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -106,3 +106,4 @@ Darius Lyles edits The Spartanburg Observer and calls Spartanburg the Hub City a
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401902285.html <!-- post:401902285:preview -->
 - 2026-12-17: L 48-88 at Butler Bulldogs. Barometer 42 (testy). <!-- g:401902285 -->
 - 2026-12-17: Social recap posted (L 48-88 vs Butler Bulldogs): https://hardwoodbricks.com/bigsouth/games/401902285.html <!-- post:401902285:recap -->
+- 2026-12-20: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401921726.html <!-- post:401921726:preview -->
