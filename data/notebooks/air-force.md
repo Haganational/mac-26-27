@@ -70,7 +70,7 @@ Col. Hank Sterling spent thirty years in uniform, most of them fixing schedules 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -104,3 +104,4 @@ Col. Hank Sterling spent thirty years in uniform, most of them fixing schedules 
 - 2026-12-17: Social preview posted: https://hardwoodbricks.com/mw/games/401911342.html <!-- post:401911342:preview -->
 - 2026-12-19: W 114-81 vs Alabama State Hornets. Barometer 57 (steady). <!-- g:401911342 -->
 - 2026-12-19: Social recap posted (W 114-81 vs Alabama State Hornets): https://hardwoodbricks.com/mw/games/401911342.html <!-- post:401911342:recap -->
+- 2026-12-20: Social preview posted: https://hardwoodbricks.com/mw/games/401911343.html <!-- post:401911343:preview -->

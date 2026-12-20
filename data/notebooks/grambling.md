@@ -62,7 +62,7 @@ Keisha Robinson grew up in Grambling, where the band is not an activity but a we
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -98,3 +98,4 @@ Keisha Robinson grew up in Grambling, where the band is not an activity but a we
 - 2026-12-16: Social preview posted: https://hardwoodbricks.com/swac/games/401909691.html <!-- post:401909691:preview -->
 - 2026-12-18: L 64-99 at Duke Blue Devils. Barometer 49 (steady). <!-- g:401909691 -->
 - 2026-12-18: Social recap posted (L 64-99 vs Duke Blue Devils): https://hardwoodbricks.com/swac/games/401909691.html <!-- post:401909691:recap -->
+- 2026-12-20: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401928392.html <!-- post:401928392:preview -->

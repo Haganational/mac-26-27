@@ -68,7 +68,7 @@ Gina Russo edits The Syracuse Courant and believes the most important part of an
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -108,3 +108,4 @@ Gina Russo edits The Syracuse Courant and believes the most important part of an
 - 2026-12-17: Social preview posted: https://hardwoodbricks.com/metro/games/401919790.html <!-- post:401919790:preview -->
 - 2026-12-19: W 77-67 at Saint Peter's Peacocks. Barometer 40 (testy). <!-- g:401919790 -->
 - 2026-12-19: Social recap posted (W 77-67 vs Saint Peter's Peacocks): https://hardwoodbricks.com/metro/games/401919790.html <!-- post:401919790:recap -->
+- 2026-12-20: Social preview posted: https://hardwoodbricks.com/nec/games/401919791.html <!-- post:401919791:preview -->

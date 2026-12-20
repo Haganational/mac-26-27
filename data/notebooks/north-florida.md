@@ -71,7 +71,7 @@ Tyler Sato grew up in Atlantic Beach, the son of a Japanese-American surf shop o
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -111,3 +111,4 @@ Tyler Sato grew up in Atlantic Beach, the son of a Japanese-American surf shop o
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/asun/games/401922228.html <!-- post:401922228:preview -->
 - 2026-12-19: W 100-79 at UT Arlington Mavericks. Barometer 78 (buoyant). <!-- g:401922228 -->
 - 2026-12-20: Social recap posted (W 100-79 vs UT Arlington Mavericks): https://hardwoodbricks.com/asun/games/401922228.html <!-- post:401922228:recap -->
+- 2026-12-20: Social preview posted: https://hardwoodbricks.com/asun/games/401920814.html <!-- post:401920814:preview -->
