@@ -69,7 +69,7 @@ Rachelle Novak grew up in Downers Grove and spent twenty years as a crop insuran
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -105,3 +105,4 @@ Rachelle Novak grew up in Downers Grove and spent twenty years as a crop insuran
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/horizon/games/401920919.html <!-- post:401920919:preview -->
 - 2026-12-19: W 73-54 vs Eastern Illinois Panthers. Barometer 68 (buoyant). <!-- g:401920919 -->
 - 2026-12-20: Social recap posted (W 73-54 vs Eastern Illinois Panthers): https://hardwoodbricks.com/horizon/games/401920919.html <!-- post:401920919:recap -->
+- 2026-12-20: Social preview posted: https://hardwoodbricks.com/horizon/games/401909748.html <!-- post:401909748:preview -->
