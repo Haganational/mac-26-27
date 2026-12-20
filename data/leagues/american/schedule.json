@@ -6836,7 +6836,7 @@
     "key": "north-texas",
     "name": "North Texas Mean Green",
     "abbr": "UNT",
-    "score": null,
+    "score": 22,
     "winner": null
    },
    "away": {
@@ -6844,13 +6844,13 @@
     "key": null,
     "name": "Bethune-Cookman Wildcats",
     "abbr": "BCU",
-    "score": null,
+    "score": 26,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "5:54 - 1st"
   },
   {
    "game_id": "401923266",
@@ -12422,5 +12422,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-20T04:22:41+00:00"
+ "live_at": "2026-12-20T21:33:57+00:00"
 }

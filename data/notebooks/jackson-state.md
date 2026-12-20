@@ -27,9 +27,9 @@ Brianna Coleman grew up in west Jackson, a few blocks from campus, braiding her 
 
 ## Barometer
 
-**11 of 100, despondent.** Record 2-9 (0-0 in conference), streak L6, last five LLLLL.
+**9 of 100, despondent.** Record 2-10 (0-0 in conference), streak L7, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Brianna editorializes: 84% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Brianna editorializes: 86% of stories right now.
 
 ## School and town
 
@@ -96,3 +96,4 @@ Brianna Coleman grew up in west Jackson, a few blocks from campus, braiding her 
 - 2026-12-18: L 58-100 at Oklahoma Sooners. Barometer 11 (despondent). <!-- g:401906812 -->
 - 2026-12-18: Social recap posted (L 58-100 vs Oklahoma Sooners): https://hardwoodbricks.com/swac/games/401906812.html <!-- post:401906812:recap -->
 - 2026-12-19: Social preview posted: https://hardwoodbricks.com/a10/games/401911259.html <!-- post:401911259:preview -->
+- 2026-12-20: L 63-79 at Saint Louis Billikens. Barometer 9 (despondent). <!-- g:401911259 -->

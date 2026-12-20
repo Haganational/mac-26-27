@@ -5961,21 +5961,21 @@
     "key": null,
     "name": "Saint Louis Billikens",
     "abbr": "SLU",
-    "score": 36,
-    "winner": null
+    "score": 79,
+    "winner": true
    },
    "away": {
     "espn_id": "2296",
     "key": "jackson-state",
     "name": "Jackson State Tigers",
     "abbr": "JKST",
-    "score": 17,
-    "winner": null
+    "score": 63,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401918062",
@@ -6006,21 +6006,21 @@
     "key": null,
     "name": "California Golden Bears",
     "abbr": "CAL",
-    "score": 53,
-    "winner": null
+    "score": 101,
+    "winner": true
    },
    "away": {
     "espn_id": "2582",
     "key": "southern-u",
     "name": "Southern Jaguars",
     "abbr": "SOU",
-    "score": 20,
-    "winner": null
+    "score": 57,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:32 - 1st"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401925835",
@@ -6051,7 +6051,7 @@
     "key": null,
     "name": "North Texas Mean Green",
     "abbr": "UNT",
-    "score": null,
+    "score": 33,
     "winner": null
    },
    "away": {
@@ -6059,13 +6059,13 @@
     "key": "bethune-cookman",
     "name": "Bethune-Cookman Wildcats",
     "abbr": "BCU",
-    "score": null,
+    "score": 40,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:52 - 2nd"
   },
   {
    "game_id": "401928392",
@@ -10961,5 +10961,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-20T21:00:09+00:00"
+ "live_at": "2026-12-20T22:11:30+00:00"
 }

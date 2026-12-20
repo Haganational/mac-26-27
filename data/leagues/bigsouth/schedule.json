@@ -5124,7 +5124,7 @@
     "name": "Georgia Bulldogs",
     "abbr": "UGA",
     "score": 71,
-    "winner": null
+    "winner": true
    },
    "away": {
     "espn_id": "2241",
@@ -5132,12 +5132,12 @@
     "name": "Gardner-Webb Runnin' Bulldogs",
     "abbr": "GWEB",
     "score": 50,
-    "winner": null
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:00 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401925715",
@@ -8896,5 +8896,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-20T20:52:27+00:00"
+ "live_at": "2026-12-20T21:59:13+00:00"
 }

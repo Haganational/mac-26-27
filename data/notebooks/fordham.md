@@ -27,9 +27,9 @@ Carmine Bellini grew up in the Bronx's Belmont neighborhood, the son of a butche
 
 ## Barometer
 
-**86 of 100, giddy.** Record 11-2 (0-0 in conference), streak W6, last five WWWWW.
+**88 of 100, giddy.** Record 12-2 (0-0 in conference), streak W7, last five WWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Carmine editorializes: 82% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Carmine editorializes: 84% of stories right now.
 
 ## School and town
 
@@ -63,7 +63,7 @@ Carmine Bellini grew up in the Bronx's Belmont neighborhood, the son of a butche
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -99,3 +99,5 @@ Carmine Bellini grew up in the Bronx's Belmont neighborhood, the son of a butche
 - 2026-12-11: W 77-60 vs Bryant Bulldogs. Barometer 86 (giddy). <!-- g:401911206 -->
 - 2026-12-11: Social recap posted (W 77-60 vs Bryant Bulldogs): https://hardwoodbricks.com/a10/games/401911206.html <!-- post:401911206:recap -->
 - 2026-12-19: Social preview posted: https://hardwoodbricks.com/a10/games/401911207.html <!-- post:401911207:preview -->
+- 2026-12-20: W 75-57 vs Central Connecticut Blue Devils. Barometer 88 (giddy). <!-- g:401911207 -->
+- 2026-12-20: Social recap posted (W 75-57 vs Central Connecticut Blue Devils): https://hardwoodbricks.com/a10/games/401911207.html <!-- post:401911207:recap -->
