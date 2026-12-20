@@ -68,7 +68,7 @@ Jess Rademacher edits The Macomb Examiner and will tell you, correctly, that Mac
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -108,3 +108,4 @@ Jess Rademacher edits The Macomb Examiner and will tell you, correctly, that Mac
 - 2026-12-12: Social preview posted: https://hardwoodbricks.com/ovc/games/401920729.html <!-- post:401920729:preview -->
 - 2026-12-13: L 49-76 at Iowa Hawkeyes. Barometer 31 (testy). <!-- g:401920729 -->
 - 2026-12-14: Social recap posted (L 49-76 vs Iowa Hawkeyes): https://hardwoodbricks.com/ovc/games/401920729.html <!-- post:401920729:recap -->
+- 2026-12-20: Social preview posted: https://hardwoodbricks.com/ovc/games/401929051.html <!-- post:401929051:preview -->

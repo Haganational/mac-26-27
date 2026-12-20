@@ -73,7 +73,7 @@ Terrence Mabry welded beams in a Birmingham fabrication shop for twelve years, l
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -108,3 +108,4 @@ Terrence Mabry welded beams in a Birmingham fabrication shop for twelve years, l
 - 2026-12-16: Social preview posted: https://hardwoodbricks.com/american/games/401919026.html <!-- post:401919026:preview -->
 - 2026-12-18: L 70-83 vs Middle Tennessee Blue Raiders. Barometer 33 (testy). <!-- g:401919026 -->
 - 2026-12-18: Social recap posted (L 70-83 vs Middle Tennessee Blue Raiders): https://hardwoodbricks.com/american/games/401919026.html <!-- post:401919026:recap -->
+- 2026-12-20: Social preview posted: https://hardwoodbricks.com/american/games/401919027.html <!-- post:401919027:preview -->
