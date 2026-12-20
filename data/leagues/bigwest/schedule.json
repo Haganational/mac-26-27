@@ -4821,21 +4821,21 @@
     "key": "csun",
     "name": "Cal State Northridge Matadors",
     "abbr": "CSUN",
-    "score": 84,
-    "winner": null
+    "score": 123,
+    "winner": true
    },
    "away": {
     "espn_id": "3167",
     "key": null,
     "name": "La Sierra Golden Eagles",
     "abbr": "LSIU",
-    "score": 37,
-    "winner": null
+    "score": 65,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "14:51 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920163",
@@ -10498,5 +10498,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-20T04:11:48+00:00"
+ "live_at": "2026-12-20T05:08:47+00:00"
 }
