@@ -4952,7 +4952,7 @@
     "key": "liberty",
     "name": "Liberty Flames",
     "abbr": "LIB",
-    "score": null,
+    "score": 43,
     "winner": null
    },
    "away": {
@@ -4960,13 +4960,13 @@
     "key": null,
     "name": "Dayton Flyers",
     "abbr": "DAY",
-    "score": null,
+    "score": 35,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401921761",
@@ -9232,5 +9232,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T21:32:44+00:00"
+ "live_at": "2026-12-19T23:47:15+00:00"
 }

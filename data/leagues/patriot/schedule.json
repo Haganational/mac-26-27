@@ -5377,21 +5377,21 @@
     "key": null,
     "name": "TCU Horned Frogs",
     "abbr": "TCU",
-    "score": 42,
-    "winner": null
+    "score": 90,
+    "winner": true
    },
    "away": {
     "espn_id": "107",
     "key": "holy-cross",
     "name": "Holy Cross Crusaders",
     "abbr": "HC",
-    "score": 30,
-    "winner": null
+    "score": 67,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401912237",
@@ -9579,5 +9579,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T22:55:42+00:00"
+ "live_at": "2026-12-20T00:02:41+00:00"
 }

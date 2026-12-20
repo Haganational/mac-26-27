@@ -1,6 +1,6 @@
 # Opal Caudill, The Morehead Ledger
 
-_Morehead State (OVC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-19._
+_Morehead State (OVC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-20._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Opal Caudill edits The Morehead Ledger from a desk that faces the hills she grew
 
 ## Barometer
 
-**43 of 100, testy.** Record 5-8 (0-0 in conference), streak L1, last five LLWWL.
+**52 of 100, steady.** Record 6-8 (0-0 in conference), streak W1, last five LWWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Opal editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Opal editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Opal Caudill edits The Morehead Ledger from a desk that faces the hills she grew
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 5
 
 ## Log
 
@@ -108,3 +108,4 @@ Opal Caudill edits The Morehead Ledger from a desk that faces the hills she grew
 - 2026-12-17: L 41-82 at Tennessee Volunteers. Barometer 43 (testy). <!-- g:401906857 -->
 - 2026-12-17: Social recap posted (L 41-82 vs Tennessee Volunteers): https://hardwoodbricks.com/ovc/games/401906857.html <!-- post:401906857:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401920969.html <!-- post:401920969:preview -->
+- 2026-12-19: W 93-63 at UNC Asheville Bulldogs. Barometer 52 (steady). <!-- g:401920969 -->

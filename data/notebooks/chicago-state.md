@@ -1,6 +1,6 @@
 # Andre Whitfield, The Roseland Clarion
 
-_Chicago State (NEC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-19._
+_Chicago State (NEC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-20._
 
 ## Who they are
 
@@ -68,7 +68,7 @@ Andre Whitfield edits The Roseland Clarion and treats every Cougars game as proo
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 4
 
 ## Log
 

@@ -1,6 +1,6 @@
 # Frank Moriarty, The Worcester Clarion
 
-_Holy Cross (Patriot). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-19._
+_Holy Cross (Patriot). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-20._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Frank Moriarty edits The Worcester Clarion and believes every Crusaders win dese
 
 ## Barometer
 
-**44 of 100, testy.** Record 3-10 (0-0 in conference), streak L1, last five LLWWL.
+**38 of 100, testy.** Record 3-11 (0-0 in conference), streak L2, last five LWWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Frank editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Frank editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -107,3 +107,4 @@ Frank Moriarty edits The Worcester Clarion and believes every Crusaders win dese
 - 2026-12-18: L 70-86 at Texas A&M Aggies. Barometer 44 (testy). <!-- g:401920813 -->
 - 2026-12-18: Social recap posted (L 70-86 vs Texas A&M Aggies): https://hardwoodbricks.com/patriot/games/401920813.html <!-- post:401920813:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/patriot/games/401919053.html <!-- post:401919053:preview -->
+- 2026-12-19: L 67-90 at TCU Horned Frogs. Barometer 38 (testy). <!-- g:401919053 -->

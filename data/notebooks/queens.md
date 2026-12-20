@@ -1,6 +1,6 @@
 # Monica Cho, The Charlotte Sentinel
 
-_Queens (ASUN). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-19._
+_Queens (ASUN). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-20._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Monica Cho grew up in Charlotte's South End, the daughter of Korean immigrants w
 
 ## Barometer
 
-**56 of 100, steady.** Record 7-7 (0-0 in conference), streak W2, last five WLLWW.
+**65 of 100, buoyant.** Record 8-7 (0-0 in conference), streak W3, last five LLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Monica editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Monica editorializes: 69% of stories right now.
 
 ## School and town
 
@@ -109,3 +109,4 @@ Monica Cho grew up in Charlotte's South End, the daughter of Korean immigrants w
 - 2026-12-17: W 76-58 vs UNC Asheville Bulldogs. Barometer 56 (steady). <!-- g:401922236 -->
 - 2026-12-17: Social recap posted (W 76-58 vs UNC Asheville Bulldogs): https://hardwoodbricks.com/asun/games/401922236.html <!-- post:401922236:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/asun/games/401922237.html <!-- post:401922237:preview -->
+- 2026-12-19: W 84-68 at North Alabama Lions. Barometer 65 (buoyant). <!-- g:401922237 -->

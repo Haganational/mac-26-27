@@ -1,6 +1,6 @@
 # Remy Fontenot, The Lafayette Observer
 
-_Louisiana (Sun Belt). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-19._
+_Louisiana (Sun Belt). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-20._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Remy Fontenot repairs accordions for a living and plays rubboard in a zydeco ban
 
 ## Barometer
 
-**39 of 100, testy.** Record 3-8 (0-1 in conference), streak L2, last five LLWLL.
+**47 of 100, steady.** Record 4-8 (1-1 in conference), streak W1, last five LWLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Remy editorializes: 67% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Remy editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -105,3 +105,4 @@ Remy Fontenot repairs accordions for a living and plays rubboard in a zydeco ban
 - 2026-12-17: L 56-58 vs UL Monroe. Barometer 39 (testy). <!-- g:401911949 -->
 - 2026-12-17: Social recap posted (L 56-58 vs UL Monroe): https://hardwoodbricks.com/sunbelt/games/401911949.html <!-- post:401911949:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911955.html <!-- post:401911955:preview -->
+- 2026-12-19: W 75-69 vs Marshall. Barometer 47 (steady). <!-- g:401911955 -->

@@ -1,6 +1,6 @@
 # Vivian Earl, The North Nashville Beacon
 
-_Tennessee State (OVC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-19._
+_Tennessee State (OVC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-20._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Vivian Earl edits The North Nashville Beacon and treats a Tigers win like homeco
 
 ## Barometer
 
-**72 of 100, buoyant.** Record 6-4 (1-0 in conference), streak W4, last five LWWWW.
+**81 of 100, giddy.** Record 7-4 (1-0 in conference), streak W5, last five WWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Vivian editorializes: 74% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Vivian editorializes: 79% of stories right now.
 
 ## School and town
 
@@ -96,3 +96,4 @@ Vivian Earl edits The North Nashville Beacon and treats a Tigers win like homeco
 - 2026-12-12: W 70-56 at Western Illinois. Barometer 72 (buoyant). <!-- g:401911710 -->
 - 2026-12-12: Social recap posted (W 70-56 vs Western Illinois): https://hardwoodbricks.com/ovc/games/401911710.html <!-- post:401911710:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/ovc/games/401920768.html <!-- post:401920768:preview -->
+- 2026-12-19: W 81-63 vs Alabama A&M Bulldogs. Barometer 81 (giddy). <!-- g:401920768 -->

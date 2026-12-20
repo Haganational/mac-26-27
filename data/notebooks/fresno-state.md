@@ -1,6 +1,6 @@
 # Vic Ortega, The Fresno Almanac
 
-_Fresno St (Pac-12). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-19._
+_Fresno St (Pac-12). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-20._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Vic Ortega grew up in Fresno, the son of a raisin-grape picker and a cannery for
 
 ## Barometer
 
-**57 of 100, steady.** Record 8-4 (0-0 in conference), streak L1, last five WLWWL.
+**47 of 100, steady.** Record 8-5 (0-0 in conference), streak L2, last five LWWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Vic editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Vic editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Vic Ortega grew up in Fresno, the son of a raisin-grape picker and a cannery for
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 5
 
 ## Log
 
@@ -105,3 +105,4 @@ Vic Ortega grew up in Fresno, the son of a raisin-grape picker and a cannery for
 - 2026-12-12: L 52-64 vs San Francisco Dons. Barometer 57 (steady). <!-- g:401921068 -->
 - 2026-12-13: Social recap posted (L 52-64 vs San Francisco Dons): https://hardwoodbricks.com/pac12/games/401921068.html <!-- post:401921068:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/bigwest/games/401920353.html <!-- post:401920353:preview -->
+- 2026-12-19: L 68-88 vs Sacramento State Hornets. Barometer 47 (steady). <!-- g:401920353 -->

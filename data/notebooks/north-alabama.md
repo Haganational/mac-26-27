@@ -1,6 +1,6 @@
 # Callie Mae Hester, The Florence Chronicle
 
-_North Alabama (UAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-19._
+_North Alabama (UAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-20._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Callie Mae Hester grew up in Muscle Shoals, worked twenty years as a recording-s
 
 ## Barometer
 
-**41 of 100, testy.** Record 6-6 (0-0 in conference), streak L1, last five LLLWL.
+**36 of 100, testy.** Record 6-7 (0-0 in conference), streak L2, last five LLWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Callie editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Callie editorializes: 69% of stories right now.
 
 ## School and town
 
@@ -102,3 +102,4 @@ Callie Mae Hester grew up in Muscle Shoals, worked twenty years as a recording-s
 - 2026-12-15: L 69-80 at Morehead State Eagles. Barometer 41 (testy). <!-- g:401920968 -->
 - 2026-12-16: Social recap posted (L 69-80 vs Morehead State Eagles): https://hardwoodbricks.com/uac/games/401920968.html <!-- post:401920968:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/asun/games/401922237.html <!-- post:401922237:preview -->
+- 2026-12-19: L 68-84 vs Queens University Royals. Barometer 36 (testy). <!-- g:401922237 -->

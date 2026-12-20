@@ -1,6 +1,6 @@
 # Ainsley MacRae, The Radford Register
 
-_Radford (Big South). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-19._
+_Radford (Big South). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-20._
 
 ## Who they are
 
@@ -102,3 +102,4 @@ Ainsley MacRae edits The Radford Register and covers Highlanders basketball with
 - 2026-12-16: Social recap posted (W 93-43 vs Bluefield Ramblin' Rams): https://hardwoodbricks.com/bigsouth/games/401922057.html <!-- post:401922057:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/caa/games/401922058.html <!-- post:401922058:preview -->
 - 2026-12-19: L 64-92 at UNC Wilmington Seahawks. Barometer 47 (steady). <!-- g:401922058 -->
+- 2026-12-20: Social recap posted (L 64-92 vs UNC Wilmington Seahawks): https://hardwoodbricks.com/caa/games/401922058.html <!-- post:401922058:recap -->

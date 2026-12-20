@@ -1,6 +1,6 @@
 # Earl Weatherby, The Troy Clarion
 
-_Troy (Sun Belt). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-19._
+_Troy (Sun Belt). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-20._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Earl Weatherby directed high school marching bands across the Wiregrass for thir
 
 ## Barometer
 
-**47 of 100, steady.** Record 5-7 (0-1 in conference), streak L1, last five LWLWL.
+**39 of 100, testy.** Record 5-8 (0-2 in conference), streak L2, last five WLWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Earl editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Earl editorializes: 67% of stories right now.
 
 ## School and town
 
@@ -100,3 +100,4 @@ Earl Weatherby directed high school marching bands across the Wiregrass for thir
 - 2026-12-17: L 70-73 vs Louisiana Tech. Barometer 47 (steady). <!-- g:401911950 -->
 - 2026-12-17: Social recap posted (L 70-73 vs Louisiana Tech): https://hardwoodbricks.com/sunbelt/games/401911950.html <!-- post:401911950:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911952.html <!-- post:401911952:preview -->
+- 2026-12-19: L 71-86 vs Coastal Carolina. Barometer 39 (testy). <!-- g:401911952 -->

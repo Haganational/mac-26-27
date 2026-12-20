@@ -1,6 +1,6 @@
 # Reginald Toney, The Huntsville Sentinel
 
-_Alabama A&M (SWAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-19._
+_Alabama A&M (SWAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-20._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Reginald Toney spent thirty-five years as a rocket-engine test technician in Hun
 
 ## Barometer
 
-**50 of 100, steady.** Record 6-5 (0-0 in conference), streak W1, last five LWLLW.
+**41 of 100, testy.** Record 6-6 (0-0 in conference), streak L1, last five WLLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Reginald editorializes: 60% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Reginald editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -97,3 +97,4 @@ Reginald Toney spent thirty-five years as a rocket-engine test technician in Hun
 - 2026-12-16: W 82-34 vs LeMoyne-Owen Magicians. Barometer 50 (steady). <!-- g:401925643 -->
 - 2026-12-16: Social recap posted (W 82-34 vs LeMoyne-Owen Magicians): https://hardwoodbricks.com/swac/games/401925643.html <!-- post:401925643:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/ovc/games/401920768.html <!-- post:401920768:preview -->
+- 2026-12-19: L 63-81 at Tennessee State Tigers. Barometer 41 (testy). <!-- g:401920768 -->

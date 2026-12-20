@@ -6743,21 +6743,21 @@
     "key": null,
     "name": "George Mason Patriots",
     "abbr": "GMU",
-    "score": 50,
-    "winner": null
+    "score": 56,
+    "winner": false
    },
    "away": {
     "espn_id": "119",
     "key": "towson",
     "name": "Towson Tigers",
     "abbr": "TOW",
-    "score": 60,
-    "winner": null
+    "score": 66,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "3:00 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401923320",
@@ -6788,21 +6788,21 @@
     "key": "drexel",
     "name": "Drexel Dragons",
     "abbr": "DREX",
-    "score": 47,
-    "winner": null
+    "score": 74,
+    "winner": true
    },
    "away": {
     "espn_id": "399",
     "key": null,
     "name": "UAlbany Great Danes",
     "abbr": "UALB",
-    "score": 48,
-    "winner": null
+    "score": 69,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "12:30 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401921146",
@@ -12125,5 +12125,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T22:39:37+00:00"
+ "live_at": "2026-12-19T23:44:26+00:00"
 }

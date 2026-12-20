@@ -1,6 +1,6 @@
 # Dale Kinnaird, The Huntington Courant
 
-_Marshall (Sun Belt). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-19._
+_Marshall (Sun Belt). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-20._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Dale Kinnaird carried mail in Huntington for thirty-three years and knows which 
 
 ## Barometer
 
-**70 of 100, buoyant.** Record 7-5 (1-0 in conference), streak W3, last five WLWWW.
+**59 of 100, steady.** Record 7-6 (1-1 in conference), streak L1, last five LWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Dale editorializes: 72% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Dale editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -108,3 +108,4 @@ Dale Kinnaird carried mail in Huntington for thirty-three years and knows which 
 - 2026-12-17: W 88-75 vs Old Dominion. Barometer 70 (buoyant). <!-- g:401911947 -->
 - 2026-12-17: Social recap posted (W 88-75 vs Old Dominion): https://hardwoodbricks.com/sunbelt/games/401911947.html <!-- post:401911947:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911955.html <!-- post:401911955:preview -->
+- 2026-12-19: L 69-75 at Louisiana. Barometer 59 (steady). <!-- g:401911955 -->

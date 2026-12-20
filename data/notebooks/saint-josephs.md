@@ -1,6 +1,6 @@
 # Paco Mendoza, The Philadelphia Lantern
 
-_Saint Joseph's (A-10). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-19._
+_Saint Joseph's (A-10). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-20._
 
 ## Who they are
 
@@ -68,7 +68,7 @@ Paco Mendoza grew up in North Philadelphia, the son of a Puerto Rican barber and
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -101,3 +101,4 @@ Paco Mendoza grew up in North Philadelphia, the son of a Puerto Rican barber and
 - 2026-12-17: Social recap posted (W 77-41 vs Maryland Eastern Shore Hawks): https://hardwoodbricks.com/a10/games/401920199.html <!-- post:401920199:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/a10/games/401920200.html <!-- post:401920200:preview -->
 - 2026-12-19: W 72-56 vs Coppin State Eagles. Barometer 75 (buoyant). <!-- g:401920200 -->
+- 2026-12-20: Social recap posted (W 72-56 vs Coppin State Eagles): https://hardwoodbricks.com/a10/games/401920200.html <!-- post:401920200:recap -->

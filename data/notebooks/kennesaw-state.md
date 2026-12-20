@@ -1,6 +1,6 @@
 # Tasha Greer, The Kennesaw Ledger
 
-_Kennesaw State (CUSA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-19._
+_Kennesaw State (CUSA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-20._
 
 ## Who they are
 
@@ -65,7 +65,7 @@ Tasha Greer spent twenty years as a construction project manager in Cobb County,
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -96,3 +96,4 @@ Tasha Greer spent twenty years as a construction project manager in Cobb County,
 - 2026-12-10: Social recap posted (W 75-73 vs Georgia State Panthers): https://hardwoodbricks.com/sunbelt/games/401926790.html <!-- post:401926790:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/american/games/401918999.html <!-- post:401918999:preview -->
 - 2026-12-19: W 90-82 at South Florida Bulls. Barometer 73 (buoyant). <!-- g:401918999 -->
+- 2026-12-20: Social recap posted (W 90-82 vs South Florida Bulls): https://hardwoodbricks.com/american/games/401918999.html <!-- post:401918999:recap -->

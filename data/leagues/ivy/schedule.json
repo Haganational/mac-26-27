@@ -4172,21 +4172,21 @@
     "key": "yale",
     "name": "Yale Bulldogs",
     "abbr": "YALE",
-    "score": 92,
-    "winner": null
+    "score": 100,
+    "winner": true
    },
    "away": {
     "espn_id": "2990",
     "key": null,
     "name": "St. Joseph's Brooklyn Bears",
     "abbr": "SJBK",
-    "score": 47,
-    "winner": null
+    "score": 50,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "3:02 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920243",
@@ -7346,5 +7346,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T22:38:20+00:00"
+ "live_at": "2026-12-19T23:42:53+00:00"
 }

@@ -1,6 +1,6 @@
 # Boone Callahan, The Terre Haute Intelligencer
 
-_Indiana State (Missouri Valley). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-19._
+_Indiana State (Missouri Valley). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-20._
 
 ## Who they are
 
@@ -68,7 +68,7 @@ Boone Callahan sang lounge standards at a supper club on Wabash Avenue for ten y
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -105,3 +105,4 @@ Boone Callahan sang lounge standards at a supper club on Wabash Avenue for ten y
 - 2026-12-16: Social recap posted (L 64-79 vs UIC): https://hardwoodbricks.com/mvc/games/401922512.html <!-- post:401922512:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/mvc/games/401922516.html <!-- post:401922516:preview -->
 - 2026-12-19: L 72-99 vs Murray State. Barometer 28 (despondent). <!-- g:401922516 -->
+- 2026-12-20: Social recap posted (L 72-99 vs Murray State): https://hardwoodbricks.com/mvc/games/401922516.html <!-- post:401922516:recap -->

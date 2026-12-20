@@ -1,6 +1,6 @@
 # Derrick Fields, The Mondawmin Courant
 
-_Coppin State (MEAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-19._
+_Coppin State (MEAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-20._
 
 ## Who they are
 
@@ -66,7 +66,7 @@ Derrick Fields edits The Mondawmin Courant and carries a West Baltimore chip on 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -104,3 +104,4 @@ Derrick Fields edits The Mondawmin Courant and carries a West Baltimore chip on 
 - 2026-12-18: Social recap posted (L 62-81 vs Liberty Flames): https://hardwoodbricks.com/cusa/games/401925634.html <!-- post:401925634:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/a10/games/401920200.html <!-- post:401920200:preview -->
 - 2026-12-19: L 56-72 at Saint Joseph's Hawks. Barometer 23 (despondent). <!-- g:401920200 -->
+- 2026-12-20: Social recap posted (L 56-72 vs Saint Joseph's Hawks): https://hardwoodbricks.com/a10/games/401920200.html <!-- post:401920200:recap -->

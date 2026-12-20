@@ -1,6 +1,6 @@
 # Cassie Boudreaux, The Beaumont Register
 
-_Lamar (Southland). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-19._
+_Lamar (Southland). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-20._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Cassie Boudreaux grew up in Port Arthur, worked six years as a refinery process 
 
 ## Barometer
 
-**46 of 100, steady.** Record 6-5 (1-1 in conference), streak L2, last five WLWLL.
+**38 of 100, testy.** Record 6-6 (1-2 in conference), streak L3, last five LWLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Cassie editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Cassie editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -102,3 +102,4 @@ Cassie Boudreaux grew up in Port Arthur, worked six years as a refinery process 
 - 2026-12-12: L 90-117 at Oregon State Beavers. Barometer 46 (steady). <!-- g:401925016 -->
 - 2026-12-12: Social recap posted (L 90-117 vs Oregon State Beavers): https://hardwoodbricks.com/pac12/games/401925016.html <!-- post:401925016:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/southland/games/401925017.html <!-- post:401925017:preview -->
+- 2026-12-19: L 74-82 at Texas A&M-CC. Barometer 38 (testy). <!-- g:401925017 -->

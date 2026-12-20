@@ -5547,7 +5547,7 @@
     "key": null,
     "name": "George Washington Revolutionaries",
     "abbr": "GW",
-    "score": null,
+    "score": 21,
     "winner": null
    },
    "away": {
@@ -5555,13 +5555,13 @@
     "key": "san-francisco",
     "name": "San Francisco Dons",
     "abbr": "SF",
-    "score": null,
+    "score": 20,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "5:25 - 1st"
   },
   {
    "game_id": "401917579",
@@ -9840,5 +9840,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T22:31:36+00:00"
+ "live_at": "2026-12-19T23:34:57+00:00"
 }

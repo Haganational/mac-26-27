@@ -1,6 +1,6 @@
 # Tamika Batiste, The Lakefront Observer
 
-_New Orleans (Southland). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-19._
+_New Orleans (Southland). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-20._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Tamika Batiste played trumpet in a high school marching band, taught music in Ge
 
 ## Barometer
 
-**21 of 100, despondent.** Record 3-8 (0-2 in conference), streak L6, last five LLLLL.
+**16 of 100, despondent.** Record 3-9 (0-3 in conference), streak L7, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Tamika editorializes: 78% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Tamika editorializes: 81% of stories right now.
 
 ## School and town
 
@@ -99,3 +99,4 @@ Tamika Batiste played trumpet in a high school marching band, taught music in Ge
 - 2026-12-13: L 80-81 at Grambling Tigers. Barometer 21 (despondent). <!-- g:401925053 -->
 - 2026-12-13: Social recap posted (L 80-81 vs Grambling Tigers): https://hardwoodbricks.com/southland/games/401925053.html <!-- post:401925053:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/southland/games/401924958.html <!-- post:401924958:preview -->
+- 2026-12-19: L 67-91 at Houston Christian. Barometer 16 (despondent). <!-- g:401924958 -->

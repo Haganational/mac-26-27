@@ -1,6 +1,6 @@
 # Nico Albrecht, The Tampa Argus
 
-_South Florida (American). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-19._
+_South Florida (American). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-20._
 
 ## Who they are
 
@@ -69,7 +69,7 @@ Nico Albrecht grew up in Seminole Heights and spent his early twenties renting k
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -103,3 +103,4 @@ Nico Albrecht grew up in Seminole Heights and spent his early twenties renting k
 - 2026-12-17: Social recap posted (L 91-102 vs Alabama Crimson Tide): https://hardwoodbricks.com/american/games/401906766.html <!-- post:401906766:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/american/games/401918999.html <!-- post:401918999:preview -->
 - 2026-12-19: L 82-90 vs Kennesaw State Owls. Barometer 53 (steady). <!-- g:401918999 -->
+- 2026-12-20: Social recap posted (L 82-90 vs Kennesaw State Owls): https://hardwoodbricks.com/american/games/401918999.html <!-- post:401918999:recap -->

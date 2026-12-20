@@ -1,6 +1,6 @@
 # Capt. Declan O'Malley, The Kingston Register
 
-_Rhode Island (A-10). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-19._
+_Rhode Island (A-10). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-20._
 
 ## Who they are
 
@@ -71,7 +71,7 @@ Capt. Declan O'Malley grew up in Narragansett, the son of a fishing boat captain
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 3
+- Social posts on their games: 4
 
 ## Log
 
@@ -102,3 +102,4 @@ Capt. Declan O'Malley grew up in Narragansett, the son of a fishing boat captain
 - 2026-12-12: Social recap posted (L 65-79 vs Tulane Green Wave): https://hardwoodbricks.com/a10/games/401919011.html <!-- post:401919011:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/a10/games/401920068.html <!-- post:401920068:preview -->
 - 2026-12-19: W 87-76 at Northeastern Huskies. Barometer 65 (buoyant). <!-- g:401920068 -->
+- 2026-12-20: Social recap posted (W 87-76 vs Northeastern Huskies): https://hardwoodbricks.com/a10/games/401920068.html <!-- post:401920068:recap -->

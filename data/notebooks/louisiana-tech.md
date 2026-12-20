@@ -1,6 +1,6 @@
 # Lacey Gaspard, The Ruston Messenger
 
-_Louisiana Tech (Sun Belt). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-19._
+_Louisiana Tech (Sun Belt). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-20._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Lacey Gaspard spent twenty years as the parish extension agent in Lincoln Parish
 
 ## Barometer
 
-**73 of 100, buoyant.** Record 9-4 (1-0 in conference), streak W4, last five LWWWW.
+**59 of 100, steady.** Record 9-5 (1-1 in conference), streak L1, last five WWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Lacey editorializes: 74% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Lacey editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -104,3 +104,4 @@ Lacey Gaspard spent twenty years as the parish extension agent in Lincoln Parish
 - 2026-12-17: W 73-70 at Troy. Barometer 73 (buoyant). <!-- g:401911950 -->
 - 2026-12-17: Social recap posted (W 73-70 vs Troy): https://hardwoodbricks.com/sunbelt/games/401911950.html <!-- post:401911950:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911951.html <!-- post:401911951:preview -->
+- 2026-12-19: L 47-51 vs App State. Barometer 59 (steady). <!-- g:401911951 -->

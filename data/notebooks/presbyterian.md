@@ -1,6 +1,6 @@
 # Calvin Rhodes, The Clinton Beacon
 
-_Presbyterian (Big South). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-19._
+_Presbyterian (Big South). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-20._
 
 ## Who they are
 
@@ -103,3 +103,4 @@ Calvin Rhodes edits The Clinton Beacon and believes, with his whole chest, that 
 - 2026-12-15: Social recap posted (W 107-65 vs Allen Yellow Jackets): https://hardwoodbricks.com/bigsouth/games/401928349.html <!-- post:401928349:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401921247.html <!-- post:401921247:preview -->
 - 2026-12-19: W 71-60 at Navy Midshipmen. Barometer 66 (buoyant). <!-- g:401921247 -->
+- 2026-12-20: Social recap posted (W 71-60 vs Navy Midshipmen): https://hardwoodbricks.com/bigsouth/games/401921247.html <!-- post:401921247:recap -->

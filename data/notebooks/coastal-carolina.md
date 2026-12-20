@@ -1,6 +1,6 @@
 # Jada Pinckney, The Conway Sentinel
 
-_Coastal Carolina (Sun Belt). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-19._
+_Coastal Carolina (Sun Belt). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-20._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Jada Pinckney managed a surf shop in Myrtle Beach and scouted rec-league talent 
 
 ## Barometer
 
-**72 of 100, buoyant.** Record 7-6 (1-0 in conference), streak W4, last five LWWWW.
+**78 of 100, buoyant.** Record 8-6 (2-0 in conference), streak W5, last five WWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Jada editorializes: 74% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Jada editorializes: 78% of stories right now.
 
 ## School and town
 
@@ -107,3 +107,4 @@ Jada Pinckney managed a surf shop in Myrtle Beach and scouted rec-league talent 
 - 2026-12-17: W 90-77 at Georgia Southern. Barometer 72 (buoyant). <!-- g:401911945 -->
 - 2026-12-17: Social recap posted (W 90-77 vs Georgia Southern): https://hardwoodbricks.com/sunbelt/games/401911945.html <!-- post:401911945:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911952.html <!-- post:401911952:preview -->
+- 2026-12-19: W 86-71 at Troy. Barometer 78 (buoyant). <!-- g:401911952 -->

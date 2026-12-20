@@ -1,6 +1,6 @@
 # Desmond Hale, The Greensboro Courier
 
-_UNC Greensboro (SoCon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-19._
+_UNC Greensboro (SoCon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-20._
 
 ## Who they are
 
@@ -27,7 +27,7 @@ Desmond Hale is a data analyst at Cone Health who tracks deflections in a spread
 
 ## Barometer
 
-**18 of 100, despondent.** Record 4-8 (0-2 in conference), streak L6, last five LLLLL.
+**18 of 100, despondent.** Record 4-9 (0-3 in conference), streak L7, last five LLLLL.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Desmond editorializes: 80% of stories right now.
 
@@ -103,3 +103,4 @@ Desmond Hale is a data analyst at Cone Health who tracks deflections in a spread
 - 2026-12-16: L 61-76 at Seton Hall Pirates. Barometer 18 (despondent). <!-- g:401920892 -->
 - 2026-12-16: Social recap posted (L 61-76 vs Seton Hall Pirates): https://hardwoodbricks.com/socon/games/401920892.html <!-- post:401920892:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/socon/games/401911826.html <!-- post:401911826:preview -->
+- 2026-12-19: L 67-73 at ETSU. Barometer 18 (despondent). <!-- g:401911826 -->

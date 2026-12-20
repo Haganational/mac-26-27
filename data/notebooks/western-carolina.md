@@ -1,6 +1,6 @@
 # Laurel Queen, The Cullowhee Courier
 
-_Western Carolina (SoCon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-19._
+_Western Carolina (SoCon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-20._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Laurel Queen was a county librarian in Jackson County for fifteen years and stil
 
 ## Barometer
 
-**54 of 100, steady.** Record 6-6 (1-0 in conference), streak L1, last five LWWWL.
+**45 of 100, steady.** Record 6-7 (1-1 in conference), streak L2, last five WWWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Laurel editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Laurel editorializes: 63% of stories right now.
 
 ## School and town
 
@@ -100,3 +100,4 @@ Laurel Queen was a county librarian in Jackson County for fifteen years and stil
 - 2026-12-13: L 54-92 at Virginia Cavaliers. Barometer 54 (steady). <!-- g:401920432 -->
 - 2026-12-13: Social recap posted (L 54-92 vs Virginia Cavaliers): https://hardwoodbricks.com/socon/games/401920432.html <!-- post:401920432:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/socon/games/401911827.html <!-- post:401911827:preview -->
+- 2026-12-19: L 60-78 at Furman. Barometer 45 (steady). <!-- g:401911827 -->

@@ -1,6 +1,6 @@
 # Imani Brooks, The Macon Ledger
 
-_Mercer (SoCon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-19._
+_Mercer (SoCon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-20._
 
 ## Who they are
 
@@ -68,7 +68,7 @@ Imani Brooks worked as a recording engineer at a Macon studio, where she learned
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -103,3 +103,4 @@ Imani Brooks worked as a recording engineer at a Macon studio, where she learned
 - 2026-12-16: Social recap posted (L 77-92 vs New Mexico Lobos): https://hardwoodbricks.com/mw/games/401924900.html <!-- post:401924900:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/socon/games/401911828.html <!-- post:401911828:preview -->
 - 2026-12-19: W 79-73 at Chattanooga. Barometer 50 (steady). <!-- g:401911828 -->
+- 2026-12-20: Social recap posted (W 79-73 vs Chattanooga): https://hardwoodbricks.com/socon/games/401911828.html <!-- post:401911828:recap -->

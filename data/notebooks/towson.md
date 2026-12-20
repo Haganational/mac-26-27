@@ -1,6 +1,6 @@
 # Tiger Priya, The Towson Observer
 
-_Towson (CAA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-19._
+_Towson (CAA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-20._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Tiger Priya earned her nickname as a high school point guard who pressed full co
 
 ## Barometer
 
-**76 of 100, buoyant.** Record 7-4 (0-0 in conference), streak W4, last five LWWWW.
+**83 of 100, giddy.** Record 8-4 (0-0 in conference), streak W5, last five WWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Tiger editorializes: 76% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Tiger editorializes: 81% of stories right now.
 
 ## School and town
 
@@ -97,3 +97,4 @@ Tiger Priya earned her nickname as a high school point guard who pressed full co
 - 2026-12-15: W 78-49 at Howard Bison. Barometer 76 (buoyant). <!-- g:401926860 -->
 - 2026-12-15: Social recap posted (W 78-49 vs Howard Bison): https://hardwoodbricks.com/caa/games/401926860.html <!-- post:401926860:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/a10/games/401920081.html <!-- post:401920081:preview -->
+- 2026-12-19: W 66-56 vs (neutral) George Mason Patriots. Barometer 83 (giddy). <!-- g:401920081 -->

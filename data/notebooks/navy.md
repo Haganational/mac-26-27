@@ -1,6 +1,6 @@
 # Jamal Pierce, The Annapolis Ledger
 
-_Navy (Patriot). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-19._
+_Navy (Patriot). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-20._
 
 ## Who they are
 
@@ -68,7 +68,7 @@ Jamal Pierce edits The Annapolis Ledger and reads a basketball game the way a sa
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -103,3 +103,4 @@ Jamal Pierce edits The Annapolis Ledger and reads a basketball game the way a sa
 - 2026-12-13: Social recap posted (W 76-73 vs West Florida Argonauts): https://hardwoodbricks.com/asun/games/401921246.html <!-- post:401921246:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401921247.html <!-- post:401921247:preview -->
 - 2026-12-19: L 60-71 vs Presbyterian Blue Hose. Barometer 39 (testy). <!-- g:401921247 -->
+- 2026-12-20: Social recap posted (L 60-71 vs Presbyterian Blue Hose): https://hardwoodbricks.com/bigsouth/games/401921247.html <!-- post:401921247:recap -->

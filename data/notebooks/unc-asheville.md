@@ -1,6 +1,6 @@
 # Fern Whitaker, The Asheville Dispatch
 
-_UNC Asheville (Big South). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-19._
+_UNC Asheville (Big South). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-20._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Fern Whitaker edits The Asheville Dispatch and reviews Bulldogs basketball like 
 
 ## Barometer
 
-**43 of 100, testy.** Record 5-8 (0-0 in conference), streak L2, last five WWWLL.
+**32 of 100, testy.** Record 5-9 (0-0 in conference), streak L3, last five WWLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Fern editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Fern editorializes: 71% of stories right now.
 
 ## School and town
 
@@ -104,3 +104,4 @@ Fern Whitaker edits The Asheville Dispatch and reviews Bulldogs basketball like 
 - 2026-12-17: L 58-76 at Queens University Royals. Barometer 43 (testy). <!-- g:401922236 -->
 - 2026-12-17: Social recap posted (L 58-76 vs Queens University Royals): https://hardwoodbricks.com/asun/games/401922236.html <!-- post:401922236:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401920969.html <!-- post:401920969:preview -->
+- 2026-12-19: L 63-93 vs Morehead State Eagles. Barometer 32 (testy). <!-- g:401920969 -->

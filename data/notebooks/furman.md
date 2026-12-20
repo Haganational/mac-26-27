@@ -1,6 +1,6 @@
 # Grady Pinckney, The Greenville Messenger
 
-_Furman (SoCon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-19._
+_Furman (SoCon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-20._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Grady Pinckney supervised a textile mill shift in Greenville for twenty years an
 
 ## Barometer
 
-**76 of 100, buoyant.** Record 11-2 (1-0 in conference), streak W3, last five WLWWW.
+**82 of 100, giddy.** Record 12-2 (2-0 in conference), streak W4, last five LWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Grady editorializes: 76% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Grady editorializes: 80% of stories right now.
 
 ## School and town
 
@@ -104,3 +104,4 @@ Grady Pinckney supervised a textile mill shift in Greenville for twenty years an
 - 2026-12-16: W 106-67 vs Tennessee Wesleyan Bulldogs. Barometer 76 (buoyant). <!-- g:401926115 -->
 - 2026-12-17: Social recap posted (W 106-67 vs Tennessee Wesleyan Bulldogs): https://hardwoodbricks.com/socon/games/401926115.html <!-- post:401926115:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/socon/games/401911827.html <!-- post:401911827:preview -->
+- 2026-12-19: W 78-60 vs Western Carolina. Barometer 82 (giddy). <!-- g:401911827 -->

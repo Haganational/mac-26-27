@@ -1,6 +1,6 @@
 # Zelda Vance, The Fairfax Courant
 
-_George Mason (A-10). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-19._
+_George Mason (A-10). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-20._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Zelda Vance grew up in Fairfax, the daughter of a federal accountant and a dance
 
 ## Barometer
 
-**70 of 100, buoyant.** Record 9-2 (0-0 in conference), streak W2, last five WWLWW.
+**59 of 100, steady.** Record 9-3 (0-0 in conference), streak L1, last five WLWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Zelda editorializes: 72% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Zelda editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -102,3 +102,4 @@ Zelda Vance grew up in Fairfax, the daughter of a federal accountant and a dance
 - 2026-12-12: W 79-70 vs Old Dominion Monarchs. Barometer 70 (buoyant). <!-- g:401920080 -->
 - 2026-12-12: Social recap posted (W 79-70 vs Old Dominion Monarchs): https://hardwoodbricks.com/a10/games/401920080.html <!-- post:401920080:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/a10/games/401920081.html <!-- post:401920081:preview -->
+- 2026-12-19: L 56-66 vs (neutral) Towson Tigers. Barometer 59 (steady). <!-- g:401920081 -->

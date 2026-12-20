@@ -1,6 +1,6 @@
 # Rhett Caldwell, The Chattanooga Ledger
 
-_Chattanooga (SoCon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-19._
+_Chattanooga (SoCon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-20._
 
 ## Who they are
 
@@ -69,7 +69,7 @@ Rhett Caldwell spent eighteen years as a conductor on a vintage excursion railro
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -103,3 +103,4 @@ Rhett Caldwell spent eighteen years as a conductor on a vintage excursion railro
 - 2026-12-17: Social recap posted (W 74-63 vs South Carolina State Bulldogs): https://hardwoodbricks.com/socon/games/401920981.html <!-- post:401920981:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/socon/games/401911828.html <!-- post:401911828:preview -->
 - 2026-12-19: L 73-79 vs Mercer. Barometer 61 (steady). <!-- g:401911828 -->
+- 2026-12-20: Social recap posted (L 73-79 vs Mercer): https://hardwoodbricks.com/socon/games/401911828.html <!-- post:401911828:recap -->
