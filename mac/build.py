@@ -1079,12 +1079,18 @@ def render_weekly(env: Environment, data: dict[str, Any], dispatches: list[dict[
             ctx["photo"] = pp.get("image") or weekly.photo(ctx["issue"], list(TEAMS), {k: b for t in TEAMS if (b := local.backdrop(t.key)) for k in [t.key]})
             if ctx["photo"]:
                 local.publish(SITE_DIR.joinpath(*[".."] * LEAGUE.path.count("/")).resolve())
+        ctx["art"] = weekly.lead_art(ctx["issue"], LEAGUE.key, list(TEAMS))
         kw = dict(d=data, accent=pp["accent"] if pp else hub.CONF_COLORS.get(LEAGUE.key, "#a8441c"),
                   path_front=f"weekly/{f.stem}.html", has_archive=bool(pages), volume=weekly.VOLUME, **ctx)
         (SITE_DIR / "weekly" / f"{f.stem}.html").write_text(tpl.render(
             root="../", path=f"weekly/{f.stem}.html", others=[{**o, "href": "../" + o["href"]} for o in others], **kw))
         if i == len(files) - 1:
             (SITE_DIR / "weekly.html").write_text(tpl.render(root="", path="weekly.html", latest=True, others=others, **kw))
+            cards = weekly.gallery(LEAGUE.key, list(TEAMS))
+            if cards:  # the conference's team cards, one page, linked from the issue (never all teams on the issue itself)
+                weekly.publish_art(SITE_DIR.joinpath(*[".."] * LEAGUE.path.count("/")).resolve(), LEAGUE.key)
+                (SITE_DIR / "weekly" / "cards.html").write_text(tpl.render(
+                    root="../", path="weekly/cards.html", cards_index=cards, others=[{**o, "href": "../" + o["href"]} for o in others], **kw))
             if pages:  # the archive index rides on the newest issue's paper
                 (SITE_DIR / "weekly" / "pages.html").write_text(tpl.render(
                     root="../", path="weekly/pages.html", pages_index=pages, others=[{**o, "href": "../" + o["href"]} for o in others], **kw))

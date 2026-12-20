@@ -1,0 +1,52 @@
+name: Weekly team art
+
+# Graphics desk refresh (Dec 2026): around 3:30 AM ET, rebuild the team cards for the conferences whose
+# BricksIt Weekly papers come out today (tools/weekly_art/refresh.py), so the 5:45 AM issue run has cards
+# dated to this morning. The Ivy keeps the desk's hand-built beta cards. If this run fails or fires late,
+# last week's cards stay (the page holds any card more than 8 days older than its issue).
+on:
+  schedule:
+    - cron: "30 8 * * *"
+  workflow_dispatch:
+    inputs:
+      day:
+        description: "weekday to rebuild (blank = today's in ET)"
+        default: ""
+  pull_request:
+    paths: ["tools/weekly_art/**", ".github/workflows/weekly_art.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-art
+  cancel-in-progress: false
+
+jobs:
+  art:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      CHROME_BIN: /usr/bin/google-chrome
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Build today's cards
+        run: |
+          day="${{ github.event.inputs.day }}"
+          [ -n "$day" ] || day=$(TZ=America/New_York date +%a)
+          git pull -q --ff-only origin "${GITHUB_HEAD_REF:-main}" || true
+          python tools/weekly_art/refresh.py --day "$day"
+      - name: Commit the cards
+        if: github.event_name != 'pull_request'
+        run: |
+          git config user.name "mac-collector"
+          git config user.email "mac-collector@users.noreply.github.com"
+          git add weeklyart
+          git diff --cached --quiet && { echo "no card changes"; exit 0; }
+          git commit -m "weekly art: $(TZ=America/New_York date +%a) cards $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push || { git pull --rebase origin main && git push; }

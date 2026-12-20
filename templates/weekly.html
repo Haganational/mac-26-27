@@ -8,6 +8,8 @@
 {% set pname = paper.plain if paper else name %}
 {% if only %}{% set page_title %}{{ only.title or only.kicker }}: {{ only.kicker }}, {{ pname }} · Vol. {{ only.volume }}, No. {{ only.first }}{% endset %}
 {% set page_desc %}{{ only.deck or (only.kicker ~ " from " ~ pname ~ ", the " ~ LG ~ " weekly. By " ~ only.byline ~ ".") }}{% endset %}
+{% elif cards_index %}{% set page_title %}{{ pname }}: team cards · every {{ LG }} team{% endset %}
+{% set page_desc %}One card per {{ LG }} men's basketball team from {{ pname }}, each with its stat, its date and its source.{% endset %}
 {% elif pages_index %}{% set page_title %}{{ pname }}: the archive · Buried Copy and Nuisance Notes{% endset %}
 {% set page_desc %}Every Page 2 essay and back cover from {{ pname }}, the {{ LG }} weekly, by volume and number.{% endset %}
 {% else %}{% set page_title %}{{ pname }}: {{ LG }} · Edition {{ issue.edition }}{% endset %}
@@ -147,6 +149,17 @@
     .bw.side-left .bw-chart { order: -1; }
     .pp-timber .bw-ear, .pp-american .bw-ear, .pp-tower .bw-ear, .pp-footnote .bw-ear, .pp-rail .bw-ear { min-width: 128px; }
   }
+  /* Team art (graphics desk, Dec 2026): the 4:5 card of the team the lead discusses, beside the story, dated in its caption. */
+  .bw-art { float: right; width: min(38%, 300px); margin: 4px 0 12px 20px; }
+  .bw-art img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; border: 1px solid var(--rule2); box-shadow: 0 1px 0 var(--rule2); }
+  .bw-art figcaption { font: 12px/1.4 var(--sans); color: var(--ink2); margin-top: 6px; }
+  .bw-lead .bw-body::after { content: ""; display: block; clear: both; }
+  @media (max-width: 640px) { .bw-art { float: none; width: min(100%, 380px); margin: 6px auto 16px; } }
+  .bw-cards-note { font: 13px/1.5 var(--sans); color: var(--ink2); margin: 12px 0 16px; max-width: 70ch; }
+  .bw-cards-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 22px 18px; }
+  .bw-cards-grid figure { margin: 0; scroll-margin-top: 80px; }
+  .bw-cards-grid img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; border: 1px solid var(--rule2); }
+  .bw-cards-grid figcaption { font: 12px/1.4 var(--sans); color: var(--ink2); margin-top: 6px; }
   /* Photo above the fold: a wide plate under the headline, credited like a wire photo. */
   .bw-photo { margin: 0 0 14px; }
   .bw-photo img { display: block; width: 100%; aspect-ratio: 16 / 7; object-fit: cover; filter: grayscale(.35) sepia(.18) contrast(1.04); border: 1px solid var(--rule2); }
@@ -723,7 +736,7 @@
   </div>
   {% endif %}
 
-  {% if not only and not pages_index %}
+  {% if not only and not pages_index and not cards_index %}
   {% if photo and paper.banner and not paper.sky %}{{ photo_fig(" bw-banner") }}{% endif %}
   <div class="bw-top">
     <div class="bw-lead">
@@ -732,6 +745,8 @@
       <p class="bw-deck">{{ lead.deck }}</p>
       {% if photo and not paper.banner and not paper.sky %}{{ photo_fig() }}{% endif %}
       <p class="bw-by">By the Hardwood Bricks desk</p>
+      {% if art %}<figure class="bw-art"><a href="{{ root }}weekly/cards.html#{{ art.team_key }}"><img src="{{ root }}{{ site_up }}{{ art.src }}" alt="{{ art.alt }}" width="1200" height="1500" loading="lazy"></a>
+        <figcaption>{{ art.caption }}</figcaption></figure>{% endif %}
       <div class="bw-body">{% for p in lead.paras %}<p>{{ p|safe }}</p>{% endfor %}</div>
     </div>
     <aside class="bw-col" aria-label="{{ column.label or 'The Column' }}">
@@ -773,13 +788,20 @@
 
   {% endif %}
 
+  {% if cards_index %}
+  <section class="bw-p2 bw-cards" id="cards" aria-label="Team cards">
+    <div class="bw-p2-strip"><span>Team cards</span><span>Every {{ LG }} team, one stat each</span><span>{% set s = cards_index[0].snapshot %}{% if s %}Through {{ s.strftime("%b. %-d") }}{% endif %}</span></div>
+    <p class="bw-cards-note">Each card counts every completed game in our final-score feed, including games against non-Division I opponents; none is a conference-only split, and road wins leave out neutral sites.</p>
+    <div class="bw-cards-grid">{% for c in cards_index %}<figure id="{{ c.team_key }}"><img src="{{ root }}{{ site_up }}{{ c.src }}" alt="{{ c.alt }}" width="1200" height="1500" loading="lazy"><figcaption>{{ c.caption }}</figcaption></figure>{% endfor %}</div>
+  </section>
+  {% endif %}
   {% if pages_index %}
   <section class="bw-p2 bw-arch" id="archive" aria-label="The archive">
     <div class="bw-p2-strip"><span>The archive</span><span>Buried Copy · Nuisance Notes</span><span>Vol. {{ volume }}</span></div>
     <ol class="bw-arch-list">{% for x in pages_index %}<li><a href="{{ root }}{{ x.href }}"><span>Vol. {{ x.volume }}, No. {{ x.first }} · {{ x.page }} · {{ x.kicker }}</span><b>{{ x.title or x.kicker }}</b>{% if x.deck %}<i>{{ x.deck }}</i>{% endif %}</a></li>{% endfor %}</ol>
   </section>
   {% endif %}
-  {% for x in ([only] if only else ([] if pages_index else extras)) %}
+  {% for x in ([only] if only else ([] if pages_index or cards_index else extras)) %}
   <section class="bw-p2 bw-{{ x.kind }}" id="{{ 'page-2' if x.kind == 'buried' else 'back-cover' }}" aria-label="{{ x.page }}: {{ x.kicker }}">
     <div class="bw-p2-strip"><span>{{ x.page }}</span><span>{{ x.kicker }}</span><span>Vol. {{ x.volume }}, No. {{ x.first }}{% if not only %} · {{ dateline }}{% endif %}</span></div>
     <div class="bw-p2-head">
@@ -798,7 +820,7 @@
 
   <div class="bw-foot">
     <span class="bw-foot-way"><a href="{{ root }}{{ home }}">&larr; Back to the {{ LG }} front page</a> · <a href="{{ root }}{{ site_up }}index.html">Hardwood Bricks home</a></span>
-    <span>{% if has_archive %}<a href="{{ root }}weekly/pages.html">The archive: every Page 2 and back cover</a> · {% endif %}{{ name }} runs one edition per conference, with a new issue most weeks of the season. Ratings as of this page's last build.</span>
+    <span><a href="{{ root }}weekly/cards.html">Team cards: every {{ LG }} team</a> · {% if has_archive %}<a href="{{ root }}weekly/pages.html">The archive: every Page 2 and back cover</a> · {% endif %}{{ name }} runs one edition per conference, with a new issue most weeks of the season. Ratings as of this page's last build.</span>
     <span>{% for o in others %}<a href="{{ o.href }}">{{ o.short }} edition</a>{% if not loop.last %} · {% endif %}{% endfor %}</span>
   </div>
 </article>

@@ -47,3 +47,11 @@ today's conferences (Eastern date).
 - `**bold**` and `*italic*` are the only markup.
 - Spreads: say who was favored and by how much ("Dayton, favored by 6.5, won by 2 and
   didn't cover"). The model's numbers are "our model", ratings are "per 100 possessions".
+
+- **Team art** (graphics desk, Dec 2026): every team has a 4:5 card in `weeklyart/<key>/`, listed in
+  `weeklyart/manifest.json`. The issue shows the card of the first team the lead's kicker, headline or deck names.
+  Set `"art": "<team key>"` to pick the team the lead is actually about, or `"art": ""` for none. Never use a
+  conference's first team as a default. The card is an asset, not a source: don't take stats for the story from it.
+  A card dated after the issue, or more than 8 days before it, is held automatically and `check` flags a named one.
+  All of a conference's cards live on `weekly/cards.html`, linked from the foot of the issue.
+  The cards for the day's conferences are rebuilt around 3:30 AM ET (workflow weekly_art.yml); pull main before writing.

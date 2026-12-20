@@ -51,8 +51,10 @@ ROUTES = {
     # One-off announcements Matthew asks for (announce/<slug>/announce.json, workflow announce.yml):
     # a live push, so Threads too.
     "announce": ("instagram", "facebook", "threads", "bluesky"),
+    # One BricksIt Weekly team card a day after 8:30 AM ET (Matthew, Dec 19 2026), mac/teamart.py.
+    "teamart": ("instagram", "facebook", "bluesky"),
 }
-NAMES = {"potn": "Players of the Night", "bricked": "Bricked", "slate": "Tonight's Four", "desk": "Beat the Desk", "announce": "Announcement"}
+NAMES = {"potn": "Players of the Night", "bricked": "Bricked", "slate": "Tonight's Four", "desk": "Beat the Desk", "announce": "Announcement", "teamart": "Team card"}
 IG_MAX, TH_MAX, BSKY_MAX = 10, 20, 4
 # Instagram has answered "action blocked" (code 4, subcode 2207051, its spam flag) to every card since at least
 # Nov 25 2026. Matthew, Dec 12: rest the cards there for a week, then Players of the Night only. Announcements
@@ -62,7 +64,7 @@ IG_REST_UNTIL = "2026-12-19"
 
 def ig_resting(kind: str, today: str | None = None) -> bool:
     day = today or datetime.now(ZoneInfo("America/New_York")).date().isoformat()
-    return kind != "announce" and day < IG_REST_UNTIL
+    return kind not in ("announce", "teamart") and day < IG_REST_UNTIL
 
 
 def first_line(text: str) -> str:

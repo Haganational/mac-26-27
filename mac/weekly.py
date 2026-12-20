@@ -6,7 +6,8 @@ Each issue is a hand-edited file, data/weekly/<league key>/<NNN>.json:
      "lead":   {"kicker", "headline", "deck", "body": [paragraphs]},
      "column": {"dispatch": "<Fieldhouse Notes slug>"}            # a contributor's column, or
                {"label": "Look Ahead", "title", "byline", "body": [paragraphs]},
-     "notes":  [{"headline", "body"}, ...]}                       # below the fold
+     "notes":  [{"headline", "body"}, ...],                       # below the fold
+     "art":    "<team key>"}            # optional: the team graphic beside the lead (else the team the lead names)
 
 The infographic (the model's pecking order, with each team's record) is drawn from the
 build's own data, so it is always current to the issue's build. The page is weekly.html in
@@ -349,6 +350,89 @@ def photo(issue: dict[str, Any], teams: list[Any], backdrops: dict[str, dict[str
     return {**backdrops[t.key], "team": t.short}
 
 
+# ------------------------------------------------------------------ team art (graphics desk, Dec 19 2026)
+# One 4:5 graphic per team (1200 x 1500 WebP) in weeklyart/<conference>/, with weeklyart/manifest.json giving each
+# its headline, stat, alt text, source and snapshot. Rules from the desk's START-HERE: the lead shows the team the
+# lead actually discusses (never a conference's first row), the art carries its date and metric, and art that
+# would contradict the issue (snapshot after the issue, or more than ART_MAX_AGE days before it) is held.
+ART_DIR = Path(__file__).resolve().parent.parent / "weeklyart"
+ART_MAX_AGE = 8
+
+
+def art_manifest(root: Path = ART_DIR) -> dict[str, dict[str, dict[str, Any]]]:
+    f = root / "manifest.json"
+    return json.loads(f.read_text()) if f.exists() else {}
+
+
+def _snap(row: dict[str, Any]) -> date | None:
+    try:
+        return date.fromisoformat((row.get("snapshot") or "")[:10])
+    except ValueError:
+        return None
+
+
+def art_card(row: dict[str, Any], root_up: str = "") -> dict[str, Any]:
+    """A manifest row ready for the page: image path from the site root, alt text, and a dated caption."""
+    snap = _snap(row)
+    when = snap.strftime("%b. %-d, %Y").replace("May.", "May").replace("Jun.", "June").replace("Jul.", "July") if snap else ""
+    if row.get("stat") == "Ivy beta":
+        caption = f"Official Ivy League overall stats through {when}."
+    else:
+        caption = f"{row.get('stat', '')}: {row.get('value', '')}. {row.get('supporting', '')} All completed games through {when}, from our final-score feed."
+    return {"team_key": row["team_key"], "team": row["team"], "src": f"{root_up}weeklyart/{row['asset']}",
+            "alt": row.get("alt", ""), "headline": row.get("headline", ""), "caption": caption, "snapshot": snap,
+            "source": row.get("stat_source_url", "")}
+
+
+def art_ok(row: dict[str, Any], issue_date: str) -> bool:
+    """True when the art's snapshot can sit beside an issue of this date without contradicting it."""
+    snap = _snap(row)
+    try:
+        day = date.fromisoformat(issue_date)
+    except (TypeError, ValueError):
+        return False
+    return bool(snap) and 0 <= (day - snap).days <= ART_MAX_AGE
+
+
+def lead_art(issue: dict[str, Any], league_key: str, teams: list[Any], manifest: dict[str, Any] | None = None) -> dict[str, Any] | None:
+    """The team graphic for the lead: issue["art"] names it (a team key; false/"" for none), else the first of
+    the conference's teams the kicker, headline or deck names. None when nothing fits or the art is held."""
+    rows = (art_manifest() if manifest is None else manifest).get(league_key) or {}
+    pick = issue.get("art", None)
+    if isinstance(pick, dict):
+        pick = pick.get("team")
+    if pick is None:
+        lead = issue.get("lead") or {}
+        text = " ".join([lead.get("kicker", ""), lead.get("headline", ""), lead.get("deck", "")])
+        hits = sorted(((text.find(t.short), t.key) for t in teams if t.short in text and t.key in rows))
+        pick = hits[0][1] if hits else None
+    row = rows.get(pick) if pick else None
+    if not row or not art_ok(row, issue.get("date", "")):
+        return None
+    return art_card(row)
+
+
+def publish_art(site_root: Path, league_key: str, root: Path = ART_DIR) -> int:
+    """Copy this conference's team art to <site root>/weeklyart/<conference>/ (edition pages reach it through site_up)."""
+    import shutil
+    src = root / league_key
+    if not src.is_dir():
+        return 0
+    dest = Path(site_root) / "weeklyart" / league_key
+    dest.mkdir(parents=True, exist_ok=True)
+    n = 0
+    for p in src.glob("*.webp"):
+        shutil.copy2(p, dest / p.name)
+        n += 1
+    return n
+
+
+def gallery(league_key: str, teams: list[Any], manifest: dict[str, Any] | None = None) -> list[dict[str, Any]]:
+    """Every team's card for the conference's team-card page, in site order."""
+    rows = (art_manifest() if manifest is None else manifest).get(league_key) or {}
+    return [art_card(rows[t.key]) for t in teams if t.key in rows]
+
+
 # ------------------------------------------------------------------ the weekly rotation
 # One issue per conference per week, four conferences a morning (three on Sunday), so each
 # day's run stays small and a bad day costs four conferences, not 27. Every issue covers its
@@ -397,6 +481,15 @@ def check(issue: dict[str, Any], league_key: str, root: Path = WEEKLY_DIR, path:
     notes = issue.get("notes") or []
     if not (3 <= len(notes) <= 5) or not all((n.get("headline") or "").strip() and (n.get("body") or "").strip() for n in notes):
         bad.append("notes needs 3 to 5 items, each with a headline and body")
+    pick = issue.get("art")
+    if isinstance(pick, dict):
+        pick = pick.get("team")
+    if pick:
+        row = (art_manifest().get(league_key) or {}).get(pick)
+        if not row:
+            bad.append(f"art: no team graphic for {pick!r} in {league_key}")
+        elif not art_ok(row, issue.get("date", "")):
+            bad.append(f"art: {pick} graphic is dated {row.get('snapshot', '')[:10]}, too far from the issue date; drop \"art\" or refresh it")
     return bad
 
 
