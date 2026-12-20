@@ -102,5 +102,5 @@ Zelda Vance grew up in Fairfax, the daughter of a federal accountant and a dance
 - 2026-12-12: W 79-70 vs Old Dominion Monarchs. Barometer 70 (buoyant). <!-- g:401920080 -->
 - 2026-12-12: Social recap posted (W 79-70 vs Old Dominion Monarchs): https://hardwoodbricks.com/a10/games/401920080.html <!-- post:401920080:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/a10/games/401920081.html <!-- post:401920081:preview -->
-- 2026-12-19: L 56-66 vs (neutral) Towson Tigers. Barometer 59 (steady). <!-- g:401920081 -->
-- 2026-12-20: Social recap posted (L 56-66 vs Towson Tigers): https://hardwoodbricks.com/a10/games/401920081.html <!-- post:401920081:recap -->
+- 2026-12-19: W 66-56 vs (neutral) Towson Tigers. <!-- g:401920081 -->
+- 2026-12-20: Social recap posted (wrongly as L 56-66 vs Towson Tigers; corrected Dec 20: W 66-56): https://hardwoodbricks.com/a10/games/401920081.html <!-- post:401920081:recap -->

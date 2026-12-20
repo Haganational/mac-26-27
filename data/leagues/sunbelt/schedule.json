@@ -7377,7 +7377,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "SWAC TV",
+     "kind": "Streaming",
+     "market": ""
+    }
+   ],
    "tickets": null,
    "venue": "Fredrick C. Hobdy Assembly Center",
    "venue_city": "Grambling",
@@ -7401,7 +7407,11 @@
    "status": "STATUS_SCHEDULED",
    "completed": false,
    "live": false,
-   "detail": ""
+   "detail": "",
+   "corrected": {
+    "why": "App State at Grambling, Dec. 21, 2026, 2 p.m. ET, streams on SWAC TV (tv.swac.org) per both schools' live-event pages. Corrections Desk HB-2026-12-20-02.",
+    "source": "https://gsutigers.com/coverage"
+   }
   },
   {
    "game_id": "401918460",
