@@ -27,9 +27,9 @@ Wendell Ashby piloted cargo ships up the Columbia and the Willamette for twenty-
 
 ## Barometer
 
-**38 of 100, testy.** Record 6-7 (0-0 in conference), streak L2, last five LWWLL.
+**31 of 100, testy.** Record 6-8 (0-0 in conference), streak L3, last five WWLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Capt. editorializes: 68% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Capt. editorializes: 72% of stories right now.
 
 ## School and town
 
@@ -106,3 +106,4 @@ Wendell Ashby piloted cargo ships up the Columbia and the Willamette for twenty-
 - 2026-12-17: L 68-75 at Utah Utes. Barometer 38 (testy). <!-- g:401917576 -->
 - 2026-12-17: Social recap posted (L 68-75 vs Utah Utes): https://hardwoodbricks.com/wcc/games/401917576.html <!-- post:401917576:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/mw/games/401917580.html <!-- post:401917580:preview -->
+- 2026-12-20: L 59-63 vs Wyoming Cowboys. Barometer 31 (testy). <!-- g:401917580 -->

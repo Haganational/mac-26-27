@@ -4776,7 +4776,7 @@
     "key": null,
     "name": "Loyola Marymount Lions",
     "abbr": "LMU",
-    "score": 26,
+    "score": 37,
     "winner": null
    },
    "away": {
@@ -4784,13 +4784,13 @@
     "key": "csu-bakersfield",
     "name": "Cal State Bakersfield Roadrunners",
     "abbr": "CSUB",
-    "score": 31,
+    "score": 59,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "5:14 - 1st"
+   "detail": "10:36 - 2nd"
   },
   {
    "game_id": "401920302",
@@ -4821,7 +4821,7 @@
     "key": "csun",
     "name": "Cal State Northridge Matadors",
     "abbr": "CSUN",
-    "score": null,
+    "score": 31,
     "winner": null
    },
    "away": {
@@ -4829,13 +4829,13 @@
     "key": null,
     "name": "La Sierra Golden Eagles",
     "abbr": "LSIU",
-    "score": null,
+    "score": 13,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "9:58 - 1st"
   },
   {
    "game_id": "401920163",
@@ -10498,5 +10498,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-20T02:35:28+00:00"
+ "live_at": "2026-12-20T03:22:15+00:00"
 }

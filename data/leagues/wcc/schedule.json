@@ -5637,21 +5637,21 @@
     "key": "portland",
     "name": "Portland Pilots",
     "abbr": "PORT",
-    "score": 52,
-    "winner": null
+    "score": 59,
+    "winner": false
    },
    "away": {
     "espn_id": "2751",
     "key": null,
     "name": "Wyoming Cowboys",
     "abbr": "WYO",
-    "score": 52,
-    "winner": null
+    "score": 63,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "6:55 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917581",
@@ -5682,7 +5682,7 @@
     "key": "loyola-marymount",
     "name": "Loyola Marymount Lions",
     "abbr": "LMU",
-    "score": 26,
+    "score": 42,
     "winner": null
    },
    "away": {
@@ -5690,13 +5690,13 @@
     "key": null,
     "name": "Cal State Bakersfield Roadrunners",
     "abbr": "CSUB",
-    "score": 41,
+    "score": 65,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "1:26 - 1st"
+   "detail": "7:59 - 2nd"
   },
   {
    "game_id": "401917582",
@@ -9840,5 +9840,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-20T02:42:15+00:00"
+ "live_at": "2026-12-20T03:29:37+00:00"
 }

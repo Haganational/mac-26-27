@@ -4677,7 +4677,7 @@
     "key": null,
     "name": "Tulsa Golden Hurricane",
     "abbr": "TLSA",
-    "score": 23,
+    "score": 46,
     "winner": null
    },
    "away": {
@@ -4685,13 +4685,13 @@
     "key": "utah-state",
     "name": "Utah State Aggies",
     "abbr": "USU",
-    "score": 34,
+    "score": 57,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "3:19 - 1st"
+   "detail": "11:42 - 2nd"
   },
   {
    "game_id": "401921677",
@@ -4722,7 +4722,7 @@
     "key": "san-diego-state",
     "name": "San Diego State Aztecs",
     "abbr": "SDSU",
-    "score": null,
+    "score": 11,
     "winner": null
    },
    "away": {
@@ -4730,13 +4730,13 @@
     "key": null,
     "name": "BYU Cougars",
     "abbr": "BYU",
-    "score": null,
+    "score": 2,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:54 - 1st"
   },
   {
    "game_id": "401923266",
@@ -8520,5 +8520,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-20T02:40:59+00:00"
+ "live_at": "2026-12-20T03:28:21+00:00"
 }
