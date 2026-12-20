@@ -173,6 +173,8 @@ def top_notes(day: Date, now: datetime) -> list[dict[str, Any]]:
         meta, body = notes.parse(path.read_text(encoding="utf-8"))
         if meta.get("draft", "").lower() in ("true", "yes", "1") or not body.strip():
             continue
+        if (meta.get("kind") or "").strip().lower() == "wire":
+            continue  # wire stories (AAO) have their own pages; the top of the issue is Matthew's copy and notes
         try:
             pub = datetime.fromisoformat(notes._published(meta, path.stem))
         except ValueError:

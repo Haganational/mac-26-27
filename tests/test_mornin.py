@@ -138,3 +138,15 @@ def test_email_and_record_use_the_pressed_card(tmp_path, monkeypatch):
     assert after["card"]["as_of"] == "2026-12-16T12:52:00+00:00"
     at_press = mornin.build_data("2026-12-16", mornin.press_time(date(2026, 12, 16)))
     assert at_press["card"]["as_of"] == "x"
+
+
+def test_wire_stories_stay_out_of_the_top(tmp_path, monkeypatch):
+    """Dec 20 2026: 43 AAO wire stories ran as "From the Fieldhouse" bites above the plays. The top is Matthew's."""
+    from datetime import date, datetime, timezone
+    from mac import notes
+    head = "---\n{}title: {}\nauthor: Matthew Hagan\nleague: mac\ndate: 2026-12-19\n---\n\nEastern gave Louisville all it could handle.\n"
+    (tmp_path / "2026-12-19-habhab-1548.md").write_text(head.format("", "Habhab Has Game"), encoding="utf-8")
+    (tmp_path / "2026-12-19-aao-the-navy-1040.md").write_text(head.format("kind: wire\n", "The Navy"), encoding="utf-8")
+    monkeypatch.setattr(notes, "NOTES_DIR", tmp_path)
+    top = mornin.top_notes(date(2026, 12, 20), datetime(2026, 12, 20, 15, 0, tzinfo=timezone.utc))
+    assert [n["title"] for n in top] == ["Habhab Has Game"]
