@@ -27,9 +27,9 @@ Lars Haugen has had football season tickets since he was eight and still measure
 
 ## Barometer
 
-**29 of 100, despondent.** Record 4-11 (0-0 in conference), streak L2, last five LLWLL.
+**42 of 100, testy.** Record 5-11 (0-0 in conference), streak W1, last five LWLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Lars editorializes: 73% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Lars editorializes: 65% of stories right now.
 
 ## School and town
 
@@ -108,3 +108,4 @@ Lars Haugen has had football season tickets since he was eight and still measure
 - 2026-12-13: L 73-94 at Illinois State Redbirds. Barometer 29 (despondent). <!-- g:401927376 -->
 - 2026-12-14: Social recap posted (L 73-94 vs Illinois State Redbirds): https://hardwoodbricks.com/mvc/games/401927376.html <!-- post:401927376:recap -->
 - 2026-12-19: Social preview posted: https://hardwoodbricks.com/bigsky/games/401922026.html <!-- post:401922026:preview -->
+- 2026-12-20: W 89-68 vs Idaho State Bengals. Barometer 42 (testy). <!-- g:401922026 -->

@@ -27,7 +27,7 @@ Darius Hill is a forester who spent twenty years walking the woods around Lorman
 
 ## Barometer
 
-**7 of 100, despondent.** Record 0-12 (0-0 in conference), streak L12, last five LLLLL.
+**6 of 100, despondent.** Record 0-13 (0-0 in conference), streak L13, last five LLLLL.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Darius editorializes: 87% of stories right now.
 
@@ -50,7 +50,7 @@ Darius Hill is a forester who spent twenty years walking the woods around Lorman
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -83,3 +83,5 @@ Darius Hill is a forester who spent twenty years walking the woods around Lorman
 - 2026-12-17: L 56-119 at Miami Hurricanes. Barometer 7 (despondent). <!-- g:401921725 -->
 - 2026-12-17: Social recap posted (L 56-119 vs Miami Hurricanes): https://hardwoodbricks.com/swac/games/401921725.html <!-- post:401921725:recap -->
 - 2026-12-19: Social preview posted: https://hardwoodbricks.com/swac/games/401916311.html <!-- post:401916311:preview -->
+- 2026-12-20: L 59-113 at Minnesota Golden Gophers. Barometer 6 (despondent). <!-- g:401916311 -->
+- 2026-12-20: Social recap posted (L 59-113 vs Minnesota Golden Gophers): https://hardwoodbricks.com/swac/games/401916311.html <!-- post:401916311:recap -->

@@ -5916,21 +5916,21 @@
     "key": null,
     "name": "Minnesota Golden Gophers",
     "abbr": "MINN",
-    "score": 55,
-    "winner": null
+    "score": 113,
+    "winner": true
    },
    "away": {
     "espn_id": "2016",
     "key": "alcorn",
     "name": "Alcorn State Braves",
     "abbr": "ALCN",
-    "score": 27,
-    "winner": null
+    "score": 59,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "19:41 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911259",
@@ -5961,7 +5961,7 @@
     "key": null,
     "name": "Saint Louis Billikens",
     "abbr": "SLU",
-    "score": null,
+    "score": 36,
     "winner": null
    },
    "away": {
@@ -5969,13 +5969,13 @@
     "key": "jackson-state",
     "name": "Jackson State Tigers",
     "abbr": "JKST",
-    "score": null,
+    "score": 17,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401918062",
@@ -6006,7 +6006,7 @@
     "key": null,
     "name": "California Golden Bears",
     "abbr": "CAL",
-    "score": 5,
+    "score": 53,
     "winner": null
    },
    "away": {
@@ -6014,13 +6014,13 @@
     "key": "southern-u",
     "name": "Southern Jaguars",
     "abbr": "SOU",
-    "score": 1,
+    "score": 20,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "18:11 - 1st"
+   "detail": "0:32 - 1st"
   },
   {
    "game_id": "401925835",
@@ -10961,5 +10961,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-20T20:05:19+00:00"
+ "live_at": "2026-12-20T21:00:09+00:00"
 }

@@ -27,9 +27,9 @@ Siobhan Kelly taught high school English in the Bronx, graded essays on the 1 tr
 
 ## Barometer
 
-**65 of 100, buoyant.** Record 6-7 (0-2 in conference), streak W3, last five LLWWW.
+**73 of 100, buoyant.** Record 7-7 (0-2 in conference), streak W4, last five LWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Siobhan editorializes: 69% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Siobhan editorializes: 74% of stories right now.
 
 ## School and town
 
@@ -63,7 +63,7 @@ Siobhan Kelly taught high school English in the Bronx, graded essays on the 1 tr
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -101,3 +101,5 @@ Siobhan Kelly taught high school English in the Bronx, graded essays on the 1 tr
 - 2026-12-18: W 81-71 at Wagner Seahawks. Barometer 65 (buoyant). <!-- g:401924782 -->
 - 2026-12-18: Social recap posted (W 81-71 vs Wagner Seahawks): https://hardwoodbricks.com/metro/games/401924782.html <!-- post:401924782:recap -->
 - 2026-12-19: Social preview posted: https://hardwoodbricks.com/metro/games/401923313.html <!-- post:401923313:preview -->
+- 2026-12-20: W 64-55 at New Hampshire Wildcats. Barometer 73 (buoyant). <!-- g:401923313 -->
+- 2026-12-20: Social recap posted (W 64-55 vs New Hampshire Wildcats): https://hardwoodbricks.com/metro/games/401923313.html <!-- post:401923313:recap -->

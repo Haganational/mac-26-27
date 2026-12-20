@@ -7307,7 +7307,7 @@
     "key": "duquesne",
     "name": "Duquesne Dukes",
     "abbr": "DUQ",
-    "score": 13,
+    "score": 46,
     "winner": null
    },
    "away": {
@@ -7315,13 +7315,13 @@
     "key": null,
     "name": "Niagara Purple Eagles",
     "abbr": "NIA",
-    "score": 20,
+    "score": 53,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "10:36 - 1st"
+   "detail": "11:47 - 2nd"
   },
   {
    "game_id": "401911207",
@@ -7352,7 +7352,7 @@
     "key": "fordham",
     "name": "Fordham Rams",
     "abbr": "FOR",
-    "score": 19,
+    "score": 59,
     "winner": null
    },
    "away": {
@@ -7360,13 +7360,13 @@
     "key": null,
     "name": "Central Connecticut Blue Devils",
     "abbr": "CCSU",
-    "score": 9,
+    "score": 41,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "9:32 - 1st"
+   "detail": "6:54 - 2nd"
   },
   {
    "game_id": "401911259",
@@ -7397,7 +7397,7 @@
     "key": "saint-louis",
     "name": "Saint Louis Billikens",
     "abbr": "SLU",
-    "score": null,
+    "score": 22,
     "winner": null
    },
    "away": {
@@ -7405,13 +7405,13 @@
     "key": null,
     "name": "Jackson State Tigers",
     "abbr": "JKST",
-    "score": null,
+    "score": 8,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "8:35 - 1st"
   },
   {
    "game_id": "401911236",
@@ -13182,5 +13182,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-20T19:24:49+00:00"
+ "live_at": "2026-12-20T20:31:24+00:00"
 }
