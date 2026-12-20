@@ -69,7 +69,7 @@ Bonnie Kasten edits The Cape Girardeau Chronicle and checks the Mississippi Rive
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -106,3 +106,4 @@ Bonnie Kasten edits The Cape Girardeau Chronicle and checks the Mississippi Rive
 - 2026-12-13: Social recap posted (W 67-66 vs Kansas City Roos): https://hardwoodbricks.com/summit/games/401921014.html <!-- post:401921014:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/asun/games/401920714.html <!-- post:401920714:preview -->
 - 2026-12-19: W 84-81 at Lipscomb Bisons. Barometer 48 (steady). <!-- g:401920714 -->
+- 2026-12-20: Social recap posted (W 84-81 vs Lipscomb Bisons): https://hardwoodbricks.com/asun/games/401920714.html <!-- post:401920714:recap -->

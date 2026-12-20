@@ -6791,21 +6791,21 @@
     "key": "tulsa",
     "name": "Tulsa Golden Hurricane",
     "abbr": "TLSA",
-    "score": 46,
-    "winner": null
+    "score": 69,
+    "winner": false
    },
    "away": {
     "espn_id": "328",
     "key": null,
     "name": "Utah State Aggies",
     "abbr": "USU",
-    "score": 57,
-    "winner": null
+    "score": 80,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "10:42 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401925835",
@@ -12422,5 +12422,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-20T03:31:05+00:00"
+ "live_at": "2026-12-20T04:22:41+00:00"
 }
