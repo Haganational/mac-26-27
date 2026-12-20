@@ -151,3 +151,12 @@ def test_every_team_has_art():
 def weekly_mod():
     from mac import weekly
     return weekly
+
+
+def test_teamart_caption_fits_bluesky():
+    from mac import teamart
+    c = {"team": "UT Martin", "paper": "The Riverboat Gazette", "league_short": "OVC", "url": "https://hardwoodbricks.com/ovc/weekly.html",
+         "row": {"headline": "A long way from home", "stat": "True road wins", "value": "3", "supporting": "x" * 400}}
+    caps = teamart.captions(c)
+    assert len(caps["bluesky"]) <= 300 and caps["bluesky"].endswith("ovc/weekly.html")
+    assert "link in bio" in caps["instagram"]

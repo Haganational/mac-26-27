@@ -4,6 +4,7 @@ name: Social cards
 # different minutes each day (a fixed posting clock reads as a bot):
 #   ~8:35 AM ET  Players of the Night (last night)    ~9:25  Bricked (last night's biggest miss)
 #   ~10:15       Tonight's Four                       ~11:05 Beat the Desk (before the first tip)
+#   ~11:55       Team card (one BricksIt Weekly lead card, mac/teamart.py)
 # Each card is drawn from the freshest data just before it posts (mac/cards.py), its images are
 # attached to the day's GitHub release (Instagram and Threads fetch them from there), and
 # mac/cardpost.py posts it. The heartbeat starts this at 13:30 UTC; the cron is the backup, and a
@@ -17,9 +18,9 @@ on:
         description: "all (paced through the morning) or one card to post now"
         default: all
         type: choice
-        options: [all, potn, bricked, slate, desk]
+        options: [all, potn, bricked, slate, desk, teamart]
   pull_request:
-    paths: ["mac/cards.py", "mac/studio.py", "sets/**", "mac/cardpost.py", ".github/workflows/social_cards.yml"]
+    paths: ["mac/teamart.py", "mac/cards.py", "mac/studio.py", "sets/**", "mac/cardpost.py", ".github/workflows/social_cards.yml"]
 
 permissions:
   contents: write
@@ -77,7 +78,7 @@ jobs:
             if gh release view "$tag" --json assets -q '.assets[].name' 2>/dev/null | grep -qx started.txt; then
               echo "Today's cards already started in another run; stopping."; exit 0
             fi
-            kinds="potn bricked slate desk"
+            kinds="potn bricked slate desk teamart"
           else
             kinds="$kind"
           fi
@@ -94,7 +95,11 @@ jobs:
             fi
             first=0
             git pull -q --ff-only origin main || echo "::warning::could not pull fresh data; using the checkout"
-            rm -rf out/cards && python -m mac.cards --kind "$k" --date "$day" --out out/cards || { failed=1; continue; }
+            if [ "$k" = "teamart" ]; then
+              rm -rf out/cards && python -m mac.teamart --date "$day" --out out/cards || { failed=1; continue; }
+            else
+              rm -rf out/cards && python -m mac.cards --kind "$k" --date "$day" --out out/cards || { failed=1; continue; }
+            fi
             [ -f "out/cards/$k.json" ] || continue
             gh release upload "$tag" out/cards/$k-*.jpg --clobber
             python -m mac.cardpost --dir out/cards --kind "$k" --tag "$tag" || failed=1
