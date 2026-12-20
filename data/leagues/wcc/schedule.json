@@ -5547,7 +5547,7 @@
     "key": null,
     "name": "George Washington Revolutionaries",
     "abbr": "GW",
-    "score": 21,
+    "score": 49,
     "winner": null
    },
    "away": {
@@ -5555,13 +5555,13 @@
     "key": "san-francisco",
     "name": "San Francisco Dons",
     "abbr": "SF",
-    "score": 20,
+    "score": 48,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "5:25 - 1st"
+   "detail": "7:09 - 2nd"
   },
   {
    "game_id": "401917579",
@@ -5592,7 +5592,7 @@
     "key": "seattle",
     "name": "Seattle U Redhawks",
     "abbr": "SEA",
-    "score": null,
+    "score": 4,
     "winner": null
    },
    "away": {
@@ -5600,13 +5600,13 @@
     "key": null,
     "name": "Washington State Cougars",
     "abbr": "WSU",
-    "score": null,
+    "score": 4,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:18 - 1st"
   },
   {
    "game_id": "401917580",
@@ -9840,5 +9840,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T23:34:57+00:00"
+ "live_at": "2026-12-20T00:41:35+00:00"
 }

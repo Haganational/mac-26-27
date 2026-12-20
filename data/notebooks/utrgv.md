@@ -27,9 +27,9 @@ Diego Cantu grew up in Edinburg, worked twelve years as a high school counselor 
 
 ## Barometer
 
-**44 of 100, testy.** Record 6-5 (2-0 in conference), streak L2, last five LWWLL.
+**50 of 100, steady.** Record 7-5 (3-0 in conference), streak W1, last five WWLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Diego editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Diego editorializes: 60% of stories right now.
 
 ## School and town
 
@@ -96,3 +96,4 @@ Diego Cantu grew up in Edinburg, worked twelve years as a high school counselor 
 - 2026-12-16: L 55-67 at Dayton Flyers. Barometer 44 (testy). <!-- g:401911192 -->
 - 2026-12-16: Social recap posted (L 55-67 vs Dayton Flyers): https://hardwoodbricks.com/a10/games/401911192.html <!-- post:401911192:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/southland/games/401925092.html <!-- post:401925092:preview -->
+- 2026-12-19: W 74-70 vs Stephen F. Austin. Barometer 50 (steady). <!-- g:401925092 -->

@@ -69,7 +69,7 @@ Wade Crockett ran a TV repair shop in Abilene for twenty-five years and taught h
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -105,3 +105,4 @@ Wade Crockett ran a TV repair shop in Abilene for twenty-five years and taught h
 - 2026-12-13: Social recap posted (L 96-100 vs Utah Utes): https://hardwoodbricks.com/uac/games/401917972.html <!-- post:401917972:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/asun/games/401917973.html <!-- post:401917973:preview -->
 - 2026-12-19: L 84-87 at Stetson Hatters. Barometer 50 (steady). <!-- g:401917973 -->
+- 2026-12-20: Social recap posted (L 84-87 vs Stetson Hatters): https://hardwoodbricks.com/asun/games/401917973.html <!-- post:401917973:recap -->

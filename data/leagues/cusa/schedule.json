@@ -4952,7 +4952,7 @@
     "key": "liberty",
     "name": "Liberty Flames",
     "abbr": "LIB",
-    "score": 43,
+    "score": 84,
     "winner": null
    },
    "away": {
@@ -4960,13 +4960,13 @@
     "key": null,
     "name": "Dayton Flyers",
     "abbr": "DAY",
-    "score": 35,
+    "score": 81,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "0:01 - 2nd"
   },
   {
    "game_id": "401921761",
@@ -4997,7 +4997,7 @@
     "key": null,
     "name": "Utah Utes",
     "abbr": "UTAH",
-    "score": null,
+    "score": 34,
     "winner": null
    },
    "away": {
@@ -5005,13 +5005,13 @@
     "key": "sam-houston",
     "name": "Sam Houston Bearkats",
     "abbr": "SHSU",
-    "score": null,
+    "score": 38,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401920910",
@@ -9232,5 +9232,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T23:47:15+00:00"
+ "live_at": "2026-12-20T00:55:19+00:00"
 }

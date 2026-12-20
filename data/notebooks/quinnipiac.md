@@ -27,9 +27,9 @@ Jared Goldstein was an insurance data analyst in Hartford until his weekly unsol
 
 ## Barometer
 
-**43 of 100, testy.** Record 4-7 (0-2 in conference), streak W1, last five WLLLW.
+**36 of 100, testy.** Record 4-8 (0-2 in conference), streak L1, last five LLLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Jared editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Jared editorializes: 69% of stories right now.
 
 ## School and town
 
@@ -98,3 +98,4 @@ Jared Goldstein was an insurance data analyst in Hartford until his weekly unsol
 - 2026-12-12: W 66-63 vs Hofstra Pride. Barometer 43 (testy). <!-- g:401924861 -->
 - 2026-12-12: Social recap posted (W 66-63 vs Hofstra Pride): https://hardwoodbricks.com/metro/games/401924861.html <!-- post:401924861:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/metro/games/401924862.html <!-- post:401924862:preview -->
+- 2026-12-19: L 46-114 at UCLA Bruins. Barometer 36 (testy). <!-- g:401924862 -->

@@ -4591,21 +4591,21 @@
     "key": null,
     "name": "Michigan State Spartans",
     "abbr": "MSU",
-    "score": 45,
-    "winner": null
+    "score": 76,
+    "winner": true
    },
    "away": {
     "espn_id": "2250",
     "key": "gonzaga",
     "name": "Gonzaga Bulldogs",
     "abbr": "GONZ",
-    "score": 48,
-    "winner": null
+    "score": 74,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "13:29 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917579",
@@ -4636,7 +4636,7 @@
     "key": null,
     "name": "Seattle U Redhawks",
     "abbr": "SEA",
-    "score": null,
+    "score": 4,
     "winner": null
    },
    "away": {
@@ -4644,13 +4644,13 @@
     "key": "washington-state",
     "name": "Washington State Cougars",
     "abbr": "WSU",
-    "score": null,
+    "score": 4,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "16:05 - 1st"
   },
   {
    "game_id": "401925870",
@@ -8520,5 +8520,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T23:33:22+00:00"
+ "live_at": "2026-12-20T00:39:40+00:00"
 }

@@ -27,7 +27,7 @@ Monique Tate spent eighteen years as a Navy officer and another ten as a harbor 
 
 ## Barometer
 
-**46 of 100, steady.** Record 8-4 (0-1 in conference), streak L2, last five LWWLL.
+**54 of 100, steady.** Record 9-4 (1-1 in conference), streak W1, last five WWLLW.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Monique editorializes: 62% of stories right now.
 
@@ -103,3 +103,4 @@ Monique Tate spent eighteen years as a Navy officer and another ten as a harbor 
 - 2026-12-17: L 75-88 at Marshall. Barometer 46 (steady). <!-- g:401911947 -->
 - 2026-12-17: Social recap posted (L 75-88 vs Marshall): https://hardwoodbricks.com/sunbelt/games/401911947.html <!-- post:401911947:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911956.html <!-- post:401911956:preview -->
+- 2026-12-19: W 84-56 at South Alabama. Barometer 54 (steady). <!-- g:401911956 -->

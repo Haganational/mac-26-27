@@ -27,9 +27,9 @@ Bonnie Kasten edits The Cape Girardeau Chronicle and checks the Mississippi Rive
 
 ## Barometer
 
-**39 of 100, testy.** Record 5-8 (0-0 in conference), streak W1, last five LWLLW.
+**48 of 100, steady.** Record 6-8 (0-0 in conference), streak W2, last five WLLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Bonnie editorializes: 67% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Bonnie editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -105,3 +105,4 @@ Bonnie Kasten edits The Cape Girardeau Chronicle and checks the Mississippi Rive
 - 2026-12-12: W 67-66 vs Kansas City Roos. Barometer 39 (testy). <!-- g:401921014 -->
 - 2026-12-13: Social recap posted (W 67-66 vs Kansas City Roos): https://hardwoodbricks.com/summit/games/401921014.html <!-- post:401921014:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/asun/games/401920714.html <!-- post:401920714:preview -->
+- 2026-12-19: W 84-81 at Lipscomb Bisons. Barometer 48 (steady). <!-- g:401920714 -->

@@ -4572,21 +4572,21 @@
     "key": null,
     "name": "USC Trojans",
     "abbr": "USC",
-    "score": 82,
-    "winner": null
+    "score": 97,
+    "winner": true
    },
    "away": {
     "espn_id": "294",
     "key": "jacksonville",
     "name": "Jacksonville Dolphins",
     "abbr": "JAX",
-    "score": 46,
-    "winner": null
+    "score": 52,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "3:40 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920714",
@@ -4617,21 +4617,21 @@
     "key": "lipscomb",
     "name": "Lipscomb Bisons",
     "abbr": "LIP",
-    "score": 31,
-    "winner": null
+    "score": 81,
+    "winner": false
    },
    "away": {
     "espn_id": "2546",
     "key": null,
     "name": "Southeast Missouri State Redhawks",
     "abbr": "SEMO",
-    "score": 50,
-    "winner": null
+    "score": 84,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "18:02 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401922228",
@@ -4662,7 +4662,7 @@
     "key": null,
     "name": "UT Arlington Mavericks",
     "abbr": "UTA",
-    "score": 2,
+    "score": 37,
     "winner": null
    },
    "away": {
@@ -4670,13 +4670,13 @@
     "key": "north-florida",
     "name": "North Florida Ospreys",
     "abbr": "UNF",
-    "score": 27,
+    "score": 67,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "12:02 - 1st"
+   "detail": "12:24 - 2nd"
   },
   {
    "game_id": "401921112",
@@ -8339,5 +8339,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T23:18:41+00:00"
+ "live_at": "2026-12-20T00:22:21+00:00"
 }

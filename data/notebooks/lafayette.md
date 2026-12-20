@@ -67,7 +67,7 @@ Nadia Brooks edits The Easton Register and counts the days until the next Lehigh
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 3
+- Social posts on their games: 4
 
 ## Log
 
@@ -101,3 +101,4 @@ Nadia Brooks edits The Easton Register and counts the days until the next Lehigh
 - 2026-12-08: Social recap posted (L 75-82 vs Pennsylvania Quakers): https://hardwoodbricks.com/ivy/games/401921188.html <!-- post:401921188:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/patriot/games/401917174.html <!-- post:401917174:preview -->
 - 2026-12-19: L 45-68 at Penn State Nittany Lions. Barometer 34 (testy). <!-- g:401917174 -->
+- 2026-12-20: Social recap posted (L 45-68 vs Penn State Nittany Lions): https://hardwoodbricks.com/patriot/games/401917174.html <!-- post:401917174:recap -->

@@ -72,7 +72,7 @@ Dana Kohler grew up in the bleachers of a Coles County gym where her father coac
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -109,3 +109,4 @@ Dana Kohler grew up in the bleachers of a Coles County gym where her father coac
 - 2026-12-12: Social recap posted (W 68-47 vs Arkansas-Pine Bluff Golden Lions): https://hardwoodbricks.com/ovc/games/401926071.html <!-- post:401926071:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/horizon/games/401920919.html <!-- post:401920919:preview -->
 - 2026-12-19: L 54-73 at Northern Illinois Huskies. Barometer 34 (testy). <!-- g:401920919 -->
+- 2026-12-20: Social recap posted (L 54-73 vs Northern Illinois Huskies): https://hardwoodbricks.com/horizon/games/401920919.html <!-- post:401920919:recap -->

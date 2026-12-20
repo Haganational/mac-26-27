@@ -27,9 +27,9 @@ Curtis Delchamps grew up on Mobile Bay's Eastern Shore and spent fifteen years r
 
 ## Barometer
 
-**52 of 100, steady.** Record 7-6 (0-1 in conference), streak L1, last five WLWWL.
+**43 of 100, testy.** Record 7-7 (0-2 in conference), streak L2, last five LWWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Curtis editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Curtis editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -103,3 +103,4 @@ Curtis Delchamps grew up on Mobile Bay's Eastern Shore and spent fifteen years r
 - 2026-12-17: L 53-83 at Arkansas State. Barometer 52 (steady). <!-- g:401911948 -->
 - 2026-12-17: Social recap posted (L 53-83 vs Arkansas State): https://hardwoodbricks.com/sunbelt/games/401911948.html <!-- post:401911948:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911956.html <!-- post:401911956:preview -->
+- 2026-12-19: L 56-84 vs Old Dominion. Barometer 43 (testy). <!-- g:401911956 -->

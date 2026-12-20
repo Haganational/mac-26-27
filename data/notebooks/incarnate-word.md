@@ -27,9 +27,9 @@ Rudy Salinas grew up in San Antonio's North Side, worked fifteen years as a phar
 
 ## Barometer
 
-**13 of 100, despondent.** Record 1-11 (0-2 in conference), streak L6, last five LLLLL.
+**14 of 100, despondent.** Record 1-12 (0-3 in conference), streak L7, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Rudy editorializes: 83% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Rudy editorializes: 82% of stories right now.
 
 ## School and town
 
@@ -103,3 +103,4 @@ Rudy Salinas grew up in San Antonio's North Side, worked fifteen years as a phar
 - 2026-12-16: L 35-79 at Texas Tech Red Raiders. Barometer 13 (despondent). <!-- g:401921137 -->
 - 2026-12-16: Social recap posted (L 35-79 vs Texas Tech Red Raiders): https://hardwoodbricks.com/southland/games/401921137.html <!-- post:401921137:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/southland/games/401924995.html <!-- post:401924995:preview -->
+- 2026-12-19: L 62-64 vs Nicholls. Barometer 14 (despondent). <!-- g:401924995 -->
