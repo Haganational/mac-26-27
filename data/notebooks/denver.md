@@ -114,3 +114,4 @@ Augustus Pike ran the ring-toss booth at Colorado county fairs for twenty years 
 - 2026-12-17: Social recap posted (W 71-40 vs Colorado Christian Cougars): https://hardwoodbricks.com/wcc/games/401926232.html <!-- post:401926232:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/wcc/games/401921102.html <!-- post:401921102:preview -->
 - 2026-12-19: W 83-81 vs Rice Owls. Barometer 58 (steady). <!-- g:401921102 -->
+- 2026-12-20: Social recap posted (W 83-81 vs Rice Owls): https://hardwoodbricks.com/wcc/games/401921102.html <!-- post:401921102:recap -->

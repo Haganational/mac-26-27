@@ -27,9 +27,9 @@ Caleb Whitfield coached youth soccer and led summer hikes on the Blue Ridge Park
 
 ## Barometer
 
-**72 of 100, buoyant.** Record 8-4 (0-0 in conference), streak W3, last five WLWWW.
+**76 of 100, buoyant.** Record 9-4 (0-0 in conference), streak W4, last five LWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Caleb editorializes: 74% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Caleb editorializes: 76% of stories right now.
 
 ## School and town
 
@@ -104,3 +104,4 @@ Caleb Whitfield coached youth soccer and led summer hikes on the Blue Ridge Park
 - 2026-12-18: W 81-62 vs Coppin State Eagles. Barometer 72 (buoyant). <!-- g:401925634 -->
 - 2026-12-18: Social recap posted (W 81-62 vs Coppin State Eagles): https://hardwoodbricks.com/cusa/games/401925634.html <!-- post:401925634:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/a10/games/401911193.html <!-- post:401911193:preview -->
+- 2026-12-19: W 85-81 vs Dayton Flyers. Barometer 76 (buoyant). <!-- g:401911193 -->

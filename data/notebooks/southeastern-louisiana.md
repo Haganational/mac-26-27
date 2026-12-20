@@ -27,9 +27,9 @@ Bryce Guidry grew up on his family's strawberry farm outside Ponchatoula and sti
 
 ## Barometer
 
-**39 of 100, testy.** Record 5-7 (2-0 in conference), streak L2, last five LWWLL.
+**50 of 100, steady.** Record 6-7 (3-0 in conference), streak W1, last five WWLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Bryce editorializes: 67% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Bryce editorializes: 60% of stories right now.
 
 ## School and town
 
@@ -101,3 +101,4 @@ Bryce Guidry grew up on his family's strawberry farm outside Ponchatoula and sti
 - 2026-12-13: L 55-81 at Hawai'i Rainbow Warriors. Barometer 39 (testy). <!-- g:401929007 -->
 - 2026-12-13: Social recap posted (L 55-81 vs Hawai'i Rainbow Warriors): https://hardwoodbricks.com/mw/games/401929007.html <!-- post:401929007:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/southland/games/401920822.html <!-- post:401920822:preview -->
+- 2026-12-19: W 96-79 at East Texas A&M. Barometer 50 (steady). <!-- g:401920822 -->

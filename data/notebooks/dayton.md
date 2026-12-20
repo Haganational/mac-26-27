@@ -27,9 +27,9 @@ Roxanne Vega grew up in Dayton's East End, the daughter of a Mexican-American ma
 
 ## Barometer
 
-**53 of 100, steady.** Record 6-6 (0-0 in conference), streak W1, last five WWLLW.
+**48 of 100, steady.** Record 6-7 (0-0 in conference), streak L1, last five WLLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Roxanne editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Roxanne editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -105,3 +105,4 @@ Roxanne Vega grew up in Dayton's East End, the daughter of a Mexican-American ma
 - 2026-12-16: W 67-55 vs UT Rio Grande Valley Vaqueros. Barometer 53 (steady). <!-- g:401911192 -->
 - 2026-12-16: Social recap posted (W 67-55 vs UT Rio Grande Valley Vaqueros): https://hardwoodbricks.com/a10/games/401911192.html <!-- post:401911192:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/a10/games/401911193.html <!-- post:401911193:preview -->
+- 2026-12-19: L 81-85 at Liberty Flames. Barometer 48 (steady). <!-- g:401911193 -->

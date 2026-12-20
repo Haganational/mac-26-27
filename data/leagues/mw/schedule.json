@@ -4813,7 +4813,7 @@
     "key": null,
     "name": "Portland Pilots",
     "abbr": "PORT",
-    "score": null,
+    "score": 19,
     "winner": null
    },
    "away": {
@@ -4821,13 +4821,13 @@
     "key": "wyoming",
     "name": "Wyoming Cowboys",
     "abbr": "WYO",
-    "score": null,
+    "score": 21,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "5:28 - 1st"
   },
   {
    "game_id": "401911236",
@@ -9301,5 +9301,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T23:22:10+00:00"
+ "live_at": "2026-12-20T01:34:08+00:00"
 }

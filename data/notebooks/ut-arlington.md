@@ -27,9 +27,9 @@ Rosa Treviño grew up in Arlington, worked ten years as a stadium operations man
 
 ## Barometer
 
-**46 of 100, steady.** Record 7-5 (0-0 in conference), streak W1, last five LLLLW.
+**40 of 100, testy.** Record 7-6 (0-0 in conference), streak L1, last five LLLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Rosa editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Rosa editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -103,3 +103,4 @@ Rosa Treviño grew up in Arlington, worked ten years as a stadium operations man
 - 2026-12-15: W 102-60 vs LeTourneau Yellow Jackets. Barometer 46 (steady). <!-- g:401929361 -->
 - 2026-12-15: Social recap posted (W 102-60 vs LeTourneau Yellow Jackets): https://hardwoodbricks.com/uac/games/401929361.html <!-- post:401929361:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/asun/games/401922228.html <!-- post:401922228:preview -->
+- 2026-12-19: L 79-100 vs North Florida Ospreys. Barometer 40 (testy). <!-- g:401922228 -->

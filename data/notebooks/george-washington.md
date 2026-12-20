@@ -27,7 +27,7 @@ Reginald Chesterfield grew up in Alexandria, Virginia, the son of a history teac
 
 ## Barometer
 
-**84 of 100, giddy.** Record 10-2 (0-0 in conference), streak W5, last five WWWWW.
+**84 of 100, giddy.** Record 11-2 (0-0 in conference), streak W6, last five WWWWW.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Reginald editorializes: 81% of stories right now.
 
@@ -101,3 +101,4 @@ Reginald Chesterfield grew up in Alexandria, Virginia, the son of a history teac
 - 2026-12-12: W 77-74 at Boston College Eagles. Barometer 84 (giddy). <!-- g:401909559 -->
 - 2026-12-12: Social recap posted (W 77-74 vs Boston College Eagles): https://hardwoodbricks.com/a10/games/401909559.html <!-- post:401909559:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/a10/games/401911215.html <!-- post:401911215:preview -->
+- 2026-12-19: W 79-75 vs (neutral) San Francisco Dons. Barometer 84 (giddy). <!-- g:401911215 -->
