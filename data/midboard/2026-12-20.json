@@ -1,0 +1,211 @@
+{
+ "date": "2026-12-20",
+ "picked_at": "2026-12-20T08:38-05:00",
+ "ratings_as_of": "2026-12-20T12:32:13+00:00",
+ "base": {
+  "median_em": -2.13,
+  "sd_em": 13.806825619231413,
+  "avg_total": 149.0884485258579,
+  "teams": 365
+ },
+ "bigmid": {
+  "game_id": "401929008",
+  "tip": "2026-12-21T03:00Z",
+  "neutral": false,
+  "matchup": "UC Irvine at Hawai'i",
+  "home": {
+   "name": "Hawai'i",
+   "rank": 167,
+   "adj_em": -1.16,
+   "conf": "44"
+  },
+  "away": {
+   "name": "UC Irvine",
+   "rank": 115,
+   "adj_em": 5.29,
+   "conf": "9"
+  },
+  "home_spread": 1.5,
+  "total": 141.5,
+  "from": "line",
+  "model": {
+   "home_margin": -0.9,
+   "total": 141.5
+  },
+  "mid": 0.98,
+  "parts": {
+   "home": 0.07,
+   "away": 0.54,
+   "spread": 0.3,
+   "total": -0.76
+  },
+  "mid_rank": 1
+ },
+ "board": [
+  {
+   "game_id": "401929008",
+   "tip": "2026-12-21T03:00Z",
+   "neutral": false,
+   "matchup": "UC Irvine at Hawai'i",
+   "home": {
+    "name": "Hawai'i",
+    "rank": 167,
+    "adj_em": -1.16,
+    "conf": "44"
+   },
+   "away": {
+    "name": "UC Irvine",
+    "rank": 115,
+    "adj_em": 5.29,
+    "conf": "9"
+   },
+   "home_spread": 1.5,
+   "total": 141.5,
+   "from": "line",
+   "model": {
+    "home_margin": -0.9,
+    "total": 141.5
+   },
+   "mid": 0.98,
+   "parts": {
+    "home": 0.07,
+    "away": 0.54,
+    "spread": 0.3,
+    "total": -0.76
+   },
+   "mid_rank": 1
+  },
+  {
+   "game_id": "401923404",
+   "tip": "2026-12-20T18:00Z",
+   "neutral": false,
+   "matchup": "Boston U at UMass Lowell",
+   "home": {
+    "name": "UMass Lowell",
+    "rank": 197,
+    "adj_em": -3.27,
+    "conf": "1"
+   },
+   "away": {
+    "name": "Boston U",
+    "rank": 169,
+    "adj_em": -1.2,
+    "conf": "22"
+   },
+   "home_spread": 1.5,
+   "total": 139.5,
+   "from": "line",
+   "model": {
+    "home_margin": 2.0,
+    "total": 143.4
+   },
+   "mid": 1.01,
+   "parts": {
+    "home": -0.08,
+    "away": 0.07,
+    "spread": 0.3,
+    "total": -0.96
+   },
+   "mid_rank": 2
+  },
+  {
+   "game_id": "401923313",
+   "tip": "2026-12-20T18:00Z",
+   "neutral": false,
+   "matchup": "Manhattan at New Hampshire",
+   "home": {
+    "name": "New Hampshire",
+    "rank": 286,
+    "adj_em": -11.5,
+    "conf": "1"
+   },
+   "away": {
+    "name": "Manhattan",
+    "rank": 309,
+    "adj_em": -13.12,
+    "conf": "13"
+   },
+   "home_spread": -1.5,
+   "total": 143.5,
+   "from": "line",
+   "model": {
+    "home_margin": 4.7,
+    "total": 140.7
+   },
+   "mid": 1.22,
+   "parts": {
+    "home": -0.68,
+    "away": -0.8,
+    "spread": 0.3,
+    "total": -0.56
+   },
+   "mid_rank": 3
+  },
+  {
+   "game_id": "401920243",
+   "tip": "2026-12-20T19:00Z",
+   "neutral": false,
+   "matchup": "Sacred Heart at Dartmouth",
+   "home": {
+    "name": "Dartmouth",
+    "rank": 227,
+    "adj_em": -6.54,
+    "conf": "12"
+   },
+   "away": {
+    "name": "Sacred Heart",
+    "rank": 307,
+    "adj_em": -12.98,
+    "conf": "13"
+   },
+   "home_spread": -3.5,
+   "total": 154.5,
+   "from": "line",
+   "model": {
+    "home_margin": 8.0,
+    "total": 163.7
+   },
+   "mid": 1.23,
+   "parts": {
+    "home": -0.32,
+    "away": -0.79,
+    "spread": 0.7,
+    "total": 0.54
+   },
+   "mid_rank": 4
+  },
+  {
+   "game_id": "401923266",
+   "tip": "2026-12-20T23:00Z",
+   "neutral": true,
+   "matchup": "Colorado St vs FAU",
+   "home": {
+    "name": "FAU",
+    "rank": 193,
+    "adj_em": -3.0,
+    "conf": "62"
+   },
+   "away": {
+    "name": "Colorado St",
+    "rank": 118,
+    "adj_em": 4.99,
+    "conf": "21"
+   },
+   "home_spread": 5.5,
+   "total": 156.5,
+   "from": "line",
+   "model": {
+    "home_margin": -5.6,
+    "total": 159.1
+   },
+   "mid": 1.42,
+   "parts": {
+    "home": -0.06,
+    "away": 0.52,
+    "spread": 1.1,
+    "total": 0.74
+   },
+   "mid_rank": 5
+  }
+ ]
+}
