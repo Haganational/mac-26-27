@@ -27,7 +27,7 @@
 <main id="main">
   <nav class="crumbs"><a href="../{{ home }}">{{ site_name }}</a> <span class="dim">/</span> <a href="../notes.html">Fieldhouse Notes</a> <span class="dim">/</span> {{ 'Wire' if n.wire else ('Article' if n.article else 'Dispatch') }}</nav>
   <article class="article dispatch k-{{ n.kind }}" id="n-{{ n.slug }}">
-    {% if n.wire %}<div class="wire-slug">AAO News Service · Wire</div>{% endif %}
+    {% if n.wire %}<div class="wire-slug"><a href="/wire/{{ n.wire }}.html" style="text-decoration:none">AAO News Service · Wire</a></div>{% endif %}
     <div class="meta"><span class="fh-kind">{{ L.kind_icon(n.kind, 15) }} {{ n.kind_label }}</span> · {{ n.date }}
       {%- for t in n.teams %}{% set tm = nav_teams|selectattr('key', 'equalto', t)|first %}{% if tm %} · <a href="../teams/{{ t }}.html">{{ tm.short }}</a>{% endif %}{% endfor %}
       <a class="author-only edit" href="../desk.html?edit={{ n.file|urlencode }}">edit</a>

@@ -195,7 +195,7 @@
 {% macro dispatches(items, root="", game_links={}, player_links={}) -%}
 {% for n in items %}
 <article class="dispatch k-{{ n.kind }}" id="n-{{ n.slug }}">
-  {% if n.wire %}<div class="wire-slug">AAO News Service · Wire</div>{% endif %}
+  {% if n.wire %}<div class="wire-slug"><a href="/wire/{{ n.wire }}.html" style="text-decoration:none">AAO News Service · Wire</a></div>{% endif %}
   <div class="meta"><span class="fh-kind">{{ kind_icon(n.kind, 15) }} {{ n.kind_label }}</span> · {{ n.date }}
     {%- if n.game_id and game_links.get(n.game_id) %} · <a href="{{ root }}{{ game_links[n.game_id].href }}">{{ game_links[n.game_id].label }}</a>{% endif %}
     {%- for t in n.teams %}{% set tm = nav_teams|selectattr('key', 'equalto', t)|first %}{% if tm %} · <a href="{{ root }}teams/{{ t }}.html">{{ tm.short }}</a>{% endif %}{% endfor %}
