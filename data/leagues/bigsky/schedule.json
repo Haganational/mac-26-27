@@ -5363,21 +5363,21 @@
     "key": "northern-colorado",
     "name": "Northern Colorado Bears",
     "abbr": "UNCO",
-    "score": 47,
-    "winner": null
+    "score": 92,
+    "winner": true
    },
    "away": {
     "espn_id": "2518",
     "key": null,
     "name": "Regis University REGIS UNIVERSITY",
     "abbr": "REGU",
-    "score": 21,
-    "winner": null
+    "score": 44,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401925920",
@@ -5408,7 +5408,7 @@
     "key": null,
     "name": "Oregon Ducks",
     "abbr": "ORE",
-    "score": 20,
+    "score": 48,
     "winner": null
    },
    "away": {
@@ -5416,13 +5416,13 @@
     "key": "portland-state",
     "name": "Portland State Vikings",
     "abbr": "PRST",
-    "score": 18,
+    "score": 53,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "12:13 - 1st"
+   "detail": "14:24 - 2nd"
   },
   {
    "game_id": "401920163",
@@ -5453,7 +5453,7 @@
     "key": null,
     "name": "Cal State Fullerton Titans",
     "abbr": "CSUF",
-    "score": null,
+    "score": 48,
     "winner": null
    },
    "away": {
@@ -5461,13 +5461,13 @@
     "key": "utah-tech",
     "name": "Utah Tech Trailblazers",
     "abbr": "UTU",
-    "score": null,
+    "score": 34,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401925884",
@@ -9991,5 +9991,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-20T21:50:39+00:00"
+ "live_at": "2026-12-20T22:52:31+00:00"
 }

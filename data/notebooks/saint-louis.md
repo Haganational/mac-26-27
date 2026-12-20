@@ -27,9 +27,9 @@ Anastasia Volkov grew up in St. Louis's Tower Grove, the daughter of a Russian-b
 
 ## Barometer
 
-**74 of 100, buoyant.** Record 8-4 (0-0 in conference), streak W4, last five LWWWW.
+**80 of 100, giddy.** Record 9-4 (0-0 in conference), streak W5, last five WWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Anastasia editorializes: 75% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Anastasia editorializes: 79% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Anastasia Volkov grew up in St. Louis's Tower Grove, the daughter of a Russian-b
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -103,3 +103,5 @@ Anastasia Volkov grew up in St. Louis's Tower Grove, the daughter of a Russian-b
 - 2026-12-16: W 93-51 vs Florida A&M Rattlers. Barometer 74 (buoyant). <!-- g:401911258 -->
 - 2026-12-16: Social recap posted (W 93-51 vs Florida A&M Rattlers): https://hardwoodbricks.com/a10/games/401911258.html <!-- post:401911258:recap -->
 - 2026-12-19: Social preview posted: https://hardwoodbricks.com/a10/games/401911259.html <!-- post:401911259:preview -->
+- 2026-12-20: W 79-63 vs Jackson State Tigers. Barometer 80 (giddy). <!-- g:401911259 -->
+- 2026-12-20: Social recap posted (W 79-63 vs Jackson State Tigers): https://hardwoodbricks.com/a10/games/401911259.html <!-- post:401911259:recap -->
