@@ -120,3 +120,34 @@ def test_reprint_points_back_to_first_appearance(tmp_path):
     assert (again["first"], again["reprint"], again["href"], again["title"]) == (2, True, "weekly/002-page-2.html", "Nextel")
     assert weekly.extra_page("buried", 6, "summit", tmp_path) is None
     assert [x["first"] for x in weekly.archive("summit", tmp_path)] == [2]
+
+
+def test_lead_art_picks_named_team_and_holds_stale_art():
+    from types import SimpleNamespace as T
+    from mac import weekly
+    man = {"bigsouth": {"high-point": {"team_key": "high-point", "team": "High Point", "asset": "bigsouth/bigsouth-high-point.webp",
+                                       "alt": "alt", "stat": "Wins at home", "value": "9", "supporting": "9-0 at home.",
+                                       "snapshot": "2026-12-19T21:00:00-05:00"},
+                        "radford": {"team_key": "radford", "team": "Radford", "asset": "bigsouth/bigsouth-radford.webp",
+                                    "alt": "alt", "snapshot": "2026-12-19T21:00:00-05:00"}}}
+    teams = [T(key="radford", short="Radford"), T(key="high-point", short="High Point")]
+    issue = {"date": "2026-12-20", "lead": {"kicker": "", "headline": "High Point loses, Radford next", "deck": ""}}
+    assert weekly.lead_art(issue, "bigsouth", teams, man)["team_key"] == "high-point"  # first named, not first row
+    assert weekly.lead_art({**issue, "art": "radford"}, "bigsouth", teams, man)["team_key"] == "radford"
+    assert weekly.lead_art({**issue, "art": ""}, "bigsouth", teams, man) is None
+    assert weekly.lead_art({**issue, "date": "2026-12-18"}, "bigsouth", teams, man) is None  # art newer than the issue
+    assert weekly.lead_art({**issue, "date": "2026-12-30"}, "bigsouth", teams, man) is None  # art too old
+
+
+def test_every_team_has_art():
+    import json
+    man = json.loads((weekly_mod().ART_DIR / "manifest.json").read_text())
+    assert sum(len(v) for v in man.values()) == 286
+    for conf, rows in man.items():
+        for key, r in rows.items():
+            assert (weekly_mod().ART_DIR / r["asset"]).exists(), r["asset"]
+
+
+def weekly_mod():
+    from mac import weekly
+    return weekly
