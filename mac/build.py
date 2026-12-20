@@ -558,6 +558,8 @@ def render_site() -> str:
         # The pregame notes sheet is only built for upcoming games; once the game is final its address
         # went 404 in Search Console (Dec 11 2026). Leave a forward to the game page instead.
         (SITE_DIR / "games" / f"{gid}-notes.html").write_text(site_chrome.forward(f"{gid}.html"))
+        # Same for the Daily Gamer prep kit (two were 404 in the live sitemap check, Dec 20 2026).
+        (SITE_DIR / "games" / f"{gid}-gamer.html").write_text(site_chrome.forward(f"{gid}.html"))
         have_box.add(gid)
         desk.append({"href": f"games/{gid}.html", "title": gm["headline"], "kind": "recap", "published": pub,
                      "dek": (gm["paragraphs"] or [""])[0], "photo": (game_photos or [None])[0], "video": gid in clips})
@@ -1195,6 +1197,27 @@ def finish_site(games: list[dict[str, Any]], have_box: set[str], profiles: dict[
                 dm = None
             if dm:
                 lastmod[f.relative_to(SITE_DIR).as_posix()] = dm.group(1)
+    # Player and team pages change when that team plays, so their honest <lastmod> is the last final. Without
+    # it Google had no way to rank ~4,800 of them for crawling ("Discovered - currently not indexed", Dec 2026).
+    try:
+        from . import player_pages
+        last_final: dict[str, str] = {}
+        for g in games:
+            if g.get("completed") and g.get("date"):
+                for side in ("home", "away"):
+                    k = (g.get(side) or {}).get("key")
+                    if k and g["date"] > last_final.get(k, ""):
+                        last_final[k] = g["date"]
+        for k, day in last_final.items():
+            lastmod.setdefault(f"teams/{k}.html", day)
+            lastmod.setdefault(f"teams/{k}-roster.html", day)
+        for plist in profiles.values():
+            for pl in plist:
+                days = [gl.get("date") for gl in pl.get("game_log", []) if gl.get("date")]
+                if days:
+                    lastmod.setdefault(player_pages.path(pl), max(days))
+    except Exception as exc:  # noqa: BLE001 - a sitemap hint must never stop the site publishing
+        print(f"sitemap lastmod: skipped ({exc})")
     (SITE_DIR / "sitemap.xml").write_text(site_chrome.sitemap(
         (f.relative_to(SITE_DIR).as_posix() for f in listed), lastmod))
 

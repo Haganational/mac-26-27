@@ -671,9 +671,10 @@ def desk_manifest() -> str:
     return json.dumps(m, indent=1)
 
 
-# Author-desk shortcuts (desk.html?game=..., ?player=..., ?by=...) are noindex tool links, one per game and
-# player. Google crawled 2,481 of them by Dec 11 2026 while 727 real pages waited; keep crawlers off them.
-DESK_SHORTCUTS = "Disallow: /*desk.html?\n"
+# Author-desk shortcuts (desk.html?game=..., ?player=..., ?by=...) are noindex tool links. They are NOT
+# blocked here: a Disallow (tried Dec 11 2026) stops Google reading the noindex, and Search Console then
+# reported "Indexed, though blocked by robots.txt". Pages now carry them in data-go instead of href.
+DESK_SHORTCUTS = ""
 
 
 def robots() -> str:
@@ -686,7 +687,7 @@ def forward(href: str) -> str:
     """A tiny page that sends readers and crawlers on to `href` (a retired address that should not 404)."""
     h = html.escape(href, quote=True)
     return (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Moved</title>'
-            f'<meta name="robots" content="noindex, follow"><link rel="canonical" href="{h}">'
+            f'<meta name="robots" content="noindex, follow">'
             f'<meta http-equiv="refresh" content="0; url={h}"></head>'
             f'<body><p><a href="{h}">This page has moved.</a></p></body></html>\n')
 
