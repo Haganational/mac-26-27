@@ -4776,7 +4776,7 @@
     "key": null,
     "name": "Loyola Marymount Lions",
     "abbr": "LMU",
-    "score": null,
+    "score": 26,
     "winner": null
    },
    "away": {
@@ -4784,13 +4784,13 @@
     "key": "csu-bakersfield",
     "name": "Cal State Bakersfield Roadrunners",
     "abbr": "CSUB",
-    "score": null,
+    "score": 31,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "5:14 - 1st"
   },
   {
    "game_id": "401920302",
@@ -10498,5 +10498,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-20T00:31:26+00:00"
+ "live_at": "2026-12-20T02:35:28+00:00"
 }

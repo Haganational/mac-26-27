@@ -101,3 +101,4 @@ Earl Weatherby directed high school marching bands across the Wiregrass for thir
 - 2026-12-17: Social recap posted (L 70-73 vs Louisiana Tech): https://hardwoodbricks.com/sunbelt/games/401911950.html <!-- post:401911950:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911952.html <!-- post:401911952:preview -->
 - 2026-12-19: L 71-86 vs Coastal Carolina. Barometer 39 (testy). <!-- g:401911952 -->
+- 2026-12-20: Social recap posted (L 71-86 vs Coastal Carolina): https://hardwoodbricks.com/sunbelt/games/401911952.html <!-- post:401911952:recap -->

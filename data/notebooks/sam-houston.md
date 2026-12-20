@@ -27,9 +27,9 @@ Travis Kell taught high school history in Huntsville for thirty-four years and s
 
 ## Barometer
 
-**52 of 100, steady.** Record 6-6 (0-0 in conference), streak W1, last five WLWLW.
+**58 of 100, steady.** Record 7-6 (0-0 in conference), streak W2, last five LWLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Travis editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Travis editorializes: 65% of stories right now.
 
 ## School and town
 
@@ -103,3 +103,4 @@ Travis Kell taught high school history in Huntsville for thirty-four years and s
 - 2026-12-16: W 71-67 at Omaha Mavericks. Barometer 52 (steady). <!-- g:401928798 -->
 - 2026-12-16: Social recap posted (W 71-67 vs Omaha Mavericks): https://hardwoodbricks.com/cusa/games/401928798.html <!-- post:401928798:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/cusa/games/401921761.html <!-- post:401921761:preview -->
+- 2026-12-20: W 79-68 at Utah Utes. Barometer 58 (steady). <!-- g:401921761 -->
