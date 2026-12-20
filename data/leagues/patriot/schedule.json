@@ -5422,7 +5422,7 @@
     "key": null,
     "name": "Rutgers Scarlet Knights",
     "abbr": "RUTG",
-    "score": null,
+    "score": 19,
     "winner": null
    },
    "away": {
@@ -5430,13 +5430,13 @@
     "key": "army",
     "name": "Army Black Knights",
     "abbr": "ARMY",
-    "score": null,
+    "score": 8,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "13:04 - 1st"
   },
   {
    "game_id": "401920779",
@@ -5467,7 +5467,7 @@
     "key": "colgate",
     "name": "Colgate Raiders",
     "abbr": "COLG",
-    "score": null,
+    "score": 20,
     "winner": null
    },
    "away": {
@@ -5475,13 +5475,13 @@
     "key": null,
     "name": "Siena Saints",
     "abbr": "SIE",
-    "score": null,
+    "score": 13,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:44 - 1st"
   },
   {
    "game_id": "401923404",
@@ -9579,5 +9579,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-20T00:02:41+00:00"
+ "live_at": "2026-12-20T17:15:40+00:00"
 }
