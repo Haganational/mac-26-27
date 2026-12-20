@@ -71,7 +71,7 @@ Rita Yazzie spent twenty-five years running the visitor programs at an observato
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -103,3 +103,4 @@ Rita Yazzie spent twenty-five years running the visitor programs at an observato
 - 2026-12-15: Social preview posted: https://hardwoodbricks.com/bigsky/games/401921770.html <!-- post:401921770:preview -->
 - 2026-12-17: L 65-82 at West Virginia Mountaineers. Barometer 54 (steady). <!-- g:401921770 -->
 - 2026-12-17: Social recap posted (L 65-82 vs West Virginia Mountaineers): https://hardwoodbricks.com/bigsky/games/401921770.html <!-- post:401921770:recap -->
+- 2026-12-20: Social preview posted: https://hardwoodbricks.com/bigsky/games/401909781.html <!-- post:401909781:preview -->

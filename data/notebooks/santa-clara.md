@@ -67,7 +67,7 @@ Grant Silva grew up in Santa Clara, the son of a Portuguese-American orchard fam
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -102,3 +102,4 @@ Grant Silva grew up in Santa Clara, the son of a Portuguese-American orchard fam
 - 2026-12-13: Social preview posted: https://hardwoodbricks.com/wcc/games/401917573.html <!-- post:401917573:preview -->
 - 2026-12-15: L 84-86 vs (neutral) McNeese Cowboys. Barometer 39 (testy). <!-- g:401917573 -->
 - 2026-12-15: Social recap posted (L 84-86 vs McNeese Cowboys): https://hardwoodbricks.com/wcc/games/401917573.html <!-- post:401917573:recap -->
+- 2026-12-20: Social preview posted: https://hardwoodbricks.com/pac12/games/401917583.html <!-- post:401917583:preview -->

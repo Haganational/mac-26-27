@@ -101,3 +101,4 @@ Sam Prentice graduated from VMI, became a land surveyor in the Shenandoah, and n
 - 2026-12-09: Social preview posted: https://hardwoodbricks.com/socon/games/401926205.html <!-- post:401926205:preview -->
 - 2026-12-10: W 89-46 vs Bluefield Ramblin' Rams. Barometer 66 (buoyant). <!-- g:401926205 -->
 - 2026-12-11: Social recap posted (W 89-46 vs Bluefield Ramblin' Rams): https://hardwoodbricks.com/socon/games/401926205.html <!-- post:401926205:recap -->
+- 2026-12-20: Social preview posted: https://hardwoodbricks.com/socon/games/401920408.html <!-- post:401920408:preview -->
