@@ -499,6 +499,7 @@ def robots(base: str = SITE_BASE, noindex: bool = SITE_NOINDEX) -> str:
     if noindex:
         return "User-agent: *\nDisallow: /\n"
     maps = "".join(f"Sitemap: {base}{lg.path}{m}\n" for lg in LEAGUES.values() for m in ("sitemap.xml", "news-sitemap.xml"))
+    maps += f"Sitemap: {base}wire/sitemap.xml\n"  # The wire desk (mac.wireindex): every wire service story
     maps += f"Sitemap: {base}tags/sitemap.xml\n"  # Tags (mac.storytags): every story about a person, team or conference
     maps += f"Sitemap: {base}towns/sitemap.xml\n"  # Our towns (mac.towns): one landing page per college town
     maps += f"Sitemap: {base}morning/sitemap.xml\n"  # Mid-Major Mid-Mornin' (mac.mornin): one page per morning issue
@@ -1006,6 +1007,11 @@ def build(site_root: Path | None = None, base: str = SITE_BASE) -> Path:
         towns.build(site_root, base, eds, now)
     except Exception as e:
         print(f"towns: skipped ({e})")
+    try:  # The wire desk: every wire service story, by service (mac.wireindex). Never takes the front page down.
+        from . import wireindex
+        print(f"wire desk: {len(wireindex.build(site_root, base, eds, now))} stories")
+    except Exception as e:  # noqa: BLE001
+        print(f"wire desk: skipped ({e})")
     try:  # Tags: a page per person, team and conference named in Fieldhouse Notes (mac.storytags). Never takes the front page down.
         from . import storytags as tags
         print(f"tags: {len(tags.build(site_root, base, eds, now))} pages")
