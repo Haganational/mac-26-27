@@ -102,3 +102,4 @@ Nadia Brooks edits The Easton Register and counts the days until the next Lehigh
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/patriot/games/401917174.html <!-- post:401917174:preview -->
 - 2026-12-19: L 45-68 at Penn State Nittany Lions. Barometer 34 (testy). <!-- g:401917174 -->
 - 2026-12-20: Social recap posted (L 45-68 vs Penn State Nittany Lions): https://hardwoodbricks.com/patriot/games/401917174.html <!-- post:401917174:recap -->
+- 2026-12-20: Social preview posted: https://hardwoodbricks.com/a10/games/401911247.html <!-- post:401911247:preview -->

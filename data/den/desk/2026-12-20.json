@@ -2,29 +2,29 @@
  "date": "2026-12-20",
  "desk": {
   "anchor": {
-   "alt": "Grant Holloway, the Army AI anchor",
-   "color": "#000000",
-   "color2": "#D4BF91",
-   "initials": "GH",
+   "alt": "Carmine Bellini, the Fordham AI anchor",
+   "color": "#860038",
+   "color2": "#FFFFFF",
+   "initials": "CB",
    "ink": "#ffffff",
-   "key": "army",
-   "name": "Grant Holloway",
-   "portrait": "den/anchors/army.webp",
-   "school": "Army",
+   "key": "fordham",
+   "name": "Carmine Bellini",
+   "portrait": "den/anchors/fordham.webp",
+   "school": "Fordham",
    "tag": "AI anchor"
   },
-  "max": 205,
+  "max": 117,
   "picks": [
    {
-    "abbr": "ARMY",
-    "game_id": "401912237",
+    "abbr": "FOR",
+    "game_id": "401911207",
     "kind": "homer",
-    "short": "Army",
-    "side": "away",
-    "team_id": "349",
-    "tip": "2026-12-20T17:00Z",
+    "short": "Fordham",
+    "side": "home",
+    "team_id": "2230",
+    "tip": "2026-12-20T19:00Z",
     "why": "Homer pick: the anchor's own school, always.",
-    "worth": 96
+    "worth": 7
    },
    {
     "abbr": "DEL",
@@ -56,8 +56,8 @@
     "side": "home",
     "team_id": "159",
     "tip": "2026-12-20T19:00Z",
-    "why": "Our ratings 75%, pregame win chance 61%.",
-    "worth": 39
+    "why": "Our ratings 75%, pregame win chance 60%.",
+    "worth": 40
    }
   ],
   "rule": "Pick 1 is the anchor's own school. Picks 2 to 4 are where our ratings disagree most with the pregame win chance, on our ratings' side."
@@ -184,6 +184,18 @@
    "worth": 48
   },
   {
+   "abbr": "GWEB",
+   "game_id": "401906789",
+   "key": "gardner-webb",
+   "kind": "homer",
+   "short": "Gardner-Webb",
+   "side": "away",
+   "team_id": "2241",
+   "tip": "2026-12-20T19:00Z",
+   "why": "Homer pick.",
+   "worth": 97
+  },
+  {
    "abbr": "FOR",
    "game_id": "401911207",
    "key": "fordham",
@@ -217,7 +229,7 @@
    "team_id": "159",
    "tip": "2026-12-20T19:00Z",
    "why": "Homer pick.",
-   "worth": 39
+   "worth": 40
   },
   {
    "abbr": "SHU",
@@ -589,7 +601,7 @@
    "team_id": "62",
    "tip": "2026-12-21T03:00Z",
    "why": "Homer pick.",
-   "worth": 51
+   "worth": 50
   },
   {
    "abbr": "UCI",

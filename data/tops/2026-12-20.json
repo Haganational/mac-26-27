@@ -1,0 +1,141 @@
+{
+ "date": "2026-12-20",
+ "locked_at": "2026-12-20T12:32+00:00",
+ "board": 29,
+ "picks": {
+  "merv": [
+   {
+    "kind": "total",
+    "game": "401920910",
+    "tip": "2026-12-20T18:00Z",
+    "matchup": "Delaware Blue Hens at Bryant Bulldogs",
+    "side": "under",
+    "line": 136.5,
+    "label": "Under 136.5",
+    "why": "Model has it 7.1 under the total."
+   },
+   {
+    "kind": "side",
+    "game": "401911236",
+    "tip": "2026-12-21T01:30Z",
+    "matchup": "Nevada Wolf Pack vs. Loyola Chicago Ramblers",
+    "side": "home",
+    "team": "Loyola Chicago Ramblers",
+    "abbr": "LUC",
+    "line": 8.0,
+    "label": "Loyola Chicago Ramblers +8",
+    "why": "Third-stingiest defense on the board: 64.8 allowed a game."
+   }
+  ],
+  "leslie": [
+   {
+    "kind": "total",
+    "game": "401920243",
+    "tip": "2026-12-20T19:00Z",
+    "matchup": "Sacred Heart Pioneers at Dartmouth Big Green",
+    "side": "over",
+    "line": 154.5,
+    "label": "Over 154.5",
+    "why": "Model has it 9.2 over the total."
+   },
+   {
+    "kind": "side",
+    "game": "401919766",
+    "tip": "2026-12-20T21:00Z",
+    "matchup": "Fairleigh Dickinson Knights at Nebraska Cornhuskers",
+    "side": "home",
+    "team": "Nebraska Cornhuskers",
+    "abbr": "NEB",
+    "line": -33.5,
+    "label": "Nebraska Cornhuskers -33.5",
+    "why": "Second-highest scoring team on the board: 88.2 a game."
+   }
+  ],
+  "brett": [
+   {
+    "kind": "side",
+    "game": "401920910",
+    "tip": "2026-12-20T18:00Z",
+    "matchup": "Delaware Blue Hens at Bryant Bulldogs",
+    "side": "away",
+    "team": "Delaware Blue Hens",
+    "abbr": "DEL",
+    "line": -1.5,
+    "label": "Delaware Blue Hens -1.5",
+    "why": "Model is 6.3 points off the number."
+   },
+   {
+    "kind": "side",
+    "game": "401919766",
+    "tip": "2026-12-20T21:00Z",
+    "matchup": "Fairleigh Dickinson Knights at Nebraska Cornhuskers",
+    "side": "away",
+    "team": "Fairleigh Dickinson Knights",
+    "abbr": "FDU",
+    "line": 33.5,
+    "label": "Fairleigh Dickinson Knights +33.5",
+    "why": "Model is 5.7 points off the number."
+   }
+  ],
+  "shark": [
+   {
+    "kind": "side",
+    "game": "401920779",
+    "tip": "2026-12-20T17:00Z",
+    "matchup": "Siena Saints at Colgate Raiders",
+    "side": "home",
+    "team": "Colgate Raiders",
+    "abbr": "COLG",
+    "line": 3.5,
+    "label": "Colgate Raiders +3.5",
+    "why": "Home dog in the window. I like a building that owes me money."
+   },
+   {
+    "kind": "total",
+    "game": "401920779",
+    "tip": "2026-12-20T17:00Z",
+    "matchup": "Siena Saints at Colgate Raiders",
+    "side": "under",
+    "line": 160.5,
+    "label": "Under 160.5",
+    "why": "The ice machine on the fourth floor has been humming in Morse code. I don't know Morse code. My associate does. Under. That's all I can say."
+   }
+  ]
+ },
+ "column": {
+  "byline": "brett",
+  "by": "Brett Busberger",
+  "head": "Tops: Merv. Bottoms: The Shark.",
+  "paras": [
+   "Mr. JuiceBox here, fully hydrated and fully modeled.",
+   "Merv owned last night: 2-0, +1.82 units.",
+   "And at the bottom, The Shark: 1-1, -0.09 units. Somebody check on them.",
+   "Merv went 2-0. A clean sweep.",
+   "Bad beat for Leslie: Utah State Aggies -12 was cashing until Jeremiah Johnson's free throw with 39 seconds left.",
+   "The Shark had Under 135.5 in the bag until with 1:39 left. Then Izzy Miles hit a layup."
+  ],
+  "lines": [
+   {
+    "key": "merv",
+    "who": "Merv",
+    "text": "Under 136.5. Model has it 7.1 under the total. Nobody's scoring on anybody in my world. Loyola Chicago Ramblers +8. Third-stingiest defense on the board: 64.8 allowed a game. Defense travels."
+   },
+   {
+    "key": "leslie",
+    "who": "Leslie",
+    "text": "Over 154.5. Model has it 9.2 over the total. Turn the scoreboard up, honey. Nebraska Cornhuskers -33.5. Second-highest scoring team on the board: 88.2 a game. Let 'em cook."
+   },
+   {
+    "key": "brett",
+    "who": "Brett",
+    "text": "Delaware Blue Hens -1.5. Model is 6.3 points off the number. The spreadsheet has spoken. Fairleigh Dickinson Knights +33.5. Model is 5.7 points off the number. The spreadsheet has spoken."
+   },
+   {
+    "key": "shark",
+    "who": "The Shark",
+    "text": "Colgate Raiders +3.5. Home dog in the window. I like a building that owes me money. Under 160.5. The ice machine on the fourth floor has been humming in Morse code. I don't know Morse code. My associate does. Under. That's all I can say."
+   }
+  ],
+  "close": "Season ledger: Brett leads at 35-25-2, +6.85 units."
+ }
+}
