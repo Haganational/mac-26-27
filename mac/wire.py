@@ -75,6 +75,14 @@ def team_of(espn_id: str, team_name: str, body: str = "") -> tuple[str, str]:
     if espn_id and espn_id in by:
         return by[espn_id]
     from .config import LEAGUES
+    if team_name:
+        from .towns import _facts
+        town = team_name.split(" and ")[0].strip().lower().replace(".", "")
+        hits = [k for k, f in _facts().items() if str(f.get("town") or "").lower().replace(".", "") == town]
+        if len(hits) == 1:
+            for lg in LEAGUES.values():
+                if any(t.key == hits[0] for t in lg.teams):
+                    return hits[0], lg.key
     for lg in sorted(LEAGUES.values(), key=lambda l: l.key != "mac"):
         for t in lg.teams:
             if team_name and team_name.strip().lower() in (t.name.lower(), t.short.lower()):
@@ -84,19 +92,42 @@ def team_of(espn_id: str, team_name: str, body: str = "") -> tuple[str, str]:
         lk, tk = m.group(1) or "mac", m.group(2)
         if lk in LEAGUES and any(t.key == tk for t in LEAGUES[lk].teams):
             return tk, lk
-    if team_name:
-        from .towns import _facts
-        town = team_name.split(" and ")[0].strip().lower()
-        hits = [k for k, f in _facts().items() if str(f.get("town") or "").lower() == town]
-        if len(hits) == 1:
-            for lg in LEAGUES.values():
-                if any(t.key == hits[0] for t in lg.teams):
-                    return hits[0], lg.key
-    return "", ""
+    return named_team(body)
+
+
+def named_team(text: str) -> tuple[str, str]:
+    """The school a story is about when its file is named for a town we can't place: the team of ours the story names most
+    (a mention in the headline, which comes in as '# Headline', counts triple). Ties or no mention -> none, so the desk holds it."""
+    from .config import LEAGUES
+    if not text:
+        return "", ""
+    hm = re.search(r"^# (.+)$", text, re.M)
+    head = (hm.start(1), hm.end(1)) if hm else (0, 0)
+    spans: list[tuple[int, int, tuple[str, str]]] = []
+    for lg in LEAGUES.values():
+        for t in lg.teams:
+            names = {t.name} | ({t.short} if len(t.short) >= 4 else set())
+            bare = t.name.rsplit(" ", 1)[0]  # 'North Carolina Central Eagles' -> 'North Carolina Central'
+            if " " in t.name and len(bare) >= 4:
+                names.add(bare)
+            pat = re.compile(r"(?<![\w-])(?:" + "|".join(re.escape(n) for n in sorted(names, key=len, reverse=True)) + r")(?![\w-])")
+            spans.extend((m.start(), m.end(), (t.key, lg.key)) for m in pat.finditer(text))
+    scored: dict[tuple[str, str], int] = {}
+    for a in spans:
+        # 'Southeast Missouri State' is not Missouri State: skip a hit that sits inside a longer hit for another team
+        if any(b[2] != a[2] and b[0] <= a[0] and a[1] <= b[1] and b[1] - b[0] > a[1] - a[0] for b in spans):
+            continue
+        scored[a[2]] = scored.get(a[2], 0) + (3 if head[0] <= a[0] < head[1] else 1)
+    if not scored:
+        return "", ""
+    ranked = sorted(scored.items(), key=lambda kv: -kv[1])
+    if len(ranked) > 1 and ranked[0][1] == ranked[1][1]:
+        return "", ""
+    return ranked[0][0]
 
 
 EDITOR_CUT = re.compile(r"^(?:#{2,3}\s*(?:Editor|Visuals)\b.*|\*\*Art for layout:?\*\*.*)$", re.I | re.M)
-CREDIT_LINE = re.compile(r"^\**\s*AAO News Service\b(.*?)\**\s*\\?$", re.I)
+CREDIT_LINE = re.compile(r"^\**\s*(?:By [^|*]{1,40}\|\s*)?AAO News Service\b(.*?)\**\s*\\?$", re.I)
 SKIP_NAME = re.compile(r"\breceipt\b|night review|\bshift \d{3,4}\b", re.I)  # the desk's shift receipts, not stories
 
 
@@ -175,6 +206,10 @@ def parse_story(name: str, text: str) -> dict[str, Any]:
             dek = s
             start = i
             continue
+        if credit and not dateline and s.startswith("**") and "|" in s and len(s) < 120:
+            dateline = _place(s.strip("* ").split("|")[0].strip())
+            start = i
+            continue
         if credit and not dateline and "·" in s and len(s) < 120:
             dateline = s
             start = i
@@ -250,7 +285,7 @@ def file_one(name: str, text: str, key: str, modified: str, ledger: dict[str, An
         return None
     story = parse_story(name, text)
     note_corrections(key, name, story)
-    team, league = team_of(story["espn_id"], story["team_name"], story["body"])
+    team, league = team_of(story["espn_id"], story["team_name"], "# " + story["title"] + "\n" + story["body"])
     if not team:
         story["problems"].append(f"no team we cover for '{story['team_name'] or name}'")
     if story["problems"]:

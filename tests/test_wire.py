@@ -78,3 +78,21 @@ def test_sprint_layout_cuts_editor_notes_and_flags_corrections():
 def test_shift_receipts_are_not_stories():
     assert wire.SKIP_NAME.search("2026-12-19 - Shift 1515 - Lehigh FIU and Miami receipt.md")
     assert not wire.SKIP_NAME.search("2026-12-19 - Pocatello - The students bought the roof.md")
+
+
+def test_byline_credit_and_pipe_dateline():
+    text = ("# Bradley beat two seeds two ways\n\n*Dek line.*\n\n**By Lenny | AAO News Service**  \n"
+            "**PEORIA, Ill. | From the archive**\n\n" + "Bradley won twice in 2006. " * 40)
+    st = wire.parse_story("2026-12-19 - Peoria - Bradley beat two seeds two ways.md", text)
+    assert st["dateline"].startswith("Peoria, Ill.")
+    assert not any("credit" in p for p in st["problems"])
+
+
+def test_named_team_skips_longer_names():
+    body = "# When 56 was enough\nNorth Carolina Central beat Southeast Missouri State 73-46. North Carolina Central won."
+    assert wire.named_team(body) == ("nc-central", "meac")
+
+
+def test_town_beats_same_named_school():
+    assert wire.team_of("", "New Haven", "# Baylor kept both box scores\nYale beat Baylor.") == ("yale", "ivy")
+    assert wire.team_of("", "St George", "")[0] == "utah-tech"
