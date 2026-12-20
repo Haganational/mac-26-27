@@ -72,13 +72,22 @@ def game_corrections() -> dict[str, dict[str, Any]]:
 
 
 def corrected(game: dict[str, Any], fixes: dict[str, dict[str, Any]] | None = None) -> dict[str, Any]:
-    """One game record with the desk's correction for it applied (venue, city, state, neutral site, added streams)."""
+    """One game record with the desk's correction for it applied (venue, city, state, neutral site, final score, added streams)."""
     fix = (game_corrections() if fixes is None else fixes).get(str(game.get("game_id")))
     if not fix:
         return game
     for k in ("venue", "venue_city", "venue_state", "neutral_site"):
         if k in fix:
             game[k] = fix[k]
+    scores = fix.get("scores") or {}  # {espn team id: points}: a final ESPN filed against the wrong side
+    if scores and game.get("completed"):
+        for side in ("home", "away"):
+            t = game.get(side) or {}
+            if str(t.get("espn_id")) in scores:
+                t["score"] = scores[str(t["espn_id"])]
+        hs, as_ = (game.get("home") or {}).get("score"), (game.get("away") or {}).get("score")
+        if hs is not None and as_ is not None and hs != as_:
+            game["home"]["winner"], game["away"]["winner"] = hs > as_, as_ > hs
     have = {b.get("name") for b in game.get("broadcasts") or []}
     game["broadcasts"] = list(game.get("broadcasts") or []) + [b for b in fix.get("add_broadcasts") or [] if b.get("name") not in have]
     game["corrected"] = {"why": fix.get("why", ""), "source": fix.get("source", "")}

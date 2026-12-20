@@ -5,8 +5,33 @@
   "venue_city": "Sioux Falls",
   "venue_state": "SD",
   "neutral_site": true,
-  "add_broadcasts": [{"name": "Midco Sports Plus", "kind": "Streaming", "market": ""}],
+  "add_broadcasts": [
+   {
+    "name": "Midco Sports Plus",
+    "kind": "Streaming",
+    "market": ""
+   }
+  ],
   "why": "Green Bay at South Dakota State, Dec. 21, 2026, is played at the Sanford Pentagon in Sioux Falls, not First Bank & Trust Arena in Brookings. Flagged by AAO News Service, Dec. 19.",
   "source": "https://www.sanfordsports.com/events/sdsu-vs-green-bay-mbb"
+ },
+ "401920081": {
+  "scores": {
+   "2244": 66,
+   "119": 56
+  },
+  "why": "George Mason beat Towson 66-56 on Dec. 19, 2026, at CFG Bank Arena in Baltimore. ESPN first listed George Mason as the home team and our record kept Towson as the winner; the box score (George Mason 16-39 FG, 28-34 FT) totals 66. Corrections Desk HB-2026-12-20-01.",
+  "source": "https://gomason.com/news/2026/12/19/mens-basketball-george-mason-grinds-out-66-56-win-over-towson.aspx"
+ },
+ "401928392": {
+  "add_broadcasts": [
+   {
+    "name": "SWAC TV",
+    "kind": "Streaming",
+    "market": ""
+   }
+  ],
+  "why": "App State at Grambling, Dec. 21, 2026, 2 p.m. ET, streams on SWAC TV (tv.swac.org) per both schools' live-event pages. Corrections Desk HB-2026-12-20-02.",
+  "source": "https://gsutigers.com/coverage"
  }
 }

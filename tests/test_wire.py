@@ -96,3 +96,14 @@ def test_named_team_skips_longer_names():
 def test_town_beats_same_named_school():
     assert wire.team_of("", "New Haven", "# Baylor kept both box scores\nYale beat Baylor.") == ("yale", "ivy")
     assert wire.team_of("", "St George", "")[0] == "utah-tech"
+
+
+def test_by_aao_credit_and_ap_dateline():
+    text = ("# In Ruston, two made threes were too few\n\n*Dek.*\n\nBy AAO News Service\n\n"
+            "**RUSTON, La.** App State shot 33 percent. " + "More words here. " * 80 +
+            "[a](https://a.example/x) [b](https://b.example/y)\n\n---\n\n**Desk notes (not for publication):** hold.")
+    st = wire.parse_story("2026-12-20 - Ruston - Two made threes were too few.md", text)
+    assert st["problems"] == []
+    assert st["dateline"].startswith("Ruston, La. ")
+    assert st["body"].splitlines()[2].startswith("App State shot")
+    assert "Desk notes" not in st["body"]

@@ -97,5 +97,5 @@ Tiger Priya earned her nickname as a high school point guard who pressed full co
 - 2026-12-15: W 78-49 at Howard Bison. Barometer 76 (buoyant). <!-- g:401926860 -->
 - 2026-12-15: Social recap posted (W 78-49 vs Howard Bison): https://hardwoodbricks.com/caa/games/401926860.html <!-- post:401926860:recap -->
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/a10/games/401920081.html <!-- post:401920081:preview -->
-- 2026-12-19: W 66-56 vs (neutral) George Mason Patriots. Barometer 83 (giddy). <!-- g:401920081 -->
-- 2026-12-20: Social recap posted (W 66-56 vs George Mason Patriots): https://hardwoodbricks.com/a10/games/401920081.html <!-- post:401920081:recap -->
+- 2026-12-19: L 56-66 vs (neutral) George Mason Patriots. <!-- g:401920081 -->
+- 2026-12-20: Social recap posted (wrongly as W 66-56 vs George Mason Patriots; corrected Dec 20: L 56-66): https://hardwoodbricks.com/a10/games/401920081.html <!-- post:401920081:recap -->

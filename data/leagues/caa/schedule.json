@@ -6743,21 +6743,25 @@
     "key": null,
     "name": "George Mason Patriots",
     "abbr": "GMU",
-    "score": 56,
-    "winner": false
+    "score": 66,
+    "winner": true
    },
    "away": {
     "espn_id": "119",
     "key": "towson",
     "name": "Towson Tigers",
     "abbr": "TOW",
-    "score": 66,
-    "winner": true
+    "score": 56,
+    "winner": false
    },
    "status": "STATUS_FINAL",
    "completed": true,
    "live": false,
-   "detail": "Final"
+   "detail": "Final",
+   "corrected": {
+    "why": "George Mason beat Towson 66-56 on Dec. 19, 2026, at CFG Bank Arena in Baltimore. ESPN first listed George Mason as the home team and our record kept Towson as the winner; the box score (George Mason 16-39 FG, 28-34 FT) totals 66. Corrections Desk HB-2026-12-20-01.",
+    "source": "https://gomason.com/news/2026/12/19/mens-basketball-george-mason-grinds-out-66-56-win-over-towson.aspx"
+   }
   },
   {
    "game_id": "401923320",

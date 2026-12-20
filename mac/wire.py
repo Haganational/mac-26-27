@@ -126,8 +126,8 @@ def named_team(text: str) -> tuple[str, str]:
     return ranked[0][0]
 
 
-EDITOR_CUT = re.compile(r"^(?:#{2,3}\s*(?:Editor|Visuals)\b.*|\*\*Art for layout:?\*\*.*)$", re.I | re.M)
-CREDIT_LINE = re.compile(r"^\**\s*(?:By [^|*]{1,40}\|\s*)?AAO News Service\b(.*?)\**\s*\\?$", re.I)
+EDITOR_CUT = re.compile(r"^(?:#{2,3}\s*(?:Editor|Visuals)\b.*|\*\*Art for layout:?\*\*.*|\*\*Desk notes\b.*)$", re.I | re.M)
+CREDIT_LINE = re.compile(r"^\**\s*(?:By [^|*]{1,40}\|\s*|By\s+)?AAO News Service\b(.*?)\**\s*\\?$", re.I)
 SKIP_NAME = re.compile(r"\breceipt\b|night review|\bshift \d{3,4}\b", re.I)  # the desk's shift receipts, not stories
 
 
@@ -213,6 +213,16 @@ def parse_story(name: str, text: str) -> dict[str, Any]:
         if credit and not dateline and "·" in s and len(s) < 120:
             dateline = s
             start = i
+            break
+        lead = re.match(r"\*\*([A-Z][A-Z .,'’-]{1,40}(?:, [A-Z][A-Za-z.]{1,12}\.?)?)\.?\*\*\s+(\S.*)$", s) if credit and not dateline else None
+        if lead:  # AP style, Dec 20 2026: "**RUSTON, La.** App State shot 33 percent ..." -> dateline + the paragraph
+            place = lead.group(1).strip()
+            last = place.rsplit(",", 1)[-1].strip()
+            if "," not in place or (len(last) > 5 and "." not in last[:-1]):  # 'BALTIMORE.', 'AMES, Iowa.' (Ala. and N.J. keep theirs)
+                place = place.rstrip(".")
+            dateline = _place(place)
+            lines[i - 1] = lead.group(2)
+            start = i - 1
             break
         if credit and not dateline and re.fullmatch(r"\*\*[^*]{2,60}\*\*", s):
             dateline = _place(s.strip("* "))
