@@ -6066,21 +6066,21 @@
     "key": "mount-st-marys",
     "name": "Mount St. Mary's Mountaineers",
     "abbr": "MSM",
-    "score": 44,
-    "winner": null
+    "score": 122,
+    "winner": true
    },
    "away": {
     "espn_id": "3164",
     "key": null,
     "name": "Central Penn Knights",
     "abbr": "CPC",
-    "score": 8,
-    "winner": null
+    "score": 37,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "6:47 - 1st"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920779",
@@ -6111,21 +6111,21 @@
     "key": null,
     "name": "Colgate Raiders",
     "abbr": "COLG",
-    "score": 45,
-    "winner": null
+    "score": 102,
+    "winner": true
    },
    "away": {
     "espn_id": "2561",
     "key": "siena",
     "name": "Siena Saints",
     "abbr": "SIE",
-    "score": 27,
-    "winner": null
+    "score": 82,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "4:01 - 1st"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401923313",
@@ -6156,7 +6156,7 @@
     "key": null,
     "name": "New Hampshire Wildcats",
     "abbr": "UNH",
-    "score": null,
+    "score": 30,
     "winner": null
    },
    "away": {
@@ -6164,13 +6164,13 @@
     "key": "manhattan",
     "name": "Manhattan Jaspers",
     "abbr": "MAN",
-    "score": null,
+    "score": 36,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:16 - 2nd"
   },
   {
    "game_id": "401924848",
@@ -6201,7 +6201,7 @@
     "key": null,
     "name": "Duquesne Dukes",
     "abbr": "DUQ",
-    "score": null,
+    "score": 11,
     "winner": null
    },
    "away": {
@@ -6209,13 +6209,13 @@
     "key": "niagara",
     "name": "Niagara Purple Eagles",
     "abbr": "NIA",
-    "score": null,
+    "score": 12,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "12:49 - 1st"
   },
   {
    "game_id": "401920243",
@@ -6246,7 +6246,7 @@
     "key": null,
     "name": "Dartmouth Big Green",
     "abbr": "DART",
-    "score": null,
+    "score": 12,
     "winner": null
    },
    "away": {
@@ -6254,13 +6254,13 @@
     "key": "sacred-heart",
     "name": "Sacred Heart Pioneers",
     "abbr": "SHU",
-    "score": null,
+    "score": 8,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "12:23 - 1st"
   },
   {
    "game_id": "401906858",
@@ -11544,5 +11544,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-20T17:32:41+00:00"
+ "live_at": "2026-12-20T19:17:31+00:00"
 }

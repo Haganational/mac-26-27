@@ -4217,7 +4217,7 @@
     "key": "dartmouth",
     "name": "Dartmouth Big Green",
     "abbr": "DART",
-    "score": null,
+    "score": 31,
     "winner": null
    },
    "away": {
@@ -4225,13 +4225,13 @@
     "key": null,
     "name": "Sacred Heart Pioneers",
     "abbr": "SHU",
-    "score": null,
+    "score": 17,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "4:15 - 1st"
   },
   {
    "game_id": "401920360",
@@ -7346,5 +7346,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T23:42:53+00:00"
+ "live_at": "2026-12-20T19:38:45+00:00"
 }

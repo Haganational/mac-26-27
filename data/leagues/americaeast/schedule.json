@@ -5136,7 +5136,7 @@
     "key": "bryant",
     "name": "Bryant Bulldogs",
     "abbr": "BRY",
-    "score": null,
+    "score": 71,
     "winner": null
    },
    "away": {
@@ -5144,13 +5144,13 @@
     "key": null,
     "name": "Delaware Blue Hens",
     "abbr": "DEL",
-    "score": null,
+    "score": 71,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "0:04 - 2nd"
   },
   {
    "game_id": "401923313",
@@ -5181,21 +5181,21 @@
     "key": "new-hampshire",
     "name": "New Hampshire Wildcats",
     "abbr": "UNH",
-    "score": null,
-    "winner": null
+    "score": 55,
+    "winner": false
    },
    "away": {
     "espn_id": "2363",
     "key": null,
     "name": "Manhattan Jaspers",
     "abbr": "MAN",
-    "score": null,
-    "winner": null
+    "score": 64,
+    "winner": true
    },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "status": "STATUS_FINAL",
+   "completed": true,
    "live": false,
-   "detail": ""
+   "detail": "Final"
   },
   {
    "game_id": "401923404",
@@ -5226,21 +5226,21 @@
     "key": "umass-lowell",
     "name": "UMass Lowell River Hawks",
     "abbr": "UML",
-    "score": null,
-    "winner": null
+    "score": 61,
+    "winner": false
    },
    "away": {
     "espn_id": "104",
     "key": null,
     "name": "Boston University Terriers",
     "abbr": "BU",
-    "score": null,
-    "winner": null
+    "score": 84,
+    "winner": true
    },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "status": "STATUS_FINAL",
+   "completed": true,
    "live": false,
-   "detail": ""
+   "detail": "Final"
   },
   {
    "game_id": "401920699",
@@ -5271,7 +5271,7 @@
     "key": null,
     "name": "Robert Morris Colonials",
     "abbr": "RMU",
-    "score": null,
+    "score": 26,
     "winner": null
    },
    "away": {
@@ -5279,13 +5279,13 @@
     "key": "vermont",
     "name": "Vermont Catamounts",
     "abbr": "UVM",
-    "score": null,
+    "score": 29,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401923310",
@@ -8905,5 +8905,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-20T00:01:08+00:00"
+ "live_at": "2026-12-20T19:58:11+00:00"
 }

@@ -27,9 +27,9 @@ Zelda Vance grew up in Fairfax, the daughter of a federal accountant and a dance
 
 ## Barometer
 
-**59 of 100, steady.** Record 9-3 (0-0 in conference), streak L1, last five WLWWL.
+**75 of 100, buoyant.** Record 10-2 (0-0 in conference), streak W3, last five WLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Zelda editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Zelda editorializes: 76% of stories right now.
 
 ## School and town
 

@@ -27,9 +27,9 @@ Sean McDonough Jr. hosted pub trivia in Albany so long-windedly that a regular w
 
 ## Barometer
 
-**81 of 100, giddy.** Record 10-3 (2-0 in conference), streak W5, last five WWWWW.
+**59 of 100, steady.** Record 10-4 (2-0 in conference), streak L1, last five WWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Sean editorializes: 79% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Sean editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -64,7 +64,7 @@ Sean McDonough Jr. hosted pub trivia in Albany so long-windedly that a regular w
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -102,3 +102,5 @@ Sean McDonough Jr. hosted pub trivia in Albany so long-windedly that a regular w
 - 2026-12-15: W 78-77 at Monmouth Hawks. Barometer 81 (giddy). <!-- g:401924885 -->
 - 2026-12-16: Social recap posted (W 78-77 vs Monmouth Hawks): https://hardwoodbricks.com/metro/games/401924885.html <!-- post:401924885:recap -->
 - 2026-12-19: Social preview posted: https://hardwoodbricks.com/metro/games/401920779.html <!-- post:401920779:preview -->
+- 2026-12-20: L 82-102 at Colgate Raiders. Barometer 59 (steady). <!-- g:401920779 -->
+- 2026-12-20: Social recap posted (L 82-102 vs Colgate Raiders): https://hardwoodbricks.com/metro/games/401920779.html <!-- post:401920779:recap -->

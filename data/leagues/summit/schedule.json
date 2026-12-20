@@ -5061,7 +5061,7 @@
     "key": "north-dakota-state",
     "name": "North Dakota State Bison",
     "abbr": "NDSU",
-    "score": null,
+    "score": 42,
     "winner": null
    },
    "away": {
@@ -5069,13 +5069,13 @@
     "key": null,
     "name": "Idaho State Bengals",
     "abbr": "IDST",
-    "score": null,
+    "score": 28,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401925884",
@@ -8224,5 +8224,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-20T03:44:39+00:00"
+ "live_at": "2026-12-20T19:51:25+00:00"
 }

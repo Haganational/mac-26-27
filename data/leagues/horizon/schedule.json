@@ -5781,7 +5781,7 @@
     "key": "robert-morris",
     "name": "Robert Morris Colonials",
     "abbr": "RMU",
-    "score": null,
+    "score": 6,
     "winner": null
    },
    "away": {
@@ -5789,13 +5789,13 @@
     "key": null,
     "name": "Vermont Catamounts",
     "abbr": "UVM",
-    "score": null,
+    "score": 8,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "13:46 - 1st"
   },
   {
    "game_id": "401920756",
@@ -5826,7 +5826,7 @@
     "key": "youngstown-state",
     "name": "Youngstown State Penguins",
     "abbr": "YSU",
-    "score": null,
+    "score": 15,
     "winner": null
    },
    "away": {
@@ -5834,13 +5834,13 @@
     "key": null,
     "name": "Bethany (WV) Bison",
     "abbr": "BCWV",
-    "score": null,
+    "score": 7,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "14:25 - 1st"
   },
   {
    "game_id": "401920360",
@@ -10834,5 +10834,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T22:18:19+00:00"
+ "live_at": "2026-12-20T19:13:05+00:00"
 }

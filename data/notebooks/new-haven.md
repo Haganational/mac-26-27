@@ -27,9 +27,9 @@ Luis Ortega edits The West Haven Beacon and covers the Chargers like a new kid o
 
 ## Barometer
 
-**42 of 100, testy.** Record 6-7 (0-0 in conference), streak L2, last five LLWLL.
+**33 of 100, testy.** Record 6-8 (0-0 in conference), streak L3, last five LWLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Luis editorializes: 65% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Luis editorializes: 71% of stories right now.
 
 ## School and town
 
@@ -103,3 +103,4 @@ Luis Ortega edits The West Haven Beacon and covers the Chargers like a new kid o
 - 2026-12-18: L 53-86 at Stony Brook Seawolves. Barometer 42 (testy). <!-- g:401926837 -->
 - 2026-12-19: Social recap posted (L 53-86 vs Stony Brook Seawolves): https://hardwoodbricks.com/caa/games/401926837.html <!-- post:401926837:recap -->
 - 2026-12-19: Social preview posted: https://hardwoodbricks.com/nec/games/401909560.html <!-- post:401909560:preview -->
+- 2026-12-20: L 46-82 at Boston College Eagles. Barometer 33 (testy). <!-- g:401909560 -->

@@ -27,9 +27,9 @@ Tiger Priya earned her nickname as a high school point guard who pressed full co
 
 ## Barometer
 
-**83 of 100, giddy.** Record 8-4 (0-0 in conference), streak W5, last five WWWWW.
+**61 of 100, steady.** Record 7-5 (0-0 in conference), streak L1, last five WWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Tiger editorializes: 81% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Tiger editorializes: 67% of stories right now.
 
 ## School and town
 
