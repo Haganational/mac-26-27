@@ -1,6 +1,8 @@
 /* Site chrome: mobile menu, search (/ or Ctrl+K), share, section links. */
 (function () {
   const me = document.currentScript;
+  // Author-desk shortcuts carry their address in data-go, not href, so crawlers never queue them.
+  document.querySelectorAll('a[data-go]').forEach(function(a){a.href=a.dataset.go});
   const ROOT = (me && me.dataset.root) || '';
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];

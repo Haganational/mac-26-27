@@ -30,7 +30,7 @@
     {% if n.wire %}<div class="wire-slug">AAO News Service · Wire</div>{% endif %}
     <div class="meta"><span class="fh-kind">{{ L.kind_icon(n.kind, 15) }} {{ n.kind_label }}</span> · {{ n.date }}
       {%- for t in n.teams %}{% set tm = nav_teams|selectattr('key', 'equalto', t)|first %}{% if tm %} · <a href="../teams/{{ t }}.html">{{ tm.short }}</a>{% endif %}{% endfor %}
-      <a class="author-only edit" href="../desk.html?edit={{ n.file|urlencode }}">edit</a>
+      <a class="author-only edit" rel="nofollow" data-go="../desk.html?edit={{ n.file|urlencode }}">edit</a>
       <button class="author-only btn copypost" type="button" data-post="{{ n.title or '' }}{% if n.game %}&#10;{{ n.game.final or n.game.matchup }}{% if n.game.venue %} · {{ n.game.venue }}{% if n.game.place %}, {{ n.game.place }}{% endif %}{% endif %}{% if n.game.when %} · {{ n.game.when }}{% endif %}{% endif %}&#10;{{ site_url }}{{ dir }}/{{ n.slug }}.html">Copy post</button></div>
     <h1>{{ n.title or ('Article' if n.article else page_heading) }}</h1>
     {% if n.game %}<p class="gameline"><b>{{ n.game.final or n.game.matchup }}</b>{% if n.game.final %} · {{ n.game.matchup }}{% endif %}<br>

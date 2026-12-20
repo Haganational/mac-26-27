@@ -114,9 +114,9 @@ def test_the_plus_sign_files_to_the_conference_a_video_or_an_article():
     env.globals.update(feat=["notes"])
     t = env.from_string('{% import "_layout.html" as L %}{{ L.add_dispatch("", "x", conf=True) }}|{{ L.add_dispatch("", "v", video="dQw4w9WgXcQ", vtitle="Big Mid: 3") }}|{{ L.add_dispatch("", "", article=True) }}')
     conf, vid, art = t.render().split("|")
-    assert 'href="desk.html?conf=1"' in conf and "+</span>" in conf
+    assert 'data-go="desk.html?conf=1"' in conf and "+</span>" in conf
     assert "video=dQw4w9WgXcQ&amp;vt=Big%20Mid%3A%203" in vid
-    assert 'href="desk.html?article=1"' in art and "+ Article" in art
+    assert 'data-go="desk.html?article=1"' in art and "+ Article" in art
 
 
 def test_a_dispatch_about_any_page_of_the_site():

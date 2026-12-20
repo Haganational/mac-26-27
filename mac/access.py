@@ -264,6 +264,8 @@ def lock_site(site_dir: Path) -> int:
         if rel == "desk.html":
             continue
         page = f.read_text()
+        if 'http-equiv="refresh"' in page[:400]:  # a forward stub (site_chrome.forward): nothing to lock
+            continue
         root = "../" * rel.count("/")
         if rel.endswith("-gamer.html"):
             new = lock_page(page, sealer, rel, gamer_gate())
