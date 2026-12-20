@@ -4943,7 +4943,7 @@
     "key": null,
     "name": "Boston College Eagles",
     "abbr": "BC",
-    "score": 17,
+    "score": 42,
     "winner": null
    },
    "away": {
@@ -4951,13 +4951,13 @@
     "key": "new-haven",
     "name": "New Haven Chargers",
     "abbr": "NHVN",
-    "score": 6,
+    "score": 24,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "12:28 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401911207",
@@ -8446,5 +8446,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-20T17:17:20+00:00"
+ "live_at": "2026-12-20T18:03:00+00:00"
 }

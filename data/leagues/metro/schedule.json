@@ -6066,7 +6066,7 @@
     "key": "mount-st-marys",
     "name": "Mount St. Mary's Mountaineers",
     "abbr": "MSM",
-    "score": null,
+    "score": 44,
     "winner": null
    },
    "away": {
@@ -6074,13 +6074,13 @@
     "key": null,
     "name": "Central Penn Knights",
     "abbr": "CPC",
-    "score": null,
+    "score": 8,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "6:47 - 1st"
   },
   {
    "game_id": "401920779",
@@ -6111,7 +6111,7 @@
     "key": null,
     "name": "Colgate Raiders",
     "abbr": "COLG",
-    "score": null,
+    "score": 45,
     "winner": null
    },
    "away": {
@@ -6119,13 +6119,13 @@
     "key": "siena",
     "name": "Siena Saints",
     "abbr": "SIE",
-    "score": null,
+    "score": 27,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "4:01 - 1st"
   },
   {
    "game_id": "401923313",
@@ -11544,5 +11544,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-20T00:28:37+00:00"
+ "live_at": "2026-12-20T17:32:41+00:00"
 }
