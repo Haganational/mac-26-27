@@ -4899,7 +4899,7 @@
     "key": "utep",
     "name": "UTEP Miners",
     "abbr": "UTEP",
-    "score": 32,
+    "score": 74,
     "winner": null
    },
    "away": {
@@ -4907,13 +4907,13 @@
     "key": null,
     "name": "Howard Bison",
     "abbr": "HOW",
-    "score": 31,
+    "score": 59,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "2:38 - 2nd"
   },
   {
    "game_id": "401929008",
@@ -4944,7 +4944,7 @@
     "key": "hawaii",
     "name": "Hawai'i Rainbow Warriors",
     "abbr": "HAW",
-    "score": 33,
+    "score": 48,
     "winner": null
    },
    "away": {
@@ -4952,13 +4952,13 @@
     "key": null,
     "name": "UC Irvine Anteaters",
     "abbr": "UCI",
-    "score": 27,
+    "score": 51,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "7:14 - 2nd"
   },
   {
    "game_id": "401911343",
@@ -9301,5 +9301,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-21T03:55:31+00:00"
+ "live_at": "2026-12-21T04:43:08+00:00"
 }
