@@ -5106,21 +5106,21 @@
     "key": null,
     "name": "Montana State Bobcats",
     "abbr": "MTST",
-    "score": 52,
-    "winner": null
+    "score": 82,
+    "winner": true
    },
    "away": {
     "espn_id": "155",
     "key": "north-dakota",
     "name": "North Dakota Fighting Hawks",
     "abbr": "UND",
-    "score": 17,
-    "winner": null
+    "score": 55,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401929397",
@@ -5147,7 +5147,7 @@
     "key": null,
     "name": "Kent State Golden Flashes",
     "abbr": "KENT",
-    "score": 0,
+    "score": 28,
     "winner": null
    },
    "away": {
@@ -5155,13 +5155,13 @@
     "key": "omaha",
     "name": "Omaha Mavericks",
     "abbr": "OMA",
-    "score": 0,
+    "score": 37,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "19:36 - 1st"
+   "detail": "15:43 - 2nd"
   },
   {
    "game_id": "401921016",
@@ -8224,5 +8224,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-20T23:59:18+00:00"
+ "live_at": "2026-12-21T01:10:10+00:00"
 }

@@ -5727,7 +5727,7 @@
     "key": null,
     "name": "Arizona State Sun Devils",
     "abbr": "ASU",
-    "score": null,
+    "score": 28,
     "winner": null
    },
    "away": {
@@ -5735,13 +5735,13 @@
     "key": "san-diego",
     "name": "San Diego Toreros",
     "abbr": "USD",
-    "score": null,
+    "score": 28,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:18 - 1st"
   },
   {
    "game_id": "401917677",
@@ -9840,5 +9840,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-20T04:20:42+00:00"
+ "live_at": "2026-12-21T00:44:57+00:00"
 }
