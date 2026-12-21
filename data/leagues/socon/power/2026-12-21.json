@@ -1,0 +1,865 @@
+{
+ "week": "2026-12-21",
+ "frozen_at": "2026-12-21T06:52-05:00",
+ "method": {
+  "half_life_days": 21.0,
+  "road_bonus_pts": 1.38,
+  "neutral_share": 0.5
+ },
+ "teams": [
+  {
+   "key": "tennessee-tech",
+   "short": "Tennessee Tech",
+   "rank": 1,
+   "score": 8.5,
+   "form": 7.1,
+   "road": 1.4,
+   "road_wins": [
+    {
+     "opp": "UNC Asheville Bulldogs",
+     "site": "road",
+     "score": "98-77",
+     "date": "Nov 18",
+     "bonus": 0.14
+    },
+    {
+     "opp": "Eastern Kentucky Colonels",
+     "site": "road",
+     "score": "95-70",
+     "date": "Nov 28",
+     "bonus": 0.2
+    },
+    {
+     "opp": "Middle Tennessee Blue Raiders",
+     "site": "road",
+     "score": "81-73",
+     "date": "Dec 1",
+     "bonus": 0.67
+    },
+    {
+     "opp": "The Citadel Bulldogs",
+     "site": "road",
+     "score": "109-57",
+     "date": "Dec 19",
+     "bonus": 0.39
+    }
+   ],
+   "prev_rank": 1,
+   "record": "11-3",
+   "conf_record": "2-0",
+   "streak": "W1",
+   "last_week": [
+    {
+     "date": "Sat Dec 19",
+     "opp": "The Citadel Bulldogs",
+     "site": "road",
+     "conf": true,
+     "result": "W 109-57"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Tue Dec 22",
+     "opp": "Mercer Bears",
+     "site": "home",
+     "conf": true
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Caleb Sanders",
+     "class": "Sophomore",
+     "pos": "F",
+     "ppg": 18.9,
+     "rpg": 6.9,
+     "apg": 2.2,
+     "gp": 12
+    },
+    {
+     "name": "De'Ante Green",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 13.7,
+     "rpg": 5.6,
+     "apg": 0.9,
+     "gp": 13
+    },
+    {
+     "name": "Trent Mosquera",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 13.2,
+     "rpg": 3.1,
+     "apg": 1.8,
+     "gp": 12
+    }
+   ]
+  },
+  {
+   "key": "furman",
+   "short": "Furman",
+   "rank": 2,
+   "score": 3.0,
+   "form": 2.2,
+   "road": 0.8,
+   "road_wins": [
+    {
+     "opp": "Bethune-Cookman Wildcats",
+     "site": "neutral",
+     "score": "79-70",
+     "date": "Nov 2",
+     "bonus": 0.13
+    },
+    {
+     "opp": "Holy Cross Crusaders",
+     "site": "road",
+     "score": "80-67",
+     "date": "Nov 11",
+     "bonus": 0.11
+    },
+    {
+     "opp": "Radford Highlanders",
+     "site": "road",
+     "score": "78-71",
+     "date": "Nov 18",
+     "bonus": 0.32
+    },
+    {
+     "opp": "UNC Greensboro Spartans",
+     "site": "road",
+     "score": "78-73",
+     "date": "Dec 5",
+     "bonus": 0.25
+    }
+   ],
+   "prev_rank": 2,
+   "record": "12-2",
+   "conf_record": "2-0",
+   "streak": "W4",
+   "last_week": [
+    {
+     "date": "Wed Dec 16",
+     "opp": "Tennessee Wesleyan Bulldogs",
+     "site": "home",
+     "conf": false,
+     "result": "W 106-67"
+    },
+    {
+     "date": "Sat Dec 19",
+     "opp": "Western Carolina Catamounts",
+     "site": "home",
+     "conf": true,
+     "result": "W 78-60"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Tue Dec 22",
+     "opp": "East Tennessee State Buccaneers",
+     "site": "road",
+     "conf": true
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Tom House",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 14.0,
+     "rpg": 3.0,
+     "apg": 1.4,
+     "gp": 14
+    },
+    {
+     "name": "Marcus Kell",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 13.8,
+     "rpg": 4.4,
+     "apg": 1.0,
+     "gp": 14
+    },
+    {
+     "name": "Abijah Franklin",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 12.9,
+     "rpg": 4.6,
+     "apg": 2.1,
+     "gp": 14
+    }
+   ]
+  },
+  {
+   "key": "mercer",
+   "short": "Mercer",
+   "rank": 3,
+   "score": 0.2,
+   "form": -1.4,
+   "road": 1.6,
+   "road_wins": [
+    {
+     "opp": "Georgia Southern Eagles",
+     "site": "road",
+     "score": "97-91",
+     "date": "Nov 10",
+     "bonus": 0.11
+    },
+    {
+     "opp": "Georgia State Panthers",
+     "site": "road",
+     "score": "87-86",
+     "date": "Dec 1",
+     "bonus": 0.57
+    },
+    {
+     "opp": "Chattanooga Mocs",
+     "site": "road",
+     "score": "79-73",
+     "date": "Dec 19",
+     "bonus": 0.94
+    }
+   ],
+   "prev_rank": 6,
+   "record": "7-7",
+   "conf_record": "2-0",
+   "streak": "W1",
+   "last_week": [
+    {
+     "date": "Tue Dec 15",
+     "opp": "New Mexico Lobos",
+     "site": "road",
+     "conf": false,
+     "result": "L 77-92"
+    },
+    {
+     "date": "Sat Dec 19",
+     "opp": "Chattanooga Mocs",
+     "site": "road",
+     "conf": true,
+     "result": "W 79-73"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Tue Dec 22",
+     "opp": "Tennessee Tech Golden Eagles",
+     "site": "road",
+     "conf": true
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "KJ Lamonte",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 15.6,
+     "rpg": 2.4,
+     "apg": 1.4,
+     "gp": 13
+    },
+    {
+     "name": "Shane Cherry",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 13.9,
+     "rpg": 2.6,
+     "apg": 2.4,
+     "gp": 14
+    },
+    {
+     "name": "Quinton Perkins II",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 13.7,
+     "rpg": 2.0,
+     "apg": 3.4,
+     "gp": 14
+    }
+   ]
+  },
+  {
+   "key": "etsu",
+   "short": "ETSU",
+   "rank": 4,
+   "score": -0.6,
+   "form": -0.9,
+   "road": 0.2,
+   "road_wins": [
+    {
+     "opp": "VMI Keydets",
+     "site": "road",
+     "score": "70-68",
+     "date": "Dec 5",
+     "bonus": 0.25
+    }
+   ],
+   "prev_rank": 7,
+   "record": "9-5",
+   "conf_record": "2-0",
+   "streak": "W2",
+   "last_week": [
+    {
+     "date": "Tue Dec 15",
+     "opp": "Northern Kentucky Norse",
+     "site": "home",
+     "conf": false,
+     "result": "W 84-66"
+    },
+    {
+     "date": "Sat Dec 19",
+     "opp": "UNC Greensboro Spartans",
+     "site": "home",
+     "conf": true,
+     "result": "W 73-67"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Tue Dec 22",
+     "opp": "Furman Paladins",
+     "site": "home",
+     "conf": true
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Tyran Mason",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 14.2,
+     "rpg": 6.3,
+     "apg": 2.3,
+     "gp": 14
+    },
+    {
+     "name": "BJ Ward",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 11.8,
+     "rpg": 3.5,
+     "apg": 3.5,
+     "gp": 13
+    },
+    {
+     "name": "Trevor Hennig",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 9.4,
+     "rpg": 2.6,
+     "apg": 0.9,
+     "gp": 14
+    }
+   ]
+  },
+  {
+   "key": "wofford",
+   "short": "Wofford",
+   "rank": 5,
+   "score": -1.7,
+   "form": -2.8,
+   "road": 1.1,
+   "road_wins": [
+    {
+     "opp": "Charleston Southern Buccaneers",
+     "site": "road",
+     "score": "79-77",
+     "date": "Nov 18",
+     "bonus": 0.26
+    },
+    {
+     "opp": "Samford Bulldogs",
+     "site": "road",
+     "score": "74-72",
+     "date": "Dec 19",
+     "bonus": 0.81
+    }
+   ],
+   "prev_rank": 8,
+   "record": "7-7",
+   "conf_record": "1-1",
+   "streak": "W2",
+   "last_week": [
+    {
+     "date": "Sat Dec 19",
+     "opp": "Samford Bulldogs",
+     "site": "road",
+     "conf": true,
+     "result": "W 74-72"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Tue Dec 22",
+     "opp": "Western Carolina Catamounts",
+     "site": "home",
+     "conf": true
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Chace Watley",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 17.5,
+     "rpg": 3.5,
+     "apg": 1.7,
+     "gp": 12
+    },
+    {
+     "name": "Cutter Sisk",
+     "class": "Freshman",
+     "pos": "F",
+     "ppg": 13.4,
+     "rpg": 5.0,
+     "apg": 2.1,
+     "gp": 9
+    },
+    {
+     "name": "Cam Lowe",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 12.4,
+     "rpg": 4.4,
+     "apg": 2.6,
+     "gp": 13
+    }
+   ]
+  },
+  {
+   "key": "samford",
+   "short": "Samford",
+   "rank": 6,
+   "score": -2.6,
+   "form": -3.6,
+   "road": 1.0,
+   "road_wins": [
+    {
+     "opp": "South Carolina Upstate Spartans",
+     "site": "road",
+     "score": "74-64",
+     "date": "Nov 18",
+     "bonus": 0.14
+    },
+    {
+     "opp": "Georgia Tech Yellow Jackets",
+     "site": "road",
+     "score": "92-81",
+     "date": "Nov 24",
+     "bonus": 0.44
+    },
+    {
+     "opp": "UAB Blazers",
+     "site": "road",
+     "score": "85-83",
+     "date": "Dec 2",
+     "bonus": 0.4
+    }
+   ],
+   "prev_rank": 3,
+   "record": "7-5",
+   "conf_record": "0-2",
+   "streak": "L1",
+   "last_week": [
+    {
+     "date": "Tue Dec 15",
+     "opp": "Bryan Lions",
+     "site": "home",
+     "conf": false,
+     "result": "W 86-51"
+    },
+    {
+     "date": "Sat Dec 19",
+     "opp": "Wofford Terriers",
+     "site": "home",
+     "conf": true,
+     "result": "L 72-74"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Tue Dec 22",
+     "opp": "Chattanooga Mocs",
+     "site": "road",
+     "conf": true
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Cooper Noard",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 17.9,
+     "rpg": 4.2,
+     "apg": 1.9,
+     "gp": 12
+    },
+    {
+     "name": "Cade Norris",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 14.0,
+     "rpg": 4.2,
+     "apg": 3.9,
+     "gp": 12
+    },
+    {
+     "name": "Will Shaver",
+     "class": "Senior",
+     "pos": "C",
+     "ppg": 12.6,
+     "rpg": 8.0,
+     "apg": 1.3,
+     "gp": 12
+    }
+   ]
+  },
+  {
+   "key": "western-carolina",
+   "short": "Western Carolina",
+   "rank": 7,
+   "score": -3.3,
+   "form": -3.4,
+   "road": 0.1,
+   "road_wins": [
+    {
+     "opp": "UNC Asheville Bulldogs",
+     "site": "road",
+     "score": "83-75",
+     "date": "Nov 7",
+     "bonus": 0.1
+    }
+   ],
+   "prev_rank": 4,
+   "record": "6-7",
+   "conf_record": "1-1",
+   "streak": "L2",
+   "last_week": [
+    {
+     "date": "Sat Dec 19",
+     "opp": "Furman Paladins",
+     "site": "road",
+     "conf": true,
+     "result": "L 60-78"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Tue Dec 22",
+     "opp": "Wofford Terriers",
+     "site": "road",
+     "conf": true
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Jaeden Roberts",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 14.0,
+     "rpg": 2.8,
+     "apg": 1.6,
+     "gp": 13
+    },
+    {
+     "name": "Malachi Brown",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 11.8,
+     "rpg": 2.9,
+     "apg": 2.2,
+     "gp": 13
+    },
+    {
+     "name": "Jaxon Prunty",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 11.8,
+     "rpg": 2.0,
+     "apg": 1.6,
+     "gp": 8
+    }
+   ]
+  },
+  {
+   "key": "chattanooga",
+   "short": "Chattanooga",
+   "rank": 8,
+   "score": -3.6,
+   "form": -4.1,
+   "road": 0.5,
+   "road_wins": [
+    {
+     "opp": "Elon Phoenix",
+     "site": "road",
+     "score": "77-70",
+     "date": "Nov 13",
+     "bonus": 0.29
+    },
+    {
+     "opp": "Winthrop Eagles",
+     "site": "road",
+     "score": "90-79",
+     "date": "Nov 18",
+     "bonus": 0.19
+    }
+   ],
+   "prev_rank": 5,
+   "record": "8-5",
+   "conf_record": "0-1",
+   "streak": "L1",
+   "last_week": [
+    {
+     "date": "Wed Dec 16",
+     "opp": "South Carolina State Bulldogs",
+     "site": "home",
+     "conf": false,
+     "result": "W 74-63"
+    },
+    {
+     "date": "Sat Dec 19",
+     "opp": "Mercer Bears",
+     "site": "home",
+     "conf": true,
+     "result": "L 73-79"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Tue Dec 22",
+     "opp": "Samford Bulldogs",
+     "site": "home",
+     "conf": true
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Kobe McDowell-White",
+     "class": "Freshman",
+     "pos": "G",
+     "ppg": 14.3,
+     "rpg": 4.2,
+     "apg": 4.8,
+     "gp": 13
+    },
+    {
+     "name": "Matt Hampton",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 12.8,
+     "rpg": 3.6,
+     "apg": 2.3,
+     "gp": 13
+    },
+    {
+     "name": "Lenny Anigbata",
+     "class": "Freshman",
+     "pos": "G",
+     "ppg": 10.7,
+     "rpg": 5.4,
+     "apg": 1.5,
+     "gp": 11
+    }
+   ]
+  },
+  {
+   "key": "unc-greensboro",
+   "short": "UNC Greensboro",
+   "rank": 9,
+   "score": -7.1,
+   "form": -7.2,
+   "road": 0.1,
+   "road_wins": [
+    {
+     "opp": "Gardner-Webb Runnin' Bulldogs",
+     "site": "road",
+     "score": "78-72",
+     "date": "Nov 18",
+     "bonus": 0.14
+    }
+   ],
+   "prev_rank": 11,
+   "record": "4-9",
+   "conf_record": "0-3",
+   "streak": "L7",
+   "last_week": [
+    {
+     "date": "Tue Dec 15",
+     "opp": "Seton Hall Pirates",
+     "site": "road",
+     "conf": false,
+     "result": "L 61-76"
+    },
+    {
+     "date": "Sat Dec 19",
+     "opp": "East Tennessee State Buccaneers",
+     "site": "road",
+     "conf": true,
+     "result": "L 67-73"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Mon Dec 21",
+     "opp": "Carolina University Bruins",
+     "site": "home",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Cameron Grant",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 14.4,
+     "rpg": 7.0,
+     "apg": 1.7,
+     "gp": 13
+    },
+    {
+     "name": "Dionte Neal",
+     "class": "Freshman",
+     "pos": "G",
+     "ppg": 13.8,
+     "rpg": 2.2,
+     "apg": 5.0,
+     "gp": 13
+    },
+    {
+     "name": "RJ Greer",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 11.8,
+     "rpg": 2.0,
+     "apg": 0.6,
+     "gp": 8
+    }
+   ]
+  },
+  {
+   "key": "vmi",
+   "short": "VMI",
+   "rank": 10,
+   "score": -8.4,
+   "form": -8.4,
+   "road": 0.0,
+   "road_wins": [],
+   "prev_rank": 10,
+   "record": "8-5",
+   "conf_record": "1-1",
+   "streak": "W2",
+   "last_week": [],
+   "next_week": [
+    {
+     "date": "Mon Dec 21",
+     "opp": "Virginia Tech Hokies",
+     "site": "road",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Rickey Bradley Jr.",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 16.2,
+     "rpg": 5.0,
+     "apg": 4.4,
+     "gp": 12
+    },
+    {
+     "name": "TJ Johnson",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 15.8,
+     "rpg": 4.2,
+     "apg": 1.2,
+     "gp": 12
+    },
+    {
+     "name": "Trap Johnson",
+     "class": "Freshman",
+     "pos": "G",
+     "ppg": 9.9,
+     "rpg": 3.7,
+     "apg": 1.5,
+     "gp": 13
+    }
+   ]
+  },
+  {
+   "key": "the-citadel",
+   "short": "The Citadel",
+   "rank": 11,
+   "score": -11.0,
+   "form": -11.2,
+   "road": 0.2,
+   "road_wins": [
+    {
+     "opp": "North Florida Ospreys",
+     "site": "road",
+     "score": "77-74",
+     "date": "Nov 14",
+     "bonus": 0.19
+    }
+   ],
+   "prev_rank": 9,
+   "record": "6-7",
+   "conf_record": "0-2",
+   "streak": "L1",
+   "last_week": [
+    {
+     "date": "Wed Dec 16",
+     "opp": "Toccoa Falls Eagles",
+     "site": "home",
+     "conf": false,
+     "result": "W 96-57"
+    },
+    {
+     "date": "Sat Dec 19",
+     "opp": "Tennessee Tech Golden Eagles",
+     "site": "home",
+     "conf": true,
+     "result": "L 57-109"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Mon Dec 21",
+     "opp": "North Carolina Tar Heels",
+     "site": "road",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Aaron Ekwere",
+     "class": "Freshman",
+     "pos": "F",
+     "ppg": 14.1,
+     "rpg": 6.4,
+     "apg": 2.7,
+     "gp": 13
+    },
+    {
+     "name": "Marcus Banks",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 13.3,
+     "rpg": 2.5,
+     "apg": 4.2,
+     "gp": 13
+    },
+    {
+     "name": "Tyler Mrus",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 12.2,
+     "rpg": 4.2,
+     "apg": 0.9,
+     "gp": 13
+    }
+   ]
+  }
+ ]
+}

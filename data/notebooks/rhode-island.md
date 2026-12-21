@@ -71,7 +71,7 @@ Capt. Declan O'Malley grew up in Narragansett, the son of a fishing boat captain
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -103,3 +103,4 @@ Capt. Declan O'Malley grew up in Narragansett, the son of a fishing boat captain
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/a10/games/401920068.html <!-- post:401920068:preview -->
 - 2026-12-19: W 87-76 at Northeastern Huskies. Barometer 65 (buoyant). <!-- g:401920068 -->
 - 2026-12-20: Social recap posted (W 87-76 vs Northeastern Huskies): https://hardwoodbricks.com/a10/games/401920068.html <!-- post:401920068:recap -->
+- 2026-12-21: Social preview posted: https://hardwoodbricks.com/games/401911062.html <!-- post:401911062:preview -->

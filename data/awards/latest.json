@@ -1,7 +1,7 @@
 {
- "date": "2026-12-20",
- "through": "Dec 19",
- "built_utc": "2026-12-20T12:27+00:00",
+ "date": "2026-12-21",
+ "through": "Dec 20",
+ "built_utc": "2026-12-21T12:15+00:00",
  "pool": 1439,
  "teams_rated": 286,
  "weights": {
@@ -38,13 +38,13 @@
    "ts": 70.1,
    "usage": 30.7,
    "rating": 16.2,
-   "value": 12.23,
-   "team_rank": 57,
-   "score": 3.558,
+   "value": 12.21,
+   "team_rank": 58,
+   "score": 3.556,
    "parts": {
     "value": 4.24,
     "prod": 3.07,
-    "team": 2.02
+    "team": 2.01
    },
    "rank": 1,
    "ballot": 100.0,
@@ -69,17 +69,17 @@
    "gmsc": 19.2,
    "ts": 67.3,
    "usage": 31.4,
-   "rating": 12.2,
-   "value": 10.79,
-   "team_rank": 100,
-   "score": 3.337,
+   "rating": 12.1,
+   "value": 10.78,
+   "team_rank": 99,
+   "score": 3.338,
    "parts": {
-    "value": 3.72,
+    "value": 3.73,
     "prod": 3.62,
     "team": 1.35
    },
    "rank": 2,
-   "ballot": 90.5,
+   "ballot": 90.6,
    "rank_last_week": 3
   },
   {
@@ -101,17 +101,17 @@
    "gmsc": 19.1,
    "ts": 64.4,
    "usage": 36.4,
-   "rating": 8.4,
-   "value": 7.98,
+   "rating": 8.3,
+   "value": 7.95,
    "team_rank": 4,
-   "score": 3.129,
+   "score": 3.121,
    "parts": {
     "value": 2.71,
     "prod": 3.59,
-    "team": 3.74
+    "team": 3.71
    },
    "rank": 3,
-   "ballot": 81.5,
+   "ballot": 81.3,
    "rank_last_week": 2
   },
   {
@@ -134,16 +134,16 @@
    "ts": 76.9,
    "usage": 18.7,
    "rating": 7.5,
-   "value": 7.56,
+   "value": 7.53,
    "team_rank": 4,
-   "score": 2.549,
+   "score": 2.542,
    "parts": {
-    "value": 2.56,
-    "prod": 1.93,
-    "team": 3.74
+    "value": 2.55,
+    "prod": 1.94,
+    "team": 3.71
    },
    "rank": 4,
-   "ballot": 56.6,
+   "ballot": 56.3,
    "rank_last_week": 4
   },
   {
@@ -165,17 +165,17 @@
    "gmsc": 15.7,
    "ts": 61.0,
    "usage": 25.0,
-   "rating": 9.2,
-   "value": 8.62,
-   "team_rank": 136,
-   "score": 2.481,
+   "rating": 9.6,
+   "value": 8.89,
+   "team_rank": 134,
+   "score": 2.54,
    "parts": {
-    "value": 2.94,
-    "prod": 2.48,
-    "team": 0.78
+    "value": 3.04,
+    "prod": 2.49,
+    "team": 0.8
    },
    "rank": 5,
-   "ballot": 53.7,
+   "ballot": 56.2,
    "rank_last_week": 5
   },
   {
@@ -198,49 +198,17 @@
    "ts": 62.7,
    "usage": 28.2,
    "rating": 7.9,
-   "value": 7.23,
-   "team_rank": 54,
-   "score": 2.433,
+   "value": 7.21,
+   "team_rank": 55,
+   "score": 2.43,
    "parts": {
     "value": 2.44,
-    "prod": 2.61,
-    "team": 2.03
-   },
-   "rank": 6,
-   "ballot": 51.6,
-   "rank_last_week": 7
-  },
-  {
-   "id": "5105980",
-   "name": "Kellen Thames",
-   "pos": "G",
-   "team": "Saint Louis",
-   "team_key": "saint-louis",
-   "color": "#003DA5",
-   "conf": "A-10",
-   "conf_key": "a10",
-   "href": "a10/players/kellen-thames-5105980.html",
-   "team_href": "a10/teams/saint-louis.html",
-   "gp": 12,
-   "mpg": 21.8,
-   "ppg": 14.2,
-   "rpg": 6.5,
-   "apg": 1.5,
-   "gmsc": 13.7,
-   "ts": 74.4,
-   "usage": 27.1,
-   "rating": 11.9,
-   "value": 7.58,
-   "team_rank": 58,
-   "score": 2.266,
-   "parts": {
-    "value": 2.57,
-    "prod": 1.84,
+    "prod": 2.62,
     "team": 2.02
    },
-   "rank": 7,
-   "ballot": 44.4,
-   "rank_last_week": 9
+   "rank": 6,
+   "ballot": 51.5,
+   "rank_last_week": 7
   },
   {
    "id": "5242937",
@@ -263,48 +231,16 @@
    "usage": 30.5,
    "rating": 7.2,
    "value": 7.02,
-   "team_rank": 166,
-   "score": 2.265,
+   "team_rank": 169,
+   "score": 2.269,
    "parts": {
     "value": 2.37,
-    "prod": 3.0,
-    "team": 0.41
+    "prod": 3.01,
+    "team": 0.42
    },
-   "rank": 8,
-   "ballot": 44.3,
+   "rank": 7,
+   "ballot": 44.6,
    "rank_last_week": 10
-  },
-  {
-   "id": "5455089",
-   "name": "Tim Ibukunoluwa",
-   "pos": "G",
-   "team": "Siena",
-   "team_key": "siena",
-   "color": "#006A4E",
-   "conf": "Metro",
-   "conf_key": "metro",
-   "href": "metro/players/tim-ibukunoluwa-5455089.html",
-   "team_href": "metro/teams/siena.html",
-   "gp": 13,
-   "mpg": 32.8,
-   "ppg": 22.0,
-   "rpg": 10.3,
-   "apg": 2.6,
-   "gmsc": 18.5,
-   "ts": 63.8,
-   "usage": 31.7,
-   "rating": 5.3,
-   "value": 6.02,
-   "team_rank": 129,
-   "score": 2.252,
-   "parts": {
-    "value": 2.01,
-    "prod": 3.39,
-    "team": 0.87
-   },
-   "rank": 9,
-   "ballot": 43.8,
-   "rank_last_week": 6
   },
   {
    "id": "5313925",
@@ -326,16 +262,16 @@
    "ts": 68.6,
    "usage": 27.8,
    "rating": 11.5,
-   "value": 7.58,
+   "value": 7.62,
    "team_rank": 29,
-   "score": 2.209,
+   "score": 2.225,
    "parts": {
-    "value": 2.57,
+    "value": 2.59,
     "prod": 1.35,
-    "team": 2.61
+    "team": 2.65
    },
-   "rank": 10,
-   "ballot": 41.9,
+   "rank": 8,
+   "ballot": 42.6,
    "rank_last_week": 8
   },
   {
@@ -358,16 +294,16 @@
    "ts": 69.2,
    "usage": 29.9,
    "rating": 9.7,
-   "value": 7.47,
-   "team_rank": 91,
-   "score": 2.181,
+   "value": 7.45,
+   "team_rank": 92,
+   "score": 2.179,
    "parts": {
-    "value": 2.53,
+    "value": 2.52,
     "prod": 1.87,
     "team": 1.53
    },
-   "rank": 11,
-   "ballot": 40.8,
+   "rank": 9,
+   "ballot": 40.7,
    "rank_last_week": 13
   },
   {
@@ -390,17 +326,49 @@
    "ts": 59.4,
    "usage": 27.2,
    "rating": 5.0,
-   "value": 6.28,
-   "team_rank": 60,
-   "score": 2.092,
+   "value": 6.3,
+   "team_rank": 59,
+   "score": 2.1,
    "parts": {
-    "value": 2.1,
+    "value": 2.11,
     "prod": 2.13,
-    "team": 1.99
+    "team": 2.0
    },
-   "rank": 12,
-   "ballot": 36.9,
+   "rank": 10,
+   "ballot": 37.3,
    "rank_last_week": 11
+  },
+  {
+   "id": "5177174",
+   "name": "Jackson Hicke",
+   "pos": "G",
+   "team": "Princeton",
+   "team_key": "princeton",
+   "color": "#E77500",
+   "conf": "Ivy",
+   "conf_key": "ivy",
+   "href": "ivy/players/jackson-hicke-5177174.html",
+   "team_href": "ivy/teams/princeton.html",
+   "gp": 12,
+   "mpg": 33.6,
+   "ppg": 20.1,
+   "rpg": 6.2,
+   "apg": 4.4,
+   "gmsc": 18.8,
+   "ts": 68.6,
+   "usage": 30.1,
+   "rating": 4.3,
+   "value": 5.26,
+   "team_rank": 163,
+   "score": 2.073,
+   "parts": {
+    "value": 1.74,
+    "prod": 3.49,
+    "team": 0.47
+   },
+   "rank": 11,
+   "ballot": 36.1,
+   "rank_last_week": 15
   },
   {
    "id": "5241409",
@@ -422,49 +390,17 @@
    "ts": 67.1,
    "usage": 20.6,
    "rating": 8.7,
-   "value": 6.75,
+   "value": 6.72,
    "team_rank": 4,
-   "score": 2.078,
+   "score": 2.069,
    "parts": {
-    "value": 2.27,
+    "value": 2.26,
     "prod": 0.9,
-    "team": 3.74
+    "team": 3.71
    },
-   "rank": 13,
-   "ballot": 36.3,
-   "rank_last_week": 21
-  },
-  {
-   "id": "5177174",
-   "name": "Jackson Hicke",
-   "pos": "G",
-   "team": "Princeton",
-   "team_key": "princeton",
-   "color": "#E77500",
-   "conf": "Ivy",
-   "conf_key": "ivy",
-   "href": "ivy/players/jackson-hicke-5177174.html",
-   "team_href": "ivy/teams/princeton.html",
-   "gp": 12,
-   "mpg": 33.6,
-   "ppg": 20.1,
-   "rpg": 6.2,
-   "apg": 4.4,
-   "gmsc": 18.8,
-   "ts": 68.6,
-   "usage": 30.1,
-   "rating": 4.2,
-   "value": 5.23,
-   "team_rank": 163,
-   "score": 2.06,
-   "parts": {
-    "value": 1.72,
-    "prod": 3.49,
-    "team": 0.44
-   },
-   "rank": 14,
-   "ballot": 35.5,
-   "rank_last_week": 16
+   "rank": 12,
+   "ballot": 35.9,
+   "rank_last_week": 20
   },
   {
    "id": "5311969",
@@ -485,50 +421,18 @@
    "gmsc": 13.1,
    "ts": 69.7,
    "usage": 23.3,
-   "rating": 7.4,
-   "value": 6.82,
-   "team_rank": 60,
-   "score": 2.053,
+   "rating": 7.5,
+   "value": 6.83,
+   "team_rank": 59,
+   "score": 2.059,
    "parts": {
-    "value": 2.29,
+    "value": 2.3,
     "prod": 1.64,
-    "team": 1.99
+    "team": 2.0
    },
-   "rank": 15,
-   "ballot": 35.2,
+   "rank": 13,
+   "ballot": 35.5,
    "rank_last_week": 14
-  },
-  {
-   "id": "4895794",
-   "name": "Dylan James",
-   "pos": "F",
-   "team": "George Washington",
-   "team_key": "george-washington",
-   "color": "#033C5A",
-   "conf": "A-10",
-   "conf_key": "a10",
-   "href": "a10/players/dylan-james-4895794.html",
-   "team_href": "a10/teams/george-washington.html",
-   "gp": 13,
-   "mpg": 23.5,
-   "ppg": 10.8,
-   "rpg": 7.2,
-   "apg": 1.1,
-   "gmsc": 11.9,
-   "ts": 67.8,
-   "usage": 22.9,
-   "rating": 10.6,
-   "value": 7.39,
-   "team_rank": 65,
-   "score": 2.04,
-   "parts": {
-    "value": 2.5,
-    "prod": 1.25,
-    "team": 1.93
-   },
-   "rank": 16,
-   "ballot": 34.7,
-   "rank_last_week": 23
   },
   {
    "id": "5313911",
@@ -550,17 +454,49 @@
    "ts": 72.0,
    "usage": 24.0,
    "rating": 9.6,
-   "value": 6.99,
-   "team_rank": 59,
-   "score": 2.039,
+   "value": 7.0,
+   "team_rank": 57,
+   "score": 2.046,
    "parts": {
     "value": 2.36,
     "prod": 1.48,
-    "team": 2.0
+    "team": 2.01
    },
-   "rank": 17,
+   "rank": 14,
+   "ballot": 34.9,
+   "rank_last_week": 16
+  },
+  {
+   "id": "4895794",
+   "name": "Dylan James",
+   "pos": "F",
+   "team": "George Washington",
+   "team_key": "george-washington",
+   "color": "#033C5A",
+   "conf": "A-10",
+   "conf_key": "a10",
+   "href": "a10/players/dylan-james-4895794.html",
+   "team_href": "a10/teams/george-washington.html",
+   "gp": 13,
+   "mpg": 23.5,
+   "ppg": 10.8,
+   "rpg": 7.2,
+   "apg": 1.1,
+   "gmsc": 11.9,
+   "ts": 67.8,
+   "usage": 22.9,
+   "rating": 10.6,
+   "value": 7.38,
+   "team_rank": 65,
+   "score": 2.04,
+   "parts": {
+    "value": 2.5,
+    "prod": 1.26,
+    "team": 1.92
+   },
+   "rank": 15,
    "ballot": 34.6,
-   "rank_last_week": 18
+   "rank_last_week": 21
   },
   {
    "id": "5177716",
@@ -581,17 +517,17 @@
    "gmsc": 14.4,
    "ts": 60.6,
    "usage": 29.4,
-   "rating": 6.6,
-   "value": 6.3,
-   "team_rank": 77,
-   "score": 2.036,
+   "rating": 6.5,
+   "value": 6.26,
+   "team_rank": 81,
+   "score": 2.028,
    "parts": {
-    "value": 2.11,
-    "prod": 2.06,
-    "team": 1.72
+    "value": 2.1,
+    "prod": 2.07,
+    "team": 1.7
    },
-   "rank": 18,
-   "ballot": 34.5,
+   "rank": 16,
+   "ballot": 34.2,
    "rank_last_week": 17
   },
   {
@@ -615,16 +551,80 @@
    "usage": 23.2,
    "rating": 10.1,
    "value": 7.68,
-   "team_rank": 133,
-   "score": 2.02,
+   "team_rank": 131,
+   "score": 2.024,
    "parts": {
-    "value": 2.6,
-    "prod": 1.54,
-    "team": 0.83
+    "value": 2.61,
+    "prod": 1.55,
+    "team": 0.84
+   },
+   "rank": 17,
+   "ballot": 34.0,
+   "rank_last_week": 29
+  },
+  {
+   "id": "5455089",
+   "name": "Tim Ibukunoluwa",
+   "pos": "G",
+   "team": "Siena",
+   "team_key": "siena",
+   "color": "#006A4E",
+   "conf": "Metro",
+   "conf_key": "metro",
+   "href": "metro/players/tim-ibukunoluwa-5455089.html",
+   "team_href": "metro/teams/siena.html",
+   "gp": 14,
+   "mpg": 32.3,
+   "ppg": 21.5,
+   "rpg": 10.2,
+   "apg": 2.6,
+   "gmsc": 17.6,
+   "ts": 62.4,
+   "usage": 32.6,
+   "rating": 4.5,
+   "value": 5.29,
+   "team_rank": 140,
+   "score": 2.0,
+   "parts": {
+    "value": 1.75,
+    "prod": 3.1,
+    "team": 0.72
+   },
+   "rank": 18,
+   "ballot": 33.0,
+   "rank_last_week": 6
+  },
+  {
+   "id": "5105980",
+   "name": "Kellen Thames",
+   "pos": "G",
+   "team": "Saint Louis",
+   "team_key": "saint-louis",
+   "color": "#003DA5",
+   "conf": "A-10",
+   "conf_key": "a10",
+   "href": "a10/players/kellen-thames-5105980.html",
+   "team_href": "a10/teams/saint-louis.html",
+   "gp": 13,
+   "mpg": 22.0,
+   "ppg": 13.2,
+   "rpg": 6.2,
+   "apg": 1.5,
+   "gmsc": 12.6,
+   "ts": 72.0,
+   "usage": 25.9,
+   "rating": 10.4,
+   "value": 6.84,
+   "team_rank": 69,
+   "score": 1.996,
+   "parts": {
+    "value": 2.31,
+    "prod": 1.48,
+    "team": 1.89
    },
    "rank": 19,
-   "ballot": 33.8,
-   "rank_last_week": 30
+   "ballot": 32.7,
+   "rank_last_week": 9
   },
   {
    "id": "5238222",
@@ -646,17 +646,17 @@
    "ts": 55.7,
    "usage": 26.2,
    "rating": 7.7,
-   "value": 7.59,
-   "team_rank": 195,
-   "score": 1.964,
+   "value": 7.58,
+   "team_rank": 194,
+   "score": 1.965,
    "parts": {
     "value": 2.57,
     "prod": 1.74,
-    "team": 0.18
+    "team": 0.19
    },
    "rank": 20,
    "ballot": 31.4,
-   "rank_last_week": 24
+   "rank_last_week": 25
   },
   {
    "id": "5241260",
@@ -677,50 +677,18 @@
    "gmsc": 11.5,
    "ts": 69.2,
    "usage": 24.1,
-   "rating": 8.1,
-   "value": 6.45,
+   "rating": 8.2,
+   "value": 6.49,
    "team_rank": 29,
-   "score": 1.917,
+   "score": 1.933,
    "parts": {
-    "value": 2.16,
-    "prod": 1.12,
-    "team": 2.61
+    "value": 2.18,
+    "prod": 1.13,
+    "team": 2.65
    },
    "rank": 21,
-   "ballot": 29.4,
-   "rank_last_week": 28
-  },
-  {
-   "id": "5105848",
-   "name": "Demetrius Lilley",
-   "pos": "C",
-   "team": "Binghamton",
-   "team_key": "binghamton",
-   "color": "#005A43",
-   "conf": "America East",
-   "conf_key": "americaeast",
-   "href": "americaeast/players/demetrius-lilley-5105848.html",
-   "team_href": "americaeast/teams/binghamton.html",
-   "gp": 12,
-   "mpg": 30.2,
-   "ppg": 11.8,
-   "rpg": 14.8,
-   "apg": 1.1,
-   "gmsc": 11.6,
-   "ts": 55.1,
-   "usage": 25.4,
-   "rating": 10.0,
-   "value": 9.07,
-   "team_rank": 323,
-   "score": 1.91,
-   "parts": {
-    "value": 3.11,
-    "prod": 1.16,
-    "team": -0.96
-   },
-   "rank": 22,
-   "ballot": 29.1,
-   "rank_last_week": 22
+   "ballot": 30.1,
+   "rank_last_week": 27
   },
   {
    "id": "4894445",
@@ -742,17 +710,49 @@
    "ts": 54.1,
    "usage": 26.8,
    "rating": 5.6,
-   "value": 5.63,
+   "value": 5.66,
    "team_rank": 26,
-   "score": 1.893,
+   "score": 1.905,
    "parts": {
-    "value": 1.87,
+    "value": 1.88,
     "prod": 1.48,
-    "team": 2.82
+    "team": 2.84
+   },
+   "rank": 22,
+   "ballot": 28.8,
+   "rank_last_week": 33
+  },
+  {
+   "id": "5105848",
+   "name": "Demetrius Lilley",
+   "pos": "C",
+   "team": "Binghamton",
+   "team_key": "binghamton",
+   "color": "#005A43",
+   "conf": "America East",
+   "conf_key": "americaeast",
+   "href": "americaeast/players/demetrius-lilley-5105848.html",
+   "team_href": "americaeast/teams/binghamton.html",
+   "gp": 12,
+   "mpg": 30.2,
+   "ppg": 11.8,
+   "rpg": 14.8,
+   "apg": 1.1,
+   "gmsc": 11.6,
+   "ts": 55.1,
+   "usage": 25.4,
+   "rating": 9.9,
+   "value": 9.0,
+   "team_rank": 322,
+   "score": 1.896,
+   "parts": {
+    "value": 3.08,
+    "prod": 1.16,
+    "team": -0.98
    },
    "rank": 23,
-   "ballot": 28.3,
-   "rank_last_week": 34
+   "ballot": 28.5,
+   "rank_last_week": 22
   },
   {
    "id": "5313873",
@@ -776,14 +776,14 @@
    "rating": 2.0,
    "value": 3.13,
    "team_rank": 44,
-   "score": 1.872,
+   "score": 1.873,
    "parts": {
-    "value": 0.96,
+    "value": 0.97,
     "prod": 3.3,
-    "team": 2.35
+    "team": 2.34
    },
    "rank": 24,
-   "ballot": 27.4,
+   "ballot": 27.5,
    "rank_last_week": 54
   },
   {
@@ -806,17 +806,17 @@
    "ts": 68.6,
    "usage": 22.7,
    "rating": 6.3,
-   "value": 6.41,
-   "team_rank": 102,
-   "score": 1.863,
+   "value": 6.38,
+   "team_rank": 106,
+   "score": 1.857,
    "parts": {
-    "value": 2.15,
-    "prod": 1.67,
-    "team": 1.2
+    "value": 2.14,
+    "prod": 1.68,
+    "team": 1.18
    },
    "rank": 25,
-   "ballot": 27.1,
-   "rank_last_week": 19
+   "ballot": 26.8,
+   "rank_last_week": 18
   }
  ],
  "all_american": [
@@ -841,13 +841,13 @@
     "ts": 70.1,
     "usage": 30.7,
     "rating": 16.2,
-    "value": 12.23,
-    "team_rank": 57,
-    "score": 3.558,
+    "value": 12.21,
+    "team_rank": 58,
+    "score": 3.556,
     "parts": {
      "value": 4.24,
      "prod": 3.07,
-     "team": 2.02
+     "team": 2.01
     },
     "rank": 1,
     "ballot": 100.0,
@@ -872,17 +872,17 @@
     "gmsc": 19.2,
     "ts": 67.3,
     "usage": 31.4,
-    "rating": 12.2,
-    "value": 10.79,
-    "team_rank": 100,
-    "score": 3.337,
+    "rating": 12.1,
+    "value": 10.78,
+    "team_rank": 99,
+    "score": 3.338,
     "parts": {
-     "value": 3.72,
+     "value": 3.73,
      "prod": 3.62,
      "team": 1.35
     },
     "rank": 2,
-    "ballot": 90.5,
+    "ballot": 90.6,
     "rank_last_week": 3
    },
    {
@@ -904,17 +904,17 @@
     "gmsc": 19.1,
     "ts": 64.4,
     "usage": 36.4,
-    "rating": 8.4,
-    "value": 7.98,
+    "rating": 8.3,
+    "value": 7.95,
     "team_rank": 4,
-    "score": 3.129,
+    "score": 3.121,
     "parts": {
      "value": 2.71,
      "prod": 3.59,
-     "team": 3.74
+     "team": 3.71
     },
     "rank": 3,
-    "ballot": 81.5,
+    "ballot": 81.3,
     "rank_last_week": 2
    },
    {
@@ -936,50 +936,50 @@
     "gmsc": 15.7,
     "ts": 61.0,
     "usage": 25.0,
-    "rating": 9.2,
-    "value": 8.62,
-    "team_rank": 136,
-    "score": 2.481,
+    "rating": 9.6,
+    "value": 8.89,
+    "team_rank": 134,
+    "score": 2.54,
     "parts": {
-     "value": 2.94,
-     "prod": 2.48,
-     "team": 0.78
+     "value": 3.04,
+     "prod": 2.49,
+     "team": 0.8
     },
     "rank": 5,
-    "ballot": 53.7,
+    "ballot": 56.2,
     "rank_last_week": 5
    },
    {
-    "id": "5105980",
-    "name": "Kellen Thames",
+    "id": "5313030",
+    "name": "Mantas Juzenas",
     "pos": "G",
-    "team": "Saint Louis",
-    "team_key": "saint-louis",
-    "color": "#003DA5",
-    "conf": "A-10",
-    "conf_key": "a10",
-    "href": "a10/players/kellen-thames-5105980.html",
-    "team_href": "a10/teams/saint-louis.html",
-    "gp": 12,
-    "mpg": 21.8,
-    "ppg": 14.2,
-    "rpg": 6.5,
-    "apg": 1.5,
-    "gmsc": 13.7,
-    "ts": 74.4,
-    "usage": 27.1,
-    "rating": 11.9,
-    "value": 7.58,
-    "team_rank": 58,
-    "score": 2.266,
+    "team": "Saint Mary's",
+    "team_key": "saint-marys",
+    "color": "#06315B",
+    "conf": "WCC",
+    "conf_key": "wcc",
+    "href": "wcc/players/mantas-juzenas-5313030.html",
+    "team_href": "wcc/teams/saint-marys.html",
+    "gp": 14,
+    "mpg": 35.8,
+    "ppg": 18.4,
+    "rpg": 7.4,
+    "apg": 3.2,
+    "gmsc": 14.6,
+    "ts": 59.4,
+    "usage": 27.2,
+    "rating": 5.0,
+    "value": 6.3,
+    "team_rank": 59,
+    "score": 2.1,
     "parts": {
-     "value": 2.57,
-     "prod": 1.84,
-     "team": 2.02
+     "value": 2.11,
+     "prod": 2.13,
+     "team": 2.0
     },
-    "rank": 7,
-    "ballot": 44.4,
-    "rank_last_week": 9
+    "rank": 10,
+    "ballot": 37.3,
+    "rank_last_week": 11
    }
   ],
   [
@@ -1003,16 +1003,16 @@
     "ts": 76.9,
     "usage": 18.7,
     "rating": 7.5,
-    "value": 7.56,
+    "value": 7.53,
     "team_rank": 4,
-    "score": 2.549,
+    "score": 2.542,
     "parts": {
-     "value": 2.56,
-     "prod": 1.93,
-     "team": 3.74
+     "value": 2.55,
+     "prod": 1.94,
+     "team": 3.71
     },
     "rank": 4,
-    "ballot": 56.6,
+    "ballot": 56.3,
     "rank_last_week": 4
    },
    {
@@ -1035,16 +1035,16 @@
     "ts": 62.7,
     "usage": 28.2,
     "rating": 7.9,
-    "value": 7.23,
-    "team_rank": 54,
-    "score": 2.433,
+    "value": 7.21,
+    "team_rank": 55,
+    "score": 2.43,
     "parts": {
      "value": 2.44,
-     "prod": 2.61,
-     "team": 2.03
+     "prod": 2.62,
+     "team": 2.02
     },
     "rank": 6,
-    "ballot": 51.6,
+    "ballot": 51.5,
     "rank_last_week": 7
    },
    {
@@ -1068,48 +1068,16 @@
     "usage": 30.5,
     "rating": 7.2,
     "value": 7.02,
-    "team_rank": 166,
-    "score": 2.265,
+    "team_rank": 169,
+    "score": 2.269,
     "parts": {
      "value": 2.37,
-     "prod": 3.0,
-     "team": 0.41
+     "prod": 3.01,
+     "team": 0.42
     },
-    "rank": 8,
-    "ballot": 44.3,
+    "rank": 7,
+    "ballot": 44.6,
     "rank_last_week": 10
-   },
-   {
-    "id": "5455089",
-    "name": "Tim Ibukunoluwa",
-    "pos": "G",
-    "team": "Siena",
-    "team_key": "siena",
-    "color": "#006A4E",
-    "conf": "Metro",
-    "conf_key": "metro",
-    "href": "metro/players/tim-ibukunoluwa-5455089.html",
-    "team_href": "metro/teams/siena.html",
-    "gp": 13,
-    "mpg": 32.8,
-    "ppg": 22.0,
-    "rpg": 10.3,
-    "apg": 2.6,
-    "gmsc": 18.5,
-    "ts": 63.8,
-    "usage": 31.7,
-    "rating": 5.3,
-    "value": 6.02,
-    "team_rank": 129,
-    "score": 2.252,
-    "parts": {
-     "value": 2.01,
-     "prod": 3.39,
-     "team": 0.87
-    },
-    "rank": 9,
-    "ballot": 43.8,
-    "rank_last_week": 6
    },
    {
     "id": "5313925",
@@ -1131,17 +1099,49 @@
     "ts": 68.6,
     "usage": 27.8,
     "rating": 11.5,
-    "value": 7.58,
+    "value": 7.62,
     "team_rank": 29,
-    "score": 2.209,
+    "score": 2.225,
     "parts": {
-     "value": 2.57,
+     "value": 2.59,
      "prod": 1.35,
-     "team": 2.61
+     "team": 2.65
     },
-    "rank": 10,
-    "ballot": 41.9,
+    "rank": 8,
+    "ballot": 42.6,
     "rank_last_week": 8
+   },
+   {
+    "id": "5177174",
+    "name": "Jackson Hicke",
+    "pos": "G",
+    "team": "Princeton",
+    "team_key": "princeton",
+    "color": "#E77500",
+    "conf": "Ivy",
+    "conf_key": "ivy",
+    "href": "ivy/players/jackson-hicke-5177174.html",
+    "team_href": "ivy/teams/princeton.html",
+    "gp": 12,
+    "mpg": 33.6,
+    "ppg": 20.1,
+    "rpg": 6.2,
+    "apg": 4.4,
+    "gmsc": 18.8,
+    "ts": 68.6,
+    "usage": 30.1,
+    "rating": 4.3,
+    "value": 5.26,
+    "team_rank": 163,
+    "score": 2.073,
+    "parts": {
+     "value": 1.74,
+     "prod": 3.49,
+     "team": 0.47
+    },
+    "rank": 11,
+    "ballot": 36.1,
+    "rank_last_week": 15
    }
   ],
   [
@@ -1165,49 +1165,17 @@
     "ts": 69.2,
     "usage": 29.9,
     "rating": 9.7,
-    "value": 7.47,
-    "team_rank": 91,
-    "score": 2.181,
+    "value": 7.45,
+    "team_rank": 92,
+    "score": 2.179,
     "parts": {
-     "value": 2.53,
+     "value": 2.52,
      "prod": 1.87,
      "team": 1.53
     },
-    "rank": 11,
-    "ballot": 40.8,
+    "rank": 9,
+    "ballot": 40.7,
     "rank_last_week": 13
-   },
-   {
-    "id": "5313030",
-    "name": "Mantas Juzenas",
-    "pos": "G",
-    "team": "Saint Mary's",
-    "team_key": "saint-marys",
-    "color": "#06315B",
-    "conf": "WCC",
-    "conf_key": "wcc",
-    "href": "wcc/players/mantas-juzenas-5313030.html",
-    "team_href": "wcc/teams/saint-marys.html",
-    "gp": 14,
-    "mpg": 35.8,
-    "ppg": 18.4,
-    "rpg": 7.4,
-    "apg": 3.2,
-    "gmsc": 14.6,
-    "ts": 59.4,
-    "usage": 27.2,
-    "rating": 5.0,
-    "value": 6.28,
-    "team_rank": 60,
-    "score": 2.092,
-    "parts": {
-     "value": 2.1,
-     "prod": 2.13,
-     "team": 1.99
-    },
-    "rank": 12,
-    "ballot": 36.9,
-    "rank_last_week": 11
    },
    {
     "id": "5241409",
@@ -1229,117 +1197,117 @@
     "ts": 67.1,
     "usage": 20.6,
     "rating": 8.7,
-    "value": 6.75,
+    "value": 6.72,
     "team_rank": 4,
-    "score": 2.078,
+    "score": 2.069,
     "parts": {
-     "value": 2.27,
+     "value": 2.26,
      "prod": 0.9,
-     "team": 3.74
+     "team": 3.71
+    },
+    "rank": 12,
+    "ballot": 35.9,
+    "rank_last_week": 20
+   },
+   {
+    "id": "5311969",
+    "name": "Vangelis Zougris",
+    "pos": "F",
+    "team": "Saint Mary's",
+    "team_key": "saint-marys",
+    "color": "#06315B",
+    "conf": "WCC",
+    "conf_key": "wcc",
+    "href": "wcc/players/vangelis-zougris-5311969.html",
+    "team_href": "wcc/teams/saint-marys.html",
+    "gp": 14,
+    "mpg": 28.9,
+    "ppg": 13.8,
+    "rpg": 6.1,
+    "apg": 2.4,
+    "gmsc": 13.1,
+    "ts": 69.7,
+    "usage": 23.3,
+    "rating": 7.5,
+    "value": 6.83,
+    "team_rank": 59,
+    "score": 2.059,
+    "parts": {
+     "value": 2.3,
+     "prod": 1.64,
+     "team": 2.0
     },
     "rank": 13,
-    "ballot": 36.3,
-    "rank_last_week": 21
-   },
-   {
-    "id": "5177174",
-    "name": "Jackson Hicke",
-    "pos": "G",
-    "team": "Princeton",
-    "team_key": "princeton",
-    "color": "#E77500",
-    "conf": "Ivy",
-    "conf_key": "ivy",
-    "href": "ivy/players/jackson-hicke-5177174.html",
-    "team_href": "ivy/teams/princeton.html",
-    "gp": 12,
-    "mpg": 33.6,
-    "ppg": 20.1,
-    "rpg": 6.2,
-    "apg": 4.4,
-    "gmsc": 18.8,
-    "ts": 68.6,
-    "usage": 30.1,
-    "rating": 4.2,
-    "value": 5.23,
-    "team_rank": 163,
-    "score": 2.06,
-    "parts": {
-     "value": 1.72,
-     "prod": 3.49,
-     "team": 0.44
-    },
-    "rank": 14,
     "ballot": 35.5,
-    "rank_last_week": 16
+    "rank_last_week": 14
    },
    {
-    "id": "4895794",
-    "name": "Dylan James",
-    "pos": "F",
-    "team": "George Washington",
-    "team_key": "george-washington",
-    "color": "#033C5A",
+    "id": "5455089",
+    "name": "Tim Ibukunoluwa",
+    "pos": "G",
+    "team": "Siena",
+    "team_key": "siena",
+    "color": "#006A4E",
+    "conf": "Metro",
+    "conf_key": "metro",
+    "href": "metro/players/tim-ibukunoluwa-5455089.html",
+    "team_href": "metro/teams/siena.html",
+    "gp": 14,
+    "mpg": 32.3,
+    "ppg": 21.5,
+    "rpg": 10.2,
+    "apg": 2.6,
+    "gmsc": 17.6,
+    "ts": 62.4,
+    "usage": 32.6,
+    "rating": 4.5,
+    "value": 5.29,
+    "team_rank": 140,
+    "score": 2.0,
+    "parts": {
+     "value": 1.75,
+     "prod": 3.1,
+     "team": 0.72
+    },
+    "rank": 18,
+    "ballot": 33.0,
+    "rank_last_week": 6
+   },
+   {
+    "id": "5105980",
+    "name": "Kellen Thames",
+    "pos": "G",
+    "team": "Saint Louis",
+    "team_key": "saint-louis",
+    "color": "#003DA5",
     "conf": "A-10",
     "conf_key": "a10",
-    "href": "a10/players/dylan-james-4895794.html",
-    "team_href": "a10/teams/george-washington.html",
+    "href": "a10/players/kellen-thames-5105980.html",
+    "team_href": "a10/teams/saint-louis.html",
     "gp": 13,
-    "mpg": 23.5,
-    "ppg": 10.8,
-    "rpg": 7.2,
-    "apg": 1.1,
-    "gmsc": 11.9,
-    "ts": 67.8,
-    "usage": 22.9,
-    "rating": 10.6,
-    "value": 7.39,
-    "team_rank": 65,
-    "score": 2.04,
+    "mpg": 22.0,
+    "ppg": 13.2,
+    "rpg": 6.2,
+    "apg": 1.5,
+    "gmsc": 12.6,
+    "ts": 72.0,
+    "usage": 25.9,
+    "rating": 10.4,
+    "value": 6.84,
+    "team_rank": 69,
+    "score": 1.996,
     "parts": {
-     "value": 2.5,
-     "prod": 1.25,
-     "team": 1.93
+     "value": 2.31,
+     "prod": 1.48,
+     "team": 1.89
     },
-    "rank": 16,
-    "ballot": 34.7,
-    "rank_last_week": 23
+    "rank": 19,
+    "ballot": 32.7,
+    "rank_last_week": 9
    }
   ]
  ],
  "honorable": [
-  {
-   "id": "5313911",
-   "name": "Efe Demirel",
-   "pos": "C",
-   "team": "Grand Canyon",
-   "team_key": "grand-canyon",
-   "color": "#522398",
-   "conf": "Mountain West",
-   "conf_key": "mw",
-   "href": "mw/players/efe-demirel-5313911.html",
-   "team_href": "mw/teams/grand-canyon.html",
-   "gp": 12,
-   "mpg": 24.2,
-   "ppg": 13.3,
-   "rpg": 6.1,
-   "apg": 0.3,
-   "gmsc": 12.6,
-   "ts": 72.0,
-   "usage": 24.0,
-   "rating": 9.6,
-   "value": 6.99,
-   "team_rank": 59,
-   "score": 2.039,
-   "parts": {
-    "value": 2.36,
-    "prod": 1.48,
-    "team": 2.0
-   },
-   "rank": 17,
-   "ballot": 34.6,
-   "rank_last_week": 18
-  },
   {
    "id": "5177716",
    "name": "Will Heimbrodt",
@@ -1359,17 +1327,17 @@
    "gmsc": 14.4,
    "ts": 60.6,
    "usage": 29.4,
-   "rating": 6.6,
-   "value": 6.3,
-   "team_rank": 77,
-   "score": 2.036,
+   "rating": 6.5,
+   "value": 6.26,
+   "team_rank": 81,
+   "score": 2.028,
    "parts": {
-    "value": 2.11,
-    "prod": 2.06,
-    "team": 1.72
+    "value": 2.1,
+    "prod": 2.07,
+    "team": 1.7
    },
-   "rank": 18,
-   "ballot": 34.5,
+   "rank": 16,
+   "ballot": 34.2,
    "rank_last_week": 17
   },
   {
@@ -1393,16 +1361,16 @@
    "usage": 23.2,
    "rating": 10.1,
    "value": 7.68,
-   "team_rank": 133,
-   "score": 2.02,
+   "team_rank": 131,
+   "score": 2.024,
    "parts": {
-    "value": 2.6,
-    "prod": 1.54,
-    "team": 0.83
+    "value": 2.61,
+    "prod": 1.55,
+    "team": 0.84
    },
-   "rank": 19,
-   "ballot": 33.8,
-   "rank_last_week": 30
+   "rank": 17,
+   "ballot": 34.0,
+   "rank_last_week": 29
   },
   {
    "id": "5238222",
@@ -1424,17 +1392,17 @@
    "ts": 55.7,
    "usage": 26.2,
    "rating": 7.7,
-   "value": 7.59,
-   "team_rank": 195,
-   "score": 1.964,
+   "value": 7.58,
+   "team_rank": 194,
+   "score": 1.965,
    "parts": {
     "value": 2.57,
     "prod": 1.74,
-    "team": 0.18
+    "team": 0.19
    },
    "rank": 20,
    "ballot": 31.4,
-   "rank_last_week": 24
+   "rank_last_week": 25
   },
   {
    "id": "5241260",
@@ -1455,50 +1423,18 @@
    "gmsc": 11.5,
    "ts": 69.2,
    "usage": 24.1,
-   "rating": 8.1,
-   "value": 6.45,
+   "rating": 8.2,
+   "value": 6.49,
    "team_rank": 29,
-   "score": 1.917,
+   "score": 1.933,
    "parts": {
-    "value": 2.16,
-    "prod": 1.12,
-    "team": 2.61
+    "value": 2.18,
+    "prod": 1.13,
+    "team": 2.65
    },
    "rank": 21,
-   "ballot": 29.4,
-   "rank_last_week": 28
-  },
-  {
-   "id": "5105848",
-   "name": "Demetrius Lilley",
-   "pos": "C",
-   "team": "Binghamton",
-   "team_key": "binghamton",
-   "color": "#005A43",
-   "conf": "America East",
-   "conf_key": "americaeast",
-   "href": "americaeast/players/demetrius-lilley-5105848.html",
-   "team_href": "americaeast/teams/binghamton.html",
-   "gp": 12,
-   "mpg": 30.2,
-   "ppg": 11.8,
-   "rpg": 14.8,
-   "apg": 1.1,
-   "gmsc": 11.6,
-   "ts": 55.1,
-   "usage": 25.4,
-   "rating": 10.0,
-   "value": 9.07,
-   "team_rank": 323,
-   "score": 1.91,
-   "parts": {
-    "value": 3.11,
-    "prod": 1.16,
-    "team": -0.96
-   },
-   "rank": 22,
-   "ballot": 29.1,
-   "rank_last_week": 22
+   "ballot": 30.1,
+   "rank_last_week": 27
   },
   {
    "id": "4894445",
@@ -1520,17 +1456,49 @@
    "ts": 54.1,
    "usage": 26.8,
    "rating": 5.6,
-   "value": 5.63,
+   "value": 5.66,
    "team_rank": 26,
-   "score": 1.893,
+   "score": 1.905,
    "parts": {
-    "value": 1.87,
+    "value": 1.88,
     "prod": 1.48,
-    "team": 2.82
+    "team": 2.84
+   },
+   "rank": 22,
+   "ballot": 28.8,
+   "rank_last_week": 33
+  },
+  {
+   "id": "5105848",
+   "name": "Demetrius Lilley",
+   "pos": "C",
+   "team": "Binghamton",
+   "team_key": "binghamton",
+   "color": "#005A43",
+   "conf": "America East",
+   "conf_key": "americaeast",
+   "href": "americaeast/players/demetrius-lilley-5105848.html",
+   "team_href": "americaeast/teams/binghamton.html",
+   "gp": 12,
+   "mpg": 30.2,
+   "ppg": 11.8,
+   "rpg": 14.8,
+   "apg": 1.1,
+   "gmsc": 11.6,
+   "ts": 55.1,
+   "usage": 25.4,
+   "rating": 9.9,
+   "value": 9.0,
+   "team_rank": 322,
+   "score": 1.896,
+   "parts": {
+    "value": 3.08,
+    "prod": 1.16,
+    "team": -0.98
    },
    "rank": 23,
-   "ballot": 28.3,
-   "rank_last_week": 34
+   "ballot": 28.5,
+   "rank_last_week": 22
   },
   {
    "id": "5313873",
@@ -1554,14 +1522,14 @@
    "rating": 2.0,
    "value": 3.13,
    "team_rank": 44,
-   "score": 1.872,
+   "score": 1.873,
    "parts": {
-    "value": 0.96,
+    "value": 0.97,
     "prod": 3.3,
-    "team": 2.35
+    "team": 2.34
    },
    "rank": 24,
-   "ballot": 27.4,
+   "ballot": 27.5,
    "rank_last_week": 54
   },
   {
@@ -1584,17 +1552,17 @@
    "ts": 68.6,
    "usage": 22.7,
    "rating": 6.3,
-   "value": 6.41,
-   "team_rank": 102,
-   "score": 1.863,
+   "value": 6.38,
+   "team_rank": 106,
+   "score": 1.857,
    "parts": {
-    "value": 2.15,
-    "prod": 1.67,
-    "team": 1.2
+    "value": 2.14,
+    "prod": 1.68,
+    "team": 1.18
    },
    "rank": 25,
-   "ballot": 27.1,
-   "rank_last_week": 19
+   "ballot": 26.8,
+   "rank_last_week": 18
   },
   {
    "id": "5176763",
@@ -1616,16 +1584,16 @@
    "ts": 70.1,
    "usage": 20.4,
    "rating": 8.8,
-   "value": 6.7,
-   "team_rank": 50,
-   "score": 1.839,
+   "value": 6.68,
+   "team_rank": 52,
+   "score": 1.836,
    "parts": {
     "value": 2.25,
     "prod": 0.96,
-    "team": 2.08
+    "team": 2.07
    },
    "rank": 26,
-   "ballot": 26.0,
+   "ballot": 25.9,
    "rank_last_week": 40
   },
   {
@@ -1650,15 +1618,15 @@
    "rating": 10.9,
    "value": 7.43,
    "team_rank": 80,
-   "score": 1.829,
+   "score": 1.833,
    "parts": {
-    "value": 2.51,
+    "value": 2.52,
     "prod": 0.64,
-    "team": 1.7
+    "team": 1.71
    },
    "rank": 27,
-   "ballot": 25.6,
-   "rank_last_week": 25
+   "ballot": 25.7,
+   "rank_last_week": 24
   },
   {
    "id": "5308470",
@@ -1680,9 +1648,9 @@
    "ts": 64.1,
    "usage": 28.7,
    "rating": 4.9,
-   "value": 5.51,
+   "value": 5.5,
    "team_rank": 125,
-   "score": 1.827,
+   "score": 1.828,
    "parts": {
     "value": 1.82,
     "prod": 2.29,
@@ -1690,39 +1658,7 @@
    },
    "rank": 28,
    "ballot": 25.5,
-   "rank_last_week": 27
-  },
-  {
-   "id": "5313752",
-   "name": "Nasir Meyer",
-   "pos": "G",
-   "team": "Wyoming",
-   "team_key": "wyoming",
-   "color": "#492F24",
-   "conf": "Mountain West",
-   "conf_key": "mw",
-   "href": "mw/players/nasir-meyer-5313752.html",
-   "team_href": "mw/teams/wyoming.html",
-   "gp": 13,
-   "mpg": 31.6,
-   "ppg": 18.6,
-   "rpg": 6.6,
-   "apg": 4.4,
-   "gmsc": 16.1,
-   "ts": 61.2,
-   "usage": 33.0,
-   "rating": 3.5,
-   "value": 4.38,
-   "team_rank": 85,
-   "score": 1.802,
-   "parts": {
-    "value": 1.42,
-    "prod": 2.61,
-    "team": 1.6
-   },
-   "rank": 29,
-   "ballot": 24.4,
-   "rank_last_week": 15
+   "rank_last_week": 26
   },
   {
    "id": "5196913",
@@ -1744,17 +1680,49 @@
    "ts": 49.1,
    "usage": 28.1,
    "rating": 4.6,
-   "value": 5.24,
+   "value": 5.28,
    "team_rank": 26,
-   "score": 1.797,
+   "score": 1.81,
    "parts": {
-    "value": 1.73,
-    "prod": 1.41,
-    "team": 2.82
+    "value": 1.74,
+    "prod": 1.42,
+    "team": 2.84
+   },
+   "rank": 29,
+   "ballot": 24.7,
+   "rank_last_week": 36
+  },
+  {
+   "id": "5313752",
+   "name": "Nasir Meyer",
+   "pos": "G",
+   "team": "Wyoming",
+   "team_key": "wyoming",
+   "color": "#492F24",
+   "conf": "Mountain West",
+   "conf_key": "mw",
+   "href": "mw/players/nasir-meyer-5313752.html",
+   "team_href": "mw/teams/wyoming.html",
+   "gp": 13,
+   "mpg": 31.6,
+   "ppg": 18.6,
+   "rpg": 6.6,
+   "apg": 4.4,
+   "gmsc": 16.1,
+   "ts": 61.2,
+   "usage": 33.0,
+   "rating": 3.5,
+   "value": 4.33,
+   "team_rank": 89,
+   "score": 1.791,
+   "parts": {
+    "value": 1.4,
+    "prod": 2.62,
+    "team": 1.57
    },
    "rank": 30,
-   "ballot": 24.2,
-   "rank_last_week": 37
+   "ballot": 23.9,
+   "rank_last_week": 23
   },
   {
    "id": "5313714",
@@ -1775,18 +1743,50 @@
    "gmsc": 10.5,
    "ts": 71.4,
    "usage": 19.4,
-   "rating": 9.9,
-   "value": 6.78,
+   "rating": 9.8,
+   "value": 6.75,
    "team_rank": 66,
-   "score": 1.782,
+   "score": 1.777,
    "parts": {
-    "value": 2.28,
+    "value": 2.27,
     "prod": 0.8,
-    "team": 1.93
+    "team": 1.91
    },
    "rank": 31,
-   "ballot": 23.6,
+   "ballot": 23.3,
    "rank_last_week": 12
+  },
+  {
+   "id": "5311735",
+   "name": "Declan Wucherpfennig",
+   "pos": "G",
+   "team": "Fairfield",
+   "team_key": "fairfield",
+   "color": "#C8102E",
+   "conf": "Metro",
+   "conf_key": "metro",
+   "href": "metro/players/declan-wucherpfennig-5311735.html",
+   "team_href": "metro/teams/fairfield.html",
+   "gp": 10,
+   "mpg": 32.6,
+   "ppg": 17.9,
+   "rpg": 10.0,
+   "apg": 1.1,
+   "gmsc": 15.5,
+   "ts": 58.8,
+   "usage": 31.7,
+   "rating": 5.2,
+   "value": 5.88,
+   "team_rank": 237,
+   "score": 1.77,
+   "parts": {
+    "value": 1.96,
+    "prod": 2.42,
+    "team": -0.23
+   },
+   "rank": 32,
+   "ballot": 23.0,
+   "rank_last_week": 35
   }
  ],
  "conference_leaders": [
@@ -1810,13 +1810,13 @@
    "ts": 70.1,
    "usage": 30.7,
    "rating": 16.2,
-   "value": 12.23,
-   "team_rank": 57,
-   "score": 3.558,
+   "value": 12.21,
+   "team_rank": 58,
+   "score": 3.556,
    "parts": {
     "value": 4.24,
     "prod": 3.07,
-    "team": 2.02
+    "team": 2.01
    },
    "rank": 1,
    "ballot": 100.0,
@@ -1841,17 +1841,17 @@
    "gmsc": 19.2,
    "ts": 67.3,
    "usage": 31.4,
-   "rating": 12.2,
-   "value": 10.79,
-   "team_rank": 100,
-   "score": 3.337,
+   "rating": 12.1,
+   "value": 10.78,
+   "team_rank": 99,
+   "score": 3.338,
    "parts": {
-    "value": 3.72,
+    "value": 3.73,
     "prod": 3.62,
     "team": 1.35
    },
    "rank": 2,
-   "ballot": 90.5,
+   "ballot": 90.6,
    "rank_last_week": 3
   },
   {
@@ -1873,17 +1873,17 @@
    "gmsc": 19.1,
    "ts": 64.4,
    "usage": 36.4,
-   "rating": 8.4,
-   "value": 7.98,
+   "rating": 8.3,
+   "value": 7.95,
    "team_rank": 4,
-   "score": 3.129,
+   "score": 3.121,
    "parts": {
     "value": 2.71,
     "prod": 3.59,
-    "team": 3.74
+    "team": 3.71
    },
    "rank": 3,
-   "ballot": 81.5,
+   "ballot": 81.3,
    "rank_last_week": 2
   },
   {
@@ -1905,50 +1905,18 @@
    "gmsc": 15.7,
    "ts": 61.0,
    "usage": 25.0,
-   "rating": 9.2,
-   "value": 8.62,
-   "team_rank": 136,
-   "score": 2.481,
+   "rating": 9.6,
+   "value": 8.89,
+   "team_rank": 134,
+   "score": 2.54,
    "parts": {
-    "value": 2.94,
-    "prod": 2.48,
-    "team": 0.78
+    "value": 3.04,
+    "prod": 2.49,
+    "team": 0.8
    },
    "rank": 5,
-   "ballot": 53.7,
+   "ballot": 56.2,
    "rank_last_week": 5
-  },
-  {
-   "id": "5105980",
-   "name": "Kellen Thames",
-   "pos": "G",
-   "team": "Saint Louis",
-   "team_key": "saint-louis",
-   "color": "#003DA5",
-   "conf": "A-10",
-   "conf_key": "a10",
-   "href": "a10/players/kellen-thames-5105980.html",
-   "team_href": "a10/teams/saint-louis.html",
-   "gp": 12,
-   "mpg": 21.8,
-   "ppg": 14.2,
-   "rpg": 6.5,
-   "apg": 1.5,
-   "gmsc": 13.7,
-   "ts": 74.4,
-   "usage": 27.1,
-   "rating": 11.9,
-   "value": 7.58,
-   "team_rank": 58,
-   "score": 2.266,
-   "parts": {
-    "value": 2.57,
-    "prod": 1.84,
-    "team": 2.02
-   },
-   "rank": 7,
-   "ballot": 44.4,
-   "rank_last_week": 9
   },
   {
    "id": "5242937",
@@ -1971,48 +1939,16 @@
    "usage": 30.5,
    "rating": 7.2,
    "value": 7.02,
-   "team_rank": 166,
-   "score": 2.265,
+   "team_rank": 169,
+   "score": 2.269,
    "parts": {
     "value": 2.37,
-    "prod": 3.0,
-    "team": 0.41
+    "prod": 3.01,
+    "team": 0.42
    },
-   "rank": 8,
-   "ballot": 44.3,
+   "rank": 7,
+   "ballot": 44.6,
    "rank_last_week": 10
-  },
-  {
-   "id": "5455089",
-   "name": "Tim Ibukunoluwa",
-   "pos": "G",
-   "team": "Siena",
-   "team_key": "siena",
-   "color": "#006A4E",
-   "conf": "Metro",
-   "conf_key": "metro",
-   "href": "metro/players/tim-ibukunoluwa-5455089.html",
-   "team_href": "metro/teams/siena.html",
-   "gp": 13,
-   "mpg": 32.8,
-   "ppg": 22.0,
-   "rpg": 10.3,
-   "apg": 2.6,
-   "gmsc": 18.5,
-   "ts": 63.8,
-   "usage": 31.7,
-   "rating": 5.3,
-   "value": 6.02,
-   "team_rank": 129,
-   "score": 2.252,
-   "parts": {
-    "value": 2.01,
-    "prod": 3.39,
-    "team": 0.87
-   },
-   "rank": 9,
-   "ballot": 43.8,
-   "rank_last_week": 6
   },
   {
    "id": "5313030",
@@ -2034,16 +1970,16 @@
    "ts": 59.4,
    "usage": 27.2,
    "rating": 5.0,
-   "value": 6.28,
-   "team_rank": 60,
-   "score": 2.092,
+   "value": 6.3,
+   "team_rank": 59,
+   "score": 2.1,
    "parts": {
-    "value": 2.1,
+    "value": 2.11,
     "prod": 2.13,
-    "team": 1.99
+    "team": 2.0
    },
-   "rank": 12,
-   "ballot": 36.9,
+   "rank": 10,
+   "ballot": 37.3,
    "rank_last_week": 11
   },
   {
@@ -2065,18 +2001,18 @@
    "gmsc": 18.8,
    "ts": 68.6,
    "usage": 30.1,
-   "rating": 4.2,
-   "value": 5.23,
+   "rating": 4.3,
+   "value": 5.26,
    "team_rank": 163,
-   "score": 2.06,
+   "score": 2.073,
    "parts": {
-    "value": 1.72,
+    "value": 1.74,
     "prod": 3.49,
-    "team": 0.44
+    "team": 0.47
    },
-   "rank": 14,
-   "ballot": 35.5,
-   "rank_last_week": 16
+   "rank": 11,
+   "ballot": 36.1,
+   "rank_last_week": 15
   },
   {
    "id": "5313911",
@@ -2098,17 +2034,49 @@
    "ts": 72.0,
    "usage": 24.0,
    "rating": 9.6,
-   "value": 6.99,
-   "team_rank": 59,
-   "score": 2.039,
+   "value": 7.0,
+   "team_rank": 57,
+   "score": 2.046,
    "parts": {
     "value": 2.36,
     "prod": 1.48,
-    "team": 2.0
+    "team": 2.01
    },
-   "rank": 17,
+   "rank": 14,
+   "ballot": 34.9,
+   "rank_last_week": 16
+  },
+  {
+   "id": "4895794",
+   "name": "Dylan James",
+   "pos": "F",
+   "team": "George Washington",
+   "team_key": "george-washington",
+   "color": "#033C5A",
+   "conf": "A-10",
+   "conf_key": "a10",
+   "href": "a10/players/dylan-james-4895794.html",
+   "team_href": "a10/teams/george-washington.html",
+   "gp": 13,
+   "mpg": 23.5,
+   "ppg": 10.8,
+   "rpg": 7.2,
+   "apg": 1.1,
+   "gmsc": 11.9,
+   "ts": 67.8,
+   "usage": 22.9,
+   "rating": 10.6,
+   "value": 7.38,
+   "team_rank": 65,
+   "score": 2.04,
+   "parts": {
+    "value": 2.5,
+    "prod": 1.26,
+    "team": 1.92
+   },
+   "rank": 15,
    "ballot": 34.6,
-   "rank_last_week": 18
+   "rank_last_week": 21
   },
   {
    "id": "5243230",
@@ -2131,16 +2099,48 @@
    "usage": 23.2,
    "rating": 10.1,
    "value": 7.68,
-   "team_rank": 133,
-   "score": 2.02,
+   "team_rank": 131,
+   "score": 2.024,
    "parts": {
-    "value": 2.6,
-    "prod": 1.54,
-    "team": 0.83
+    "value": 2.61,
+    "prod": 1.55,
+    "team": 0.84
    },
-   "rank": 19,
-   "ballot": 33.8,
-   "rank_last_week": 30
+   "rank": 17,
+   "ballot": 34.0,
+   "rank_last_week": 29
+  },
+  {
+   "id": "5455089",
+   "name": "Tim Ibukunoluwa",
+   "pos": "G",
+   "team": "Siena",
+   "team_key": "siena",
+   "color": "#006A4E",
+   "conf": "Metro",
+   "conf_key": "metro",
+   "href": "metro/players/tim-ibukunoluwa-5455089.html",
+   "team_href": "metro/teams/siena.html",
+   "gp": 14,
+   "mpg": 32.3,
+   "ppg": 21.5,
+   "rpg": 10.2,
+   "apg": 2.6,
+   "gmsc": 17.6,
+   "ts": 62.4,
+   "usage": 32.6,
+   "rating": 4.5,
+   "value": 5.29,
+   "team_rank": 140,
+   "score": 2.0,
+   "parts": {
+    "value": 1.75,
+    "prod": 3.1,
+    "team": 0.72
+   },
+   "rank": 18,
+   "ballot": 33.0,
+   "rank_last_week": 6
   },
   {
    "id": "5238222",
@@ -2162,17 +2162,17 @@
    "ts": 55.7,
    "usage": 26.2,
    "rating": 7.7,
-   "value": 7.59,
-   "team_rank": 195,
-   "score": 1.964,
+   "value": 7.58,
+   "team_rank": 194,
+   "score": 1.965,
    "parts": {
     "value": 2.57,
     "prod": 1.74,
-    "team": 0.18
+    "team": 0.19
    },
    "rank": 20,
    "ballot": 31.4,
-   "rank_last_week": 24
+   "rank_last_week": 25
   },
   {
    "id": "5105848",
@@ -2193,17 +2193,17 @@
    "gmsc": 11.6,
    "ts": 55.1,
    "usage": 25.4,
-   "rating": 10.0,
-   "value": 9.07,
-   "team_rank": 323,
-   "score": 1.91,
+   "rating": 9.9,
+   "value": 9.0,
+   "team_rank": 322,
+   "score": 1.896,
    "parts": {
-    "value": 3.11,
+    "value": 3.08,
     "prod": 1.16,
-    "team": -0.96
+    "team": -0.98
    },
-   "rank": 22,
-   "ballot": 29.1,
+   "rank": 23,
+   "ballot": 28.5,
    "rank_last_week": 22
   },
   {
@@ -2228,14 +2228,14 @@
    "rating": 2.0,
    "value": 3.13,
    "team_rank": 44,
-   "score": 1.872,
+   "score": 1.873,
    "parts": {
-    "value": 0.96,
+    "value": 0.97,
     "prod": 3.3,
-    "team": 2.35
+    "team": 2.34
    },
    "rank": 24,
-   "ballot": 27.4,
+   "ballot": 27.5,
    "rank_last_week": 54
   },
   {
@@ -2258,17 +2258,17 @@
    "ts": 68.6,
    "usage": 22.7,
    "rating": 6.3,
-   "value": 6.41,
-   "team_rank": 102,
-   "score": 1.863,
+   "value": 6.38,
+   "team_rank": 106,
+   "score": 1.857,
    "parts": {
-    "value": 2.15,
-    "prod": 1.67,
-    "team": 1.2
+    "value": 2.14,
+    "prod": 1.68,
+    "team": 1.18
    },
    "rank": 25,
-   "ballot": 27.1,
-   "rank_last_week": 19
+   "ballot": 26.8,
+   "rank_last_week": 18
   },
   {
    "id": "5308470",
@@ -2290,9 +2290,9 @@
    "ts": 64.1,
    "usage": 28.7,
    "rating": 4.9,
-   "value": 5.51,
+   "value": 5.5,
    "team_rank": 125,
-   "score": 1.827,
+   "score": 1.828,
    "parts": {
     "value": 1.82,
     "prod": 2.29,
@@ -2300,7 +2300,7 @@
    },
    "rank": 28,
    "ballot": 25.5,
-   "rank_last_week": 27
+   "rank_last_week": 26
   },
   {
    "id": "5313714",
@@ -2321,17 +2321,17 @@
    "gmsc": 10.5,
    "ts": 71.4,
    "usage": 19.4,
-   "rating": 9.9,
-   "value": 6.78,
+   "rating": 9.8,
+   "value": 6.75,
    "team_rank": 66,
-   "score": 1.782,
+   "score": 1.777,
    "parts": {
-    "value": 2.28,
+    "value": 2.27,
     "prod": 0.8,
-    "team": 1.93
+    "team": 1.91
    },
    "rank": 31,
-   "ballot": 23.6,
+   "ballot": 23.3,
    "rank_last_week": 12
   },
   {
@@ -2354,17 +2354,49 @@
    "ts": 74.8,
    "usage": 20.1,
    "rating": 8.8,
-   "value": 6.43,
-   "team_rank": 110,
-   "score": 1.648,
+   "value": 6.41,
+   "team_rank": 111,
+   "score": 1.645,
    "parts": {
     "value": 2.15,
-    "prod": 0.99,
-    "team": 1.1
+    "prod": 1.0,
+    "team": 1.09
    },
    "rank": 43,
-   "ballot": 17.8,
-   "rank_last_week": 63
+   "ballot": 17.6,
+   "rank_last_week": 45
+  },
+  {
+   "id": "5464742",
+   "name": "Matthew Willenborg",
+   "pos": "G",
+   "team": "CS Fullerton",
+   "team_key": "cal-state-fullerton",
+   "color": "#00274C",
+   "conf": "Big West",
+   "conf_key": "bigwest",
+   "href": "bigwest/players/matthew-willenborg-5464742.html",
+   "team_href": "bigwest/teams/cal-state-fullerton.html",
+   "gp": 11,
+   "mpg": 24.5,
+   "ppg": 11.0,
+   "rpg": 7.0,
+   "apg": 2.3,
+   "gmsc": 11.8,
+   "ts": 54.7,
+   "usage": 22.9,
+   "rating": 7.5,
+   "value": 5.79,
+   "team_rank": 129,
+   "score": 1.553,
+   "parts": {
+    "value": 1.93,
+    "prod": 1.22,
+    "team": 0.85
+   },
+   "rank": 51,
+   "ballot": 13.7,
+   "rank_last_week": 67
   },
   {
    "id": "4711295",
@@ -2386,49 +2418,17 @@
    "ts": 68.8,
    "usage": 23.8,
    "rating": 7.6,
-   "value": 6.6,
-   "team_rank": 270,
-   "score": 1.509,
+   "value": 6.56,
+   "team_rank": 271,
+   "score": 1.501,
    "parts": {
-    "value": 2.22,
+    "value": 2.2,
     "prod": 1.22,
-    "team": -0.5
+    "team": -0.52
    },
-   "rank": 59,
-   "ballot": 11.8,
-   "rank_last_week": 91
-  },
-  {
-   "id": "5464742",
-   "name": "Matthew Willenborg",
-   "pos": "G",
-   "team": "CS Fullerton",
-   "team_key": "cal-state-fullerton",
-   "color": "#00274C",
-   "conf": "Big West",
-   "conf_key": "bigwest",
-   "href": "bigwest/players/matthew-willenborg-5464742.html",
-   "team_href": "bigwest/teams/cal-state-fullerton.html",
-   "gp": 10,
-   "mpg": 24.9,
-   "ppg": 11.0,
-   "rpg": 7.1,
-   "apg": 2.0,
-   "gmsc": 11.5,
-   "ts": 54.5,
-   "usage": 22.3,
-   "rating": 7.0,
-   "value": 5.58,
-   "team_rank": 140,
-   "score": 1.461,
-   "parts": {
-    "value": 1.85,
-    "prod": 1.12,
-    "team": 0.72
-   },
-   "rank": 63,
-   "ballot": 9.7,
-   "rank_last_week": 68
+   "rank": 60,
+   "ballot": 11.4,
+   "rank_last_week": 93
   },
   {
    "id": "5240033",
@@ -2450,49 +2450,49 @@
    "ts": 56.0,
    "usage": 24.5,
    "rating": 7.9,
-   "value": 6.48,
-   "team_rank": 312,
-   "score": 1.364,
+   "value": 6.46,
+   "team_rank": 310,
+   "score": 1.363,
    "parts": {
     "value": 2.17,
-    "prod": 0.99,
-    "team": -0.86
+    "prod": 1.0,
+    "team": -0.85
    },
    "rank": 82,
-   "ballot": 5.6,
+   "ballot": 5.5,
    "rank_last_week": 134
   },
   {
-   "id": "5176037",
-   "name": "Kyrone Alexander",
-   "pos": "G",
+   "id": "5241736",
+   "name": "Michelangelo Oberti",
+   "pos": "F",
    "team": "Boston University",
    "team_key": "boston-u",
    "color": "#CC0000",
    "conf": "Patriot",
    "conf_key": "patriot",
-   "href": "patriot/players/kyrone-alexander-5176037.html",
+   "href": "patriot/players/michelangelo-oberti-5241736.html",
    "team_href": "patriot/teams/boston-u.html",
-   "gp": 12,
-   "mpg": 34.7,
-   "ppg": 19.1,
-   "rpg": 5.3,
-   "apg": 2.2,
-   "gmsc": 16.1,
-   "ts": 67.1,
-   "usage": 28.6,
-   "rating": 1.1,
-   "value": 2.65,
-   "team_rank": 169,
-   "score": 1.28,
+   "gp": 13,
+   "mpg": 24.2,
+   "ppg": 14.5,
+   "rpg": 7.6,
+   "apg": 2.4,
+   "gmsc": 12.8,
+   "ts": 60.4,
+   "usage": 34.1,
+   "rating": 5.1,
+   "value": 4.29,
+   "team_rank": 139,
+   "score": 1.335,
    "parts": {
-    "value": 0.79,
-    "prod": 2.61,
-    "team": 0.4
+    "value": 1.39,
+    "prod": 1.55,
+    "team": 0.72
    },
-   "rank": 93,
-   "ballot": 1.9,
-   "rank_last_week": 100
+   "rank": 86,
+   "ballot": 4.3,
+   "rank_last_week": 110
   },
   {
    "id": "5462456",
@@ -2513,8 +2513,8 @@
    "gmsc": 10.9,
    "ts": 66.8,
    "usage": 21.2,
-   "rating": 4.8,
-   "value": 4.48,
+   "rating": 4.7,
+   "value": 4.47,
    "team_rank": 142,
    "score": 1.18,
    "parts": {
@@ -2523,8 +2523,8 @@
     "team": 0.69
    },
    "rank": 111,
-   "ballot": -2.3,
-   "rank_last_week": 50
+   "ballot": -2.4,
+   "rank_last_week": 91
   },
   {
    "id": "5458814",
@@ -2545,50 +2545,18 @@
    "gmsc": 13.2,
    "ts": 59.9,
    "usage": 25.6,
-   "rating": 2.1,
-   "value": 3.0,
-   "team_rank": 174,
-   "score": 1.059,
+   "rating": 2.0,
+   "value": 2.97,
+   "team_rank": 179,
+   "score": 1.052,
    "parts": {
-    "value": 0.92,
-    "prod": 1.67,
-    "team": 0.35
+    "value": 0.91,
+    "prod": 1.68,
+    "team": 0.32
    },
-   "rank": 141,
-   "ballot": -7.6,
-   "rank_last_week": 189
-  },
-  {
-   "id": "4869763",
-   "name": "James Brown",
-   "pos": "C",
-   "team": "Howard",
-   "team_key": "howard",
-   "color": "#003A63",
-   "conf": "MEAC",
-   "conf_key": "meac",
-   "href": "meac/players/james-brown-4869763.html",
-   "team_href": "meac/teams/howard.html",
-   "gp": 13,
-   "mpg": 26.8,
-   "ppg": 12.2,
-   "rpg": 7.4,
-   "apg": 1.7,
-   "gmsc": 9.7,
-   "ts": 59.2,
-   "usage": 27.4,
-   "rating": 2.2,
-   "value": 2.81,
-   "team_rank": 216,
-   "score": 0.625,
-   "parts": {
-    "value": 0.85,
-    "prod": 0.54,
-    "team": -0.03
-   },
-   "rank": 286,
-   "ballot": -26.3,
-   "rank_last_week": null
+   "rank": 143,
+   "ballot": -7.9,
+   "rank_last_week": 194
   },
   {
    "id": "5461365",
@@ -2609,17 +2577,17 @@
    "gmsc": 6.3,
    "ts": 52.0,
    "usage": 12.2,
-   "rating": 5.4,
-   "value": 4.75,
-   "team_rank": 285,
-   "score": 0.584,
+   "rating": 5.3,
+   "value": 4.7,
+   "team_rank": 288,
+   "score": 0.573,
    "parts": {
-    "value": 1.55,
+    "value": 1.53,
     "prod": -0.56,
-    "team": -0.66
+    "team": -0.68
    },
-   "rank": 310,
-   "ballot": -28.0,
+   "rank": 322,
+   "ballot": -28.6,
    "rank_last_week": null
   },
   {
@@ -2633,25 +2601,57 @@
    "conf_key": "swac",
    "href": "swac/players/kevin-patton-jr-5176443.html",
    "team_href": "swac/teams/bethune-cookman.html",
-   "gp": 9,
-   "mpg": 24.0,
+   "gp": 10,
+   "mpg": 24.3,
    "ppg": 7.3,
-   "rpg": 4.7,
-   "apg": 1.1,
-   "gmsc": 6.6,
-   "ts": 60.6,
-   "usage": 18.3,
-   "rating": 4.0,
-   "value": 3.61,
-   "team_rank": 185,
-   "score": 0.527,
+   "rpg": 4.5,
+   "apg": 1.4,
+   "gmsc": 6.8,
+   "ts": 59.5,
+   "usage": 18.5,
+   "rating": 3.9,
+   "value": 3.57,
+   "team_rank": 167,
+   "score": 0.566,
    "parts": {
-    "value": 1.14,
-    "prod": -0.47,
-    "team": 0.27
+    "value": 1.13,
+    "prod": -0.4,
+    "team": 0.44
    },
-   "rank": 338,
-   "ballot": -30.5,
+   "rank": 327,
+   "ballot": -28.9,
+   "rank_last_week": null
+  },
+  {
+   "id": "5192142",
+   "name": "Cedric Taylor III",
+   "pos": "G",
+   "team": "Howard",
+   "team_key": "howard",
+   "color": "#003A63",
+   "conf": "MEAC",
+   "conf_key": "meac",
+   "href": "meac/players/cedric-taylor-iii-5192142.html",
+   "team_href": "meac/teams/howard.html",
+   "gp": 13,
+   "mpg": 34.0,
+   "ppg": 17.5,
+   "rpg": 7.5,
+   "apg": 2.8,
+   "gmsc": 12.3,
+   "ts": 54.7,
+   "usage": 32.2,
+   "rating": -0.9,
+   "value": 0.91,
+   "team_rank": 225,
+   "score": 0.487,
+   "parts": {
+    "value": 0.17,
+    "prod": 1.38,
+    "team": -0.14
+   },
+   "rank": 368,
+   "ballot": -32.3,
    "rank_last_week": null
   }
  ],
@@ -2669,12 +2669,12 @@
    "w": 14,
    "l": 2,
    "start_em": -4.0,
-   "now_em": 12.7,
-   "climb": 16.7,
+   "now_em": 12.5,
+   "climb": 16.5,
    "start_rank": 231,
-   "rank": 76,
+   "rank": 82,
    "woe": 5.9,
-   "score": 2.564,
+   "score": 2.531,
    "ballot_rank": 1,
    "ballot": 100.0,
    "rank_last_week": 1
@@ -2695,11 +2695,11 @@
    "now_em": 10.8,
    "climb": 20.0,
    "start_rank": 295,
-   "rank": 87,
+   "rank": 86,
    "woe": 4.4,
-   "score": 2.476,
+   "score": 2.472,
    "ballot_rank": 2,
-   "ballot": 96.0,
+   "ballot": 97.3,
    "rank_last_week": 4
   },
   {
@@ -2716,13 +2716,13 @@
    "l": 1,
    "start_em": 1.9,
    "now_em": 18.3,
-   "climb": 16.4,
+   "climb": 16.3,
    "start_rank": 145,
    "rank": 44,
    "woe": 5.0,
-   "score": 2.457,
+   "score": 2.445,
    "ballot_rank": 3,
-   "ballot": 95.2,
+   "ballot": 96.1,
    "rank_last_week": 5
   },
   {
@@ -2738,14 +2738,14 @@
    "w": 9,
    "l": 4,
    "start_em": -16.3,
-   "now_em": 1.8,
-   "climb": 18.1,
+   "now_em": 1.7,
+   "climb": 18.0,
    "start_rank": 345,
    "rank": 147,
    "woe": 5.6,
-   "score": 2.436,
+   "score": 2.422,
    "ballot_rank": 4,
-   "ballot": 94.2,
+   "ballot": 95.0,
    "rank_last_week": 2
   },
   {
@@ -2764,11 +2764,11 @@
    "now_em": 13.0,
    "climb": 15.2,
    "start_rank": 209,
-   "rank": 75,
+   "rank": 77,
    "woe": 5.6,
-   "score": 2.419,
+   "score": 2.408,
    "ballot_rank": 5,
-   "ballot": 93.4,
+   "ballot": 94.4,
    "rank_last_week": 3
   },
   {
@@ -2784,38 +2784,15 @@
    "w": 11,
    "l": 1,
    "start_em": 18.2,
-   "now_em": 32.2,
-   "climb": 14.1,
+   "now_em": 32.0,
+   "climb": 13.9,
    "start_rank": 23,
    "rank": 4,
    "woe": 1.6,
-   "score": 1.795,
+   "score": 1.781,
    "ballot_rank": 6,
-   "ballot": 65.2,
+   "ballot": 65.8,
    "rank_last_week": 7
-  },
-  {
-   "team": "Delaware",
-   "team_key": "delaware",
-   "color": "#00539F",
-   "conf": "CUSA",
-   "conf_key": "cusa",
-   "href": "cusa/teams/delaware.html",
-   "coach": "Martin Ingelsby",
-   "interim": false,
-   "record": "8-4",
-   "w": 8,
-   "l": 4,
-   "start_em": -10.4,
-   "now_em": 3.2,
-   "climb": 13.6,
-   "start_rank": 307,
-   "rank": 132,
-   "woe": 3.2,
-   "score": 1.759,
-   "ballot_rank": 7,
-   "ballot": 63.6,
-   "rank_last_week": 10
   },
   {
    "team": "Kansas City",
@@ -2830,38 +2807,15 @@
    "w": 8,
    "l": 7,
    "start_em": -24.1,
-   "now_em": -9.8,
-   "climb": 14.4,
+   "now_em": -10.0,
+   "climb": 14.1,
    "start_rank": 362,
-   "rank": 270,
+   "rank": 271,
    "woe": 4.5,
-   "score": 1.727,
-   "ballot_rank": 8,
-   "ballot": 62.2,
+   "score": 1.7,
+   "ballot_rank": 7,
+   "ballot": 62.1,
    "rank_last_week": 9
-  },
-  {
-   "team": "San Diego",
-   "team_key": "san-diego",
-   "color": "#002E5D",
-   "conf": "WCC",
-   "conf_key": "wcc",
-   "href": "wcc/teams/san-diego.html",
-   "coach": "J.R. Blount",
-   "interim": false,
-   "record": "9-3",
-   "w": 9,
-   "l": 3,
-   "start_em": -7.4,
-   "now_em": 3.9,
-   "climb": 11.4,
-   "start_rank": 275,
-   "rank": 127,
-   "woe": 3.5,
-   "score": 1.686,
-   "ballot_rank": 9,
-   "ballot": 60.3,
-   "rank_last_week": 6
   },
   {
    "team": "Memphis",
@@ -2876,38 +2830,15 @@
    "w": 7,
    "l": 5,
    "start_em": 0.5,
-   "now_em": 12.3,
-   "climb": 11.8,
+   "now_em": 12.4,
+   "climb": 11.9,
    "start_rank": 167,
    "rank": 84,
    "woe": 2.8,
-   "score": 1.684,
-   "ballot_rank": 10,
-   "ballot": 60.2,
+   "score": 1.687,
+   "ballot_rank": 8,
+   "ballot": 61.5,
    "rank_last_week": 8
-  },
-  {
-   "team": "Loyola Chicago",
-   "team_key": "loyola-chicago",
-   "color": "#8A1538",
-   "conf": "A-10",
-   "conf_key": "a10",
-   "href": "a10/teams/loyola-chicago.html",
-   "coach": "Drew Valentine",
-   "interim": false,
-   "record": "8-4",
-   "w": 8,
-   "l": 4,
-   "start_em": -8.9,
-   "now_em": 4.3,
-   "climb": 13.2,
-   "start_rank": 292,
-   "rank": 126,
-   "woe": 2.6,
-   "score": 1.64,
-   "ballot_rank": 11,
-   "ballot": 58.2,
-   "rank_last_week": 17
   },
   {
    "team": "Charlotte",
@@ -2922,15 +2853,84 @@
    "w": 11,
    "l": 2,
    "start_em": -1.8,
-   "now_em": 6.4,
-   "climb": 8.2,
+   "now_em": 6.3,
+   "climb": 8.1,
    "start_rank": 202,
-   "rank": 108,
+   "rank": 110,
    "woe": 4.1,
-   "score": 1.637,
-   "ballot_rank": 12,
-   "ballot": 58.1,
+   "score": 1.623,
+   "ballot_rank": 9,
+   "ballot": 58.6,
    "rank_last_week": 12
+  },
+  {
+   "team": "Loyola Chicago",
+   "team_key": "loyola-chicago",
+   "color": "#8A1538",
+   "conf": "A-10",
+   "conf_key": "a10",
+   "href": "a10/teams/loyola-chicago.html",
+   "coach": "Drew Valentine",
+   "interim": false,
+   "record": "8-5",
+   "w": 8,
+   "l": 5,
+   "start_em": -8.9,
+   "now_em": 4.5,
+   "climb": 13.4,
+   "start_rank": 292,
+   "rank": 126,
+   "woe": 2.4,
+   "score": 1.613,
+   "ballot_rank": 10,
+   "ballot": 58.1,
+   "rank_last_week": 18
+  },
+  {
+   "team": "San Diego",
+   "team_key": "san-diego",
+   "color": "#002E5D",
+   "conf": "WCC",
+   "conf_key": "wcc",
+   "href": "wcc/teams/san-diego.html",
+   "coach": "J.R. Blount",
+   "interim": false,
+   "record": "9-4",
+   "w": 9,
+   "l": 4,
+   "start_em": -7.4,
+   "now_em": 2.8,
+   "climb": 10.2,
+   "start_rank": 275,
+   "rank": 136,
+   "woe": 3.4,
+   "score": 1.569,
+   "ballot_rank": 11,
+   "ballot": 56.1,
+   "rank_last_week": 6
+  },
+  {
+   "team": "Delaware",
+   "team_key": "delaware",
+   "color": "#00539F",
+   "conf": "CUSA",
+   "conf_key": "cusa",
+   "href": "cusa/teams/delaware.html",
+   "coach": "Martin Ingelsby",
+   "interim": false,
+   "record": "8-5",
+   "w": 8,
+   "l": 5,
+   "start_em": -10.4,
+   "now_em": 1.6,
+   "climb": 12.1,
+   "start_rank": 307,
+   "rank": 145,
+   "woe": 2.7,
+   "score": 1.542,
+   "ballot_rank": 12,
+   "ballot": 54.9,
+   "rank_last_week": 10
   },
   {
    "team": "Pepperdine",
@@ -2945,15 +2945,15 @@
    "w": 10,
    "l": 4,
    "start_em": -10.8,
-   "now_em": 1.2,
-   "climb": 11.9,
+   "now_em": 1.0,
+   "climb": 11.8,
    "start_rank": 313,
    "rank": 153,
    "woe": 2.8,
-   "score": 1.533,
+   "score": 1.523,
    "ballot_rank": 13,
-   "ballot": 53.4,
-   "rank_last_week": 23
+   "ballot": 54.0,
+   "rank_last_week": 19
   },
   {
    "team": "Old Dominion",
@@ -2968,15 +2968,15 @@
    "w": 9,
    "l": 4,
    "start_em": -4.6,
-   "now_em": 5.3,
+   "now_em": 5.4,
    "climb": 9.9,
    "start_rank": 240,
-   "rank": 116,
+   "rank": 119,
    "woe": 2.8,
-   "score": 1.492,
+   "score": 1.483,
    "ballot_rank": 14,
-   "ballot": 51.5,
-   "rank_last_week": 18
+   "ballot": 52.2,
+   "rank_last_week": 17
   },
   {
    "team": "UCSB",
@@ -2991,14 +2991,14 @@
    "w": 10,
    "l": 1,
    "start_em": 1.5,
-   "now_em": 11.6,
-   "climb": 10.1,
+   "now_em": 11.5,
+   "climb": 9.9,
    "start_rank": 151,
-   "rank": 83,
+   "rank": 85,
    "woe": 2.3,
-   "score": 1.49,
+   "score": 1.471,
    "ballot_rank": 15,
-   "ballot": 51.4,
+   "ballot": 51.6,
    "rank_last_week": 14
   },
   {
@@ -3014,14 +3014,14 @@
    "w": 11,
    "l": 2,
    "start_em": 3.6,
-   "now_em": 10.9,
-   "climb": 7.2,
+   "now_em": 10.8,
+   "climb": 7.1,
    "start_rank": 114,
-   "rank": 86,
+   "rank": 87,
    "woe": 3.1,
-   "score": 1.445,
+   "score": 1.435,
    "ballot_rank": 16,
-   "ballot": 49.4,
+   "ballot": 50.0,
    "rank_last_week": 15
   },
   {
@@ -3037,15 +3037,15 @@
    "w": 7,
    "l": 4,
    "start_em": -16.1,
-   "now_em": -3.9,
-   "climb": 12.2,
+   "now_em": -3.7,
+   "climb": 12.4,
    "start_rank": 343,
-   "rank": 204,
+   "rank": 201,
    "woe": 2.6,
-   "score": 1.399,
+   "score": 1.415,
    "ballot_rank": 17,
-   "ballot": 47.3,
-   "rank_last_week": 29
+   "ballot": 49.1,
+   "rank_last_week": 30
   },
   {
    "team": "Western Michigan",
@@ -3060,14 +3060,14 @@
    "w": 9,
    "l": 3,
    "start_em": -8.5,
-   "now_em": 1.3,
-   "climb": 9.8,
+   "now_em": 1.4,
+   "climb": 10.0,
    "start_rank": 284,
-   "rank": 156,
+   "rank": 154,
    "woe": 2.8,
-   "score": 1.395,
+   "score": 1.409,
    "ballot_rank": 18,
-   "ballot": 47.2,
+   "ballot": 48.8,
    "rank_last_week": 11
   },
   {
@@ -3083,15 +3083,15 @@
    "w": 9,
    "l": 2,
    "start_em": 12.9,
-   "now_em": 21.2,
-   "climb": 8.3,
+   "now_em": 21.6,
+   "climb": 8.7,
    "start_rank": 48,
    "rank": 29,
    "woe": 1.6,
-   "score": 1.375,
+   "score": 1.4,
    "ballot_rank": 19,
-   "ballot": 46.2,
-   "rank_last_week": 20
+   "ballot": 48.4,
+   "rank_last_week": 21
   },
   {
    "team": "James Madison",
@@ -3106,15 +3106,15 @@
    "w": 9,
    "l": 4,
    "start_em": -1.5,
-   "now_em": 8.4,
-   "climb": 9.9,
+   "now_em": 8.2,
+   "climb": 9.7,
    "start_rank": 195,
-   "rank": 101,
+   "rank": 100,
    "woe": 1.8,
-   "score": 1.347,
+   "score": 1.336,
    "ballot_rank": 20,
-   "ballot": 45.0,
-   "rank_last_week": 33
+   "ballot": 45.5,
+   "rank_last_week": 34
   },
   {
    "team": "Seattle U",
@@ -3129,38 +3129,15 @@
    "w": 10,
    "l": 3,
    "start_em": 3.2,
-   "now_em": 11.4,
-   "climb": 8.2,
+   "now_em": 11.3,
+   "climb": 8.1,
    "start_rank": 120,
-   "rank": 77,
+   "rank": 81,
    "woe": 1.4,
-   "score": 1.224,
-   "ballot_rank": 21,
-   "ballot": 39.4,
-   "rank_last_week": 44
-  },
-  {
-   "team": "Stony Brook",
-   "team_key": "stony-brook",
-   "color": "#990000",
-   "conf": "CAA",
-   "conf_key": "caa",
-   "href": "caa/teams/stony-brook.html",
-   "coach": "Geno Ford",
-   "interim": false,
-   "record": "10-3",
-   "w": 10,
-   "l": 3,
-   "start_em": -4.4,
-   "now_em": 4.1,
-   "climb": 8.4,
-   "start_rank": 236,
-   "rank": 121,
-   "woe": 1.8,
    "score": 1.208,
-   "ballot_rank": 22,
-   "ballot": 38.7,
-   "rank_last_week": 21
+   "ballot_rank": 21,
+   "ballot": 39.6,
+   "rank_last_week": 45
   },
   {
    "team": "Air Force",
@@ -3175,14 +3152,14 @@
    "w": 7,
    "l": 5,
    "start_em": -22.0,
-   "now_em": -12.5,
-   "climb": 9.5,
+   "now_em": -12.7,
+   "climb": 9.3,
    "start_rank": 358,
-   "rank": 301,
+   "rank": 298,
    "woe": 3.7,
-   "score": 1.207,
-   "ballot_rank": 23,
-   "ballot": 38.7,
+   "score": 1.197,
+   "ballot_rank": 22,
+   "ballot": 39.1,
    "rank_last_week": 36
   },
   {
@@ -3198,15 +3175,38 @@
    "w": 9,
    "l": 3,
    "start_em": -9.9,
-   "now_em": -0.9,
+   "now_em": -0.8,
    "climb": 9.1,
    "start_rank": 303,
-   "rank": 165,
+   "rank": 168,
    "woe": 2.1,
-   "score": 1.205,
+   "score": 1.196,
+   "ballot_rank": 23,
+   "ballot": 39.1,
+   "rank_last_week": 58
+  },
+  {
+   "team": "UTEP",
+   "team_key": "utep",
+   "color": "#FF8200",
+   "conf": "Mountain West",
+   "conf_key": "mw",
+   "href": "mw/teams/utep.html",
+   "coach": "Joe Golding",
+   "interim": false,
+   "record": "8-3",
+   "w": 8,
+   "l": 3,
+   "start_em": -8.1,
+   "now_em": -1.5,
+   "climb": 6.6,
+   "start_rank": 282,
+   "rank": 178,
+   "woe": 3.0,
+   "score": 1.178,
    "ballot_rank": 24,
-   "ballot": 38.6,
-   "rank_last_week": 60
+   "ballot": 38.3,
+   "rank_last_week": 24
   },
   {
    "team": "Wyoming",
@@ -3221,15 +3221,15 @@
    "w": 10,
    "l": 3,
    "start_em": 4.5,
-   "now_em": 11.5,
-   "climb": 6.9,
+   "now_em": 11.2,
+   "climb": 6.6,
    "start_rank": 105,
-   "rank": 85,
+   "rank": 89,
    "woe": 1.8,
-   "score": 1.196,
+   "score": 1.168,
    "ballot_rank": 25,
-   "ballot": 38.2,
-   "rank_last_week": 19
+   "ballot": 37.8,
+   "rank_last_week": 20
   }
  ],
  "players": [
@@ -3258,55 +3258,55 @@
    "rank": 6
   },
   {
-   "id": "5105980",
+   "id": "5242937",
    "rank": 7
   },
   {
-   "id": "5242937",
+   "id": "5313925",
    "rank": 8
   },
   {
-   "id": "5455089",
+   "id": "4895793",
    "rank": 9
   },
   {
-   "id": "5313925",
+   "id": "5313030",
    "rank": 10
   },
   {
-   "id": "4895793",
+   "id": "5177174",
    "rank": 11
   },
   {
-   "id": "5313030",
+   "id": "5241409",
    "rank": 12
   },
   {
-   "id": "5241409",
+   "id": "5311969",
    "rank": 13
   },
   {
-   "id": "5177174",
+   "id": "5313911",
    "rank": 14
   },
   {
-   "id": "5311969",
+   "id": "4895794",
    "rank": 15
   },
   {
-   "id": "4895794",
+   "id": "5177716",
    "rank": 16
   },
   {
-   "id": "5313911",
+   "id": "5243230",
    "rank": 17
   },
   {
-   "id": "5177716",
+   "id": "5455089",
    "rank": 18
   },
   {
-   "id": "5243230",
+   "id": "5105980",
    "rank": 19
   },
   {
@@ -3318,11 +3318,11 @@
    "rank": 21
   },
   {
-   "id": "5105848",
+   "id": "4894445",
    "rank": 22
   },
   {
-   "id": "4894445",
+   "id": "5105848",
    "rank": 23
   },
   {
@@ -3346,11 +3346,11 @@
    "rank": 28
   },
   {
-   "id": "5313752",
+   "id": "5196913",
    "rank": 29
   },
   {
-   "id": "5196913",
+   "id": "5313752",
    "rank": 30
   },
   {
@@ -3358,19 +3358,19 @@
    "rank": 31
   },
   {
-   "id": "5196954",
+   "id": "5311735",
    "rank": 32
   },
   {
-   "id": "5241700",
+   "id": "5196954",
    "rank": 33
   },
   {
-   "id": "5176780",
+   "id": "5241700",
    "rank": 34
   },
   {
-   "id": "5311735",
+   "id": "5176780",
    "rank": 35
   },
   {
@@ -3386,11 +3386,11 @@
    "rank": 38
   },
   {
-   "id": "5176031",
+   "id": "5175011",
    "rank": 39
   },
   {
-   "id": "5175011",
+   "id": "5176031",
    "rank": 40
   },
   {
@@ -3418,11 +3418,11 @@
    "rank": 46
   },
   {
-   "id": "5311851",
+   "id": "5313561",
    "rank": 47
   },
   {
-   "id": "5313561",
+   "id": "5311851",
    "rank": 48
   },
   {
@@ -3434,19 +3434,19 @@
    "rank": 50
   },
   {
-   "id": "5109789",
+   "id": "5464742",
    "rank": 51
   },
   {
-   "id": "5143921",
+   "id": "5185444",
    "rank": 52
   },
   {
-   "id": "5185444",
+   "id": "5109789",
    "rank": 53
   },
   {
-   "id": "5313358",
+   "id": "5143921",
    "rank": 54
   },
   {
@@ -3458,63 +3458,63 @@
    "rank": 56
   },
   {
-   "id": "5242989",
+   "id": "5313358",
    "rank": 57
   },
   {
-   "id": "5313243",
+   "id": "5242989",
    "rank": 58
   },
   {
-   "id": "4711295",
+   "id": "5313243",
    "rank": 59
   },
   {
-   "id": "5174288",
+   "id": "4711295",
    "rank": 60
   },
   {
-   "id": "5313669",
+   "id": "5174288",
    "rank": 61
   },
   {
-   "id": "5240587",
+   "id": "5313669",
    "rank": 62
   },
   {
-   "id": "5464742",
+   "id": "5240587",
    "rank": 63
   },
   {
-   "id": "5105821",
+   "id": "5105471",
    "rank": 64
   },
   {
-   "id": "5313861",
+   "id": "5105821",
    "rank": 65
   },
   {
-   "id": "5241336",
+   "id": "5313861",
    "rank": 66
   },
   {
-   "id": "5105471",
+   "id": "5313671",
    "rank": 67
   },
   {
-   "id": "5254333",
+   "id": "5176395",
    "rank": 68
   },
   {
-   "id": "5241002",
+   "id": "5254333",
    "rank": 69
   },
   {
-   "id": "5313671",
+   "id": "5313493",
    "rank": 70
   },
   {
-   "id": "5176395",
+   "id": "5241002",
    "rank": 71
   },
   {
@@ -3522,7 +3522,7 @@
    "rank": 72
   },
   {
-   "id": "5241326",
+   "id": "5311903",
    "rank": 73
   },
   {
@@ -3530,11 +3530,11 @@
    "rank": 74
   },
   {
-   "id": "5037880",
+   "id": "5241326",
    "rank": 75
   },
   {
-   "id": "5311903",
+   "id": "5461282",
    "rank": 76
   },
   {
@@ -3542,15 +3542,15 @@
    "rank": 77
   },
   {
-   "id": "5177215",
+   "id": "5037880",
    "rank": 78
   },
   {
-   "id": "5311955",
+   "id": "5176950",
    "rank": 79
   },
   {
-   "id": "5176950",
+   "id": "5177215",
    "rank": 80
   },
   {
@@ -3562,11 +3562,11 @@
    "rank": 82
   },
   {
-   "id": "5175146",
+   "id": "5239709",
    "rank": 83
   },
   {
-   "id": "5239709",
+   "id": "5175146",
    "rank": 84
   },
   {
@@ -3574,15 +3574,15 @@
    "rank": 85
   },
   {
-   "id": "5313493",
+   "id": "5241736",
    "rank": 86
   },
   {
-   "id": "5241232",
+   "id": "5105847",
    "rank": 87
   },
   {
-   "id": "5105847",
+   "id": "5241232",
    "rank": 88
   },
   {
@@ -3594,39 +3594,39 @@
    "rank": 90
   },
   {
-   "id": "5314326",
+   "id": "5241336",
    "rank": 91
   },
   {
-   "id": "5313562",
+   "id": "5314326",
    "rank": 92
   },
   {
-   "id": "5176037",
+   "id": "5313562",
    "rank": 93
   },
   {
-   "id": "5461282",
+   "id": "5176251",
    "rank": 94
   },
   {
-   "id": "5458304",
+   "id": "5176037",
    "rank": 95
   },
   {
-   "id": "5241408",
+   "id": "5240285",
    "rank": 96
   },
   {
-   "id": "5176251",
+   "id": "5241408",
    "rank": 97
   },
   {
-   "id": "5239996",
+   "id": "4895746",
    "rank": 98
   },
   {
-   "id": "5240285",
+   "id": "5458304",
    "rank": 99
   },
   {
@@ -3634,43 +3634,43 @@
    "rank": 100
   },
   {
-   "id": "4895746",
+   "id": "4848622",
    "rank": 101
   },
   {
-   "id": "4895787",
+   "id": "5175655",
    "rank": 102
   },
   {
-   "id": "5241736",
+   "id": "5117583",
    "rank": 103
   },
   {
-   "id": "5175655",
+   "id": "5313686",
    "rank": 104
   },
   {
-   "id": "5117583",
+   "id": "5105866",
    "rank": 105
   },
   {
-   "id": "5313686",
+   "id": "5241956",
    "rank": 106
   },
   {
-   "id": "5312322",
+   "id": "5174608",
    "rank": 107
   },
   {
-   "id": "5174608",
+   "id": "5312322",
    "rank": 108
   },
   {
-   "id": "5105866",
+   "id": "5314377",
    "rank": 109
   },
   {
-   "id": "5314377",
+   "id": "5314481",
    "rank": 110
   },
   {
@@ -3678,43 +3678,43 @@
    "rank": 111
   },
   {
-   "id": "5313726",
+   "id": "5176140",
    "rank": 112
   },
   {
-   "id": "5176140",
+   "id": "5174851",
    "rank": 113
   },
   {
-   "id": "5142610",
+   "id": "5313726",
    "rank": 114
   },
   {
-   "id": "5237300",
+   "id": "5311955",
    "rank": 115
   },
   {
-   "id": "5174851",
+   "id": "5142610",
    "rank": 116
   },
   {
-   "id": "5108006",
+   "id": "5237300",
    "rank": 117
   },
   {
-   "id": "5459587",
+   "id": "5108006",
    "rank": 118
   },
   {
-   "id": "5313360",
+   "id": "5459587",
    "rank": 119
   },
   {
-   "id": "5060688",
+   "id": "5175171",
    "rank": 120
   },
   {
-   "id": "5176518",
+   "id": "5060688",
    "rank": 121
   },
   {
@@ -3722,11 +3722,11 @@
    "rank": 122
   },
   {
-   "id": "5314481",
+   "id": "5313360",
    "rank": 123
   },
   {
-   "id": "5241956",
+   "id": "5313852",
    "rank": 124
   },
   {
@@ -3734,11 +3734,11 @@
    "rank": 125
   },
   {
-   "id": "5455086",
+   "id": "5239783",
    "rank": 126
   },
   {
-   "id": "5313852",
+   "id": "5176518",
    "rank": 127
   },
   {
@@ -3746,35 +3746,35 @@
    "rank": 128
   },
   {
-   "id": "5142584",
+   "id": "5177139",
    "rank": 129
   },
   {
-   "id": "5239783",
+   "id": "5142584",
    "rank": 130
   },
   {
-   "id": "5248173",
+   "id": "5314330",
    "rank": 131
   },
   {
-   "id": "5177139",
+   "id": "5107844",
    "rank": 132
   },
   {
-   "id": "5314330",
+   "id": "5106717",
    "rank": 133
   },
   {
-   "id": "5106717",
+   "id": "5248173",
    "rank": 134
   },
   {
-   "id": "5312059",
+   "id": "5175352",
    "rank": 135
   },
   {
-   "id": "5175171",
+   "id": "5312059",
    "rank": 136
   },
   {
@@ -3782,19 +3782,19 @@
    "rank": 137
   },
   {
-   "id": "5174815",
+   "id": "5239996",
    "rank": 138
   },
   {
-   "id": "4848622",
+   "id": "5174815",
    "rank": 139
   },
   {
-   "id": "4684838",
+   "id": "5313914",
    "rank": 140
   },
   {
-   "id": "5458814",
+   "id": "4684838",
    "rank": 141
   },
   {
@@ -3802,47 +3802,47 @@
    "rank": 142
   },
   {
-   "id": "5239707",
+   "id": "5458814",
    "rank": 143
   },
   {
-   "id": "5461588",
+   "id": "4895787",
    "rank": 144
   },
   {
-   "id": "5243042",
+   "id": "5461588",
    "rank": 145
   },
   {
-   "id": "5177137",
+   "id": "5183875",
    "rank": 146
   },
   {
-   "id": "5176672",
+   "id": "5239780",
    "rank": 147
   },
   {
-   "id": "5239780",
+   "id": "5177137",
    "rank": 148
   },
   {
-   "id": "5455090",
+   "id": "5176672",
    "rank": 149
   },
   {
-   "id": "5183875",
+   "id": "5241234",
    "rank": 150
   },
   {
-   "id": "5241061",
+   "id": "4845369",
    "rank": 151
   },
   {
-   "id": "4845369",
+   "id": "5241061",
    "rank": 152
   },
   {
-   "id": "5240619",
+   "id": "5180837",
    "rank": 153
   },
   {
@@ -3854,35 +3854,35 @@
    "rank": 155
   },
   {
-   "id": "5313914",
+   "id": "5174579",
    "rank": 156
   },
   {
-   "id": "5314726",
+   "id": "5240619",
    "rank": 157
   },
   {
-   "id": "5177098",
+   "id": "5313202",
    "rank": 158
   },
   {
-   "id": "5313202",
+   "id": "5177098",
    "rank": 159
   },
   {
-   "id": "5175352",
+   "id": "5460734",
    "rank": 160
   },
   {
-   "id": "5174579",
+   "id": "5314726",
    "rank": 161
   },
   {
-   "id": "5101832",
+   "id": "5455086",
    "rank": 162
   },
   {
-   "id": "5460734",
+   "id": "5458442",
    "rank": 163
   },
   {
@@ -3890,7 +3890,7 @@
    "rank": 164
   },
   {
-   "id": "5242761",
+   "id": "5101832",
    "rank": 165
   },
   {
@@ -3898,11 +3898,11 @@
    "rank": 166
   },
   {
-   "id": "5458442",
+   "id": "4884255",
    "rank": 167
   },
   {
-   "id": "4884255",
+   "id": "5239707",
    "rank": 168
   },
   {
@@ -3910,75 +3910,75 @@
    "rank": 169
   },
   {
-   "id": "5254332",
+   "id": "5242761",
    "rank": 170
   },
   {
-   "id": "5143304",
+   "id": "5455090",
    "rank": 171
   },
   {
-   "id": "4684843",
+   "id": "5254332",
    "rank": 172
   },
   {
-   "id": "5180837",
+   "id": "5308449",
    "rank": 173
   },
   {
-   "id": "5462439",
+   "id": "5143304",
    "rank": 174
   },
   {
-   "id": "5308449",
+   "id": "5106715",
    "rank": 175
   },
   {
-   "id": "5460776",
+   "id": "4684843",
    "rank": 176
   },
   {
-   "id": "5176734",
+   "id": "5176317",
    "rank": 177
   },
   {
-   "id": "5176643",
+   "id": "5314460",
    "rank": 178
   },
   {
-   "id": "5167829",
+   "id": "5462439",
    "rank": 179
   },
   {
-   "id": "5106715",
+   "id": "5176734",
    "rank": 180
   },
   {
-   "id": "5314460",
+   "id": "5167829",
    "rank": 181
   },
   {
-   "id": "5041942",
+   "id": "5176643",
    "rank": 182
   },
   {
-   "id": "4684164",
+   "id": "5041942",
    "rank": 183
   },
   {
-   "id": "5240256",
+   "id": "5460776",
    "rank": 184
   },
   {
-   "id": "5313548",
+   "id": "4684164",
    "rank": 185
   },
   {
-   "id": "5182415",
+   "id": "5240256",
    "rank": 186
   },
   {
-   "id": "5461596",
+   "id": "5313548",
    "rank": 187
   },
   {
@@ -3986,31 +3986,31 @@
    "rank": 188
   },
   {
-   "id": "5241234",
+   "id": "5182415",
    "rank": 189
   },
   {
-   "id": "5176317",
+   "id": "5461596",
    "rank": 190
   },
   {
-   "id": "5176418",
+   "id": "5243042",
    "rank": 191
   },
   {
-   "id": "4895743",
+   "id": "5315579",
    "rank": 192
   },
   {
-   "id": "5315579",
+   "id": "5176418",
    "rank": 193
   },
   {
-   "id": "5239526",
+   "id": "5241074",
    "rank": 194
   },
   {
-   "id": "5095063",
+   "id": "5239526",
    "rank": 195
   },
   {
@@ -4018,19 +4018,19 @@
    "rank": 196
   },
   {
-   "id": "5313661",
+   "id": "5095063",
    "rank": 197
   },
   {
-   "id": "5241074",
+   "id": "5176351",
    "rank": 198
   },
   {
-   "id": "5176351",
+   "id": "4711258",
    "rank": 199
   },
   {
-   "id": "5243102",
+   "id": "5313661",
    "rank": 200
   }
  ]

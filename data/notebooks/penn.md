@@ -70,7 +70,7 @@ Benjamin Quill spent years as a historical reenactor and tour guide in Old City,
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 3
+- Social posts on their games: 4
 
 ## Log
 
@@ -107,3 +107,4 @@ Benjamin Quill spent years as a historical reenactor and tour guide in Old City,
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/ivy/games/401921189.html <!-- post:401921189:preview -->
 - 2026-12-19: W 73-59 vs Monmouth Hawks. Barometer 84 (giddy). <!-- g:401921189 -->
 - 2026-12-19: Social recap posted (W 73-59 vs Monmouth Hawks): https://hardwoodbricks.com/ivy/games/401921189.html <!-- post:401921189:recap -->
+- 2026-12-21: Social preview posted: https://hardwoodbricks.com/ivy/games/401912219.html <!-- post:401912219:preview -->

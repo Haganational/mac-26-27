@@ -70,7 +70,7 @@ Carlos Varga grew up in Chula Vista and spent twenty-five years as an interpreti
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -101,3 +101,4 @@ Carlos Varga grew up in Chula Vista and spent twenty-five years as an interpreti
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/pac12/games/401921677.html <!-- post:401921677:preview -->
 - 2026-12-20: W 70-69 vs (neutral) BYU Cougars. Barometer 72 (buoyant). <!-- g:401921677 -->
 - 2026-12-20: Social recap posted (W 70-69 vs BYU Cougars): https://hardwoodbricks.com/pac12/games/401921677.html <!-- post:401921677:recap -->
+- 2026-12-21: Social preview posted: https://hardwoodbricks.com/pac12/games/401919814.html <!-- post:401919814:preview -->

@@ -1,0 +1,904 @@
+{
+ "week": "2026-12-21",
+ "frozen_at": "2026-12-21T06:27-05:00",
+ "method": {
+  "half_life_days": 21.0,
+  "road_bonus_pts": 1.38,
+  "neutral_share": 0.5
+ },
+ "teams": [
+  {
+   "key": "uc-santa-barbara",
+   "short": "UCSB",
+   "rank": 1,
+   "score": 8.1,
+   "form": 7.0,
+   "road": 1.1,
+   "road_wins": [
+    {
+     "opp": "Pepperdine Waves",
+     "site": "road",
+     "score": "88-80",
+     "date": "Nov 19",
+     "bonus": 0.52
+    },
+    {
+     "opp": "Lehigh Mountain Hawks",
+     "site": "neutral",
+     "score": "75-43",
+     "date": "Nov 27",
+     "bonus": 0.1
+    },
+    {
+     "opp": "Yale Bulldogs",
+     "site": "neutral",
+     "score": "60-51",
+     "date": "Dec 12",
+     "bonus": 0.46
+    }
+   ],
+   "prev_rank": 1,
+   "record": "10-1",
+   "conf_record": "1-1",
+   "streak": "W3",
+   "last_week": [
+    {
+     "date": "Fri Dec 18",
+     "opp": "Weber State Wildcats",
+     "site": "home",
+     "conf": false,
+     "result": "W 103-79"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Tue Dec 22",
+     "opp": "Fresno State Bulldogs",
+     "site": "road",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Aidan Mahaney",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 13.7,
+     "rpg": 1.5,
+     "apg": 1.7,
+     "gp": 10
+    },
+    {
+     "name": "CJ Shaw",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 12.0,
+     "rpg": 2.9,
+     "apg": 1.7,
+     "gp": 11
+    },
+    {
+     "name": "Miro Little",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 10.2,
+     "rpg": 2.3,
+     "apg": 4.0,
+     "gp": 11
+    }
+   ]
+  },
+  {
+   "key": "uc-irvine",
+   "short": "UC Irvine",
+   "rank": 2,
+   "score": 7.0,
+   "form": 4.6,
+   "road": 2.4,
+   "road_wins": [
+    {
+     "opp": "Seattle U Redhawks",
+     "site": "road",
+     "score": "83-80",
+     "date": "Nov 28",
+     "bonus": 1.14
+    },
+    {
+     "opp": "Hawai'i Rainbow Warriors",
+     "site": "road",
+     "score": "72-70",
+     "date": "Dec 20",
+     "bonus": 1.23
+    }
+   ],
+   "prev_rank": 2,
+   "record": "9-3",
+   "conf_record": "2-0",
+   "streak": "W6",
+   "last_week": [
+    {
+     "date": "Fri Dec 18",
+     "opp": "New Mexico Lobos",
+     "site": "home",
+     "conf": false,
+     "result": "W 88-79"
+    },
+    {
+     "date": "Sun Dec 20",
+     "opp": "Hawai'i Rainbow Warriors",
+     "site": "road",
+     "conf": false,
+     "result": "W 72-70"
+    }
+   ],
+   "next_week": [],
+   "top_scorers": [
+    {
+     "name": "Tama Isaac",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 12.9,
+     "rpg": 3.9,
+     "apg": 4.2,
+     "gp": 12
+    },
+    {
+     "name": "Jovan Jester Jr.",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 12.7,
+     "rpg": 3.5,
+     "apg": 2.0,
+     "gp": 12
+    },
+    {
+     "name": "Nils Cooper",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 11.4,
+     "rpg": 5.7,
+     "apg": 1.9,
+     "gp": 12
+    }
+   ]
+  },
+  {
+   "key": "cal-state-fullerton",
+   "short": "CS Fullerton",
+   "rank": 3,
+   "score": 3.4,
+   "form": 2.3,
+   "road": 1.1,
+   "road_wins": [
+    {
+     "opp": "South Dakota Coyotes",
+     "site": "road",
+     "score": "87-85",
+     "date": "Nov 7",
+     "bonus": 0.17
+    },
+    {
+     "opp": "Portland State Vikings",
+     "site": "road",
+     "score": "92-75",
+     "date": "Nov 22",
+     "bonus": 0.64
+    },
+    {
+     "opp": "Idaho State Bengals",
+     "site": "road",
+     "score": "81-51",
+     "date": "Dec 10",
+     "bonus": 0.29
+    }
+   ],
+   "prev_rank": 3,
+   "record": "7-4",
+   "conf_record": "1-1",
+   "streak": "W1",
+   "last_week": [
+    {
+     "date": "Sun Dec 20",
+     "opp": "Utah Tech Trailblazers",
+     "site": "home",
+     "conf": false,
+     "result": "W 96-74"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Tue Dec 22",
+     "opp": "Grace (CA) Talons",
+     "site": "home",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Joshua Ward",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 18.9,
+     "rpg": 4.8,
+     "apg": 5.4,
+     "gp": 11
+    },
+    {
+     "name": "Christian Williams",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 14.2,
+     "rpg": 4.1,
+     "apg": 2.9,
+     "gp": 11
+    },
+    {
+     "name": "Matthew Willenborg",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 11.0,
+     "rpg": 7.0,
+     "apg": 2.3,
+     "gp": 11
+    }
+   ]
+  },
+  {
+   "key": "utah-valley",
+   "short": "Utah Valley",
+   "rank": 4,
+   "score": -1.5,
+   "form": -2.8,
+   "road": 1.3,
+   "road_wins": [
+    {
+     "opp": "Weber State Wildcats",
+     "site": "road",
+     "score": "101-93",
+     "date": "Nov 7",
+     "bonus": 0.1
+    },
+    {
+     "opp": "Nevada Wolf Pack",
+     "site": "road",
+     "score": "73-71",
+     "date": "Nov 14",
+     "bonus": 0.77
+    },
+    {
+     "opp": "East Carolina Pirates",
+     "site": "neutral",
+     "score": "90-79",
+     "date": "Nov 20",
+     "bonus": 0.08
+    },
+    {
+     "opp": "UT Martin Skyhawks",
+     "site": "neutral",
+     "score": "78-76",
+     "date": "Nov 22",
+     "bonus": 0.31
+    }
+   ],
+   "prev_rank": 4,
+   "record": "6-5",
+   "conf_record": "1-1",
+   "streak": "L2",
+   "last_week": [
+    {
+     "date": "Wed Dec 16",
+     "opp": "Boise State Broncos",
+     "site": "road",
+     "conf": false,
+     "result": "L 53-87"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Mon Dec 21",
+     "opp": "Justice Lions",
+     "site": "home",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Dominick Nelson",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 17.9,
+     "rpg": 4.9,
+     "apg": 1.6,
+     "gp": 11
+    },
+    {
+     "name": "Isaac Hawkins",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 13.6,
+     "rpg": 3.2,
+     "apg": 0.6,
+     "gp": 8
+    },
+    {
+     "name": "Isaac Davis",
+     "class": "Junior",
+     "pos": "F",
+     "ppg": 11.1,
+     "rpg": 4.7,
+     "apg": 1.2,
+     "gp": 11
+    }
+   ]
+  },
+  {
+   "key": "csun",
+   "short": "CSUN",
+   "rank": 5,
+   "score": -1.6,
+   "form": -2.4,
+   "road": 0.8,
+   "road_wins": [
+    {
+     "opp": "Weber State Wildcats",
+     "site": "road",
+     "score": "89-67",
+     "date": "Nov 25",
+     "bonus": 0.18
+    },
+    {
+     "opp": "Cal State Bakersfield Roadrunners",
+     "site": "road",
+     "score": "90-84",
+     "date": "Dec 5",
+     "bonus": 0.62
+    }
+   ],
+   "prev_rank": 6,
+   "record": "6-5",
+   "conf_record": "2-0",
+   "streak": "W2",
+   "last_week": [
+    {
+     "date": "Sat Dec 19",
+     "opp": "La Sierra Golden Eagles",
+     "site": "home",
+     "conf": false,
+     "result": "W 123-65"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Tue Dec 22",
+     "opp": "North Dakota State Bison",
+     "site": "home",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Mikah Ballew",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 17.8,
+     "rpg": 3.8,
+     "apg": 0.8,
+     "gp": 10
+    },
+    {
+     "name": "Brooklyn Hicks",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 15.3,
+     "rpg": 6.8,
+     "apg": 2.1,
+     "gp": 11
+    },
+    {
+     "name": "Josiah Davis",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 11.9,
+     "rpg": 4.7,
+     "apg": 6.4,
+     "gp": 11
+    }
+   ]
+  },
+  {
+   "key": "csu-bakersfield",
+   "short": "CSU Bakersfield",
+   "rank": 6,
+   "score": -1.9,
+   "form": -2.9,
+   "road": 1.1,
+   "road_wins": [
+    {
+     "opp": "Western Illinois Leathernecks",
+     "site": "road",
+     "score": "91-83",
+     "date": "Nov 12",
+     "bonus": 0.12
+    },
+    {
+     "opp": "North Dakota State Bison",
+     "site": "road",
+     "score": "73-69",
+     "date": "Nov 15",
+     "bonus": 0.19
+    },
+    {
+     "opp": "Loyola Marymount Lions",
+     "site": "road",
+     "score": "73-59",
+     "date": "Dec 19",
+     "bonus": 0.79
+    }
+   ],
+   "prev_rank": 10,
+   "record": "7-4",
+   "conf_record": "1-1",
+   "streak": "W2",
+   "last_week": [
+    {
+     "date": "Sat Dec 19",
+     "opp": "Loyola Marymount Lions",
+     "site": "road",
+     "conf": false,
+     "result": "W 73-59"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Tue Dec 22",
+     "opp": "San Diego Toreros",
+     "site": "road",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Kjay Bradley",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 18.6,
+     "rpg": 3.3,
+     "apg": 4.4,
+     "gp": 11
+    },
+    {
+     "name": "Jaden Alexander",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 17.5,
+     "rpg": 5.9,
+     "apg": 0.9,
+     "gp": 11
+    },
+    {
+     "name": "Bryce Cofield",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 12.4,
+     "rpg": 6.1,
+     "apg": 1.5,
+     "gp": 11
+    }
+   ]
+  },
+  {
+   "key": "cal-baptist",
+   "short": "Cal Baptist",
+   "rank": 7,
+   "score": -3.0,
+   "form": -4.3,
+   "road": 1.4,
+   "road_wins": [
+    {
+     "opp": "Portland Pilots",
+     "site": "neutral",
+     "score": "79-71",
+     "date": "Nov 22",
+     "bonus": 0.14
+    },
+    {
+     "opp": "UC San Diego Tritons",
+     "site": "road",
+     "score": "83-77",
+     "date": "Dec 3",
+     "bonus": 0.23
+    },
+    {
+     "opp": "UC Riverside Highlanders",
+     "site": "road",
+     "score": "73-62",
+     "date": "Dec 5",
+     "bonus": 0.36
+    },
+    {
+     "opp": "Utah Utes",
+     "site": "road",
+     "score": "80-77",
+     "date": "Dec 9",
+     "bonus": 0.65
+    }
+   ],
+   "prev_rank": 5,
+   "record": "5-6",
+   "conf_record": "2-0",
+   "streak": "L1",
+   "last_week": [
+    {
+     "date": "Mon Dec 14",
+     "opp": "UC Davis Aggies",
+     "site": "road",
+     "conf": false,
+     "result": "L 53-71"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Mon Dec 21",
+     "opp": "Purdue Boilermakers",
+     "site": "road",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Terry Coner Jr.",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 15.4,
+     "rpg": 4.0,
+     "apg": 3.8,
+     "gp": 11
+    },
+    {
+     "name": "Justas Stonkus",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 10.8,
+     "rpg": 3.3,
+     "apg": 0.9,
+     "gp": 11
+    },
+    {
+     "name": "Aleksa Milenkovic",
+     "class": "Freshman",
+     "pos": "F",
+     "ppg": 8.3,
+     "rpg": 6.0,
+     "apg": 0.7,
+     "gp": 6
+    }
+   ]
+  },
+  {
+   "key": "long-beach-state",
+   "short": "Long Beach St",
+   "rank": 8,
+   "score": -3.7,
+   "form": -4.8,
+   "road": 1.1,
+   "road_wins": [
+    {
+     "opp": "Southern Utah Thunderbirds",
+     "site": "neutral",
+     "score": "65-64",
+     "date": "Nov 25",
+     "bonus": 0.09
+    },
+    {
+     "opp": "Cal State Fullerton Titans",
+     "site": "road",
+     "score": "91-84",
+     "date": "Dec 5",
+     "bonus": 1.01
+    }
+   ],
+   "prev_rank": 7,
+   "record": "4-7",
+   "conf_record": "2-0",
+   "streak": "L2",
+   "last_week": [],
+   "next_week": [
+    {
+     "date": "Tue Dec 22",
+     "opp": "Portland Pilots",
+     "site": "home",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "McCaden Adams",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 17.8,
+     "rpg": 2.7,
+     "apg": 0.9,
+     "gp": 11
+    },
+    {
+     "name": "Yohann Sissoko",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 13.7,
+     "rpg": 3.7,
+     "apg": 1.7,
+     "gp": 3
+    },
+    {
+     "name": "Noah Amenhauser",
+     "class": "Senior",
+     "pos": "C",
+     "ppg": 12.7,
+     "rpg": 5.3,
+     "apg": 2.0,
+     "gp": 9
+    }
+   ]
+  },
+  {
+   "key": "sacramento-state",
+   "short": "Sacramento St",
+   "rank": 9,
+   "score": -4.0,
+   "form": -4.6,
+   "road": 0.6,
+   "road_wins": [
+    {
+     "opp": "Fresno State Bulldogs",
+     "site": "road",
+     "score": "88-68",
+     "date": "Dec 19",
+     "bonus": 0.65
+    }
+   ],
+   "prev_rank": 12,
+   "record": "3-7",
+   "conf_record": "0-2",
+   "streak": "W1",
+   "last_week": [
+    {
+     "date": "Sat Dec 19",
+     "opp": "Fresno State Bulldogs",
+     "site": "road",
+     "conf": false,
+     "result": "W 88-68"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Tue Dec 22",
+     "opp": "Pacific Tigers",
+     "site": "home",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Larry Hughes II",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 13.0,
+     "rpg": 3.6,
+     "apg": 1.5,
+     "gp": 10
+    },
+    {
+     "name": "Mikey Williams",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 12.9,
+     "rpg": 5.3,
+     "apg": 3.7,
+     "gp": 7
+    },
+    {
+     "name": "Osiris Grady",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 10.1,
+     "rpg": 4.7,
+     "apg": 1.3,
+     "gp": 10
+    }
+   ]
+  },
+  {
+   "key": "cal-poly",
+   "short": "Cal Poly",
+   "rank": 10,
+   "score": -5.4,
+   "form": -5.7,
+   "road": 0.3,
+   "road_wins": [
+    {
+     "opp": "Idaho Vandals",
+     "site": "road",
+     "score": "83-74",
+     "date": "Nov 13",
+     "bonus": 0.32
+    }
+   ],
+   "prev_rank": 8,
+   "record": "3-7",
+   "conf_record": "0-2",
+   "streak": "L4",
+   "last_week": [
+    {
+     "date": "Tue Dec 15",
+     "opp": "Colorado Buffaloes",
+     "site": "road",
+     "conf": false,
+     "result": "L 79-99"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Tue Dec 22",
+     "opp": "UNLV Rebels",
+     "site": "road",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Hamad Mousa",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 20.1,
+     "rpg": 4.6,
+     "apg": 1.4,
+     "gp": 10
+    },
+    {
+     "name": "Jess Esso Essis",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 14.7,
+     "rpg": 6.5,
+     "apg": 2.4,
+     "gp": 10
+    },
+    {
+     "name": "Cayden Ward",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 10.2,
+     "rpg": 3.8,
+     "apg": 2.2,
+     "gp": 8
+    }
+   ]
+  },
+  {
+   "key": "uc-riverside",
+   "short": "UC Riverside",
+   "rank": 11,
+   "score": -6.0,
+   "form": -6.3,
+   "road": 0.3,
+   "road_wins": [
+    {
+     "opp": "San Jos\u00e9 State Spartans",
+     "site": "road",
+     "score": "80-75",
+     "date": "Nov 12",
+     "bonus": 0.33
+    }
+   ],
+   "prev_rank": 9,
+   "record": "4-7",
+   "conf_record": "0-2",
+   "streak": "L4",
+   "last_week": [
+    {
+     "date": "Fri Dec 18",
+     "opp": "Utah Tech Trailblazers",
+     "site": "home",
+     "conf": false,
+     "result": "L 93-97"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Tue Dec 22",
+     "opp": "UCLA Bruins",
+     "site": "road",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Tony Duckett",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 18.9,
+     "rpg": 2.8,
+     "apg": 2.4,
+     "gp": 9
+    },
+    {
+     "name": "Tyus Parrish-Tillman",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 12.9,
+     "rpg": 6.6,
+     "apg": 1.6,
+     "gp": 9
+    },
+    {
+     "name": "Devon Malcolm",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 9.1,
+     "rpg": 5.6,
+     "apg": 0.9,
+     "gp": 9
+    }
+   ]
+  },
+  {
+   "key": "uc-san-diego",
+   "short": "UC San Diego",
+   "rank": 12,
+   "score": -6.8,
+   "form": -6.8,
+   "road": 0.0,
+   "road_wins": [],
+   "prev_rank": 11,
+   "record": "5-6",
+   "conf_record": "0-2",
+   "streak": "L1",
+   "last_week": [
+    {
+     "date": "Tue Dec 15",
+     "opp": "St. Thomas Tommies",
+     "site": "road",
+     "conf": false,
+     "result": "L 63-81"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Tue Dec 22",
+     "opp": "San Jos\u00e9 State Spartans",
+     "site": "road",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Rahmir Barno",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 14.3,
+     "rpg": 4.0,
+     "apg": 4.0,
+     "gp": 7
+    },
+    {
+     "name": "Treysen Eaglestaff",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 13.3,
+     "rpg": 3.8,
+     "apg": 1.9,
+     "gp": 9
+    },
+    {
+     "name": "Leo Beath",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 10.4,
+     "rpg": 5.7,
+     "apg": 2.3,
+     "gp": 11
+    }
+   ]
+  }
+ ]
+}
