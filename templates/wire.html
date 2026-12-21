@@ -29,9 +29,11 @@
   .wd-head h1 { font-family: inherit; color: var(--wire-ink); margin: 0; font-size: clamp(30px, 5vw, 44px); letter-spacing: -.01em; }
   .wd-slug { font-size: 12px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; border-bottom: 1px solid var(--wire-rule);
     padding-bottom: 6px; margin-bottom: 10px; }
-  .wd-head p { margin: 8px 0 0; font-size: 15.5px; line-height: 1.55; }
+  .wd-head p { margin: 8px 0 0; font-size: 15.5px; line-height: 1.55; color: var(--wire-ink); }
   .wd-svc { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: 10px; font-size: 14px; font-weight: 700; }
   .wd-svc a { color: var(--wire-ink); }
+  .wd section { background: transparent; border: 0; border-radius: 0; padding: 0; margin: 0; }
+  .wd-sheet { background: #f8ddd8; padding: 4px 22px 18px; border-bottom: 4px double var(--wire-rule); }
   .wd h2 { font-family: inherit; color: var(--wire-ink); font-size: 20px; letter-spacing: .06em; text-transform: uppercase; margin: 28px 0 0; }
   .wd h2 small { font-size: 13px; color: var(--wire-soft); letter-spacing: .1em; }
   .wd-list { list-style: none; margin: 8px 0 0; padding: 0; }
@@ -42,6 +44,9 @@
     text-decoration-color: var(--wire-rule); text-underline-offset: 4px; }
   .wd-list .t:hover { text-decoration-color: var(--wire-ink); }
   .wd-list p { margin: 4px 0 0; font-size: 14.5px; line-height: 1.5; color: #4a2a2c; }
+  .wd .crumbs, .wd .crumbs a { color: var(--muted); }
+  .wd h2 a { color: inherit; }
+  .wd-head + .wd-sheet { margin-top: 0; }
 </style>
 </head>
 <body>
@@ -54,6 +59,7 @@
     <p>{% if page %}{{ page.about }} {% else %}Stories from the news services that file to Hardwood Bricks, each one run on the team, player and conference pages it's about. {% endif %}{{ n }} {{ 'story' if n == 1 else 'stories' }}, newest first.</p>
     {% if not page and services|length > 1 %}<div class="wd-svc">{% for g in services %}<a href="wire/{{ g.key }}.html">{{ g.name }} ({{ g.stories|length }})</a>{% endfor %}</div>{% endif %}
   </header>
+  <div class="wd-sheet">
   {% for g in groups %}<section>
     {% if not page %}<h2>{{ g.name }} <small><a href="wire/{{ g.key }}.html">{{ g.stories|length }} stories</a></small></h2>{% endif %}
     <ul class="wd-list">{% for s in g.stories %}<li>
@@ -62,6 +68,7 @@
       {% if s.dek %}<p>{{ s.dek }}</p>{% endif %}
     </li>{% endfor %}</ul>
   </section>{% endfor %}
+  </div>
 </main>
 {% call hub_foot(eds) %}Updated {{ built }}.{% endcall %}
 </body>
