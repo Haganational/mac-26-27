@@ -4707,21 +4707,21 @@
     "key": "bellarmine",
     "name": "Bellarmine Knights",
     "abbr": "BELL",
-    "score": 52,
-    "winner": null
+    "score": 100,
+    "winner": true
    },
    "away": {
     "espn_id": "130262",
     "key": null,
     "name": "IU Columbus Crimson Pride",
     "abbr": "IUC",
-    "score": 24,
-    "winner": null
+    "score": 49,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920814",
@@ -4752,7 +4752,7 @@
     "key": null,
     "name": "Texas A&M Aggies",
     "abbr": "TA&M",
-    "score": 33,
+    "score": 66,
     "winner": null
    },
    "away": {
@@ -4760,13 +4760,13 @@
     "key": "north-florida",
     "name": "North Florida Ospreys",
     "abbr": "UNF",
-    "score": 33,
+    "score": 64,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "7:29 - 2nd"
   },
   {
    "game_id": "401917974",
@@ -8339,5 +8339,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-21T19:56:46+00:00"
+ "live_at": "2026-12-21T20:46:29+00:00"
 }

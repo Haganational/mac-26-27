@@ -27,9 +27,9 @@ Marisol Vega kept the books at her aunt's Cuban cafeteria in Westchester and wor
 
 ## Barometer
 
-**59 of 100, steady.** Record 8-4 (0-0 in conference), streak W2, last five LWLWW.
+**68 of 100, buoyant.** Record 9-4 (0-0 in conference), streak W3, last five WLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Marisol editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Marisol editorializes: 71% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Marisol Vega kept the books at her aunt's Cuban cafeteria in Westchester and wor
 ## What we've made about them
 
 - Film: *The Badge on Campus (Part II)* (https://youtu.be/P5lvhlSbBcw). Our film on FIU campus police joining ICE's 287(g) program and the students who pushed back. Part two of two.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -106,3 +106,5 @@ Marisol Vega kept the books at her aunt's Cuban cafeteria in Westchester and wor
 - 2026-12-20: Social preview posted: https://hardwoodbricks.com/cusa/games/401932195.html <!-- post:401932195:preview -->
 - 2026-12-20: W 93-71 vs Lehigh Mountain Hawks. Barometer 59 (steady). <!-- g:401926760 -->
 - 2026-12-20: Social recap posted (W 93-71 vs Lehigh Mountain Hawks): https://hardwoodbricks.com/cusa/games/401926760.html <!-- post:401926760:recap -->
+- 2026-12-21: W 123-48 vs Trinity College of Jacksonville Eagles. Barometer 68 (buoyant). <!-- g:401932195 -->
+- 2026-12-21: Social recap posted (W 123-48 vs Trinity College of Jacksonville Eagles): https://hardwoodbricks.com/cusa/games/401932195.html <!-- post:401932195:recap -->

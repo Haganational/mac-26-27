@@ -27,9 +27,9 @@ Gina Russo edits The Syracuse Courant and believes the most important part of an
 
 ## Barometer
 
-**40 of 100, testy.** Record 5-9 (0-0 in conference), streak W1, last five LLLLW.
+**35 of 100, testy.** Record 5-10 (0-0 in conference), streak L1, last five LLLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Gina editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Gina editorializes: 69% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Gina Russo edits The Syracuse Courant and believes the most important part of an
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -109,3 +109,5 @@ Gina Russo edits The Syracuse Courant and believes the most important part of an
 - 2026-12-19: W 77-67 at Saint Peter's Peacocks. Barometer 40 (testy). <!-- g:401919790 -->
 - 2026-12-19: Social recap posted (W 77-67 vs Saint Peter's Peacocks): https://hardwoodbricks.com/metro/games/401919790.html <!-- post:401919790:recap -->
 - 2026-12-20: Social preview posted: https://hardwoodbricks.com/nec/games/401919791.html <!-- post:401919791:preview -->
+- 2026-12-21: L 66-81 at Notre Dame Fighting Irish. Barometer 35 (testy). <!-- g:401919791 -->
+- 2026-12-21: Social recap posted (L 66-81 vs Notre Dame Fighting Irish): https://hardwoodbricks.com/nec/games/401919791.html <!-- post:401919791:recap -->

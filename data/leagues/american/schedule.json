@@ -6922,7 +6922,7 @@
     "key": "uab",
     "name": "UAB Blazers",
     "abbr": "UAB",
-    "score": 12,
+    "score": 39,
     "winner": null
    },
    "away": {
@@ -6930,13 +6930,13 @@
     "key": null,
     "name": "UNC Asheville Bulldogs",
     "abbr": "UNCA",
-    "score": 6,
+    "score": 33,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "15:30 - 1st"
+   "detail": "18:04 - 2nd"
   },
   {
    "game_id": "401918985",
@@ -6967,7 +6967,7 @@
     "key": "east-carolina",
     "name": "East Carolina Pirates",
     "abbr": "ECU",
-    "score": null,
+    "score": 0,
     "winner": null
    },
    "away": {
@@ -6975,13 +6975,13 @@
     "key": null,
     "name": "Virginia Lynchburg Dragons",
     "abbr": "VUL",
-    "score": null,
+    "score": 0,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_CANCELED",
    "completed": false,
    "live": false,
-   "detail": ""
+   "detail": "Canceled"
   },
   {
    "game_id": "401917677",
@@ -12422,5 +12422,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-21T20:11:51+00:00"
+ "live_at": "2026-12-21T21:02:30+00:00"
 }
