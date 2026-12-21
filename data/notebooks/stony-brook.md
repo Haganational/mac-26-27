@@ -65,7 +65,7 @@ Skipper Callahan captained a Long Island Sound ferry for decades and spent his s
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -102,3 +102,4 @@ Skipper Callahan captained a Long Island Sound ferry for decades and spent his s
 - 2026-12-17: Social preview posted: https://hardwoodbricks.com/caa/games/401926837.html <!-- post:401926837:preview -->
 - 2026-12-18: W 86-53 vs New Haven Chargers. Barometer 71 (buoyant). <!-- g:401926837 -->
 - 2026-12-19: Social recap posted (W 86-53 vs New Haven Chargers): https://hardwoodbricks.com/caa/games/401926837.html <!-- post:401926837:recap -->
+- 2026-12-21: Social preview posted: https://hardwoodbricks.com/ivy/games/401911317.html <!-- post:401911317:preview -->

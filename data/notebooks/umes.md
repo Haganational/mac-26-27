@@ -66,7 +66,7 @@ Shanice Hall edits The Princess Anne Chronicle and is shamelessly loyal to the S
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -108,3 +108,4 @@ Shanice Hall edits The Princess Anne Chronicle and is shamelessly loyal to the S
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/caa/games/401925843.html <!-- post:401925843:preview -->
 - 2026-12-19: L 49-58 at Hampton Pirates. Barometer 8 (despondent). <!-- g:401925843 -->
 - 2026-12-20: Social recap posted (L 49-58 vs Hampton Pirates): https://hardwoodbricks.com/caa/games/401925843.html <!-- post:401925843:recap -->
+- 2026-12-21: Social preview posted: https://hardwoodbricks.com/cusa/games/401925844.html <!-- post:401925844:preview -->

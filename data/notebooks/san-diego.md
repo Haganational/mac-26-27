@@ -70,7 +70,7 @@ Rafa Ibarra grew up in Linda Vista, a few blocks below Alcala Park, and paid for
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -105,3 +105,4 @@ Rafa Ibarra grew up in Linda Vista, a few blocks below Alcala Park, and paid for
 - 2026-12-19: Social preview posted: https://hardwoodbricks.com/wcc/games/401917582.html <!-- post:401917582:preview -->
 - 2026-12-21: L 59-78 at Arizona State Sun Devils. Barometer 52 (steady). <!-- g:401917582 -->
 - 2026-12-21: Social recap posted (L 59-78 vs Arizona State Sun Devils): https://hardwoodbricks.com/wcc/games/401917582.html <!-- post:401917582:recap -->
+- 2026-12-21: Social preview posted: https://hardwoodbricks.com/bigwest/games/401917584.html <!-- post:401917584:preview -->
