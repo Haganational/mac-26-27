@@ -65,7 +65,7 @@ Carl Brenner edits The Bethlehem Mercury and compares every Mountain Hawks team 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 2
+- Social posts on their games: 3
 
 ## Log
 
@@ -99,3 +99,4 @@ Carl Brenner edits The Bethlehem Mercury and compares every Mountain Hawks team 
 - 2026-12-19: Social preview posted: https://hardwoodbricks.com/cusa/games/401926760.html <!-- post:401926760:preview -->
 - 2026-12-20: L 71-93 at Florida International Panthers. Barometer 47 (steady). <!-- g:401926760 -->
 - 2026-12-20: Social recap posted (L 71-93 vs Florida International Panthers): https://hardwoodbricks.com/cusa/games/401926760.html <!-- post:401926760:recap -->
+- 2026-12-21: Social preview posted: https://hardwoodbricks.com/patriot/games/401920804.html <!-- post:401920804:preview -->
