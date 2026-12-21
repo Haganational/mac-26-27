@@ -69,7 +69,7 @@ Cleo Haddad grew up in Carbondale, where her Lebanese-American family runs a bak
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -103,3 +103,4 @@ Cleo Haddad grew up in Carbondale, where her Lebanese-American family runs a bak
 - 2026-12-17: Social preview posted: https://hardwoodbricks.com/mvc/games/401922515.html <!-- post:401922515:preview -->
 - 2026-12-19: W 66-63 vs Northern Iowa. Barometer 72 (buoyant). <!-- g:401922515 -->
 - 2026-12-19: Social recap posted (W 66-63 vs Northern Iowa): https://hardwoodbricks.com/mvc/games/401922515.html <!-- post:401922515:recap -->
+- 2026-12-21: Social preview posted: https://hardwoodbricks.com/mvc/games/401922519.html <!-- post:401922519:preview -->

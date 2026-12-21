@@ -68,7 +68,7 @@ Paco Mendoza grew up in North Philadelphia, the son of a Puerto Rican barber and
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -102,3 +102,4 @@ Paco Mendoza grew up in North Philadelphia, the son of a Puerto Rican barber and
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/a10/games/401920200.html <!-- post:401920200:preview -->
 - 2026-12-19: W 72-56 vs Coppin State Eagles. Barometer 75 (buoyant). <!-- g:401920200 -->
 - 2026-12-20: Social recap posted (W 72-56 vs Coppin State Eagles): https://hardwoodbricks.com/a10/games/401920200.html <!-- post:401920200:recap -->
+- 2026-12-21: Social preview posted: https://hardwoodbricks.com/a10/games/401917179.html <!-- post:401917179:preview -->

@@ -101,3 +101,4 @@ Chip Van Doren ran banquets at a hotel near Princeton for years and still treats
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/ivy/games/401919813.html <!-- post:401919813:preview -->
 - 2026-12-12: L 83-84 at Long Island University Sharks. Barometer 54 (steady). <!-- g:401919813 -->
 - 2026-12-12: Social recap posted (L 83-84 vs Long Island University Sharks): https://hardwoodbricks.com/ivy/games/401919813.html <!-- post:401919813:recap -->
+- 2026-12-21: Social preview posted: https://hardwoodbricks.com/american/games/401924740.html <!-- post:401924740:preview -->

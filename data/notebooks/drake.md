@@ -70,7 +70,7 @@ Vivian Sterling grew up in Des Moines, threw her first party at nine, and charge
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -107,3 +107,4 @@ Vivian Sterling grew up in Des Moines, threw her first party at nine, and charge
 - 2026-12-17: Social preview posted: https://hardwoodbricks.com/mvc/games/401925777.html <!-- post:401925777:preview -->
 - 2026-12-19: L 45-56 vs (neutral) Davidson Wildcats. Barometer 46 (steady). <!-- g:401925777 -->
 - 2026-12-19: Social recap posted (L 45-56 vs Davidson Wildcats): https://hardwoodbricks.com/mvc/games/401925777.html <!-- post:401925777:recap -->
+- 2026-12-21: Social preview posted: https://hardwoodbricks.com/mvc/games/401922519.html <!-- post:401922519:preview -->
