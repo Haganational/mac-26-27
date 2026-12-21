@@ -1,0 +1,138 @@
+{
+ "date": "2026-12-21",
+ "locked_at": "2026-12-21T13:04+00:00",
+ "board": 44,
+ "picks": {
+  "merv": [
+   {
+    "kind": "total",
+    "game": "401920420",
+    "tip": "2026-12-22T00:00Z",
+    "matchup": "Loyola Maryland Greyhounds at High Point Panthers",
+    "side": "under",
+    "line": 148.5,
+    "label": "Under 148.5",
+    "why": "Model has it 8.0 under the total."
+   },
+   {
+    "kind": "side",
+    "game": "401921771",
+    "tip": "2026-12-22T00:00Z",
+    "matchup": "South Carolina State Bulldogs at West Virginia Mountaineers",
+    "side": "home",
+    "team": "West Virginia Mountaineers",
+    "abbr": "WVU",
+    "line": -36.5,
+    "label": "West Virginia Mountaineers -36.5",
+    "why": "Third-stingiest defense on the board: 61.9 allowed a game."
+   }
+  ],
+  "leslie": [
+   {
+    "kind": "total",
+    "game": "401909748",
+    "tip": "2026-12-22T02:00Z",
+    "matchup": "Northern Illinois Huskies at Arizona Wildcats",
+    "side": "over",
+    "line": 151.0,
+    "label": "Over 151",
+    "why": "Model has it 5.3 over the total."
+   },
+   {
+    "kind": "side",
+    "game": "401929194",
+    "tip": "2026-12-22T01:00Z",
+    "matchup": "New Mexico Lobos vs. Oregon State Beavers",
+    "side": "home",
+    "team": "Oregon State Beavers",
+    "abbr": "ORST",
+    "line": 1.5,
+    "label": "Oregon State Beavers +1.5",
+    "why": "Second-highest scoring team on the board: 93.2 a game."
+   }
+  ],
+  "brett": [
+   {
+    "kind": "side",
+    "game": "401906874",
+    "tip": "2026-12-22T01:00Z",
+    "matchup": "Prairie View A&M Panthers at Texas Longhorns",
+    "side": "away",
+    "team": "Prairie View A&M Panthers",
+    "abbr": "PV",
+    "line": 38.5,
+    "label": "Prairie View A&M Panthers +38.5",
+    "why": "Model is 7.1 points off the number."
+   },
+   {
+    "kind": "side",
+    "game": "401909805",
+    "tip": "2026-12-22T01:00Z",
+    "matchup": "Lindenwood Lions at Kansas State Wildcats",
+    "side": "away",
+    "team": "Lindenwood Lions",
+    "abbr": "LIN",
+    "line": 17.5,
+    "label": "Lindenwood Lions +17.5",
+    "why": "Model is 5.1 points off the number."
+   }
+  ],
+  "shark": [
+   {
+    "kind": "side",
+    "game": "401928628",
+    "tip": "2026-12-21T20:00Z",
+    "matchup": "UIC Flames at Missouri State Bears",
+    "side": "home",
+    "team": "Missouri State Bears",
+    "abbr": "MOST",
+    "line": 9.0,
+    "label": "Missouri State Bears +9",
+    "why": "Home dog in the window. I like a building that owes me money."
+   },
+   {
+    "kind": "total",
+    "game": "401928628",
+    "tip": "2026-12-21T20:00Z",
+    "matchup": "UIC Flames at Missouri State Bears",
+    "side": "under",
+    "line": 133.5,
+    "label": "Under 133.5",
+    "why": "A mime on the boardwalk broke character and said one word to me. The word was Thursday. I'm on the under. You didn't hear it from me."
+   }
+  ]
+ },
+ "column": {
+  "byline": "shark",
+  "by": "Edwin \u201cThe Shark\u201d Sinclair",
+  "head": "Tops: Leslie. Bottoms: Brett.",
+  "paras": [
+   "The sun's up over the boardwalk and so are my associates.",
+   "Leslie took the top of the board last night at 1-1, -0.09 units.",
+   "Brett brought up the rear at 0-2, -2.00 units. It happens. It happens to Brett a lot."
+  ],
+  "lines": [
+   {
+    "key": "merv",
+    "who": "Merv",
+    "text": "Under 148.5. Model has it 8.0 under the total. Nobody's scoring on anybody in my world. West Virginia Mountaineers -36.5. Third-stingiest defense on the board: 61.9 allowed a game. I've seen that team guard a man into retirement."
+   },
+   {
+    "key": "leslie",
+    "who": "Leslie",
+    "text": "Over 151. Model has it 5.3 over the total. Turn the scoreboard up, honey. Oregon State Beavers +1.5. Second-highest scoring team on the board: 93.2 a game. I want the team that brings the buckets."
+   },
+   {
+    "key": "brett",
+    "who": "Brett",
+    "text": "Prairie View A&M Panthers +38.5. Model is 7.1 points off the number. I don't make the rules. The machine does. Lindenwood Lions +17.5. Model is 5.1 points off the number. The spreadsheet has spoken."
+   },
+   {
+    "key": "shark",
+    "who": "The Shark",
+    "text": "Missouri State Bears +9. Home dog in the window. I like a building that owes me money. Under 133.5. A mime on the boardwalk broke character and said one word to me. The word was Thursday. I'm on the under. You didn't hear it from me."
+   }
+  ],
+  "close": "Season ledger: Brett leads at 35-27-2, +4.85 units."
+ }
+}

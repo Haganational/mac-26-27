@@ -65,7 +65,7 @@ Alina Petrova edits The Teaneck Mercury and watches basketball like a chess matc
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -98,3 +98,4 @@ Alina Petrova edits The Teaneck Mercury and watches basketball like a chess matc
 - 2026-12-19: Social preview posted: https://hardwoodbricks.com/nec/games/401919766.html <!-- post:401919766:preview -->
 - 2026-12-20: L 57-99 at Nebraska Cornhuskers. Barometer 54 (steady). <!-- g:401919766 -->
 - 2026-12-20: Social recap posted (L 57-99 vs Nebraska Cornhuskers): https://hardwoodbricks.com/nec/games/401919766.html <!-- post:401919766:recap -->
+- 2026-12-21: Social preview posted: https://hardwoodbricks.com/nec/games/401916295.html <!-- post:401916295:preview -->

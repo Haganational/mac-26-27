@@ -68,7 +68,7 @@ Hattie Farmer taught fourth grade in Prince Edward County for most of her life a
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -104,3 +104,4 @@ Hattie Farmer taught fourth grade in Prince Edward County for most of her life a
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401922052.html <!-- post:401922052:preview -->
 - 2026-12-19: W 90-68 vs Morgan State Bears. Barometer 54 (steady). <!-- g:401922052 -->
 - 2026-12-20: Social recap posted (W 90-68 vs Morgan State Bears): https://hardwoodbricks.com/bigsouth/games/401922052.html <!-- post:401922052:recap -->
+- 2026-12-21: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401920314.html <!-- post:401920314:preview -->
