@@ -68,7 +68,7 @@ Ingrid Solberg grew up in Grand Forks, worked a decade as a county snowplow disp
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -109,3 +109,4 @@ Ingrid Solberg grew up in Grand Forks, worked a decade as a county snowplow disp
 - 2026-12-19: Social preview posted: https://hardwoodbricks.com/bigsky/games/401925884.html <!-- post:401925884:preview -->
 - 2026-12-20: L 55-82 at Montana State Bobcats. Barometer 47 (steady). <!-- g:401925884 -->
 - 2026-12-21: Social recap posted (L 55-82 vs Montana State Bobcats): https://hardwoodbricks.com/bigsky/games/401925884.html <!-- post:401925884:recap -->
+- 2026-12-21: Social preview posted: https://hardwoodbricks.com/summit/games/401909769.html <!-- post:401909769:preview -->

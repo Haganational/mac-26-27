@@ -69,7 +69,7 @@ Toya Barnes edits The Durham Courant and roots openly for NC Central, with a rai
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -107,3 +107,4 @@ Toya Barnes edits The Durham Courant and roots openly for NC Central, with a rai
 - 2026-12-14: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401920418.html <!-- post:401920418:preview -->
 - 2026-12-16: L 58-86 at High Point Panthers. Barometer 17 (despondent). <!-- g:401920418 -->
 - 2026-12-16: Social recap posted (L 58-86 vs High Point Panthers): https://hardwoodbricks.com/bigsouth/games/401920418.html <!-- post:401920418:recap -->
+- 2026-12-21: Social preview posted: https://hardwoodbricks.com/meac/games/401921823.html <!-- post:401921823:preview -->

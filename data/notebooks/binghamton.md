@@ -69,7 +69,7 @@ Dana Kessler dispatched school buses in the Southern Tier for most of her career
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -104,3 +104,4 @@ Dana Kessler dispatched school buses in the Southern Tier for most of her career
 - 2026-12-17: Social preview posted: https://hardwoodbricks.com/metro/games/401911284.html <!-- post:401911284:preview -->
 - 2026-12-18: W 91-82 at Niagara Purple Eagles. Barometer 57 (steady). <!-- g:401911284 -->
 - 2026-12-19: Social recap posted (W 91-82 vs Niagara Purple Eagles): https://hardwoodbricks.com/metro/games/401911284.html <!-- post:401911284:recap -->
+- 2026-12-21: Social preview posted: https://hardwoodbricks.com/americaeast/games/401909724.html <!-- post:401909724:preview -->
