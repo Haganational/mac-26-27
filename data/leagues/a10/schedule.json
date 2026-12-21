@@ -7438,21 +7438,21 @@
     "key": "loyola-chicago",
     "name": "Loyola Chicago Ramblers",
     "abbr": "LUC",
-    "score": 48,
-    "winner": null
+    "score": 86,
+    "winner": false
    },
    "away": {
     "espn_id": "2440",
     "key": null,
     "name": "Nevada Wolf Pack",
     "abbr": "NEV",
-    "score": 57,
-    "winner": null
+    "score": 89,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "11:52 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final/OT"
   },
   {
    "game_id": "401911216",
@@ -13182,5 +13182,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-21T03:01:49+00:00"
+ "live_at": "2026-12-21T04:01:21+00:00"
 }

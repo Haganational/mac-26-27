@@ -4911,7 +4911,7 @@
     "key": null,
     "name": "Hawai'i Rainbow Warriors",
     "abbr": "HAW",
-    "score": null,
+    "score": 33,
     "winner": null
    },
    "away": {
@@ -4919,13 +4919,13 @@
     "key": "uc-irvine",
     "name": "UC Irvine Anteaters",
     "abbr": "UCI",
-    "score": null,
+    "score": 27,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401920347",
@@ -10498,5 +10498,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-21T00:32:57+00:00"
+ "live_at": "2026-12-21T03:58:28+00:00"
 }

@@ -27,9 +27,9 @@ Father Dante Russo grew up in Chicago's Taylor Street neighborhood, the son of a
 
 ## Barometer
 
-**73 of 100, buoyant.** Record 8-4 (0-0 in conference), streak W4, last five LWWWW.
+**59 of 100, steady.** Record 8-5 (0-0 in conference), streak L1, last five WWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Father editorializes: 74% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Father editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Father Dante Russo grew up in Chicago's Taylor Street neighborhood, the son of a
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -104,3 +104,5 @@ Father Dante Russo grew up in Chicago's Taylor Street neighborhood, the son of a
 - 2026-12-18: W 72-50 vs (neutral) Florida Atlantic Owls. Barometer 73 (buoyant). <!-- g:401911235 -->
 - 2026-12-18: Social recap posted (W 72-50 vs Florida Atlantic Owls): https://hardwoodbricks.com/a10/games/401911235.html <!-- post:401911235:recap -->
 - 2026-12-19: Social preview posted: https://hardwoodbricks.com/mw/games/401911236.html <!-- post:401911236:preview -->
+- 2026-12-21: L 86-89 vs (neutral) Nevada Wolf Pack. Barometer 59 (steady). <!-- g:401911236 -->
+- 2026-12-21: Social recap posted (L 86-89 vs Nevada Wolf Pack): https://hardwoodbricks.com/mw/games/401911236.html <!-- post:401911236:recap -->
