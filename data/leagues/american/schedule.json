@@ -6877,21 +6877,21 @@
     "key": "fau",
     "name": "Florida Atlantic Owls",
     "abbr": "FAU",
-    "score": 83,
-    "winner": null
+    "score": 96,
+    "winner": true
    },
    "away": {
     "espn_id": "36",
     "key": null,
     "name": "Colorado State Rams",
     "abbr": "CSU",
-    "score": 64,
-    "winner": null
+    "score": 74,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "3:09 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401919027",
@@ -12422,5 +12422,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-21T00:47:29+00:00"
+ "live_at": "2026-12-21T02:01:04+00:00"
 }
