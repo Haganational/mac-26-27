@@ -66,7 +66,7 @@ Darnell Hughes taught middle school math and coached the chess club in Catonsvil
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 3
+- Social posts on their games: 4
 
 ## Log
 
@@ -102,3 +102,4 @@ Darnell Hughes taught middle school math and coached the chess club in Catonsvil
 - 2026-12-11: Social preview posted: https://hardwoodbricks.com/americaeast/games/401921091.html <!-- post:401921091:preview -->
 - 2026-12-12: L 51-62 at Wagner Seahawks. Barometer 41 (testy). <!-- g:401921091 -->
 - 2026-12-12: Social recap posted (L 51-62 vs Wagner Seahawks): https://hardwoodbricks.com/americaeast/games/401921091.html <!-- post:401921091:recap -->
+- 2026-12-21: Social preview posted: https://hardwoodbricks.com/mw/games/401911354.html <!-- post:401911354:preview -->

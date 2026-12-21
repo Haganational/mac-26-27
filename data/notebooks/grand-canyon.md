@@ -69,7 +69,7 @@ Chloe Alverez grew up in Maryvale, danced on every competition team that would t
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -104,3 +104,4 @@ Chloe Alverez grew up in Maryvale, danced on every competition team that would t
 - 2026-12-17: Social preview posted: https://hardwoodbricks.com/mw/games/401911353.html <!-- post:401911353:preview -->
 - 2026-12-18: L 88-92 vs (neutral) Florida Gators. Barometer 61 (steady). <!-- g:401911353 -->
 - 2026-12-19: Social recap posted (L 88-92 vs Florida Gators): https://hardwoodbricks.com/mw/games/401911353.html <!-- post:401911353:recap -->
+- 2026-12-21: Social preview posted: https://hardwoodbricks.com/mw/games/401911354.html <!-- post:401911354:preview -->
