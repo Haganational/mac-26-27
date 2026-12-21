@@ -7352,7 +7352,7 @@
     "key": "troy",
     "name": "Troy Trojans",
     "abbr": "TROY",
-    "score": 14,
+    "score": 46,
     "winner": null
    },
    "away": {
@@ -7360,13 +7360,13 @@
     "key": null,
     "name": "William Carey Crusaders",
     "abbr": "WILC",
-    "score": 8,
+    "score": 35,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "13:37 - 1st"
+   "detail": "15:47 - 2nd"
   },
   {
    "game_id": "401928392",
@@ -7393,7 +7393,7 @@
     "key": null,
     "name": "Grambling Tigers",
     "abbr": "GRAM",
-    "score": null,
+    "score": 12,
     "winner": null
    },
    "away": {
@@ -7401,13 +7401,13 @@
     "key": "app-state",
     "name": "App State Mountaineers",
     "abbr": "APP",
-    "score": null,
+    "score": 6,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": "",
+   "live": true,
+   "detail": "14:00 - 1st",
    "corrected": {
     "why": "App State at Grambling, Dec. 21, 2026, 2 p.m. ET, streams on SWAC TV (tv.swac.org) per both schools' live-event pages. Corrections Desk HB-2026-12-20-02.",
     "source": "https://gsutigers.com/coverage"
@@ -12768,5 +12768,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-21T18:13:01+00:00"
+ "live_at": "2026-12-21T19:12:23+00:00"
 }

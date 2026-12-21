@@ -6092,7 +6092,7 @@
     "key": "grambling",
     "name": "Grambling Tigers",
     "abbr": "GRAM",
-    "score": null,
+    "score": 29,
     "winner": null
    },
    "away": {
@@ -6100,13 +6100,13 @@
     "key": null,
     "name": "App State Mountaineers",
     "abbr": "APP",
-    "score": null,
+    "score": 31,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": "",
+   "live": true,
+   "detail": "Halftime",
    "corrected": {
     "why": "App State at Grambling, Dec. 21, 2026, 2 p.m. ET, streams on SWAC TV (tv.swac.org) per both schools' live-event pages. Corrections Desk HB-2026-12-20-02.",
     "source": "https://gsutigers.com/coverage"
@@ -10961,5 +10961,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-20T23:07:19+00:00"
+ "live_at": "2026-12-21T19:46:12+00:00"
 }

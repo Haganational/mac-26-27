@@ -5316,7 +5316,7 @@
     "key": "maine",
     "name": "Maine Black Bears",
     "abbr": "ME",
-    "score": null,
+    "score": 29,
     "winner": null
    },
    "away": {
@@ -5324,13 +5324,13 @@
     "key": null,
     "name": "Merrimack Warriors",
     "abbr": "MRMK",
-    "score": null,
+    "score": 29,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "2:41 - 1st"
   },
   {
    "game_id": "401923314",
@@ -8905,5 +8905,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-20T20:54:55+00:00"
+ "live_at": "2026-12-21T19:38:08+00:00"
 }
