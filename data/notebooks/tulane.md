@@ -66,7 +66,7 @@ Beau Thibodeaux worked the fryer at a Magazine Street po'boy shop for fifteen ye
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -103,3 +103,4 @@ Beau Thibodeaux worked the fryer at a Magazine Street po'boy shop for fifteen ye
 - 2026-12-17: Social preview posted: https://hardwoodbricks.com/american/games/401919012.html <!-- post:401919012:preview -->
 - 2026-12-19: W 69-60 vs Mississippi Valley State Delta Devils. Barometer 68 (buoyant). <!-- g:401919012 -->
 - 2026-12-19: Social recap posted (W 69-60 vs Mississippi Valley State Delta Devils): https://hardwoodbricks.com/american/games/401919012.html <!-- post:401919012:recap -->
+- 2026-12-21: Social preview posted: https://hardwoodbricks.com/american/games/401919013.html <!-- post:401919013:preview -->

@@ -64,7 +64,7 @@ Lowell Grimes edits The North Charleston Compass and covers Charleston Southern 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -102,3 +102,4 @@ Lowell Grimes edits The North Charleston Compass and covers Charleston Southern 
 - 2026-12-17: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401911386.html <!-- post:401911386:preview -->
 - 2026-12-18: W 102-65 vs Piedmont Lions. Barometer 59 (steady). <!-- g:401911386 -->
 - 2026-12-18: Social recap posted (W 102-65 vs Piedmont Lions): https://hardwoodbricks.com/bigsouth/games/401911386.html <!-- post:401911386:recap -->
+- 2026-12-21: Social preview posted: https://hardwoodbricks.com/horizon/games/401911387.html <!-- post:401911387:preview -->

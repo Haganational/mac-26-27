@@ -27,7 +27,7 @@ Tiffany Park grew up in Irvine's Woodbridge, the daughter of Korean-American sof
 
 ## Barometer
 
-**79 of 100, buoyant.** Record 8-3 (2-0 in conference), streak W5, last five WWWWW.
+**79 of 100, buoyant.** Record 9-3 (2-0 in conference), streak W6, last five WWWWW.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Tiffany editorializes: 78% of stories right now.
 
@@ -70,7 +70,7 @@ Tiffany Park grew up in Irvine's Woodbridge, the daughter of Korean-American sof
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -102,3 +102,5 @@ Tiffany Park grew up in Irvine's Woodbridge, the daughter of Korean-American sof
 - 2026-12-19: W 88-79 vs New Mexico Lobos. Barometer 79 (buoyant). <!-- g:401929626 -->
 - 2026-12-19: Social recap posted (W 88-79 vs New Mexico Lobos): https://hardwoodbricks.com/mw/games/401929626.html <!-- post:401929626:recap -->
 - 2026-12-19: Social preview posted: https://hardwoodbricks.com/mw/games/401929008.html <!-- post:401929008:preview -->
+- 2026-12-21: W 72-70 at Hawai'i Rainbow Warriors. Barometer 79 (buoyant). <!-- g:401929008 -->
+- 2026-12-21: Social recap posted (W 72-70 vs Hawai'i Rainbow Warriors): https://hardwoodbricks.com/mw/games/401929008.html <!-- post:401929008:recap -->
