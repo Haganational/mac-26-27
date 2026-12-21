@@ -1,6 +1,6 @@
 # Prudence Ashworth, The Cambridge Dispatch
 
-_Harvard (Ivy). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-20._
+_Harvard (Ivy). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-21._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Prudence Ashworth grew up in Somerville, argued her way through a legal aid care
 
 ## Barometer
 
-**23 of 100, despondent.** Record 3-8 (0-0 in conference), streak L4, last five WLLLL.
+**17 of 100, despondent.** Record 3-9 (0-0 in conference), streak L5, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Prudence editorializes: 77% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Prudence editorializes: 81% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Prudence Ashworth grew up in Somerville, argued her way through a legal aid care
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 1
+- Social posts on their games: 2
 
 ## Log
 
@@ -99,3 +99,5 @@ Prudence Ashworth grew up in Somerville, argued her way through a legal aid care
 - 2026-12-05: L 46-78 at Duke Blue Devils. Barometer 23 (despondent). <!-- g:401909569 -->
 - 2026-12-05: Social recap posted (L 46-78 vs Duke Blue Devils): https://hardwoodbricks.com/ivy/games/401909569.html <!-- post:401909569:recap -->
 - 2026-12-19: Social preview posted: https://hardwoodbricks.com/horizon/games/401920360.html <!-- post:401920360:preview -->
+- 2026-12-20: L 58-66 vs Northern Kentucky Norse. Barometer 17 (despondent). <!-- g:401920360 -->
+- 2026-12-21: Social recap posted (L 58-66 vs Northern Kentucky Norse): https://hardwoodbricks.com/horizon/games/401920360.html <!-- post:401920360:recap -->

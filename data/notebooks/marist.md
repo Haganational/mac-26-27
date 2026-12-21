@@ -1,6 +1,6 @@
 # Evan Gallagher, The Poughkeepsie Ledger
 
-_Marist (Metro). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-20._
+_Marist (Metro). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-21._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Evan Gallagher wrestled in high school, taught middle school gym for years, and 
 
 ## Barometer
 
-**47 of 100, steady.** Record 4-6 (0-2 in conference), streak W1, last five WLLLW.
+**41 of 100, testy.** Record 4-7 (0-2 in conference), streak L1, last five LLLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Evan editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Evan editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -64,7 +64,7 @@ Evan Gallagher wrestled in high school, taught middle school gym for years, and 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 3
+- Social posts on their games: 4
 
 ## Log
 
@@ -93,3 +93,5 @@ Evan Gallagher wrestled in high school, taught middle school gym for years, and 
 - 2026-12-13: W 77-49 vs SUNY Oneonta Red Dragons. Barometer 47 (steady). <!-- g:401924798 -->
 - 2026-12-13: Social recap posted (W 77-49 vs SUNY Oneonta Red Dragons): https://hardwoodbricks.com/metro/games/401924798.html <!-- post:401924798:recap -->
 - 2026-12-19: Social preview posted: https://hardwoodbricks.com/metro/games/401906858.html <!-- post:401906858:preview -->
+- 2026-12-20: L 33-62 at Tennessee Volunteers. Barometer 41 (testy). <!-- g:401906858 -->
+- 2026-12-21: Social recap posted (L 33-62 vs Tennessee Volunteers): https://hardwoodbricks.com/metro/games/401906858.html <!-- post:401906858:recap -->

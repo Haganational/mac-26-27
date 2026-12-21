@@ -5871,21 +5871,21 @@
     "key": null,
     "name": "Harvard Crimson",
     "abbr": "HARV",
-    "score": 37,
-    "winner": null
+    "score": 58,
+    "winner": false
    },
    "away": {
     "espn_id": "94",
     "key": "northern-kentucky",
     "name": "Northern Kentucky Norse",
     "abbr": "NKU",
-    "score": 48,
-    "winner": null
+    "score": 66,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "12:20 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401925735",
@@ -10834,5 +10834,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-20T22:25:17+00:00"
+ "live_at": "2026-12-20T23:27:18+00:00"
 }

@@ -1,6 +1,6 @@
 # Isaiah Grant, The Daytona Beach Mercury
 
-_Bethune-Cookman (SWAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-20._
+_Bethune-Cookman (SWAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-21._
 
 ## Who they are
 
@@ -69,7 +69,7 @@ Isaiah Grant spent fifteen years changing tires on a regional stock-car pit crew
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -100,3 +100,4 @@ Isaiah Grant spent fifteen years changing tires on a regional stock-car pit crew
 - 2026-12-18: Social recap posted (L 58-66 vs Iowa Hawkeyes): https://hardwoodbricks.com/swac/games/401920730.html <!-- post:401920730:recap -->
 - 2026-12-19: Social preview posted: https://hardwoodbricks.com/american/games/401925835.html <!-- post:401925835:preview -->
 - 2026-12-20: W 66-62 at North Texas Mean Green. Barometer 35 (testy). <!-- g:401925835 -->
+- 2026-12-21: Social recap posted (W 66-62 vs North Texas Mean Green): https://hardwoodbricks.com/american/games/401925835.html <!-- post:401925835:recap -->

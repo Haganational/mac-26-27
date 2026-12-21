@@ -4763,7 +4763,7 @@
     "key": null,
     "name": "Florida Atlantic Owls",
     "abbr": "FAU",
-    "score": null,
+    "score": 35,
     "winner": null
    },
    "away": {
@@ -4771,13 +4771,13 @@
     "key": "colorado-state",
     "name": "Colorado State Rams",
     "abbr": "CSU",
-    "score": null,
+    "score": 20,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "4:16 - 1st"
   },
   {
    "game_id": "401917583",
@@ -8520,5 +8520,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-20T06:16:12+00:00"
+ "live_at": "2026-12-20T23:39:59+00:00"
 }

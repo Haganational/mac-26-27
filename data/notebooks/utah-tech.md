@@ -1,6 +1,6 @@
 # Kenzie Larsen, The St. George Courier
 
-_Utah Tech (Big Sky). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-20._
+_Utah Tech (Big Sky). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-21._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Kenzie Larsen grew up in St. George watching the college move up a level at a ti
 
 ## Barometer
 
-**77 of 100, buoyant.** Record 7-6 (2-0 in conference), streak W5, last five WWWWW.
+**57 of 100, steady.** Record 7-7 (2-0 in conference), streak L1, last five WWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Kenzie editorializes: 77% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Kenzie editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -108,3 +108,4 @@ Kenzie Larsen grew up in St. George watching the college move up a level at a ti
 - 2026-12-19: W 97-93 at UC Riverside Highlanders. Barometer 77 (buoyant). <!-- g:401925946 -->
 - 2026-12-19: Social recap posted (W 97-93 vs UC Riverside Highlanders): https://hardwoodbricks.com/bigwest/games/401925946.html <!-- post:401925946:recap -->
 - 2026-12-19: Social preview posted: https://hardwoodbricks.com/bigwest/games/401920163.html <!-- post:401920163:preview -->
+- 2026-12-20: L 74-96 at Cal State Fullerton Titans. Barometer 57 (steady). <!-- g:401920163 -->
