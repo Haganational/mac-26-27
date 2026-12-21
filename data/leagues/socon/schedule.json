@@ -5671,7 +5671,7 @@
     "key": null,
     "name": "Virginia Tech Hokies",
     "abbr": "VT",
-    "score": null,
+    "score": 10,
     "winner": null
    },
    "away": {
@@ -5679,13 +5679,13 @@
     "key": "vmi",
     "name": "VMI Keydets",
     "abbr": "VMI",
-    "score": null,
+    "score": 14,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "13:26 - 1st"
   },
   {
    "game_id": "401913103",
@@ -9980,5 +9980,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-21T19:23:15+00:00"
+ "live_at": "2026-12-21T23:12:31+00:00"
 }

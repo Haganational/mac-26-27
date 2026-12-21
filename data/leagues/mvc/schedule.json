@@ -5508,21 +5508,21 @@
     "key": null,
     "name": "Missouri State Bears",
     "abbr": "MOST",
-    "score": 41,
-    "winner": null
+    "score": 49,
+    "winner": false
    },
    "away": {
     "espn_id": "82",
     "key": "uic",
     "name": "UIC Flames",
     "abbr": "UIC",
-    "score": 69,
-    "winner": null
+    "score": 71,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "3:01 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401922518",
@@ -9938,5 +9938,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-21T21:47:48+00:00"
+ "live_at": "2026-12-21T22:52:06+00:00"
 }

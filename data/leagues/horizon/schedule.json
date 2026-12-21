@@ -5916,7 +5916,7 @@
     "key": null,
     "name": "Michigan Wolverines",
     "abbr": "MICH",
-    "score": 35,
+    "score": 88,
     "winner": null
    },
    "away": {
@@ -5924,13 +5924,13 @@
     "key": "detroit-mercy",
     "name": "Detroit Mercy Titans",
     "abbr": "DETM",
-    "score": 19,
+    "score": 54,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "5:56 - 1st"
+   "detail": "7:54 - 2nd"
   },
   {
    "game_id": "401921829",
@@ -5961,7 +5961,7 @@
     "key": null,
     "name": "Vanderbilt Commodores",
     "abbr": "VAN",
-    "score": null,
+    "score": 30,
     "winner": null
    },
    "away": {
@@ -5969,13 +5969,13 @@
     "key": "milwaukee",
     "name": "Milwaukee Panthers",
     "abbr": "MILW",
-    "score": null,
+    "score": 22,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "5:43 - 1st"
   },
   {
    "game_id": "401909715",
@@ -10834,5 +10834,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-21T21:38:50+00:00"
+ "live_at": "2026-12-21T22:43:19+00:00"
 }

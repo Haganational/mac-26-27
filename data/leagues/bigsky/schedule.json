@@ -5543,7 +5543,7 @@
     "key": null,
     "name": "Iowa State Cyclones",
     "abbr": "ISU",
-    "score": null,
+    "score": 4,
     "winner": null
    },
    "away": {
@@ -5551,13 +5551,13 @@
     "key": "northern-arizona",
     "name": "Northern Arizona Lumberjacks",
     "abbr": "NAU",
-    "score": null,
+    "score": 7,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "14:38 - 1st"
   },
   {
    "game_id": "401922036",
@@ -9991,5 +9991,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-21T01:05:08+00:00"
+ "live_at": "2026-12-21T23:14:25+00:00"
 }

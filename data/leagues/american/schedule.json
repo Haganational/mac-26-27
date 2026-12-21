@@ -7008,21 +7008,21 @@
     "key": null,
     "name": "San Francisco Dons",
     "abbr": "SF",
-    "score": 27,
-    "winner": null
+    "score": 77,
+    "winner": true
    },
    "away": {
     "espn_id": "202",
     "key": "tulsa",
     "name": "Tulsa Golden Hurricane",
     "abbr": "TLSA",
-    "score": 30,
-    "winner": null
+    "score": 48,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401919038",
@@ -12422,5 +12422,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-21T21:57:17+00:00"
+ "live_at": "2026-12-21T23:01:09+00:00"
 }

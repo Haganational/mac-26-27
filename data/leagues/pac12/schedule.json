@@ -4804,7 +4804,7 @@
     "key": "boise-state",
     "name": "Boise State Broncos",
     "abbr": "BOIS",
-    "score": null,
+    "score": 18,
     "winner": null
    },
    "away": {
@@ -4812,13 +4812,13 @@
     "key": null,
     "name": "Santa Clara Broncos",
     "abbr": "SCU",
-    "score": null,
+    "score": 18,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "9:56 - 1st"
   },
   {
    "game_id": "401911216",
@@ -8520,5 +8520,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-21T01:56:46+00:00"
+ "live_at": "2026-12-21T22:57:26+00:00"
 }

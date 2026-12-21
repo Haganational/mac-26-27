@@ -4989,21 +4989,21 @@
     "key": "air-force",
     "name": "Air Force Falcons",
     "abbr": "AF",
-    "score": 86,
-    "winner": null
+    "score": 111,
+    "winner": true
    },
    "away": {
     "espn_id": "2198",
     "key": null,
     "name": "Eastern Kentucky Colonels",
     "abbr": "EKU",
-    "score": 70,
-    "winner": null
+    "score": 95,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "10:39 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401929194",
@@ -9301,5 +9301,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-21T21:41:08+00:00"
+ "live_at": "2026-12-21T22:45:38+00:00"
 }
