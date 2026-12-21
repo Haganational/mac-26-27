@@ -27,9 +27,9 @@ Wes Ozark runs a tackle shop on the edge of Springfield and guides bass anglers 
 
 ## Barometer
 
-**43 of 100, testy.** Record 6-5 (0-0 in conference), streak W1, last five LLLLW.
+**35 of 100, testy.** Record 6-6 (0-0 in conference), streak L1, last five LLLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Wes editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Wes editorializes: 69% of stories right now.
 
 ## School and town
 
@@ -104,3 +104,4 @@ Wes Ozark runs a tackle shop on the edge of Springfield and guides bass anglers 
 - 2026-12-19: W 69-55 vs (neutral) Iowa State Cyclones. Barometer 43 (testy). <!-- g:401909780 -->
 - 2026-12-19: Social recap posted (W 69-55 vs Iowa State Cyclones): https://hardwoodbricks.com/cusa/games/401909780.html <!-- post:401909780:recap -->
 - 2026-12-20: Social preview posted: https://hardwoodbricks.com/mvc/games/401928628.html <!-- post:401928628:preview -->
+- 2026-12-21: L 49-71 vs UIC Flames. Barometer 35 (testy). <!-- g:401928628 -->

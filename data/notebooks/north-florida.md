@@ -27,9 +27,9 @@ Tyler Sato grew up in Atlantic Beach, the son of a Japanese-American surf shop o
 
 ## Barometer
 
-**78 of 100, buoyant.** Record 9-5 (0-0 in conference), streak W4, last five LWWWW.
+**59 of 100, steady.** Record 9-6 (0-0 in conference), streak L1, last five WWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Tyler editorializes: 78% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Tyler editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -71,7 +71,7 @@ Tyler Sato grew up in Atlantic Beach, the son of a Japanese-American surf shop o
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -112,3 +112,5 @@ Tyler Sato grew up in Atlantic Beach, the son of a Japanese-American surf shop o
 - 2026-12-19: W 100-79 at UT Arlington Mavericks. Barometer 78 (buoyant). <!-- g:401922228 -->
 - 2026-12-20: Social recap posted (W 100-79 vs UT Arlington Mavericks): https://hardwoodbricks.com/asun/games/401922228.html <!-- post:401922228:recap -->
 - 2026-12-20: Social preview posted: https://hardwoodbricks.com/asun/games/401920814.html <!-- post:401920814:preview -->
+- 2026-12-21: L 73-95 at Texas A&M Aggies. Barometer 59 (steady). <!-- g:401920814 -->
+- 2026-12-21: Social recap posted (L 73-95 vs Texas A&M Aggies): https://hardwoodbricks.com/asun/games/401920814.html <!-- post:401920814:recap -->

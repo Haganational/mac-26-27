@@ -5916,7 +5916,7 @@
     "key": null,
     "name": "Michigan Wolverines",
     "abbr": "MICH",
-    "score": null,
+    "score": 35,
     "winner": null
    },
    "away": {
@@ -5924,13 +5924,13 @@
     "key": "detroit-mercy",
     "name": "Detroit Mercy Titans",
     "abbr": "DETM",
-    "score": null,
+    "score": 19,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "5:56 - 1st"
   },
   {
    "game_id": "401921829",
@@ -10834,5 +10834,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-20T23:27:18+00:00"
+ "live_at": "2026-12-21T21:38:50+00:00"
 }
