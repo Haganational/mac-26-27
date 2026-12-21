@@ -7352,7 +7352,7 @@
     "key": "troy",
     "name": "Troy Trojans",
     "abbr": "TROY",
-    "score": null,
+    "score": 14,
     "winner": null
    },
    "away": {
@@ -7360,13 +7360,13 @@
     "key": null,
     "name": "William Carey Crusaders",
     "abbr": "WILC",
-    "score": null,
+    "score": 8,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "13:37 - 1st"
   },
   {
    "game_id": "401928392",
@@ -12768,5 +12768,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-20T00:46:56+00:00"
+ "live_at": "2026-12-21T18:13:01+00:00"
 }

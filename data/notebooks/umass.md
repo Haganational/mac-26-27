@@ -27,9 +27,9 @@ Kevin Donahue is a Worcester kid, son of a Boston firefighter, and a UMass dropo
 
 ## Barometer
 
-**52 of 100, steady.** Record 6-5 (1-2 in conference), streak W1, last five LLWLW.
+**61 of 100, steady.** Record 7-5 (1-2 in conference), streak W2, last five LWLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Kevin editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Kevin editorializes: 67% of stories right now.
 
 ## School and town
 
@@ -61,7 +61,7 @@ Kevin Donahue is a Worcester kid, son of a Boston firefighter, and a UMass dropo
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -94,3 +94,5 @@ Kevin Donahue is a Worcester kid, son of a Boston firefighter, and a UMass dropo
 - 2026-12-19: W 69-57 vs Stonehill Skyhawks. Barometer 52 (steady). <!-- g:401911059 -->
 - 2026-12-19: Social recap posted (W 69-57 vs Stonehill Skyhawks): https://hardwoodbricks.com/games/401911059.html <!-- post:401911059:recap -->
 - 2026-12-20: Social preview posted: https://hardwoodbricks.com/games/401911060.html <!-- post:401911060:preview -->
+- 2026-12-21: W 105-51 vs UMass Boston Beacons. Barometer 61 (steady). <!-- g:401911060 -->
+- 2026-12-21: Social recap posted (W 105-51 vs UMass Boston Beacons): https://hardwoodbricks.com/games/401911060.html <!-- post:401911060:recap -->

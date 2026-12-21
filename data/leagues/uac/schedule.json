@@ -4856,7 +4856,7 @@
     "key": "ut-arlington",
     "name": "UT Arlington Mavericks",
     "abbr": "UTA",
-    "score": null,
+    "score": 11,
     "winner": null
    },
    "away": {
@@ -4864,13 +4864,13 @@
     "key": null,
     "name": "Arlington Baptist Patriots",
     "abbr": "ABU",
-    "score": null,
+    "score": 7,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "8:56 - 1st"
   },
   {
    "game_id": "401911343",
@@ -9062,5 +9062,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-20T03:45:46+00:00"
+ "live_at": "2026-12-21T18:26:24+00:00"
 }

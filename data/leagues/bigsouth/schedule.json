@@ -5168,7 +5168,7 @@
     "key": "winthrop",
     "name": "Winthrop Eagles",
     "abbr": "WIN",
-    "score": 42,
+    "score": 85,
     "winner": null
    },
    "away": {
@@ -5176,13 +5176,13 @@
     "key": null,
     "name": "Toccoa Falls Eagles",
     "abbr": "TOCC",
-    "score": 33,
+    "score": 48,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "2:24 - 1st"
+   "detail": "8:10 - 2nd"
   },
   {
    "game_id": "401921726",
@@ -5213,7 +5213,7 @@
     "key": null,
     "name": "Miami Hurricanes",
     "abbr": "MIA",
-    "score": null,
+    "score": 27,
     "winner": null
    },
    "away": {
@@ -5221,13 +5221,13 @@
     "key": "usc-upstate",
     "name": "South Carolina Upstate Spartans",
     "abbr": "UPST",
-    "score": null,
+    "score": 17,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "10:13 - 1st"
   },
   {
    "game_id": "401919027",
@@ -8896,5 +8896,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-21T17:39:00+00:00"
+ "live_at": "2026-12-21T18:27:39+00:00"
 }
