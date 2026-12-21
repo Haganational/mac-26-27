@@ -27,9 +27,9 @@ Rafa Ibarra grew up in Linda Vista, a few blocks below Alcala Park, and paid for
 
 ## Barometer
 
-**61 of 100, steady.** Record 9-3 (0-0 in conference), streak W1, last five WWLLW.
+**52 of 100, steady.** Record 9-4 (0-0 in conference), streak L1, last five WLLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Rafa editorializes: 67% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Rafa editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Rafa Ibarra grew up in Linda Vista, a few blocks below Alcala Park, and paid for
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -103,3 +103,5 @@ Rafa Ibarra grew up in Linda Vista, a few blocks below Alcala Park, and paid for
 - 2026-12-12: W 87-66 vs Prairie View A&M Panthers. Barometer 61 (steady). <!-- g:401917566 -->
 - 2026-12-12: Social recap posted (W 87-66 vs Prairie View A&M Panthers): https://hardwoodbricks.com/wcc/games/401917566.html <!-- post:401917566:recap -->
 - 2026-12-19: Social preview posted: https://hardwoodbricks.com/wcc/games/401917582.html <!-- post:401917582:preview -->
+- 2026-12-21: L 59-78 at Arizona State Sun Devils. Barometer 52 (steady). <!-- g:401917582 -->
+- 2026-12-21: Social recap posted (L 59-78 vs Arizona State Sun Devils): https://hardwoodbricks.com/wcc/games/401917582.html <!-- post:401917582:recap -->

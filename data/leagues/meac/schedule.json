@@ -4625,7 +4625,7 @@
     "key": null,
     "name": "UTEP Miners",
     "abbr": "UTEP",
-    "score": null,
+    "score": 31,
     "winner": null
    },
    "away": {
@@ -4633,13 +4633,13 @@
     "key": "howard",
     "name": "Howard Bison",
     "abbr": "HOW",
-    "score": null,
+    "score": 31,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "0:15 - 1st"
   },
   {
    "game_id": "401921771",
@@ -7567,5 +7567,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-19T22:58:49+00:00"
+ "live_at": "2026-12-21T03:40:24+00:00"
 }

@@ -69,7 +69,7 @@ Tess Kowalczyk grew up in South Omaha and worked her way through college as an u
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -104,3 +104,4 @@ Tess Kowalczyk grew up in South Omaha and worked her way through college as an u
 - 2026-12-16: Social recap posted (L 67-71 vs Sam Houston Bearkats): https://hardwoodbricks.com/cusa/games/401928798.html <!-- post:401928798:recap -->
 - 2026-12-19: Social preview posted: https://hardwoodbricks.com/games/401929397.html <!-- post:401929397:preview -->
 - 2026-12-21: W 63-56 vs (neutral) Kent State Golden Flashes. Barometer 52 (steady). <!-- g:401929397 -->
+- 2026-12-21: Social recap posted (W 63-56 vs Kent State Golden Flashes): https://hardwoodbricks.com/games/401929397.html <!-- post:401929397:recap -->
