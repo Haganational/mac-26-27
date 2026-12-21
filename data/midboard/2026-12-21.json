@@ -1,0 +1,211 @@
+{
+ "date": "2026-12-21",
+ "picked_at": "2026-12-21T08:07-05:00",
+ "ratings_as_of": "2026-12-21T12:20:29+00:00",
+ "base": {
+  "median_em": -2.04,
+  "sd_em": 13.85603270019158,
+  "avg_total": 149.06993339676498,
+  "teams": 365
+ },
+ "bigmid": {
+  "game_id": "401925093",
+  "tip": "2026-12-22T01:00Z",
+  "neutral": false,
+  "matchup": "SF Austin at Texas A&M-CC",
+  "home": {
+   "name": "Texas A&M-CC",
+   "rank": 177,
+   "adj_em": -1.63,
+   "conf": "25"
+  },
+  "away": {
+   "name": "SF Austin",
+   "rank": 138,
+   "adj_em": 2.48,
+   "conf": "25"
+  },
+  "home_spread": 1.5,
+  "total": 143.5,
+  "from": "line",
+  "model": {
+   "home_margin": 0.7,
+   "total": 145.8
+  },
+  "mid": 0.71,
+  "parts": {
+   "home": 0.03,
+   "away": 0.33,
+   "spread": 0.3,
+   "total": -0.56
+  },
+  "mid_rank": 1
+ },
+ "board": [
+  {
+   "game_id": "401925093",
+   "tip": "2026-12-22T01:00Z",
+   "neutral": false,
+   "matchup": "SF Austin at Texas A&M-CC",
+   "home": {
+    "name": "Texas A&M-CC",
+    "rank": 177,
+    "adj_em": -1.63,
+    "conf": "25"
+   },
+   "away": {
+    "name": "SF Austin",
+    "rank": 138,
+    "adj_em": 2.48,
+    "conf": "25"
+   },
+   "home_spread": 1.5,
+   "total": 143.5,
+   "from": "line",
+   "model": {
+    "home_margin": 0.7,
+    "total": 145.8
+   },
+   "mid": 0.71,
+   "parts": {
+    "home": 0.03,
+    "away": 0.33,
+    "spread": 0.3,
+    "total": -0.56
+   },
+   "mid_rank": 1
+  },
+  {
+   "game_id": "401925018",
+   "tip": "2026-12-22T00:30Z",
+   "neutral": false,
+   "matchup": "Lamar at UT Rio Grande",
+   "home": {
+    "name": "UT Rio Grande",
+    "rank": 194,
+    "adj_em": -3.17,
+    "conf": "25"
+   },
+   "away": {
+    "name": "Lamar",
+    "rank": 163,
+    "adj_em": -0.53,
+    "conf": "25"
+   },
+   "home_spread": -2.5,
+   "total": 154.5,
+   "from": "line",
+   "model": {
+    "home_margin": 1.8,
+    "total": 155.0
+   },
+   "mid": 0.75,
+   "parts": {
+    "home": -0.08,
+    "away": 0.11,
+    "spread": 0.5,
+    "total": 0.54
+   },
+   "mid_rank": 2
+  },
+  {
+   "game_id": "401932059",
+   "tip": "2026-12-22T02:00Z",
+   "neutral": false,
+   "matchup": "Kent State at UTEP",
+   "home": {
+    "name": "UTEP",
+    "rank": 174,
+    "adj_em": -1.54,
+    "conf": "44"
+   },
+   "away": {
+    "name": "Kent State",
+    "rank": 157,
+    "adj_em": 0.34,
+    "conf": "14"
+   },
+   "home_spread": -2.161138222341304,
+   "total": 140.82756128645943,
+   "from": "model",
+   "model": {
+    "home_margin": 2.2,
+    "total": 140.8
+   },
+   "mid": 0.95,
+   "parts": {
+    "home": 0.04,
+    "away": 0.17,
+    "spread": 0.43,
+    "total": -0.82
+   },
+   "mid_rank": 3
+  },
+  {
+   "game_id": "401924725",
+   "tip": "2026-12-22T00:00Z",
+   "neutral": false,
+   "matchup": "Cornell at Monmouth",
+   "home": {
+    "name": "Monmouth",
+    "rank": 270,
+    "adj_em": -10.32,
+    "conf": "10"
+   },
+   "away": {
+    "name": "Cornell",
+    "rank": 185,
+    "adj_em": -2.18,
+    "conf": "12"
+   },
+   "home_spread": 1.5,
+   "total": 156.5,
+   "from": "line",
+   "model": {
+    "home_margin": -2.2,
+    "total": 151.5
+   },
+   "mid": 1.0,
+   "parts": {
+    "home": -0.6,
+    "away": -0.01,
+    "spread": 0.3,
+    "total": 0.74
+   },
+   "mid_rank": 4
+  },
+  {
+   "game_id": "401917974",
+   "tip": "2026-12-22T00:00Z",
+   "neutral": false,
+   "matchup": "Abilene Chrstn at FGCU",
+   "home": {
+    "name": "FGCU",
+    "rank": 181,
+    "adj_em": -1.84,
+    "conf": "46"
+   },
+   "away": {
+    "name": "Abilene Chrstn",
+    "rank": 259,
+    "adj_em": -9.19,
+    "conf": "30"
+   },
+   "home_spread": -4.5,
+   "total": 150.5,
+   "from": "line",
+   "model": {
+    "home_margin": 8.5,
+    "total": 153.8
+   },
+   "mid": 1.05,
+   "parts": {
+    "home": 0.01,
+    "away": -0.52,
+    "spread": 0.9,
+    "total": 0.14
+   },
+   "mid_rank": 5
+  }
+ ]
+}
