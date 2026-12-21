@@ -1,0 +1,706 @@
+{
+ "week": "2026-12-21",
+ "frozen_at": "2026-12-21T06:04-05:00",
+ "method": {
+  "half_life_days": 21.0,
+  "road_bonus_pts": 1.38,
+  "neutral_share": 0.5
+ },
+ "teams": [
+  {
+   "key": "boston-u",
+   "short": "Boston University",
+   "rank": 1,
+   "score": 4.2,
+   "form": 2.4,
+   "road": 1.8,
+   "road_wins": [
+    {
+     "opp": "Brown Bears",
+     "site": "road",
+     "score": "72-67",
+     "date": "Nov 6",
+     "bonus": 0.1
+    },
+    {
+     "opp": "Merrimack Warriors",
+     "site": "road",
+     "score": "65-60",
+     "date": "Nov 18",
+     "bonus": 0.35
+    },
+    {
+     "opp": "Harvard Crimson",
+     "site": "road",
+     "score": "81-72",
+     "date": "Nov 24",
+     "bonus": 0.2
+    },
+    {
+     "opp": "Maine Black Bears",
+     "site": "road",
+     "score": "75-49",
+     "date": "Dec 12",
+     "bonus": 0.31
+    },
+    {
+     "opp": "UMass Lowell River Hawks",
+     "site": "road",
+     "score": "84-61",
+     "date": "Dec 20",
+     "bonus": 0.81
+    }
+   ],
+   "prev_rank": 1,
+   "record": "9-4",
+   "conf_record": "0-0",
+   "streak": "W2",
+   "last_week": [
+    {
+     "date": "Sun Dec 20",
+     "opp": "UMass Lowell River Hawks",
+     "site": "road",
+     "conf": false,
+     "result": "W 84-61"
+    }
+   ],
+   "next_week": [],
+   "top_scorers": [
+    {
+     "name": "Kyrone Alexander",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 18.4,
+     "rpg": 5.0,
+     "apg": 2.2,
+     "gp": 13
+    },
+    {
+     "name": "Michelangelo Oberti",
+     "class": "Junior",
+     "pos": "F",
+     "ppg": 14.5,
+     "rpg": 7.6,
+     "apg": 2.4,
+     "gp": 13
+    },
+    {
+     "name": "Azmar Abdullah",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 10.1,
+     "rpg": 4.0,
+     "apg": 2.9,
+     "gp": 12
+    }
+   ]
+  },
+  {
+   "key": "colgate",
+   "short": "Colgate",
+   "rank": 2,
+   "score": 1.4,
+   "form": 0.4,
+   "road": 0.9,
+   "road_wins": [
+    {
+     "opp": "Hofstra Pride",
+     "site": "road",
+     "score": "75-49",
+     "date": "Nov 27",
+     "bonus": 0.49
+    },
+    {
+     "opp": "Vermont Catamounts",
+     "site": "neutral",
+     "score": "63-58",
+     "date": "Nov 28",
+     "bonus": 0.21
+    },
+    {
+     "opp": "Merrimack Warriors",
+     "site": "neutral",
+     "score": "61-54",
+     "date": "Nov 29",
+     "bonus": 0.25
+    }
+   ],
+   "prev_rank": 3,
+   "record": "7-6",
+   "conf_record": "0-0",
+   "streak": "W1",
+   "last_week": [
+    {
+     "date": "Sun Dec 20",
+     "opp": "Siena Saints",
+     "site": "home",
+     "conf": false,
+     "result": "W 102-82"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Tue Dec 22",
+     "opp": "Clemson Tigers",
+     "site": "road",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Andrew Alekseyenko",
+     "class": "Sophomore",
+     "pos": "F",
+     "ppg": 16.5,
+     "rpg": 9.2,
+     "apg": 3.9,
+     "gp": 10
+    },
+    {
+     "name": "Sam Wright",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 15.2,
+     "rpg": 5.1,
+     "apg": 1.2,
+     "gp": 12
+    },
+    {
+     "name": "Josh Ahayere",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 12.0,
+     "rpg": 4.7,
+     "apg": 3.3,
+     "gp": 13
+    }
+   ]
+  },
+  {
+   "key": "american-u",
+   "short": "American",
+   "rank": 3,
+   "score": -1.3,
+   "form": -1.8,
+   "road": 0.5,
+   "road_wins": [
+    {
+     "opp": "Drexel Dragons",
+     "site": "road",
+     "score": "66-64",
+     "date": "Nov 11",
+     "bonus": 0.2
+    },
+    {
+     "opp": "Maryland Eastern Shore Hawks",
+     "site": "road",
+     "score": "75-42",
+     "date": "Dec 13",
+     "bonus": 0.32
+    }
+   ],
+   "prev_rank": 2,
+   "record": "7-6",
+   "conf_record": "0-0",
+   "streak": "W1",
+   "last_week": [],
+   "next_week": [
+    {
+     "date": "Tue Dec 22",
+     "opp": "Pennsylvania Quakers",
+     "site": "road",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Madden Collins",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 19.4,
+     "rpg": 3.4,
+     "apg": 2.8,
+     "gp": 13
+    },
+    {
+     "name": "Julen Iturbe",
+     "class": "Junior",
+     "pos": "F",
+     "ppg": 8.7,
+     "rpg": 7.2,
+     "apg": 1.2,
+     "gp": 13
+    },
+    {
+     "name": "Matt Mayock",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 7.8,
+     "rpg": 3.3,
+     "apg": 1.3,
+     "gp": 13
+    }
+   ]
+  },
+  {
+   "key": "lafayette",
+   "short": "Lafayette",
+   "rank": 4,
+   "score": -7.2,
+   "form": -7.2,
+   "road": 0.0,
+   "road_wins": [],
+   "prev_rank": 4,
+   "record": "5-8",
+   "conf_record": "0-0",
+   "streak": "L3",
+   "last_week": [
+    {
+     "date": "Sat Dec 19",
+     "opp": "Penn State Nittany Lions",
+     "site": "road",
+     "conf": false,
+     "result": "L 45-68"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Mon Dec 21",
+     "opp": "Richmond Spiders",
+     "site": "road",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Cooper Kesler",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 16.1,
+     "rpg": 2.2,
+     "apg": 3.2,
+     "gp": 13
+    },
+    {
+     "name": "Beckett Currie",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 13.6,
+     "rpg": 1.9,
+     "apg": 1.6,
+     "gp": 13
+    },
+    {
+     "name": "Shareef Jackson",
+     "class": "Sophomore",
+     "pos": "F",
+     "ppg": 12.5,
+     "rpg": 5.9,
+     "apg": 2.7,
+     "gp": 13
+    }
+   ]
+  },
+  {
+   "key": "lehigh",
+   "short": "Lehigh",
+   "rank": 5,
+   "score": -7.3,
+   "form": -7.5,
+   "road": 0.1,
+   "road_wins": [
+    {
+     "opp": "Mount St. Mary's Mountaineers",
+     "site": "road",
+     "score": "99-65",
+     "date": "Nov 17",
+     "bonus": 0.14
+    }
+   ],
+   "prev_rank": 5,
+   "record": "6-6",
+   "conf_record": "0-0",
+   "streak": "L1",
+   "last_week": [
+    {
+     "date": "Sun Dec 20",
+     "opp": "Florida International Panthers",
+     "site": "road",
+     "conf": false,
+     "result": "L 71-93"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Tue Dec 22",
+     "opp": "Auburn Tigers",
+     "site": "road",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Hank Alvey",
+     "class": "Junior",
+     "pos": "C",
+     "ppg": 13.0,
+     "rpg": 5.8,
+     "apg": 1.8,
+     "gp": 12
+    },
+    {
+     "name": "Joshua Ingram",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 12.5,
+     "rpg": 3.3,
+     "apg": 2.5,
+     "gp": 12
+    },
+    {
+     "name": "Edouard Benoit",
+     "class": "Junior",
+     "pos": "F",
+     "ppg": 11.7,
+     "rpg": 4.0,
+     "apg": 1.1,
+     "gp": 12
+    }
+   ]
+  },
+  {
+   "key": "bucknell",
+   "short": "Bucknell",
+   "rank": 6,
+   "score": -7.8,
+   "form": -8.0,
+   "road": 0.3,
+   "road_wins": [
+    {
+     "opp": "UMBC Retrievers",
+     "site": "road",
+     "score": "51-49",
+     "date": "Dec 8",
+     "bonus": 0.27
+    }
+   ],
+   "prev_rank": 7,
+   "record": "4-9",
+   "conf_record": "0-0",
+   "streak": "W3",
+   "last_week": [
+    {
+     "date": "Fri Dec 18",
+     "opp": "Immaculata Mighty Macs",
+     "site": "home",
+     "conf": false,
+     "result": "W 101-45"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Mon Dec 21",
+     "opp": "Hofstra Pride",
+     "site": "road",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Aleksander Pachucki",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 14.5,
+     "rpg": 2.7,
+     "apg": 1.8,
+     "gp": 13
+    },
+    {
+     "name": "Rocco Lamuno",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 11.2,
+     "rpg": 4.2,
+     "apg": 1.7,
+     "gp": 13
+    },
+    {
+     "name": "Luca Soroa Schaller",
+     "class": "Junior",
+     "pos": "F",
+     "ppg": 11.0,
+     "rpg": 4.9,
+     "apg": 5.6,
+     "gp": 13
+    }
+   ]
+  },
+  {
+   "key": "navy",
+   "short": "Navy",
+   "rank": 7,
+   "score": -8.8,
+   "form": -9.2,
+   "road": 0.4,
+   "road_wins": [
+    {
+     "opp": "Central Connecticut Blue Devils",
+     "site": "neutral",
+     "score": "50-49",
+     "date": "Nov 28",
+     "bonus": 0.1
+    },
+    {
+     "opp": "West Florida Argonauts",
+     "site": "road",
+     "score": "76-73",
+     "date": "Dec 13",
+     "bonus": 0.32
+    }
+   ],
+   "prev_rank": 6,
+   "record": "7-7",
+   "conf_record": "0-0",
+   "streak": "L1",
+   "last_week": [
+    {
+     "date": "Sat Dec 19",
+     "opp": "Presbyterian Blue Hose",
+     "site": "home",
+     "conf": false,
+     "result": "L 60-71"
+    }
+   ],
+   "next_week": [],
+   "top_scorers": [
+    {
+     "name": "Jordan Pennick",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 15.1,
+     "rpg": 3.5,
+     "apg": 1.4,
+     "gp": 13
+    },
+    {
+     "name": "Jinwoo Kim",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 10.7,
+     "rpg": 2.6,
+     "apg": 1.9,
+     "gp": 14
+    },
+    {
+     "name": "David Burnett",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 9.4,
+     "rpg": 6.4,
+     "apg": 1.4,
+     "gp": 14
+    }
+   ]
+  },
+  {
+   "key": "army",
+   "short": "Army",
+   "rank": 8,
+   "score": -10.0,
+   "form": -10.4,
+   "road": 0.4,
+   "road_wins": [
+    {
+     "opp": "UTSA Roadrunners",
+     "site": "road",
+     "score": "79-61",
+     "date": "Nov 26",
+     "bonus": 0.18
+    },
+    {
+     "opp": "UAlbany Great Danes",
+     "site": "road",
+     "score": "93-86",
+     "date": "Dec 5",
+     "bonus": 0.25
+    }
+   ],
+   "prev_rank": 8,
+   "record": "6-8",
+   "conf_record": "0-0",
+   "streak": "L2",
+   "last_week": [
+    {
+     "date": "Sun Dec 20",
+     "opp": "Rutgers Scarlet Knights",
+     "site": "road",
+     "conf": false,
+     "result": "L 54-85"
+    }
+   ],
+   "next_week": [],
+   "top_scorers": [
+    {
+     "name": "Kevin McCarthy",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 12.9,
+     "rpg": 3.8,
+     "apg": 0.8,
+     "gp": 9
+    },
+    {
+     "name": "Dillon Watt",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 12.5,
+     "rpg": 2.3,
+     "apg": 2.8,
+     "gp": 14
+    },
+    {
+     "name": "Ryan Curry",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 11.8,
+     "rpg": 3.8,
+     "apg": 3.9,
+     "gp": 14
+    }
+   ]
+  },
+  {
+   "key": "holy-cross",
+   "short": "Holy Cross",
+   "rank": 9,
+   "score": -10.6,
+   "form": -11.0,
+   "road": 0.4,
+   "road_wins": [
+    {
+     "opp": "Dartmouth Big Green",
+     "site": "road",
+     "score": "67-65",
+     "date": "Nov 25",
+     "bonus": 0.41
+    }
+   ],
+   "prev_rank": 10,
+   "record": "3-11",
+   "conf_record": "0-0",
+   "streak": "L2",
+   "last_week": [
+    {
+     "date": "Tue Dec 15",
+     "opp": "Lesley Lynx",
+     "site": "home",
+     "conf": false,
+     "result": "W 90-42"
+    },
+    {
+     "date": "Thu Dec 17",
+     "opp": "Texas A&M Aggies",
+     "site": "road",
+     "conf": false,
+     "result": "L 70-86"
+    },
+    {
+     "date": "Sat Dec 19",
+     "opp": "TCU Horned Frogs",
+     "site": "road",
+     "conf": false,
+     "result": "L 67-90"
+    }
+   ],
+   "next_week": [],
+   "top_scorers": [
+    {
+     "name": "Joe Nugent",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 12.0,
+     "rpg": 3.0,
+     "apg": 0.3,
+     "gp": 3
+    },
+    {
+     "name": "Arius Alijosius",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 11.2,
+     "rpg": 3.6,
+     "apg": 0.4,
+     "gp": 14
+    },
+    {
+     "name": "Tristen Wilson",
+     "class": "Freshman",
+     "pos": "G",
+     "ppg": 9.1,
+     "rpg": 7.7,
+     "apg": 3.6,
+     "gp": 14
+    }
+   ]
+  },
+  {
+   "key": "loyola-md",
+   "short": "Loyola Maryland",
+   "rank": 10,
+   "score": -12.6,
+   "form": -12.6,
+   "road": 0.0,
+   "road_wins": [],
+   "prev_rank": 9,
+   "record": "4-8",
+   "conf_record": "0-0",
+   "streak": "L1",
+   "last_week": [
+    {
+     "date": "Fri Dec 18",
+     "opp": "Fairleigh Dickinson Knights",
+     "site": "home",
+     "conf": false,
+     "result": "L 60-68"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Mon Dec 21",
+     "opp": "High Point Panthers",
+     "site": "road",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Leo Ricketts",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 13.4,
+     "rpg": 1.4,
+     "apg": 1.3,
+     "gp": 12
+    },
+    {
+     "name": "Sebastien Emenalo",
+     "class": "Sophomore",
+     "pos": "F",
+     "ppg": 11.1,
+     "rpg": 8.2,
+     "apg": 1.0,
+     "gp": 10
+    },
+    {
+     "name": "Carter Berg-McLean",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 9.5,
+     "rpg": 3.9,
+     "apg": 5.1,
+     "gp": 12
+    }
+   ]
+  }
+ ]
+}
