@@ -64,7 +64,7 @@ Carmen Rosario spent her whole career as a public school guidance counselor in J
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -93,3 +93,4 @@ Carmen Rosario spent her whole career as a public school guidance counselor in J
 - 2026-12-17: Social preview posted: https://hardwoodbricks.com/metro/games/401919790.html <!-- post:401919790:preview -->
 - 2026-12-19: L 67-77 vs Le Moyne Dolphins. Barometer 34 (testy). <!-- g:401919790 -->
 - 2026-12-19: Social recap posted (L 67-77 vs Le Moyne Dolphins): https://hardwoodbricks.com/metro/games/401919790.html <!-- post:401919790:recap -->
+- 2026-12-21: Social preview posted: https://hardwoodbricks.com/metro/games/401929619.html <!-- post:401929619:preview -->

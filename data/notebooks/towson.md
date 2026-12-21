@@ -69,7 +69,7 @@ Tiger Priya earned her nickname as a high school point guard who pressed full co
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -99,3 +99,4 @@ Tiger Priya earned her nickname as a high school point guard who pressed full co
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/a10/games/401920081.html <!-- post:401920081:preview -->
 - 2026-12-19: L 56-66 vs (neutral) George Mason Patriots. <!-- g:401920081 -->
 - 2026-12-20: Social recap posted (wrongly as W 66-56 vs George Mason Patriots; corrected Dec 20: L 56-66): https://hardwoodbricks.com/a10/games/401920081.html <!-- post:401920081:recap -->
+- 2026-12-21: Social preview posted: https://hardwoodbricks.com/caa/games/401921759.html <!-- post:401921759:preview -->
