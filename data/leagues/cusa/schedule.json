@@ -5177,7 +5177,7 @@
     "key": "fiu",
     "name": "Florida International Panthers",
     "abbr": "FIU",
-    "score": 27,
+    "score": 70,
     "winner": null
    },
    "away": {
@@ -5185,13 +5185,13 @@
     "key": null,
     "name": "Trinity College of Jacksonville Eagles",
     "abbr": "TCJ",
-    "score": 9,
+    "score": 36,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "11:34 - 1st"
+   "detail": "13:59 - 2nd"
   },
   {
    "game_id": "401928628",
@@ -5222,7 +5222,7 @@
     "key": "missouri-state",
     "name": "Missouri State Bears",
     "abbr": "MOST",
-    "score": null,
+    "score": 7,
     "winner": null
    },
    "away": {
@@ -5230,13 +5230,13 @@
     "key": null,
     "name": "UIC Flames",
     "abbr": "UIC",
-    "score": null,
+    "score": 14,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:54 - 1st"
   },
   {
    "game_id": "401919038",
@@ -9232,5 +9232,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-21T19:21:09+00:00"
+ "live_at": "2026-12-21T20:19:46+00:00"
 }

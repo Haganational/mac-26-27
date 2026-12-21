@@ -27,9 +27,9 @@ Darius Lyles edits The Spartanburg Observer and calls Spartanburg the Hub City a
 
 ## Barometer
 
-**42 of 100, testy.** Record 5-9 (0-0 in conference), streak L2, last five WWWLL.
+**33 of 100, testy.** Record 5-10 (0-0 in conference), streak L3, last five WWLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Darius editorializes: 65% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Darius editorializes: 71% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Darius Lyles edits The Spartanburg Observer and calls Spartanburg the Hub City a
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -107,3 +107,5 @@ Darius Lyles edits The Spartanburg Observer and calls Spartanburg the Hub City a
 - 2026-12-17: L 48-88 at Butler Bulldogs. Barometer 42 (testy). <!-- g:401902285 -->
 - 2026-12-17: Social recap posted (L 48-88 vs Butler Bulldogs): https://hardwoodbricks.com/bigsouth/games/401902285.html <!-- post:401902285:recap -->
 - 2026-12-20: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401921726.html <!-- post:401921726:preview -->
+- 2026-12-21: L 69-97 at Miami Hurricanes. Barometer 33 (testy). <!-- g:401921726 -->
+- 2026-12-21: Social recap posted (L 69-97 vs Miami Hurricanes): https://hardwoodbricks.com/bigsouth/games/401921726.html <!-- post:401921726:recap -->

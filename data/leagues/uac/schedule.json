@@ -4856,21 +4856,21 @@
     "key": "ut-arlington",
     "name": "UT Arlington Mavericks",
     "abbr": "UTA",
-    "score": 49,
-    "winner": null
+    "score": 91,
+    "winner": true
    },
    "away": {
     "espn_id": "3166",
     "key": null,
     "name": "Arlington Baptist Patriots",
     "abbr": "ABU",
-    "score": 36,
-    "winner": null
+    "score": 63,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "11:58 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911343",
@@ -4901,7 +4901,7 @@
     "key": null,
     "name": "Air Force Falcons",
     "abbr": "AF",
-    "score": null,
+    "score": 25,
     "winner": null
    },
    "away": {
@@ -4909,13 +4909,13 @@
     "key": "eastern-kentucky",
     "name": "Eastern Kentucky Colonels",
     "abbr": "EKU",
-    "score": null,
+    "score": 19,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "12:07 - 1st"
   },
   {
    "game_id": "401917974",
@@ -9062,5 +9062,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-21T19:32:22+00:00"
+ "live_at": "2026-12-21T20:27:33+00:00"
 }

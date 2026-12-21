@@ -5197,7 +5197,7 @@
     "key": "kansas-city",
     "name": "Kansas City Roos",
     "abbr": "KC",
-    "score": null,
+    "score": 12,
     "winner": null
    },
    "away": {
@@ -5205,13 +5205,13 @@
     "key": null,
     "name": "SIU Edwardsville Cougars",
     "abbr": "SIUE",
-    "score": null,
+    "score": 12,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:48 - 1st"
   },
   {
    "game_id": "401928810",
@@ -8224,5 +8224,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-21T02:21:59+00:00"
+ "live_at": "2026-12-21T20:26:16+00:00"
 }

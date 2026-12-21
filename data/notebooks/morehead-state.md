@@ -27,9 +27,9 @@ Opal Caudill edits The Morehead Ledger from a desk that faces the hills she grew
 
 ## Barometer
 
-**52 of 100, steady.** Record 6-8 (0-0 in conference), streak W1, last five LWWLW.
+**59 of 100, steady.** Record 7-8 (0-0 in conference), streak W2, last five WWLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Opal editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Opal editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Opal Caudill edits The Morehead Ledger from a desk that faces the hills she grew
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -111,3 +111,5 @@ Opal Caudill edits The Morehead Ledger from a desk that faces the hills she grew
 - 2026-12-19: W 93-63 at UNC Asheville Bulldogs. Barometer 52 (steady). <!-- g:401920969 -->
 - 2026-12-20: Social recap posted (W 93-63 vs UNC Asheville Bulldogs): https://hardwoodbricks.com/bigsouth/games/401920969.html <!-- post:401920969:recap -->
 - 2026-12-20: Social preview posted: https://hardwoodbricks.com/ovc/games/401920970.html <!-- post:401920970:preview -->
+- 2026-12-21: W 119-56 vs Kentucky Christian Knights. Barometer 59 (steady). <!-- g:401920970 -->
+- 2026-12-21: Social recap posted (W 119-56 vs Kentucky Christian Knights): https://hardwoodbricks.com/ovc/games/401920970.html <!-- post:401920970:recap -->
