@@ -72,7 +72,7 @@ Cody Lindqvist sold insurance in Spokane for fifteen years and moved to Cheney a
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -107,3 +107,4 @@ Cody Lindqvist sold insurance in Spokane for fifteen years and moved to Cheney a
 - 2026-12-16: Social preview posted: https://hardwoodbricks.com/bigsky/games/401920724.html <!-- post:401920724:preview -->
 - 2026-12-18: W 91-68 vs Seattle Pacific Falcons. Barometer 62 (steady). <!-- g:401920724 -->
 - 2026-12-18: Social recap posted (W 91-68 vs Seattle Pacific Falcons): https://hardwoodbricks.com/bigsky/games/401920724.html <!-- post:401920724:recap -->
+- 2026-12-21: Social preview posted: https://hardwoodbricks.com/pac12/games/401920725.html <!-- post:401920725:preview -->
