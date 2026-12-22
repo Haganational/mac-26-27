@@ -27,9 +27,9 @@ Andre Baptiste is a retired pharmacist who filled prescriptions in Tallahassee f
 
 ## Barometer
 
-**6 of 100, despondent.** Record 0-12 (0-0 in conference), streak L12, last five LLLLL.
+**5 of 100, despondent.** Record 0-13 (0-0 in conference), streak L13, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Andre editorializes: 87% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Andre editorializes: 88% of stories right now.
 
 ## School and town
 
@@ -71,7 +71,7 @@ Andre Baptiste is a retired pharmacist who filled prescriptions in Tallahassee f
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -104,3 +104,5 @@ Andre Baptiste is a retired pharmacist who filled prescriptions in Tallahassee f
 - 2026-12-16: L 51-93 at Saint Louis Billikens. Barometer 6 (despondent). <!-- g:401911258 -->
 - 2026-12-16: Social recap posted (L 51-93 vs Saint Louis Billikens): https://hardwoodbricks.com/a10/games/401911258.html <!-- post:401911258:recap -->
 - 2026-12-20: Social preview posted: https://hardwoodbricks.com/swac/games/401906777.html <!-- post:401906777:preview -->
+- 2026-12-22: L 48-109 at Florida Gators. Barometer 5 (despondent). <!-- g:401906777 -->
+- 2026-12-22: Social recap posted (L 48-109 vs Florida Gators): https://hardwoodbricks.com/swac/games/401906777.html <!-- post:401906777:recap -->

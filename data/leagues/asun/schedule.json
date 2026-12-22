@@ -4797,7 +4797,7 @@
     "key": "fgcu",
     "name": "Florida Gulf Coast Eagles",
     "abbr": "FGCU",
-    "score": 19,
+    "score": 53,
     "winner": null
    },
    "away": {
@@ -4805,13 +4805,13 @@
     "key": null,
     "name": "Abilene Christian Wildcats",
     "abbr": "ACU",
-    "score": 12,
+    "score": 42,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "5:58 - 1st"
+   "detail": "12:00 - 2nd"
   },
   {
    "game_id": "401917910",
@@ -4838,7 +4838,7 @@
     "key": null,
     "name": "West Georgia Wolves",
     "abbr": "WGA",
-    "score": 28,
+    "score": 76,
     "winner": null
    },
    "away": {
@@ -4846,13 +4846,13 @@
     "key": "queens",
     "name": "Queens University Royals",
     "abbr": "QUC",
-    "score": 27,
+    "score": 67,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "6:30 - 1st"
+   "detail": "9:05 - 2nd"
   },
   {
    "game_id": "401922244",
@@ -4883,7 +4883,7 @@
     "key": "stetson",
     "name": "Stetson Hatters",
     "abbr": "STET",
-    "score": 23,
+    "score": 60,
     "winner": null
    },
    "away": {
@@ -4891,13 +4891,13 @@
     "key": null,
     "name": "Tarleton State Texans",
     "abbr": "TAR",
-    "score": 32,
+    "score": 69,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "3:35 - 1st"
+   "detail": "5:04 - 2nd"
   },
   {
    "game_id": "401922257",
@@ -4928,7 +4928,7 @@
     "key": null,
     "name": "North Alabama Lions",
     "abbr": "UNA",
-    "score": 14,
+    "score": 44,
     "winner": null
    },
    "away": {
@@ -4936,13 +4936,13 @@
     "key": "west-florida",
     "name": "West Florida Argonauts",
     "abbr": "UWF",
-    "score": 17,
+    "score": 41,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "7:54 - 1st"
+   "detail": "13:49 - 2nd"
   },
   {
    "game_id": "401917958",
@@ -4973,7 +4973,7 @@
     "key": null,
     "name": "Austin Peay Governors",
     "abbr": "APSU",
-    "score": null,
+    "score": 29,
     "winner": null
    },
    "away": {
@@ -4981,13 +4981,13 @@
     "key": "lipscomb",
     "name": "Lipscomb Bisons",
     "abbr": "LIP",
-    "score": null,
+    "score": 24,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "8:20 - 1st"
   },
   {
    "game_id": "401922216",
@@ -8339,5 +8339,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-22T00:34:11+00:00"
+ "live_at": "2026-12-22T01:30:38+00:00"
 }

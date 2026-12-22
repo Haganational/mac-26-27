@@ -27,9 +27,9 @@ Bo Jennings grew up in Stephenville, rode bulls for five years and broke enough 
 
 ## Barometer
 
-**52 of 100, steady.** Record 8-5 (0-0 in conference), streak L1, last five WLWWL.
+**57 of 100, steady.** Record 9-5 (0-0 in conference), streak W1, last five LWWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Bo editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Bo editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -105,3 +105,4 @@ Bo Jennings grew up in Stephenville, rode bulls for five years and broke enough 
 - 2026-12-19: L 68-99 at Florida Gulf Coast Eagles. Barometer 52 (steady). <!-- g:401922215 -->
 - 2026-12-19: Social recap posted (L 68-99 vs Florida Gulf Coast Eagles): https://hardwoodbricks.com/asun/games/401922215.html <!-- post:401922215:recap -->
 - 2026-12-20: Social preview posted: https://hardwoodbricks.com/asun/games/401922244.html <!-- post:401922244:preview -->
+- 2026-12-22: W 83-76 at Stetson Hatters. Barometer 57 (steady). <!-- g:401922244 -->

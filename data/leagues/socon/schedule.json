@@ -5716,7 +5716,7 @@
     "key": null,
     "name": "North Carolina Tar Heels",
     "abbr": "UNC",
-    "score": null,
+    "score": 38,
     "winner": null
    },
    "away": {
@@ -5724,13 +5724,13 @@
     "key": "the-citadel",
     "name": "The Citadel Bulldogs",
     "abbr": "CIT",
-    "score": null,
+    "score": 21,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "1:24 - 1st"
   },
   {
    "game_id": "401911833",
@@ -9980,5 +9980,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-22T01:02:40+00:00"
+ "live_at": "2026-12-22T01:54:59+00:00"
 }

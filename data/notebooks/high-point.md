@@ -27,9 +27,9 @@ Jalen Pierce edits The High Point Examiner and reviews Panthers basketball like 
 
 ## Barometer
 
-**69 of 100, buoyant.** Record 13-1 (0-0 in conference), streak L1, last five WWWWL.
+**73 of 100, buoyant.** Record 14-1 (0-0 in conference), streak W1, last five WWWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Jalen editorializes: 72% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Jalen editorializes: 74% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Jalen Pierce edits The High Point Examiner and reviews Panthers basketball like 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -108,3 +108,5 @@ Jalen Pierce edits The High Point Examiner and reviews Panthers basketball like 
 - 2026-12-19: L 74-113 at LSU Tigers. Barometer 69 (buoyant). <!-- g:401920419 -->
 - 2026-12-19: Social recap posted (L 74-113 vs LSU Tigers): https://hardwoodbricks.com/bigsouth/games/401920419.html <!-- post:401920419:recap -->
 - 2026-12-20: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401920420.html <!-- post:401920420:preview -->
+- 2026-12-22: W 88-66 vs Loyola Maryland Greyhounds. Barometer 73 (buoyant). <!-- g:401920420 -->
+- 2026-12-22: Social recap posted (W 88-66 vs Loyola Maryland Greyhounds): https://hardwoodbricks.com/bigsouth/games/401920420.html <!-- post:401920420:recap -->

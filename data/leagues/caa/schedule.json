@@ -6882,7 +6882,7 @@
     "key": "hofstra",
     "name": "Hofstra Pride",
     "abbr": "HOF",
-    "score": 27,
+    "score": 66,
     "winner": null
    },
    "away": {
@@ -6890,13 +6890,13 @@
     "key": null,
     "name": "Bucknell Bison",
     "abbr": "BUCK",
-    "score": 28,
+    "score": 71,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "1:05 - 2nd"
   },
   {
    "game_id": "401924725",
@@ -6932,7 +6932,7 @@
     "key": "monmouth",
     "name": "Monmouth Hawks",
     "abbr": "MONM",
-    "score": 37,
+    "score": 66,
     "winner": null
    },
    "away": {
@@ -6940,13 +6940,13 @@
     "key": null,
     "name": "Cornell Big Red",
     "abbr": "COR",
-    "score": 35,
+    "score": 64,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "1:45 - 2nd"
   },
   {
    "game_id": "401918460",
@@ -12129,5 +12129,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-22T00:58:30+00:00"
+ "live_at": "2026-12-22T01:51:28+00:00"
 }

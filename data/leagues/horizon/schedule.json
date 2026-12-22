@@ -6006,7 +6006,7 @@
     "key": null,
     "name": "Pittsburgh Panthers",
     "abbr": "PITT",
-    "score": 27,
+    "score": 71,
     "winner": null
    },
    "away": {
@@ -6014,13 +6014,13 @@
     "key": "cleveland-state",
     "name": "Cleveland State Vikings",
     "abbr": "CLE",
-    "score": 14,
+    "score": 37,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "5:27 - 1st"
+   "detail": "7:56 - 2nd"
   },
   {
    "game_id": "401928810",
@@ -6051,7 +6051,7 @@
     "key": null,
     "name": "South Dakota State Jackrabbits",
     "abbr": "SDST",
-    "score": null,
+    "score": 22,
     "winner": null
    },
    "away": {
@@ -6059,13 +6059,13 @@
     "key": "green-bay",
     "name": "Green Bay Phoenix",
     "abbr": "GB",
-    "score": null,
+    "score": 15,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": "",
+   "live": true,
+   "detail": "9:32 - 1st",
    "corrected": {
     "why": "Green Bay at South Dakota State, Dec. 21, 2026, is played at the Sanford Pentagon in Sioux Falls, not First Bank & Trust Arena in Brookings. Flagged by AAO News Service, Dec. 19.",
     "source": "https://www.sanfordsports.com/events/sdsu-vs-green-bay-mbb"
@@ -10834,5 +10834,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-22T00:35:32+00:00"
+ "live_at": "2026-12-22T01:31:47+00:00"
 }

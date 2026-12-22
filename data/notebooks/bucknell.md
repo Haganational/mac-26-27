@@ -27,9 +27,9 @@ Pete Lindqvist edits The Lewisburg Ledger and follows the Bison as closely as th
 
 ## Barometer
 
-**57 of 100, steady.** Record 4-9 (0-0 in conference), streak W3, last five LLWWW.
+**66 of 100, buoyant.** Record 5-9 (0-0 in conference), streak W4, last five LWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Pete editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Pete editorializes: 70% of stories right now.
 
 ## School and town
 
@@ -102,3 +102,4 @@ Pete Lindqvist edits The Lewisburg Ledger and follows the Bison as closely as th
 - 2026-12-19: W 101-45 vs Immaculata Mighty Macs. Barometer 57 (steady). <!-- g:401924942 -->
 - 2026-12-19: Social recap posted (W 101-45 vs Immaculata Mighty Macs): https://hardwoodbricks.com/patriot/games/401924942.html <!-- post:401924942:recap -->
 - 2026-12-20: Social preview posted: https://hardwoodbricks.com/caa/games/401924943.html <!-- post:401924943:preview -->
+- 2026-12-22: W 72-68 at Hofstra Pride. Barometer 66 (buoyant). <!-- g:401924943 -->

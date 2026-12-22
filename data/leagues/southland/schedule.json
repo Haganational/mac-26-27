@@ -5386,7 +5386,7 @@
     "key": "east-texas-am",
     "name": "East Texas A&M Lions",
     "abbr": "ETAM",
-    "score": 29,
+    "score": 49,
     "winner": null
    },
    "away": {
@@ -5394,13 +5394,13 @@
     "key": "mcneese",
     "name": "McNeese Cowboys",
     "abbr": "MCN",
-    "score": 27,
+    "score": 54,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "2:53 - 1st"
+   "detail": "9:51 - 2nd"
   },
   {
    "game_id": "401925018",
@@ -5427,7 +5427,7 @@
     "key": "utrgv",
     "name": "UT Rio Grande Valley Vaqueros",
     "abbr": "RGV",
-    "score": 12,
+    "score": 45,
     "winner": null
    },
    "away": {
@@ -5435,13 +5435,13 @@
     "key": "lamar",
     "name": "Lamar Cardinals",
     "abbr": "LAM",
-    "score": 17,
+    "score": 39,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "7:39 - 1st"
+   "detail": "15:07 - 2nd"
   },
   {
    "game_id": "401920823",
@@ -5472,7 +5472,7 @@
     "key": "northwestern-state",
     "name": "Northwestern State Demons",
     "abbr": "NWST",
-    "score": 29,
+    "score": 57,
     "winner": null
    },
    "away": {
@@ -5480,13 +5480,13 @@
     "key": "southeastern-louisiana",
     "name": "SE Louisiana Lions",
     "abbr": "SELA",
-    "score": 12,
+    "score": 35,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "7:22 - 1st"
+   "detail": "11:51 - 2nd"
   },
   {
    "game_id": "401925093",
@@ -5517,7 +5517,7 @@
     "key": "texas-am-cc",
     "name": "Texas A&M-Corpus Christi Islanders",
     "abbr": "AMCC",
-    "score": 0,
+    "score": 36,
     "winner": null
    },
    "away": {
@@ -5525,13 +5525,13 @@
     "key": "stephen-f-austin",
     "name": "Stephen F. Austin Lumberjacks",
     "abbr": "SFA",
-    "score": 3,
+    "score": 34,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "18:22 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401919054",
@@ -10437,5 +10437,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-22T01:06:24+00:00"
+ "live_at": "2026-12-22T01:58:15+00:00"
 }

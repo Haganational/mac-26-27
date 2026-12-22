@@ -5602,21 +5602,21 @@
     "key": null,
     "name": "Hofstra Pride",
     "abbr": "HOF",
-    "score": 32,
-    "winner": null
+    "score": 68,
+    "winner": false
    },
    "away": {
     "espn_id": "2083",
     "key": "bucknell",
     "name": "Bucknell Bison",
     "abbr": "BUCK",
-    "score": 51,
-    "winner": null
+    "score": 72,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "13:17 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911247",
@@ -5647,21 +5647,21 @@
     "key": null,
     "name": "Richmond Spiders",
     "abbr": "RICH",
-    "score": 70,
-    "winner": null
+    "score": 100,
+    "winner": true
    },
    "away": {
     "espn_id": "322",
     "key": "lafayette",
     "name": "Lafayette Leopards",
     "abbr": "LAF",
-    "score": 57,
-    "winner": null
+    "score": 76,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "10:47 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920420",
@@ -5697,21 +5697,21 @@
     "key": null,
     "name": "High Point Panthers",
     "abbr": "HPU",
-    "score": 61,
-    "winner": null
+    "score": 88,
+    "winner": true
    },
    "away": {
     "espn_id": "2352",
     "key": "loyola-md",
     "name": "Loyola Maryland Greyhounds",
     "abbr": "L-MD",
-    "score": 49,
-    "winner": null
+    "score": 66,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "12:25 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401918082",
@@ -9579,5 +9579,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-22T01:15:47+00:00"
+ "live_at": "2026-12-22T02:06:18+00:00"
 }
