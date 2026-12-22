@@ -4716,7 +4716,7 @@
     "key": null,
     "name": "James Madison Dukes",
     "abbr": "JMU",
-    "score": 19,
+    "score": 51,
     "winner": null
    },
    "away": {
@@ -4724,13 +4724,13 @@
     "key": "coppin-state",
     "name": "Coppin State Eagles",
     "abbr": "COPP",
-    "score": 10,
+    "score": 34,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "11:36 - 1st"
+   "detail": "13:28 - 2nd"
   },
   {
    "game_id": "401925844",
@@ -4761,7 +4761,7 @@
     "key": null,
     "name": "Liberty Flames",
     "abbr": "LIB",
-    "score": null,
+    "score": 10,
     "winner": null
    },
    "away": {
@@ -4769,13 +4769,13 @@
     "key": "umes",
     "name": "Maryland Eastern Shore Hawks",
     "abbr": "UMES",
-    "score": null,
+    "score": 5,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:31 - 1st"
   },
   {
    "game_id": "401921823",
@@ -4806,7 +4806,7 @@
     "key": null,
     "name": "South Carolina Gamecocks",
     "abbr": "SC",
-    "score": null,
+    "score": 27,
     "winner": null
    },
    "away": {
@@ -4814,13 +4814,13 @@
     "key": "nc-central",
     "name": "North Carolina Central Eagles",
     "abbr": "NCCU",
-    "score": null,
+    "score": 10,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "12:00 - 1st"
   },
   {
    "game_id": "401925903",
@@ -7574,5 +7574,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-22T20:20:25+00:00"
+ "live_at": "2026-12-22T21:17:34+00:00"
 }

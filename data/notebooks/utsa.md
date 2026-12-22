@@ -27,9 +27,9 @@ Ximena Salazar grew up on the South Side of San Antonio and coached high school 
 
 ## Barometer
 
-**43 of 100, testy.** Record 5-7 (0-0 in conference), streak W1, last five LLLLW.
+**51 of 100, steady.** Record 6-7 (0-0 in conference), streak W2, last five LLLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Ximena editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Ximena editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -71,7 +71,7 @@ Ximena Salazar grew up on the South Side of San Antonio and coached high school 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -106,3 +106,5 @@ Ximena Salazar grew up on the South Side of San Antonio and coached high school 
 - 2026-12-16: W 85-55 vs Our Lady of the Lake Saints. Barometer 43 (testy). <!-- g:401929622 -->
 - 2026-12-16: Social recap posted (W 85-55 vs Our Lady of the Lake Saints): https://hardwoodbricks.com/american/games/401929622.html <!-- post:401929622:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/american/games/401929623.html <!-- post:401929623:preview -->
+- 2026-12-22: W 107-62 vs Huston Tillotson Rams. Barometer 51 (steady). <!-- g:401929623 -->
+- 2026-12-22: Social recap posted (W 107-62 vs Huston Tillotson Rams): https://hardwoodbricks.com/american/games/401929623.html <!-- post:401929623:recap -->

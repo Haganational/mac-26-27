@@ -5000,7 +5000,7 @@
     "key": "cal-state-fullerton",
     "name": "Cal State Fullerton Titans",
     "abbr": "CSUF",
-    "score": null,
+    "score": 46,
     "winner": null
    },
    "away": {
@@ -5008,13 +5008,13 @@
     "key": null,
     "name": "Grace (CA) Talons",
     "abbr": "GRCU",
-    "score": null,
+    "score": 14,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "1:46 - 1st"
   },
   {
    "game_id": "401917584",
@@ -10461,5 +10461,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-22T20:40:39+00:00"
 }
