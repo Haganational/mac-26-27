@@ -5386,7 +5386,7 @@
     "key": "east-texas-am",
     "name": "East Texas A&M Lions",
     "abbr": "ETAM",
-    "score": null,
+    "score": 29,
     "winner": null
    },
    "away": {
@@ -5394,13 +5394,13 @@
     "key": "mcneese",
     "name": "McNeese Cowboys",
     "abbr": "MCN",
-    "score": null,
+    "score": 27,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "2:53 - 1st"
   },
   {
    "game_id": "401925018",
@@ -5427,7 +5427,7 @@
     "key": "utrgv",
     "name": "UT Rio Grande Valley Vaqueros",
     "abbr": "RGV",
-    "score": null,
+    "score": 12,
     "winner": null
    },
    "away": {
@@ -5435,13 +5435,13 @@
     "key": "lamar",
     "name": "Lamar Cardinals",
     "abbr": "LAM",
-    "score": null,
+    "score": 17,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:39 - 1st"
   },
   {
    "game_id": "401920823",
@@ -5472,7 +5472,7 @@
     "key": "northwestern-state",
     "name": "Northwestern State Demons",
     "abbr": "NWST",
-    "score": null,
+    "score": 29,
     "winner": null
    },
    "away": {
@@ -5480,13 +5480,13 @@
     "key": "southeastern-louisiana",
     "name": "SE Louisiana Lions",
     "abbr": "SELA",
-    "score": null,
+    "score": 12,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:22 - 1st"
   },
   {
    "game_id": "401925093",
@@ -5517,7 +5517,7 @@
     "key": "texas-am-cc",
     "name": "Texas A&M-Corpus Christi Islanders",
     "abbr": "AMCC",
-    "score": null,
+    "score": 0,
     "winner": null
    },
    "away": {
@@ -5525,13 +5525,13 @@
     "key": "stephen-f-austin",
     "name": "Stephen F. Austin Lumberjacks",
     "abbr": "SFA",
-    "score": null,
+    "score": 3,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "18:22 - 1st"
   },
   {
    "game_id": "401919054",
@@ -10437,5 +10437,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-21T19:28:05+00:00"
+ "live_at": "2026-12-22T01:06:24+00:00"
 }

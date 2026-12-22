@@ -5267,7 +5267,7 @@
     "key": null,
     "name": "Wichita State Shockers",
     "abbr": "WICH",
-    "score": 7,
+    "score": 30,
     "winner": null
    },
    "away": {
@@ -5275,13 +5275,13 @@
     "key": "jacksonville-state",
     "name": "Jacksonville State Gamecocks",
     "abbr": "JXST",
-    "score": 4,
+    "score": 34,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "17:05 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401926791",
@@ -5312,7 +5312,7 @@
     "key": "kennesaw-state",
     "name": "Kennesaw State Owls",
     "abbr": "KENN",
-    "score": 12,
+    "score": 65,
     "winner": null
    },
    "away": {
@@ -5320,13 +5320,13 @@
     "key": null,
     "name": "Reinhardt Eagles",
     "abbr": "RHDT",
-    "score": 0,
+    "score": 18,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "17:19 - 1st"
+   "detail": "18:37 - 2nd"
   },
   {
    "game_id": "401942284",
@@ -9232,5 +9232,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-22T00:07:06+00:00"
+ "live_at": "2026-12-22T01:01:01+00:00"
 }

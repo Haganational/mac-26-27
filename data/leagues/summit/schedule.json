@@ -5242,7 +5242,7 @@
     "key": "south-dakota-state",
     "name": "South Dakota State Jackrabbits",
     "abbr": "SDST",
-    "score": null,
+    "score": 2,
     "winner": null
    },
    "away": {
@@ -5250,13 +5250,13 @@
     "key": null,
     "name": "Green Bay Phoenix",
     "abbr": "GB",
-    "score": null,
+    "score": 2,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": "",
+   "live": true,
+   "detail": "18:48 - 1st",
    "corrected": {
     "why": "Green Bay at South Dakota State, Dec. 21, 2026, is played at the Sanford Pentagon in Sioux Falls, not First Bank & Trust Arena in Brookings. Flagged by AAO News Service, Dec. 19.",
     "source": "https://www.sanfordsports.com/events/sdsu-vs-green-bay-mbb"
@@ -8224,5 +8224,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-21T22:16:09+00:00"
+ "live_at": "2026-12-22T01:08:16+00:00"
 }

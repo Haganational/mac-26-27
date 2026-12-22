@@ -6141,7 +6141,7 @@
     "key": null,
     "name": "Florida Gators",
     "abbr": "FLA",
-    "score": 35,
+    "score": 78,
     "winner": null
    },
    "away": {
@@ -6149,13 +6149,13 @@
     "key": "florida-am",
     "name": "Florida A&M Rattlers",
     "abbr": "FAMU",
-    "score": 11,
+    "score": 38,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "7:54 - 1st"
+   "detail": "11:29 - 2nd"
   },
   {
    "game_id": "401906874",
@@ -6186,7 +6186,7 @@
     "key": null,
     "name": "Texas Longhorns",
     "abbr": "TEX",
-    "score": null,
+    "score": 24,
     "winner": null
    },
    "away": {
@@ -6194,13 +6194,13 @@
     "key": "prairie-view",
     "name": "Prairie View A&M Panthers",
     "abbr": "PV",
-    "score": null,
+    "score": 19,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:34 - 1st"
   },
   {
    "game_id": "401918965",
@@ -10961,5 +10961,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-22T00:24:34+00:00"
+ "live_at": "2026-12-22T01:20:31+00:00"
 }

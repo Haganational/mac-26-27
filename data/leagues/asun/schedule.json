@@ -4797,7 +4797,7 @@
     "key": "fgcu",
     "name": "Florida Gulf Coast Eagles",
     "abbr": "FGCU",
-    "score": null,
+    "score": 19,
     "winner": null
    },
    "away": {
@@ -4805,13 +4805,13 @@
     "key": null,
     "name": "Abilene Christian Wildcats",
     "abbr": "ACU",
-    "score": null,
+    "score": 12,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "5:58 - 1st"
   },
   {
    "game_id": "401917910",
@@ -4838,7 +4838,7 @@
     "key": null,
     "name": "West Georgia Wolves",
     "abbr": "WGA",
-    "score": null,
+    "score": 28,
     "winner": null
    },
    "away": {
@@ -4846,13 +4846,13 @@
     "key": "queens",
     "name": "Queens University Royals",
     "abbr": "QUC",
-    "score": null,
+    "score": 27,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "6:30 - 1st"
   },
   {
    "game_id": "401922244",
@@ -4883,7 +4883,7 @@
     "key": "stetson",
     "name": "Stetson Hatters",
     "abbr": "STET",
-    "score": null,
+    "score": 23,
     "winner": null
    },
    "away": {
@@ -4891,13 +4891,13 @@
     "key": null,
     "name": "Tarleton State Texans",
     "abbr": "TAR",
-    "score": null,
+    "score": 32,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:35 - 1st"
   },
   {
    "game_id": "401922257",
@@ -4928,7 +4928,7 @@
     "key": null,
     "name": "North Alabama Lions",
     "abbr": "UNA",
-    "score": null,
+    "score": 14,
     "winner": null
    },
    "away": {
@@ -4936,13 +4936,13 @@
     "key": "west-florida",
     "name": "West Florida Argonauts",
     "abbr": "UWF",
-    "score": null,
+    "score": 17,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:54 - 1st"
   },
   {
    "game_id": "401917958",
@@ -8339,5 +8339,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-21T21:37:14+00:00"
+ "live_at": "2026-12-22T00:34:11+00:00"
 }

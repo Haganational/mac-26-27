@@ -7479,7 +7479,7 @@
     "key": "george-washington",
     "name": "George Washington Revolutionaries",
     "abbr": "GW",
-    "score": 21,
+    "score": 52,
     "winner": null
    },
    "away": {
@@ -7487,13 +7487,13 @@
     "key": null,
     "name": "Utah State Aggies",
     "abbr": "USU",
-    "score": 17,
+    "score": 53,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "11:42 - 1st"
+   "detail": "12:49 - 2nd"
   },
   {
    "game_id": "401911247",
@@ -7524,7 +7524,7 @@
     "key": "richmond",
     "name": "Richmond Spiders",
     "abbr": "RICH",
-    "score": null,
+    "score": 48,
     "winner": null
    },
    "away": {
@@ -7532,13 +7532,13 @@
     "key": null,
     "name": "Lafayette Leopards",
     "abbr": "LAF",
-    "score": null,
+    "score": 36,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401925778",
@@ -13182,5 +13182,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-21T23:51:41+00:00"
+ "live_at": "2026-12-22T00:45:19+00:00"
 }
