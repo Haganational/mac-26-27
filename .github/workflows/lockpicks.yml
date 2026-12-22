@@ -1,0 +1,49 @@
+name: Lock picks
+
+# Locks today's Tops and Bottoms card at 7:30 AM Eastern and pushes it at once (Dec 22 2026).
+# collect.yml used to be the only locker, and it commits data/ at the end of a run that now takes 50 to 100
+# minutes, so the card reached main after the 8:06 AM Lock Call build three mornings out of four.
+# heartbeat.yml starts this at 7:30 ET; the crons are the backup (11:31 UTC covers daylight time and is a
+# no-op in winter, when 7:30 ET is 12:30 UTC). A card is written once and never re-picked, so extra runs do nothing.
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "31 11 * * *"
+    - cron: "31,46 12 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lockpicks
+  cancel-in-progress: false
+
+jobs:
+  lock:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Lock today's card and push it
+        run: |
+          git config user.name "mac-collector"
+          git config user.email "mac-collector@users.noreply.github.com"
+          for try in 1 2 3; do
+            git fetch -q origin main && git reset -q --hard FETCH_HEAD
+            python -m mac.tops lock
+            git add data/tops
+            if git diff --cached --quiet; then echo "nothing to lock (too early, or the card is already on main)"; exit 0; fi
+            git commit -q -m "data: lock picks $(TZ=America/New_York date +%Y-%m-%d)"
+            if git push origin HEAD:main; then echo "card pushed"; exit 0; fi
+            echo "push rejected (try $try); main moved, checking again"
+            sleep 5
+          done
+          echo "::error::could not push the card after 3 tries"; exit 1

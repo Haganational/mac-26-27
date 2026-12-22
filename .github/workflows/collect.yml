@@ -72,7 +72,22 @@ jobs:
         # Early, so the lock rides this run's deploy instead of waiting out the edition loop. Once a day; a no-op otherwise.
         if: ${{ !(github.event_name == 'push' || inputs.mode == 'notes') }}
         continue-on-error: true
-        run: python -m mac.tops
+        run: |
+          # Dec 22 2026: runs now take 50 to 100 minutes and data/ is only committed at the end, so a card locked
+          # here at 7:31 reached main at 8:38 and the 8:06 Lock Call had no picks (late 3 mornings of 4).
+          # Push the card and grades now. lockpicks.yml may have locked already: take its card first, and if it
+          # wins the push while we lock, drop ours and take main's (the hub step re-grades).
+          git pull -q --ff-only origin main || echo "::warning::could not fast-forward before the lock"
+          python -m mac.tops
+          git config user.name "mac-collector"
+          git config user.email "mac-collector@users.noreply.github.com"
+          git add data/tops
+          if git diff --cached --quiet; then echo "no card or grade changes"; exit 0; fi
+          git commit -q -m "data: tops $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push origin HEAD:main || {
+            git fetch -q origin main
+            git rebase FETCH_HEAD && git push origin HEAD:main || { git rebase --abort 2>/dev/null; git reset -q --hard FETCH_HEAD; echo "::warning::took main's tops data instead"; }
+          }
       - name: Refresh schedule, snapshot lines, render site
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
@@ -150,6 +165,15 @@ jobs:
         continue-on-error: true
         run: |
           if [ "$(date -u +%H)" = "12" ] || [ ! -f data/awards/latest.json ]; then python -m mac.awards build; fi
+      - name: Pick up a card locked while this run was going
+        # The hub step below locks a card if it sees none. A run that started before 7:30 AM ET would then write a
+        # second card next to the one lockpicks.yml (or a newer run) already pushed, and the data commit could not
+        # rebase. Take main's data/tops first; the hub step re-grades on top of it.
+        if: ${{ !(github.event_name == 'push' || inputs.mode == 'notes') }}
+        continue-on-error: true
+        run: |
+          git fetch -q origin main
+          git checkout FETCH_HEAD -- data/tops
       - name: All-conference front page (hardwoodbricks.com/)
         # After the editions, so the hub shows every conference's latest games.
         continue-on-error: true
