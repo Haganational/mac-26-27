@@ -1,0 +1,211 @@
+{
+ "date": "2026-12-22",
+ "picked_at": "2026-12-22T09:23-05:00",
+ "ratings_as_of": "2026-12-22T12:31:02+00:00",
+ "base": {
+  "median_em": -2.42,
+  "sd_em": 13.850302167605726,
+  "avg_total": 149.0572093023256,
+  "teams": 365
+ },
+ "bigmid": {
+  "game_id": "401911833",
+  "tip": "2026-12-22T23:00Z",
+  "neutral": false,
+  "matchup": "W Carolina at Wofford",
+  "home": {
+   "name": "Wofford",
+   "rank": 221,
+   "adj_em": -5.99,
+   "conf": "24"
+  },
+  "away": {
+   "name": "W Carolina",
+   "rank": 202,
+   "adj_em": -3.98,
+   "conf": "24"
+  },
+  "home_spread": -1.5,
+  "total": 149.5,
+  "from": "line",
+  "model": {
+   "home_margin": 2.1,
+   "total": 154.1
+  },
+  "mid": 0.41,
+  "parts": {
+   "home": -0.26,
+   "away": -0.11,
+   "spread": 0.3,
+   "total": 0.04
+  },
+  "mid_rank": 1
+ },
+ "board": [
+  {
+   "game_id": "401911833",
+   "tip": "2026-12-22T23:00Z",
+   "neutral": false,
+   "matchup": "W Carolina at Wofford",
+   "home": {
+    "name": "Wofford",
+    "rank": 221,
+    "adj_em": -5.99,
+    "conf": "24"
+   },
+   "away": {
+    "name": "W Carolina",
+    "rank": 202,
+    "adj_em": -3.98,
+    "conf": "24"
+   },
+   "home_spread": -1.5,
+   "total": 149.5,
+   "from": "line",
+   "model": {
+    "home_margin": 2.1,
+    "total": 154.1
+   },
+   "mid": 0.41,
+   "parts": {
+    "home": -0.26,
+    "away": -0.11,
+    "spread": 0.3,
+    "total": 0.04
+   },
+   "mid_rank": 1
+  },
+  {
+   "game_id": "401924740",
+   "tip": "2026-12-23T00:00Z",
+   "neutral": false,
+   "matchup": "Temple at Princeton",
+   "home": {
+    "name": "Princeton",
+    "rank": 165,
+    "adj_em": -0.37,
+    "conf": "12"
+   },
+   "away": {
+    "name": "Temple",
+    "rank": 150,
+    "adj_em": 1.1,
+    "conf": "62"
+   },
+   "home_spread": 1.5,
+   "total": 146.5,
+   "from": "line",
+   "model": {
+    "home_margin": 2.4,
+    "total": 147.9
+   },
+   "mid": 0.49,
+   "parts": {
+    "home": 0.15,
+    "away": 0.25,
+    "spread": 0.3,
+    "total": -0.26
+   },
+   "mid_rank": 2
+  },
+  {
+   "game_id": "401911830",
+   "tip": "2026-12-23T00:00Z",
+   "neutral": false,
+   "matchup": "Furman at ETSU",
+   "home": {
+    "name": "ETSU",
+    "rank": 176,
+    "adj_em": -1.73,
+    "conf": "24"
+   },
+   "away": {
+    "name": "Furman",
+    "rank": 130,
+    "adj_em": 3.38,
+    "conf": "24"
+   },
+   "home_spread": -1.5,
+   "total": 147.5,
+   "from": "line",
+   "model": {
+    "home_margin": 0.0,
+    "total": 148.2
+   },
+   "mid": 0.54,
+   "parts": {
+    "home": 0.05,
+    "away": 0.42,
+    "spread": 0.3,
+    "total": -0.16
+   },
+   "mid_rank": 3
+  },
+  {
+   "game_id": "401921147",
+   "tip": "2026-12-23T00:00Z",
+   "neutral": false,
+   "matchup": "Elon at Radford",
+   "home": {
+    "name": "Radford",
+    "rank": 213,
+    "adj_em": -4.84,
+    "conf": "6"
+   },
+   "away": {
+    "name": "Elon",
+    "rank": 200,
+    "adj_em": -3.8,
+    "conf": "10"
+   },
+   "home_spread": 1.5,
+   "total": 143.5,
+   "from": "line",
+   "model": {
+    "home_margin": 2.8,
+    "total": 144.9
+   },
+   "mid": 0.66,
+   "parts": {
+    "home": -0.17,
+    "away": -0.1,
+    "spread": 0.3,
+    "total": -0.56
+   },
+   "mid_rank": 4
+  },
+  {
+   "game_id": "401917587",
+   "tip": "2026-12-22T22:00Z",
+   "neutral": false,
+   "matchup": "Portland at Long Beach St",
+   "home": {
+    "name": "Long Beach St",
+    "rank": 235,
+    "adj_em": -7.11,
+    "conf": "9"
+   },
+   "away": {
+    "name": "Portland",
+    "rank": 240,
+    "adj_em": -7.52,
+    "conf": "29"
+   },
+   "home_spread": -1.5,
+   "total": 144.5,
+   "from": "line",
+   "model": {
+    "home_margin": 3.9,
+    "total": 149.4
+   },
+   "mid": 0.74,
+   "parts": {
+    "home": -0.34,
+    "away": -0.37,
+    "spread": 0.3,
+    "total": -0.46
+   },
+   "mid_rank": 5
+  }
+ ]
+}
