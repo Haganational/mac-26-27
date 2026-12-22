@@ -4830,7 +4830,7 @@
     "key": "eastern-michigan",
     "name": "Eastern Michigan Eagles",
     "abbr": "EMU",
-    "score": null,
+    "score": 13,
     "winner": null
    },
    "away": {
@@ -4838,13 +4838,13 @@
     "key": null,
     "name": "Grace Christian Tigers",
     "abbr": "GCRU",
-    "score": null,
+    "score": 0,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "16:12 - 1st"
   },
   {
    "game_id": "401911061",
@@ -9884,5 +9884,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-21T17:53:39+00:00"
+ "live_at": "2026-12-21T23:38:43+00:00"
 }

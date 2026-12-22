@@ -7479,7 +7479,7 @@
     "key": "george-washington",
     "name": "George Washington Revolutionaries",
     "abbr": "GW",
-    "score": null,
+    "score": 21,
     "winner": null
    },
    "away": {
@@ -7487,13 +7487,13 @@
     "key": null,
     "name": "Utah State Aggies",
     "abbr": "USU",
-    "score": null,
+    "score": 17,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:42 - 1st"
   },
   {
    "game_id": "401911247",
@@ -13182,5 +13182,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-21T04:01:21+00:00"
+ "live_at": "2026-12-21T23:51:41+00:00"
 }

@@ -5768,8 +5768,8 @@
     "key": "san-francisco",
     "name": "San Francisco Dons",
     "abbr": "SF",
-    "score": 72,
-    "winner": null
+    "score": 77,
+    "winner": true
    },
    "away": {
     "espn_id": "202",
@@ -5777,12 +5777,12 @@
     "name": "Tulsa Golden Hurricane",
     "abbr": "TLSA",
     "score": 48,
-    "winner": null
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "1:26 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917583",
@@ -5809,7 +5809,7 @@
     "key": null,
     "name": "Boise State Broncos",
     "abbr": "BOIS",
-    "score": 20,
+    "score": 51,
     "winner": null
    },
    "away": {
@@ -5817,13 +5817,13 @@
     "key": "santa-clara",
     "name": "Santa Clara Broncos",
     "abbr": "SCU",
-    "score": 20,
+    "score": 54,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "9:08 - 1st"
+   "detail": "12:24 - 2nd"
   },
   {
    "game_id": "401924863",
@@ -9840,5 +9840,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-21T22:59:06+00:00"
+ "live_at": "2026-12-21T23:56:29+00:00"
 }

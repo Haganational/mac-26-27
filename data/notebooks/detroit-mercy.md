@@ -1,6 +1,6 @@
 # Nadia Haddad, The Detroit Standard
 
-_Detroit Mercy (Horizon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-21._
+_Detroit Mercy (Horizon). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-22._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Nadia Haddad grew up in Dearborn, the daughter of a Lebanese-American grocer and
 
 ## Barometer
 
-**43 of 100, testy.** Record 2-8 (1-1 in conference), streak W1, last five LLWLW.
+**37 of 100, testy.** Record 2-9 (1-1 in conference), streak L1, last five LWLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Nadia editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Nadia editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Nadia Haddad grew up in Dearborn, the daughter of a Lebanese-American grocer and
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 3
+- Social posts on their games: 4
 
 ## Log
 
@@ -100,3 +100,5 @@ Nadia Haddad grew up in Dearborn, the daughter of a Lebanese-American grocer and
 - 2026-12-13: W 90-66 vs Cleary University Cougars. Barometer 43 (testy). <!-- g:401928805 -->
 - 2026-12-14: Social recap posted (W 90-66 vs Cleary University Cougars): https://hardwoodbricks.com/horizon/games/401928805.html <!-- post:401928805:recap -->
 - 2026-12-20: Social preview posted: https://hardwoodbricks.com/horizon/games/401925735.html <!-- post:401925735:preview -->
+- 2026-12-21: L 74-106 at Michigan Wolverines. Barometer 37 (testy). <!-- g:401925735 -->
+- 2026-12-22: Social recap posted (L 74-106 vs Michigan Wolverines): https://hardwoodbricks.com/horizon/games/401925735.html <!-- post:401925735:recap -->

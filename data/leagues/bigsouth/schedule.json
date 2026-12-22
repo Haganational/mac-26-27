@@ -5308,7 +5308,7 @@
     "key": "high-point",
     "name": "High Point Panthers",
     "abbr": "HPU",
-    "score": null,
+    "score": 7,
     "winner": null
    },
    "away": {
@@ -5316,13 +5316,13 @@
     "key": null,
     "name": "Loyola Maryland Greyhounds",
     "abbr": "L-MD",
-    "score": null,
+    "score": 4,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "14:59 - 1st"
   },
   {
    "game_id": "401911387",
@@ -8896,5 +8896,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-21T22:19:26+00:00"
+ "live_at": "2026-12-22T00:16:22+00:00"
 }

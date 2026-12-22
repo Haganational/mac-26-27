@@ -1,6 +1,6 @@
 # Jess Rademacher, The Macomb Examiner
 
-_Western Illinois (OVC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-21._
+_Western Illinois (OVC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-22._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Jess Rademacher edits The Macomb Examiner and will tell you, correctly, that Mac
 
 ## Barometer
 
-**31 of 100, testy.** Record 3-11 (0-1 in conference), streak L2, last five LLWLL.
+**44 of 100, testy.** Record 4-11 (0-1 in conference), streak W1, last five LWLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Jess editorializes: 72% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Jess editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Jess Rademacher edits The Macomb Examiner and will tell you, correctly, that Mac
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -109,3 +109,5 @@ Jess Rademacher edits The Macomb Examiner and will tell you, correctly, that Mac
 - 2026-12-13: L 49-76 at Iowa Hawkeyes. Barometer 31 (testy). <!-- g:401920729 -->
 - 2026-12-14: Social recap posted (L 49-76 vs Iowa Hawkeyes): https://hardwoodbricks.com/ovc/games/401920729.html <!-- post:401920729:recap -->
 - 2026-12-20: Social preview posted: https://hardwoodbricks.com/ovc/games/401929051.html <!-- post:401929051:preview -->
+- 2026-12-21: W 112-71 vs East West Phantoms. Barometer 44 (testy). <!-- g:401929051 -->
+- 2026-12-22: Social recap posted (W 112-71 vs East West Phantoms): https://hardwoodbricks.com/ovc/games/401929051.html <!-- post:401929051:recap -->

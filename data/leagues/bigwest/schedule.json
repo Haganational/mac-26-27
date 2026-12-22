@@ -4956,7 +4956,7 @@
     "key": null,
     "name": "Purdue Boilermakers",
     "abbr": "PUR",
-    "score": null,
+    "score": 39,
     "winner": null
    },
    "away": {
@@ -4964,13 +4964,13 @@
     "key": "cal-baptist",
     "name": "California Baptist Lancers",
     "abbr": "CBU",
-    "score": null,
+    "score": 19,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "4:12 - 1st"
   },
   {
    "game_id": "401920438",
@@ -10498,5 +10498,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-21T05:35:15+00:00"
+ "live_at": "2026-12-21T23:48:06+00:00"
 }
