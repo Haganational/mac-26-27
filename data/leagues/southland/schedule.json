@@ -5427,21 +5427,21 @@
     "key": "utrgv",
     "name": "UT Rio Grande Valley Vaqueros",
     "abbr": "RGV",
-    "score": 61,
-    "winner": null
+    "score": 70,
+    "winner": false
    },
    "away": {
     "espn_id": "2320",
     "key": "lamar",
     "name": "Lamar Cardinals",
     "abbr": "LAM",
-    "score": 67,
-    "winner": null
+    "score": 72,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:44 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920823",
@@ -5517,21 +5517,21 @@
     "key": "texas-am-cc",
     "name": "Texas A&M-Corpus Christi Islanders",
     "abbr": "AMCC",
-    "score": 65,
-    "winner": null
+    "score": 81,
+    "winner": true
    },
    "away": {
     "espn_id": "2617",
     "key": "stephen-f-austin",
     "name": "Stephen F. Austin Lumberjacks",
     "abbr": "SFA",
-    "score": 53,
-    "winner": null
+    "score": 78,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "8:13 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401919054",
@@ -10437,5 +10437,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-22T02:46:39+00:00"
+ "live_at": "2026-12-22T03:51:49+00:00"
 }

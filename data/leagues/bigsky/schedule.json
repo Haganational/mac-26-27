@@ -5588,21 +5588,21 @@
     "key": "montana",
     "name": "Montana Grizzlies",
     "abbr": "MONT",
-    "score": 48,
-    "winner": null
+    "score": 97,
+    "winner": true
    },
    "away": {
     "espn_id": "531",
     "key": null,
     "name": "Providence (MT) Argonauts",
     "abbr": "PRMT",
-    "score": 22,
-    "winner": null
+    "score": 52,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401925885",
@@ -9991,5 +9991,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-22T02:45:15+00:00"
+ "live_at": "2026-12-22T03:49:26+00:00"
 }

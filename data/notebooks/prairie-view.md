@@ -27,9 +27,9 @@ Marcus Delane is a civil engineer who spent twenty years designing highway inter
 
 ## Barometer
 
-**41 of 100, testy.** Record 4-8 (0-0 in conference), streak W1, last five LWLLW.
+**35 of 100, testy.** Record 4-9 (0-0 in conference), streak L1, last five WLLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Marcus editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Marcus editorializes: 69% of stories right now.
 
 ## School and town
 
@@ -96,3 +96,4 @@ Marcus Delane is a civil engineer who spent twenty years designing highway inter
 - 2026-12-15: W 103-51 vs Texas College Steers. Barometer 41 (testy). <!-- g:401926121 -->
 - 2026-12-16: Social recap posted (W 103-51 vs Texas College Steers): https://hardwoodbricks.com/swac/games/401926121.html <!-- post:401926121:recap -->
 - 2026-12-20: Social preview posted: https://hardwoodbricks.com/swac/games/401906874.html <!-- post:401906874:preview -->
+- 2026-12-22: L 55-117 at Texas Longhorns. Barometer 35 (testy). <!-- g:401906874 -->

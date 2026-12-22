@@ -27,9 +27,9 @@ Lupe Archuleta taught high school Spanish and civics in Las Cruces for twelve ye
 
 ## Barometer
 
-**52 of 100, steady.** Record 4-8 (0-0 in conference), streak W2, last five WLLWW.
+**63 of 100, steady.** Record 5-8 (0-0 in conference), streak W3, last five LLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Lupe editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Lupe editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -106,3 +106,4 @@ Lupe Archuleta taught high school Spanish and civics in Las Cruces for twelve ye
 - 2026-12-18: W 115-55 vs Southwest Mustangs. Barometer 52 (steady). <!-- g:401928792 -->
 - 2026-12-18: Social recap posted (W 115-55 vs Southwest Mustangs): https://hardwoodbricks.com/cusa/games/401928792.html <!-- post:401928792:recap -->
 - 2026-12-20: Social preview posted: https://hardwoodbricks.com/cusa/games/401942284.html <!-- post:401942284:preview -->
+- 2026-12-22: W 121-56 vs Nelson American Indian Warriors. Barometer 63 (steady). <!-- g:401942284 -->

@@ -104,3 +104,4 @@ Jean-Luc Fontenot has measured every season of his life in crawfish boils. He ra
 - 2026-12-20: Social recap posted (W 73-70 vs Northwestern State): https://hardwoodbricks.com/southland/games/401925035.html <!-- post:401925035:recap -->
 - 2026-12-20: Social preview posted: https://hardwoodbricks.com/southland/games/401920987.html <!-- post:401920987:preview -->
 - 2026-12-22: W 78-69 at East Texas A&M. Barometer 86 (giddy). <!-- g:401920987 -->
+- 2026-12-22: Social recap posted (W 78-69 vs East Texas A&M): https://hardwoodbricks.com/southland/games/401920987.html <!-- post:401920987:recap -->

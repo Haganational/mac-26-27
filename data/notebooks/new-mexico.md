@@ -27,9 +27,9 @@ Mateo Sandoval grew up in the South Valley, roasting green chile with his uncles
 
 ## Barometer
 
-**60 of 100, steady.** Record 8-3 (0-0 in conference), streak L1, last five WWWWL.
+**63 of 100, steady.** Record 9-3 (0-0 in conference), streak W1, last five WWWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Mateo editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Mateo editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Mateo Sandoval grew up in the South Valley, roasting green chile with his uncles
 ## What we've made about them
 
 - On MIDnight Weave, 2026-11-16: *She's Over There (Pilot)* (https://youtu.be/P8L3A3wDqgM)
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -102,3 +102,5 @@ Mateo Sandoval grew up in the South Valley, roasting green chile with his uncles
 - 2026-12-19: L 79-88 at UC Irvine Anteaters. Barometer 60 (steady). <!-- g:401929626 -->
 - 2026-12-19: Social recap posted (L 79-88 vs UC Irvine Anteaters): https://hardwoodbricks.com/mw/games/401929626.html <!-- post:401929626:recap -->
 - 2026-12-20: Social preview posted: https://hardwoodbricks.com/mw/games/401929194.html <!-- post:401929194:preview -->
+- 2026-12-22: W 83-79 vs (neutral) Oregon State Beavers. Barometer 63 (steady). <!-- g:401929194 -->
+- 2026-12-22: Social recap posted (W 83-79 vs Oregon State Beavers): https://hardwoodbricks.com/mw/games/401929194.html <!-- post:401929194:recap -->
