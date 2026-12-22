@@ -7036,21 +7036,21 @@
     "key": "tulane",
     "name": "Tulane Green Wave",
     "abbr": "TULN",
-    "score": null,
-    "winner": null
+    "score": 88,
+    "winner": false
    },
    "away": {
     "espn_id": "98",
     "key": null,
     "name": "Western Kentucky Hilltoppers",
     "abbr": "WKU",
-    "score": null,
-    "winner": null
+    "score": 93,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "11:48 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401929623",
@@ -7081,7 +7081,7 @@
     "key": "utsa",
     "name": "UTSA Roadrunners",
     "abbr": "UTSA",
-    "score": null,
+    "score": 96,
     "winner": null
    },
    "away": {
@@ -7089,13 +7089,13 @@
     "key": null,
     "name": "Huston Tillotson Rams",
     "abbr": "HTU",
-    "score": null,
+    "score": 55,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "7:38 - 1st"
+   "detail": "2:56 - 2nd"
   },
   {
    "game_id": "401925836",
@@ -7126,7 +7126,7 @@
     "key": "north-texas",
     "name": "North Texas Mean Green",
     "abbr": "UNT",
-    "score": null,
+    "score": 49,
     "winner": null
    },
    "away": {
@@ -7134,13 +7134,13 @@
     "key": null,
     "name": "Southwest Mustangs",
     "abbr": "USW",
-    "score": null,
+    "score": 21,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "2:21 - 1st"
   },
   {
    "game_id": "401921103",
@@ -7171,7 +7171,7 @@
     "key": "rice",
     "name": "Rice Owls",
     "abbr": "RICE",
-    "score": null,
+    "score": 24,
     "winner": null
    },
    "away": {
@@ -7179,13 +7179,13 @@
     "key": null,
     "name": "Texas Southern Tigers",
     "abbr": "TXSO",
-    "score": null,
+    "score": 26,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "5:10 - 1st"
   },
   {
    "game_id": "401921164",
@@ -12375,5 +12375,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-22T19:47:27+00:00"
 }

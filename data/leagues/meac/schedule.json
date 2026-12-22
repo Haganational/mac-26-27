@@ -4716,7 +4716,7 @@
     "key": null,
     "name": "James Madison Dukes",
     "abbr": "JMU",
-    "score": null,
+    "score": 19,
     "winner": null
    },
    "away": {
@@ -4724,13 +4724,13 @@
     "key": "coppin-state",
     "name": "Coppin State Eagles",
     "abbr": "COPP",
-    "score": null,
+    "score": 10,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:36 - 1st"
   },
   {
    "game_id": "401925844",
@@ -7573,5 +7573,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-22T20:20:25+00:00"
 }

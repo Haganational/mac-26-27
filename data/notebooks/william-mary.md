@@ -27,9 +27,9 @@ Sir Alistair Finch was born in Leicester to an Indian family, moved to Virginia 
 
 ## Barometer
 
-**52 of 100, steady.** Record 8-5 (0-0 in conference), streak W1, last five LWLLW.
+**59 of 100, steady.** Record 9-5 (0-0 in conference), streak W2, last five WLLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Sir editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Sir editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Sir Alistair Finch was born in Leicester to an Indian family, moved to Virginia 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -107,3 +107,5 @@ Sir Alistair Finch was born in Leicester to an Indian family, moved to Virginia 
 - 2026-12-19: W 96-87 at Richmond Spiders. Barometer 52 (steady). <!-- g:401911246 -->
 - 2026-12-19: Social recap posted (W 96-87 vs Richmond Spiders): https://hardwoodbricks.com/a10/games/401911246.html <!-- post:401911246:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401918460.html <!-- post:401918460:preview -->
+- 2026-12-22: W 88-80 vs Coastal Carolina Chanticleers. Barometer 59 (steady). <!-- g:401918460 -->
+- 2026-12-22: Social recap posted (W 88-80 vs Coastal Carolina Chanticleers): https://hardwoodbricks.com/sunbelt/games/401918460.html <!-- post:401918460:recap -->

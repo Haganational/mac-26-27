@@ -6374,7 +6374,7 @@
     "key": null,
     "name": "New Hampshire Wildcats",
     "abbr": "UNH",
-    "score": null,
+    "score": 53,
     "winner": null
    },
    "away": {
@@ -6382,13 +6382,13 @@
     "key": "fairfield",
     "name": "Fairfield Stags",
     "abbr": "FAIR",
-    "score": null,
+    "score": 62,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "14:22 - 1st"
+   "detail": "5:13 - 2nd"
   },
   {
    "game_id": "401921807",
@@ -6419,7 +6419,7 @@
     "key": null,
     "name": "Kentucky Wildcats",
     "abbr": "UK",
-    "score": null,
+    "score": 56,
     "winner": null
    },
    "away": {
@@ -6427,13 +6427,13 @@
     "key": "sacred-heart",
     "name": "Sacred Heart Pioneers",
     "abbr": "SHU",
-    "score": null,
+    "score": 52,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "14:20 - 1st"
+   "detail": "11:51 - 2nd"
   },
   {
    "game_id": "401929619",
@@ -6464,7 +6464,7 @@
     "key": "saint-peters",
     "name": "Saint Peter's Peacocks",
     "abbr": "SPU",
-    "score": null,
+    "score": 72,
     "winner": null
    },
    "away": {
@@ -6472,13 +6472,13 @@
     "key": null,
     "name": "Kean Cougars",
     "abbr": "KEAN",
-    "score": null,
+    "score": 36,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "15:18 - 1st"
+   "detail": "7:59 - 2nd"
   },
   {
    "game_id": "401921751",
@@ -11497,5 +11497,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-22T19:32:23+00:00"
 }
