@@ -6145,7 +6145,7 @@
     "key": "iu-indy",
     "name": "IU Indianapolis Jaguars",
     "abbr": "IUIN",
-    "score": null,
+    "score": 3,
     "winner": null
    },
    "away": {
@@ -6153,13 +6153,13 @@
     "key": null,
     "name": "Charleston Southern Buccaneers",
     "abbr": "CHSO",
-    "score": null,
+    "score": 3,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "17:42 - 1st"
   },
   {
    "game_id": "401925759",
@@ -10834,5 +10834,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-22T04:22:28+00:00"
+ "live_at": "2026-12-22T17:06:18+00:00"
 }

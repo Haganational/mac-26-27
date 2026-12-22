@@ -6977,7 +6977,7 @@
     "key": "william-mary",
     "name": "William & Mary Tribe",
     "abbr": "W&M",
-    "score": null,
+    "score": 27,
     "winner": null
    },
    "away": {
@@ -6985,13 +6985,13 @@
     "key": null,
     "name": "Coastal Carolina Chanticleers",
     "abbr": "CCU",
-    "score": null,
+    "score": 26,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "8:35 - 1st"
   },
   {
    "game_id": "401921759",
@@ -12129,5 +12129,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-22T02:40:43+00:00"
+ "live_at": "2026-12-22T17:30:55+00:00"
 }

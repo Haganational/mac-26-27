@@ -5318,7 +5318,7 @@
     "key": "southeast-missouri",
     "name": "Southeast Missouri State Redhawks",
     "abbr": "SEMO",
-    "score": null,
+    "score": 32,
     "winner": null
    },
    "away": {
@@ -5326,13 +5326,13 @@
     "key": null,
     "name": "Saint Mary of the Woods Pomeroys",
     "abbr": "SMWC",
-    "score": null,
+    "score": 23,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401925778",
@@ -8551,5 +8551,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-22T03:59:59+00:00"
+ "live_at": "2026-12-22T17:46:05+00:00"
 }
