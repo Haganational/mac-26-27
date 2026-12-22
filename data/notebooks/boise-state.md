@@ -73,7 +73,7 @@ Boone Rourke spent ten summers as a seasonal ranger in the Idaho backcountry, wh
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -111,3 +111,4 @@ Boone Rourke spent ten summers as a seasonal ranger in the Idaho backcountry, wh
 - 2026-12-20: Social preview posted: https://hardwoodbricks.com/pac12/games/401917583.html <!-- post:401917583:preview -->
 - 2026-12-21: W 83-75 vs (neutral) Santa Clara Broncos. Barometer 74 (buoyant). <!-- g:401917583 -->
 - 2026-12-22: Social recap posted (W 83-75 vs Santa Clara Broncos): https://hardwoodbricks.com/pac12/games/401917583.html <!-- post:401917583:recap -->
+- 2026-12-22: Social preview posted: https://hardwoodbricks.com/mw/games/401929173.html <!-- post:401929173:preview -->
