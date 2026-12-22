@@ -1,0 +1,141 @@
+{
+ "date": "2026-12-22",
+ "locked_at": "2026-12-22T12:30+00:00",
+ "board": 72,
+ "picks": {
+  "merv": [
+   {
+    "kind": "total",
+    "game": "401911529",
+    "tip": "2026-12-23T03:00Z",
+    "matchup": "UC Davis Aggies at Seattle U Redhawks",
+    "side": "under",
+    "line": 142.5,
+    "label": "Under 142.5",
+    "why": "Model has it 7.5 under the total."
+   },
+   {
+    "kind": "side",
+    "game": "401909561",
+    "tip": "2026-12-23T00:00Z",
+    "matchup": "Stonehill Skyhawks at Boston College Eagles",
+    "side": "home",
+    "team": "Boston College Eagles",
+    "abbr": "BC",
+    "line": -23.5,
+    "label": "Boston College Eagles -23.5",
+    "why": "Third-stingiest defense on the board: 61.0 allowed a game."
+   }
+  ],
+  "leslie": [
+   {
+    "kind": "total",
+    "game": "401911478",
+    "tip": "2026-12-23T00:30Z",
+    "matchup": "UC San Diego Tritons at San Jos\u00e9 State Spartans",
+    "side": "over",
+    "line": 151.0,
+    "label": "Over 151",
+    "why": "Model has it 8.3 over the total."
+   },
+   {
+    "kind": "side",
+    "game": "401926139",
+    "tip": "2026-12-22T21:00Z",
+    "matchup": "UC Riverside Highlanders at UCLA Bruins",
+    "side": "home",
+    "team": "UCLA Bruins",
+    "abbr": "UCLA",
+    "line": -29.5,
+    "label": "UCLA Bruins -29.5",
+    "why": "Second-highest scoring team on the board: 91.3 a game."
+   }
+  ],
+  "brett": [
+   {
+    "kind": "side",
+    "game": "401916295",
+    "tip": "2026-12-23T00:00Z",
+    "matchup": "Fairleigh Dickinson Knights at Indiana Hoosiers",
+    "side": "away",
+    "team": "Fairleigh Dickinson Knights",
+    "abbr": "FDU",
+    "line": 36.5,
+    "label": "Fairleigh Dickinson Knights +36.5",
+    "why": "Model is 7.3 points off the number."
+   },
+   {
+    "kind": "side",
+    "game": "401918082",
+    "tip": "2026-12-22T19:00Z",
+    "matchup": "Colgate Raiders at Clemson Tigers",
+    "side": "away",
+    "team": "Colgate Raiders",
+    "abbr": "COLG",
+    "line": 14.5,
+    "label": "Colgate Raiders +14.5",
+    "why": "Model is 7.0 points off the number."
+   }
+  ],
+  "shark": [
+   {
+    "kind": "side",
+    "game": "401923314",
+    "tip": "2026-12-22T18:00Z",
+    "matchup": "Fairfield Stags at New Hampshire Wildcats",
+    "side": "home",
+    "team": "New Hampshire Wildcats",
+    "abbr": "UNH",
+    "line": 4.5,
+    "label": "New Hampshire Wildcats +4.5",
+    "why": "Home dog in the window. I like a building that owes me money."
+   },
+   {
+    "kind": "total",
+    "game": "401923314",
+    "tip": "2026-12-22T18:00Z",
+    "matchup": "Fairfield Stags at New Hampshire Wildcats",
+    "side": "over",
+    "line": 135.5,
+    "label": "Over 135.5",
+    "why": "The bingo hall switched callers. New guy has a cousin in the commissary. Over. That's all I can say."
+   }
+  ]
+ },
+ "column": {
+  "byline": "merv",
+  "by": "Merv Crutch",
+  "head": "Tops: The Shark. Bottoms: Merv.",
+  "paras": [
+   "My doctor says no more excitement. I told him I only bet defense.",
+   "Top of the night: The Shark, 1-1, -0.09 units. Somebody frame it.",
+   "Bottom of the barrel: Merv, 0-2, -2.00 units.",
+   "Yes, that was me at the bottom. We move.",
+   "Leslie had Oregon State Beavers +1.5 in the bag until with 40 seconds left. Then Tunde Vahlberg Fasasi hit a three-pointer.",
+   "My Under 148.5 died with 2:20 left on a layup. Sixty-one years and it still stings."
+  ],
+  "lines": [
+   {
+    "key": "merv",
+    "who": "Merv",
+    "text": "Under 142.5. Model has it 7.5 under the total. Nobody's scoring on anybody in my world. Boston College Eagles -23.5. Third-stingiest defense on the board: 61.0 allowed a game. Defense travels."
+   },
+   {
+    "key": "leslie",
+    "who": "Leslie",
+    "text": "Over 151. Model has it 8.3 over the total. Turn the scoreboard up, honey. UCLA Bruins -29.5. Second-highest scoring team on the board: 91.3 a game. Let 'em cook."
+   },
+   {
+    "key": "brett",
+    "who": "Brett",
+    "text": "Fairleigh Dickinson Knights +36.5. Model is 7.3 points off the number. The spreadsheet has spoken. Colgate Raiders +14.5. Model is 7.0 points off the number. The spreadsheet has spoken."
+   },
+   {
+    "key": "shark",
+    "who": "The Shark",
+    "text": "New Hampshire Wildcats +4.5. Home dog in the window. I like a building that owes me money. Over 135.5. The bingo hall switched callers. New guy has a cousin in the commissary. Over. That's all I can say."
+   }
+  ],
+  "close": "Season ledger: Brett leads at 35-29-2, +2.85 units."
+ }
+}
