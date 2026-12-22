@@ -6216,21 +6216,21 @@
     "key": null,
     "name": "Rice Owls",
     "abbr": "RICE",
-    "score": 68,
-    "winner": null
+    "score": 79,
+    "winner": false
    },
    "away": {
     "espn_id": "2640",
     "key": "texas-southern",
     "name": "Texas Southern Tigers",
     "abbr": "TXSO",
-    "score": 71,
-    "winner": null
+    "score": 83,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:16 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final/OT"
   },
   {
    "game_id": "401921040",
@@ -6261,21 +6261,21 @@
     "key": null,
     "name": "Louisiana Tech Bulldogs",
     "abbr": "LT",
-    "score": 39,
-    "winner": null
+    "score": 65,
+    "winner": true
    },
    "away": {
     "espn_id": "2296",
     "key": "jackson-state",
     "name": "Jackson State Tigers",
     "abbr": "JKST",
-    "score": 26,
-    "winner": null
+    "score": 52,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "11:51 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401916323",
@@ -6306,7 +6306,7 @@
     "key": null,
     "name": "Ohio State Buckeyes",
     "abbr": "OSU",
-    "score": 15,
+    "score": 64,
     "winner": null
    },
    "away": {
@@ -6314,13 +6314,13 @@
     "key": "mvsu",
     "name": "Mississippi Valley State Delta Devils",
     "abbr": "MVSU",
-    "score": 4,
+    "score": 39,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "12:07 - 1st"
+   "detail": "7:32 - 2nd"
   },
   {
    "game_id": "401909704",
@@ -10994,5 +10994,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-22T21:18:56+00:00"
+ "live_at": "2026-12-22T22:31:08+00:00"
 }

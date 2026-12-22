@@ -5000,7 +5000,7 @@
     "key": "cal-state-fullerton",
     "name": "Cal State Fullerton Titans",
     "abbr": "CSUF",
-    "score": 46,
+    "score": 108,
     "winner": null
    },
    "away": {
@@ -5008,13 +5008,13 @@
     "key": null,
     "name": "Grace (CA) Talons",
     "abbr": "GRCU",
-    "score": 14,
+    "score": 44,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_END_PERIOD",
    "completed": false,
    "live": true,
-   "detail": "1:46 - 1st"
+   "detail": "End of 2nd"
   },
   {
    "game_id": "401917584",
@@ -5045,7 +5045,7 @@
     "key": null,
     "name": "San Diego Toreros",
     "abbr": "USD",
-    "score": null,
+    "score": 37,
     "winner": null
    },
    "away": {
@@ -5053,13 +5053,13 @@
     "key": "csu-bakersfield",
     "name": "Cal State Bakersfield Roadrunners",
     "abbr": "CSUB",
-    "score": null,
+    "score": 20,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:51 - 1st"
   },
   {
    "game_id": "401926139",
@@ -5090,7 +5090,7 @@
     "key": null,
     "name": "UCLA Bruins",
     "abbr": "UCLA",
-    "score": null,
+    "score": 29,
     "winner": null
    },
    "away": {
@@ -5098,13 +5098,13 @@
     "key": "uc-riverside",
     "name": "UC Riverside Highlanders",
     "abbr": "UCR",
-    "score": null,
+    "score": 12,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "5:40 - 1st"
   },
   {
    "game_id": "401917587",
@@ -10462,5 +10462,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-22T20:40:39+00:00"
+ "live_at": "2026-12-22T21:40:32+00:00"
 }

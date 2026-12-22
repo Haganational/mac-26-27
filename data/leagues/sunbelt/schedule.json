@@ -7537,21 +7537,21 @@
     "key": "james-madison",
     "name": "James Madison Dukes",
     "abbr": "JMU",
-    "score": 44,
-    "winner": null
+    "score": 70,
+    "winner": true
    },
    "away": {
     "espn_id": "2154",
     "key": null,
     "name": "Coppin State Eagles",
     "abbr": "COPP",
-    "score": 28,
-    "winner": null
+    "score": 57,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401921040",
@@ -7582,7 +7582,7 @@
     "key": "louisiana-tech",
     "name": "Louisiana Tech Bulldogs",
     "abbr": "LT",
-    "score": 27,
+    "score": 62,
     "winner": null
    },
    "away": {
@@ -7590,13 +7590,13 @@
     "key": null,
     "name": "Jackson State Tigers",
     "abbr": "JKST",
-    "score": 19,
+    "score": 50,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "0:17 - 2nd"
   },
   {
    "game_id": "401929376",
@@ -7627,7 +7627,7 @@
     "key": null,
     "name": "Ole Miss Rebels",
     "abbr": "MISS",
-    "score": null,
+    "score": 45,
     "winner": null
    },
    "away": {
@@ -7635,13 +7635,13 @@
     "key": "southern-miss",
     "name": "Southern Miss Golden Eagles",
     "abbr": "USM",
-    "score": null,
+    "score": 25,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401921813",
@@ -12734,5 +12734,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-22T20:53:12+00:00"
+ "live_at": "2026-12-22T21:56:56+00:00"
 }

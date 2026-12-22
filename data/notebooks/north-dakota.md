@@ -27,9 +27,9 @@ Ingrid Solberg grew up in Grand Forks, worked a decade as a county snowplow disp
 
 ## Barometer
 
-**47 of 100, steady.** Record 8-7 (0-0 in conference), streak L1, last five WLLWL.
+**38 of 100, testy.** Record 8-8 (0-0 in conference), streak L2, last five LLWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Ingrid editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Ingrid editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Ingrid Solberg grew up in Grand Forks, worked a decade as a county snowplow disp
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -110,3 +110,5 @@ Ingrid Solberg grew up in Grand Forks, worked a decade as a county snowplow disp
 - 2026-12-20: L 55-82 at Montana State Bobcats. Barometer 47 (steady). <!-- g:401925884 -->
 - 2026-12-21: Social recap posted (L 55-82 vs Montana State Bobcats): https://hardwoodbricks.com/bigsky/games/401925884.html <!-- post:401925884:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/summit/games/401909769.html <!-- post:401909769:preview -->
+- 2026-12-22: L 58-106 at Colorado Buffaloes. Barometer 38 (testy). <!-- g:401909769 -->
+- 2026-12-22: Social recap posted (L 58-106 vs Colorado Buffaloes): https://hardwoodbricks.com/summit/games/401909769.html <!-- post:401909769:recap -->

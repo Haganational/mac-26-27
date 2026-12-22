@@ -27,9 +27,9 @@ Wade Kittredge spent twelve years holding a stop-slow sign on I-35 and has opini
 
 ## Barometer
 
-**53 of 100, steady.** Record 8-5 (0-0 in conference), streak L1, last five WWLWL.
+**60 of 100, steady.** Record 9-5 (0-0 in conference), streak W1, last five WLWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Wade editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Wade editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Wade Kittredge spent twelve years holding a stop-slow sign on I-35 and has opini
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -106,3 +106,5 @@ Wade Kittredge spent twelve years holding a stop-slow sign on I-35 and has opini
 - 2026-12-20: L 62-66 vs Bethune-Cookman Wildcats. Barometer 53 (steady). <!-- g:401925835 -->
 - 2026-12-21: Social recap posted (L 62-66 vs Bethune-Cookman Wildcats): https://hardwoodbricks.com/american/games/401925835.html <!-- post:401925835:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/american/games/401925836.html <!-- post:401925836:preview -->
+- 2026-12-22: W 116-54 vs Southwest Mustangs. Barometer 60 (steady). <!-- g:401925836 -->
+- 2026-12-22: Social recap posted (W 116-54 vs Southwest Mustangs): https://hardwoodbricks.com/american/games/401925836.html <!-- post:401925836:recap -->

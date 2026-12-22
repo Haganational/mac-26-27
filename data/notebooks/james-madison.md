@@ -27,9 +27,9 @@ Grant Lockhart led cavern tours in the Shenandoah Valley for eighteen years and 
 
 ## Barometer
 
-**73 of 100, buoyant.** Record 9-4 (2-0 in conference), streak W3, last five LLWWW.
+**78 of 100, buoyant.** Record 10-4 (2-0 in conference), streak W4, last five LWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Grant editorializes: 74% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Grant editorializes: 78% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Grant Lockhart led cavern tours in the Shenandoah Valley for eighteen years and 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -106,3 +106,5 @@ Grant Lockhart led cavern tours in the Shenandoah Valley for eighteen years and 
 - 2026-12-19: W 83-55 at Southern Miss. Barometer 73 (buoyant). <!-- g:401911954 -->
 - 2026-12-20: Social recap posted (W 83-55 vs Southern Miss): https://hardwoodbricks.com/sunbelt/games/401911954.html <!-- post:401911954:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401925635.html <!-- post:401925635:preview -->
+- 2026-12-22: W 70-57 vs Coppin State Eagles. Barometer 78 (buoyant). <!-- g:401925635 -->
+- 2026-12-22: Social recap posted (W 70-57 vs Coppin State Eagles): https://hardwoodbricks.com/sunbelt/games/401925635.html <!-- post:401925635:recap -->

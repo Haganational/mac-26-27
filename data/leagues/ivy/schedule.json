@@ -4337,7 +4337,7 @@
     "key": "brown",
     "name": "Brown Bears",
     "abbr": "BRWN",
-    "score": null,
+    "score": 29,
     "winner": null
    },
    "away": {
@@ -4345,13 +4345,13 @@
     "key": null,
     "name": "Stony Brook Seawolves",
     "abbr": "STBK",
-    "score": null,
+    "score": 11,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401912219",
@@ -7325,5 +7325,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-22T22:00:36+00:00"
 }

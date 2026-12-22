@@ -7517,21 +7517,21 @@
     "key": "davidson",
     "name": "Davidson Wildcats",
     "abbr": "DAV",
-    "score": 76,
-    "winner": null
+    "score": 98,
+    "winner": true
    },
    "away": {
     "espn_id": "2630",
     "key": null,
     "name": "UT Martin Skyhawks",
     "abbr": "UTM",
-    "score": 74,
-    "winner": null
+    "score": 79,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "5:54 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911062",
@@ -13154,5 +13154,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-22T20:44:20+00:00"
+ "live_at": "2026-12-22T21:45:18+00:00"
 }
