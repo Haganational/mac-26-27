@@ -27,9 +27,9 @@ Malcolm Reed edits The Shaw Courier and talks about Howard basketball with the p
 
 ## Barometer
 
-**45 of 100, steady.** Record 7-7 (0-0 in conference), streak L1, last five WLLWL.
+**51 of 100, steady.** Record 8-7 (0-0 in conference), streak W1, last five LLWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Malcolm editorializes: 63% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Malcolm editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -105,3 +105,4 @@ Malcolm Reed edits The Shaw Courier and talks about Howard basketball with the p
 - 2026-12-19: Social preview posted: https://hardwoodbricks.com/mw/games/401930158.html <!-- post:401930158:preview -->
 - 2026-12-21: L 67-80 at UTEP Miners. Barometer 45 (steady). <!-- g:401930158 -->
 - 2026-12-21: Social recap posted (L 67-80 vs UTEP Miners): https://hardwoodbricks.com/mw/games/401930158.html <!-- post:401930158:recap -->
+- 2026-12-22: W 68-63 vs (neutral) Omaha Mavericks. Barometer 51 (steady). <!-- g:401932058 -->

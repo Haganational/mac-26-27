@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T23:13:26+00:00",
+ "fetched_at": "2026-12-22T18:29:29+00:00",
  "season": 2027,
  "games": [
   {
@@ -5358,11 +5358,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/montana-grizzlies-mens-basketball-tickets-dahlberg-arena-12-18-2026--sports-ncaa-basketball/production/7743143?wsUser=717",
-    "low": 35.0,
-    "since": "2026-11-18T23:09:25Z"
-   },
+   "tickets": null,
    "venue": "Dahlberg Arena",
    "venue_city": "Missoula",
    "venue_state": "MT",
@@ -5403,11 +5399,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/st-marys-gaels-mens-basketball-tickets-university-credit-union-pavilion-12-18-2026--sports-ncaa-basketball/production/7686825?wsUser=717",
-    "low": 49.0,
-    "since": "2026-11-18T23:09:25Z"
-   },
+   "tickets": null,
    "venue": "University Credit Union Pavilion",
    "venue_city": "Moraga",
    "venue_state": "CA",
@@ -5448,11 +5440,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/pacific-tigers-mens-basketball-tickets-alex-g-spanos-center-12-18-2026--sports-ncaa-basketball/production/7647964?wsUser=717",
-    "low": 31.0,
-    "since": "2026-11-18T23:09:25Z"
-   },
+   "tickets": null,
    "venue": "Alex G. Spanos Center",
    "venue_city": "Stockton",
    "venue_state": "CA",
@@ -5493,11 +5481,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/denver-pioneers-mens-basketball-tickets-hamilton-gym---denver-12-19-2026--sports-ncaa-basketball/production/7647998?wsUser=717",
-    "low": 14.0,
-    "since": "2026-11-18T23:09:25Z"
-   },
+   "tickets": null,
    "venue": "Hamilton Gymnasium",
    "venue_city": "Denver",
    "venue_state": "CO",
@@ -5579,11 +5563,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/washington-huskies-mens-basketball-tickets-climate-pledge-arena-12-19-2026--sports-ncaa-basketball/production/7026725?wsUser=717",
-    "low": 99.0,
-    "since": "2026-11-18T23:09:25Z"
-   },
+   "tickets": null,
    "venue": "Climate Pledge Arena",
    "venue_city": "Seattle",
    "venue_state": "WA",
@@ -5624,11 +5604,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/portland-pilots-mens-basketball-tickets-chiles-center-12-19-2026--sports-ncaa-basketball/production/7648008?wsUser=717",
-    "low": 24.0,
-    "since": "2026-11-18T23:09:25Z"
-   },
+   "tickets": null,
    "venue": "Chiles Center",
    "venue_city": "Portland",
    "venue_state": "OR",
@@ -5669,11 +5645,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/loyola-marymount-lions-mens-basketball-tickets-gersten-pavilion-12-19-2026--sports-ncaa-basketball/production/7519453?wsUser=717",
-    "low": 9.0,
-    "since": "2026-11-18T23:09:25Z"
-   },
+   "tickets": null,
    "venue": "Gersten Pavilion",
    "venue_city": "Los Angeles",
    "venue_state": "CA",
@@ -5714,11 +5686,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/arizona-state-sun-devils-mens-basketball-tickets-desert-financial-arena-12-20-2026--sports-ncaa-basketball/production/7507710?wsUser=717",
-    "low": 7.0,
-    "since": "2026-11-18T23:09:25Z"
-   },
+   "tickets": null,
    "venue": "Desert Financial Arena",
    "venue_city": "Tempe",
    "venue_state": "AZ",
@@ -5746,8 +5714,8 @@
   {
    "game_id": "401917677",
    "date": "2026-12-21T21:00Z",
-   "name": "Tulsa Golden Hurricane at San Francisco Dons",
-   "short_name": "TLSA VS SF",
+   "name": "San Francisco Dons at Tulsa Golden Hurricane",
+   "short_name": "SF VS TLSA",
    "season_type": "reg",
    "neutral_site": true,
    "conference_game": false,
@@ -5764,18 +5732,18 @@
    "venue_city": "Frisco",
    "venue_state": "TX",
    "home": {
-    "espn_id": "2539",
-    "key": "san-francisco",
-    "name": "San Francisco Dons",
-    "abbr": "SF",
-    "score": 77,
-    "winner": true
-   },
-   "away": {
     "espn_id": "202",
     "key": null,
     "name": "Tulsa Golden Hurricane",
     "abbr": "TLSA",
+    "score": 77,
+    "winner": true
+   },
+   "away": {
+    "espn_id": "2539",
+    "key": "san-francisco",
+    "name": "San Francisco Dons",
+    "abbr": "SF",
     "score": 48,
     "winner": false
    },
@@ -5787,8 +5755,8 @@
   {
    "game_id": "401917583",
    "date": "2026-12-21T22:30Z",
-   "name": "Santa Clara Broncos at Boise State Broncos",
-   "short_name": "SCU VS BOIS",
+   "name": "Boise State Broncos at Santa Clara Broncos",
+   "short_name": "BOIS VS SCU",
    "season_type": "reg",
    "neutral_site": true,
    "conference_game": false,
@@ -5805,18 +5773,18 @@
    "venue_city": "San Juan Capistrano",
    "venue_state": "CA",
    "home": {
-    "espn_id": "68",
-    "key": null,
-    "name": "Boise State Broncos",
-    "abbr": "BOIS",
-    "score": 83,
-    "winner": true
-   },
-   "away": {
     "espn_id": "2541",
     "key": "santa-clara",
     "name": "Santa Clara Broncos",
     "abbr": "SCU",
+    "score": 83,
+    "winner": true
+   },
+   "away": {
+    "espn_id": "68",
+    "key": null,
+    "name": "Boise State Broncos",
+    "abbr": "BOIS",
     "score": 75,
     "winner": false
    },
@@ -5841,11 +5809,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/pepperdine-waves-mens-basketball-tickets-the-mountain-at-mullin-park-12-21-2026--sports-ncaa-basketball/production/7711817?wsUser=717",
-    "low": 13.0,
-    "since": "2026-11-18T23:09:25Z"
-   },
+   "tickets": null,
    "venue": "The Mountain at Mullin Park",
    "venue_city": "Malibu",
    "venue_state": "CA",
@@ -5888,7 +5852,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/san-diego-toreros-mens-basketball-tickets-jenny-craig-pavilion-12-22-2026--sports-ncaa-basketball/production/7647890?wsUser=717",
-    "low": 28.0,
+    "low": 115.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Jenny Craig Pavilion",
@@ -6068,7 +6032,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/sacramento-state-hornets-mens-basketball-tickets-sacramento-state-university---the-well-12-22-2026--sports-ncaa-basketball/production/7865592?wsUser=717",
-    "low": 36.0,
+    "low": 38.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Hornet Pavilion",
@@ -6113,7 +6077,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/seattle-university-redhawks-mens-basketball-tickets-seattle-university-redhawk-center-12-22-2026--sports-ncaa-basketball/production/7662436?wsUser=717",
-    "low": 20.0,
+    "low": 14.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Redhawk Center",
@@ -6244,7 +6208,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/illinois-fighting-illini-mens-basketball-tickets-state-farm-center-12-29-2026--sports-ncaa-basketball/production/7466254?wsUser=717",
-    "low": 126.0,
+    "low": 134.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "State Farm Center",
@@ -6289,7 +6253,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/colorado-buffaloes-mens-basketball-tickets-cu-events-center-12-29-2026--sports-ncaa-basketball/production/7418339?wsUser=717",
-    "low": 10.0,
+    "low": 9.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "CU Events Center",
@@ -6379,7 +6343,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/utah-state-aggies-mens-basketball-tickets-dee-glen-smith-spectrum-12-29-2026--sports-ncaa-basketball/production/7382798?wsUser=717",
-    "low": 28.0,
+    "low": 45.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Dee Glen Smith Spectrum",
@@ -6424,7 +6388,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/loyola-marymount-lions-mens-basketball-tickets-gersten-pavilion-12-29-2026--sports-ncaa-basketball/production/7519465?wsUser=717",
-    "low": 9.0,
+    "low": 6.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Gersten Pavilion",
@@ -6510,7 +6474,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/san-francisco-dons-mens-basketball-tickets-war-memorial-gymnasium-12-29-2026--sports-ncaa-basketball/production/7570918?wsUser=717",
-    "low": 41.0,
+    "low": 38.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "The Sobrato Center",
@@ -6636,7 +6600,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/portland-pilots-mens-basketball-tickets-chiles-center-1-2-2027--sports-ncaa-basketball/production/7656392?wsUser=717",
     "low": 24.0,
@@ -6684,7 +6654,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/seattle-university-redhawks-mens-basketball-tickets-seattle-university-redhawk-center-2-2-2027--sports-ncaa-basketball/production/7682890?wsUser=717",
-    "low": 36.0,
+    "low": 32.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Redhawk Center",
@@ -6720,10 +6690,16 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "CBSSN",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/st-marys-gaels-mens-basketball-tickets-university-credit-union-pavilion-1-2-2027--sports-ncaa-basketball/production/7686833?wsUser=717",
-    "low": 55.0,
+    "low": 56.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "University Credit Union Pavilion",
@@ -6768,7 +6744,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/denver-pioneers-mens-basketball-tickets-hamilton-gym---denver-1-5-2027--sports-ncaa-basketball/production/7656390?wsUser=717",
-    "low": 26.0,
+    "low": 23.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Hamilton Gymnasium",
@@ -6903,7 +6879,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/seattle-university-redhawks-mens-basketball-tickets-seattle-university-redhawk-center-2-6-2027--sports-ncaa-basketball/production/7682892?wsUser=717",
-    "low": 36.0,
+    "low": 28.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Redhawk Center",
@@ -7118,7 +7094,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/loyola-marymount-lions-mens-basketball-tickets-gersten-pavilion-1-12-2027--sports-ncaa-basketball/production/7519479?wsUser=717",
-    "low": 10.0,
+    "low": 9.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Gersten Pavilion",
@@ -7327,13 +7303,13 @@
   },
   {
    "game_id": "401917613",
-   "date": "2027-01-16T05:00Z",
+   "date": "2027-01-16T21:00Z",
    "name": "Denver Pioneers at San Diego Toreros",
    "short_name": "DEN @ USD",
    "season_type": "reg",
    "neutral_site": false,
    "conference_game": true,
-   "time_tba": true,
+   "time_tba": false,
    "broadcasts": [
     {
      "name": "ESPN+",
@@ -7581,13 +7557,13 @@
   },
   {
    "game_id": "401917618",
-   "date": "2027-01-20T05:00Z",
+   "date": "2027-01-21T02:00Z",
    "name": "Portland Pilots at Denver Pioneers",
    "short_name": "PORT @ DEN",
    "season_type": "reg",
    "neutral_site": false,
    "conference_game": true,
-   "time_tba": true,
+   "time_tba": false,
    "broadcasts": [
     {
      "name": "ESPN+",
@@ -8299,7 +8275,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/st-marys-gaels-mens-basketball-tickets-university-credit-union-pavilion-1-30-2027--sports-ncaa-basketball/production/7686922?wsUser=717",
-    "low": 81.0,
+    "low": 166.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "University Credit Union Pavilion",
@@ -8338,7 +8314,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/denver-pioneers-mens-basketball-tickets-hamilton-gym---denver-2-2-2027--sports-ncaa-basketball/production/7662384?wsUser=717",
-    "low": 31.0,
+    "low": 30.0,
     "since": "2026-11-18T23:09:25Z"
    },
    "venue": "Hamilton Gymnasium",
@@ -9839,6 +9815,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-22T02:32:54+00:00"
+ ]
 }

@@ -27,9 +27,9 @@ Nick DeLuca grew up in Ravenna, played D-III ball, and sold cars in Cuyahoga Fal
 
 ## Barometer
 
-**62 of 100, steady.** Record 8-4 (4-0 in conference), streak L1, last five WWWWL.
+**85 of 100, giddy.** Record 10-3 (4-0 in conference), streak W9, last five WWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Nick editorializes: 68% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Nick editorializes: 82% of stories right now.
 
 ## School and town
 
@@ -103,3 +103,4 @@ Nick DeLuca grew up in Ravenna, played D-III ball, and sold cars in Cuyahoga Fal
 - 2026-12-19: Social preview posted: https://hardwoodbricks.com/games/401929397.html <!-- post:401929397:preview -->
 - 2026-12-21: L 56-63 vs (neutral) Omaha Mavericks. Barometer 62 (steady). <!-- g:401929397 -->
 - 2026-12-21: Social recap posted (L 56-63 vs Omaha Mavericks): https://hardwoodbricks.com/games/401929397.html <!-- post:401929397:recap -->
+- 2026-12-22: W 65-61 at UTEP Miners. Barometer 85 (giddy). <!-- g:401932059 -->

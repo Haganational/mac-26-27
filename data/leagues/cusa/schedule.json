@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T23:21:45+00:00",
+ "fetched_at": "2026-12-22T18:45:03+00:00",
  "season": 2027,
  "games": [
   {
@@ -4718,11 +4718,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/liberty-flames-mens-basketball-tickets-liberty-arena-12-17-2026--sports-ncaa-basketball/production/7558841?wsUser=717",
-    "low": 20.0,
-    "since": "2026-11-18T23:13:59Z"
-   },
+   "tickets": null,
    "venue": "Liberty Arena (VA)",
    "venue_city": "Lynchburg",
    "venue_state": "VA",
@@ -4763,11 +4759,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/uab-blazers-mens-basketball-tickets-bartow-arena-12-17-2026--sports-ncaa-basketball/production/7632077?wsUser=717",
-    "low": 10.0,
-    "since": "2026-11-18T23:13:59Z"
-   },
+   "tickets": null,
    "venue": "Bartow Arena",
    "venue_city": "Birmingham",
    "venue_state": "AL",
@@ -4836,8 +4828,8 @@
   {
    "game_id": "401909780",
    "date": "2026-12-19T02:30Z",
-   "name": "Iowa State Cyclones at Missouri State Bears",
-   "short_name": "ISU VS MOST",
+   "name": "Missouri State Bears at Iowa State Cyclones",
+   "short_name": "MOST VS ISU",
    "season_type": "reg",
    "neutral_site": true,
    "conference_game": false,
@@ -4849,27 +4841,23 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/basketball-hall-of-fame-classic-tickets-t-mobile-center-12-18-2026--sports-ncaa-basketball/production/6944841?wsUser=717",
-    "low": 20.0,
-    "since": "2026-11-18T23:13:59Z"
-   },
+   "tickets": null,
    "venue": "T-Mobile Center",
    "venue_city": "Kansas City",
    "venue_state": "MO",
    "home": {
-    "espn_id": "2623",
-    "key": "missouri-state",
-    "name": "Missouri State Bears",
-    "abbr": "MOST",
-    "score": 69,
-    "winner": true
-   },
-   "away": {
     "espn_id": "66",
     "key": null,
     "name": "Iowa State Cyclones",
     "abbr": "ISU",
+    "score": 69,
+    "winner": true
+   },
+   "away": {
+    "espn_id": "2623",
+    "key": "missouri-state",
+    "name": "Missouri State Bears",
+    "abbr": "MOST",
     "score": 55,
     "winner": false
    },
@@ -4894,11 +4882,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/south-florida-bulls-mens-basketball-tickets-yuengling-center-12-19-2026--sports-ncaa-basketball/production/7413183?wsUser=717",
-    "low": 15.0,
-    "since": "2026-11-18T23:13:59Z"
-   },
+   "tickets": null,
    "venue": "Yuengling Center",
    "venue_city": "Tampa",
    "venue_state": "FL",
@@ -4939,11 +4923,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/liberty-flames-mens-basketball-tickets-liberty-arena-12-19-2026--sports-ncaa-basketball/production/7558849?wsUser=717",
-    "low": 20.0,
-    "since": "2026-11-18T23:13:59Z"
-   },
+   "tickets": null,
    "venue": "Liberty Arena (VA)",
    "venue_city": "Lynchburg",
    "venue_state": "VA",
@@ -4984,11 +4964,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/utah-utes-mens-basketball-tickets-huntsman-center-12-19-2026--sports-ncaa-basketball/production/7418557?wsUser=717",
-    "low": 7.0,
-    "since": "2026-11-18T23:13:59Z"
-   },
+   "tickets": null,
    "venue": "Jon M. Huntsman Center",
    "venue_city": "Salt Lake City",
    "venue_state": "UT",
@@ -5029,11 +5005,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/bryant-bulldogs-mens-basketball-tickets-chace-athletic-center-12-20-2026--sports-ncaa-basketball/production/7877160?wsUser=717",
-    "low": 56.0,
-    "since": "2026-12-01T12:32:44Z"
-   },
+   "tickets": null,
    "venue": "Chace Athletic Center",
    "venue_city": "Smithfield",
    "venue_state": "RI",
@@ -5074,11 +5046,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/florida-international-panthers-mens-basketball-tickets-ocean-bank-convocation-center-12-20-2026--sports-ncaa-basketball/production/7745950?wsUser=717",
-    "low": 11.0,
-    "since": "2026-11-18T23:13:59Z"
-   },
+   "tickets": null,
    "venue": "Ocean Bank Convocation Center",
    "venue_city": "Miami",
    "venue_state": "FL",
@@ -5119,11 +5087,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/middle-tennessee-state-blue-raiders-mens-basketball-tickets-murphy-center-12-20-2026--sports-ncaa-basketball/production/7750123?wsUser=717",
-    "low": 14.0,
-    "since": "2026-11-18T23:13:59Z"
-   },
+   "tickets": null,
    "venue": "Murphy Center",
    "venue_city": "Murfreesboro",
    "venue_state": "TN",
@@ -5164,11 +5128,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/florida-international-panthers-mens-basketball-tickets-ocean-bank-convocation-center-12-21-2026--sports-ncaa-basketball/production/7745952?wsUser=717",
-    "low": 22.0,
-    "since": "2026-11-18T23:13:59Z"
-   },
+   "tickets": null,
    "venue": "Ocean Bank Convocation Center",
    "venue_city": "Miami",
    "venue_state": "FL",
@@ -5209,11 +5169,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/missouri-state-bears-mens-basketball-tickets-great-southern-bank-arena-12-21-2026--sports-ncaa-basketball/production/7915090?wsUser=717",
-    "low": 37.0,
-    "since": "2026-11-23T18:13:33Z"
-   },
+   "tickets": null,
    "venue": "Great Southern Bank Arena",
    "venue_city": "Springfield",
    "venue_state": "MO",
@@ -5254,11 +5210,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/wichita-state-shockers-mens-basketball-tickets-charles-koch-arena-12-21-2026--sports-ncaa-basketball/production/7519359?wsUser=717",
-    "low": 36.0,
-    "since": "2026-11-18T23:13:59Z"
-   },
+   "tickets": null,
    "venue": "Charles Koch Arena",
    "venue_city": "Wichita",
    "venue_state": "KS",
@@ -5299,11 +5251,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/kennesaw-state-owls-mens-basketball-tickets-ksu-convocation-center---vystar-arena-12-22-2026--sports-ncaa-basketball/production/7574848?wsUser=717",
-    "low": 63.0,
-    "since": "2026-11-18T23:13:59Z"
-   },
+   "tickets": null,
    "venue": "VyStar Arena",
    "venue_city": "Kennesaw",
    "venue_state": "GA",
@@ -5394,7 +5342,7 @@
     "key": null,
     "name": "Tulane Green Wave",
     "abbr": "TULN",
-    "score": 32,
+    "score": null,
     "winner": null
    },
    "away": {
@@ -5402,13 +5350,13 @@
     "key": "western-kentucky",
     "name": "Western Kentucky Hilltoppers",
     "abbr": "WKU",
-    "score": 28,
+    "score": null,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "6:13 - 1st"
+   "detail": "7:31 - 2nd"
   },
   {
    "game_id": "401925844",
@@ -5428,7 +5376,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/liberty-flames-mens-basketball-tickets-liberty-arena-12-22-2026--sports-ncaa-basketball/production/7558863?wsUser=717",
-    "low": 45.0,
+    "low": 24.0,
     "since": "2026-11-18T23:13:59Z"
    },
    "venue": "Liberty Arena (VA)",
@@ -5811,7 +5759,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Bernard G. Johnson Coliseum",
    "venue_city": "Huntsville",
@@ -5945,7 +5899,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/liberty-flames-mens-basketball-tickets-liberty-arena-1-2-2027--sports-ncaa-basketball/production/7289991?wsUser=717",
-    "low": 37.0,
+    "low": 38.0,
     "since": "2026-11-18T23:13:59Z"
    },
    "venue": "Liberty Arena (VA)",
@@ -6029,7 +5983,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/western-kentucky-hilltoppers-mens-basketball-tickets-diddle-arena-1-7-2027--sports-ncaa-basketball/production/7290334?wsUser=717",
-    "low": 7.0,
+    "low": 6.0,
     "since": "2026-11-18T23:13:59Z"
    },
    "venue": "E.A. Diddle Arena",
@@ -6119,7 +6073,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/florida-international-panthers-mens-basketball-tickets-ocean-bank-convocation-center-1-7-2027--sports-ncaa-basketball/production/7290234?wsUser=717",
-    "low": 17.0,
+    "low": 16.0,
     "since": "2026-11-18T23:13:59Z"
    },
    "venue": "Ocean Bank Convocation Center",
@@ -6287,7 +6241,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/western-kentucky-hilltoppers-mens-basketball-tickets-diddle-arena-1-9-2027--sports-ncaa-basketball/production/7290336?wsUser=717",
-    "low": 10.0,
+    "low": 7.0,
     "since": "2026-11-18T23:13:59Z"
    },
    "venue": "E.A. Diddle Arena",
@@ -7295,7 +7249,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/delaware-blue-hens-mens-basketball-tickets-bob-carpenter-center-at-university-of-delaware-1-30-2027--sports-ncaa-basketball/production/7323340?wsUser=717",
-    "low": 20.0,
+    "low": 21.0,
     "since": "2026-11-18T23:13:59Z"
    },
    "venue": "Bob Carpenter Center",
@@ -7340,7 +7294,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/florida-international-panthers-mens-basketball-tickets-ocean-bank-convocation-center-1-30-2027--sports-ncaa-basketball/production/7290240?wsUser=717",
-    "low": 11.0,
+    "low": 10.0,
     "since": "2026-11-18T23:13:59Z"
    },
    "venue": "Ocean Bank Convocation Center",
@@ -8237,7 +8191,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/florida-international-panthers-mens-basketball-tickets-ocean-bank-convocation-center-2-18-2027--sports-ncaa-basketball/production/7290242?wsUser=717",
-    "low": 15.0,
+    "low": 14.0,
     "since": "2026-11-18T23:13:59Z"
    },
    "venue": "Ocean Bank Convocation Center",
@@ -8892,7 +8846,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/florida-international-panthers-mens-basketball-tickets-ocean-bank-convocation-center-3-4-2027--sports-ncaa-basketball/production/7290250?wsUser=717",
-    "low": 16.0,
+    "low": 15.0,
     "since": "2026-11-18T23:13:59Z"
    },
    "venue": "Ocean Bank Convocation Center",
@@ -9231,6 +9185,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-22T17:33:38+00:00"
+ ]
 }

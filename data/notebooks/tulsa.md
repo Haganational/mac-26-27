@@ -27,9 +27,9 @@ Darla Pruitt spent thirty-four years as an aircraft mechanic at the American Air
 
 ## Barometer
 
-**51 of 100, steady.** Record 9-5 (0-0 in conference), streak L2, last five WWWLL.
+**67 of 100, buoyant.** Record 10-4 (0-0 in conference), streak W1, last five WWWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Darla editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Darla editorializes: 71% of stories right now.
 
 ## School and town
 

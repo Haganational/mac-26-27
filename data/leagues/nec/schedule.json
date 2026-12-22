@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T23:34:29+00:00",
+ "fetched_at": "2026-12-22T19:08:56+00:00",
  "season": 2027,
  "games": [
   {
@@ -4599,11 +4599,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/wagner-college-seahawks-mens-basketball-tickets-spiro-sports-center-12-17-2026--sports-ncaa-basketball/production/7751073?wsUser=717",
-    "low": 34.0,
-    "since": "2026-11-18T23:21:25Z"
-   },
+   "tickets": null,
    "venue": "Spiro Sports Center",
    "venue_city": "Staten Island",
    "venue_state": "NY",
@@ -4649,11 +4645,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/stony-brook-seawolves-mens-basketball-tickets-stony-brook-arena-12-18-2026--sports-ncaa-basketball/production/7661821?wsUser=717",
-    "low": 24.0,
-    "since": "2026-11-18T23:21:25Z"
-   },
+   "tickets": null,
    "venue": "Stony Brook Arena",
    "venue_city": "Stony Brook",
    "venue_state": "NY",
@@ -4740,11 +4732,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/saint-peters-peacocks-mens-basketball-tickets-yanitelli-center-12-18-2026--sports-ncaa-basketball/production/7804229?wsUser=717",
-    "low": 13.0,
-    "since": "2026-11-18T23:21:25Z"
-   },
+   "tickets": null,
    "venue": "Yanitelli Center",
    "venue_city": "Jersey City",
    "venue_state": "NJ",
@@ -4770,6 +4758,52 @@
    "detail": "Final/OT"
   },
   {
+   "game_id": "401919741",
+   "date": "2026-12-19T17:00Z",
+   "name": "Chicago State Cougars at South Dakota Coyotes",
+   "short_name": "CHST @ SDAK",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": false,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "Summit League Network",
+     "kind": "Streaming",
+     "market": "Home"
+    },
+    {
+     "name": "Midco Sports Plus",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
+   "tickets": null,
+   "venue": "Sanford Coyote Sports Center",
+   "venue_city": "Vermillion",
+   "venue_state": "SD",
+   "home": {
+    "espn_id": "233",
+    "key": null,
+    "name": "South Dakota Coyotes",
+    "abbr": "SDAK",
+    "score": 71,
+    "winner": true
+   },
+   "away": {
+    "espn_id": "2130",
+    "key": "chicago-state",
+    "name": "Chicago State Cougars",
+    "abbr": "CHST",
+    "score": 53,
+    "winner": false
+   },
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
+  },
+  {
    "game_id": "401911268",
    "date": "2026-12-19T17:00Z",
    "name": "Mercyhurst Lakers at St. Bonaventure Bonnies",
@@ -4790,11 +4824,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/st-bonaventure-bonnies-mens-basketball-tickets-reilly-center-12-19-2026--sports-ncaa-basketball/production/7334769?wsUser=717",
-    "low": 40.0,
-    "since": "2026-11-18T23:21:25Z"
-   },
+   "tickets": null,
    "venue": "Reilly Center",
    "venue_city": "Saint Bonaventure",
    "venue_state": "NY",
@@ -4835,11 +4865,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/umass-minutemen-mens-basketball-tickets-mullins-center-12-19-2026--sports-ncaa-basketball/production/7413915?wsUser=717",
-    "low": 91.0,
-    "since": "2026-11-18T23:21:25Z"
-   },
+   "tickets": null,
    "venue": "Mullins Center",
    "venue_city": "Amherst",
    "venue_state": "MA",
@@ -4865,56 +4891,6 @@
    "detail": "Final"
   },
   {
-   "game_id": "401919741",
-   "date": "2026-12-19T19:00Z",
-   "name": "Chicago State Cougars at South Dakota Coyotes",
-   "short_name": "CHST @ SDAK",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": false,
-   "time_tba": false,
-   "broadcasts": [
-    {
-     "name": "Summit League Network",
-     "kind": "Streaming",
-     "market": "Home"
-    },
-    {
-     "name": "Midco Sports Plus",
-     "kind": "Streaming",
-     "market": "Home"
-    }
-   ],
-   "tickets": {
-    "url": "https://www.vividseats.com/south-dakota-coyotes-mens-basketball-tickets-sanford-coyote-sports-center-12-19-2026--sports-ncaa-basketball/production/7986749?wsUser=717",
-    "low": 37.0,
-    "since": "2026-12-07T23:58:10Z"
-   },
-   "venue": "Sanford Coyote Sports Center",
-   "venue_city": "Vermillion",
-   "venue_state": "SD",
-   "home": {
-    "espn_id": "233",
-    "key": null,
-    "name": "South Dakota Coyotes",
-    "abbr": "SDAK",
-    "score": 71,
-    "winner": true
-   },
-   "away": {
-    "espn_id": "2130",
-    "key": "chicago-state",
-    "name": "Chicago State Cougars",
-    "abbr": "CHST",
-    "score": 53,
-    "winner": false
-   },
-   "status": "STATUS_FINAL",
-   "completed": true,
-   "live": false,
-   "detail": "Final"
-  },
-  {
    "game_id": "401909560",
    "date": "2026-12-20T17:00Z",
    "name": "New Haven Chargers at Boston College Eagles",
@@ -4930,11 +4906,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/boston-college-eagles-mens-basketball-tickets-conte-forum-12-20-2026--sports-ncaa-basketball/production/7348677?wsUser=717",
-    "low": 5.0,
-    "since": "2026-11-18T23:21:25Z"
-   },
+   "tickets": null,
    "venue": "Conte Forum",
    "venue_city": "Chestnut Hill",
    "venue_state": "MA",
@@ -4975,11 +4947,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/fordham-rams-mens-basketball-tickets-rose-hill-gym-12-20-2026--sports-ncaa-basketball/production/7609127?wsUser=717",
-    "low": 18.0,
-    "since": "2026-11-18T23:21:25Z"
-   },
+   "tickets": null,
    "venue": "Rose Hill Gym",
    "venue_city": "Bronx",
    "venue_state": "NY",
@@ -5020,11 +4988,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/nebraska-cornhuskers-mens-basketball-tickets-pinnacle-bank-arena-12-20-2026--sports-ncaa-basketball/production/7359034?wsUser=717",
-    "low": 10.0,
-    "since": "2026-11-18T23:21:25Z"
-   },
+   "tickets": null,
    "venue": "Pinnacle Bank Arena",
    "venue_city": "Lincoln",
    "venue_state": "NE",
@@ -5065,11 +5029,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/notre-dame-fighting-irish-mens-basketball-tickets-purcell-pavilion-at-the-joyce-center-12-21-2026--sports-ncaa-basketball/production/7583710?wsUser=717",
-    "low": 15.0,
-    "since": "2026-11-18T23:21:25Z"
-   },
+   "tickets": null,
    "venue": "Purcell Pavilion",
    "venue_city": "South Bend",
    "venue_state": "IN",
@@ -5112,7 +5072,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/san-diego-state-aztecs-mens-basketball-tickets-viejas-arena-12-22-2026--sports-ncaa-basketball/production/7563292?wsUser=717",
-    "low": 9.0,
+    "low": 10.0,
     "since": "2026-11-18T23:21:25Z"
    },
    "venue": "Viejas Arena",
@@ -5202,7 +5162,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/indiana-hoosiers-mens-basketball-tickets-simon-skjodt-assembly-hall-12-22-2026--sports-ncaa-basketball/production/7478287?wsUser=717",
-    "low": 21.0,
+    "low": 28.0,
     "since": "2026-11-18T23:21:25Z"
    },
    "venue": "Simon Skjodt Assembly Hall",
@@ -5247,7 +5207,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/missouri-tigers-mens-basketball-tickets-mizzou-arena-12-22-2026--sports-ncaa-basketball/production/7349925?wsUser=717",
-    "low": 9.0,
+    "low": 7.0,
     "since": "2026-11-18T23:21:25Z"
    },
    "venue": "Mizzou Arena",
@@ -5292,7 +5252,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/wagner-college-seahawks-mens-basketball-tickets-spiro-sports-center-12-23-2026--sports-ncaa-basketball/production/7751075?wsUser=717",
-    "low": 18.0,
+    "low": 11.0,
     "since": "2026-11-18T23:21:25Z"
    },
    "venue": "Spiro Sports Center",
@@ -5423,7 +5383,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/florida-gators-mens-basketball-tickets-stephen-c-oconnell-center---exactech-arena-12-29-2026--sports-ncaa-basketball/production/7350066?wsUser=717",
-    "low": 26.0,
+    "low": 20.0,
     "since": "2026-11-18T23:21:25Z"
    },
    "venue": "Tower Hill Arena",
@@ -5461,7 +5421,7 @@
    "time_tba": false,
    "broadcasts": [
     {
-     "name": "NECN",
+     "name": "NEC Front Row",
      "kind": "TV",
      "market": "Home"
     }
@@ -5509,7 +5469,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/villanova-wildcats-mens-basketball-tickets-finneran-pavilion-12-9-2026--sports-ncaa-basketball/production/7483930?wsUser=717",
-    "low": 24.0,
+    "low": 42.0,
     "since": "2026-11-18T23:21:25Z"
    },
    "venue": "Finneran Pavilion",
@@ -5592,8 +5552,8 @@
    "time_tba": false,
    "broadcasts": [
     {
-     "name": "Peacock",
-     "kind": "Streaming",
+     "name": "NBCSN",
+     "kind": "TV",
      "market": "National"
     }
    ],
@@ -5644,7 +5604,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/nebraska-cornhuskers-mens-basketball-tickets-pinnacle-bank-arena-12-30-2026--sports-ncaa-basketball/production/7359042?wsUser=717",
-    "low": 16.0,
+    "low": 18.0,
     "since": "2026-11-18T23:21:25Z"
    },
    "venue": "Pinnacle Bank Arena",
@@ -5680,7 +5640,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "NEC Front Row",
+     "kind": "TV",
+     "market": "Home"
+    }
+   ],
    "tickets": null,
    "venue": "Jeffery P. Hazell Athletics Center",
    "venue_city": "West Haven",
@@ -5793,7 +5759,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "NEC Front Row",
+     "kind": "TV",
+     "market": "Home"
+    }
+   ],
    "tickets": null,
    "venue": "Brooklyn Athletic Center",
    "venue_city": "Brooklyn",
@@ -5828,7 +5800,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "NEC Front Row",
+     "kind": "TV",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/new-haven-chargers-mens-basketball-tickets-jeffery-p-hazell-athletic-center-1-4-2027/production/7788444?wsUser=717",
     "low": 34.0,
@@ -5867,7 +5845,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "NEC Front Row",
+     "kind": "TV",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/stonehill-skyhawks-mens-basketball-tickets-merkert-gymnasium-1-4-2027--sports-ncaa-basketball/production/7987060?wsUser=717",
     "low": 17.0,
@@ -5906,7 +5890,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "NEC Front Row",
+     "kind": "TV",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/central-connecticut-state-blue-devils-mens-basketball-tickets-detrick-gymnasium-1-4-2027--sports-ncaa-basketball/production/7580300?wsUser=717",
     "low": 24.0,
@@ -5945,7 +5935,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "NEC Front Row",
+     "kind": "TV",
+     "market": "Home"
+    }
+   ],
    "tickets": null,
    "venue": "Ted Grant Court",
    "venue_city": "Syracuse",
@@ -6057,7 +6053,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/mercyhurst-lakers-mens-basketball-tickets-mercyhurst-athletic-center-1-8-2027/production/7724170?wsUser=717",
-    "low": 24.0,
+    "low": 25.0,
     "since": "2026-11-18T23:21:25Z"
    },
    "venue": "Mercyhurst Athletic Center",
@@ -7537,7 +7533,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/liu-sharks-mens-basketball-tickets-steinberg-wellness-center-2-11-2027--sports-ncaa-basketball/production/7662099?wsUser=717",
-    "low": 29.0,
+    "low": 28.0,
     "since": "2026-11-18T23:21:25Z"
    },
    "venue": "Brooklyn Athletic Center",
@@ -8445,6 +8441,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-21T21:24:23+00:00"
+ ]
 }

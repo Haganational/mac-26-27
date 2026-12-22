@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T23:30:42+00:00",
+ "fetched_at": "2026-12-22T19:02:03+00:00",
  "season": 2027,
  "games": [
   {
@@ -4726,11 +4726,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/vanderbilt-commodores-mens-basketball-tickets-vanderbilt-memorial-gym-12-18-2026--sports-ncaa-basketball/production/7457179?wsUser=717",
-    "low": 7.0,
-    "since": "2026-11-18T23:19:12Z"
-   },
+   "tickets": null,
    "venue": "Memorial Gymnasium (TN)",
    "venue_city": "Nashville",
    "venue_state": "TN",
@@ -4771,11 +4767,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/valparaiso-beacons-mens-basketball-tickets-valparaiso-athletics-recreation-center-12-18-2026--sports-ncaa-basketball/production/7914653?wsUser=717",
-    "low": 29.0,
-    "since": "2026-11-25T12:26:55Z"
-   },
+   "tickets": null,
    "venue": "Athletics-Recreation Center",
    "venue_city": "Valparaiso",
    "venue_state": "IN",
@@ -4862,11 +4854,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/kansas-city-roos-mens-basketball-tickets-municipal-auditorium---mo-12-19-2026--sports-ncaa-basketball/production/7987168?wsUser=717",
-    "low": 28.0,
-    "since": "2026-12-07T23:53:01Z"
-   },
+   "tickets": null,
    "venue": "Swinney Center",
    "venue_city": "Kansas City",
    "venue_state": "MO",
@@ -4933,8 +4921,49 @@
    "detail": "Final"
   },
   {
+   "game_id": "401920969",
+   "date": "2026-12-19T21:30Z",
+   "name": "Morehead State Eagles at UNC Asheville Bulldogs",
+   "short_name": "MORE @ UNCA",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": false,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
+   "tickets": null,
+   "venue": "Kimmel Arena",
+   "venue_city": "Asheville",
+   "venue_state": "NC",
+   "home": {
+    "espn_id": "2427",
+    "key": null,
+    "name": "UNC Asheville Bulldogs",
+    "abbr": "UNCA",
+    "score": 63,
+    "winner": false
+   },
+   "away": {
+    "espn_id": "2413",
+    "key": "morehead-state",
+    "name": "Morehead State Eagles",
+    "abbr": "MORE",
+    "score": 93,
+    "winner": true
+   },
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
+  },
+  {
    "game_id": "401920768",
-   "date": "2026-12-19T20:30Z",
+   "date": "2026-12-19T21:30Z",
    "name": "Alabama A&M Bulldogs at Tennessee State Tigers",
    "short_name": "AAMU @ TNST",
    "season_type": "reg",
@@ -4974,51 +5003,6 @@
    "detail": "Final"
   },
   {
-   "game_id": "401920969",
-   "date": "2026-12-19T21:30Z",
-   "name": "Morehead State Eagles at UNC Asheville Bulldogs",
-   "short_name": "MORE @ UNCA",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": false,
-   "time_tba": false,
-   "broadcasts": [
-    {
-     "name": "ESPN+",
-     "kind": "Streaming",
-     "market": "National"
-    }
-   ],
-   "tickets": {
-    "url": "https://www.vividseats.com/unc-asheville-bulldogs-mens-basketball-tickets-kimmel-arena-12-19-2026--sports-ncaa-basketball/production/7597860?wsUser=717",
-    "low": 41.0,
-    "since": "2026-11-18T23:19:12Z"
-   },
-   "venue": "Kimmel Arena",
-   "venue_city": "Asheville",
-   "venue_state": "NC",
-   "home": {
-    "espn_id": "2427",
-    "key": null,
-    "name": "UNC Asheville Bulldogs",
-    "abbr": "UNCA",
-    "score": 63,
-    "winner": false
-   },
-   "away": {
-    "espn_id": "2413",
-    "key": "morehead-state",
-    "name": "Morehead State Eagles",
-    "abbr": "MORE",
-    "score": 93,
-    "winner": true
-   },
-   "status": "STATUS_FINAL",
-   "completed": true,
-   "live": false,
-   "detail": "Final"
-  },
-  {
    "game_id": "401920714",
    "date": "2026-12-19T22:00Z",
    "name": "Southeast Missouri State Redhawks at Lipscomb Bisons",
@@ -5034,11 +5018,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/lipscomb-university-bison-mens-basketball-tickets-allen-arena-12-19-2026--sports-ncaa-basketball/production/7804439?wsUser=717",
-    "low": 10.0,
-    "since": "2026-11-18T23:19:12Z"
-   },
+   "tickets": null,
    "venue": "Allen Arena",
    "venue_city": "Nashville",
    "venue_state": "TN",
@@ -5079,11 +5059,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/morehead-state-eagles-mens-basketball-tickets-ellis-t-johnson-arena-12-21-2026--sports-ncaa-basketball/production/7606334?wsUser=717",
-    "low": 30.0,
-    "since": "2026-11-18T23:19:12Z"
-   },
+   "tickets": null,
    "venue": "Ellis T. Johnson Arena",
    "venue_city": "Morehead",
    "venue_state": "KY",
@@ -5129,11 +5105,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/kansas-city-roos-mens-basketball-tickets-municipal-auditorium---mo-12-21-2026--sports-ncaa-basketball/production/7987172?wsUser=717",
-    "low": 28.0,
-    "since": "2026-12-07T23:53:01Z"
-   },
+   "tickets": null,
    "venue": "Swinney Center",
    "venue_city": "Kansas City",
    "venue_state": "MO",
@@ -5174,11 +5146,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/western-illinois-leathernecks-mens-basketball-tickets-western-hall-12-21-2026--sports-ncaa-basketball/production/7770362?wsUser=717",
-    "low": 28.0,
-    "since": "2026-11-18T23:19:12Z"
-   },
+   "tickets": null,
    "venue": "Western Hall",
    "venue_city": "Macomb",
    "venue_state": "IL",
@@ -5219,11 +5187,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/kansas-state-wildcats-mens-basketball-tickets-bramlage-coliseum-12-21-2026--sports-ncaa-basketball/production/7355616?wsUser=717",
-    "low": 7.0,
-    "since": "2026-11-18T23:19:12Z"
-   },
+   "tickets": null,
    "venue": "Bramlage Coliseum",
    "venue_city": "Manhattan",
    "venue_state": "KS",
@@ -5305,11 +5269,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/southeast-missouri-state-redhawks-mens-basketball-tickets-show-me-center-12-22-2026--sports-ncaa-basketball/production/7987090?wsUser=717",
-    "low": 30.0,
-    "since": "2026-12-07T23:53:01Z"
-   },
+   "tickets": null,
    "venue": "Show Me Center",
    "venue_city": "Cape Girardeau",
    "venue_state": "MO",
@@ -5318,21 +5278,21 @@
     "key": "southeast-missouri",
     "name": "Southeast Missouri State Redhawks",
     "abbr": "SEMO",
-    "score": 32,
-    "winner": null
+    "score": 87,
+    "winner": true
    },
    "away": {
     "espn_id": "126824",
     "key": null,
     "name": "Saint Mary of the Woods Pomeroys",
     "abbr": "SMWC",
-    "score": 23,
-    "winner": null
+    "score": 65,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401925778",
@@ -5352,7 +5312,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/davidson-college-wildcats-mens-basketball-tickets-belk-arena-12-22-2026--sports-ncaa-basketball/production/7627877?wsUser=717",
-    "low": 11.0,
+    "low": 10.0,
     "since": "2026-11-18T23:19:12Z"
    },
    "venue": "John M. Belk Arena",
@@ -6078,7 +6038,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Groniger Arena",
    "venue_city": "Charleston",
@@ -6158,7 +6124,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Gentry Center",
    "venue_city": "Nashville",
@@ -6465,8 +6437,8 @@
    "time_tba": false,
    "broadcasts": [
     {
-     "name": "ESPNU",
-     "kind": "TV",
+     "name": "ESPN+",
+     "kind": "Streaming",
      "market": "National"
     }
    ],
@@ -8550,6 +8522,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-22T17:46:05+00:00"
+ ]
 }

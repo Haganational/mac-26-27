@@ -1,6 +1,20 @@
 {
- "updated_at": "2026-12-17T23:14:55+00:00",
+ "updated_at": "2026-12-22T18:32:13+00:00",
  "items": [
+  {
+   "id": "bff6927295168432",
+   "title": "Tulane's Nadeau, Rice's Thompson Earn Weekly Men's Basketball Honors",
+   "url": "http://theamerican.org/news/2026/12/21/tulanes-nadeau-rices-thompson-earn-weekly-mens-basketball-honors.aspx",
+   "origin": "",
+   "source": "American (theamerican.org)",
+   "kind": "league",
+   "feed": "league:american",
+   "teams": [
+    "tulane"
+   ],
+   "published": "2026-12-21T14:00:00+00:00",
+   "first_seen": "2026-12-22T18:32:13+00:00"
+  },
   {
    "id": "aad1199308f5a935",
    "title": "South Florida's Davis, Rice's Thompson Earn Week Men's Basketball Honors",
@@ -66,7 +80,10 @@
    "kind": "google",
    "feed": "google:charlotte",
    "teams": [
-    "charlotte"
+    "charlotte",
+    "rice",
+    "south-florida",
+    "tulsa"
    ],
    "published": "2026-12-10T12:06:02+00:00",
    "first_seen": "2026-12-11T12:23:29+00:00"
@@ -468,76 +485,6 @@
     "memphis"
    ],
    "published": "2026-11-08T11:01:00+00:00",
-   "first_seen": "2026-11-15T18:16:56+00:00"
-  },
-  {
-   "id": "ab0ebd80b6603143",
-   "title": "What channel is Memphis basketball vs VCU on today? Time, TV schedule",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOa1pWUHRRMGxaVzhoWWI1X3dKZUMwZGxwVURDaXZFZkVLWnVZYXQ4Z2V6VnViVUV5bVVoUlEzY1llajdVNVBiOGxyZ0dMT0taSGRFNVNnQzdNUUJHQzFZTFpZRkhFU1E2S25VcW92Xy1RUjBwZTdDb29NRDBDNlpQTHFPWGlhcmxta3c?oc=5",
-   "origin": "https://sports.yahoo.com",
-   "source": "Yahoo Sports",
-   "kind": "google",
-   "feed": "google:memphis",
-   "teams": [
-    "memphis"
-   ],
-   "published": "2026-11-07T08:00:00+00:00",
-   "first_seen": "2026-11-15T18:16:56+00:00"
-  },
-  {
-   "id": "5ba2745becd7e3ad",
-   "title": "Jayden Reid's father had a plan. It landed a point guard in Memphis when the Tigers needed one most.",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcnliSm11QmxaZjRBTDd0dk5HcUVtRnpWX0Qzc3VSc1NVdmxMZlhzdVhXeHdRWHdqZnQ2MTg3Vkc0Vnk0dHNGWTJ1VmN4OVQzNFZhQ09vajF5Z2dzb2xDSndXVGMyTlJuVVFlU19yRUp2RllvdEtkZ1hTNk1PYnlrUnk5MS1pRWNuWHc?oc=5",
-   "origin": "https://dailymemphian.com",
-   "source": "Daily Memphian",
-   "kind": "google",
-   "feed": "google:memphis",
-   "teams": [
-    "memphis"
-   ],
-   "published": "2026-11-06T19:53:00+00:00",
-   "first_seen": "2026-11-15T18:16:56+00:00"
-  },
-  {
-   "id": "a995f03c2741c8fa",
-   "title": "FAU men's basketball replaces nearly entire roster but welcomes highest-rated recruit in school history",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQTTlNOHVkQklfMTgwcXZwdm11SmdMbnZPVUxiWmlDQm4tSm1Hc3BOcl91VVd2dmd1VGtRU0dIOGdodjJVeEtsdTZkQUxraFJjRkhpVDVLczVvTUM4UWFLbk9fcHNWVHFRbXduc19pUVdYM2MtRmhjU2J4WFFLNWtvcUFRYkdSU2Z0bFM4R0gwSVVHVWxkdTJjak5wSHlGbktUNFpQaXRYd2szc3pRNjFWUzVxekNEVVhMYXpSQzVXOXFwVWNQa2VuMHZ2SUJZRTNLb1ZZcTBmTnlDWFI5b1didzhKWTN1TElFb3g4SjVYcG1lTjRqc0VmdXd3ZnB1ckhzSW1ObkV5ZUQ?oc=5",
-   "origin": "https://www.wptv.com",
-   "source": "WPTV",
-   "kind": "google",
-   "feed": "google:fau",
-   "teams": [
-    "fau"
-   ],
-   "published": "2026-11-04T21:50:19+00:00",
-   "first_seen": "2026-11-15T18:16:56+00:00"
-  },
-  {
-   "id": "f702dafc1d304f5a",
-   "title": "Charlotte 49ers basketball split opening night results",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeXBIWUhWU2YyUVVmMGMzY01taVJPSjBOaU1MRFJERVpCcW9KYnVXc2E1X2JJOEl0cUFVR2lEb0VtaFZQRDFaR0lLdW42MTZLU3RIRmpwQ29tUFM1aTVwYUh4ZEpKMUhmYW9KUHRlZkgxanZqVm1RVUc5SC1ra01fQ3ppaWdHcFBWdl9XeFFpWHRJSGFCbWdzcDl5bnEzS0VKRjVDSk5iVkdnRmUyWmlaWA?oc=5",
-   "origin": "https://www.thecharlottepost.com",
-   "source": "The Charlotte Post",
-   "kind": "google",
-   "feed": "google:charlotte",
-   "teams": [
-    "charlotte"
-   ],
-   "published": "2026-11-03T08:00:00+00:00",
-   "first_seen": "2026-11-15T18:16:56+00:00"
-  },
-  {
-   "id": "a524908e08c46fe0",
-   "title": "Memphis Knocks Off No. 18 Iowa State in Opening Night Thriller",
-   "url": "http://theamerican.org/news/2026/11/4/mens-basketball-memphis-knocks-off-no-18-iowa-state-in-opening-night-thriller.aspx",
-   "origin": "",
-   "source": "American (theamerican.org)",
-   "kind": "league",
-   "feed": "league:american",
-   "teams": [
-    "memphis"
-   ],
-   "published": "2026-11-03T01:23:00+00:00",
    "first_seen": "2026-11-15T18:16:56+00:00"
   }
  ]

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T23:19:56+00:00",
+ "fetched_at": "2026-12-22T18:41:38+00:00",
  "season": 2027,
  "games": [
   {
@@ -6330,11 +6330,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/howard-university-bison-mens-basketball-tickets-burr-gymnasium-12-17-2026--sports-ncaa-basketball/production/7849044?wsUser=717",
-    "low": 63.0,
-    "since": "2026-11-18T23:13:01Z"
-   },
+   "tickets": null,
    "venue": "Burr Gymnasium",
    "venue_city": "Washington",
    "venue_state": "DC",
@@ -6380,11 +6376,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/stony-brook-seawolves-mens-basketball-tickets-stony-brook-arena-12-18-2026--sports-ncaa-basketball/production/7661821?wsUser=717",
-    "low": 24.0,
-    "since": "2026-11-18T23:13:01Z"
-   },
+   "tickets": null,
    "venue": "Stony Brook Arena",
    "venue_city": "Stony Brook",
    "venue_state": "NY",
@@ -6425,11 +6417,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/east-carolina-pirates-mens-basketball-tickets-williams-arena-at-minges-coliseum-12-18-2026--sports-ncaa-basketball/production/7387453?wsUser=717",
-    "low": 12.0,
-    "since": "2026-11-18T23:13:01Z"
-   },
+   "tickets": null,
    "venue": "Williams Arena at Minges Coliseum",
    "venue_city": "Greenville",
    "venue_state": "NC",
@@ -6470,11 +6458,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/charleston-cougars-mens-basketball-tickets-td-arena-12-18-2026--sports-ncaa-basketball/production/7604198?wsUser=717",
-    "low": 19.0,
-    "since": "2026-11-18T23:13:01Z"
-   },
+   "tickets": null,
    "venue": "TD Arena",
    "venue_city": "Charleston",
    "venue_state": "SC",
@@ -6515,11 +6499,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/richmond-spiders-mens-basketball-tickets-robins-center-12-18-2026--sports-ncaa-basketball/production/7290635?wsUser=717",
-    "low": 12.0,
-    "since": "2026-11-18T23:13:01Z"
-   },
+   "tickets": null,
    "venue": "Robins Center",
    "venue_city": "Richmond",
    "venue_state": "VA",
@@ -6560,11 +6540,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/penn-quakers-mens-basketball-tickets-palestra-12-19-2026--sports-ncaa-basketball/production/7546516?wsUser=717",
-    "low": 24.0,
-    "since": "2026-11-18T23:13:01Z"
-   },
+   "tickets": null,
    "venue": "The Palestra",
    "venue_city": "Philadelphia",
    "venue_state": "PA",
@@ -6646,11 +6622,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/hampton-pirates-mens-basketball-tickets-hampton-convocation-center-12-19-2026--sports-ncaa-basketball/production/7877386?wsUser=717",
-    "low": 45.0,
-    "since": "2026-11-20T12:11:33Z"
-   },
+   "tickets": null,
    "venue": "Convocation Center (VA)",
    "venue_city": "Hampton",
    "venue_state": "VA",
@@ -6691,11 +6663,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/unc-wilmington-seahawks-mens-basketball-tickets-trask-coliseum-12-19-2026--sports-ncaa-basketball/production/7309052?wsUser=717",
-    "low": 10.0,
-    "since": "2026-11-18T23:13:01Z"
-   },
+   "tickets": null,
    "venue": "Trask Coliseum",
    "venue_city": "Wilmington",
    "venue_state": "NC",
@@ -6723,36 +6691,32 @@
   {
    "game_id": "401920081",
    "date": "2026-12-19T20:30Z",
-   "name": "Towson Tigers at George Mason Patriots",
-   "short_name": "TOW VS GMU",
+   "name": "George Mason Patriots at Towson Tigers",
+   "short_name": "GMU VS TOW",
    "season_type": "reg",
    "neutral_site": true,
    "conference_game": false,
    "time_tba": false,
    "broadcasts": [],
-   "tickets": {
-    "url": "https://www.vividseats.com/maryland-terrapins-mens-basketball-tickets-cfg-bank-arena-12-19-2026--sports-ncaa-basketball/production/7144852?wsUser=717",
-    "low": 64.0,
-    "since": "2026-11-18T23:13:01Z"
-   },
+   "tickets": null,
    "venue": "CFG Bank Arena",
    "venue_city": "Baltimore",
    "venue_state": "MD",
    "home": {
-    "espn_id": "2244",
-    "key": null,
-    "name": "George Mason Patriots",
-    "abbr": "GMU",
-    "score": 66,
-    "winner": true
-   },
-   "away": {
     "espn_id": "119",
     "key": "towson",
     "name": "Towson Tigers",
     "abbr": "TOW",
     "score": 56,
     "winner": false
+   },
+   "away": {
+    "espn_id": "2244",
+    "key": null,
+    "name": "George Mason Patriots",
+    "abbr": "GMU",
+    "score": 66,
+    "winner": true
    },
    "status": "STATUS_FINAL",
    "completed": true,
@@ -6779,11 +6743,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/drexel-dragons-mens-basketball-tickets-daskalakis-athletic-center-12-19-2026--sports-ncaa-basketball/production/7668557?wsUser=717",
-    "low": 38.0,
-    "since": "2026-11-18T23:13:01Z"
-   },
+   "tickets": null,
    "venue": "Daskalakis Athletic Center",
    "venue_city": "Philadelphia",
    "venue_state": "PA",
@@ -6824,11 +6784,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/elon-university-phoenix-mens-basketball-tickets-schar-center-12-19-2026--sports-ncaa-basketball/production/7883894?wsUser=717",
-    "low": 36.0,
-    "since": "2026-11-20T12:11:33Z"
-   },
+   "tickets": null,
    "venue": "Schar Center",
    "venue_city": "Elon",
    "venue_state": "NC",
@@ -6869,11 +6825,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/hofstra-pride-mens-basketball-tickets-mack-sports-complex-at-hofstra-university-12-21-2026/production/7763334?wsUser=717",
-    "low": 12.0,
-    "since": "2026-11-18T23:13:01Z"
-   },
+   "tickets": null,
    "venue": "David S. Mack Sports and Exhibition Complex",
    "venue_city": "Hempstead",
    "venue_state": "NY",
@@ -6919,11 +6871,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/monmouth-hawks-mens-basketball-tickets-oceanfirst-bank-center-12-21-2026--sports-ncaa-basketball/production/7883479?wsUser=717",
-    "low": 39.0,
-    "since": "2026-11-18T23:13:01Z"
-   },
+   "tickets": null,
    "venue": "Hackensack Meridian Athletic Center",
    "venue_city": "West Long Branch",
    "venue_state": "NJ",
@@ -6977,7 +6925,7 @@
     "key": "william-mary",
     "name": "William & Mary Tribe",
     "abbr": "W&M",
-    "score": 27,
+    "score": null,
     "winner": null
    },
    "away": {
@@ -6985,13 +6933,13 @@
     "key": null,
     "name": "Coastal Carolina Chanticleers",
     "abbr": "CCU",
-    "score": 26,
+    "score": null,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "8:35 - 1st"
+   "detail": "7:54 - 2nd"
   },
   {
    "game_id": "401921759",
@@ -7011,7 +6959,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/ucf-knights-mens-basketball-tickets-addition-financial-arena-12-22-2026--sports-ncaa-basketball/production/7483128?wsUser=717",
-    "low": 5.0,
+    "low": 6.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Addition Financial Arena",
@@ -7033,10 +6981,10 @@
     "score": null,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "2:52 - 1st"
   },
   {
    "game_id": "401911317",
@@ -7101,7 +7049,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/drexel-dragons-mens-basketball-tickets-daskalakis-athletic-center-12-22-2026--sports-ncaa-basketball/production/7668559?wsUser=717",
-    "low": 32.0,
+    "low": 17.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Daskalakis Athletic Center",
@@ -7146,7 +7094,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/unc-charlotte-49ers-mens-basketball-tickets-halton-arena-12-22-2026--sports-ncaa-basketball/production/7630789?wsUser=717",
-    "low": 52.0,
+    "low": 55.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Halton Arena",
@@ -7191,7 +7139,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/california-golden-bears-mens-basketball-tickets-haas-pavilion-12-22-2026--sports-ncaa-basketball/production/7536131?wsUser=717",
-    "low": 7.0,
+    "low": 20.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Haas Pavilion",
@@ -7236,7 +7184,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/charleston-cougars-mens-basketball-tickets-td-arena-12-22-2026--sports-ncaa-basketball/production/7604200?wsUser=717",
-    "low": 35.0,
+    "low": 39.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "TD Arena",
@@ -7371,7 +7319,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/unc-wilmington-seahawks-mens-basketball-tickets-trask-coliseum-12-28-2026--sports-ncaa-basketball/production/7309054?wsUser=717",
-    "low": 11.0,
+    "low": 9.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Trask Coliseum",
@@ -7781,7 +7729,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/charleston-cougars-mens-basketball-tickets-td-arena-12-31-2026--sports-ncaa-basketball/production/7604202?wsUser=717",
-    "low": 22.0,
+    "low": 24.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "TD Arena",
@@ -7817,7 +7765,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "CBSSN",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/campbell-fighting-camels-mens-basketball-tickets-john-w-pope-convocation-center-1-2-2027--sports-ncaa-basketball/production/7608220?wsUser=717",
     "low": 27.0,
@@ -7856,7 +7810,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "FloSports",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/hampton-pirates-mens-basketball-tickets-hampton-convocation-center-1-2-2027--sports-ncaa-basketball/production/7877396?wsUser=717",
     "low": 45.0,
@@ -7895,7 +7855,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "FloSports",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/william-and-mary-tribe-mens-basketball-tickets-kaplan-arena-1-2-2027--sports-ncaa-basketball/production/7564938?wsUser=717",
     "low": 35.0,
@@ -7934,7 +7900,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "FloSports",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/hofstra-pride-mens-basketball-tickets-mack-sports-complex-at-hofstra-university-1-2-2027/production/7607627?wsUser=717",
     "low": 17.0,
@@ -7973,7 +7945,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "FloSports",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/charleston-cougars-mens-basketball-tickets-td-arena-1-2-2027--sports-ncaa-basketball/production/7604204?wsUser=717",
     "low": 29.0,
@@ -8012,10 +7990,16 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "FloSports",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/unc-wilmington-seahawks-mens-basketball-tickets-trask-coliseum-1-2-2027--sports-ncaa-basketball/production/7309058?wsUser=717",
-    "low": 10.0,
+    "low": 9.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Trask Coliseum",
@@ -9368,7 +9352,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/towson-tigers-mens-basketball-tickets-tiger-arena-1-21-2027--sports-ncaa-basketball/production/7580436?wsUser=717",
-    "low": 22.0,
+    "low": 19.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "SECU Arena",
@@ -9637,7 +9621,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/unc-wilmington-seahawks-mens-basketball-tickets-trask-coliseum-1-28-2027--sports-ncaa-basketball/production/7309064?wsUser=717",
-    "low": 15.0,
+    "low": 14.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Trask Coliseum",
@@ -9910,7 +9894,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/towson-tigers-mens-basketball-tickets-secu-arena-1-30-2027--sports-ncaa-basketball/production/7579838?wsUser=717",
-    "low": 28.0,
+    "low": 26.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "SECU Arena",
@@ -10912,7 +10896,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/unc-wilmington-seahawks-mens-basketball-tickets-trask-coliseum-2-13-2027--sports-ncaa-basketball/production/7309068?wsUser=717",
-    "low": 12.0,
+    "low": 13.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Trask Coliseum",
@@ -11368,7 +11352,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/towson-tigers-mens-basketball-tickets-secu-arena-2-20-2027--sports-ncaa-basketball/production/7579842?wsUser=717",
-    "low": 34.0,
+    "low": 32.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "SECU Arena",
@@ -11988,7 +11972,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/towson-tigers-mens-basketball-tickets-secu-arena-3-2-2027--sports-ncaa-basketball/production/7579845?wsUser=717",
-    "low": 22.0,
+    "low": 19.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "SECU Arena",
@@ -12103,7 +12087,11 @@
    "conference_game": true,
    "time_tba": false,
    "broadcasts": [],
-   "tickets": null,
+   "tickets": {
+    "url": "https://www.vividseats.com/hofstra-pride-mens-basketball-tickets-mack-sports-complex-at-hofstra-university-3-2-2027/production/7689542?wsUser=717",
+    "low": 37.0,
+    "since": "2026-12-22T18:41:38Z"
+   },
    "venue": "David S. Mack Sports and Exhibition Complex",
    "venue_city": "Hempstead",
    "venue_state": "NY",
@@ -12128,6 +12116,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-22T17:30:55+00:00"
+ ]
 }

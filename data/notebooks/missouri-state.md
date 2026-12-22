@@ -27,9 +27,9 @@ Wes Ozark runs a tackle shop on the edge of Springfield and guides bass anglers 
 
 ## Barometer
 
-**35 of 100, testy.** Record 6-6 (0-0 in conference), streak L1, last five LLLWL.
+**15 of 100, despondent.** Record 5-7 (0-0 in conference), streak L7, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Wes editorializes: 69% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Wes editorializes: 82% of stories right now.
 
 ## School and town
 

@@ -27,9 +27,9 @@ Reginald Chesterfield grew up in Alexandria, Virginia, the son of a history teac
 
 ## Barometer
 
-**62 of 100, steady.** Record 11-3 (0-0 in conference), streak L1, last five WWWWL.
+**85 of 100, giddy.** Record 12-2 (0-0 in conference), streak W7, last five WWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Reginald editorializes: 68% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Reginald editorializes: 82% of stories right now.
 
 ## School and town
 

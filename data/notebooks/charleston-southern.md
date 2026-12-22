@@ -27,9 +27,9 @@ Lowell Grimes edits The North Charleston Compass and covers Charleston Southern 
 
 ## Barometer
 
-**59 of 100, steady.** Record 7-7 (0-0 in conference), streak W1, last five WLWLW.
+**49 of 100, steady.** Record 7-8 (0-0 in conference), streak L1, last five LWLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Lowell editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Lowell editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -103,3 +103,4 @@ Lowell Grimes edits The North Charleston Compass and covers Charleston Southern 
 - 2026-12-18: W 102-65 vs Piedmont Lions. Barometer 59 (steady). <!-- g:401911386 -->
 - 2026-12-18: Social recap posted (W 102-65 vs Piedmont Lions): https://hardwoodbricks.com/bigsouth/games/401911386.html <!-- post:401911386:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/horizon/games/401911387.html <!-- post:401911387:preview -->
+- 2026-12-22: L 78-98 at IU Indianapolis Jaguars. Barometer 49 (steady). <!-- g:401911387 -->

@@ -27,7 +27,7 @@ Hank Ramsey was a county agricultural extension agent around Fort Collins for tw
 
 ## Barometer
 
-**42 of 100, testy.** Record 8-6 (0-0 in conference), streak L2, last five LWWLL.
+**58 of 100, steady.** Record 9-5 (0-0 in conference), streak W1, last five LWWLW.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Hank editorializes: 65% of stories right now.
 

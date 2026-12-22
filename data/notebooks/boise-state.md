@@ -27,9 +27,9 @@ Boone Rourke spent ten summers as a seasonal ranger in the Idaho backcountry, wh
 
 ## Barometer
 
-**74 of 100, buoyant.** Record 10-3 (0-0 in conference), streak W3, last five WLWWW.
+**58 of 100, steady.** Record 9-4 (0-0 in conference), streak L1, last five WLWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Boone editorializes: 75% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Boone editorializes: 65% of stories right now.
 
 ## School and town
 

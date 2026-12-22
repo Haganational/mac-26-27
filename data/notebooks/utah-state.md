@@ -27,9 +27,9 @@ Wes Talbot grew up in Logan, scooped ice cream at the campus creamery through co
 
 ## Barometer
 
-**87 of 100, giddy.** Record 12-1 (0-0 in conference), streak W5, last five WWWWW.
+**64 of 100, steady.** Record 11-2 (0-0 in conference), streak L1, last five WWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Wes editorializes: 83% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Wes editorializes: 69% of stories right now.
 
 ## School and town
 

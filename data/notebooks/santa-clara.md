@@ -27,9 +27,9 @@ Grant Silva grew up in Santa Clara, the son of a Portuguese-American orchard fam
 
 ## Barometer
 
-**30 of 100, testy.** Record 8-6 (0-0 in conference), streak L4, last five WLLLL.
+**49 of 100, steady.** Record 9-5 (0-0 in conference), streak W1, last five WLLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Grant editorializes: 72% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Grant editorializes: 61% of stories right now.
 
 ## School and town
 
