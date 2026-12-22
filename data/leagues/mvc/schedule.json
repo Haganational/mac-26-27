@@ -5598,21 +5598,21 @@
     "key": "illinois-state",
     "name": "Illinois State Redbirds",
     "abbr": "ILST",
-    "score": 45,
-    "winner": null
+    "score": 75,
+    "winner": true
    },
    "away": {
     "espn_id": "2057",
     "key": "belmont",
     "name": "Belmont Bruins",
     "abbr": "BEL",
-    "score": 37,
-    "winner": null
+    "score": 67,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "12:41 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401909794",
@@ -9938,5 +9938,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-22T03:22:08+00:00"
+ "live_at": "2026-12-22T04:29:04+00:00"
 }

@@ -27,9 +27,9 @@ Mitch Carlson grew up on a dairy farm outside De Pere and drove a snowplow for t
 
 ## Barometer
 
-**46 of 100, steady.** Record 6-7 (1-1 in conference), streak L1, last five LLWWL.
+**43 of 100, testy.** Record 6-8 (1-1 in conference), streak L2, last five LWWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Mitch editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Mitch editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -105,3 +105,4 @@ Mitch Carlson grew up on a dairy farm outside De Pere and drove a snowplow for t
 - 2026-12-18: L 80-87 at North Dakota Fighting Hawks. Barometer 46 (steady). <!-- g:401928809 -->
 - 2026-12-18: Social recap posted (L 80-87 vs North Dakota Fighting Hawks): https://hardwoodbricks.com/horizon/games/401928809.html <!-- post:401928809:recap -->
 - 2026-12-20: Social preview posted: https://hardwoodbricks.com/horizon/games/401928810.html <!-- post:401928810:preview -->
+- 2026-12-22: L 76-77 vs (neutral) South Dakota State Jackrabbits. Barometer 43 (testy). <!-- g:401928810 -->

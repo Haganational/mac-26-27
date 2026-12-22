@@ -65,7 +65,7 @@ Marcus Delane is a civil engineer who spent twenty years designing highway inter
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -97,3 +97,4 @@ Marcus Delane is a civil engineer who spent twenty years designing highway inter
 - 2026-12-16: Social recap posted (W 103-51 vs Texas College Steers): https://hardwoodbricks.com/swac/games/401926121.html <!-- post:401926121:recap -->
 - 2026-12-20: Social preview posted: https://hardwoodbricks.com/swac/games/401906874.html <!-- post:401906874:preview -->
 - 2026-12-22: L 55-117 at Texas Longhorns. Barometer 35 (testy). <!-- g:401906874 -->
+- 2026-12-22: Social recap posted (L 55-117 vs Texas Longhorns): https://hardwoodbricks.com/swac/games/401906874.html <!-- post:401906874:recap -->

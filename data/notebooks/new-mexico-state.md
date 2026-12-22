@@ -70,7 +70,7 @@ Lupe Archuleta taught high school Spanish and civics in Las Cruces for twelve ye
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -107,3 +107,4 @@ Lupe Archuleta taught high school Spanish and civics in Las Cruces for twelve ye
 - 2026-12-18: Social recap posted (W 115-55 vs Southwest Mustangs): https://hardwoodbricks.com/cusa/games/401928792.html <!-- post:401928792:recap -->
 - 2026-12-20: Social preview posted: https://hardwoodbricks.com/cusa/games/401942284.html <!-- post:401942284:preview -->
 - 2026-12-22: W 121-56 vs Nelson American Indian Warriors. Barometer 63 (steady). <!-- g:401942284 -->
+- 2026-12-22: Social recap posted (W 121-56 vs Nelson American Indian Warriors): https://hardwoodbricks.com/cusa/games/401942284.html <!-- post:401942284:recap -->

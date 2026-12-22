@@ -27,9 +27,9 @@ Dolly McAllister grew up above her father's guitar-repair shop in East Nashville
 
 ## Barometer
 
-**70 of 100, buoyant.** Record 9-4 (1-0 in conference), streak W4, last five LWWWW.
+**55 of 100, steady.** Record 9-5 (1-1 in conference), streak L1, last five WWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Dolly editorializes: 72% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Dolly editorializes: 63% of stories right now.
 
 ## School and town
 
@@ -108,3 +108,4 @@ Dolly McAllister grew up above her father's guitar-repair shop in East Nashville
 - 2026-12-19: W 75-68 at Bradley. Barometer 70 (buoyant). <!-- g:401922514 -->
 - 2026-12-19: Social recap posted (W 75-68 vs Bradley): https://hardwoodbricks.com/mvc/games/401922514.html <!-- post:401922514:recap -->
 - 2026-12-20: Social preview posted: https://hardwoodbricks.com/mvc/games/401922517.html <!-- post:401922517:preview -->
+- 2026-12-22: L 67-75 at Illinois State. Barometer 55 (steady). <!-- g:401922517 -->

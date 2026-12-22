@@ -6051,21 +6051,21 @@
     "key": null,
     "name": "South Dakota State Jackrabbits",
     "abbr": "SDST",
-    "score": 75,
-    "winner": null
+    "score": 77,
+    "winner": true
    },
    "away": {
     "espn_id": "2739",
     "key": "green-bay",
     "name": "Green Bay Phoenix",
     "abbr": "GB",
-    "score": 73,
-    "winner": null
+    "score": 76,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:36 - 2nd",
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final",
    "corrected": {
     "why": "Green Bay at South Dakota State, Dec. 21, 2026, is played at the Sanford Pentagon in Sioux Falls, not First Bank & Trust Arena in Brookings. Flagged by AAO News Service, Dec. 19.",
     "source": "https://www.sanfordsports.com/events/sdsu-vs-green-bay-mbb"
@@ -6100,21 +6100,21 @@
     "key": null,
     "name": "Arizona Wildcats",
     "abbr": "ARIZ",
-    "score": 43,
-    "winner": null
+    "score": 91,
+    "winner": true
    },
    "away": {
     "espn_id": "2459",
     "key": "northern-illinois",
     "name": "Northern Illinois Huskies",
     "abbr": "NIU",
-    "score": 27,
-    "winner": null
+    "score": 60,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "19:45 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911387",
@@ -10834,5 +10834,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-22T03:11:49+00:00"
+ "live_at": "2026-12-22T04:22:28+00:00"
 }
