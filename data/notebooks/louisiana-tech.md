@@ -27,9 +27,9 @@ Lacey Gaspard spent twenty years as the parish extension agent in Lincoln Parish
 
 ## Barometer
 
-**59 of 100, steady.** Record 9-5 (1-1 in conference), streak L1, last five WWWWL.
+**64 of 100, steady.** Record 10-5 (1-1 in conference), streak W1, last five WWWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Lacey editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Lacey editorializes: 69% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Lacey Gaspard spent twenty years as the parish extension agent in Lincoln Parish
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -107,3 +107,5 @@ Lacey Gaspard spent twenty years as the parish extension agent in Lincoln Parish
 - 2026-12-19: L 47-51 vs App State. Barometer 59 (steady). <!-- g:401911951 -->
 - 2026-12-20: Social recap posted (L 47-51 vs App State): https://hardwoodbricks.com/sunbelt/games/401911951.html <!-- post:401911951:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401921040.html <!-- post:401921040:preview -->
+- 2026-12-22: W 65-52 vs Jackson State Tigers. Barometer 64 (steady). <!-- g:401921040 -->
+- 2026-12-22: Social recap posted (W 65-52 vs Jackson State Tigers): https://hardwoodbricks.com/sunbelt/games/401921040.html <!-- post:401921040:recap -->

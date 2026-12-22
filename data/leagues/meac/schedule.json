@@ -4761,21 +4761,21 @@
     "key": null,
     "name": "Liberty Flames",
     "abbr": "LIB",
-    "score": 74,
-    "winner": null
+    "score": 97,
+    "winner": true
    },
    "away": {
     "espn_id": "2379",
     "key": "umes",
     "name": "Maryland Eastern Shore Hawks",
     "abbr": "UMES",
-    "score": 33,
-    "winner": null
+    "score": 50,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "7:22 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401921823",
@@ -4806,21 +4806,21 @@
     "key": null,
     "name": "South Carolina Gamecocks",
     "abbr": "SC",
-    "score": 81,
-    "winner": null
+    "score": 98,
+    "winner": true
    },
    "away": {
     "espn_id": "2428",
     "key": "nc-central",
     "name": "North Carolina Central Eagles",
     "abbr": "NCCU",
-    "score": 47,
-    "winner": null
+    "score": 62,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "9:51 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401925903",
@@ -4851,7 +4851,7 @@
     "key": null,
     "name": "Drexel Dragons",
     "abbr": "DREX",
-    "score": null,
+    "score": 21,
     "winner": null
    },
    "away": {
@@ -4859,13 +4859,13 @@
     "key": "norfolk-state",
     "name": "Norfolk State Spartans",
     "abbr": "NORF",
-    "score": null,
+    "score": 12,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:20 - 1st"
   },
   {
    "game_id": "401920208",
@@ -7574,5 +7574,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-22T22:29:18+00:00"
+ "live_at": "2026-12-22T23:24:54+00:00"
 }

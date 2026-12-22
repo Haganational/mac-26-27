@@ -5001,7 +5001,7 @@
     "name": "Cal State Fullerton Titans",
     "abbr": "CSUF",
     "score": 108,
-    "winner": null
+    "winner": true
    },
    "away": {
     "espn_id": "134743",
@@ -5009,12 +5009,12 @@
     "name": "Grace (CA) Talons",
     "abbr": "GRCU",
     "score": 44,
-    "winner": null
+    "winner": false
    },
-   "status": "STATUS_END_PERIOD",
-   "completed": false,
-   "live": true,
-   "detail": "End of 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917584",
@@ -5045,7 +5045,7 @@
     "key": null,
     "name": "San Diego Toreros",
     "abbr": "USD",
-    "score": 37,
+    "score": 67,
     "winner": null
    },
    "away": {
@@ -5053,13 +5053,13 @@
     "key": "csu-bakersfield",
     "name": "Cal State Bakersfield Roadrunners",
     "abbr": "CSUB",
-    "score": 20,
+    "score": 60,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "3:51 - 1st"
+   "detail": "5:20 - 2nd"
   },
   {
    "game_id": "401926139",
@@ -5090,7 +5090,7 @@
     "key": null,
     "name": "UCLA Bruins",
     "abbr": "UCLA",
-    "score": 29,
+    "score": 80,
     "winner": null
    },
    "away": {
@@ -5098,13 +5098,13 @@
     "key": "uc-riverside",
     "name": "UC Riverside Highlanders",
     "abbr": "UCR",
-    "score": 12,
+    "score": 46,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "5:40 - 1st"
+   "detail": "2:33 - 2nd"
   },
   {
    "game_id": "401917587",
@@ -5135,7 +5135,7 @@
     "key": "long-beach-state",
     "name": "Long Beach State Beach",
     "abbr": "LBSU",
-    "score": null,
+    "score": 21,
     "winner": null
    },
    "away": {
@@ -5143,13 +5143,13 @@
     "key": null,
     "name": "Portland Pilots",
     "abbr": "PORT",
-    "score": null,
+    "score": 28,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "0:05 - 1st"
   },
   {
    "game_id": "401928355",
@@ -10462,5 +10462,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-22T21:40:32+00:00"
+ "live_at": "2026-12-22T22:50:04+00:00"
 }

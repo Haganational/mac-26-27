@@ -27,7 +27,7 @@ Lorraine Pickett grew up on her family's farm near Itta Bena and teaches high sc
 
 ## Barometer
 
-**9 of 100, despondent.** Record 0-11 (0-0 in conference), streak L11, last five LLLLL.
+**8 of 100, despondent.** Record 0-12 (0-0 in conference), streak L12, last five LLLLL.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Lorraine editorializes: 86% of stories right now.
 
@@ -62,7 +62,7 @@ Lorraine Pickett grew up on her family's farm near Itta Bena and teaches high sc
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -92,3 +92,5 @@ Lorraine Pickett grew up on her family's farm near Itta Bena and teaches high sc
 - 2026-12-19: L 60-69 at Tulane Green Wave. Barometer 9 (despondent). <!-- g:401919012 -->
 - 2026-12-19: Social recap posted (L 60-69 vs Tulane Green Wave): https://hardwoodbricks.com/american/games/401919012.html <!-- post:401919012:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/swac/games/401916323.html <!-- post:401916323:preview -->
+- 2026-12-22: L 55-74 at Ohio State Buckeyes. Barometer 8 (despondent). <!-- g:401916323 -->
+- 2026-12-22: Social recap posted (L 55-74 vs Ohio State Buckeyes): https://hardwoodbricks.com/swac/games/401916323.html <!-- post:401916323:recap -->

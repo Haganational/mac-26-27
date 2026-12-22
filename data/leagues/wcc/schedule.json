@@ -5863,7 +5863,7 @@
     "key": "san-diego",
     "name": "San Diego Toreros",
     "abbr": "USD",
-    "score": 42,
+    "score": 67,
     "winner": null
    },
    "away": {
@@ -5871,13 +5871,13 @@
     "key": null,
     "name": "Cal State Bakersfield Roadrunners",
     "abbr": "CSUB",
-    "score": 32,
+    "score": 62,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "2:48 - 2nd"
   },
   {
    "game_id": "401917587",
@@ -5908,7 +5908,7 @@
     "key": null,
     "name": "Long Beach State Beach",
     "abbr": "LBSU",
-    "score": null,
+    "score": 21,
     "winner": null
    },
    "away": {
@@ -5916,13 +5916,13 @@
     "key": "portland",
     "name": "Portland Pilots",
     "abbr": "PORT",
-    "score": null,
+    "score": 28,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401917588",
@@ -9816,5 +9816,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-22T21:51:13+00:00"
+ "live_at": "2026-12-22T22:57:28+00:00"
 }
