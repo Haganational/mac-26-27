@@ -70,7 +70,7 @@ Susan Whitaker was born in Franklin, Tennessee, and taught high school English f
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -113,3 +113,4 @@ Susan Whitaker was born in Franklin, Tennessee, and taught high school English f
 - 2026-12-20: Social recap posted (L 81-84 vs Southeast Missouri State Redhawks): https://hardwoodbricks.com/asun/games/401920714.html <!-- post:401920714:recap -->
 - 2026-12-20: Social preview posted: https://hardwoodbricks.com/asun/games/401917958.html <!-- post:401917958:preview -->
 - 2026-12-22: L 78-86 at Austin Peay Governors. Barometer 23 (despondent). <!-- g:401917958 -->
+- 2026-12-22: Social recap posted (L 78-86 vs Austin Peay Governors): https://hardwoodbricks.com/asun/games/401917958.html <!-- post:401917958:recap -->
