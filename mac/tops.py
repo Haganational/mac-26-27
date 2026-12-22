@@ -790,13 +790,24 @@ def run(now: datetime | None = None) -> dict[str, Any]:
             "picks": sum(len(v) for v in card["picks"].values()) if card else 0}
 
 
-if __name__ == "__main__":
-    import sys
-    now = datetime.now(timezone.utc)
-    if len(sys.argv) > 1 and sys.argv[1] == "preview":  # print today's card without saving it
+def cli(argv: list[str], now: datetime) -> dict[str, Any] | None:
+    """`python -m mac.tops [preview|lock]`. No argument: grade what's final and lock if it's time."""
+    if argv and argv[0] == "preview":  # print today's card without saving it
         day = now.astimezone(ET).date().isoformat()
         bd = board(day, now)
         print(f"board: {len(bd)} games")
         print(json.dumps(make_picks(bd, day), indent=1))
+        return None
+    if argv and argv[0] == "lock":  # lockpicks.yml: lock today's card only, leave grading to the collect run
+        card = lock(now)
+        out = {"locked": card["date"] if card else None,
+               "picks": sum(len(v) for v in card["picks"].values()) if card else 0}
     else:
-        print(json.dumps(run(now)))
+        out = run(now)
+    print(json.dumps(out))
+    return out
+
+
+if __name__ == "__main__":
+    import sys
+    cli(sys.argv[1:], datetime.now(timezone.utc))

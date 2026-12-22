@@ -37,6 +37,11 @@ jobs:
             next=$(( (now / 900 + 1) * 900 ))
             sleep $(( next - now + 5 ))
             min=$(date -u +%M)
+            # 7:30 AM Eastern: lock the Tops and Bottoms card in its own quick run (lockpicks.yml), so the
+            # 8:06 Lock Call never waits on a long collect run to commit it.
+            if [ "$(TZ=America/New_York date +%H:%M)" = "07:30" ]; then
+              gh workflow run lockpicks.yml --ref main || echo "lock picks dispatch failed; its cron is the backup"
+            fi
             # HB Outbox on Google Drive: stories dropped in the shared folder from any device (mac/drivebox.py).
             gh workflow run inbox.yml --ref main || echo "HB Outbox dispatch failed, will try next tick"
             if [ "$min" = "15" ] || [ "$min" = "45" ]; then

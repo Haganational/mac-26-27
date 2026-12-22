@@ -184,3 +184,15 @@ def test_window_groups_picks_by_game_and_grades_finals():
     g = tops.graded(w["9"], home=70, away=72)  # home +4 covers; 142 goes over
     assert [r["result"] for r in g] == ["win", "win"] and g[0]["units"] == tops.WIN
     assert tops.graded(w["9"], None, None)[0]["result"] is None
+
+
+def test_lock_command_locks_without_grading(monkeypatch, capsys):
+    """`python -m mac.tops lock` (lockpicks.yml) writes the card and leaves grading to the collect run."""
+    called = []
+    monkeypatch.setattr(tops, "grade_all", lambda *a, **k: called.append("grade") or 0)
+    monkeypatch.setattr(tops, "lock", lambda now, *a, **k: called.append("lock") or {"date": DAY, "picks": {"brett": [1, 2]}})
+    assert tops.cli(["lock"], LOCK) == {"locked": DAY, "picks": 2}
+    assert called == ["lock"]
+    assert json.loads(capsys.readouterr().out) == {"locked": DAY, "picks": 2}
+    tops.cli([], LOCK)
+    assert called == ["lock", "grade", "lock"]
