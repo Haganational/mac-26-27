@@ -27,9 +27,9 @@ Callie Mae Hester grew up in Muscle Shoals, worked twenty years as a recording-s
 
 ## Barometer
 
-**36 of 100, testy.** Record 6-7 (0-0 in conference), streak L2, last five LLWLL.
+**46 of 100, steady.** Record 7-7 (0-0 in conference), streak W1, last five LWLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Callie editorializes: 69% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Callie editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Callie Mae Hester grew up in Muscle Shoals, worked twenty years as a recording-s
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -105,3 +105,5 @@ Callie Mae Hester grew up in Muscle Shoals, worked twenty years as a recording-s
 - 2026-12-19: L 68-84 vs Queens University Royals. Barometer 36 (testy). <!-- g:401922237 -->
 - 2026-12-20: Social recap posted (L 68-84 vs Queens University Royals): https://hardwoodbricks.com/asun/games/401922237.html <!-- post:401922237:recap -->
 - 2026-12-20: Social preview posted: https://hardwoodbricks.com/asun/games/401922257.html <!-- post:401922257:preview -->
+- 2026-12-22: W 87-77 vs West Florida Argonauts. Barometer 46 (steady). <!-- g:401922257 -->
+- 2026-12-22: Social recap posted (W 87-77 vs West Florida Argonauts): https://hardwoodbricks.com/asun/games/401922257.html <!-- post:401922257:recap -->

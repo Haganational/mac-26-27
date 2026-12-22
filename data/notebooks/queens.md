@@ -27,9 +27,9 @@ Monica Cho grew up in Charlotte's South End, the daughter of Korean immigrants w
 
 ## Barometer
 
-**65 of 100, buoyant.** Record 8-7 (0-0 in conference), streak W3, last five LLWWW.
+**54 of 100, steady.** Record 8-8 (0-0 in conference), streak L1, last five LWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Monica editorializes: 69% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Monica editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Monica Cho grew up in Charlotte's South End, the daughter of Korean immigrants w
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 10
+- Social posts on their games: 11
 
 ## Log
 
@@ -112,3 +112,5 @@ Monica Cho grew up in Charlotte's South End, the daughter of Korean immigrants w
 - 2026-12-19: W 84-68 at North Alabama Lions. Barometer 65 (buoyant). <!-- g:401922237 -->
 - 2026-12-20: Social recap posted (W 84-68 vs North Alabama Lions): https://hardwoodbricks.com/asun/games/401922237.html <!-- post:401922237:recap -->
 - 2026-12-20: Social preview posted: https://hardwoodbricks.com/asun/games/401917910.html <!-- post:401917910:preview -->
+- 2026-12-22: L 92-98 at West Georgia Wolves. Barometer 54 (steady). <!-- g:401917910 -->
+- 2026-12-22: Social recap posted (L 92-98 vs West Georgia Wolves): https://hardwoodbricks.com/asun/games/401917910.html <!-- post:401917910:recap -->

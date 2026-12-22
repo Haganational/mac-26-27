@@ -27,9 +27,9 @@ Jersey Jo Romano ran a boardwalk ring-toss stand every summer and drove a school
 
 ## Barometer
 
-**12 of 100, despondent.** Record 1-12 (0-0 in conference), streak L10, last five LLLLL.
+**32 of 100, testy.** Record 2-12 (0-0 in conference), streak W1, last five LLLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Jersey editorializes: 84% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Jersey editorializes: 71% of stories right now.
 
 ## School and town
 
@@ -108,3 +108,4 @@ Jersey Jo Romano ran a boardwalk ring-toss stand every summer and drove a school
 - 2026-12-19: L 59-73 at Pennsylvania Quakers. Barometer 12 (despondent). <!-- g:401921189 -->
 - 2026-12-19: Social recap posted (L 59-73 vs Pennsylvania Quakers): https://hardwoodbricks.com/ivy/games/401921189.html <!-- post:401921189:recap -->
 - 2026-12-20: Social preview posted: https://hardwoodbricks.com/ivy/games/401924725.html <!-- post:401924725:preview -->
+- 2026-12-22: W 70-66 vs Cornell Big Red. Barometer 32 (testy). <!-- g:401924725 -->

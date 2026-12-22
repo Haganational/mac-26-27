@@ -5553,21 +5553,21 @@
     "key": "northern-iowa",
     "name": "Northern Iowa Panthers",
     "abbr": "UNI",
-    "score": 49,
-    "winner": null
+    "score": 69,
+    "winner": true
    },
    "away": {
     "espn_id": "71",
     "key": "bradley",
     "name": "Bradley Braves",
     "abbr": "BRAD",
-    "score": 52,
-    "winner": null
+    "score": 66,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "10:06 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401922517",
@@ -5598,7 +5598,7 @@
     "key": "illinois-state",
     "name": "Illinois State Redbirds",
     "abbr": "ILST",
-    "score": null,
+    "score": 17,
     "winner": null
    },
    "away": {
@@ -5606,13 +5606,13 @@
     "key": "belmont",
     "name": "Belmont Bruins",
     "abbr": "BEL",
-    "score": null,
+    "score": 11,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "10:19 - 1st"
   },
   {
    "game_id": "401909794",
@@ -9938,5 +9938,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-22T01:38:35+00:00"
+ "live_at": "2026-12-22T02:27:06+00:00"
 }

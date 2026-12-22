@@ -27,9 +27,9 @@ Beau Tillman is a diesel mechanic who has sat at the same counter seat at the di
 
 ## Barometer
 
-**59 of 100, steady.** Record 7-6 (0-0 in conference), streak W2, last five LWLWW.
+**65 of 100, buoyant.** Record 8-6 (0-0 in conference), streak W3, last five WLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Beau editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Beau editorializes: 69% of stories right now.
 
 ## School and town
 
@@ -101,3 +101,4 @@ Beau Tillman is a diesel mechanic who has sat at the same counter seat at the di
 - 2026-12-16: W 93-50 vs Reinhardt Eagles. Barometer 59 (steady). <!-- g:401926786 -->
 - 2026-12-16: Social recap posted (W 93-50 vs Reinhardt Eagles): https://hardwoodbricks.com/cusa/games/401926786.html <!-- post:401926786:recap -->
 - 2026-12-20: Social preview posted: https://hardwoodbricks.com/american/games/401919038.html <!-- post:401919038:preview -->
+- 2026-12-22: W 80-79 at Wichita State Shockers. Barometer 65 (buoyant). <!-- g:401919038 -->

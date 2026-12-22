@@ -6882,21 +6882,21 @@
     "key": "hofstra",
     "name": "Hofstra Pride",
     "abbr": "HOF",
-    "score": 66,
-    "winner": null
+    "score": 68,
+    "winner": false
    },
    "away": {
     "espn_id": "2083",
     "key": null,
     "name": "Bucknell Bison",
     "abbr": "BUCK",
-    "score": 71,
-    "winner": null
+    "score": 72,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "1:05 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401924725",
@@ -6932,21 +6932,21 @@
     "key": "monmouth",
     "name": "Monmouth Hawks",
     "abbr": "MONM",
-    "score": 66,
-    "winner": null
+    "score": 70,
+    "winner": true
    },
    "away": {
     "espn_id": "172",
     "key": null,
     "name": "Cornell Big Red",
     "abbr": "COR",
-    "score": 64,
-    "winner": null
+    "score": 66,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "1:45 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401918460",
@@ -12129,5 +12129,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-22T01:51:28+00:00"
+ "live_at": "2026-12-22T02:40:43+00:00"
 }

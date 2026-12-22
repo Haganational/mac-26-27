@@ -27,9 +27,9 @@ Savannah Beaumont grew up in Richmond's Fan District, the daughter of a jazz tru
 
 ## Barometer
 
-**51 of 100, steady.** Record 8-5 (0-0 in conference), streak L1, last five WWLWL.
+**60 of 100, steady.** Record 9-5 (0-0 in conference), streak W1, last five WLWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Savannah editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Savannah editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Savannah Beaumont grew up in Richmond's Fan District, the daughter of a jazz tru
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -104,3 +104,5 @@ Savannah Beaumont grew up in Richmond's Fan District, the daughter of a jazz tru
 - 2026-12-19: L 87-96 vs William & Mary Tribe. Barometer 51 (steady). <!-- g:401911246 -->
 - 2026-12-19: Social recap posted (L 87-96 vs William & Mary Tribe): https://hardwoodbricks.com/a10/games/401911246.html <!-- post:401911246:recap -->
 - 2026-12-20: Social preview posted: https://hardwoodbricks.com/a10/games/401911247.html <!-- post:401911247:preview -->
+- 2026-12-22: W 100-76 vs Lafayette Leopards. Barometer 60 (steady). <!-- g:401911247 -->
+- 2026-12-22: Social recap posted (W 100-76 vs Lafayette Leopards): https://hardwoodbricks.com/a10/games/401911247.html <!-- post:401911247:recap -->

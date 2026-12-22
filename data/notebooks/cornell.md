@@ -27,9 +27,9 @@ Libby Hartwell grew up on a dairy farm outside Ithaca and spent years planning s
 
 ## Barometer
 
-**70 of 100, buoyant.** Record 8-4 (0-0 in conference), streak W2, last five WWLWW.
+**60 of 100, steady.** Record 8-5 (0-0 in conference), streak L1, last five WLWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Libby editorializes: 72% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Libby editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -102,3 +102,4 @@ Libby Hartwell grew up on a dairy farm outside Ithaca and spent years planning s
 - 2026-12-10: W 99-82 vs Bryant & Stratton-Syracuse Bobcats. Barometer 70 (buoyant). <!-- g:401937694 -->
 - 2026-12-10: Social recap posted (W 99-82 vs Bryant & Stratton-Syracuse Bobcats): https://hardwoodbricks.com/ivy/games/401937694.html <!-- post:401937694:recap -->
 - 2026-12-20: Social preview posted: https://hardwoodbricks.com/ivy/games/401924725.html <!-- post:401924725:preview -->
+- 2026-12-22: L 66-70 at Monmouth Hawks. Barometer 60 (steady). <!-- g:401924725 -->

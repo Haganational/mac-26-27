@@ -5232,7 +5232,7 @@
     "key": null,
     "name": "Kansas State Wildcats",
     "abbr": "KSU",
-    "score": 45,
+    "score": 82,
     "winner": null
    },
    "away": {
@@ -5240,13 +5240,13 @@
     "key": "lindenwood",
     "name": "Lindenwood Lions",
     "abbr": "LIN",
-    "score": 35,
+    "score": 56,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "3:48 - 2nd"
   },
   {
    "game_id": "401929291",
@@ -5273,21 +5273,21 @@
     "key": "southern-indiana",
     "name": "Southern Indiana Screaming Eagles",
     "abbr": "USI",
-    "score": 54,
-    "winner": null
+    "score": 107,
+    "winner": true
    },
    "away": {
     "espn_id": "134850",
     "key": null,
     "name": "Wright State-Lake Lakers",
     "abbr": "WSUL",
-    "score": 34,
-    "winner": null
+    "score": 62,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401926156",
@@ -8551,5 +8551,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-22T02:03:42+00:00"
+ "live_at": "2026-12-22T02:51:45+00:00"
 }

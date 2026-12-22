@@ -27,7 +27,7 @@ Jean-Luc Fontenot has measured every season of his life in crawfish boils. He ra
 
 ## Barometer
 
-**85 of 100, giddy.** Record 10-2 (3-0 in conference), streak W8, last five WWWWW.
+**86 of 100, giddy.** Record 11-2 (4-0 in conference), streak W9, last five WWWWW.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Jean-Luc editorializes: 82% of stories right now.
 
@@ -103,3 +103,4 @@ Jean-Luc Fontenot has measured every season of his life in crawfish boils. He ra
 - 2026-12-19: W 73-70 at Northwestern State. Barometer 85 (giddy). <!-- g:401925035 -->
 - 2026-12-20: Social recap posted (W 73-70 vs Northwestern State): https://hardwoodbricks.com/southland/games/401925035.html <!-- post:401925035:recap -->
 - 2026-12-20: Social preview posted: https://hardwoodbricks.com/southland/games/401920987.html <!-- post:401920987:preview -->
+- 2026-12-22: W 78-69 at East Texas A&M. Barometer 86 (giddy). <!-- g:401920987 -->
