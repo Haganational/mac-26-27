@@ -72,7 +72,7 @@ Theo Whitlock grew up on a wheat farm outside Pullman and still manages the grai
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -113,3 +113,4 @@ Theo Whitlock grew up on a wheat farm outside Pullman and still manages the grai
 - 2026-12-20: Social recap posted (L 48-78 vs Seattle U Redhawks): https://hardwoodbricks.com/pac12/games/401917579.html <!-- post:401917579:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/pac12/games/401920725.html <!-- post:401920725:preview -->
 - 2026-12-23: W 65-59 vs (neutral) Eastern Washington Eagles. Barometer 46 (steady). <!-- g:401920725 -->
+- 2026-12-23: Social recap posted (W 65-59 vs Eastern Washington Eagles): https://hardwoodbricks.com/pac12/games/401920725.html <!-- post:401920725:recap -->

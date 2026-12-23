@@ -68,7 +68,7 @@ Lars Haugen has had football season tickets since he was eight and still measure
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -112,3 +112,4 @@ Lars Haugen has had football season tickets since he was eight and still measure
 - 2026-12-20: Social recap posted (W 89-68 vs Idaho State Bengals): https://hardwoodbricks.com/bigsky/games/401922026.html <!-- post:401922026:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/bigwest/games/401920303.html <!-- post:401920303:preview -->
 - 2026-12-23: L 74-90 at Cal State Northridge Matadors. Barometer 37 (testy). <!-- g:401920303 -->
+- 2026-12-23: Social recap posted (L 74-90 vs Cal State Northridge Matadors): https://hardwoodbricks.com/bigwest/games/401920303.html <!-- post:401920303:recap -->

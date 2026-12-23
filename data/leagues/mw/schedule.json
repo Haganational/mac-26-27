@@ -5297,21 +5297,21 @@
     "key": "hawaii",
     "name": "Hawai'i Rainbow Warriors",
     "abbr": "HAW",
-    "score": 46,
-    "winner": null
+    "score": 79,
+    "winner": true
    },
    "away": {
     "espn_id": "2011",
     "key": null,
     "name": "Alabama State Hornets",
     "abbr": "ALST",
-    "score": 32,
-    "winner": null
+    "score": 67,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "16:41 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401929173",
@@ -9358,5 +9358,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-23T06:14:15+00:00"
+ "live_at": "2026-12-23T07:31:14+00:00"
 }
