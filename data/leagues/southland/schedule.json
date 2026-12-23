@@ -5522,7 +5522,7 @@
     "key": null,
     "name": "TCU Horned Frogs",
     "abbr": "TCU",
-    "score": null,
+    "score": 43,
     "winner": null
    },
    "away": {
@@ -5530,13 +5530,13 @@
     "key": "houston-christian",
     "name": "Houston Christian Huskies",
     "abbr": "HCU",
-    "score": null,
+    "score": 36,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "19:09 - 2nd"
   },
   {
    "game_id": "401911194",
@@ -10420,5 +10420,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-23T02:08:10+00:00"
 }

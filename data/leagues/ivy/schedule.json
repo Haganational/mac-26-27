@@ -4382,21 +4382,21 @@
     "key": "penn",
     "name": "Pennsylvania Quakers",
     "abbr": "PENN",
-    "score": 64,
-    "winner": null
+    "score": 73,
+    "winner": true
    },
    "away": {
     "espn_id": "44",
     "key": null,
     "name": "American University Eagles",
     "abbr": "AMER",
-    "score": 48,
-    "winner": null
+    "score": 57,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "5:40 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401924740",
@@ -4437,7 +4437,7 @@
     "key": "princeton",
     "name": "Princeton Tigers",
     "abbr": "PRIN",
-    "score": 25,
+    "score": 65,
     "winner": null
    },
    "away": {
@@ -4445,13 +4445,13 @@
     "key": null,
     "name": "Temple Owls",
     "abbr": "TEM",
-    "score": 30,
+    "score": 76,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "1:33 - 2nd"
   },
   {
    "game_id": "401917585",
@@ -7326,5 +7326,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-23T00:49:53+00:00"
+ "live_at": "2026-12-23T01:55:52+00:00"
 }

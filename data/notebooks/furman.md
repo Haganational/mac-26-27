@@ -27,9 +27,9 @@ Grady Pinckney supervised a textile mill shift in Greenville for twenty years an
 
 ## Barometer
 
-**82 of 100, giddy.** Record 12-2 (2-0 in conference), streak W4, last five LWWWW.
+**66 of 100, buoyant.** Record 12-3 (2-1 in conference), streak L1, last five WWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Grady editorializes: 80% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Grady editorializes: 70% of stories right now.
 
 ## School and town
 
@@ -107,3 +107,4 @@ Grady Pinckney supervised a textile mill shift in Greenville for twenty years an
 - 2026-12-19: W 78-60 vs Western Carolina. Barometer 82 (giddy). <!-- g:401911827 -->
 - 2026-12-20: Social recap posted (W 78-60 vs Western Carolina): https://hardwoodbricks.com/socon/games/401911827.html <!-- post:401911827:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/socon/games/401911830.html <!-- post:401911830:preview -->
+- 2026-12-23: L 84-86 at ETSU. Barometer 66 (buoyant). <!-- g:401911830 -->

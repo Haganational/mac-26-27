@@ -5342,7 +5342,7 @@
     "key": "oral-roberts",
     "name": "Oral Roberts Golden Eagles",
     "abbr": "ORU",
-    "score": null,
+    "score": 61,
     "winner": null
    },
    "away": {
@@ -5350,13 +5350,13 @@
     "key": null,
     "name": "Central Baptist Mustangs",
     "abbr": "CNTB",
-    "score": null,
+    "score": 33,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:15 - 2nd"
   },
   {
    "game_id": "401920854",
@@ -5387,7 +5387,7 @@
     "key": null,
     "name": "Stanford Cardinal",
     "abbr": "STAN",
-    "score": null,
+    "score": 43,
     "winner": null
    },
    "away": {
@@ -5395,13 +5395,13 @@
     "key": "st-thomas",
     "name": "St. Thomas Tommies",
     "abbr": "STMN",
-    "score": null,
+    "score": 29,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:59 - 2nd"
   },
   {
    "game_id": "401920303",
@@ -8280,5 +8280,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-22T22:15:11+00:00"
+ "live_at": "2026-12-23T02:10:39+00:00"
 }

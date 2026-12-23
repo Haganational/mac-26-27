@@ -7060,21 +7060,21 @@
     "key": "drexel",
     "name": "Drexel Dragons",
     "abbr": "DREX",
-    "score": 67,
-    "winner": null
+    "score": 77,
+    "winner": true
    },
    "away": {
     "espn_id": "2450",
     "key": null,
     "name": "Norfolk State Spartans",
     "abbr": "NORF",
-    "score": 63,
-    "winner": null
+    "score": 73,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "4:37 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401921164",
@@ -7106,7 +7106,7 @@
     "name": "Charlotte 49ers",
     "abbr": "CLT",
     "score": 89,
-    "winner": null
+    "winner": true
    },
    "away": {
     "espn_id": "2448",
@@ -7114,12 +7114,12 @@
     "name": "North Carolina A&T Aggies",
     "abbr": "NCAT",
     "score": 70,
-    "winner": null
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:00 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401918063",
@@ -7151,20 +7151,20 @@
     "name": "California Golden Bears",
     "abbr": "CAL",
     "score": 73,
-    "winner": null
+    "winner": true
    },
    "away": {
     "espn_id": "111",
     "key": "northeastern",
     "name": "Northeastern Huskies",
     "abbr": "NE",
-    "score": 54,
-    "winner": null
+    "score": 57,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:55 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401919000",
@@ -7195,7 +7195,7 @@
     "key": "charleston",
     "name": "Charleston Cougars",
     "abbr": "COFC",
-    "score": 45,
+    "score": 76,
     "winner": null
    },
    "away": {
@@ -7203,13 +7203,13 @@
     "key": null,
     "name": "South Florida Bulls",
     "abbr": "USF",
-    "score": 44,
+    "score": 80,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "0:56 - 2nd"
   },
   {
    "game_id": "401921147",
@@ -7240,7 +7240,7 @@
     "key": null,
     "name": "Radford Highlanders",
     "abbr": "RAD",
-    "score": 29,
+    "score": 63,
     "winner": null
    },
    "away": {
@@ -7248,13 +7248,13 @@
     "key": "elon",
     "name": "Elon Phoenix",
     "abbr": "ELON",
-    "score": 29,
+    "score": 65,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "0:20 - 1st"
+   "detail": "3:28 - 2nd"
   },
   {
    "game_id": "401926823",
@@ -12117,5 +12117,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-23T00:51:17+00:00"
+ "live_at": "2026-12-23T01:57:41+00:00"
 }

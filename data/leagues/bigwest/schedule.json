@@ -5180,7 +5180,7 @@
     "key": null,
     "name": "Fresno State Bulldogs",
     "abbr": "FRES",
-    "score": 25,
+    "score": 44,
     "winner": null
    },
    "away": {
@@ -5188,13 +5188,13 @@
     "key": "uc-santa-barbara",
     "name": "UC Santa Barbara Gauchos",
     "abbr": "UCSB",
-    "score": 20,
+    "score": 46,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "5:40 - 1st"
+   "detail": "8:20 - 2nd"
   },
   {
    "game_id": "401911478",
@@ -5225,7 +5225,7 @@
     "key": null,
     "name": "San Jos\u00e9 State Spartans",
     "abbr": "SJSU",
-    "score": null,
+    "score": 52,
     "winner": null
    },
    "away": {
@@ -5233,13 +5233,13 @@
     "key": "uc-san-diego",
     "name": "UC San Diego Tritons",
     "abbr": "UCSD",
-    "score": null,
+    "score": 29,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "19:10 - 2nd"
   },
   {
    "game_id": "401920127",
@@ -10462,5 +10462,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-23T00:33:52+00:00"
+ "live_at": "2026-12-23T01:35:15+00:00"
 }

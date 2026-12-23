@@ -27,9 +27,9 @@ Alina Petrova edits The Teaneck Mercury and watches basketball like a chess matc
 
 ## Barometer
 
-**54 of 100, steady.** Record 8-5 (0-0 in conference), streak L1, last five WWLWL.
+**44 of 100, testy.** Record 8-6 (0-0 in conference), streak L2, last five WLWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Alina editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Alina editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -99,3 +99,4 @@ Alina Petrova edits The Teaneck Mercury and watches basketball like a chess matc
 - 2026-12-20: L 57-99 at Nebraska Cornhuskers. Barometer 54 (steady). <!-- g:401919766 -->
 - 2026-12-20: Social recap posted (L 57-99 vs Nebraska Cornhuskers): https://hardwoodbricks.com/nec/games/401919766.html <!-- post:401919766:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/nec/games/401916295.html <!-- post:401916295:preview -->
+- 2026-12-23: L 61-92 at Indiana Hoosiers. Barometer 44 (testy). <!-- g:401916295 -->

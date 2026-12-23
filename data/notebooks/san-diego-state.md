@@ -27,9 +27,9 @@ Carlos Varga grew up in Chula Vista and spent twenty-five years as an interpreti
 
 ## Barometer
 
-**72 of 100, buoyant.** Record 9-2 (0-0 in conference), streak W3, last five WLWWW.
+**79 of 100, buoyant.** Record 10-2 (0-0 in conference), streak W4, last five LWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Carlos editorializes: 74% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Carlos editorializes: 78% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Carlos Varga grew up in Chula Vista and spent twenty-five years as an interpreti
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -102,3 +102,5 @@ Carlos Varga grew up in Chula Vista and spent twenty-five years as an interpreti
 - 2026-12-20: W 70-69 vs (neutral) BYU Cougars. Barometer 72 (buoyant). <!-- g:401921677 -->
 - 2026-12-20: Social recap posted (W 70-69 vs BYU Cougars): https://hardwoodbricks.com/pac12/games/401921677.html <!-- post:401921677:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/pac12/games/401919814.html <!-- post:401919814:preview -->
+- 2026-12-22: W 86-49 vs Long Island University Sharks. Barometer 79 (buoyant). <!-- g:401919814 -->
+- 2026-12-23: Social recap posted (W 86-49 vs Long Island University Sharks): https://hardwoodbricks.com/pac12/games/401919814.html <!-- post:401919814:recap -->

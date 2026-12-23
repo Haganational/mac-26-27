@@ -5622,7 +5622,7 @@
     "key": null,
     "name": "Utah Utes",
     "abbr": "UTAH",
-    "score": null,
+    "score": 8,
     "winner": null
    },
    "away": {
@@ -5630,13 +5630,13 @@
     "key": "southern-utah",
     "name": "Southern Utah Thunderbirds",
     "abbr": "SUU",
-    "score": null,
+    "score": 2,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "17:16 - 1st"
   },
   {
    "game_id": "401920725",
@@ -9935,5 +9935,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-22T22:10:18+00:00"
+ "live_at": "2026-12-23T02:05:45+00:00"
 }

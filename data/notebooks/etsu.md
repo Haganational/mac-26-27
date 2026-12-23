@@ -27,9 +27,9 @@ Josie Blevins played point guard for her high school in Johnson City and then sp
 
 ## Barometer
 
-**69 of 100, buoyant.** Record 9-5 (2-0 in conference), streak W2, last five WWLWW.
+**73 of 100, buoyant.** Record 10-5 (3-0 in conference), streak W3, last five WLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Josie editorializes: 72% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Josie editorializes: 74% of stories right now.
 
 ## School and town
 
@@ -108,3 +108,4 @@ Josie Blevins played point guard for her high school in Johnson City and then sp
 - 2026-12-19: W 73-67 vs UNC Greensboro. Barometer 69 (buoyant). <!-- g:401911826 -->
 - 2026-12-20: Social recap posted (W 73-67 vs UNC Greensboro): https://hardwoodbricks.com/socon/games/401911826.html <!-- post:401911826:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/socon/games/401911830.html <!-- post:401911830:preview -->
+- 2026-12-23: W 86-84 vs Furman. Barometer 73 (buoyant). <!-- g:401911830 -->

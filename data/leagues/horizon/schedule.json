@@ -6146,21 +6146,21 @@
     "key": null,
     "name": "Michigan State Spartans",
     "abbr": "MSU",
-    "score": 67,
-    "winner": null
+    "score": 100,
+    "winner": true
    },
    "away": {
     "espn_id": "2473",
     "key": "oakland",
     "name": "Oakland Golden Grizzlies",
     "abbr": "OAK",
-    "score": 31,
-    "winner": null
+    "score": 57,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "12:38 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911064",
@@ -6191,7 +6191,7 @@
     "key": null,
     "name": "Miami (OH) RedHawks",
     "abbr": "M-OH",
-    "score": 22,
+    "score": 38,
     "winner": null
    },
    "away": {
@@ -6199,13 +6199,13 @@
     "key": "wright-state",
     "name": "Wright State Raiders",
     "abbr": "WRST",
-    "score": 16,
+    "score": 40,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "7:29 - 1st"
+   "detail": "12:28 - 2nd"
   },
   {
    "game_id": "401920898",
@@ -6236,7 +6236,7 @@
     "key": null,
     "name": "Wisconsin Badgers",
     "abbr": "WIS",
-    "score": null,
+    "score": 11,
     "winner": null
    },
    "away": {
@@ -6244,13 +6244,13 @@
     "key": "purdue-fort-wayne",
     "name": "Purdue Fort Wayne Mastodons",
     "abbr": "PFW",
-    "score": null,
+    "score": 3,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:40 - 1st"
   },
   {
    "game_id": "401928827",
@@ -10796,5 +10796,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-23T00:27:39+00:00"
+ "live_at": "2026-12-23T01:27:13+00:00"
 }

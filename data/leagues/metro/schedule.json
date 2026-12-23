@@ -6509,7 +6509,7 @@
     "key": null,
     "name": "Cincinnati Bearcats",
     "abbr": "CIN",
-    "score": 21,
+    "score": 44,
     "winner": null
    },
    "away": {
@@ -6517,13 +6517,13 @@
     "key": "marist",
     "name": "Marist Red Foxes",
     "abbr": "MRST",
-    "score": 13,
+    "score": 41,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "7:22 - 1st"
+   "detail": "11:53 - 2nd"
   },
   {
    "game_id": "401909511",
@@ -6554,7 +6554,7 @@
     "key": null,
     "name": "DePaul Blue Demons",
     "abbr": "DEP",
-    "score": null,
+    "score": 23,
     "winner": null
    },
    "away": {
@@ -6562,13 +6562,13 @@
     "key": "canisius",
     "name": "Canisius Golden Griffins",
     "abbr": "CAN",
-    "score": null,
+    "score": 11,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "6:27 - 1st"
   },
   {
    "game_id": "401924767",
@@ -11498,5 +11498,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-23T00:31:31+00:00"
+ "live_at": "2026-12-23T01:32:13+00:00"
 }

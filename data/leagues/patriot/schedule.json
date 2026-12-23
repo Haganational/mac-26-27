@@ -5784,7 +5784,7 @@
     "key": null,
     "name": "Auburn Tigers",
     "abbr": "AUB",
-    "score": null,
+    "score": 43,
     "winner": null
    },
    "away": {
@@ -5792,13 +5792,13 @@
     "key": "lehigh",
     "name": "Lehigh Mountain Hawks",
     "abbr": "LEH",
-    "score": null,
+    "score": 27,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401921291",
@@ -9527,5 +9527,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-23T01:08:59+00:00"
+ "live_at": "2026-12-23T02:20:13+00:00"
 }

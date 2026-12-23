@@ -5128,21 +5128,21 @@
     "key": null,
     "name": "Boston College Eagles",
     "abbr": "BC",
-    "score": 34,
-    "winner": null
+    "score": 57,
+    "winner": true
    },
    "away": {
     "espn_id": "284",
     "key": "stonehill",
     "name": "Stonehill Skyhawks",
     "abbr": "STO",
-    "score": 25,
-    "winner": null
+    "score": 55,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "16:11 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401916295",
@@ -5173,21 +5173,21 @@
     "key": null,
     "name": "Indiana Hoosiers",
     "abbr": "IU",
-    "score": 57,
-    "winner": null
+    "score": 92,
+    "winner": true
    },
    "away": {
     "espn_id": "161",
     "key": "fairleigh-dickinson",
     "name": "Fairleigh Dickinson Knights",
     "abbr": "FDU",
-    "score": 34,
-    "winner": null
+    "score": 61,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401919742",
@@ -5218,7 +5218,7 @@
     "key": null,
     "name": "Missouri Tigers",
     "abbr": "MIZ",
-    "score": 0,
+    "score": 48,
     "winner": null
    },
    "away": {
@@ -5226,13 +5226,13 @@
     "key": "chicago-state",
     "name": "Chicago State Cougars",
     "abbr": "CHST",
-    "score": 0,
+    "score": 30,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "19:58 - 1st"
+   "detail": "15:50 - 2nd"
   },
   {
    "game_id": "401920874",
@@ -8442,5 +8442,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-23T01:10:49+00:00"
+ "live_at": "2026-12-23T02:22:30+00:00"
 }

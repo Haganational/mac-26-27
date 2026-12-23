@@ -27,9 +27,9 @@ Cedric Ward edits The Northwood Clarion and believes in defense, fundamentals an
 
 ## Barometer
 
-**10 of 100, despondent.** Record 4-9 (0-0 in conference), streak L8, last five LLLLL.
+**8 of 100, despondent.** Record 4-10 (0-0 in conference), streak L9, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Cedric editorializes: 85% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Cedric editorializes: 86% of stories right now.
 
 ## School and town
 
@@ -100,3 +100,4 @@ Cedric Ward edits The Northwood Clarion and believes in defense, fundamentals an
 - 2026-12-19: L 68-90 at Longwood Lancers. Barometer 10 (despondent). <!-- g:401922052 -->
 - 2026-12-20: Social recap posted (L 68-90 vs Longwood Lancers): https://hardwoodbricks.com/bigsouth/games/401922052.html <!-- post:401922052:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/a10/games/401920208.html <!-- post:401920208:preview -->
+- 2026-12-23: L 71-100 at VCU Rams. Barometer 8 (despondent). <!-- g:401920208 -->

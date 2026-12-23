@@ -6351,8 +6351,8 @@
     "key": null,
     "name": "Florida State Seminoles",
     "abbr": "FSU",
-    "score": 71,
-    "winner": null
+    "score": 76,
+    "winner": true
    },
    "away": {
     "espn_id": "2065",
@@ -6360,12 +6360,12 @@
     "name": "Bethune-Cookman Wildcats",
     "abbr": "BCU",
     "score": 73,
-    "winner": null
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "1:27 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401925666",
@@ -10994,5 +10994,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-23T01:13:52+00:00"
+ "live_at": "2026-12-23T02:26:19+00:00"
 }

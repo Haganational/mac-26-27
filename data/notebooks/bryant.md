@@ -27,9 +27,9 @@ Marcus Bell graduated from business school, launched a startup selling artisanal
 
 ## Barometer
 
-**47 of 100, steady.** Record 6-8 (0-0 in conference), streak W1, last five WLLLW.
+**41 of 100, testy.** Record 6-9 (0-0 in conference), streak L1, last five LLLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Marcus editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Marcus editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -104,3 +104,4 @@ Marcus Bell graduated from business school, launched a startup selling artisanal
 - 2026-12-20: W 99-94 vs Delaware Blue Hens. Barometer 47 (steady). <!-- g:401920910 -->
 - 2026-12-20: Social recap posted (W 99-94 vs Delaware Blue Hens): https://hardwoodbricks.com/cusa/games/401920910.html <!-- post:401920910:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/a10/games/401920082.html <!-- post:401920082:preview -->
+- 2026-12-23: L 63-77 at George Mason Patriots. Barometer 41 (testy). <!-- g:401920082 -->

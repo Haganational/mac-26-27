@@ -27,7 +27,7 @@ Tucker Boyd sells irrigation systems to peach growers across the Upstate, and he
 
 ## Barometer
 
-**54 of 100, steady.** Record 7-7 (1-1 in conference), streak W2, last five LLLWW.
+**47 of 100, steady.** Record 7-8 (1-2 in conference), streak L1, last five LLWWL.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Tucker editorializes: 62% of stories right now.
 
@@ -108,3 +108,4 @@ Tucker Boyd sells irrigation systems to peach growers across the Upstate, and he
 - 2026-12-19: W 74-72 at Samford. Barometer 54 (steady). <!-- g:401911829 -->
 - 2026-12-20: Social recap posted (W 74-72 vs Samford): https://hardwoodbricks.com/socon/games/401911829.html <!-- post:401911829:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/socon/games/401911833.html <!-- post:401911833:preview -->
+- 2026-12-22: L 72-84 vs Western Carolina. Barometer 47 (steady). <!-- g:401911833 -->

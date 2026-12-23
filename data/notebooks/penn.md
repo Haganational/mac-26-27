@@ -27,9 +27,9 @@ Benjamin Quill spent years as a historical reenactor and tour guide in Old City,
 
 ## Barometer
 
-**84 of 100, giddy.** Record 9-4 (0-0 in conference), streak W5, last five WWWWW.
+**87 of 100, giddy.** Record 10-4 (0-0 in conference), streak W6, last five WWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Benjamin editorializes: 81% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Benjamin editorializes: 83% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Benjamin Quill spent years as a historical reenactor and tour guide in Old City,
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 3
+- Social posts on their games: 4
 
 ## Log
 
@@ -108,3 +108,5 @@ Benjamin Quill spent years as a historical reenactor and tour guide in Old City,
 - 2026-12-19: W 73-59 vs Monmouth Hawks. Barometer 84 (giddy). <!-- g:401921189 -->
 - 2026-12-19: Social recap posted (W 73-59 vs Monmouth Hawks): https://hardwoodbricks.com/ivy/games/401921189.html <!-- post:401921189:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/ivy/games/401912219.html <!-- post:401912219:preview -->
+- 2026-12-22: W 73-57 vs American University Eagles. Barometer 87 (giddy). <!-- g:401912219 -->
+- 2026-12-23: Social recap posted (W 73-57 vs American University Eagles): https://hardwoodbricks.com/ivy/games/401912219.html <!-- post:401912219:recap -->

@@ -4903,21 +4903,21 @@
     "key": "san-diego-state",
     "name": "San Diego State Aztecs",
     "abbr": "SDSU",
-    "score": 71,
-    "winner": null
+    "score": 86,
+    "winner": true
    },
    "away": {
     "espn_id": "112358",
     "key": null,
     "name": "Long Island University Sharks",
     "abbr": "LIU",
-    "score": 41,
-    "winner": null
+    "score": 49,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "8:19 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401928355",
@@ -4948,7 +4948,7 @@
     "key": "fresno-state",
     "name": "Fresno State Bulldogs",
     "abbr": "FRES",
-    "score": 27,
+    "score": 48,
     "winner": null
    },
    "away": {
@@ -4956,13 +4956,13 @@
     "key": null,
     "name": "UC Santa Barbara Gauchos",
     "abbr": "UCSB",
-    "score": 20,
+    "score": 49,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "3:46 - 1st"
+   "detail": "6:56 - 2nd"
   },
   {
    "game_id": "401920725",
@@ -8526,5 +8526,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-23T00:40:51+00:00"
+ "live_at": "2026-12-23T01:44:13+00:00"
 }

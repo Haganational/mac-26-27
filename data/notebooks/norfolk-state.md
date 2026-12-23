@@ -27,9 +27,9 @@ Terrence Boyd edits The Norfolk Spectator and reads Spartans games like tides, w
 
 ## Barometer
 
-**46 of 100, steady.** Record 5-11 (0-0 in conference), streak W1, last five LWLLW.
+**42 of 100, testy.** Record 5-12 (0-0 in conference), streak L1, last five WLLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Terrence editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Terrence editorializes: 65% of stories right now.
 
 ## School and town
 
@@ -114,3 +114,4 @@ Terrence Boyd edits The Norfolk Spectator and reads Spartans games like tides, w
 - 2026-12-19: W 124-72 vs Virginia Lynchburg Dragons. Barometer 46 (steady). <!-- g:401925902 -->
 - 2026-12-19: Social recap posted (W 124-72 vs Virginia Lynchburg Dragons): https://hardwoodbricks.com/meac/games/401925902.html <!-- post:401925902:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/caa/games/401925903.html <!-- post:401925903:preview -->
+- 2026-12-22: L 73-77 at Drexel Dragons. Barometer 42 (testy). <!-- g:401925903 -->
