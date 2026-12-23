@@ -27,9 +27,9 @@ Boone Rourke spent ten summers as a seasonal ranger in the Idaho backcountry, wh
 
 ## Barometer
 
-**58 of 100, steady.** Record 9-4 (0-0 in conference), streak L1, last five WLWWL.
+**51 of 100, steady.** Record 9-5 (0-0 in conference), streak L2, last five LWWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Boone editorializes: 65% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Boone editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -112,3 +112,4 @@ Boone Rourke spent ten summers as a seasonal ranger in the Idaho backcountry, wh
 - 2026-12-21: W 83-75 vs (neutral) Santa Clara Broncos. Barometer 74 (buoyant). <!-- g:401917583 -->
 - 2026-12-22: Social recap posted (W 83-75 vs Santa Clara Broncos): https://hardwoodbricks.com/pac12/games/401917583.html <!-- post:401917583:recap -->
 - 2026-12-22: Social preview posted: https://hardwoodbricks.com/mw/games/401929173.html <!-- post:401929173:preview -->
+- 2026-12-23: L 61-73 vs (neutral) New Mexico Lobos. Barometer 51 (steady). <!-- g:401929173 -->

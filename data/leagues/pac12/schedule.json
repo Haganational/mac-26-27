@@ -5016,21 +5016,21 @@
     "key": "boise-state",
     "name": "Boise State Broncos",
     "abbr": "BOIS",
-    "score": 30,
-    "winner": null
+    "score": 61,
+    "winner": false
    },
    "away": {
     "espn_id": "167",
     "key": null,
     "name": "New Mexico Lobos",
     "abbr": "UNM",
-    "score": 40,
-    "winner": null
+    "score": 73,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "16:35 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917589",
@@ -8518,5 +8518,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-23T21:44:26+00:00"
+ "live_at": "2026-12-23T22:52:25+00:00"
 }
