@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22T18:20:00+00:00",
+ "fetched_at": "2026-12-23T18:19:58+00:00",
  "season": 2027,
  "games": [
   {
@@ -5590,11 +5590,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/kansas-jayhawks-mens-basketball-tickets-allen-fieldhouse-12-22-2026--sports-ncaa-basketball/production/7109834?wsUser=717",
-    "low": 41.0,
-    "since": "2026-11-18T23:06:45Z"
-   },
+   "tickets": null,
    "venue": "Allen Fieldhouse",
    "venue_city": "Lawrence",
    "venue_state": "KS",
@@ -5635,11 +5631,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/drake-bulldogs-mens-basketball-tickets-drake-knapp-center-12-22-2026--sports-ncaa-basketball/production/7601049?wsUser=717",
-    "low": 21.0,
-    "since": "2026-11-18T23:06:45Z"
-   },
+   "tickets": null,
    "venue": "Knapp Center",
    "venue_city": "Des Moines",
    "venue_state": "IA",
@@ -5680,11 +5672,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/valparaiso-beacons-mens-basketball-tickets-valparaiso-athletics-recreation-center-12-22-2026--sports-ncaa-basketball/production/7914655?wsUser=717",
-    "low": 29.0,
-    "since": "2026-11-25T12:12:32Z"
-   },
+   "tickets": null,
    "venue": "Athletics-Recreation Center",
    "venue_city": "Valparaiso",
    "venue_state": "IN",
@@ -6657,7 +6645,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": true,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/indiana-state-sycamores-mens-basketball-tickets-hulman-center-1-12-2027--sports-ncaa-basketball/production/7613084?wsUser=717",
     "low": 18.0,
@@ -7593,7 +7587,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/drake-bulldogs-mens-basketball-tickets-drake-knapp-center-1-24-2027--sports-ncaa-basketball/production/7601027?wsUser=717",
-    "low": 50.0,
+    "low": 37.0,
     "since": "2026-11-18T23:06:45Z"
    },
    "venue": "Knapp Center",
@@ -9915,6 +9909,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-23T05:10:38+00:00"
+ ]
 }

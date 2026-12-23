@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22T19:04:13+00:00",
+ "fetched_at": "2026-12-23T18:52:01+00:00",
  "season": 2027,
  "games": [
   {
@@ -5320,11 +5320,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/new-hampshire-wildcats-mens-basketball-tickets-lundholm-gymnasium-12-22-2026--sports-ncaa-basketball/production/7510192?wsUser=717",
-    "low": 109.0,
-    "since": "2026-11-18T23:19:56Z"
-   },
+   "tickets": null,
    "venue": "Lundholm Gymnasium",
    "venue_city": "Durham",
    "venue_state": "NH",
@@ -5365,11 +5361,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/syracuse-orange-mens-basketball-tickets-jma-wireless-dome-12-22-2026--sports-ncaa-basketball/production/7355860?wsUser=717",
-    "low": 17.0,
-    "since": "2026-11-18T23:19:56Z"
-   },
+   "tickets": null,
    "venue": "JMA Wireless Dome",
    "venue_city": "Syracuse",
    "venue_state": "NY",
@@ -5410,11 +5402,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/george-mason-patriots-mens-basketball-tickets-eaglebank-arena-12-22-2026--sports-ncaa-basketball/production/7627391?wsUser=717",
-    "low": 26.0,
-    "since": "2026-11-18T23:19:56Z"
-   },
+   "tickets": null,
    "venue": "EagleBank Arena",
    "venue_city": "Fairfax",
    "venue_state": "VA",
@@ -5455,11 +5443,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/grand-canyon-university-lopes-mens-basketball-tickets-global-credit-union-arena-12-22-2026--sports-ncaa-basketball/production/7436821?wsUser=717",
-    "low": 6.0,
-    "since": "2026-11-18T23:19:56Z"
-   },
+   "tickets": null,
    "venue": "Global Credit Union Arena",
    "venue_city": "Phoenix",
    "venue_state": "AZ",
@@ -5500,11 +5484,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/wagner-college-seahawks-mens-basketball-tickets-spiro-sports-center-12-23-2026--sports-ncaa-basketball/production/7751075?wsUser=717",
-    "low": 11.0,
-    "since": "2026-11-18T23:19:56Z"
-   },
+   "tickets": null,
    "venue": "Spiro Sports Center",
    "venue_city": "Staten Island",
    "venue_state": "NY",
@@ -5513,7 +5493,7 @@
     "key": null,
     "name": "Wagner Seahawks",
     "abbr": "WAG",
-    "score": null,
+    "score": 40,
     "winner": null
    },
    "away": {
@@ -5521,13 +5501,13 @@
     "key": "njit",
     "name": "NJIT Highlanders",
     "abbr": "NJIT",
-    "score": null,
+    "score": 28,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401920361",
@@ -8886,6 +8866,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-23T03:19:20+00:00"
+ ]
 }

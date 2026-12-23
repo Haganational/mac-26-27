@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22T19:08:56+00:00",
+ "fetched_at": "2026-12-23T18:55:25+00:00",
  "season": 2027,
  "games": [
   {
@@ -5070,11 +5070,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/san-diego-state-aztecs-mens-basketball-tickets-viejas-arena-12-22-2026--sports-ncaa-basketball/production/7563292?wsUser=717",
-    "low": 10.0,
-    "since": "2026-11-18T23:21:25Z"
-   },
+   "tickets": null,
    "venue": "Viejas Arena",
    "venue_city": "San Diego",
    "venue_state": "CA",
@@ -5115,11 +5111,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/boston-college-eagles-mens-basketball-tickets-conte-forum-12-22-2026--sports-ncaa-basketball/production/7355579?wsUser=717",
-    "low": 5.0,
-    "since": "2026-11-18T23:21:25Z"
-   },
+   "tickets": null,
    "venue": "Conte Forum",
    "venue_city": "Chestnut Hill",
    "venue_state": "MA",
@@ -5160,11 +5152,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/indiana-hoosiers-mens-basketball-tickets-simon-skjodt-assembly-hall-12-22-2026--sports-ncaa-basketball/production/7478287?wsUser=717",
-    "low": 28.0,
-    "since": "2026-11-18T23:21:25Z"
-   },
+   "tickets": null,
    "venue": "Simon Skjodt Assembly Hall",
    "venue_city": "Bloomington",
    "venue_state": "IN",
@@ -5205,11 +5193,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/missouri-tigers-mens-basketball-tickets-mizzou-arena-12-22-2026--sports-ncaa-basketball/production/7349925?wsUser=717",
-    "low": 7.0,
-    "since": "2026-11-18T23:21:25Z"
-   },
+   "tickets": null,
    "venue": "Mizzou Arena",
    "venue_city": "Columbia",
    "venue_state": "MO",
@@ -5250,11 +5234,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/wagner-college-seahawks-mens-basketball-tickets-spiro-sports-center-12-23-2026--sports-ncaa-basketball/production/7751075?wsUser=717",
-    "low": 11.0,
-    "since": "2026-11-18T23:21:25Z"
-   },
+   "tickets": null,
    "venue": "Spiro Sports Center",
    "venue_city": "Staten Island",
    "venue_state": "NY",
@@ -5263,7 +5243,7 @@
     "key": "wagner",
     "name": "Wagner Seahawks",
     "abbr": "WAG",
-    "score": null,
+    "score": 40,
     "winner": null
    },
    "away": {
@@ -5271,13 +5251,13 @@
     "key": null,
     "name": "NJIT Highlanders",
     "abbr": "NJIT",
-    "score": null,
+    "score": 28,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401919767",
@@ -5469,7 +5449,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/villanova-wildcats-mens-basketball-tickets-finneran-pavilion-12-9-2026--sports-ncaa-basketball/production/7483930?wsUser=717",
-    "low": 42.0,
+    "low": 54.0,
     "since": "2026-11-18T23:21:25Z"
    },
    "venue": "Finneran Pavilion",
@@ -6014,7 +5994,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/fairleigh-dickinson-knights-mens-basketball-tickets-bogota-savings-bank-center-1-8-2027--sports-ncaa-basketball/production/7709615?wsUser=717",
-    "low": 34.0,
+    "low": 32.0,
     "since": "2026-11-18T23:21:25Z"
    },
    "venue": "Bogota Savings Bank Center",
@@ -6365,7 +6345,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/fairleigh-dickinson-knights-mens-basketball-tickets-bogota-savings-bank-center-1-14-2027--sports-ncaa-basketball/production/7709617?wsUser=717",
-    "low": 34.0,
+    "low": 32.0,
     "since": "2026-11-18T23:21:25Z"
    },
    "venue": "Bogota Savings Bank Center",
@@ -6560,7 +6540,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/fairleigh-dickinson-knights-mens-basketball-tickets-bogota-savings-bank-center-1-16-2027--sports-ncaa-basketball/production/7709621?wsUser=717",
-    "low": 34.0,
+    "low": 33.0,
     "since": "2026-11-18T23:21:25Z"
    },
    "venue": "Bogota Savings Bank Center",
@@ -6722,7 +6702,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/liu-sharks-mens-basketball-tickets-steinberg-wellness-center-1-21-2027--sports-ncaa-basketball/production/7662093?wsUser=717",
-    "low": 29.0,
+    "low": 28.0,
     "since": "2026-11-18T23:21:25Z"
    },
    "venue": "Brooklyn Athletic Center",
@@ -8441,6 +8421,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-23T03:22:41+00:00"
+ ]
 }

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22T18:32:10+00:00",
+ "fetched_at": "2026-12-23T18:28:39+00:00",
  "season": 2027,
  "games": [
   {
@@ -7068,11 +7068,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/utsa-roadrunners-mens-basketball-tickets-utsa-convocation-center-12-22-2026--sports-ncaa-basketball/production/7707046?wsUser=717",
-    "low": 35.0,
-    "since": "2026-11-18T23:10:13Z"
-   },
+   "tickets": null,
    "venue": "UTSA Convocation Center",
    "venue_city": "San Antonio",
    "venue_state": "TX",
@@ -7113,11 +7109,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/north-texas-mean-green-mens-basketball-tickets-super-pit-at-unt-coliseum-12-22-2026--sports-ncaa-basketball/production/7589668?wsUser=717",
-    "low": 14.0,
-    "since": "2026-11-18T23:10:13Z"
-   },
+   "tickets": null,
    "venue": "The Super Pit",
    "venue_city": "Denton",
    "venue_state": "TX",
@@ -7158,11 +7150,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/rice-owls-mens-basketball-tickets-tudor-fieldhouse-12-22-2026--sports-ncaa-basketball/production/7663537?wsUser=717",
-    "low": 16.0,
-    "since": "2026-11-18T23:10:13Z"
-   },
+   "tickets": null,
    "venue": "Tudor Fieldhouse",
    "venue_city": "Houston",
    "venue_state": "TX",
@@ -7203,11 +7191,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/unc-charlotte-49ers-mens-basketball-tickets-halton-arena-12-22-2026--sports-ncaa-basketball/production/7630789?wsUser=717",
-    "low": 55.0,
-    "since": "2026-11-18T23:10:13Z"
-   },
+   "tickets": null,
    "venue": "Halton Arena",
    "venue_city": "Charlotte",
    "venue_state": "NC",
@@ -7248,11 +7232,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/charleston-cougars-mens-basketball-tickets-td-arena-12-22-2026--sports-ncaa-basketball/production/7604200?wsUser=717",
-    "low": 39.0,
-    "since": "2026-11-18T23:10:13Z"
-   },
+   "tickets": null,
    "venue": "TD Arena",
    "venue_city": "Charleston",
    "venue_state": "SC",
@@ -7303,11 +7283,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/princeton-tigers-mens-basketball-tickets-jadwin-gymnasium-12-22-2026--sports-ncaa-basketball/production/7616996?wsUser=717",
-    "low": 14.0,
-    "since": "2026-11-18T23:10:13Z"
-   },
+   "tickets": null,
    "venue": "Jadwin Gymnasium",
    "venue_city": "Princeton",
    "venue_state": "NJ",
@@ -7348,11 +7324,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/memphis-tigers-mens-basketball-tickets-fedexforum-12-22-2026--sports-ncaa-basketball/production/7413997?wsUser=717",
-    "low": 25.0,
-    "since": "2026-11-18T23:10:13Z"
-   },
+   "tickets": null,
    "venue": "FedExForum",
    "venue_city": "Memphis",
    "venue_state": "TN",
@@ -7395,7 +7367,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/florida-atlantic-owls-mens-basketball-tickets-eleanor-r-baldwin-arena-12-27-2026--sports-ncaa-basketball/production/7612571?wsUser=717",
-    "low": 16.0,
+    "low": 14.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Abessinio Court at Eleanor R. Baldwin Arena",
@@ -7530,7 +7502,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/uab-blazers-mens-basketball-tickets-bartow-arena-10-4-2026--sports-ncaa-basketball/production/7405208?wsUser=717",
-    "low": 26.0,
+    "low": 19.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Bartow Arena",
@@ -7665,7 +7637,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/florida-atlantic-owls-mens-basketball-tickets-eleanor-r-baldwin-arena-10-6-2026--sports-ncaa-basketball/production/7613232?wsUser=717",
-    "low": 22.0,
+    "low": 21.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Abessinio Court at Eleanor R. Baldwin Arena",
@@ -7800,7 +7772,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/uab-blazers-mens-basketball-tickets-bartow-arena-10-9-2026--sports-ncaa-basketball/production/7405236?wsUser=717",
-    "low": 19.0,
+    "low": 17.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Bartow Arena",
@@ -8055,7 +8027,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/north-texas-mean-green-mens-basketball-tickets-super-pit-at-unt-coliseum-1-6-2027--sports-ncaa-basketball/production/7630833?wsUser=717",
     "low": 10.0,
@@ -8148,7 +8126,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/south-florida-bulls-mens-basketball-tickets-yuengling-center-10-1-2026--sports-ncaa-basketball/production/7581800?wsUser=717",
-    "low": 12.0,
+    "low": 15.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Yuengling Center",
@@ -8232,7 +8210,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/utsa-roadrunners-mens-basketball-tickets-utsa-convocation-center-1-7-2027--sports-ncaa-basketball/production/7631952?wsUser=717",
-    "low": 24.0,
+    "low": 30.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "UTSA Convocation Center",
@@ -9075,7 +9053,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/florida-atlantic-owls-mens-basketball-tickets-eleanor-r-baldwin-arena-10-10-2026--sports-ncaa-basketball/production/7613240?wsUser=717",
-    "low": 20.0,
+    "low": 19.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Abessinio Court at Eleanor R. Baldwin Arena",
@@ -9384,7 +9362,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/florida-atlantic-owls-mens-basketball-tickets-eleanor-r-baldwin-arena-10-9-2026--sports-ncaa-basketball/production/7613238?wsUser=717",
-    "low": 15.0,
+    "low": 13.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Abessinio Court at Eleanor R. Baldwin Arena",
@@ -9867,7 +9845,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/florida-atlantic-owls-mens-basketball-tickets-eleanor-r-baldwin-arena-10-5-2026--sports-ncaa-basketball/production/7613230?wsUser=717",
-    "low": 51.0,
+    "low": 47.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Abessinio Court at Eleanor R. Baldwin Arena",
@@ -10593,7 +10571,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/florida-atlantic-owls-mens-basketball-tickets-eleanor-r-baldwin-arena-10-4-2026--sports-ncaa-basketball/production/7613228?wsUser=717",
-    "low": 39.0,
+    "low": 37.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Abessinio Court at Eleanor R. Baldwin Arena",
@@ -10788,7 +10766,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/south-florida-bulls-mens-basketball-tickets-yuengling-center-10-4-2026--sports-ncaa-basketball/production/7581806?wsUser=717",
-    "low": 18.0,
+    "low": 17.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Yuengling Center",
@@ -11334,7 +11312,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/florida-atlantic-owls-mens-basketball-tickets-eleanor-r-baldwin-arena-10-8-2026--sports-ncaa-basketball/production/7613236?wsUser=717",
-    "low": 51.0,
+    "low": 42.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Abessinio Court at Eleanor R. Baldwin Arena",
@@ -12036,7 +12014,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/temple-owls-mens-basketball-tickets-liacouras-center-3-4-2027--sports-ncaa-basketball/production/7631270?wsUser=717",
-    "low": 49.0,
+    "low": 47.0,
     "since": "2026-11-18T23:10:13Z"
    },
    "venue": "Liacouras Center",
@@ -12375,6 +12353,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-23T04:03:55+00:00"
+ ]
 }
