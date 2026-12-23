@@ -5058,7 +5058,7 @@
     "key": null,
     "name": "USC Trojans",
     "abbr": "USC",
-    "score": null,
+    "score": 22,
     "winner": null
    },
    "away": {
@@ -5066,13 +5066,13 @@
     "key": "western-michigan",
     "name": "Western Michigan Broncos",
     "abbr": "WMU",
-    "score": null,
+    "score": 15,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "8:48 - 1st"
   },
   {
    "game_id": "401928827",
@@ -9899,5 +9899,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-23T02:36:18+00:00"
+ "live_at": "2026-12-23T03:37:08+00:00"
 }

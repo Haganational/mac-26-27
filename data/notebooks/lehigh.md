@@ -27,9 +27,9 @@ Carl Brenner edits The Bethlehem Mercury and compares every Mountain Hawks team 
 
 ## Barometer
 
-**47 of 100, steady.** Record 6-6 (0-0 in conference), streak L1, last five LLWWL.
+**40 of 100, testy.** Record 6-7 (0-0 in conference), streak L2, last five LWWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Carl editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Carl editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -100,3 +100,4 @@ Carl Brenner edits The Bethlehem Mercury and compares every Mountain Hawks team 
 - 2026-12-20: L 71-93 at Florida International Panthers. Barometer 47 (steady). <!-- g:401926760 -->
 - 2026-12-20: Social recap posted (L 71-93 vs Florida International Panthers): https://hardwoodbricks.com/cusa/games/401926760.html <!-- post:401926760:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/patriot/games/401920804.html <!-- post:401920804:preview -->
+- 2026-12-23: L 59-90 at Auburn Tigers. Barometer 40 (testy). <!-- g:401920804 -->

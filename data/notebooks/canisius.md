@@ -27,9 +27,9 @@ Paulie Brennan drove a Buffalo snowplow for most of his working life and tended 
 
 ## Barometer
 
-**16 of 100, despondent.** Record 4-9 (0-2 in conference), streak L6, last five LLLLL.
+**12 of 100, despondent.** Record 4-10 (0-2 in conference), streak L7, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Paulie editorializes: 81% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Paulie editorializes: 84% of stories right now.
 
 ## School and town
 
@@ -105,3 +105,4 @@ Paulie Brennan drove a Buffalo snowplow for most of his working life and tended 
 - 2026-12-17: L 47-104 at Syracuse Orange. Barometer 16 (despondent). <!-- g:401909723 -->
 - 2026-12-17: Social recap posted (L 47-104 vs Syracuse Orange): https://hardwoodbricks.com/metro/games/401909723.html <!-- post:401909723:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/metro/games/401909511.html <!-- post:401909511:preview -->
+- 2026-12-23: L 44-81 at DePaul Blue Demons. Barometer 12 (despondent). <!-- g:401909511 -->

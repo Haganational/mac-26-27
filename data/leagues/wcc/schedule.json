@@ -5998,7 +5998,7 @@
     "key": "saint-marys",
     "name": "Saint Mary's Gaels",
     "abbr": "SMC",
-    "score": 53,
+    "score": 87,
     "winner": null
    },
    "away": {
@@ -6006,13 +6006,13 @@
     "key": null,
     "name": "Harvard Crimson",
     "abbr": "HARV",
-    "score": 35,
+    "score": 72,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_END_PERIOD",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "End of 2nd"
   },
   {
    "game_id": "401917586",
@@ -6043,7 +6043,7 @@
     "key": null,
     "name": "Sacramento State Hornets",
     "abbr": "SAC",
-    "score": null,
+    "score": 26,
     "winner": null
    },
    "away": {
@@ -6051,13 +6051,13 @@
     "key": "pacific",
     "name": "Pacific Tigers",
     "abbr": "PAC",
-    "score": null,
+    "score": 36,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401911529",
@@ -6088,7 +6088,7 @@
     "key": "seattle",
     "name": "Seattle U Redhawks",
     "abbr": "SEA",
-    "score": null,
+    "score": 37,
     "winner": null
    },
    "away": {
@@ -6096,13 +6096,13 @@
     "key": null,
     "name": "UC Davis Aggies",
     "abbr": "UCD",
-    "score": null,
+    "score": 42,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401917589",
@@ -9816,5 +9816,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-23T02:54:51+00:00"
+ "live_at": "2026-12-23T04:01:27+00:00"
 }

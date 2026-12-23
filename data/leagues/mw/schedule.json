@@ -5162,21 +5162,21 @@
     "key": "grand-canyon",
     "name": "Grand Canyon Lopes",
     "abbr": "GCU",
-    "score": 85,
-    "winner": null
+    "score": 94,
+    "winner": true
    },
    "away": {
     "espn_id": "2378",
     "key": null,
     "name": "UMBC Retrievers",
     "abbr": "UMBC",
-    "score": 49,
-    "winner": null
+    "score": 54,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "4:00 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911529",
@@ -5207,7 +5207,7 @@
     "key": null,
     "name": "Seattle U Redhawks",
     "abbr": "SEA",
-    "score": null,
+    "score": 34,
     "winner": null
    },
    "away": {
@@ -5215,13 +5215,13 @@
     "key": "uc-davis",
     "name": "UC Davis Aggies",
     "abbr": "UCD",
-    "score": null,
+    "score": 37,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "1:20 - 1st"
   },
   {
    "game_id": "401920127",
@@ -5252,7 +5252,7 @@
     "key": "unlv",
     "name": "UNLV Rebels",
     "abbr": "UNLV",
-    "score": null,
+    "score": 41,
     "winner": null
    },
    "away": {
@@ -5260,13 +5260,13 @@
     "key": null,
     "name": "Cal Poly Mustangs",
     "abbr": "CP",
-    "score": null,
+    "score": 41,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "1:43 - 1st"
   },
   {
    "game_id": "401925666",
@@ -9358,5 +9358,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-23T02:42:22+00:00"
+ "live_at": "2026-12-23T03:45:05+00:00"
 }

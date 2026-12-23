@@ -104,3 +104,4 @@ Paco Mendoza grew up in North Philadelphia, the son of a Puerto Rican barber and
 - 2026-12-20: Social recap posted (W 72-56 vs Coppin State Eagles): https://hardwoodbricks.com/a10/games/401920200.html <!-- post:401920200:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/a10/games/401917179.html <!-- post:401917179:preview -->
 - 2026-12-23: W 66-55 vs (neutral) Penn State Nittany Lions. Barometer 80 (giddy). <!-- g:401917179 -->
+- 2026-12-23: Social recap posted (W 66-55 vs Penn State Nittany Lions): https://hardwoodbricks.com/a10/games/401917179.html <!-- post:401917179:recap -->

@@ -27,9 +27,9 @@ Prudence Ashworth grew up in Somerville, argued her way through a legal aid care
 
 ## Barometer
 
-**17 of 100, despondent.** Record 3-9 (0-0 in conference), streak L5, last five LLLLL.
+**15 of 100, despondent.** Record 3-10 (0-0 in conference), streak L6, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Prudence editorializes: 81% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Prudence editorializes: 82% of stories right now.
 
 ## School and town
 
@@ -102,3 +102,4 @@ Prudence Ashworth grew up in Somerville, argued her way through a legal aid care
 - 2026-12-20: L 58-66 vs Northern Kentucky Norse. Barometer 17 (despondent). <!-- g:401920360 -->
 - 2026-12-21: Social recap posted (L 58-66 vs Northern Kentucky Norse): https://hardwoodbricks.com/horizon/games/401920360.html <!-- post:401920360:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/wcc/games/401917585.html <!-- post:401917585:preview -->
+- 2026-12-23: L 72-87 at Saint Mary's Gaels. Barometer 15 (despondent). <!-- g:401917585 -->

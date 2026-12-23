@@ -106,3 +106,4 @@ Zelda Vance grew up in Fairfax, the daughter of a federal accountant and a dance
 - 2026-12-20: Social recap posted (wrongly as L 56-66 vs Towson Tigers; corrected Dec 20: W 66-56): https://hardwoodbricks.com/a10/games/401920081.html <!-- post:401920081:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/a10/games/401920082.html <!-- post:401920082:preview -->
 - 2026-12-23: W 77-63 vs Bryant Bulldogs. Barometer 80 (giddy). <!-- g:401920082 -->
+- 2026-12-23: Social recap posted (W 77-63 vs Bryant Bulldogs): https://hardwoodbricks.com/a10/games/401920082.html <!-- post:401920082:recap -->

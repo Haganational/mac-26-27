@@ -4482,21 +4482,21 @@
     "key": null,
     "name": "Saint Mary's Gaels",
     "abbr": "SMC",
-    "score": 53,
-    "winner": null
+    "score": 87,
+    "winner": true
    },
    "away": {
     "espn_id": "108",
     "key": "harvard",
     "name": "Harvard Crimson",
     "abbr": "HARV",
-    "score": 35,
-    "winner": null
+    "score": 72,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401924726",
@@ -7326,5 +7326,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-23T03:01:58+00:00"
+ "live_at": "2026-12-23T04:11:37+00:00"
 }

@@ -105,3 +105,4 @@ Marcus Bell graduated from business school, launched a startup selling artisanal
 - 2026-12-20: Social recap posted (W 99-94 vs Delaware Blue Hens): https://hardwoodbricks.com/cusa/games/401920910.html <!-- post:401920910:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/a10/games/401920082.html <!-- post:401920082:preview -->
 - 2026-12-23: L 63-77 at George Mason Patriots. Barometer 41 (testy). <!-- g:401920082 -->
+- 2026-12-23: Social recap posted (L 63-77 vs George Mason Patriots): https://hardwoodbricks.com/a10/games/401920082.html <!-- post:401920082:recap -->
