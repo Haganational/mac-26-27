@@ -5423,7 +5423,7 @@
     "key": null,
     "name": "George Mason Patriots",
     "abbr": "GMU",
-    "score": null,
+    "score": 6,
     "winner": null
    },
    "away": {
@@ -5431,13 +5431,13 @@
     "key": "bryant",
     "name": "Bryant Bulldogs",
     "abbr": "BRY",
-    "score": null,
+    "score": 3,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "16:50 - 1st"
   },
   {
    "game_id": "401911354",
@@ -8887,5 +8887,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-22T23:20:34+00:00"
+ "live_at": "2026-12-23T00:10:15+00:00"
 }

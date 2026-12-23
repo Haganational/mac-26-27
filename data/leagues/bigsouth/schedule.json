@@ -5347,7 +5347,7 @@
     "name": "Wake Forest Demon Deacons",
     "abbr": "WAKE",
     "score": 94,
-    "winner": null
+    "winner": true
    },
    "away": {
     "espn_id": "2506",
@@ -5355,12 +5355,12 @@
     "name": "Presbyterian Blue Hose",
     "abbr": "PRES",
     "score": 76,
-    "winner": null
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:06 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920314",
@@ -5391,7 +5391,7 @@
     "key": null,
     "name": "Georgia Tech Yellow Jackets",
     "abbr": "GT",
-    "score": null,
+    "score": 5,
     "winner": null
    },
    "away": {
@@ -5399,13 +5399,13 @@
     "key": "longwood",
     "name": "Longwood Lancers",
     "abbr": "LONG",
-    "score": null,
+    "score": 9,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "16:33 - 1st"
   },
   {
    "game_id": "401921147",
@@ -8844,5 +8844,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-22T23:17:45+00:00"
+ "live_at": "2026-12-23T00:07:34+00:00"
 }

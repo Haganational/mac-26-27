@@ -5083,7 +5083,7 @@
     "key": null,
     "name": "San Diego State Aztecs",
     "abbr": "SDSU",
-    "score": 17,
+    "score": 50,
     "winner": null
    },
    "away": {
@@ -5091,13 +5091,13 @@
     "key": "liu",
     "name": "Long Island University Sharks",
     "abbr": "LIU",
-    "score": 16,
+    "score": 36,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "10:41 - 1st"
+   "detail": "16:19 - 2nd"
   },
   {
    "game_id": "401909561",
@@ -5128,7 +5128,7 @@
     "key": null,
     "name": "Boston College Eagles",
     "abbr": "BC",
-    "score": null,
+    "score": 9,
     "winner": null
    },
    "away": {
@@ -5136,13 +5136,13 @@
     "key": "stonehill",
     "name": "Stonehill Skyhawks",
     "abbr": "STO",
-    "score": null,
+    "score": 8,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "14:04 - 1st"
   },
   {
    "game_id": "401916295",
@@ -5173,7 +5173,7 @@
     "key": null,
     "name": "Indiana Hoosiers",
     "abbr": "IU",
-    "score": null,
+    "score": 8,
     "winner": null
    },
    "away": {
@@ -5181,13 +5181,13 @@
     "key": "fairleigh-dickinson",
     "name": "Fairleigh Dickinson Knights",
     "abbr": "FDU",
-    "score": null,
+    "score": 4,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:38 - 1st"
   },
   {
    "game_id": "401919742",
@@ -8442,5 +8442,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-22T23:23:32+00:00"
+ "live_at": "2026-12-23T00:13:03+00:00"
 }

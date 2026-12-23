@@ -1,6 +1,6 @@
 # Savannah Rowe, The Hattiesburg Courant
 
-_Southern Miss (Sun Belt). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-22._
+_Southern Miss (Sun Belt). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-23._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Savannah Rowe is a physical therapy assistant in Hattiesburg who runs the Longle
 
 ## Barometer
 
-**38 of 100, testy.** Record 6-8 (0-1 in conference), streak L1, last five LLLWL.
+**33 of 100, testy.** Record 6-9 (0-1 in conference), streak L2, last five LLWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Savannah editorializes: 68% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Savannah editorializes: 71% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Savannah Rowe is a physical therapy assistant in Hattiesburg who runs the Longle
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -109,3 +109,5 @@ Savannah Rowe is a physical therapy assistant in Hattiesburg who runs the Longle
 - 2026-12-19: L 55-83 vs James Madison. Barometer 38 (testy). <!-- g:401911954 -->
 - 2026-12-20: Social recap posted (L 55-83 vs James Madison): https://hardwoodbricks.com/sunbelt/games/401911954.html <!-- post:401911954:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401929376.html <!-- post:401929376:preview -->
+- 2026-12-22: L 56-85 vs (neutral) Ole Miss Rebels. Barometer 33 (testy). <!-- g:401929376 -->
+- 2026-12-23: Social recap posted (L 56-85 vs Ole Miss Rebels): https://hardwoodbricks.com/sunbelt/games/401929376.html <!-- post:401929376:recap -->

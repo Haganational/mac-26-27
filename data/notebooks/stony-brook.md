@@ -1,6 +1,6 @@
 # Skipper Callahan, The Stony Brook Register
 
-_Stony Brook (CAA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-22._
+_Stony Brook (CAA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-23._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Skipper Callahan captained a Long Island Sound ferry for decades and spent his s
 
 ## Barometer
 
-**71 of 100, buoyant.** Record 10-3 (0-0 in conference), streak W1, last five WWWLW.
+**60 of 100, steady.** Record 10-4 (0-0 in conference), streak L1, last five WWLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Skipper editorializes: 73% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Skipper editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -65,7 +65,7 @@ Skipper Callahan captained a Long Island Sound ferry for decades and spent his s
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -103,3 +103,5 @@ Skipper Callahan captained a Long Island Sound ferry for decades and spent his s
 - 2026-12-18: W 86-53 vs New Haven Chargers. Barometer 71 (buoyant). <!-- g:401926837 -->
 - 2026-12-19: Social recap posted (W 86-53 vs New Haven Chargers): https://hardwoodbricks.com/caa/games/401926837.html <!-- post:401926837:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/ivy/games/401911317.html <!-- post:401911317:preview -->
+- 2026-12-22: L 71-78 at Brown Bears. Barometer 60 (steady). <!-- g:401911317 -->
+- 2026-12-23: Social recap posted (L 71-78 vs Brown Bears): https://hardwoodbricks.com/ivy/games/401911317.html <!-- post:401911317:recap -->

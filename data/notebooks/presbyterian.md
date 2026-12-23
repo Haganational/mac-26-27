@@ -1,6 +1,6 @@
 # Calvin Rhodes, The Clinton Beacon
 
-_Presbyterian (Big South). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-22._
+_Presbyterian (Big South). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-23._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Calvin Rhodes edits The Clinton Beacon and believes, with his whole chest, that 
 
 ## Barometer
 
-**66 of 100, buoyant.** Record 6-7 (0-0 in conference), streak W3, last five LLWWW.
+**52 of 100, steady.** Record 6-8 (0-0 in conference), streak L1, last five LWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Calvin editorializes: 70% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Calvin editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -67,7 +67,7 @@ Calvin Rhodes edits The Clinton Beacon and believes, with his whole chest, that 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -105,3 +105,5 @@ Calvin Rhodes edits The Clinton Beacon and believes, with his whole chest, that 
 - 2026-12-19: W 71-60 at Navy Midshipmen. Barometer 66 (buoyant). <!-- g:401921247 -->
 - 2026-12-20: Social recap posted (W 71-60 vs Navy Midshipmen): https://hardwoodbricks.com/bigsouth/games/401921247.html <!-- post:401921247:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401909736.html <!-- post:401909736:preview -->
+- 2026-12-22: L 76-94 at Wake Forest Demon Deacons. Barometer 52 (steady). <!-- g:401909736 -->
+- 2026-12-23: Social recap posted (L 76-94 vs Wake Forest Demon Deacons): https://hardwoodbricks.com/bigsouth/games/401909736.html <!-- post:401909736:recap -->

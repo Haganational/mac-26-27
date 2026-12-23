@@ -4337,21 +4337,21 @@
     "key": "brown",
     "name": "Brown Bears",
     "abbr": "BRWN",
-    "score": 64,
-    "winner": null
+    "score": 78,
+    "winner": true
    },
    "away": {
     "espn_id": "2619",
     "key": null,
     "name": "Stony Brook Seawolves",
     "abbr": "STBK",
-    "score": 62,
-    "winner": null
+    "score": 71,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "4:16 - OT"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final/OT"
   },
   {
    "game_id": "401912219",
@@ -4382,7 +4382,7 @@
     "key": "penn",
     "name": "Pennsylvania Quakers",
     "abbr": "PENN",
-    "score": 0,
+    "score": 33,
     "winner": null
    },
    "away": {
@@ -4390,13 +4390,13 @@
     "key": null,
     "name": "American University Eagles",
     "abbr": "AMER",
-    "score": 0,
+    "score": 29,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "19:12 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401924740",
@@ -7326,5 +7326,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-22T23:04:05+00:00"
+ "live_at": "2026-12-22T23:55:56+00:00"
 }

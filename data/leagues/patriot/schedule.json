@@ -5739,7 +5739,7 @@
     "key": null,
     "name": "Pennsylvania Quakers",
     "abbr": "PENN",
-    "score": 16,
+    "score": 33,
     "winner": null
    },
    "away": {
@@ -5747,13 +5747,13 @@
     "key": "american-u",
     "name": "American University Eagles",
     "abbr": "AMER",
-    "score": 6,
+    "score": 29,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "12:03 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401920804",
@@ -9527,5 +9527,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-22T23:21:58+00:00"
+ "live_at": "2026-12-23T00:11:36+00:00"
 }

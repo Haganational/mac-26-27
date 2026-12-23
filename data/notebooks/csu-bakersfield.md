@@ -1,6 +1,6 @@
 # Ramon Cisneros, The Bakersfield Clarion
 
-_CSU Bakersfield (Big West). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-22._
+_CSU Bakersfield (Big West). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-23._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Ramon Cisneros grew up in East Bakersfield, the son of farmworkers, and spent tw
 
 ## Barometer
 
-**60 of 100, steady.** Record 7-4 (1-1 in conference), streak W2, last five LWLWW.
+**52 of 100, steady.** Record 7-5 (1-1 in conference), streak L1, last five WLWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Ramon editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Ramon editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -66,7 +66,7 @@ Ramon Cisneros grew up in East Bakersfield, the son of farmworkers, and spent tw
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -100,3 +100,5 @@ Ramon Cisneros grew up in East Bakersfield, the son of farmworkers, and spent tw
 - 2026-12-20: W 73-59 at Loyola Marymount Lions. Barometer 60 (steady). <!-- g:401917581 -->
 - 2026-12-20: Social recap posted (W 73-59 vs Loyola Marymount Lions): https://hardwoodbricks.com/bigwest/games/401917581.html <!-- post:401917581:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/bigwest/games/401917584.html <!-- post:401917584:preview -->
+- 2026-12-22: L 72-76 at San Diego Toreros. Barometer 52 (steady). <!-- g:401917584 -->
+- 2026-12-23: Social recap posted (L 72-76 vs San Diego Toreros): https://hardwoodbricks.com/bigwest/games/401917584.html <!-- post:401917584:recap -->

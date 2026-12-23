@@ -4903,7 +4903,7 @@
     "key": "san-diego-state",
     "name": "San Diego State Aztecs",
     "abbr": "SDSU",
-    "score": null,
+    "score": 38,
     "winner": null
    },
    "away": {
@@ -4911,13 +4911,13 @@
     "key": null,
     "name": "Long Island University Sharks",
     "abbr": "LIU",
-    "score": null,
+    "score": 34,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401928355",
@@ -8525,5 +8525,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-22T23:48:51+00:00"
 }

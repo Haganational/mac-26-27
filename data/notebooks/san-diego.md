@@ -1,6 +1,6 @@
 # Rafa Ibarra, The Linda Vista Chronicle
 
-_San Diego (WCC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-22._
+_San Diego (WCC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-23._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Rafa Ibarra grew up in Linda Vista, a few blocks below Alcala Park, and paid for
 
 ## Barometer
 
-**52 of 100, steady.** Record 9-4 (0-0 in conference), streak L1, last five WLLWL.
+**56 of 100, steady.** Record 10-4 (0-0 in conference), streak W1, last five LLWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Rafa editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Rafa editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Rafa Ibarra grew up in Linda Vista, a few blocks below Alcala Park, and paid for
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -106,3 +106,5 @@ Rafa Ibarra grew up in Linda Vista, a few blocks below Alcala Park, and paid for
 - 2026-12-21: L 59-78 at Arizona State Sun Devils. Barometer 52 (steady). <!-- g:401917582 -->
 - 2026-12-21: Social recap posted (L 59-78 vs Arizona State Sun Devils): https://hardwoodbricks.com/wcc/games/401917582.html <!-- post:401917582:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/bigwest/games/401917584.html <!-- post:401917584:preview -->
+- 2026-12-22: W 76-72 vs Cal State Bakersfield Roadrunners. Barometer 56 (steady). <!-- g:401917584 -->
+- 2026-12-23: Social recap posted (W 76-72 vs Cal State Bakersfield Roadrunners): https://hardwoodbricks.com/bigwest/games/401917584.html <!-- post:401917584:recap -->

@@ -7015,21 +7015,21 @@
     "key": null,
     "name": "Brown Bears",
     "abbr": "BRWN",
-    "score": 64,
-    "winner": null
+    "score": 78,
+    "winner": true
    },
    "away": {
     "espn_id": "2619",
     "key": "stony-brook",
     "name": "Stony Brook Seawolves",
     "abbr": "STBK",
-    "score": 63,
-    "winner": null
+    "score": 71,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "3:41 - OT"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final/OT"
   },
   {
    "game_id": "401925903",
@@ -7060,7 +7060,7 @@
     "key": "drexel",
     "name": "Drexel Dragons",
     "abbr": "DREX",
-    "score": null,
+    "score": 41,
     "winner": null
    },
    "away": {
@@ -7068,13 +7068,13 @@
     "key": null,
     "name": "Norfolk State Spartans",
     "abbr": "NORF",
-    "score": null,
+    "score": 36,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401921164",
@@ -7105,7 +7105,7 @@
     "key": null,
     "name": "Charlotte 49ers",
     "abbr": "CLT",
-    "score": 2,
+    "score": 46,
     "winner": null
    },
    "away": {
@@ -7113,13 +7113,13 @@
     "key": "nc-at",
     "name": "North Carolina A&T Aggies",
     "abbr": "NCAT",
-    "score": 2,
+    "score": 33,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "17:57 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401918063",
@@ -7150,7 +7150,7 @@
     "key": null,
     "name": "California Golden Bears",
     "abbr": "CAL",
-    "score": 0,
+    "score": 31,
     "winner": null
    },
    "away": {
@@ -7158,13 +7158,13 @@
     "key": "northeastern",
     "name": "Northeastern Huskies",
     "abbr": "NE",
-    "score": 4,
+    "score": 29,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "16:48 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401919000",
@@ -12117,5 +12117,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-22T23:05:25+00:00"
+ "live_at": "2026-12-22T23:57:04+00:00"
 }

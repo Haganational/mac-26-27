@@ -4923,7 +4923,7 @@
     "key": null,
     "name": "Rhode Island Rams",
     "abbr": "URI",
-    "score": null,
+    "score": 19,
     "winner": null
    },
    "away": {
@@ -4931,13 +4931,13 @@
     "key": "buffalo",
     "name": "Buffalo Bulls",
     "abbr": "BUF",
-    "score": null,
+    "score": 17,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "5:14 - 1st"
   },
   {
    "game_id": "401911063",
@@ -9899,5 +9899,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-22T21:27:37+00:00"
+ "live_at": "2026-12-22T23:34:52+00:00"
 }

@@ -7628,20 +7628,20 @@
     "name": "Ole Miss Rebels",
     "abbr": "MISS",
     "score": 85,
-    "winner": null
+    "winner": true
    },
    "away": {
     "espn_id": "2572",
     "key": "southern-miss",
     "name": "Southern Miss Golden Eagles",
     "abbr": "USM",
-    "score": 54,
-    "winner": null
+    "score": 56,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:23 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401921813",
@@ -7672,7 +7672,7 @@
     "key": null,
     "name": "LSU Tigers",
     "abbr": "LSU",
-    "score": null,
+    "score": 32,
     "winner": null
    },
    "away": {
@@ -7680,13 +7680,13 @@
     "key": "louisiana",
     "name": "Louisiana Ragin' Cajuns",
     "abbr": "UL",
-    "score": null,
+    "score": 35,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "0:53 - 1st"
   },
   {
    "game_id": "401929446",
@@ -12734,5 +12734,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-22T23:01:21+00:00"
+ "live_at": "2026-12-22T23:53:37+00:00"
 }

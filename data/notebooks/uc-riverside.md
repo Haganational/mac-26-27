@@ -1,6 +1,6 @@
 # Malcolm Reyes, The Riverside Compass
 
-_UC Riverside (Big West). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-22._
+_UC Riverside (Big West). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-23._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Malcolm Reyes grew up in Riverside's Casa Blanca neighborhood, the son of a citr
 
 ## Barometer
 
-**25 of 100, despondent.** Record 4-7 (0-2 in conference), streak L4, last five WLLLL.
+**17 of 100, despondent.** Record 4-8 (0-2 in conference), streak L5, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Malcolm editorializes: 76% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Malcolm editorializes: 81% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Malcolm Reyes grew up in Riverside's Casa Blanca neighborhood, the son of a citr
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -101,3 +101,5 @@ Malcolm Reyes grew up in Riverside's Casa Blanca neighborhood, the son of a citr
 - 2026-12-19: L 93-97 vs Utah Tech Trailblazers. Barometer 25 (despondent). <!-- g:401925946 -->
 - 2026-12-19: Social recap posted (L 93-97 vs Utah Tech Trailblazers): https://hardwoodbricks.com/bigwest/games/401925946.html <!-- post:401925946:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/bigwest/games/401926139.html <!-- post:401926139:preview -->
+- 2026-12-22: L 50-82 at UCLA Bruins. Barometer 17 (despondent). <!-- g:401926139 -->
+- 2026-12-23: Social recap posted (L 50-82 vs UCLA Bruins): https://hardwoodbricks.com/bigwest/games/401926139.html <!-- post:401926139:recap -->
