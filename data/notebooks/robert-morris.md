@@ -27,9 +27,9 @@ Lauren McAllister grew up in Coraopolis and spent fifteen years as a high school
 
 ## Barometer
 
-**34 of 100, testy.** Record 3-10 (0-2 in conference), streak L1, last five LLLWL.
+**28 of 100, despondent.** Record 3-11 (0-2 in conference), streak L2, last five LLWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Lauren editorializes: 70% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Lauren editorializes: 74% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Lauren McAllister grew up in Coraopolis and spent fifteen years as a high school
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -108,3 +108,5 @@ Lauren McAllister grew up in Coraopolis and spent fifteen years as a high school
 - 2026-12-20: L 43-74 vs Vermont Catamounts. Barometer 34 (testy). <!-- g:401920699 -->
 - 2026-12-20: Social recap posted (L 43-74 vs Vermont Catamounts): https://hardwoodbricks.com/horizon/games/401920699.html <!-- post:401920699:recap -->
 - 2026-12-22: Social preview posted: https://hardwoodbricks.com/games/401928827.html <!-- post:401928827:preview -->
+- 2026-12-23: L 74-92 vs Ohio Bobcats. Barometer 28 (despondent). <!-- g:401928827 -->
+- 2026-12-23: Social recap posted (L 74-92 vs Ohio Bobcats): https://hardwoodbricks.com/games/401928827.html <!-- post:401928827:recap -->
