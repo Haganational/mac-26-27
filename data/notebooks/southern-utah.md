@@ -107,3 +107,4 @@ Tanner Holt sold RVs in Cedar City for a decade before taking over The Cedar Cit
 - 2026-12-13: Social recap posted (L 71-82 vs San José State Spartans): https://hardwoodbricks.com/mw/games/401911476.html <!-- post:401911476:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/bigsky/games/401921762.html <!-- post:401921762:preview -->
 - 2026-12-23: L 58-68 at Utah Utes. Barometer 11 (despondent). <!-- g:401921762 -->
+- 2026-12-23: Social recap posted (L 58-68 vs Utah Utes): https://hardwoodbricks.com/bigsky/games/401921762.html <!-- post:401921762:recap -->

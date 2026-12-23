@@ -71,7 +71,7 @@ Boyd Henley farms rice in the Delta outside Jonesboro and guides duck hunters be
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -111,3 +111,4 @@ Boyd Henley farms rice in the Delta outside Jonesboro and guides duck hunters be
 - 2026-12-20: Social recap posted (W 93-69 vs Georgia Southern): https://hardwoodbricks.com/sunbelt/games/401911953.html <!-- post:401911953:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401929446.html <!-- post:401929446:preview -->
 - 2026-12-23: W 101-50 vs Crowley's Ridge Pioneers. Barometer 80 (giddy). <!-- g:401929446 -->
+- 2026-12-23: Social recap posted (W 101-50 vs Crowley's Ridge Pioneers): https://hardwoodbricks.com/sunbelt/games/401929446.html <!-- post:401929446:recap -->
