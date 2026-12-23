@@ -1,0 +1,142 @@
+{
+ "date": "2026-12-23",
+ "locked_at": "2026-12-23T12:31+00:00",
+ "board": 6,
+ "picks": {
+  "merv": [
+   {
+    "kind": "total",
+    "game": "401920874",
+    "tip": "2026-12-23T18:00Z",
+    "matchup": "NJIT Highlanders at Wagner Seahawks",
+    "side": "under",
+    "line": 131.5,
+    "label": "Under 131.5",
+    "why": "Model has it 5.2 under the total."
+   },
+   {
+    "kind": "side",
+    "game": "401928827",
+    "tip": "2026-12-23T19:00Z",
+    "matchup": "Ohio Bobcats at Robert Morris Colonials",
+    "side": "home",
+    "team": "Robert Morris Colonials",
+    "abbr": "RMU",
+    "line": 6.0,
+    "label": "Robert Morris Colonials +6",
+    "why": "Third-stingiest defense on the board: 72.5 allowed a game."
+   }
+  ],
+  "leslie": [
+   {
+    "kind": "total",
+    "game": "401929173",
+    "tip": "2026-12-23T20:30Z",
+    "matchup": "New Mexico Lobos vs. Boise State Broncos",
+    "side": "over",
+    "line": 163.5,
+    "label": "Over 163.5",
+    "why": "Model has it 2.7 over the total."
+   },
+   {
+    "kind": "side",
+    "game": "401929173",
+    "tip": "2026-12-23T20:30Z",
+    "matchup": "New Mexico Lobos vs. Boise State Broncos",
+    "side": "home",
+    "team": "Boise State Broncos",
+    "abbr": "BOIS",
+    "line": -2.5,
+    "label": "Boise State Broncos -2.5",
+    "why": "Second-highest scoring team on the board: 90.4 a game."
+   }
+  ],
+  "brett": [
+   {
+    "kind": "side",
+    "game": "401921738",
+    "tip": "2026-12-24T01:00Z",
+    "matchup": "Idaho Vandals at Arizona State Sun Devils",
+    "side": "away",
+    "team": "Idaho Vandals",
+    "abbr": "IDHO",
+    "line": 21.5,
+    "label": "Idaho Vandals +21.5",
+    "why": "Model is 6.5 points off the number."
+   },
+   {
+    "kind": "side",
+    "game": "401920874",
+    "tip": "2026-12-23T18:00Z",
+    "matchup": "NJIT Highlanders at Wagner Seahawks",
+    "side": "home",
+    "team": "Wagner Seahawks",
+    "abbr": "WAG",
+    "line": -2.5,
+    "label": "Wagner Seahawks -2.5",
+    "why": "Model is 5.2 points off the number."
+   }
+  ],
+  "shark": [
+   {
+    "kind": "side",
+    "game": "401928827",
+    "tip": "2026-12-23T19:00Z",
+    "matchup": "Ohio Bobcats at Robert Morris Colonials",
+    "side": "home",
+    "team": "Robert Morris Colonials",
+    "abbr": "RMU",
+    "line": 6.0,
+    "label": "Robert Morris Colonials +6",
+    "why": "Home dog in the window. I like a building that owes me money."
+   },
+   {
+    "kind": "total",
+    "game": "401928827",
+    "tip": "2026-12-23T19:00Z",
+    "matchup": "Ohio Bobcats at Robert Morris Colonials",
+    "side": "under",
+    "line": 148.0,
+    "label": "Under 148",
+    "why": "The organ player at the ice rink hasn't missed a note in nine years. Tonight he's out sick. Under. Don't ask."
+   }
+  ]
+ },
+ "column": {
+  "byline": "leslie",
+  "by": "Leslie Phyllis",
+  "head": "Tops: Brett. Bottoms: Merv.",
+  "paras": [
+   "Tunica taught me two things: never fear a fast team, and always tip the shuttle driver.",
+   "Top of the night: Brett, 2-0, +1.82 units. Somebody frame it.",
+   "And at the bottom, Merv: 0-2, -2.00 units. Somebody check on them.",
+   "Brett went 2-0. A clean sweep.",
+   "The Shark went 2-0. A clean sweep.",
+   "The Shark got New Hampshire Wildcats +4.5 home with 5 seconds left, on Josiah Coleman's layup.",
+   "The Shark got Over 135.5 home with 5 seconds left, on Josiah Coleman's layup."
+  ],
+  "lines": [
+   {
+    "key": "merv",
+    "who": "Merv",
+    "text": "Under 131.5. Model has it 5.2 under the total. Nobody's scoring on anybody in my world. Robert Morris Colonials +6. Third-stingiest defense on the board: 72.5 allowed a game. I've seen that team guard a man into retirement."
+   },
+   {
+    "key": "leslie",
+    "who": "Leslie",
+    "text": "Over 163.5. Model has it 2.7 over the total. Turn the scoreboard up, honey. Boise State Broncos -2.5. Second-highest scoring team on the board: 90.4 a game. I want the team that brings the buckets."
+   },
+   {
+    "key": "brett",
+    "who": "Brett",
+    "text": "Idaho Vandals +21.5. Model is 6.5 points off the number. The spreadsheet has spoken. Wagner Seahawks -2.5. Model is 5.2 points off the number. The spreadsheet has spoken."
+   },
+   {
+    "key": "shark",
+    "who": "The Shark",
+    "text": "Robert Morris Colonials +6. Home dog in the window. I like a building that owes me money. Under 148. The organ player at the ice rink hasn't missed a note in nine years. Tonight he's out sick. Under. Don't ask."
+   }
+  ],
+  "close": "Season ledger: Brett leads at 37-29-2, +4.67 units."
+ }
+}
