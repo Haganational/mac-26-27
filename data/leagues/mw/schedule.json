@@ -5207,21 +5207,21 @@
     "key": null,
     "name": "Seattle U Redhawks",
     "abbr": "SEA",
-    "score": 34,
-    "winner": null
+    "score": 85,
+    "winner": true
    },
    "away": {
     "espn_id": "302",
     "key": "uc-davis",
     "name": "UC Davis Aggies",
     "abbr": "UCD",
-    "score": 37,
-    "winner": null
+    "score": 71,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "1:20 - 1st"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920127",
@@ -5252,7 +5252,7 @@
     "key": "unlv",
     "name": "UNLV Rebels",
     "abbr": "UNLV",
-    "score": 41,
+    "score": 91,
     "winner": null
    },
    "away": {
@@ -5260,13 +5260,13 @@
     "key": null,
     "name": "Cal Poly Mustangs",
     "abbr": "CP",
-    "score": 41,
+    "score": 89,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "1:43 - 1st"
+   "detail": "0:15 - 2nd"
   },
   {
    "game_id": "401925666",
@@ -9358,5 +9358,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-23T03:45:05+00:00"
+ "live_at": "2026-12-23T05:03:16+00:00"
 }

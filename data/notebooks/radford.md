@@ -65,7 +65,7 @@ Ainsley MacRae edits The Radford Register and covers Highlanders basketball with
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -105,3 +105,4 @@ Ainsley MacRae edits The Radford Register and covers Highlanders basketball with
 - 2026-12-20: Social recap posted (L 64-92 vs UNC Wilmington Seahawks): https://hardwoodbricks.com/caa/games/401922058.html <!-- post:401922058:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/caa/games/401921147.html <!-- post:401921147:preview -->
 - 2026-12-23: W 77-73 vs Elon Phoenix. Barometer 54 (steady). <!-- g:401921147 -->
+- 2026-12-23: Social recap posted (W 77-73 vs Elon Phoenix): https://hardwoodbricks.com/caa/games/401921147.html <!-- post:401921147:recap -->

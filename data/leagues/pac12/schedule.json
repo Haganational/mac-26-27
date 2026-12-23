@@ -4983,21 +4983,21 @@
     "key": null,
     "name": "Eastern Washington Eagles",
     "abbr": "EWU",
-    "score": 24,
-    "winner": null
+    "score": 59,
+    "winner": false
    },
    "away": {
     "espn_id": "265",
     "key": "washington-state",
     "name": "Washington State Cougars",
     "abbr": "WSU",
-    "score": 31,
-    "winner": null
+    "score": 65,
+    "winner": true
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401929173",
@@ -8526,5 +8526,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-23T03:59:25+00:00"
+ "live_at": "2026-12-23T05:16:49+00:00"
 }

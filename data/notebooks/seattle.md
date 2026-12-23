@@ -27,7 +27,7 @@ Jace Harmon spent fifteen years hosting a Seattle morning radio show, talking fa
 
 ## Barometer
 
-**90 of 100, giddy.** Record 10-3 (0-0 in conference), streak W5, last five WWWWW.
+**90 of 100, giddy.** Record 11-3 (0-0 in conference), streak W6, last five WWWWW.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Jace editorializes: 85% of stories right now.
 
@@ -107,3 +107,4 @@ Jace Harmon spent fifteen years hosting a Seattle morning radio show, talking fa
 - 2026-12-20: W 78-48 vs (neutral) Washington State Cougars. Barometer 90 (giddy). <!-- g:401917579 -->
 - 2026-12-20: Social recap posted (W 78-48 vs Washington State Cougars): https://hardwoodbricks.com/pac12/games/401917579.html <!-- post:401917579:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/mw/games/401911529.html <!-- post:401911529:preview -->
+- 2026-12-23: W 85-71 vs UC Davis Aggies. Barometer 90 (giddy). <!-- g:401911529 -->

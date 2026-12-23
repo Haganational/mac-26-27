@@ -27,9 +27,9 @@ Theo Whitlock grew up on a wheat farm outside Pullman and still manages the grai
 
 ## Barometer
 
-**38 of 100, testy.** Record 5-9 (0-0 in conference), streak L1, last five LLLWL.
+**46 of 100, steady.** Record 6-9 (0-0 in conference), streak W1, last five LLWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Theo editorializes: 68% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Theo editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -112,3 +112,4 @@ Theo Whitlock grew up on a wheat farm outside Pullman and still manages the grai
 - 2026-12-20: L 48-78 vs (neutral) Seattle U Redhawks. Barometer 38 (testy). <!-- g:401917579 -->
 - 2026-12-20: Social recap posted (L 48-78 vs Seattle U Redhawks): https://hardwoodbricks.com/pac12/games/401917579.html <!-- post:401917579:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/pac12/games/401920725.html <!-- post:401920725:preview -->
+- 2026-12-23: W 65-59 vs (neutral) Eastern Washington Eagles. Barometer 46 (steady). <!-- g:401920725 -->

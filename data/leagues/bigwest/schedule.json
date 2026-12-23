@@ -5270,7 +5270,7 @@
     "key": null,
     "name": "UNLV Rebels",
     "abbr": "UNLV",
-    "score": 41,
+    "score": 92,
     "winner": null
    },
    "away": {
@@ -5278,13 +5278,13 @@
     "key": "cal-poly",
     "name": "Cal Poly Mustangs",
     "abbr": "CP",
-    "score": 47,
+    "score": 89,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "0:00 - 1st"
+   "detail": "0:00 - 2nd"
   },
   {
    "game_id": "401920303",
@@ -5315,21 +5315,21 @@
     "key": "csun",
     "name": "Cal State Northridge Matadors",
     "abbr": "CSUN",
-    "score": 55,
-    "winner": null
+    "score": 90,
+    "winner": true
    },
    "away": {
     "espn_id": "2449",
     "key": null,
     "name": "North Dakota State Bison",
     "abbr": "NDSU",
-    "score": 35,
-    "winner": null
+    "score": 74,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917586",
@@ -5360,21 +5360,21 @@
     "key": "sacramento-state",
     "name": "Sacramento State Hornets",
     "abbr": "SAC",
-    "score": 26,
-    "winner": null
+    "score": 75,
+    "winner": false
    },
    "away": {
     "espn_id": "279",
     "key": null,
     "name": "Pacific Tigers",
     "abbr": "PAC",
-    "score": 36,
-    "winner": null
+    "score": 83,
+    "winner": true
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401929183",
@@ -10462,5 +10462,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-23T03:50:35+00:00"
+ "live_at": "2026-12-23T05:08:16+00:00"
 }

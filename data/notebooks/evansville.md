@@ -27,9 +27,9 @@ Lord Percival Finch is not a lord. He taught high school drama in Evansville for
 
 ## Barometer
 
-**56 of 100, steady.** Record 7-5 (0-1 in conference), streak L1, last five WWWWL.
+**50 of 100, steady.** Record 7-6 (0-2 in conference), streak L2, last five WWWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Lord editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Lord editorializes: 60% of stories right now.
 
 ## School and town
 
@@ -103,3 +103,4 @@ Lord Percival Finch is not a lord. He taught high school drama in Evansville for
 - 2026-12-16: L 74-79 vs Drake. Barometer 56 (steady). <!-- g:401922511 -->
 - 2026-12-16: Social recap posted (L 74-79 vs Drake): https://hardwoodbricks.com/mvc/games/401922511.html <!-- post:401922511:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/mvc/games/401922520.html <!-- post:401922520:preview -->
+- 2026-12-23: L 75-82 at Valparaiso. Barometer 50 (steady). <!-- g:401922520 -->

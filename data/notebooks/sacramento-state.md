@@ -27,9 +27,9 @@ Connor Briggs grew up in West Sacramento, the son of a state worker and a dental
 
 ## Barometer
 
-**46 of 100, steady.** Record 3-7 (0-2 in conference), streak W1, last five LLWLW.
+**40 of 100, testy.** Record 3-8 (0-2 in conference), streak L1, last five LWLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Connor editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Connor editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -102,3 +102,4 @@ Connor Briggs grew up in West Sacramento, the son of a state worker and a dental
 - 2026-12-19: W 88-68 at Fresno State Bulldogs. Barometer 46 (steady). <!-- g:401920353 -->
 - 2026-12-20: Social recap posted (W 88-68 vs Fresno State Bulldogs): https://hardwoodbricks.com/bigwest/games/401920353.html <!-- post:401920353:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/bigwest/games/401917586.html <!-- post:401917586:preview -->
+- 2026-12-23: L 75-83 vs Pacific Tigers. Barometer 40 (testy). <!-- g:401917586 -->

@@ -70,7 +70,7 @@ Ronnie Maddox taught shop class in Cookeville for thirty years and now spends ev
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -110,3 +110,4 @@ Ronnie Maddox taught shop class in Cookeville for thirty years and now spends ev
 - 2026-12-19: Social recap posted (W 109-57 vs The Citadel): https://hardwoodbricks.com/socon/games/401911825.html <!-- post:401911825:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/socon/games/401911831.html <!-- post:401911831:preview -->
 - 2026-12-23: W 95-86 vs Mercer. Barometer 73 (buoyant). <!-- g:401911831 -->
+- 2026-12-23: Social recap posted (W 95-86 vs Mercer): https://hardwoodbricks.com/socon/games/401911831.html <!-- post:401911831:recap -->

@@ -1,0 +1,199 @@
+{
+ "date": "2026-12-23",
+ "desk": {
+  "anchor": {
+   "alt": "Roxanne Vega, the Dayton AI anchor",
+   "color": "#CE1141",
+   "color2": "#004B8D",
+   "initials": "RV",
+   "ink": "#ffffff",
+   "key": "dayton",
+   "name": "Roxanne Vega",
+   "portrait": "den/anchors/dayton.webp",
+   "school": "Dayton",
+   "tag": "AI anchor"
+  },
+  "max": 151,
+  "picks": [
+   {
+    "abbr": "DAY",
+    "game_id": "401911194",
+    "kind": "homer",
+    "short": "Dayton",
+    "side": "home",
+    "team_id": "2168",
+    "tip": "2026-12-24T00:00Z",
+    "why": "Homer pick: the anchor's own school, always.",
+    "worth": 8
+   },
+   {
+    "abbr": "BOIS",
+    "game_id": "401929173",
+    "kind": "ratings",
+    "short": "Boise State",
+    "side": "home",
+    "team_id": "68",
+    "tip": "2026-12-23T20:30Z",
+    "why": "Our ratings 63%, pregame win chance 43%.",
+    "worth": 57
+   },
+   {
+    "abbr": "WAG",
+    "game_id": "401920874",
+    "kind": "ratings",
+    "short": "Wagner",
+    "side": "home",
+    "team_id": "2681",
+    "tip": "2026-12-23T18:00Z",
+    "why": "Our ratings 74%, pregame win chance 58%.",
+    "worth": 42
+   },
+   {
+    "abbr": "ORST",
+    "game_id": "401917589",
+    "kind": "ratings",
+    "short": "Oregon St",
+    "side": "home",
+    "team_id": "204",
+    "tip": "2026-12-23T23:00Z",
+    "why": "Our ratings 67%, pregame win chance 56%.",
+    "worth": 44
+   }
+  ],
+  "rule": "Pick 1 is the anchor's own school. Picks 2 to 4 are where our ratings disagree most with the pregame win chance, on our ratings' side."
+ },
+ "homer": [
+  {
+   "abbr": "WAG",
+   "game_id": "401920874",
+   "key": "wagner",
+   "kind": "homer",
+   "short": "Wagner",
+   "side": "home",
+   "team_id": "2681",
+   "tip": "2026-12-23T18:00Z",
+   "why": "Homer pick.",
+   "worth": 42
+  },
+  {
+   "abbr": "NJIT",
+   "game_id": "401920874",
+   "key": "njit",
+   "kind": "homer",
+   "short": "NJIT",
+   "side": "away",
+   "team_id": "2885",
+   "tip": "2026-12-23T18:00Z",
+   "why": "Homer pick.",
+   "worth": 58
+  },
+  {
+   "abbr": "RMU",
+   "game_id": "401928827",
+   "key": "robert-morris",
+   "kind": "homer",
+   "short": "Robert Morris",
+   "side": "home",
+   "team_id": "2523",
+   "tip": "2026-12-23T19:00Z",
+   "why": "Homer pick.",
+   "worth": 69
+  },
+  {
+   "abbr": "OHIO",
+   "game_id": "401928827",
+   "key": "ohio",
+   "kind": "homer",
+   "short": "Ohio",
+   "side": "away",
+   "team_id": "195",
+   "tip": "2026-12-23T19:00Z",
+   "why": "Homer pick.",
+   "worth": 31
+  },
+  {
+   "abbr": "BOIS",
+   "game_id": "401929173",
+   "key": "boise-state",
+   "kind": "homer",
+   "short": "Boise State",
+   "side": "home",
+   "team_id": "68",
+   "tip": "2026-12-23T20:30Z",
+   "why": "Homer pick.",
+   "worth": 57
+  },
+  {
+   "abbr": "UNM",
+   "game_id": "401929173",
+   "key": "new-mexico",
+   "kind": "homer",
+   "short": "New Mexico",
+   "side": "away",
+   "team_id": "167",
+   "tip": "2026-12-23T20:30Z",
+   "why": "Homer pick.",
+   "worth": 43
+  },
+  {
+   "abbr": "ORST",
+   "game_id": "401917589",
+   "key": "oregon-state",
+   "kind": "homer",
+   "short": "Oregon St",
+   "side": "home",
+   "team_id": "204",
+   "tip": "2026-12-23T23:00Z",
+   "why": "Homer pick.",
+   "worth": 44
+  },
+  {
+   "abbr": "SCU",
+   "game_id": "401917589",
+   "key": "santa-clara",
+   "kind": "homer",
+   "short": "Santa Clara",
+   "side": "away",
+   "team_id": "2541",
+   "tip": "2026-12-23T23:00Z",
+   "why": "Homer pick.",
+   "worth": 56
+  },
+  {
+   "abbr": "DAY",
+   "game_id": "401911194",
+   "key": "dayton",
+   "kind": "homer",
+   "short": "Dayton",
+   "side": "home",
+   "team_id": "2168",
+   "tip": "2026-12-24T00:00Z",
+   "why": "Homer pick.",
+   "worth": 8
+  },
+  {
+   "abbr": "SELA",
+   "game_id": "401911194",
+   "key": "southeastern-louisiana",
+   "kind": "homer",
+   "short": "SE Louisiana",
+   "side": "away",
+   "team_id": "2545",
+   "tip": "2026-12-24T00:00Z",
+   "why": "Homer pick.",
+   "worth": 92
+  },
+  {
+   "abbr": "IDHO",
+   "game_id": "401921738",
+   "key": "idaho",
+   "kind": "homer",
+   "short": "Idaho",
+   "side": "away",
+   "team_id": "70",
+   "tip": "2026-12-24T01:00Z",
+   "why": "Homer pick.",
+   "worth": 96
+  }
+ ]
+}

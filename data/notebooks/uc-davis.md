@@ -27,9 +27,9 @@ Walter Jennings farmed processing tomatoes outside Woodland for thirty years, th
 
 ## Barometer
 
-**69 of 100, buoyant.** Record 8-4 (0-0 in conference), streak W3, last five LLWWW.
+**55 of 100, steady.** Record 8-5 (0-0 in conference), streak L1, last five LWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Walter editorializes: 72% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Walter editorializes: 63% of stories right now.
 
 ## School and town
 
@@ -100,3 +100,4 @@ Walter Jennings farmed processing tomatoes outside Woodland for thirty years, th
 - 2026-12-18: W 83-58 vs Idaho State Bengals. Barometer 69 (buoyant). <!-- g:401911528 -->
 - 2026-12-18: Social recap posted (W 83-58 vs Idaho State Bengals): https://hardwoodbricks.com/mw/games/401911528.html <!-- post:401911528:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/mw/games/401911529.html <!-- post:401911529:preview -->
+- 2026-12-23: L 71-85 at Seattle U Redhawks. Barometer 55 (steady). <!-- g:401911529 -->
