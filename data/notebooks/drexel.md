@@ -69,7 +69,7 @@ Draco McAllister designed escape rooms in Philadelphia before he started designi
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -103,3 +103,4 @@ Draco McAllister designed escape rooms in Philadelphia before he started designi
 - 2026-12-20: Social recap posted (W 74-69 vs UAlbany Great Danes): https://hardwoodbricks.com/caa/games/401923320.html <!-- post:401923320:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/caa/games/401925903.html <!-- post:401925903:preview -->
 - 2026-12-22: W 77-73 vs Norfolk State Spartans. Barometer 56 (steady). <!-- g:401925903 -->
+- 2026-12-23: Social recap posted (W 77-73 vs Norfolk State Spartans): https://hardwoodbricks.com/caa/games/401925903.html <!-- post:401925903:recap -->

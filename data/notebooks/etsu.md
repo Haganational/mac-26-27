@@ -67,7 +67,7 @@ Josie Blevins played point guard for her high school in Johnson City and then sp
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -109,3 +109,4 @@ Josie Blevins played point guard for her high school in Johnson City and then sp
 - 2026-12-20: Social recap posted (W 73-67 vs UNC Greensboro): https://hardwoodbricks.com/socon/games/401911826.html <!-- post:401911826:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/socon/games/401911830.html <!-- post:401911830:preview -->
 - 2026-12-23: W 86-84 vs Furman. Barometer 73 (buoyant). <!-- g:401911830 -->
+- 2026-12-23: Social recap posted (W 86-84 vs Furman): https://hardwoodbricks.com/socon/games/401911830.html <!-- post:401911830:recap -->

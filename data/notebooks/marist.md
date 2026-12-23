@@ -27,9 +27,9 @@ Evan Gallagher wrestled in high school, taught middle school gym for years, and 
 
 ## Barometer
 
-**41 of 100, testy.** Record 4-7 (0-2 in conference), streak L1, last five LLLWL.
+**34 of 100, testy.** Record 4-8 (0-2 in conference), streak L2, last five LLWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Evan editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Evan editorializes: 70% of stories right now.
 
 ## School and town
 
@@ -96,3 +96,4 @@ Evan Gallagher wrestled in high school, taught middle school gym for years, and 
 - 2026-12-20: L 33-62 at Tennessee Volunteers. Barometer 41 (testy). <!-- g:401906858 -->
 - 2026-12-21: Social recap posted (L 33-62 vs Tennessee Volunteers): https://hardwoodbricks.com/metro/games/401906858.html <!-- post:401906858:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/metro/games/401921751.html <!-- post:401921751:preview -->
+- 2026-12-23: L 55-73 at Cincinnati Bearcats. Barometer 34 (testy). <!-- g:401921751 -->

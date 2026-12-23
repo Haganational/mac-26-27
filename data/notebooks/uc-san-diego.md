@@ -27,9 +27,9 @@ Natalie Lin grew up in Clairemont, San Diego, the daughter of Taiwanese-American
 
 ## Barometer
 
-**40 of 100, testy.** Record 5-6 (0-2 in conference), streak L1, last five WLLWL.
+**34 of 100, testy.** Record 5-7 (0-2 in conference), streak L2, last five LLWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Natalie editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Natalie editorializes: 70% of stories right now.
 
 ## School and town
 
@@ -102,3 +102,4 @@ Natalie Lin grew up in Clairemont, San Diego, the daughter of Taiwanese-American
 - 2026-12-16: L 63-81 at St. Thomas Tommies. Barometer 40 (testy). <!-- g:401920375 -->
 - 2026-12-16: Social recap posted (L 63-81 vs St. Thomas Tommies): https://hardwoodbricks.com/bigwest/games/401920375.html <!-- post:401920375:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/mw/games/401911478.html <!-- post:401911478:preview -->
+- 2026-12-23: L 67-83 at San José State Spartans. Barometer 34 (testy). <!-- g:401911478 -->

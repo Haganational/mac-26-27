@@ -27,9 +27,9 @@ Paco Mendoza grew up in North Philadelphia, the son of a Puerto Rican barber and
 
 ## Barometer
 
-**75 of 100, buoyant.** Record 10-2 (0-0 in conference), streak W3, last five WLWWW.
+**80 of 100, giddy.** Record 11-2 (0-0 in conference), streak W4, last five LWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Paco editorializes: 76% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Paco editorializes: 79% of stories right now.
 
 ## School and town
 
@@ -103,3 +103,4 @@ Paco Mendoza grew up in North Philadelphia, the son of a Puerto Rican barber and
 - 2026-12-19: W 72-56 vs Coppin State Eagles. Barometer 75 (buoyant). <!-- g:401920200 -->
 - 2026-12-20: Social recap posted (W 72-56 vs Coppin State Eagles): https://hardwoodbricks.com/a10/games/401920200.html <!-- post:401920200:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/a10/games/401917179.html <!-- post:401917179:preview -->
+- 2026-12-23: W 66-55 vs (neutral) Penn State Nittany Lions. Barometer 80 (giddy). <!-- g:401917179 -->

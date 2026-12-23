@@ -5107,21 +5107,21 @@
     "key": null,
     "name": "Memphis Tigers",
     "abbr": "MEM",
-    "score": 57,
-    "winner": null
+    "score": 102,
+    "winner": true
    },
    "away": {
     "espn_id": "2031",
     "key": "little-rock",
     "name": "Little Rock Trojans",
     "abbr": "LR",
-    "score": 36,
-    "winner": null
+    "score": 67,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "19:37 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917946",
@@ -9002,5 +9002,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-23T02:12:29+00:00"
+ "live_at": "2026-12-23T03:14:45+00:00"
 }

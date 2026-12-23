@@ -27,9 +27,9 @@ Cleo Haddad grew up in Carbondale, where her Lebanese-American family runs a bak
 
 ## Barometer
 
-**72 of 100, buoyant.** Record 7-5 (1-0 in conference), streak W4, last five LWWWW.
+**56 of 100, steady.** Record 7-6 (1-1 in conference), streak L1, last five WWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Cleo editorializes: 74% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Cleo editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -104,3 +104,4 @@ Cleo Haddad grew up in Carbondale, where her Lebanese-American family runs a bak
 - 2026-12-19: W 66-63 vs Northern Iowa. Barometer 72 (buoyant). <!-- g:401922515 -->
 - 2026-12-19: Social recap posted (W 66-63 vs Northern Iowa): https://hardwoodbricks.com/mvc/games/401922515.html <!-- post:401922515:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/mvc/games/401922519.html <!-- post:401922519:preview -->
+- 2026-12-23: L 70-79 at Drake. Barometer 56 (steady). <!-- g:401922519 -->

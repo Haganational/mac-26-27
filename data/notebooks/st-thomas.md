@@ -27,9 +27,9 @@ Nora Lindgren taught Latin at a St. Paul parochial school for twenty-six years a
 
 ## Barometer
 
-**68 of 100, buoyant.** Record 9-7 (0-0 in conference), streak W3, last five WLWWW.
+**54 of 100, steady.** Record 9-8 (0-0 in conference), streak L1, last five LWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Nora editorializes: 71% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Nora editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -112,3 +112,4 @@ Nora Lindgren taught Latin at a St. Paul parochial school for twenty-six years a
 - 2026-12-16: W 81-63 vs UC San Diego Tritons. Barometer 68 (buoyant). <!-- g:401920375 -->
 - 2026-12-16: Social recap posted (W 81-63 vs UC San Diego Tritons): https://hardwoodbricks.com/bigwest/games/401920375.html <!-- post:401920375:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/summit/games/401920854.html <!-- post:401920854:preview -->
+- 2026-12-23: L 59-72 at Stanford Cardinal. Barometer 54 (steady). <!-- g:401920854 -->

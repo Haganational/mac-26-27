@@ -27,9 +27,9 @@ Andre Whitfield edits The Roseland Clarion and treats every Cougars game as proo
 
 ## Barometer
 
-**29 of 100, despondent.** Record 4-10 (0-0 in conference), streak L2, last five LLWLL.
+**23 of 100, despondent.** Record 4-11 (0-0 in conference), streak L3, last five LWLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Andre editorializes: 73% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Andre editorializes: 77% of stories right now.
 
 ## School and town
 
@@ -105,3 +105,4 @@ Andre Whitfield edits The Roseland Clarion and treats every Cougars game as proo
 - 2026-12-19: L 53-71 at South Dakota Coyotes. Barometer 29 (despondent). <!-- g:401919741 -->
 - 2026-12-19: Social recap posted (L 53-71 vs South Dakota Coyotes): https://hardwoodbricks.com/summit/games/401919741.html <!-- post:401919741:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/nec/games/401919742.html <!-- post:401919742:preview -->
+- 2026-12-23: L 48-71 at Missouri Tigers. Barometer 23 (despondent). <!-- g:401919742 -->

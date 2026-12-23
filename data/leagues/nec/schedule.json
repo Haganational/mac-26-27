@@ -5218,21 +5218,21 @@
     "key": null,
     "name": "Missouri Tigers",
     "abbr": "MIZ",
-    "score": 48,
-    "winner": null
+    "score": 71,
+    "winner": true
    },
    "away": {
     "espn_id": "2130",
     "key": "chicago-state",
     "name": "Chicago State Cougars",
     "abbr": "CHST",
-    "score": 30,
-    "winner": null
+    "score": 48,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "15:50 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920874",
@@ -8442,5 +8442,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-23T02:22:30+00:00"
+ "live_at": "2026-12-23T03:22:41+00:00"
 }

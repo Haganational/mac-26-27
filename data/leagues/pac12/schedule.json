@@ -4948,21 +4948,21 @@
     "key": "fresno-state",
     "name": "Fresno State Bulldogs",
     "abbr": "FRES",
-    "score": 48,
-    "winner": null
+    "score": 68,
+    "winner": true
    },
    "away": {
     "espn_id": "2540",
     "key": null,
     "name": "UC Santa Barbara Gauchos",
     "abbr": "UCSB",
-    "score": 49,
-    "winner": null
+    "score": 56,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "6:56 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920725",
@@ -8526,5 +8526,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-23T01:44:13+00:00"
+ "live_at": "2026-12-23T02:53:18+00:00"
 }

@@ -7195,21 +7195,21 @@
     "key": "charleston",
     "name": "Charleston Cougars",
     "abbr": "COFC",
-    "score": 76,
-    "winner": null
+    "score": 81,
+    "winner": false
    },
    "away": {
     "espn_id": "58",
     "key": null,
     "name": "South Florida Bulls",
     "abbr": "USF",
-    "score": 80,
-    "winner": null
+    "score": 86,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:56 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401921147",
@@ -7240,21 +7240,21 @@
     "key": null,
     "name": "Radford Highlanders",
     "abbr": "RAD",
-    "score": 63,
-    "winner": null
+    "score": 77,
+    "winner": true
    },
    "away": {
     "espn_id": "2210",
     "key": "elon",
     "name": "Elon Phoenix",
     "abbr": "ELON",
-    "score": 65,
-    "winner": null
+    "score": 73,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "3:28 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401926823",
@@ -12117,5 +12117,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-23T01:57:41+00:00"
+ "live_at": "2026-12-23T03:03:21+00:00"
 }

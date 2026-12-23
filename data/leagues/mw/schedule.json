@@ -5117,21 +5117,21 @@
     "key": "san-jose-state",
     "name": "San Jos\u00e9 State Spartans",
     "abbr": "SJSU",
-    "score": 49,
-    "winner": null
+    "score": 83,
+    "winner": true
    },
    "away": {
     "espn_id": "28",
     "key": null,
     "name": "UC San Diego Tritons",
     "abbr": "UCSD",
-    "score": 29,
-    "winner": null
+    "score": 67,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911354",
@@ -5162,7 +5162,7 @@
     "key": "grand-canyon",
     "name": "Grand Canyon Lopes",
     "abbr": "GCU",
-    "score": 27,
+    "score": 85,
     "winner": null
    },
    "away": {
@@ -5170,13 +5170,13 @@
     "key": null,
     "name": "UMBC Retrievers",
     "abbr": "UMBC",
-    "score": 18,
+    "score": 49,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "9:06 - 1st"
+   "detail": "4:00 - 2nd"
   },
   {
    "game_id": "401911529",
@@ -9358,5 +9358,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-23T01:29:58+00:00"
+ "live_at": "2026-12-23T02:42:22+00:00"
 }
