@@ -6265,7 +6265,7 @@
     "key": "robert-morris",
     "name": "Robert Morris Colonials",
     "abbr": "RMU",
-    "score": null,
+    "score": 10,
     "winner": null
    },
    "away": {
@@ -6273,13 +6273,13 @@
     "key": null,
     "name": "Ohio Bobcats",
     "abbr": "OHIO",
-    "score": null,
+    "score": 8,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "13:53 - 1st"
   },
   {
    "game_id": "401919216",
@@ -10779,5 +10779,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-23T19:11:47+00:00"
 }
