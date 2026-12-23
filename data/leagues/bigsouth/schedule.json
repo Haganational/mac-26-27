@@ -5391,7 +5391,7 @@
     "key": null,
     "name": "Georgia Tech Yellow Jackets",
     "abbr": "GT",
-    "score": 5,
+    "score": 37,
     "winner": null
    },
    "away": {
@@ -5399,13 +5399,13 @@
     "key": "longwood",
     "name": "Longwood Lancers",
     "abbr": "LONG",
-    "score": 9,
+    "score": 43,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "16:33 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401921147",
@@ -5436,7 +5436,7 @@
     "key": "radford",
     "name": "Radford Highlanders",
     "abbr": "RAD",
-    "score": null,
+    "score": 29,
     "winner": null
    },
    "away": {
@@ -5444,13 +5444,13 @@
     "key": null,
     "name": "Elon Phoenix",
     "abbr": "ELON",
-    "score": null,
+    "score": 29,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401922289",
@@ -8844,5 +8844,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-23T00:07:34+00:00"
+ "live_at": "2026-12-23T01:04:18+00:00"
 }

@@ -5423,7 +5423,7 @@
     "key": null,
     "name": "George Mason Patriots",
     "abbr": "GMU",
-    "score": 6,
+    "score": 36,
     "winner": null
    },
    "away": {
@@ -5431,13 +5431,13 @@
     "key": "bryant",
     "name": "Bryant Bulldogs",
     "abbr": "BRY",
-    "score": 3,
+    "score": 21,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "16:50 - 1st"
+   "detail": "19:32 - 2nd"
   },
   {
    "game_id": "401911354",
@@ -5468,7 +5468,7 @@
     "key": null,
     "name": "Grand Canyon Lopes",
     "abbr": "GCU",
-    "score": null,
+    "score": 4,
     "winner": null
    },
    "away": {
@@ -5476,13 +5476,13 @@
     "key": "umbc",
     "name": "UMBC Retrievers",
     "abbr": "UMBC",
-    "score": null,
+    "score": 0,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "18:36 - 1st"
   },
   {
    "game_id": "401920874",
@@ -8887,5 +8887,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-23T00:10:15+00:00"
+ "live_at": "2026-12-23T01:07:26+00:00"
 }

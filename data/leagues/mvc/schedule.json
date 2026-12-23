@@ -5603,7 +5603,7 @@
     "key": null,
     "name": "Kansas Jayhawks",
     "abbr": "KU",
-    "score": 44,
+    "score": 68,
     "winner": null
    },
    "away": {
@@ -5611,13 +5611,13 @@
     "key": "indiana-state",
     "name": "Indiana State Sycamores",
     "abbr": "INST",
-    "score": 26,
+    "score": 49,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "1:19 - 1st"
+   "detail": "7:57 - 2nd"
   },
   {
    "game_id": "401922519",
@@ -5648,7 +5648,7 @@
     "key": "drake",
     "name": "Drake Bulldogs",
     "abbr": "DRKE",
-    "score": null,
+    "score": 29,
     "winner": null
    },
    "away": {
@@ -5656,13 +5656,13 @@
     "key": "southern-illinois",
     "name": "Southern Illinois Salukis",
     "abbr": "SIU",
-    "score": null,
+    "score": 16,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "6:23 - 1st"
   },
   {
    "game_id": "401922520",
@@ -9916,5 +9916,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-22T23:44:44+00:00"
+ "live_at": "2026-12-23T00:35:53+00:00"
 }

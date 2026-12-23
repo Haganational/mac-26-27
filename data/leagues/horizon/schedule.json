@@ -6146,7 +6146,7 @@
     "key": null,
     "name": "Michigan State Spartans",
     "abbr": "MSU",
-    "score": 33,
+    "score": 67,
     "winner": null
    },
    "away": {
@@ -6154,13 +6154,13 @@
     "key": "oakland",
     "name": "Oakland Golden Grizzlies",
     "abbr": "OAK",
-    "score": 15,
+    "score": 31,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "6:51 - 1st"
+   "detail": "12:38 - 2nd"
   },
   {
    "game_id": "401911064",
@@ -6191,7 +6191,7 @@
     "key": null,
     "name": "Miami (OH) RedHawks",
     "abbr": "M-OH",
-    "score": null,
+    "score": 22,
     "winner": null
    },
    "away": {
@@ -6199,13 +6199,13 @@
     "key": "wright-state",
     "name": "Wright State Raiders",
     "abbr": "WRST",
-    "score": null,
+    "score": 16,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:29 - 1st"
   },
   {
    "game_id": "401920898",
@@ -10796,5 +10796,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-22T23:38:02+00:00"
+ "live_at": "2026-12-23T00:27:39+00:00"
 }

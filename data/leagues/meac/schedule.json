@@ -4851,7 +4851,7 @@
     "key": null,
     "name": "Drexel Dragons",
     "abbr": "DREX",
-    "score": 52,
+    "score": 75,
     "winner": null
    },
    "away": {
@@ -4859,13 +4859,13 @@
     "key": "norfolk-state",
     "name": "Norfolk State Spartans",
     "abbr": "NORF",
-    "score": 42,
+    "score": 73,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "16:31 - 2nd"
+   "detail": "0:04 - 2nd"
   },
   {
    "game_id": "401920208",
@@ -4901,7 +4901,7 @@
     "key": null,
     "name": "VCU Rams",
     "abbr": "VCU",
-    "score": 14,
+    "score": 50,
     "winner": null
    },
    "away": {
@@ -4909,13 +4909,13 @@
     "key": "morgan-state",
     "name": "Morgan State Bears",
     "abbr": "MORG",
-    "score": 1,
+    "score": 30,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "15:58 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401927356",
@@ -7574,5 +7574,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-23T00:14:15+00:00"
+ "live_at": "2026-12-23T01:12:25+00:00"
 }

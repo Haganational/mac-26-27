@@ -27,9 +27,9 @@ Victor Lam edits The Brooklyn Compass and narrates LIU basketball like a transit
 
 ## Barometer
 
-**30 of 100, testy.** Record 2-11 (0-0 in conference), streak L1, last five LLLWL.
+**27 of 100, despondent.** Record 2-12 (0-0 in conference), streak L2, last five LLWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Victor editorializes: 72% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Victor editorializes: 74% of stories right now.
 
 ## School and town
 
@@ -96,3 +96,4 @@ Victor Lam edits The Brooklyn Compass and narrates LIU basketball like a transit
 - 2026-12-17: L 57-73 at Louisville Cardinals. Barometer 30 (testy). <!-- g:401918953 -->
 - 2026-12-17: Social recap posted (L 57-73 vs Louisville Cardinals): https://hardwoodbricks.com/nec/games/401918953.html <!-- post:401918953:recap -->
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/pac12/games/401919814.html <!-- post:401919814:preview -->
+- 2026-12-22: L 49-86 at San Diego State Aztecs. Barometer 27 (despondent). <!-- g:401919814 -->

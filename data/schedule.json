@@ -4923,7 +4923,7 @@
     "key": null,
     "name": "Rhode Island Rams",
     "abbr": "URI",
-    "score": 19,
+    "score": 37,
     "winner": null
    },
    "away": {
@@ -4931,13 +4931,13 @@
     "key": "buffalo",
     "name": "Buffalo Bulls",
     "abbr": "BUF",
-    "score": 17,
+    "score": 37,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "5:14 - 1st"
+   "detail": "12:41 - 2nd"
   },
   {
    "game_id": "401911063",
@@ -4968,7 +4968,7 @@
     "key": null,
     "name": "Arkansas Razorbacks",
     "abbr": "ARK",
-    "score": null,
+    "score": 18,
     "winner": null
    },
    "away": {
@@ -4976,13 +4976,13 @@
     "key": "central-michigan",
     "name": "Central Michigan Chippewas",
     "abbr": "CMU",
-    "score": null,
+    "score": 14,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "10:03 - 1st"
   },
   {
    "game_id": "401911064",
@@ -5013,7 +5013,7 @@
     "key": "miami-oh",
     "name": "Miami (OH) RedHawks",
     "abbr": "M-OH",
-    "score": null,
+    "score": 20,
     "winner": null
    },
    "away": {
@@ -5021,13 +5021,13 @@
     "key": null,
     "name": "Wright State Raiders",
     "abbr": "WRST",
-    "score": null,
+    "score": 14,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "8:27 - 1st"
   },
   {
    "game_id": "401926775",
@@ -9899,5 +9899,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-22T23:34:52+00:00"
+ "live_at": "2026-12-23T00:23:42+00:00"
 }

@@ -7562,7 +7562,7 @@
     "key": "rhode-island",
     "name": "Rhode Island Rams",
     "abbr": "URI",
-    "score": 25,
+    "score": 40,
     "winner": null
    },
    "away": {
@@ -7570,13 +7570,13 @@
     "key": null,
     "name": "Buffalo Bulls",
     "abbr": "BUF",
-    "score": 24,
+    "score": 42,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "0:44 - 1st"
+   "detail": "7:29 - 2nd"
   },
   {
    "game_id": "401920082",
@@ -7607,7 +7607,7 @@
     "key": "george-mason",
     "name": "George Mason Patriots",
     "abbr": "GMU",
-    "score": null,
+    "score": 29,
     "winner": null
    },
    "away": {
@@ -7615,13 +7615,13 @@
     "key": null,
     "name": "Bryant Bulldogs",
     "abbr": "BRY",
-    "score": null,
+    "score": 13,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "4:50 - 1st"
   },
   {
    "game_id": "401917179",
@@ -7652,7 +7652,7 @@
     "key": null,
     "name": "Penn State Nittany Lions",
     "abbr": "PSU",
-    "score": null,
+    "score": 23,
     "winner": null
    },
    "away": {
@@ -7660,13 +7660,13 @@
     "key": "saint-josephs",
     "name": "Saint Joseph's Hawks",
     "abbr": "JOES",
-    "score": null,
+    "score": 23,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "4:07 - 1st"
   },
   {
    "game_id": "401920208",
@@ -7702,7 +7702,7 @@
     "key": "vcu",
     "name": "VCU Rams",
     "abbr": "VCU",
-    "score": null,
+    "score": 31,
     "winner": null
    },
    "away": {
@@ -7710,13 +7710,13 @@
     "key": null,
     "name": "Morgan State Bears",
     "abbr": "MORG",
-    "score": null,
+    "score": 12,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:48 - 1st"
   },
   {
    "game_id": "401921745",
@@ -13154,5 +13154,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-22T23:46:24+00:00"
+ "live_at": "2026-12-23T00:37:47+00:00"
 }
