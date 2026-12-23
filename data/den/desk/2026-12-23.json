@@ -13,7 +13,7 @@
    "school": "Dayton",
    "tag": "AI anchor"
   },
-  "max": 146,
+  "max": 145,
   "picks": [
    {
     "abbr": "DAY",
@@ -34,19 +34,8 @@
     "side": "home",
     "team_id": "68",
     "tip": "2026-12-23T20:30Z",
-    "why": "Our ratings 63%, pregame win chance 42%.",
-    "worth": 58
-   },
-   {
-    "abbr": "WAG",
-    "game_id": "401920874",
-    "kind": "ratings",
-    "short": "Wagner",
-    "side": "home",
-    "team_id": "2681",
-    "tip": "2026-12-23T18:00Z",
-    "why": "Our ratings 74%, pregame win chance 63%.",
-    "worth": 37
+    "why": "Our ratings 63%, pregame win chance 40%.",
+    "worth": 60
    },
    {
     "abbr": "ORST",
@@ -58,6 +47,17 @@
     "tip": "2026-12-23T23:00Z",
     "why": "Our ratings 67%, pregame win chance 57%.",
     "worth": 43
+   },
+   {
+    "abbr": "WAG",
+    "game_id": "401920874",
+    "kind": "ratings",
+    "short": "Wagner",
+    "side": "home",
+    "team_id": "2681",
+    "tip": "2026-12-23T18:00Z",
+    "why": "Our ratings 74%, pregame win chance 66%.",
+    "worth": 34
    }
   ],
   "rule": "Pick 1 is the anchor's own school. Picks 2 to 4 are where our ratings disagree most with the pregame win chance, on our ratings' side."
@@ -73,7 +73,7 @@
    "team_id": "2681",
    "tip": "2026-12-23T18:00Z",
    "why": "Homer pick.",
-   "worth": 37
+   "worth": 34
   },
   {
    "abbr": "NJIT",
@@ -85,7 +85,7 @@
    "team_id": "2885",
    "tip": "2026-12-23T18:00Z",
    "why": "Homer pick.",
-   "worth": 63
+   "worth": 66
   },
   {
    "abbr": "RMU",
@@ -97,7 +97,7 @@
    "team_id": "2523",
    "tip": "2026-12-23T19:00Z",
    "why": "Homer pick.",
-   "worth": 70
+   "worth": 71
   },
   {
    "abbr": "OHIO",
@@ -109,7 +109,7 @@
    "team_id": "195",
    "tip": "2026-12-23T19:00Z",
    "why": "Homer pick.",
-   "worth": 30
+   "worth": 29
   },
   {
    "abbr": "BOIS",
@@ -121,7 +121,7 @@
    "team_id": "68",
    "tip": "2026-12-23T20:30Z",
    "why": "Homer pick.",
-   "worth": 58
+   "worth": 60
   },
   {
    "abbr": "UNM",
@@ -133,7 +133,7 @@
    "team_id": "167",
    "tip": "2026-12-23T20:30Z",
    "why": "Homer pick.",
-   "worth": 42
+   "worth": 40
   },
   {
    "abbr": "ORST",
