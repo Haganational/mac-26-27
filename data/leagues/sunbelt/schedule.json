@@ -7738,21 +7738,21 @@
     "key": "marshall",
     "name": "Marshall Thundering Herd",
     "abbr": "MRSH",
-    "score": 96,
-    "winner": null
+    "score": 105,
+    "winner": true
    },
    "away": {
     "espn_id": "2706",
     "key": null,
     "name": "WVU Tech Golden Bears",
     "abbr": "WVUT",
-    "score": 50,
-    "winner": null
+    "score": 60,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "3:31 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911388",
@@ -12716,5 +12716,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-24T01:47:20+00:00"
+ "live_at": "2026-12-24T02:33:56+00:00"
 }

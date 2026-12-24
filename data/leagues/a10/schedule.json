@@ -7768,21 +7768,21 @@
     "key": "dayton",
     "name": "Dayton Flyers",
     "abbr": "DAY",
-    "score": 61,
-    "winner": null
+    "score": 71,
+    "winner": true
    },
    "away": {
     "espn_id": "2545",
     "key": null,
     "name": "SE Louisiana Lions",
     "abbr": "SELA",
-    "score": 49,
-    "winner": null
+    "score": 54,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "5:30 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401925784",
@@ -13130,5 +13130,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-24T01:40:21+00:00"
+ "live_at": "2026-12-24T02:26:09+00:00"
 }
