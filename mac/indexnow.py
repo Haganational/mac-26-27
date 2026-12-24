@@ -137,4 +137,9 @@ def run(site_root: Path | None = None, base: str = SITE_BASE, send=post) -> dict
 
 if __name__ == "__main__":
     print("indexnow:", run())
+    try:  # Google does not read IndexNow: it gets a WebSub ping for the recaps feed instead
+        from . import recapfeed
+        print("recap feed ping:", recapfeed.ping())
+    except Exception as exc:  # noqa: BLE001
+        print(f"recap feed ping: skipped ({exc})")
     sys.exit(0)
