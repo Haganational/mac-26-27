@@ -1,6 +1,6 @@
 # Mateo Sandoval, The Albuquerque Register
 
-_New Mexico (Mountain West). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-23._
+_New Mexico (Mountain West). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-24._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Mateo Sandoval grew up in the South Valley, roasting green chile with his uncles
 
 ## Barometer
 
-**63 of 100, steady.** Record 9-3 (0-0 in conference), streak W1, last five WWWLW.
+**66 of 100, buoyant.** Record 10-3 (0-0 in conference), streak W2, last five WWLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Mateo editorializes: 68% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Mateo editorializes: 70% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Mateo Sandoval grew up in the South Valley, roasting green chile with his uncles
 ## What we've made about them
 
 - On MIDnight Weave, 2026-11-16: *She's Over There (Pilot)* (https://youtu.be/P8L3A3wDqgM)
-- Social posts on their games: 9
+- Social posts on their games: 10
 
 ## Log
 
@@ -105,3 +105,5 @@ Mateo Sandoval grew up in the South Valley, roasting green chile with his uncles
 - 2026-12-22: W 83-79 vs (neutral) Oregon State Beavers. Barometer 63 (steady). <!-- g:401929194 -->
 - 2026-12-22: Social recap posted (W 83-79 vs Oregon State Beavers): https://hardwoodbricks.com/mw/games/401929194.html <!-- post:401929194:recap -->
 - 2026-12-22: Social preview posted: https://hardwoodbricks.com/mw/games/401929173.html <!-- post:401929173:preview -->
+- 2026-12-23: W 73-61 vs (neutral) Boise State Broncos. Barometer 66 (buoyant). <!-- g:401929173 -->
+- 2026-12-24: Social recap posted (W 73-61 vs Boise State Broncos): https://hardwoodbricks.com/mw/games/401929173.html <!-- post:401929173:recap -->
