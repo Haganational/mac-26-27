@@ -324,7 +324,8 @@ def write(c: dict[str, Any], mp: dict[str, Any] | None = None, flavor: dict[str,
         _day = f" · {_d.strftime('%b')} {_d.day}"
     except (KeyError, ValueError):
         _day = ""
-    title = f"{wn} {w['score']}, {ln} {l['score']}{' (OT)' if ot else ''}: box score, player stats and recap{_day}"
+    # Dec 23 2026 (Matthew: "ohio robert morris basketball"): the matchup and the word people type go first.
+    title = f"{wn} vs. {ln} basketball: {wn} wins {w['score']}-{l['score']}{' (OT)' if ot else ''}, box score, player stats{_day}"
 
     paras = [lede]
     tw, tl = _top(w.get("players", [])), _top(l.get("players", []))

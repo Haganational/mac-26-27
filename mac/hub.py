@@ -500,6 +500,7 @@ def robots(base: str = SITE_BASE, noindex: bool = SITE_NOINDEX) -> str:
         return "User-agent: *\nDisallow: /\n"
     maps = "".join(f"Sitemap: {base}{lg.path}{m}\n" for lg in LEAGUES.values() for m in ("sitemap.xml", "news-sitemap.xml"))
     maps += f"Sitemap: {base}wire/sitemap.xml\n"  # The wire desk (mac.wireindex): every wire service story
+    maps += f"Sitemap: {base}sitemap-index.xml\nSitemap: {base}recaps.xml\n"  # mac/recapfeed.py
     maps += f"Sitemap: {base}tags/sitemap.xml\n"  # Tags (mac.storytags): every story about a person, team or conference
     maps += f"Sitemap: {base}towns/sitemap.xml\n"  # Our towns (mac.towns): one landing page per college town
     maps += f"Sitemap: {base}morning/sitemap.xml\n"  # Mid-Major Mid-Mornin' (mac.mornin): one page per morning issue
@@ -1002,6 +1003,11 @@ def build(site_root: Path | None = None, base: str = SITE_BASE) -> Path:
     (site_root / "robots.txt").write_text(robots(base))
     from . import indexnow
     indexnow.key_file(site_root)  # proves our IndexNow pings (mac/indexnow.py)
+    try:  # the master sitemap and the recaps feed (mac/recapfeed.py): how Google hears about a new final
+        from . import recapfeed
+        print("recap feed:", recapfeed.build(site_root, base))
+    except Exception as exc:  # noqa: BLE001 - never stop the hub for a feed
+        print(f"recap feed: skipped ({exc})")
     try:  # Our towns: a landing page per college town (local search). Never takes the front page down.
         from . import towns
         towns.build(site_root, base, eds, now)
