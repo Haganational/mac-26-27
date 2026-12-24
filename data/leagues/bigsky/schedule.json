@@ -5694,7 +5694,7 @@
     "key": null,
     "name": "Arizona State Sun Devils",
     "abbr": "ASU",
-    "score": 7,
+    "score": 26,
     "winner": null
    },
    "away": {
@@ -5702,13 +5702,13 @@
     "key": "idaho",
     "name": "Idaho Vandals",
     "abbr": "IDHO",
-    "score": 9,
+    "score": 28,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "16:32 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401927870",
@@ -9927,5 +9927,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-24T01:07:01+00:00"
+ "live_at": "2026-12-24T01:55:01+00:00"
 }

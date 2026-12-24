@@ -27,9 +27,9 @@ Bryce Guidry grew up on his family's strawberry farm outside Ponchatoula and sti
 
 ## Barometer
 
-**42 of 100, testy.** Record 6-8 (3-1 in conference), streak L1, last five WLLWL.
+**37 of 100, testy.** Record 6-9 (3-1 in conference), streak L2, last five LLWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Bryce editorializes: 65% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Bryce editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -107,3 +107,4 @@ Bryce Guidry grew up on his family's strawberry farm outside Ponchatoula and sti
 - 2026-12-22: L 55-81 at Northwestern State. Barometer 42 (testy). <!-- g:401920823 -->
 - 2026-12-22: Social recap posted (L 55-81 vs Northwestern State): https://hardwoodbricks.com/southland/games/401920823.html <!-- post:401920823:recap -->
 - 2026-12-22: Social preview posted: https://hardwoodbricks.com/a10/games/401911194.html <!-- post:401911194:preview -->
+- 2026-12-24: L 54-71 at Dayton Flyers. Barometer 37 (testy). <!-- g:401911194 -->

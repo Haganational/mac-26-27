@@ -6105,21 +6105,21 @@
     "key": null,
     "name": "Oregon State Beavers",
     "abbr": "ORST",
-    "score": 71,
-    "winner": null
+    "score": 85,
+    "winner": false
    },
    "away": {
     "espn_id": "2541",
     "key": "santa-clara",
     "name": "Santa Clara Broncos",
     "abbr": "SCU",
-    "score": 70,
-    "winner": null
+    "score": 100,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "7:42 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917590",
@@ -9792,5 +9792,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-24T00:52:11+00:00"
+ "live_at": "2026-12-24T01:44:00+00:00"
 }
