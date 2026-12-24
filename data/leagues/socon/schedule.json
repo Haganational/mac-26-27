@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-23T18:39:57+00:00",
+ "fetched_at": "2026-12-24T18:42:28+00:00",
  "season": 2027,
  "games": [
   {
@@ -6554,7 +6554,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/chattanooga-mocs-mens-basketball-tickets-utc-mckenzie-arena-1-7-2027--sports-ncaa-basketball/production/7745872?wsUser=717",
     "low": 19.0,
@@ -9331,7 +9337,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/furman-paladins-mens-basketball-tickets-timmons-arena-2-18-2027--sports-ncaa-basketball/production/7513323?wsUser=717",
-    "low": 30.0,
+    "low": 28.0,
     "since": "2026-11-18T23:14:44Z"
    },
    "venue": "Timmons Arena",

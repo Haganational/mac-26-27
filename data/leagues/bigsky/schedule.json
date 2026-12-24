@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-23T18:41:53+00:00",
+ "fetched_at": "2026-12-24T18:44:34+00:00",
  "season": 2027,
  "games": [
   {
@@ -5681,11 +5681,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/arizona-state-sun-devils-mens-basketball-tickets-desert-financial-arena-12-23-2026--sports-ncaa-basketball/production/7507712?wsUser=717",
-    "low": 8.0,
-    "since": "2026-11-18T23:15:35Z"
-   },
+   "tickets": null,
    "venue": "Desert Financial Arena",
    "venue_city": "Tempe",
    "venue_state": "AZ",
@@ -5904,7 +5900,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/montana-grizzlies-mens-basketball-tickets-dahlberg-arena-12-31-2026--sports-ncaa-basketball/production/7693347?wsUser=717",
-    "low": 34.0,
+    "low": 35.0,
     "since": "2026-11-18T23:15:35Z"
    },
    "venue": "Dahlberg Arena",
@@ -6345,7 +6341,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/eastern-washington-eagles-mens-basketball-tickets-reese-court-1-7-2027--sports-ncaa-basketball/production/7877408?wsUser=717",
     "low": 25.0,
@@ -6882,7 +6884,11 @@
      "market": "National"
     }
    ],
-   "tickets": null,
+   "tickets": {
+    "url": "https://www.vividseats.com/portland-state-vikings-mens-basketball-tickets-viking-pavilion-1-14-2027--sports-ncaa-basketball/production/7863692?wsUser=717",
+    "low": 68.0,
+    "since": "2026-12-24T18:44:34Z"
+   },
    "venue": "Viking Pavilion",
    "venue_city": "Portland",
    "venue_state": "OR",
@@ -6968,7 +6974,11 @@
      "market": "National"
     }
    ],
-   "tickets": null,
+   "tickets": {
+    "url": "https://www.vividseats.com/portland-state-vikings-mens-basketball-tickets-viking-pavilion-1-16-2027--sports-ncaa-basketball/production/7863694?wsUser=717",
+    "low": 68.0,
+    "since": "2026-12-24T18:44:34Z"
+   },
    "venue": "Viking Pavilion",
    "venue_city": "Portland",
    "venue_state": "OR",
@@ -7324,7 +7334,11 @@
      "market": "National"
     }
    ],
-   "tickets": null,
+   "tickets": {
+    "url": "https://www.vividseats.com/portland-state-vikings-mens-basketball-tickets-viking-pavilion-1-21-2027--sports-ncaa-basketball/production/7863696?wsUser=717",
+    "low": 68.0,
+    "since": "2026-12-24T18:44:34Z"
+   },
    "venue": "Viking Pavilion",
    "venue_city": "Portland",
    "venue_state": "OR",
@@ -8338,7 +8352,11 @@
    "conference_game": true,
    "time_tba": false,
    "broadcasts": [],
-   "tickets": null,
+   "tickets": {
+    "url": "https://www.vividseats.com/portland-state-vikings-mens-basketball-tickets-viking-pavilion-2-4-2027--sports-ncaa-basketball/production/7863734?wsUser=717",
+    "low": 68.0,
+    "since": "2026-12-24T18:44:34Z"
+   },
    "venue": "Viking Pavilion",
    "venue_city": "Portland",
    "venue_state": "OR",
@@ -8373,7 +8391,11 @@
    "conference_game": true,
    "time_tba": false,
    "broadcasts": [],
-   "tickets": null,
+   "tickets": {
+    "url": "https://www.vividseats.com/portland-state-vikings-mens-basketball-tickets-viking-pavilion-2-6-2027--sports-ncaa-basketball/production/7863736?wsUser=717",
+    "low": 68.0,
+    "since": "2026-12-24T18:44:34Z"
+   },
    "venue": "Viking Pavilion",
    "venue_city": "Portland",
    "venue_state": "OR",
@@ -9137,7 +9159,11 @@
    "conference_game": true,
    "time_tba": false,
    "broadcasts": [],
-   "tickets": null,
+   "tickets": {
+    "url": "https://www.vividseats.com/portland-state-vikings-mens-basketball-tickets-viking-pavilion-2-18-2027--sports-ncaa-basketball/production/7863738?wsUser=717",
+    "low": 68.0,
+    "since": "2026-12-24T18:44:34Z"
+   },
    "venue": "Viking Pavilion",
    "venue_city": "Portland",
    "venue_state": "OR",
@@ -9211,7 +9237,11 @@
    "conference_game": true,
    "time_tba": false,
    "broadcasts": [],
-   "tickets": null,
+   "tickets": {
+    "url": "https://www.vividseats.com/portland-state-vikings-mens-basketball-tickets-viking-pavilion-2-20-2027--sports-ncaa-basketball/production/7863740?wsUser=717",
+    "low": 68.0,
+    "since": "2026-12-24T18:44:34Z"
+   },
    "venue": "Viking Pavilion",
    "venue_city": "Portland",
    "venue_state": "OR",
@@ -9926,6 +9956,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-24T03:46:38+00:00"
+ ]
 }

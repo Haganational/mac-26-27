@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-23T18:19:58+00:00",
+ "fetched_at": "2026-12-24T18:20:31+00:00",
  "season": 2027,
  "games": [
   {
@@ -5698,45 +5698,6 @@
    "detail": "Final"
   },
   {
-   "game_id": "401922521",
-   "date": "2026-12-29T05:00Z",
-   "name": "Drake Bulldogs at Indiana State Sycamores",
-   "short_name": "DRKE @ INST",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": true,
-   "broadcasts": [],
-   "tickets": {
-    "url": "https://www.vividseats.com/evansville-purple-aces-mens-basketball-tickets-ford-center-evansville-12-29-2026--sports-ncaa-basketball/production/7638021?wsUser=717",
-    "low": 30.0,
-    "since": "2026-11-18T23:06:45Z"
-   },
-   "venue": "Hulman Center",
-   "venue_city": "Terre Haute",
-   "venue_state": "IN",
-   "home": {
-    "espn_id": "282",
-    "key": "indiana-state",
-    "name": "Indiana State Sycamores",
-    "abbr": "INST",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2181",
-    "key": "drake",
-    "name": "Drake Bulldogs",
-    "abbr": "DRKE",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401922524",
    "date": "2026-12-30T00:00Z",
    "name": "Northern Iowa Panthers at Belmont Bruins",
@@ -5773,6 +5734,45 @@
     "key": "northern-iowa",
     "name": "Northern Iowa Panthers",
     "abbr": "UNI",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401922521",
+   "date": "2026-12-30T00:00Z",
+   "name": "Drake Bulldogs at Indiana State Sycamores",
+   "short_name": "DRKE @ INST",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [],
+   "tickets": {
+    "url": "https://www.vividseats.com/evansville-purple-aces-mens-basketball-tickets-ford-center-evansville-12-29-2026--sports-ncaa-basketball/production/7638021?wsUser=717",
+    "low": 30.0,
+    "since": "2026-11-18T23:06:45Z"
+   },
+   "venue": "Hulman Center",
+   "venue_city": "Terre Haute",
+   "venue_state": "IN",
+   "home": {
+    "espn_id": "282",
+    "key": "indiana-state",
+    "name": "Indiana State Sycamores",
+    "abbr": "INST",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2181",
+    "key": "drake",
+    "name": "Drake Bulldogs",
+    "abbr": "DRKE",
     "score": null,
     "winner": null
    },
@@ -5844,7 +5844,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/murray-state-racers-mens-basketball-tickets-cfsb-center-12-29-2026--sports-ncaa-basketball/production/7717532?wsUser=717",
-    "low": 32.0,
+    "low": 35.0,
     "since": "2026-11-18T23:06:45Z"
    },
    "venue": "CFSB Center",
@@ -6458,7 +6458,7 @@
   },
   {
    "game_id": "401922537",
-   "date": "2027-01-09T01:00Z",
+   "date": "2027-01-09T02:00Z",
    "name": "UIC Flames at Valparaiso Beacons",
    "short_name": "UIC @ VAL",
    "season_type": "reg",
@@ -6467,8 +6467,8 @@
    "time_tba": false,
    "broadcasts": [
     {
-     "name": "ESPN+",
-     "kind": "Streaming",
+     "name": "ESPNU",
+     "kind": "TV",
      "market": "National"
     }
    ],

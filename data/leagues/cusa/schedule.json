@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-23T18:38:14+00:00",
+ "fetched_at": "2026-12-24T18:40:37+00:00",
  "season": 2027,
  "games": [
   {
@@ -5895,7 +5895,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/liberty-flames-mens-basketball-tickets-liberty-arena-1-2-2027--sports-ncaa-basketball/production/7289991?wsUser=717",
-    "low": 38.0,
+    "low": 55.0,
     "since": "2026-11-18T23:13:59Z"
    },
    "venue": "Liberty Arena (VA)",
@@ -5931,7 +5931,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/middle-tennessee-state-blue-raiders-mens-basketball-tickets-murphy-center-1-7-2027--sports-ncaa-basketball/production/7289962?wsUser=717",
     "low": 23.0,
