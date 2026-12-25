@@ -31,7 +31,8 @@ def _side(s: dict) -> dict:
 
 def _result(g: dict, box: dict | None) -> dict[str, Any]:
     out = {"date_et": g.get("md"), "home": _side(g["home"]), "away": _side(g["away"]),
-           "neutral": bool(g.get("neutral")), "conference_game": bool(g["home"].get("key") in BY_KEY and g["away"].get("key") in BY_KEY),
+           "neutral": bool(g.get("neutral_site")), "city": g.get("venue_city"),
+           "conference_game": bool(g["home"].get("key") in BY_KEY and g["away"].get("key") in BY_KEY),
            "closing_home_spread": g.get("closing_spread"), "ats_cover": g.get("ats_cover")}
     if box:
         ours = [p for p in box.get("players", []) if not p.get("dnp") and (p.get("pts") or 0) >= 15]
@@ -43,12 +44,15 @@ def _result(g: dict, box: dict | None) -> dict[str, Any]:
 
 def _upcoming(g: dict) -> dict[str, Any]:
     latest = (g.get("line") or {}).get("latest") or {}
-    m = g.get("model") or {}
+    # A projection (model.build_model "upcoming") nests its numbers under its own "model" key.
+    proj = (g.get("model") or {}).get("model") or {}
     return {"date_et": _when(g).astimezone(weekly_et()).strftime("%a %b %-d, %-I:%M %p ET"),
             "home": g["home"].get("name"), "away": g["away"].get("name"),
+            "neutral": bool(g.get("neutral_site")), "city": g.get("venue_city"),
             "conference_game": bool(g["home"].get("key") in BY_KEY and g["away"].get("key") in BY_KEY),
             "home_spread": latest.get("spread"), "total": latest.get("total"),
-            "model_home_margin": m.get("margin") if isinstance(m, dict) else None, "tv": g.get("tv")}
+            "model_home_margin": proj.get("margin"),
+            "tv": ", ".join(b["name"] for b in g.get("broadcasts") or [] if b.get("name")) or None}
 
 
 def weekly_et():

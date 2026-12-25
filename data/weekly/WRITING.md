@@ -40,6 +40,9 @@ today's conferences (Eastern date).
 - Every score, record, spread, rank and stat comes from the brief. If a news headline
   carries the story (an injury, a coaching change), name the outlet in the text. Nothing from
   memory, nothing invented. When the brief doesn't have it, leave it out.
+- The brief marks games with `neutral: true` and gives the `city`. In those, nobody is "at home" or "at" the other
+  team, whichever side is listed as home. `model_home_margin` is points for the listed home team (minus means the
+  visitor is favored), the opposite sign from `home_spread`.
 - Private people are never the joke. Players are college kids: praise freely, criticize the
   play, not the person.
 - Voice: thorough, classy and saucy. A Sunday sports page with a wink. Short sentences,
