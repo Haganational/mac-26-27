@@ -1,8 +1,8 @@
 {
-"as_of": "2026-12-25T15:28:22+00:00",
-"mu": 107.03712237901397,
-"tau": 68.96268981612141,
-"hca": 2.577990767165431,
+"as_of": "2026-12-25T16:18:46+00:00",
+"mu": 107.03712412309721,
+"tau": 68.96269084107671,
+"hca": 2.5780379529529114,
 "params": {
 "half_life": 90.0,
 "cap": 45.0,
@@ -201,7 +201,7 @@
 "rk_adj_d": 35,
 "rk_adj_t": 70,
 "rk_sos": 59,
-"poll_em": 29.13,
+"poll_em": 29.12,
 "rk_poll": 8
 },
 {
@@ -224,7 +224,7 @@
 "rk_adj_d": 17,
 "rk_adj_t": 189,
 "rk_sos": 76,
-"poll_em": 28.73,
+"poll_em": 28.72,
 "rk_poll": 10
 },
 {
@@ -362,7 +362,7 @@
 "rk_adj_d": 18,
 "rk_adj_t": 308,
 "rk_sos": 13,
-"poll_em": 27.15,
+"poll_em": 27.14,
 "rk_poll": 15
 },
 {
@@ -375,7 +375,7 @@
 "adj_d": 93.02,
 "adj_em": 27.59,
 "adj_t": 71.85,
-"net_pts": 19.03,
+"net_pts": 19.02,
 "raw_margin": 17.14,
 "raw_total": 154.43,
 "raw_poss": 72.94,
@@ -408,7 +408,7 @@
 "rk_adj_d": 7,
 "rk_adj_t": 187,
 "rk_sos": 85,
-"poll_em": 26.98,
+"poll_em": 26.97,
 "rk_poll": 17
 },
 {
@@ -419,7 +419,7 @@
 "games": 14,
 "adj_o": 122.92,
 "adj_d": 95.87,
-"adj_em": 27.06,
+"adj_em": 27.05,
 "adj_t": 65.36,
 "net_pts": 18.66,
 "raw_margin": 19.79,
@@ -431,7 +431,7 @@
 "rk_adj_d": 29,
 "rk_adj_t": 346,
 "rk_sos": 55,
-"poll_em": 26.47,
+"poll_em": 26.46,
 "rk_poll": 18
 },
 {
@@ -500,7 +500,7 @@
 "rk_adj_d": 28,
 "rk_adj_t": 63,
 "rk_sos": 37,
-"poll_em": 25.76,
+"poll_em": 25.75,
 "rk_poll": 21
 },
 {
@@ -546,7 +546,7 @@
 "rk_adj_d": 20,
 "rk_adj_t": 156,
 "rk_sos": 44,
-"poll_em": 25.66,
+"poll_em": 25.65,
 "rk_poll": 22
 },
 {
@@ -626,7 +626,7 @@
 "games": 13,
 "adj_o": 120.16,
 "adj_d": 97.4,
-"adj_em": 22.76,
+"adj_em": 22.75,
 "adj_t": 72.05,
 "net_pts": 15.69,
 "raw_margin": 17.85,
@@ -845,7 +845,7 @@
 "rk_adj_d": 54,
 "rk_adj_t": 121,
 "rk_sos": 88,
-"poll_em": 19.38,
+"poll_em": 19.37,
 "rk_poll": 38
 },
 {
@@ -970,7 +970,7 @@
 "abbr": "MICH",
 "games": 13,
 "adj_o": 118.28,
-"adj_d": 99.31,
+"adj_d": 99.3,
 "adj_em": 18.98,
 "adj_t": 74.46,
 "net_pts": 13.09,
@@ -993,7 +993,7 @@
 "abbr": "BAY",
 "games": 12,
 "adj_o": 115.04,
-"adj_d": 96.13,
+"adj_d": 96.14,
 "adj_em": 18.91,
 "adj_t": 69.47,
 "net_pts": 13.04,
@@ -1069,13 +1069,13 @@
 "raw_margin": 9.21,
 "raw_total": 156.5,
 "raw_poss": 70.12,
-"sos": 7.54,
+"sos": 7.53,
 "rk_adj_em": 46,
 "rk_adj_o": 25,
 "rk_adj_d": 93,
 "rk_adj_t": 152,
 "rk_sos": 23,
-"poll_em": 17.22,
+"poll_em": 17.21,
 "rk_poll": 47
 },
 {
@@ -1224,7 +1224,7 @@
 "games": 13,
 "adj_o": 116.07,
 "adj_d": 99.82,
-"adj_em": 16.25,
+"adj_em": 16.24,
 "adj_t": 69.36,
 "net_pts": 11.2,
 "raw_margin": 11.62,
@@ -1420,7 +1420,7 @@
 "rk_adj_d": 115,
 "rk_adj_t": 233,
 "rk_sos": 56,
-"poll_em": 13.99,
+"poll_em": 13.98,
 "rk_poll": 67
 },
 {
@@ -1498,8 +1498,8 @@
 "short": "UCF",
 "abbr": "UCF",
 "games": 14,
-"adj_o": 118.84,
-"adj_d": 104.48,
+"adj_o": 118.83,
+"adj_d": 104.49,
 "adj_em": 14.35,
 "adj_t": 69.4,
 "net_pts": 9.9,
@@ -1570,7 +1570,7 @@
 "adj_o": 114.0,
 "adj_d": 99.8,
 "adj_em": 14.19,
-"adj_t": 67.84,
+"adj_t": 67.85,
 "net_pts": 9.79,
 "raw_margin": 18.71,
 "raw_total": 145.86,
@@ -1640,7 +1640,7 @@
 "adj_d": 94.56,
 "adj_em": 14.09,
 "adj_t": 70.6,
-"net_pts": 9.72,
+"net_pts": 9.71,
 "raw_margin": 7.29,
 "raw_total": 141.0,
 "raw_poss": 70.16,
@@ -1751,7 +1751,7 @@
 "short": "Wichita St",
 "abbr": "WICH",
 "games": 14,
-"adj_o": 117.49,
+"adj_o": 117.48,
 "adj_d": 104.19,
 "adj_em": 13.3,
 "adj_t": 68.66,
@@ -2084,7 +2084,7 @@
 "sos": 1.29,
 "rk_adj_em": 90,
 "rk_adj_o": 49,
-"rk_adj_d": 164,
+"rk_adj_d": 163,
 "rk_adj_t": 72,
 "rk_sos": 86,
 "poll_em": 10.12,
@@ -2110,7 +2110,7 @@
 "rk_adj_d": 172,
 "rk_adj_t": 4,
 "rk_sos": 249,
-"poll_em": 9.95,
+"poll_em": 9.94,
 "rk_poll": 91
 },
 {
@@ -2213,7 +2213,7 @@
 "games": 13,
 "adj_o": 112.99,
 "adj_d": 103.66,
-"adj_em": 9.33,
+"adj_em": 9.32,
 "adj_t": 68.49,
 "net_pts": 6.43,
 "raw_margin": 7.46,
@@ -2501,7 +2501,7 @@
 "rk_adj_d": 90,
 "rk_adj_t": 51,
 "rk_sos": 136,
-"poll_em": 6.34,
+"poll_em": 6.33,
 "rk_poll": 111
 },
 {
@@ -2938,7 +2938,7 @@
 "rk_adj_d": 222,
 "rk_adj_t": 145,
 "rk_sos": 146,
-"poll_em": 3.15,
+"poll_em": 3.14,
 "rk_poll": 132
 },
 {
@@ -2971,7 +2971,7 @@
 "abbr": "FUR",
 "games": 15,
 "adj_o": 112.11,
-"adj_d": 108.8,
+"adj_d": 108.79,
 "adj_em": 3.31,
 "adj_t": 69.56,
 "net_pts": 2.29,
@@ -3467,7 +3467,7 @@
 "rk_adj_d": 121,
 "rk_adj_t": 215,
 "rk_sos": 336,
-"poll_em": 0.52,
+"poll_em": 0.51,
 "rk_poll": 158
 },
 {
@@ -3490,7 +3490,7 @@
 "rk_adj_d": 255,
 "rk_adj_t": 352,
 "rk_sos": 138,
-"poll_em": 0.56,
+"poll_em": 0.55,
 "rk_poll": 157
 },
 {
@@ -3500,7 +3500,7 @@
 "abbr": "SIU",
 "games": 13,
 "adj_o": 109.19,
-"adj_d": 108.34,
+"adj_d": 108.33,
 "adj_em": 0.86,
 "adj_t": 69.59,
 "net_pts": 0.59,
@@ -3628,7 +3628,7 @@
 "rk_adj_d": 117,
 "rk_adj_t": 122,
 "rk_sos": 18,
-"poll_em": 0.79,
+"poll_em": 0.78,
 "rk_poll": 156
 },
 {
@@ -3686,7 +3686,7 @@
 "adj_o": 107.84,
 "adj_d": 107.59,
 "adj_em": 0.25,
-"adj_t": 73.88,
+"adj_t": 73.87,
 "net_pts": 0.17,
 "raw_margin": 10.77,
 "raw_total": 164.77,
@@ -4088,7 +4088,7 @@
 "rk_adj_d": 141,
 "rk_adj_t": 336,
 "rk_sos": 284,
-"poll_em": -1.39,
+"poll_em": -1.38,
 "rk_poll": 172
 },
 {
@@ -4318,7 +4318,7 @@
 "rk_adj_d": 157,
 "rk_adj_t": 363,
 "rk_sos": 106,
-"poll_em": -1.69,
+"poll_em": -1.68,
 "rk_poll": 175
 },
 {
@@ -4491,7 +4491,7 @@
 "adj_o": 101.98,
 "adj_d": 105.08,
 "adj_em": -3.1,
-"adj_t": 72.41,
+"adj_t": 72.4,
 "net_pts": -2.14,
 "raw_margin": 7.58,
 "raw_total": 152.42,
@@ -4629,7 +4629,7 @@
 "adj_o": 103.69,
 "adj_d": 107.51,
 "adj_em": -3.82,
-"adj_t": 66.16,
+"adj_t": 66.17,
 "net_pts": -2.63,
 "raw_margin": 4.23,
 "raw_total": 141.77,
@@ -4687,7 +4687,7 @@
 "rk_adj_t": 218,
 "rk_sos": 192,
 "poll_em": -4.54,
-"rk_poll": 209
+"rk_poll": 210
 },
 {
 "id": "3084",
@@ -4802,7 +4802,7 @@
 "rk_adj_t": 292,
 "rk_sos": 118,
 "poll_em": -4.54,
-"rk_poll": 210
+"rk_poll": 209
 },
 {
 "id": "55",
@@ -4975,7 +4975,7 @@
 "adj_d": 109.51,
 "adj_em": -5.18,
 "adj_t": 64.42,
-"net_pts": -3.58,
+"net_pts": -3.57,
 "raw_margin": -3.08,
 "raw_total": 136.15,
 "raw_poss": 63.44,
@@ -5261,7 +5261,7 @@
 "rk_adj_d": 171,
 "rk_adj_t": 48,
 "rk_sos": 217,
-"poll_em": -6.26,
+"poll_em": -6.25,
 "rk_poll": 228
 },
 {
@@ -5274,7 +5274,7 @@
 "adj_d": 105.13,
 "adj_em": -6.34,
 "adj_t": 70.89,
-"net_pts": -4.38,
+"net_pts": -4.37,
 "raw_margin": 0.93,
 "raw_total": 142.93,
 "raw_poss": 70.89,
@@ -5316,15 +5316,15 @@
 "short": "Northern Iowa",
 "abbr": "UNI",
 "games": 14,
-"adj_o": 105.38,
-"adj_d": 112.0,
+"adj_o": 105.39,
+"adj_d": 111.99,
 "adj_em": -6.61,
 "adj_t": 68.34,
 "net_pts": -4.56,
 "raw_margin": -3.07,
 "raw_total": 152.79,
 "raw_poss": 70.07,
-"sos": -5.49,
+"sos": -5.48,
 "rk_adj_em": 231,
 "rk_adj_o": 207,
 "rk_adj_d": 271,
@@ -5583,7 +5583,7 @@
 "rk_adj_d": 196,
 "rk_adj_t": 255,
 "rk_sos": 149,
-"poll_em": -7.85,
+"poll_em": -7.84,
 "rk_poll": 246
 },
 {
@@ -5603,7 +5603,7 @@
 "sos": -10.06,
 "rk_adj_em": 243,
 "rk_adj_o": 294,
-"rk_adj_d": 163,
+"rk_adj_d": 164,
 "rk_adj_t": 332,
 "rk_sos": 274,
 "poll_em": -7.66,
@@ -5686,7 +5686,7 @@
 "games": 12,
 "adj_o": 105.7,
 "adj_d": 113.95,
-"adj_em": -8.25,
+"adj_em": -8.24,
 "adj_t": 67.72,
 "net_pts": -5.69,
 "raw_margin": -8.5,
@@ -5870,7 +5870,7 @@
 "games": 11,
 "adj_o": 99.22,
 "adj_d": 108.33,
-"adj_em": -9.11,
+"adj_em": -9.1,
 "adj_t": 73.3,
 "net_pts": -6.28,
 "raw_margin": -0.09,
@@ -5905,7 +5905,7 @@
 "rk_adj_d": 357,
 "rk_adj_t": 16,
 "rk_sos": 260,
-"poll_em": -8.52,
+"poll_em": -8.51,
 "rk_poll": 254
 },
 {
@@ -6169,7 +6169,7 @@
 "games": 13,
 "adj_o": 97.26,
 "adj_d": 107.49,
-"adj_em": -10.24,
+"adj_em": -10.23,
 "adj_t": 70.91,
 "net_pts": -7.06,
 "raw_margin": -0.38,
@@ -6181,7 +6181,7 @@
 "rk_adj_d": 174,
 "rk_adj_t": 75,
 "rk_sos": 275,
-"poll_em": -9.88,
+"poll_em": -9.87,
 "rk_poll": 265
 },
 {
@@ -6352,7 +6352,7 @@
 "abbr": "BRWN",
 "games": 14,
 "adj_o": 98.37,
-"adj_d": 109.23,
+"adj_d": 109.22,
 "adj_em": -10.85,
 "adj_t": 68.29,
 "net_pts": -7.49,
@@ -6411,7 +6411,7 @@
 "rk_adj_d": 333,
 "rk_adj_t": 354,
 "rk_sos": 188,
-"poll_em": -11.79,
+"poll_em": -11.78,
 "rk_poll": 287
 },
 {
@@ -6420,7 +6420,7 @@
 "short": "Air Force",
 "abbr": "AF",
 "games": 13,
-"adj_o": 105.33,
+"adj_o": 105.32,
 "adj_d": 116.69,
 "adj_em": -11.36,
 "adj_t": 75.54,
@@ -6468,9 +6468,9 @@
 "games": 13,
 "adj_o": 96.2,
 "adj_d": 107.73,
-"adj_em": -11.54,
+"adj_em": -11.53,
 "adj_t": 65.79,
-"net_pts": -7.96,
+"net_pts": -7.95,
 "raw_margin": 0.62,
 "raw_total": 125.08,
 "raw_poss": 63.99,
@@ -6503,7 +6503,7 @@
 "rk_adj_d": 229,
 "rk_adj_t": 159,
 "rk_sos": 365,
-"poll_em": -11.81,
+"poll_em": -11.82,
 "rk_poll": 288
 },
 {
@@ -6584,7 +6584,7 @@
 "adj_o": 102.72,
 "adj_d": 114.59,
 "adj_em": -11.87,
-"adj_t": 67.63,
+"adj_t": 67.64,
 "net_pts": -8.19,
 "raw_margin": 1.58,
 "raw_total": 146.08,
@@ -6664,7 +6664,7 @@
 "rk_adj_d": 96,
 "rk_adj_t": 321,
 "rk_sos": 189,
-"poll_em": -11.62,
+"poll_em": -11.61,
 "rk_poll": 285
 },
 {
@@ -6687,7 +6687,7 @@
 "rk_adj_d": 257,
 "rk_adj_t": 334,
 "rk_sos": 177,
-"poll_em": -12.09,
+"poll_em": -12.1,
 "rk_poll": 291
 },
 {
@@ -6697,7 +6697,7 @@
 "abbr": "UCSD",
 "games": 12,
 "adj_o": 105.74,
-"adj_d": 118.06,
+"adj_d": 118.05,
 "adj_em": -12.32,
 "adj_t": 68.92,
 "net_pts": -8.5,
@@ -6779,7 +6779,7 @@
 "rk_adj_d": 314,
 "rk_adj_t": 94,
 "rk_sos": 238,
-"poll_em": -12.38,
+"poll_em": -12.37,
 "rk_poll": 298
 },
 {
@@ -6799,10 +6799,10 @@
 "sos": -4.42,
 "rk_adj_em": 295,
 "rk_adj_o": 255,
-"rk_adj_d": 322,
+"rk_adj_d": 321,
 "rk_adj_t": 287,
 "rk_sos": 147,
-"poll_em": -11.11,
+"poll_em": -11.1,
 "rk_poll": 279
 },
 {
@@ -6951,7 +6951,7 @@
 "games": 14,
 "adj_o": 104.25,
 "adj_d": 117.09,
-"adj_em": -12.84,
+"adj_em": -12.83,
 "adj_t": 65.33,
 "net_pts": -8.85,
 "raw_margin": -4.07,
@@ -7052,7 +7052,7 @@
 "sos": -2.48,
 "rk_adj_em": 306,
 "rk_adj_o": 270,
-"rk_adj_d": 321,
+"rk_adj_d": 322,
 "rk_adj_t": 177,
 "rk_sos": 125,
 "poll_em": -13.77,
@@ -7135,7 +7135,7 @@
 "games": 13,
 "adj_o": 104.47,
 "adj_d": 118.36,
-"adj_em": -13.89,
+"adj_em": -13.88,
 "adj_t": 68.84,
 "net_pts": -9.58,
 "raw_margin": -7.08,
@@ -7295,7 +7295,7 @@
 "abbr": "SHU",
 "games": 14,
 "adj_o": 105.68,
-"adj_d": 120.67,
+"adj_d": 120.66,
 "adj_em": -14.98,
 "adj_t": 69.18,
 "net_pts": -10.33,
@@ -7423,7 +7423,7 @@
 "rk_adj_d": 200,
 "rk_adj_t": 357,
 "rk_sos": 236,
-"poll_em": -14.23,
+"poll_em": -14.22,
 "rk_poll": 313
 },
 {
@@ -7433,7 +7433,7 @@
 "abbr": "NOLA",
 "games": 13,
 "adj_o": 101.34,
-"adj_d": 116.65,
+"adj_d": 116.64,
 "adj_em": -15.3,
 "adj_t": 69.94,
 "net_pts": -10.55,
@@ -7561,7 +7561,7 @@
 "rk_adj_d": 323,
 "rk_adj_t": 272,
 "rk_sos": 351,
-"poll_em": -15.65,
+"poll_em": -15.64,
 "rk_poll": 326
 },
 {
@@ -7616,7 +7616,7 @@
 "short": "C Connecticut",
 "abbr": "CCSU",
 "games": 13,
-"adj_o": 93.75,
+"adj_o": 93.76,
 "adj_d": 110.01,
 "adj_em": -16.26,
 "adj_t": 65.18,
@@ -7722,7 +7722,7 @@
 "rk_adj_d": 285,
 "rk_adj_t": 160,
 "rk_sos": 248,
-"poll_em": -16.04,
+"poll_em": -16.03,
 "rk_poll": 331
 },
 {
@@ -7778,7 +7778,7 @@
 "abbr": "NICH",
 "games": 13,
 "adj_o": 94.52,
-"adj_d": 111.47,
+"adj_d": 111.46,
 "adj_em": -16.94,
 "adj_t": 70.42,
 "net_pts": -11.68,
@@ -7850,7 +7850,7 @@
 "adj_d": 115.71,
 "adj_em": -17.83,
 "adj_t": 68.68,
-"net_pts": -12.3,
+"net_pts": -12.29,
 "raw_margin": -4.44,
 "raw_total": 147.56,
 "raw_poss": 69.59,
@@ -7871,7 +7871,7 @@
 "games": 14,
 "adj_o": 93.84,
 "adj_d": 111.8,
-"adj_em": -17.96,
+"adj_em": -17.95,
 "adj_t": 66.19,
 "net_pts": -12.38,
 "raw_margin": -10.0,
@@ -7883,7 +7883,7 @@
 "rk_adj_d": 267,
 "rk_adj_t": 327,
 "rk_sos": 155,
-"poll_em": -17.72,
+"poll_em": -17.71,
 "rk_poll": 343
 },
 {
@@ -7918,7 +7918,7 @@
 "adj_o": 94.59,
 "adj_d": 112.56,
 "adj_em": -17.97,
-"adj_t": 67.81,
+"adj_t": 67.82,
 "net_pts": -12.39,
 "raw_margin": -24.08,
 "raw_total": 143.42,
@@ -8099,8 +8099,8 @@
 "short": "Detroit Mercy",
 "abbr": "DETM",
 "games": 11,
-"adj_o": 97.38,
-"adj_d": 116.56,
+"adj_o": 97.39,
+"adj_d": 116.55,
 "adj_em": -19.17,
 "adj_t": 70.49,
 "net_pts": -13.22,
@@ -8169,7 +8169,7 @@
 "abbr": "NJIT",
 "games": 15,
 "adj_o": 91.07,
-"adj_d": 110.66,
+"adj_d": 110.65,
 "adj_em": -19.59,
 "adj_t": 69.89,
 "net_pts": -13.51,
@@ -8228,7 +8228,7 @@
 "rk_adj_d": 297,
 "rk_adj_t": 264,
 "rk_sos": 299,
-"poll_em": -19.18,
+"poll_em": -19.17,
 "rk_poll": 355
 },
 {
@@ -8263,7 +8263,7 @@
 "adj_o": 93.51,
 "adj_d": 116.96,
 "adj_em": -23.45,
-"adj_t": 67.96,
+"adj_t": 67.97,
 "net_pts": -16.17,
 "raw_margin": -17.14,
 "raw_total": 144.57,
@@ -8297,7 +8297,7 @@
 "rk_adj_d": 340,
 "rk_adj_t": 40,
 "rk_sos": 302,
-"poll_em": -24.8,
+"poll_em": -24.79,
 "rk_poll": 360
 },
 {
@@ -8308,7 +8308,7 @@
 "games": 14,
 "adj_o": 91.78,
 "adj_d": 118.56,
-"adj_em": -26.79,
+"adj_em": -26.78,
 "adj_t": 68.88,
 "net_pts": -18.47,
 "raw_margin": -13.36,
@@ -8398,7 +8398,7 @@
 "short": "AR-Pine Bluff",
 "abbr": "UAPB",
 "games": 13,
-"adj_o": 89.49,
+"adj_o": 89.5,
 "adj_d": 122.13,
 "adj_em": -32.63,
 "adj_t": 71.72,
