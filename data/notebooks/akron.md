@@ -72,7 +72,7 @@ Marcus Vance grew up in North Hill, the grandson of a Goodyear tire builder, and
 
 - Film: *Before He Robbed *NSYNC, He Sold Blimps* (https://youtu.be/LZqReQA_wIo). Lou Pearlman sold blimps before the boy bands. Matthew emptied Airship Al's Queens apartment in 2018, and the 100 boxes are in the University of Akron Archives now.
 - Film: *The Magnet in the Nose* (https://youtu.be/IK-7KOKkbv0). Our film on the 1973 Soap Box Derby scandal in Akron, and who the real cheater was.
-- Social posts on their games: 6
+- Social posts on their games: 5
 
 ## Log
 
