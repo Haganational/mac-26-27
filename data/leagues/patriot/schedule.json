@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24T18:57:40+00:00",
+ "fetched_at": "2026-12-26T18:43:11+00:00",
  "season": 2027,
  "games": [
   {
@@ -6250,7 +6250,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/army-west-point-black-knights-mens-basketball-tickets-christl-arena-1-6-2027--sports-ncaa-basketball/production/7623092?wsUser=717",
-    "low": 20.0,
+    "low": 14.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Christl Arena",
@@ -6295,7 +6295,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/boston-university-terriers-mens-basketball-tickets-case-gymnasium-1-6-2027--sports-ncaa-basketball/production/7710497?wsUser=717",
-    "low": 13.0,
+    "low": 11.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Case Gym",
@@ -6466,7 +6466,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/boston-university-terriers-mens-basketball-tickets-case-gymnasium-1-9-2027--sports-ncaa-basketball/production/7710502?wsUser=717",
     "low": 11.0,
@@ -6505,7 +6511,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/colgate-raiders-mens-basketball-tickets-cotterell-court-1-9-2027--sports-ncaa-basketball/production/7628276?wsUser=717",
     "low": 23.0,
@@ -6553,7 +6565,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/bucknell-bison-mens-basketball-tickets-sojka-pavilion-1-9-2027--sports-ncaa-basketball/production/7581614?wsUser=717",
-    "low": 38.0,
+    "low": 40.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Sojka Pavilion",
@@ -6938,7 +6950,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/bucknell-bison-mens-basketball-tickets-sojka-pavilion-1-16-2027--sports-ncaa-basketball/production/7581616?wsUser=717",
-    "low": 34.0,
+    "low": 43.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Sojka Pavilion",
@@ -8403,7 +8415,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/boston-university-terriers-mens-basketball-tickets-case-gymnasium-2-10-2027--sports-ncaa-basketball/production/7710514?wsUser=717",
-    "low": 6.0,
+    "low": 8.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Case Gym",
@@ -8594,7 +8606,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/boston-university-terriers-mens-basketball-tickets-case-gymnasium-2-13-2027--sports-ncaa-basketball/production/7710518?wsUser=717",
-    "low": 6.0,
+    "low": 13.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Case Gym",
@@ -9370,7 +9382,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/boston-university-terriers-mens-basketball-tickets-case-gymnasium-2-27-2027--sports-ncaa-basketball/production/7710522?wsUser=717",
-    "low": 14.0,
+    "low": 12.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Case Gym",

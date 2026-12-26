@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24T18:55:53+00:00",
+ "fetched_at": "2026-12-26T18:41:45+00:00",
  "season": 2027,
  "games": [
   {
@@ -5699,7 +5699,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/brown-university-bears-mens-basketball-tickets-pizzitola-memorial-sports-center-12-29-2027--sports-ncaa-basketball/production/7444659?wsUser=717",
-    "low": 12.0,
+    "low": 29.0,
     "since": "2026-11-18T23:19:56Z"
    },
    "venue": "Pizzitola Sports Center",
@@ -6406,8 +6406,18 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
-   "tickets": null,
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
+   "tickets": {
+    "url": "https://www.vividseats.com/albany-great-danes-mens-basketball-tickets-broadview-center-1-9-2027--sports-ncaa-basketball/production/7982464?wsUser=717",
+    "low": 62.0,
+    "since": "2026-12-26T18:41:45Z"
+   },
    "venue": "Broadview Center",
    "venue_city": "Albany",
    "venue_state": "NY",

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24T18:20:31+00:00",
+ "fetched_at": "2026-12-26T18:12:58+00:00",
  "season": 2027,
  "games": [
   {
@@ -5844,7 +5844,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/murray-state-racers-mens-basketball-tickets-cfsb-center-12-29-2026--sports-ncaa-basketball/production/7717532?wsUser=717",
-    "low": 35.0,
+    "low": 36.0,
     "since": "2026-11-18T23:06:45Z"
    },
    "venue": "CFSB Center",
@@ -5934,7 +5934,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/arizona-state-sun-devils-mens-basketball-tickets-desert-financial-arena-12-29-2026--sports-ncaa-basketball/production/7507714?wsUser=717",
-    "low": 6.0,
+    "low": 7.0,
     "since": "2026-11-18T23:06:45Z"
    },
    "venue": "Desert Financial Arena",
@@ -5979,7 +5979,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/murray-state-racers-mens-basketball-tickets-cfsb-center-1-1-2027--sports-ncaa-basketball/production/7717534?wsUser=717",
-    "low": 27.0,
+    "low": 35.0,
     "since": "2026-11-18T23:06:45Z"
    },
    "venue": "CFSB Center",
@@ -6469,6 +6469,11 @@
     {
      "name": "ESPNU",
      "kind": "TV",
+     "market": "National"
+    },
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
      "market": "National"
     }
    ],

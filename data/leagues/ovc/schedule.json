@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24T18:54:08+00:00",
+ "fetched_at": "2026-12-26T18:40:18+00:00",
  "season": 2027,
  "games": [
   {
@@ -5830,11 +5830,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/southeast-missouri-state-redhawks-mens-basketball-tickets-show-me-center-1-2-2027--sports-ncaa-basketball/production/7987092?wsUser=717",
-    "low": 30.0,
-    "since": "2026-12-07T23:53:01Z"
-   },
+   "tickets": null,
    "venue": "Show Me Center",
    "venue_city": "Cape Girardeau",
    "venue_state": "MO",
@@ -5994,6 +5990,11 @@
      "name": "ESPNU",
      "kind": "TV",
      "market": "National"
+    },
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
     }
    ],
    "tickets": {
@@ -6113,7 +6114,7 @@
   },
   {
    "game_id": "401911690",
-   "date": "2027-01-09T21:30Z",
+   "date": "2027-01-09T20:30Z",
    "name": "SIU Edwardsville Cougars at Tennessee State Tigers",
    "short_name": "SIUE @ TNST",
    "season_type": "reg",
@@ -6433,8 +6434,8 @@
    "time_tba": false,
    "broadcasts": [
     {
-     "name": "ESPN+",
-     "kind": "Streaming",
+     "name": "ESPNU",
+     "kind": "TV",
      "market": "National"
     }
    ],

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24T18:44:34+00:00",
+ "fetched_at": "2026-12-26T18:32:40+00:00",
  "season": 2027,
  "games": [
   {
@@ -5793,6 +5793,51 @@
    "detail": ""
   },
   {
+   "game_id": "401913429",
+   "date": "2026-12-31T21:00Z",
+   "name": "Portland State Vikings at Montana State Bobcats",
+   "short_name": "PRST @ MTST",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
+   "tickets": {
+    "url": "https://www.vividseats.com/montana-state-bobcats-mens-basketball-tickets-brick-breeden-fieldhouse-12-31-2026--sports-ncaa-basketball/production/7588805?wsUser=717",
+    "low": 30.0,
+    "since": "2026-11-18T23:15:35Z"
+   },
+   "venue": "Worthington Arena",
+   "venue_city": "Bozeman",
+   "venue_state": "MT",
+   "home": {
+    "espn_id": "147",
+    "key": "montana-state",
+    "name": "Montana State Bobcats",
+    "abbr": "MTST",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2502",
+    "key": "portland-state",
+    "name": "Portland State Vikings",
+    "abbr": "PRST",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
    "game_id": "401913430",
    "date": "2026-12-31T21:00Z",
    "name": "Northern Arizona Lumberjacks at Weber State Wildcats",
@@ -5964,51 +6009,6 @@
     "key": "utah-tech",
     "name": "Utah Tech Trailblazers",
     "abbr": "UTU",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
-   "game_id": "401913429",
-   "date": "2027-01-01T02:00Z",
-   "name": "Portland State Vikings at Montana State Bobcats",
-   "short_name": "PRST @ MTST",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": false,
-   "broadcasts": [
-    {
-     "name": "ESPN+",
-     "kind": "Streaming",
-     "market": "National"
-    }
-   ],
-   "tickets": {
-    "url": "https://www.vividseats.com/montana-state-bobcats-mens-basketball-tickets-brick-breeden-fieldhouse-12-31-2026--sports-ncaa-basketball/production/7588805?wsUser=717",
-    "low": 30.0,
-    "since": "2026-11-18T23:15:35Z"
-   },
-   "venue": "Worthington Arena",
-   "venue_city": "Bozeman",
-   "venue_state": "MT",
-   "home": {
-    "espn_id": "147",
-    "key": "montana-state",
-    "name": "Montana State Bobcats",
-    "abbr": "MTST",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2502",
-    "key": "portland-state",
-    "name": "Portland State Vikings",
-    "abbr": "PRST",
     "score": null,
     "winner": null
    },
@@ -6215,7 +6215,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/montana-state-bobcats-mens-basketball-tickets-brick-breeden-fieldhouse-1-2-2027--sports-ncaa-basketball/production/7588763?wsUser=717",
-    "low": 68.0,
+    "low": 76.0,
     "since": "2026-11-18T23:15:35Z"
    },
    "venue": "Worthington Arena",
@@ -9619,7 +9619,11 @@
    "conference_game": true,
    "time_tba": false,
    "broadcasts": [],
-   "tickets": null,
+   "tickets": {
+    "url": "https://www.vividseats.com/portland-state-vikings-mens-basketball-tickets-viking-pavilion-2-27-2027--sports-ncaa-basketball/production/7863744?wsUser=717",
+    "low": 68.0,
+    "since": "2026-12-26T18:32:40Z"
+   },
    "venue": "Viking Pavilion",
    "venue_city": "Portland",
    "venue_state": "OR",

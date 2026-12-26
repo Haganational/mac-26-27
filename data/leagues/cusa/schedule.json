@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24T18:40:37+00:00",
+ "fetched_at": "2026-12-26T18:29:24+00:00",
  "season": 2027,
  "games": [
   {
@@ -5895,7 +5895,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/liberty-flames-mens-basketball-tickets-liberty-arena-1-2-2027--sports-ncaa-basketball/production/7289991?wsUser=717",
-    "low": 55.0,
+    "low": 54.0,
     "since": "2026-11-18T23:13:59Z"
    },
    "venue": "Liberty Arena (VA)",
@@ -6111,7 +6111,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/florida-international-panthers-mens-basketball-tickets-ocean-bank-convocation-center-1-9-2027--sports-ncaa-basketball/production/7745954?wsUser=717",
     "low": 22.0,
@@ -6279,7 +6285,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/middle-tennessee-state-blue-raiders-mens-basketball-tickets-murphy-center-1-9-2027--sports-ncaa-basketball/production/7289966?wsUser=717",
     "low": 23.0,
@@ -6579,7 +6591,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/florida-international-panthers-mens-basketball-tickets-ocean-bank-convocation-center-1-16-2027--sports-ncaa-basketball/production/7290236?wsUser=717",
-    "low": 20.0,
+    "low": 15.0,
     "since": "2026-11-18T23:13:59Z"
    },
    "venue": "Ocean Bank Convocation Center",
@@ -8310,7 +8322,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/florida-international-panthers-mens-basketball-tickets-ocean-bank-convocation-center-2-20-2027--sports-ncaa-basketball/production/7290244?wsUser=717",
-    "low": 22.0,
+    "low": 19.0,
     "since": "2026-11-18T23:13:59Z"
    },
    "venue": "Ocean Bank Convocation Center",

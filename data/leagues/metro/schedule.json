@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24T18:15:25+00:00",
+ "fetched_at": "2026-12-26T18:09:02+00:00",
  "season": 2027,
  "games": [
   {
@@ -7410,7 +7410,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/merrimack-warriors-mens-basketball-tickets-j-thom-lawler-arena-1-8-2027--sports-ncaa-basketball/production/7593193?wsUser=717",
     "low": 24.0,
@@ -9494,7 +9500,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/marist-red-foxes-mens-basketball-tickets-mccann-arena-1-31-2027--sports-ncaa-basketball/production/7607772?wsUser=717",
-    "low": 41.0,
+    "low": 45.0,
     "since": "2026-11-18T23:04:51Z"
    },
    "venue": "McCann Arena",
@@ -11411,7 +11417,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/quinnipiac-bobcats-mens-basketball-tickets-mt-bank-arena-2-28-2027--sports-ncaa-basketball/production/7608753?wsUser=717",
-    "low": 21.0,
+    "low": 20.0,
     "since": "2026-11-18T23:04:51Z"
    },
    "venue": "M&T Bank Arena",

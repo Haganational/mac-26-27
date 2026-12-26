@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24T18:33:04+00:00",
+ "fetched_at": "2026-12-26T18:23:11+00:00",
  "season": 2027,
  "games": [
   {
@@ -7768,7 +7768,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/old-dominion-monarchs-mens-basketball-tickets-chartway-arena-12-28-2026--sports-ncaa-basketball/production/7399890?wsUser=717",
-    "low": 33.0,
+    "low": 28.0,
     "since": "2026-11-18T23:11:12Z"
    },
    "venue": "Chartway Arena",
@@ -8038,7 +8038,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/james-madison-dukes-mens-basketball-tickets-atlantic-union-bank-center-12-31-2026--sports-ncaa-basketball/production/7398192?wsUser=717",
-    "low": 14.0,
+    "low": 9.0,
     "since": "2026-11-18T23:11:12Z"
    },
    "venue": "Atlantic Union Bank Center",
@@ -8173,7 +8173,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/georgia-southern-eagles-mens-basketball-tickets-jack-and-ruth-ann-hill-convocation-center-12-31-2026--sports-ncaa-basketball/production/7398188?wsUser=717",
-    "low": 29.0,
+    "low": 20.0,
     "since": "2026-11-18T23:11:12Z"
    },
    "venue": "Jack and Ruth Ann Hill Convocation Center",
@@ -8218,7 +8218,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/marshall-thundering-herd-mens-basketball-tickets-cam-henderson-center-12-31-2026--sports-ncaa-basketball/production/7398194?wsUser=717",
-    "low": 14.0,
+    "low": 15.0,
     "since": "2026-11-18T23:11:12Z"
    },
    "venue": "Cam Henderson Center",
@@ -8398,7 +8398,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/james-madison-dukes-mens-basketball-tickets-atlantic-union-bank-center-1-2-2027--sports-ncaa-basketball/production/7398204?wsUser=717",
-    "low": 17.0,
+    "low": 9.0,
     "since": "2026-11-18T23:11:12Z"
    },
    "venue": "Atlantic Union Bank Center",
@@ -8576,7 +8576,11 @@
      "market": "National"
     }
    ],
-   "tickets": null,
+   "tickets": {
+    "url": "https://www.vividseats.com/troy-trojans-mens-basketball-tickets-trojan-arena-1-6-2027--sports-ncaa-basketball/production/7398210?wsUser=717",
+    "low": 14.0,
+    "since": "2026-12-26T18:23:11Z"
+   },
    "venue": "Trojan Arena",
    "venue_city": "Troy",
    "venue_state": "AL",
@@ -8585,7 +8589,7 @@
     "key": "troy",
     "name": "Troy Trojans",
     "abbr": "TROY",
-    "score": 0,
+    "score": null,
     "winner": null
    },
    "away": {
@@ -8593,13 +8597,13 @@
     "key": "georgia-state",
     "name": "Georgia State Panthers",
     "abbr": "GAST",
-    "score": 0,
+    "score": null,
     "winner": null
    },
-   "status": "STATUS_POSTPONED",
+   "status": "STATUS_SCHEDULED",
    "completed": false,
    "live": false,
-   "detail": "Postponed"
+   "detail": ""
   },
   {
    "game_id": "401911975",
@@ -10534,7 +10538,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/marshall-thundering-herd-mens-basketball-tickets-cam-henderson-center-1-28-2027--sports-ncaa-basketball/production/7398294?wsUser=717",
-    "low": 16.0,
+    "low": 18.0,
     "since": "2026-11-18T23:11:12Z"
    },
    "venue": "Cam Henderson Center",
@@ -11128,7 +11132,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/louisiana-ragin-cajuns-mens-basketball-tickets-cajundome-2-3-2027--sports-ncaa-basketball/production/7398318?wsUser=717",
-    "low": 57.0,
+    "low": 54.0,
     "since": "2026-11-18T23:11:12Z"
    },
    "venue": "Cajundome",
