@@ -7809,7 +7809,7 @@
     "key": "duquesne",
     "name": "Duquesne Dukes",
     "abbr": "DUQ",
-    "score": null,
+    "score": 3,
     "winner": null
    },
    "away": {
@@ -7817,13 +7817,13 @@
     "key": null,
     "name": "Cleary University Cougars",
     "abbr": "CLRY",
-    "score": null,
+    "score": 0,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "19:03 - 1st"
   },
   {
    "game_id": "401911260",
@@ -13131,5 +13131,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-27T19:04:58+00:00"
 }
