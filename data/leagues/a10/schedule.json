@@ -7809,7 +7809,7 @@
     "key": "duquesne",
     "name": "Duquesne Dukes",
     "abbr": "DUQ",
-    "score": 3,
+    "score": 47,
     "winner": null
    },
    "away": {
@@ -7817,13 +7817,13 @@
     "key": null,
     "name": "Cleary University Cougars",
     "abbr": "CLRY",
-    "score": 0,
+    "score": 43,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "19:03 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401911260",
@@ -7854,7 +7854,7 @@
     "key": "saint-louis",
     "name": "Saint Louis Billikens",
     "abbr": "SLU",
-    "score": null,
+    "score": 0,
     "winner": null
    },
    "away": {
@@ -7862,13 +7862,13 @@
     "key": null,
     "name": "Missouri Baptist Spartans",
     "abbr": "MOBU",
-    "score": null,
+    "score": 2,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "19:02 - 1st"
   },
   {
    "game_id": "401920083",
@@ -13132,5 +13132,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-27T19:04:58+00:00"
+ "live_at": "2026-12-27T20:08:03+00:00"
 }
