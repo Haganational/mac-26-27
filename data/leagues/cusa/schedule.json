@@ -5418,7 +5418,7 @@
     "key": "sam-houston",
     "name": "Sam Houston Bearkats",
     "abbr": "SHSU",
-    "score": null,
+    "score": 61,
     "winner": null
    },
    "away": {
@@ -5426,13 +5426,13 @@
     "key": null,
     "name": "Our Lady of the Lake Saints",
     "abbr": "OLLU",
-    "score": null,
+    "score": 40,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:55 - 2nd"
   },
   {
    "game_id": "401928803",
@@ -9199,5 +9199,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-27T21:41:31+00:00"
 }
