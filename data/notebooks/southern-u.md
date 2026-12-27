@@ -65,7 +65,7 @@ Monique Batiste grew up in Scotlandville, just below the bluff, in a Black Creol
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -98,3 +98,4 @@ Monique Batiste grew up in Scotlandville, just below the bluff, in a Black Creol
 - 2026-12-19: Social preview posted: https://hardwoodbricks.com/swac/games/401918062.html <!-- post:401918062:preview -->
 - 2026-12-20: L 57-101 at California Golden Bears. Barometer 20 (despondent). <!-- g:401918062 -->
 - 2026-12-20: Social recap posted (L 57-101 vs California Golden Bears): https://hardwoodbricks.com/swac/games/401918062.html <!-- post:401918062:recap -->
+- 2026-12-27: Social preview posted: https://hardwoodbricks.com/swac/games/401928363.html <!-- post:401928363:preview -->
