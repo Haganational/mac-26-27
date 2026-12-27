@@ -67,7 +67,7 @@ Calvin Rhodes edits The Clinton Beacon and believes, with his whole chest, that 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -107,3 +107,4 @@ Calvin Rhodes edits The Clinton Beacon and believes, with his whole chest, that 
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401909736.html <!-- post:401909736:preview -->
 - 2026-12-22: L 76-94 at Wake Forest Demon Deacons. Barometer 52 (steady). <!-- g:401909736 -->
 - 2026-12-23: Social recap posted (L 76-94 vs Wake Forest Demon Deacons): https://hardwoodbricks.com/bigsouth/games/401909736.html <!-- post:401909736:recap -->
+- 2026-12-27: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401928350.html <!-- post:401928350:preview -->

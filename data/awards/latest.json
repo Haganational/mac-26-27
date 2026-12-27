@@ -1,7 +1,7 @@
 {
- "date": "2026-12-26",
- "through": "Dec 25",
- "built_utc": "2026-12-26T12:13+00:00",
+ "date": "2026-12-27",
+ "through": "Dec 26",
+ "built_utc": "2026-12-27T12:13+00:00",
  "pool": 1440,
  "teams_rated": 286,
  "weights": {
@@ -37,10 +37,10 @@
    "gmsc": 17.5,
    "ts": 70.1,
    "usage": 30.7,
-   "rating": 16.0,
-   "value": 12.03,
+   "rating": 15.9,
+   "value": 12.02,
    "team_rank": 79,
-   "score": 3.477,
+   "score": 3.478,
    "parts": {
     "value": 4.15,
     "prod": 3.1,
@@ -70,9 +70,9 @@
    "ts": 67.3,
    "usage": 31.4,
    "rating": 12.1,
-   "value": 10.74,
+   "value": 10.73,
    "team_rank": 99,
-   "score": 3.324,
+   "score": 3.325,
    "parts": {
     "value": 3.69,
     "prod": 3.65,
@@ -104,7 +104,7 @@
    "rating": 7.5,
    "value": 7.44,
    "team_rank": 8,
-   "score": 2.897,
+   "score": 2.899,
    "parts": {
     "value": 2.51,
     "prod": 3.36,
@@ -134,16 +134,16 @@
    "ts": 61.0,
    "usage": 25.0,
    "rating": 9.4,
-   "value": 8.77,
+   "value": 8.75,
    "team_rank": 135,
-   "score": 2.507,
+   "score": 2.505,
    "parts": {
     "value": 2.98,
     "prod": 2.51,
     "team": 0.76
    },
    "rank": 4,
-   "ballot": 57.1,
+   "ballot": 57.0,
    "rank_last_week": 5
   },
   {
@@ -168,9 +168,9 @@
    "rating": 7.0,
    "value": 7.24,
    "team_rank": 8,
-   "score": 2.407,
+   "score": 2.408,
    "parts": {
-    "value": 2.43,
+    "value": 2.44,
     "prod": 1.86,
     "team": 3.41
    },
@@ -200,15 +200,15 @@
    "rating": 12.0,
    "value": 7.77,
    "team_rank": 27,
-   "score": 2.274,
+   "score": 2.276,
    "parts": {
-    "value": 2.62,
+    "value": 2.63,
     "prod": 1.4,
     "team": 2.74
    },
    "rank": 6,
-   "ballot": 46.8,
-   "rank_last_week": 10
+   "ballot": 46.9,
+   "rank_last_week": 8
   },
   {
    "id": "5242937",
@@ -230,7 +230,7 @@
    "ts": 63.4,
    "usage": 30.1,
    "rating": 7.5,
-   "value": 7.04,
+   "value": 7.03,
    "team_rank": 160,
    "score": 2.239,
    "parts": {
@@ -239,8 +239,8 @@
     "team": 0.53
    },
    "rank": 7,
-   "ballot": 45.3,
-   "rank_last_week": 8
+   "ballot": 45.2,
+   "rank_last_week": 7
   },
   {
    "id": "4895794",
@@ -262,7 +262,7 @@
    "ts": 67.4,
    "usage": 22.4,
    "rating": 11.5,
-   "value": 8.03,
+   "value": 8.02,
    "team_rank": 51,
    "score": 2.221,
    "parts": {
@@ -271,8 +271,8 @@
     "team": 2.11
    },
    "rank": 8,
-   "ballot": 44.5,
-   "rank_last_week": 16
+   "ballot": 44.4,
+   "rank_last_week": 15
   },
   {
    "id": "5177716",
@@ -296,15 +296,15 @@
    "rating": 7.2,
    "value": 6.88,
    "team_rank": 86,
-   "score": 2.211,
+   "score": 2.213,
    "parts": {
-    "value": 2.3,
+    "value": 2.31,
     "prod": 2.31,
     "team": 1.67
    },
    "rank": 9,
    "ballot": 44.1,
-   "rank_last_week": 18
+   "rank_last_week": 16
   },
   {
    "id": "5240935",
@@ -328,9 +328,9 @@
    "rating": 6.9,
    "value": 6.54,
    "team_rank": 81,
-   "score": 2.16,
+   "score": 2.162,
    "parts": {
-    "value": 2.18,
+    "value": 2.19,
     "prod": 2.35,
     "team": 1.71
    },
@@ -358,7 +358,7 @@
    "ts": 67.8,
    "usage": 29.7,
    "rating": 9.3,
-   "value": 7.26,
+   "value": 7.25,
    "team_rank": 89,
    "score": 2.136,
    "parts": {
@@ -368,7 +368,7 @@
    },
    "rank": 11,
    "ballot": 40.7,
-   "rank_last_week": 11
+   "rank_last_week": 9
   },
   {
    "id": "5311969",
@@ -391,48 +391,16 @@
    "usage": 22.7,
    "rating": 7.9,
    "value": 7.1,
-   "team_rank": 61,
-   "score": 2.111,
+   "team_rank": 60,
+   "score": 2.113,
    "parts": {
-    "value": 2.38,
+    "value": 2.39,
     "prod": 1.69,
     "team": 1.95
    },
    "rank": 12,
-   "ballot": 39.6,
-   "rank_last_week": 15
-  },
-  {
-   "id": "5308470",
-   "name": "Eli Sancomb",
-   "pos": "G",
-   "team": "Liberty",
-   "team_key": "liberty",
-   "color": "#002D62",
-   "conf": "CUSA",
-   "conf_key": "cusa",
-   "href": "cusa/players/eli-sancomb-5308470.html",
-   "team_href": "cusa/teams/liberty.html",
-   "gp": 14,
-   "mpg": 31.6,
-   "ppg": 17.1,
-   "rpg": 8.1,
-   "apg": 3.1,
-   "gmsc": 15.8,
-   "ts": 65.1,
-   "usage": 29.1,
-   "rating": 5.9,
-   "value": 6.23,
-   "team_rank": 111,
-   "score": 2.071,
-   "parts": {
-    "value": 2.07,
-    "prod": 2.54,
-    "team": 1.13
-   },
-   "rank": 13,
-   "ballot": 37.9,
-   "rank_last_week": 28
+   "ballot": 39.7,
+   "rank_last_week": 13
   },
   {
    "id": "5243230",
@@ -456,15 +424,47 @@
    "rating": 10.2,
    "value": 7.9,
    "team_rank": 129,
-   "score": 2.071,
+   "score": 2.073,
    "parts": {
     "value": 2.67,
     "prod": 1.59,
-    "team": 0.82
+    "team": 0.83
+   },
+   "rank": 13,
+   "ballot": 37.9,
+   "rank_last_week": 17
+  },
+  {
+   "id": "5308470",
+   "name": "Eli Sancomb",
+   "pos": "G",
+   "team": "Liberty",
+   "team_key": "liberty",
+   "color": "#002D62",
+   "conf": "CUSA",
+   "conf_key": "cusa",
+   "href": "cusa/players/eli-sancomb-5308470.html",
+   "team_href": "cusa/teams/liberty.html",
+   "gp": 14,
+   "mpg": 31.6,
+   "ppg": 17.1,
+   "rpg": 8.1,
+   "apg": 3.1,
+   "gmsc": 15.8,
+   "ts": 65.1,
+   "usage": 29.1,
+   "rating": 5.9,
+   "value": 6.22,
+   "team_rank": 111,
+   "score": 2.071,
+   "parts": {
+    "value": 2.07,
+    "prod": 2.54,
+    "team": 1.13
    },
    "rank": 14,
    "ballot": 37.8,
-   "rank_last_week": 19
+   "rank_last_week": 28
   },
   {
    "id": "5313030",
@@ -486,17 +486,17 @@
    "ts": 60.2,
    "usage": 27.8,
    "rating": 4.6,
-   "value": 5.87,
-   "team_rank": 61,
-   "score": 2.025,
+   "value": 5.88,
+   "team_rank": 60,
+   "score": 2.029,
    "parts": {
-    "value": 1.94,
+    "value": 1.95,
     "prod": 2.21,
     "team": 1.95
    },
    "rank": 15,
-   "ballot": 35.8,
-   "rank_last_week": 12
+   "ballot": 35.9,
+   "rank_last_week": 10
   },
   {
    "id": "5455089",
@@ -518,7 +518,7 @@
    "ts": 62.4,
    "usage": 32.6,
    "rating": 4.5,
-   "value": 5.28,
+   "value": 5.27,
    "team_rank": 136,
    "score": 2.001,
    "parts": {
@@ -527,8 +527,8 @@
     "team": 0.74
    },
    "rank": 16,
-   "ballot": 34.8,
-   "rank_last_week": 9
+   "ballot": 34.7,
+   "rank_last_week": 18
   },
   {
    "id": "5313911",
@@ -550,48 +550,16 @@
    "ts": 71.9,
    "usage": 23.9,
    "rating": 9.4,
-   "value": 6.75,
+   "value": 6.74,
    "team_rank": 45,
-   "score": 1.999,
+   "score": 1.998,
    "parts": {
     "value": 2.26,
     "prod": 1.4,
     "team": 2.25
    },
    "rank": 17,
-   "ballot": 34.7,
-   "rank_last_week": 17
-  },
-  {
-   "id": "5177174",
-   "name": "Jackson Hicke",
-   "pos": "G",
-   "team": "Princeton",
-   "team_key": "princeton",
-   "color": "#E77500",
-   "conf": "Ivy",
-   "conf_key": "ivy",
-   "href": "ivy/players/jackson-hicke-5177174.html",
-   "team_href": "ivy/teams/princeton.html",
-   "gp": 13,
-   "mpg": 33.8,
-   "ppg": 20.1,
-   "rpg": 6.1,
-   "apg": 4.2,
-   "gmsc": 18.8,
-   "ts": 68.6,
-   "usage": 29.7,
-   "rating": 3.9,
-   "value": 5.0,
-   "team_rank": 185,
-   "score": 1.996,
-   "parts": {
-    "value": 1.63,
-    "prod": 3.52,
-    "team": 0.29
-   },
-   "rank": 18,
-   "ballot": 34.5,
+   "ballot": 34.6,
    "rank_last_week": 14
   },
   {
@@ -615,16 +583,48 @@
    "usage": 25.8,
    "rating": 7.9,
    "value": 7.67,
-   "team_rank": 199,
-   "score": 1.995,
+   "team_rank": 200,
+   "score": 1.996,
    "parts": {
     "value": 2.59,
     "prod": 1.82,
     "team": 0.16
    },
-   "rank": 19,
+   "rank": 18,
    "ballot": 34.5,
    "rank_last_week": 20
+  },
+  {
+   "id": "5177174",
+   "name": "Jackson Hicke",
+   "pos": "G",
+   "team": "Princeton",
+   "team_key": "princeton",
+   "color": "#E77500",
+   "conf": "Ivy",
+   "conf_key": "ivy",
+   "href": "ivy/players/jackson-hicke-5177174.html",
+   "team_href": "ivy/teams/princeton.html",
+   "gp": 13,
+   "mpg": 33.8,
+   "ppg": 20.1,
+   "rpg": 6.1,
+   "apg": 4.2,
+   "gmsc": 18.8,
+   "ts": 68.6,
+   "usage": 29.7,
+   "rating": 3.9,
+   "value": 4.99,
+   "team_rank": 185,
+   "score": 1.995,
+   "parts": {
+    "value": 1.63,
+    "prod": 3.52,
+    "team": 0.29
+   },
+   "rank": 19,
+   "ballot": 34.4,
+   "rank_last_week": 11
   },
   {
    "id": "5105980",
@@ -646,9 +646,9 @@
    "ts": 72.0,
    "usage": 25.9,
    "rating": 10.4,
-   "value": 6.83,
-   "team_rank": 69,
-   "score": 1.99,
+   "value": 6.82,
+   "team_rank": 68,
+   "score": 1.989,
    "parts": {
     "value": 2.29,
     "prod": 1.5,
@@ -656,7 +656,7 @@
    },
    "rank": 20,
    "ballot": 34.2,
-   "rank_last_week": 7
+   "rank_last_week": 19
   },
   {
    "id": "5241260",
@@ -678,16 +678,16 @@
    "ts": 68.3,
    "usage": 24.3,
    "rating": 8.4,
-   "value": 6.58,
+   "value": 6.57,
    "team_rank": 27,
-   "score": 1.961,
+   "score": 1.96,
    "parts": {
     "value": 2.2,
     "prod": 1.14,
     "team": 2.74
    },
    "rank": 21,
-   "ballot": 33.0,
+   "ballot": 32.9,
    "rank_last_week": 21
   },
   {
@@ -712,7 +712,7 @@
    "rating": 8.0,
    "value": 6.28,
    "team_rank": 8,
-   "score": 1.923,
+   "score": 1.924,
    "parts": {
     "value": 2.09,
     "prod": 0.87,
@@ -720,7 +720,7 @@
    },
    "rank": 22,
    "ballot": 31.3,
-   "rank_last_week": 13
+   "rank_last_week": 12
   },
   {
    "id": "4894445",
@@ -744,15 +744,15 @@
    "rating": 5.7,
    "value": 5.69,
    "team_rank": 25,
-   "score": 1.907,
+   "score": 1.908,
    "parts": {
     "value": 1.88,
     "prod": 1.5,
-    "team": 2.83
+    "team": 2.84
    },
    "rank": 23,
    "ballot": 30.6,
-   "rank_last_week": 23
+   "rank_last_week": 22
   },
   {
    "id": "5313873",
@@ -774,11 +774,11 @@
    "ts": 59.9,
    "usage": 40.3,
    "rating": 2.1,
-   "value": 3.25,
+   "value": 3.26,
    "team_rank": 42,
-   "score": 1.905,
+   "score": 1.907,
    "parts": {
-    "value": 1.0,
+    "value": 1.01,
     "prod": 3.33,
     "team": 2.37
    },
@@ -808,7 +808,7 @@
    "rating": 4.5,
    "value": 5.53,
    "team_rank": 83,
-   "score": 1.871,
+   "score": 1.872,
    "parts": {
     "value": 1.82,
     "prod": 2.05,
@@ -816,7 +816,7 @@
    },
    "rank": 25,
    "ballot": 29.0,
-   "rank_last_week": 39
+   "rank_last_week": 40
   }
  ],
  "all_american": [
@@ -840,10 +840,10 @@
     "gmsc": 17.5,
     "ts": 70.1,
     "usage": 30.7,
-    "rating": 16.0,
-    "value": 12.03,
+    "rating": 15.9,
+    "value": 12.02,
     "team_rank": 79,
-    "score": 3.477,
+    "score": 3.478,
     "parts": {
      "value": 4.15,
      "prod": 3.1,
@@ -873,9 +873,9 @@
     "ts": 67.3,
     "usage": 31.4,
     "rating": 12.1,
-    "value": 10.74,
+    "value": 10.73,
     "team_rank": 99,
-    "score": 3.324,
+    "score": 3.325,
     "parts": {
      "value": 3.69,
      "prod": 3.65,
@@ -907,7 +907,7 @@
     "rating": 7.5,
     "value": 7.44,
     "team_rank": 8,
-    "score": 2.897,
+    "score": 2.899,
     "parts": {
      "value": 2.51,
      "prod": 3.36,
@@ -937,16 +937,16 @@
     "ts": 61.0,
     "usage": 25.0,
     "rating": 9.4,
-    "value": 8.77,
+    "value": 8.75,
     "team_rank": 135,
-    "score": 2.507,
+    "score": 2.505,
     "parts": {
      "value": 2.98,
      "prod": 2.51,
      "team": 0.76
     },
     "rank": 4,
-    "ballot": 57.1,
+    "ballot": 57.0,
     "rank_last_week": 5
    },
    {
@@ -969,7 +969,7 @@
     "ts": 65.1,
     "usage": 29.1,
     "rating": 5.9,
-    "value": 6.23,
+    "value": 6.22,
     "team_rank": 111,
     "score": 2.071,
     "parts": {
@@ -977,8 +977,8 @@
      "prod": 2.54,
      "team": 1.13
     },
-    "rank": 13,
-    "ballot": 37.9,
+    "rank": 14,
+    "ballot": 37.8,
     "rank_last_week": 28
    }
   ],
@@ -1005,9 +1005,9 @@
     "rating": 7.0,
     "value": 7.24,
     "team_rank": 8,
-    "score": 2.407,
+    "score": 2.408,
     "parts": {
-     "value": 2.43,
+     "value": 2.44,
      "prod": 1.86,
      "team": 3.41
     },
@@ -1037,15 +1037,15 @@
     "rating": 12.0,
     "value": 7.77,
     "team_rank": 27,
-    "score": 2.274,
+    "score": 2.276,
     "parts": {
-     "value": 2.62,
+     "value": 2.63,
      "prod": 1.4,
      "team": 2.74
     },
     "rank": 6,
-    "ballot": 46.8,
-    "rank_last_week": 10
+    "ballot": 46.9,
+    "rank_last_week": 8
    },
    {
     "id": "5242937",
@@ -1067,7 +1067,7 @@
     "ts": 63.4,
     "usage": 30.1,
     "rating": 7.5,
-    "value": 7.04,
+    "value": 7.03,
     "team_rank": 160,
     "score": 2.239,
     "parts": {
@@ -1076,8 +1076,8 @@
      "team": 0.53
     },
     "rank": 7,
-    "ballot": 45.3,
-    "rank_last_week": 8
+    "ballot": 45.2,
+    "rank_last_week": 7
    },
    {
     "id": "4895794",
@@ -1099,7 +1099,7 @@
     "ts": 67.4,
     "usage": 22.4,
     "rating": 11.5,
-    "value": 8.03,
+    "value": 8.02,
     "team_rank": 51,
     "score": 2.221,
     "parts": {
@@ -1108,8 +1108,8 @@
      "team": 2.11
     },
     "rank": 8,
-    "ballot": 44.5,
-    "rank_last_week": 16
+    "ballot": 44.4,
+    "rank_last_week": 15
    },
    {
     "id": "5313030",
@@ -1131,17 +1131,17 @@
     "ts": 60.2,
     "usage": 27.8,
     "rating": 4.6,
-    "value": 5.87,
-    "team_rank": 61,
-    "score": 2.025,
+    "value": 5.88,
+    "team_rank": 60,
+    "score": 2.029,
     "parts": {
-     "value": 1.94,
+     "value": 1.95,
      "prod": 2.21,
      "team": 1.95
     },
     "rank": 15,
-    "ballot": 35.8,
-    "rank_last_week": 12
+    "ballot": 35.9,
+    "rank_last_week": 10
    }
   ],
   [
@@ -1167,15 +1167,15 @@
     "rating": 7.2,
     "value": 6.88,
     "team_rank": 86,
-    "score": 2.211,
+    "score": 2.213,
     "parts": {
-     "value": 2.3,
+     "value": 2.31,
      "prod": 2.31,
      "team": 1.67
     },
     "rank": 9,
     "ballot": 44.1,
-    "rank_last_week": 18
+    "rank_last_week": 16
    },
    {
     "id": "5240935",
@@ -1199,9 +1199,9 @@
     "rating": 6.9,
     "value": 6.54,
     "team_rank": 81,
-    "score": 2.16,
+    "score": 2.162,
     "parts": {
-     "value": 2.18,
+     "value": 2.19,
      "prod": 2.35,
      "team": 1.71
     },
@@ -1229,7 +1229,7 @@
     "ts": 67.8,
     "usage": 29.7,
     "rating": 9.3,
-    "value": 7.26,
+    "value": 7.25,
     "team_rank": 89,
     "score": 2.136,
     "parts": {
@@ -1239,7 +1239,7 @@
     },
     "rank": 11,
     "ballot": 40.7,
-    "rank_last_week": 11
+    "rank_last_week": 9
    },
    {
     "id": "5455089",
@@ -1261,7 +1261,7 @@
     "ts": 62.4,
     "usage": 32.6,
     "rating": 4.5,
-    "value": 5.28,
+    "value": 5.27,
     "team_rank": 136,
     "score": 2.001,
     "parts": {
@@ -1270,8 +1270,8 @@
      "team": 0.74
     },
     "rank": 16,
-    "ballot": 34.8,
-    "rank_last_week": 9
+    "ballot": 34.7,
+    "rank_last_week": 18
    },
    {
     "id": "5177174",
@@ -1293,17 +1293,17 @@
     "ts": 68.6,
     "usage": 29.7,
     "rating": 3.9,
-    "value": 5.0,
+    "value": 4.99,
     "team_rank": 185,
-    "score": 1.996,
+    "score": 1.995,
     "parts": {
      "value": 1.63,
      "prod": 3.52,
      "team": 0.29
     },
-    "rank": 18,
-    "ballot": 34.5,
-    "rank_last_week": 14
+    "rank": 19,
+    "ballot": 34.4,
+    "rank_last_week": 11
    }
   ]
  ],
@@ -1328,17 +1328,17 @@
    "ts": 71.9,
    "usage": 23.9,
    "rating": 9.4,
-   "value": 6.75,
+   "value": 6.74,
    "team_rank": 45,
-   "score": 1.999,
+   "score": 1.998,
    "parts": {
     "value": 2.26,
     "prod": 1.4,
     "team": 2.25
    },
    "rank": 17,
-   "ballot": 34.7,
-   "rank_last_week": 17
+   "ballot": 34.6,
+   "rank_last_week": 14
   },
   {
    "id": "5238222",
@@ -1361,14 +1361,14 @@
    "usage": 25.8,
    "rating": 7.9,
    "value": 7.67,
-   "team_rank": 199,
-   "score": 1.995,
+   "team_rank": 200,
+   "score": 1.996,
    "parts": {
     "value": 2.59,
     "prod": 1.82,
     "team": 0.16
    },
-   "rank": 19,
+   "rank": 18,
    "ballot": 34.5,
    "rank_last_week": 20
   },
@@ -1392,9 +1392,9 @@
    "ts": 72.0,
    "usage": 25.9,
    "rating": 10.4,
-   "value": 6.83,
-   "team_rank": 69,
-   "score": 1.99,
+   "value": 6.82,
+   "team_rank": 68,
+   "score": 1.989,
    "parts": {
     "value": 2.29,
     "prod": 1.5,
@@ -1402,7 +1402,7 @@
    },
    "rank": 20,
    "ballot": 34.2,
-   "rank_last_week": 7
+   "rank_last_week": 19
   },
   {
    "id": "5241260",
@@ -1424,16 +1424,16 @@
    "ts": 68.3,
    "usage": 24.3,
    "rating": 8.4,
-   "value": 6.58,
+   "value": 6.57,
    "team_rank": 27,
-   "score": 1.961,
+   "score": 1.96,
    "parts": {
     "value": 2.2,
     "prod": 1.14,
     "team": 2.74
    },
    "rank": 21,
-   "ballot": 33.0,
+   "ballot": 32.9,
    "rank_last_week": 21
   },
   {
@@ -1458,7 +1458,7 @@
    "rating": 8.0,
    "value": 6.28,
    "team_rank": 8,
-   "score": 1.923,
+   "score": 1.924,
    "parts": {
     "value": 2.09,
     "prod": 0.87,
@@ -1466,7 +1466,7 @@
    },
    "rank": 22,
    "ballot": 31.3,
-   "rank_last_week": 13
+   "rank_last_week": 12
   },
   {
    "id": "4894445",
@@ -1490,15 +1490,15 @@
    "rating": 5.7,
    "value": 5.69,
    "team_rank": 25,
-   "score": 1.907,
+   "score": 1.908,
    "parts": {
     "value": 1.88,
     "prod": 1.5,
-    "team": 2.83
+    "team": 2.84
    },
    "rank": 23,
    "ballot": 30.6,
-   "rank_last_week": 23
+   "rank_last_week": 22
   },
   {
    "id": "5313873",
@@ -1520,11 +1520,11 @@
    "ts": 59.9,
    "usage": 40.3,
    "rating": 2.1,
-   "value": 3.25,
+   "value": 3.26,
    "team_rank": 42,
-   "score": 1.905,
+   "score": 1.907,
    "parts": {
-    "value": 1.0,
+    "value": 1.01,
     "prod": 3.33,
     "team": 2.37
    },
@@ -1554,7 +1554,7 @@
    "rating": 4.5,
    "value": 5.53,
    "team_rank": 83,
-   "score": 1.871,
+   "score": 1.872,
    "parts": {
     "value": 1.82,
     "prod": 2.05,
@@ -1562,7 +1562,7 @@
    },
    "rank": 25,
    "ballot": 29.0,
-   "rank_last_week": 39
+   "rank_last_week": 40
   },
   {
    "id": "5176780",
@@ -1586,7 +1586,7 @@
    "rating": 3.9,
    "value": 4.11,
    "team_rank": 112,
-   "score": 1.839,
+   "score": 1.84,
    "parts": {
     "value": 1.31,
     "prod": 3.16,
@@ -1594,7 +1594,7 @@
    },
    "rank": 26,
    "ballot": 27.6,
-   "rank_last_week": 34
+   "rank_last_week": 35
   },
   {
    "id": "5196913",
@@ -1616,17 +1616,17 @@
    "ts": 49.1,
    "usage": 28.1,
    "rating": 4.7,
-   "value": 5.31,
+   "value": 5.32,
    "team_rank": 25,
-   "score": 1.812,
+   "score": 1.815,
    "parts": {
-    "value": 1.74,
+    "value": 1.75,
     "prod": 1.43,
-    "team": 2.83
+    "team": 2.84
    },
    "rank": 27,
-   "ballot": 26.4,
-   "rank_last_week": 30
+   "ballot": 26.5,
+   "rank_last_week": 29
   },
   {
    "id": "5238166",
@@ -1649,15 +1649,15 @@
    "usage": 20.5,
    "rating": 9.6,
    "value": 6.98,
-   "team_rank": 108,
-   "score": 1.792,
+   "team_rank": 107,
+   "score": 1.794,
    "parts": {
     "value": 2.34,
     "prod": 1.1,
     "team": 1.16
    },
    "rank": 28,
-   "ballot": 25.5,
+   "ballot": 25.6,
    "rank_last_week": 43
   },
   {
@@ -1682,14 +1682,14 @@
    "rating": 6.2,
    "value": 6.32,
    "team_rank": 113,
-   "score": 1.772,
+   "score": 1.774,
    "parts": {
-    "value": 2.1,
+    "value": 2.11,
     "prod": 1.5,
     "team": 1.11
    },
    "rank": 29,
-   "ballot": 24.6,
+   "ballot": 24.7,
    "rank_last_week": 25
   },
   {
@@ -1714,14 +1714,14 @@
    "rating": 10.1,
    "value": 6.75,
    "team_rank": 76,
-   "score": 1.772,
+   "score": 1.774,
    "parts": {
     "value": 2.26,
     "prod": 0.87,
     "team": 1.78
    },
    "rank": 30,
-   "ballot": 24.6,
+   "ballot": 24.7,
    "rank_last_week": 31
   },
   {
@@ -1743,10 +1743,10 @@
    "gmsc": 9.8,
    "ts": 60.8,
    "usage": 15.7,
-   "rating": 8.1,
-   "value": 7.62,
+   "rating": 8.0,
+   "value": 7.61,
    "team_rank": 106,
-   "score": 1.763,
+   "score": 1.762,
    "parts": {
     "value": 2.57,
     "prod": 0.58,
@@ -1776,7 +1776,7 @@
    "ts": 57.9,
    "usage": 32.3,
    "rating": 5.3,
-   "value": 5.92,
+   "value": 5.91,
    "team_rank": 231,
    "score": 1.75,
    "parts": {
@@ -1785,8 +1785,8 @@
     "team": -0.14
    },
    "rank": 32,
-   "ballot": 23.7,
-   "rank_last_week": 35
+   "ballot": 23.6,
+   "rank_last_week": 32
   }
  ],
  "conference_leaders": [
@@ -1809,10 +1809,10 @@
    "gmsc": 17.5,
    "ts": 70.1,
    "usage": 30.7,
-   "rating": 16.0,
-   "value": 12.03,
+   "rating": 15.9,
+   "value": 12.02,
    "team_rank": 79,
-   "score": 3.477,
+   "score": 3.478,
    "parts": {
     "value": 4.15,
     "prod": 3.1,
@@ -1842,9 +1842,9 @@
    "ts": 67.3,
    "usage": 31.4,
    "rating": 12.1,
-   "value": 10.74,
+   "value": 10.73,
    "team_rank": 99,
-   "score": 3.324,
+   "score": 3.325,
    "parts": {
     "value": 3.69,
     "prod": 3.65,
@@ -1876,7 +1876,7 @@
    "rating": 7.5,
    "value": 7.44,
    "team_rank": 8,
-   "score": 2.897,
+   "score": 2.899,
    "parts": {
     "value": 2.51,
     "prod": 3.36,
@@ -1906,16 +1906,16 @@
    "ts": 61.0,
    "usage": 25.0,
    "rating": 9.4,
-   "value": 8.77,
+   "value": 8.75,
    "team_rank": 135,
-   "score": 2.507,
+   "score": 2.505,
    "parts": {
     "value": 2.98,
     "prod": 2.51,
     "team": 0.76
    },
    "rank": 4,
-   "ballot": 57.1,
+   "ballot": 57.0,
    "rank_last_week": 5
   },
   {
@@ -1938,7 +1938,7 @@
    "ts": 63.4,
    "usage": 30.1,
    "rating": 7.5,
-   "value": 7.04,
+   "value": 7.03,
    "team_rank": 160,
    "score": 2.239,
    "parts": {
@@ -1947,8 +1947,8 @@
     "team": 0.53
    },
    "rank": 7,
-   "ballot": 45.3,
-   "rank_last_week": 8
+   "ballot": 45.2,
+   "rank_last_week": 7
   },
   {
    "id": "4895794",
@@ -1970,7 +1970,7 @@
    "ts": 67.4,
    "usage": 22.4,
    "rating": 11.5,
-   "value": 8.03,
+   "value": 8.02,
    "team_rank": 51,
    "score": 2.221,
    "parts": {
@@ -1979,8 +1979,8 @@
     "team": 2.11
    },
    "rank": 8,
-   "ballot": 44.5,
-   "rank_last_week": 16
+   "ballot": 44.4,
+   "rank_last_week": 15
   },
   {
    "id": "5177716",
@@ -2004,47 +2004,15 @@
    "rating": 7.2,
    "value": 6.88,
    "team_rank": 86,
-   "score": 2.211,
+   "score": 2.213,
    "parts": {
-    "value": 2.3,
+    "value": 2.31,
     "prod": 2.31,
     "team": 1.67
    },
    "rank": 9,
    "ballot": 44.1,
-   "rank_last_week": 18
-  },
-  {
-   "id": "5308470",
-   "name": "Eli Sancomb",
-   "pos": "G",
-   "team": "Liberty",
-   "team_key": "liberty",
-   "color": "#002D62",
-   "conf": "CUSA",
-   "conf_key": "cusa",
-   "href": "cusa/players/eli-sancomb-5308470.html",
-   "team_href": "cusa/teams/liberty.html",
-   "gp": 14,
-   "mpg": 31.6,
-   "ppg": 17.1,
-   "rpg": 8.1,
-   "apg": 3.1,
-   "gmsc": 15.8,
-   "ts": 65.1,
-   "usage": 29.1,
-   "rating": 5.9,
-   "value": 6.23,
-   "team_rank": 111,
-   "score": 2.071,
-   "parts": {
-    "value": 2.07,
-    "prod": 2.54,
-    "team": 1.13
-   },
-   "rank": 13,
-   "ballot": 37.9,
-   "rank_last_week": 28
+   "rank_last_week": 16
   },
   {
    "id": "5243230",
@@ -2068,15 +2036,47 @@
    "rating": 10.2,
    "value": 7.9,
    "team_rank": 129,
-   "score": 2.071,
+   "score": 2.073,
    "parts": {
     "value": 2.67,
     "prod": 1.59,
-    "team": 0.82
+    "team": 0.83
+   },
+   "rank": 13,
+   "ballot": 37.9,
+   "rank_last_week": 17
+  },
+  {
+   "id": "5308470",
+   "name": "Eli Sancomb",
+   "pos": "G",
+   "team": "Liberty",
+   "team_key": "liberty",
+   "color": "#002D62",
+   "conf": "CUSA",
+   "conf_key": "cusa",
+   "href": "cusa/players/eli-sancomb-5308470.html",
+   "team_href": "cusa/teams/liberty.html",
+   "gp": 14,
+   "mpg": 31.6,
+   "ppg": 17.1,
+   "rpg": 8.1,
+   "apg": 3.1,
+   "gmsc": 15.8,
+   "ts": 65.1,
+   "usage": 29.1,
+   "rating": 5.9,
+   "value": 6.22,
+   "team_rank": 111,
+   "score": 2.071,
+   "parts": {
+    "value": 2.07,
+    "prod": 2.54,
+    "team": 1.13
    },
    "rank": 14,
    "ballot": 37.8,
-   "rank_last_week": 19
+   "rank_last_week": 28
   },
   {
    "id": "5455089",
@@ -2098,7 +2098,7 @@
    "ts": 62.4,
    "usage": 32.6,
    "rating": 4.5,
-   "value": 5.28,
+   "value": 5.27,
    "team_rank": 136,
    "score": 2.001,
    "parts": {
@@ -2107,8 +2107,8 @@
     "team": 0.74
    },
    "rank": 16,
-   "ballot": 34.8,
-   "rank_last_week": 9
+   "ballot": 34.7,
+   "rank_last_week": 18
   },
   {
    "id": "5313911",
@@ -2130,48 +2130,16 @@
    "ts": 71.9,
    "usage": 23.9,
    "rating": 9.4,
-   "value": 6.75,
+   "value": 6.74,
    "team_rank": 45,
-   "score": 1.999,
+   "score": 1.998,
    "parts": {
     "value": 2.26,
     "prod": 1.4,
     "team": 2.25
    },
    "rank": 17,
-   "ballot": 34.7,
-   "rank_last_week": 17
-  },
-  {
-   "id": "5177174",
-   "name": "Jackson Hicke",
-   "pos": "G",
-   "team": "Princeton",
-   "team_key": "princeton",
-   "color": "#E77500",
-   "conf": "Ivy",
-   "conf_key": "ivy",
-   "href": "ivy/players/jackson-hicke-5177174.html",
-   "team_href": "ivy/teams/princeton.html",
-   "gp": 13,
-   "mpg": 33.8,
-   "ppg": 20.1,
-   "rpg": 6.1,
-   "apg": 4.2,
-   "gmsc": 18.8,
-   "ts": 68.6,
-   "usage": 29.7,
-   "rating": 3.9,
-   "value": 5.0,
-   "team_rank": 185,
-   "score": 1.996,
-   "parts": {
-    "value": 1.63,
-    "prod": 3.52,
-    "team": 0.29
-   },
-   "rank": 18,
-   "ballot": 34.5,
+   "ballot": 34.6,
    "rank_last_week": 14
   },
   {
@@ -2195,16 +2163,48 @@
    "usage": 25.8,
    "rating": 7.9,
    "value": 7.67,
-   "team_rank": 199,
-   "score": 1.995,
+   "team_rank": 200,
+   "score": 1.996,
    "parts": {
     "value": 2.59,
     "prod": 1.82,
     "team": 0.16
    },
-   "rank": 19,
+   "rank": 18,
    "ballot": 34.5,
    "rank_last_week": 20
+  },
+  {
+   "id": "5177174",
+   "name": "Jackson Hicke",
+   "pos": "G",
+   "team": "Princeton",
+   "team_key": "princeton",
+   "color": "#E77500",
+   "conf": "Ivy",
+   "conf_key": "ivy",
+   "href": "ivy/players/jackson-hicke-5177174.html",
+   "team_href": "ivy/teams/princeton.html",
+   "gp": 13,
+   "mpg": 33.8,
+   "ppg": 20.1,
+   "rpg": 6.1,
+   "apg": 4.2,
+   "gmsc": 18.8,
+   "ts": 68.6,
+   "usage": 29.7,
+   "rating": 3.9,
+   "value": 4.99,
+   "team_rank": 185,
+   "score": 1.995,
+   "parts": {
+    "value": 1.63,
+    "prod": 3.52,
+    "team": 0.29
+   },
+   "rank": 19,
+   "ballot": 34.4,
+   "rank_last_week": 11
   },
   {
    "id": "5313873",
@@ -2226,11 +2226,11 @@
    "ts": 59.9,
    "usage": 40.3,
    "rating": 2.1,
-   "value": 3.25,
+   "value": 3.26,
    "team_rank": 42,
-   "score": 1.905,
+   "score": 1.907,
    "parts": {
-    "value": 1.0,
+    "value": 1.01,
     "prod": 3.33,
     "team": 2.37
    },
@@ -2259,15 +2259,15 @@
    "usage": 20.5,
    "rating": 9.6,
    "value": 6.98,
-   "team_rank": 108,
-   "score": 1.792,
+   "team_rank": 107,
+   "score": 1.794,
    "parts": {
     "value": 2.34,
     "prod": 1.1,
     "team": 1.16
    },
    "rank": 28,
-   "ballot": 25.5,
+   "ballot": 25.6,
    "rank_last_week": 43
   },
   {
@@ -2292,14 +2292,14 @@
    "rating": 6.2,
    "value": 6.32,
    "team_rank": 113,
-   "score": 1.772,
+   "score": 1.774,
    "parts": {
-    "value": 2.1,
+    "value": 2.11,
     "prod": 1.5,
     "team": 1.11
    },
    "rank": 29,
-   "ballot": 24.6,
+   "ballot": 24.7,
    "rank_last_week": 25
   },
   {
@@ -2324,14 +2324,14 @@
    "rating": 10.1,
    "value": 6.75,
    "team_rank": 76,
-   "score": 1.772,
+   "score": 1.774,
    "parts": {
     "value": 2.26,
     "prod": 0.87,
     "team": 1.78
    },
    "rank": 30,
-   "ballot": 24.6,
+   "ballot": 24.7,
    "rank_last_week": 31
   },
   {
@@ -2354,17 +2354,17 @@
    "ts": 60.1,
    "usage": 23.9,
    "rating": 7.7,
-   "value": 5.86,
+   "value": 5.85,
    "team_rank": 123,
-   "score": 1.682,
+   "score": 1.681,
    "parts": {
     "value": 1.94,
     "prod": 1.59,
-    "team": 0.92
+    "team": 0.91
    },
-   "rank": 39,
+   "rank": 41,
    "ballot": 20.6,
-   "rank_last_week": 63
+   "rank_last_week": 51
   },
   {
    "id": "5105848",
@@ -2386,17 +2386,17 @@
    "ts": 52.1,
    "usage": 25.4,
    "rating": 8.8,
-   "value": 7.95,
+   "value": 7.93,
    "team_rank": 337,
-   "score": 1.543,
+   "score": 1.54,
    "parts": {
-    "value": 2.69,
+    "value": 2.68,
     "prod": 0.81,
     "team": -1.19
    },
    "rank": 53,
-   "ballot": 14.5,
-   "rank_last_week": 22
+   "ballot": 14.4,
+   "rank_last_week": 23
   },
   {
    "id": "4711295",
@@ -2418,17 +2418,17 @@
    "ts": 67.5,
    "usage": 24.7,
    "rating": 6.8,
-   "value": 6.13,
-   "team_rank": 271,
-   "score": 1.417,
+   "value": 6.12,
+   "team_rank": 273,
+   "score": 1.416,
    "parts": {
-    "value": 2.04,
+    "value": 2.03,
     "prod": 1.27,
     "team": -0.55
    },
    "rank": 66,
-   "ballot": 9.0,
-   "rank_last_week": 59
+   "ballot": 8.9,
+   "rank_last_week": 60
   },
   {
    "id": "5240033",
@@ -2452,14 +2452,14 @@
    "rating": 7.7,
    "value": 6.54,
    "team_rank": 297,
-   "score": 1.413,
+   "score": 1.414,
    "parts": {
-    "value": 2.18,
+    "value": 2.19,
     "prod": 1.07,
     "team": -0.73
    },
    "rank": 68,
-   "ballot": 8.7,
+   "ballot": 8.8,
    "rank_last_week": 82
   },
   {
@@ -2481,7 +2481,7 @@
    "gmsc": 12.8,
    "ts": 60.4,
    "usage": 34.1,
-   "rating": 5.1,
+   "rating": 5.0,
    "value": 4.27,
    "team_rank": 137,
    "score": 1.331,
@@ -2490,9 +2490,9 @@
     "prod": 1.56,
     "team": 0.73
    },
-   "rank": 81,
+   "rank": 82,
    "ballot": 5.1,
-   "rank_last_week": 103
+   "rank_last_week": 86
   },
   {
    "id": "5462456",
@@ -2514,16 +2514,16 @@
    "ts": 66.5,
    "usage": 21.3,
    "rating": 4.7,
-   "value": 4.47,
+   "value": 4.46,
    "team_rank": 153,
-   "score": 1.163,
+   "score": 1.162,
    "parts": {
     "value": 1.44,
     "prod": 0.94,
     "team": 0.6
    },
-   "rank": 115,
-   "ballot": -2.3,
+   "rank": 116,
+   "ballot": -2.4,
    "rank_last_week": 111
   },
   {
@@ -2547,7 +2547,7 @@
    "usage": 26.7,
    "rating": 2.3,
    "value": 3.16,
-   "team_rank": 198,
+   "team_rank": 197,
    "score": 1.076,
    "parts": {
     "value": 0.97,
@@ -2555,8 +2555,8 @@
     "team": 0.17
    },
    "rank": 133,
-   "ballot": -6.1,
-   "rank_last_week": 141
+   "ballot": -6.2,
+   "rank_last_week": 143
   },
   {
    "id": "5196348",
@@ -2610,16 +2610,16 @@
    "ts": 55.9,
    "usage": 11.8,
    "rating": 6.3,
-   "value": 5.35,
-   "team_rank": 267,
-   "score": 0.741,
+   "value": 5.34,
+   "team_rank": 268,
+   "score": 0.74,
    "parts": {
-    "value": 1.76,
+    "value": 1.75,
     "prod": -0.5,
     "team": -0.5
    },
-   "rank": 249,
-   "ballot": -20.9,
+   "rank": 251,
+   "ballot": -21.0,
    "rank_last_week": null
   },
   {
@@ -2642,16 +2642,16 @@
    "ts": 60.0,
    "usage": 27.0,
    "rating": 3.0,
-   "value": 3.17,
+   "value": 3.16,
    "team_rank": 230,
-   "score": 0.631,
+   "score": 0.629,
    "parts": {
     "value": 0.97,
     "prod": 0.38,
     "team": -0.13
    },
-   "rank": 290,
-   "ballot": -25.8,
+   "rank": 291,
+   "ballot": -25.9,
    "rank_last_week": null
   }
  ],
@@ -2674,10 +2674,10 @@
    "start_rank": 295,
    "rank": 91,
    "woe": 5.0,
-   "score": 2.496,
+   "score": 2.498,
    "ballot_rank": 1,
    "ballot": 100.0,
-   "rank_last_week": 5
+   "rank_last_week": 2
   },
   {
    "team": "Texas State",
@@ -2692,15 +2692,15 @@
    "w": 14,
    "l": 2,
    "start_em": -4.0,
-   "now_em": 12.5,
-   "climb": 16.5,
+   "now_em": 12.4,
+   "climb": 16.4,
    "start_rank": 231,
    "rank": 85,
    "woe": 5.9,
-   "score": 2.486,
+   "score": 2.481,
    "ballot_rank": 2,
-   "ballot": 99.5,
-   "rank_last_week": 2
+   "ballot": 99.2,
+   "rank_last_week": 1
   },
   {
    "team": "Murray State",
@@ -2720,9 +2720,9 @@
    "start_rank": 145,
    "rank": 42,
    "woe": 5.0,
-   "score": 2.454,
+   "score": 2.455,
    "ballot_rank": 3,
-   "ballot": 98.1,
+   "ballot": 98.0,
    "rank_last_week": 3
   },
   {
@@ -2739,13 +2739,13 @@
    "l": 5,
    "start_em": -16.3,
    "now_em": 1.1,
-   "climb": 17.5,
+   "climb": 17.4,
    "start_rank": 345,
    "rank": 157,
    "woe": 5.6,
-   "score": 2.331,
+   "score": 2.326,
    "ballot_rank": 4,
-   "ballot": 92.3,
+   "ballot": 92.0,
    "rank_last_week": 4
   },
   {
@@ -2766,10 +2766,10 @@
    "start_rank": 209,
    "rank": 90,
    "woe": 5.3,
-   "score": 2.16,
+   "score": 2.161,
    "ballot_rank": 5,
    "ballot": 84.4,
-   "rank_last_week": 1
+   "rank_last_week": 5
   },
   {
    "team": "Memphis",
@@ -2784,7 +2784,7 @@
    "w": 8,
    "l": 5,
    "start_em": 0.5,
-   "now_em": 13.7,
+   "now_em": 13.6,
    "climb": 13.2,
    "start_rank": 167,
    "rank": 77,
@@ -2792,7 +2792,7 @@
    "score": 1.801,
    "ballot_rank": 6,
    "ballot": 67.7,
-   "rank_last_week": 9
+   "rank_last_week": 10
   },
   {
    "team": "Kansas City",
@@ -2810,12 +2810,12 @@
    "now_em": -10.3,
    "climb": 13.9,
    "start_rank": 362,
-   "rank": 271,
+   "rank": 273,
    "woe": 5.3,
-   "score": 1.796,
+   "score": 1.792,
    "ballot_rank": 7,
-   "ballot": 67.5,
-   "rank_last_week": 12
+   "ballot": 67.3,
+   "rank_last_week": 8
   },
   {
    "team": "Pepperdine",
@@ -2835,7 +2835,7 @@
    "start_rank": 313,
    "rank": 143,
    "woe": 3.5,
-   "score": 1.705,
+   "score": 1.706,
    "ballot_rank": 8,
    "ballot": 63.3,
    "rank_last_week": 13
@@ -2858,10 +2858,10 @@
    "start_rank": 202,
    "rank": 103,
    "woe": 4.3,
-   "score": 1.692,
+   "score": 1.693,
    "ballot_rank": 9,
    "ballot": 62.7,
-   "rank_last_week": 10
+   "rank_last_week": 12
   },
   {
    "team": "Loyola Chicago",
@@ -2881,7 +2881,7 @@
    "start_rank": 292,
    "rank": 124,
    "woe": 2.4,
-   "score": 1.602,
+   "score": 1.603,
    "ballot_rank": 10,
    "ballot": 58.5,
    "rank_last_week": 11
@@ -2904,10 +2904,10 @@
    "start_rank": 114,
    "rank": 83,
    "woe": 3.4,
-   "score": 1.552,
+   "score": 1.553,
    "ballot_rank": 11,
    "ballot": 56.2,
-   "rank_last_week": 15
+   "rank_last_week": 16
   },
   {
    "team": "San Diego",
@@ -2927,10 +2927,10 @@
    "start_rank": 275,
    "rank": 145,
    "woe": 3.6,
-   "score": 1.519,
+   "score": 1.52,
    "ballot_rank": 12,
    "ballot": 54.6,
-   "rank_last_week": 7
+   "rank_last_week": 9
   },
   {
    "team": "Delaware",
@@ -2950,10 +2950,10 @@
    "start_rank": 307,
    "rank": 149,
    "woe": 2.7,
-   "score": 1.504,
+   "score": 1.505,
    "ballot_rank": 13,
    "ballot": 53.9,
-   "rank_last_week": 8
+   "rank_last_week": 7
   },
   {
    "team": "Utah State",
@@ -2969,13 +2969,13 @@
    "l": 2,
    "start_em": 18.2,
    "now_em": 29.6,
-   "climb": 11.5,
+   "climb": 11.4,
    "start_rank": 23,
    "rank": 8,
    "woe": 0.9,
-   "score": 1.492,
+   "score": 1.486,
    "ballot_rank": 14,
-   "ballot": 53.4,
+   "ballot": 53.1,
    "rank_last_week": 6
   },
   {
@@ -2998,8 +2998,8 @@
    "woe": 1.7,
    "score": 1.481,
    "ballot_rank": 15,
-   "ballot": 52.9,
-   "rank_last_week": 17
+   "ballot": 52.8,
+   "rank_last_week": 19
   },
   {
    "team": "UCSB",
@@ -3019,10 +3019,10 @@
    "start_rank": 151,
    "rank": 88,
    "woe": 2.3,
-   "score": 1.463,
+   "score": 1.464,
    "ballot_rank": 16,
    "ballot": 52.0,
-   "rank_last_week": 14
+   "rank_last_week": 15
   },
   {
    "team": "Air Force",
@@ -3040,12 +3040,12 @@
    "now_em": -11.4,
    "climb": 10.6,
    "start_rank": 358,
-   "rank": 279,
+   "rank": 280,
    "woe": 4.4,
-   "score": 1.418,
+   "score": 1.417,
    "ballot_rank": 17,
-   "ballot": 50.0,
-   "rank_last_week": 18
+   "ballot": 49.9,
+   "rank_last_week": 23
   },
   {
    "team": "CSU Bakersfield",
@@ -3063,12 +3063,12 @@
    "now_em": -3.1,
    "climb": 13.0,
    "start_rank": 343,
-   "rank": 197,
+   "rank": 198,
    "woe": 2.4,
-   "score": 1.41,
+   "score": 1.409,
    "ballot_rank": 18,
-   "ballot": 49.6,
-   "rank_last_week": 28
+   "ballot": 49.5,
+   "rank_last_week": 17
   },
   {
    "team": "George Washington",
@@ -3090,8 +3090,8 @@
    "woe": 1.9,
    "score": 1.343,
    "ballot_rank": 19,
-   "ballot": 46.5,
-   "rank_last_week": 27
+   "ballot": 46.4,
+   "rank_last_week": 28
   },
   {
    "team": "Western Michigan",
@@ -3107,14 +3107,14 @@
    "l": 4,
    "start_em": -8.5,
    "now_em": 1.2,
-   "climb": 9.8,
+   "climb": 9.7,
    "start_rank": 284,
    "rank": 158,
    "woe": 2.6,
-   "score": 1.336,
+   "score": 1.33,
    "ballot_rank": 20,
-   "ballot": 46.1,
-   "rank_last_week": 16
+   "ballot": 45.8,
+   "rank_last_week": 18
   },
   {
    "team": "Old Dominion",
@@ -3134,10 +3134,10 @@
    "start_rank": 240,
    "rank": 133,
    "woe": 2.8,
-   "score": 1.322,
+   "score": 1.323,
    "ballot_rank": 21,
    "ballot": 45.5,
-   "rank_last_week": 22
+   "rank_last_week": 14
   },
   {
    "team": "Grand Canyon",
@@ -3152,7 +3152,7 @@
    "w": 11,
    "l": 2,
    "start_em": 11.1,
-   "now_em": 17.6,
+   "now_em": 17.5,
    "climb": 6.4,
    "start_rank": 55,
    "rank": 45,
@@ -3160,7 +3160,7 @@
    "score": 1.281,
    "ballot_rank": 22,
    "ballot": 43.6,
-   "rank_last_week": 26
+   "rank_last_week": 31
   },
   {
    "team": "James Madison",
@@ -3175,15 +3175,15 @@
    "w": 10,
    "l": 4,
    "start_em": -1.5,
-   "now_em": 7.1,
+   "now_em": 7.0,
    "climb": 8.6,
    "start_rank": 195,
    "rank": 106,
    "woe": 1.9,
-   "score": 1.26,
+   "score": 1.261,
    "ballot_rank": 23,
    "ballot": 42.6,
-   "rank_last_week": 36
+   "rank_last_week": 20
   },
   {
    "team": "Seattle U",
@@ -3205,8 +3205,8 @@
    "woe": 1.7,
    "score": 1.222,
    "ballot_rank": 24,
-   "ballot": 40.9,
-   "rank_last_week": 40
+   "ballot": 40.8,
+   "rank_last_week": 21
   },
   {
    "team": "Houston Christian",
@@ -3226,10 +3226,10 @@
    "start_rank": 303,
    "rank": 170,
    "woe": 2.0,
-   "score": 1.143,
+   "score": 1.144,
    "ballot_rank": 25,
    "ballot": 37.2,
-   "rank_last_week": 43
+   "rank_last_week": 24
   }
  ],
  "players": [
@@ -3282,11 +3282,11 @@
    "rank": 12
   },
   {
-   "id": "5308470",
+   "id": "5243230",
    "rank": 13
   },
   {
-   "id": "5243230",
+   "id": "5308470",
    "rank": 14
   },
   {
@@ -3302,11 +3302,11 @@
    "rank": 17
   },
   {
-   "id": "5177174",
+   "id": "5238222",
    "rank": 18
   },
   {
-   "id": "5238222",
+   "id": "5177174",
    "rank": 19
   },
   {
@@ -3386,7 +3386,7 @@
    "rank": 38
   },
   {
-   "id": "5464742",
+   "id": "5311851",
    "rank": 39
   },
   {
@@ -3394,7 +3394,7 @@
    "rank": 40
   },
   {
-   "id": "5311851",
+   "id": "5464742",
    "rank": 41
   },
   {
@@ -3422,11 +3422,11 @@
    "rank": 47
   },
   {
-   "id": "5143921",
+   "id": "5313561",
    "rank": 48
   },
   {
-   "id": "5313561",
+   "id": "5143921",
    "rank": 49
   },
   {
@@ -3554,11 +3554,11 @@
    "rank": 80
   },
   {
-   "id": "5241736",
+   "id": "5105847",
    "rank": 81
   },
   {
-   "id": "5105847",
+   "id": "5241736",
    "rank": 82
   },
   {
@@ -3614,19 +3614,19 @@
    "rank": 95
   },
   {
-   "id": "5461282",
+   "id": "5458304",
    "rank": 96
   },
   {
-   "id": "5458304",
+   "id": "5461282",
    "rank": 97
   },
   {
-   "id": "5117583",
+   "id": "5181250",
    "rank": 98
   },
   {
-   "id": "5181250",
+   "id": "5117583",
    "rank": 99
   },
   {
@@ -3642,11 +3642,11 @@
    "rank": 102
   },
   {
-   "id": "4684798",
+   "id": "5239709",
    "rank": 103
   },
   {
-   "id": "5239709",
+   "id": "4684798",
    "rank": 104
   },
   {
@@ -3690,11 +3690,11 @@
    "rank": 114
   },
   {
-   "id": "5462456",
+   "id": "5175370",
    "rank": 115
   },
   {
-   "id": "5175370",
+   "id": "5462456",
    "rank": 116
   },
   {
@@ -3766,15 +3766,15 @@
    "rank": 133
   },
   {
-   "id": "5241408",
+   "id": "5240256",
    "rank": 134
   },
   {
-   "id": "5240256",
+   "id": "5241408",
    "rank": 135
   },
   {
-   "id": "5175352",
+   "id": "5313914",
    "rank": 136
   },
   {
@@ -3782,7 +3782,7 @@
    "rank": 137
   },
   {
-   "id": "5313914",
+   "id": "5175352",
    "rank": 138
   },
   {
@@ -3794,11 +3794,11 @@
    "rank": 140
   },
   {
-   "id": "5308449",
+   "id": "5174815",
    "rank": 141
   },
   {
-   "id": "5174815",
+   "id": "5308449",
    "rank": 142
   },
   {
@@ -3806,11 +3806,11 @@
    "rank": 143
   },
   {
-   "id": "5210401",
+   "id": "5180837",
    "rank": 144
   },
   {
-   "id": "5180837",
+   "id": "5210401",
    "rank": 145
   },
   {
@@ -3822,15 +3822,15 @@
    "rank": 147
   },
   {
-   "id": "5142584",
+   "id": "5313886",
    "rank": 148
   },
   {
-   "id": "5313886",
+   "id": "5177139",
    "rank": 149
   },
   {
-   "id": "5177139",
+   "id": "5142584",
    "rank": 150
   },
   {
@@ -3850,11 +3850,11 @@
    "rank": 154
   },
   {
-   "id": "4895787",
+   "id": "5241234",
    "rank": 155
   },
   {
-   "id": "5241234",
+   "id": "4895787",
    "rank": 156
   },
   {
@@ -3866,23 +3866,23 @@
    "rank": 158
   },
   {
-   "id": "5461588",
+   "id": "5313202",
    "rank": 159
   },
   {
-   "id": "4845369",
+   "id": "5461588",
    "rank": 160
   },
   {
-   "id": "5313202",
+   "id": "4884255",
    "rank": 161
   },
   {
-   "id": "4884255",
+   "id": "5313879",
    "rank": 162
   },
   {
-   "id": "5313879",
+   "id": "4845369",
    "rank": 163
   },
   {
@@ -3890,11 +3890,11 @@
    "rank": 164
   },
   {
-   "id": "5460734",
+   "id": "5144375",
    "rank": 165
   },
   {
-   "id": "5144375",
+   "id": "5101832",
    "rank": 166
   },
   {
@@ -3902,7 +3902,7 @@
    "rank": 167
   },
   {
-   "id": "5101832",
+   "id": "5460734",
    "rank": 168
   },
   {
@@ -3938,11 +3938,11 @@
    "rank": 176
   },
   {
-   "id": "5314339",
+   "id": "5240972",
    "rank": 177
   },
   {
-   "id": "5240972",
+   "id": "5314339",
    "rank": 178
   },
   {
@@ -3998,11 +3998,11 @@
    "rank": 191
   },
   {
-   "id": "5462439",
+   "id": "5101799",
    "rank": 192
   },
   {
-   "id": "5101799",
+   "id": "5462439",
    "rank": 193
   },
   {
@@ -4026,11 +4026,11 @@
    "rank": 198
   },
   {
-   "id": "5458442",
+   "id": "5241390",
    "rank": 199
   },
   {
-   "id": "5241390",
+   "id": "5458442",
    "rank": 200
   }
  ]
