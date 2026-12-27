@@ -72,7 +72,7 @@ Wendell Ashby piloted cargo ships up the Columbia and the Willamette for twenty-
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -111,3 +111,4 @@ Wendell Ashby piloted cargo ships up the Columbia and the Willamette for twenty-
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/bigwest/games/401917587.html <!-- post:401917587:preview -->
 - 2026-12-22: W 83-75 at Long Beach State Beach. Barometer 44 (testy). <!-- g:401917587 -->
 - 2026-12-23: Social recap posted (W 83-75 vs Long Beach State Beach): https://hardwoodbricks.com/bigwest/games/401917587.html <!-- post:401917587:recap -->
+- 2026-12-27: Social preview posted: https://hardwoodbricks.com/wcc/games/401917590.html <!-- post:401917590:preview -->
