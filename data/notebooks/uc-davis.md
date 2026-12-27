@@ -102,3 +102,4 @@ Walter Jennings farmed processing tomatoes outside Woodland for thirty years, th
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/mw/games/401911529.html <!-- post:401911529:preview -->
 - 2026-12-23: L 71-85 at Seattle U Redhawks. Barometer 55 (steady). <!-- g:401911529 -->
 - 2026-12-23: Social recap posted (L 71-85 vs Seattle U Redhawks): https://hardwoodbricks.com/mw/games/401911529.html <!-- post:401911529:recap -->
+- 2026-12-27: Social preview posted: https://hardwoodbricks.com/mw/games/401911530.html <!-- post:401911530:preview -->
