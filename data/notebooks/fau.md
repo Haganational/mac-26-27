@@ -60,7 +60,7 @@ _FAU (American). Anchors are fictional AI personas, not affiliated with any scho
 ## What we've made about them
 
 - Film: *Owlcatraz (Part I)* (https://youtu.be/EWtQcKFFuto). Our film on the 2013 fight over a private prison company's name on FAU's stadium. Part one of two.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -96,3 +96,4 @@ _FAU (American). Anchors are fictional AI personas, not affiliated with any scho
 - 2026-12-19: Social preview posted: https://hardwoodbricks.com/pac12/games/401923266.html <!-- post:401923266:preview -->
 - 2026-12-20: W 96-74 vs (neutral) Colorado State Rams. Barometer 53 (steady). <!-- g:401923266 -->
 - 2026-12-21: Social recap posted (W 96-74 vs Colorado State Rams): https://hardwoodbricks.com/pac12/games/401923266.html <!-- post:401923266:recap -->
+- 2026-12-27: Social preview posted: https://hardwoodbricks.com/american/games/401923267.html <!-- post:401923267:preview -->
