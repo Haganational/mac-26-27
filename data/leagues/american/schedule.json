@@ -7378,21 +7378,21 @@
     "key": "fau",
     "name": "Florida Atlantic Owls",
     "abbr": "FAU",
-    "score": 39,
-    "winner": null
+    "score": 109,
+    "winner": true
    },
    "away": {
     "espn_id": "606",
     "key": null,
     "name": "St. Thomas (FL) Bobcats",
     "abbr": "STFL",
-    "score": 23,
-    "winner": null
+    "score": 61,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:37 - 1st"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401916312",
@@ -12360,5 +12360,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-28T18:40:58+00:00"
+ "live_at": "2026-12-28T19:58:27+00:00"
 }

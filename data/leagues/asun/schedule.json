@@ -4966,7 +4966,7 @@
     "key": "fgcu",
     "name": "Florida Gulf Coast Eagles",
     "abbr": "FGCU",
-    "score": null,
+    "score": 19,
     "winner": null
    },
    "away": {
@@ -4974,13 +4974,13 @@
     "key": null,
     "name": "Florida Tech Panthers",
     "abbr": "FIT",
-    "score": null,
+    "score": 14,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:09 - 1st"
   },
   {
    "game_id": "401920884",
@@ -5007,7 +5007,7 @@
     "key": "jacksonville",
     "name": "Jacksonville Dolphins",
     "abbr": "JAX",
-    "score": null,
+    "score": 41,
     "winner": null
    },
    "away": {
@@ -5015,13 +5015,13 @@
     "key": null,
     "name": "Fort Lauderdale Eagles",
     "abbr": "UFTL",
-    "score": null,
+    "score": 19,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:18 - 1st"
   },
   {
    "game_id": "401917946",
@@ -8286,5 +8286,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-28T19:33:52+00:00"
 }

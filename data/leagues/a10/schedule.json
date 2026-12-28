@@ -7944,7 +7944,7 @@
     "key": "st-bonaventure",
     "name": "St. Bonaventure Bonnies",
     "abbr": "SBU",
-    "score": null,
+    "score": 47,
     "winner": null
    },
    "away": {
@@ -7952,13 +7952,13 @@
     "key": null,
     "name": "Roberts Wesleyan Redhawks",
     "abbr": "RWC",
-    "score": null,
+    "score": 13,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401927334",
@@ -13132,5 +13132,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-27T23:38:39+00:00"
+ "live_at": "2026-12-28T19:49:30+00:00"
 }

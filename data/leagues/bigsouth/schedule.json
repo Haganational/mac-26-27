@@ -5510,7 +5510,7 @@
     "key": "winthrop",
     "name": "Winthrop Eagles",
     "abbr": "WIN",
-    "score": null,
+    "score": 29,
     "winner": null
    },
    "away": {
@@ -5518,13 +5518,13 @@
     "key": null,
     "name": "Morris Hornets",
     "abbr": "MRRS",
-    "score": null,
+    "score": 19,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "9:08 - 1st"
   },
   {
    "game_id": "401911388",
@@ -8832,5 +8832,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-28T19:08:23+00:00"
+ "live_at": "2026-12-28T20:25:43+00:00"
 }

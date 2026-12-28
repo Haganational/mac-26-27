@@ -27,9 +27,9 @@ Draco McAllister designed escape rooms in Philadelphia before he started designi
 
 ## Barometer
 
-**56 of 100, steady.** Record 7-6 (0-0 in conference), streak W2, last five LWLWW.
+**65 of 100, buoyant.** Record 8-6 (0-0 in conference), streak W3, last five WLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Draco editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Draco editorializes: 69% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Draco McAllister designed escape rooms in Philadelphia before he started designi
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -105,3 +105,5 @@ Draco McAllister designed escape rooms in Philadelphia before he started designi
 - 2026-12-22: W 77-73 vs Norfolk State Spartans. Barometer 56 (steady). <!-- g:401925903 -->
 - 2026-12-23: Social recap posted (W 77-73 vs Norfolk State Spartans): https://hardwoodbricks.com/caa/games/401925903.html <!-- post:401925903:recap -->
 - 2026-12-27: Social preview posted: https://hardwoodbricks.com/caa/games/401926823.html <!-- post:401926823:preview -->
+- 2026-12-28: W 121-48 vs Cairn Highlanders. Barometer 65 (buoyant). <!-- g:401926823 -->
+- 2026-12-28: Social recap posted (W 121-48 vs Cairn Highlanders): https://hardwoodbricks.com/caa/games/401926823.html <!-- post:401926823:recap -->
