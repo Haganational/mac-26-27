@@ -1,0 +1,971 @@
+{
+ "week": "2026-12-28",
+ "frozen_at": "2026-12-28T06:29-05:00",
+ "method": {
+  "half_life_days": 21.0,
+  "road_bonus_pts": 1.37,
+  "neutral_share": 0.5
+ },
+ "teams": [
+  {
+   "key": "akron",
+   "short": "Akron",
+   "rank": 1,
+   "score": 8.3,
+   "form": 7.2,
+   "road": 1.1,
+   "road_wins": [
+    {
+     "opp": "Louisiana Ragin' Cajuns",
+     "site": "road",
+     "score": "75-61",
+     "date": "Nov 2",
+     "bonus": 0.1
+    },
+    {
+     "opp": "Belmont Bruins",
+     "site": "neutral",
+     "score": "87-64",
+     "date": "Nov 24",
+     "bonus": 0.24
+    },
+    {
+     "opp": "Buffalo Bulls",
+     "site": "road",
+     "score": "85-73",
+     "date": "Dec 16",
+     "bonus": 0.76
+    }
+   ],
+   "prev_rank": 1,
+   "record": "9-3",
+   "conf_record": "3-0",
+   "streak": "W4",
+   "last_week": [],
+   "next_week": [
+    {
+     "date": "Tue Dec 29",
+     "opp": "Massachusetts Minutemen",
+     "site": "road",
+     "conf": true
+    },
+    {
+     "date": "Sat Jan 2",
+     "opp": "Western Michigan Broncos",
+     "site": "home",
+     "conf": true
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Tahj Staveskie",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 17.8,
+     "rpg": 5.5,
+     "apg": 3.0,
+     "gp": 11
+    },
+    {
+     "name": "Ty Pence",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 14.1,
+     "rpg": 5.4,
+     "apg": 2.3,
+     "gp": 12
+    },
+    {
+     "name": "Evan Mahaffey",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 11.3,
+     "rpg": 5.8,
+     "apg": 4.1,
+     "gp": 12
+    }
+   ]
+  },
+  {
+   "key": "miami-oh",
+   "short": "Miami (OH)",
+   "rank": 2,
+   "score": 6.3,
+   "form": 4.7,
+   "road": 1.6,
+   "road_wins": [
+    {
+     "opp": "James Madison Dukes",
+     "site": "road",
+     "score": "86-77",
+     "date": "Nov 2",
+     "bonus": 0.32
+    },
+    {
+     "opp": "Evansville Purple Aces",
+     "site": "road",
+     "score": "86-78",
+     "date": "Nov 14",
+     "bonus": 0.19
+    },
+    {
+     "opp": "UIC Flames",
+     "site": "neutral",
+     "score": "71-60",
+     "date": "Nov 22",
+     "bonus": 0.25
+    },
+    {
+     "opp": "Bowling Green Falcons",
+     "site": "road",
+     "score": "86-83",
+     "date": "Dec 16",
+     "bonus": 0.85
+    }
+   ],
+   "prev_rank": 2,
+   "record": "10-2",
+   "conf_record": "3-1",
+   "streak": "W3",
+   "last_week": [
+    {
+     "date": "Tue Dec 22",
+     "opp": "Wright State Raiders",
+     "site": "home",
+     "conf": false,
+     "result": "W 70-61"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Tue Dec 29",
+     "opp": "Union Commonwealth (KY) Bulldogs",
+     "site": "home",
+     "conf": false
+    },
+    {
+     "date": "Sat Jan 2",
+     "opp": "Eastern Michigan Eagles",
+     "site": "home",
+     "conf": true
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Stevie Elam",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 15.1,
+     "rpg": 5.2,
+     "apg": 0.8,
+     "gp": 12
+    },
+    {
+     "name": "Luke Skaljac",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 12.6,
+     "rpg": 3.0,
+     "apg": 6.8,
+     "gp": 11
+    },
+    {
+     "name": "Evan Ipsaro",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 12.2,
+     "rpg": 2.6,
+     "apg": 3.8,
+     "gp": 12
+    }
+   ]
+  },
+  {
+   "key": "kent-state",
+   "short": "Kent State",
+   "rank": 3,
+   "score": 4.1,
+   "form": 1.7,
+   "road": 2.4,
+   "road_wins": [
+    {
+     "opp": "Cleveland State Vikings",
+     "site": "road",
+     "score": "69-62",
+     "date": "Nov 21",
+     "bonus": 0.12
+    },
+    {
+     "opp": "Wyoming Cowboys",
+     "site": "neutral",
+     "score": "78-75",
+     "date": "Nov 24",
+     "bonus": 0.37
+    },
+    {
+     "opp": "Toledo Rockets",
+     "site": "road",
+     "score": "72-56",
+     "date": "Dec 5",
+     "bonus": 0.54
+    },
+    {
+     "opp": "Central Michigan Chippewas",
+     "site": "road",
+     "score": "86-71",
+     "date": "Dec 9",
+     "bonus": 0.22
+    },
+    {
+     "opp": "Omaha Mavericks",
+     "site": "neutral",
+     "score": "63-56",
+     "date": "Dec 20",
+     "bonus": 0.16
+    },
+    {
+     "opp": "UTEP Miners",
+     "site": "road",
+     "score": "65-61",
+     "date": "Dec 21",
+     "bonus": 0.96
+    }
+   ],
+   "prev_rank": 3,
+   "record": "10-3",
+   "conf_record": "4-0",
+   "streak": "W9",
+   "last_week": [
+    {
+     "date": "Mon Dec 21",
+     "opp": "UTEP Miners",
+     "site": "road",
+     "conf": false,
+     "result": "W 65-61"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Sat Jan 2",
+     "opp": "Buffalo Bulls",
+     "site": "home",
+     "conf": true
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Chansey Willis Jr.",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 15.7,
+     "rpg": 3.5,
+     "apg": 3.4,
+     "gp": 13
+    },
+    {
+     "name": "Dhani Miller",
+     "class": "Freshman",
+     "pos": "G",
+     "ppg": 11.4,
+     "rpg": 5.6,
+     "apg": 2.3,
+     "gp": 12
+    },
+    {
+     "name": "Christian Henry",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 10.8,
+     "rpg": 3.2,
+     "apg": 1.6,
+     "gp": 12
+    }
+   ]
+  },
+  {
+   "key": "ohio",
+   "short": "Ohio",
+   "rank": 4,
+   "score": 1.6,
+   "form": 0.5,
+   "road": 1.1,
+   "road_wins": [
+    {
+     "opp": "South Alabama Jaguars",
+     "site": "road",
+     "score": "86-77",
+     "date": "Nov 2",
+     "bonus": 0.07
+    },
+    {
+     "opp": "New Mexico State Aggies",
+     "site": "neutral",
+     "score": "69-68",
+     "date": "Nov 24",
+     "bonus": 0.18
+    },
+    {
+     "opp": "Central Michigan Chippewas",
+     "site": "road",
+     "score": "91-77",
+     "date": "Dec 5",
+     "bonus": 0.2
+    },
+    {
+     "opp": "Ball State Cardinals",
+     "site": "road",
+     "score": "83-78",
+     "date": "Dec 16",
+     "bonus": 0.28
+    },
+    {
+     "opp": "Robert Morris Colonials",
+     "site": "road",
+     "score": "92-74",
+     "date": "Dec 23",
+     "bonus": 0.35
+    }
+   ],
+   "prev_rank": 6,
+   "record": "9-3",
+   "conf_record": "3-1",
+   "streak": "W5",
+   "last_week": [
+    {
+     "date": "Wed Dec 23",
+     "opp": "Robert Morris Colonials",
+     "site": "road",
+     "conf": false,
+     "result": "W 92-74"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Tue Dec 29",
+     "opp": "Bryant & Stratton (OH) Bobcats",
+     "site": "home",
+     "conf": false
+    },
+    {
+     "date": "Sat Jan 2",
+     "opp": "Bowling Green Falcons",
+     "site": "road",
+     "conf": true
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Javan Simmons",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 17.1,
+     "rpg": 6.7,
+     "apg": 1.9,
+     "gp": 11
+    },
+    {
+     "name": "Jackson Paveletzke",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 14.2,
+     "rpg": 2.2,
+     "apg": 5.1,
+     "gp": 11
+    },
+    {
+     "name": "Dusan Makitan",
+     "class": "Freshman",
+     "pos": "F",
+     "ppg": 12.5,
+     "rpg": 7.8,
+     "apg": 2.2,
+     "gp": 11
+    }
+   ]
+  },
+  {
+   "key": "eastern-michigan",
+   "short": "Eastern Michigan",
+   "rank": 5,
+   "score": 0.8,
+   "form": 0.4,
+   "road": 0.4,
+   "road_wins": [
+    {
+     "opp": "Coastal Carolina Chanticleers",
+     "site": "road",
+     "score": "71-70",
+     "date": "Nov 2",
+     "bonus": 0.15
+    },
+    {
+     "opp": "Kennesaw State Owls",
+     "site": "neutral",
+     "score": "60-56",
+     "date": "Nov 24",
+     "bonus": 0.29
+    }
+   ],
+   "prev_rank": 4,
+   "record": "8-5",
+   "conf_record": "2-2",
+   "streak": "W1",
+   "last_week": [
+    {
+     "date": "Mon Dec 21",
+     "opp": "Grace Christian Tigers",
+     "site": "home",
+     "conf": false,
+     "result": "W 101-34"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Sat Jan 2",
+     "opp": "Miami (OH) RedHawks",
+     "site": "road",
+     "conf": true
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Mohammad Habhab",
+     "class": "Sophomore",
+     "pos": "F",
+     "ppg": 16.5,
+     "rpg": 8.5,
+     "apg": 3.5,
+     "gp": 13
+    },
+    {
+     "name": "Emanuel Richards",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 14.2,
+     "rpg": 4.1,
+     "apg": 1.4,
+     "gp": 12
+    },
+    {
+     "name": "Jaiden Martin",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 7.3,
+     "rpg": 2.0,
+     "apg": 0.9,
+     "gp": 13
+    }
+   ]
+  },
+  {
+   "key": "toledo",
+   "short": "Toledo",
+   "rank": 6,
+   "score": -0.3,
+   "form": -1.3,
+   "road": 1.0,
+   "road_wins": [
+    {
+     "opp": "Marshall Thundering Herd",
+     "site": "road",
+     "score": "81-76",
+     "date": "Nov 7",
+     "bonus": 0.29
+    },
+    {
+     "opp": "Detroit Mercy Titans",
+     "site": "road",
+     "score": "85-72",
+     "date": "Nov 14",
+     "bonus": 0.1
+    },
+    {
+     "opp": "Ohio Bobcats",
+     "site": "road",
+     "score": "85-82",
+     "date": "Dec 2",
+     "bonus": 0.59
+    }
+   ],
+   "prev_rank": 8,
+   "record": "6-6",
+   "conf_record": "2-2",
+   "streak": "W1",
+   "last_week": [],
+   "next_week": [
+    {
+     "date": "Wed Dec 30",
+     "opp": "Michigan Wolverines",
+     "site": "road",
+     "conf": false
+    },
+    {
+     "date": "Sat Jan 2",
+     "opp": "Central Michigan Chippewas",
+     "site": "road",
+     "conf": true
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Mynor Strong",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 15.8,
+     "rpg": 2.5,
+     "apg": 2.1,
+     "gp": 12
+    },
+    {
+     "name": "Jaylan Ouwinga",
+     "class": "Junior",
+     "pos": "F",
+     "ppg": 11.9,
+     "rpg": 6.1,
+     "apg": 1.1,
+     "gp": 12
+    },
+    {
+     "name": "Sean Jones",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 10.8,
+     "rpg": 3.4,
+     "apg": 5.8,
+     "gp": 12
+    }
+   ]
+  },
+  {
+   "key": "bowling-green",
+   "short": "Bowling Green",
+   "rank": 7,
+   "score": -0.4,
+   "form": -0.6,
+   "road": 0.2,
+   "road_wins": [
+    {
+     "opp": "Georgia State Panthers",
+     "site": "road",
+     "score": "76-73",
+     "date": "Nov 2",
+     "bonus": 0.17
+    }
+   ],
+   "prev_rank": 7,
+   "record": "6-6",
+   "conf_record": "1-3",
+   "streak": "W1",
+   "last_week": [
+    {
+     "date": "Tue Dec 22",
+     "opp": "Cornerstone CORNERSTNE",
+     "site": "home",
+     "conf": false,
+     "result": "W 102-54"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Tue Dec 29",
+     "opp": "Aquinas Saints",
+     "site": "home",
+     "conf": false
+    },
+    {
+     "date": "Sat Jan 2",
+     "opp": "Ohio Bobcats",
+     "site": "home",
+     "conf": true
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Makhi Leach",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 14.1,
+     "rpg": 2.3,
+     "apg": 3.7,
+     "gp": 12
+    },
+    {
+     "name": "Tristan Beckford",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 14.0,
+     "rpg": 6.6,
+     "apg": 0.5,
+     "gp": 11
+    },
+    {
+     "name": "Josiah Shackelford",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 12.5,
+     "rpg": 4.8,
+     "apg": 2.5,
+     "gp": 11
+    }
+   ]
+  },
+  {
+   "key": "western-michigan",
+   "short": "Western Michigan",
+   "rank": 8,
+   "score": -0.6,
+   "form": -0.9,
+   "road": 0.3,
+   "road_wins": [
+    {
+     "opp": "Purdue Fort Wayne Mastodons",
+     "site": "road",
+     "score": "81-59",
+     "date": "Nov 12",
+     "bonus": 0.09
+    },
+    {
+     "opp": "Southern Indiana Screaming Eagles",
+     "site": "road",
+     "score": "80-59",
+     "date": "Nov 15",
+     "bonus": 0.1
+    },
+    {
+     "opp": "Mount St. Mary's Mountaineers",
+     "site": "road",
+     "score": "73-67",
+     "date": "Nov 20",
+     "bonus": 0.12
+    }
+   ],
+   "prev_rank": 5,
+   "record": "9-4",
+   "conf_record": "2-2",
+   "streak": "L1",
+   "last_week": [
+    {
+     "date": "Tue Dec 22",
+     "opp": "USC Trojans",
+     "site": "road",
+     "conf": false,
+     "result": "L 62-82"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Sat Jan 2",
+     "opp": "Akron Zips",
+     "site": "road",
+     "conf": true
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Augustinas Kiudulas",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 12.2,
+     "rpg": 4.5,
+     "apg": 1.8,
+     "gp": 13
+    },
+    {
+     "name": "Jaylen Washington",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 10.9,
+     "rpg": 3.7,
+     "apg": 3.7,
+     "gp": 13
+    },
+    {
+     "name": "Rob Lee Jr.",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 10.3,
+     "rpg": 6.5,
+     "apg": 1.9,
+     "gp": 12
+    }
+   ]
+  },
+  {
+   "key": "umass",
+   "short": "UMass",
+   "rank": 9,
+   "score": -1.0,
+   "form": -1.1,
+   "road": 0.1,
+   "road_wins": [
+    {
+     "opp": "Troy Trojans",
+     "site": "road",
+     "score": "71-60",
+     "date": "Nov 2",
+     "bonus": 0.07
+    }
+   ],
+   "prev_rank": 10,
+   "record": "7-5",
+   "conf_record": "1-2",
+   "streak": "W2",
+   "last_week": [
+    {
+     "date": "Mon Dec 21",
+     "opp": "UMass Boston Beacons",
+     "site": "home",
+     "conf": false,
+     "result": "W 105-51"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Tue Dec 29",
+     "opp": "Akron Zips",
+     "site": "home",
+     "conf": true
+    },
+    {
+     "date": "Sat Jan 2",
+     "opp": "Ball State Cardinals",
+     "site": "home",
+     "conf": true
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Jordan Clayton",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 15.0,
+     "rpg": 3.3,
+     "apg": 2.5,
+     "gp": 12
+    },
+    {
+     "name": "Junjie Wang",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 13.6,
+     "rpg": 6.2,
+     "apg": 1.0,
+     "gp": 12
+    },
+    {
+     "name": "Dwayne Wimbley Jr.",
+     "class": "Sophomore",
+     "pos": "F",
+     "ppg": 12.7,
+     "rpg": 7.0,
+     "apg": 2.8,
+     "gp": 12
+    }
+   ]
+  },
+  {
+   "key": "buffalo",
+   "short": "Buffalo",
+   "rank": 10,
+   "score": -1.4,
+   "form": -1.4,
+   "road": 0.0,
+   "road_wins": [],
+   "prev_rank": 9,
+   "record": "5-8",
+   "conf_record": "1-3",
+   "streak": "L3",
+   "last_week": [
+    {
+     "date": "Tue Dec 22",
+     "opp": "Rhode Island Rams",
+     "site": "road",
+     "conf": false,
+     "result": "L 59-67"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Sat Jan 2",
+     "opp": "Kent State Golden Flashes",
+     "site": "road",
+     "conf": true
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Drew Steffe",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 15.0,
+     "rpg": 5.2,
+     "apg": 3.5,
+     "gp": 13
+    },
+    {
+     "name": "Antoine Lorick III",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 14.8,
+     "rpg": 7.4,
+     "apg": 0.8,
+     "gp": 13
+    },
+    {
+     "name": "Mikkel Tyne",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 10.8,
+     "rpg": 2.1,
+     "apg": 3.3,
+     "gp": 13
+    }
+   ]
+  },
+  {
+   "key": "ball-state",
+   "short": "Ball State",
+   "rank": 11,
+   "score": -8.3,
+   "form": -8.4,
+   "road": 0.2,
+   "road_wins": [
+    {
+     "opp": "Southern Indiana Screaming Eagles",
+     "site": "road",
+     "score": "62-60",
+     "date": "Nov 28",
+     "bonus": 0.15
+    }
+   ],
+   "prev_rank": 12,
+   "record": "4-8",
+   "conf_record": "1-3",
+   "streak": "L3",
+   "last_week": [],
+   "next_week": [
+    {
+     "date": "Tue Dec 29",
+     "opp": "East West Phantoms",
+     "site": "home",
+     "conf": false
+    },
+    {
+     "date": "Sat Jan 2",
+     "opp": "Massachusetts Minutemen",
+     "site": "road",
+     "conf": true
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Sean Blake",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 14.8,
+     "rpg": 3.7,
+     "apg": 3.8,
+     "gp": 12
+    },
+    {
+     "name": "Trey Lewis",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 13.8,
+     "rpg": 3.4,
+     "apg": 0.6,
+     "gp": 12
+    },
+    {
+     "name": "Javion Guy-King",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 11.2,
+     "rpg": 3.4,
+     "apg": 1.0,
+     "gp": 9
+    }
+   ]
+  },
+  {
+   "key": "central-michigan",
+   "short": "Central Michigan",
+   "rank": 12,
+   "score": -8.3,
+   "form": -8.4,
+   "road": 0.2,
+   "road_wins": [
+    {
+     "opp": "UL Monroe Warhawks",
+     "site": "road",
+     "score": "83-78",
+     "date": "Nov 2",
+     "bonus": 0.07
+    },
+    {
+     "opp": "Northern Kentucky Norse",
+     "site": "road",
+     "score": "68-57",
+     "date": "Nov 14",
+     "bonus": 0.11
+    }
+   ],
+   "prev_rank": 11,
+   "record": "4-8",
+   "conf_record": "0-4",
+   "streak": "L8",
+   "last_week": [
+    {
+     "date": "Tue Dec 22",
+     "opp": "Arkansas Razorbacks",
+     "site": "road",
+     "conf": false,
+     "result": "L 57-88"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Tue Dec 29",
+     "opp": "Michigan Dearborn Wolves",
+     "site": "home",
+     "conf": false
+    },
+    {
+     "date": "Sat Jan 2",
+     "opp": "Toledo Rockets",
+     "site": "home",
+     "conf": true
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Phat Phat Brooks",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 17.5,
+     "rpg": 3.4,
+     "apg": 4.4,
+     "gp": 12
+    },
+    {
+     "name": "Conrad Luczynski",
+     "class": "Senior",
+     "pos": "C",
+     "ppg": 11.7,
+     "rpg": 6.3,
+     "apg": 2.3,
+     "gp": 7
+    },
+    {
+     "name": "Keenan Garner",
+     "class": "Junior",
+     "pos": "F",
+     "ppg": 10.8,
+     "rpg": 7.0,
+     "apg": 1.4,
+     "gp": 12
+    }
+   ]
+  }
+ ]
+}

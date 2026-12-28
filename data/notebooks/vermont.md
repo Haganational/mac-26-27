@@ -71,7 +71,7 @@ Asa Whitcomb grew up on a hill farm outside Burlington and ran a sugarhouse for 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 2
+- Social posts on their games: 3
 
 ## Log
 
@@ -112,3 +112,4 @@ Asa Whitcomb grew up on a hill farm outside Burlington and ran a sugarhouse for 
 - 2026-12-19: Social preview posted: https://hardwoodbricks.com/horizon/games/401920699.html <!-- post:401920699:preview -->
 - 2026-12-20: W 74-43 at Robert Morris Colonials. Barometer 45 (steady). <!-- g:401920699 -->
 - 2026-12-20: Social recap posted (W 74-43 vs Robert Morris Colonials): https://hardwoodbricks.com/horizon/games/401920699.html <!-- post:401920699:recap -->
+- 2026-12-28: Social preview posted: https://hardwoodbricks.com/americaeast/games/401920700.html <!-- post:401920700:preview -->

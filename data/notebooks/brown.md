@@ -70,7 +70,7 @@ Barnaby Thayer taught maritime history at a small Rhode Island community college
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 2
+- Social posts on their games: 3
 
 ## Log
 
@@ -110,3 +110,4 @@ Barnaby Thayer taught maritime history at a small Rhode Island community college
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/ivy/games/401911317.html <!-- post:401911317:preview -->
 - 2026-12-22: W 78-71 vs Stony Brook Seawolves. Barometer 57 (steady). <!-- g:401911317 -->
 - 2026-12-23: Social recap posted (W 78-71 vs Stony Brook Seawolves): https://hardwoodbricks.com/ivy/games/401911317.html <!-- post:401911317:recap -->
+- 2026-12-28: Social preview posted: https://hardwoodbricks.com/ivy/games/401911318.html <!-- post:401911318:preview -->
