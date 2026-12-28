@@ -1,6 +1,6 @@
 # Zelda Vance, The Fairfax Courant
 
-_George Mason (A-10). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-27._
+_George Mason (A-10). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-28._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Zelda Vance grew up in Fairfax, the daughter of a federal accountant and a dance
 
 ## Barometer
 
-**80 of 100, giddy.** Record 11-2 (0-0 in conference), streak W4, last five LWWWW.
+**87 of 100, giddy.** Record 12-2 (0-0 in conference), streak W5, last five WWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Zelda editorializes: 79% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Zelda editorializes: 83% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Zelda Vance grew up in Fairfax, the daughter of a federal accountant and a dance
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -108,3 +108,5 @@ Zelda Vance grew up in Fairfax, the daughter of a federal accountant and a dance
 - 2026-12-23: W 77-63 vs Bryant Bulldogs. Barometer 80 (giddy). <!-- g:401920082 -->
 - 2026-12-23: Social recap posted (W 77-63 vs Bryant Bulldogs): https://hardwoodbricks.com/a10/games/401920082.html <!-- post:401920082:recap -->
 - 2026-12-26: Social preview posted: https://hardwoodbricks.com/a10/games/401920083.html <!-- post:401920083:preview -->
+- 2026-12-27: W 93-33 vs McDaniel Green Terror. Barometer 87 (giddy). <!-- g:401920083 -->
+- 2026-12-28: Social recap posted (W 93-33 vs McDaniel Green Terror): https://hardwoodbricks.com/a10/games/401920083.html <!-- post:401920083:recap -->
