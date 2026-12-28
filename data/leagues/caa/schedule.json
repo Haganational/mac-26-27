@@ -7253,7 +7253,7 @@
     "key": "drexel",
     "name": "Drexel Dragons",
     "abbr": "DREX",
-    "score": null,
+    "score": 56,
     "winner": null
    },
    "away": {
@@ -7261,13 +7261,13 @@
     "key": null,
     "name": "Cairn Highlanders",
     "abbr": "CAIR",
-    "score": null,
+    "score": 15,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "1:52 - 1st"
   },
   {
    "game_id": "401926866",
@@ -12084,5 +12084,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-28T17:45:48+00:00"
 }
