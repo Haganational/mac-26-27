@@ -20,5 +20,3 @@ Five teams ride up this Friday, and two of them still have not lost a game. Kent
 **Chicago State.** 4-8 and climbing anyway. The league sim now projects the Cougars third in the NEC, up from ninth a week ago, after wins over Bradley and Illinois State, both as 14.6-point dogs in our numbers.
 
 **Oregon St.** 10-0 and 86th in The National Poll, yet the sim still has the Beavers fifth in the Pac-12. Somebody in that league is about to find out.
-
-*Last word: Matthew's.*

@@ -20,5 +20,3 @@ Five new teams ride up on Christmas morning, and two of them did their shopping 
 **Mercyhurst.** 8-8, with a 67-64 win at St. Bonaventure that we had going to the Bonnies by 17.4. The league sim now projects the Lakers third in the NEC, up from seventh.
 
 **McNeese.** 11-2, 4-0 in the Southland and still projected to win it. The Cowboys got past Santa Clara 86-84 on Dec 14, a game we had leaning the other way.
-
-*Last word: Matthew's.*

@@ -22,5 +22,3 @@ Six more leagues take the Watch this week, and the longest climb belongs to a Ge
 **Zayden High, South Florida.** Up three to sixth in the American, and his +9.7 rating trails only William Berg of Wichita State on the whole card. The Bulls play at Charleston Tuesday.
 
 **Jacob Meyer, Georgia State.** Up six to seventh on 17.4 points and 5.2 assists, running the Panthers' offense with real nerve. Coastal Georgia comes to town Tuesday afternoon.
-
-*Last word: Matthew's.*
