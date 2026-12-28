@@ -5465,7 +5465,7 @@
     "key": "usc-upstate",
     "name": "South Carolina Upstate Spartans",
     "abbr": "UPST",
-    "score": null,
+    "score": 0,
     "winner": null
    },
    "away": {
@@ -5473,13 +5473,13 @@
     "key": null,
     "name": "Virginia Lynchburg Dragons",
     "abbr": "VUL",
-    "score": null,
+    "score": 0,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_POSTPONED",
    "completed": false,
    "live": false,
-   "detail": ""
+   "detail": "Postponed"
   },
   {
    "game_id": "401925716",
@@ -8831,5 +8831,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-28T19:08:23+00:00"
 }
