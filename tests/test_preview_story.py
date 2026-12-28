@@ -46,3 +46,14 @@ def test_due_and_freeze():
     assert saved["1"]["headline"] == "v2" and saved["1"]["published"] == first["published"]
     ps.remember(saved, g, {"headline": "v3", "paragraphs": []}, datetime(2026, 11, 12, 3, tzinfo=timezone.utc))
     assert saved["1"]["headline"] == "v2"  # frozen at tip
+
+
+def test_preview_date_moves_only_when_its_words_change():
+    from datetime import datetime, timezone
+    g = {"game_id": "1", "date": "2026-12-29T00:00Z"}
+    saved, at = {}, lambda h: datetime(2026, 12, 28, h, tzinfo=timezone.utc)
+    ps.remember(saved, g, {"headline": "A", "paragraphs": ["One."]}, at(10))
+    again = ps.remember(saved, g, {"headline": "A", "paragraphs": ["One."]}, at(11))
+    assert again["modified"] == again["published"] == "2026-12-28T10:00:00Z"
+    new = ps.remember(saved, g, {"headline": "A", "paragraphs": ["Two."]}, at(12))
+    assert (new["published"], new["modified"]) == ("2026-12-28T10:00:00Z", "2026-12-28T12:00:00Z")

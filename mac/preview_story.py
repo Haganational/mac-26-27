@@ -196,5 +196,8 @@ def remember(saved: dict[str, dict[str, Any]], g: dict[str, Any], story: dict[st
     stamp = now.astimezone(tip.tzinfo).strftime("%Y-%m-%dT%H:%M:%SZ")
     if old and now >= tip:
         return old
-    saved[gid] = {**story, "published": old.get("published") or stamp, "modified": stamp}
+    # The date moves only with the words, so the sitemap and recaps feed can tell what is new (Dec 28 2026).
+    same = old and all(old.get(k) == story.get(k) for k in ("headline", "paragraphs"))
+    modified = (old.get("modified") if same else None) or stamp
+    saved[gid] = {**story, "published": old.get("published") or stamp, "modified": modified}
     return saved[gid]
