@@ -67,7 +67,7 @@ Hank Sorensen sold poultry feed up and down the Delmarva Peninsula for twenty-ei
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -103,3 +103,4 @@ Hank Sorensen sold poultry feed up and down the Delmarva Peninsula for twenty-ei
 - 2026-12-19: Social preview posted: https://hardwoodbricks.com/cusa/games/401920910.html <!-- post:401920910:preview -->
 - 2026-12-20: L 94-99 at Bryant Bulldogs. Barometer 60 (steady). <!-- g:401920910 -->
 - 2026-12-20: Social recap posted (L 94-99 vs Bryant Bulldogs): https://hardwoodbricks.com/cusa/games/401920910.html <!-- post:401920910:recap -->
+- 2026-12-28: Social preview posted: https://hardwoodbricks.com/cusa/games/401920911.html <!-- post:401920911:preview -->

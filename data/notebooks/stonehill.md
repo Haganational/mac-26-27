@@ -66,7 +66,7 @@ Megan Costa edits The Easton Chronicle and grades every Skyhawks performance lik
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -104,3 +104,4 @@ Megan Costa edits The Easton Chronicle and grades every Skyhawks performance lik
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/nec/games/401909561.html <!-- post:401909561:preview -->
 - 2026-12-23: L 55-57 at Boston College Eagles. Barometer 47 (steady). <!-- g:401909561 -->
 - 2026-12-23: Social recap posted (L 55-57 vs Boston College Eagles): https://hardwoodbricks.com/nec/games/401909561.html <!-- post:401909561:recap -->
+- 2026-12-28: Social preview posted: https://hardwoodbricks.com/ivy/games/401919855.html <!-- post:401919855:preview -->

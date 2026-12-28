@@ -69,7 +69,7 @@ Winnie Hollis taught skiing and led trail crews around Hanover before she ever p
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -104,3 +104,4 @@ Winnie Hollis taught skiing and led trail crews around Hanover before she ever p
 - 2026-12-19: Social preview posted: https://hardwoodbricks.com/metro/games/401920243.html <!-- post:401920243:preview -->
 - 2026-12-20: W 89-63 vs Sacred Heart Pioneers. Barometer 56 (steady). <!-- g:401920243 -->
 - 2026-12-20: Social recap posted (W 89-63 vs Sacred Heart Pioneers): https://hardwoodbricks.com/metro/games/401920243.html <!-- post:401920243:recap -->
+- 2026-12-28: Social preview posted: https://hardwoodbricks.com/ivy/games/401919855.html <!-- post:401919855:preview -->
