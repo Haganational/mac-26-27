@@ -4920,8 +4920,8 @@
     "key": "nc-central",
     "name": "North Carolina Central Eagles",
     "abbr": "NCCU",
-    "score": 96,
-    "winner": null
+    "score": 98,
+    "winner": true
    },
    "away": {
     "espn_id": "3245",
@@ -4929,12 +4929,12 @@
     "name": "Truett McConnell Bears",
     "abbr": "TMCN",
     "score": 65,
-    "winner": null
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "1:37 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401921824",
@@ -7554,5 +7554,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-28T20:36:30+00:00"
+ "live_at": "2026-12-28T21:32:22+00:00"
 }

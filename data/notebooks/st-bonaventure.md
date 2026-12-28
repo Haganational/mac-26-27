@@ -27,9 +27,9 @@ Jasper Whitmore grew up in Olean, New York, the son of a machinist and a high sc
 
 ## Barometer
 
-**53 of 100, steady.** Record 9-4 (0-0 in conference), streak L1, last five WLLWL.
+**60 of 100, steady.** Record 10-4 (0-0 in conference), streak W1, last five LLWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Jasper editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Jasper editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -67,7 +67,7 @@ Jasper Whitmore grew up in Olean, New York, the son of a machinist and a high sc
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -105,3 +105,5 @@ Jasper Whitmore grew up in Olean, New York, the son of a machinist and a high sc
 - 2026-12-19: L 64-67 vs Mercyhurst Lakers. Barometer 53 (steady). <!-- g:401911268 -->
 - 2026-12-19: Social recap posted (L 64-67 vs Mercyhurst Lakers): https://hardwoodbricks.com/a10/games/401911268.html <!-- post:401911268:recap -->
 - 2026-12-27: Social preview posted: https://hardwoodbricks.com/a10/games/401911269.html <!-- post:401911269:preview -->
+- 2026-12-28: W 88-41 vs Roberts Wesleyan Redhawks. Barometer 60 (steady). <!-- g:401911269 -->
+- 2026-12-28: Social recap posted (W 88-41 vs Roberts Wesleyan Redhawks): https://hardwoodbricks.com/a10/games/401911269.html <!-- post:401911269:recap -->
