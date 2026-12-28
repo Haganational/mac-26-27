@@ -71,7 +71,7 @@ Hector Villalobos grew up in Segundo Barrio, wrestled at 165 pounds in high scho
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -104,3 +104,4 @@ Hector Villalobos grew up in Segundo Barrio, wrestled at 165 pounds in high scho
 - 2026-12-21: W 80-67 vs Howard Bison. Barometer 66 (buoyant). <!-- g:401930158 -->
 - 2026-12-21: Social recap posted (W 80-67 vs Howard Bison): https://hardwoodbricks.com/mw/games/401930158.html <!-- post:401930158:recap -->
 - 2026-12-22: L 61-65 vs Kent State Golden Flashes. Barometer 57 (steady). <!-- g:401932059 -->
+- 2026-12-28: Social preview posted: https://hardwoodbricks.com/mw/games/401929618.html <!-- post:401929618:preview -->

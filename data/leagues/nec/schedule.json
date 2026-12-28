@@ -5284,7 +5284,7 @@
     "key": "fairleigh-dickinson",
     "name": "Fairleigh Dickinson Knights",
     "abbr": "FDU",
-    "score": null,
+    "score": 6,
     "winner": null
    },
    "away": {
@@ -5292,13 +5292,13 @@
     "key": null,
     "name": "Manhattanville Valiants",
     "abbr": "MNHV",
-    "score": null,
+    "score": 2,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "17:13 - 1st"
   },
   {
    "game_id": "401919855",
@@ -8421,5 +8421,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-28T17:08:46+00:00"
 }

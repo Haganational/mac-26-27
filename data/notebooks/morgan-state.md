@@ -66,7 +66,7 @@ Cedric Ward edits The Northwood Clarion and believes in defense, fundamentals an
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -102,3 +102,4 @@ Cedric Ward edits The Northwood Clarion and believes in defense, fundamentals an
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/a10/games/401920208.html <!-- post:401920208:preview -->
 - 2026-12-23: L 71-100 at VCU Rams. Barometer 8 (despondent). <!-- g:401920208 -->
 - 2026-12-23: Social recap posted (L 71-100 vs VCU Rams): https://hardwoodbricks.com/a10/games/401920208.html <!-- post:401920208:recap -->
+- 2026-12-28: Social preview posted: https://hardwoodbricks.com/meac/games/401920805.html <!-- post:401920805:preview -->
