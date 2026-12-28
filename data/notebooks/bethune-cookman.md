@@ -69,7 +69,7 @@ Isaiah Grant spent fifteen years changing tires on a regional stock-car pit crew
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -104,3 +104,4 @@ Isaiah Grant spent fifteen years changing tires on a regional stock-car pit crew
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/swac/games/401909704.html <!-- post:401909704:preview -->
 - 2026-12-22: L 73-76 at Florida State Seminoles. Barometer 34 (testy). <!-- g:401909704 -->
 - 2026-12-23: Social recap posted (L 73-76 vs Florida State Seminoles): https://hardwoodbricks.com/swac/games/401909704.html <!-- post:401909704:recap -->
+- 2026-12-28: Social preview posted: https://hardwoodbricks.com/swac/games/401921752.html <!-- post:401921752:preview -->
