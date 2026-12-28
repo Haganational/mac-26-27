@@ -22,5 +22,3 @@ Six leagues open the Watch this week, and each one has a player the first-team v
 **Trent Egbiremolen, Siena.** Up two to fourth in the Metro on 17.4 points and 6.2 rebounds, which gives the Saints three of the league's first five. He is at Monmouth tonight.
 
 **Kjay Bradley, CSU Bakersfield.** Up three to sixth in the Big West on 18.8 points and 4.2 assists. He plays at LMU on Saturday night.
-
-*Last word: Matthew's.*

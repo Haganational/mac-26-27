@@ -20,5 +20,3 @@ Five new teams ride up this Friday, and nobody from last week's car got back on.
 **Stonehill.** 6-6 and climbing. The Skyhawks won 72-66 at UMass Lowell as 13.3-point dogs in our numbers, and the league sim now has them fourth in the NEC, up from ninth.
 
 **Nevada.** 9-2 with seven straight, most recently 79-64 over Sam Houston. The Wolf Pack sit 75th in The National Poll, and the sim has them third in the Mountain West.
-
-*Last word: Matthew's.*
