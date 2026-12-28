@@ -6411,21 +6411,21 @@
     "key": "grambling",
     "name": "Grambling Tigers",
     "abbr": "GRAM",
-    "score": 61,
-    "winner": null
+    "score": 77,
+    "winner": true
    },
    "away": {
     "espn_id": "128256",
     "key": null,
     "name": "College of Biblical Studies Ambassadors",
     "abbr": "CBS",
-    "score": 55,
-    "winner": null
+    "score": 70,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "7:54 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401928363",
@@ -6452,21 +6452,21 @@
     "key": "southern-u",
     "name": "Southern Jaguars",
     "abbr": "SOU",
-    "score": 60,
-    "winner": null
+    "score": 89,
+    "winner": true
    },
    "away": {
     "espn_id": "2573",
     "key": null,
     "name": "Southern New Orleans Knights",
     "abbr": "SUNO",
-    "score": 55,
-    "winner": null
+    "score": 67,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "12:12 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401921041",
@@ -10984,5 +10984,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-28T21:33:45+00:00"
+ "live_at": "2026-12-28T22:34:21+00:00"
 }

@@ -27,9 +27,9 @@ Monique Batiste grew up in Scotlandville, just below the bluff, in a Black Creol
 
 ## Barometer
 
-**20 of 100, despondent.** Record 2-11 (0-0 in conference), streak L4, last five WLLLL.
+**40 of 100, testy.** Record 3-11 (0-0 in conference), streak W1, last five LLLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Monique editorializes: 79% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Monique editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -65,7 +65,7 @@ Monique Batiste grew up in Scotlandville, just below the bluff, in a Black Creol
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -99,3 +99,5 @@ Monique Batiste grew up in Scotlandville, just below the bluff, in a Black Creol
 - 2026-12-20: L 57-101 at California Golden Bears. Barometer 20 (despondent). <!-- g:401918062 -->
 - 2026-12-20: Social recap posted (L 57-101 vs California Golden Bears): https://hardwoodbricks.com/swac/games/401918062.html <!-- post:401918062:recap -->
 - 2026-12-27: Social preview posted: https://hardwoodbricks.com/swac/games/401928363.html <!-- post:401928363:preview -->
+- 2026-12-28: W 89-67 vs Southern New Orleans Knights. Barometer 40 (testy). <!-- g:401928363 -->
+- 2026-12-28: Social recap posted (W 89-67 vs Southern New Orleans Knights): https://hardwoodbricks.com/swac/games/401928363.html <!-- post:401928363:recap -->

@@ -27,9 +27,9 @@ Royce Bynum edits The Rock Hill Courant and treats every Winthrop game like Sund
 
 ## Barometer
 
-**47 of 100, steady.** Record 4-11 (0-0 in conference), streak W1, last five WLLLW.
+**57 of 100, steady.** Record 5-11 (0-0 in conference), streak W2, last five LLLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Royce editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Royce editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Royce Bynum edits The Rock Hill Courant and treats every Winthrop game like Sund
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -111,3 +111,5 @@ Royce Bynum edits The Rock Hill Courant and treats every Winthrop game like Sund
 - 2026-12-21: W 105-58 vs Toccoa Falls Eagles. Barometer 47 (steady). <!-- g:401925715 -->
 - 2026-12-21: Social recap posted (W 105-58 vs Toccoa Falls Eagles): https://hardwoodbricks.com/bigsouth/games/401925715.html <!-- post:401925715:recap -->
 - 2026-12-27: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401925716.html <!-- post:401925716:preview -->
+- 2026-12-28: W 104-84 vs Morris Hornets. Barometer 57 (steady). <!-- g:401925716 -->
+- 2026-12-28: Social recap posted (W 104-84 vs Morris Hornets): https://hardwoodbricks.com/bigsouth/games/401925716.html <!-- post:401925716:recap -->
