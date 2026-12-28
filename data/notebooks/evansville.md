@@ -105,3 +105,4 @@ Lord Percival Finch is not a lord. He taught high school drama in Evansville for
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/mvc/games/401922520.html <!-- post:401922520:preview -->
 - 2026-12-23: L 75-82 at Valparaiso. Barometer 50 (steady). <!-- g:401922520 -->
 - 2026-12-23: Social recap posted (L 75-82 vs Valparaiso): https://hardwoodbricks.com/mvc/games/401922520.html <!-- post:401922520:recap -->
+- 2026-12-28: Social preview posted: https://hardwoodbricks.com/mvc/games/401922522.html <!-- post:401922522:preview -->

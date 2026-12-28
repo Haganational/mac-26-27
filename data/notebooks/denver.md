@@ -70,7 +70,7 @@ Augustus Pike ran the ring-toss booth at Colorado county fairs for twenty years 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -115,3 +115,4 @@ Augustus Pike ran the ring-toss booth at Colorado county fairs for twenty years 
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/wcc/games/401921102.html <!-- post:401921102:preview -->
 - 2026-12-19: W 83-81 vs Rice Owls. Barometer 58 (steady). <!-- g:401921102 -->
 - 2026-12-20: Social recap posted (W 83-81 vs Rice Owls): https://hardwoodbricks.com/wcc/games/401921102.html <!-- post:401921102:recap -->
+- 2026-12-28: Social preview posted: https://hardwoodbricks.com/wcc/games/401909770.html <!-- post:401909770:preview -->
