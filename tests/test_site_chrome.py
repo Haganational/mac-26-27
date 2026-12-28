@@ -65,6 +65,14 @@ def test_news_sitemap_keeps_last_two_days():
     assert site_chrome.sitemap(["index.html", "mac/index.html", "teams/a.html"]).count("index.html") == 0
 
 
+def test_news_sitemap_is_never_empty():
+    from datetime import datetime, timezone
+    now = datetime(2026, 12, 27, tzinfo=timezone.utc)
+    quiet = site_chrome.news_sitemap([("games/1.html", "A", "2026-12-20T04:00:00Z"), ("games/2.html", "B", "2026-12-21T04:00:00Z")], now)
+    assert quiet.count("<url>") == 1 and "games/2.html" in quiet and "<news:news>" not in quiet
+    assert f"<loc>{site_chrome.SITE_URL}</loc>" in site_chrome.news_sitemap([], now)
+
+
 def test_game_card_renders_in_house_fonts(tmp_path):
     if not site_chrome.pillow_ok():
         return

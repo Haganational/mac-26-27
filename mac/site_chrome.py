@@ -693,7 +693,12 @@ def forward(href: str) -> str:
 
 
 def news_sitemap(items: Iterable[tuple[str, str, str]], now: datetime, days: float = 2.0) -> str:
-    """Google News sitemap: game recaps published in the last two days (Google reads no older)."""
+    """Google News sitemap: game recaps published in the last two days (Google reads no older).
+
+    Search Console calls an empty file an error (seen Dec 28 2026 on days with no finals), so a quiet edition
+    lists its newest story, or its front page, as a plain address with no news tags.
+    """
+    items = list(items)
     cut = now.astimezone(timezone.utc).timestamp() - days * 86400
     rows = []
     for path, title, pub in sorted(items, key=lambda x: x[2], reverse=True):
@@ -706,6 +711,9 @@ def news_sitemap(items: Iterable[tuple[str, str, str]], now: datetime, days: flo
         rows.append(f"<url><loc>{html.escape(SITE_URL + path)}</loc><news:news><news:publication><news:name>{SITE_NAME}</news:name>"
                     f"<news:language>en</news:language></news:publication><news:publication_date>{html.escape(pub)}</news:publication_date>"
                     f"<news:title>{html.escape(title)}</news:title></news:news></url>")
+    if not rows:
+        newest = max(items, key=lambda x: x[2])[0] if items else ""
+        rows = [f"<url><loc>{html.escape(SITE_URL + newest)}</loc></url>"]
     return ('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
             'xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">' + "".join(rows[:1000]) + "</urlset>\n")
 
