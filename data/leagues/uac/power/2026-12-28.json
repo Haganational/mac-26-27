@@ -1,0 +1,713 @@
+{
+ "week": "2026-12-28",
+ "frozen_at": "2026-12-28T06:11-05:00",
+ "method": {
+  "half_life_days": 21.0,
+  "road_bonus_pts": 1.37,
+  "neutral_share": 0.5
+ },
+ "teams": [
+  {
+   "key": "central-arkansas",
+   "short": "Central Arkansas",
+   "rank": 1,
+   "score": 5.8,
+   "form": 3.0,
+   "road": 2.8,
+   "road_wins": [
+    {
+     "opp": "Jacksonville Dolphins",
+     "site": "road",
+     "score": "82-67",
+     "date": "Nov 21",
+     "bonus": 0.16
+    },
+    {
+     "opp": "North Florida Ospreys",
+     "site": "road",
+     "score": "80-66",
+     "date": "Nov 23",
+     "bonus": 0.2
+    },
+    {
+     "opp": "Colorado Buffaloes",
+     "site": "road",
+     "score": "72-70",
+     "date": "Dec 12",
+     "bonus": 1.59
+    },
+    {
+     "opp": "Oral Roberts Golden Eagles",
+     "site": "road",
+     "score": "96-93",
+     "date": "Dec 19",
+     "bonus": 0.85
+    }
+   ],
+   "prev_rank": 1,
+   "record": "10-4",
+   "conf_record": "0-0",
+   "streak": "W5",
+   "last_week": [],
+   "next_week": [
+    {
+     "date": "Mon Dec 28",
+     "opp": "Stetson Hatters",
+     "site": "home",
+     "conf": false
+    },
+    {
+     "date": "Thu Dec 31",
+     "opp": "Florida Gulf Coast Eagles",
+     "site": "home",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Ty Robinson",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 17.2,
+     "rpg": 4.1,
+     "apg": 2.8,
+     "gp": 13
+    },
+    {
+     "name": "Luke Moore",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 9.7,
+     "rpg": 1.8,
+     "apg": 2.8,
+     "gp": 13
+    },
+    {
+     "name": "Tucker Anderson",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 8.5,
+     "rpg": 2.9,
+     "apg": 1.3,
+     "gp": 14
+    }
+   ]
+  },
+  {
+   "key": "abilene-christian",
+   "short": "Abilene Christian",
+   "rank": 2,
+   "score": -2.4,
+   "form": -3.7,
+   "road": 1.3,
+   "road_wins": [
+    {
+     "opp": "South Dakota State Jackrabbits",
+     "site": "road",
+     "score": "101-95",
+     "date": "Nov 25",
+     "bonus": 0.39
+    },
+    {
+     "opp": "Florida Gulf Coast Eagles",
+     "site": "road",
+     "score": "74-66",
+     "date": "Dec 21",
+     "bonus": 0.88
+    }
+   ],
+   "prev_rank": 2,
+   "record": "8-6",
+   "conf_record": "0-0",
+   "streak": "W1",
+   "last_week": [
+    {
+     "date": "Mon Dec 21",
+     "opp": "Florida Gulf Coast Eagles",
+     "site": "road",
+     "conf": false,
+     "result": "W 74-66"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Thu Dec 31",
+     "opp": "North Florida Ospreys",
+     "site": "home",
+     "conf": false
+    },
+    {
+     "date": "Sat Jan 2",
+     "opp": "Jacksonville Dolphins",
+     "site": "home",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Tim\u00e9o Pons",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 13.1,
+     "rpg": 5.2,
+     "apg": 0.9,
+     "gp": 14
+    },
+    {
+     "name": "Willan Marie-Anais",
+     "class": "Freshman",
+     "pos": "F",
+     "ppg": 12.1,
+     "rpg": 6.4,
+     "apg": 0.8,
+     "gp": 14
+    },
+    {
+     "name": "Isaac Dye",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 11.5,
+     "rpg": 2.6,
+     "apg": 1.1,
+     "gp": 14
+    }
+   ]
+  },
+  {
+   "key": "ut-arlington",
+   "short": "UT Arlington",
+   "rank": 3,
+   "score": -5.8,
+   "form": -6.3,
+   "road": 0.6,
+   "road_wins": [
+    {
+     "opp": "Portland Pilots",
+     "site": "neutral",
+     "score": "89-85",
+     "date": "Nov 6",
+     "bonus": 0.07
+    },
+    {
+     "opp": "Bethesda Flames",
+     "site": "neutral",
+     "score": "116-65",
+     "date": "Nov 9",
+     "bonus": 0.04
+    },
+    {
+     "opp": "Southern Miss Golden Eagles",
+     "site": "road",
+     "score": "83-72",
+     "date": "Nov 17",
+     "bonus": 0.11
+    },
+    {
+     "opp": "Northwestern State Demons",
+     "site": "road",
+     "score": "69-62",
+     "date": "Nov 20",
+     "bonus": 0.33
+    }
+   ],
+   "prev_rank": 4,
+   "record": "8-6",
+   "conf_record": "0-0",
+   "streak": "W1",
+   "last_week": [
+    {
+     "date": "Mon Dec 21",
+     "opp": "Arlington Baptist Patriots",
+     "site": "home",
+     "conf": false,
+     "result": "W 91-63"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Thu Dec 31",
+     "opp": "Jacksonville Dolphins",
+     "site": "home",
+     "conf": false
+    },
+    {
+     "date": "Sat Jan 2",
+     "opp": "Stetson Hatters",
+     "site": "road",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Tristan Hankins",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 13.6,
+     "rpg": 4.8,
+     "apg": 5.5,
+     "gp": 13
+    },
+    {
+     "name": "Mier Panoam",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 11.7,
+     "rpg": 5.1,
+     "apg": 4.6,
+     "gp": 14
+    },
+    {
+     "name": "Noah Shelby",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 11.6,
+     "rpg": 2.8,
+     "apg": 1.5,
+     "gp": 14
+    }
+   ]
+  },
+  {
+   "key": "austin-peay",
+   "short": "Austin Peay",
+   "rank": 4,
+   "score": -5.9,
+   "form": -5.9,
+   "road": 0.0,
+   "road_wins": [],
+   "prev_rank": 5,
+   "record": "5-8",
+   "conf_record": "0-0",
+   "streak": "W1",
+   "last_week": [
+    {
+     "date": "Mon Dec 21",
+     "opp": "Lipscomb Bisons",
+     "site": "home",
+     "conf": false,
+     "result": "W 86-78"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Mon Dec 28",
+     "opp": "UT Southern Firehawks",
+     "site": "home",
+     "conf": false
+    },
+    {
+     "date": "Thu Dec 31",
+     "opp": "Queens University Royals",
+     "site": "road",
+     "conf": false
+    },
+    {
+     "date": "Sat Jan 2",
+     "opp": "West Florida Argonauts",
+     "site": "road",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Zyree Collins",
+     "class": "Sophomore",
+     "pos": "PG",
+     "ppg": 23.7,
+     "rpg": 5.8,
+     "apg": 4.1,
+     "gp": 13
+    },
+    {
+     "name": "Greedy Williams",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 13.0,
+     "rpg": 4.0,
+     "apg": 3.5,
+     "gp": 2
+    },
+    {
+     "name": "Cam Ryans",
+     "class": "Freshman",
+     "pos": "G",
+     "ppg": 10.5,
+     "rpg": 4.7,
+     "apg": 1.6,
+     "gp": 13
+    }
+   ]
+  },
+  {
+   "key": "tarleton-state",
+   "short": "Tarleton State",
+   "rank": 5,
+   "score": -6.2,
+   "form": -7.0,
+   "road": 0.8,
+   "road_wins": [
+    {
+     "opp": "Drake Bulldogs",
+     "site": "road",
+     "score": "83-79",
+     "date": "Nov 16",
+     "bonus": 0.33
+    },
+    {
+     "opp": "Texas Southern Tigers",
+     "site": "road",
+     "score": "76-55",
+     "date": "Nov 29",
+     "bonus": 0.16
+    },
+    {
+     "opp": "Stetson Hatters",
+     "site": "road",
+     "score": "83-76",
+     "date": "Dec 21",
+     "bonus": 0.33
+    }
+   ],
+   "prev_rank": 6,
+   "record": "9-5",
+   "conf_record": "0-0",
+   "streak": "W1",
+   "last_week": [
+    {
+     "date": "Mon Dec 21",
+     "opp": "Stetson Hatters",
+     "site": "road",
+     "conf": false,
+     "result": "W 83-76"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Mon Dec 28",
+     "opp": "West Florida Argonauts",
+     "site": "home",
+     "conf": false
+    },
+    {
+     "date": "Sat Jan 2",
+     "opp": "North Florida Ospreys",
+     "site": "home",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Caleb Blackwell",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 13.7,
+     "rpg": 2.3,
+     "apg": 4.0,
+     "gp": 3
+    },
+    {
+     "name": "Franck Emmou",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 13.0,
+     "rpg": 2.6,
+     "apg": 3.8,
+     "gp": 12
+    },
+    {
+     "name": "Leroy Kelly IV",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 11.7,
+     "rpg": 6.6,
+     "apg": 3.0,
+     "gp": 14
+    }
+   ]
+  },
+  {
+   "key": "little-rock",
+   "short": "Little Rock",
+   "rank": 6,
+   "score": -6.8,
+   "form": -6.9,
+   "road": 0.1,
+   "road_wins": [
+    {
+     "opp": "Jacksonville Dolphins",
+     "site": "road",
+     "score": "78-72",
+     "date": "Nov 19",
+     "bonus": 0.15
+    }
+   ],
+   "prev_rank": 3,
+   "record": "5-9",
+   "conf_record": "0-0",
+   "streak": "L2",
+   "last_week": [
+    {
+     "date": "Tue Dec 22",
+     "opp": "Memphis Tigers",
+     "site": "road",
+     "conf": false,
+     "result": "L 67-102"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Wed Dec 30",
+     "opp": "Stetson Hatters",
+     "site": "home",
+     "conf": false
+    },
+    {
+     "date": "Sat Jan 2",
+     "opp": "Florida Gulf Coast Eagles",
+     "site": "home",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Jah'Likai King",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 15.5,
+     "rpg": 3.1,
+     "apg": 1.6,
+     "gp": 12
+    },
+    {
+     "name": "Aaron Clark",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 11.6,
+     "rpg": 3.1,
+     "apg": 1.9,
+     "gp": 14
+    },
+    {
+     "name": "Jalen Lyn",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 10.1,
+     "rpg": 2.1,
+     "apg": 2.5,
+     "gp": 14
+    }
+   ]
+  },
+  {
+   "key": "west-georgia",
+   "short": "West Georgia",
+   "rank": 7,
+   "score": -7.5,
+   "form": -7.5,
+   "road": 0.0,
+   "road_wins": [],
+   "prev_rank": 8,
+   "record": "6-8",
+   "conf_record": "0-0",
+   "streak": "W2",
+   "last_week": [
+    {
+     "date": "Mon Dec 21",
+     "opp": "Queens University Royals",
+     "site": "home",
+     "conf": false,
+     "result": "W 98-92"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Thu Dec 31",
+     "opp": "Lipscomb Bisons",
+     "site": "road",
+     "conf": false
+    },
+    {
+     "date": "Sat Jan 2",
+     "opp": "Bellarmine Knights",
+     "site": "road",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Chas Lewless",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 15.4,
+     "rpg": 2.9,
+     "apg": 3.5,
+     "gp": 13
+    },
+    {
+     "name": "Kenneth Chime",
+     "class": "Sophomore",
+     "pos": "PF",
+     "ppg": 11.4,
+     "rpg": 10.0,
+     "apg": 0.6,
+     "gp": 14
+    },
+    {
+     "name": "Justin Redmond",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 10.4,
+     "rpg": 3.5,
+     "apg": 2.7,
+     "gp": 14
+    }
+   ]
+  },
+  {
+   "key": "eastern-kentucky",
+   "short": "Eastern Kentucky",
+   "rank": 8,
+   "score": -8.8,
+   "form": -9.2,
+   "road": 0.4,
+   "road_wins": [
+    {
+     "opp": "Kent State Golden Flashes",
+     "site": "road",
+     "score": "65-49",
+     "date": "Nov 16",
+     "bonus": 0.37
+    }
+   ],
+   "prev_rank": 7,
+   "record": "6-8",
+   "conf_record": "0-0",
+   "streak": "L2",
+   "last_week": [
+    {
+     "date": "Mon Dec 21",
+     "opp": "Air Force Falcons",
+     "site": "road",
+     "conf": false,
+     "result": "L 95-111"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Thu Dec 31",
+     "opp": "West Florida Argonauts",
+     "site": "road",
+     "conf": false
+    },
+    {
+     "date": "Sat Jan 2",
+     "opp": "Queens University Royals",
+     "site": "road",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Damone King",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 13.5,
+     "rpg": 2.7,
+     "apg": 2.4,
+     "gp": 14
+    },
+    {
+     "name": "Drae Vasser",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 10.9,
+     "rpg": 3.4,
+     "apg": 3.7,
+     "gp": 11
+    },
+    {
+     "name": "Jackson Holt",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 10.4,
+     "rpg": 1.7,
+     "apg": 1.2,
+     "gp": 14
+    }
+   ]
+  },
+  {
+   "key": "north-alabama",
+   "short": "North Alabama",
+   "rank": 9,
+   "score": -10.4,
+   "form": -10.5,
+   "road": 0.1,
+   "road_wins": [
+    {
+     "opp": "UC Davis Aggies",
+     "site": "road",
+     "score": "79-75",
+     "date": "Nov 2",
+     "bonus": 0.13
+    }
+   ],
+   "prev_rank": 9,
+   "record": "7-7",
+   "conf_record": "0-0",
+   "streak": "W1",
+   "last_week": [
+    {
+     "date": "Mon Dec 21",
+     "opp": "West Florida Argonauts",
+     "site": "home",
+     "conf": false,
+     "result": "W 87-77"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Thu Dec 31",
+     "opp": "Bellarmine Knights",
+     "site": "road",
+     "conf": false
+    },
+    {
+     "date": "Sat Jan 2",
+     "opp": "Lipscomb Bisons",
+     "site": "road",
+     "conf": false
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Drey Carter",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 11.7,
+     "rpg": 4.1,
+     "apg": 1.5,
+     "gp": 14
+    },
+    {
+     "name": "Quan Lax",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 10.5,
+     "rpg": 1.9,
+     "apg": 3.6,
+     "gp": 13
+    },
+    {
+     "name": "Mike Evbagharu",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 10.3,
+     "rpg": 5.7,
+     "apg": 1.6,
+     "gp": 14
+    }
+   ]
+  }
+ ]
+}

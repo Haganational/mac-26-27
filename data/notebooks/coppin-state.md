@@ -66,7 +66,7 @@ Derrick Fields edits The Mondawmin Courant and carries a West Baltimore chip on 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -108,3 +108,4 @@ Derrick Fields edits The Mondawmin Courant and carries a West Baltimore chip on 
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401925635.html <!-- post:401925635:preview -->
 - 2026-12-22: L 57-70 at James Madison Dukes. Barometer 19 (despondent). <!-- g:401925635 -->
 - 2026-12-22: Social recap posted (L 57-70 vs James Madison Dukes): https://hardwoodbricks.com/sunbelt/games/401925635.html <!-- post:401925635:recap -->
+- 2026-12-28: Social preview posted: https://hardwoodbricks.com/americaeast/games/401921092.html <!-- post:401921092:preview -->

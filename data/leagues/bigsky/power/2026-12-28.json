@@ -1,0 +1,793 @@
+{
+ "week": "2026-12-28",
+ "frozen_at": "2026-12-28T06:07-05:00",
+ "method": {
+  "half_life_days": 21.0,
+  "road_bonus_pts": 1.37,
+  "neutral_share": 0.5
+ },
+ "teams": [
+  {
+   "key": "montana-state",
+   "short": "Montana State",
+   "rank": 1,
+   "score": 4.5,
+   "form": 4.3,
+   "road": 0.3,
+   "road_wins": [
+    {
+     "opp": "South Dakota Coyotes",
+     "site": "road",
+     "score": "84-72",
+     "date": "Nov 30",
+     "bonus": 0.29
+    }
+   ],
+   "prev_rank": 1,
+   "record": "7-6",
+   "conf_record": "0-1",
+   "streak": "W2",
+   "last_week": [
+    {
+     "date": "Tue Dec 22",
+     "opp": "Northwest University Eagles",
+     "site": "home",
+     "conf": false,
+     "result": "W 115-50"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Thu Dec 31",
+     "opp": "Portland State Vikings",
+     "site": "home",
+     "conf": true
+    },
+    {
+     "date": "Sat Jan 2",
+     "opp": "Northern Colorado Bears",
+     "site": "home",
+     "conf": true
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Cavin Holden",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 12.6,
+     "rpg": 1.8,
+     "apg": 2.6,
+     "gp": 13
+    },
+    {
+     "name": "Christian King",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 11.9,
+     "rpg": 4.1,
+     "apg": 1.2,
+     "gp": 11
+    },
+    {
+     "name": "Jeremiah Davis",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 10.9,
+     "rpg": 3.5,
+     "apg": 1.6,
+     "gp": 13
+    }
+   ]
+  },
+  {
+   "key": "portland-state",
+   "short": "Portland State",
+   "rank": 2,
+   "score": 2.7,
+   "form": 1.6,
+   "road": 1.1,
+   "road_wins": [
+    {
+     "opp": "San Francisco Dons",
+     "site": "road",
+     "score": "84-68",
+     "date": "Nov 14",
+     "bonus": 0.37
+    },
+    {
+     "opp": "UC Riverside Highlanders",
+     "site": "road",
+     "score": "72-65",
+     "date": "Nov 25",
+     "bonus": 0.19
+    },
+    {
+     "opp": "Southern Illinois Salukis",
+     "site": "road",
+     "score": "85-80",
+     "date": "Nov 28",
+     "bonus": 0.55
+    }
+   ],
+   "prev_rank": 2,
+   "record": "9-5",
+   "conf_record": "2-0",
+   "streak": "L1",
+   "last_week": [],
+   "next_week": [
+    {
+     "date": "Thu Dec 31",
+     "opp": "Montana State Bobcats",
+     "site": "road",
+     "conf": true
+    },
+    {
+     "date": "Sat Jan 2",
+     "opp": "Montana Grizzlies",
+     "site": "road",
+     "conf": true
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Yaroslav Nikonov",
+     "class": "Freshman",
+     "pos": "G",
+     "ppg": 15.2,
+     "rpg": 3.9,
+     "apg": 3.2,
+     "gp": 13
+    },
+    {
+     "name": "Jaquay Randolph",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 14.9,
+     "rpg": 12.1,
+     "apg": 2.4,
+     "gp": 12
+    },
+    {
+     "name": "Koren Johnson",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 14.5,
+     "rpg": 2.2,
+     "apg": 5.8,
+     "gp": 8
+    }
+   ]
+  },
+  {
+   "key": "idaho",
+   "short": "Idaho",
+   "rank": 3,
+   "score": -0.5,
+   "form": -0.5,
+   "road": 0.0,
+   "road_wins": [],
+   "prev_rank": 3,
+   "record": "6-8",
+   "conf_record": "0-2",
+   "streak": "L1",
+   "last_week": [
+    {
+     "date": "Wed Dec 23",
+     "opp": "Arizona State Sun Devils",
+     "site": "road",
+     "conf": false,
+     "result": "L 60-72"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Thu Dec 31",
+     "opp": "Utah Tech Trailblazers",
+     "site": "home",
+     "conf": true
+    },
+    {
+     "date": "Sat Jan 2",
+     "opp": "Southern Utah Thunderbirds",
+     "site": "home",
+     "conf": true
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Kase Wynott",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 20.7,
+     "rpg": 4.8,
+     "apg": 2.7,
+     "gp": 13
+    },
+    {
+     "name": "Miles Klapper",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 11.6,
+     "rpg": 4.1,
+     "apg": 4.3,
+     "gp": 14
+    },
+    {
+     "name": "Kristian Gonzalez",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 9.6,
+     "rpg": 2.6,
+     "apg": 1.0,
+     "gp": 14
+    }
+   ]
+  },
+  {
+   "key": "utah-tech",
+   "short": "Utah Tech",
+   "rank": 4,
+   "score": -3.5,
+   "form": -3.9,
+   "road": 0.4,
+   "road_wins": [
+    {
+     "opp": "UC Riverside Highlanders",
+     "site": "road",
+     "score": "97-93",
+     "date": "Dec 18",
+     "bonus": 0.42
+    }
+   ],
+   "prev_rank": 4,
+   "record": "7-7",
+   "conf_record": "2-0",
+   "streak": "L1",
+   "last_week": [],
+   "next_week": [
+    {
+     "date": "Thu Dec 31",
+     "opp": "Idaho Vandals",
+     "site": "road",
+     "conf": true
+    },
+    {
+     "date": "Sat Jan 2",
+     "opp": "Eastern Washington Eagles",
+     "site": "road",
+     "conf": true
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Christian Gibson",
+     "class": "Freshman",
+     "pos": "G",
+     "ppg": 17.4,
+     "rpg": 4.5,
+     "apg": 1.8,
+     "gp": 14
+    },
+    {
+     "name": "Ethan Potter",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 14.5,
+     "rpg": 8.0,
+     "apg": 2.3,
+     "gp": 14
+    },
+    {
+     "name": "Owen Mackay",
+     "class": "Freshman",
+     "pos": "G",
+     "ppg": 13.0,
+     "rpg": 4.1,
+     "apg": 1.8,
+     "gp": 14
+    }
+   ]
+  },
+  {
+   "key": "northern-colorado",
+   "short": "Northern Colorado",
+   "rank": 5,
+   "score": -4.0,
+   "form": -4.1,
+   "road": 0.1,
+   "road_wins": [
+    {
+     "opp": "Detroit Mercy Titans",
+     "site": "neutral",
+     "score": "93-83",
+     "date": "Nov 25",
+     "bonus": 0.07
+    }
+   ],
+   "prev_rank": 6,
+   "record": "7-7",
+   "conf_record": "2-0",
+   "streak": "W1",
+   "last_week": [],
+   "next_week": [
+    {
+     "date": "Thu Dec 31",
+     "opp": "Montana Grizzlies",
+     "site": "road",
+     "conf": true
+    },
+    {
+     "date": "Sat Jan 2",
+     "opp": "Montana State Bobcats",
+     "site": "road",
+     "conf": true
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Langston Reynolds",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 12.1,
+     "rpg": 4.2,
+     "apg": 4.4,
+     "gp": 14
+    },
+    {
+     "name": "Jeremiah Hammond",
+     "class": "Freshman",
+     "pos": "G",
+     "ppg": 10.7,
+     "rpg": 2.3,
+     "apg": 1.2,
+     "gp": 13
+    },
+    {
+     "name": "Andrew Crawford",
+     "class": "Junior",
+     "pos": "F",
+     "ppg": 10.3,
+     "rpg": 5.9,
+     "apg": 1.3,
+     "gp": 14
+    }
+   ]
+  },
+  {
+   "key": "montana",
+   "short": "Montana",
+   "rank": 6,
+   "score": -4.1,
+   "form": -5.0,
+   "road": 0.9,
+   "road_wins": [
+    {
+     "opp": "North Dakota Fighting Hawks",
+     "site": "road",
+     "score": "80-71",
+     "date": "Nov 14",
+     "bonus": 0.1
+    },
+    {
+     "opp": "Northern Arizona Lumberjacks",
+     "site": "road",
+     "score": "80-62",
+     "date": "Dec 3",
+     "bonus": 0.33
+    },
+    {
+     "opp": "Cal Poly Mustangs",
+     "site": "road",
+     "score": "61-60",
+     "date": "Dec 12",
+     "bonus": 0.48
+    }
+   ],
+   "prev_rank": 5,
+   "record": "6-7",
+   "conf_record": "1-0",
+   "streak": "W1",
+   "last_week": [
+    {
+     "date": "Mon Dec 21",
+     "opp": "Providence (MT) Argonauts",
+     "site": "home",
+     "conf": false,
+     "result": "W 97-52"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Thu Dec 31",
+     "opp": "Northern Colorado Bears",
+     "site": "home",
+     "conf": true
+    },
+    {
+     "date": "Sat Jan 2",
+     "opp": "Portland State Vikings",
+     "site": "home",
+     "conf": true
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Jordan Clark",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 11.8,
+     "rpg": 2.1,
+     "apg": 2.8,
+     "gp": 13
+    },
+    {
+     "name": "Tyler Thompson",
+     "class": "Junior",
+     "pos": "G",
+     "ppg": 9.5,
+     "rpg": 3.2,
+     "apg": 2.0,
+     "gp": 13
+    },
+    {
+     "name": "Jalen Brown",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 9.5,
+     "rpg": 3.0,
+     "apg": 2.0,
+     "gp": 11
+    }
+   ]
+  },
+  {
+   "key": "eastern-washington",
+   "short": "Eastern Washington",
+   "rank": 7,
+   "score": -4.8,
+   "form": -5.6,
+   "road": 0.7,
+   "road_wins": [
+    {
+     "opp": "Utah Utes",
+     "site": "road",
+     "score": "71-67",
+     "date": "Nov 17",
+     "bonus": 0.25
+    },
+    {
+     "opp": "Portland Pilots",
+     "site": "road",
+     "score": "89-72",
+     "date": "Dec 13",
+     "bonus": 0.49
+    }
+   ],
+   "prev_rank": 7,
+   "record": "5-9",
+   "conf_record": "0-2",
+   "streak": "L1",
+   "last_week": [
+    {
+     "date": "Tue Dec 22",
+     "opp": "Washington State Cougars",
+     "site": "neutral",
+     "conf": false,
+     "result": "L 59-65"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Thu Dec 31",
+     "opp": "Southern Utah Thunderbirds",
+     "site": "home",
+     "conf": true
+    },
+    {
+     "date": "Sat Jan 2",
+     "opp": "Utah Tech Trailblazers",
+     "site": "home",
+     "conf": true
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Jamil Miller",
+     "class": "Sophomore",
+     "pos": "F",
+     "ppg": 13.0,
+     "rpg": 5.6,
+     "apg": 1.1,
+     "gp": 13
+    },
+    {
+     "name": "Alton Hamilton IV",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 11.7,
+     "rpg": 6.2,
+     "apg": 2.3,
+     "gp": 13
+    },
+    {
+     "name": "Emmett Marquardt",
+     "class": "Junior",
+     "pos": "F",
+     "ppg": 10.5,
+     "rpg": 4.6,
+     "apg": 1.1,
+     "gp": 14
+    }
+   ]
+  },
+  {
+   "key": "northern-arizona",
+   "short": "Northern Arizona",
+   "rank": 8,
+   "score": -5.0,
+   "form": -5.4,
+   "road": 0.4,
+   "road_wins": [
+    {
+     "opp": "Cal State Bakersfield Roadrunners",
+     "site": "road",
+     "score": "67-61",
+     "date": "Nov 28",
+     "bonus": 0.41
+    }
+   ],
+   "prev_rank": 8,
+   "record": "5-8",
+   "conf_record": "1-1",
+   "streak": "L2",
+   "last_week": [
+    {
+     "date": "Mon Dec 21",
+     "opp": "Iowa State Cyclones",
+     "site": "road",
+     "conf": false,
+     "result": "L 52-75"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Mon Dec 28",
+     "opp": "Benedictine Mesa Redhawks",
+     "site": "home",
+     "conf": false
+    },
+    {
+     "date": "Thu Dec 31",
+     "opp": "Weber State Wildcats",
+     "site": "road",
+     "conf": true
+    },
+    {
+     "date": "Sat Jan 2",
+     "opp": "Idaho State Bengals",
+     "site": "road",
+     "conf": true
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Lucas Toukam",
+     "class": "Freshman",
+     "pos": "F",
+     "ppg": 16.3,
+     "rpg": 7.2,
+     "apg": 1.1,
+     "gp": 13
+    },
+    {
+     "name": "Chris Komin",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 15.6,
+     "rpg": 3.2,
+     "apg": 4.1,
+     "gp": 13
+    },
+    {
+     "name": "Ryan Abelman",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 15.2,
+     "rpg": 4.0,
+     "apg": 1.8,
+     "gp": 13
+    }
+   ]
+  },
+  {
+   "key": "weber-state",
+   "short": "Weber State",
+   "rank": 9,
+   "score": -8.3,
+   "form": -8.5,
+   "road": 0.2,
+   "road_wins": [
+    {
+     "opp": "Southern Utah Thunderbirds",
+     "site": "road",
+     "score": "78-77",
+     "date": "Dec 5",
+     "bonus": 0.2
+    }
+   ],
+   "prev_rank": 9,
+   "record": "4-9",
+   "conf_record": "1-1",
+   "streak": "L2",
+   "last_week": [],
+   "next_week": [
+    {
+     "date": "Thu Dec 31",
+     "opp": "Northern Arizona Lumberjacks",
+     "site": "home",
+     "conf": true
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Dylan Warlick",
+     "class": "Sophomore",
+     "pos": "F",
+     "ppg": 14.5,
+     "rpg": 6.6,
+     "apg": 1.8,
+     "gp": 13
+    },
+    {
+     "name": "Augustine Ekwe",
+     "class": "Sophomore",
+     "pos": "C",
+     "ppg": 11.5,
+     "rpg": 5.6,
+     "apg": 0.9,
+     "gp": 13
+    },
+    {
+     "name": "Mason Abittan",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 9.5,
+     "rpg": 3.0,
+     "apg": 1.8,
+     "gp": 12
+    }
+   ]
+  },
+  {
+   "key": "southern-utah",
+   "short": "Southern Utah",
+   "rank": 10,
+   "score": -8.9,
+   "form": -8.9,
+   "road": 0.0,
+   "road_wins": [],
+   "prev_rank": 10,
+   "record": "3-11",
+   "conf_record": "0-2",
+   "streak": "L11",
+   "last_week": [
+    {
+     "date": "Tue Dec 22",
+     "opp": "Utah Utes",
+     "site": "road",
+     "conf": false,
+     "result": "L 58-68"
+    }
+   ],
+   "next_week": [
+    {
+     "date": "Thu Dec 31",
+     "opp": "Eastern Washington Eagles",
+     "site": "road",
+     "conf": true
+    },
+    {
+     "date": "Sat Jan 2",
+     "opp": "Idaho Vandals",
+     "site": "road",
+     "conf": true
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "Jaiden Feroah",
+     "class": "Senior",
+     "pos": "F",
+     "ppg": 11.0,
+     "rpg": 6.9,
+     "apg": 1.9,
+     "gp": 14
+    },
+    {
+     "name": "Anthony Breland",
+     "class": "Sophomore",
+     "pos": "G",
+     "ppg": 10.9,
+     "rpg": 2.4,
+     "apg": 1.4,
+     "gp": 14
+    },
+    {
+     "name": "JaJuan Nicholls",
+     "class": "Junior",
+     "pos": "F",
+     "ppg": 9.8,
+     "rpg": 6.6,
+     "apg": 0.9,
+     "gp": 12
+    }
+   ]
+  },
+  {
+   "key": "idaho-state",
+   "short": "Idaho State",
+   "rank": 11,
+   "score": -10.6,
+   "form": -10.7,
+   "road": 0.2,
+   "road_wins": [
+    {
+     "opp": "Southern Utah Thunderbirds",
+     "site": "road",
+     "score": "86-70",
+     "date": "Dec 3",
+     "bonus": 0.18
+    }
+   ],
+   "prev_rank": 11,
+   "record": "4-9",
+   "conf_record": "1-1",
+   "streak": "L2",
+   "last_week": [],
+   "next_week": [
+    {
+     "date": "Mon Dec 28",
+     "opp": "Northwest Indian RedHawks",
+     "site": "home",
+     "conf": false
+    },
+    {
+     "date": "Sat Jan 2",
+     "opp": "Northern Arizona Lumberjacks",
+     "site": "home",
+     "conf": true
+    }
+   ],
+   "top_scorers": [
+    {
+     "name": "MaCarhy Morris",
+     "class": "Senior",
+     "pos": "G",
+     "ppg": 15.8,
+     "rpg": 3.5,
+     "apg": 4.6,
+     "gp": 13
+    },
+    {
+     "name": "Malachi Johnson",
+     "class": "Sophomore",
+     "pos": "F",
+     "ppg": 15.1,
+     "rpg": 8.0,
+     "apg": 1.2,
+     "gp": 13
+    },
+    {
+     "name": "Kenyon DeMuynck",
+     "class": "Sophomore",
+     "pos": "F",
+     "ppg": 8.4,
+     "rpg": 2.9,
+     "apg": 0.6,
+     "gp": 13
+    }
+   ]
+  }
+ ]
+}
