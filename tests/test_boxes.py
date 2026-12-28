@@ -41,11 +41,12 @@ def test_check_catches_repeats_strays_and_banned_phrases(tmp_path):
     teams = [{"key": k, "conf_key": c, "floor": 40 + i, "move": "11 straight wins"} for i, (k, c) in
              enumerate([("ohio", "mac"), ("akron", "mac"), ("drake", "mvc"), ("vcu", "a10"), ("utep", "cusa")])]
     _write(tmp_path, "elevators", "2026-12-18", {"kind": "elevators", "teams": teams})
-    (notes / "2026-12-18-elevators.md").write_text("---\nbox: elevators/2026-12-18\n---\nOhio has won 11 straight. Here's the thing: 99 problems!\n")
+    (notes / "2026-12-18-elevators.md").write_text("---\nbox: elevators/2026-12-18\n---\nOhio has won 11 straight. Here's the thing: 99 problems!\n\n*Last word: Matthew’s.*\n")
     errs = boxes.check("elevators", date(2026, 12, 18), tmp_path, notes)
     assert any("repeats" in e and "ohio" in e for e in errs)
     assert any("'99'" in e for e in errs)
     assert any("here's the thing" in e for e in errs) and any("'!'" in e for e in errs)
+    assert any("last word" in e for e in errs)  # the placeholder never publishes
 
 
 def test_load_adds_the_dial(tmp_path):

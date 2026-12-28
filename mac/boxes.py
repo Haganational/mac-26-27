@@ -43,7 +43,8 @@ PER_WATCH = 6
 ELEVATORS = 5
 MAX_PER_CONF = 2
 BANNED = ("here's the thing", "here's the rub", "here's the part", "only time will tell", "in fairness", "from x to y",
-          "make no mistake", "it's not just", "not just a", "let that sink in", "!")
+          "make no mistake", "it's not just", "not just a", "let that sink in", "!",
+          "last word: matthew's")  # the old placeholder; it published by accident through Dec 25 2026
 
 
 # ---------------------------------------------------------------- shared pieces
