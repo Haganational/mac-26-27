@@ -57,6 +57,7 @@ def linkify(text: str, links: dict[str, str]) -> Markup:
 
 FLAVOR_PATH = DATA_DIR / "flavor.json"
 PUBLISHED_PATH = DATA_DIR / "published.json"
+MODIFIED_PATH = DATA_DIR / "modified.json"  # {game id: [hash of the recap's words, when they last changed]}
 
 FLAVOR_HELP = """data/flavor.json knobs:
   settings.enabled        false turns every flavor line off
@@ -460,6 +461,30 @@ def stamp(published: dict[str, str], gid: str, now: datetime, tip: str | None = 
 
 def save_published(published: dict[str, str], path: Path = PUBLISHED_PATH) -> None:
     path.write_text(json.dumps(dict(sorted(published.items())), indent=0) + "\n")
+
+
+def load_modified(path: Path = MODIFIED_PATH) -> dict[str, list[str]]:
+    try:
+        return json.loads(path.read_text())
+    except (OSError, ValueError):
+        return {}
+
+
+def save_modified(modified: dict[str, list[str]], path: Path = MODIFIED_PATH) -> None:
+    path.write_text(json.dumps(dict(sorted(modified.items())), indent=0) + "\n")
+
+
+def changed(modified: dict[str, list[str]], gid: str, gm: dict[str, Any], published: str, now: datetime) -> str:
+    """When this recap's words last changed. Every build used to claim "now" for every recap, so the sitemap
+    lastmod and the recaps feed could not tell Google which game was new (found Dec 28 2026).
+    A recap seen for the first time is dated when it was published."""
+    words = hashlib.sha256("\n".join([str(gm["headline"]), *map(str, gm["paragraphs"])]).encode()).hexdigest()[:12]
+    old = modified.get(gid)
+    if not old:
+        modified[gid] = [words, published]
+    elif old[0] != words:
+        modified[gid] = [words, now.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")]
+    return max(published, modified[gid][1])
 
 
 def _team_ld(side: dict[str, Any]) -> dict[str, Any]:

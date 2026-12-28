@@ -46,3 +46,16 @@ def test_ping_waits_one_run_then_announces_once(tmp_path, monkeypatch):
     recapfeed.ping(site, BASE, post)
     recapfeed.ping(site, BASE, post)
     assert sent == [BASE + "recaps.xml"]
+
+
+def test_recap_date_moves_only_when_its_words_change():
+    from datetime import datetime, timezone
+
+    from mac import gamer
+    seen, pub = {}, "2026-11-27T22:02:45Z"
+    now = datetime(2026, 12, 28, 14, tzinfo=timezone.utc)
+    gm = {"headline": "Butler rolls", "paragraphs": ["One."]}
+    assert gamer.changed(seen, "1", gm, pub, now) == pub
+    assert gamer.changed(seen, "1", gm, pub, now) == pub
+    gm["paragraphs"] = ["Two."]
+    assert gamer.changed(seen, "1", gm, pub, now) == "2026-12-28T14:00:00Z"

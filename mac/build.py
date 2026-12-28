@@ -512,10 +512,10 @@ def render_site() -> str:
     said = {str(x["id"]): x for x in (m or {}).get("season_to_date", [])}
     nba = (nba_alumni.load_nights(), nba_alumni.load_colleges())
     published = gamer.load_published()
+    recap_changes = gamer.load_modified()
     clips = highlights.load()
     previews_saved = preview_story.load()
     built_at = datetime.fromisoformat(data["generated_at"])
-    modified = built_at.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     news_items = []  # (path, headline, published) for the news sitemap
     desk = []  # our own recaps and previews, for the front page's lead stories
     CANON.clear(); CANON.update(canon_games(games))
@@ -550,7 +550,7 @@ def render_site() -> str:
         gm["scoring_html"] = gamer.linkify(gm["scoring"], links)
         pub = gamer.stamp(published, gid, built_at, g["date"])
         game_photos = [ph for n in notes_by_game.get(gid, []) for ph in n.get("photos", [])]
-        ld = gamer.json_ld(gc, gm, pub, max(pub, modified), site_chrome.SITE_NAME, photos=game_photos)
+        ld = gamer.json_ld(gc, gm, pub, gamer.changed(recap_changes, gid, gm, pub, built_at), site_chrome.SITE_NAME, photos=game_photos)
         win = tops.graded(window_rows.get(str(gid), []), g["home"].get("score"), g["away"].get("score"))
         html = game_tpl.render(window=win, d=data, teamlinks=teamlinks, fmt_spread=fmt_spread, game_notes=notes_by_game.get(gid, []),
                                mp=mp, gm=gm, pre=pre, published=pub, hl=highlights.for_game(gid, clips), phref=phref, lead_photo=(game_photos or [None])[0], ld_json=json.dumps(ld).replace("</", "<\\/"), **gc)
@@ -566,6 +566,7 @@ def render_site() -> str:
         if gid not in CANON:
             news_items.append((f"games/{gid}.html", gm["headline"], pub))
     gamer.save_published(published)
+    gamer.save_modified(recap_changes)
 
     # Where a game name links: its box score once played, otherwise its odds while a line is up.
     game_href = {g["game_id"]: f"odds.html#ev{g['line']['odds_event_id']}" for g in data["upcoming"]
