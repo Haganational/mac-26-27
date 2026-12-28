@@ -7298,7 +7298,7 @@
     "key": "uncw",
     "name": "UNC Wilmington Seahawks",
     "abbr": "UNCW",
-    "score": 8,
+    "score": 71,
     "winner": null
    },
    "away": {
@@ -7306,13 +7306,13 @@
     "key": null,
     "name": "Columbia (SC) Fighting Koalas",
     "abbr": "CCSC",
-    "score": 2,
+    "score": 44,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "17:11 - 1st"
+   "detail": "12:07 - 2nd"
   },
   {
    "game_id": "401926861",
@@ -7343,7 +7343,7 @@
     "key": "towson",
     "name": "Towson Tigers",
     "abbr": "TOW",
-    "score": null,
+    "score": 11,
     "winner": null
    },
    "away": {
@@ -7351,13 +7351,13 @@
     "key": null,
     "name": "Johns Hopkins Blue Jays",
     "abbr": "JHU",
-    "score": null,
+    "score": 20,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "10:23 - 1st"
   },
   {
    "game_id": "401906799",
@@ -12085,5 +12085,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-28T22:10:50+00:00"
+ "live_at": "2026-12-28T23:18:57+00:00"
 }
