@@ -68,7 +68,7 @@ Gina Russo edits The Syracuse Courant and believes the most important part of an
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -111,3 +111,4 @@ Gina Russo edits The Syracuse Courant and believes the most important part of an
 - 2026-12-20: Social preview posted: https://hardwoodbricks.com/nec/games/401919791.html <!-- post:401919791:preview -->
 - 2026-12-21: L 66-81 at Notre Dame Fighting Irish. Barometer 35 (testy). <!-- g:401919791 -->
 - 2026-12-21: Social recap posted (L 66-81 vs Notre Dame Fighting Irish): https://hardwoodbricks.com/nec/games/401919791.html <!-- post:401919791:recap -->
+- 2026-12-28: Social preview posted: https://hardwoodbricks.com/nec/games/401919792.html <!-- post:401919792:preview -->
