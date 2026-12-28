@@ -22,5 +22,3 @@ A Tennessee Tech forward who sat 11th in the SoCon a week ago now sits second, a
 **Jaquay Randolph, Portland State.** His 12.1 rebounds a game helped him slip past Idaho's Kase Wynott for first in the Big Sky. Montana State hosts him Thursday.
 
 **Chris Mubiru, Houston Christian.** Up two to sixth on 11.8 points, with the best rating of the Southland seven at +4.1. Oklahoma State is a tall order Tuesday afternoon.
-
-*Last word: Matthew's.*
