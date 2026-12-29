@@ -5504,7 +5504,7 @@
     "key": "delaware",
     "name": "Delaware Blue Hens",
     "abbr": "DEL",
-    "score": null,
+    "score": 34,
     "winner": null
    },
    "away": {
@@ -5512,13 +5512,13 @@
     "key": null,
     "name": "Georgian Court Lions",
     "abbr": "GCTU",
-    "score": null,
+    "score": 23,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "19:49 - 2nd"
   },
   {
    "game_id": "401905606",
@@ -9195,5 +9195,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-29T20:02:35+00:00"
 }

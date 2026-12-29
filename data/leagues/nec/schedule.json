@@ -5329,7 +5329,7 @@
     "key": null,
     "name": "Dartmouth Big Green",
     "abbr": "DART",
-    "score": null,
+    "score": 26,
     "winner": null
    },
    "away": {
@@ -5337,13 +5337,13 @@
     "key": "stonehill",
     "name": "Stonehill Skyhawks",
     "abbr": "STO",
-    "score": null,
+    "score": 30,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "17:23 - 1st"
+   "detail": "14:01 - 2nd"
   },
   {
    "game_id": "401906778",
@@ -8445,5 +8445,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-29T20:24:41+00:00"
 }

@@ -5645,7 +5645,7 @@
     "key": null,
     "name": "Oklahoma State Cowboys",
     "abbr": "OKST",
-    "score": null,
+    "score": 48,
     "winner": null
    },
    "away": {
@@ -5653,13 +5653,13 @@
     "key": "houston-christian",
     "name": "Houston Christian Huskies",
     "abbr": "HCU",
-    "score": null,
+    "score": 26,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "20:00 - 2nd"
   },
   {
    "game_id": "401925102",
@@ -5690,7 +5690,7 @@
     "key": null,
     "name": "Houston Cougars",
     "abbr": "HOU",
-    "score": null,
+    "score": 55,
     "winner": null
    },
    "away": {
@@ -5698,13 +5698,13 @@
     "key": "texas-am-cc",
     "name": "Texas A&M-Corpus Christi Islanders",
     "abbr": "AMCC",
-    "score": null,
+    "score": 31,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:45 - 2nd"
   },
   {
    "game_id": "401925070",
@@ -10424,5 +10424,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-29T20:09:48+00:00"
 }

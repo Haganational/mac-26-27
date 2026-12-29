@@ -5750,7 +5750,7 @@
     "key": "unc-asheville",
     "name": "UNC Asheville Bulldogs",
     "abbr": "UNCA",
-    "score": null,
+    "score": 62,
     "winner": null
    },
    "away": {
@@ -5758,13 +5758,13 @@
     "key": null,
     "name": "Spartanburg Methodist Pioneers",
     "abbr": "SPTB",
-    "score": null,
+    "score": 32,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "16:54 - 2nd"
   },
   {
    "game_id": "401916302",
@@ -8836,5 +8836,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-29T20:16:11+00:00"
 }

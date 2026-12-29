@@ -5538,7 +5538,7 @@
     "key": "bryant",
     "name": "Bryant Bulldogs",
     "abbr": "BRY",
-    "score": null,
+    "score": 34,
     "winner": null
    },
    "away": {
@@ -5546,13 +5546,13 @@
     "key": null,
     "name": "Harvard Crimson",
     "abbr": "HARV",
-    "score": null,
+    "score": 53,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "17:57 - 1st"
+   "detail": "10:02 - 2nd"
   },
   {
    "game_id": "401920875",
@@ -5579,7 +5579,7 @@
     "key": "njit",
     "name": "NJIT Highlanders",
     "abbr": "NJIT",
-    "score": null,
+    "score": 60,
     "winner": null
    },
    "away": {
@@ -5587,13 +5587,13 @@
     "key": null,
     "name": "Saint Elizabeth Eagles",
     "abbr": "STE",
-    "score": null,
+    "score": 52,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "19:00 - 1st"
+   "detail": "14:32 - 2nd"
   },
   {
    "game_id": "401923451",
@@ -5624,7 +5624,7 @@
     "key": "umass-lowell",
     "name": "UMass Lowell River Hawks",
     "abbr": "UML",
-    "score": null,
+    "score": 63,
     "winner": null
    },
    "away": {
@@ -5632,13 +5632,13 @@
     "key": null,
     "name": "Emerson Lions",
     "abbr": "EMRS",
-    "score": null,
+    "score": 37,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "17:33 - 1st"
+   "detail": "11:28 - 2nd"
   },
   {
    "game_id": "401911285",
@@ -8880,5 +8880,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-29T20:20:15+00:00"
 }
