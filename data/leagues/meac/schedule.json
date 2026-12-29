@@ -4961,7 +4961,7 @@
     "key": null,
     "name": "South Carolina Gamecocks",
     "abbr": "SC",
-    "score": null,
+    "score": 0,
     "winner": null
    },
    "away": {
@@ -4969,13 +4969,13 @@
     "key": "south-carolina-state",
     "name": "South Carolina State Bulldogs",
     "abbr": "SCST",
-    "score": null,
+    "score": 0,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "19:58 - 1st"
   },
   {
    "game_id": "401926137",
@@ -7573,5 +7573,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-29T23:01:47+00:00"
 }

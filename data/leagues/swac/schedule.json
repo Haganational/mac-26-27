@@ -6575,7 +6575,7 @@
     "key": "texas-southern",
     "name": "Texas Southern Tigers",
     "abbr": "TXSO",
-    "score": null,
+    "score": 38,
     "winner": null
    },
    "away": {
@@ -6583,13 +6583,13 @@
     "key": null,
     "name": "Texas A&M-San Antonio Jaguars",
     "abbr": "TASA",
-    "score": null,
+    "score": 35,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:46 - 1st"
   },
   {
    "game_id": "401921752",
@@ -6620,7 +6620,7 @@
     "key": null,
     "name": "Cincinnati Bearcats",
     "abbr": "CIN",
-    "score": null,
+    "score": 44,
     "winner": null
    },
    "away": {
@@ -6628,13 +6628,13 @@
     "key": "bethune-cookman",
     "name": "Bethune-Cookman Wildcats",
     "abbr": "BCU",
-    "score": null,
+    "score": 25,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401909758",
@@ -10981,5 +10981,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-29T23:03:40+00:00"
 }

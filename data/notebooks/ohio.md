@@ -27,9 +27,9 @@ Ray Abernathy was born in Nelsonville, rolled into Athens in the fall of 1985 wi
 
 ## Barometer
 
-**80 of 100, giddy.** Record 9-3 (3-1 in conference), streak W5, last five WWWWW.
+**85 of 100, giddy.** Record 10-3 (3-1 in conference), streak W6, last five WWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Ray editorializes: 79% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Ray editorializes: 82% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Ray Abernathy was born in Nelsonville, rolled into Athens in the fall of 1985 wi
 
 - Film: *South Bridge* (https://youtu.be/H6GUKT38RN0). Our film on Athens, Ohio, its river, its bricks and its Bobcats.
 - Fight song: *Stand Up and Cheer* (https://youtu.be/Zc_R-kJrtxo)
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -109,3 +109,5 @@ Ray Abernathy was born in Nelsonville, rolled into Athens in the fall of 1985 wi
 - 2026-12-23: W 92-74 at Robert Morris Colonials. Barometer 80 (giddy). <!-- g:401928827 -->
 - 2026-12-23: Social recap posted (W 92-74 vs Robert Morris Colonials): https://hardwoodbricks.com/games/401928827.html <!-- post:401928827:recap -->
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/games/401928847.html <!-- post:401928847:preview -->
+- 2026-12-29: W 109-63 vs Bryant & Stratton (OH) Bobcats. Barometer 85 (giddy). <!-- g:401928847 -->
+- 2026-12-29: Social recap posted (W 109-63 vs Bryant & Stratton (OH) Bobcats): https://hardwoodbricks.com/games/401928847.html <!-- post:401928847:recap -->

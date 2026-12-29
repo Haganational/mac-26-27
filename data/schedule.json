@@ -5124,21 +5124,21 @@
     "key": "ohio",
     "name": "Ohio Bobcats",
     "abbr": "OHIO",
-    "score": 44,
-    "winner": null
+    "score": 109,
+    "winner": true
    },
    "away": {
     "espn_id": "131761",
     "key": null,
     "name": "Bryant & Stratton (OH) Bobcats",
     "abbr": "B&SO",
-    "score": 21,
-    "winner": null
+    "score": 63,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "3:11 - 1st"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911068",
@@ -5169,7 +5169,7 @@
     "key": "central-michigan",
     "name": "Central Michigan Chippewas",
     "abbr": "CMU",
-    "score": null,
+    "score": 40,
     "winner": null
    },
    "away": {
@@ -5177,13 +5177,13 @@
     "key": null,
     "name": "Michigan Dearborn Wolves",
     "abbr": "UMDB",
-    "score": null,
+    "score": 41,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401911065",
@@ -9875,5 +9875,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-29T20:37:17+00:00"
+ "live_at": "2026-12-29T21:56:11+00:00"
 }
