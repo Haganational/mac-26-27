@@ -27,9 +27,9 @@ Marisa Delgado grew up in Corpus Christi, spent ten years as a marine scientist 
 
 ## Barometer
 
-**59 of 100, steady.** Record 7-6 (4-0 in conference), streak W2, last five WWLWW.
+**50 of 100, steady.** Record 7-7 (4-0 in conference), streak L1, last five WLWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Marisa editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Marisa editorializes: 60% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Marisa Delgado grew up in Corpus Christi, spent ten years as a marine scientist 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -105,3 +105,5 @@ Marisa Delgado grew up in Corpus Christi, spent ten years as a marine scientist 
 - 2026-12-22: W 81-78 vs Stephen F. Austin. Barometer 59 (steady). <!-- g:401925093 -->
 - 2026-12-22: Social recap posted (W 81-78 vs Stephen F. Austin): https://hardwoodbricks.com/southland/games/401925093.html <!-- post:401925093:recap -->
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/southland/games/401925102.html <!-- post:401925102:preview -->
+- 2026-12-29: L 58-95 at Houston Cougars. Barometer 50 (steady). <!-- g:401925102 -->
+- 2026-12-29: Social recap posted (L 58-95 vs Houston Cougars): https://hardwoodbricks.com/southland/games/401925102.html <!-- post:401925102:recap -->

@@ -27,9 +27,9 @@ Megan Costa edits The Easton Chronicle and grades every Skyhawks performance lik
 
 ## Barometer
 
-**47 of 100, steady.** Record 6-8 (0-0 in conference), streak L2, last five WWWLL.
+**55 of 100, steady.** Record 7-8 (0-0 in conference), streak W1, last five WWLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Megan editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Megan editorializes: 63% of stories right now.
 
 ## School and town
 
@@ -66,7 +66,7 @@ Megan Costa edits The Easton Chronicle and grades every Skyhawks performance lik
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -105,3 +105,5 @@ Megan Costa edits The Easton Chronicle and grades every Skyhawks performance lik
 - 2026-12-23: L 55-57 at Boston College Eagles. Barometer 47 (steady). <!-- g:401909561 -->
 - 2026-12-23: Social recap posted (L 55-57 vs Boston College Eagles): https://hardwoodbricks.com/nec/games/401909561.html <!-- post:401909561:recap -->
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/ivy/games/401919855.html <!-- post:401919855:preview -->
+- 2026-12-29: W 55-47 at Dartmouth Big Green. Barometer 55 (steady). <!-- g:401919855 -->
+- 2026-12-29: Social recap posted (W 55-47 vs Dartmouth Big Green): https://hardwoodbricks.com/ivy/games/401919855.html <!-- post:401919855:recap -->

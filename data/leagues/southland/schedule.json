@@ -5645,21 +5645,21 @@
     "key": null,
     "name": "Oklahoma State Cowboys",
     "abbr": "OKST",
-    "score": 48,
-    "winner": null
+    "score": 87,
+    "winner": true
    },
    "away": {
     "espn_id": "2277",
     "key": "houston-christian",
     "name": "Houston Christian Huskies",
     "abbr": "HCU",
-    "score": 26,
-    "winner": null
+    "score": 52,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "20:00 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401925102",
@@ -5690,21 +5690,21 @@
     "key": null,
     "name": "Houston Cougars",
     "abbr": "HOU",
-    "score": 55,
-    "winner": null
+    "score": 95,
+    "winner": true
    },
    "away": {
     "espn_id": "357",
     "key": "texas-am-cc",
     "name": "Texas A&M-Corpus Christi Islanders",
     "abbr": "AMCC",
-    "score": 31,
-    "winner": null
+    "score": 58,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "15:45 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401925070",
@@ -10425,5 +10425,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-29T20:09:48+00:00"
+ "live_at": "2026-12-29T21:27:18+00:00"
 }

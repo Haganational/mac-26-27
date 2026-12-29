@@ -27,9 +27,9 @@ Priya Raman spent years as a structural engineer on bridge retrofits in North Je
 
 ## Barometer
 
-**34 of 100, testy.** Record 3-12 (0-0 in conference), streak L2, last five WLWLL.
+**46 of 100, steady.** Record 4-12 (0-0 in conference), streak W1, last five LWLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Priya editorializes: 70% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Priya editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Priya Raman spent years as a structural engineer on bridge retrofits in North Je
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 3
+- Social posts on their games: 4
 
 ## Log
 
@@ -110,3 +110,5 @@ Priya Raman spent years as a structural engineer on bridge retrofits in North Je
 - 2026-12-23: L 69-71 at Wagner Seahawks. Barometer 34 (testy). <!-- g:401920874 -->
 - 2026-12-23: Social recap posted (L 69-71 vs Wagner Seahawks): https://hardwoodbricks.com/americaeast/games/401920874.html <!-- post:401920874:recap -->
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/americaeast/games/401920875.html <!-- post:401920875:preview -->
+- 2026-12-29: W 102-70 vs Saint Elizabeth Eagles. Barometer 46 (steady). <!-- g:401920875 -->
+- 2026-12-29: Social recap posted (W 102-70 vs Saint Elizabeth Eagles): https://hardwoodbricks.com/americaeast/games/401920875.html <!-- post:401920875:recap -->
