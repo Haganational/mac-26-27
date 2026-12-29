@@ -68,7 +68,7 @@ Grady Pinckney supervised a textile mill shift in Greenville for twenty years an
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -109,3 +109,4 @@ Grady Pinckney supervised a textile mill shift in Greenville for twenty years an
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/socon/games/401911830.html <!-- post:401911830:preview -->
 - 2026-12-23: L 84-86 at ETSU. Barometer 66 (buoyant). <!-- g:401911830 -->
 - 2026-12-23: Social recap posted (L 84-86 vs ETSU): https://hardwoodbricks.com/socon/games/401911830.html <!-- post:401911830:recap -->
+- 2026-12-29: Social preview posted: https://hardwoodbricks.com/socon/games/401911836.html <!-- post:401911836:preview -->
