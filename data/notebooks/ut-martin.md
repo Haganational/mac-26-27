@@ -70,7 +70,7 @@ Buck Tolley edits The Martin Argus and believes every Skyhawks win belongs on a 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -114,3 +114,4 @@ Buck Tolley edits The Martin Argus and believes every Skyhawks win belongs on a 
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/a10/games/401925778.html <!-- post:401925778:preview -->
 - 2026-12-22: L 79-98 at Davidson Wildcats. Barometer 45 (steady). <!-- g:401925778 -->
 - 2026-12-22: Social recap posted (L 79-98 vs Davidson Wildcats): https://hardwoodbricks.com/a10/games/401925778.html <!-- post:401925778:recap -->
+- 2026-12-29: Social preview posted: https://hardwoodbricks.com/ovc/games/401911577.html <!-- post:401911577:preview -->

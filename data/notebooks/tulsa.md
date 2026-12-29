@@ -72,7 +72,7 @@ Darla Pruitt spent thirty-four years as an aircraft mechanic at the American Air
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -112,3 +112,4 @@ Darla Pruitt spent thirty-four years as an aircraft mechanic at the American Air
 - 2026-12-20: Social preview posted: https://hardwoodbricks.com/wcc/games/401917677.html <!-- post:401917677:preview -->
 - 2026-12-21: L 48-77 vs (neutral) San Francisco Dons. Barometer 51 (steady). <!-- g:401917677 -->
 - 2026-12-22: Social recap posted (L 48-77 vs San Francisco Dons): https://hardwoodbricks.com/wcc/games/401917677.html <!-- post:401917677:recap -->
+- 2026-12-29: Social preview posted: https://hardwoodbricks.com/american/games/401927751.html <!-- post:401927751:preview -->
