@@ -40,7 +40,9 @@
     "side": "over",
     "line": 156.5,
     "label": "Over 156.5",
-    "why": "Model has it 2.9 over the total."
+    "why": "Model has it 2.9 over the total.",
+    "result": "loss",
+    "final": "77-79"
    },
    {
     "kind": "side",
@@ -80,7 +82,9 @@
     "abbr": "ULM",
     "line": 27.5,
     "label": "UL Monroe Warhawks +27.5",
-    "why": "Model is 6.2 points off the number."
+    "why": "Model is 6.2 points off the number.",
+    "result": "win",
+    "final": "60-69"
    }
   ],
   "shark": [
@@ -94,7 +98,9 @@
     "abbr": "TAR",
     "line": -7.5,
     "label": "Tarleton State Texans -7.5",
-    "why": "Closest thing to a home dog in my window tonight. A building that owes me money is a building that owes me money."
+    "why": "Closest thing to a home dog in my window tonight. A building that owes me money is a building that owes me money.",
+    "result": "loss",
+    "final": "70-77"
    },
    {
     "kind": "total",
@@ -104,7 +110,9 @@
     "side": "over",
     "line": 142.8,
     "label": "Over 142.8",
-    "why": "The ice machine on the fourth floor has been humming in Morse code. I don't know Morse code. My associate does. I'm on the over. You didn't hear it from me."
+    "why": "The ice machine on the fourth floor has been humming in Morse code. I don't know Morse code. My associate does. I'm on the over. You didn't hear it from me.",
+    "result": "win",
+    "final": "70-77"
    }
   ]
  },

@@ -27,9 +27,9 @@ Dwayne Hollis spent twenty years as a claims adjuster in Conway and trusts rebou
 
 ## Barometer
 
-**82 of 100, giddy.** Record 10-4 (0-0 in conference), streak W5, last five WWWWW.
+**84 of 100, giddy.** Record 11-4 (0-0 in conference), streak W6, last five WWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Dwayne editorializes: 80% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Dwayne editorializes: 81% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Dwayne Hollis spent twenty years as a claims adjuster in Conway and trusts rebou
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -109,3 +109,5 @@ Dwayne Hollis spent twenty years as a claims adjuster in Conway and trusts rebou
 - 2026-12-20: W 96-93 at Oral Roberts Golden Eagles. Barometer 82 (giddy). <!-- g:401917945 -->
 - 2026-12-20: Social recap posted (W 96-93 vs Oral Roberts Golden Eagles): https://hardwoodbricks.com/summit/games/401917945.html <!-- post:401917945:recap -->
 - 2026-12-27: Social preview posted: https://hardwoodbricks.com/asun/games/401917946.html <!-- post:401917946:preview -->
+- 2026-12-29: W 79-77 vs Stetson Hatters. Barometer 84 (giddy). <!-- g:401917946 -->
+- 2026-12-29: Social recap posted (W 79-77 vs Stetson Hatters): https://hardwoodbricks.com/asun/games/401917946.html <!-- post:401917946:recap -->

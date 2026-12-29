@@ -27,9 +27,9 @@ Rita Yazzie spent twenty-five years running the visitor programs at an observato
 
 ## Barometer
 
-**46 of 100, steady.** Record 5-8 (1-1 in conference), streak L2, last five WWWLL.
+**56 of 100, steady.** Record 6-8 (1-1 in conference), streak W1, last five WWLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Rita editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Rita editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -71,7 +71,7 @@ Rita Yazzie spent twenty-five years running the visitor programs at an observato
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -107,3 +107,5 @@ Rita Yazzie spent twenty-five years running the visitor programs at an observato
 - 2026-12-21: L 52-75 at Iowa State Cyclones. Barometer 46 (steady). <!-- g:401909781 -->
 - 2026-12-22: Social recap posted (L 52-75 vs Iowa State Cyclones): https://hardwoodbricks.com/bigsky/games/401909781.html <!-- post:401909781:recap -->
 - 2026-12-27: Social preview posted: https://hardwoodbricks.com/bigsky/games/401927870.html <!-- post:401927870:preview -->
+- 2026-12-29: W 80-56 vs Benedictine Mesa Redhawks. Barometer 56 (steady). <!-- g:401927870 -->
+- 2026-12-29: Social recap posted (W 80-56 vs Benedictine Mesa Redhawks): https://hardwoodbricks.com/bigsky/games/401927870.html <!-- post:401927870:recap -->

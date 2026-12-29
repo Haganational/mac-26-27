@@ -5102,21 +5102,21 @@
     "key": null,
     "name": "LSU Tigers",
     "abbr": "LSU",
-    "score": 49,
-    "winner": null
+    "score": 86,
+    "winner": true
    },
    "away": {
     "espn_id": "265",
     "key": "washington-state",
     "name": "Washington State Cougars",
     "abbr": "WSU",
-    "score": 31,
-    "winner": null
+    "score": 63,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "16:39 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401925019",
@@ -8518,5 +8518,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-29T02:06:57+00:00"
+ "live_at": "2026-12-29T03:12:41+00:00"
 }

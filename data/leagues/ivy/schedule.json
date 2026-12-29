@@ -4511,7 +4511,7 @@
     "key": null,
     "name": "Washington Huskies",
     "abbr": "WASH",
-    "score": null,
+    "score": 24,
     "winner": null
    },
    "away": {
@@ -4519,13 +4519,13 @@
     "key": "cornell",
     "name": "Cornell Big Red",
     "abbr": "COR",
-    "score": null,
+    "score": 4,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "10:11 - 1st"
   },
   {
    "game_id": "401919855",
@@ -7309,5 +7309,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-29T03:23:31+00:00"
 }

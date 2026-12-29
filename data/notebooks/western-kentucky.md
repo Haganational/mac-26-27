@@ -27,9 +27,9 @@ Mallory Hayes gave campus tours at Western Kentucky for four years and walked up
 
 ## Barometer
 
-**70 of 100, buoyant.** Record 9-4 (0-0 in conference), streak W3, last five WLWWW.
+**77 of 100, buoyant.** Record 10-4 (0-0 in conference), streak W4, last five LWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Mallory editorializes: 72% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Mallory editorializes: 77% of stories right now.
 
 ## School and town
 
@@ -71,7 +71,7 @@ Mallory Hayes gave campus tours at Western Kentucky for four years and walked up
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -107,3 +107,5 @@ Mallory Hayes gave campus tours at Western Kentucky for four years and walked up
 - 2026-12-22: W 93-88 vs (neutral) Tulane Green Wave. Barometer 70 (buoyant). <!-- g:401919013 -->
 - 2026-12-22: Social recap posted (W 93-88 vs Tulane Green Wave): https://hardwoodbricks.com/american/games/401919013.html <!-- post:401919013:recap -->
 - 2026-12-27: Social preview posted: https://hardwoodbricks.com/cusa/games/401928803.html <!-- post:401928803:preview -->
+- 2026-12-29: W 91-68 vs Bethel (TN) Wildcats. Barometer 77 (buoyant). <!-- g:401928803 -->
+- 2026-12-29: Social recap posted (W 91-68 vs Bethel (TN) Wildcats): https://hardwoodbricks.com/cusa/games/401928803.html <!-- post:401928803:recap -->

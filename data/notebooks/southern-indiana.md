@@ -27,9 +27,9 @@ Clint Mattingly edits The Evansville Lantern and is as proud of the Screaming Ea
 
 ## Barometer
 
-**50 of 100, steady.** Record 5-9 (0-0 in conference), streak W1, last five LWWLW.
+**59 of 100, steady.** Record 6-9 (0-0 in conference), streak W2, last five WWLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Clint editorializes: 60% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Clint editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Clint Mattingly edits The Evansville Lantern and is as proud of the Screaming Ea
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -108,3 +108,5 @@ Clint Mattingly edits The Evansville Lantern and is as proud of the Screaming Ea
 - 2026-12-22: W 107-62 vs Wright State-Lake Lakers. Barometer 50 (steady). <!-- g:401929291 -->
 - 2026-12-22: Social recap posted (W 107-62 vs Wright State-Lake Lakers): https://hardwoodbricks.com/ovc/games/401929291.html <!-- post:401929291:recap -->
 - 2026-12-27: Social preview posted: https://hardwoodbricks.com/ovc/games/401923398.html <!-- post:401923398:preview -->
+- 2026-12-29: W 95-62 vs Brescia Bearcats. Barometer 59 (steady). <!-- g:401923398 -->
+- 2026-12-29: Social recap posted (W 95-62 vs Brescia Bearcats): https://hardwoodbricks.com/ovc/games/401923398.html <!-- post:401923398:recap -->
