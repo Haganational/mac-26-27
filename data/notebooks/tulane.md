@@ -66,7 +66,7 @@ Beau Thibodeaux worked the fryer at a Magazine Street po'boy shop for fifteen ye
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -106,3 +106,4 @@ Beau Thibodeaux worked the fryer at a Magazine Street po'boy shop for fifteen ye
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/american/games/401919013.html <!-- post:401919013:preview -->
 - 2026-12-22: L 88-93 vs (neutral) Western Kentucky Hilltoppers. Barometer 57 (steady). <!-- g:401919013 -->
 - 2026-12-22: Social recap posted (L 88-93 vs Western Kentucky Hilltoppers): https://hardwoodbricks.com/american/games/401919013.html <!-- post:401919013:recap -->
+- 2026-12-29: Social preview posted: https://hardwoodbricks.com/american/games/401927748.html <!-- post:401927748:preview -->
