@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26T23:47:56+00:00",
+ "fetched_at": "2026-12-29T18:54:48+00:00",
  "season": 2027,
  "games": [
   {
@@ -5591,11 +5591,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/arizona-wildcats-mens-basketball-tickets-mckale-center-12-28-2026--sports-ncaa-basketball/production/7363517?wsUser=717",
-    "low": 18.0,
-    "since": "2026-11-18T23:16:26Z"
-   },
+   "tickets": null,
    "venue": "McKale Center at ALKEME Arena",
    "venue_city": "Tucson",
    "venue_state": "AZ",
@@ -5638,7 +5634,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/oklahoma-state-cowboys-mens-basketball-tickets-gallagher-iba-arena-12-29-2026--sports-ncaa-basketball/production/7457414?wsUser=717",
-    "low": 15.0,
+    "low": 8.0,
     "since": "2026-11-18T23:16:26Z"
    },
    "venue": "Gallagher-Iba Arena",
@@ -5683,7 +5679,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/houston-cougars-mens-basketball-tickets-fertitta-center-12-29-2026--sports-ncaa-basketball/production/7106298?wsUser=717",
-    "low": 28.0,
+    "low": 20.0,
     "since": "2026-11-18T23:16:26Z"
    },
    "venue": "Fertitta Center",
@@ -5773,7 +5769,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/stephen-f-austin-lumberjacks-mens-basketball-tickets-william-r-johnson-coliseum-12-29-2026--sports-ncaa-basketball/production/7752085?wsUser=717",
-    "low": 26.0,
+    "low": 25.0,
     "since": "2026-11-18T23:16:26Z"
    },
    "venue": "William R. Johnson Coliseum",
@@ -5818,7 +5814,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/texas-longhorns-mens-basketball-tickets-moody-center-atx-12-29-2026--sports-ncaa-basketball/production/7383709?wsUser=717",
-    "low": 51.0,
+    "low": 49.0,
     "since": "2026-11-18T23:16:26Z"
    },
    "venue": "Moody Center",
@@ -5863,7 +5859,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/kansas-jayhawks-mens-basketball-tickets-allen-fieldhouse-12-29-2026--sports-ncaa-basketball/production/7109876?wsUser=717",
-    "low": 63.0,
+    "low": 52.0,
     "since": "2026-11-18T23:16:26Z"
    },
    "venue": "Allen Fieldhouse",
@@ -5908,7 +5904,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/arkansas-razorbacks-mens-basketball-tickets-bud-walton-arena-12-29-2026--sports-ncaa-basketball/production/7575787?wsUser=717",
-    "low": 13.0,
+    "low": 10.0,
     "since": "2026-11-18T23:16:26Z"
    },
    "venue": "Bud Walton Arena",
@@ -5953,7 +5949,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/boise-state-broncos-mens-basketball-tickets-extramile-arena-12-29-2026--sports-ncaa-basketball/production/7558456?wsUser=717",
-    "low": 7.0,
+    "low": 10.0,
     "since": "2026-11-18T23:16:26Z"
    },
    "venue": "ExtraMile Arena",
@@ -6088,7 +6084,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/stephen-f-austin-lumberjacks-mens-basketball-tickets-william-r-johnson-coliseum-1-2-2027--sports-ncaa-basketball/production/7752087?wsUser=717",
-    "low": 25.0,
+    "low": 26.0,
     "since": "2026-11-18T23:16:26Z"
    },
    "venue": "William R. Johnson Coliseum",
@@ -6219,7 +6215,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/mcneese-state-cowboys-mens-basketball-tickets-townsley-law-arena-1-2-2027--sports-ncaa-basketball/production/7805122?wsUser=717",
-    "low": 67.0,
+    "low": 51.0,
     "since": "2026-12-23T18:43:48Z"
    },
    "venue": "Townsley Law Arena",
@@ -6382,51 +6378,6 @@
    "detail": ""
   },
   {
-   "game_id": "401925036",
-   "date": "2027-01-05T00:30Z",
-   "name": "Stephen F. Austin Lumberjacks at McNeese Cowboys",
-   "short_name": "SFA @ MCN",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": false,
-   "broadcasts": [
-    {
-     "name": "CBSSN",
-     "kind": "TV",
-     "market": "National"
-    }
-   ],
-   "tickets": {
-    "url": "https://www.vividseats.com/mcneese-state-cowboys-mens-basketball-tickets-townsley-law-arena-1-4-2027--sports-ncaa-basketball/production/7805171?wsUser=717",
-    "low": 38.0,
-    "since": "2026-11-18T23:16:26Z"
-   },
-   "venue": "Townsley Law Arena",
-   "venue_city": "Lake Charles",
-   "venue_state": "LA",
-   "home": {
-    "espn_id": "2377",
-    "key": "mcneese",
-    "name": "McNeese Cowboys",
-    "abbr": "MCN",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2617",
-    "key": "stephen-f-austin",
-    "name": "Stephen F. Austin Lumberjacks",
-    "abbr": "SFA",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401925071",
    "date": "2027-01-05T00:30Z",
    "name": "Northwestern State Demons at Nicholls Colonels",
@@ -6508,6 +6459,51 @@
     "key": "houston-christian",
     "name": "Houston Christian Huskies",
     "abbr": "HCU",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401925036",
+   "date": "2027-01-05T02:30Z",
+   "name": "Stephen F. Austin Lumberjacks at McNeese Cowboys",
+   "short_name": "SFA @ MCN",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "CBSSN",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
+   "tickets": {
+    "url": "https://www.vividseats.com/mcneese-state-cowboys-mens-basketball-tickets-townsley-law-arena-1-4-2027--sports-ncaa-basketball/production/7805171?wsUser=717",
+    "low": 38.0,
+    "since": "2026-11-18T23:16:26Z"
+   },
+   "venue": "Townsley Law Arena",
+   "venue_city": "Lake Charles",
+   "venue_state": "LA",
+   "home": {
+    "espn_id": "2377",
+    "key": "mcneese",
+    "name": "McNeese Cowboys",
+    "abbr": "MCN",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2617",
+    "key": "stephen-f-austin",
+    "name": "Stephen F. Austin Lumberjacks",
+    "abbr": "SFA",
     "score": null,
     "winner": null
    },
@@ -6836,7 +6832,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/nicholls-state-colonels-mens-basketball-tickets-stopher-gym-1-11-2027--sports-ncaa-basketball/production/7897485?wsUser=717",
     "low": 32.0,
@@ -10422,6 +10424,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-29T04:38:46+00:00"
+ ]
 }

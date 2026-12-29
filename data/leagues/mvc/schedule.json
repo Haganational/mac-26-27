@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26T23:19:37+00:00",
+ "fetched_at": "2026-12-29T18:22:40+00:00",
  "season": 2027,
  "games": [
   {
@@ -5799,7 +5799,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/evansville-purple-aces-mens-basketball-tickets-ford-center-evansville-12-29-2026--sports-ncaa-basketball/production/7638021?wsUser=717",
-    "low": 23.0,
+    "low": 25.0,
     "since": "2026-11-18T23:06:45Z"
    },
    "venue": "Ford Center",
@@ -5844,7 +5844,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/murray-state-racers-mens-basketball-tickets-cfsb-center-12-29-2026--sports-ncaa-basketball/production/7717532?wsUser=717",
-    "low": 36.0,
+    "low": 29.0,
     "since": "2026-11-18T23:06:45Z"
    },
    "venue": "CFSB Center",
@@ -5889,7 +5889,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/bradley-braves-mens-basketball-tickets-peoria-civic-center---carver-arena-12-29-2026--sports-ncaa-basketball/production/7588386?wsUser=717",
-    "low": 18.0,
+    "low": 21.0,
     "since": "2026-11-18T23:06:45Z"
    },
    "venue": "Carver Arena",
@@ -5979,7 +5979,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/murray-state-racers-mens-basketball-tickets-cfsb-center-1-1-2027--sports-ncaa-basketball/production/7717534?wsUser=717",
-    "low": 35.0,
+    "low": 29.0,
     "since": "2026-11-18T23:06:45Z"
    },
    "venue": "CFSB Center",
@@ -6339,7 +6339,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/drake-bulldogs-mens-basketball-tickets-drake-knapp-center-1-5-2027--sports-ncaa-basketball/production/7601019?wsUser=717",
-    "low": 27.0,
+    "low": 25.0,
     "since": "2026-11-18T23:06:45Z"
    },
    "venue": "Knapp Center",
@@ -6384,7 +6384,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/evansville-purple-aces-mens-basketball-tickets-ford-center-evansville-1-5-2027--sports-ncaa-basketball/production/7646833?wsUser=717",
-    "low": 30.0,
+    "low": 35.0,
     "since": "2026-11-18T23:06:45Z"
    },
    "venue": "Ford Center",
@@ -6469,11 +6469,6 @@
     {
      "name": "ESPNU",
      "kind": "TV",
-     "market": "National"
-    },
-    {
-     "name": "ESPN+",
-     "kind": "Streaming",
      "market": "National"
     }
    ],
@@ -6655,6 +6650,11 @@
      "name": "ESPN+",
      "kind": "Streaming",
      "market": "National"
+    },
+    {
+     "name": "MVC",
+     "kind": "TV",
+     "market": "Home"
     }
    ],
    "tickets": {
@@ -7325,7 +7325,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": true,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "MVC",
+     "kind": "TV",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/bradley-braves-mens-basketball-tickets-peoria-civic-center---carver-arena-1-21-2027--sports-ncaa-basketball/production/7588344?wsUser=717",
     "low": 18.0,
@@ -7544,10 +7550,16 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": true,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "MVC",
+     "kind": "TV",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/bradley-braves-mens-basketball-tickets-peoria-civic-center---carver-arena-1-24-2027--sports-ncaa-basketball/production/7588348?wsUser=717",
-    "low": 20.0,
+    "low": 22.0,
     "since": "2026-11-18T23:06:45Z"
    },
    "venue": "Carver Arena",

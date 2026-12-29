@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-28T18:12:16+00:00",
+ "fetched_at": "2026-12-29T18:05:58+00:00",
  "season": 2027,
  "games": [
   {
@@ -5113,7 +5113,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/ohio-bobcats-mens-basketball-tickets-ohio-convocation-center-12-29-2026--sports-ncaa-basketball/production/7580392?wsUser=717",
-    "low": 9.0,
+    "low": 10.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "Convocation Center (OH)",
@@ -5231,51 +5231,6 @@
    "detail": ""
   },
   {
-   "game_id": "401911067",
-   "date": "2026-12-30T00:00Z",
-   "name": "Akron Zips at Massachusetts Minutemen",
-   "short_name": "AKR @ MASS",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": false,
-   "broadcasts": [
-    {
-     "name": "ESPN+",
-     "kind": "Streaming",
-     "market": "National"
-    }
-   ],
-   "tickets": {
-    "url": "https://www.vividseats.com/umass-minutemen-mens-basketball-tickets-mullins-center-12-29-2026--sports-ncaa-basketball/production/7456097?wsUser=717",
-    "low": 26.0,
-    "since": "2026-11-18T23:00:48Z"
-   },
-   "venue": "Mullins Center",
-   "venue_city": "Amherst",
-   "venue_state": "MA",
-   "home": {
-    "espn_id": "113",
-    "key": "umass",
-    "name": "Massachusetts Minutemen",
-    "abbr": "MASS",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2006",
-    "key": "akron",
-    "name": "Akron Zips",
-    "abbr": "AKR",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401911066",
    "date": "2026-12-30T00:00Z",
    "name": "East West Phantoms at Ball State Cardinals",
@@ -5293,7 +5248,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/ball-state-cardinals-mens-basketball-tickets-john-e-worthen-arena-12-29-2026--sports-ncaa-basketball/production/7456067?wsUser=717",
-    "low": 31.0,
+    "low": 32.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "Worthen Arena",
@@ -5338,7 +5293,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/miami-redhawks-mens-basketball-tickets-millett-hall-12-29-2026--sports-ncaa-basketball/production/7639762?wsUser=717",
-    "low": 19.0,
+    "low": 16.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "Millett Hall",
@@ -5383,7 +5338,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/michigan-wolverines-mens-basketball-tickets-crisler-center-12-30-2026--sports-ncaa-basketball/production/7522607?wsUser=717",
-    "low": 21.0,
+    "low": 16.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "Crisler Center",
@@ -5402,6 +5357,51 @@
     "key": "toledo",
     "name": "Toledo Rockets",
     "abbr": "TOL",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401911067",
+   "date": "2026-12-30T23:00Z",
+   "name": "Akron Zips at Massachusetts Minutemen",
+   "short_name": "AKR @ MASS",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
+   "tickets": {
+    "url": "https://www.vividseats.com/umass-minutemen-mens-basketball-tickets-mullins-center-12-29-2026--sports-ncaa-basketball/production/7456097?wsUser=717",
+    "low": 26.0,
+    "since": "2026-11-18T23:00:48Z"
+   },
+   "venue": "Mullins Center",
+   "venue_city": "Amherst",
+   "venue_state": "MA",
+   "home": {
+    "espn_id": "113",
+    "key": "umass",
+    "name": "Massachusetts Minutemen",
+    "abbr": "MASS",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2006",
+    "key": "akron",
+    "name": "Akron Zips",
+    "abbr": "AKR",
     "score": null,
     "winner": null
    },
@@ -5518,7 +5518,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/bowling-green-falcons-mens-basketball-tickets-stroh-center-1-2-2027--sports-ncaa-basketball/production/7456001?wsUser=717",
-    "low": 29.0,
+    "low": 27.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "Stroh Center",
@@ -6134,7 +6134,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/ohio-bobcats-mens-basketball-tickets-ohio-convocation-center-1-9-2027--sports-ncaa-basketball/production/7424990?wsUser=717",
-    "low": 16.0,
+    "low": 12.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "Convocation Center (OH)",
@@ -6404,7 +6404,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/miami-redhawks-mens-basketball-tickets-millett-hall-1-12-2027--sports-ncaa-basketball/production/7424906?wsUser=717",
-    "low": 29.0,
+    "low": 26.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "Millett Hall",
@@ -6533,7 +6533,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/ohio-bobcats-mens-basketball-tickets-ohio-convocation-center-1-16-2027--sports-ncaa-basketball/production/7424996?wsUser=717",
-    "low": 20.0,
+    "low": 17.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "Convocation Center (OH)",
@@ -9500,7 +9500,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/ohio-bobcats-mens-basketball-tickets-ohio-convocation-center-3-2-2027--sports-ncaa-basketball/production/7425035?wsUser=717",
-    "low": 21.0,
+    "low": 20.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "Convocation Center (OH)",

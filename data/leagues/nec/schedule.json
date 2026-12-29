@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-27T00:01:45+00:00",
+ "fetched_at": "2026-12-29T19:10:32+00:00",
  "season": 2027,
  "games": [
   {
@@ -5318,7 +5318,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/dartmouth-big-green-mens-basketball-tickets-leede-arena-at-berry-sports-center-12-29-2026--sports-ncaa-basketball/production/7766041?wsUser=717",
-    "low": 33.0,
+    "low": 27.0,
     "since": "2026-11-18T23:21:25Z"
    },
    "venue": "Leede Arena",
@@ -5340,10 +5340,10 @@
     "score": null,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "17:23 - 1st"
   },
   {
    "game_id": "401906778",
@@ -5363,7 +5363,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/florida-gators-mens-basketball-tickets-stephen-c-oconnell-center---exactech-arena-12-29-2026--sports-ncaa-basketball/production/7350066?wsUser=717",
-    "low": 20.0,
+    "low": 19.0,
     "since": "2026-11-18T23:21:25Z"
    },
    "venue": "Tower Hill Arena",
@@ -5449,7 +5449,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/villanova-wildcats-mens-basketball-tickets-finneran-pavilion-12-9-2026--sports-ncaa-basketball/production/7483930?wsUser=717",
-    "low": 42.0,
+    "low": 43.0,
     "since": "2026-11-18T23:21:25Z"
    },
    "venue": "Finneran Pavilion",
@@ -5584,7 +5584,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/nebraska-cornhuskers-mens-basketball-tickets-pinnacle-bank-arena-12-30-2026--sports-ncaa-basketball/production/7359042?wsUser=717",
-    "low": 17.0,
+    "low": 30.0,
     "since": "2026-11-18T23:21:25Z"
    },
    "venue": "Pinnacle Bank Arena",
@@ -5703,7 +5703,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/stonehill-skyhawks-mens-basketball-tickets-merkert-gymnasium-1-2-2027--sports-ncaa-basketball/production/7987047?wsUser=717",
-    "low": 17.0,
+    "low": 12.0,
     "since": "2026-12-07T23:58:10Z"
    },
    "venue": "Merkert Gymnasium",
@@ -5772,51 +5772,6 @@
    "detail": ""
   },
   {
-   "game_id": "401919815",
-   "date": "2027-01-04T18:00Z",
-   "name": "Long Island University Sharks at New Haven Chargers",
-   "short_name": "LIU @ NHVN",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": false,
-   "broadcasts": [
-    {
-     "name": "NEC Front Row",
-     "kind": "TV",
-     "market": "Home"
-    }
-   ],
-   "tickets": {
-    "url": "https://www.vividseats.com/new-haven-chargers-mens-basketball-tickets-jeffery-p-hazell-athletic-center-1-4-2027/production/7788444?wsUser=717",
-    "low": 34.0,
-    "since": "2026-11-18T23:21:25Z"
-   },
-   "venue": "Jeffery P. Hazell Athletics Center",
-   "venue_city": "West Haven",
-   "venue_state": "CT",
-   "home": {
-    "espn_id": "2441",
-    "key": "new-haven",
-    "name": "New Haven Chargers",
-    "abbr": "NHVN",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "112358",
-    "key": "liu",
-    "name": "Long Island University Sharks",
-    "abbr": "LIU",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401919768",
    "date": "2027-01-05T00:00Z",
    "name": "Fairleigh Dickinson Knights at Stonehill Skyhawks",
@@ -5834,7 +5789,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/stonehill-skyhawks-mens-basketball-tickets-merkert-gymnasium-1-4-2027--sports-ncaa-basketball/production/7987060?wsUser=717",
-    "low": 17.0,
+    "low": 12.0,
     "since": "2026-12-07T23:58:10Z"
    },
    "venue": "Merkert Gymnasium",
@@ -5948,6 +5903,51 @@
    "detail": ""
   },
   {
+   "game_id": "401919815",
+   "date": "2027-01-05T00:00Z",
+   "name": "Long Island University Sharks at New Haven Chargers",
+   "short_name": "LIU @ NHVN",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "NEC Front Row",
+     "kind": "TV",
+     "market": "Home"
+    }
+   ],
+   "tickets": {
+    "url": "https://www.vividseats.com/new-haven-chargers-mens-basketball-tickets-jeffery-p-hazell-athletic-center-1-4-2027/production/7788444?wsUser=717",
+    "low": 34.0,
+    "since": "2026-11-18T23:21:25Z"
+   },
+   "venue": "Jeffery P. Hazell Athletics Center",
+   "venue_city": "West Haven",
+   "venue_state": "CT",
+   "home": {
+    "espn_id": "2441",
+    "key": "new-haven",
+    "name": "New Haven Chargers",
+    "abbr": "NHVN",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "112358",
+    "key": "liu",
+    "name": "Long Island University Sharks",
+    "abbr": "LIU",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
    "game_id": "401919841",
    "date": "2027-01-08T18:00Z",
    "name": "Wagner Seahawks at New Haven Chargers",
@@ -5991,10 +5991,16 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "NEC Front Row",
+     "kind": "TV",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/fairleigh-dickinson-knights-mens-basketball-tickets-bogota-savings-bank-center-1-8-2027--sports-ncaa-basketball/production/7709615?wsUser=717",
-    "low": 32.0,
+    "low": 31.0,
     "since": "2026-11-18T23:21:25Z"
    },
    "venue": "Bogota Savings Bank Center",
@@ -6186,7 +6192,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "NEC Front Row",
+     "kind": "TV",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/liu-sharks-mens-basketball-tickets-steinberg-wellness-center-1-10-2027--sports-ncaa-basketball/production/7662087?wsUser=717",
     "low": 29.0,
@@ -6342,7 +6354,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "NEC Front Row",
+     "kind": "TV",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/fairleigh-dickinson-knights-mens-basketball-tickets-bogota-savings-bank-center-1-14-2027--sports-ncaa-basketball/production/7709617?wsUser=717",
     "low": 32.0,
@@ -6537,7 +6555,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "NEC Front Row",
+     "kind": "TV",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/fairleigh-dickinson-knights-mens-basketball-tickets-bogota-savings-bank-center-1-16-2027--sports-ncaa-basketball/production/7709621?wsUser=717",
     "low": 33.0,
@@ -7166,7 +7190,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/fairleigh-dickinson-knights-mens-basketball-tickets-bogota-savings-bank-center-1-30-2027--sports-ncaa-basketball/production/7709625?wsUser=717",
-    "low": 34.0,
+    "low": 30.0,
     "since": "2026-11-18T23:21:25Z"
    },
    "venue": "Bogota Savings Bank Center",
@@ -8421,6 +8445,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-28T19:17:17+00:00"
+ ]
 }

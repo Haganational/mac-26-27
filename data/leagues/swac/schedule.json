@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-27T00:05:29+00:00",
+ "fetched_at": "2026-12-29T19:14:39+00:00",
  "season": 2027,
  "games": [
   {
@@ -6484,11 +6484,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/ole-miss-rebels-mens-basketball-tickets-the-sandy-and-john-black-pavilion-at-ole-miss-12-28-2026--sports-ncaa-basketball/production/7600232?wsUser=717",
-    "low": 10.0,
-    "since": "2026-11-18T23:22:50Z"
-   },
+   "tickets": null,
    "venue": "The Sandy and John Black Pavilion at Ole Miss",
    "venue_city": "Oxford",
    "venue_state": "MS",
@@ -6529,11 +6525,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/texas-tech-red-raiders-mens-basketball-tickets-united-supermarkets-arena-12-28-2026--sports-ncaa-basketball/production/7436705?wsUser=717",
-    "low": 18.0,
-    "since": "2026-11-18T23:22:50Z"
-   },
+   "tickets": null,
    "venue": "United Supermarkets Arena",
    "venue_city": "Lubbock",
    "venue_state": "TX",
@@ -6617,7 +6609,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/cincinnati-bearcats-mens-basketball-tickets-fifth-third-arena-at-shoemaker-center-12-29-2026--sports-ncaa-basketball/production/7466804?wsUser=717",
-    "low": 7.0,
+    "low": 9.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Fifth Third Arena (OH)",
@@ -6662,7 +6654,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/baylor-bears-mens-basketball-tickets-foster-pavilion-12-29-2026--sports-ncaa-basketball/production/7365210?wsUser=717",
-    "low": 8.0,
+    "low": 7.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Foster Pavilion",
@@ -6707,7 +6699,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/texas-am-aggies-mens-basketball-tickets-reed-arena-12-29-2026--sports-ncaa-basketball/production/7350039?wsUser=717",
-    "low": 8.0,
+    "low": 11.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Reed Arena",
@@ -6752,7 +6744,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/vanderbilt-commodores-mens-basketball-tickets-vanderbilt-memorial-gym-12-29-2026--sports-ncaa-basketball/production/7457183?wsUser=717",
-    "low": 11.0,
+    "low": 17.0,
     "since": "2026-11-18T23:22:50Z"
    },
    "venue": "Memorial Gymnasium (TN)",
@@ -6781,7 +6773,7 @@
   },
   {
    "game_id": "401925667",
-   "date": "2026-12-30T23:00Z",
+   "date": "2026-12-31T00:00Z",
    "name": "Talladega Tornadoes at Alabama State Hornets",
    "short_name": "TLDG @ ALST",
    "season_type": "reg",
@@ -6812,51 +6804,6 @@
     "key": null,
     "name": "Talladega Tornadoes",
     "abbr": "TLDG",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
-   "game_id": "401925644",
-   "date": "2026-12-31T00:00Z",
-   "name": "William Carey Crusaders at Alabama A&M Bulldogs",
-   "short_name": "WILC @ AAMU",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": false,
-   "time_tba": false,
-   "broadcasts": [
-    {
-     "name": "SWAC TV",
-     "kind": "Streaming",
-     "market": "Home"
-    }
-   ],
-   "tickets": {
-    "url": "https://www.vividseats.com/alabama-am-bulldogs-mens-basketball-tickets-alabama-am-event-center-12-30-2026--sports-ncaa-basketball/production/8025286?wsUser=717",
-    "low": 31.0,
-    "since": "2026-12-10T23:42:14Z"
-   },
-   "venue": "Event Center",
-   "venue_city": "Huntsville",
-   "venue_state": "AL",
-   "home": {
-    "espn_id": "2010",
-    "key": "alabama-am",
-    "name": "Alabama A&M Bulldogs",
-    "abbr": "AAMU",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2730",
-    "key": null,
-    "name": "William Carey Crusaders",
-    "abbr": "WILC",
     "score": null,
     "winner": null
    },
@@ -6911,14 +6858,14 @@
    "detail": ""
   },
   {
-   "game_id": "401926122",
-   "date": "2027-01-02T05:00Z",
-   "name": "Grambling Tigers at Prairie View A&M Panthers",
-   "short_name": "GRAM @ PV",
+   "game_id": "401925644",
+   "date": "2026-12-31T01:00Z",
+   "name": "William Carey Crusaders at Alabama A&M Bulldogs",
+   "short_name": "WILC @ AAMU",
    "season_type": "reg",
    "neutral_site": false,
-   "conference_game": true,
-   "time_tba": true,
+   "conference_game": false,
+   "time_tba": false,
    "broadcasts": [
     {
      "name": "SWAC TV",
@@ -6927,111 +6874,26 @@
     }
    ],
    "tickets": {
-    "url": "https://www.vividseats.com/prairie-view-am-panthers-mens-basketball-tickets-william-j-nicks-building-1-2-2027--sports-ncaa-basketball/production/8060156?wsUser=717",
-    "low": 38.0,
-    "since": "2026-12-22T19:13:11Z"
+    "url": "https://www.vividseats.com/alabama-am-bulldogs-mens-basketball-tickets-alabama-am-event-center-12-30-2026--sports-ncaa-basketball/production/8025286?wsUser=717",
+    "low": 31.0,
+    "since": "2026-12-10T23:42:14Z"
    },
-   "venue": "William J. Nicks Building",
-   "venue_city": "Prairie View",
-   "venue_state": "TX",
+   "venue": "Event Center",
+   "venue_city": "Huntsville",
+   "venue_state": "AL",
    "home": {
-    "espn_id": "2504",
-    "key": "prairie-view",
-    "name": "Prairie View A&M Panthers",
-    "abbr": "PV",
+    "espn_id": "2010",
+    "key": "alabama-am",
+    "name": "Alabama A&M Bulldogs",
+    "abbr": "AAMU",
     "score": null,
     "winner": null
    },
    "away": {
-    "espn_id": "2755",
-    "key": "grambling",
-    "name": "Grambling Tigers",
-    "abbr": "GRAM",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
-   "game_id": "401925719",
-   "date": "2027-01-02T05:00Z",
-   "name": "Bethune-Cookman Wildcats at Florida A&M Rattlers",
-   "short_name": "BCU @ FAMU",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": true,
-   "broadcasts": [
-    {
-     "name": "HBCU Go",
-     "kind": "Streaming",
-     "market": "National"
-    },
-    {
-     "name": "SWAC TV",
-     "kind": "Streaming",
-     "market": "Home"
-    }
-   ],
-   "tickets": {
-    "url": "https://www.vividseats.com/florida-am-rattlers-mens-basketball-tickets-famu-al-lawson-jr-multipurpose-center-1-2-2027/production/7978337?wsUser=717",
-    "low": 72.0,
-    "since": "2026-12-04T12:26:14Z"
-   },
-   "venue": "Al Lawson Center",
-   "venue_city": "Tallahassee",
-   "venue_state": "FL",
-   "home": {
-    "espn_id": "50",
-    "key": "florida-am",
-    "name": "Florida A&M Rattlers",
-    "abbr": "FAMU",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2065",
-    "key": "bethune-cookman",
-    "name": "Bethune-Cookman Wildcats",
-    "abbr": "BCU",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
-   "game_id": "401928364",
-   "date": "2027-01-02T05:00Z",
-   "name": "Southern Jaguars at Texas Southern Tigers",
-   "short_name": "SOU @ TXSO",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": true,
-   "broadcasts": [],
-   "tickets": null,
-   "venue": "H&PE Arena",
-   "venue_city": "Houston",
-   "venue_state": "TX",
-   "home": {
-    "espn_id": "2640",
-    "key": "texas-southern",
-    "name": "Texas Southern Tigers",
-    "abbr": "TXSO",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2582",
-    "key": "southern-u",
-    "name": "Southern Jaguars",
-    "abbr": "SOU",
+    "espn_id": "2730",
+    "key": null,
+    "name": "William Carey Crusaders",
+    "abbr": "WILC",
     "score": null,
     "winner": null
    },
@@ -7086,15 +6948,20 @@
    "detail": ""
   },
   {
-   "game_id": "401925645",
-   "date": "2027-01-02T21:00Z",
-   "name": "Arkansas-Pine Bluff Golden Lions at Alabama A&M Bulldogs",
-   "short_name": "UAPB @ AAMU",
+   "game_id": "401925719",
+   "date": "2027-01-02T20:30Z",
+   "name": "Bethune-Cookman Wildcats at Florida A&M Rattlers",
+   "short_name": "BCU @ FAMU",
    "season_type": "reg",
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
    "broadcasts": [
+    {
+     "name": "HBCU Go",
+     "kind": "Streaming",
+     "market": "National"
+    },
     {
      "name": "SWAC TV",
      "kind": "Streaming",
@@ -7102,26 +6969,26 @@
     }
    ],
    "tickets": {
-    "url": "https://www.vividseats.com/alabama-am-bulldogs-mens-basketball-tickets-alabama-am-event-center-1-2-2027--sports-ncaa-basketball/production/8025290?wsUser=717",
-    "low": 31.0,
-    "since": "2026-12-10T23:42:14Z"
+    "url": "https://www.vividseats.com/florida-am-rattlers-mens-basketball-tickets-famu-al-lawson-jr-multipurpose-center-1-2-2027/production/7978337?wsUser=717",
+    "low": 72.0,
+    "since": "2026-12-04T12:26:14Z"
    },
-   "venue": "Event Center",
-   "venue_city": "Huntsville",
-   "venue_state": "AL",
+   "venue": "Al Lawson Center",
+   "venue_city": "Tallahassee",
+   "venue_state": "FL",
    "home": {
-    "espn_id": "2010",
-    "key": "alabama-am",
-    "name": "Alabama A&M Bulldogs",
-    "abbr": "AAMU",
+    "espn_id": "50",
+    "key": "florida-am",
+    "name": "Florida A&M Rattlers",
+    "abbr": "FAMU",
     "score": null,
     "winner": null
    },
    "away": {
-    "espn_id": "2029",
-    "key": "uapb",
-    "name": "Arkansas-Pine Bluff Golden Lions",
-    "abbr": "UAPB",
+    "espn_id": "2065",
+    "key": "bethune-cookman",
+    "name": "Bethune-Cookman Wildcats",
+    "abbr": "BCU",
     "score": null,
     "winner": null
    },
@@ -7176,14 +7043,59 @@
    "detail": ""
   },
   {
-   "game_id": "401928394",
-   "date": "2027-01-04T05:00Z",
-   "name": "Grambling Tigers at Texas Southern Tigers",
-   "short_name": "GRAM @ TXSO",
+   "game_id": "401925645",
+   "date": "2027-01-02T22:00Z",
+   "name": "Arkansas-Pine Bluff Golden Lions at Alabama A&M Bulldogs",
+   "short_name": "UAPB @ AAMU",
    "season_type": "reg",
    "neutral_site": false,
    "conference_game": true,
-   "time_tba": true,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "SWAC TV",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
+   "tickets": {
+    "url": "https://www.vividseats.com/alabama-am-bulldogs-mens-basketball-tickets-alabama-am-event-center-1-2-2027--sports-ncaa-basketball/production/8025290?wsUser=717",
+    "low": 31.0,
+    "since": "2026-12-10T23:42:14Z"
+   },
+   "venue": "Event Center",
+   "venue_city": "Huntsville",
+   "venue_state": "AL",
+   "home": {
+    "espn_id": "2010",
+    "key": "alabama-am",
+    "name": "Alabama A&M Bulldogs",
+    "abbr": "AAMU",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2029",
+    "key": "uapb",
+    "name": "Arkansas-Pine Bluff Golden Lions",
+    "abbr": "UAPB",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401928364",
+   "date": "2027-01-02T22:00Z",
+   "name": "Southern Jaguars at Texas Southern Tigers",
+   "short_name": "SOU @ TXSO",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
    "broadcasts": [],
    "tickets": null,
    "venue": "H&PE Arena",
@@ -7194,6 +7106,51 @@
     "key": "texas-southern",
     "name": "Texas Southern Tigers",
     "abbr": "TXSO",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2582",
+    "key": "southern-u",
+    "name": "Southern Jaguars",
+    "abbr": "SOU",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401926122",
+   "date": "2027-01-02T22:30Z",
+   "name": "Grambling Tigers at Prairie View A&M Panthers",
+   "short_name": "GRAM @ PV",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "SWAC TV",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
+   "tickets": {
+    "url": "https://www.vividseats.com/prairie-view-am-panthers-mens-basketball-tickets-william-j-nicks-building-1-2-2027--sports-ncaa-basketball/production/8060156?wsUser=717",
+    "low": 38.0,
+    "since": "2026-12-22T19:13:11Z"
+   },
+   "venue": "William J. Nicks Building",
+   "venue_city": "Prairie View",
+   "venue_state": "TX",
+   "home": {
+    "espn_id": "2504",
+    "key": "prairie-view",
+    "name": "Prairie View A&M Panthers",
+    "abbr": "PV",
     "score": null,
     "winner": null
    },
@@ -7256,8 +7213,53 @@
    "detail": ""
   },
   {
+   "game_id": "401926123",
+   "date": "2027-01-05T01:00Z",
+   "name": "Southern Jaguars at Prairie View A&M Panthers",
+   "short_name": "SOU @ PV",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPNU",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
+   "tickets": {
+    "url": "https://www.vividseats.com/prairie-view-am-panthers-mens-basketball-tickets-william-j-nicks-building-1-4-2027--sports-ncaa-basketball/production/8060158?wsUser=717",
+    "low": 38.0,
+    "since": "2026-12-22T19:13:11Z"
+   },
+   "venue": "William J. Nicks Building",
+   "venue_city": "Prairie View",
+   "venue_state": "TX",
+   "home": {
+    "espn_id": "2504",
+    "key": "prairie-view",
+    "name": "Prairie View A&M Panthers",
+    "abbr": "PV",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2582",
+    "key": "southern-u",
+    "name": "Southern Jaguars",
+    "abbr": "SOU",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
    "game_id": "401925646",
-   "date": "2027-01-05T00:30Z",
+   "date": "2027-01-05T01:30Z",
    "name": "Mississippi Valley State Delta Devils at Alabama A&M Bulldogs",
    "short_name": "MVSU @ AAMU",
    "season_type": "reg",
@@ -7301,42 +7303,32 @@
    "detail": ""
   },
   {
-   "game_id": "401926123",
-   "date": "2027-01-05T01:00Z",
-   "name": "Southern Jaguars at Prairie View A&M Panthers",
-   "short_name": "SOU @ PV",
+   "game_id": "401928394",
+   "date": "2027-01-05T01:30Z",
+   "name": "Grambling Tigers at Texas Southern Tigers",
+   "short_name": "GRAM @ TXSO",
    "season_type": "reg",
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [
-    {
-     "name": "ESPNU",
-     "kind": "TV",
-     "market": "National"
-    }
-   ],
-   "tickets": {
-    "url": "https://www.vividseats.com/prairie-view-am-panthers-mens-basketball-tickets-william-j-nicks-building-1-4-2027--sports-ncaa-basketball/production/8060158?wsUser=717",
-    "low": 38.0,
-    "since": "2026-12-22T19:13:11Z"
-   },
-   "venue": "William J. Nicks Building",
-   "venue_city": "Prairie View",
+   "broadcasts": [],
+   "tickets": null,
+   "venue": "H&PE Arena",
+   "venue_city": "Houston",
    "venue_state": "TX",
    "home": {
-    "espn_id": "2504",
-    "key": "prairie-view",
-    "name": "Prairie View A&M Panthers",
-    "abbr": "PV",
+    "espn_id": "2640",
+    "key": "texas-southern",
+    "name": "Texas Southern Tigers",
+    "abbr": "TXSO",
     "score": null,
     "winner": null
    },
    "away": {
-    "espn_id": "2582",
-    "key": "southern-u",
-    "name": "Southern Jaguars",
-    "abbr": "SOU",
+    "espn_id": "2755",
+    "key": "grambling",
+    "name": "Grambling Tigers",
+    "abbr": "GRAM",
     "score": null,
     "winner": null
    },
@@ -7638,45 +7630,6 @@
    "detail": ""
   },
   {
-   "game_id": "401925721",
-   "date": "2027-01-11T05:00Z",
-   "name": "Bethune-Cookman Wildcats at Southern Jaguars",
-   "short_name": "BCU @ SOU",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": true,
-   "broadcasts": [],
-   "tickets": {
-    "url": "https://www.vividseats.com/southern-jaguars-mens-basketball-tickets-felton-g-clark-activity-center-1-11-2027--sports-ncaa-basketball/production/8078383?wsUser=717",
-    "low": 37.0,
-    "since": "2026-12-22T19:13:11Z"
-   },
-   "venue": "F.G. Clark Activity Center",
-   "venue_city": "Baton Rouge",
-   "venue_state": "LA",
-   "home": {
-    "espn_id": "2582",
-    "key": "southern-u",
-    "name": "Southern Jaguars",
-    "abbr": "SOU",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2065",
-    "key": "bethune-cookman",
-    "name": "Bethune-Cookman Wildcats",
-    "abbr": "BCU",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401921043",
    "date": "2027-01-11T21:00Z",
    "name": "Alabama A&M Bulldogs at Jackson State Tigers",
@@ -7742,6 +7695,51 @@
     "key": "alabama-state",
     "name": "Alabama State Hornets",
     "abbr": "ALST",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401925721",
+   "date": "2027-01-12T00:00Z",
+   "name": "Bethune-Cookman Wildcats at Southern Jaguars",
+   "short_name": "BCU @ SOU",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPNU",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
+   "tickets": {
+    "url": "https://www.vividseats.com/southern-jaguars-mens-basketball-tickets-felton-g-clark-activity-center-1-11-2027--sports-ncaa-basketball/production/8078383?wsUser=717",
+    "low": 37.0,
+    "since": "2026-12-22T19:13:11Z"
+   },
+   "venue": "F.G. Clark Activity Center",
+   "venue_city": "Baton Rouge",
+   "venue_state": "LA",
+   "home": {
+    "espn_id": "2582",
+    "key": "southern-u",
+    "name": "Southern Jaguars",
+    "abbr": "SOU",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2065",
+    "key": "bethune-cookman",
+    "name": "Bethune-Cookman Wildcats",
+    "abbr": "BCU",
     "score": null,
     "winner": null
    },
@@ -8923,7 +8921,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/florida-am-rattlers-mens-basketball-tickets-famu-al-lawson-jr-multipurpose-center-2-1-2027/production/7978343?wsUser=717",
-    "low": 26.0,
+    "low": 25.0,
     "since": "2026-12-05T18:28:50Z"
    },
    "venue": "Al Lawson Center",
@@ -9776,7 +9774,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/southern-jaguars-mens-basketball-tickets-felton-g-clark-activity-center-2-15-2027--sports-ncaa-basketball/production/8090655?wsUser=717",
-    "low": 57.0,
+    "low": 37.0,
     "since": "2026-12-26T18:47:41Z"
    },
    "venue": "F.G. Clark Activity Center",
@@ -10983,6 +10981,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-29T02:42:59+00:00"
+ ]
 }

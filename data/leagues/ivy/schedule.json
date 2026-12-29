@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26T23:36:29+00:00",
+ "fetched_at": "2026-12-29T18:41:46+00:00",
  "season": 2027,
  "games": [
   {
@@ -4498,11 +4498,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/washington-huskies-mens-basketball-tickets-alaska-airlines-arena-12-28-2026--sports-ncaa-basketball/production/7540614?wsUser=717",
-    "low": 14.0,
-    "since": "2026-11-18T23:12:20Z"
-   },
+   "tickets": null,
    "venue": "Alaska Airlines Arena",
    "venue_city": "Seattle",
    "venue_state": "WA",
@@ -4545,7 +4541,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/dartmouth-big-green-mens-basketball-tickets-leede-arena-at-berry-sports-center-12-29-2026--sports-ncaa-basketball/production/7766041?wsUser=717",
-    "low": 33.0,
+    "low": 27.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Leede Arena",
@@ -4588,7 +4584,11 @@
      "market": "National"
     }
    ],
-   "tickets": null,
+   "tickets": {
+    "url": "https://www.vividseats.com/bryant-bulldogs-mens-basketball-tickets-chace-athletic-center-12-29-2026--sports-ncaa-basketball/production/7877162?wsUser=717",
+    "low": 56.0,
+    "since": "2026-12-29T18:41:46Z"
+   },
    "venue": "Chace Athletic Center",
    "venue_city": "Smithfield",
    "venue_state": "RI",
@@ -4807,7 +4807,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/san-francisco-dons-mens-basketball-tickets-war-memorial-gymnasium-12-29-2026--sports-ncaa-basketball/production/7570918?wsUser=717",
-    "low": 64.0,
+    "low": 58.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "The Sobrato Center",
@@ -4938,7 +4938,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/princeton-tigers-mens-basketball-tickets-jadwin-gymnasium-1-4-2027--sports-ncaa-basketball/production/7597832?wsUser=717",
-    "low": 16.0,
+    "low": 22.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Jadwin Gymnasium",
@@ -5073,7 +5073,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/columbia-lions-mens-basketball-tickets-levien-gymnasium-1-5-2027--sports-ncaa-basketball/production/7574864?wsUser=717",
-    "low": 19.0,
+    "low": 17.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Levien Gymnasium",
@@ -5253,7 +5253,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/yale-bulldogs-mens-basketball-tickets-payne-whitney-gymnasium-1-9-2027--sports-ncaa-basketball/production/7641079?wsUser=717",
-    "low": 36.0,
+    "low": 35.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "John J. Lee Amphitheater",
@@ -5564,6 +5564,11 @@
      "name": "ESPN+",
      "kind": "Streaming",
      "market": "National"
+    },
+    {
+     "name": "NBC Sports Phil",
+     "kind": "TV",
+     "market": "Home"
     }
    ],
    "tickets": {
@@ -5798,7 +5803,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/yale-bulldogs-mens-basketball-tickets-payne-whitney-gymnasium-1-23-2027--sports-ncaa-basketball/production/7641083?wsUser=717",
-    "low": 27.0,
+    "low": 26.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "John J. Lee Amphitheater",
@@ -6275,7 +6280,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/harvard-crimson-mens-basketball-tickets-lavietes-pavilion-2-6-2027--sports-ncaa-basketball/production/7467545?wsUser=717",
-    "low": 34.0,
+    "low": 30.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "Lavietes Pavilion",
@@ -6353,7 +6358,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/yale-bulldogs-mens-basketball-tickets-payne-whitney-gymnasium-2-12-2027--sports-ncaa-basketball/production/7641103?wsUser=717",
-    "low": 38.0,
+    "low": 36.0,
     "since": "2026-11-18T23:12:20Z"
    },
    "venue": "John J. Lee Amphitheater",
@@ -7309,6 +7314,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-29T05:40:20+00:00"
+ ]
 }

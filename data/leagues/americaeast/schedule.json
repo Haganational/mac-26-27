@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26T23:57:39+00:00",
+ "fetched_at": "2026-12-29T19:05:47+00:00",
  "season": 2027,
  "games": [
   {
@@ -5525,7 +5525,11 @@
      "market": "National"
     }
    ],
-   "tickets": null,
+   "tickets": {
+    "url": "https://www.vividseats.com/bryant-bulldogs-mens-basketball-tickets-chace-athletic-center-12-29-2026--sports-ncaa-basketball/production/7877162?wsUser=717",
+    "low": 56.0,
+    "since": "2026-12-29T19:05:47Z"
+   },
    "venue": "Chace Athletic Center",
    "venue_city": "Smithfield",
    "venue_state": "RI",
@@ -5545,10 +5549,10 @@
     "score": null,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "17:57 - 1st"
   },
   {
    "game_id": "401920875",
@@ -5586,10 +5590,10 @@
     "score": null,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "19:00 - 1st"
   },
   {
    "game_id": "401923451",
@@ -5631,10 +5635,10 @@
     "score": null,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "17:33 - 1st"
   },
   {
    "game_id": "401911285",
@@ -5654,7 +5658,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/binghamton-bearcats-mens-basketball-tickets-visions-veterans-memorial-arena-12-29-2026--sports-ncaa-basketball/production/7752182?wsUser=717",
-    "low": 31.0,
+    "low": 32.0,
     "since": "2026-11-18T23:19:56Z"
    },
    "venue": "Events Center (Binghamton)",
@@ -5879,7 +5883,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/iowa-state-cyclones-mens-basketball-tickets-hilton-coliseum-12-29-2026--sports-ncaa-basketball/production/7264756?wsUser=717",
-    "low": 7.0,
+    "low": 9.0,
     "since": "2026-11-18T23:19:56Z"
    },
    "venue": "Hilton Coliseum",
@@ -5924,7 +5928,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/umass-lowell-river-hawks-mens-basketball-tickets-tsongas-center-1-2-2027--sports-ncaa-basketball/production/7776496?wsUser=717",
-    "low": 13.0,
+    "low": 9.0,
     "since": "2026-11-18T23:19:56Z"
    },
    "venue": "Kennedy Family Athletic Complex",
@@ -5969,7 +5973,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/umbc-retrievers-mens-basketball-tickets-chesapeake-employers-insurance-arena-1-2-2027--sports-ncaa-basketball/production/7748220?wsUser=717",
-    "low": 52.0,
+    "low": 53.0,
     "since": "2026-11-18T23:19:56Z"
    },
    "venue": "Chesapeake Employers Insurance Arena",
@@ -7898,7 +7902,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/umbc-retrievers-mens-basketball-tickets-chesapeake-employers-insurance-arena-2-11-2027--sports-ncaa-basketball/production/7748234?wsUser=717",
-    "low": 42.0,
+    "low": 36.0,
     "since": "2026-11-18T23:19:56Z"
    },
    "venue": "Chesapeake Employers Insurance Arena",
@@ -8202,7 +8206,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/umass-lowell-river-hawks-mens-basketball-tickets-kennedy-family-athletic-complex-2-18-2027--sports-ncaa-basketball/production/7776560?wsUser=717",
-    "low": 13.0,
+    "low": 12.0,
     "since": "2026-11-18T23:19:56Z"
    },
    "venue": "Kennedy Family Athletic Complex",
@@ -8732,7 +8736,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/umbc-retrievers-mens-basketball-tickets-chesapeake-employers-insurance-arena-3-2-2027--sports-ncaa-basketball/production/7748238?wsUser=717",
-    "low": 46.0,
+    "low": 36.0,
     "since": "2026-11-18T23:19:56Z"
    },
    "venue": "Chesapeake Employers Insurance Arena",

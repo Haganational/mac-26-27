@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-27T00:03:44+00:00",
+ "fetched_at": "2026-12-29T19:12:42+00:00",
  "season": 2027,
  "games": [
   {
@@ -4907,11 +4907,7 @@
    "conference_game": false,
    "time_tba": false,
    "broadcasts": [],
-   "tickets": {
-    "url": "https://www.vividseats.com/north-carolina-central-eagles-mens-basketball-tickets-mcdougald-mclendon-gymnasium-12-28-2026--sports-ncaa-basketball/production/7905525?wsUser=717",
-    "low": 29.0,
-    "since": "2026-11-20T12:18:38Z"
-   },
+   "tickets": null,
    "venue": "McDougald-McLendon Arena",
    "venue_city": "Durham",
    "venue_state": "NC",
@@ -4954,7 +4950,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/south-carolina-gamecocks-mens-basketball-tickets-colonial-life-arena-12-29-2026--sports-ncaa-basketball/production/7570934?wsUser=717",
-    "low": 7.0,
+    "low": 9.0,
     "since": "2026-11-18T23:22:09Z"
    },
    "venue": "Colonial Life Arena",
@@ -5089,7 +5085,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/tennessee-vols-mens-basketball-tickets-thompson-boling-arena-at-food-city-center-12-29-2026--sports-ncaa-basketball/production/7350090?wsUser=717",
-    "low": 5.0,
+    "low": 7.0,
     "since": "2026-11-18T23:22:09Z"
    },
    "venue": "Food City Center",
@@ -5134,7 +5130,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/auburn-tigers-mens-basketball-tickets-neville-arena-12-29-2026--sports-ncaa-basketball/production/7294917?wsUser=717",
-    "low": 46.0,
+    "low": 47.0,
     "since": "2026-11-18T23:22:09Z"
    },
    "venue": "Neville Arena",
@@ -5212,7 +5208,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/morgan-state-bears-mens-basketball-tickets-hill-field-house-1-2-2027--sports-ncaa-basketball/production/7852735?wsUser=717",
-    "low": 40.0,
+    "low": 39.0,
     "since": "2026-12-17T23:35:43Z"
    },
    "venue": "Hill Field House",
@@ -5231,45 +5227,6 @@
     "key": "umes",
     "name": "Maryland Eastern Shore Hawks",
     "abbr": "UMES",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
-   "game_id": "401925929",
-   "date": "2027-01-02T05:00Z",
-   "name": "South Carolina State Bulldogs at Howard Bison",
-   "short_name": "SCST @ HOW",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": true,
-   "broadcasts": [],
-   "tickets": {
-    "url": "https://www.vividseats.com/howard-university-bison-mens-basketball-tickets-burr-gymnasium-1-2-2027--sports-ncaa-basketball/production/7849062?wsUser=717",
-    "low": 68.0,
-    "since": "2026-11-18T23:22:09Z"
-   },
-   "venue": "Burr Gymnasium",
-   "venue_city": "Washington",
-   "venue_state": "DC",
-   "home": {
-    "espn_id": "47",
-    "key": "howard",
-    "name": "Howard Bison",
-    "abbr": "HOW",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2569",
-    "key": "south-carolina-state",
-    "name": "South Carolina State Bulldogs",
-    "abbr": "SCST",
     "score": null,
     "winner": null
    },
@@ -5315,6 +5272,45 @@
     "key": "nc-central",
     "name": "North Carolina Central Eagles",
     "abbr": "NCCU",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401925929",
+   "date": "2027-01-02T21:30Z",
+   "name": "South Carolina State Bulldogs at Howard Bison",
+   "short_name": "SCST @ HOW",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [],
+   "tickets": {
+    "url": "https://www.vividseats.com/howard-university-bison-mens-basketball-tickets-burr-gymnasium-1-2-2027--sports-ncaa-basketball/production/7849062?wsUser=717",
+    "low": 68.0,
+    "since": "2026-11-18T23:22:09Z"
+   },
+   "venue": "Burr Gymnasium",
+   "venue_city": "Washington",
+   "venue_state": "DC",
+   "home": {
+    "espn_id": "47",
+    "key": "howard",
+    "name": "Howard Bison",
+    "abbr": "HOW",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2569",
+    "key": "south-carolina-state",
+    "name": "South Carolina State Bulldogs",
+    "abbr": "SCST",
     "score": null,
     "winner": null
    },
@@ -5415,7 +5411,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/howard-university-bison-mens-basketball-tickets-burr-gymnasium-1-9-2027--sports-ncaa-basketball/production/7849068?wsUser=717",
-    "low": 63.0,
+    "low": 68.0,
     "since": "2026-11-18T23:22:09Z"
    },
    "venue": "Burr Gymnasium",
@@ -5833,7 +5829,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "MEAC Network",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/coppin-state-eagles-mens-basketball-tickets-physical-education-complex-at-coppin-state-university-1-16-2027--sports-ncaa-basketball/production/7804950?wsUser=717",
     "low": 32.0,
@@ -5946,7 +5948,13 @@
    "neutral_site": false,
    "conference_game": false,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "MEAC Network",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/coppin-state-eagles-mens-basketball-tickets-physical-education-complex-at-coppin-state-university-1-20-2027--sports-ncaa-basketball/production/7804969?wsUser=717",
     "low": 32.0,
@@ -6063,7 +6071,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "MEAC Network",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/coppin-state-eagles-mens-basketball-tickets-physical-education-complex-at-coppin-state-university-1-23-2027--sports-ncaa-basketball/production/7804971?wsUser=717",
     "low": 32.0,
@@ -6258,7 +6272,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "MEAC Network",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/howard-university-bison-mens-basketball-tickets-burr-gymnasium-1-25-2027--sports-ncaa-basketball/production/7849120?wsUser=717",
     "low": 63.0,
@@ -7553,6 +7573,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-28T21:32:22+00:00"
+ ]
 }

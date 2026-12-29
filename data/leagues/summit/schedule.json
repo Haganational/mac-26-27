@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26T23:50:18+00:00",
+ "fetched_at": "2026-12-29T18:57:26+00:00",
  "season": 2027,
  "games": [
   {
@@ -5454,7 +5454,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/kansas-state-wildcats-mens-basketball-tickets-bramlage-coliseum-12-28-2026--sports-ncaa-basketball/production/7349651?wsUser=717",
-    "low": 7.0,
+    "low": 8.0,
     "since": "2026-11-18T23:17:16Z"
    },
    "venue": "Bramlage Coliseum",
@@ -5544,7 +5544,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/iowa-hawkeyes-mens-basketball-tickets-carver-hawkeye-arena-12-29-2026--sports-ncaa-basketball/production/7463015?wsUser=717",
-    "low": 8.0,
+    "low": 19.0,
     "since": "2026-11-18T23:17:16Z"
    },
    "venue": "Carver-Hawkeye Arena",
@@ -5589,7 +5589,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/nevada-wolf-pack-mens-basketball-tickets-lawlor-events-center-12-29-2026--sports-ncaa-basketball/production/7459092?wsUser=717",
-    "low": 19.0,
+    "low": 20.0,
     "since": "2026-11-18T23:17:16Z"
    },
    "venue": "Lawlor Events Center",
@@ -5744,7 +5744,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/north-dakota-state-bison-mens-basketball-tickets-scheels-center-at-sanford-health-athletic-complex-12-31-2026--sports-ncaa-basketball/production/7890604?wsUser=717",
-    "low": 24.0,
+    "low": 36.0,
     "since": "2026-11-20T12:15:21Z"
    },
    "venue": "Scheels Center",
@@ -5794,7 +5794,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/nebraska-omaha-mavericks-mens-basketball-tickets-baxter-arena-12-31-2026--sports-ncaa-basketball/production/7656484?wsUser=717",
-    "low": 25.0,
+    "low": 22.0,
     "since": "2026-11-18T23:17:16Z"
    },
    "venue": "Baxter Arena",
@@ -6019,7 +6019,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/unlv-rebels-mens-basketball-tickets-thomas-and-mack-center-1-2-2027--sports-ncaa-basketball/production/7419583?wsUser=717",
-    "low": 11.0,
+    "low": 9.0,
     "since": "2026-11-18T23:17:16Z"
    },
    "venue": "Thomas & Mack Center",
@@ -6064,7 +6064,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/oral-roberts-golden-eagles-mens-basketball-tickets-mabee-center-1-2-2027--sports-ncaa-basketball/production/7529666?wsUser=717",
-    "low": 9.0,
+    "low": 7.0,
     "since": "2026-11-18T23:17:16Z"
    },
    "venue": "Mabee Center",
@@ -6139,10 +6139,16 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "Summit League Network",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/nebraska-omaha-mavericks-mens-basketball-tickets-baxter-arena-1-7-2027--sports-ncaa-basketball/production/7649862?wsUser=717",
-    "low": 17.0,
+    "low": 16.0,
     "since": "2026-11-18T23:17:16Z"
    },
    "venue": "Baxter Arena",
@@ -6259,7 +6265,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/nebraska-omaha-mavericks-mens-basketball-tickets-baxter-arena-1-9-2027--sports-ncaa-basketball/production/7656492?wsUser=717",
-    "low": 24.0,
+    "low": 26.0,
     "since": "2026-11-18T23:17:16Z"
    },
    "venue": "Baxter Arena",
@@ -6369,7 +6375,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "Summit League Network",
+     "kind": "Streaming",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/st-thomas-tommies-mens-basketball-tickets-lee-and-penny-anderson-arena-1-10-2027--sports-ncaa-basketball/production/7710788?wsUser=717",
     "low": 45.0,
@@ -6447,7 +6459,18 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "Summit League Network",
+     "kind": "Streaming",
+     "market": "Home"
+    },
+    {
+     "name": "Midco Sports Net",
+     "kind": "TV",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/north-dakota-fighting-hawks-mens-basketball-tickets-betty-engelstad-sioux-center-1-14-2027--sports-ncaa-basketball/production/7705399?wsUser=717",
     "low": 25.0,
@@ -6525,7 +6548,18 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "Summit League Network",
+     "kind": "Streaming",
+     "market": "Home"
+    },
+    {
+     "name": "Midco Sports Net",
+     "kind": "TV",
+     "market": "Home"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/north-dakota-fighting-hawks-mens-basketball-tickets-betty-engelstad-sioux-center-1-16-2027--sports-ncaa-basketball/production/7705403?wsUser=717",
     "low": 25.0,
@@ -6957,7 +6991,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/nebraska-omaha-mavericks-mens-basketball-tickets-baxter-arena-1-28-2027--sports-ncaa-basketball/production/7656494?wsUser=717",
-    "low": 22.0,
+    "low": 21.0,
     "since": "2026-11-18T23:17:16Z"
    },
    "venue": "Baxter Arena",
@@ -7694,7 +7728,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/nebraska-omaha-mavericks-mens-basketball-tickets-baxter-arena-2-13-2027--sports-ncaa-basketball/production/7649864?wsUser=717",
-    "low": 25.0,
+    "low": 24.0,
     "since": "2026-11-18T23:17:16Z"
    },
    "venue": "Baxter Arena",
@@ -7850,7 +7884,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/nebraska-omaha-mavericks-mens-basketball-tickets-baxter-arena-2-18-2027--sports-ncaa-basketball/production/7656504?wsUser=717",
-    "low": 21.0,
+    "low": 17.0,
     "since": "2026-11-18T23:17:16Z"
    },
    "venue": "Baxter Arena",
@@ -7967,7 +8001,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/nebraska-omaha-mavericks-mens-basketball-tickets-baxter-arena-2-21-2027--sports-ncaa-basketball/production/7649866?wsUser=717",
-    "low": 24.0,
+    "low": 22.0,
     "since": "2026-11-18T23:17:16Z"
    },
    "venue": "Baxter Arena",

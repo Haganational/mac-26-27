@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26T23:45:37+00:00",
+ "fetched_at": "2026-12-29T18:52:10+00:00",
  "season": 2027,
  "games": [
   {
@@ -5763,11 +5763,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/idaho-state-bengals-mens-basketball-tickets-reed-gym-12-28-2026--sports-ncaa-basketball/production/7290358?wsUser=717",
-    "low": 50.0,
-    "since": "2026-11-18T23:15:35Z"
-   },
+   "tickets": null,
    "venue": "Reed Gym",
    "venue_city": "Pocatello",
    "venue_state": "ID",
@@ -5855,7 +5851,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/weber-state-wildcats-mens-basketball-tickets-dee-events-center-12-31-2026--sports-ncaa-basketball/production/7763382?wsUser=717",
-    "low": 28.0,
+    "low": 29.0,
     "since": "2026-12-07T12:32:15Z"
    },
    "venue": "Dee Events Center",
@@ -6080,7 +6076,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/eastern-washington-eagles-mens-basketball-tickets-reese-court-1-2-2027--sports-ncaa-basketball/production/7877406?wsUser=717",
-    "low": 25.0,
+    "low": 30.0,
     "since": "2026-11-20T12:13:50Z"
    },
    "venue": "Reese Court",
@@ -6260,7 +6256,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/weber-state-wildcats-mens-basketball-tickets-dee-events-center-1-7-2027--sports-ncaa-basketball/production/7763384?wsUser=717",
-    "low": 29.0,
+    "low": 28.0,
     "since": "2026-12-07T12:32:15Z"
    },
    "venue": "Dee Events Center",
@@ -6575,7 +6571,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/weber-state-wildcats-mens-basketball-tickets-dee-events-center-1-9-2027--sports-ncaa-basketball/production/7763386?wsUser=717",
-    "low": 29.0,
+    "low": 28.0,
     "since": "2026-11-18T23:15:35Z"
    },
    "venue": "Dee Events Center",
@@ -6972,6 +6968,11 @@
      "name": "ESPN+",
      "kind": "Streaming",
      "market": "National"
+    },
+    {
+     "name": "Rose City Sports Net",
+     "kind": "TV",
+     "market": "Home"
     }
    ],
    "tickets": {
@@ -8619,7 +8620,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/weber-state-wildcats-mens-basketball-tickets-dee-events-center-2-11-2027--sports-ncaa-basketball/production/7763394?wsUser=717",
-    "low": 29.0,
+    "low": 28.0,
     "since": "2026-11-18T23:15:35Z"
    },
    "venue": "Dee Events Center",
@@ -9660,7 +9661,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/weber-state-wildcats-mens-basketball-tickets-dee-events-center-2-27-2027--sports-ncaa-basketball/production/7763398?wsUser=717",
-    "low": 29.0,
+    "low": 28.0,
     "since": "2026-11-18T23:15:35Z"
    },
    "venue": "Dee Events Center",
@@ -9960,6 +9961,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-29T04:36:43+00:00"
+ ]
 }
