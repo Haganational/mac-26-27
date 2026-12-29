@@ -5604,21 +5604,21 @@
     "key": null,
     "name": "Arizona Wildcats",
     "abbr": "ARIZ",
-    "score": 76,
-    "winner": null
+    "score": 91,
+    "winner": true
    },
    "away": {
     "espn_id": "2916",
     "key": "incarnate-word",
     "name": "Incarnate Word Cardinals",
     "abbr": "UIW",
-    "score": 41,
-    "winner": null
+    "score": 61,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "8:37 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401919046",
@@ -10423,5 +10423,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-29T03:34:50+00:00"
+ "live_at": "2026-12-29T04:38:46+00:00"
 }

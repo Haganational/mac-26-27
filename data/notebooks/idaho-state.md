@@ -27,9 +27,9 @@ Dale Pickett has kept a backyard weather station in Pocatello since 1994 and rep
 
 ## Barometer
 
-**37 of 100, testy.** Record 4-9 (1-1 in conference), streak L2, last five LLWLL.
+**48 of 100, steady.** Record 5-9 (1-1 in conference), streak W1, last five LWLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Dale editorializes: 68% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Dale editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -72,7 +72,7 @@ Dale Pickett has kept a backyard weather station in Pocatello since 1994 and rep
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -110,3 +110,5 @@ Dale Pickett has kept a backyard weather station in Pocatello since 1994 and rep
 - 2026-12-20: L 68-89 at North Dakota State Bison. Barometer 37 (testy). <!-- g:401922026 -->
 - 2026-12-20: Social recap posted (L 68-89 vs North Dakota State Bison): https://hardwoodbricks.com/bigsky/games/401922026.html <!-- post:401922026:recap -->
 - 2026-12-27: Social preview posted: https://hardwoodbricks.com/bigsky/games/401922027.html <!-- post:401922027:preview -->
+- 2026-12-29: W 116-65 vs Northwest Indian RedHawks. Barometer 48 (steady). <!-- g:401922027 -->
+- 2026-12-29: Social recap posted (W 116-65 vs Northwest Indian RedHawks): https://hardwoodbricks.com/bigsky/games/401922027.html <!-- post:401922027:recap -->

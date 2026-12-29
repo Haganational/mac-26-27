@@ -5359,21 +5359,21 @@
     "key": "uc-davis",
     "name": "UC Davis Aggies",
     "abbr": "UCD",
-    "score": 53,
-    "winner": null
+    "score": 103,
+    "winner": true
    },
    "away": {
     "espn_id": "594",
     "key": null,
     "name": "Pacific Union Pioneers",
     "abbr": "PUC",
-    "score": 20,
-    "winner": null
+    "score": 49,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401924916",
@@ -9334,5 +9334,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-29T02:59:28+00:00"
+ "live_at": "2026-12-29T04:08:04+00:00"
 }

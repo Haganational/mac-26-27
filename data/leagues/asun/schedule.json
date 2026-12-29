@@ -5097,21 +5097,21 @@
     "key": null,
     "name": "Tarleton State Texans",
     "abbr": "TAR",
-    "score": 70,
-    "winner": null
+    "score": 77,
+    "winner": true
    },
    "away": {
     "espn_id": "2697",
     "key": "west-florida",
     "name": "West Florida Argonauts",
     "abbr": "UWF",
-    "score": 64,
-    "winner": null
+    "score": 70,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "1:10 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401906790",
@@ -8287,5 +8287,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-29T02:55:18+00:00"
+ "live_at": "2026-12-29T04:04:26+00:00"
 }

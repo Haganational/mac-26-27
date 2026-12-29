@@ -27,9 +27,9 @@ Rudy Salinas grew up in San Antonio's North Side, worked fifteen years as a phar
 
 ## Barometer
 
-**35 of 100, testy.** Record 2-12 (1-3 in conference), streak W1, last five LLLLW.
+**30 of 100, testy.** Record 2-13 (1-3 in conference), streak L1, last five LLLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Rudy editorializes: 69% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Rudy editorializes: 72% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Rudy Salinas grew up in San Antonio's North Side, worked fifteen years as a phar
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -109,3 +109,5 @@ Rudy Salinas grew up in San Antonio's North Side, worked fifteen years as a phar
 - 2026-12-21: W 68-62 vs New Orleans. Barometer 35 (testy). <!-- g:401924996 -->
 - 2026-12-21: Social recap posted (W 68-62 vs New Orleans): https://hardwoodbricks.com/southland/games/401924996.html <!-- post:401924996:recap -->
 - 2026-12-27: Social preview posted: https://hardwoodbricks.com/southland/games/401909749.html <!-- post:401909749:preview -->
+- 2026-12-29: L 61-91 at Arizona Wildcats. Barometer 30 (testy). <!-- g:401909749 -->
+- 2026-12-29: Social recap posted (L 61-91 vs Arizona Wildcats): https://hardwoodbricks.com/southland/games/401909749.html <!-- post:401909749:recap -->

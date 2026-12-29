@@ -5776,21 +5776,21 @@
     "key": "idaho-state",
     "name": "Idaho State Bengals",
     "abbr": "IDST",
-    "score": 95,
-    "winner": null
+    "score": 116,
+    "winner": true
    },
    "away": {
     "espn_id": "3218",
     "key": null,
     "name": "Northwest Indian RedHawks",
     "abbr": "NWIC",
-    "score": 50,
-    "winner": null
+    "score": 65,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "7:18 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401913429",
@@ -9961,5 +9961,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-29T03:32:35+00:00"
+ "live_at": "2026-12-29T04:36:43+00:00"
 }
