@@ -70,7 +70,7 @@ Dan Kowalski grew up in Slavic Village, son of a steel mill electrician and a pa
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -107,3 +107,4 @@ Dan Kowalski grew up in Slavic Village, son of a steel mill electrician and a pa
 - 2026-12-20: Social preview posted: https://hardwoodbricks.com/horizon/games/401909715.html <!-- post:401909715:preview -->
 - 2026-12-22: L 49-92 at Pittsburgh Panthers. Barometer 42 (testy). <!-- g:401909715 -->
 - 2026-12-22: Social recap posted (L 49-92 vs Pittsburgh Panthers): https://hardwoodbricks.com/horizon/games/401909715.html <!-- post:401909715:recap -->
+- 2026-12-29: Social preview posted: https://hardwoodbricks.com/horizon/games/401919218.html <!-- post:401919218:preview -->
