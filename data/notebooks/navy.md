@@ -68,7 +68,7 @@ Jamal Pierce edits The Annapolis Ledger and reads a basketball game the way a sa
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 2
+- Social posts on their games: 3
 
 ## Log
 
@@ -104,3 +104,4 @@ Jamal Pierce edits The Annapolis Ledger and reads a basketball game the way a sa
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401921247.html <!-- post:401921247:preview -->
 - 2026-12-19: L 60-71 vs Presbyterian Blue Hose. Barometer 39 (testy). <!-- g:401921247 -->
 - 2026-12-20: Social recap posted (L 60-71 vs Presbyterian Blue Hose): https://hardwoodbricks.com/bigsouth/games/401921247.html <!-- post:401921247:recap -->
+- 2026-12-29: Social preview posted: https://hardwoodbricks.com/patriot/games/401921248.html <!-- post:401921248:preview -->

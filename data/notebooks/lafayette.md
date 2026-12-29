@@ -67,7 +67,7 @@ Nadia Brooks edits The Easton Register and counts the days until the next Lehigh
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -105,3 +105,4 @@ Nadia Brooks edits The Easton Register and counts the days until the next Lehigh
 - 2026-12-20: Social preview posted: https://hardwoodbricks.com/a10/games/401911247.html <!-- post:401911247:preview -->
 - 2026-12-22: L 76-100 at Richmond Spiders. Barometer 24 (despondent). <!-- g:401911247 -->
 - 2026-12-22: Social recap posted (L 76-100 vs Richmond Spiders): https://hardwoodbricks.com/a10/games/401911247.html <!-- post:401911247:recap -->
+- 2026-12-29: Social preview posted: https://hardwoodbricks.com/patriot/games/401921248.html <!-- post:401921248:preview -->

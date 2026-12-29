@@ -65,7 +65,7 @@ Carl Brenner edits The Bethlehem Mercury and compares every Mountain Hawks team 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -102,3 +102,4 @@ Carl Brenner edits The Bethlehem Mercury and compares every Mountain Hawks team 
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/patriot/games/401920804.html <!-- post:401920804:preview -->
 - 2026-12-23: L 59-90 at Auburn Tigers. Barometer 40 (testy). <!-- g:401920804 -->
 - 2026-12-23: Social recap posted (L 59-90 vs Auburn Tigers): https://hardwoodbricks.com/patriot/games/401920804.html <!-- post:401920804:recap -->
+- 2026-12-29: Social preview posted: https://hardwoodbricks.com/patriot/games/401924926.html <!-- post:401924926:preview -->
