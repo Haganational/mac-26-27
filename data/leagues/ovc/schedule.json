@@ -5401,7 +5401,7 @@
     "key": "southern-indiana",
     "name": "Southern Indiana Screaming Eagles",
     "abbr": "USI",
-    "score": null,
+    "score": 21,
     "winner": null
    },
    "away": {
@@ -5409,13 +5409,13 @@
     "key": null,
     "name": "Brescia Bearcats",
     "abbr": "BRES",
-    "score": null,
+    "score": 15,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:52 - 1st"
   },
   {
    "game_id": "401929052",
@@ -8519,5 +8519,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-29T01:32:00+00:00"
 }

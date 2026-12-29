@@ -5463,7 +5463,7 @@
     "key": "western-kentucky",
     "name": "Western Kentucky Hilltoppers",
     "abbr": "WKU",
-    "score": null,
+    "score": 50,
     "winner": null
    },
    "away": {
@@ -5471,13 +5471,13 @@
     "key": null,
     "name": "Bethel (TN) Wildcats",
     "abbr": "BTTN",
-    "score": null,
+    "score": 39,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401920911",
@@ -9200,5 +9200,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-27T22:53:00+00:00"
+ "live_at": "2026-12-29T01:21:42+00:00"
 }

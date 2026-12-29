@@ -5148,7 +5148,7 @@
     "key": "central-arkansas",
     "name": "Central Arkansas Bears",
     "abbr": "CARK",
-    "score": 2,
+    "score": 39,
     "winner": null
    },
    "away": {
@@ -5156,13 +5156,13 @@
     "key": null,
     "name": "Stetson Hatters",
     "abbr": "STET",
-    "score": 3,
+    "score": 37,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "18:19 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401917959",
@@ -5193,7 +5193,7 @@
     "key": "austin-peay",
     "name": "Austin Peay Governors",
     "abbr": "APSU",
-    "score": null,
+    "score": 22,
     "winner": null
    },
    "away": {
@@ -5201,13 +5201,13 @@
     "key": null,
     "name": "UT Southern Firehawks",
     "abbr": "UTSO",
-    "score": null,
+    "score": 9,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:57 - 1st"
   },
   {
    "game_id": "401922258",
@@ -5238,7 +5238,7 @@
     "key": "tarleton-state",
     "name": "Tarleton State Texans",
     "abbr": "TAR",
-    "score": null,
+    "score": 22,
     "winner": null
    },
    "away": {
@@ -5246,13 +5246,13 @@
     "key": null,
     "name": "West Florida Argonauts",
     "abbr": "UWF",
-    "score": null,
+    "score": 22,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:47 - 1st"
   },
   {
    "game_id": "401922245",
@@ -8998,5 +8998,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-29T00:36:19+00:00"
+ "live_at": "2026-12-29T01:29:23+00:00"
 }

@@ -5052,7 +5052,7 @@
     "key": null,
     "name": "Central Arkansas Bears",
     "abbr": "CARK",
-    "score": null,
+    "score": 23,
     "winner": null
    },
    "away": {
@@ -5060,13 +5060,13 @@
     "key": "stetson",
     "name": "Stetson Hatters",
     "abbr": "STET",
-    "score": null,
+    "score": 19,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:55 - 1st"
   },
   {
    "game_id": "401922258",
@@ -8287,5 +8287,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-28T20:50:45+00:00"
+ "live_at": "2026-12-29T00:57:42+00:00"
 }

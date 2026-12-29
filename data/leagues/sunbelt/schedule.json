@@ -7824,7 +7824,7 @@
     "key": "james-madison",
     "name": "James Madison Dukes",
     "abbr": "JMU",
-    "score": 31,
+    "score": 79,
     "winner": null
    },
    "away": {
@@ -7832,13 +7832,13 @@
     "key": null,
     "name": "Notre Dame (MD) Gators",
     "abbr": "NDMD",
-    "score": 11,
+    "score": 23,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "10:31 - 1st"
+   "detail": "12:27 - 2nd"
   },
   {
    "game_id": "401930569",
@@ -7869,7 +7869,7 @@
     "key": "south-alabama",
     "name": "South Alabama Jaguars",
     "abbr": "USA",
-    "score": null,
+    "score": 72,
     "winner": null
    },
    "away": {
@@ -7877,13 +7877,13 @@
     "key": null,
     "name": "Mobile Rams",
     "abbr": "MOBL",
-    "score": null,
+    "score": 33,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "13:44 - 2nd"
   },
   {
    "game_id": "401906814",
@@ -7914,7 +7914,7 @@
     "key": null,
     "name": "Oklahoma Sooners",
     "abbr": "OU",
-    "score": null,
+    "score": 10,
     "winner": null
    },
    "away": {
@@ -7922,13 +7922,13 @@
     "key": "ul-monroe",
     "name": "UL Monroe Warhawks",
     "abbr": "ULM",
-    "score": null,
+    "score": 11,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "13:17 - 1st"
   },
   {
    "game_id": "401911957",
@@ -12716,5 +12716,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-29T00:20:44+00:00"
+ "live_at": "2026-12-29T01:15:35+00:00"
 }
