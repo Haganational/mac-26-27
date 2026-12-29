@@ -1,0 +1,140 @@
+{
+ "date": "2026-12-29",
+ "locked_at": "2026-12-29T12:32+00:00",
+ "board": 52,
+ "picks": {
+  "merv": [
+   {
+    "kind": "total",
+    "game": "401909782",
+    "tip": "2026-12-30T01:00Z",
+    "matchup": "New Hampshire Wildcats at Iowa State Cyclones",
+    "side": "under",
+    "line": 135.5,
+    "label": "Under 135.5",
+    "why": "Model has it 9.6 under the total."
+   },
+   {
+    "kind": "side",
+    "game": "401921830",
+    "tip": "2026-12-30T01:00Z",
+    "matchup": "Alcorn State Braves at Vanderbilt Commodores",
+    "side": "home",
+    "team": "Vanderbilt Commodores",
+    "abbr": "VAN",
+    "line": -49.5,
+    "label": "Vanderbilt Commodores -49.5",
+    "why": "Third-stingiest defense on the board: 62.4 allowed a game."
+   }
+  ],
+  "leslie": [
+   {
+    "kind": "total",
+    "game": "401919046",
+    "tip": "2026-12-29T19:00Z",
+    "matchup": "Houston Christian Huskies at Oklahoma State Cowboys",
+    "side": "over",
+    "line": 157.5,
+    "label": "Over 157.5",
+    "why": "Model has it 5.9 over the total."
+   },
+   {
+    "kind": "side",
+    "game": "401917592",
+    "tip": "2026-12-30T02:00Z",
+    "matchup": "Pacific Tigers at Utah State Aggies",
+    "side": "home",
+    "team": "Utah State Aggies",
+    "abbr": "USU",
+    "line": -22.5,
+    "label": "Utah State Aggies -22.5",
+    "why": "Second-highest scoring team on the board: 94.6 a game."
+   }
+  ],
+  "brett": [
+   {
+    "kind": "side",
+    "game": "401906778",
+    "tip": "2026-12-29T23:00Z",
+    "matchup": "Long Island University Sharks at Florida Gators",
+    "side": "away",
+    "team": "Long Island University Sharks",
+    "abbr": "LIU",
+    "line": 42.5,
+    "label": "Long Island University Sharks +42.5",
+    "why": "Model is 10.1 points off the number."
+   },
+   {
+    "kind": "side",
+    "game": "401909758",
+    "tip": "2026-12-30T00:00Z",
+    "matchup": "Mississippi Valley State Delta Devils at Baylor Bears",
+    "side": "away",
+    "team": "Mississippi Valley State Delta Devils",
+    "abbr": "MVSU",
+    "line": 38.5,
+    "label": "Mississippi Valley State Delta Devils +38.5",
+    "why": "Model is 9.4 points off the number."
+   }
+  ],
+  "shark": [
+   {
+    "kind": "side",
+    "game": "401923321",
+    "tip": "2026-12-29T23:30Z",
+    "matchup": "Columbia Lions at UAlbany Great Danes",
+    "side": "home",
+    "team": "UAlbany Great Danes",
+    "abbr": "UALB",
+    "line": 7.5,
+    "label": "UAlbany Great Danes +7.5",
+    "why": "Home dog in the window. I like a building that owes me money."
+   },
+   {
+    "kind": "total",
+    "game": "401923321",
+    "tip": "2026-12-29T23:30Z",
+    "matchup": "Columbia Lions at UAlbany Great Danes",
+    "side": "under",
+    "line": 146.5,
+    "label": "Under 146.5",
+    "why": "A man in a wet trench coat slipped me a napkin with a goat drawn on it. I've seen that goat before. Under. That's all I can say."
+   }
+  ]
+ },
+ "column": {
+  "byline": "shark",
+  "by": "Edwin \u201cThe Shark\u201d Sinclair",
+  "head": "Tops: Brett. Bottoms: Merv.",
+  "paras": [
+   "The sun's up over the boardwalk and so are my associates.",
+   "Top of the night: Brett, 1-1, -0.09 units. Somebody frame it.",
+   "And at the bottom, Merv: 0-2, -2.00 units. Somebody check on them.",
+   "Tarleton State Texans -7.5 went sideways with 47 seconds left on a layup. My associates are looking into it.",
+   "Bad beat for Brett: Mississippi Valley State Delta Devils +37.5 was cashing until Amari Barrett's layup with 1:38 left."
+  ],
+  "lines": [
+   {
+    "key": "merv",
+    "who": "Merv",
+    "text": "Under 135.5. Model has it 9.6 under the total. Nobody's scoring on anybody in my world. Vanderbilt Commodores -49.5. Third-stingiest defense on the board: 62.4 allowed a game. Defense travels."
+   },
+   {
+    "key": "leslie",
+    "who": "Leslie",
+    "text": "Over 157.5. Model has it 5.9 over the total. Turn the scoreboard up, honey. Utah State Aggies -22.5. Second-highest scoring team on the board: 94.6 a game. I want the team that brings the buckets."
+   },
+   {
+    "key": "brett",
+    "who": "Brett",
+    "text": "Long Island University Sharks +42.5. Model is 10.1 points off the number. I don't make the rules. The machine does. Mississippi Valley State Delta Devils +38.5. Model is 9.4 points off the number. I don't make the rules. The machine does."
+   },
+   {
+    "key": "shark",
+    "who": "The Shark",
+    "text": "UAlbany Great Danes +7.5. Home dog in the window. I like a building that owes me money. Under 146.5. A man in a wet trench coat slipped me a napkin with a goat drawn on it. I've seen that goat before. Under. That's all I can say."
+   }
+  ],
+  "close": "Season ledger: Brett leads at 39-31-2, +4.49 units."
+ }
+}
