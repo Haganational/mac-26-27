@@ -5052,7 +5052,7 @@
     "key": null,
     "name": "Central Arkansas Bears",
     "abbr": "CARK",
-    "score": 23,
+    "score": 53,
     "winner": null
    },
    "away": {
@@ -5060,13 +5060,13 @@
     "key": "stetson",
     "name": "Stetson Hatters",
     "abbr": "STET",
-    "score": 19,
+    "score": 46,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "7:55 - 1st"
+   "detail": "14:12 - 2nd"
   },
   {
    "game_id": "401922258",
@@ -5097,7 +5097,7 @@
     "key": null,
     "name": "Tarleton State Texans",
     "abbr": "TAR",
-    "score": null,
+    "score": 33,
     "winner": null
    },
    "away": {
@@ -5105,13 +5105,13 @@
     "key": "west-florida",
     "name": "West Florida Argonauts",
     "abbr": "UWF",
-    "score": null,
+    "score": 38,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401906790",
@@ -8287,5 +8287,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-29T00:57:42+00:00"
+ "live_at": "2026-12-29T01:50:32+00:00"
 }

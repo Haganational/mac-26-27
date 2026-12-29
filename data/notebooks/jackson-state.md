@@ -27,9 +27,9 @@ Brianna Coleman grew up in west Jackson, a few blocks from campus, braiding her 
 
 ## Barometer
 
-**9 of 100, despondent.** Record 2-11 (0-0 in conference), streak L8, last five LLLLL.
+**7 of 100, despondent.** Record 2-12 (0-0 in conference), streak L9, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Brianna editorializes: 86% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Brianna editorializes: 87% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Brianna Coleman grew up in west Jackson, a few blocks from campus, braiding her 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -102,3 +102,5 @@ Brianna Coleman grew up in west Jackson, a few blocks from campus, braiding her 
 - 2026-12-22: L 52-65 at Louisiana Tech Bulldogs. Barometer 9 (despondent). <!-- g:401921040 -->
 - 2026-12-22: Social recap posted (L 52-65 vs Louisiana Tech Bulldogs): https://hardwoodbricks.com/sunbelt/games/401921040.html <!-- post:401921040:recap -->
 - 2026-12-27: Social preview posted: https://hardwoodbricks.com/swac/games/401921041.html <!-- post:401921041:preview -->
+- 2026-12-29: L 49-94 at Ole Miss Rebels. Barometer 7 (despondent). <!-- g:401921041 -->
+- 2026-12-29: Social recap posted (L 49-94 vs Ole Miss Rebels): https://hardwoodbricks.com/swac/games/401921041.html <!-- post:401921041:recap -->

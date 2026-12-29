@@ -27,9 +27,9 @@ Mary Beth Yount runs The Boiling Springs Sentinel out of a back room that smells
 
 ## Barometer
 
-**39 of 100, testy.** Record 4-10 (0-0 in conference), streak L1, last five LLLWL.
+**34 of 100, testy.** Record 4-11 (0-0 in conference), streak L2, last five LLWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Mary editorializes: 67% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Mary editorializes: 70% of stories right now.
 
 ## School and town
 
@@ -67,7 +67,7 @@ Mary Beth Yount runs The Boiling Springs Sentinel out of a back room that smells
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -106,3 +106,5 @@ Mary Beth Yount runs The Boiling Springs Sentinel out of a back room that smells
 - 2026-12-20: L 50-71 at Georgia Bulldogs. Barometer 39 (testy). <!-- g:401906789 -->
 - 2026-12-20: Social recap posted (L 50-71 vs Georgia Bulldogs): https://hardwoodbricks.com/bigsouth/games/401906789.html <!-- post:401906789:recap -->
 - 2026-12-27: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401911400.html <!-- post:401911400:preview -->
+- 2026-12-29: L 60-73 at Kentucky Wildcats. Barometer 34 (testy). <!-- g:401911400 -->
+- 2026-12-29: Social recap posted (L 60-73 vs Kentucky Wildcats): https://hardwoodbricks.com/bigsouth/games/401911400.html <!-- post:401911400:recap -->

@@ -5731,7 +5731,7 @@
     "key": "northern-arizona",
     "name": "Northern Arizona Lumberjacks",
     "abbr": "NAU",
-    "score": 15,
+    "score": 54,
     "winner": null
    },
    "away": {
@@ -5739,13 +5739,13 @@
     "key": null,
     "name": "Benedictine Mesa Redhawks",
     "abbr": "BENU",
-    "score": 15,
+    "score": 35,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "9:02 - 1st"
+   "detail": "11:16 - 2nd"
   },
   {
    "game_id": "401922027",
@@ -5776,7 +5776,7 @@
     "key": "idaho-state",
     "name": "Idaho State Bengals",
     "abbr": "IDST",
-    "score": null,
+    "score": 33,
     "winner": null
    },
    "away": {
@@ -5784,13 +5784,13 @@
     "key": null,
     "name": "Northwest Indian RedHawks",
     "abbr": "NWIC",
-    "score": null,
+    "score": 16,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "9:27 - 1st"
   },
   {
    "game_id": "401913429",
@@ -9961,5 +9961,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-29T01:24:49+00:00"
+ "live_at": "2026-12-29T02:25:07+00:00"
 }
