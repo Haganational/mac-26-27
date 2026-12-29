@@ -1,6 +1,6 @@
 # Capt. Wendell Ashby, The Portland Register
 
-_Portland (WCC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-28._
+_Portland (WCC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-29._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Wendell Ashby piloted cargo ships up the Columbia and the Willamette for twenty-
 
 ## Barometer
 
-**44 of 100, testy.** Record 7-8 (0-0 in conference), streak W1, last five WLLLW.
+**53 of 100, steady.** Record 8-8 (0-0 in conference), streak W2, last five LLLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Capt. editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Capt. editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -72,7 +72,7 @@ Wendell Ashby piloted cargo ships up the Columbia and the Willamette for twenty-
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -112,3 +112,5 @@ Wendell Ashby piloted cargo ships up the Columbia and the Willamette for twenty-
 - 2026-12-22: W 83-75 at Long Beach State Beach. Barometer 44 (testy). <!-- g:401917587 -->
 - 2026-12-23: Social recap posted (W 83-75 vs Long Beach State Beach): https://hardwoodbricks.com/bigwest/games/401917587.html <!-- post:401917587:recap -->
 - 2026-12-27: Social preview posted: https://hardwoodbricks.com/wcc/games/401917590.html <!-- post:401917590:preview -->
+- 2026-12-28: W 119-78 vs Evergreen State Geoducks. Barometer 53 (steady). <!-- g:401917590 -->
+- 2026-12-29: Social recap posted (W 119-78 vs Evergreen State Geoducks): https://hardwoodbricks.com/wcc/games/401917590.html <!-- post:401917590:recap -->

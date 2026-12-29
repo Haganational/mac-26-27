@@ -6497,7 +6497,7 @@
     "key": null,
     "name": "Ole Miss Rebels",
     "abbr": "MISS",
-    "score": null,
+    "score": 38,
     "winner": null
    },
    "away": {
@@ -6505,13 +6505,13 @@
     "key": "jackson-state",
     "name": "Jackson State Tigers",
     "abbr": "JKST",
-    "score": null,
+    "score": 17,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "1:43 - 1st"
   },
   {
    "game_id": "401921138",
@@ -6542,7 +6542,7 @@
     "key": null,
     "name": "Texas Tech Red Raiders",
     "abbr": "TTU",
-    "score": null,
+    "score": 23,
     "winner": null
    },
    "away": {
@@ -6550,13 +6550,13 @@
     "key": "mvsu",
     "name": "Mississippi Valley State Delta Devils",
     "abbr": "MVSU",
-    "score": null,
+    "score": 10,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:58 - 1st"
   },
   {
    "game_id": "401929416",
@@ -10984,5 +10984,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-28T22:34:21+00:00"
+ "live_at": "2026-12-29T00:47:03+00:00"
 }

@@ -1,6 +1,6 @@
 # Monique Tate, The Norfolk Lantern
 
-_Old Dominion (Sun Belt). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-28._
+_Old Dominion (Sun Belt). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-29._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Monique Tate spent eighteen years as a Navy officer and another ten as a harbor 
 
 ## Barometer
 
-**60 of 100, steady.** Record 10-4 (1-1 in conference), streak W2, last five WLLWW.
+**65 of 100, buoyant.** Record 11-4 (1-1 in conference), streak W3, last five LLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Monique editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Monique editorializes: 69% of stories right now.
 
 ## School and town
 
@@ -72,7 +72,7 @@ Monique Tate spent eighteen years as a Navy officer and another ten as a harbor 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -109,3 +109,5 @@ Monique Tate spent eighteen years as a Navy officer and another ten as a harbor 
 - 2026-12-22: W 78-66 vs Apprentice School Builders. Barometer 60 (steady). <!-- g:401929453 -->
 - 2026-12-22: Social recap posted (W 78-66 vs Apprentice School Builders): https://hardwoodbricks.com/sunbelt/games/401929453.html <!-- post:401929453:recap -->
 - 2026-12-27: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911388.html <!-- post:401911388:preview -->
+- 2026-12-28: W 84-83 vs Charleston Southern Buccaneers. Barometer 65 (buoyant). <!-- g:401911388 -->
+- 2026-12-29: Social recap posted (W 84-83 vs Charleston Southern Buccaneers): https://hardwoodbricks.com/sunbelt/games/401911388.html <!-- post:401911388:recap -->

@@ -5555,21 +5555,21 @@
     "key": null,
     "name": "Old Dominion Monarchs",
     "abbr": "ODU",
-    "score": 69,
-    "winner": null
+    "score": 84,
+    "winner": true
    },
    "away": {
     "espn_id": "2127",
     "key": "charleston-southern",
     "name": "Charleston Southern Buccaneers",
     "abbr": "CHSO",
-    "score": 72,
-    "winner": null
+    "score": 83,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "5:08 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401922053",
@@ -5600,8 +5600,8 @@
     "key": "longwood",
     "name": "Longwood Lancers",
     "abbr": "LONG",
-    "score": 101,
-    "winner": null
+    "score": 109,
+    "winner": true
    },
    "away": {
     "espn_id": "2355",
@@ -5609,12 +5609,12 @@
     "name": "Lynchburg Hornets",
     "abbr": "LYBG",
     "score": 49,
-    "winner": null
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "3:54 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911400",
@@ -5645,7 +5645,7 @@
     "key": null,
     "name": "Kentucky Wildcats",
     "abbr": "UK",
-    "score": null,
+    "score": 35,
     "winner": null
    },
    "away": {
@@ -5653,13 +5653,13 @@
     "key": "gardner-webb",
     "name": "Gardner-Webb Runnin' Bulldogs",
     "abbr": "GWEB",
-    "score": null,
+    "score": 25,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:17 - 1st"
   },
   {
    "game_id": "401920421",
@@ -5690,7 +5690,7 @@
     "key": "high-point",
     "name": "High Point Panthers",
     "abbr": "HPU",
-    "score": null,
+    "score": 47,
     "winner": null
    },
    "away": {
@@ -5698,13 +5698,13 @@
     "key": null,
     "name": "Pfeiffer Falcons",
     "abbr": "PFEI",
-    "score": null,
+    "score": 29,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "5:49 - 1st"
   },
   {
    "game_id": "401928350",
@@ -5735,7 +5735,7 @@
     "key": "presbyterian",
     "name": "Presbyterian Blue Hose",
     "abbr": "PRES",
-    "score": null,
+    "score": 28,
     "winner": null
    },
    "away": {
@@ -5743,13 +5743,13 @@
     "key": null,
     "name": "Columbia International Rams",
     "abbr": "CIU",
-    "score": null,
+    "score": 24,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:32 - 1st"
   },
   {
    "game_id": "401922295",
@@ -8832,5 +8832,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-28T23:35:50+00:00"
+ "live_at": "2026-12-29T00:37:46+00:00"
 }

@@ -1,6 +1,6 @@
 # Surfer Sid, The Wilmington Lantern
 
-_UNC Wilmington (CAA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-28._
+_UNC Wilmington (CAA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-29._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Surfer Sid was born on Oahu to a Samoan-Hawaiian family, moved to Wrightsville B
 
 ## Barometer
 
-**87 of 100, giddy.** Record 12-1 (0-0 in conference), streak W8, last five WWWWW.
+**89 of 100, giddy.** Record 13-1 (0-0 in conference), streak W9, last five WWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Surfer editorializes: 83% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Surfer editorializes: 84% of stories right now.
 
 ## School and town
 
@@ -73,7 +73,7 @@ Surfer Sid was born on Oahu to a Samoan-Hawaiian family, moved to Wrightsville B
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 3
+- Social posts on their games: 4
 
 ## Log
 
@@ -110,3 +110,5 @@ Surfer Sid was born on Oahu to a Samoan-Hawaiian family, moved to Wrightsville B
 - 2026-12-19: W 92-64 vs Radford Highlanders. Barometer 87 (giddy). <!-- g:401922058 -->
 - 2026-12-20: Social recap posted (W 92-64 vs Radford Highlanders): https://hardwoodbricks.com/caa/games/401922058.html <!-- post:401922058:recap -->
 - 2026-12-27: Social preview posted: https://hardwoodbricks.com/caa/games/401926866.html <!-- post:401926866:preview -->
+- 2026-12-28: W 101-54 vs Columbia (SC) Fighting Koalas. Barometer 89 (giddy). <!-- g:401926866 -->
+- 2026-12-29: Social recap posted (W 101-54 vs Columbia (SC) Fighting Koalas): https://hardwoodbricks.com/caa/games/401926866.html <!-- post:401926866:recap -->

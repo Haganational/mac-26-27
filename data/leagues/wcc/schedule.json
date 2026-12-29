@@ -6150,21 +6150,21 @@
     "key": "portland",
     "name": "Portland Pilots",
     "abbr": "PORT",
-    "score": 66,
-    "winner": null
+    "score": 119,
+    "winner": true
    },
    "away": {
     "espn_id": "2866",
     "key": null,
     "name": "Evergreen State Geoducks",
     "abbr": "ESC",
-    "score": 44,
-    "winner": null
+    "score": 78,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "16:34 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401913534",
@@ -9798,5 +9798,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-28T23:07:36+00:00"
+ "live_at": "2026-12-29T00:16:27+00:00"
 }
