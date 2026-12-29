@@ -70,7 +70,7 @@ Tessa Quinn edits The Charles Street Spectator and covers the Greyhounds with cr
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -103,3 +103,4 @@ Tessa Quinn edits The Charles Street Spectator and covers the Greyhounds with cr
 - 2026-12-20: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401920420.html <!-- post:401920420:preview -->
 - 2026-12-22: L 66-88 at High Point Panthers. Barometer 35 (testy). <!-- g:401920420 -->
 - 2026-12-22: Social recap posted (L 66-88 vs High Point Panthers): https://hardwoodbricks.com/bigsouth/games/401920420.html <!-- post:401920420:recap -->
+- 2026-12-29: Social preview posted: https://hardwoodbricks.com/patriot/games/401921271.html <!-- post:401921271:preview -->

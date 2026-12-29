@@ -68,7 +68,7 @@ Jess Rademacher edits The Macomb Examiner and will tell you, correctly, that Mac
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 2
+- Social posts on their games: 3
 
 ## Log
 
@@ -111,3 +111,4 @@ Jess Rademacher edits The Macomb Examiner and will tell you, correctly, that Mac
 - 2026-12-20: Social preview posted: https://hardwoodbricks.com/ovc/games/401929051.html <!-- post:401929051:preview -->
 - 2026-12-21: W 112-71 vs East West Phantoms. Barometer 44 (testy). <!-- g:401929051 -->
 - 2026-12-22: Social recap posted (W 112-71 vs East West Phantoms): https://hardwoodbricks.com/ovc/games/401929051.html <!-- post:401929051:recap -->
+- 2026-12-29: Social preview posted: https://hardwoodbricks.com/ovc/games/401929052.html <!-- post:401929052:preview -->

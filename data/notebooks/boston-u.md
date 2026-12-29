@@ -70,7 +70,7 @@ Siobhan Doyle edits The Kenmore Clarion and covers the Terriers with a big heart
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 2
+- Social posts on their games: 3
 
 ## Log
 
@@ -105,3 +105,4 @@ Siobhan Doyle edits The Kenmore Clarion and covers the Terriers with a big heart
 - 2026-12-19: Social preview posted: https://hardwoodbricks.com/americaeast/games/401923404.html <!-- post:401923404:preview -->
 - 2026-12-20: W 84-61 at UMass Lowell River Hawks. Barometer 64 (steady). <!-- g:401923404 -->
 - 2026-12-20: Social recap posted (W 84-61 vs UMass Lowell River Hawks): https://hardwoodbricks.com/americaeast/games/401923404.html <!-- post:401923404:recap -->
+- 2026-12-29: Social preview posted: https://hardwoodbricks.com/patriot/games/401921271.html <!-- post:401921271:preview -->

@@ -65,7 +65,7 @@ Grant Holloway edits The West Point Dispatch and grades every Black Knights game
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 2
+- Social posts on their games: 3
 
 ## Log
 
@@ -103,3 +103,4 @@ Grant Holloway edits The West Point Dispatch and grades every Black Knights game
 - 2026-12-19: Social preview posted: https://hardwoodbricks.com/patriot/games/401912237.html <!-- post:401912237:preview -->
 - 2026-12-20: L 54-85 at Rutgers Scarlet Knights. Barometer 43 (testy). <!-- g:401912237 -->
 - 2026-12-20: Social recap posted (L 54-85 vs Rutgers Scarlet Knights): https://hardwoodbricks.com/patriot/games/401912237.html <!-- post:401912237:recap -->
+- 2026-12-29: Social preview posted: https://hardwoodbricks.com/patriot/games/401921291.html <!-- post:401921291:preview -->
