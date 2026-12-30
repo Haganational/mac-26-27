@@ -71,7 +71,7 @@ Wren Halvorsen grew up fishing the Clark Fork with her father and spent fifteen 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -106,3 +106,4 @@ Wren Halvorsen grew up fishing the Clark Fork with her father and spent fifteen 
 - 2026-12-20: Social preview posted: https://hardwoodbricks.com/bigsky/games/401922036.html <!-- post:401922036:preview -->
 - 2026-12-22: W 97-52 vs Providence (MT) Argonauts. Barometer 52 (steady). <!-- g:401922036 -->
 - 2026-12-22: Social recap posted (W 97-52 vs Providence (MT) Argonauts): https://hardwoodbricks.com/bigsky/games/401922036.html <!-- post:401922036:recap -->
+- 2026-12-30: Social preview posted: https://hardwoodbricks.com/bigsky/games/401913428.html <!-- post:401913428:preview -->

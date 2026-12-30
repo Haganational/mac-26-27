@@ -65,7 +65,7 @@ Gina Mendoza grew up in Anaheim, the daughter of a machinist and a seamstress, a
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -101,3 +101,4 @@ Gina Mendoza grew up in Anaheim, the daughter of a machinist and a seamstress, a
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/bigwest/games/401920295.html <!-- post:401920295:preview -->
 - 2026-12-22: W 108-44 vs Grace (CA) Talons. Barometer 67 (buoyant). <!-- g:401920295 -->
 - 2026-12-22: Social recap posted (W 108-44 vs Grace (CA) Talons): https://hardwoodbricks.com/bigwest/games/401920295.html <!-- post:401920295:recap -->
+- 2026-12-30: Social preview posted: https://hardwoodbricks.com/bigwest/games/401917387.html <!-- post:401917387:preview -->
