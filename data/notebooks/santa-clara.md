@@ -27,9 +27,9 @@ Grant Silva grew up in Santa Clara, the son of a Portuguese-American orchard fam
 
 ## Barometer
 
-**56 of 100, steady.** Record 10-5 (0-0 in conference), streak W2, last five LLLWW.
+**67 of 100, buoyant.** Record 11-5 (0-0 in conference), streak W3, last five LLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Grant editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Grant editorializes: 71% of stories right now.
 
 ## School and town
 
@@ -109,3 +109,4 @@ Grant Silva grew up in Santa Clara, the son of a Portuguese-American orchard fam
 - 2026-12-23: W 100-85 vs (neutral) Oregon State Beavers. Barometer 56 (steady). <!-- g:401917589 -->
 - 2026-12-24: Social recap posted (W 100-85 vs Oregon State Beavers): https://hardwoodbricks.com/pac12/games/401917589.html <!-- post:401917589:recap -->
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/wcc/games/401917593.html <!-- post:401917593:preview -->
+- 2026-12-30: W 139-70 vs Dominican (CA) Penguins. Barometer 67 (buoyant). <!-- g:401917593 -->

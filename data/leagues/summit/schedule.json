@@ -5466,7 +5466,7 @@
     "name": "Kansas State Wildcats",
     "abbr": "KSU",
     "score": 76,
-    "winner": null
+    "winner": true
    },
    "away": {
     "espn_id": "2437",
@@ -5474,12 +5474,12 @@
     "name": "Omaha Mavericks",
     "abbr": "OMA",
     "score": 59,
-    "winner": null
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:29 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401919055",
@@ -5555,21 +5555,21 @@
     "key": null,
     "name": "Iowa Hawkeyes",
     "abbr": "IOWA",
-    "score": 58,
-    "winner": null
+    "score": 72,
+    "winner": true
    },
    "away": {
     "espn_id": "233",
     "key": "south-dakota",
     "name": "South Dakota Coyotes",
     "abbr": "SDAK",
-    "score": 30,
-    "winner": null
+    "score": 45,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "8:24 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911464",
@@ -5600,7 +5600,7 @@
     "key": null,
     "name": "Nevada Wolf Pack",
     "abbr": "NEV",
-    "score": null,
+    "score": 37,
     "winner": null
    },
    "away": {
@@ -5608,13 +5608,13 @@
     "key": "south-dakota-state",
     "name": "South Dakota State Jackrabbits",
     "abbr": "SDST",
-    "score": null,
+    "score": 31,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "0:00 - 1st"
   },
   {
    "game_id": "401921017",
@@ -8302,5 +8302,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-30T03:04:56+00:00"
+ "live_at": "2026-12-30T03:57:54+00:00"
 }

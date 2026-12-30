@@ -5141,21 +5141,21 @@
     "key": null,
     "name": "Auburn Tigers",
     "abbr": "AUB",
-    "score": 102,
-    "winner": null
+    "score": 109,
+    "winner": true
    },
    "away": {
     "espn_id": "2415",
     "key": "morgan-state",
     "name": "Morgan State Bears",
     "abbr": "MORG",
-    "score": 50,
-    "winner": null
+    "score": 56,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "3:51 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401932056",
@@ -7574,5 +7574,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-30T03:15:03+00:00"
+ "live_at": "2026-12-30T04:07:24+00:00"
 }

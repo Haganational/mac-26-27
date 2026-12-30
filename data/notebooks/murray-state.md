@@ -27,9 +27,9 @@ Magnolia Dupree grew up in Murray, spent her teens walking hot horses on a Kentu
 
 ## Barometer
 
-**92 of 100, giddy.** Record 13-1 (2-0 in conference), streak W8, last five WWWWW.
+**93 of 100, giddy.** Record 14-1 (3-0 in conference), streak W9, last five WWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Magnolia editorializes: 86% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Magnolia editorializes: 87% of stories right now.
 
 ## School and town
 
@@ -108,3 +108,4 @@ Magnolia Dupree grew up in Murray, spent her teens walking hot horses on a Kentu
 - 2026-12-19: W 99-72 at Indiana State. Barometer 92 (giddy). <!-- g:401922516 -->
 - 2026-12-20: Social recap posted (W 99-72 vs Indiana State): https://hardwoodbricks.com/mvc/games/401922516.html <!-- post:401922516:recap -->
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/mvc/games/401922523.html <!-- post:401922523:preview -->
+- 2026-12-30: W 102-64 vs UIC. Barometer 93 (giddy). <!-- g:401922523 -->

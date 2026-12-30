@@ -105,3 +105,4 @@ Father Greg Connolly spent years as a high school chaplain and JV coach before p
 - 2026-12-20: Social recap posted (W 122-37 vs Central Penn Knights): https://hardwoodbricks.com/metro/games/401920928.html <!-- post:401920928:recap -->
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/metro/games/401920929.html <!-- post:401920929:preview -->
 - 2026-12-30: W 71-66 vs Marist. Barometer 50 (steady). <!-- g:401920929 -->
+- 2026-12-30: Social recap posted (W 71-66 vs Marist): https://hardwoodbricks.com/metro/games/401920929.html <!-- post:401920929:recap -->

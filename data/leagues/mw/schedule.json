@@ -5490,21 +5490,21 @@
     "key": "grand-canyon",
     "name": "Grand Canyon Lopes",
     "abbr": "GCU",
-    "score": 81,
-    "winner": null
+    "score": 114,
+    "winner": true
    },
    "away": {
     "espn_id": "130183",
     "key": null,
     "name": "Justice Lions",
     "abbr": "JUS",
-    "score": 55,
-    "winner": null
+    "score": 84,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "10:50 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401944365",
@@ -5535,7 +5535,7 @@
     "key": "new-mexico",
     "name": "New Mexico Lobos",
     "abbr": "UNM",
-    "score": 39,
+    "score": 83,
     "winner": null
    },
    "away": {
@@ -5543,13 +5543,13 @@
     "key": null,
     "name": "Northern New Mexico Eagles",
     "abbr": "NNMC",
-    "score": 20,
+    "score": 37,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "6:26 - 1st"
+   "detail": "10:49 - 2nd"
   },
   {
    "game_id": "401929618",
@@ -5580,7 +5580,7 @@
     "key": "utep",
     "name": "UTEP Miners",
     "abbr": "UTEP",
-    "score": 36,
+    "score": 82,
     "winner": null
    },
    "away": {
@@ -5588,13 +5588,13 @@
     "key": null,
     "name": "New Mexico Highlands Cowboys",
     "abbr": "NMHU",
-    "score": 27,
+    "score": 50,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "3:46 - 1st"
+   "detail": "8:08 - 2nd"
   },
   {
    "game_id": "401911344",
@@ -5625,7 +5625,7 @@
     "key": null,
     "name": "Utah Utes",
     "abbr": "UTAH",
-    "score": null,
+    "score": 27,
     "winner": null
    },
    "away": {
@@ -5633,13 +5633,13 @@
     "key": "air-force",
     "name": "Air Force Falcons",
     "abbr": "AF",
-    "score": null,
+    "score": 26,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "8:25 - 1st"
   },
   {
    "game_id": "401911464",
@@ -5670,7 +5670,7 @@
     "key": "nevada",
     "name": "Nevada Wolf Pack",
     "abbr": "NEV",
-    "score": null,
+    "score": 18,
     "winner": null
    },
    "away": {
@@ -5678,13 +5678,13 @@
     "key": null,
     "name": "South Dakota State Jackrabbits",
     "abbr": "SDST",
-    "score": null,
+    "score": 16,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:45 - 1st"
   },
   {
    "game_id": "401911422",
@@ -9330,5 +9330,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-30T02:36:42+00:00"
+ "live_at": "2026-12-30T03:31:18+00:00"
 }
