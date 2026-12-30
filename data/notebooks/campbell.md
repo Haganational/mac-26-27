@@ -67,7 +67,7 @@ Hamza Vance was an undersized high school power forward who became a physical th
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -105,3 +105,4 @@ Hamza Vance was an undersized high school power forward who became a physical th
 - 2026-12-27: Social preview posted: https://hardwoodbricks.com/caa/games/401906799.html <!-- post:401906799:preview -->
 - 2026-12-29: L 67-89 at Mississippi State Bulldogs. Barometer 45 (steady). <!-- g:401906799 -->
 - 2026-12-29: Social recap posted (L 67-89 vs Mississippi State Bulldogs): https://hardwoodbricks.com/caa/games/401906799.html <!-- post:401906799:recap -->
+- 2026-12-30: Social preview posted: https://hardwoodbricks.com/caa/games/401905215.html <!-- post:401905215:preview -->

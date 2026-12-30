@@ -70,7 +70,7 @@ Dominique Vance led the band as a drum major in college and spent years as a mid
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -105,3 +105,4 @@ Dominique Vance led the band as a drum major in college and spent years as a mid
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/american/games/401921164.html <!-- post:401921164:preview -->
 - 2026-12-22: L 70-89 at Charlotte 49ers. Barometer 32 (testy). <!-- g:401921164 -->
 - 2026-12-23: Social recap posted (L 70-89 vs Charlotte 49ers): https://hardwoodbricks.com/american/games/401921164.html <!-- post:401921164:recap -->
+- 2026-12-30: Social preview posted: https://hardwoodbricks.com/caa/games/401905214.html <!-- post:401905214:preview -->
