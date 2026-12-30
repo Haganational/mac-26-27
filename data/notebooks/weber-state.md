@@ -72,7 +72,7 @@ Mitch Ogden spent eighteen years as a tax preparer in Ogden and two weeks of eve
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 2
+- Social posts on their games: 3
 
 ## Log
 
@@ -107,3 +107,4 @@ Mitch Ogden spent eighteen years as a tax preparer in Ogden and two weeks of eve
 - 2026-12-17: Social preview posted: https://hardwoodbricks.com/bigwest/games/401925952.html <!-- post:401925952:preview -->
 - 2026-12-19: L 79-103 at UC Santa Barbara Gauchos. Barometer 35 (testy). <!-- g:401925952 -->
 - 2026-12-19: Social recap posted (L 79-103 vs UC Santa Barbara Gauchos): https://hardwoodbricks.com/bigwest/games/401925952.html <!-- post:401925952:recap -->
+- 2026-12-30: Social preview posted: https://hardwoodbricks.com/bigsky/games/401913430.html <!-- post:401913430:preview -->

@@ -73,7 +73,7 @@ Dale Kinnaird carried mail in Huntington for thirty-three years and knows which 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -113,3 +113,4 @@ Dale Kinnaird carried mail in Huntington for thirty-three years and knows which 
 - 2026-12-22: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401920863.html <!-- post:401920863:preview -->
 - 2026-12-24: W 105-60 vs WVU Tech Golden Bears. Barometer 66 (buoyant). <!-- g:401920863 -->
 - 2026-12-24: Social recap posted (W 105-60 vs WVU Tech Golden Bears): https://hardwoodbricks.com/sunbelt/games/401920863.html <!-- post:401920863:recap -->
+- 2026-12-30: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911962.html <!-- post:401911962:preview -->

@@ -69,7 +69,7 @@ Whitney Sorenson grew up in Provo, the daughter of a dairy farmer and a seamstre
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 3
+- Social posts on their games: 4
 
 ## Log
 
@@ -105,3 +105,4 @@ Whitney Sorenson grew up in Provo, the daughter of a dairy farmer and a seamstre
 - 2026-12-20: Social preview posted: https://hardwoodbricks.com/bigwest/games/401920438.html <!-- post:401920438:preview -->
 - 2026-12-22: W 101-52 vs Justice Lions. Barometer 47 (steady). <!-- g:401920438 -->
 - 2026-12-22: Social recap posted (W 101-52 vs Justice Lions): https://hardwoodbricks.com/bigwest/games/401920438.html <!-- post:401920438:recap -->
+- 2026-12-30: Social preview posted: https://hardwoodbricks.com/bigwest/games/401917390.html <!-- post:401917390:preview -->
