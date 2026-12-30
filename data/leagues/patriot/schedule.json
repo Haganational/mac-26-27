@@ -5909,21 +5909,21 @@
     "key": "navy",
     "name": "Navy Midshipmen",
     "abbr": "NAVY",
-    "score": 36,
-    "winner": null
+    "score": 69,
+    "winner": true
    },
    "away": {
     "espn_id": "322",
     "key": "lafayette",
     "name": "Lafayette Leopards",
     "abbr": "LAF",
-    "score": 32,
-    "winner": null
+    "score": 67,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "18:36 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401924926",
@@ -5950,7 +5950,7 @@
     "key": "lehigh",
     "name": "Lehigh Mountain Hawks",
     "abbr": "LEH",
-    "score": 24,
+    "score": 51,
     "winner": null
    },
    "away": {
@@ -5958,13 +5958,13 @@
     "key": "american-u",
     "name": "American University Eagles",
     "abbr": "AMER",
-    "score": 19,
+    "score": 65,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "6:22 - 1st"
+   "detail": "6:09 - 2nd"
   },
   {
    "game_id": "401920780",
@@ -9527,5 +9527,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-30T22:03:22+00:00"
+ "live_at": "2026-12-30T23:08:46+00:00"
 }

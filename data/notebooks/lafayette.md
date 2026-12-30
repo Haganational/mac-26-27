@@ -27,9 +27,9 @@ Nadia Brooks edits The Easton Register and counts the days until the next Lehigh
 
 ## Barometer
 
-**24 of 100, despondent.** Record 5-9 (0-0 in conference), streak L4, last five WLLLL.
+**21 of 100, despondent.** Record 5-10 (0-1 in conference), streak L5, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Nadia editorializes: 76% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Nadia editorializes: 78% of stories right now.
 
 ## School and town
 
@@ -67,7 +67,7 @@ Nadia Brooks edits The Easton Register and counts the days until the next Lehigh
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -106,3 +106,5 @@ Nadia Brooks edits The Easton Register and counts the days until the next Lehigh
 - 2026-12-22: L 76-100 at Richmond Spiders. Barometer 24 (despondent). <!-- g:401911247 -->
 - 2026-12-22: Social recap posted (L 76-100 vs Richmond Spiders): https://hardwoodbricks.com/a10/games/401911247.html <!-- post:401911247:recap -->
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/patriot/games/401921248.html <!-- post:401921248:preview -->
+- 2026-12-30: L 67-69 at Navy. Barometer 21 (despondent). <!-- g:401921248 -->
+- 2026-12-30: Social recap posted (L 67-69 vs Navy): https://hardwoodbricks.com/patriot/games/401921248.html <!-- post:401921248:recap -->
