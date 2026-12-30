@@ -72,7 +72,7 @@ Rex Stockwell sold used cars on a Stockton lot for twenty-five years, filmed his
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -118,3 +118,4 @@ Rex Stockwell sold used cars on a Stockton lot for twenty-five years, filmed his
 - 2026-12-23: Social recap posted (W 83-75 vs Sacramento State Hornets): https://hardwoodbricks.com/bigwest/games/401917586.html <!-- post:401917586:recap -->
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/pac12/games/401917592.html <!-- post:401917592:preview -->
 - 2026-12-30: L 53-81 at Utah State Aggies. Barometer 49 (steady). <!-- g:401917592 -->
+- 2026-12-30: Social recap posted (L 53-81 vs Utah State Aggies): https://hardwoodbricks.com/pac12/games/401917592.html <!-- post:401917592:recap -->

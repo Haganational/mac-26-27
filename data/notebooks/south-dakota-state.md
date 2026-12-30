@@ -68,7 +68,7 @@ Jace Thorson grew up in Brookings, worked the campus dairy bar through college a
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -111,3 +111,4 @@ Jace Thorson grew up in Brookings, worked the campus dairy bar through college a
 - 2026-12-22: Social recap posted (W 77-76 vs Green Bay Phoenix): https://hardwoodbricks.com/horizon/games/401928810.html <!-- post:401928810:recap -->
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/mw/games/401911464.html <!-- post:401911464:preview -->
 - 2026-12-30: L 64-86 at Nevada Wolf Pack. Barometer 58 (steady). <!-- g:401911464 -->
+- 2026-12-30: Social recap posted (L 64-86 vs Nevada Wolf Pack): https://hardwoodbricks.com/mw/games/401911464.html <!-- post:401911464:recap -->
