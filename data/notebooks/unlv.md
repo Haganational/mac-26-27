@@ -27,9 +27,9 @@ Vanessa Cruz grew up in North Las Vegas, the daughter of a showroom stagehand, a
 
 ## Barometer
 
-**47 of 100, steady.** Record 7-6 (0-0 in conference), streak W1, last five WLLLW.
+**57 of 100, steady.** Record 8-6 (0-0 in conference), streak W2, last five LLLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Vanessa editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Vanessa editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Vanessa Cruz grew up in North Las Vegas, the daughter of a showroom stagehand, a
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -109,3 +109,5 @@ Vanessa Cruz grew up in North Las Vegas, the daughter of a showroom stagehand, a
 - 2026-12-23: W 92-89 vs Cal Poly Mustangs. Barometer 47 (steady). <!-- g:401920127 -->
 - 2026-12-23: Social recap posted (W 92-89 vs Cal Poly Mustangs): https://hardwoodbricks.com/mw/games/401920127.html <!-- post:401920127:recap -->
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/mw/games/401924916.html <!-- post:401924916:preview -->
+- 2026-12-30: W 88-62 vs Westminster (UT) Griffins. Barometer 57 (steady). <!-- g:401924916 -->
+- 2026-12-30: Social recap posted (W 88-62 vs Westminster (UT) Griffins): https://hardwoodbricks.com/mw/games/401924916.html <!-- post:401924916:recap -->

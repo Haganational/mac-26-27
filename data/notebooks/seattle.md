@@ -27,9 +27,9 @@ Jace Harmon spent fifteen years hosting a Seattle morning radio show, talking fa
 
 ## Barometer
 
-**90 of 100, giddy.** Record 11-3 (0-0 in conference), streak W6, last five WWWWW.
+**66 of 100, buoyant.** Record 11-4 (0-0 in conference), streak L1, last five WWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Jace editorializes: 85% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Jace editorializes: 70% of stories right now.
 
 ## School and town
 
@@ -110,3 +110,4 @@ Jace Harmon spent fifteen years hosting a Seattle morning radio show, talking fa
 - 2026-12-23: W 85-71 vs UC Davis Aggies. Barometer 90 (giddy). <!-- g:401911529 -->
 - 2026-12-23: Social recap posted (W 85-71 vs UC Davis Aggies): https://hardwoodbricks.com/mw/games/401911529.html <!-- post:401911529:recap -->
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/wcc/games/401913534.html <!-- post:401913534:preview -->
+- 2026-12-30: L 76-99 at Illinois Fighting Illini. Barometer 66 (buoyant). <!-- g:401913534 -->

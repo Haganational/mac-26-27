@@ -27,9 +27,9 @@ Boone Callahan sang lounge standards at a supper club on Wabash Avenue for ten y
 
 ## Barometer
 
-**19 of 100, despondent.** Record 5-9 (0-2 in conference), streak L5, last five LLLLL.
+**39 of 100, testy.** Record 6-9 (1-2 in conference), streak W1, last five LLLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Boone editorializes: 79% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Boone editorializes: 67% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Boone Callahan sang lounge standards at a supper club on Wabash Avenue for ten y
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 5
 
 ## Log
 
@@ -110,3 +110,4 @@ Boone Callahan sang lounge standards at a supper club on Wabash Avenue for ten y
 - 2026-12-22: L 61-91 at Kansas Jayhawks. Barometer 19 (despondent). <!-- g:401909794 -->
 - 2026-12-23: Social recap posted (L 61-91 vs Kansas Jayhawks): https://hardwoodbricks.com/mvc/games/401909794.html <!-- post:401909794:recap -->
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/mvc/games/401922521.html <!-- post:401922521:preview -->
+- 2026-12-30: W 74-66 vs Drake. Barometer 39 (testy). <!-- g:401922521 -->

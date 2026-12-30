@@ -27,9 +27,9 @@ Father Greg Connolly spent years as a high school chaplain and JV coach before p
 
 ## Barometer
 
-**41 of 100, testy.** Record 4-9 (1-1 in conference), streak W1, last five WLLLW.
+**50 of 100, steady.** Record 5-9 (2-1 in conference), streak W2, last five LLLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Father editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Father editorializes: 60% of stories right now.
 
 ## School and town
 
@@ -104,3 +104,4 @@ Father Greg Connolly spent years as a high school chaplain and JV coach before p
 - 2026-12-20: W 122-37 vs Central Penn Knights. Barometer 41 (testy). <!-- g:401920928 -->
 - 2026-12-20: Social recap posted (W 122-37 vs Central Penn Knights): https://hardwoodbricks.com/metro/games/401920928.html <!-- post:401920928:recap -->
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/metro/games/401920929.html <!-- post:401920929:preview -->
+- 2026-12-30: W 71-66 vs Marist. Barometer 50 (steady). <!-- g:401920929 -->

@@ -27,7 +27,7 @@ Vivian Sterling grew up in Des Moines, threw her first party at nine, and charge
 
 ## Barometer
 
-**54 of 100, steady.** Record 8-6 (2-0 in conference), streak W1, last five LWWLW.
+**46 of 100, steady.** Record 8-7 (2-1 in conference), streak L1, last five WWLWL.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Vivian editorializes: 62% of stories right now.
 
@@ -111,3 +111,4 @@ Vivian Sterling grew up in Des Moines, threw her first party at nine, and charge
 - 2026-12-23: W 79-70 vs Southern Illinois. Barometer 54 (steady). <!-- g:401922519 -->
 - 2026-12-23: Social recap posted (W 79-70 vs Southern Illinois): https://hardwoodbricks.com/mvc/games/401922519.html <!-- post:401922519:recap -->
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/mvc/games/401922521.html <!-- post:401922521:preview -->
+- 2026-12-30: L 66-74 at Indiana State. Barometer 46 (steady). <!-- g:401922521 -->

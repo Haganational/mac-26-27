@@ -7419,21 +7419,21 @@
     "key": null,
     "name": "Minnesota Golden Gophers",
     "abbr": "MINN",
-    "score": 50,
-    "winner": null
+    "score": 91,
+    "winner": true
    },
    "away": {
     "espn_id": "2636",
     "key": "utsa",
     "name": "UTSA Roadrunners",
     "abbr": "UTSA",
-    "score": 31,
-    "winner": null
+    "score": 56,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401927750",
@@ -12362,5 +12362,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-30T01:50:33+00:00"
+ "live_at": "2026-12-30T02:48:49+00:00"
 }

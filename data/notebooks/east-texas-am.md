@@ -27,9 +27,9 @@ Earl Whitlock has lived in Commerce all his life and ran the feed store on the s
 
 ## Barometer
 
-**16 of 100, despondent.** Record 4-9 (0-4 in conference), streak L6, last five LLLLL.
+**12 of 100, despondent.** Record 4-10 (0-4 in conference), streak L7, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Earl editorializes: 81% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Earl editorializes: 84% of stories right now.
 
 ## School and town
 
@@ -106,3 +106,4 @@ Earl Whitlock has lived in Commerce all his life and ran the feed store on the s
 - 2026-12-22: L 69-78 vs McNeese. Barometer 16 (despondent). <!-- g:401920987 -->
 - 2026-12-22: Social recap posted (L 69-78 vs McNeese): https://hardwoodbricks.com/southland/games/401920987.html <!-- post:401920987:recap -->
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/southland/games/401906875.html <!-- post:401906875:preview -->
+- 2026-12-30: L 66-97 at Texas Longhorns. Barometer 12 (despondent). <!-- g:401906875 -->

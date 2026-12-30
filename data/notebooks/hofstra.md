@@ -27,9 +27,9 @@ Sal Rizzuto worked the counter at his family's deli on Long Island for twenty ye
 
 ## Barometer
 
-**36 of 100, testy.** Record 4-9 (0-0 in conference), streak L2, last five LLWLL.
+**46 of 100, steady.** Record 5-9 (0-0 in conference), streak W1, last five LWLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Sal editorializes: 69% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Sal editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -105,3 +105,4 @@ Sal Rizzuto worked the counter at his family's deli on Long Island for twenty ye
 - 2026-12-22: L 68-72 vs Bucknell Bison. Barometer 36 (testy). <!-- g:401924943 -->
 - 2026-12-22: Social recap posted (L 68-72 vs Bucknell Bison): https://hardwoodbricks.com/caa/games/401924943.html <!-- post:401924943:recap -->
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/caa/games/401926831.html <!-- post:401926831:preview -->
+- 2026-12-30: W 103-46 vs Molloy Lions. Barometer 46 (steady). <!-- g:401926831 -->

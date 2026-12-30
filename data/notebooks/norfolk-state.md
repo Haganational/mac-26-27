@@ -69,7 +69,7 @@ Terrence Boyd edits The Norfolk Spectator and reads Spartans games like tides, w
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -118,3 +118,4 @@ Terrence Boyd edits The Norfolk Spectator and reads Spartans games like tides, w
 - 2026-12-23: Social recap posted (L 73-77 vs Drexel Dragons): https://hardwoodbricks.com/caa/games/401925903.html <!-- post:401925903:recap -->
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/meac/games/401906859.html <!-- post:401906859:preview -->
 - 2026-12-30: L 62-80 at Tennessee Volunteers. Barometer 36 (testy). <!-- g:401906859 -->
+- 2026-12-30: Social recap posted (L 62-80 vs Tennessee Volunteers): https://hardwoodbricks.com/meac/games/401906859.html <!-- post:401906859:recap -->

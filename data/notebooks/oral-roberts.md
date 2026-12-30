@@ -27,9 +27,9 @@ Hal Brennan drove a delivery truck along old Route 66 for thirty years and remem
 
 ## Barometer
 
-**54 of 100, steady.** Record 7-6 (0-0 in conference), streak W1, last five LWLLW.
+**45 of 100, steady.** Record 7-7 (0-0 in conference), streak L1, last five WLLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Hal editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Hal editorializes: 63% of stories right now.
 
 ## School and town
 
@@ -109,3 +109,4 @@ Hal Brennan drove a delivery truck along old Route 66 for thirty years and remem
 - 2026-12-23: W 105-57 vs Central Baptist Mustangs. Barometer 54 (steady). <!-- g:401929402 -->
 - 2026-12-23: Social recap posted (W 105-57 vs Central Baptist Mustangs): https://hardwoodbricks.com/summit/games/401929402.html <!-- post:401929402:recap -->
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/summit/games/401919055.html <!-- post:401919055:preview -->
+- 2026-12-30: L 67-78 at TCU Horned Frogs. Barometer 45 (steady). <!-- g:401919055 -->

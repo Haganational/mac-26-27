@@ -27,9 +27,9 @@ Priya Deshmukh spent eight years as a release engineer in Sunnyvale before decid
 
 ## Barometer
 
-**62 of 100, steady.** Record 8-5 (0-0 in conference), streak W1, last five LWWLW.
+**67 of 100, buoyant.** Record 9-5 (0-0 in conference), streak W2, last five WWLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Priya editorializes: 68% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Priya editorializes: 71% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Priya Deshmukh spent eight years as a release engineer in Sunnyvale before decid
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -109,3 +109,5 @@ Priya Deshmukh spent eight years as a release engineer in Sunnyvale before decid
 - 2026-12-23: W 83-67 vs UC San Diego Tritons. Barometer 62 (steady). <!-- g:401911478 -->
 - 2026-12-23: Social recap posted (W 83-67 vs UC San Diego Tritons): https://hardwoodbricks.com/mw/games/401911478.html <!-- post:401911478:recap -->
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/mw/games/401911479.html <!-- post:401911479:preview -->
+- 2026-12-30: W 108-48 vs Lincoln (CA) Oaklanders. Barometer 67 (buoyant). <!-- g:401911479 -->
+- 2026-12-30: Social recap posted (W 108-48 vs Lincoln (CA) Oaklanders): https://hardwoodbricks.com/mw/games/401911479.html <!-- post:401911479:recap -->

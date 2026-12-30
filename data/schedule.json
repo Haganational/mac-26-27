@@ -5251,21 +5251,21 @@
     "key": "ball-state",
     "name": "Ball State Cardinals",
     "abbr": "BALL",
-    "score": 82,
-    "winner": null
+    "score": 117,
+    "winner": true
    },
    "away": {
     "espn_id": "3107",
     "key": null,
     "name": "East West Phantoms",
     "abbr": "EAWE",
-    "score": 36,
-    "winner": null
+    "score": 43,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "11:22 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401928844",
@@ -5296,21 +5296,21 @@
     "key": "miami-oh",
     "name": "Miami (OH) RedHawks",
     "abbr": "M-OH",
-    "score": 82,
-    "winner": null
+    "score": 102,
+    "winner": true
    },
    "away": {
     "espn_id": "2841",
     "key": null,
     "name": "Union Commonwealth (KY) Bulldogs",
     "abbr": "UNKY",
-    "score": 47,
-    "winner": null
+    "score": 61,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "6:24 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401925736",
@@ -9867,5 +9867,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-30T01:28:30+00:00"
+ "live_at": "2026-12-30T02:31:34+00:00"
 }

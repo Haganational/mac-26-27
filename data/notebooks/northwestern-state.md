@@ -27,9 +27,9 @@ Darla LaCour taught history at the high school in Natchitoches for twenty-eight 
 
 ## Barometer
 
-**59 of 100, steady.** Record 6-7 (2-1 in conference), streak W1, last five WLWLW.
+**62 of 100, steady.** Record 7-7 (3-1 in conference), streak W2, last five LWLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Darla editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Darla editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -99,3 +99,4 @@ Darla LaCour taught history at the high school in Natchitoches for twenty-eight 
 - 2026-12-22: W 81-55 vs SE Louisiana. Barometer 59 (steady). <!-- g:401920823 -->
 - 2026-12-22: Social recap posted (W 81-55 vs SE Louisiana): https://hardwoodbricks.com/southland/games/401920823.html <!-- post:401920823:recap -->
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/southland/games/401925082.html <!-- post:401925082:preview -->
+- 2026-12-30: W 74-73 at Stephen F. Austin. Barometer 62 (steady). <!-- g:401925082 -->

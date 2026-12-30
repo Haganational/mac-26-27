@@ -27,9 +27,9 @@ Sean McDonough Jr. hosted pub trivia in Albany so long-windedly that a regular w
 
 ## Barometer
 
-**59 of 100, steady.** Record 10-4 (2-0 in conference), streak L1, last five WWWWL.
+**64 of 100, steady.** Record 11-4 (3-0 in conference), streak W1, last five WWWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Sean editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Sean editorializes: 69% of stories right now.
 
 ## School and town
 
@@ -105,3 +105,4 @@ Sean McDonough Jr. hosted pub trivia in Albany so long-windedly that a regular w
 - 2026-12-20: L 82-102 at Colgate Raiders. Barometer 59 (steady). <!-- g:401920779 -->
 - 2026-12-20: Social recap posted (L 82-102 vs Colgate Raiders): https://hardwoodbricks.com/metro/games/401920779.html <!-- post:401920779:recap -->
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/metro/games/401924767.html <!-- post:401924767:preview -->
+- 2026-12-30: W 79-72 at Fairfield. Barometer 64 (steady). <!-- g:401924767 -->

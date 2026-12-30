@@ -5465,7 +5465,7 @@
     "key": null,
     "name": "Kansas State Wildcats",
     "abbr": "KSU",
-    "score": 36,
+    "score": 76,
     "winner": null
    },
    "away": {
@@ -5473,13 +5473,13 @@
     "key": "omaha",
     "name": "Omaha Mavericks",
     "abbr": "OMA",
-    "score": 33,
+    "score": 59,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "0:29 - 2nd"
   },
   {
    "game_id": "401919055",
@@ -5510,21 +5510,21 @@
     "key": null,
     "name": "TCU Horned Frogs",
     "abbr": "TCU",
-    "score": 41,
-    "winner": null
+    "score": 78,
+    "winner": true
    },
    "away": {
     "espn_id": "198",
     "key": "oral-roberts",
     "name": "Oral Roberts Golden Eagles",
     "abbr": "ORU",
-    "score": 30,
-    "winner": null
+    "score": 67,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920731",
@@ -5555,7 +5555,7 @@
     "key": null,
     "name": "Iowa Hawkeyes",
     "abbr": "IOWA",
-    "score": 27,
+    "score": 58,
     "winner": null
    },
    "away": {
@@ -5563,13 +5563,13 @@
     "key": "south-dakota",
     "name": "South Dakota Coyotes",
     "abbr": "SDAK",
-    "score": 17,
+    "score": 30,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "4:37 - 1st"
+   "detail": "8:24 - 2nd"
   },
   {
    "game_id": "401911464",
@@ -8302,5 +8302,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-30T02:08:57+00:00"
+ "live_at": "2026-12-30T03:04:56+00:00"
 }

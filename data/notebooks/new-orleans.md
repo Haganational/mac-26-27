@@ -27,9 +27,9 @@ Tamika Batiste played trumpet in a high school marching band, taught music in Ge
 
 ## Barometer
 
-**14 of 100, despondent.** Record 3-10 (0-4 in conference), streak L8, last five LLLLL.
+**12 of 100, despondent.** Record 3-11 (0-4 in conference), streak L9, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Tamika editorializes: 82% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Tamika editorializes: 84% of stories right now.
 
 ## School and town
 
@@ -105,3 +105,4 @@ Tamika Batiste played trumpet in a high school marching band, taught music in Ge
 - 2026-12-21: L 62-68 at Incarnate Word. Barometer 14 (despondent). <!-- g:401924996 -->
 - 2026-12-21: Social recap posted (L 62-68 vs Incarnate Word): https://hardwoodbricks.com/southland/games/401924996.html <!-- post:401924996:recap -->
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/southland/games/401909795.html <!-- post:401909795:preview -->
+- 2026-12-30: L 58-93 at Kansas Jayhawks. Barometer 12 (despondent). <!-- g:401909795 -->

@@ -62,7 +62,7 @@ Lorraine Pickett grew up on her family's farm near Itta Bena and teaches high sc
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 8
+- Social posts on their games: 9
 
 ## Log
 
@@ -99,3 +99,4 @@ Lorraine Pickett grew up on her family's farm near Itta Bena and teaches high sc
 - 2026-12-29: L 55-93 at Texas Tech Red Raiders. Barometer 7 (despondent). <!-- g:401921138 -->
 - 2026-12-29: Social recap posted (L 55-93 vs Texas Tech Red Raiders): https://hardwoodbricks.com/swac/games/401921138.html <!-- post:401921138:recap -->
 - 2026-12-30: L 49-112 at Baylor Bears. Barometer 6 (despondent). <!-- g:401909758 -->
+- 2026-12-30: Social recap posted (L 49-112 vs Baylor Bears): https://hardwoodbricks.com/swac/games/401909758.html <!-- post:401909758:recap -->
