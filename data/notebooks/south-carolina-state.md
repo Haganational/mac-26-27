@@ -27,9 +27,9 @@ Janelle Mims edits The Orangeburg Courier and wants the free throw percentage no
 
 ## Barometer
 
-**17 of 100, despondent.** Record 4-10 (0-0 in conference), streak L4, last five WLLLL.
+**12 of 100, despondent.** Record 4-11 (0-0 in conference), streak L5, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Janelle editorializes: 81% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Janelle editorializes: 84% of stories right now.
 
 ## School and town
 
@@ -67,7 +67,7 @@ Janelle Mims edits The Orangeburg Courier and wants the free throw percentage no
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -106,3 +106,5 @@ Janelle Mims edits The Orangeburg Courier and wants the free throw percentage no
 - 2026-12-22: L 64-89 at West Virginia Mountaineers. Barometer 17 (despondent). <!-- g:401921771 -->
 - 2026-12-22: Social recap posted (L 64-89 vs West Virginia Mountaineers): https://hardwoodbricks.com/meac/games/401921771.html <!-- post:401921771:recap -->
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/meac/games/401921824.html <!-- post:401921824:preview -->
+- 2026-12-29: L 63-99 at South Carolina Gamecocks. Barometer 12 (despondent). <!-- g:401921824 -->
+- 2026-12-30: Social recap posted (L 63-99 vs South Carolina Gamecocks): https://hardwoodbricks.com/meac/games/401921824.html <!-- post:401921824:recap -->

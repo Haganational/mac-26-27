@@ -27,7 +27,7 @@ Alicia Grant edits The Dover Register and brings small-state pride and a big per
 
 ## Barometer
 
-**55 of 100, steady.** Record 6-8 (0-0 in conference), streak W1, last five LWWLW.
+**45 of 100, steady.** Record 6-9 (0-0 in conference), streak L1, last five WWLWL.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Alicia editorializes: 63% of stories right now.
 
@@ -70,7 +70,7 @@ Alicia Grant edits The Dover Register and brings small-state pride and a big per
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -109,3 +109,5 @@ Alicia Grant edits The Dover Register and brings small-state pride and a big per
 - 2026-12-19: W 77-68 vs Franklin Pierce Ravens. Barometer 55 (steady). <!-- g:401927344 -->
 - 2026-12-19: Social recap posted (W 77-68 vs Franklin Pierce Ravens): https://hardwoodbricks.com/meac/games/401927344.html <!-- post:401927344:recap -->
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/meac/games/401926137.html <!-- post:401926137:preview -->
+- 2026-12-29: L 51-104 at Rutgers Scarlet Knights. Barometer 45 (steady). <!-- g:401926137 -->
+- 2026-12-30: Social recap posted (L 51-104 vs Rutgers Scarlet Knights): https://hardwoodbricks.com/meac/games/401926137.html <!-- post:401926137:recap -->

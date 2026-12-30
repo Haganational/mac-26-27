@@ -5130,7 +5130,7 @@
     "key": null,
     "name": "Georgia Bulldogs",
     "abbr": "UGA",
-    "score": null,
+    "score": 30,
     "winner": null
    },
    "away": {
@@ -5138,13 +5138,13 @@
     "key": "north-florida",
     "name": "North Florida Ospreys",
     "abbr": "UNF",
-    "score": null,
+    "score": 24,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "5:37 - 1st"
   },
   {
    "game_id": "401922245",
@@ -8274,5 +8274,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-30T00:31:39+00:00"
 }

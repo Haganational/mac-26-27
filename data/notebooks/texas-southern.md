@@ -27,9 +27,9 @@ Simone Okafor grew up in Houston's Third Ward, the daughter of Nigerian-born par
 
 ## Barometer
 
-**30 of 100, testy.** Record 2-11 (0-0 in conference), streak W1, last five LLLLW.
+**41 of 100, testy.** Record 3-11 (0-0 in conference), streak W2, last five LLLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Simone editorializes: 72% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Simone editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Simone Okafor grew up in Houston's Third Ward, the daughter of Nigerian-born par
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -105,3 +105,5 @@ Simone Okafor grew up in Houston's Third Ward, the daughter of Nigerian-born par
 - 2026-12-22: W 83-79 at Rice Owls. Barometer 30 (testy). <!-- g:401921103 -->
 - 2026-12-22: Social recap posted (W 83-79 vs Rice Owls): https://hardwoodbricks.com/american/games/401921103.html <!-- post:401921103:recap -->
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/swac/games/401929416.html <!-- post:401929416:preview -->
+- 2026-12-29: W 89-81 vs Texas A&M-San Antonio Jaguars. Barometer 41 (testy). <!-- g:401929416 -->
+- 2026-12-30: Social recap posted (W 89-81 vs Texas A&M-San Antonio Jaguars): https://hardwoodbricks.com/swac/games/401929416.html <!-- post:401929416:recap -->

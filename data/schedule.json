@@ -5206,7 +5206,7 @@
     "key": "bowling-green",
     "name": "Bowling Green Falcons",
     "abbr": "BGSU",
-    "score": null,
+    "score": 70,
     "winner": null
    },
    "away": {
@@ -5214,13 +5214,13 @@
     "key": null,
     "name": "Aquinas Saints",
     "abbr": "AQUI",
-    "score": null,
+    "score": 39,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "15:36 - 1st"
+   "detail": "12:04 - 2nd"
   },
   {
    "game_id": "401911066",
@@ -5251,7 +5251,7 @@
     "key": "ball-state",
     "name": "Ball State Cardinals",
     "abbr": "BALL",
-    "score": null,
+    "score": 29,
     "winner": null
    },
    "away": {
@@ -5259,13 +5259,13 @@
     "key": null,
     "name": "East West Phantoms",
     "abbr": "EAWE",
-    "score": null,
+    "score": 6,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "10:27 - 1st"
   },
   {
    "game_id": "401928844",
@@ -5296,7 +5296,7 @@
     "key": "miami-oh",
     "name": "Miami (OH) RedHawks",
     "abbr": "M-OH",
-    "score": null,
+    "score": 28,
     "winner": null
    },
    "away": {
@@ -5304,13 +5304,13 @@
     "key": null,
     "name": "Union Commonwealth (KY) Bulldogs",
     "abbr": "UNKY",
-    "score": null,
+    "score": 13,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:35 - 1st"
   },
   {
    "game_id": "401925736",
@@ -9866,5 +9866,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-30T00:29:15+00:00"
 }

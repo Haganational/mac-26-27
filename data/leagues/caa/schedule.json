@@ -7417,7 +7417,7 @@
     "key": "hofstra",
     "name": "Hofstra Pride",
     "abbr": "HOF",
-    "score": null,
+    "score": 47,
     "winner": null
    },
    "away": {
@@ -7425,13 +7425,13 @@
     "key": null,
     "name": "Molloy Lions",
     "abbr": "MLLY",
-    "score": null,
+    "score": 20,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401926829",
@@ -12084,5 +12084,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-30T00:57:11+00:00"
 }

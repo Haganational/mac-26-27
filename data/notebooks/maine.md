@@ -27,9 +27,9 @@ Hollis Grant plowed roads for the state and ran a hardware store in Old Town, an
 
 ## Barometer
 
-**24 of 100, despondent.** Record 5-10 (0-0 in conference), streak L4, last five WLLLL.
+**17 of 100, despondent.** Record 5-11 (0-0 in conference), streak L5, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Hollis editorializes: 76% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Hollis editorializes: 81% of stories right now.
 
 ## School and town
 
@@ -106,3 +106,4 @@ Hollis Grant plowed roads for the state and ran a hardware store in Old Town, an
 - 2026-12-21: L 56-72 vs Merrimack Warriors. Barometer 24 (despondent). <!-- g:401923310 -->
 - 2026-12-21: Social recap posted (L 56-72 vs Merrimack Warriors): https://hardwoodbricks.com/metro/games/401923310.html <!-- post:401923310:recap -->
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/ivy/games/401911318.html <!-- post:401911318:preview -->
+- 2026-12-29: L 46-62 at Brown Bears. Barometer 17 (despondent). <!-- g:401911318 -->

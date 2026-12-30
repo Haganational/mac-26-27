@@ -5400,7 +5400,7 @@
     "key": "unlv",
     "name": "UNLV Rebels",
     "abbr": "UNLV",
-    "score": null,
+    "score": 28,
     "winner": null
    },
    "away": {
@@ -5408,13 +5408,13 @@
     "key": null,
     "name": "Westminster (UT) Griffins",
     "abbr": "WUUT",
-    "score": null,
+    "score": 23,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "5:23 - 1st"
   },
   {
    "game_id": "401911479",
@@ -5445,7 +5445,7 @@
     "key": "san-jose-state",
     "name": "San Jos\u00e9 State Spartans",
     "abbr": "SJSU",
-    "score": null,
+    "score": 0,
     "winner": null
    },
    "away": {
@@ -5453,13 +5453,13 @@
     "key": null,
     "name": "Lincoln (CA) Oaklanders",
     "abbr": "LNCA",
-    "score": null,
+    "score": 0,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "19:37 - 1st"
   },
   {
    "game_id": "401911355",
@@ -9329,5 +9329,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-30T00:35:09+00:00"
 }

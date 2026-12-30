@@ -27,9 +27,9 @@ Victor Lam edits The Brooklyn Compass and narrates LIU basketball like a transit
 
 ## Barometer
 
-**27 of 100, despondent.** Record 2-12 (0-0 in conference), streak L2, last five LLWLL.
+**21 of 100, despondent.** Record 2-13 (0-0 in conference), streak L3, last five LWLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Victor editorializes: 74% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Victor editorializes: 78% of stories right now.
 
 ## School and town
 
@@ -62,7 +62,7 @@ Victor Lam edits The Brooklyn Compass and narrates LIU basketball like a transit
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -99,3 +99,5 @@ Victor Lam edits The Brooklyn Compass and narrates LIU basketball like a transit
 - 2026-12-22: L 49-86 at San Diego State Aztecs. Barometer 27 (despondent). <!-- g:401919814 -->
 - 2026-12-23: Social recap posted (L 49-86 vs San Diego State Aztecs): https://hardwoodbricks.com/pac12/games/401919814.html <!-- post:401919814:recap -->
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/nec/games/401906778.html <!-- post:401906778:preview -->
+- 2026-12-29: L 48-77 at Florida Gators. Barometer 21 (despondent). <!-- g:401906778 -->
+- 2026-12-30: Social recap posted (L 48-77 vs Florida Gators): https://hardwoodbricks.com/nec/games/401906778.html <!-- post:401906778:recap -->
