@@ -1,0 +1,141 @@
+{
+ "date": "2026-12-30",
+ "locked_at": "2026-12-30T12:32+00:00",
+ "board": 34,
+ "picks": {
+  "merv": [
+   {
+    "kind": "total",
+    "game": "401911563",
+    "tip": "2026-12-31T02:00Z",
+    "matchup": "Lindenwood Lions at SIU Edwardsville Cougars",
+    "side": "under",
+    "line": 138.0,
+    "label": "Under 138",
+    "why": "Model has it 6.5 under the total."
+   },
+   {
+    "kind": "side",
+    "game": "401927335",
+    "tip": "2026-12-31T01:00Z",
+    "matchup": "George Washington Revolutionaries at Loyola Chicago Ramblers",
+    "side": "away",
+    "team": "George Washington Revolutionaries",
+    "abbr": "GW",
+    "line": -3.5,
+    "label": "George Washington Revolutionaries -3.5",
+    "why": "Third-stingiest defense on the board: 63.0 allowed a game."
+   }
+  ],
+  "leslie": [
+   {
+    "kind": "total",
+    "game": "401911838",
+    "tip": "2026-12-30T23:00Z",
+    "matchup": "Tennessee Tech Golden Eagles at Wofford Terriers",
+    "side": "over",
+    "line": 174.0,
+    "label": "Over 174",
+    "why": "Model has it 4.9 over the total."
+   },
+   {
+    "kind": "side",
+    "game": "401927339",
+    "tip": "2026-12-31T00:00Z",
+    "matchup": "Saint Louis Billikens at Fordham Rams",
+    "side": "away",
+    "team": "Saint Louis Billikens",
+    "abbr": "SLU",
+    "line": -5.5,
+    "label": "Saint Louis Billikens -5.5",
+    "why": "Second-highest scoring team on the board: 89.4 a game."
+   }
+  ],
+  "brett": [
+   {
+    "kind": "side",
+    "game": "401927334",
+    "tip": "2026-12-31T00:00Z",
+    "matchup": "Davidson Wildcats at Duquesne Dukes",
+    "side": "away",
+    "team": "Davidson Wildcats",
+    "abbr": "DAV",
+    "line": -3.0,
+    "label": "Davidson Wildcats -3",
+    "why": "Model is 4.8 points off the number."
+   },
+   {
+    "kind": "side",
+    "game": "401921291",
+    "tip": "2026-12-30T19:00Z",
+    "matchup": "Army Black Knights at Holy Cross Crusaders",
+    "side": "home",
+    "team": "Holy Cross Crusaders",
+    "abbr": "HC",
+    "line": 3.5,
+    "label": "Holy Cross Crusaders +3.5",
+    "why": "Model is 4.4 points off the number."
+   }
+  ],
+  "shark": [
+   {
+    "kind": "side",
+    "game": "401911836",
+    "tip": "2026-12-30T23:00Z",
+    "matchup": "Furman Paladins at VMI Keydets",
+    "side": "home",
+    "team": "VMI Keydets",
+    "abbr": "VMI",
+    "line": 7.0,
+    "label": "VMI Keydets +7",
+    "why": "Home dog in the window. I like a building that owes me money."
+   },
+   {
+    "kind": "total",
+    "game": "401911836",
+    "tip": "2026-12-30T23:00Z",
+    "matchup": "Furman Paladins at VMI Keydets",
+    "side": "over",
+    "line": 154.0,
+    "label": "Over 154",
+    "why": "The organ player at the ice rink hasn't missed a note in nine years. Tonight he's out sick. Over. Don't ask."
+   }
+  ]
+ },
+ "column": {
+  "byline": "merv",
+  "by": "Merv Crutch",
+  "head": "Tops: Brett. Bottoms: Merv.",
+  "paras": [
+   "They put me in the Hall of Fame for knowing when to shut up and take the under.",
+   "Brett took the top of the board last night at 1-1, -0.09 units.",
+   "Merv brought up the rear at 0-2, -2.00 units. It happens. It happens to Merv a lot.",
+   "Yes, that was me at the bottom. We move.",
+   "The Shark had Under 146.5 in the bag until with 51 seconds left. Then Josh Pratt hit a three-pointer.",
+   "My Under 135.5 died with 1:26 left on a jumper. Sixty-one years and it still stings."
+  ],
+  "lines": [
+   {
+    "key": "merv",
+    "who": "Merv",
+    "text": "Under 138. Model has it 6.5 under the total. Nobody's scoring on anybody in my world. George Washington Revolutionaries -3.5. Third-stingiest defense on the board: 63.0 allowed a game. I've seen that team guard a man into retirement."
+   },
+   {
+    "key": "leslie",
+    "who": "Leslie",
+    "text": "Over 174. Model has it 4.9 over the total. Turn the scoreboard up, honey. Saint Louis Billikens -5.5. Second-highest scoring team on the board: 89.4 a game. I want the team that brings the buckets."
+   },
+   {
+    "key": "brett",
+    "who": "Brett",
+    "text": "Davidson Wildcats -3. Model is 4.8 points off the number. The spreadsheet has spoken. Holy Cross Crusaders +3.5. Model is 4.4 points off the number. Big number, big hair, big night."
+   },
+   {
+    "key": "shark",
+    "who": "The Shark",
+    "text": "VMI Keydets +7. Home dog in the window. I like a building that owes me money. Over 154. The organ player at the ice rink hasn't missed a note in nine years. Tonight he's out sick. Over. Don't ask."
+   }
+  ],
+  "close": "Season ledger: Brett leads at 40-32-2, +4.40 units."
+ }
+}
