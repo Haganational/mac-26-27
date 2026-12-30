@@ -4818,21 +4818,21 @@
     "key": null,
     "name": "San Francisco Dons",
     "abbr": "SF",
-    "score": 70,
-    "winner": null
+    "score": 77,
+    "winner": true
    },
    "away": {
     "espn_id": "43",
     "key": "yale",
     "name": "Yale Bulldogs",
     "abbr": "YALE",
-    "score": 56,
-    "winner": null
+    "score": 61,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "2:35 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401924709",
@@ -7315,5 +7315,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-30T04:56:12+00:00"
+ "live_at": "2026-12-30T06:06:36+00:00"
 }

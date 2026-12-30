@@ -27,9 +27,9 @@ Carlos Varga grew up in Chula Vista and spent twenty-five years as an interpreti
 
 ## Barometer
 
-**79 of 100, buoyant.** Record 10-2 (0-0 in conference), streak W4, last five LWWWW.
+**63 of 100, steady.** Record 10-3 (0-0 in conference), streak L1, last five WWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Carlos editorializes: 78% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Carlos editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -105,3 +105,4 @@ Carlos Varga grew up in Chula Vista and spent twenty-five years as an interpreti
 - 2026-12-22: W 86-49 vs Long Island University Sharks. Barometer 79 (buoyant). <!-- g:401919814 -->
 - 2026-12-23: Social recap posted (W 86-49 vs Long Island University Sharks): https://hardwoodbricks.com/pac12/games/401919814.html <!-- post:401919814:recap -->
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/pac12/games/401926140.html <!-- post:401926140:preview -->
+- 2026-12-30: L 84-85 at UCLA Bruins. Barometer 63 (steady). <!-- g:401926140 -->

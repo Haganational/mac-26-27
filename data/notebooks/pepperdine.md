@@ -27,9 +27,9 @@ Brody Haskins was a Malibu lifeguard for twenty summers and taught surf lessons 
 
 ## Barometer
 
-**86 of 100, giddy.** Record 11-4 (0-0 in conference), streak W5, last five WWWWW.
+**65 of 100, buoyant.** Record 11-5 (0-1 in conference), streak L1, last five WWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Brody editorializes: 82% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Brody editorializes: 69% of stories right now.
 
 ## School and town
 
@@ -114,3 +114,4 @@ Brody Haskins was a Malibu lifeguard for twenty summers and taught surf lessons 
 - 2026-12-22: W 88-63 vs Quinnipiac Bobcats. Barometer 86 (giddy). <!-- g:401924863 -->
 - 2026-12-22: Social recap posted (W 88-63 vs Quinnipiac Bobcats): https://hardwoodbricks.com/metro/games/401924863.html <!-- post:401924863:recap -->
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/wcc/games/401917594.html <!-- post:401917594:preview -->
+- 2026-12-30: L 77-80 at LMU. Barometer 65 (buoyant). <!-- g:401917594 -->

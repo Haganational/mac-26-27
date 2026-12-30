@@ -27,9 +27,9 @@ Col. Hank Sterling spent thirty years in uniform, most of them fixing schedules 
 
 ## Barometer
 
-**63 of 100, steady.** Record 8-5 (0-0 in conference), streak W2, last five LWLWW.
+**68 of 100, buoyant.** Record 9-5 (0-0 in conference), streak W3, last five WLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Col. editorializes: 68% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Col. editorializes: 71% of stories right now.
 
 ## School and town
 
@@ -108,3 +108,4 @@ Col. Hank Sterling spent thirty years in uniform, most of them fixing schedules 
 - 2026-12-21: W 111-95 vs Eastern Kentucky Colonels. Barometer 63 (steady). <!-- g:401911343 -->
 - 2026-12-21: Social recap posted (W 111-95 vs Eastern Kentucky Colonels): https://hardwoodbricks.com/mw/games/401911343.html <!-- post:401911343:recap -->
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/mw/games/401911344.html <!-- post:401911344:preview -->
+- 2026-12-30: W 98-95 at Utah Utes. Barometer 68 (buoyant). <!-- g:401911344 -->

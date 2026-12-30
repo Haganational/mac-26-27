@@ -70,7 +70,7 @@ Benjamin Quill spent years as a historical reenactor and tour guide in Old City,
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -112,3 +112,4 @@ Benjamin Quill spent years as a historical reenactor and tour guide in Old City,
 - 2026-12-23: Social recap posted (W 73-57 vs American University Eagles): https://hardwoodbricks.com/ivy/games/401912219.html <!-- post:401912219:recap -->
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/ivy/games/401921190.html <!-- post:401921190:preview -->
 - 2026-12-30: L 65-110 at Michigan State Spartans. Barometer 63 (steady). <!-- g:401921190 -->
+- 2026-12-30: Social recap posted (L 65-110 vs Michigan State Spartans): https://hardwoodbricks.com/ivy/games/401921190.html <!-- post:401921190:recap -->

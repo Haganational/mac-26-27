@@ -27,9 +27,9 @@ Lance Montgomery spent ten years as the warm-up comic for television game shows 
 
 ## Barometer
 
-**43 of 100, testy.** Record 7-8 (0-0 in conference), streak W1, last five WLLLW.
+**49 of 100, steady.** Record 8-8 (1-0 in conference), streak W2, last five LLLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Lance editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Lance editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -113,3 +113,4 @@ Lance Montgomery spent ten years as the warm-up comic for television game shows 
 - 2026-12-22: W 71-67 vs Wyoming Cowboys. Barometer 43 (testy). <!-- g:401917588 -->
 - 2026-12-23: Social recap posted (W 71-67 vs Wyoming Cowboys): https://hardwoodbricks.com/mw/games/401917588.html <!-- post:401917588:recap -->
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/wcc/games/401917594.html <!-- post:401917594:preview -->
+- 2026-12-30: W 80-77 vs Pepperdine. Barometer 49 (steady). <!-- g:401917594 -->
