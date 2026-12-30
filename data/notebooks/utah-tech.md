@@ -72,7 +72,7 @@ Kenzie Larsen grew up in St. George watching the college move up a level at a ti
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -110,3 +110,4 @@ Kenzie Larsen grew up in St. George watching the college move up a level at a ti
 - 2026-12-19: Social preview posted: https://hardwoodbricks.com/bigwest/games/401920163.html <!-- post:401920163:preview -->
 - 2026-12-20: L 74-96 at Cal State Fullerton Titans. Barometer 57 (steady). <!-- g:401920163 -->
 - 2026-12-21: Social recap posted (L 74-96 vs Cal State Fullerton Titans): https://hardwoodbricks.com/bigwest/games/401920163.html <!-- post:401920163:recap -->
+- 2026-12-30: Social preview posted: https://hardwoodbricks.com/bigsky/games/401913427.html <!-- post:401913427:preview -->

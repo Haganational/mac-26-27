@@ -69,7 +69,7 @@ Vivian Earl edits The North Nashville Beacon and treats a Tigers win like homeco
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 2
+- Social posts on their games: 3
 
 ## Log
 
@@ -98,3 +98,4 @@ Vivian Earl edits The North Nashville Beacon and treats a Tigers win like homeco
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/ovc/games/401920768.html <!-- post:401920768:preview -->
 - 2026-12-19: W 81-63 vs Alabama A&M Bulldogs. Barometer 81 (giddy). <!-- g:401920768 -->
 - 2026-12-20: Social recap posted (W 81-63 vs Alabama A&M Bulldogs): https://hardwoodbricks.com/ovc/games/401920768.html <!-- post:401920768:recap -->
+- 2026-12-30: Social preview posted: https://hardwoodbricks.com/ovc/games/401911711.html <!-- post:401911711:preview -->
