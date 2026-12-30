@@ -5814,20 +5814,20 @@
     "name": "Holy Cross Crusaders",
     "abbr": "HC",
     "score": 56,
-    "winner": null
+    "winner": false
    },
    "away": {
     "espn_id": "349",
     "key": "army",
     "name": "Army Black Knights",
     "abbr": "ARMY",
-    "score": 73,
-    "winner": null
+    "score": 75,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:40 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401921271",
@@ -5860,20 +5860,20 @@
     "name": "Loyola Maryland Greyhounds",
     "abbr": "L-MD",
     "score": 70,
-    "winner": null
+    "winner": false
    },
    "away": {
     "espn_id": "104",
     "key": "boston-u",
     "name": "Boston University Terriers",
     "abbr": "BU",
-    "score": 74,
-    "winner": null
+    "score": 77,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:46 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401921248",
@@ -5909,7 +5909,7 @@
     "key": "navy",
     "name": "Navy Midshipmen",
     "abbr": "NAVY",
-    "score": null,
+    "score": 36,
     "winner": null
    },
    "away": {
@@ -5917,13 +5917,13 @@
     "key": "lafayette",
     "name": "Lafayette Leopards",
     "abbr": "LAF",
-    "score": null,
+    "score": 32,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "18:36 - 2nd"
   },
   {
    "game_id": "401924926",
@@ -5950,7 +5950,7 @@
     "key": "lehigh",
     "name": "Lehigh Mountain Hawks",
     "abbr": "LEH",
-    "score": null,
+    "score": 24,
     "winner": null
    },
    "away": {
@@ -5958,13 +5958,13 @@
     "key": "american-u",
     "name": "American University Eagles",
     "abbr": "AMER",
-    "score": null,
+    "score": 19,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "6:22 - 1st"
   },
   {
    "game_id": "401920780",
@@ -9527,5 +9527,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-30T20:54:17+00:00"
+ "live_at": "2026-12-30T22:03:22+00:00"
 }

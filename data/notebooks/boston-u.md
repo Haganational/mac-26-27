@@ -27,9 +27,9 @@ Siobhan Doyle edits The Kenmore Clarion and covers the Terriers with a big heart
 
 ## Barometer
 
-**64 of 100, steady.** Record 9-4 (0-0 in conference), streak W2, last five LWLWW.
+**70 of 100, buoyant.** Record 10-4 (1-0 in conference), streak W3, last five WLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Siobhan editorializes: 69% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Siobhan editorializes: 72% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Siobhan Doyle edits The Kenmore Clarion and covers the Terriers with a big heart
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 3
+- Social posts on their games: 4
 
 ## Log
 
@@ -106,3 +106,5 @@ Siobhan Doyle edits The Kenmore Clarion and covers the Terriers with a big heart
 - 2026-12-20: W 84-61 at UMass Lowell River Hawks. Barometer 64 (steady). <!-- g:401923404 -->
 - 2026-12-20: Social recap posted (W 84-61 vs UMass Lowell River Hawks): https://hardwoodbricks.com/americaeast/games/401923404.html <!-- post:401923404:recap -->
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/patriot/games/401921271.html <!-- post:401921271:preview -->
+- 2026-12-30: W 77-70 at Loyola Maryland. Barometer 70 (buoyant). <!-- g:401921271 -->
+- 2026-12-30: Social recap posted (W 77-70 vs Loyola Maryland): https://hardwoodbricks.com/patriot/games/401921271.html <!-- post:401921271:recap -->

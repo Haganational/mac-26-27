@@ -27,9 +27,9 @@ Grant Holloway edits The West Point Dispatch and grades every Black Knights game
 
 ## Barometer
 
-**43 of 100, testy.** Record 6-8 (0-0 in conference), streak L2, last five LWWLL.
+**53 of 100, steady.** Record 7-8 (1-0 in conference), streak W1, last five WWLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Grant editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Grant editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -65,7 +65,7 @@ Grant Holloway edits The West Point Dispatch and grades every Black Knights game
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 3
+- Social posts on their games: 4
 
 ## Log
 
@@ -104,3 +104,5 @@ Grant Holloway edits The West Point Dispatch and grades every Black Knights game
 - 2026-12-20: L 54-85 at Rutgers Scarlet Knights. Barometer 43 (testy). <!-- g:401912237 -->
 - 2026-12-20: Social recap posted (L 54-85 vs Rutgers Scarlet Knights): https://hardwoodbricks.com/patriot/games/401912237.html <!-- post:401912237:recap -->
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/patriot/games/401921291.html <!-- post:401921291:preview -->
+- 2026-12-30: W 75-56 at Holy Cross. Barometer 53 (steady). <!-- g:401921291 -->
+- 2026-12-30: Social recap posted (W 75-56 vs Holy Cross): https://hardwoodbricks.com/patriot/games/401921291.html <!-- post:401921291:recap -->

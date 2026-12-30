@@ -7464,21 +7464,21 @@
     "key": "rice",
     "name": "Rice Owls",
     "abbr": "RICE",
-    "score": 41,
-    "winner": null
+    "score": 60,
+    "winner": true
    },
    "away": {
     "espn_id": "218",
     "key": "temple",
     "name": "Temple Owls",
     "abbr": "TEM",
-    "score": 46,
-    "winner": null
+    "score": 59,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "11:08 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401927748",
@@ -12362,5 +12362,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-30T20:28:03+00:00"
+ "live_at": "2026-12-30T21:33:14+00:00"
 }

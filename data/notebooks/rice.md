@@ -27,9 +27,9 @@ Eleanor Pryce taught AP English in Houston for eighteen years and never once gav
 
 ## Barometer
 
-**54 of 100, steady.** Record 9-5 (0-0 in conference), streak L2, last five WWWLL.
+**58 of 100, steady.** Record 10-5 (1-0 in conference), streak W1, last five WWLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Eleanor editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Eleanor editorializes: 65% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Eleanor Pryce taught AP English in Houston for eighteen years and never once gav
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -108,3 +108,5 @@ Eleanor Pryce taught AP English in Houston for eighteen years and never once gav
 - 2026-12-22: L 79-83 vs Texas Southern Tigers. Barometer 54 (steady). <!-- g:401921103 -->
 - 2026-12-22: Social recap posted (L 79-83 vs Texas Southern Tigers): https://hardwoodbricks.com/american/games/401921103.html <!-- post:401921103:recap -->
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/american/games/401927750.html <!-- post:401927750:preview -->
+- 2026-12-30: W 60-59 vs Temple. Barometer 58 (steady). <!-- g:401927750 -->
+- 2026-12-30: Social recap posted (W 60-59 vs Temple): https://hardwoodbricks.com/american/games/401927750.html <!-- post:401927750:recap -->
