@@ -5669,7 +5669,7 @@
     "key": "binghamton",
     "name": "Binghamton Bearcats",
     "abbr": "BING",
-    "score": null,
+    "score": 43,
     "winner": null
    },
    "away": {
@@ -5677,13 +5677,13 @@
     "key": null,
     "name": "Marywood Pacers",
     "abbr": "MWD",
-    "score": null,
+    "score": 35,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "17:16 - 2nd"
   },
   {
    "game_id": "401911318",
@@ -5714,7 +5714,7 @@
     "key": null,
     "name": "Brown Bears",
     "abbr": "BRWN",
-    "score": null,
+    "score": 31,
     "winner": null
    },
    "away": {
@@ -5722,13 +5722,13 @@
     "key": "maine",
     "name": "Maine Black Bears",
     "abbr": "ME",
-    "score": null,
+    "score": 25,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "16:28 - 2nd"
   },
   {
    "game_id": "401921092",
@@ -5759,7 +5759,7 @@
     "key": "umbc",
     "name": "UMBC Retrievers",
     "abbr": "UMBC",
-    "score": null,
+    "score": 39,
     "winner": null
    },
    "away": {
@@ -5767,13 +5767,13 @@
     "key": null,
     "name": "Coppin State Eagles",
     "abbr": "COPP",
-    "score": null,
+    "score": 44,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "13:56 - 2nd"
   },
   {
    "game_id": "401923321",
@@ -5804,7 +5804,7 @@
     "key": "ualbany",
     "name": "UAlbany Great Danes",
     "abbr": "UALB",
-    "score": null,
+    "score": 35,
     "winner": null
    },
    "away": {
@@ -5812,13 +5812,13 @@
     "key": null,
     "name": "Columbia Lions",
     "abbr": "COLU",
-    "score": null,
+    "score": 31,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:59 - 1st"
   },
   {
    "game_id": "401920700",
@@ -5849,7 +5849,7 @@
     "key": "vermont",
     "name": "Vermont Catamounts",
     "abbr": "UVM",
-    "score": null,
+    "score": 15,
     "winner": null
    },
    "away": {
@@ -5857,13 +5857,13 @@
     "key": null,
     "name": "Western New England Golden Bears",
     "abbr": "WNE",
-    "score": null,
+    "score": 2,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:19 - 1st"
   },
   {
    "game_id": "401909782",
@@ -8881,5 +8881,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-29T21:38:18+00:00"
+ "live_at": "2026-12-30T00:11:24+00:00"
 }

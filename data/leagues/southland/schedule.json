@@ -5735,7 +5735,7 @@
     "key": "nicholls",
     "name": "Nicholls Colonels",
     "abbr": "NICH",
-    "score": null,
+    "score": 40,
     "winner": null
    },
    "away": {
@@ -5743,13 +5743,13 @@
     "key": null,
     "name": "College of Biblical Studies Ambassadors",
     "abbr": "CBS",
-    "score": null,
+    "score": 34,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "5:04 - 1st"
   },
   {
    "game_id": "401925082",
@@ -10425,5 +10425,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-29T21:27:18+00:00"
+ "live_at": "2026-12-30T00:01:04+00:00"
 }

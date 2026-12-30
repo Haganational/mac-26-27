@@ -4961,7 +4961,7 @@
     "key": null,
     "name": "South Carolina Gamecocks",
     "abbr": "SC",
-    "score": 0,
+    "score": 56,
     "winner": null
    },
    "away": {
@@ -4969,13 +4969,13 @@
     "key": "south-carolina-state",
     "name": "South Carolina State Bulldogs",
     "abbr": "SCST",
-    "score": 0,
+    "score": 34,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "19:58 - 1st"
+   "detail": "17:08 - 2nd"
   },
   {
    "game_id": "401926137",
@@ -5006,7 +5006,7 @@
     "key": null,
     "name": "Rutgers Scarlet Knights",
     "abbr": "RUTG",
-    "score": null,
+    "score": 73,
     "winner": null
    },
    "away": {
@@ -5014,13 +5014,13 @@
     "key": "delaware-state",
     "name": "Delaware State Hornets",
     "abbr": "DSU",
-    "score": null,
+    "score": 32,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:57 - 2nd"
   },
   {
    "game_id": "401921092",
@@ -5051,7 +5051,7 @@
     "key": null,
     "name": "UMBC Retrievers",
     "abbr": "UMBC",
-    "score": null,
+    "score": 42,
     "winner": null
    },
    "away": {
@@ -5059,13 +5059,13 @@
     "key": "coppin-state",
     "name": "Coppin State Eagles",
     "abbr": "COPP",
-    "score": null,
+    "score": 49,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:43 - 2nd"
   },
   {
    "game_id": "401906859",
@@ -5096,7 +5096,7 @@
     "key": null,
     "name": "Tennessee Volunteers",
     "abbr": "TENN",
-    "score": null,
+    "score": 13,
     "winner": null
    },
    "away": {
@@ -5104,13 +5104,13 @@
     "key": "norfolk-state",
     "name": "Norfolk State Spartans",
     "abbr": "NORF",
-    "score": null,
+    "score": 18,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "13:32 - 1st"
   },
   {
    "game_id": "401920805",
@@ -7574,5 +7574,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-29T23:01:47+00:00"
+ "live_at": "2026-12-30T00:17:49+00:00"
 }

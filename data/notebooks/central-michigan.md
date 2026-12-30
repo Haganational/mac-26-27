@@ -1,6 +1,6 @@
 # Trevor Holloway, The Mount Pleasant Sentinel
 
-_Central Michigan (MAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-29._
+_Central Michigan (MAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-30._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Trevor Holloway grew up in Midland, walked on at Central Michigan, and spent fou
 
 ## Barometer
 
-**11 of 100, despondent.** Record 4-8 (0-4 in conference), streak L8, last five LLLLL.
+**33 of 100, testy.** Record 5-8 (0-4 in conference), streak W1, last five LLLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Trevor editorializes: 84% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Trevor editorializes: 71% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Trevor Holloway grew up in Midland, walked on at Central Michigan, and spent fou
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 3
+- Social posts on their games: 4
 
 ## Log
 
@@ -103,3 +103,5 @@ Trevor Holloway grew up in Midland, walked on at Central Michigan, and spent fou
 - 2026-12-23: L 57-88 at Arkansas Razorbacks. Barometer 11 (despondent). <!-- g:401911063 -->
 - 2026-12-23: Social recap posted (L 57-88 vs Arkansas Razorbacks): https://hardwoodbricks.com/games/401911063.html <!-- post:401911063:recap -->
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/games/401911068.html <!-- post:401911068:preview -->
+- 2026-12-29: W 92-75 vs Michigan Dearborn Wolves. Barometer 33 (testy). <!-- g:401911068 -->
+- 2026-12-30: Social recap posted (W 92-75 vs Michigan Dearborn Wolves): https://hardwoodbricks.com/games/401911068.html <!-- post:401911068:recap -->

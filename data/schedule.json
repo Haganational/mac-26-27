@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T18:05:58+00:00",
+ "fetched_at": "2026-12-29T23:13:36+00:00",
  "season": 2027,
  "games": [
   {
@@ -5111,11 +5111,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/ohio-bobcats-mens-basketball-tickets-ohio-convocation-center-12-29-2026--sports-ncaa-basketball/production/7580392?wsUser=717",
-    "low": 10.0,
-    "since": "2026-11-18T23:00:48Z"
-   },
+   "tickets": null,
    "venue": "Convocation Center (OH)",
    "venue_city": "Athens",
    "venue_state": "OH",
@@ -5156,11 +5152,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/central-michigan-chippewas-mens-basketball-tickets-mcguirk-arena-12-29-2026--sports-ncaa-basketball/production/7425550?wsUser=717",
-    "low": 30.0,
-    "since": "2026-11-18T23:00:48Z"
-   },
+   "tickets": null,
    "venue": "McGuirk Arena",
    "venue_city": "Mount Pleasant",
    "venue_state": "MI",
@@ -5169,21 +5161,21 @@
     "key": "central-michigan",
     "name": "Central Michigan Chippewas",
     "abbr": "CMU",
-    "score": 40,
-    "winner": null
+    "score": 92,
+    "winner": true
    },
    "away": {
     "espn_id": "2391",
     "key": null,
     "name": "Michigan Dearborn Wolves",
     "abbr": "UMDB",
-    "score": 41,
-    "winner": null
+    "score": 75,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911065",
@@ -5225,10 +5217,10 @@
     "score": null,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:36 - 1st"
   },
   {
    "game_id": "401911066",
@@ -5248,7 +5240,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/ball-state-cardinals-mens-basketball-tickets-john-e-worthen-arena-12-29-2026--sports-ncaa-basketball/production/7456067?wsUser=717",
-    "low": 32.0,
+    "low": 68.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "Worthen Arena",
@@ -5338,7 +5330,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/michigan-wolverines-mens-basketball-tickets-crisler-center-12-30-2026--sports-ncaa-basketball/production/7522607?wsUser=717",
-    "low": 16.0,
+    "low": 14.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "Crisler Center",
@@ -6967,7 +6959,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/ohio-bobcats-mens-basketball-tickets-ohio-convocation-center-1-19-2027--sports-ncaa-basketball/production/7425000?wsUser=717",
-    "low": 20.0,
+    "low": 18.0,
     "since": "2026-11-18T23:00:48Z"
    },
    "venue": "Convocation Center (OH)",
@@ -9874,6 +9866,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-29T21:56:11+00:00"
+ ]
 }

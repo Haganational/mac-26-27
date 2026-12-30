@@ -6575,7 +6575,7 @@
     "key": "texas-southern",
     "name": "Texas Southern Tigers",
     "abbr": "TXSO",
-    "score": 38,
+    "score": 80,
     "winner": null
    },
    "away": {
@@ -6583,13 +6583,13 @@
     "key": null,
     "name": "Texas A&M-San Antonio Jaguars",
     "abbr": "TASA",
-    "score": 35,
+    "score": 73,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "3:46 - 1st"
+   "detail": "3:38 - 2nd"
   },
   {
    "game_id": "401921752",
@@ -6620,21 +6620,21 @@
     "key": null,
     "name": "Cincinnati Bearcats",
     "abbr": "CIN",
-    "score": 44,
-    "winner": null
+    "score": 94,
+    "winner": true
    },
    "away": {
     "espn_id": "2065",
     "key": "bethune-cookman",
     "name": "Bethune-Cookman Wildcats",
     "abbr": "BCU",
-    "score": 25,
-    "winner": null
+    "score": 59,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401909758",
@@ -6665,7 +6665,7 @@
     "key": null,
     "name": "Baylor Bears",
     "abbr": "BAY",
-    "score": null,
+    "score": 22,
     "winner": null
    },
    "away": {
@@ -6673,13 +6673,13 @@
     "key": "mvsu",
     "name": "Mississippi Valley State Delta Devils",
     "abbr": "MVSU",
-    "score": null,
+    "score": 7,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "12:19 - 1st"
   },
   {
    "game_id": "401920815",
@@ -10982,5 +10982,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-29T23:03:40+00:00"
+ "live_at": "2026-12-30T00:19:37+00:00"
 }

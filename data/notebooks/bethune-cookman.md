@@ -1,6 +1,6 @@
 # Isaiah Grant, The Daytona Beach Mercury
 
-_Bethune-Cookman (SWAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-29._
+_Bethune-Cookman (SWAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-30._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Isaiah Grant spent fifteen years changing tires on a regional stock-car pit crew
 
 ## Barometer
 
-**34 of 100, testy.** Record 2-11 (0-0 in conference), streak L1, last five LLLWL.
+**29 of 100, despondent.** Record 2-12 (0-0 in conference), streak L2, last five LLWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Isaiah editorializes: 70% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Isaiah editorializes: 73% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Isaiah Grant spent fifteen years changing tires on a regional stock-car pit crew
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -105,3 +105,5 @@ Isaiah Grant spent fifteen years changing tires on a regional stock-car pit crew
 - 2026-12-22: L 73-76 at Florida State Seminoles. Barometer 34 (testy). <!-- g:401909704 -->
 - 2026-12-23: Social recap posted (L 73-76 vs Florida State Seminoles): https://hardwoodbricks.com/swac/games/401909704.html <!-- post:401909704:recap -->
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/swac/games/401921752.html <!-- post:401921752:preview -->
+- 2026-12-29: L 59-94 at Cincinnati Bearcats. Barometer 29 (despondent). <!-- g:401921752 -->
+- 2026-12-30: Social recap posted (L 59-94 vs Cincinnati Bearcats): https://hardwoodbricks.com/swac/games/401921752.html <!-- post:401921752:recap -->
