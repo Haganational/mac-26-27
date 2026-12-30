@@ -67,7 +67,7 @@ Henrietta Morningside grew up backstage, the daughter of a stagehand and a piano
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 3
+- Social posts on their games: 4
 
 ## Log
 
@@ -105,3 +105,4 @@ Henrietta Morningside grew up backstage, the daughter of a stagehand and a piano
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/ivy/games/401923321.html <!-- post:401923321:preview -->
 - 2026-12-29: W 80-75 at UAlbany Great Danes. Barometer 67 (buoyant). <!-- g:401923321 -->
 - 2026-12-30: Social recap posted (W 80-75 vs UAlbany Great Danes): https://hardwoodbricks.com/ivy/games/401923321.html <!-- post:401923321:recap -->
+- 2026-12-30: Social preview posted: https://hardwoodbricks.com/ivy/games/401924709.html <!-- post:401924709:preview -->

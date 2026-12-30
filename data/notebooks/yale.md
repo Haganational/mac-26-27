@@ -68,7 +68,7 @@ Thurston Whitmore poured wine at a New Haven steakhouse for years, delivering Bu
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 3
+- Social posts on their games: 4
 
 ## Log
 
@@ -108,3 +108,4 @@ Thurston Whitmore poured wine at a New Haven steakhouse for years, delivering Bu
 - 2026-12-20: Social recap posted (W 100-50 vs St. Joseph's Brooklyn Bears): https://hardwoodbricks.com/ivy/games/401924748.html <!-- post:401924748:recap -->
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/wcc/games/401921070.html <!-- post:401921070:preview -->
 - 2026-12-30: L 61-77 at San Francisco Dons. Barometer 50 (steady). <!-- g:401921070 -->
+- 2026-12-30: Social recap posted (L 61-77 vs San Francisco Dons): https://hardwoodbricks.com/wcc/games/401921070.html <!-- post:401921070:recap -->

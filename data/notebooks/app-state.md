@@ -70,7 +70,7 @@ Ruthie Calloway spent sixteen winters on ski patrol in the High Country and is t
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -108,3 +108,4 @@ Ruthie Calloway spent sixteen winters on ski patrol in the High Country and is t
 - 2026-12-20: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401928392.html <!-- post:401928392:preview -->
 - 2026-12-21: L 62-68 at Grambling Tigers. Barometer 56 (steady). <!-- g:401928392 -->
 - 2026-12-21: Social recap posted (L 62-68 vs Grambling Tigers): https://hardwoodbricks.com/sunbelt/games/401928392.html <!-- post:401928392:recap -->
+- 2026-12-30: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911957.html <!-- post:401911957:preview -->

@@ -66,7 +66,7 @@ Malcolm Reed edits The Shaw Courier and talks about Howard basketball with the p
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -106,3 +106,4 @@ Malcolm Reed edits The Shaw Courier and talks about Howard basketball with the p
 - 2026-12-21: L 67-80 at UTEP Miners. Barometer 45 (steady). <!-- g:401930158 -->
 - 2026-12-21: Social recap posted (L 67-80 vs UTEP Miners): https://hardwoodbricks.com/mw/games/401930158.html <!-- post:401930158:recap -->
 - 2026-12-22: W 68-63 vs (neutral) Omaha Mavericks. Barometer 51 (steady). <!-- g:401932058 -->
+- 2026-12-30: Social preview posted: https://hardwoodbricks.com/meac/games/401932056.html <!-- post:401932056:preview -->
