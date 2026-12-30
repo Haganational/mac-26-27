@@ -1,8 +1,8 @@
 {
- "date": "2026-12-29",
- "through": "Dec 28",
- "built_utc": "2026-12-29T12:19+00:00",
- "pool": 1439,
+ "date": "2026-12-30",
+ "through": "Dec 29",
+ "built_utc": "2026-12-30T12:32+00:00",
+ "pool": 1435,
  "teams_rated": 286,
  "weights": {
   "poy": {
@@ -37,14 +37,14 @@
    "gmsc": 17.5,
    "ts": 70.1,
    "usage": 30.7,
-   "rating": 15.9,
-   "value": 11.99,
-   "team_rank": 79,
-   "score": 3.481,
+   "rating": 15.8,
+   "value": 11.96,
+   "team_rank": 82,
+   "score": 3.475,
    "parts": {
-    "value": 4.16,
-    "prod": 3.09,
-    "team": 1.76
+    "value": 4.15,
+    "prod": 3.11,
+    "team": 1.74
    },
    "rank": 1,
    "ballot": 100.0,
@@ -71,15 +71,15 @@
    "usage": 31.4,
    "rating": 11.8,
    "value": 10.56,
-   "team_rank": 100,
-   "score": 3.294,
+   "team_rank": 102,
+   "score": 3.299,
    "parts": {
     "value": 3.65,
-    "prod": 3.64,
+    "prod": 3.66,
     "team": 1.3
    },
    "rank": 2,
-   "ballot": 91.8,
+   "ballot": 92.2,
    "rank_last_week": 2
   },
   {
@@ -93,25 +93,25 @@
    "conf_key": "pac12",
    "href": "pac12/players/mason-falslev-5107864.html",
    "team_href": "pac12/teams/utah-state.html",
-   "gp": 13,
-   "mpg": 31.2,
-   "ppg": 21.8,
+   "gp": 14,
+   "mpg": 31.3,
+   "ppg": 21.5,
    "rpg": 6.9,
-   "apg": 5.1,
-   "gmsc": 18.3,
-   "ts": 63.4,
-   "usage": 35.3,
-   "rating": 7.5,
-   "value": 7.44,
-   "team_rank": 8,
-   "score": 2.905,
+   "apg": 4.9,
+   "gmsc": 18.2,
+   "ts": 63.1,
+   "usage": 34.6,
+   "rating": 7.7,
+   "value": 7.61,
+   "team_rank": 6,
+   "score": 2.942,
    "parts": {
-    "value": 2.52,
-    "prod": 3.35,
-    "team": 3.43
+    "value": 2.58,
+    "prod": 3.34,
+    "team": 3.47
    },
    "rank": 3,
-   "ballot": 74.6,
+   "ballot": 76.4,
    "rank_last_week": 3
   },
   {
@@ -134,49 +134,17 @@
    "ts": 61.0,
    "usage": 25.0,
    "rating": 9.3,
-   "value": 8.73,
-   "team_rank": 133,
-   "score": 2.509,
+   "value": 8.72,
+   "team_rank": 135,
+   "score": 2.512,
    "parts": {
-    "value": 2.99,
-    "prod": 2.5,
-    "team": 0.77
+    "value": 2.98,
+    "prod": 2.51,
+    "team": 0.78
    },
    "rank": 4,
-   "ballot": 57.2,
+   "ballot": 57.3,
    "rank_last_week": 4
-  },
-  {
-   "id": "5105464",
-   "name": "Dallin Hall",
-   "pos": "G",
-   "team": "Utah State",
-   "team_key": "utah-state",
-   "color": "#0F2439",
-   "conf": "Pac-12",
-   "conf_key": "pac12",
-   "href": "pac12/players/dallin-hall-5105464.html",
-   "team_href": "pac12/teams/utah-state.html",
-   "gp": 13,
-   "mpg": 32.2,
-   "ppg": 13.5,
-   "rpg": 4.3,
-   "apg": 6.2,
-   "gmsc": 13.7,
-   "ts": 75.4,
-   "usage": 18.7,
-   "rating": 7.0,
-   "value": 7.23,
-   "team_rank": 8,
-   "score": 2.413,
-   "parts": {
-    "value": 2.45,
-    "prod": 1.85,
-    "team": 3.43
-   },
-   "rank": 5,
-   "ballot": 52.9,
-   "rank_last_week": 5
   },
   {
    "id": "5313925",
@@ -189,26 +157,90 @@
    "conf_key": "pac12",
    "href": "pac12/players/tae-simmons-5313925.html",
    "team_href": "pac12/teams/san-diego-state.html",
-   "gp": 12,
-   "mpg": 22.2,
-   "ppg": 13.1,
-   "rpg": 5.7,
+   "gp": 13,
+   "mpg": 22.9,
+   "ppg": 13.2,
+   "rpg": 5.8,
    "apg": 1.1,
-   "gmsc": 12.3,
-   "ts": 66.8,
-   "usage": 28.7,
-   "rating": 12.0,
-   "value": 7.76,
+   "gmsc": 12.5,
+   "ts": 67.3,
+   "usage": 27.3,
+   "rating": 12.4,
+   "value": 8.24,
    "team_rank": 27,
-   "score": 2.282,
+   "score": 2.409,
    "parts": {
-    "value": 2.64,
-    "prod": 1.39,
-    "team": 2.76
+    "value": 2.81,
+    "prod": 1.46,
+    "team": 2.83
+   },
+   "rank": 5,
+   "ballot": 52.8,
+   "rank_last_week": 6
+  },
+  {
+   "id": "5105464",
+   "name": "Dallin Hall",
+   "pos": "G",
+   "team": "Utah State",
+   "team_key": "utah-state",
+   "color": "#0F2439",
+   "conf": "Pac-12",
+   "conf_key": "pac12",
+   "href": "pac12/players/dallin-hall-5105464.html",
+   "team_href": "pac12/teams/utah-state.html",
+   "gp": 14,
+   "mpg": 32.2,
+   "ppg": 13.4,
+   "rpg": 4.3,
+   "apg": 6.1,
+   "gmsc": 13.6,
+   "ts": 73.0,
+   "usage": 19.1,
+   "rating": 6.9,
+   "value": 7.16,
+   "team_rank": 6,
+   "score": 2.4,
+   "parts": {
+    "value": 2.42,
+    "prod": 1.83,
+    "team": 3.47
    },
    "rank": 6,
-   "ballot": 47.2,
-   "rank_last_week": 7
+   "ballot": 52.4,
+   "rank_last_week": 5
+  },
+  {
+   "id": "5240935",
+   "name": "Dovydas Butka",
+   "pos": "F",
+   "team": "Boise State",
+   "team_key": "boise-state",
+   "color": "#0033A0",
+   "conf": "Pac-12",
+   "conf_key": "pac12",
+   "href": "pac12/players/dovydas-butka-5240935.html",
+   "team_href": "pac12/teams/boise-state.html",
+   "gp": 15,
+   "mpg": 29.6,
+   "ppg": 17.8,
+   "rpg": 8.3,
+   "apg": 1.7,
+   "gmsc": 15.7,
+   "ts": 63.8,
+   "usage": 28.1,
+   "rating": 7.3,
+   "value": 6.86,
+   "team_rank": 86,
+   "score": 2.278,
+   "parts": {
+    "value": 2.31,
+    "prod": 2.51,
+    "team": 1.67
+   },
+   "rank": 7,
+   "ballot": 47.0,
+   "rank_last_week": 10
   },
   {
    "id": "5242937",
@@ -231,16 +263,16 @@
    "usage": 30.1,
    "rating": 7.5,
    "value": 7.02,
-   "team_rank": 157,
-   "score": 2.242,
+   "team_rank": 151,
+   "score": 2.25,
    "parts": {
     "value": 2.37,
-    "prod": 2.86,
-    "team": 0.54
+    "prod": 2.88,
+    "team": 0.56
    },
-   "rank": 7,
-   "ballot": 45.4,
-   "rank_last_week": 8
+   "rank": 8,
+   "ballot": 45.7,
+   "rank_last_week": 7
   },
   {
    "id": "4895794",
@@ -261,18 +293,82 @@
    "gmsc": 12.2,
    "ts": 67.4,
    "usage": 22.4,
-   "rating": 11.4,
-   "value": 8.0,
-   "team_rank": 54,
-   "score": 2.224,
+   "rating": 11.5,
+   "value": 8.01,
+   "team_rank": 52,
+   "score": 2.229,
    "parts": {
-    "value": 2.72,
-    "prod": 1.36,
-    "team": 2.12
+    "value": 2.73,
+    "prod": 1.37,
+    "team": 2.13
    },
-   "rank": 8,
-   "ballot": 44.6,
-   "rank_last_week": 9
+   "rank": 9,
+   "ballot": 44.8,
+   "rank_last_week": 8
+  },
+  {
+   "id": "5313030",
+   "name": "Mantas Juzenas",
+   "pos": "G",
+   "team": "Saint Mary's",
+   "team_key": "saint-marys",
+   "color": "#06315B",
+   "conf": "WCC",
+   "conf_key": "wcc",
+   "href": "wcc/players/mantas-juzenas-5313030.html",
+   "team_href": "wcc/teams/saint-marys.html",
+   "gp": 16,
+   "mpg": 35.8,
+   "ppg": 19.0,
+   "rpg": 7.4,
+   "apg": 3.3,
+   "gmsc": 15.4,
+   "ts": 62.0,
+   "usage": 27.4,
+   "rating": 5.2,
+   "value": 6.46,
+   "team_rank": 66,
+   "score": 2.208,
+   "parts": {
+    "value": 2.17,
+    "prod": 2.42,
+    "team": 1.93
+   },
+   "rank": 10,
+   "ballot": 43.9,
+   "rank_last_week": 15
+  },
+  {
+   "id": "5455089",
+   "name": "Tim Ibukunoluwa",
+   "pos": "G",
+   "team": "Siena",
+   "team_key": "siena",
+   "color": "#006A4E",
+   "conf": "Metro",
+   "conf_key": "metro",
+   "href": "metro/players/tim-ibukunoluwa-5455089.html",
+   "team_href": "metro/teams/siena.html",
+   "gp": 15,
+   "mpg": 32.5,
+   "ppg": 22.0,
+   "rpg": 10.6,
+   "apg": 2.5,
+   "gmsc": 17.9,
+   "ts": 64.3,
+   "usage": 32.8,
+   "rating": 5.4,
+   "value": 6.03,
+   "team_rank": 134,
+   "score": 2.197,
+   "parts": {
+    "value": 2.01,
+    "prod": 3.24,
+    "team": 0.79
+   },
+   "rank": 11,
+   "ballot": 43.4,
+   "rank_last_week": 16
   },
   {
    "id": "5177716",
@@ -285,58 +381,26 @@
    "conf_key": "wcc",
    "href": "wcc/players/will-heimbrodt-5177716.html",
    "team_href": "wcc/teams/seattle.html",
-   "gp": 13,
-   "mpg": 29.8,
-   "ppg": 15.5,
-   "rpg": 7.5,
-   "apg": 2.8,
-   "gmsc": 15.1,
-   "ts": 62.4,
-   "usage": 28.9,
-   "rating": 7.2,
-   "value": 6.88,
-   "team_rank": 84,
-   "score": 2.221,
-   "parts": {
-    "value": 2.32,
-    "prod": 2.31,
-    "team": 1.69
-   },
-   "rank": 9,
-   "ballot": 44.5,
-   "rank_last_week": 10
-  },
-  {
-   "id": "5240935",
-   "name": "Dovydas Butka",
-   "pos": "F",
-   "team": "Boise State",
-   "team_key": "boise-state",
-   "color": "#0033A0",
-   "conf": "Pac-12",
-   "conf_key": "pac12",
-   "href": "pac12/players/dovydas-butka-5240935.html",
-   "team_href": "pac12/teams/boise-state.html",
    "gp": 14,
-   "mpg": 29.4,
-   "ppg": 17.3,
-   "rpg": 8.0,
-   "apg": 1.8,
-   "gmsc": 15.2,
-   "ts": 62.3,
-   "usage": 28.3,
-   "rating": 6.9,
-   "value": 6.53,
-   "team_rank": 81,
-   "score": 2.165,
+   "mpg": 28.5,
+   "ppg": 14.6,
+   "rpg": 7.1,
+   "apg": 2.7,
+   "gmsc": 14.3,
+   "ts": 62.0,
+   "usage": 28.4,
+   "rating": 7.8,
+   "value": 6.98,
+   "team_rank": 76,
+   "score": 2.179,
    "parts": {
-    "value": 2.19,
-    "prod": 2.34,
-    "team": 1.72
+    "value": 2.36,
+    "prod": 2.06,
+    "team": 1.78
    },
-   "rank": 10,
-   "ballot": 42.0,
-   "rank_last_week": 6
+   "rank": 12,
+   "ballot": 42.6,
+   "rank_last_week": 9
   },
   {
    "id": "4895793",
@@ -357,18 +421,50 @@
    "gmsc": 13.8,
    "ts": 67.8,
    "usage": 29.7,
-   "rating": 9.3,
-   "value": 7.26,
+   "rating": 9.4,
+   "value": 7.27,
    "team_rank": 88,
-   "score": 2.147,
+   "score": 2.154,
    "parts": {
     "value": 2.46,
-    "prod": 1.88,
-    "team": 1.54
+    "prod": 1.89,
+    "team": 1.55
    },
-   "rank": 11,
-   "ballot": 41.2,
+   "rank": 13,
+   "ballot": 41.5,
    "rank_last_week": 11
+  },
+  {
+   "id": "5313873",
+   "name": "Roman Domon",
+   "pos": "G",
+   "team": "Murray State",
+   "team_key": "murray-state",
+   "color": "#002148",
+   "conf": "Missouri Valley",
+   "conf_key": "mvc",
+   "href": "mvc/players/roman-domon-5313873.html",
+   "team_href": "mvc/teams/murray-state.html",
+   "gp": 15,
+   "mpg": 31.5,
+   "ppg": 24.9,
+   "rpg": 5.4,
+   "apg": 3.5,
+   "gmsc": 18.9,
+   "ts": 61.5,
+   "usage": 40.4,
+   "rating": 2.9,
+   "value": 3.86,
+   "team_rank": 31,
+   "score": 2.142,
+   "parts": {
+    "value": 1.23,
+    "prod": 3.57,
+    "team": 2.63
+   },
+   "rank": 14,
+   "ballot": 40.9,
+   "rank_last_week": 24
   },
   {
    "id": "5311969",
@@ -381,58 +477,26 @@
    "conf_key": "wcc",
    "href": "wcc/players/vangelis-zougris-5311969.html",
    "team_href": "wcc/teams/saint-marys.html",
-   "gp": 15,
+   "gp": 16,
    "mpg": 28.7,
-   "ppg": 13.8,
-   "rpg": 6.1,
-   "apg": 2.3,
+   "ppg": 13.6,
+   "rpg": 6.3,
+   "apg": 2.4,
    "gmsc": 13.2,
-   "ts": 71.5,
-   "usage": 22.7,
-   "rating": 7.9,
-   "value": 7.09,
-   "team_rank": 59,
-   "score": 2.118,
+   "ts": 71.1,
+   "usage": 22.1,
+   "rating": 8.0,
+   "value": 7.2,
+   "team_rank": 66,
+   "score": 2.138,
    "parts": {
-    "value": 2.39,
+    "value": 2.44,
     "prod": 1.69,
-    "team": 1.97
+    "team": 1.93
    },
-   "rank": 12,
-   "ballot": 39.9,
+   "rank": 15,
+   "ballot": 40.8,
    "rank_last_week": 12
-  },
-  {
-   "id": "5243230",
-   "name": "Charles Johnston",
-   "pos": "F",
-   "team": "Furman",
-   "team_key": "furman",
-   "color": "#582C83",
-   "conf": "SoCon",
-   "conf_key": "socon",
-   "href": "socon/players/charles-johnston-5243230.html",
-   "team_href": "socon/teams/furman.html",
-   "gp": 15,
-   "mpg": 26.0,
-   "ppg": 12.3,
-   "rpg": 8.3,
-   "apg": 2.5,
-   "gmsc": 12.9,
-   "ts": 65.3,
-   "usage": 23.1,
-   "rating": 10.2,
-   "value": 7.9,
-   "team_rank": 125,
-   "score": 2.081,
-   "parts": {
-    "value": 2.69,
-    "prod": 1.59,
-    "team": 0.84
-   },
-   "rank": 13,
-   "ballot": 38.3,
-   "rank_last_week": 14
   },
   {
    "id": "5308470",
@@ -454,81 +518,81 @@
    "ts": 65.1,
    "usage": 29.1,
    "rating": 5.9,
-   "value": 6.22,
-   "team_rank": 111,
-   "score": 2.077,
+   "value": 6.23,
+   "team_rank": 110,
+   "score": 2.087,
    "parts": {
-    "value": 2.08,
-    "prod": 2.53,
-    "team": 1.15
+    "value": 2.09,
+    "prod": 2.55,
+    "team": 1.17
    },
-   "rank": 14,
-   "ballot": 38.1,
+   "rank": 16,
+   "ballot": 38.5,
    "rank_last_week": 13
   },
   {
-   "id": "5313030",
-   "name": "Mantas Juzenas",
-   "pos": "G",
-   "team": "Saint Mary's",
-   "team_key": "saint-marys",
-   "color": "#06315B",
-   "conf": "WCC",
-   "conf_key": "wcc",
-   "href": "wcc/players/mantas-juzenas-5313030.html",
-   "team_href": "wcc/teams/saint-marys.html",
+   "id": "5243230",
+   "name": "Charles Johnston",
+   "pos": "F",
+   "team": "Furman",
+   "team_key": "furman",
+   "color": "#582C83",
+   "conf": "SoCon",
+   "conf_key": "socon",
+   "href": "socon/players/charles-johnston-5243230.html",
+   "team_href": "socon/teams/furman.html",
    "gp": 15,
-   "mpg": 35.6,
-   "ppg": 18.7,
-   "rpg": 7.2,
-   "apg": 3.3,
-   "gmsc": 14.8,
-   "ts": 60.2,
-   "usage": 27.8,
-   "rating": 4.6,
-   "value": 5.87,
-   "team_rank": 59,
-   "score": 2.032,
+   "mpg": 26.0,
+   "ppg": 12.3,
+   "rpg": 8.3,
+   "apg": 2.5,
+   "gmsc": 12.9,
+   "ts": 65.3,
+   "usage": 23.1,
+   "rating": 10.1,
+   "value": 7.89,
+   "team_rank": 127,
+   "score": 2.081,
    "parts": {
-    "value": 1.95,
-    "prod": 2.21,
-    "team": 1.97
+    "value": 2.68,
+    "prod": 1.6,
+    "team": 0.84
    },
-   "rank": 15,
-   "ballot": 36.2,
-   "rank_last_week": 15
+   "rank": 17,
+   "ballot": 38.2,
+   "rank_last_week": 14
   },
   {
-   "id": "5313911",
-   "name": "Efe Demirel",
-   "pos": "C",
-   "team": "Grand Canyon",
-   "team_key": "grand-canyon",
-   "color": "#522398",
-   "conf": "Mountain West",
-   "conf_key": "mw",
-   "href": "mw/players/efe-demirel-5313911.html",
-   "team_href": "mw/teams/grand-canyon.html",
-   "gp": 13,
-   "mpg": 23.7,
-   "ppg": 13.0,
-   "rpg": 5.7,
-   "apg": 0.3,
-   "gmsc": 12.3,
-   "ts": 71.9,
-   "usage": 23.9,
-   "rating": 9.4,
-   "value": 6.74,
-   "team_rank": 45,
-   "score": 2.006,
+   "id": "5177174",
+   "name": "Jackson Hicke",
+   "pos": "G",
+   "team": "Princeton",
+   "team_key": "princeton",
+   "color": "#E77500",
+   "conf": "Ivy",
+   "conf_key": "ivy",
+   "href": "ivy/players/jackson-hicke-5177174.html",
+   "team_href": "ivy/teams/princeton.html",
+   "gp": 14,
+   "mpg": 34.0,
+   "ppg": 19.9,
+   "rpg": 6.1,
+   "apg": 4.6,
+   "gmsc": 18.7,
+   "ts": 68.0,
+   "usage": 29.0,
+   "rating": 3.8,
+   "value": 4.94,
+   "team_rank": 173,
+   "score": 1.998,
    "parts": {
-    "value": 2.27,
-    "prod": 1.39,
-    "team": 2.27
+    "value": 1.62,
+    "prod": 3.5,
+    "team": 0.38
    },
-   "rank": 16,
-   "ballot": 35.0,
-   "rank_last_week": 19
+   "rank": 18,
+   "ballot": 34.6,
+   "rank_last_week": 18
   },
   {
    "id": "5238222",
@@ -549,114 +613,82 @@
    "gmsc": 13.6,
    "ts": 56.5,
    "usage": 25.8,
-   "rating": 7.9,
-   "value": 7.67,
-   "team_rank": 196,
-   "score": 2.003,
+   "rating": 7.8,
+   "value": 7.64,
+   "team_rank": 200,
+   "score": 1.998,
    "parts": {
-    "value": 2.6,
-    "prod": 1.82,
-    "team": 0.17
-   },
-   "rank": 17,
-   "ballot": 34.9,
-   "rank_last_week": 18
-  },
-  {
-   "id": "5455089",
-   "name": "Tim Ibukunoluwa",
-   "pos": "G",
-   "team": "Siena",
-   "team_key": "siena",
-   "color": "#006A4E",
-   "conf": "Metro",
-   "conf_key": "metro",
-   "href": "metro/players/tim-ibukunoluwa-5455089.html",
-   "team_href": "metro/teams/siena.html",
-   "gp": 14,
-   "mpg": 32.3,
-   "ppg": 21.5,
-   "rpg": 10.2,
-   "apg": 2.6,
-   "gmsc": 17.6,
-   "ts": 62.4,
-   "usage": 32.6,
-   "rating": 4.5,
-   "value": 5.26,
-   "team_rank": 135,
-   "score": 2.002,
-   "parts": {
-    "value": 1.73,
-    "prod": 3.12,
-    "team": 0.75
-   },
-   "rank": 18,
-   "ballot": 34.8,
-   "rank_last_week": 16
-  },
-  {
-   "id": "5177174",
-   "name": "Jackson Hicke",
-   "pos": "G",
-   "team": "Princeton",
-   "team_key": "princeton",
-   "color": "#E77500",
-   "conf": "Ivy",
-   "conf_key": "ivy",
-   "href": "ivy/players/jackson-hicke-5177174.html",
-   "team_href": "ivy/teams/princeton.html",
-   "gp": 13,
-   "mpg": 33.8,
-   "ppg": 20.1,
-   "rpg": 6.1,
-   "apg": 4.2,
-   "gmsc": 18.8,
-   "ts": 68.6,
-   "usage": 29.7,
-   "rating": 3.9,
-   "value": 4.98,
-   "team_rank": 187,
-   "score": 1.995,
-   "parts": {
-    "value": 1.63,
-    "prod": 3.51,
-    "team": 0.29
+    "value": 2.59,
+    "prod": 1.83,
+    "team": 0.16
    },
    "rank": 19,
+   "ballot": 34.6,
+   "rank_last_week": 19
+  },
+  {
+   "id": "5313911",
+   "name": "Efe Demirel",
+   "pos": "C",
+   "team": "Grand Canyon",
+   "team_key": "grand-canyon",
+   "color": "#522398",
+   "conf": "Mountain West",
+   "conf_key": "mw",
+   "href": "mw/players/efe-demirel-5313911.html",
+   "team_href": "mw/teams/grand-canyon.html",
+   "gp": 14,
+   "mpg": 23.5,
+   "ppg": 13.2,
+   "rpg": 5.6,
+   "apg": 0.4,
+   "gmsc": 12.7,
+   "ts": 74.0,
+   "usage": 23.5,
+   "rating": 9.3,
+   "value": 6.65,
+   "team_rank": 60,
+   "score": 1.998,
+   "parts": {
+    "value": 2.24,
+    "prod": 1.53,
+    "team": 2.05
+   },
+   "rank": 20,
    "ballot": 34.5,
    "rank_last_week": 17
   },
   {
-   "id": "5241260",
-   "name": "Bear Cherry",
+   "id": "4894445",
+   "name": "Braden Huff",
    "pos": "F",
-   "team": "San Diego St",
-   "team_key": "san-diego-state",
-   "color": "#A6192E",
+   "team": "Gonzaga",
+   "team_key": "gonzaga",
+   "color": "#041E42",
    "conf": "Pac-12",
    "conf_key": "pac12",
-   "href": "pac12/players/bear-cherry-5241260.html",
-   "team_href": "pac12/teams/san-diego-state.html",
+   "href": "pac12/players/braden-huff-4894445.html",
+   "team_href": "pac12/teams/gonzaga.html",
    "gp": 12,
-   "mpg": 25.2,
-   "ppg": 12.1,
+   "mpg": 29.7,
+   "ppg": 14.8,
    "rpg": 5.8,
-   "apg": 0.9,
-   "gmsc": 11.5,
-   "ts": 68.3,
-   "usage": 24.3,
-   "rating": 8.4,
-   "value": 6.55,
-   "team_rank": 27,
-   "score": 1.963,
+   "apg": 2.5,
+   "gmsc": 12.6,
+   "ts": 54.1,
+   "usage": 26.8,
+   "rating": 5.8,
+   "value": 5.76,
+   "team_rank": 25,
+   "score": 1.937,
    "parts": {
-    "value": 2.2,
-    "prod": 1.13,
-    "team": 2.76
+    "value": 1.92,
+    "prod": 1.5,
+    "team": 2.89
    },
-   "rank": 20,
-   "ballot": 33.1,
-   "rank_last_week": 21
+   "rank": 21,
+   "ballot": 31.9,
+   "rank_last_week": 23
   },
   {
    "id": "5313096",
@@ -677,17 +709,17 @@
    "gmsc": 10.6,
    "ts": 62.6,
    "usage": 16.1,
-   "rating": 8.9,
-   "value": 8.02,
-   "team_rank": 104,
-   "score": 1.933,
+   "rating": 8.8,
+   "value": 8.0,
+   "team_rank": 105,
+   "score": 1.929,
    "parts": {
-    "value": 2.73,
+    "value": 2.72,
     "prod": 0.84,
-    "team": 1.2
+    "team": 1.19
    },
-   "rank": 21,
-   "ballot": 31.8,
+   "rank": 22,
+   "ballot": 31.5,
    "rank_last_week": 31
   },
   {
@@ -710,49 +742,17 @@
    "ts": 75.2,
    "usage": 20.7,
    "rating": 10.9,
-   "value": 7.09,
-   "team_rank": 78,
-   "score": 1.931,
+   "value": 7.07,
+   "team_rank": 81,
+   "score": 1.928,
    "parts": {
     "value": 2.39,
-    "prod": 1.16,
-    "team": 1.77
-   },
-   "rank": 22,
-   "ballot": 31.7,
-   "rank_last_week": 29
-  },
-  {
-   "id": "5241409",
-   "name": "Will Hornseth",
-   "pos": "F",
-   "team": "Utah State",
-   "team_key": "utah-state",
-   "color": "#0F2439",
-   "conf": "Pac-12",
-   "conf_key": "pac12",
-   "href": "pac12/players/will-hornseth-5241409.html",
-   "team_href": "pac12/teams/utah-state.html",
-   "gp": 13,
-   "mpg": 25.1,
-   "ppg": 11.2,
-   "rpg": 5.5,
-   "apg": 1.8,
-   "gmsc": 10.7,
-   "ts": 66.9,
-   "usage": 20.6,
-   "rating": 8.0,
-   "value": 6.27,
-   "team_rank": 8,
-   "score": 1.929,
-   "parts": {
-    "value": 2.1,
-    "prod": 0.87,
-    "team": 3.43
+    "prod": 1.17,
+    "team": 1.75
    },
    "rank": 23,
-   "ballot": 31.6,
-   "rank_last_week": 22
+   "ballot": 31.4,
+   "rank_last_week": 29
   },
   {
    "id": "5105980",
@@ -774,49 +774,49 @@
    "ts": 71.5,
    "usage": 26.1,
    "rating": 9.8,
-   "value": 6.45,
-   "team_rank": 73,
+   "value": 6.44,
+   "team_rank": 74,
    "score": 1.927,
    "parts": {
     "value": 2.16,
-    "prod": 1.55,
-    "team": 1.8
+    "prod": 1.56,
+    "team": 1.79
    },
    "rank": 24,
-   "ballot": 31.5,
+   "ballot": 31.4,
    "rank_last_week": 20
   },
   {
-   "id": "4894445",
-   "name": "Braden Huff",
+   "id": "5241409",
+   "name": "Will Hornseth",
    "pos": "F",
-   "team": "Gonzaga",
-   "team_key": "gonzaga",
-   "color": "#041E42",
+   "team": "Utah State",
+   "team_key": "utah-state",
+   "color": "#0F2439",
    "conf": "Pac-12",
    "conf_key": "pac12",
-   "href": "pac12/players/braden-huff-4894445.html",
-   "team_href": "pac12/teams/gonzaga.html",
-   "gp": 12,
-   "mpg": 29.7,
-   "ppg": 14.8,
-   "rpg": 5.8,
-   "apg": 2.5,
-   "gmsc": 12.6,
-   "ts": 54.1,
-   "usage": 26.8,
-   "rating": 5.7,
-   "value": 5.71,
-   "team_rank": 25,
-   "score": 1.92,
+   "href": "pac12/players/will-hornseth-5241409.html",
+   "team_href": "pac12/teams/utah-state.html",
+   "gp": 14,
+   "mpg": 25.1,
+   "ppg": 11.1,
+   "rpg": 5.6,
+   "apg": 1.9,
+   "gmsc": 10.4,
+   "ts": 64.0,
+   "usage": 20.9,
+   "rating": 8.0,
+   "value": 6.24,
+   "team_rank": 6,
+   "score": 1.902,
    "parts": {
-    "value": 1.9,
-    "prod": 1.49,
-    "team": 2.87
+    "value": 2.09,
+    "prod": 0.77,
+    "team": 3.47
    },
    "rank": 25,
-   "ballot": 31.2,
-   "rank_last_week": 23
+   "ballot": 30.3,
+   "rank_last_week": 22
   }
  ],
  "all_american": [
@@ -840,14 +840,14 @@
     "gmsc": 17.5,
     "ts": 70.1,
     "usage": 30.7,
-    "rating": 15.9,
-    "value": 11.99,
-    "team_rank": 79,
-    "score": 3.481,
+    "rating": 15.8,
+    "value": 11.96,
+    "team_rank": 82,
+    "score": 3.475,
     "parts": {
-     "value": 4.16,
-     "prod": 3.09,
-     "team": 1.76
+     "value": 4.15,
+     "prod": 3.11,
+     "team": 1.74
     },
     "rank": 1,
     "ballot": 100.0,
@@ -874,15 +874,15 @@
     "usage": 31.4,
     "rating": 11.8,
     "value": 10.56,
-    "team_rank": 100,
-    "score": 3.294,
+    "team_rank": 102,
+    "score": 3.299,
     "parts": {
      "value": 3.65,
-     "prod": 3.64,
+     "prod": 3.66,
      "team": 1.3
     },
     "rank": 2,
-    "ballot": 91.8,
+    "ballot": 92.2,
     "rank_last_week": 2
    },
    {
@@ -896,25 +896,25 @@
     "conf_key": "pac12",
     "href": "pac12/players/mason-falslev-5107864.html",
     "team_href": "pac12/teams/utah-state.html",
-    "gp": 13,
-    "mpg": 31.2,
-    "ppg": 21.8,
+    "gp": 14,
+    "mpg": 31.3,
+    "ppg": 21.5,
     "rpg": 6.9,
-    "apg": 5.1,
-    "gmsc": 18.3,
-    "ts": 63.4,
-    "usage": 35.3,
-    "rating": 7.5,
-    "value": 7.44,
-    "team_rank": 8,
-    "score": 2.905,
+    "apg": 4.9,
+    "gmsc": 18.2,
+    "ts": 63.1,
+    "usage": 34.6,
+    "rating": 7.7,
+    "value": 7.61,
+    "team_rank": 6,
+    "score": 2.942,
     "parts": {
-     "value": 2.52,
-     "prod": 3.35,
-     "team": 3.43
+     "value": 2.58,
+     "prod": 3.34,
+     "team": 3.47
     },
     "rank": 3,
-    "ballot": 74.6,
+    "ballot": 76.4,
     "rank_last_week": 3
    },
    {
@@ -937,84 +937,52 @@
     "ts": 61.0,
     "usage": 25.0,
     "rating": 9.3,
-    "value": 8.73,
-    "team_rank": 133,
-    "score": 2.509,
+    "value": 8.72,
+    "team_rank": 135,
+    "score": 2.512,
     "parts": {
-     "value": 2.99,
-     "prod": 2.5,
-     "team": 0.77
+     "value": 2.98,
+     "prod": 2.51,
+     "team": 0.78
     },
     "rank": 4,
-    "ballot": 57.2,
+    "ballot": 57.3,
     "rank_last_week": 4
    },
    {
-    "id": "5308470",
-    "name": "Eli Sancomb",
+    "id": "5313030",
+    "name": "Mantas Juzenas",
     "pos": "G",
-    "team": "Liberty",
-    "team_key": "liberty",
-    "color": "#002D62",
-    "conf": "CUSA",
-    "conf_key": "cusa",
-    "href": "cusa/players/eli-sancomb-5308470.html",
-    "team_href": "cusa/teams/liberty.html",
-    "gp": 14,
-    "mpg": 31.6,
-    "ppg": 17.1,
-    "rpg": 8.1,
-    "apg": 3.1,
-    "gmsc": 15.8,
-    "ts": 65.1,
-    "usage": 29.1,
-    "rating": 5.9,
-    "value": 6.22,
-    "team_rank": 111,
-    "score": 2.077,
+    "team": "Saint Mary's",
+    "team_key": "saint-marys",
+    "color": "#06315B",
+    "conf": "WCC",
+    "conf_key": "wcc",
+    "href": "wcc/players/mantas-juzenas-5313030.html",
+    "team_href": "wcc/teams/saint-marys.html",
+    "gp": 16,
+    "mpg": 35.8,
+    "ppg": 19.0,
+    "rpg": 7.4,
+    "apg": 3.3,
+    "gmsc": 15.4,
+    "ts": 62.0,
+    "usage": 27.4,
+    "rating": 5.2,
+    "value": 6.46,
+    "team_rank": 66,
+    "score": 2.208,
     "parts": {
-     "value": 2.08,
-     "prod": 2.53,
-     "team": 1.15
+     "value": 2.17,
+     "prod": 2.42,
+     "team": 1.93
     },
-    "rank": 14,
-    "ballot": 38.1,
-    "rank_last_week": 13
+    "rank": 10,
+    "ballot": 43.9,
+    "rank_last_week": 15
    }
   ],
   [
-   {
-    "id": "5105464",
-    "name": "Dallin Hall",
-    "pos": "G",
-    "team": "Utah State",
-    "team_key": "utah-state",
-    "color": "#0F2439",
-    "conf": "Pac-12",
-    "conf_key": "pac12",
-    "href": "pac12/players/dallin-hall-5105464.html",
-    "team_href": "pac12/teams/utah-state.html",
-    "gp": 13,
-    "mpg": 32.2,
-    "ppg": 13.5,
-    "rpg": 4.3,
-    "apg": 6.2,
-    "gmsc": 13.7,
-    "ts": 75.4,
-    "usage": 18.7,
-    "rating": 7.0,
-    "value": 7.23,
-    "team_rank": 8,
-    "score": 2.413,
-    "parts": {
-     "value": 2.45,
-     "prod": 1.85,
-     "team": 3.43
-    },
-    "rank": 5,
-    "ballot": 52.9,
-    "rank_last_week": 5
-   },
    {
     "id": "5313925",
     "name": "Tae Simmons",
@@ -1026,26 +994,90 @@
     "conf_key": "pac12",
     "href": "pac12/players/tae-simmons-5313925.html",
     "team_href": "pac12/teams/san-diego-state.html",
-    "gp": 12,
-    "mpg": 22.2,
-    "ppg": 13.1,
-    "rpg": 5.7,
+    "gp": 13,
+    "mpg": 22.9,
+    "ppg": 13.2,
+    "rpg": 5.8,
     "apg": 1.1,
-    "gmsc": 12.3,
-    "ts": 66.8,
-    "usage": 28.7,
-    "rating": 12.0,
-    "value": 7.76,
+    "gmsc": 12.5,
+    "ts": 67.3,
+    "usage": 27.3,
+    "rating": 12.4,
+    "value": 8.24,
     "team_rank": 27,
-    "score": 2.282,
+    "score": 2.409,
     "parts": {
-     "value": 2.64,
-     "prod": 1.39,
-     "team": 2.76
+     "value": 2.81,
+     "prod": 1.46,
+     "team": 2.83
+    },
+    "rank": 5,
+    "ballot": 52.8,
+    "rank_last_week": 6
+   },
+   {
+    "id": "5105464",
+    "name": "Dallin Hall",
+    "pos": "G",
+    "team": "Utah State",
+    "team_key": "utah-state",
+    "color": "#0F2439",
+    "conf": "Pac-12",
+    "conf_key": "pac12",
+    "href": "pac12/players/dallin-hall-5105464.html",
+    "team_href": "pac12/teams/utah-state.html",
+    "gp": 14,
+    "mpg": 32.2,
+    "ppg": 13.4,
+    "rpg": 4.3,
+    "apg": 6.1,
+    "gmsc": 13.6,
+    "ts": 73.0,
+    "usage": 19.1,
+    "rating": 6.9,
+    "value": 7.16,
+    "team_rank": 6,
+    "score": 2.4,
+    "parts": {
+     "value": 2.42,
+     "prod": 1.83,
+     "team": 3.47
     },
     "rank": 6,
-    "ballot": 47.2,
-    "rank_last_week": 7
+    "ballot": 52.4,
+    "rank_last_week": 5
+   },
+   {
+    "id": "5240935",
+    "name": "Dovydas Butka",
+    "pos": "F",
+    "team": "Boise State",
+    "team_key": "boise-state",
+    "color": "#0033A0",
+    "conf": "Pac-12",
+    "conf_key": "pac12",
+    "href": "pac12/players/dovydas-butka-5240935.html",
+    "team_href": "pac12/teams/boise-state.html",
+    "gp": 15,
+    "mpg": 29.6,
+    "ppg": 17.8,
+    "rpg": 8.3,
+    "apg": 1.7,
+    "gmsc": 15.7,
+    "ts": 63.8,
+    "usage": 28.1,
+    "rating": 7.3,
+    "value": 6.86,
+    "team_rank": 86,
+    "score": 2.278,
+    "parts": {
+     "value": 2.31,
+     "prod": 2.51,
+     "team": 1.67
+    },
+    "rank": 7,
+    "ballot": 47.0,
+    "rank_last_week": 10
    },
    {
     "id": "5242937",
@@ -1068,17 +1100,51 @@
     "usage": 30.1,
     "rating": 7.5,
     "value": 7.02,
-    "team_rank": 157,
-    "score": 2.242,
+    "team_rank": 151,
+    "score": 2.25,
     "parts": {
      "value": 2.37,
-     "prod": 2.86,
-     "team": 0.54
+     "prod": 2.88,
+     "team": 0.56
     },
-    "rank": 7,
-    "ballot": 45.4,
-    "rank_last_week": 8
+    "rank": 8,
+    "ballot": 45.7,
+    "rank_last_week": 7
    },
+   {
+    "id": "5455089",
+    "name": "Tim Ibukunoluwa",
+    "pos": "G",
+    "team": "Siena",
+    "team_key": "siena",
+    "color": "#006A4E",
+    "conf": "Metro",
+    "conf_key": "metro",
+    "href": "metro/players/tim-ibukunoluwa-5455089.html",
+    "team_href": "metro/teams/siena.html",
+    "gp": 15,
+    "mpg": 32.5,
+    "ppg": 22.0,
+    "rpg": 10.6,
+    "apg": 2.5,
+    "gmsc": 17.9,
+    "ts": 64.3,
+    "usage": 32.8,
+    "rating": 5.4,
+    "value": 6.03,
+    "team_rank": 134,
+    "score": 2.197,
+    "parts": {
+     "value": 2.01,
+     "prod": 3.24,
+     "team": 0.79
+    },
+    "rank": 11,
+    "ballot": 43.4,
+    "rank_last_week": 16
+   }
+  ],
+  [
    {
     "id": "4895794",
     "name": "Dylan James",
@@ -1098,53 +1164,19 @@
     "gmsc": 12.2,
     "ts": 67.4,
     "usage": 22.4,
-    "rating": 11.4,
-    "value": 8.0,
-    "team_rank": 54,
-    "score": 2.224,
+    "rating": 11.5,
+    "value": 8.01,
+    "team_rank": 52,
+    "score": 2.229,
     "parts": {
-     "value": 2.72,
-     "prod": 1.36,
-     "team": 2.12
+     "value": 2.73,
+     "prod": 1.37,
+     "team": 2.13
     },
-    "rank": 8,
-    "ballot": 44.6,
-    "rank_last_week": 9
+    "rank": 9,
+    "ballot": 44.8,
+    "rank_last_week": 8
    },
-   {
-    "id": "5313030",
-    "name": "Mantas Juzenas",
-    "pos": "G",
-    "team": "Saint Mary's",
-    "team_key": "saint-marys",
-    "color": "#06315B",
-    "conf": "WCC",
-    "conf_key": "wcc",
-    "href": "wcc/players/mantas-juzenas-5313030.html",
-    "team_href": "wcc/teams/saint-marys.html",
-    "gp": 15,
-    "mpg": 35.6,
-    "ppg": 18.7,
-    "rpg": 7.2,
-    "apg": 3.3,
-    "gmsc": 14.8,
-    "ts": 60.2,
-    "usage": 27.8,
-    "rating": 4.6,
-    "value": 5.87,
-    "team_rank": 59,
-    "score": 2.032,
-    "parts": {
-     "value": 1.95,
-     "prod": 2.21,
-     "team": 1.97
-    },
-    "rank": 15,
-    "ballot": 36.2,
-    "rank_last_week": 15
-   }
-  ],
-  [
    {
     "id": "5177716",
     "name": "Will Heimbrodt",
@@ -1156,58 +1188,26 @@
     "conf_key": "wcc",
     "href": "wcc/players/will-heimbrodt-5177716.html",
     "team_href": "wcc/teams/seattle.html",
-    "gp": 13,
-    "mpg": 29.8,
-    "ppg": 15.5,
-    "rpg": 7.5,
-    "apg": 2.8,
-    "gmsc": 15.1,
-    "ts": 62.4,
-    "usage": 28.9,
-    "rating": 7.2,
-    "value": 6.88,
-    "team_rank": 84,
-    "score": 2.221,
-    "parts": {
-     "value": 2.32,
-     "prod": 2.31,
-     "team": 1.69
-    },
-    "rank": 9,
-    "ballot": 44.5,
-    "rank_last_week": 10
-   },
-   {
-    "id": "5240935",
-    "name": "Dovydas Butka",
-    "pos": "F",
-    "team": "Boise State",
-    "team_key": "boise-state",
-    "color": "#0033A0",
-    "conf": "Pac-12",
-    "conf_key": "pac12",
-    "href": "pac12/players/dovydas-butka-5240935.html",
-    "team_href": "pac12/teams/boise-state.html",
     "gp": 14,
-    "mpg": 29.4,
-    "ppg": 17.3,
-    "rpg": 8.0,
-    "apg": 1.8,
-    "gmsc": 15.2,
-    "ts": 62.3,
-    "usage": 28.3,
-    "rating": 6.9,
-    "value": 6.53,
-    "team_rank": 81,
-    "score": 2.165,
+    "mpg": 28.5,
+    "ppg": 14.6,
+    "rpg": 7.1,
+    "apg": 2.7,
+    "gmsc": 14.3,
+    "ts": 62.0,
+    "usage": 28.4,
+    "rating": 7.8,
+    "value": 6.98,
+    "team_rank": 76,
+    "score": 2.179,
     "parts": {
-     "value": 2.19,
-     "prod": 2.34,
-     "team": 1.72
+     "value": 2.36,
+     "prod": 2.06,
+     "team": 1.78
     },
-    "rank": 10,
-    "ballot": 42.0,
-    "rank_last_week": 6
+    "rank": 12,
+    "ballot": 42.6,
+    "rank_last_week": 9
    },
    {
     "id": "4895793",
@@ -1228,117 +1228,149 @@
     "gmsc": 13.8,
     "ts": 67.8,
     "usage": 29.7,
-    "rating": 9.3,
-    "value": 7.26,
+    "rating": 9.4,
+    "value": 7.27,
     "team_rank": 88,
-    "score": 2.147,
+    "score": 2.154,
     "parts": {
      "value": 2.46,
-     "prod": 1.88,
-     "team": 1.54
+     "prod": 1.89,
+     "team": 1.55
     },
-    "rank": 11,
-    "ballot": 41.2,
+    "rank": 13,
+    "ballot": 41.5,
     "rank_last_week": 11
    },
    {
-    "id": "5455089",
-    "name": "Tim Ibukunoluwa",
+    "id": "5313873",
+    "name": "Roman Domon",
     "pos": "G",
-    "team": "Siena",
-    "team_key": "siena",
-    "color": "#006A4E",
-    "conf": "Metro",
-    "conf_key": "metro",
-    "href": "metro/players/tim-ibukunoluwa-5455089.html",
-    "team_href": "metro/teams/siena.html",
-    "gp": 14,
-    "mpg": 32.3,
-    "ppg": 21.5,
-    "rpg": 10.2,
-    "apg": 2.6,
-    "gmsc": 17.6,
-    "ts": 62.4,
-    "usage": 32.6,
-    "rating": 4.5,
-    "value": 5.26,
-    "team_rank": 135,
-    "score": 2.002,
+    "team": "Murray State",
+    "team_key": "murray-state",
+    "color": "#002148",
+    "conf": "Missouri Valley",
+    "conf_key": "mvc",
+    "href": "mvc/players/roman-domon-5313873.html",
+    "team_href": "mvc/teams/murray-state.html",
+    "gp": 15,
+    "mpg": 31.5,
+    "ppg": 24.9,
+    "rpg": 5.4,
+    "apg": 3.5,
+    "gmsc": 18.9,
+    "ts": 61.5,
+    "usage": 40.4,
+    "rating": 2.9,
+    "value": 3.86,
+    "team_rank": 31,
+    "score": 2.142,
     "parts": {
-     "value": 1.73,
-     "prod": 3.12,
-     "team": 0.75
+     "value": 1.23,
+     "prod": 3.57,
+     "team": 2.63
     },
-    "rank": 18,
-    "ballot": 34.8,
-    "rank_last_week": 16
+    "rank": 14,
+    "ballot": 40.9,
+    "rank_last_week": 24
    },
    {
-    "id": "5177174",
-    "name": "Jackson Hicke",
+    "id": "5308470",
+    "name": "Eli Sancomb",
     "pos": "G",
-    "team": "Princeton",
-    "team_key": "princeton",
-    "color": "#E77500",
-    "conf": "Ivy",
-    "conf_key": "ivy",
-    "href": "ivy/players/jackson-hicke-5177174.html",
-    "team_href": "ivy/teams/princeton.html",
-    "gp": 13,
-    "mpg": 33.8,
-    "ppg": 20.1,
-    "rpg": 6.1,
-    "apg": 4.2,
-    "gmsc": 18.8,
-    "ts": 68.6,
-    "usage": 29.7,
-    "rating": 3.9,
-    "value": 4.98,
-    "team_rank": 187,
-    "score": 1.995,
+    "team": "Liberty",
+    "team_key": "liberty",
+    "color": "#002D62",
+    "conf": "CUSA",
+    "conf_key": "cusa",
+    "href": "cusa/players/eli-sancomb-5308470.html",
+    "team_href": "cusa/teams/liberty.html",
+    "gp": 14,
+    "mpg": 31.6,
+    "ppg": 17.1,
+    "rpg": 8.1,
+    "apg": 3.1,
+    "gmsc": 15.8,
+    "ts": 65.1,
+    "usage": 29.1,
+    "rating": 5.9,
+    "value": 6.23,
+    "team_rank": 110,
+    "score": 2.087,
     "parts": {
-     "value": 1.63,
-     "prod": 3.51,
-     "team": 0.29
+     "value": 2.09,
+     "prod": 2.55,
+     "team": 1.17
     },
-    "rank": 19,
-    "ballot": 34.5,
-    "rank_last_week": 17
+    "rank": 16,
+    "ballot": 38.5,
+    "rank_last_week": 13
    }
   ]
  ],
  "honorable": [
   {
-   "id": "5313911",
-   "name": "Efe Demirel",
-   "pos": "C",
-   "team": "Grand Canyon",
-   "team_key": "grand-canyon",
-   "color": "#522398",
-   "conf": "Mountain West",
-   "conf_key": "mw",
-   "href": "mw/players/efe-demirel-5313911.html",
-   "team_href": "mw/teams/grand-canyon.html",
-   "gp": 13,
-   "mpg": 23.7,
-   "ppg": 13.0,
-   "rpg": 5.7,
-   "apg": 0.3,
-   "gmsc": 12.3,
-   "ts": 71.9,
-   "usage": 23.9,
-   "rating": 9.4,
-   "value": 6.74,
-   "team_rank": 45,
-   "score": 2.006,
+   "id": "5243230",
+   "name": "Charles Johnston",
+   "pos": "F",
+   "team": "Furman",
+   "team_key": "furman",
+   "color": "#582C83",
+   "conf": "SoCon",
+   "conf_key": "socon",
+   "href": "socon/players/charles-johnston-5243230.html",
+   "team_href": "socon/teams/furman.html",
+   "gp": 15,
+   "mpg": 26.0,
+   "ppg": 12.3,
+   "rpg": 8.3,
+   "apg": 2.5,
+   "gmsc": 12.9,
+   "ts": 65.3,
+   "usage": 23.1,
+   "rating": 10.1,
+   "value": 7.89,
+   "team_rank": 127,
+   "score": 2.081,
    "parts": {
-    "value": 2.27,
-    "prod": 1.39,
-    "team": 2.27
+    "value": 2.68,
+    "prod": 1.6,
+    "team": 0.84
    },
-   "rank": 16,
-   "ballot": 35.0,
-   "rank_last_week": 19
+   "rank": 17,
+   "ballot": 38.2,
+   "rank_last_week": 14
+  },
+  {
+   "id": "5177174",
+   "name": "Jackson Hicke",
+   "pos": "G",
+   "team": "Princeton",
+   "team_key": "princeton",
+   "color": "#E77500",
+   "conf": "Ivy",
+   "conf_key": "ivy",
+   "href": "ivy/players/jackson-hicke-5177174.html",
+   "team_href": "ivy/teams/princeton.html",
+   "gp": 14,
+   "mpg": 34.0,
+   "ppg": 19.9,
+   "rpg": 6.1,
+   "apg": 4.6,
+   "gmsc": 18.7,
+   "ts": 68.0,
+   "usage": 29.0,
+   "rating": 3.8,
+   "value": 4.94,
+   "team_rank": 173,
+   "score": 1.998,
+   "parts": {
+    "value": 1.62,
+    "prod": 3.5,
+    "team": 0.38
+   },
+   "rank": 18,
+   "ballot": 34.6,
+   "rank_last_week": 18
   },
   {
    "id": "5238222",
@@ -1359,50 +1391,82 @@
    "gmsc": 13.6,
    "ts": 56.5,
    "usage": 25.8,
-   "rating": 7.9,
-   "value": 7.67,
-   "team_rank": 196,
-   "score": 2.003,
+   "rating": 7.8,
+   "value": 7.64,
+   "team_rank": 200,
+   "score": 1.998,
    "parts": {
-    "value": 2.6,
-    "prod": 1.82,
-    "team": 0.17
+    "value": 2.59,
+    "prod": 1.83,
+    "team": 0.16
    },
-   "rank": 17,
-   "ballot": 34.9,
-   "rank_last_week": 18
+   "rank": 19,
+   "ballot": 34.6,
+   "rank_last_week": 19
   },
   {
-   "id": "5241260",
-   "name": "Bear Cherry",
-   "pos": "F",
-   "team": "San Diego St",
-   "team_key": "san-diego-state",
-   "color": "#A6192E",
-   "conf": "Pac-12",
-   "conf_key": "pac12",
-   "href": "pac12/players/bear-cherry-5241260.html",
-   "team_href": "pac12/teams/san-diego-state.html",
-   "gp": 12,
-   "mpg": 25.2,
-   "ppg": 12.1,
-   "rpg": 5.8,
-   "apg": 0.9,
-   "gmsc": 11.5,
-   "ts": 68.3,
-   "usage": 24.3,
-   "rating": 8.4,
-   "value": 6.55,
-   "team_rank": 27,
-   "score": 1.963,
+   "id": "5313911",
+   "name": "Efe Demirel",
+   "pos": "C",
+   "team": "Grand Canyon",
+   "team_key": "grand-canyon",
+   "color": "#522398",
+   "conf": "Mountain West",
+   "conf_key": "mw",
+   "href": "mw/players/efe-demirel-5313911.html",
+   "team_href": "mw/teams/grand-canyon.html",
+   "gp": 14,
+   "mpg": 23.5,
+   "ppg": 13.2,
+   "rpg": 5.6,
+   "apg": 0.4,
+   "gmsc": 12.7,
+   "ts": 74.0,
+   "usage": 23.5,
+   "rating": 9.3,
+   "value": 6.65,
+   "team_rank": 60,
+   "score": 1.998,
    "parts": {
-    "value": 2.2,
-    "prod": 1.13,
-    "team": 2.76
+    "value": 2.24,
+    "prod": 1.53,
+    "team": 2.05
    },
    "rank": 20,
-   "ballot": 33.1,
-   "rank_last_week": 21
+   "ballot": 34.5,
+   "rank_last_week": 17
+  },
+  {
+   "id": "4894445",
+   "name": "Braden Huff",
+   "pos": "F",
+   "team": "Gonzaga",
+   "team_key": "gonzaga",
+   "color": "#041E42",
+   "conf": "Pac-12",
+   "conf_key": "pac12",
+   "href": "pac12/players/braden-huff-4894445.html",
+   "team_href": "pac12/teams/gonzaga.html",
+   "gp": 12,
+   "mpg": 29.7,
+   "ppg": 14.8,
+   "rpg": 5.8,
+   "apg": 2.5,
+   "gmsc": 12.6,
+   "ts": 54.1,
+   "usage": 26.8,
+   "rating": 5.8,
+   "value": 5.76,
+   "team_rank": 25,
+   "score": 1.937,
+   "parts": {
+    "value": 1.92,
+    "prod": 1.5,
+    "team": 2.89
+   },
+   "rank": 21,
+   "ballot": 31.9,
+   "rank_last_week": 23
   },
   {
    "id": "5313096",
@@ -1423,17 +1487,17 @@
    "gmsc": 10.6,
    "ts": 62.6,
    "usage": 16.1,
-   "rating": 8.9,
-   "value": 8.02,
-   "team_rank": 104,
-   "score": 1.933,
+   "rating": 8.8,
+   "value": 8.0,
+   "team_rank": 105,
+   "score": 1.929,
    "parts": {
-    "value": 2.73,
+    "value": 2.72,
     "prod": 0.84,
-    "team": 1.2
+    "team": 1.19
    },
-   "rank": 21,
-   "ballot": 31.8,
+   "rank": 22,
+   "ballot": 31.5,
    "rank_last_week": 31
   },
   {
@@ -1456,49 +1520,17 @@
    "ts": 75.2,
    "usage": 20.7,
    "rating": 10.9,
-   "value": 7.09,
-   "team_rank": 78,
-   "score": 1.931,
+   "value": 7.07,
+   "team_rank": 81,
+   "score": 1.928,
    "parts": {
     "value": 2.39,
-    "prod": 1.16,
-    "team": 1.77
-   },
-   "rank": 22,
-   "ballot": 31.7,
-   "rank_last_week": 29
-  },
-  {
-   "id": "5241409",
-   "name": "Will Hornseth",
-   "pos": "F",
-   "team": "Utah State",
-   "team_key": "utah-state",
-   "color": "#0F2439",
-   "conf": "Pac-12",
-   "conf_key": "pac12",
-   "href": "pac12/players/will-hornseth-5241409.html",
-   "team_href": "pac12/teams/utah-state.html",
-   "gp": 13,
-   "mpg": 25.1,
-   "ppg": 11.2,
-   "rpg": 5.5,
-   "apg": 1.8,
-   "gmsc": 10.7,
-   "ts": 66.9,
-   "usage": 20.6,
-   "rating": 8.0,
-   "value": 6.27,
-   "team_rank": 8,
-   "score": 1.929,
-   "parts": {
-    "value": 2.1,
-    "prod": 0.87,
-    "team": 3.43
+    "prod": 1.17,
+    "team": 1.75
    },
    "rank": 23,
-   "ballot": 31.6,
-   "rank_last_week": 22
+   "ballot": 31.4,
+   "rank_last_week": 29
   },
   {
    "id": "5105980",
@@ -1520,81 +1552,49 @@
    "ts": 71.5,
    "usage": 26.1,
    "rating": 9.8,
-   "value": 6.45,
-   "team_rank": 73,
+   "value": 6.44,
+   "team_rank": 74,
    "score": 1.927,
    "parts": {
     "value": 2.16,
-    "prod": 1.55,
-    "team": 1.8
+    "prod": 1.56,
+    "team": 1.79
    },
    "rank": 24,
-   "ballot": 31.5,
+   "ballot": 31.4,
    "rank_last_week": 20
   },
   {
-   "id": "4894445",
-   "name": "Braden Huff",
+   "id": "5241409",
+   "name": "Will Hornseth",
    "pos": "F",
-   "team": "Gonzaga",
-   "team_key": "gonzaga",
-   "color": "#041E42",
+   "team": "Utah State",
+   "team_key": "utah-state",
+   "color": "#0F2439",
    "conf": "Pac-12",
    "conf_key": "pac12",
-   "href": "pac12/players/braden-huff-4894445.html",
-   "team_href": "pac12/teams/gonzaga.html",
-   "gp": 12,
-   "mpg": 29.7,
-   "ppg": 14.8,
-   "rpg": 5.8,
-   "apg": 2.5,
-   "gmsc": 12.6,
-   "ts": 54.1,
-   "usage": 26.8,
-   "rating": 5.7,
-   "value": 5.71,
-   "team_rank": 25,
-   "score": 1.92,
+   "href": "pac12/players/will-hornseth-5241409.html",
+   "team_href": "pac12/teams/utah-state.html",
+   "gp": 14,
+   "mpg": 25.1,
+   "ppg": 11.1,
+   "rpg": 5.6,
+   "apg": 1.9,
+   "gmsc": 10.4,
+   "ts": 64.0,
+   "usage": 20.9,
+   "rating": 8.0,
+   "value": 6.24,
+   "team_rank": 6,
+   "score": 1.902,
    "parts": {
-    "value": 1.9,
-    "prod": 1.49,
-    "team": 2.87
+    "value": 2.09,
+    "prod": 0.77,
+    "team": 3.47
    },
    "rank": 25,
-   "ballot": 31.2,
-   "rank_last_week": 23
-  },
-  {
-   "id": "5313873",
-   "name": "Roman Domon",
-   "pos": "G",
-   "team": "Murray State",
-   "team_key": "murray-state",
-   "color": "#002148",
-   "conf": "Missouri Valley",
-   "conf_key": "mvc",
-   "href": "mvc/players/roman-domon-5313873.html",
-   "team_href": "mvc/teams/murray-state.html",
-   "gp": 14,
-   "mpg": 31.6,
-   "ppg": 24.4,
-   "rpg": 5.5,
-   "apg": 3.4,
-   "gmsc": 18.2,
-   "ts": 59.9,
-   "usage": 40.3,
-   "rating": 2.1,
-   "value": 3.27,
-   "team_rank": 41,
-   "score": 1.911,
-   "parts": {
-    "value": 1.02,
-    "prod": 3.32,
-    "team": 2.38
-   },
-   "rank": 26,
-   "ballot": 30.8,
-   "rank_last_week": 24
+   "ballot": 30.3,
+   "rank_last_week": 22
   },
   {
    "id": "5176031",
@@ -1616,17 +1616,49 @@
    "ts": 57.2,
    "usage": 26.4,
    "rating": 4.5,
-   "value": 5.52,
-   "team_rank": 83,
+   "value": 5.51,
+   "team_rank": 84,
    "score": 1.875,
    "parts": {
     "value": 1.83,
-    "prod": 2.04,
-    "team": 1.71
+    "prod": 2.06,
+    "team": 1.69
+   },
+   "rank": 26,
+   "ballot": 29.1,
+   "rank_last_week": 25
+  },
+  {
+   "id": "5313048",
+   "name": "Hudson Mayes",
+   "pos": "G",
+   "team": "New Mexico",
+   "team_key": "new-mexico",
+   "color": "#BA0C2F",
+   "conf": "Mountain West",
+   "conf_key": "mw",
+   "href": "mw/players/hudson-mayes-5313048.html",
+   "team_href": "mw/teams/new-mexico.html",
+   "gp": 12,
+   "mpg": 25.9,
+   "ppg": 14.8,
+   "rpg": 7.9,
+   "apg": 2.1,
+   "gmsc": 12.2,
+   "ts": 61.1,
+   "usage": 29.7,
+   "rating": 7.7,
+   "value": 6.27,
+   "team_rank": 68,
+   "score": 1.851,
+   "parts": {
+    "value": 2.1,
+    "prod": 1.37,
+    "team": 1.91
    },
    "rank": 27,
-   "ballot": 29.2,
-   "rank_last_week": 25
+   "ballot": 28.0,
+   "rank_last_week": 35
   },
   {
    "id": "5196913",
@@ -1647,18 +1679,50 @@
    "gmsc": 12.4,
    "ts": 49.1,
    "usage": 28.1,
-   "rating": 4.7,
-   "value": 5.33,
+   "rating": 4.8,
+   "value": 5.38,
    "team_rank": 25,
-   "score": 1.825,
+   "score": 1.842,
    "parts": {
-    "value": 1.76,
-    "prod": 1.42,
-    "team": 2.87
+    "value": 1.78,
+    "prod": 1.43,
+    "team": 2.89
    },
    "rank": 28,
-   "ballot": 27.0,
+   "ballot": 27.7,
    "rank_last_week": 27
+  },
+  {
+   "id": "5241260",
+   "name": "Bear Cherry",
+   "pos": "F",
+   "team": "San Diego St",
+   "team_key": "san-diego-state",
+   "color": "#A6192E",
+   "conf": "Pac-12",
+   "conf_key": "pac12",
+   "href": "pac12/players/bear-cherry-5241260.html",
+   "team_href": "pac12/teams/san-diego-state.html",
+   "gp": 13,
+   "mpg": 24.6,
+   "ppg": 11.8,
+   "rpg": 5.5,
+   "apg": 0.8,
+   "gmsc": 10.8,
+   "ts": 67.4,
+   "usage": 24.2,
+   "rating": 8.0,
+   "value": 6.13,
+   "team_rank": 27,
+   "score": 1.823,
+   "parts": {
+    "value": 2.05,
+    "prod": 0.91,
+    "team": 2.83
+   },
+   "rank": 29,
+   "ballot": 26.8,
+   "rank_last_week": 21
   },
   {
    "id": "5238166",
@@ -1682,13 +1746,13 @@
    "rating": 9.6,
    "value": 6.96,
    "team_rank": 107,
-   "score": 1.798,
+   "score": 1.802,
    "parts": {
     "value": 2.35,
     "prod": 1.1,
-    "team": 1.18
+    "team": 1.19
    },
-   "rank": 29,
+   "rank": 30,
    "ballot": 25.9,
    "rank_last_week": 28
   },
@@ -1712,81 +1776,17 @@
    "ts": 66.9,
    "usage": 23.0,
    "rating": 6.2,
-   "value": 6.34,
+   "value": 6.33,
    "team_rank": 112,
    "score": 1.787,
    "parts": {
     "value": 2.12,
-    "prod": 1.49,
-    "team": 1.15
-   },
-   "rank": 30,
-   "ballot": 25.3,
-   "rank_last_week": 30
-  },
-  {
-   "id": "5176780",
-   "name": "Teagan Moore",
-   "pos": "G",
-   "team": "Western Kentucky",
-   "team_key": "western-kentucky",
-   "color": "#C60C30",
-   "conf": "CUSA",
-   "conf_key": "cusa",
-   "href": "cusa/players/teagan-moore-5176780.html",
-   "team_href": "cusa/teams/western-kentucky.html",
-   "gp": 13,
-   "mpg": 28.1,
-   "ppg": 21.1,
-   "rpg": 4.7,
-   "apg": 2.7,
-   "gmsc": 17.7,
-   "ts": 65.1,
-   "usage": 36.1,
-   "rating": 3.4,
-   "value": 3.81,
-   "team_rank": 116,
-   "score": 1.757,
-   "parts": {
-    "value": 1.21,
-    "prod": 3.15,
-    "team": 0.97
+    "prod": 1.5,
+    "team": 1.14
    },
    "rank": 31,
-   "ballot": 24.0,
-   "rank_last_week": 26
-  },
-  {
-   "id": "5311735",
-   "name": "Declan Wucherpfennig",
-   "pos": "G",
-   "team": "Fairfield",
-   "team_key": "fairfield",
-   "color": "#C8102E",
-   "conf": "Metro",
-   "conf_key": "metro",
-   "href": "metro/players/declan-wucherpfennig-5311735.html",
-   "team_href": "metro/teams/fairfield.html",
-   "gp": 11,
-   "mpg": 32.5,
-   "ppg": 17.6,
-   "rpg": 10.0,
-   "apg": 1.0,
-   "gmsc": 15.1,
-   "ts": 57.9,
-   "usage": 32.3,
-   "rating": 5.3,
-   "value": 5.91,
-   "team_rank": 232,
-   "score": 1.754,
-   "parts": {
-    "value": 1.97,
-    "prod": 2.31,
-    "team": -0.14
-   },
-   "rank": 32,
-   "ballot": 23.9,
-   "rank_last_week": 33
+   "ballot": 25.2,
+   "rank_last_week": 30
   }
  ],
  "conference_leaders": [
@@ -1809,14 +1809,14 @@
    "gmsc": 17.5,
    "ts": 70.1,
    "usage": 30.7,
-   "rating": 15.9,
-   "value": 11.99,
-   "team_rank": 79,
-   "score": 3.481,
+   "rating": 15.8,
+   "value": 11.96,
+   "team_rank": 82,
+   "score": 3.475,
    "parts": {
-    "value": 4.16,
-    "prod": 3.09,
-    "team": 1.76
+    "value": 4.15,
+    "prod": 3.11,
+    "team": 1.74
    },
    "rank": 1,
    "ballot": 100.0,
@@ -1843,15 +1843,15 @@
    "usage": 31.4,
    "rating": 11.8,
    "value": 10.56,
-   "team_rank": 100,
-   "score": 3.294,
+   "team_rank": 102,
+   "score": 3.299,
    "parts": {
     "value": 3.65,
-    "prod": 3.64,
+    "prod": 3.66,
     "team": 1.3
    },
    "rank": 2,
-   "ballot": 91.8,
+   "ballot": 92.2,
    "rank_last_week": 2
   },
   {
@@ -1865,25 +1865,25 @@
    "conf_key": "pac12",
    "href": "pac12/players/mason-falslev-5107864.html",
    "team_href": "pac12/teams/utah-state.html",
-   "gp": 13,
-   "mpg": 31.2,
-   "ppg": 21.8,
+   "gp": 14,
+   "mpg": 31.3,
+   "ppg": 21.5,
    "rpg": 6.9,
-   "apg": 5.1,
-   "gmsc": 18.3,
-   "ts": 63.4,
-   "usage": 35.3,
-   "rating": 7.5,
-   "value": 7.44,
-   "team_rank": 8,
-   "score": 2.905,
+   "apg": 4.9,
+   "gmsc": 18.2,
+   "ts": 63.1,
+   "usage": 34.6,
+   "rating": 7.7,
+   "value": 7.61,
+   "team_rank": 6,
+   "score": 2.942,
    "parts": {
-    "value": 2.52,
-    "prod": 3.35,
-    "team": 3.43
+    "value": 2.58,
+    "prod": 3.34,
+    "team": 3.47
    },
    "rank": 3,
-   "ballot": 74.6,
+   "ballot": 76.4,
    "rank_last_week": 3
   },
   {
@@ -1906,16 +1906,16 @@
    "ts": 61.0,
    "usage": 25.0,
    "rating": 9.3,
-   "value": 8.73,
-   "team_rank": 133,
-   "score": 2.509,
+   "value": 8.72,
+   "team_rank": 135,
+   "score": 2.512,
    "parts": {
-    "value": 2.99,
-    "prod": 2.5,
-    "team": 0.77
+    "value": 2.98,
+    "prod": 2.51,
+    "team": 0.78
    },
    "rank": 4,
-   "ballot": 57.2,
+   "ballot": 57.3,
    "rank_last_week": 4
   },
   {
@@ -1939,16 +1939,16 @@
    "usage": 30.1,
    "rating": 7.5,
    "value": 7.02,
-   "team_rank": 157,
-   "score": 2.242,
+   "team_rank": 151,
+   "score": 2.25,
    "parts": {
     "value": 2.37,
-    "prod": 2.86,
-    "team": 0.54
+    "prod": 2.88,
+    "team": 0.56
    },
-   "rank": 7,
-   "ballot": 45.4,
-   "rank_last_week": 8
+   "rank": 8,
+   "ballot": 45.7,
+   "rank_last_week": 7
   },
   {
    "id": "4895794",
@@ -1969,82 +1969,114 @@
    "gmsc": 12.2,
    "ts": 67.4,
    "usage": 22.4,
-   "rating": 11.4,
-   "value": 8.0,
-   "team_rank": 54,
-   "score": 2.224,
+   "rating": 11.5,
+   "value": 8.01,
+   "team_rank": 52,
+   "score": 2.229,
    "parts": {
-    "value": 2.72,
-    "prod": 1.36,
-    "team": 2.12
-   },
-   "rank": 8,
-   "ballot": 44.6,
-   "rank_last_week": 9
-  },
-  {
-   "id": "5177716",
-   "name": "Will Heimbrodt",
-   "pos": "F",
-   "team": "Seattle U",
-   "team_key": "seattle",
-   "color": "#AA0000",
-   "conf": "WCC",
-   "conf_key": "wcc",
-   "href": "wcc/players/will-heimbrodt-5177716.html",
-   "team_href": "wcc/teams/seattle.html",
-   "gp": 13,
-   "mpg": 29.8,
-   "ppg": 15.5,
-   "rpg": 7.5,
-   "apg": 2.8,
-   "gmsc": 15.1,
-   "ts": 62.4,
-   "usage": 28.9,
-   "rating": 7.2,
-   "value": 6.88,
-   "team_rank": 84,
-   "score": 2.221,
-   "parts": {
-    "value": 2.32,
-    "prod": 2.31,
-    "team": 1.69
+    "value": 2.73,
+    "prod": 1.37,
+    "team": 2.13
    },
    "rank": 9,
-   "ballot": 44.5,
-   "rank_last_week": 10
+   "ballot": 44.8,
+   "rank_last_week": 8
   },
   {
-   "id": "5243230",
-   "name": "Charles Johnston",
-   "pos": "F",
-   "team": "Furman",
-   "team_key": "furman",
-   "color": "#582C83",
-   "conf": "SoCon",
-   "conf_key": "socon",
-   "href": "socon/players/charles-johnston-5243230.html",
-   "team_href": "socon/teams/furman.html",
-   "gp": 15,
-   "mpg": 26.0,
-   "ppg": 12.3,
-   "rpg": 8.3,
-   "apg": 2.5,
-   "gmsc": 12.9,
-   "ts": 65.3,
-   "usage": 23.1,
-   "rating": 10.2,
-   "value": 7.9,
-   "team_rank": 125,
-   "score": 2.081,
+   "id": "5313030",
+   "name": "Mantas Juzenas",
+   "pos": "G",
+   "team": "Saint Mary's",
+   "team_key": "saint-marys",
+   "color": "#06315B",
+   "conf": "WCC",
+   "conf_key": "wcc",
+   "href": "wcc/players/mantas-juzenas-5313030.html",
+   "team_href": "wcc/teams/saint-marys.html",
+   "gp": 16,
+   "mpg": 35.8,
+   "ppg": 19.0,
+   "rpg": 7.4,
+   "apg": 3.3,
+   "gmsc": 15.4,
+   "ts": 62.0,
+   "usage": 27.4,
+   "rating": 5.2,
+   "value": 6.46,
+   "team_rank": 66,
+   "score": 2.208,
    "parts": {
-    "value": 2.69,
-    "prod": 1.59,
-    "team": 0.84
+    "value": 2.17,
+    "prod": 2.42,
+    "team": 1.93
    },
-   "rank": 13,
-   "ballot": 38.3,
-   "rank_last_week": 14
+   "rank": 10,
+   "ballot": 43.9,
+   "rank_last_week": 15
+  },
+  {
+   "id": "5455089",
+   "name": "Tim Ibukunoluwa",
+   "pos": "G",
+   "team": "Siena",
+   "team_key": "siena",
+   "color": "#006A4E",
+   "conf": "Metro",
+   "conf_key": "metro",
+   "href": "metro/players/tim-ibukunoluwa-5455089.html",
+   "team_href": "metro/teams/siena.html",
+   "gp": 15,
+   "mpg": 32.5,
+   "ppg": 22.0,
+   "rpg": 10.6,
+   "apg": 2.5,
+   "gmsc": 17.9,
+   "ts": 64.3,
+   "usage": 32.8,
+   "rating": 5.4,
+   "value": 6.03,
+   "team_rank": 134,
+   "score": 2.197,
+   "parts": {
+    "value": 2.01,
+    "prod": 3.24,
+    "team": 0.79
+   },
+   "rank": 11,
+   "ballot": 43.4,
+   "rank_last_week": 16
+  },
+  {
+   "id": "5313873",
+   "name": "Roman Domon",
+   "pos": "G",
+   "team": "Murray State",
+   "team_key": "murray-state",
+   "color": "#002148",
+   "conf": "Missouri Valley",
+   "conf_key": "mvc",
+   "href": "mvc/players/roman-domon-5313873.html",
+   "team_href": "mvc/teams/murray-state.html",
+   "gp": 15,
+   "mpg": 31.5,
+   "ppg": 24.9,
+   "rpg": 5.4,
+   "apg": 3.5,
+   "gmsc": 18.9,
+   "ts": 61.5,
+   "usage": 40.4,
+   "rating": 2.9,
+   "value": 3.86,
+   "team_rank": 31,
+   "score": 2.142,
+   "parts": {
+    "value": 1.23,
+    "prod": 3.57,
+    "team": 2.63
+   },
+   "rank": 14,
+   "ballot": 40.9,
+   "rank_last_week": 24
   },
   {
    "id": "5308470",
@@ -2066,49 +2098,81 @@
    "ts": 65.1,
    "usage": 29.1,
    "rating": 5.9,
-   "value": 6.22,
-   "team_rank": 111,
-   "score": 2.077,
+   "value": 6.23,
+   "team_rank": 110,
+   "score": 2.087,
    "parts": {
-    "value": 2.08,
-    "prod": 2.53,
-    "team": 1.15
+    "value": 2.09,
+    "prod": 2.55,
+    "team": 1.17
    },
-   "rank": 14,
-   "ballot": 38.1,
+   "rank": 16,
+   "ballot": 38.5,
    "rank_last_week": 13
   },
   {
-   "id": "5313911",
-   "name": "Efe Demirel",
-   "pos": "C",
-   "team": "Grand Canyon",
-   "team_key": "grand-canyon",
-   "color": "#522398",
-   "conf": "Mountain West",
-   "conf_key": "mw",
-   "href": "mw/players/efe-demirel-5313911.html",
-   "team_href": "mw/teams/grand-canyon.html",
-   "gp": 13,
-   "mpg": 23.7,
-   "ppg": 13.0,
-   "rpg": 5.7,
-   "apg": 0.3,
-   "gmsc": 12.3,
-   "ts": 71.9,
-   "usage": 23.9,
-   "rating": 9.4,
-   "value": 6.74,
-   "team_rank": 45,
-   "score": 2.006,
+   "id": "5243230",
+   "name": "Charles Johnston",
+   "pos": "F",
+   "team": "Furman",
+   "team_key": "furman",
+   "color": "#582C83",
+   "conf": "SoCon",
+   "conf_key": "socon",
+   "href": "socon/players/charles-johnston-5243230.html",
+   "team_href": "socon/teams/furman.html",
+   "gp": 15,
+   "mpg": 26.0,
+   "ppg": 12.3,
+   "rpg": 8.3,
+   "apg": 2.5,
+   "gmsc": 12.9,
+   "ts": 65.3,
+   "usage": 23.1,
+   "rating": 10.1,
+   "value": 7.89,
+   "team_rank": 127,
+   "score": 2.081,
    "parts": {
-    "value": 2.27,
-    "prod": 1.39,
-    "team": 2.27
+    "value": 2.68,
+    "prod": 1.6,
+    "team": 0.84
    },
-   "rank": 16,
-   "ballot": 35.0,
-   "rank_last_week": 19
+   "rank": 17,
+   "ballot": 38.2,
+   "rank_last_week": 14
+  },
+  {
+   "id": "5177174",
+   "name": "Jackson Hicke",
+   "pos": "G",
+   "team": "Princeton",
+   "team_key": "princeton",
+   "color": "#E77500",
+   "conf": "Ivy",
+   "conf_key": "ivy",
+   "href": "ivy/players/jackson-hicke-5177174.html",
+   "team_href": "ivy/teams/princeton.html",
+   "gp": 14,
+   "mpg": 34.0,
+   "ppg": 19.9,
+   "rpg": 6.1,
+   "apg": 4.6,
+   "gmsc": 18.7,
+   "ts": 68.0,
+   "usage": 29.0,
+   "rating": 3.8,
+   "value": 4.94,
+   "team_rank": 173,
+   "score": 1.998,
+   "parts": {
+    "value": 1.62,
+    "prod": 3.5,
+    "team": 0.38
+   },
+   "rank": 18,
+   "ballot": 34.6,
+   "rank_last_week": 18
   },
   {
    "id": "5238222",
@@ -2129,80 +2193,48 @@
    "gmsc": 13.6,
    "ts": 56.5,
    "usage": 25.8,
-   "rating": 7.9,
-   "value": 7.67,
-   "team_rank": 196,
-   "score": 2.003,
+   "rating": 7.8,
+   "value": 7.64,
+   "team_rank": 200,
+   "score": 1.998,
    "parts": {
-    "value": 2.6,
-    "prod": 1.82,
-    "team": 0.17
-   },
-   "rank": 17,
-   "ballot": 34.9,
-   "rank_last_week": 18
-  },
-  {
-   "id": "5455089",
-   "name": "Tim Ibukunoluwa",
-   "pos": "G",
-   "team": "Siena",
-   "team_key": "siena",
-   "color": "#006A4E",
-   "conf": "Metro",
-   "conf_key": "metro",
-   "href": "metro/players/tim-ibukunoluwa-5455089.html",
-   "team_href": "metro/teams/siena.html",
-   "gp": 14,
-   "mpg": 32.3,
-   "ppg": 21.5,
-   "rpg": 10.2,
-   "apg": 2.6,
-   "gmsc": 17.6,
-   "ts": 62.4,
-   "usage": 32.6,
-   "rating": 4.5,
-   "value": 5.26,
-   "team_rank": 135,
-   "score": 2.002,
-   "parts": {
-    "value": 1.73,
-    "prod": 3.12,
-    "team": 0.75
-   },
-   "rank": 18,
-   "ballot": 34.8,
-   "rank_last_week": 16
-  },
-  {
-   "id": "5177174",
-   "name": "Jackson Hicke",
-   "pos": "G",
-   "team": "Princeton",
-   "team_key": "princeton",
-   "color": "#E77500",
-   "conf": "Ivy",
-   "conf_key": "ivy",
-   "href": "ivy/players/jackson-hicke-5177174.html",
-   "team_href": "ivy/teams/princeton.html",
-   "gp": 13,
-   "mpg": 33.8,
-   "ppg": 20.1,
-   "rpg": 6.1,
-   "apg": 4.2,
-   "gmsc": 18.8,
-   "ts": 68.6,
-   "usage": 29.7,
-   "rating": 3.9,
-   "value": 4.98,
-   "team_rank": 187,
-   "score": 1.995,
-   "parts": {
-    "value": 1.63,
-    "prod": 3.51,
-    "team": 0.29
+    "value": 2.59,
+    "prod": 1.83,
+    "team": 0.16
    },
    "rank": 19,
+   "ballot": 34.6,
+   "rank_last_week": 19
+  },
+  {
+   "id": "5313911",
+   "name": "Efe Demirel",
+   "pos": "C",
+   "team": "Grand Canyon",
+   "team_key": "grand-canyon",
+   "color": "#522398",
+   "conf": "Mountain West",
+   "conf_key": "mw",
+   "href": "mw/players/efe-demirel-5313911.html",
+   "team_href": "mw/teams/grand-canyon.html",
+   "gp": 14,
+   "mpg": 23.5,
+   "ppg": 13.2,
+   "rpg": 5.6,
+   "apg": 0.4,
+   "gmsc": 12.7,
+   "ts": 74.0,
+   "usage": 23.5,
+   "rating": 9.3,
+   "value": 6.65,
+   "team_rank": 60,
+   "score": 1.998,
+   "parts": {
+    "value": 2.24,
+    "prod": 1.53,
+    "team": 2.05
+   },
+   "rank": 20,
    "ballot": 34.5,
    "rank_last_week": 17
   },
@@ -2226,49 +2258,17 @@
    "ts": 75.2,
    "usage": 20.7,
    "rating": 10.9,
-   "value": 7.09,
-   "team_rank": 78,
-   "score": 1.931,
+   "value": 7.07,
+   "team_rank": 81,
+   "score": 1.928,
    "parts": {
     "value": 2.39,
-    "prod": 1.16,
-    "team": 1.77
+    "prod": 1.17,
+    "team": 1.75
    },
-   "rank": 22,
-   "ballot": 31.7,
+   "rank": 23,
+   "ballot": 31.4,
    "rank_last_week": 29
-  },
-  {
-   "id": "5313873",
-   "name": "Roman Domon",
-   "pos": "G",
-   "team": "Murray State",
-   "team_key": "murray-state",
-   "color": "#002148",
-   "conf": "Missouri Valley",
-   "conf_key": "mvc",
-   "href": "mvc/players/roman-domon-5313873.html",
-   "team_href": "mvc/teams/murray-state.html",
-   "gp": 14,
-   "mpg": 31.6,
-   "ppg": 24.4,
-   "rpg": 5.5,
-   "apg": 3.4,
-   "gmsc": 18.2,
-   "ts": 59.9,
-   "usage": 40.3,
-   "rating": 2.1,
-   "value": 3.27,
-   "team_rank": 41,
-   "score": 1.911,
-   "parts": {
-    "value": 1.02,
-    "prod": 3.32,
-    "team": 2.38
-   },
-   "rank": 26,
-   "ballot": 30.8,
-   "rank_last_week": 24
   },
   {
    "id": "5238166",
@@ -2292,13 +2292,13 @@
    "rating": 9.6,
    "value": 6.96,
    "team_rank": 107,
-   "score": 1.798,
+   "score": 1.802,
    "parts": {
     "value": 2.35,
     "prod": 1.1,
-    "team": 1.18
+    "team": 1.19
    },
-   "rank": 29,
+   "rank": 30,
    "ballot": 25.9,
    "rank_last_week": 28
   },
@@ -2322,16 +2322,16 @@
    "ts": 66.9,
    "usage": 23.0,
    "rating": 6.2,
-   "value": 6.34,
+   "value": 6.33,
    "team_rank": 112,
    "score": 1.787,
    "parts": {
     "value": 2.12,
-    "prod": 1.49,
-    "team": 1.15
+    "prod": 1.5,
+    "team": 1.14
    },
-   "rank": 30,
-   "ballot": 25.3,
+   "rank": 31,
+   "ballot": 25.2,
    "rank_last_week": 30
   },
   {
@@ -2354,17 +2354,17 @@
    "ts": 60.1,
    "usage": 23.9,
    "rating": 7.7,
-   "value": 5.84,
-   "team_rank": 120,
-   "score": 1.686,
+   "value": 5.82,
+   "team_rank": 119,
+   "score": 1.684,
    "parts": {
     "value": 1.94,
-    "prod": 1.59,
-    "team": 0.94
+    "prod": 1.6,
+    "team": 0.93
    },
-   "rank": 39,
-   "ballot": 20.9,
-   "rank_last_week": 38
+   "rank": 41,
+   "ballot": 20.7,
+   "rank_last_week": 39
   },
   {
    "id": "5105848",
@@ -2385,18 +2385,18 @@
    "gmsc": 10.5,
    "ts": 52.1,
    "usage": 25.4,
-   "rating": 8.7,
-   "value": 7.88,
-   "team_rank": 338,
-   "score": 1.535,
+   "rating": 8.4,
+   "value": 7.66,
+   "team_rank": 340,
+   "score": 1.489,
    "parts": {
-    "value": 2.68,
-    "prod": 0.8,
-    "team": -1.2
+    "value": 2.6,
+    "prod": 0.81,
+    "team": -1.23
    },
-   "rank": 56,
-   "ballot": 14.2,
-   "rank_last_week": 49
+   "rank": 61,
+   "ballot": 12.0,
+   "rank_last_week": 52
   },
   {
    "id": "5240033",
@@ -2417,18 +2417,18 @@
    "gmsc": 11.3,
    "ts": 56.4,
    "usage": 23.8,
-   "rating": 7.7,
-   "value": 6.54,
-   "team_rank": 294,
-   "score": 1.42,
+   "rating": 7.8,
+   "value": 6.56,
+   "team_rank": 291,
+   "score": 1.432,
    "parts": {
-    "value": 2.2,
+    "value": 2.21,
     "prod": 1.07,
-    "team": -0.72
+    "team": -0.68
    },
    "rank": 66,
-   "ballot": 9.2,
-   "rank_last_week": 68
+   "ballot": 9.5,
+   "rank_last_week": 67
   },
   {
    "id": "4711295",
@@ -2451,16 +2451,16 @@
    "usage": 24.7,
    "rating": 6.8,
    "value": 6.1,
-   "team_rank": 274,
-   "score": 1.415,
+   "team_rank": 276,
+   "score": 1.42,
    "parts": {
     "value": 2.04,
-    "prod": 1.26,
-    "team": -0.56
+    "prod": 1.27,
+    "team": -0.54
    },
    "rank": 67,
    "ballot": 9.0,
-   "rank_last_week": 65
+   "rank_last_week": 66
   },
   {
    "id": "5241736",
@@ -2483,15 +2483,15 @@
    "usage": 34.1,
    "rating": 5.0,
    "value": 4.25,
-   "team_rank": 137,
-   "score": 1.331,
+   "team_rank": 136,
+   "score": 1.335,
    "parts": {
     "value": 1.37,
-    "prod": 1.55,
+    "prod": 1.56,
     "team": 0.74
    },
-   "rank": 80,
-   "ballot": 5.3,
+   "rank": 79,
+   "ballot": 5.2,
    "rank_last_week": 81
   },
   {
@@ -2513,18 +2513,18 @@
    "gmsc": 14.2,
    "ts": 56.5,
    "usage": 28.2,
-   "rating": 2.5,
-   "value": 3.38,
+   "rating": 2.6,
+   "value": 3.42,
    "team_rank": 208,
-   "score": 1.194,
+   "score": 1.213,
    "parts": {
-    "value": 1.06,
-    "prod": 2.01,
-    "team": 0.07
+    "value": 1.07,
+    "prod": 2.02,
+    "team": 0.1
    },
-   "rank": 110,
-   "ballot": -0.8,
-   "rank_last_week": 133
+   "rank": 102,
+   "ballot": -0.2,
+   "rank_last_week": 132
   },
   {
    "id": "5462456",
@@ -2546,17 +2546,17 @@
    "ts": 66.5,
    "usage": 21.3,
    "rating": 4.7,
-   "value": 4.46,
-   "team_rank": 151,
-   "score": 1.167,
+   "value": 4.47,
+   "team_rank": 146,
+   "score": 1.175,
    "parts": {
     "value": 1.45,
     "prod": 0.94,
-    "team": 0.61
+    "team": 0.63
    },
-   "rank": 114,
-   "ballot": -2.0,
-   "rank_last_week": 112
+   "rank": 109,
+   "ballot": -1.9,
+   "rank_last_week": 114
   },
   {
    "id": "5196348",
@@ -2569,25 +2569,25 @@
    "conf_key": "swac",
    "href": "swac/players/ben-vungo-5196348.html",
    "team_href": "swac/teams/texas-southern.html",
-   "gp": 13,
-   "mpg": 29.2,
-   "ppg": 9.8,
-   "rpg": 7.8,
+   "gp": 14,
+   "mpg": 29.4,
+   "ppg": 10.6,
+   "rpg": 8.0,
    "apg": 0.2,
-   "gmsc": 8.2,
-   "ts": 60.9,
-   "usage": 18.6,
+   "gmsc": 8.8,
+   "ts": 63.3,
+   "usage": 19.0,
    "rating": 5.0,
-   "value": 5.1,
-   "team_rank": 331,
-   "score": 0.773,
+   "value": 5.12,
+   "team_rank": 339,
+   "score": 0.819,
    "parts": {
-    "value": 1.68,
-    "prod": 0.05,
-    "team": -1.1
+    "value": 1.69,
+    "prod": 0.25,
+    "team": -1.22
    },
-   "rank": 237,
-   "ballot": -19.3,
+   "rank": 223,
+   "ballot": -17.7,
    "rank_last_week": null
   },
   {
@@ -2609,17 +2609,17 @@
    "gmsc": 6.5,
    "ts": 55.9,
    "usage": 11.8,
-   "rating": 6.3,
-   "value": 5.33,
-   "team_rank": 267,
-   "score": 0.743,
+   "rating": 6.6,
+   "value": 5.54,
+   "team_rank": 245,
+   "score": 0.815,
    "parts": {
-    "value": 1.76,
-    "prod": -0.5,
-    "team": -0.5
+    "value": 1.84,
+    "prod": -0.51,
+    "team": -0.3
    },
-   "rank": 251,
-   "ballot": -20.7,
+   "rank": 225,
+   "ballot": -17.9,
    "rank_last_week": null
   },
   {
@@ -2642,20 +2642,43 @@
    "ts": 60.0,
    "usage": 27.0,
    "rating": 2.9,
-   "value": 3.12,
+   "value": 3.11,
    "team_rank": 234,
-   "score": 0.62,
+   "score": 0.621,
    "parts": {
     "value": 0.96,
     "prod": 0.38,
     "team": -0.15
    },
-   "rank": 300,
-   "ballot": -26.1,
+   "rank": 295,
+   "ballot": -26.5,
    "rank_last_week": null
   }
  ],
  "coy": [
+  {
+   "team": "Murray State",
+   "team_key": "murray-state",
+   "color": "#002148",
+   "conf": "Missouri Valley",
+   "conf_key": "mvc",
+   "href": "mvc/teams/murray-state.html",
+   "coach": "Ryan Miller",
+   "interim": false,
+   "record": "14-1",
+   "w": 14,
+   "l": 1,
+   "start_em": 1.9,
+   "now_em": 20.9,
+   "climb": 19.0,
+   "start_rank": 145,
+   "rank": 31,
+   "woe": 5.5,
+   "score": 2.695,
+   "ballot_rank": 1,
+   "ballot": 100.0,
+   "rank_last_week": 3
+  },
   {
    "team": "Tennessee Tech",
    "team_key": "tennessee-tech",
@@ -2669,15 +2692,15 @@
    "w": 12,
    "l": 3,
    "start_em": -9.2,
-   "now_em": 10.1,
-   "climb": 19.3,
+   "now_em": 10.2,
+   "climb": 19.4,
    "start_rank": 295,
    "rank": 92,
    "woe": 5.0,
-   "score": 2.489,
-   "ballot_rank": 1,
-   "ballot": 100.0,
-   "rank_last_week": 2
+   "score": 2.496,
+   "ballot_rank": 2,
+   "ballot": 91.6,
+   "rank_last_week": 1
   },
   {
    "team": "Texas State",
@@ -2697,33 +2720,10 @@
    "start_rank": 231,
    "rank": 85,
    "woe": 5.9,
-   "score": 2.484,
-   "ballot_rank": 2,
-   "ballot": 99.8,
-   "rank_last_week": 1
-  },
-  {
-   "team": "Murray State",
-   "team_key": "murray-state",
-   "color": "#002148",
-   "conf": "Missouri Valley",
-   "conf_key": "mvc",
-   "href": "mvc/teams/murray-state.html",
-   "coach": "Ryan Miller",
-   "interim": false,
-   "record": "13-1",
-   "w": 13,
-   "l": 1,
-   "start_em": 1.9,
-   "now_em": 18.8,
-   "climb": 16.8,
-   "start_rank": 145,
-   "rank": 41,
-   "woe": 5.0,
-   "score": 2.45,
+   "score": 2.483,
    "ballot_rank": 3,
-   "ballot": 98.2,
-   "rank_last_week": 3
+   "ballot": 91.1,
+   "rank_last_week": 2
   },
   {
    "team": "Northern Illinois",
@@ -2741,11 +2741,11 @@
    "now_em": 1.0,
    "climb": 17.3,
    "start_rank": 345,
-   "rank": 158,
+   "rank": 155,
    "woe": 5.6,
-   "score": 2.316,
+   "score": 2.321,
    "ballot_rank": 4,
-   "ballot": 92.0,
+   "ballot": 84.2,
    "rank_last_week": 4
   },
   {
@@ -2764,11 +2764,11 @@
    "now_em": 10.9,
    "climb": 13.1,
    "start_rank": 209,
-   "rank": 90,
+   "rank": 91,
    "woe": 5.3,
-   "score": 2.159,
+   "score": 2.155,
    "ballot_rank": 5,
-   "ballot": 84.8,
+   "ballot": 77.2,
    "rank_last_week": 5
   },
   {
@@ -2784,15 +2784,15 @@
    "w": 8,
    "l": 5,
    "start_em": 0.5,
-   "now_em": 13.6,
-   "climb": 13.1,
+   "now_em": 13.4,
+   "climb": 13.0,
    "start_rank": 167,
-   "rank": 76,
+   "rank": 80,
    "woe": 3.0,
-   "score": 1.798,
+   "score": 1.785,
    "ballot_rank": 6,
-   "ballot": 68.1,
-   "rank_last_week": 8
+   "ballot": 61.6,
+   "rank_last_week": 6
   },
   {
    "team": "Kansas City",
@@ -2807,38 +2807,38 @@
    "w": 9,
    "l": 7,
    "start_em": -24.1,
-   "now_em": -10.3,
+   "now_em": -10.2,
    "climb": 13.9,
    "start_rank": 362,
-   "rank": 274,
+   "rank": 276,
    "woe": 5.3,
-   "score": 1.787,
+   "score": 1.781,
    "ballot_rank": 7,
-   "ballot": 67.6,
-   "rank_last_week": 6
+   "ballot": 61.5,
+   "rank_last_week": 7
   },
   {
-   "team": "Pepperdine",
-   "team_key": "pepperdine",
-   "color": "#00205B",
-   "conf": "WCC",
-   "conf_key": "wcc",
-   "href": "wcc/teams/pepperdine.html",
-   "coach": "Griff Aldrich",
+   "team": "Air Force",
+   "team_key": "air-force",
+   "color": "#003594",
+   "conf": "Mountain West",
+   "conf_key": "mw",
+   "href": "mw/teams/air-force.html",
+   "coach": "Joe Crispin",
    "interim": false,
-   "record": "11-4",
-   "w": 11,
-   "l": 4,
-   "start_em": -10.8,
-   "now_em": 1.8,
-   "climb": 12.6,
-   "start_rank": 313,
-   "rank": 143,
-   "woe": 3.5,
-   "score": 1.699,
+   "record": "9-5",
+   "w": 9,
+   "l": 5,
+   "start_em": -22.0,
+   "now_em": -10.1,
+   "climb": 11.8,
+   "start_rank": 358,
+   "rank": 263,
+   "woe": 5.3,
+   "score": 1.679,
    "ballot_rank": 8,
-   "ballot": 63.5,
-   "rank_last_week": 7
+   "ballot": 57.2,
+   "rank_last_week": 17
   },
   {
    "team": "Charlotte",
@@ -2856,11 +2856,11 @@
    "now_em": 7.0,
    "climb": 8.8,
    "start_rank": 202,
-   "rank": 105,
+   "rank": 108,
    "woe": 4.3,
-   "score": 1.686,
+   "score": 1.678,
    "ballot_rank": 9,
-   "ballot": 62.9,
+   "ballot": 57.1,
    "rank_last_week": 9
   },
   {
@@ -2876,15 +2876,38 @@
    "w": 8,
    "l": 5,
    "start_em": -8.9,
-   "now_em": 4.5,
-   "climb": 13.4,
+   "now_em": 4.7,
+   "climb": 13.7,
    "start_rank": 292,
-   "rank": 122,
+   "rank": 117,
    "woe": 2.4,
-   "score": 1.608,
+   "score": 1.642,
    "ballot_rank": 10,
-   "ballot": 59.3,
+   "ballot": 55.6,
    "rank_last_week": 10
+  },
+  {
+   "team": "Pepperdine",
+   "team_key": "pepperdine",
+   "color": "#00205B",
+   "conf": "WCC",
+   "conf_key": "wcc",
+   "href": "wcc/teams/pepperdine.html",
+   "coach": "Griff Aldrich",
+   "interim": false,
+   "record": "11-5",
+   "w": 11,
+   "l": 5,
+   "start_em": -10.8,
+   "now_em": 1.4,
+   "climb": 12.1,
+   "start_rank": 313,
+   "rank": 147,
+   "woe": 3.2,
+   "score": 1.609,
+   "ballot_rank": 11,
+   "ballot": 54.2,
+   "rank_last_week": 8
   },
   {
    "team": "Davidson",
@@ -2902,12 +2925,35 @@
    "now_em": 11.9,
    "climb": 8.3,
    "start_rank": 114,
-   "rank": 83,
+   "rank": 84,
    "woe": 3.4,
-   "score": 1.551,
-   "ballot_rank": 11,
-   "ballot": 56.7,
-   "rank_last_week": 16
+   "score": 1.55,
+   "ballot_rank": 12,
+   "ballot": 51.7,
+   "rank_last_week": 11
+  },
+  {
+   "team": "Utah State",
+   "team_key": "utah-state",
+   "color": "#0F2439",
+   "conf": "Pac-12",
+   "conf_key": "pac12",
+   "href": "pac12/teams/utah-state.html",
+   "coach": "Ben Jacobson",
+   "interim": false,
+   "record": "12-2",
+   "w": 12,
+   "l": 2,
+   "start_em": 18.2,
+   "now_em": 30.0,
+   "climb": 11.9,
+   "start_rank": 23,
+   "rank": 6,
+   "woe": 1.0,
+   "score": 1.547,
+   "ballot_rank": 13,
+   "ballot": 51.6,
+   "rank_last_week": 14
   },
   {
    "team": "San Diego",
@@ -2922,84 +2968,15 @@
    "w": 10,
    "l": 4,
    "start_em": -7.4,
-   "now_em": 2.1,
-   "climb": 9.5,
+   "now_em": 2.2,
+   "climb": 9.6,
    "start_rank": 275,
-   "rank": 146,
+   "rank": 139,
    "woe": 3.6,
-   "score": 1.516,
-   "ballot_rank": 12,
-   "ballot": 55.1,
-   "rank_last_week": 11
-  },
-  {
-   "team": "Delaware",
-   "team_key": "delaware",
-   "color": "#00539F",
-   "conf": "CUSA",
-   "conf_key": "cusa",
-   "href": "cusa/teams/delaware.html",
-   "coach": "Martin Ingelsby",
-   "interim": false,
-   "record": "8-5",
-   "w": 8,
-   "l": 5,
-   "start_em": -10.4,
-   "now_em": 1.5,
-   "climb": 11.9,
-   "start_rank": 307,
-   "rank": 149,
-   "woe": 2.7,
-   "score": 1.504,
-   "ballot_rank": 13,
-   "ballot": 54.5,
-   "rank_last_week": 12
-  },
-  {
-   "team": "Utah State",
-   "team_key": "utah-state",
-   "color": "#0F2439",
-   "conf": "Pac-12",
-   "conf_key": "pac12",
-   "href": "pac12/teams/utah-state.html",
-   "coach": "Ben Jacobson",
-   "interim": false,
-   "record": "11-2",
-   "w": 11,
-   "l": 2,
-   "start_em": 18.2,
-   "now_em": 29.6,
-   "climb": 11.4,
-   "start_rank": 23,
-   "rank": 8,
-   "woe": 0.9,
-   "score": 1.488,
+   "score": 1.539,
    "ballot_rank": 14,
-   "ballot": 53.8,
-   "rank_last_week": 14
-  },
-  {
-   "team": "San Diego St",
-   "team_key": "san-diego-state",
-   "color": "#A6192E",
-   "conf": "Pac-12",
-   "conf_key": "pac12",
-   "href": "pac12/teams/san-diego-state.html",
-   "coach": "Brian Dutcher",
-   "interim": false,
-   "record": "10-2",
-   "w": 10,
-   "l": 2,
-   "start_em": 12.9,
-   "now_em": 22.6,
-   "climb": 9.8,
-   "start_rank": 48,
-   "rank": 27,
-   "woe": 1.7,
-   "score": 1.482,
-   "ballot_rank": 15,
-   "ballot": 53.5,
-   "rank_last_week": 21
+   "ballot": 51.3,
+   "rank_last_week": 12
   },
   {
    "team": "UCSB",
@@ -3014,38 +2991,38 @@
    "w": 10,
    "l": 2,
    "start_em": 1.5,
-   "now_em": 11.6,
-   "climb": 10.1,
+   "now_em": 11.5,
+   "climb": 9.9,
    "start_rank": 151,
    "rank": 87,
    "woe": 2.3,
-   "score": 1.466,
-   "ballot_rank": 16,
-   "ballot": 52.7,
-   "rank_last_week": 15
+   "score": 1.457,
+   "ballot_rank": 15,
+   "ballot": 47.8,
+   "rank_last_week": 16
   },
   {
-   "team": "Air Force",
-   "team_key": "air-force",
-   "color": "#003594",
-   "conf": "Mountain West",
-   "conf_key": "mw",
-   "href": "mw/teams/air-force.html",
-   "coach": "Joe Crispin",
+   "team": "San Diego St",
+   "team_key": "san-diego-state",
+   "color": "#A6192E",
+   "conf": "Pac-12",
+   "conf_key": "pac12",
+   "href": "pac12/teams/san-diego-state.html",
+   "coach": "Brian Dutcher",
    "interim": false,
-   "record": "8-5",
-   "w": 8,
-   "l": 5,
-   "start_em": -22.0,
-   "now_em": -11.3,
-   "climb": 10.7,
-   "start_rank": 358,
-   "rank": 280,
-   "woe": 4.4,
-   "score": 1.421,
-   "ballot_rank": 17,
-   "ballot": 50.7,
-   "rank_last_week": 17
+   "record": "10-3",
+   "w": 10,
+   "l": 3,
+   "start_em": 12.9,
+   "now_em": 23.3,
+   "climb": 10.4,
+   "start_rank": 48,
+   "rank": 27,
+   "woe": 1.3,
+   "score": 1.456,
+   "ballot_rank": 16,
+   "ballot": 47.8,
+   "rank_last_week": 15
   },
   {
    "team": "CSU Bakersfield",
@@ -3065,9 +3042,55 @@
    "start_rank": 343,
    "rank": 197,
    "woe": 2.4,
-   "score": 1.406,
+   "score": 1.409,
+   "ballot_rank": 17,
+   "ballot": 45.8,
+   "rank_last_week": 18
+  },
+  {
+   "team": "Delaware",
+   "team_key": "delaware",
+   "color": "#00539F",
+   "conf": "CUSA",
+   "conf_key": "cusa",
+   "href": "cusa/teams/delaware.html",
+   "coach": "Martin Ingelsby",
+   "interim": false,
+   "record": "9-5",
+   "w": 9,
+   "l": 5,
+   "start_em": -10.4,
+   "now_em": -0.3,
+   "climb": 10.1,
+   "start_rank": 307,
+   "rank": 165,
+   "woe": 2.7,
+   "score": 1.358,
    "ballot_rank": 18,
-   "ballot": 50.0,
+   "ballot": 43.6,
+   "rank_last_week": 13
+  },
+  {
+   "team": "George Washington",
+   "team_key": "george-washington",
+   "color": "#033C5A",
+   "conf": "A-10",
+   "conf_key": "a10",
+   "href": "a10/teams/george-washington.html",
+   "coach": "Chris Caputo",
+   "interim": false,
+   "record": "12-2",
+   "w": 12,
+   "l": 2,
+   "start_em": 8.1,
+   "now_em": 16.1,
+   "climb": 8.0,
+   "start_rank": 75,
+   "rank": 52,
+   "woe": 1.9,
+   "score": 1.35,
+   "ballot_rank": 19,
+   "ballot": 43.3,
    "rank_last_week": 19
   },
   {
@@ -3086,12 +3109,12 @@
    "now_em": 1.2,
    "climb": 9.7,
    "start_rank": 284,
-   "rank": 156,
+   "rank": 152,
    "woe": 2.6,
-   "score": 1.334,
-   "ballot_rank": 19,
-   "ballot": 46.7,
-   "rank_last_week": 18
+   "score": 1.346,
+   "ballot_rank": 20,
+   "ballot": 43.1,
+   "rank_last_week": 20
   },
   {
    "team": "Old Dominion",
@@ -3109,58 +3132,35 @@
    "now_em": 2.6,
    "climb": 7.2,
    "start_rank": 240,
-   "rank": 141,
+   "rank": 138,
    "woe": 3.3,
-   "score": 1.333,
-   "ballot_rank": 20,
-   "ballot": 46.6,
-   "rank_last_week": 13
-  },
-  {
-   "team": "George Washington",
-   "team_key": "george-washington",
-   "color": "#033C5A",
-   "conf": "A-10",
-   "conf_key": "a10",
-   "href": "a10/teams/george-washington.html",
-   "coach": "Chris Caputo",
-   "interim": false,
-   "record": "12-2",
-   "w": 12,
-   "l": 2,
-   "start_em": 8.1,
-   "now_em": 16.0,
-   "climb": 7.8,
-   "start_rank": 75,
-   "rank": 54,
-   "woe": 1.9,
-   "score": 1.33,
+   "score": 1.34,
    "ballot_rank": 21,
-   "ballot": 46.5,
-   "rank_last_week": 20
+   "ballot": 42.9,
+   "rank_last_week": 21
   },
   {
-   "team": "Grand Canyon",
-   "team_key": "grand-canyon",
-   "color": "#522398",
-   "conf": "Mountain West",
-   "conf_key": "mw",
-   "href": "mw/teams/grand-canyon.html",
-   "coach": "Bryce Drew",
+   "team": "Seattle U",
+   "team_key": "seattle",
+   "color": "#AA0000",
+   "conf": "WCC",
+   "conf_key": "wcc",
+   "href": "wcc/teams/seattle.html",
+   "coach": "Chris Victor",
    "interim": false,
-   "record": "11-2",
+   "record": "11-4",
    "w": 11,
-   "l": 2,
-   "start_em": 11.1,
-   "now_em": 17.6,
-   "climb": 6.5,
-   "start_rank": 55,
-   "rank": 45,
-   "woe": 2.0,
-   "score": 1.287,
+   "l": 4,
+   "start_em": 3.2,
+   "now_em": 12.0,
+   "climb": 8.8,
+   "start_rank": 120,
+   "rank": 76,
+   "woe": 1.6,
+   "score": 1.295,
    "ballot_rank": 22,
-   "ballot": 44.5,
-   "rank_last_week": 28
+   "ballot": 41.0,
+   "rank_last_week": 24
   },
   {
    "team": "James Madison",
@@ -3175,61 +3175,61 @@
    "w": 11,
    "l": 4,
    "start_em": -1.5,
-   "now_em": 7.2,
-   "climb": 8.8,
+   "now_em": 7.1,
+   "climb": 8.7,
    "start_rank": 195,
-   "rank": 104,
+   "rank": 105,
    "woe": 1.9,
-   "score": 1.278,
+   "score": 1.273,
    "ballot_rank": 23,
-   "ballot": 44.1,
-   "rank_last_week": 22
-  },
-  {
-   "team": "Seattle U",
-   "team_key": "seattle",
-   "color": "#AA0000",
-   "conf": "WCC",
-   "conf_key": "wcc",
-   "href": "wcc/teams/seattle.html",
-   "coach": "Chris Victor",
-   "interim": false,
-   "record": "11-3",
-   "w": 11,
-   "l": 3,
-   "start_em": 3.2,
-   "now_em": 11.1,
-   "climb": 7.9,
-   "start_rank": 120,
-   "rank": 84,
-   "woe": 1.7,
-   "score": 1.233,
-   "ballot_rank": 24,
-   "ballot": 42.0,
+   "ballot": 40.1,
    "rank_last_week": 23
   },
   {
-   "team": "Houston Christian",
-   "team_key": "houston-christian",
-   "color": "#00269A",
-   "conf": "Southland",
-   "conf_key": "southland",
-   "href": "southland/teams/houston-christian.html",
-   "coach": "Craig Doty",
+   "team": "Nevada",
+   "team_key": "nevada",
+   "color": "#041E42",
+   "conf": "Mountain West",
+   "conf_key": "mw",
+   "href": "mw/teams/nevada.html",
+   "coach": "Steve Alford",
    "interim": false,
-   "record": "9-4",
-   "w": 9,
-   "l": 4,
-   "start_em": -9.9,
-   "now_em": -0.9,
-   "climb": 9.0,
-   "start_rank": 303,
-   "rank": 169,
+   "record": "12-2",
+   "w": 12,
+   "l": 2,
+   "start_em": 9.2,
+   "now_em": 13.9,
+   "climb": 4.7,
+   "start_rank": 69,
+   "rank": 69,
+   "woe": 2.6,
+   "score": 1.224,
+   "ballot_rank": 24,
+   "ballot": 38.0,
+   "rank_last_week": 26
+  },
+  {
+   "team": "Grand Canyon",
+   "team_key": "grand-canyon",
+   "color": "#522398",
+   "conf": "Mountain West",
+   "conf_key": "mw",
+   "href": "mw/teams/grand-canyon.html",
+   "coach": "Bryce Drew",
+   "interim": false,
+   "record": "12-2",
+   "w": 12,
+   "l": 2,
+   "start_em": 11.1,
+   "now_em": 15.8,
+   "climb": 4.7,
+   "start_rank": 55,
+   "rank": 60,
    "woe": 2.0,
-   "score": 1.159,
+   "score": 1.143,
    "ballot_rank": 25,
-   "ballot": 38.6,
-   "rank_last_week": 24
+   "ballot": 34.6,
+   "rank_last_week": 22
   }
  ],
  "players": [
@@ -3250,79 +3250,79 @@
    "rank": 4
   },
   {
-   "id": "5105464",
+   "id": "5313925",
    "rank": 5
   },
   {
-   "id": "5313925",
+   "id": "5105464",
    "rank": 6
   },
   {
-   "id": "5242937",
+   "id": "5240935",
    "rank": 7
   },
   {
-   "id": "4895794",
+   "id": "5242937",
    "rank": 8
   },
   {
-   "id": "5177716",
+   "id": "4895794",
    "rank": 9
   },
   {
-   "id": "5240935",
+   "id": "5313030",
    "rank": 10
   },
   {
-   "id": "4895793",
+   "id": "5455089",
    "rank": 11
   },
   {
-   "id": "5311969",
+   "id": "5177716",
    "rank": 12
   },
   {
-   "id": "5243230",
+   "id": "4895793",
    "rank": 13
   },
   {
-   "id": "5308470",
+   "id": "5313873",
    "rank": 14
   },
   {
-   "id": "5313030",
+   "id": "5311969",
    "rank": 15
   },
   {
-   "id": "5313911",
+   "id": "5308470",
    "rank": 16
   },
   {
-   "id": "5238222",
+   "id": "5243230",
    "rank": 17
   },
   {
-   "id": "5455089",
+   "id": "5177174",
    "rank": 18
   },
   {
-   "id": "5177174",
+   "id": "5238222",
    "rank": 19
   },
   {
-   "id": "5241260",
+   "id": "5313911",
    "rank": 20
   },
   {
-   "id": "5313096",
+   "id": "4894445",
    "rank": 21
   },
   {
-   "id": "5313714",
+   "id": "5313096",
    "rank": 22
   },
   {
-   "id": "5241409",
+   "id": "5313714",
    "rank": 23
   },
   {
@@ -3330,15 +3330,15 @@
    "rank": 24
   },
   {
-   "id": "4894445",
+   "id": "5241409",
    "rank": 25
   },
   {
-   "id": "5313873",
+   "id": "5176031",
    "rank": 26
   },
   {
-   "id": "5176031",
+   "id": "5313048",
    "rank": 27
   },
   {
@@ -3346,19 +3346,19 @@
    "rank": 28
   },
   {
-   "id": "5238166",
+   "id": "5241260",
    "rank": 29
   },
   {
-   "id": "5314627",
+   "id": "5238166",
    "rank": 30
   },
   {
-   "id": "5176780",
+   "id": "5314627",
    "rank": 31
   },
   {
-   "id": "5311735",
+   "id": "5176765",
    "rank": 32
   },
   {
@@ -3366,79 +3366,79 @@
    "rank": 33
   },
   {
-   "id": "5176765",
+   "id": "5176780",
    "rank": 34
   },
   {
-   "id": "5313048",
+   "id": "5241700",
    "rank": 35
   },
   {
-   "id": "5241700",
+   "id": "5176311",
    "rank": 36
   },
   {
-   "id": "5176763",
+   "id": "5311735",
    "rank": 37
   },
   {
-   "id": "5458305",
+   "id": "5176763",
    "rank": 38
   },
   {
-   "id": "5464742",
+   "id": "5458305",
    "rank": 39
   },
   {
-   "id": "5311851",
+   "id": "5313752",
    "rank": 40
   },
   {
-   "id": "5196954",
+   "id": "5464742",
    "rank": 41
   },
   {
-   "id": "5176311",
+   "id": "5311851",
    "rank": 42
   },
   {
-   "id": "5313752",
+   "id": "5196954",
    "rank": 43
   },
   {
-   "id": "5109789",
+   "id": "5105821",
    "rank": 44
   },
   {
-   "id": "5254338",
+   "id": "5313669",
    "rank": 45
   },
   {
-   "id": "5105821",
+   "id": "5143921",
    "rank": 46
   },
   {
-   "id": "5313669",
+   "id": "5313561",
    "rank": 47
   },
   {
-   "id": "5313561",
+   "id": "4684795",
    "rank": 48
   },
   {
-   "id": "5143921",
+   "id": "5175011",
    "rank": 49
   },
   {
-   "id": "4684795",
+   "id": "5152734",
    "rank": 50
   },
   {
-   "id": "5175011",
+   "id": "5254338",
    "rank": 51
   },
   {
-   "id": "5236223",
+   "id": "5107169",
    "rank": 52
   },
   {
@@ -3446,51 +3446,51 @@
    "rank": 53
   },
   {
-   "id": "5176273",
+   "id": "5176752",
    "rank": 54
   },
   {
-   "id": "5107169",
+   "id": "5313358",
    "rank": 55
   },
   {
-   "id": "5105848",
+   "id": "5109789",
    "rank": 56
   },
   {
-   "id": "5313358",
+   "id": "5242989",
    "rank": 57
   },
   {
-   "id": "5242989",
+   "id": "5240587",
    "rank": 58
   },
   {
-   "id": "5176752",
+   "id": "5105471",
    "rank": 59
   },
   {
-   "id": "5105471",
+   "id": "5236223",
    "rank": 60
   },
   {
-   "id": "5315246",
+   "id": "5105848",
    "rank": 61
   },
   {
-   "id": "5152734",
+   "id": "5315246",
    "rank": 62
   },
   {
-   "id": "5240587",
+   "id": "5060721",
    "rank": 63
   },
   {
-   "id": "5060721",
+   "id": "5313493",
    "rank": 64
   },
   {
-   "id": "5313493",
+   "id": "5241002",
    "rank": 65
   },
   {
@@ -3506,7 +3506,7 @@
    "rank": 68
   },
   {
-   "id": "5241326",
+   "id": "5176273",
    "rank": 69
   },
   {
@@ -3522,47 +3522,47 @@
    "rank": 72
   },
   {
-   "id": "5313243",
+   "id": "5241336",
    "rank": 73
   },
   {
-   "id": "5241002",
+   "id": "5176395",
    "rank": 74
   },
   {
-   "id": "5175146",
+   "id": "5101672",
    "rank": 75
   },
   {
-   "id": "5176395",
+   "id": "5177215",
    "rank": 76
   },
   {
-   "id": "5101672",
+   "id": "5105847",
    "rank": 77
   },
   {
-   "id": "5111629",
+   "id": "5460734",
    "rank": 78
   },
   {
-   "id": "5105847",
+   "id": "5241736",
    "rank": 79
   },
   {
-   "id": "5241736",
+   "id": "5313243",
    "rank": 80
   },
   {
-   "id": "5177215",
+   "id": "5111629",
    "rank": 81
   },
   {
-   "id": "5313861",
+   "id": "5185444",
    "rank": 82
   },
   {
-   "id": "5241336",
+   "id": "5313861",
    "rank": 83
   },
   {
@@ -3570,199 +3570,199 @@
    "rank": 84
   },
   {
-   "id": "5313562",
+   "id": "5237300",
    "rank": 85
   },
   {
-   "id": "5237300",
+   "id": "4895746",
    "rank": 86
   },
   {
-   "id": "4895746",
+   "id": "5176518",
    "rank": 87
   },
   {
-   "id": "5185444",
+   "id": "5176037",
    "rank": 88
   },
   {
-   "id": "5176037",
+   "id": "5175146",
    "rank": 89
   },
   {
-   "id": "5241232",
+   "id": "5107273",
    "rank": 90
   },
   {
-   "id": "5108006",
+   "id": "5060688",
    "rank": 91
   },
   {
-   "id": "5060688",
+   "id": "5241326",
    "rank": 92
   },
   {
-   "id": "5240285",
+   "id": "4684838",
    "rank": 93
   },
   {
-   "id": "5105866",
+   "id": "5313914",
    "rank": 94
   },
   {
-   "id": "5461282",
+   "id": "5313686",
    "rank": 95
   },
   {
-   "id": "5181250",
+   "id": "5240285",
    "rank": 96
   },
   {
-   "id": "5117583",
+   "id": "5313562",
    "rank": 97
   },
   {
-   "id": "5176950",
+   "id": "5240256",
    "rank": 98
   },
   {
-   "id": "5239709",
+   "id": "5105866",
    "rank": 99
   },
   {
-   "id": "4848622",
+   "id": "5181250",
    "rank": 100
   },
   {
-   "id": "5313686",
+   "id": "5108006",
    "rank": 101
   },
   {
-   "id": "4684798",
+   "id": "5458814",
    "rank": 102
   },
   {
-   "id": "5313671",
+   "id": "5117583",
    "rank": 103
   },
   {
-   "id": "5314326",
+   "id": "5313671",
    "rank": 104
   },
   {
-   "id": "5314481",
+   "id": "5241956",
    "rank": 105
   },
   {
-   "id": "5176672",
+   "id": "5174851",
    "rank": 106
   },
   {
-   "id": "5107273",
+   "id": "5314481",
    "rank": 107
   },
   {
-   "id": "5241956",
+   "id": "5313069",
    "rank": 108
   },
   {
-   "id": "5459587",
+   "id": "5462456",
    "rank": 109
   },
   {
-   "id": "5458814",
+   "id": "5313852",
    "rank": 110
   },
   {
-   "id": "5313069",
+   "id": "5241232",
    "rank": 111
   },
   {
-   "id": "5176251",
+   "id": "5314460",
    "rank": 112
   },
   {
-   "id": "5175370",
+   "id": "4848622",
    "rank": 113
   },
   {
-   "id": "5462456",
+   "id": "5313726",
    "rank": 114
   },
   {
-   "id": "4684843",
+   "id": "5313924",
    "rank": 115
   },
   {
-   "id": "4684838",
+   "id": "5176734",
    "rank": 116
   },
   {
-   "id": "5174851",
+   "id": "5313360",
    "rank": 117
   },
   {
-   "id": "5313726",
+   "id": "5176140",
    "rank": 118
   },
   {
-   "id": "5176734",
+   "id": "5210403",
    "rank": 119
   },
   {
-   "id": "5313360",
+   "id": "5459587",
    "rank": 120
   },
   {
-   "id": "5175655",
+   "id": "4684798",
    "rank": 121
   },
   {
-   "id": "5313202",
+   "id": "5175655",
    "rank": 122
   },
   {
-   "id": "5313852",
+   "id": "5313202",
    "rank": 123
   },
   {
-   "id": "5176140",
+   "id": "5176251",
    "rank": 124
   },
   {
-   "id": "5176518",
+   "id": "5314377",
    "rank": 125
   },
   {
-   "id": "5240619",
+   "id": "5175171",
    "rank": 126
   },
   {
-   "id": "5175171",
+   "id": "5239709",
    "rank": 127
   },
   {
-   "id": "5314377",
+   "id": "5176317",
    "rank": 128
   },
   {
-   "id": "5174608",
+   "id": "5242568",
    "rank": 129
   },
   {
-   "id": "5313924",
+   "id": "5240619",
    "rank": 130
   },
   {
-   "id": "5240256",
+   "id": "5313548",
    "rank": 131
   },
   {
-   "id": "5458304",
+   "id": "5314326",
    "rank": 132
   },
   {
-   "id": "5242568",
+   "id": "5458304",
    "rank": 133
   },
   {
@@ -3770,15 +3770,15 @@
    "rank": 134
   },
   {
-   "id": "5313548",
+   "id": "5239783",
    "rank": 135
   },
   {
-   "id": "5175352",
+   "id": "5308449",
    "rank": 136
   },
   {
-   "id": "5239783",
+   "id": "5241408",
    "rank": 137
   },
   {
@@ -3786,51 +3786,51 @@
    "rank": 138
   },
   {
-   "id": "5241408",
+   "id": "5210401",
    "rank": 139
   },
   {
-   "id": "5313914",
+   "id": "5180837",
    "rank": 140
   },
   {
-   "id": "5308449",
+   "id": "5313886",
    "rank": 141
   },
   {
-   "id": "5180837",
+   "id": "5312059",
    "rank": 142
   },
   {
-   "id": "5311955",
+   "id": "5175352",
    "rank": 143
   },
   {
-   "id": "5210401",
+   "id": "5314330",
    "rank": 144
   },
   {
-   "id": "5177139",
+   "id": "5311955",
    "rank": 145
   },
   {
-   "id": "5313886",
+   "id": "5176950",
    "rank": 146
   },
   {
-   "id": "5314330",
+   "id": "5254332",
    "rank": 147
   },
   {
-   "id": "5210403",
+   "id": "5177139",
    "rank": 148
   },
   {
-   "id": "5241390",
+   "id": "5144375",
    "rank": 149
   },
   {
-   "id": "5312059",
+   "id": "5241234",
    "rank": 150
   },
   {
@@ -3838,199 +3838,199 @@
    "rank": 151
   },
   {
-   "id": "5101624",
+   "id": "4845369",
    "rank": 152
   },
   {
-   "id": "5254332",
+   "id": "5175370",
    "rank": 153
   },
   {
-   "id": "5241234",
+   "id": "5241390",
    "rank": 154
   },
   {
-   "id": "4895787",
+   "id": "4684843",
    "rank": 155
   },
   {
-   "id": "5313879",
+   "id": "5174579",
    "rank": 156
   },
   {
-   "id": "5174579",
+   "id": "5239996",
    "rank": 157
   },
   {
-   "id": "4884255",
+   "id": "5101624",
    "rank": 158
   },
   {
-   "id": "5144375",
+   "id": "5461588",
    "rank": 159
   },
   {
-   "id": "5101832",
+   "id": "5461282",
    "rank": 160
   },
   {
-   "id": "5239996",
+   "id": "4884255",
    "rank": 161
   },
   {
-   "id": "5461588",
+   "id": "5107275",
    "rank": 162
   },
   {
-   "id": "5460734",
+   "id": "5107844",
    "rank": 163
   },
   {
-   "id": "5455086",
+   "id": "5174608",
    "rank": 164
   },
   {
-   "id": "4845369",
+   "id": "5176672",
    "rank": 165
   },
   {
-   "id": "5107844",
+   "id": "5142584",
    "rank": 166
   },
   {
-   "id": "5183875",
+   "id": "5106717",
    "rank": 167
   },
   {
-   "id": "5107275",
+   "id": "5177137",
    "rank": 168
   },
   {
-   "id": "5106717",
+   "id": "5182084",
    "rank": 169
   },
   {
-   "id": "5142584",
+   "id": "5144089",
    "rank": 170
   },
   {
-   "id": "5455090",
+   "id": "5240972",
    "rank": 171
   },
   {
-   "id": "5177137",
+   "id": "5314339",
    "rank": 172
   },
   {
-   "id": "5240972",
+   "id": "5460776",
    "rank": 173
   },
   {
-   "id": "5314460",
+   "id": "5041942",
    "rank": 174
   },
   {
-   "id": "5182084",
+   "id": "5241061",
    "rank": 175
   },
   {
-   "id": "5144089",
+   "id": "5174294",
    "rank": 176
   },
   {
-   "id": "5314339",
+   "id": "5461596",
    "rank": 177
   },
   {
-   "id": "5176354",
+   "id": "5167829",
    "rank": 178
   },
   {
-   "id": "5461596",
+   "id": "5142610",
    "rank": 179
   },
   {
-   "id": "5460776",
+   "id": "5455086",
    "rank": 180
   },
   {
-   "id": "5241061",
+   "id": "5239780",
    "rank": 181
   },
   {
-   "id": "5174294",
+   "id": "5175669",
    "rank": 182
   },
   {
-   "id": "5176317",
+   "id": "4895743",
    "rank": 183
   },
   {
-   "id": "5142610",
+   "id": "5101832",
    "rank": 184
   },
   {
-   "id": "5041942",
+   "id": "5312450",
    "rank": 185
   },
   {
-   "id": "5167829",
+   "id": "4895787",
    "rank": 186
   },
   {
-   "id": "5175669",
+   "id": "5183875",
    "rank": 187
   },
   {
-   "id": "5314726",
+   "id": "5458208",
    "rank": 188
   },
   {
-   "id": "5239780",
+   "id": "5176643",
    "rank": 189
   },
   {
-   "id": "5312450",
+   "id": "5462439",
    "rank": 190
   },
   {
-   "id": "5458208",
+   "id": "5101799",
    "rank": 191
   },
   {
-   "id": "5462439",
+   "id": "5239707",
    "rank": 192
   },
   {
-   "id": "5182415",
+   "id": "5313370",
    "rank": 193
   },
   {
-   "id": "5239707",
+   "id": "5313879",
    "rank": 194
   },
   {
-   "id": "5101799",
+   "id": "5315579",
    "rank": 195
   },
   {
-   "id": "5242262",
+   "id": "5242761",
    "rank": 196
   },
   {
-   "id": "5176643",
+   "id": "5173445",
    "rank": 197
   },
   {
-   "id": "5315579",
+   "id": "5242262",
    "rank": 198
   },
   {
-   "id": "5458442",
+   "id": "5176351",
    "rank": 199
   },
   {
-   "id": "5105658",
+   "id": "5455836",
    "rank": 200
   }
  ]

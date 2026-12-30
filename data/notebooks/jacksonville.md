@@ -68,7 +68,7 @@ Darius Boone grew up on Jacksonville's Northside, where his dad drove a city bus
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -111,3 +111,4 @@ Darius Boone grew up on Jacksonville's Northside, where his dad drove a city bus
 - 2026-12-27: Social preview posted: https://hardwoodbricks.com/asun/games/401920884.html <!-- post:401920884:preview -->
 - 2026-12-28: W 102-60 vs Fort Lauderdale Eagles. Barometer 45 (steady). <!-- g:401920884 -->
 - 2026-12-28: Social recap posted (W 102-60 vs Fort Lauderdale Eagles): https://hardwoodbricks.com/asun/games/401920884.html <!-- post:401920884:recap -->
+- 2026-12-30: Social preview posted: https://hardwoodbricks.com/asun/games/401920885.html <!-- post:401920885:preview -->

@@ -58,7 +58,7 @@ _Eastern Kentucky (UAC). Anchors are fictional AI personas, not affiliated with 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -96,3 +96,4 @@ _Eastern Kentucky (UAC). Anchors are fictional AI personas, not affiliated with 
 - 2026-12-20: Social preview posted: https://hardwoodbricks.com/mw/games/401911343.html <!-- post:401911343:preview -->
 - 2026-12-21: L 95-111 at Air Force Falcons. Barometer 32 (testy). <!-- g:401911343 -->
 - 2026-12-21: Social recap posted (L 95-111 vs Air Force Falcons): https://hardwoodbricks.com/mw/games/401911343.html <!-- post:401911343:recap -->
+- 2026-12-30: Social preview posted: https://hardwoodbricks.com/asun/games/401922259.html <!-- post:401922259:preview -->
