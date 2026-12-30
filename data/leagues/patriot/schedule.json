@@ -5813,7 +5813,7 @@
     "key": "holy-cross",
     "name": "Holy Cross Crusaders",
     "abbr": "HC",
-    "score": 30,
+    "score": 56,
     "winner": null
    },
    "away": {
@@ -5821,13 +5821,13 @@
     "key": "army",
     "name": "Army Black Knights",
     "abbr": "ARMY",
-    "score": 40,
+    "score": 73,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "0:40 - 2nd"
   },
   {
    "game_id": "401921271",
@@ -5859,7 +5859,7 @@
     "key": "loyola-md",
     "name": "Loyola Maryland Greyhounds",
     "abbr": "L-MD",
-    "score": 40,
+    "score": 70,
     "winner": null
    },
    "away": {
@@ -5867,13 +5867,13 @@
     "key": "boston-u",
     "name": "Boston University Terriers",
     "abbr": "BU",
-    "score": 35,
+    "score": 74,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "0:46 - 2nd"
   },
   {
    "game_id": "401921248",
@@ -9527,5 +9527,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-30T19:50:29+00:00"
+ "live_at": "2026-12-30T20:54:17+00:00"
 }

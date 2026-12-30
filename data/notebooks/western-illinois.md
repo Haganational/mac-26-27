@@ -27,9 +27,9 @@ Jess Rademacher edits The Macomb Examiner and will tell you, correctly, that Mac
 
 ## Barometer
 
-**44 of 100, testy.** Record 4-11 (0-1 in conference), streak W1, last five LWLLW.
+**54 of 100, steady.** Record 5-11 (0-1 in conference), streak W2, last five WLLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Jess editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Jess editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Jess Rademacher edits The Macomb Examiner and will tell you, correctly, that Mac
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 3
+- Social posts on their games: 4
 
 ## Log
 
@@ -112,3 +112,5 @@ Jess Rademacher edits The Macomb Examiner and will tell you, correctly, that Mac
 - 2026-12-21: W 112-71 vs East West Phantoms. Barometer 44 (testy). <!-- g:401929051 -->
 - 2026-12-22: Social recap posted (W 112-71 vs East West Phantoms): https://hardwoodbricks.com/ovc/games/401929051.html <!-- post:401929051:recap -->
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/ovc/games/401929052.html <!-- post:401929052:preview -->
+- 2026-12-30: W 104-76 vs Culver Stockton Wildcats. Barometer 54 (steady). <!-- g:401929052 -->
+- 2026-12-30: Social recap posted (W 104-76 vs Culver Stockton Wildcats): https://hardwoodbricks.com/ovc/games/401929052.html <!-- post:401929052:recap -->
