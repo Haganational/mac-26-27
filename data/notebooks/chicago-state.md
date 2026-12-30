@@ -68,7 +68,7 @@ Andre Whitfield edits The Roseland Clarion and treats every Cougars game as proo
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -109,3 +109,4 @@ Andre Whitfield edits The Roseland Clarion and treats every Cougars game as proo
 - 2026-12-23: Social recap posted (L 48-71 vs Missouri Tigers): https://hardwoodbricks.com/nec/games/401919742.html <!-- post:401919742:recap -->
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/nec/games/401919743.html <!-- post:401919743:preview -->
 - 2026-12-30: L 62-83 at Northwestern Wildcats. Barometer 17 (despondent). <!-- g:401919743 -->
+- 2026-12-30: Social recap posted (L 62-83 vs Northwestern Wildcats): https://hardwoodbricks.com/nec/games/401919743.html <!-- post:401919743:recap -->

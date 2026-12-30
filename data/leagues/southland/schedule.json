@@ -5960,21 +5960,21 @@
     "key": null,
     "name": "Boise State Broncos",
     "abbr": "BOIS",
-    "score": 97,
-    "winner": null
+    "score": 118,
+    "winner": true
    },
    "away": {
     "espn_id": "2320",
     "key": "lamar",
     "name": "Lamar Cardinals",
     "abbr": "LAM",
-    "score": 87,
-    "winner": null
+    "score": 106,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "5:37 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401924959",
@@ -10425,5 +10425,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-30T03:56:04+00:00"
+ "live_at": "2026-12-30T05:10:07+00:00"
 }

@@ -27,9 +27,9 @@ Cassie Boudreaux grew up in Port Arthur, worked six years as a refinery process 
 
 ## Barometer
 
-**47 of 100, steady.** Record 7-6 (2-2 in conference), streak W1, last five WLLLW.
+**40 of 100, testy.** Record 7-7 (2-2 in conference), streak L1, last five LLLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Cassie editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Cassie editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -108,3 +108,4 @@ Cassie Boudreaux grew up in Port Arthur, worked six years as a refinery process 
 - 2026-12-22: W 72-70 at UTRGV. Barometer 47 (steady). <!-- g:401925018 -->
 - 2026-12-22: Social recap posted (W 72-70 vs UTRGV): https://hardwoodbricks.com/southland/games/401925018.html <!-- post:401925018:recap -->
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/pac12/games/401925019.html <!-- post:401925019:preview -->
+- 2026-12-30: L 106-118 at Boise State Broncos. Barometer 40 (testy). <!-- g:401925019 -->

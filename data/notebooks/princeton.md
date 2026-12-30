@@ -27,9 +27,9 @@ Chip Van Doren ran banquets at a hotel near Princeton for years and still treats
 
 ## Barometer
 
-**46 of 100, steady.** Record 8-6 (0-0 in conference), streak L2, last five WLWLL.
+**38 of 100, testy.** Record 8-7 (0-0 in conference), streak L3, last five LWLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Chip editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Chip editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -105,3 +105,4 @@ Chip Van Doren ran banquets at a hotel near Princeton for years and still treats
 - 2026-12-23: L 67-78 vs Temple Owls. Barometer 46 (steady). <!-- g:401924740 -->
 - 2026-12-23: Social recap posted (L 67-78 vs Temple Owls): https://hardwoodbricks.com/american/games/401924740.html <!-- post:401924740:recap -->
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/wcc/games/401917591.html <!-- post:401917591:preview -->
+- 2026-12-30: L 87-97 at Saint Mary's Gaels. Barometer 38 (testy). <!-- g:401917591 -->

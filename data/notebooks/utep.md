@@ -27,9 +27,9 @@ Hector Villalobos grew up in Segundo Barrio, wrestled at 165 pounds in high scho
 
 ## Barometer
 
-**57 of 100, steady.** Record 8-4 (0-0 in conference), streak L1, last five LLWWL.
+**63 of 100, steady.** Record 9-4 (0-0 in conference), streak W1, last five LWWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Hector editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Hector editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -105,3 +105,4 @@ Hector Villalobos grew up in Segundo Barrio, wrestled at 165 pounds in high scho
 - 2026-12-21: Social recap posted (W 80-67 vs Howard Bison): https://hardwoodbricks.com/mw/games/401930158.html <!-- post:401930158:recap -->
 - 2026-12-22: L 61-65 vs Kent State Golden Flashes. Barometer 57 (steady). <!-- g:401932059 -->
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/mw/games/401929618.html <!-- post:401929618:preview -->
+- 2026-12-30: W 107-61 vs New Mexico Highlands Cowboys. Barometer 63 (steady). <!-- g:401929618 -->
