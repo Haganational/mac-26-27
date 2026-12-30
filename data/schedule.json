@@ -5341,7 +5341,7 @@
     "key": null,
     "name": "Michigan Wolverines",
     "abbr": "MICH",
-    "score": 9,
+    "score": 42,
     "winner": null
    },
    "away": {
@@ -5349,13 +5349,13 @@
     "key": "toledo",
     "name": "Toledo Rockets",
     "abbr": "TOL",
-    "score": 9,
+    "score": 26,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "14:53 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401911067",
@@ -9867,5 +9867,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-30T17:13:20+00:00"
+ "live_at": "2026-12-30T17:56:48+00:00"
 }

@@ -13,7 +13,7 @@
    "school": "Purdue Fort Wayne",
    "tag": "AI anchor"
   },
-  "max": 152,
+  "max": 153,
   "picks": [
    {
     "abbr": "PFW",
@@ -38,6 +38,17 @@
     "worth": 39
    },
    {
+    "abbr": "WCU",
+    "game_id": "401911837",
+    "kind": "ratings",
+    "short": "Western Carolina",
+    "side": "home",
+    "team_id": "2717",
+    "tip": "2026-12-30T18:00Z",
+    "why": "Our ratings 69%, pregame win chance 57%.",
+    "worth": 43
+   },
+   {
     "abbr": "UALR",
     "game_id": "401922245",
     "kind": "ratings",
@@ -47,17 +58,6 @@
     "tip": "2026-12-31T01:00Z",
     "why": "Our ratings 66%, pregame win chance 76%.",
     "worth": 24
-   },
-   {
-    "abbr": "WCU",
-    "game_id": "401911837",
-    "kind": "ratings",
-    "short": "Western Carolina",
-    "side": "home",
-    "team_id": "2717",
-    "tip": "2026-12-30T18:00Z",
-    "why": "Our ratings 69%, pregame win chance 58%.",
-    "worth": 42
    }
   ],
   "rule": "Pick 1 is the anchor's own school. Picks 2 to 4 are where our ratings disagree most with the pregame win chance, on our ratings' side."
@@ -85,7 +85,7 @@
    "team_id": "2717",
    "tip": "2026-12-30T18:00Z",
    "why": "Homer pick.",
-   "worth": 42
+   "worth": 43
   },
   {
    "abbr": "UTC",
@@ -97,7 +97,7 @@
    "team_id": "236",
    "tip": "2026-12-30T18:00Z",
    "why": "Homer pick.",
-   "worth": 58
+   "worth": 57
   },
   {
    "abbr": "L-MD",
@@ -133,7 +133,7 @@
    "team_id": "107",
    "tip": "2026-12-30T19:00Z",
    "why": "Homer pick.",
-   "worth": 54
+   "worth": 52
   },
   {
    "abbr": "ARMY",
@@ -145,7 +145,7 @@
    "team_id": "349",
    "tip": "2026-12-30T19:00Z",
    "why": "Homer pick.",
-   "worth": 46
+   "worth": 49
   },
   {
    "abbr": "RICE",
@@ -325,7 +325,7 @@
    "team_id": "2754",
    "tip": "2026-12-30T23:00Z",
    "why": "Homer pick.",
-   "worth": 54
+   "worth": 55
   },
   {
    "abbr": "NIU",
@@ -337,7 +337,7 @@
    "team_id": "2459",
    "tip": "2026-12-30T23:00Z",
    "why": "Homer pick.",
-   "worth": 46
+   "worth": 45
   },
   {
    "abbr": "UNCG",
@@ -637,7 +637,7 @@
    "team_id": "5",
    "tip": "2026-12-31T00:30Z",
    "why": "Homer pick.",
-   "worth": 35
+   "worth": 36
   },
   {
    "abbr": "TULN",
@@ -649,7 +649,7 @@
    "team_id": "2655",
    "tip": "2026-12-31T00:30Z",
    "why": "Homer pick.",
-   "worth": 65
+   "worth": 64
   },
   {
    "abbr": "CSU",
