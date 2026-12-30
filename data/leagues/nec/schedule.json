@@ -5595,7 +5595,7 @@
     "key": null,
     "name": "Nebraska Cornhuskers",
     "abbr": "NEB",
-    "score": null,
+    "score": 57,
     "winner": null
    },
    "away": {
@@ -5603,13 +5603,13 @@
     "key": "new-haven",
     "name": "New Haven Chargers",
     "abbr": "NHVN",
-    "score": null,
+    "score": 25,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401919835",
@@ -8446,5 +8446,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-30T03:13:40+00:00"
+ "live_at": "2026-12-30T19:52:56+00:00"
 }

@@ -5446,7 +5446,7 @@
     "key": "western-illinois",
     "name": "Western Illinois Leathernecks",
     "abbr": "WIU",
-    "score": null,
+    "score": 53,
     "winner": null
    },
    "away": {
@@ -5454,13 +5454,13 @@
     "key": null,
     "name": "Culver Stockton Wildcats",
     "abbr": "CUST",
-    "score": null,
+    "score": 29,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "0:53 - 1st"
   },
   {
    "game_id": "401911563",
@@ -8519,5 +8519,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-30T19:46:21+00:00"
 }
