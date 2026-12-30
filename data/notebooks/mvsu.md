@@ -27,7 +27,7 @@ Lorraine Pickett grew up on her family's farm near Itta Bena and teaches high sc
 
 ## Barometer
 
-**7 of 100, despondent.** Record 0-13 (0-0 in conference), streak L13, last five LLLLL.
+**6 of 100, despondent.** Record 0-14 (0-0 in conference), streak L14, last five LLLLL.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Lorraine editorializes: 87% of stories right now.
 
@@ -98,3 +98,4 @@ Lorraine Pickett grew up on her family's farm near Itta Bena and teaches high sc
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/swac/games/401909758.html <!-- post:401909758:preview -->
 - 2026-12-29: L 55-93 at Texas Tech Red Raiders. Barometer 7 (despondent). <!-- g:401921138 -->
 - 2026-12-29: Social recap posted (L 55-93 vs Texas Tech Red Raiders): https://hardwoodbricks.com/swac/games/401921138.html <!-- post:401921138:recap -->
+- 2026-12-30: L 49-112 at Baylor Bears. Barometer 6 (despondent). <!-- g:401909758 -->

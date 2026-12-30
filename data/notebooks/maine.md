@@ -66,7 +66,7 @@ Hollis Grant plowed roads for the state and ran a hardware store in Old Town, an
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 3
+- Social posts on their games: 4
 
 ## Log
 
@@ -107,3 +107,4 @@ Hollis Grant plowed roads for the state and ran a hardware store in Old Town, an
 - 2026-12-21: Social recap posted (L 56-72 vs Merrimack Warriors): https://hardwoodbricks.com/metro/games/401923310.html <!-- post:401923310:recap -->
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/ivy/games/401911318.html <!-- post:401911318:preview -->
 - 2026-12-29: L 46-62 at Brown Bears. Barometer 17 (despondent). <!-- g:401911318 -->
+- 2026-12-30: Social recap posted (L 46-62 vs Brown Bears): https://hardwoodbricks.com/ivy/games/401911318.html <!-- post:401911318:recap -->

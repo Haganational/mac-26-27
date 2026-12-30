@@ -5804,21 +5804,21 @@
     "key": "ualbany",
     "name": "UAlbany Great Danes",
     "abbr": "UALB",
-    "score": 68,
-    "winner": null
+    "score": 75,
+    "winner": false
    },
    "away": {
     "espn_id": "171",
     "key": null,
     "name": "Columbia Lions",
     "abbr": "COLU",
-    "score": 72,
-    "winner": null
+    "score": 80,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "3:59 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920700",
@@ -5849,21 +5849,21 @@
     "key": "vermont",
     "name": "Vermont Catamounts",
     "abbr": "UVM",
-    "score": 60,
-    "winner": null
+    "score": 78,
+    "winner": true
    },
    "away": {
     "espn_id": "7933",
     "key": null,
     "name": "Western New England Golden Bears",
     "abbr": "WNE",
-    "score": 30,
-    "winner": null
+    "score": 53,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "15:09 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401909782",
@@ -5894,7 +5894,7 @@
     "key": null,
     "name": "Iowa State Cyclones",
     "abbr": "ISU",
-    "score": 8,
+    "score": 43,
     "winner": null
    },
    "away": {
@@ -5902,13 +5902,13 @@
     "key": "new-hampshire",
     "name": "New Hampshire Wildcats",
     "abbr": "UNH",
-    "score": 2,
+    "score": 20,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "16:07 - 1st"
+   "detail": "19:12 - 2nd"
   },
   {
    "game_id": "401913273",
@@ -8881,5 +8881,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-30T01:13:22+00:00"
+ "live_at": "2026-12-30T02:15:24+00:00"
 }

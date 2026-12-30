@@ -27,9 +27,9 @@ Remy Thibodeaux grew up on Bayou Lafourche and drove a shrimp boat for his uncle
 
 ## Barometer
 
-**31 of 100, testy.** Record 3-10 (1-3 in conference), streak W1, last five LLLLW.
+**42 of 100, testy.** Record 4-10 (1-3 in conference), streak W2, last five LLLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Remy editorializes: 72% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Remy editorializes: 65% of stories right now.
 
 ## School and town
 
@@ -67,7 +67,7 @@ Remy Thibodeaux grew up on Bayou Lafourche and drove a shrimp boat for his uncle
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -103,3 +103,5 @@ Remy Thibodeaux grew up on Bayou Lafourche and drove a shrimp boat for his uncle
 - 2026-12-19: W 64-62 at Incarnate Word. Barometer 31 (testy). <!-- g:401924995 -->
 - 2026-12-20: Social recap posted (W 64-62 vs Incarnate Word): https://hardwoodbricks.com/southland/games/401924995.html <!-- post:401924995:recap -->
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/southland/games/401925070.html <!-- post:401925070:preview -->
+- 2026-12-29: W 107-81 vs College of Biblical Studies Ambassadors. Barometer 42 (testy). <!-- g:401925070 -->
+- 2026-12-30: Social recap posted (W 107-81 vs College of Biblical Studies Ambassadors): https://hardwoodbricks.com/southland/games/401925070.html <!-- post:401925070:recap -->

@@ -6191,7 +6191,7 @@
     "key": null,
     "name": "Illinois Fighting Illini",
     "abbr": "ILL",
-    "score": 46,
+    "score": 88,
     "winner": null
    },
    "away": {
@@ -6199,13 +6199,13 @@
     "key": "seattle",
     "name": "Seattle U Redhawks",
     "abbr": "SEA",
-    "score": 22,
+    "score": 62,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "2:26 - 1st"
+   "detail": "6:11 - 2nd"
   },
   {
    "game_id": "401909770",
@@ -6236,7 +6236,7 @@
     "key": null,
     "name": "Colorado Buffaloes",
     "abbr": "COLO",
-    "score": null,
+    "score": 31,
     "winner": null
    },
    "away": {
@@ -6244,13 +6244,13 @@
     "key": "denver",
     "name": "Denver Pioneers",
     "abbr": "DEN",
-    "score": null,
+    "score": 30,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "1:25 - 1st"
   },
   {
    "game_id": "401917593",
@@ -6281,7 +6281,7 @@
     "key": "santa-clara",
     "name": "Santa Clara Broncos",
     "abbr": "SCU",
-    "score": null,
+    "score": 63,
     "winner": null
    },
    "away": {
@@ -6289,13 +6289,13 @@
     "key": null,
     "name": "Dominican (CA) Penguins",
     "abbr": "DMCA",
-    "score": null,
+    "score": 31,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401917592",
@@ -9794,5 +9794,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-30T00:47:32+00:00"
+ "live_at": "2026-12-30T01:48:31+00:00"
 }

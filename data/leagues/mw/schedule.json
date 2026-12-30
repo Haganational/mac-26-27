@@ -5400,7 +5400,7 @@
     "key": "unlv",
     "name": "UNLV Rebels",
     "abbr": "UNLV",
-    "score": 28,
+    "score": 75,
     "winner": null
    },
    "away": {
@@ -5408,13 +5408,13 @@
     "key": null,
     "name": "Westminster (UT) Griffins",
     "abbr": "WUUT",
-    "score": 23,
+    "score": 52,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "5:23 - 1st"
+   "detail": "6:01 - 2nd"
   },
   {
    "game_id": "401911479",
@@ -5445,7 +5445,7 @@
     "key": "san-jose-state",
     "name": "San Jos\u00e9 State Spartans",
     "abbr": "SJSU",
-    "score": 0,
+    "score": 78,
     "winner": null
    },
    "away": {
@@ -5453,13 +5453,13 @@
     "key": null,
     "name": "Lincoln (CA) Oaklanders",
     "abbr": "LNCA",
-    "score": 0,
+    "score": 26,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "19:37 - 1st"
+   "detail": "12:50 - 2nd"
   },
   {
    "game_id": "401911355",
@@ -5490,7 +5490,7 @@
     "key": "grand-canyon",
     "name": "Grand Canyon Lopes",
     "abbr": "GCU",
-    "score": null,
+    "score": 35,
     "winner": null
    },
    "away": {
@@ -5498,13 +5498,13 @@
     "key": null,
     "name": "Justice Lions",
     "abbr": "JUS",
-    "score": null,
+    "score": 21,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:35 - 1st"
   },
   {
    "game_id": "401944365",
@@ -9330,5 +9330,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-30T00:35:09+00:00"
+ "live_at": "2026-12-30T01:34:59+00:00"
 }

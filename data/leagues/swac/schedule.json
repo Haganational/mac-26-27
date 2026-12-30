@@ -6665,21 +6665,21 @@
     "key": null,
     "name": "Baylor Bears",
     "abbr": "BAY",
-    "score": 68,
-    "winner": null
+    "score": 112,
+    "winner": true
    },
    "away": {
     "espn_id": "2400",
     "key": "mvsu",
     "name": "Mississippi Valley State Delta Devils",
     "abbr": "MVSU",
-    "score": 22,
-    "winner": null
+    "score": 49,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "15:32 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920815",
@@ -6710,7 +6710,7 @@
     "key": null,
     "name": "Texas A&M Aggies",
     "abbr": "TA&M",
-    "score": 21,
+    "score": 75,
     "winner": null
    },
    "away": {
@@ -6718,13 +6718,13 @@
     "key": "prairie-view",
     "name": "Prairie View A&M Panthers",
     "abbr": "PV",
-    "score": 5,
+    "score": 42,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "12:45 - 1st"
+   "detail": "16:26 - 2nd"
   },
   {
    "game_id": "401921830",
@@ -6755,7 +6755,7 @@
     "key": null,
     "name": "Vanderbilt Commodores",
     "abbr": "VAN",
-    "score": 22,
+    "score": 68,
     "winner": null
    },
    "away": {
@@ -6763,13 +6763,13 @@
     "key": "alcorn",
     "name": "Alcorn State Braves",
     "abbr": "ALCN",
-    "score": 12,
+    "score": 34,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "13:04 - 1st"
+   "detail": "13:51 - 2nd"
   },
   {
    "game_id": "401925667",
@@ -10982,5 +10982,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-30T01:20:02+00:00"
+ "live_at": "2026-12-30T02:22:22+00:00"
 }

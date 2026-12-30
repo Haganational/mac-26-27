@@ -5795,21 +5795,21 @@
     "key": null,
     "name": "Maryland Terrapins",
     "abbr": "MD",
-    "score": 57,
-    "winner": null
+    "score": 70,
+    "winner": true
    },
    "away": {
     "espn_id": "2515",
     "key": "radford",
     "name": "Radford Highlanders",
     "abbr": "RAD",
-    "score": 35,
-    "winner": null
+    "score": 53,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "8:59 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401924032",
@@ -8837,5 +8837,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-30T01:10:22+00:00"
+ "live_at": "2026-12-30T02:12:06+00:00"
 }

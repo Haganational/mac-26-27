@@ -27,9 +27,9 @@ Renee Castillo worked as a legislative aide in Albany, counting votes in the hal
 
 ## Barometer
 
-**11 of 100, despondent.** Record 4-11 (0-0 in conference), streak L9, last five LLLLL.
+**10 of 100, despondent.** Record 4-12 (0-0 in conference), streak L10, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Renee editorializes: 84% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Renee editorializes: 85% of stories right now.
 
 ## School and town
 
@@ -71,7 +71,7 @@ Renee Castillo worked as a legislative aide in Albany, counting votes in the hal
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -112,3 +112,5 @@ Renee Castillo worked as a legislative aide in Albany, counting votes in the hal
 - 2026-12-19: L 69-74 at Drexel Dragons. Barometer 11 (despondent). <!-- g:401923320 -->
 - 2026-12-20: Social recap posted (L 69-74 vs Drexel Dragons): https://hardwoodbricks.com/caa/games/401923320.html <!-- post:401923320:recap -->
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/ivy/games/401923321.html <!-- post:401923321:preview -->
+- 2026-12-29: L 75-80 vs Columbia Lions. Barometer 10 (despondent). <!-- g:401923321 -->
+- 2026-12-30: Social recap posted (L 75-80 vs Columbia Lions): https://hardwoodbricks.com/ivy/games/401923321.html <!-- post:401923321:recap -->

@@ -5726,7 +5726,7 @@
     "key": "belmont",
     "name": "Belmont Bruins",
     "abbr": "BEL",
-    "score": 17,
+    "score": 44,
     "winner": null
    },
    "away": {
@@ -5734,13 +5734,13 @@
     "key": "northern-iowa",
     "name": "Northern Iowa Panthers",
     "abbr": "UNI",
-    "score": 23,
+    "score": 58,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "5:30 - 1st"
+   "detail": "7:31 - 2nd"
   },
   {
    "game_id": "401922521",
@@ -5765,7 +5765,7 @@
     "key": "indiana-state",
     "name": "Indiana State Sycamores",
     "abbr": "INST",
-    "score": 27,
+    "score": 60,
     "winner": null
    },
    "away": {
@@ -5773,13 +5773,13 @@
     "key": "drake",
     "name": "Drake Bulldogs",
     "abbr": "DRKE",
-    "score": 26,
+    "score": 58,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "1:03 - 1st"
+   "detail": "3:19 - 2nd"
   },
   {
    "game_id": "401922522",
@@ -5810,7 +5810,7 @@
     "key": "evansville",
     "name": "Evansville Purple Aces",
     "abbr": "EVAN",
-    "score": null,
+    "score": 23,
     "winner": null
    },
    "away": {
@@ -5818,13 +5818,13 @@
     "key": "illinois-state",
     "name": "Illinois State Redbirds",
     "abbr": "ILST",
-    "score": null,
+    "score": 34,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "2:38 - 1st"
   },
   {
    "game_id": "401922523",
@@ -5855,7 +5855,7 @@
     "key": "murray-state",
     "name": "Murray State Racers",
     "abbr": "MUR",
-    "score": null,
+    "score": 30,
     "winner": null
    },
    "away": {
@@ -5863,13 +5863,13 @@
     "key": "uic",
     "name": "UIC Flames",
     "abbr": "UIC",
-    "score": null,
+    "score": 22,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "5:40 - 1st"
   },
   {
    "game_id": "401922525",
@@ -9927,5 +9927,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-30T00:40:48+00:00"
+ "live_at": "2026-12-30T01:41:26+00:00"
 }
