@@ -1,0 +1,211 @@
+{
+ "date": "2026-12-31",
+ "picked_at": "2026-12-31T08:07-05:00",
+ "ratings_as_of": "2026-12-31T11:03:17+00:00",
+ "base": {
+  "median_em": -2.48,
+  "sd_em": 13.955867874987822,
+  "avg_total": 148.96500213401623,
+  "teams": 365
+ },
+ "bigmid": {
+  "game_id": "401905603",
+  "tip": "2026-12-31T21:00Z",
+  "neutral": false,
+  "matchup": "FIU at New Mexico St",
+  "home": {
+   "name": "New Mexico St",
+   "rank": 194,
+   "adj_em": -3.01,
+   "conf": "11"
+  },
+  "away": {
+   "name": "FIU",
+   "rank": 157,
+   "adj_em": 0.17,
+   "conf": "11"
+  },
+  "home_spread": -2.5,
+  "total": 152.5,
+  "from": "line",
+  "model": {
+   "home_margin": 1.5,
+   "total": 151.5
+  },
+  "mid": 0.64,
+  "parts": {
+   "home": -0.04,
+   "away": 0.19,
+   "spread": 0.5,
+   "total": 0.35
+  },
+  "mid_rank": 1
+ },
+ "board": [
+  {
+   "game_id": "401905603",
+   "tip": "2026-12-31T21:00Z",
+   "neutral": false,
+   "matchup": "FIU at New Mexico St",
+   "home": {
+    "name": "New Mexico St",
+    "rank": 194,
+    "adj_em": -3.01,
+    "conf": "11"
+   },
+   "away": {
+    "name": "FIU",
+    "rank": 157,
+    "adj_em": 0.17,
+    "conf": "11"
+   },
+   "home_spread": -2.5,
+   "total": 152.5,
+   "from": "line",
+   "model": {
+    "home_margin": 1.5,
+    "total": 151.5
+   },
+   "mid": 0.64,
+   "parts": {
+    "home": -0.04,
+    "away": 0.19,
+    "spread": 0.5,
+    "total": 0.35
+   },
+   "mid_rank": 1
+  },
+  {
+   "game_id": "401927752",
+   "tip": "2026-12-31T23:00Z",
+   "neutral": false,
+   "matchup": "Charlotte at FAU",
+   "home": {
+    "name": "FAU",
+    "rank": 210,
+    "adj_em": -4.4,
+    "conf": "62"
+   },
+   "away": {
+    "name": "Charlotte",
+    "rank": 108,
+    "adj_em": 7.13,
+    "conf": "62"
+   },
+   "home_spread": 2.5,
+   "total": 151.5,
+   "from": "line",
+   "model": {
+    "home_margin": -4.3,
+    "total": 155.7
+   },
+   "mid": 0.9,
+   "parts": {
+    "home": -0.14,
+    "away": 0.69,
+    "spread": 0.5,
+    "total": 0.25
+   },
+   "mid_rank": 2
+  },
+  {
+   "game_id": "401920885",
+   "tip": "2026-12-31T20:00Z",
+   "neutral": false,
+   "matchup": "Jacksonville at UT Arlington",
+   "home": {
+    "name": "UT Arlington",
+    "rank": 245,
+    "adj_em": -7.87,
+    "conf": "30"
+   },
+   "away": {
+    "name": "Jacksonville",
+    "rank": 254,
+    "adj_em": -9.0,
+    "conf": "46"
+   },
+   "home_spread": -3.5,
+   "total": 151.5,
+   "from": "line",
+   "model": {
+    "home_margin": 4.4,
+    "total": 152.6
+   },
+   "mid": 0.96,
+   "parts": {
+    "home": -0.39,
+    "away": -0.47,
+    "spread": 0.7,
+    "total": 0.25
+   },
+   "mid_rank": 3
+  },
+  {
+   "game_id": "401905604",
+   "tip": "2026-12-31T22:00Z",
+   "neutral": false,
+   "matchup": "MTSU at Jax State",
+   "home": {
+    "name": "Jax State",
+    "rank": 211,
+    "adj_em": -4.65,
+    "conf": "11"
+   },
+   "away": {
+    "name": "MTSU",
+    "rank": 169,
+    "adj_em": -1.26,
+    "conf": "11"
+   },
+   "home_spread": -1.5,
+   "total": 139.5,
+   "from": "line",
+   "model": {
+    "home_margin": 1.2,
+    "total": 144.1
+   },
+   "mid": 1.01,
+   "parts": {
+    "home": -0.16,
+    "away": 0.09,
+    "spread": 0.3,
+    "total": -0.95
+   },
+   "mid_rank": 4
+  },
+  {
+   "game_id": "401922259",
+   "tip": "2026-12-31T21:00Z",
+   "neutral": false,
+   "matchup": "E Kentucky at West Florida",
+   "home": {
+    "name": "West Florida",
+    "rank": 307,
+    "adj_em": -13.26,
+    "conf": "46"
+   },
+   "away": {
+    "name": "E Kentucky",
+    "rank": 293,
+    "adj_em": -12.08,
+    "conf": "30"
+   },
+   "home_spread": -1.5,
+   "total": 148.5,
+   "from": "line",
+   "model": {
+    "home_margin": 2.8,
+    "total": 152.2
+   },
+   "mid": 1.08,
+   "parts": {
+    "home": -0.77,
+    "away": -0.69,
+    "spread": 0.3,
+    "total": -0.05
+   },
+   "mid_rank": 5
+  }
+ ]
+}
