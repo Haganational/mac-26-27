@@ -63,7 +63,7 @@ Olivia Romano grew up in Stratford, spent a few years keeping architects on sche
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -103,3 +103,4 @@ Olivia Romano grew up in Stratford, spent a few years keeping architects on sche
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/metro/games/401924767.html <!-- post:401924767:preview -->
 - 2026-12-30: L 72-79 vs Siena. Barometer 54 (steady). <!-- g:401924767 -->
 - 2026-12-30: Social recap posted (L 72-79 vs Siena): https://hardwoodbricks.com/metro/games/401924767.html <!-- post:401924767:recap -->
+- 2026-12-31: Social preview posted: https://hardwoodbricks.com/metro/games/401924768.html <!-- post:401924768:preview -->
