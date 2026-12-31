@@ -27,9 +27,9 @@ Reggie Barnes played jazz piano in Little Rock clubs for thirty years and grades
 
 ## Barometer
 
-**36 of 100, testy.** Record 5-9 (0-0 in conference), streak L2, last five LLWLL.
+**44 of 100, testy.** Record 6-9 (0-0 in conference), streak W1, last five LWLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Reggie editorializes: 69% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Reggie editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -108,3 +108,4 @@ Reggie Barnes played jazz piano in Little Rock clubs for thirty years and grades
 - 2026-12-23: L 67-102 at Memphis Tigers. Barometer 36 (testy). <!-- g:401918990 -->
 - 2026-12-23: Social recap posted (L 67-102 vs Memphis Tigers): https://hardwoodbricks.com/american/games/401918990.html <!-- post:401918990:recap -->
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/asun/games/401922245.html <!-- post:401922245:preview -->
+- 2026-12-31: W 90-88 vs Stetson Hatters. Barometer 44 (testy). <!-- g:401922245 -->

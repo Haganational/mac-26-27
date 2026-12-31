@@ -5650,21 +5650,21 @@
     "key": "kansas-city",
     "name": "Kansas City Roos",
     "abbr": "KC",
-    "score": 47,
-    "winner": null
+    "score": 88,
+    "winner": true
    },
    "away": {
     "espn_id": "2876",
     "key": null,
     "name": "Lincoln (MO) Blue Tigers",
     "abbr": "LNMO",
-    "score": 33,
-    "winner": null
+    "score": 73,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401929414",
@@ -5700,21 +5700,21 @@
     "key": "north-dakota",
     "name": "North Dakota Fighting Hawks",
     "abbr": "UND",
-    "score": 70,
-    "winner": null
+    "score": 129,
+    "winner": true
    },
    "away": {
     "espn_id": "2399",
     "key": null,
     "name": "Minnesota Morris Cougars",
     "abbr": "MNMO",
-    "score": 29,
-    "winner": null
+    "score": 68,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401929393",
@@ -8302,5 +8302,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-31T03:00:19+00:00"
+ "live_at": "2026-12-31T03:53:47+00:00"
 }

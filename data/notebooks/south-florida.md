@@ -27,9 +27,9 @@ Nico Albrecht grew up in Seminole Heights and spent his early twenties renting k
 
 ## Barometer
 
-**57 of 100, steady.** Record 9-5 (0-0 in conference), streak W1, last five WWLLW.
+**60 of 100, steady.** Record 10-5 (1-0 in conference), streak W2, last five WLLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Nico editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Nico editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Nico Albrecht grew up in Seminole Heights and spent his early twenties renting k
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 5
 
 ## Log
 
@@ -108,3 +108,4 @@ Nico Albrecht grew up in Seminole Heights and spent his early twenties renting k
 - 2026-12-23: W 86-81 at Charleston Cougars. Barometer 57 (steady). <!-- g:401919000 -->
 - 2026-12-23: Social recap posted (W 86-81 vs Charleston Cougars): https://hardwoodbricks.com/american/games/401919000.html <!-- post:401919000:recap -->
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/american/games/401927751.html <!-- post:401927751:preview -->
+- 2026-12-31: W 88-87 at Tulsa. Barometer 60 (steady). <!-- g:401927751 -->

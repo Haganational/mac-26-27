@@ -27,9 +27,9 @@ Hank Ramsey was a county agricultural extension agent around Fort Collins for tw
 
 ## Barometer
 
-**58 of 100, steady.** Record 9-5 (0-0 in conference), streak W1, last five LWWLW.
+**50 of 100, steady.** Record 9-6 (0-0 in conference), streak L1, last five WWLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Hank editorializes: 65% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Hank editorializes: 60% of stories right now.
 
 ## School and town
 
@@ -73,7 +73,7 @@ Hank Ramsey was a county agricultural extension agent around Fort Collins for tw
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -114,3 +114,5 @@ Hank Ramsey was a county agricultural extension agent around Fort Collins for tw
 - 2026-12-20: L 74-96 vs (neutral) Florida Atlantic Owls. Barometer 42 (testy). <!-- g:401923266 -->
 - 2026-12-21: Social recap posted (L 74-96 vs Florida Atlantic Owls): https://hardwoodbricks.com/pac12/games/401923266.html <!-- post:401923266:recap -->
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/pac12/games/401920899.html <!-- post:401920899:preview -->
+- 2026-12-31: L 61-69 at Wisconsin Badgers. Barometer 50 (steady). <!-- g:401920899 -->
+- 2026-12-31: Social recap posted (L 61-69 vs Wisconsin Badgers): https://hardwoodbricks.com/pac12/games/401920899.html <!-- post:401920899:recap -->

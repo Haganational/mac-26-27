@@ -27,9 +27,9 @@ Jasper Whitmore grew up in Olean, New York, the son of a machinist and a high sc
 
 ## Barometer
 
-**60 of 100, steady.** Record 10-4 (0-0 in conference), streak W1, last five LLWLW.
+**65 of 100, buoyant.** Record 11-4 (1-0 in conference), streak W2, last five LWLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Jasper editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Jasper editorializes: 69% of stories right now.
 
 ## School and town
 
@@ -108,3 +108,5 @@ Jasper Whitmore grew up in Olean, New York, the son of a machinist and a high sc
 - 2026-12-28: W 88-41 vs Roberts Wesleyan Redhawks. Barometer 60 (steady). <!-- g:401911269 -->
 - 2026-12-28: Social recap posted (W 88-41 vs Roberts Wesleyan Redhawks): https://hardwoodbricks.com/a10/games/401911269.html <!-- post:401911269:recap -->
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/a10/games/401927340.html <!-- post:401927340:preview -->
+- 2026-12-31: W 78-64 vs VCU. Barometer 65 (buoyant). <!-- g:401927340 -->
+- 2026-12-31: Social recap posted (W 78-64 vs VCU): https://hardwoodbricks.com/a10/games/401927340.html <!-- post:401927340:recap -->

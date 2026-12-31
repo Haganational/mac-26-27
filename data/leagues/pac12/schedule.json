@@ -5323,21 +5323,21 @@
     "key": null,
     "name": "Wisconsin Badgers",
     "abbr": "WIS",
-    "score": 52,
-    "winner": null
+    "score": 69,
+    "winner": true
    },
    "away": {
     "espn_id": "36",
     "key": "colorado-state",
     "name": "Colorado State Rams",
     "abbr": "CSU",
-    "score": 46,
-    "winner": null
+    "score": 61,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "8:12 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401929195",
@@ -5368,7 +5368,7 @@
     "key": "oregon-state",
     "name": "Oregon State Beavers",
     "abbr": "ORST",
-    "score": null,
+    "score": 34,
     "winner": null
    },
    "away": {
@@ -5376,13 +5376,13 @@
     "key": null,
     "name": "Western Oregon Wolves",
     "abbr": "WORU",
-    "score": null,
+    "score": 20,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "9:24 - 1st"
   },
   {
    "game_id": "401929147",
@@ -8514,5 +8514,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-31T02:41:54+00:00"
+ "live_at": "2026-12-31T03:35:39+00:00"
 }

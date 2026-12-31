@@ -5491,7 +5491,7 @@
     "key": "siue",
     "name": "SIU Edwardsville Cougars",
     "abbr": "SIUE",
-    "score": 42,
+    "score": 67,
     "winner": null
    },
    "away": {
@@ -5499,13 +5499,13 @@
     "key": "lindenwood",
     "name": "Lindenwood Lions",
     "abbr": "LIN",
-    "score": 31,
+    "score": 56,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "3:44 - 2nd"
   },
   {
    "game_id": "401911577",
@@ -5536,21 +5536,21 @@
     "key": "ut-martin",
     "name": "UT Martin Skyhawks",
     "abbr": "UTM",
-    "score": 40,
-    "winner": null
+    "score": 84,
+    "winner": true
    },
    "away": {
     "espn_id": "2413",
     "key": "morehead-state",
     "name": "Morehead State Eagles",
     "abbr": "MORE",
-    "score": 32,
-    "winner": null
+    "score": 67,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911547",
@@ -8520,5 +8520,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-31T03:04:19+00:00"
+ "live_at": "2026-12-31T03:57:25+00:00"
 }
