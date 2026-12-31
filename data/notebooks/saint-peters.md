@@ -64,7 +64,7 @@ Carmen Rosario spent her whole career as a public school guidance counselor in J
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -96,3 +96,4 @@ Carmen Rosario spent her whole career as a public school guidance counselor in J
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/metro/games/401929619.html <!-- post:401929619:preview -->
 - 2026-12-22: W 94-59 vs Kean Cougars. Barometer 46 (steady). <!-- g:401929619 -->
 - 2026-12-22: Social recap posted (W 94-59 vs Kean Cougars): https://hardwoodbricks.com/metro/games/401929619.html <!-- post:401929619:recap -->
+- 2026-12-31: Social preview posted: https://hardwoodbricks.com/metro/games/401924865.html <!-- post:401924865:preview -->

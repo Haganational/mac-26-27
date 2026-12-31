@@ -64,7 +64,7 @@ Evan Gallagher wrestled in high school, taught middle school gym for years, and 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -101,3 +101,4 @@ Evan Gallagher wrestled in high school, taught middle school gym for years, and 
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/metro/games/401920929.html <!-- post:401920929:preview -->
 - 2026-12-30: L 66-71 at Mount St. Mary's. Barometer 29 (despondent). <!-- g:401920929 -->
 - 2026-12-30: Social recap posted (L 66-71 vs Mount St. Mary's): https://hardwoodbricks.com/metro/games/401920929.html <!-- post:401920929:recap -->
+- 2026-12-31: Social preview posted: https://hardwoodbricks.com/metro/games/401920284.html <!-- post:401920284:preview -->

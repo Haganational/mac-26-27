@@ -64,7 +64,7 @@ Alicia Kowalczyk grew up within earshot of the Falls and spent years narrating t
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -102,3 +102,4 @@ Alicia Kowalczyk grew up within earshot of the Falls and spent years narrating t
 - 2026-12-19: Social preview posted: https://hardwoodbricks.com/metro/games/401924848.html <!-- post:401924848:preview -->
 - 2026-12-20: W 79-76 at Duquesne Dukes. Barometer 59 (steady). <!-- g:401924848 -->
 - 2026-12-20: Social recap posted (W 79-76 vs Duquesne Dukes): https://hardwoodbricks.com/metro/games/401924848.html <!-- post:401924848:recap -->
+- 2026-12-31: Social preview posted: https://hardwoodbricks.com/metro/games/401924849.html <!-- post:401924849:preview -->
