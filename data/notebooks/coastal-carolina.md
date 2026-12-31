@@ -27,9 +27,9 @@ Jada Pinckney managed a surf shop in Myrtle Beach and scouted rec-league talent 
 
 ## Barometer
 
-**60 of 100, steady.** Record 8-7 (2-0 in conference), streak L1, last five WWWWL.
+**51 of 100, steady.** Record 8-8 (2-1 in conference), streak L2, last five WWWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Jada editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Jada editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -71,7 +71,7 @@ Jada Pinckney managed a surf shop in Myrtle Beach and scouted rec-league talent 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -113,3 +113,5 @@ Jada Pinckney managed a surf shop in Myrtle Beach and scouted rec-league talent 
 - 2026-12-22: L 80-88 at William & Mary Tribe. Barometer 60 (steady). <!-- g:401918460 -->
 - 2026-12-22: Social recap posted (L 80-88 vs William & Mary Tribe): https://hardwoodbricks.com/sunbelt/games/401918460.html <!-- post:401918460:recap -->
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911958.html <!-- post:401911958:preview -->
+- 2026-12-31: L 68-86 vs Louisiana Tech. Barometer 51 (steady). <!-- g:401911958 -->
+- 2026-12-31: Social recap posted (L 68-86 vs Louisiana Tech): https://hardwoodbricks.com/sunbelt/games/401911958.html <!-- post:401911958:recap -->

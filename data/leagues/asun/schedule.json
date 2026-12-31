@@ -5216,21 +5216,21 @@
     "key": "bellarmine",
     "name": "Bellarmine Knights",
     "abbr": "BELL",
-    "score": 56,
-    "winner": null
+    "score": 63,
+    "winner": false
    },
    "away": {
     "espn_id": "2453",
     "key": null,
     "name": "North Alabama Lions",
     "abbr": "UNA",
-    "score": 61,
-    "winner": null
+    "score": 73,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "4:10 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917947",
@@ -5261,21 +5261,21 @@
     "key": null,
     "name": "Central Arkansas Bears",
     "abbr": "CARK",
-    "score": 56,
-    "winner": null
+    "score": 64,
+    "winner": false
    },
    "away": {
     "espn_id": "526",
     "key": "fgcu",
     "name": "Florida Gulf Coast Eagles",
     "abbr": "FGCU",
-    "score": 64,
-    "winner": null
+    "score": 67,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "4:41 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917960",
@@ -5302,21 +5302,21 @@
     "key": "queens",
     "name": "Queens University Royals",
     "abbr": "QUC",
-    "score": 85,
-    "winner": null
+    "score": 86,
+    "winner": true
    },
    "away": {
     "espn_id": "2046",
     "key": null,
     "name": "Austin Peay Governors",
     "abbr": "APSU",
-    "score": 63,
-    "winner": null
+    "score": 70,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "3:43 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920885",
@@ -5347,21 +5347,21 @@
     "key": null,
     "name": "UT Arlington Mavericks",
     "abbr": "UTA",
-    "score": 27,
-    "winner": null
+    "score": 65,
+    "winner": false
    },
    "away": {
     "espn_id": "294",
     "key": "jacksonville",
     "name": "Jacksonville Dolphins",
     "abbr": "JAX",
-    "score": 33,
-    "winner": null
+    "score": 76,
+    "winner": true
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917911",
@@ -5392,7 +5392,7 @@
     "key": "lipscomb",
     "name": "Lipscomb Bisons",
     "abbr": "LIP",
-    "score": 36,
+    "score": 79,
     "winner": null
    },
    "away": {
@@ -5400,13 +5400,13 @@
     "key": null,
     "name": "West Georgia Wolves",
     "abbr": "WGA",
-    "score": 31,
+    "score": 72,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "3:06 - 1st"
+   "detail": "0:48 - 2nd"
   },
   {
    "game_id": "401917975",
@@ -5437,7 +5437,7 @@
     "key": null,
     "name": "Abilene Christian Wildcats",
     "abbr": "ACU",
-    "score": null,
+    "score": 34,
     "winner": null
    },
    "away": {
@@ -5445,13 +5445,13 @@
     "key": "north-florida",
     "name": "North Florida Ospreys",
     "abbr": "UNF",
-    "score": null,
+    "score": 46,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "16:41 - 2nd"
   },
   {
    "game_id": "401922259",
@@ -5482,7 +5482,7 @@
     "key": "west-florida",
     "name": "West Florida Argonauts",
     "abbr": "UWF",
-    "score": null,
+    "score": 4,
     "winner": null
    },
    "away": {
@@ -5490,13 +5490,13 @@
     "key": null,
     "name": "Eastern Kentucky Colonels",
     "abbr": "EKU",
-    "score": null,
+    "score": 4,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "17:37 - 1st"
   },
   {
    "game_id": "401917961",
@@ -8275,5 +8275,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-31T20:48:18+00:00"
+ "live_at": "2026-12-31T22:06:07+00:00"
 }

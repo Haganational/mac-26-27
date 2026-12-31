@@ -27,9 +27,9 @@ Terrell Moss grew up in Carrollton, worked three years at an Atlanta startup tha
 
 ## Barometer
 
-**56 of 100, steady.** Record 6-8 (0-0 in conference), streak W2, last five WLLWW.
+**48 of 100, steady.** Record 6-9 (0-0 in conference), streak L1, last five LLWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Terrell editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Terrell editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -105,3 +105,4 @@ Terrell Moss grew up in Carrollton, worked three years at an Atlanta startup tha
 - 2026-12-22: W 98-92 vs Queens University Royals. Barometer 56 (steady). <!-- g:401917910 -->
 - 2026-12-22: Social recap posted (W 98-92 vs Queens University Royals): https://hardwoodbricks.com/asun/games/401917910.html <!-- post:401917910:recap -->
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/asun/games/401917911.html <!-- post:401917911:preview -->
+- 2026-12-31: L 74-83 at Lipscomb Bisons. Barometer 48 (steady). <!-- g:401917911 -->

@@ -27,9 +27,9 @@ Grant Lockhart led cavern tours in the Shenandoah Valley for eighteen years and 
 
 ## Barometer
 
-**85 of 100, giddy.** Record 11-4 (2-0 in conference), streak W5, last five WWWWW.
+**84 of 100, giddy.** Record 12-4 (3-0 in conference), streak W6, last five WWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Grant editorializes: 82% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Grant editorializes: 81% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Grant Lockhart led cavern tours in the Shenandoah Valley for eighteen years and 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -112,3 +112,5 @@ Grant Lockhart led cavern tours in the Shenandoah Valley for eighteen years and 
 - 2026-12-29: W 111-47 vs Notre Dame (MD) Gators. Barometer 85 (giddy). <!-- g:401929454 -->
 - 2026-12-29: Social recap posted (W 111-47 vs Notre Dame (MD) Gators): https://hardwoodbricks.com/sunbelt/games/401929454.html <!-- post:401929454:recap -->
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911961.html <!-- post:401911961:preview -->
+- 2026-12-31: W 96-93 vs Arkansas State. Barometer 84 (giddy). <!-- g:401911961 -->
+- 2026-12-31: Social recap posted (W 96-93 vs Arkansas State): https://hardwoodbricks.com/sunbelt/games/401911961.html <!-- post:401911961:recap -->

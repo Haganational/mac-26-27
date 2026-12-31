@@ -27,9 +27,9 @@ Craig Halvorsen grew up in Louisville's Germantown, the son of a church organist
 
 ## Barometer
 
-**70 of 100, buoyant.** Record 9-7 (0-0 in conference), streak W2, last five WWLWW.
+**58 of 100, steady.** Record 9-8 (0-0 in conference), streak L1, last five WLWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Craig editorializes: 72% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Craig editorializes: 65% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Craig Halvorsen grew up in Louisville's Germantown, the son of a church organist
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -116,3 +116,5 @@ Craig Halvorsen grew up in Louisville's Germantown, the son of a church organist
 - 2026-12-21: W 100-49 vs IU Columbus Crimson Pride. Barometer 70 (buoyant). <!-- g:401921112 -->
 - 2026-12-21: Social recap posted (W 100-49 vs IU Columbus Crimson Pride): https://hardwoodbricks.com/asun/games/401921112.html <!-- post:401921112:recap -->
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/asun/games/401921113.html <!-- post:401921113:preview -->
+- 2026-12-31: L 63-73 vs North Alabama Lions. Barometer 58 (steady). <!-- g:401921113 -->
+- 2026-12-31: Social recap posted (L 63-73 vs North Alabama Lions): https://hardwoodbricks.com/asun/games/401921113.html <!-- post:401921113:recap -->

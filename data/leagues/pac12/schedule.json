@@ -5413,7 +5413,7 @@
     "key": "san-diego-state",
     "name": "San Diego State Aztecs",
     "abbr": "SDSU",
-    "score": null,
+    "score": 18,
     "winner": null
    },
    "away": {
@@ -5421,13 +5421,13 @@
     "key": null,
     "name": "Life Pacific Warriors",
     "abbr": "LPU",
-    "score": null,
+    "score": 11,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "12:38 - 1st"
   },
   {
    "game_id": "401924727",
@@ -8514,5 +8514,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-31T05:42:45+00:00"
+ "live_at": "2026-12-31T22:19:27+00:00"
 }

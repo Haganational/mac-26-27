@@ -5414,7 +5414,7 @@
     "key": "utah-valley",
     "name": "Utah Valley Wolverines",
     "abbr": "UVU",
-    "score": null,
+    "score": 33,
     "winner": null
    },
    "away": {
@@ -5422,13 +5422,13 @@
     "key": "csu-bakersfield",
     "name": "Cal State Bakersfield Roadrunners",
     "abbr": "CSUB",
-    "score": null,
+    "score": 29,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "18:21 - 2nd"
   },
   {
    "game_id": "401917391",
@@ -5459,7 +5459,7 @@
     "key": "sacramento-state",
     "name": "Sacramento State Hornets",
     "abbr": "SAC",
-    "score": null,
+    "score": 29,
     "winner": null
    },
    "away": {
@@ -5467,13 +5467,13 @@
     "key": "csun",
     "name": "Cal State Northridge Matadors",
     "abbr": "CSUN",
-    "score": null,
+    "score": 38,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "18:58 - 2nd"
   },
   {
    "game_id": "401917386",
@@ -5504,7 +5504,7 @@
     "key": "uc-riverside",
     "name": "UC Riverside Highlanders",
     "abbr": "UCR",
-    "score": null,
+    "score": 7,
     "winner": null
    },
    "away": {
@@ -5512,13 +5512,13 @@
     "key": "cal-poly",
     "name": "Cal Poly Mustangs",
     "abbr": "CP",
-    "score": null,
+    "score": 5,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:53 - 1st"
   },
   {
    "game_id": "401917387",
@@ -5549,7 +5549,7 @@
     "key": "cal-state-fullerton",
     "name": "Cal State Fullerton Titans",
     "abbr": "CSUF",
-    "score": null,
+    "score": 10,
     "winner": null
    },
    "away": {
@@ -5557,13 +5557,13 @@
     "key": "uc-san-diego",
     "name": "UC San Diego Tritons",
     "abbr": "UCSD",
-    "score": null,
+    "score": 7,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:15 - 1st"
   },
   {
    "game_id": "401917388",
@@ -10426,5 +10426,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-30T04:33:27+00:00"
+ "live_at": "2026-12-31T22:12:42+00:00"
 }

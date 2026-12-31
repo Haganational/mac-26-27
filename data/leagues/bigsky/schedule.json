@@ -5817,7 +5817,7 @@
     "key": "montana-state",
     "name": "Montana State Bobcats",
     "abbr": "MTST",
-    "score": 27,
+    "score": 65,
     "winner": null
    },
    "away": {
@@ -5825,13 +5825,13 @@
     "key": "portland-state",
     "name": "Portland State Vikings",
     "abbr": "PRST",
-    "score": 22,
+    "score": 55,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "7:56 - 1st"
+   "detail": "9:24 - 2nd"
   },
   {
    "game_id": "401913430",
@@ -5862,7 +5862,7 @@
     "key": "weber-state",
     "name": "Weber State Wildcats",
     "abbr": "WEB",
-    "score": 21,
+    "score": 57,
     "winner": null
    },
    "away": {
@@ -5870,13 +5870,13 @@
     "key": "northern-arizona",
     "name": "Northern Arizona Lumberjacks",
     "abbr": "NAU",
-    "score": 25,
+    "score": 62,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "7:14 - 1st"
+   "detail": "8:26 - 2nd"
   },
   {
    "game_id": "401913426",
@@ -5907,7 +5907,7 @@
     "key": "eastern-washington",
     "name": "Eastern Washington Eagles",
     "abbr": "EWU",
-    "score": null,
+    "score": 24,
     "winner": null
    },
    "away": {
@@ -5915,13 +5915,13 @@
     "key": "southern-utah",
     "name": "Southern Utah Thunderbirds",
     "abbr": "SUU",
-    "score": null,
+    "score": 23,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:43 - 1st"
   },
   {
    "game_id": "401913428",
@@ -9962,5 +9962,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-31T21:30:30+00:00"
+ "live_at": "2026-12-31T22:33:41+00:00"
 }

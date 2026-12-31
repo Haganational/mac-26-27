@@ -27,9 +27,9 @@ Boyd Henley farms rice in the Delta outside Jonesboro and guides duck hunters be
 
 ## Barometer
 
-**80 of 100, giddy.** Record 12-3 (2-0 in conference), streak W3, last five WLWWW.
+**66 of 100, buoyant.** Record 12-4 (2-1 in conference), streak L1, last five LWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Boyd editorializes: 79% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Boyd editorializes: 70% of stories right now.
 
 ## School and town
 
@@ -71,7 +71,7 @@ Boyd Henley farms rice in the Delta outside Jonesboro and guides duck hunters be
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -113,3 +113,5 @@ Boyd Henley farms rice in the Delta outside Jonesboro and guides duck hunters be
 - 2026-12-23: W 101-50 vs Crowley's Ridge Pioneers. Barometer 80 (giddy). <!-- g:401929446 -->
 - 2026-12-23: Social recap posted (W 101-50 vs Crowley's Ridge Pioneers): https://hardwoodbricks.com/sunbelt/games/401929446.html <!-- post:401929446:recap -->
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911961.html <!-- post:401911961:preview -->
+- 2026-12-31: L 93-96 at James Madison. Barometer 66 (buoyant). <!-- g:401911961 -->
+- 2026-12-31: Social recap posted (L 93-96 vs James Madison): https://hardwoodbricks.com/sunbelt/games/401911961.html <!-- post:401911961:recap -->
