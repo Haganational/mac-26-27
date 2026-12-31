@@ -27,7 +27,7 @@ Carmine Bellini grew up in the Bronx's Belmont neighborhood, the son of a butche
 
 ## Barometer
 
-**88 of 100, giddy.** Record 12-2 (0-0 in conference), streak W7, last five WWWWW.
+**88 of 100, giddy.** Record 13-2 (1-0 in conference), streak W8, last five WWWWW.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Carmine editorializes: 84% of stories right now.
 
@@ -102,3 +102,4 @@ Carmine Bellini grew up in the Bronx's Belmont neighborhood, the son of a butche
 - 2026-12-20: W 75-57 vs Central Connecticut Blue Devils. Barometer 88 (giddy). <!-- g:401911207 -->
 - 2026-12-20: Social recap posted (W 75-57 vs Central Connecticut Blue Devils): https://hardwoodbricks.com/a10/games/401911207.html <!-- post:401911207:recap -->
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/a10/games/401927339.html <!-- post:401927339:preview -->
+- 2026-12-31: W 91-82 vs Saint Louis. Barometer 88 (giddy). <!-- g:401927339 -->

@@ -27,9 +27,9 @@ Andre Bellamy grew up in Milwaukee's Bay View, the son of a brewery maintenance 
 
 ## Barometer
 
-**9 of 100, despondent.** Record 2-12 (0-2 in conference), streak L10, last five LLLLL.
+**31 of 100, testy.** Record 3-12 (1-2 in conference), streak W1, last five LLLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Andre editorializes: 86% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Andre editorializes: 72% of stories right now.
 
 ## School and town
 
@@ -71,7 +71,7 @@ Andre Bellamy grew up in Milwaukee's Bay View, the son of a brewery maintenance 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 3
+- Social posts on their games: 4
 
 ## Log
 
@@ -111,3 +111,5 @@ Andre Bellamy grew up in Milwaukee's Bay View, the son of a brewery maintenance 
 - 2026-12-21: L 62-93 at Vanderbilt Commodores. Barometer 9 (despondent). <!-- g:401921829 -->
 - 2026-12-22: Social recap posted (L 62-93 vs Vanderbilt Commodores): https://hardwoodbricks.com/horizon/games/401921829.html <!-- post:401921829:recap -->
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/horizon/games/401919215.html <!-- post:401919215:preview -->
+- 2026-12-31: W 86-80 at Detroit Mercy. Barometer 31 (testy). <!-- g:401919215 -->
+- 2026-12-31: Social recap posted (W 86-80 vs Detroit Mercy): https://hardwoodbricks.com/horizon/games/401919215.html <!-- post:401919215:recap -->

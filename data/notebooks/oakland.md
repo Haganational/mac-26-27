@@ -27,9 +27,9 @@ Brenda Whitfield grew up in Pontiac and spent thirty years as a school cafeteria
 
 ## Barometer
 
-**12 of 100, despondent.** Record 1-13 (0-2 in conference), streak L8, last five LLLLL.
+**35 of 100, testy.** Record 2-13 (1-2 in conference), streak W1, last five LLLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Brenda editorializes: 84% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Brenda editorializes: 69% of stories right now.
 
 ## School and town
 
@@ -105,3 +105,5 @@ Brenda Whitfield grew up in Pontiac and spent thirty years as a school cafeteria
 - 2026-12-22: L 57-100 at Michigan State Spartans. Barometer 12 (despondent). <!-- g:401925759 -->
 - 2026-12-23: Social recap posted (L 57-100 vs Michigan State Spartans): https://hardwoodbricks.com/horizon/games/401925759.html <!-- post:401925759:recap -->
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/horizon/games/401919214.html <!-- post:401919214:preview -->
+- 2026-12-31: W 72-57 vs Green Bay. Barometer 35 (testy). <!-- g:401919214 -->
+- 2026-12-31: Social recap posted (W 72-57 vs Green Bay): https://hardwoodbricks.com/horizon/games/401919214.html <!-- post:401919214:recap -->

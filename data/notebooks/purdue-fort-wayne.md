@@ -27,9 +27,9 @@ Samir Patel grew up in Fort Wayne's southwest side, the son of Gujarati motel ow
 
 ## Barometer
 
-**40 of 100, testy.** Record 7-7 (0-2 in conference), streak L1, last five LLLWL.
+**35 of 100, testy.** Record 7-8 (0-3 in conference), streak L2, last five LLWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Samir editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Samir editorializes: 69% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Samir Patel grew up in Fort Wayne's southwest side, the son of Gujarati motel ow
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -111,3 +111,5 @@ Samir Patel grew up in Fort Wayne's southwest side, the son of Gujarati motel ow
 - 2026-12-23: L 40-71 at Wisconsin Badgers. Barometer 40 (testy). <!-- g:401920898 -->
 - 2026-12-23: Social recap posted (L 40-71 vs Wisconsin Badgers): https://hardwoodbricks.com/horizon/games/401920898.html <!-- post:401920898:recap -->
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/horizon/games/401919219.html <!-- post:401919219:preview -->
+- 2026-12-31: L 59-65 vs Robert Morris. Barometer 35 (testy). <!-- g:401919219 -->
+- 2026-12-31: Social recap posted (L 59-65 vs Robert Morris): https://hardwoodbricks.com/horizon/games/401919219.html <!-- post:401919219:recap -->

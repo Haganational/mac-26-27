@@ -27,9 +27,9 @@ Kendra Brooks grew up in Indianapolis's Irvington neighborhood, the daughter of 
 
 ## Barometer
 
-**59 of 100, steady.** Record 8-6 (2-0 in conference), streak W2, last five WLLWW.
+**66 of 100, buoyant.** Record 9-6 (3-0 in conference), streak W3, last five LLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Kendra editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Kendra editorializes: 70% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Kendra Brooks grew up in Indianapolis's Irvington neighborhood, the daughter of 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -111,3 +111,5 @@ Kendra Brooks grew up in Indianapolis's Irvington neighborhood, the daughter of 
 - 2026-12-22: W 98-78 vs Charleston Southern Buccaneers. Barometer 59 (steady). <!-- g:401911387 -->
 - 2026-12-22: Social recap posted (W 98-78 vs Charleston Southern Buccaneers): https://hardwoodbricks.com/horizon/games/401911387.html <!-- post:401911387:recap -->
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/horizon/games/401919217.html <!-- post:401919217:preview -->
+- 2026-12-31: W 79-78 at Northern Kentucky. Barometer 66 (buoyant). <!-- g:401919217 -->
+- 2026-12-31: Social recap posted (W 79-78 vs Northern Kentucky): https://hardwoodbricks.com/horizon/games/401919217.html <!-- post:401919217:recap -->

@@ -7509,21 +7509,21 @@
     "key": "uab",
     "name": "UAB Blazers",
     "abbr": "UAB",
-    "score": 61,
-    "winner": null
+    "score": 80,
+    "winner": false
    },
    "away": {
     "espn_id": "2655",
     "key": "tulane",
     "name": "Tulane Green Wave",
     "abbr": "TULN",
-    "score": 63,
-    "winner": null
+    "score": 81,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "11:03 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401927751",
@@ -7554,7 +7554,7 @@
     "key": "tulsa",
     "name": "Tulsa Golden Hurricane",
     "abbr": "TLSA",
-    "score": 44,
+    "score": 57,
     "winner": null
    },
    "away": {
@@ -7562,13 +7562,13 @@
     "key": "south-florida",
     "name": "South Florida Bulls",
     "abbr": "USF",
-    "score": 36,
+    "score": 57,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "3:03 - 1st"
+   "detail": "11:36 - 2nd"
   },
   {
    "game_id": "401927749",
@@ -7599,7 +7599,7 @@
     "key": "memphis",
     "name": "Memphis Tigers",
     "abbr": "MEM",
-    "score": null,
+    "score": 8,
     "winner": null
    },
    "away": {
@@ -7607,13 +7607,13 @@
     "key": "east-carolina",
     "name": "East Carolina Pirates",
     "abbr": "ECU",
-    "score": null,
+    "score": 6,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "16:00 - 1st"
   },
   {
    "game_id": "401927752",
@@ -12362,5 +12362,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-31T01:52:10+00:00"
+ "live_at": "2026-12-31T02:45:01+00:00"
 }

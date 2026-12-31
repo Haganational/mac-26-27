@@ -27,9 +27,9 @@ Paco Mendoza grew up in North Philadelphia, the son of a Puerto Rican barber and
 
 ## Barometer
 
-**80 of 100, giddy.** Record 11-2 (0-0 in conference), streak W4, last five LWWWW.
+**85 of 100, giddy.** Record 12-2 (1-0 in conference), streak W5, last five WWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Paco editorializes: 79% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Paco editorializes: 82% of stories right now.
 
 ## School and town
 
@@ -106,3 +106,4 @@ Paco Mendoza grew up in North Philadelphia, the son of a Puerto Rican barber and
 - 2026-12-23: W 66-55 vs (neutral) Penn State Nittany Lions. Barometer 80 (giddy). <!-- g:401917179 -->
 - 2026-12-23: Social recap posted (W 66-55 vs Penn State Nittany Lions): https://hardwoodbricks.com/a10/games/401917179.html <!-- post:401917179:recap -->
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/a10/games/401927337.html <!-- post:401927337:preview -->
+- 2026-12-31: W 75-62 vs Rhode Island. Barometer 85 (giddy). <!-- g:401927337 -->

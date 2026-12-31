@@ -27,9 +27,9 @@ Reginald Toney spent thirty-five years as a rocket-engine test technician in Hun
 
 ## Barometer
 
-**35 of 100, testy.** Record 6-7 (0-0 in conference), streak L2, last five LLWLL.
+**29 of 100, despondent.** Record 6-8 (0-0 in conference), streak L3, last five LWLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Reginald editorializes: 69% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Reginald editorializes: 73% of stories right now.
 
 ## School and town
 
@@ -103,3 +103,4 @@ Reginald Toney spent thirty-five years as a rocket-engine test technician in Hun
 - 2026-12-22: L 42-88 at NC State Wolfpack. Barometer 35 (testy). <!-- g:401918965 -->
 - 2026-12-22: Social recap posted (L 42-88 vs NC State Wolfpack): https://hardwoodbricks.com/swac/games/401918965.html <!-- post:401918965:recap -->
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/swac/games/401925644.html <!-- post:401925644:preview -->
+- 2026-12-31: L 75-78 vs William Carey Crusaders. Barometer 29 (despondent). <!-- g:401925644 -->

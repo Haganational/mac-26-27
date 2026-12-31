@@ -27,9 +27,9 @@ Barnaby St. Clair grew up in Pittsburgh's Squirrel Hill, the son of a hardware s
 
 ## Barometer
 
-**56 of 100, steady.** Record 9-5 (0-0 in conference), streak W1, last five WWLLW.
+**46 of 100, steady.** Record 9-6 (0-1 in conference), streak L1, last five WLLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Barnaby editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Barnaby editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -71,7 +71,7 @@ Barnaby St. Clair grew up in Pittsburgh's Squirrel Hill, the son of a hardware s
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -112,3 +112,5 @@ Barnaby St. Clair grew up in Pittsburgh's Squirrel Hill, the son of a hardware s
 - 2026-12-27: W 100-77 vs Cleary University Cougars. Barometer 56 (steady). <!-- g:401925784 -->
 - 2026-12-27: Social recap posted (W 100-77 vs Cleary University Cougars): https://hardwoodbricks.com/a10/games/401925784.html <!-- post:401925784:recap -->
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/a10/games/401927334.html <!-- post:401927334:preview -->
+- 2026-12-31: L 57-85 vs Davidson. Barometer 46 (steady). <!-- g:401927334 -->
+- 2026-12-31: Social recap posted (L 57-85 vs Davidson): https://hardwoodbricks.com/a10/games/401927334.html <!-- post:401927334:recap -->

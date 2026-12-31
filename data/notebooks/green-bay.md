@@ -27,9 +27,9 @@ Mitch Carlson grew up on a dairy farm outside De Pere and drove a snowplow for t
 
 ## Barometer
 
-**43 of 100, testy.** Record 6-8 (1-1 in conference), streak L2, last five LWWLL.
+**33 of 100, testy.** Record 6-9 (1-2 in conference), streak L3, last five WWLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Mitch editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Mitch editorializes: 71% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Mitch Carlson grew up on a dairy farm outside De Pere and drove a snowplow for t
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -108,3 +108,5 @@ Mitch Carlson grew up on a dairy farm outside De Pere and drove a snowplow for t
 - 2026-12-22: L 76-77 vs (neutral) South Dakota State Jackrabbits. Barometer 43 (testy). <!-- g:401928810 -->
 - 2026-12-22: Social recap posted (L 76-77 vs South Dakota State Jackrabbits): https://hardwoodbricks.com/horizon/games/401928810.html <!-- post:401928810:recap -->
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/horizon/games/401919214.html <!-- post:401919214:preview -->
+- 2026-12-31: L 57-72 at Oakland. Barometer 33 (testy). <!-- g:401919214 -->
+- 2026-12-31: Social recap posted (L 57-72 vs Oakland): https://hardwoodbricks.com/horizon/games/401919214.html <!-- post:401919214:recap -->

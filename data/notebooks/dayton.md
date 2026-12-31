@@ -27,9 +27,9 @@ Roxanne Vega grew up in Dayton's East End, the daughter of a Mexican-American ma
 
 ## Barometer
 
-**57 of 100, steady.** Record 7-7 (0-0 in conference), streak W1, last five LLWLW.
+**62 of 100, steady.** Record 8-7 (1-0 in conference), streak W2, last five LWLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Roxanne editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Roxanne editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Roxanne Vega grew up in Dayton's East End, the daughter of a Mexican-American ma
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -111,3 +111,5 @@ Roxanne Vega grew up in Dayton's East End, the daughter of a Mexican-American ma
 - 2026-12-24: W 71-54 vs SE Louisiana Lions. Barometer 57 (steady). <!-- g:401911194 -->
 - 2026-12-24: Social recap posted (W 71-54 vs SE Louisiana Lions): https://hardwoodbricks.com/a10/games/401911194.html <!-- post:401911194:recap -->
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/a10/games/401927336.html <!-- post:401927336:preview -->
+- 2026-12-31: W 81-66 vs La Salle. Barometer 62 (steady). <!-- g:401927336 -->
+- 2026-12-31: Social recap posted (W 81-66 vs La Salle): https://hardwoodbricks.com/a10/games/401927336.html <!-- post:401927336:recap -->

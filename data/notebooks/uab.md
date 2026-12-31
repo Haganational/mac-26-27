@@ -27,9 +27,9 @@ Terrence Mabry welded beams in a Birmingham fabrication shop for twelve years, l
 
 ## Barometer
 
-**46 of 100, steady.** Record 7-7 (0-0 in conference), streak W1, last five WLLLW.
+**41 of 100, testy.** Record 7-8 (0-1 in conference), streak L1, last five LLLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Terrence editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Terrence editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -112,3 +112,4 @@ Terrence Mabry welded beams in a Birmingham fabrication shop for twelve years, l
 - 2026-12-21: W 65-55 vs UNC Asheville Bulldogs. Barometer 46 (steady). <!-- g:401919027 -->
 - 2026-12-21: Social recap posted (W 65-55 vs UNC Asheville Bulldogs): https://hardwoodbricks.com/american/games/401919027.html <!-- post:401919027:recap -->
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/american/games/401927748.html <!-- post:401927748:preview -->
+- 2026-12-31: L 80-81 vs Tulane. Barometer 41 (testy). <!-- g:401927748 -->

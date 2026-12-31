@@ -27,9 +27,9 @@ Zelda Vance grew up in Fairfax, the daughter of a federal accountant and a dance
 
 ## Barometer
 
-**87 of 100, giddy.** Record 12-2 (0-0 in conference), streak W5, last five WWWWW.
+**88 of 100, giddy.** Record 13-2 (1-0 in conference), streak W6, last five WWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Zelda editorializes: 83% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Zelda editorializes: 84% of stories right now.
 
 ## School and town
 
@@ -111,3 +111,4 @@ Zelda Vance grew up in Fairfax, the daughter of a federal accountant and a dance
 - 2026-12-27: W 93-33 vs McDaniel Green Terror. Barometer 87 (giddy). <!-- g:401920083 -->
 - 2026-12-28: Social recap posted (W 93-33 vs McDaniel Green Terror): https://hardwoodbricks.com/a10/games/401920083.html <!-- post:401920083:recap -->
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/a10/games/401927338.html <!-- post:401927338:preview -->
+- 2026-12-31: W 87-74 vs Richmond. Barometer 88 (giddy). <!-- g:401927338 -->
