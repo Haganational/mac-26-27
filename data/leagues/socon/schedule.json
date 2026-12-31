@@ -5989,7 +5989,7 @@
     "key": "mercer",
     "name": "Mercer Bears",
     "abbr": "MER",
-    "score": 46,
+    "score": 80,
     "winner": null
    },
    "away": {
@@ -5997,13 +5997,13 @@
     "key": "etsu",
     "name": "East Tennessee State Buccaneers",
     "abbr": "ETSU",
-    "score": 36,
+    "score": 80,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "19:30 - 2nd"
+   "detail": "0:21 - 2nd"
   },
   {
    "game_id": "401911836",
@@ -6034,7 +6034,7 @@
     "key": "vmi",
     "name": "VMI Keydets",
     "abbr": "VMI",
-    "score": 32,
+    "score": 75,
     "winner": null
    },
    "away": {
@@ -6042,13 +6042,13 @@
     "key": "furman",
     "name": "Furman Paladins",
     "abbr": "FUR",
-    "score": 38,
+    "score": 82,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "0:24 - 2nd"
   },
   {
    "game_id": "401911838",
@@ -6079,7 +6079,7 @@
     "key": "wofford",
     "name": "Wofford Terriers",
     "abbr": "WOF",
-    "score": 44,
+    "score": 77,
     "winner": null
    },
    "away": {
@@ -6087,13 +6087,13 @@
     "key": "tennessee-tech",
     "name": "Tennessee Tech Golden Eagles",
     "abbr": "TNTC",
-    "score": 35,
+    "score": 79,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "17:52 - 2nd"
+   "detail": "0:39 - 2nd"
   },
   {
    "game_id": "401911834",
@@ -6124,7 +6124,7 @@
     "key": "unc-greensboro",
     "name": "UNC Greensboro Spartans",
     "abbr": "UNCG",
-    "score": 3,
+    "score": 36,
     "winner": null
    },
    "away": {
@@ -6132,13 +6132,13 @@
     "key": "the-citadel",
     "name": "The Citadel Bulldogs",
     "abbr": "CIT",
-    "score": 4,
+    "score": 43,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "16:11 - 1st"
+   "detail": "14:33 - 2nd"
   },
   {
    "game_id": "401926160",
@@ -6169,7 +6169,7 @@
     "key": "samford",
     "name": "Samford Bulldogs",
     "abbr": "SAM",
-    "score": null,
+    "score": 43,
     "winner": null
    },
    "away": {
@@ -6177,13 +6177,13 @@
     "key": null,
     "name": "Covenant Fighting Scots",
     "abbr": "COV",
-    "score": null,
+    "score": 22,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:54 - 1st"
   },
   {
    "game_id": "401911839",
@@ -9950,5 +9950,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-31T00:07:10+00:00"
+ "live_at": "2026-12-31T01:09:30+00:00"
 }

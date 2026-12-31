@@ -5267,7 +5267,7 @@
     "key": "little-rock",
     "name": "Little Rock Trojans",
     "abbr": "LR",
-    "score": null,
+    "score": 14,
     "winner": null
    },
    "away": {
@@ -5275,13 +5275,13 @@
     "key": null,
     "name": "Stetson Hatters",
     "abbr": "STET",
-    "score": null,
+    "score": 12,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "13:24 - 1st"
   },
   {
    "game_id": "401917960",
@@ -8985,5 +8985,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2026-12-31T01:15:52+00:00"
 }

@@ -6796,7 +6796,7 @@
     "key": "alabama-state",
     "name": "Alabama State Hornets",
     "abbr": "ALST",
-    "score": 23,
+    "score": 43,
     "winner": null
    },
    "away": {
@@ -6804,13 +6804,13 @@
     "key": null,
     "name": "Talladega Tornadoes",
     "abbr": "TLDG",
-    "score": 18,
+    "score": 47,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "5:43 - 1st"
+   "detail": "12:05 - 2nd"
   },
   {
    "game_id": "401929422",
@@ -6841,7 +6841,7 @@
     "key": "florida-am",
     "name": "Florida A&M Rattlers",
     "abbr": "FAMU",
-    "score": 24,
+    "score": 45,
     "winner": null
    },
    "away": {
@@ -6849,13 +6849,13 @@
     "key": null,
     "name": "Thomas Night Hawks",
     "abbr": "THMU",
-    "score": 26,
+    "score": 62,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "7:19 - 1st"
+   "detail": "13:35 - 2nd"
   },
   {
    "game_id": "401925644",
@@ -6886,7 +6886,7 @@
     "key": "alabama-am",
     "name": "Alabama A&M Bulldogs",
     "abbr": "AAMU",
-    "score": null,
+    "score": 30,
     "winner": null
    },
    "away": {
@@ -6894,13 +6894,13 @@
     "key": null,
     "name": "William Carey Crusaders",
     "abbr": "WILC",
-    "score": null,
+    "score": 17,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:50 - 1st"
   },
   {
    "game_id": "401925668",
@@ -10982,5 +10982,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-31T00:31:52+00:00"
+ "live_at": "2026-12-31T01:25:33+00:00"
 }
