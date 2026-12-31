@@ -6796,7 +6796,7 @@
     "key": "alabama-state",
     "name": "Alabama State Hornets",
     "abbr": "ALST",
-    "score": null,
+    "score": 23,
     "winner": null
    },
    "away": {
@@ -6804,13 +6804,13 @@
     "key": null,
     "name": "Talladega Tornadoes",
     "abbr": "TLDG",
-    "score": null,
+    "score": 18,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "5:43 - 1st"
   },
   {
    "game_id": "401929422",
@@ -6841,7 +6841,7 @@
     "key": "florida-am",
     "name": "Florida A&M Rattlers",
     "abbr": "FAMU",
-    "score": null,
+    "score": 24,
     "winner": null
    },
    "away": {
@@ -6849,13 +6849,13 @@
     "key": null,
     "name": "Thomas Night Hawks",
     "abbr": "THMU",
-    "score": null,
+    "score": 26,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:19 - 1st"
   },
   {
    "game_id": "401925644",
@@ -10982,5 +10982,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-30T03:16:13+00:00"
+ "live_at": "2026-12-31T00:31:52+00:00"
 }

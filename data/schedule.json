@@ -5386,7 +5386,7 @@
     "key": "umass",
     "name": "Massachusetts Minutemen",
     "abbr": "MASS",
-    "score": null,
+    "score": 16,
     "winner": null
    },
    "away": {
@@ -5394,13 +5394,13 @@
     "key": "akron",
     "name": "Akron Zips",
     "abbr": "AKR",
-    "score": null,
+    "score": 8,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:02 - 1st"
   },
   {
    "game_id": "401911072",
@@ -9867,5 +9867,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-30T20:06:02+00:00"
+ "live_at": "2026-12-30T23:22:32+00:00"
 }

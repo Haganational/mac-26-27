@@ -1,6 +1,6 @@
 # Carl Brenner, The Bethlehem Mercury
 
-_Lehigh (Patriot). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-30._
+_Lehigh (Patriot). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-31._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Carl Brenner edits The Bethlehem Mercury and compares every Mountain Hawks team 
 
 ## Barometer
 
-**40 of 100, testy.** Record 6-7 (0-0 in conference), streak L2, last five LWWLL.
+**32 of 100, testy.** Record 6-8 (0-1 in conference), streak L3, last five WWLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Carl editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Carl editorializes: 71% of stories right now.
 
 ## School and town
 
@@ -65,7 +65,7 @@ Carl Brenner edits The Bethlehem Mercury and compares every Mountain Hawks team 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -103,3 +103,5 @@ Carl Brenner edits The Bethlehem Mercury and compares every Mountain Hawks team 
 - 2026-12-23: L 59-90 at Auburn Tigers. Barometer 40 (testy). <!-- g:401920804 -->
 - 2026-12-23: Social recap posted (L 59-90 vs Auburn Tigers): https://hardwoodbricks.com/patriot/games/401920804.html <!-- post:401920804:recap -->
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/patriot/games/401924926.html <!-- post:401924926:preview -->
+- 2026-12-30: L 68-78 vs American. Barometer 32 (testy). <!-- g:401924926 -->
+- 2026-12-31: Social recap posted (L 68-78 vs American): https://hardwoodbricks.com/patriot/games/401924926.html <!-- post:401924926:recap -->

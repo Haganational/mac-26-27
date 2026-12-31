@@ -5950,21 +5950,21 @@
     "key": "lehigh",
     "name": "Lehigh Mountain Hawks",
     "abbr": "LEH",
-    "score": 51,
-    "winner": null
+    "score": 68,
+    "winner": false
    },
    "away": {
     "espn_id": "44",
     "key": "american-u",
     "name": "American University Eagles",
     "abbr": "AMER",
-    "score": 65,
-    "winner": null
+    "score": 78,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "6:09 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920780",
@@ -5995,7 +5995,7 @@
     "key": "bucknell",
     "name": "Bucknell Bison",
     "abbr": "BUCK",
-    "score": null,
+    "score": 16,
     "winner": null
    },
    "away": {
@@ -6003,13 +6003,13 @@
     "key": "colgate",
     "name": "Colgate Raiders",
     "abbr": "COLG",
-    "score": null,
+    "score": 17,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:20 - 1st"
   },
   {
    "game_id": "401920781",
@@ -9527,5 +9527,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-30T23:08:46+00:00"
+ "live_at": "2026-12-31T00:25:25+00:00"
 }

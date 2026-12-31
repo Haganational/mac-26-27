@@ -1,6 +1,6 @@
 # Monica Ruiz, The Tenleytown Mercury
 
-_American (Patriot). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-30._
+_American (Patriot). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-31._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Monica Ruiz edits The Tenleytown Mercury and covers the Eagles as the hardest-wo
 
 ## Barometer
 
-**41 of 100, testy.** Record 7-7 (0-0 in conference), streak L1, last five LLLWL.
+**49 of 100, steady.** Record 8-7 (1-0 in conference), streak W1, last five LLWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Monica editorializes: 66% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Monica editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Monica Ruiz edits The Tenleytown Mercury and covers the Eagles as the hardest-wo
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 3
+- Social posts on their games: 4
 
 ## Log
 
@@ -109,3 +109,5 @@ Monica Ruiz edits The Tenleytown Mercury and covers the Eagles as the hardest-wo
 - 2026-12-22: L 57-73 at Pennsylvania Quakers. Barometer 41 (testy). <!-- g:401912219 -->
 - 2026-12-23: Social recap posted (L 57-73 vs Pennsylvania Quakers): https://hardwoodbricks.com/ivy/games/401912219.html <!-- post:401912219:recap -->
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/patriot/games/401924926.html <!-- post:401924926:preview -->
+- 2026-12-30: W 78-68 at Lehigh. Barometer 49 (steady). <!-- g:401924926 -->
+- 2026-12-31: Social recap posted (W 78-68 vs Lehigh): https://hardwoodbricks.com/patriot/games/401924926.html <!-- post:401924926:recap -->
