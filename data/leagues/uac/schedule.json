@@ -5308,7 +5308,7 @@
     "key": null,
     "name": "Queens University Royals",
     "abbr": "QUC",
-    "score": 0,
+    "score": 68,
     "winner": null
    },
    "away": {
@@ -5316,13 +5316,13 @@
     "key": "austin-peay",
     "name": "Austin Peay Governors",
     "abbr": "APSU",
-    "score": 0,
+    "score": 58,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "19:41 - 1st"
+   "detail": "11:25 - 2nd"
   },
   {
    "game_id": "401917947",
@@ -5353,7 +5353,7 @@
     "key": "central-arkansas",
     "name": "Central Arkansas Bears",
     "abbr": "CARK",
-    "score": 2,
+    "score": 36,
     "winner": null
    },
    "away": {
@@ -5361,13 +5361,13 @@
     "key": null,
     "name": "Florida Gulf Coast Eagles",
     "abbr": "FGCU",
-    "score": 0,
+    "score": 50,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "19:21 - 1st"
+   "detail": "16:05 - 2nd"
   },
   {
    "game_id": "401921113",
@@ -5398,7 +5398,7 @@
     "key": null,
     "name": "Bellarmine Knights",
     "abbr": "BELL",
-    "score": 2,
+    "score": 45,
     "winner": null
    },
    "away": {
@@ -5406,13 +5406,13 @@
     "key": "north-alabama",
     "name": "North Alabama Lions",
     "abbr": "UNA",
-    "score": 0,
+    "score": 47,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "18:11 - 1st"
+   "detail": "13:25 - 2nd"
   },
   {
    "game_id": "401920885",
@@ -5443,7 +5443,7 @@
     "key": "ut-arlington",
     "name": "UT Arlington Mavericks",
     "abbr": "UTA",
-    "score": null,
+    "score": 11,
     "winner": null
    },
    "away": {
@@ -5451,13 +5451,13 @@
     "key": null,
     "name": "Jacksonville Dolphins",
     "abbr": "JAX",
-    "score": null,
+    "score": 16,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "9:30 - 1st"
   },
   {
    "game_id": "401917911",
@@ -5488,7 +5488,7 @@
     "key": null,
     "name": "Lipscomb Bisons",
     "abbr": "LIP",
-    "score": null,
+    "score": 15,
     "winner": null
    },
    "away": {
@@ -5496,13 +5496,13 @@
     "key": "west-georgia",
     "name": "West Georgia Wolves",
     "abbr": "WGA",
-    "score": null,
+    "score": 15,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:17 - 1st"
   },
   {
    "game_id": "401917975",
@@ -8986,5 +8986,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-31T19:05:10+00:00"
+ "live_at": "2026-12-31T20:21:12+00:00"
 }

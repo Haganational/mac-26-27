@@ -27,9 +27,9 @@ Keisha Barnes drove MARTA trains on the downtown line for twelve years, which me
 
 ## Barometer
 
-**50 of 100, steady.** Record 6-9 (1-1 in conference), streak W1, last five LWLLW.
+**59 of 100, steady.** Record 7-9 (2-1 in conference), streak W2, last five WLLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Keisha editorializes: 60% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Keisha editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -71,7 +71,7 @@ Keisha Barnes drove MARTA trains on the downtown line for twelve years, which me
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -113,3 +113,5 @@ Keisha Barnes drove MARTA trains on the downtown line for twelve years, which me
 - 2026-12-22: W 94-62 vs Coastal Georgia Mariner. Barometer 50 (steady). <!-- g:401929451 -->
 - 2026-12-22: Social recap posted (W 94-62 vs Coastal Georgia Mariner): https://hardwoodbricks.com/sunbelt/games/401929451.html <!-- post:401929451:recap -->
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911960.html <!-- post:401911960:preview -->
+- 2026-12-31: W 82-64 vs Southern Miss. Barometer 59 (steady). <!-- g:401911960 -->
+- 2026-12-31: Social recap posted (W 82-64 vs Southern Miss): https://hardwoodbricks.com/sunbelt/games/401911960.html <!-- post:401911960:recap -->

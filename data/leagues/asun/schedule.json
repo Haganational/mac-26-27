@@ -5216,7 +5216,7 @@
     "key": "bellarmine",
     "name": "Bellarmine Knights",
     "abbr": "BELL",
-    "score": null,
+    "score": 22,
     "winner": null
    },
    "away": {
@@ -5224,13 +5224,13 @@
     "key": null,
     "name": "North Alabama Lions",
     "abbr": "UNA",
-    "score": null,
+    "score": 24,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "5:07 - 1st"
   },
   {
    "game_id": "401917947",
@@ -5261,7 +5261,7 @@
     "key": null,
     "name": "Central Arkansas Bears",
     "abbr": "CARK",
-    "score": null,
+    "score": 24,
     "winner": null
    },
    "away": {
@@ -5269,13 +5269,13 @@
     "key": "fgcu",
     "name": "Florida Gulf Coast Eagles",
     "abbr": "FGCU",
-    "score": null,
+    "score": 33,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "6:38 - 1st"
   },
   {
    "game_id": "401917960",
@@ -5302,7 +5302,7 @@
     "key": "queens",
     "name": "Queens University Royals",
     "abbr": "QUC",
-    "score": null,
+    "score": 31,
     "winner": null
    },
    "away": {
@@ -5310,13 +5310,13 @@
     "key": null,
     "name": "Austin Peay Governors",
     "abbr": "APSU",
-    "score": null,
+    "score": 31,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "6:43 - 1st"
   },
   {
    "game_id": "401920885",
@@ -8275,5 +8275,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-31T04:16:20+00:00"
+ "live_at": "2026-12-31T19:32:27+00:00"
 }

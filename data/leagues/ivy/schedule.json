@@ -4863,21 +4863,21 @@
     "key": "columbia",
     "name": "Columbia Lions",
     "abbr": "COLU",
-    "score": 54,
-    "winner": null
+    "score": 112,
+    "winner": true
    },
    "away": {
     "espn_id": "108862",
     "key": null,
     "name": "Sarah Lawrence Gryphons",
     "abbr": "SLC",
-    "score": 30,
-    "winner": null
+    "score": 52,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401924727",
@@ -7315,5 +7315,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-31T18:47:00+00:00"
+ "live_at": "2026-12-31T20:03:50+00:00"
 }

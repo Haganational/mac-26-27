@@ -27,9 +27,9 @@ Capt. Kendra Shaw earned her title on the water, working as a merchant deck offi
 
 ## Barometer
 
-**56 of 100, steady.** Record 4-9 (0-0 in conference), streak W3, last five LLWWW.
+**66 of 100, buoyant.** Record 5-9 (0-0 in conference), streak W4, last five LWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Capt. editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Capt. editorializes: 70% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Capt. Kendra Shaw earned her title on the water, working as a merchant deck offi
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 3
+- Social posts on their games: 4
 
 ## Log
 
@@ -104,3 +104,5 @@ Capt. Kendra Shaw earned her title on the water, working as a merchant deck offi
 - 2026-12-19: W 58-49 vs Maryland Eastern Shore Hawks. Barometer 56 (steady). <!-- g:401925843 -->
 - 2026-12-20: Social recap posted (W 58-49 vs Maryland Eastern Shore Hawks): https://hardwoodbricks.com/caa/games/401925843.html <!-- post:401925843:recap -->
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/caa/games/401926829.html <!-- post:401926829:preview -->
+- 2026-12-31: W 88-73 vs Regent Regent Royals. Barometer 66 (buoyant). <!-- g:401926829 -->
+- 2026-12-31: Social recap posted (W 88-73 vs Regent Regent Royals): https://hardwoodbricks.com/caa/games/401926829.html <!-- post:401926829:recap -->

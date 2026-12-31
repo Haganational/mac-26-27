@@ -7462,21 +7462,21 @@
     "key": "hampton",
     "name": "Hampton Pirates",
     "abbr": "HAMP",
-    "score": 45,
-    "winner": null
+    "score": 88,
+    "winner": true
    },
    "away": {
     "espn_id": "131784",
     "key": null,
     "name": "Regent Regent Royals",
     "abbr": "RGNT",
-    "score": 36,
-    "winner": null
+    "score": 73,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401905212",
@@ -7512,21 +7512,21 @@
     "key": "stony-brook",
     "name": "Stony Brook Seawolves",
     "abbr": "STBK",
-    "score": 30,
-    "winner": null
+    "score": 56,
+    "winner": true
    },
    "away": {
     "espn_id": "2405",
     "key": "monmouth",
     "name": "Monmouth Hawks",
     "abbr": "MONM",
-    "score": 24,
-    "winner": null
+    "score": 54,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401905215",
@@ -7557,7 +7557,7 @@
     "key": "uncw",
     "name": "UNC Wilmington Seahawks",
     "abbr": "UNCW",
-    "score": null,
+    "score": 40,
     "winner": null
    },
    "away": {
@@ -7565,13 +7565,13 @@
     "key": "campbell",
     "name": "Campbell Fighting Camels",
     "abbr": "CAM",
-    "score": null,
+    "score": 43,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401905213",
@@ -7602,7 +7602,7 @@
     "key": "william-mary",
     "name": "William & Mary Tribe",
     "abbr": "W&M",
-    "score": null,
+    "score": 46,
     "winner": null
    },
    "away": {
@@ -7610,13 +7610,13 @@
     "key": "drexel",
     "name": "Drexel Dragons",
     "abbr": "DREX",
-    "score": null,
+    "score": 36,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401905214",
@@ -7647,7 +7647,7 @@
     "key": "elon",
     "name": "Elon Phoenix",
     "abbr": "ELON",
-    "score": null,
+    "score": 33,
     "winner": null
    },
    "away": {
@@ -7655,13 +7655,13 @@
     "key": "nc-at",
     "name": "North Carolina A&T Aggies",
     "abbr": "NCAT",
-    "score": null,
+    "score": 40,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "17:48 - 2nd"
   },
   {
    "game_id": "401905211",
@@ -12085,5 +12085,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-31T18:48:54+00:00"
+ "live_at": "2026-12-31T20:05:42+00:00"
 }
