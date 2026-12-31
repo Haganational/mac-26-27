@@ -7462,7 +7462,7 @@
     "key": "hampton",
     "name": "Hampton Pirates",
     "abbr": "HAMP",
-    "score": null,
+    "score": 45,
     "winner": null
    },
    "away": {
@@ -7470,13 +7470,13 @@
     "key": null,
     "name": "Regent Regent Royals",
     "abbr": "RGNT",
-    "score": null,
+    "score": 36,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401905212",
@@ -7512,7 +7512,7 @@
     "key": "stony-brook",
     "name": "Stony Brook Seawolves",
     "abbr": "STBK",
-    "score": null,
+    "score": 30,
     "winner": null
    },
    "away": {
@@ -7520,13 +7520,13 @@
     "key": "monmouth",
     "name": "Monmouth Hawks",
     "abbr": "MONM",
-    "score": null,
+    "score": 24,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401905215",
@@ -12085,5 +12085,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-30T02:54:54+00:00"
+ "live_at": "2026-12-31T18:48:54+00:00"
 }
