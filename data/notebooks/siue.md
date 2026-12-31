@@ -27,9 +27,9 @@ Andre Whitlow edits The Edwardsville Observer and covers the Cougars with a lapt
 
 ## Barometer
 
-**50 of 100, steady.** Record 7-8 (0-0 in conference), streak L2, last five WWWLL.
+**57 of 100, steady.** Record 8-8 (1-0 in conference), streak W1, last five WWLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Andre editorializes: 60% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Andre editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Andre Whitlow edits The Edwardsville Observer and covers the Cougars with a lapt
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -108,3 +108,5 @@ Andre Whitlow edits The Edwardsville Observer and covers the Cougars with a lapt
 - 2026-12-21: L 60-64 at Kansas City Roos. Barometer 50 (steady). <!-- g:401921016 -->
 - 2026-12-21: Social recap posted (L 60-64 vs Kansas City Roos): https://hardwoodbricks.com/summit/games/401921016.html <!-- post:401921016:recap -->
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/ovc/games/401911563.html <!-- post:401911563:preview -->
+- 2026-12-31: W 74-62 vs Lindenwood. Barometer 57 (steady). <!-- g:401911563 -->
+- 2026-12-31: Social recap posted (W 74-62 vs Lindenwood): https://hardwoodbricks.com/ovc/games/401911563.html <!-- post:401911563:recap -->

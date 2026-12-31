@@ -8203,21 +8203,21 @@
     "key": "loyola-chicago",
     "name": "Loyola Chicago Ramblers",
     "abbr": "LUC",
-    "score": 80,
-    "winner": null
+    "score": 93,
+    "winner": false
    },
    "away": {
     "espn_id": "45",
     "key": "george-washington",
     "name": "George Washington Revolutionaries",
     "abbr": "GW",
-    "score": 80,
-    "winner": null
+    "score": 98,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "4:30 - 2OT"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final/2OT"
   },
   {
    "game_id": "401927340",
@@ -13126,5 +13126,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-31T03:32:38+00:00"
+ "live_at": "2026-12-31T04:29:45+00:00"
 }

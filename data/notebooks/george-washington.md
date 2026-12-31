@@ -27,7 +27,7 @@ Reginald Chesterfield grew up in Alexandria, Virginia, the son of a history teac
 
 ## Barometer
 
-**85 of 100, giddy.** Record 12-2 (0-0 in conference), streak W7, last five WWWWW.
+**85 of 100, giddy.** Record 13-2 (1-0 in conference), streak W8, last five WWWWW.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Reginald editorializes: 82% of stories right now.
 
@@ -68,7 +68,7 @@ Reginald Chesterfield grew up in Alexandria, Virginia, the son of a history teac
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -107,3 +107,5 @@ Reginald Chesterfield grew up in Alexandria, Virginia, the son of a history teac
 - 2026-12-21: L 66-78 vs (neutral) Utah State Aggies. Barometer 62 (steady). <!-- g:401911216 -->
 - 2026-12-22: Social recap posted (L 66-78 vs Utah State Aggies): https://hardwoodbricks.com/a10/games/401911216.html <!-- post:401911216:recap -->
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/a10/games/401927335.html <!-- post:401927335:preview -->
+- 2026-12-31: W 98-93 at Loyola Chicago. Barometer 85 (giddy). <!-- g:401927335 -->
+- 2026-12-31: Social recap posted (W 98-93 vs Loyola Chicago): https://hardwoodbricks.com/a10/games/401927335.html <!-- post:401927335:recap -->
