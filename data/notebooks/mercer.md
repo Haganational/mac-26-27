@@ -27,9 +27,9 @@ Imani Brooks worked as a recording engineer at a Macon studio, where she learned
 
 ## Barometer
 
-**44 of 100, testy.** Record 7-8 (2-1 in conference), streak L1, last five WLLWL.
+**41 of 100, testy.** Record 7-9 (2-2 in conference), streak L2, last five LLWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Imani editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Imani editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Imani Brooks worked as a recording engineer at a Macon studio, where she learned
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -108,3 +108,5 @@ Imani Brooks worked as a recording engineer at a Macon studio, where she learned
 - 2026-12-23: L 86-95 at Tennessee Tech. Barometer 44 (testy). <!-- g:401911831 -->
 - 2026-12-23: Social recap posted (L 86-95 vs Tennessee Tech): https://hardwoodbricks.com/socon/games/401911831.html <!-- post:401911831:recap -->
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/socon/games/401911835.html <!-- post:401911835:preview -->
+- 2026-12-30: L 80-82 vs ETSU. Barometer 41 (testy). <!-- g:401911835 -->
+- 2026-12-31: Social recap posted (L 80-82 vs ETSU): https://hardwoodbricks.com/socon/games/401911835.html <!-- post:401911835:recap -->

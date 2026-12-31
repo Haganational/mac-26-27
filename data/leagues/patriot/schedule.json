@@ -5995,21 +5995,21 @@
     "key": "bucknell",
     "name": "Bucknell Bison",
     "abbr": "BUCK",
-    "score": 29,
-    "winner": null
+    "score": 45,
+    "winner": false
    },
    "away": {
     "espn_id": "2142",
     "key": "colgate",
     "name": "Colgate Raiders",
     "abbr": "COLG",
-    "score": 48,
-    "winner": null
+    "score": 68,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "9:19 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920781",
@@ -9527,5 +9527,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-31T01:21:13+00:00"
+ "live_at": "2026-12-31T02:13:55+00:00"
 }

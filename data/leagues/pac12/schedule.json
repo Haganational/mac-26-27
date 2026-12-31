@@ -5323,7 +5323,7 @@
     "key": null,
     "name": "Wisconsin Badgers",
     "abbr": "WIS",
-    "score": null,
+    "score": 30,
     "winner": null
    },
    "away": {
@@ -5331,13 +5331,13 @@
     "key": "colorado-state",
     "name": "Colorado State Rams",
     "abbr": "CSU",
-    "score": null,
+    "score": 24,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "1:42 - 1st"
   },
   {
    "game_id": "401929195",
@@ -8514,5 +8514,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-30T05:57:41+00:00"
+ "live_at": "2026-12-31T01:48:59+00:00"
 }

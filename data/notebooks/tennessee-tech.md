@@ -27,9 +27,9 @@ Ronnie Maddox taught shop class in Cookeville for thirty years and now spends ev
 
 ## Barometer
 
-**73 of 100, buoyant.** Record 12-3 (3-0 in conference), streak W2, last five WWLWW.
+**76 of 100, buoyant.** Record 13-3 (4-0 in conference), streak W3, last five WLWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Ronnie editorializes: 74% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Ronnie editorializes: 76% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Ronnie Maddox taught shop class in Cookeville for thirty years and now spends ev
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -112,3 +112,5 @@ Ronnie Maddox taught shop class in Cookeville for thirty years and now spends ev
 - 2026-12-23: W 95-86 vs Mercer. Barometer 73 (buoyant). <!-- g:401911831 -->
 - 2026-12-23: Social recap posted (W 95-86 vs Mercer): https://hardwoodbricks.com/socon/games/401911831.html <!-- post:401911831:recap -->
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/socon/games/401911838.html <!-- post:401911838:preview -->
+- 2026-12-30: W 81-79 at Wofford. Barometer 76 (buoyant). <!-- g:401911838 -->
+- 2026-12-31: Social recap posted (W 81-79 vs Wofford): https://hardwoodbricks.com/socon/games/401911838.html <!-- post:401911838:recap -->

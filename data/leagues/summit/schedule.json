@@ -5650,7 +5650,7 @@
     "key": "kansas-city",
     "name": "Kansas City Roos",
     "abbr": "KC",
-    "score": null,
+    "score": 9,
     "winner": null
    },
    "away": {
@@ -5658,13 +5658,13 @@
     "key": null,
     "name": "Lincoln (MO) Blue Tigers",
     "abbr": "LNMO",
-    "score": null,
+    "score": 9,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:23 - 1st"
   },
   {
    "game_id": "401929414",
@@ -8302,5 +8302,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-30T05:13:00+00:00"
+ "live_at": "2026-12-31T02:07:12+00:00"
 }

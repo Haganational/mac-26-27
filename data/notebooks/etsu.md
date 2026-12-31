@@ -27,9 +27,9 @@ Josie Blevins played point guard for her high school in Johnson City and then sp
 
 ## Barometer
 
-**73 of 100, buoyant.** Record 10-5 (3-0 in conference), streak W3, last five WLWWW.
+**77 of 100, buoyant.** Record 11-5 (4-0 in conference), streak W4, last five LWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Josie editorializes: 74% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Josie editorializes: 77% of stories right now.
 
 ## School and town
 
@@ -67,7 +67,7 @@ Josie Blevins played point guard for her high school in Johnson City and then sp
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -111,3 +111,5 @@ Josie Blevins played point guard for her high school in Johnson City and then sp
 - 2026-12-23: W 86-84 vs Furman. Barometer 73 (buoyant). <!-- g:401911830 -->
 - 2026-12-23: Social recap posted (W 86-84 vs Furman): https://hardwoodbricks.com/socon/games/401911830.html <!-- post:401911830:recap -->
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/socon/games/401911835.html <!-- post:401911835:preview -->
+- 2026-12-30: W 82-80 at Mercer. Barometer 77 (buoyant). <!-- g:401911835 -->
+- 2026-12-31: Social recap posted (W 82-80 vs Mercer): https://hardwoodbricks.com/socon/games/401911835.html <!-- post:401911835:recap -->

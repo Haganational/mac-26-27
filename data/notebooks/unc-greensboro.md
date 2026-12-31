@@ -27,9 +27,9 @@ Desmond Hale is a data analyst at Cone Health who tracks deflections in a spread
 
 ## Barometer
 
-**39 of 100, testy.** Record 5-9 (0-3 in conference), streak W1, last five LLLLW.
+**47 of 100, steady.** Record 6-9 (1-3 in conference), streak W2, last five LLLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Desmond editorializes: 67% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Desmond editorializes: 62% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Desmond Hale is a data analyst at Cone Health who tracks deflections in a spread
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -109,3 +109,5 @@ Desmond Hale is a data analyst at Cone Health who tracks deflections in a spread
 - 2026-12-21: W 97-61 vs Carolina University Bruins. Barometer 39 (testy). <!-- g:401926185 -->
 - 2026-12-21: Social recap posted (W 97-61 vs Carolina University Bruins): https://hardwoodbricks.com/socon/games/401926185.html <!-- post:401926185:recap -->
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/socon/games/401911834.html <!-- post:401911834:preview -->
+- 2026-12-31: W 77-69 vs The Citadel. Barometer 47 (steady). <!-- g:401911834 -->
+- 2026-12-31: Social recap posted (W 77-69 vs The Citadel): https://hardwoodbricks.com/socon/games/401911834.html <!-- post:401911834:recap -->

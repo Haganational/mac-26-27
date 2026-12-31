@@ -7509,7 +7509,7 @@
     "key": "uab",
     "name": "UAB Blazers",
     "abbr": "UAB",
-    "score": 25,
+    "score": 61,
     "winner": null
    },
    "away": {
@@ -7517,13 +7517,13 @@
     "key": "tulane",
     "name": "Tulane Green Wave",
     "abbr": "TULN",
-    "score": 23,
+    "score": 63,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "7:31 - 1st"
+   "detail": "11:03 - 2nd"
   },
   {
    "game_id": "401927751",
@@ -7554,7 +7554,7 @@
     "key": "tulsa",
     "name": "Tulsa Golden Hurricane",
     "abbr": "TLSA",
-    "score": null,
+    "score": 44,
     "winner": null
    },
    "away": {
@@ -7562,13 +7562,13 @@
     "key": "south-florida",
     "name": "South Florida Bulls",
     "abbr": "USF",
-    "score": null,
+    "score": 36,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "3:03 - 1st"
   },
   {
    "game_id": "401927749",
@@ -12362,5 +12362,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-31T00:59:42+00:00"
+ "live_at": "2026-12-31T01:52:10+00:00"
 }

@@ -27,9 +27,9 @@ Grady Pinckney supervised a textile mill shift in Greenville for twenty years an
 
 ## Barometer
 
-**66 of 100, buoyant.** Record 12-3 (2-1 in conference), streak L1, last five WWWWL.
+**68 of 100, buoyant.** Record 13-3 (3-1 in conference), streak W1, last five WWWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Grady editorializes: 70% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Grady editorializes: 71% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Grady Pinckney supervised a textile mill shift in Greenville for twenty years an
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -110,3 +110,5 @@ Grady Pinckney supervised a textile mill shift in Greenville for twenty years an
 - 2026-12-23: L 84-86 at ETSU. Barometer 66 (buoyant). <!-- g:401911830 -->
 - 2026-12-23: Social recap posted (L 84-86 vs ETSU): https://hardwoodbricks.com/socon/games/401911830.html <!-- post:401911830:recap -->
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/socon/games/401911836.html <!-- post:401911836:preview -->
+- 2026-12-30: W 83-78 at VMI. Barometer 68 (buoyant). <!-- g:401911836 -->
+- 2026-12-31: Social recap posted (W 83-78 vs VMI): https://hardwoodbricks.com/socon/games/401911836.html <!-- post:401911836:recap -->
