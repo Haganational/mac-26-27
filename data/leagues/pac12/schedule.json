@@ -5368,21 +5368,21 @@
     "key": "oregon-state",
     "name": "Oregon State Beavers",
     "abbr": "ORST",
-    "score": 77,
-    "winner": null
+    "score": 109,
+    "winner": true
    },
    "away": {
     "espn_id": "2848",
     "key": null,
     "name": "Western Oregon Wolves",
     "abbr": "WORU",
-    "score": 39,
-    "winner": null
+    "score": 50,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "12:08 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401929147",
@@ -8514,5 +8514,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-31T04:33:40+00:00"
+ "live_at": "2026-12-31T05:42:45+00:00"
 }

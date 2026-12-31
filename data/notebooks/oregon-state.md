@@ -27,9 +27,9 @@ Jasper Hale spent fifteen years crunching numbers for a Willamette Valley grass-
 
 ## Barometer
 
-**57 of 100, steady.** Record 13-2 (0-0 in conference), streak L2, last five WWWLL.
+**63 of 100, steady.** Record 14-2 (0-0 in conference), streak W1, last five WWLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Jasper editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Jasper editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -72,7 +72,7 @@ Jasper Hale spent fifteen years crunching numbers for a Willamette Valley grass-
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -114,3 +114,5 @@ Jasper Hale spent fifteen years crunching numbers for a Willamette Valley grass-
 - 2026-12-23: L 85-100 vs (neutral) Santa Clara Broncos. Barometer 57 (steady). <!-- g:401917589 -->
 - 2026-12-24: Social recap posted (L 85-100 vs Santa Clara Broncos): https://hardwoodbricks.com/pac12/games/401917589.html <!-- post:401917589:recap -->
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/pac12/games/401929195.html <!-- post:401929195:preview -->
+- 2026-12-31: W 109-50 vs Western Oregon Wolves. Barometer 63 (steady). <!-- g:401929195 -->
+- 2026-12-31: Social recap posted (W 109-50 vs Western Oregon Wolves): https://hardwoodbricks.com/pac12/games/401929195.html <!-- post:401929195:recap -->

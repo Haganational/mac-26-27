@@ -27,9 +27,9 @@ Calvin Booker played bass in Midtown bar bands for twenty years and tuned pianos
 
 ## Barometer
 
-**52 of 100, steady.** Record 8-5 (0-0 in conference), streak W1, last five WLLLW.
+**58 of 100, steady.** Record 9-5 (1-0 in conference), streak W2, last five LLLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Calvin editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Calvin editorializes: 65% of stories right now.
 
 ## School and town
 
@@ -73,7 +73,7 @@ Calvin Booker played bass in Midtown bar bands for twenty years and tuned pianos
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -111,3 +111,5 @@ Calvin Booker played bass in Midtown bar bands for twenty years and tuned pianos
 - 2026-12-23: W 102-67 vs Little Rock Trojans. Barometer 52 (steady). <!-- g:401918990 -->
 - 2026-12-23: Social recap posted (W 102-67 vs Little Rock Trojans): https://hardwoodbricks.com/american/games/401918990.html <!-- post:401918990:recap -->
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/american/games/401927749.html <!-- post:401927749:preview -->
+- 2026-12-31: W 89-73 vs East Carolina. Barometer 58 (steady). <!-- g:401927749 -->
+- 2026-12-31: Social recap posted (W 89-73 vs East Carolina): https://hardwoodbricks.com/american/games/401927749.html <!-- post:401927749:recap -->
