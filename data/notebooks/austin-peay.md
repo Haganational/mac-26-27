@@ -27,9 +27,9 @@ Shelby Ray grew up in Clarksville, worked as a county election clerk for ten yea
 
 ## Barometer
 
-**52 of 100, steady.** Record 6-8 (0-0 in conference), streak W2, last five WLLWW.
+**43 of 100, testy.** Record 6-9 (0-0 in conference), streak L1, last five LLWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Shelby editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Shelby editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -95,3 +95,4 @@ Shelby Ray grew up in Clarksville, worked as a county election clerk for ten yea
 - 2026-12-29: W 92-59 vs UT Southern Firehawks. Barometer 52 (steady). <!-- g:401917959 -->
 - 2026-12-29: Social recap posted (W 92-59 vs UT Southern Firehawks): https://hardwoodbricks.com/uac/games/401917959.html <!-- post:401917959:recap -->
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/asun/games/401917960.html <!-- post:401917960:preview -->
+- 2026-12-31: L 70-86 at Queens University Royals. Barometer 43 (testy). <!-- g:401917960 -->

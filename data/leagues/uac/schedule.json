@@ -5308,21 +5308,21 @@
     "key": null,
     "name": "Queens University Royals",
     "abbr": "QUC",
-    "score": 68,
-    "winner": null
+    "score": 86,
+    "winner": true
    },
    "away": {
     "espn_id": "2046",
     "key": "austin-peay",
     "name": "Austin Peay Governors",
     "abbr": "APSU",
-    "score": 58,
-    "winner": null
+    "score": 70,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "11:25 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401917947",
@@ -5353,21 +5353,21 @@
     "key": "central-arkansas",
     "name": "Central Arkansas Bears",
     "abbr": "CARK",
-    "score": 36,
-    "winner": null
+    "score": 64,
+    "winner": false
    },
    "away": {
     "espn_id": "526",
     "key": null,
     "name": "Florida Gulf Coast Eagles",
     "abbr": "FGCU",
-    "score": 50,
-    "winner": null
+    "score": 67,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "16:05 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401921113",
@@ -5398,21 +5398,21 @@
     "key": null,
     "name": "Bellarmine Knights",
     "abbr": "BELL",
-    "score": 45,
-    "winner": null
+    "score": 63,
+    "winner": false
    },
    "away": {
     "espn_id": "2453",
     "key": "north-alabama",
     "name": "North Alabama Lions",
     "abbr": "UNA",
-    "score": 47,
-    "winner": null
+    "score": 73,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "13:25 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401920885",
@@ -5443,7 +5443,7 @@
     "key": "ut-arlington",
     "name": "UT Arlington Mavericks",
     "abbr": "UTA",
-    "score": 11,
+    "score": 49,
     "winner": null
    },
    "away": {
@@ -5451,13 +5451,13 @@
     "key": null,
     "name": "Jacksonville Dolphins",
     "abbr": "JAX",
-    "score": 16,
+    "score": 61,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "9:30 - 1st"
+   "detail": "7:05 - 2nd"
   },
   {
    "game_id": "401917911",
@@ -5488,7 +5488,7 @@
     "key": null,
     "name": "Lipscomb Bisons",
     "abbr": "LIP",
-    "score": 15,
+    "score": 67,
     "winner": null
    },
    "away": {
@@ -5496,13 +5496,13 @@
     "key": "west-georgia",
     "name": "West Georgia Wolves",
     "abbr": "WGA",
-    "score": 15,
+    "score": 52,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "11:17 - 1st"
+   "detail": "9:07 - 2nd"
   },
   {
    "game_id": "401917975",
@@ -5533,7 +5533,7 @@
     "key": "abilene-christian",
     "name": "Abilene Christian Wildcats",
     "abbr": "ACU",
-    "score": null,
+    "score": 25,
     "winner": null
    },
    "away": {
@@ -5541,13 +5541,13 @@
     "key": null,
     "name": "North Florida Ospreys",
     "abbr": "UNF",
-    "score": null,
+    "score": 28,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "4:08 - 1st"
   },
   {
    "game_id": "401922259",
@@ -8986,5 +8986,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-31T20:21:12+00:00"
+ "live_at": "2026-12-31T21:37:56+00:00"
 }

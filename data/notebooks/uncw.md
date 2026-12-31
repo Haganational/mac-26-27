@@ -27,9 +27,9 @@ Surfer Sid was born on Oahu to a Samoan-Hawaiian family, moved to Wrightsville B
 
 ## Barometer
 
-**89 of 100, giddy.** Record 13-1 (0-0 in conference), streak W9, last five WWWWW.
+**90 of 100, giddy.** Record 14-1 (1-0 in conference), streak W10, last five WWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Surfer editorializes: 84% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Surfer editorializes: 85% of stories right now.
 
 ## School and town
 
@@ -73,7 +73,7 @@ Surfer Sid was born on Oahu to a Samoan-Hawaiian family, moved to Wrightsville B
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -113,3 +113,5 @@ Surfer Sid was born on Oahu to a Samoan-Hawaiian family, moved to Wrightsville B
 - 2026-12-28: W 101-54 vs Columbia (SC) Fighting Koalas. Barometer 89 (giddy). <!-- g:401926866 -->
 - 2026-12-29: Social recap posted (W 101-54 vs Columbia (SC) Fighting Koalas): https://hardwoodbricks.com/caa/games/401926866.html <!-- post:401926866:recap -->
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/caa/games/401905215.html <!-- post:401905215:preview -->
+- 2026-12-31: W 85-78 vs Campbell. Barometer 90 (giddy). <!-- g:401905215 -->
+- 2026-12-31: Social recap posted (W 85-78 vs Campbell): https://hardwoodbricks.com/caa/games/401905215.html <!-- post:401905215:recap -->

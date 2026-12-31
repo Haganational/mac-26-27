@@ -27,7 +27,7 @@ Callie Mae Hester grew up in Muscle Shoals, worked twenty years as a recording-s
 
 ## Barometer
 
-**46 of 100, steady.** Record 7-7 (0-0 in conference), streak W1, last five LWLLW.
+**53 of 100, steady.** Record 8-7 (0-0 in conference), streak W2, last five WLLWW.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Callie editorializes: 62% of stories right now.
 
@@ -108,3 +108,4 @@ Callie Mae Hester grew up in Muscle Shoals, worked twenty years as a recording-s
 - 2026-12-22: W 87-77 vs West Florida Argonauts. Barometer 46 (steady). <!-- g:401922257 -->
 - 2026-12-22: Social recap posted (W 87-77 vs West Florida Argonauts): https://hardwoodbricks.com/asun/games/401922257.html <!-- post:401922257:recap -->
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/asun/games/401921113.html <!-- post:401921113:preview -->
+- 2026-12-31: W 73-63 at Bellarmine Knights. Barometer 53 (steady). <!-- g:401921113 -->

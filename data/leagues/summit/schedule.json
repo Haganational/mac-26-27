@@ -5755,21 +5755,21 @@
     "key": "north-dakota-state",
     "name": "North Dakota State Bison",
     "abbr": "NDSU",
-    "score": 57,
-    "winner": null
+    "score": 83,
+    "winner": true
    },
    "away": {
     "espn_id": "507",
     "key": null,
     "name": "Concordia (NE) Clippers",
     "abbr": "CUNE",
-    "score": 51,
-    "winner": null
+    "score": 65,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "10:03 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401929398",
@@ -5805,21 +5805,21 @@
     "key": "omaha",
     "name": "Omaha Mavericks",
     "abbr": "OMA",
-    "score": 48,
-    "winner": null
+    "score": 93,
+    "winner": true
    },
    "away": {
     "espn_id": "123350",
     "key": null,
     "name": "Park University Gilbert Buccaneers",
     "abbr": "PUGB",
-    "score": 40,
-    "winner": null
+    "score": 73,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "15:04 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401921018",
@@ -8302,5 +8302,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-31T20:19:13+00:00"
+ "live_at": "2026-12-31T21:35:50+00:00"
 }
