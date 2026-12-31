@@ -27,9 +27,9 @@ Ramon Cisneros grew up in East Bakersfield, the son of farmworkers, and spent tw
 
 ## Barometer
 
-**52 of 100, steady.** Record 7-5 (1-1 in conference), streak L1, last five WLWWL.
+**44 of 100, testy.** Record 7-6 (1-2 in conference), streak L2, last five LWWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Ramon editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Ramon editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -66,7 +66,7 @@ Ramon Cisneros grew up in East Bakersfield, the son of farmworkers, and spent tw
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -103,3 +103,5 @@ Ramon Cisneros grew up in East Bakersfield, the son of farmworkers, and spent tw
 - 2026-12-22: L 72-76 at San Diego Toreros. Barometer 52 (steady). <!-- g:401917584 -->
 - 2026-12-23: Social recap posted (L 72-76 vs San Diego Toreros): https://hardwoodbricks.com/bigwest/games/401917584.html <!-- post:401917584:recap -->
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/bigwest/games/401917390.html <!-- post:401917390:preview -->
+- 2026-12-31: L 64-77 at Utah Valley. Barometer 44 (testy). <!-- g:401917390 -->
+- 2026-12-31: Social recap posted (L 64-77 vs Utah Valley): https://hardwoodbricks.com/bigwest/games/401917390.html <!-- post:401917390:recap -->

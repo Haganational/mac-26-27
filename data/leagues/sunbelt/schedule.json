@@ -8168,21 +8168,21 @@
     "key": "georgia-southern",
     "name": "Georgia Southern Eagles",
     "abbr": "GASO",
-    "score": 74,
-    "winner": null
+    "score": 77,
+    "winner": true
    },
    "away": {
     "espn_id": "309",
     "key": "louisiana",
     "name": "Louisiana Ragin' Cajuns",
     "abbr": "UL",
-    "score": 70,
-    "winner": null
+    "score": 74,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "0:28 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911962",
@@ -8213,21 +8213,21 @@
     "key": "marshall",
     "name": "Marshall Thundering Herd",
     "abbr": "MRSH",
-    "score": 48,
-    "winner": null
+    "score": 70,
+    "winner": false
    },
    "away": {
     "espn_id": "6",
     "key": "south-alabama",
     "name": "South Alabama Jaguars",
     "abbr": "USA",
-    "score": 46,
-    "winner": null
+    "score": 73,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "11:52 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911964",
@@ -12700,5 +12700,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-31T22:24:44+00:00"
+ "live_at": "2026-12-31T23:18:37+00:00"
 }

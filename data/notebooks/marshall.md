@@ -27,9 +27,9 @@ Dale Kinnaird carried mail in Huntington for thirty-three years and knows which 
 
 ## Barometer
 
-**66 of 100, buoyant.** Record 8-6 (1-1 in conference), streak W1, last five WWWLW.
+**57 of 100, steady.** Record 8-7 (1-2 in conference), streak L1, last five WWLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Dale editorializes: 70% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Dale editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -73,7 +73,7 @@ Dale Kinnaird carried mail in Huntington for thirty-three years and knows which 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -114,3 +114,5 @@ Dale Kinnaird carried mail in Huntington for thirty-three years and knows which 
 - 2026-12-24: W 105-60 vs WVU Tech Golden Bears. Barometer 66 (buoyant). <!-- g:401920863 -->
 - 2026-12-24: Social recap posted (W 105-60 vs WVU Tech Golden Bears): https://hardwoodbricks.com/sunbelt/games/401920863.html <!-- post:401920863:recap -->
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911962.html <!-- post:401911962:preview -->
+- 2026-12-31: L 70-73 vs South Alabama. Barometer 57 (steady). <!-- g:401911962 -->
+- 2026-12-31: Social recap posted (L 70-73 vs South Alabama): https://hardwoodbricks.com/sunbelt/games/401911962.html <!-- post:401911962:recap -->

@@ -27,9 +27,9 @@ Remy Fontenot repairs accordions for a living and plays rubboard in a zydeco ban
 
 ## Barometer
 
-**39 of 100, testy.** Record 4-9 (1-1 in conference), streak L1, last five WLLWL.
+**37 of 100, testy.** Record 4-10 (1-2 in conference), streak L2, last five LLWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Remy editorializes: 67% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Remy editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -73,7 +73,7 @@ Remy Fontenot repairs accordions for a living and plays rubboard in a zydeco ban
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -111,3 +111,5 @@ Remy Fontenot repairs accordions for a living and plays rubboard in a zydeco ban
 - 2026-12-22: L 66-83 at LSU Tigers. Barometer 39 (testy). <!-- g:401921813 -->
 - 2026-12-23: Social recap posted (L 66-83 vs LSU Tigers): https://hardwoodbricks.com/sunbelt/games/401921813.html <!-- post:401921813:recap -->
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911959.html <!-- post:401911959:preview -->
+- 2026-12-31: L 74-77 at Georgia Southern. Barometer 37 (testy). <!-- g:401911959 -->
+- 2026-12-31: Social recap posted (L 74-77 vs Georgia Southern): https://hardwoodbricks.com/sunbelt/games/401911959.html <!-- post:401911959:recap -->

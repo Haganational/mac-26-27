@@ -27,9 +27,9 @@ Luke Bramlett spent ten years as a pest-control technician in Bulloch County, wh
 
 ## Barometer
 
-**32 of 100, testy.** Record 5-10 (0-2 in conference), streak L3, last five WWLLL.
+**43 of 100, testy.** Record 6-10 (1-2 in conference), streak W1, last five WLLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Luke editorializes: 71% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Luke editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Luke Bramlett spent ten years as a pest-control technician in Bulloch County, wh
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 3
+- Social posts on their games: 4
 
 ## Log
 
@@ -111,3 +111,5 @@ Luke Bramlett spent ten years as a pest-control technician in Bulloch County, wh
 - 2026-12-19: L 69-93 at Arkansas State. Barometer 32 (testy). <!-- g:401911953 -->
 - 2026-12-20: Social recap posted (L 69-93 vs Arkansas State): https://hardwoodbricks.com/sunbelt/games/401911953.html <!-- post:401911953:recap -->
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911959.html <!-- post:401911959:preview -->
+- 2026-12-31: W 77-74 vs Louisiana. Barometer 43 (testy). <!-- g:401911959 -->
+- 2026-12-31: Social recap posted (W 77-74 vs Louisiana): https://hardwoodbricks.com/sunbelt/games/401911959.html <!-- post:401911959:recap -->

@@ -27,9 +27,9 @@ Rita Yazzie spent twenty-five years running the visitor programs at an observato
 
 ## Barometer
 
-**56 of 100, steady.** Record 6-8 (1-1 in conference), streak W1, last five WWLLW.
+**61 of 100, steady.** Record 7-8 (2-1 in conference), streak W2, last five WLLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Rita editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Rita editorializes: 67% of stories right now.
 
 ## School and town
 
@@ -110,3 +110,4 @@ Rita Yazzie spent twenty-five years running the visitor programs at an observato
 - 2026-12-29: W 80-56 vs Benedictine Mesa Redhawks. Barometer 56 (steady). <!-- g:401927870 -->
 - 2026-12-29: Social recap posted (W 80-56 vs Benedictine Mesa Redhawks): https://hardwoodbricks.com/bigsky/games/401927870.html <!-- post:401927870:recap -->
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/bigsky/games/401913430.html <!-- post:401913430:preview -->
+- 2026-12-31: W 81-67 at Weber State. Barometer 61 (steady). <!-- g:401913430 -->
