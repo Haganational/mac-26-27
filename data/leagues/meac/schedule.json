@@ -5180,7 +5180,7 @@
     "key": "howard",
     "name": "Howard Bison",
     "abbr": "HOW",
-    "score": null,
+    "score": 0,
     "winner": null
    },
    "away": {
@@ -5188,13 +5188,13 @@
     "key": null,
     "name": "Bowie State Bulldogs",
     "abbr": "BOWE",
-    "score": null,
+    "score": 0,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "19:38 - 1st"
   },
   {
    "game_id": "401925845",
@@ -7574,5 +7574,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-30T04:07:24+00:00"
+ "live_at": "2026-12-31T18:03:21+00:00"
 }
