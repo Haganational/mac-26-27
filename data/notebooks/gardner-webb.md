@@ -67,7 +67,7 @@ Mary Beth Yount runs The Boiling Springs Sentinel out of a back room that smells
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -108,3 +108,4 @@ Mary Beth Yount runs The Boiling Springs Sentinel out of a back room that smells
 - 2026-12-27: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401911400.html <!-- post:401911400:preview -->
 - 2026-12-29: L 60-73 at Kentucky Wildcats. Barometer 34 (testy). <!-- g:401911400 -->
 - 2026-12-29: Social recap posted (L 60-73 vs Kentucky Wildcats): https://hardwoodbricks.com/bigsouth/games/401911400.html <!-- post:401911400:recap -->
+- 2026-12-31: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401924032.html <!-- post:401924032:preview -->

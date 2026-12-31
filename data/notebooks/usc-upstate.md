@@ -70,7 +70,7 @@ Darius Lyles edits The Spartanburg Observer and calls Spartanburg the Hub City a
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 3
+- Social posts on their games: 4
 
 ## Log
 
@@ -110,3 +110,4 @@ Darius Lyles edits The Spartanburg Observer and calls Spartanburg the Hub City a
 - 2026-12-21: L 69-97 at Miami Hurricanes. Barometer 33 (testy). <!-- g:401921726 -->
 - 2026-12-21: Social recap posted (L 69-97 vs Miami Hurricanes): https://hardwoodbricks.com/bigsouth/games/401921726.html <!-- post:401921726:recap -->
 - 2026-12-27: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401922289.html <!-- post:401922289:preview -->
+- 2026-12-31: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401924034.html <!-- post:401924034:preview -->
