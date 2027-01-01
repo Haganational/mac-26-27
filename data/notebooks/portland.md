@@ -72,7 +72,7 @@ Wendell Ashby piloted cargo ships up the Columbia and the Willamette for twenty-
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -114,3 +114,4 @@ Wendell Ashby piloted cargo ships up the Columbia and the Willamette for twenty-
 - 2026-12-27: Social preview posted: https://hardwoodbricks.com/wcc/games/401917590.html <!-- post:401917590:preview -->
 - 2026-12-28: W 119-78 vs Evergreen State Geoducks. Barometer 53 (steady). <!-- g:401917590 -->
 - 2026-12-29: Social recap posted (W 119-78 vs Evergreen State Geoducks): https://hardwoodbricks.com/wcc/games/401917590.html <!-- post:401917590:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/wcc/games/401917598.html <!-- post:401917598:preview -->

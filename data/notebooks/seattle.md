@@ -69,7 +69,7 @@ Jace Harmon spent fifteen years hosting a Seattle morning radio show, talking fa
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -112,3 +112,4 @@ Jace Harmon spent fifteen years hosting a Seattle morning radio show, talking fa
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/wcc/games/401913534.html <!-- post:401913534:preview -->
 - 2026-12-30: L 76-99 at Illinois Fighting Illini. Barometer 66 (buoyant). <!-- g:401913534 -->
 - 2026-12-30: Social recap posted (L 76-99 vs Illinois Fighting Illini): https://hardwoodbricks.com/wcc/games/401913534.html <!-- post:401913534:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/wcc/games/401917596.html <!-- post:401917596:preview -->

@@ -69,7 +69,7 @@ Megan Sorensen grew up in a ski-patrol family in Truckee and has checked the cha
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -110,3 +110,4 @@ Megan Sorensen grew up in a ski-patrol family in Truckee and has checked the cha
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/mw/games/401911464.html <!-- post:401911464:preview -->
 - 2026-12-30: W 86-64 vs South Dakota State Jackrabbits. Barometer 91 (giddy). <!-- g:401911464 -->
 - 2026-12-30: Social recap posted (W 86-64 vs South Dakota State Jackrabbits): https://hardwoodbricks.com/mw/games/401911464.html <!-- post:401911464:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/mw/games/401911438.html <!-- post:401911438:preview -->

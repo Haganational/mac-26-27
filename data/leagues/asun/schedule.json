@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T18:09:42+00:00",
+ "fetched_at": "2027-01-01T18:10:33+00:00",
  "season": 2027,
  "games": [
   {
@@ -5117,11 +5117,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/georgia-bulldogs-mens-basketball-tickets-stegeman-coliseum-12-29-2026--sports-ncaa-basketball/production/7402697?wsUser=717",
-    "low": 10.0,
-    "since": "2026-11-18T23:02:30Z"
-   },
+   "tickets": null,
    "venue": "Stegeman Coliseum",
    "venue_city": "Athens",
    "venue_state": "GA",
@@ -5203,11 +5199,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/bellarmine-knights-mens-basketball-tickets-knights-hall---bellarmine-university-12-31-2026--sports-ncaa-basketball/production/7710592?wsUser=717",
-    "low": 40.0,
-    "since": "2026-11-18T23:02:30Z"
-   },
+   "tickets": null,
    "venue": "Knights Hall",
    "venue_city": "Louisville",
    "venue_state": "KY",
@@ -5248,11 +5240,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/central-arkansas-bears-mens-basketball-tickets-farris-center-12-31-2026--sports-ncaa-basketball/production/7890516?wsUser=717",
-    "low": 24.0,
-    "since": "2026-11-20T12:02:17Z"
-   },
+   "tickets": null,
    "venue": "Farris Center",
    "venue_city": "Conway",
    "venue_state": "AR",
@@ -5334,11 +5322,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/ut-arlington-mavericks-mens-basketball-tickets-college-park-center-12-31-2026--sports-ncaa-basketball/production/7919217?wsUser=717",
-    "low": 24.0,
-    "since": "2026-11-25T12:07:36Z"
-   },
+   "tickets": null,
    "venue": "College Park Center",
    "venue_city": "Arlington",
    "venue_state": "TX",
@@ -5379,11 +5363,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/lipscomb-university-bison-mens-basketball-tickets-allen-arena-12-31-2026--sports-ncaa-basketball/production/7804445?wsUser=717",
-    "low": 10.0,
-    "since": "2026-11-18T23:02:30Z"
-   },
+   "tickets": null,
    "venue": "Allen Arena",
    "venue_city": "Nashville",
    "venue_state": "TN",
@@ -5424,11 +5404,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/abilene-christian-wildcats-mens-basketball-tickets-moody-coliseum---abilene-12-31-2026--sports-ncaa-basketball/production/7894389?wsUser=717",
-    "low": 32.0,
-    "since": "2026-11-20T12:02:17Z"
-   },
+   "tickets": null,
    "venue": "Moody Coliseum (Abilene)",
    "venue_city": "Abilene",
    "venue_state": "TX",
@@ -5455,7 +5431,7 @@
   },
   {
    "game_id": "401922259",
-   "date": "2026-12-31T21:00Z",
+   "date": "2026-12-31T22:00Z",
    "name": "Eastern Kentucky Colonels at West Florida Argonauts",
    "short_name": "EKU @ UWF",
    "season_type": "reg",
@@ -5469,11 +5445,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/west-florida-argonauts-mens-basketball-tickets-uwf-field-house-12-31-2026--sports-basketball/production/7367709?wsUser=717",
-    "low": 28.0,
-    "since": "2026-11-18T23:02:30Z"
-   },
+   "tickets": null,
    "venue": "UWF Field House",
    "venue_city": "Pensacola",
    "venue_state": "FL",
@@ -5499,51 +5471,6 @@
    "detail": "Final/OT"
   },
   {
-   "game_id": "401917961",
-   "date": "2027-01-02T18:00Z",
-   "name": "Austin Peay Governors at West Florida Argonauts",
-   "short_name": "APSU @ UWF",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": false,
-   "time_tba": false,
-   "broadcasts": [
-    {
-     "name": "ESPN+",
-     "kind": "Streaming",
-     "market": "National"
-    }
-   ],
-   "tickets": {
-    "url": "https://www.vividseats.com/west-florida-argonauts-mens-basketball-tickets-uwf-field-house-1-2-2027--sports-basketball/production/7367713?wsUser=717",
-    "low": 28.0,
-    "since": "2026-11-18T23:02:30Z"
-   },
-   "venue": "UWF Field House",
-   "venue_city": "Pensacola",
-   "venue_state": "FL",
-   "home": {
-    "espn_id": "2697",
-    "key": "west-florida",
-    "name": "West Florida Argonauts",
-    "abbr": "UWF",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2046",
-    "key": null,
-    "name": "Austin Peay Governors",
-    "abbr": "APSU",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401917912",
    "date": "2027-01-02T19:00Z",
    "name": "West Georgia Wolves at Bellarmine Knights",
@@ -5561,7 +5488,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/bellarmine-knights-mens-basketball-tickets-knights-hall---bellarmine-university-1-2-2027--sports-ncaa-basketball/production/7710635?wsUser=717",
-    "low": 41.0,
+    "low": 39.0,
     "since": "2026-11-18T23:02:30Z"
    },
    "venue": "Knights Hall",
@@ -5666,6 +5593,51 @@
     "key": null,
     "name": "UT Arlington Mavericks",
     "abbr": "UTA",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401917961",
+   "date": "2027-01-02T19:00Z",
+   "name": "Austin Peay Governors at West Florida Argonauts",
+   "short_name": "APSU @ UWF",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": false,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
+   "tickets": {
+    "url": "https://www.vividseats.com/west-florida-argonauts-mens-basketball-tickets-uwf-field-house-1-2-2027--sports-basketball/production/7367713?wsUser=717",
+    "low": 28.0,
+    "since": "2026-11-18T23:02:30Z"
+   },
+   "venue": "UWF Field House",
+   "venue_city": "Pensacola",
+   "venue_state": "FL",
+   "home": {
+    "espn_id": "2697",
+    "key": "west-florida",
+    "name": "West Florida Argonauts",
+    "abbr": "UWF",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2046",
+    "key": null,
+    "name": "Austin Peay Governors",
+    "abbr": "APSU",
     "score": null,
     "winner": null
    },
@@ -6166,47 +6138,6 @@
    "detail": ""
   },
   {
-   "game_id": "401905410",
-   "date": "2027-01-14T23:00Z",
-   "name": "North Florida Ospreys at West Florida Argonauts",
-   "short_name": "UNF @ UWF",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": false,
-   "broadcasts": [
-    {
-     "name": "ESPN+",
-     "kind": "Streaming",
-     "market": "National"
-    }
-   ],
-   "tickets": null,
-   "venue": "UWF Field House",
-   "venue_city": "Pensacola",
-   "venue_state": "FL",
-   "home": {
-    "espn_id": "2697",
-    "key": "west-florida",
-    "name": "West Florida Argonauts",
-    "abbr": "UWF",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2454",
-    "key": "north-florida",
-    "name": "North Florida Ospreys",
-    "abbr": "UNF",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401905407",
    "date": "2027-01-15T00:00Z",
    "name": "Florida Gulf Coast Eagles at Bellarmine Knights",
@@ -6288,6 +6219,47 @@
     "key": "jacksonville",
     "name": "Jacksonville Dolphins",
     "abbr": "JAX",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401905410",
+   "date": "2027-01-15T00:00Z",
+   "name": "North Florida Ospreys at West Florida Argonauts",
+   "short_name": "UNF @ UWF",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
+   "tickets": null,
+   "venue": "UWF Field House",
+   "venue_city": "Pensacola",
+   "venue_state": "FL",
+   "home": {
+    "espn_id": "2697",
+    "key": "west-florida",
+    "name": "West Florida Argonauts",
+    "abbr": "UWF",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2454",
+    "key": "north-florida",
+    "name": "North Florida Ospreys",
+    "abbr": "UNF",
     "score": null,
     "winner": null
    },
@@ -8274,6 +8246,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2027-01-01T01:01:03+00:00"
+ ]
 }

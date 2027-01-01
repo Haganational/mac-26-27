@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T18:37:48+00:00",
+ "fetched_at": "2027-01-01T18:29:01+00:00",
  "season": 2027,
  "games": [
   {
@@ -7930,11 +7930,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/appalachian-state-mountaineers-mens-basketball-tickets-george-m-holmes-convocation-center-12-31-2026--sports-ncaa-basketball/production/7396554?wsUser=717",
-    "low": 136.0,
-    "since": "2026-11-18T23:11:12Z"
-   },
+   "tickets": null,
    "venue": "Holmes Convocation Center",
    "venue_city": "Boone",
    "venue_state": "NC",
@@ -7975,11 +7971,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/georgia-state-panthers-mens-basketball-tickets-gsu-convocation-center-12-31-2026--sports-ncaa-basketball/production/7398190?wsUser=717",
-    "low": 22.0,
-    "since": "2026-11-18T23:11:12Z"
-   },
+   "tickets": null,
    "venue": "GSU Convocation Center",
    "venue_city": "Atlanta",
    "venue_state": "GA",
@@ -8020,11 +8012,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/james-madison-dukes-mens-basketball-tickets-atlantic-union-bank-center-12-31-2026--sports-ncaa-basketball/production/7398192?wsUser=717",
-    "low": 14.0,
-    "since": "2026-11-18T23:11:12Z"
-   },
+   "tickets": null,
    "venue": "Atlantic Union Bank Center",
    "venue_city": "Harrisonburg",
    "venue_state": "VA",
@@ -8065,11 +8053,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/old-dominion-monarchs-mens-basketball-tickets-chartway-arena-12-31-2026--sports-ncaa-basketball/production/7398196?wsUser=717",
-    "low": 30.0,
-    "since": "2026-11-18T23:11:12Z"
-   },
+   "tickets": null,
    "venue": "Chartway Arena",
    "venue_city": "Norfolk",
    "venue_state": "VA",
@@ -8110,11 +8094,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/coastal-carolina-chanticleers-mens-basketball-tickets-htc-center-12-31-2026--sports-ncaa-basketball/production/7398186?wsUser=717",
-    "low": 24.0,
-    "since": "2026-11-18T23:11:12Z"
-   },
+   "tickets": null,
    "venue": "The HTC Center",
    "venue_city": "Conway",
    "venue_state": "SC",
@@ -8155,11 +8135,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/georgia-southern-eagles-mens-basketball-tickets-jack-and-ruth-ann-hill-convocation-center-12-31-2026--sports-ncaa-basketball/production/7398188?wsUser=717",
-    "low": 20.0,
-    "since": "2026-11-18T23:11:12Z"
-   },
+   "tickets": null,
    "venue": "Jack and Ruth Ann Hill Convocation Center",
    "venue_city": "Statesboro",
    "venue_state": "GA",
@@ -8200,11 +8176,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/marshall-thundering-herd-mens-basketball-tickets-cam-henderson-center-12-31-2026--sports-ncaa-basketball/production/7398194?wsUser=717",
-    "low": 15.0,
-    "since": "2026-11-18T23:11:12Z"
-   },
+   "tickets": null,
    "venue": "Cam Henderson Center",
    "venue_city": "Huntington",
    "venue_state": "WV",
@@ -8337,7 +8309,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/georgia-state-panthers-mens-basketball-tickets-gsu-convocation-center-1-2-2027--sports-ncaa-basketball/production/7398202?wsUser=717",
-    "low": 15.0,
+    "low": 14.0,
     "since": "2026-11-18T23:11:12Z"
    },
    "venue": "GSU Convocation Center",
@@ -8590,6 +8562,51 @@
    "detail": ""
   },
   {
+   "game_id": "401911972",
+   "date": "2027-01-08T00:00Z",
+   "name": "App State Mountaineers at Arkansas State Red Wolves",
+   "short_name": "APP @ ARST",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPNU",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
+   "tickets": {
+    "url": "https://www.vividseats.com/arkansas-state-red-wolves-mens-basketball-tickets-first-national-bank-arena-1-7-2027--sports-ncaa-basketball/production/7398212?wsUser=717",
+    "low": 15.0,
+    "since": "2026-11-18T23:11:12Z"
+   },
+   "venue": "First National Bank Arena",
+   "venue_city": "Jonesboro",
+   "venue_state": "AR",
+   "home": {
+    "espn_id": "2032",
+    "key": "arkansas-state",
+    "name": "Arkansas State Red Wolves",
+    "abbr": "ARST",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2026",
+    "key": "app-state",
+    "name": "App State Mountaineers",
+    "abbr": "APP",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
    "game_id": "401911975",
    "date": "2027-01-08T00:30Z",
    "name": "James Madison Dukes at Louisiana Tech Bulldogs",
@@ -8680,51 +8697,6 @@
    "detail": ""
   },
   {
-   "game_id": "401911972",
-   "date": "2027-01-08T01:00Z",
-   "name": "App State Mountaineers at Arkansas State Red Wolves",
-   "short_name": "APP @ ARST",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": false,
-   "broadcasts": [
-    {
-     "name": "ESPNU",
-     "kind": "TV",
-     "market": "National"
-    }
-   ],
-   "tickets": {
-    "url": "https://www.vividseats.com/arkansas-state-red-wolves-mens-basketball-tickets-first-national-bank-arena-1-7-2027--sports-ncaa-basketball/production/7398212?wsUser=717",
-    "low": 15.0,
-    "since": "2026-11-18T23:11:12Z"
-   },
-   "venue": "First National Bank Arena",
-   "venue_city": "Jonesboro",
-   "venue_state": "AR",
-   "home": {
-    "espn_id": "2032",
-    "key": "arkansas-state",
-    "name": "Arkansas State Red Wolves",
-    "abbr": "ARST",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2026",
-    "key": "app-state",
-    "name": "App State Mountaineers",
-    "abbr": "APP",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401911973",
    "date": "2027-01-08T01:00Z",
    "name": "Coastal Carolina Chanticleers at Southern Miss Golden Eagles",
@@ -8742,7 +8714,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/southern-miss-golden-eagles-mens-basketball-tickets-reed-green-coliseum-1-7-2027--sports-ncaa-basketball/production/7398214?wsUser=717",
-    "low": 83.0,
+    "low": 36.0,
     "since": "2026-11-18T23:11:12Z"
    },
    "venue": "Reed Green Coliseum",
@@ -9179,10 +9151,16 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/old-dominion-monarchs-mens-basketball-tickets-chartway-arena-1-13-2027--sports-ncaa-basketball/production/7398238?wsUser=717",
-    "low": 36.0,
+    "low": 27.0,
     "since": "2026-11-18T23:11:12Z"
    },
    "venue": "Chartway Arena",
@@ -9227,7 +9205,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/georgia-southern-eagles-mens-basketball-tickets-jack-and-ruth-ann-hill-convocation-center-1-13-2027--sports-ncaa-basketball/production/7398240?wsUser=717",
-    "low": 32.0,
+    "low": 35.0,
     "since": "2026-11-18T23:11:12Z"
    },
    "venue": "Jack and Ruth Ann Hill Convocation Center",
@@ -9542,7 +9520,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/james-madison-dukes-mens-basketball-tickets-atlantic-union-bank-center-1-16-2027--sports-ncaa-basketball/production/7398256?wsUser=717",
-    "low": 33.0,
+    "low": 35.0,
     "since": "2026-11-18T23:11:12Z"
    },
    "venue": "Atlantic Union Bank Center",
@@ -9902,7 +9880,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/james-madison-dukes-mens-basketball-tickets-atlantic-union-bank-center-1-21-2027--sports-ncaa-basketball/production/7398268?wsUser=717",
-    "low": 27.0,
+    "low": 26.0,
     "since": "2026-11-18T23:11:12Z"
    },
    "venue": "Atlantic Union Bank Center",
@@ -10999,7 +10977,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/old-dominion-monarchs-mens-basketball-tickets-chartway-arena-2-3-2027--sports-ncaa-basketball/production/7398316?wsUser=717",
-    "low": 39.0,
+    "low": 27.0,
     "since": "2026-11-18T23:11:12Z"
    },
    "venue": "Chartway Arena",
@@ -11350,7 +11328,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/old-dominion-monarchs-mens-basketball-tickets-chartway-arena-2-11-2027--sports-ncaa-basketball/production/7398332?wsUser=717",
-    "low": 53.0,
+    "low": 37.0,
     "since": "2026-11-18T23:11:12Z"
    },
    "venue": "Chartway Arena",
@@ -11623,7 +11601,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/louisiana-ragin-cajuns-mens-basketball-tickets-cajundome-2-13-2027--sports-ncaa-basketball/production/7398344?wsUser=717",
-    "low": 50.0,
+    "low": 51.0,
     "since": "2026-11-18T23:11:12Z"
    },
    "venue": "Cajundome",
@@ -12699,6 +12677,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-31T23:18:37+00:00"
+ ]
 }

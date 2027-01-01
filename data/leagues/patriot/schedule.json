@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T19:07:59+00:00",
+ "fetched_at": "2027-01-01T18:47:58+00:00",
  "season": 2027,
  "games": [
   {
@@ -5896,11 +5896,7 @@
      "market": "Home"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/navy-midshipmen-mens-basketball-tickets-alumni-hall---md-12-30-2026--sports-ncaa-basketball/production/7537672?wsUser=717",
-    "low": 18.0,
-    "since": "2026-11-18T23:20:39Z"
-   },
+   "tickets": null,
    "venue": "Alumni Hall (Navy)",
    "venue_city": "Annapolis",
    "venue_state": "MD",
@@ -5982,11 +5978,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/bucknell-bison-mens-basketball-tickets-sojka-pavilion-12-30-2026--sports-ncaa-basketball/production/7581612?wsUser=717",
-    "low": 42.0,
-    "since": "2026-11-18T23:20:39Z"
-   },
+   "tickets": null,
    "venue": "Sojka Pavilion",
    "venue_city": "Lewisburg",
    "venue_state": "PA",
@@ -6074,7 +6066,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/american-university-eagles-mens-basketball-tickets-bender-arena-1-2-2027/production/7843675?wsUser=717",
-    "low": 31.0,
+    "low": 40.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Bender Arena",
@@ -6117,11 +6109,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/lehigh-mountain-hawks-mens-basketball-tickets-stabler-arena-1-2-2027--sports-ncaa-basketball/production/7914613?wsUser=717",
-    "low": 24.0,
-    "since": "2026-11-25T12:28:31Z"
-   },
+   "tickets": null,
    "venue": "Stabler Arena",
    "venue_city": "Bethlehem",
    "venue_state": "PA",
@@ -6767,7 +6755,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/navy-midshipmen-mens-basketball-tickets-alumni-hall---md-1-13-2027--sports-ncaa-basketball/production/7537676?wsUser=717",
     "low": 17.0,
@@ -7081,7 +7075,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/army-west-point-black-knights-mens-basketball-tickets-christl-arena-1-17-2027--sports-ncaa-basketball/production/7628305?wsUser=717",
-    "low": 10.0,
+    "low": 23.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Christl Arena",
@@ -7165,7 +7159,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/american-university-eagles-mens-basketball-tickets-bender-arena-1-20-2027/production/7843667?wsUser=717",
-    "low": 31.0,
+    "low": 41.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Bender Arena",
@@ -7691,7 +7685,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/american-university-eagles-mens-basketball-tickets-bender-arena-1-27-2027/production/7843683?wsUser=717",
-    "low": 31.0,
+    "low": 41.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Bender Arena",
@@ -7865,7 +7859,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/american-university-eagles-mens-basketball-tickets-bender-arena-1-30-2027/production/7843671?wsUser=717",
-    "low": 33.0,
+    "low": 41.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Bender Arena",
@@ -8337,7 +8331,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/american-university-eagles-mens-basketball-tickets-bender-arena-2-6-2027/production/7843679?wsUser=717",
-    "low": 31.0,
+    "low": 41.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Bender Arena",
@@ -8376,7 +8370,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/american-university-eagles-mens-basketball-tickets-bender-arena-2-8-2027/production/7843669?wsUser=717",
-    "low": 31.0,
+    "low": 49.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Bender Arena",
@@ -8415,7 +8409,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/boston-university-terriers-mens-basketball-tickets-case-gymnasium-2-10-2027--sports-ncaa-basketball/production/7710514?wsUser=717",
-    "low": 8.0,
+    "low": 12.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Case Gym",
@@ -8606,7 +8600,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/boston-university-terriers-mens-basketball-tickets-case-gymnasium-2-13-2027--sports-ncaa-basketball/production/7710518?wsUser=717",
-    "low": 6.0,
+    "low": 12.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Case Gym",
@@ -8840,7 +8834,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/american-university-eagles-mens-basketball-tickets-bender-arena-2-17-2027/production/7843673?wsUser=717",
-    "low": 31.0,
+    "low": 41.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Bender Arena",
@@ -9109,7 +9103,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/american-university-eagles-mens-basketball-tickets-bender-arena-2-21-2027/production/7843685?wsUser=717",
-    "low": 31.0,
+    "low": 49.0,
     "since": "2026-11-18T23:20:39Z"
    },
    "venue": "Bender Arena",
@@ -9526,6 +9520,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-31T02:13:55+00:00"
+ ]
 }

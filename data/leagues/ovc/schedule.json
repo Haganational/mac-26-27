@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T19:03:42+00:00",
+ "fetched_at": "2027-01-01T18:45:19+00:00",
  "season": 2027,
  "games": [
   {
@@ -5433,11 +5433,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/western-illinois-leathernecks-mens-basketball-tickets-western-hall-12-30-2026--sports-ncaa-basketball/production/7770365?wsUser=717",
-    "low": 14.0,
-    "since": "2026-11-18T23:19:12Z"
-   },
+   "tickets": null,
    "venue": "Western Hall",
    "venue_city": "Macomb",
    "venue_state": "IL",
@@ -5478,11 +5474,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/southern-illinois-edwardsville-cougars-mens-basketball-tickets-first-community-arena-12-30-2026--sports-ncaa-basketball/production/7854373?wsUser=717",
-    "low": 32.0,
-    "since": "2026-11-18T23:19:12Z"
-   },
+   "tickets": null,
    "venue": "First Community Arena",
    "venue_city": "Edwardsville",
    "venue_state": "IL",
@@ -5523,11 +5515,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/tennessee-martin-skyhawks-mens-basketball-tickets-elam-center-12-30-2026--sports-ncaa-basketball/production/7771976?wsUser=717",
-    "low": 26.0,
-    "since": "2026-11-18T23:19:12Z"
-   },
+   "tickets": null,
    "venue": "Kathleen and Tom Elam Center",
    "venue_city": "Martin",
    "venue_state": "TN",
@@ -5568,11 +5556,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/eastern-illinois-panthers-mens-basketball-tickets-groniger-arena-12-31-2026--sports-ncaa-basketball/production/7810554?wsUser=717",
-    "low": 30.0,
-    "since": "2026-11-18T23:19:12Z"
-   },
+   "tickets": null,
    "venue": "Groniger Arena",
    "venue_city": "Charleston",
    "venue_state": "IL",
@@ -5599,7 +5583,7 @@
   },
   {
    "game_id": "401911711",
-   "date": "2027-01-01T01:30Z",
+   "date": "2027-01-01T01:45Z",
    "name": "Tennessee State Tigers at Southern Indiana Screaming Eagles",
    "short_name": "TNST @ USI",
    "season_type": "reg",
@@ -5613,11 +5597,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/southern-indiana-screaming-eagles-mens-basketball-tickets-liberty-arena---in-12-31-2026/production/7710299?wsUser=717",
-    "low": 25.0,
-    "since": "2026-11-18T23:19:12Z"
-   },
+   "tickets": null,
    "venue": "Liberty Arena (IN)",
    "venue_city": "Evansville",
    "venue_state": "IN",
@@ -8519,6 +8499,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2027-01-01T03:59:53+00:00"
+ ]
 }

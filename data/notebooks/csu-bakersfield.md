@@ -66,7 +66,7 @@ Ramon Cisneros grew up in East Bakersfield, the son of farmworkers, and spent tw
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -105,3 +105,4 @@ Ramon Cisneros grew up in East Bakersfield, the son of farmworkers, and spent tw
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/bigwest/games/401917390.html <!-- post:401917390:preview -->
 - 2026-12-31: L 64-77 at Utah Valley. Barometer 44 (testy). <!-- g:401917390 -->
 - 2026-12-31: Social recap posted (L 64-77 vs Utah Valley): https://hardwoodbricks.com/bigwest/games/401917390.html <!-- post:401917390:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/bigwest/games/401917392.html <!-- post:401917392:preview -->

@@ -1,13 +1,13 @@
 {
  "google:denver": {
-  "checked_at": "2026-12-29T18:31:45+00:00",
+  "checked_at": "2027-01-01T18:24:50+00:00",
   "entries": 5,
-  "error": "EmptyFeed: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Denver+Pioneers",
+  "error": null,
   "fallback": false,
   "kept": 0,
   "kind": "google",
-  "last_ok": "2026-12-26T23:27:40+00:00",
-  "ok": false,
+  "last_ok": "2027-01-01T18:24:50+00:00",
+  "ok": true,
   "source": "Google News",
   "team": "denver",
   "url": "https://news.google.com/rss/search?q=%22Denver+Pioneers+basketball%22+basketball+when%3A14d&hl=en-US&gl=US&ceid=US:en",
@@ -15,13 +15,13 @@
   "via_google": false
  },
  "google:loyola-marymount": {
-  "checked_at": "2026-12-29T18:31:45+00:00",
+  "checked_at": "2027-01-01T18:24:50+00:00",
   "entries": 1,
   "error": null,
   "fallback": false,
   "kept": 0,
   "kind": "google",
-  "last_ok": "2026-12-29T18:31:45+00:00",
+  "last_ok": "2027-01-01T18:24:50+00:00",
   "ok": true,
   "source": "Google News",
   "team": "loyola-marymount",
@@ -30,13 +30,13 @@
   "via_google": false
  },
  "google:pacific": {
-  "checked_at": "2026-12-29T18:31:45+00:00",
+  "checked_at": "2027-01-01T18:24:50+00:00",
   "entries": 5,
   "error": null,
   "fallback": false,
   "kept": 0,
   "kind": "google",
-  "last_ok": "2026-12-29T18:31:45+00:00",
+  "last_ok": "2027-01-01T18:24:50+00:00",
   "ok": true,
   "source": "Google News",
   "team": "pacific",
@@ -45,8 +45,8 @@
   "via_google": false
  },
  "google:pepperdine": {
-  "checked_at": "2026-12-29T18:31:45+00:00",
-  "error": "EmptyFeed: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Pepperdine+Wave",
+  "checked_at": "2027-01-01T18:24:50+00:00",
+  "error": "EmptyFeed: no entries",
   "kind": "google",
   "ok": false,
   "source": "Google News",
@@ -54,13 +54,13 @@
   "url": "https://news.google.com/rss/search?q=%22Pepperdine+Waves+basketball%22+basketball+when%3A14d&hl=en-US&gl=US&ceid=US:en"
  },
  "google:portland": {
-  "checked_at": "2026-12-29T18:31:45+00:00",
-  "entries": 6,
+  "checked_at": "2027-01-01T18:24:50+00:00",
+  "entries": 5,
   "error": null,
   "fallback": false,
   "kept": 0,
   "kind": "google",
-  "last_ok": "2026-12-29T18:31:45+00:00",
+  "last_ok": "2027-01-01T18:24:50+00:00",
   "ok": true,
   "source": "Google News",
   "team": "portland",
@@ -69,8 +69,8 @@
   "via_google": false
  },
  "google:saint-marys": {
-  "checked_at": "2026-12-29T18:31:45+00:00",
-  "error": "EmptyFeed: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Saint+Mary%27s+",
+  "checked_at": "2027-01-01T18:24:50+00:00",
+  "error": "EmptyFeed: no entries",
   "kind": "google",
   "ok": false,
   "source": "Google News",
@@ -78,14 +78,14 @@
   "url": "https://news.google.com/rss/search?q=%22Saint+Mary%27s+Gaels+basketball%22+basketball+when%3A14d&hl=en-US&gl=US&ceid=US:en"
  },
  "google:san-diego": {
-  "checked_at": "2026-12-29T18:31:45+00:00",
-  "entries": 4,
-  "error": "EmptyFeed: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22San+Diego+Torer",
+  "checked_at": "2027-01-01T18:24:50+00:00",
+  "entries": 5,
+  "error": null,
   "fallback": false,
   "kept": 0,
   "kind": "google",
-  "last_ok": "2026-12-26T23:27:40+00:00",
-  "ok": false,
+  "last_ok": "2027-01-01T18:24:50+00:00",
+  "ok": true,
   "source": "Google News",
   "team": "san-diego",
   "url": "https://news.google.com/rss/search?q=%22San+Diego+Toreros+basketball%22+basketball+when%3A14d&hl=en-US&gl=US&ceid=US:en",
@@ -93,13 +93,13 @@
   "via_google": false
  },
  "google:san-francisco": {
-  "checked_at": "2026-12-29T18:31:45+00:00",
-  "entries": 3,
+  "checked_at": "2027-01-01T18:24:50+00:00",
+  "entries": 5,
   "error": null,
   "fallback": false,
   "kept": 0,
   "kind": "google",
-  "last_ok": "2026-12-29T18:31:45+00:00",
+  "last_ok": "2027-01-01T18:24:50+00:00",
   "ok": true,
   "source": "Google News",
   "team": "san-francisco",
@@ -108,7 +108,7 @@
   "via_google": false
  },
  "google:santa-clara": {
-  "checked_at": "2026-12-29T18:31:45+00:00",
+  "checked_at": "2027-01-01T18:24:50+00:00",
   "entries": 1,
   "error": "EmptyFeed: no entries",
   "fallback": false,
@@ -123,7 +123,7 @@
   "via_google": false
  },
  "google:seattle": {
-  "checked_at": "2026-12-29T18:31:45+00:00",
+  "checked_at": "2027-01-01T18:24:50+00:00",
   "error": "EmptyFeed: no entries",
   "kind": "google",
   "ok": false,
@@ -132,13 +132,13 @@
   "url": "https://news.google.com/rss/search?q=%22Seattle+U+Redhawks+basketball%22+basketball+when%3A14d&hl=en-US&gl=US&ceid=US:en"
  },
  "league:wcc": {
-  "checked_at": "2026-12-29T18:31:45+00:00",
+  "checked_at": "2027-01-01T18:24:50+00:00",
   "entries": 10,
   "error": null,
   "fallback": false,
   "kept": 10,
   "kind": "league",
-  "last_ok": "2026-12-29T18:31:45+00:00",
+  "last_ok": "2027-01-01T18:24:50+00:00",
   "ok": true,
   "source": "WCC (wccsports.com)",
   "team": null,

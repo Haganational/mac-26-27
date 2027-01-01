@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T18:54:48+00:00",
+ "fetched_at": "2027-01-01T18:39:54+00:00",
  "season": 2027,
  "games": [
   {
@@ -5632,11 +5632,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/oklahoma-state-cowboys-mens-basketball-tickets-gallagher-iba-arena-12-29-2026--sports-ncaa-basketball/production/7457414?wsUser=717",
-    "low": 8.0,
-    "since": "2026-11-18T23:16:26Z"
-   },
+   "tickets": null,
    "venue": "Gallagher-Iba Arena",
    "venue_city": "Stillwater",
    "venue_state": "OK",
@@ -5677,11 +5673,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/houston-cougars-mens-basketball-tickets-fertitta-center-12-29-2026--sports-ncaa-basketball/production/7106298?wsUser=717",
-    "low": 20.0,
-    "since": "2026-11-18T23:16:26Z"
-   },
+   "tickets": null,
    "venue": "Fertitta Center",
    "venue_city": "Houston",
    "venue_state": "TX",
@@ -5722,11 +5714,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/nicholls-state-colonels-mens-basketball-tickets-stopher-gym-12-29-2026--sports-ncaa-basketball/production/7897471?wsUser=717",
-    "low": 32.0,
-    "since": "2026-11-20T12:14:36Z"
-   },
+   "tickets": null,
    "venue": "David R. Stopher Gymnasium",
    "venue_city": "Thibodaux",
    "venue_state": "LA",
@@ -5767,11 +5755,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/stephen-f-austin-lumberjacks-mens-basketball-tickets-william-r-johnson-coliseum-12-29-2026--sports-ncaa-basketball/production/7752085?wsUser=717",
-    "low": 25.0,
-    "since": "2026-11-18T23:16:26Z"
-   },
+   "tickets": null,
    "venue": "William R. Johnson Coliseum",
    "venue_city": "Nacogdoches",
    "venue_state": "TX",
@@ -5812,11 +5796,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/texas-longhorns-mens-basketball-tickets-moody-center-atx-12-29-2026--sports-ncaa-basketball/production/7383709?wsUser=717",
-    "low": 49.0,
-    "since": "2026-11-18T23:16:26Z"
-   },
+   "tickets": null,
    "venue": "Moody Center",
    "venue_city": "Austin",
    "venue_state": "TX",
@@ -5857,11 +5837,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/kansas-jayhawks-mens-basketball-tickets-allen-fieldhouse-12-29-2026--sports-ncaa-basketball/production/7109876?wsUser=717",
-    "low": 52.0,
-    "since": "2026-11-18T23:16:26Z"
-   },
+   "tickets": null,
    "venue": "Allen Fieldhouse",
    "venue_city": "Lawrence",
    "venue_state": "KS",
@@ -5902,11 +5878,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/arkansas-razorbacks-mens-basketball-tickets-bud-walton-arena-12-29-2026--sports-ncaa-basketball/production/7575787?wsUser=717",
-    "low": 10.0,
-    "since": "2026-11-18T23:16:26Z"
-   },
+   "tickets": null,
    "venue": "Bud Walton Arena",
    "venue_city": "Fayetteville",
    "venue_state": "AR",
@@ -5947,11 +5919,7 @@
      "market": "National"
     }
    ],
-   "tickets": {
-    "url": "https://www.vividseats.com/boise-state-broncos-mens-basketball-tickets-extramile-arena-12-29-2026--sports-ncaa-basketball/production/7558456?wsUser=717",
-    "low": 10.0,
-    "since": "2026-11-18T23:16:26Z"
-   },
+   "tickets": null,
    "venue": "ExtraMile Arena",
    "venue_city": "Boise",
    "venue_state": "ID",
@@ -6215,7 +6183,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/mcneese-state-cowboys-mens-basketball-tickets-townsley-law-arena-1-2-2027--sports-ncaa-basketball/production/7805122?wsUser=717",
-    "low": 51.0,
+    "low": 33.0,
     "since": "2026-12-23T18:43:48Z"
    },
    "venue": "Townsley Law Arena",
@@ -6478,8 +6446,8 @@
    "time_tba": false,
    "broadcasts": [
     {
-     "name": "CBSSN",
-     "kind": "TV",
+     "name": "ESPN+",
+     "kind": "Streaming",
      "market": "National"
     }
    ],
@@ -10424,6 +10392,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2026-12-30T05:10:07+00:00"
+ ]
 }

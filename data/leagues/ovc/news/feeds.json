@@ -1,6 +1,6 @@
 {
  "google:eastern-illinois": {
-  "checked_at": "2026-12-29T19:03:44+00:00",
+  "checked_at": "2027-01-01T18:45:21+00:00",
   "entries": 1,
   "error": "EmptyFeed: no entries",
   "fallback": false,
@@ -15,13 +15,13 @@
   "via_google": false
  },
  "google:lindenwood": {
-  "checked_at": "2026-12-29T19:03:44+00:00",
-  "entries": 3,
+  "checked_at": "2027-01-01T18:45:21+00:00",
+  "entries": 2,
   "error": null,
   "fallback": false,
   "kept": 0,
   "kind": "google",
-  "last_ok": "2026-12-29T19:03:44+00:00",
+  "last_ok": "2027-01-01T18:45:21+00:00",
   "ok": true,
   "source": "Google News",
   "team": "lindenwood",
@@ -30,14 +30,14 @@
   "via_google": false
  },
  "google:morehead-state": {
-  "checked_at": "2026-12-29T19:03:44+00:00",
+  "checked_at": "2027-01-01T18:45:21+00:00",
   "entries": 1,
-  "error": null,
+  "error": "EmptyFeed: no entries",
   "fallback": false,
   "kept": 1,
   "kind": "google",
   "last_ok": "2026-12-29T19:03:44+00:00",
-  "ok": true,
+  "ok": false,
   "source": "Google News",
   "team": "morehead-state",
   "url": "https://news.google.com/rss/search?q=%22Morehead+State+Eagles+basketball%22+basketball+when%3A14d&hl=en-US&gl=US&ceid=US:en",
@@ -45,16 +45,22 @@
   "via_google": false
  },
  "google:siue": {
-  "checked_at": "2026-12-29T19:03:44+00:00",
-  "error": "EmptyFeed: no entries",
+  "checked_at": "2027-01-01T18:45:21+00:00",
+  "entries": 5,
+  "error": null,
+  "fallback": false,
+  "kept": 0,
   "kind": "google",
-  "ok": false,
+  "last_ok": "2027-01-01T18:45:21+00:00",
+  "ok": true,
   "source": "Google News",
   "team": "siue",
-  "url": "https://news.google.com/rss/search?q=%22SIU+Edwardsville+Cougars+basketball%22+basketball+when%3A14d&hl=en-US&gl=US&ceid=US:en"
+  "url": "https://news.google.com/rss/search?q=%22SIU+Edwardsville+Cougars+basketball%22+basketball+when%3A14d&hl=en-US&gl=US&ceid=US:en",
+  "used": "https://news.google.com/rss/search?q=%22SIU+Edwardsville+Cougars+basketball%22+basketball+when%3A14d&hl=en-US&gl=US&ceid=US:en",
+  "via_google": false
  },
  "google:southeast-missouri": {
-  "checked_at": "2026-12-29T19:03:44+00:00",
+  "checked_at": "2027-01-01T18:45:21+00:00",
   "error": "EmptyFeed: no entries",
   "kind": "google",
   "ok": false,
@@ -63,7 +69,7 @@
   "url": "https://news.google.com/rss/search?q=%22Southeast+Missouri+State+Redhawks+basketball%22+basketball+when%3A14d&hl=en-US&gl=US&ceid=US:en"
  },
  "google:southern-indiana": {
-  "checked_at": "2026-12-29T19:03:44+00:00",
+  "checked_at": "2027-01-01T18:45:21+00:00",
   "error": "EmptyFeed: no entries",
   "kind": "google",
   "ok": false,
@@ -72,7 +78,7 @@
   "url": "https://news.google.com/rss/search?q=%22Southern+Indiana+Screaming+Eagles+basketball%22+basketball+when%3A14d&hl=en-US&gl=US&ceid=US:en"
  },
  "google:tennessee-state": {
-  "checked_at": "2026-12-29T19:03:44+00:00",
+  "checked_at": "2027-01-01T18:45:21+00:00",
   "entries": 1,
   "error": "EmptyFeed: no entries",
   "fallback": false,
@@ -87,7 +93,7 @@
   "via_google": false
  },
  "google:ut-martin": {
-  "checked_at": "2026-12-29T19:03:44+00:00",
+  "checked_at": "2027-01-01T18:45:21+00:00",
   "error": "EmptyFeed: no entries",
   "kind": "google",
   "ok": false,
@@ -96,7 +102,7 @@
   "url": "https://news.google.com/rss/search?q=%22UT+Martin+Skyhawks+basketball%22+basketball+when%3A14d&hl=en-US&gl=US&ceid=US:en"
  },
  "google:western-illinois": {
-  "checked_at": "2026-12-29T19:03:44+00:00",
+  "checked_at": "2027-01-01T18:45:21+00:00",
   "error": "EmptyFeed: no entries",
   "kind": "google",
   "ok": false,
@@ -105,13 +111,13 @@
   "url": "https://news.google.com/rss/search?q=%22Western+Illinois+Leathernecks+basketball%22+basketball+when%3A14d&hl=en-US&gl=US&ceid=US:en"
  },
  "league:ovc": {
-  "checked_at": "2026-12-29T19:03:44+00:00",
+  "checked_at": "2027-01-01T18:45:21+00:00",
   "entries": 10,
   "error": null,
   "fallback": false,
   "kept": 10,
   "kind": "league",
-  "last_ok": "2026-12-29T19:03:44+00:00",
+  "last_ok": "2027-01-01T18:45:21+00:00",
   "ok": true,
   "source": "OVC (ovcsports.com)",
   "team": null,
