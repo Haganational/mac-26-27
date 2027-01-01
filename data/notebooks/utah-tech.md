@@ -27,9 +27,9 @@ Kenzie Larsen grew up in St. George watching the college move up a level at a ti
 
 ## Barometer
 
-**57 of 100, steady.** Record 7-7 (2-0 in conference), streak L1, last five WWWWL.
+**49 of 100, steady.** Record 7-8 (2-1 in conference), streak L2, last five WWWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Kenzie editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Kenzie editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -72,7 +72,7 @@ Kenzie Larsen grew up in St. George watching the college move up a level at a ti
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -111,3 +111,5 @@ Kenzie Larsen grew up in St. George watching the college move up a level at a ti
 - 2026-12-20: L 74-96 at Cal State Fullerton Titans. Barometer 57 (steady). <!-- g:401920163 -->
 - 2026-12-21: Social recap posted (L 74-96 vs Cal State Fullerton Titans): https://hardwoodbricks.com/bigwest/games/401920163.html <!-- post:401920163:recap -->
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/bigsky/games/401913427.html <!-- post:401913427:preview -->
+- 2027-01-01: L 76-94 at Idaho. Barometer 49 (steady). <!-- g:401913427 -->
+- 2027-01-01: Social recap posted (L 76-94 vs Idaho): https://hardwoodbricks.com/bigsky/games/401913427.html <!-- post:401913427:recap -->

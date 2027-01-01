@@ -27,9 +27,9 @@ Josie Carver grew up in Moscow, worked summers on Forest Service trail crews and
 
 ## Barometer
 
-**46 of 100, steady.** Record 6-8 (0-2 in conference), streak L1, last five LWLWL.
+**55 of 100, steady.** Record 7-8 (1-2 in conference), streak W1, last five WLWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Josie editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Josie editorializes: 63% of stories right now.
 
 ## School and town
 
@@ -72,7 +72,7 @@ Josie Carver grew up in Moscow, worked summers on Forest Service trail crews and
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -113,3 +113,5 @@ Josie Carver grew up in Moscow, worked summers on Forest Service trail crews and
 - 2026-12-24: L 60-72 at Arizona State Sun Devils. Barometer 46 (steady). <!-- g:401921738 -->
 - 2026-12-24: Social recap posted (L 60-72 vs Arizona State Sun Devils): https://hardwoodbricks.com/bigsky/games/401921738.html <!-- post:401921738:recap -->
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/bigsky/games/401913427.html <!-- post:401913427:preview -->
+- 2027-01-01: W 94-76 vs Utah Tech. Barometer 55 (steady). <!-- g:401913427 -->
+- 2027-01-01: Social recap posted (W 94-76 vs Utah Tech): https://hardwoodbricks.com/bigsky/games/401913427.html <!-- post:401913427:recap -->

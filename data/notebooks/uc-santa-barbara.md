@@ -27,9 +27,9 @@ Caleb Thornton grew up in Isla Vista and spent twenty years as a surf instructor
 
 ## Barometer
 
-**64 of 100, steady.** Record 10-2 (1-1 in conference), streak L1, last five LWWWL.
+**66 of 100, buoyant.** Record 11-2 (2-1 in conference), streak W1, last five WWWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Caleb editorializes: 69% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Caleb editorializes: 70% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Caleb Thornton grew up in Isla Vista and spent twenty years as a surf instructor
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -105,3 +105,5 @@ Caleb Thornton grew up in Isla Vista and spent twenty years as a surf instructor
 - 2026-12-23: L 56-68 at Fresno State Bulldogs. Barometer 64 (steady). <!-- g:401928355 -->
 - 2026-12-23: Social recap posted (L 56-68 vs Fresno State Bulldogs): https://hardwoodbricks.com/bigwest/games/401928355.html <!-- post:401928355:recap -->
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/bigwest/games/401917389.html <!-- post:401917389:preview -->
+- 2027-01-01: W 64-57 at Cal Baptist. Barometer 66 (buoyant). <!-- g:401917389 -->
+- 2027-01-01: Social recap posted (W 64-57 vs Cal Baptist): https://hardwoodbricks.com/bigwest/games/401917389.html <!-- post:401917389:recap -->

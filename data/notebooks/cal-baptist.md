@@ -27,9 +27,9 @@ Jordan Whitaker grew up in Moreno Valley, the son of a youth pastor and a dental
 
 ## Barometer
 
-**44 of 100, testy.** Record 5-7 (2-0 in conference), streak L2, last five WWWLL.
+**37 of 100, testy.** Record 5-8 (2-1 in conference), streak L3, last five WWLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Jordan editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Jordan editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Jordan Whitaker grew up in Moreno Valley, the son of a youth pastor and a dental
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 3
+- Social posts on their games: 4
 
 ## Log
 
@@ -103,3 +103,5 @@ Jordan Whitaker grew up in Moreno Valley, the son of a youth pastor and a dental
 - 2026-12-21: L 70-108 at Purdue Boilermakers. Barometer 44 (testy). <!-- g:401920347 -->
 - 2026-12-22: Social recap posted (L 70-108 vs Purdue Boilermakers): https://hardwoodbricks.com/bigwest/games/401920347.html <!-- post:401920347:recap -->
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/bigwest/games/401917389.html <!-- post:401917389:preview -->
+- 2027-01-01: L 57-64 vs UCSB. Barometer 37 (testy). <!-- g:401917389 -->
+- 2027-01-01: Social recap posted (L 57-64 vs UCSB): https://hardwoodbricks.com/bigwest/games/401917389.html <!-- post:401917389:recap -->

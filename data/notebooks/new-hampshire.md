@@ -69,7 +69,7 @@ Tom Leary drove an ice resurfacer at a Seacoast rink for decades and coached pee
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -112,3 +112,4 @@ Tom Leary drove an ice resurfacer at a Seacoast rink for decades and coached pee
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/americaeast/games/401909782.html <!-- post:401909782:preview -->
 - 2026-12-30: L 41-97 at Iowa State Cyclones. Barometer 16 (despondent). <!-- g:401909782 -->
 - 2026-12-30: Social recap posted (L 41-97 vs Iowa State Cyclones): https://hardwoodbricks.com/americaeast/games/401909782.html <!-- post:401909782:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/americaeast/games/401913273.html <!-- post:401913273:preview -->
