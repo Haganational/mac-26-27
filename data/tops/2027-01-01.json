@@ -12,7 +12,9 @@
     "side": "under",
     "line": 131.0,
     "label": "Under 131",
-    "why": "Model has it 3.6 under the total."
+    "why": "Model has it 3.6 under the total.",
+    "result": "loss",
+    "final": "54-82"
    },
    {
     "kind": "side",
@@ -36,7 +38,9 @@
     "side": "over",
     "line": 156.5,
     "label": "Over 156.5",
-    "why": "Model has it 7.1 over the total."
+    "why": "Model has it 7.1 over the total.",
+    "result": "win",
+    "final": "72-90"
    },
    {
     "kind": "side",
@@ -48,7 +52,9 @@
     "abbr": "WIN",
     "line": -5.5,
     "label": "Winthrop Eagles -5.5",
-    "why": "Second-highest scoring team on the board: 87.5 a game."
+    "why": "Second-highest scoring team on the board: 87.5 a game.",
+    "result": "win",
+    "final": "72-90"
    }
   ],
   "brett": [
@@ -74,7 +80,9 @@
     "abbr": "WIN",
     "line": -5.5,
     "label": "Winthrop Eagles -5.5",
-    "why": "Model is 3.1 points off the number."
+    "why": "Model is 3.1 points off the number.",
+    "result": "win",
+    "final": "72-90"
    }
   ],
   "shark": [
