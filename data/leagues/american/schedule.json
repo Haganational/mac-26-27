@@ -7689,21 +7689,21 @@
     "key": "wichita-state",
     "name": "Wichita State Shockers",
     "abbr": "WICH",
-    "score": 44,
-    "winner": null
+    "score": 80,
+    "winner": true
    },
    "away": {
     "espn_id": "249",
     "key": "north-texas",
     "name": "North Texas Mean Green",
     "abbr": "UNT",
-    "score": 44,
-    "winner": null
+    "score": 78,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "16:57 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401927638",
@@ -12362,5 +12362,5 @@
    "detail": ""
   }
  ],
- "live_at": "2027-01-01T02:22:09+00:00"
+ "live_at": "2027-01-01T03:38:12+00:00"
 }

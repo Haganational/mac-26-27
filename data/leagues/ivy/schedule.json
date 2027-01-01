@@ -4904,21 +4904,21 @@
     "key": null,
     "name": "Gonzaga Bulldogs",
     "abbr": "GONZ",
-    "score": 76,
-    "winner": null
+    "score": 112,
+    "winner": true
    },
    "away": {
     "espn_id": "172",
     "key": "cornell",
     "name": "Cornell Big Red",
     "abbr": "COR",
-    "score": 48,
-    "winner": null
+    "score": 66,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "12:34 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911410",
@@ -7315,5 +7315,5 @@
    "detail": ""
   }
  ],
- "live_at": "2027-01-01T02:29:35+00:00"
+ "live_at": "2027-01-01T03:43:44+00:00"
 }
