@@ -68,7 +68,7 @@ Nick DeLuca grew up in Ravenna, played D-III ball, and sold cars in Cuyahoga Fal
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 2
+- Social posts on their games: 3
 
 ## Log
 
@@ -104,3 +104,4 @@ Nick DeLuca grew up in Ravenna, played D-III ball, and sold cars in Cuyahoga Fal
 - 2026-12-21: L 56-63 vs (neutral) Omaha Mavericks. Barometer 62 (steady). <!-- g:401929397 -->
 - 2026-12-21: Social recap posted (L 56-63 vs Omaha Mavericks): https://hardwoodbricks.com/games/401929397.html <!-- post:401929397:recap -->
 - 2026-12-22: W 65-61 at UTEP Miners. Barometer 85 (giddy). <!-- g:401932059 -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/games/401911070.html <!-- post:401911070:preview -->

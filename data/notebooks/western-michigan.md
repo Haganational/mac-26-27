@@ -68,7 +68,7 @@ Patty Gallagher is a Kalamazoo native and a retired Western Michigan math profes
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 3
+- Social posts on their games: 4
 
 ## Log
 
@@ -104,3 +104,4 @@ Patty Gallagher is a Kalamazoo native and a retired Western Michigan math profes
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/games/401926775.html <!-- post:401926775:preview -->
 - 2026-12-23: L 62-82 at USC Trojans. Barometer 54 (steady). <!-- g:401926775 -->
 - 2026-12-23: Social recap posted (L 62-82 vs USC Trojans): https://hardwoodbricks.com/games/401926775.html <!-- post:401926775:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/games/401911072.html <!-- post:401911072:preview -->

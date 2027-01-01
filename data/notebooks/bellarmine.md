@@ -118,3 +118,4 @@ Craig Halvorsen grew up in Louisville's Germantown, the son of a church organist
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/asun/games/401921113.html <!-- post:401921113:preview -->
 - 2026-12-31: L 63-73 vs North Alabama Lions. Barometer 58 (steady). <!-- g:401921113 -->
 - 2026-12-31: Social recap posted (L 63-73 vs North Alabama Lions): https://hardwoodbricks.com/asun/games/401921113.html <!-- post:401921113:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/asun/games/401917912.html <!-- post:401917912:preview -->

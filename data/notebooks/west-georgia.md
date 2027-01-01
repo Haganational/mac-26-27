@@ -66,7 +66,7 @@ Terrell Moss grew up in Carrollton, worked three years at an Atlanta startup tha
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -107,3 +107,4 @@ Terrell Moss grew up in Carrollton, worked three years at an Atlanta startup tha
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/asun/games/401917911.html <!-- post:401917911:preview -->
 - 2026-12-31: L 74-83 at Lipscomb Bisons. Barometer 48 (steady). <!-- g:401917911 -->
 - 2026-12-31: Social recap posted (L 74-83 vs Lipscomb Bisons): https://hardwoodbricks.com/asun/games/401917911.html <!-- post:401917911:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/asun/games/401917912.html <!-- post:401917912:preview -->

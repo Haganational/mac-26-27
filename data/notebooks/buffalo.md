@@ -70,7 +70,7 @@ Simone Baptiste grew up on Buffalo's East Side, where her Haitian mother ran a b
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 3
+- Social posts on their games: 4
 
 ## Log
 
@@ -107,3 +107,4 @@ Simone Baptiste grew up on Buffalo's East Side, where her Haitian mother ran a b
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/games/401911062.html <!-- post:401911062:preview -->
 - 2026-12-22: L 59-67 at Rhode Island Rams. Barometer 36 (testy). <!-- g:401911062 -->
 - 2026-12-23: Social recap posted (L 59-67 vs Rhode Island Rams): https://hardwoodbricks.com/games/401911062.html <!-- post:401911062:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/games/401911070.html <!-- post:401911070:preview -->
