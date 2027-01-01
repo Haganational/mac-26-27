@@ -6743,7 +6743,7 @@
     "key": "marist",
     "name": "Marist Red Foxes",
     "abbr": "MRST",
-    "score": null,
+    "score": 0,
     "winner": null
    },
    "away": {
@@ -6751,13 +6751,13 @@
     "key": "canisius",
     "name": "Canisius Golden Griffins",
     "abbr": "CAN",
-    "score": null,
+    "score": 8,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "16:09 - 1st"
   },
   {
    "game_id": "401924783",
@@ -6788,7 +6788,7 @@
     "key": "manhattan",
     "name": "Manhattan Jaspers",
     "abbr": "MAN",
-    "score": null,
+    "score": 7,
     "winner": null
    },
    "away": {
@@ -6796,13 +6796,13 @@
     "key": "merrimack",
     "name": "Merrimack Warriors",
     "abbr": "MRMK",
-    "score": null,
+    "score": 11,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:27 - 1st"
   },
   {
    "game_id": "401924849",
@@ -6833,7 +6833,7 @@
     "key": "sacred-heart",
     "name": "Sacred Heart Pioneers",
     "abbr": "SHU",
-    "score": null,
+    "score": 10,
     "winner": null
    },
    "away": {
@@ -6841,13 +6841,13 @@
     "key": "niagara",
     "name": "Niagara Purple Eagles",
     "abbr": "NIA",
-    "score": null,
+    "score": 2,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:57 - 1st"
   },
   {
    "game_id": "401924865",
@@ -6878,7 +6878,7 @@
     "key": "quinnipiac",
     "name": "Quinnipiac Bobcats",
     "abbr": "QUIN",
-    "score": null,
+    "score": 8,
     "winner": null
    },
    "away": {
@@ -6886,13 +6886,13 @@
     "key": "saint-peters",
     "name": "Saint Peter's Peacocks",
     "abbr": "SPU",
-    "score": null,
+    "score": 2,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "16:19 - 1st"
   },
   {
    "game_id": "401921197",
@@ -11484,5 +11484,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2027-01-01T19:09:11+00:00"
 }
