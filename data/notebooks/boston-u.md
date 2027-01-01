@@ -70,7 +70,7 @@ Siobhan Doyle edits The Kenmore Clarion and covers the Terriers with a big heart
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -108,3 +108,4 @@ Siobhan Doyle edits The Kenmore Clarion and covers the Terriers with a big heart
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/patriot/games/401921271.html <!-- post:401921271:preview -->
 - 2026-12-30: W 77-70 at Loyola Maryland. Barometer 70 (buoyant). <!-- g:401921271 -->
 - 2026-12-30: Social recap posted (W 77-70 vs Loyola Maryland): https://hardwoodbricks.com/patriot/games/401921271.html <!-- post:401921271:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/patriot/games/401923405.html <!-- post:401923405:preview -->

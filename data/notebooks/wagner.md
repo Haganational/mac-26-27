@@ -62,7 +62,7 @@ Kate Brennan edits The Staten Island Pilot and stands up for the forgotten borou
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 2
+- Social posts on their games: 3
 
 ## Log
 
@@ -97,3 +97,4 @@ Kate Brennan edits The Staten Island Pilot and stands up for the forgotten borou
 - 2026-12-22: Social preview posted: https://hardwoodbricks.com/americaeast/games/401920874.html <!-- post:401920874:preview -->
 - 2026-12-23: W 71-69 vs NJIT Highlanders. Barometer 44 (testy). <!-- g:401920874 -->
 - 2026-12-23: Social recap posted (W 71-69 vs NJIT Highlanders): https://hardwoodbricks.com/americaeast/games/401920874.html <!-- post:401920874:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/nec/games/401919856.html <!-- post:401919856:preview -->

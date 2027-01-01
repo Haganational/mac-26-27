@@ -66,7 +66,7 @@ Pete Lindqvist edits The Lewisburg Ledger and follows the Bison as closely as th
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -107,3 +107,4 @@ Pete Lindqvist edits The Lewisburg Ledger and follows the Bison as closely as th
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/patriot/games/401920780.html <!-- post:401920780:preview -->
 - 2026-12-31: L 45-68 vs Colgate. Barometer 49 (steady). <!-- g:401920780 -->
 - 2026-12-31: Social recap posted (L 45-68 vs Colgate): https://hardwoodbricks.com/patriot/games/401920780.html <!-- post:401920780:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/patriot/games/401921249.html <!-- post:401921249:preview -->

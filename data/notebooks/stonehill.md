@@ -66,7 +66,7 @@ Megan Costa edits The Easton Chronicle and grades every Skyhawks performance lik
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -107,3 +107,4 @@ Megan Costa edits The Easton Chronicle and grades every Skyhawks performance lik
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/ivy/games/401919855.html <!-- post:401919855:preview -->
 - 2026-12-29: W 55-47 at Dartmouth Big Green. Barometer 55 (steady). <!-- g:401919855 -->
 - 2026-12-29: Social recap posted (W 55-47 vs Dartmouth Big Green): https://hardwoodbricks.com/ivy/games/401919855.html <!-- post:401919855:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/nec/games/401919856.html <!-- post:401919856:preview -->

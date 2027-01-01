@@ -69,7 +69,7 @@ Toya Barnes edits The Durham Courant and roots openly for NC Central, with a rai
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -113,3 +113,4 @@ Toya Barnes edits The Durham Courant and roots openly for NC Central, with a rai
 - 2026-12-27: Social preview posted: https://hardwoodbricks.com/meac/games/401927356.html <!-- post:401927356:preview -->
 - 2026-12-28: W 98-65 vs Truett McConnell Bears. Barometer 36 (testy). <!-- g:401927356 -->
 - 2026-12-28: Social recap posted (W 98-65 vs Truett McConnell Bears): https://hardwoodbricks.com/meac/games/401927356.html <!-- post:401927356:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/meac/games/401925904.html <!-- post:401925904:preview -->
