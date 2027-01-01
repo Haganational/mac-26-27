@@ -1,0 +1,211 @@
+{
+ "date": "2027-01-01",
+ "picked_at": "2027-01-01T08:06-05:00",
+ "ratings_as_of": "2027-01-01T11:13:45+00:00",
+ "base": {
+  "median_em": -2.13,
+  "sd_em": 13.958509919447947,
+  "avg_total": 148.97692953020135,
+  "teams": 365
+ },
+ "bigmid": {
+  "game_id": "401924033",
+  "tip": "2027-01-01T21:00Z",
+  "neutral": false,
+  "matchup": "Presbyterian at Radford",
+  "home": {
+   "name": "Radford",
+   "rank": 214,
+   "adj_em": -5.57,
+   "conf": "6"
+  },
+  "away": {
+   "name": "Presbyterian",
+   "rank": 208,
+   "adj_em": -4.49,
+   "conf": "6"
+  },
+  "home_spread": -1.5,
+  "total": 139.5,
+  "from": "line",
+  "model": {
+   "home_margin": 2.7,
+   "total": 144.7
+  },
+  "mid": 1.04,
+  "parts": {
+   "home": -0.25,
+   "away": -0.17,
+   "spread": 0.3,
+   "total": -0.95
+  },
+  "mid_rank": 1
+ },
+ "board": [
+  {
+   "game_id": "401924033",
+   "tip": "2027-01-01T21:00Z",
+   "neutral": false,
+   "matchup": "Presbyterian at Radford",
+   "home": {
+    "name": "Radford",
+    "rank": 214,
+    "adj_em": -5.57,
+    "conf": "6"
+   },
+   "away": {
+    "name": "Presbyterian",
+    "rank": 208,
+    "adj_em": -4.49,
+    "conf": "6"
+   },
+   "home_spread": -1.5,
+   "total": 139.5,
+   "from": "line",
+   "model": {
+    "home_margin": 2.7,
+    "total": 144.7
+   },
+   "mid": 1.04,
+   "parts": {
+    "home": -0.25,
+    "away": -0.17,
+    "spread": 0.3,
+    "total": -0.95
+   },
+   "mid_rank": 1
+  },
+  {
+   "game_id": "401922527",
+   "tip": "2027-01-01T22:00Z",
+   "neutral": false,
+   "matchup": "UIC at Belmont",
+   "home": {
+    "name": "Belmont",
+    "rank": 166,
+    "adj_em": -0.85,
+    "conf": "18"
+   },
+   "away": {
+    "name": "UIC",
+    "rank": 147,
+    "adj_em": 1.12,
+    "conf": "18"
+   },
+   "home_spread": 1.5,
+   "total": 136.5,
+   "from": "line",
+   "model": {
+    "home_margin": 2.0,
+    "total": 135.0
+   },
+   "mid": 1.31,
+   "parts": {
+    "home": 0.09,
+    "away": 0.23,
+    "spread": 0.3,
+    "total": -1.25
+   },
+   "mid_rank": 2
+  },
+  {
+   "game_id": "401924034",
+   "tip": "2027-01-01T19:00Z",
+   "neutral": false,
+   "matchup": "UNC Asheville at SC Upstate",
+   "home": {
+    "name": "SC Upstate",
+    "rank": 330,
+    "adj_em": -16.48,
+    "conf": "6"
+   },
+   "away": {
+    "name": "UNC Asheville",
+    "rank": 295,
+    "adj_em": -11.98,
+    "conf": "6"
+   },
+   "home_spread": -1.5,
+   "total": 143.5,
+   "from": "line",
+   "model": {
+    "home_margin": 0.4,
+    "total": 141.7
+   },
+   "mid": 1.39,
+   "parts": {
+    "home": -1.03,
+    "away": -0.71,
+    "spread": 0.3,
+    "total": -0.55
+   },
+   "mid_rank": 3
+  },
+  {
+   "game_id": "401924031",
+   "tip": "2027-01-01T22:00Z",
+   "neutral": false,
+   "matchup": "Charleston So at Longwood",
+   "home": {
+    "name": "Longwood",
+    "rank": 227,
+    "adj_em": -6.45,
+    "conf": "6"
+   },
+   "away": {
+    "name": "Charleston So",
+    "rank": 236,
+    "adj_em": -7.19,
+    "conf": "6"
+   },
+   "home_spread": -2.5,
+   "total": 161.5,
+   "from": "line",
+   "model": {
+    "home_margin": 4.2,
+    "total": 162.8
+   },
+   "mid": 1.43,
+   "parts": {
+    "home": -0.31,
+    "away": -0.36,
+    "spread": 0.5,
+    "total": 1.25
+   },
+   "mid_rank": 4
+  },
+  {
+   "game_id": "401924032",
+   "tip": "2027-01-01T19:00Z",
+   "neutral": false,
+   "matchup": "Gardner-Webb at Winthrop",
+   "home": {
+    "name": "Winthrop",
+    "rank": 271,
+    "adj_em": -9.96,
+    "conf": "6"
+   },
+   "away": {
+    "name": "Gardner-Webb",
+    "rank": 334,
+    "adj_em": -16.88,
+    "conf": "6"
+   },
+   "home_spread": -5.5,
+   "total": 156.5,
+   "from": "line",
+   "model": {
+    "home_margin": 8.6,
+    "total": 163.6
+   },
+   "mid": 1.79,
+   "parts": {
+    "home": -0.56,
+    "away": -1.06,
+    "spread": 1.1,
+    "total": 0.75
+   },
+   "mid_rank": 5
+  }
+ ]
+}
