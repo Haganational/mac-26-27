@@ -69,7 +69,7 @@ Nora Lindgren taught Latin at a St. Paul parochial school for twenty-six years a
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 2
+- Social posts on their games: 3
 
 ## Log
 
@@ -114,3 +114,4 @@ Nora Lindgren taught Latin at a St. Paul parochial school for twenty-six years a
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/summit/games/401920854.html <!-- post:401920854:preview -->
 - 2026-12-23: L 59-72 at Stanford Cardinal. Barometer 54 (steady). <!-- g:401920854 -->
 - 2026-12-23: Social recap posted (L 59-72 vs Stanford Cardinal): https://hardwoodbricks.com/summit/games/401920854.html <!-- post:401920854:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/summit/games/401920855.html <!-- post:401920855:preview -->

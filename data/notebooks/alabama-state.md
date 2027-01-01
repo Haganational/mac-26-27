@@ -70,7 +70,7 @@ Curtis Mayes spent thirty years as an aircraft mechanic at the Air Force base in
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -113,3 +113,4 @@ Curtis Mayes spent thirty years as an aircraft mechanic at the Air Force base in
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/swac/games/401925667.html <!-- post:401925667:preview -->
 - 2026-12-31: W 72-70 vs Talladega Tornadoes. Barometer 38 (testy). <!-- g:401925667 -->
 - 2026-12-31: Social recap posted (W 72-70 vs Talladega Tornadoes): https://hardwoodbricks.com/swac/games/401925667.html <!-- post:401925667:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/swac/games/401925668.html <!-- post:401925668:preview -->

@@ -71,7 +71,7 @@ Andre Baptiste is a retired pharmacist who filled prescriptions in Tallahassee f
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -109,3 +109,4 @@ Andre Baptiste is a retired pharmacist who filled prescriptions in Tallahassee f
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/swac/games/401929422.html <!-- post:401929422:preview -->
 - 2026-12-31: L 74-84 vs Thomas Night Hawks. Barometer 7 (despondent). <!-- g:401929422 -->
 - 2026-12-31: Social recap posted (L 74-84 vs Thomas Night Hawks): https://hardwoodbricks.com/swac/games/401929422.html <!-- post:401929422:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/swac/games/401925719.html <!-- post:401925719:preview -->
