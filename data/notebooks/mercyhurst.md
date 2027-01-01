@@ -110,3 +110,4 @@ Brian Kowalczyk edits The Erie Lantern and is still pinching himself that Mercyh
 - 2026-12-18: Social preview posted: https://hardwoodbricks.com/a10/games/401911268.html <!-- post:401911268:preview -->
 - 2026-12-19: W 67-64 at St. Bonaventure Bonnies. Barometer 57 (steady). <!-- g:401911268 -->
 - 2026-12-19: Social recap posted (W 67-64 vs St. Bonaventure Bonnies): https://hardwoodbricks.com/a10/games/401911268.html <!-- post:401911268:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/nec/games/401919835.html <!-- post:401919835:preview -->

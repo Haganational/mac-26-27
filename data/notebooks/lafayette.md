@@ -67,7 +67,7 @@ Nadia Brooks edits The Easton Register and counts the days until the next Lehigh
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -108,3 +108,4 @@ Nadia Brooks edits The Easton Register and counts the days until the next Lehigh
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/patriot/games/401921248.html <!-- post:401921248:preview -->
 - 2026-12-30: L 67-69 at Navy. Barometer 21 (despondent). <!-- g:401921248 -->
 - 2026-12-30: Social recap posted (L 67-69 vs Navy): https://hardwoodbricks.com/patriot/games/401921248.html <!-- post:401921248:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/patriot/games/401920781.html <!-- post:401920781:preview -->
