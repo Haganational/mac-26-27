@@ -69,7 +69,7 @@ Tucker Boyd sells irrigation systems to peach growers across the Upstate, and he
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -113,3 +113,4 @@ Tucker Boyd sells irrigation systems to peach growers across the Upstate, and he
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/socon/games/401911838.html <!-- post:401911838:preview -->
 - 2026-12-30: L 79-81 vs Tennessee Tech. Barometer 42 (testy). <!-- g:401911838 -->
 - 2026-12-31: Social recap posted (L 79-81 vs Tennessee Tech): https://hardwoodbricks.com/socon/games/401911838.html <!-- post:401911838:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/socon/games/401911842.html <!-- post:401911842:preview -->

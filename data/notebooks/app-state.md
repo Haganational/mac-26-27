@@ -70,7 +70,7 @@ Ruthie Calloway spent sixteen winters on ski patrol in the High Country and is t
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -111,3 +111,4 @@ Ruthie Calloway spent sixteen winters on ski patrol in the High Country and is t
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911957.html <!-- post:401911957:preview -->
 - 2026-12-31: L 75-85 vs Troy. Barometer 47 (steady). <!-- g:401911957 -->
 - 2026-12-31: Social recap posted (L 75-85 vs Troy): https://hardwoodbricks.com/sunbelt/games/401911957.html <!-- post:401911957:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911964.html <!-- post:401911964:preview -->

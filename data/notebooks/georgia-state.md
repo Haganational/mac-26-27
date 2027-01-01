@@ -71,7 +71,7 @@ Keisha Barnes drove MARTA trains on the downtown line for twelve years, which me
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -115,3 +115,4 @@ Keisha Barnes drove MARTA trains on the downtown line for twelve years, which me
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911960.html <!-- post:401911960:preview -->
 - 2026-12-31: W 82-64 vs Southern Miss. Barometer 59 (steady). <!-- g:401911960 -->
 - 2026-12-31: Social recap posted (W 82-64 vs Southern Miss): https://hardwoodbricks.com/sunbelt/games/401911960.html <!-- post:401911960:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911967.html <!-- post:401911967:preview -->

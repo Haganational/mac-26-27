@@ -73,7 +73,7 @@ Remy Fontenot repairs accordions for a living and plays rubboard in a zydeco ban
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -113,3 +113,4 @@ Remy Fontenot repairs accordions for a living and plays rubboard in a zydeco ban
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911959.html <!-- post:401911959:preview -->
 - 2026-12-31: L 74-77 at Georgia Southern. Barometer 37 (testy). <!-- g:401911959 -->
 - 2026-12-31: Social recap posted (L 74-77 vs Georgia Southern): https://hardwoodbricks.com/sunbelt/games/401911959.html <!-- post:401911959:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911967.html <!-- post:401911967:preview -->
