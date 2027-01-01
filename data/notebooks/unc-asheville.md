@@ -27,9 +27,9 @@ Fern Whitaker edits The Asheville Dispatch and reviews Bulldogs basketball like 
 
 ## Barometer
 
-**45 of 100, steady.** Record 6-10 (0-0 in conference), streak W1, last five LLLLW.
+**40 of 100, testy.** Record 6-11 (0-1 in conference), streak L1, last five LLLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Fern editorializes: 63% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Fern editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Fern Whitaker edits The Asheville Dispatch and reviews Bulldogs basketball like 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -113,3 +113,5 @@ Fern Whitaker edits The Asheville Dispatch and reviews Bulldogs basketball like 
 - 2026-12-29: W 111-48 vs Spartanburg Methodist Pioneers. Barometer 45 (steady). <!-- g:401922295 -->
 - 2026-12-29: Social recap posted (W 111-48 vs Spartanburg Methodist Pioneers): https://hardwoodbricks.com/bigsouth/games/401922295.html <!-- post:401922295:recap -->
 - 2026-12-31: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401924034.html <!-- post:401924034:preview -->
+- 2027-01-01: L 68-76 at USC Upstate. Barometer 40 (testy). <!-- g:401924034 -->
+- 2027-01-01: Social recap posted (L 68-76 vs USC Upstate): https://hardwoodbricks.com/bigsouth/games/401924034.html <!-- post:401924034:recap -->

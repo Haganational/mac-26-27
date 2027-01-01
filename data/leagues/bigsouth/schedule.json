@@ -5832,7 +5832,7 @@
     "key": "winthrop",
     "name": "Winthrop Eagles",
     "abbr": "WIN",
-    "score": 44,
+    "score": 86,
     "winner": null
    },
    "away": {
@@ -5840,13 +5840,13 @@
     "key": "gardner-webb",
     "name": "Gardner-Webb Runnin' Bulldogs",
     "abbr": "GWEB",
-    "score": 42,
+    "score": 68,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "1:18 - 2nd"
   },
   {
    "game_id": "401924034",
@@ -5873,21 +5873,21 @@
     "key": "usc-upstate",
     "name": "South Carolina Upstate Spartans",
     "abbr": "UPST",
-    "score": 39,
-    "winner": null
+    "score": 76,
+    "winner": true
    },
    "away": {
     "espn_id": "2427",
     "key": "unc-asheville",
     "name": "UNC Asheville Bulldogs",
     "abbr": "UNCA",
-    "score": 31,
-    "winner": null
+    "score": 68,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401924033",
@@ -5918,7 +5918,7 @@
     "key": "radford",
     "name": "Radford Highlanders",
     "abbr": "RAD",
-    "score": null,
+    "score": 4,
     "winner": null
    },
    "away": {
@@ -5926,13 +5926,13 @@
     "key": "presbyterian",
     "name": "Presbyterian Blue Hose",
     "abbr": "PRES",
-    "score": null,
+    "score": 8,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "15:39 - 1st"
   },
   {
    "game_id": "401924031",
@@ -8835,5 +8835,5 @@
    "detail": ""
   }
  ],
- "live_at": "2027-01-01T19:53:39+00:00"
+ "live_at": "2027-01-01T21:10:04+00:00"
 }

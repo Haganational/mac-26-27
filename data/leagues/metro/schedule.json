@@ -6743,7 +6743,7 @@
     "key": "marist",
     "name": "Marist Red Foxes",
     "abbr": "MRST",
-    "score": 0,
+    "score": 51,
     "winner": null
    },
    "away": {
@@ -6751,13 +6751,13 @@
     "key": "canisius",
     "name": "Canisius Golden Griffins",
     "abbr": "CAN",
-    "score": 8,
+    "score": 42,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "16:09 - 1st"
+   "detail": "10:37 - 2nd"
   },
   {
    "game_id": "401924783",
@@ -6788,7 +6788,7 @@
     "key": "manhattan",
     "name": "Manhattan Jaspers",
     "abbr": "MAN",
-    "score": 7,
+    "score": 47,
     "winner": null
    },
    "away": {
@@ -6796,13 +6796,13 @@
     "key": "merrimack",
     "name": "Merrimack Warriors",
     "abbr": "MRMK",
-    "score": 11,
+    "score": 58,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "15:27 - 1st"
+   "detail": "7:09 - 2nd"
   },
   {
    "game_id": "401924849",
@@ -6833,7 +6833,7 @@
     "key": "sacred-heart",
     "name": "Sacred Heart Pioneers",
     "abbr": "SHU",
-    "score": 10,
+    "score": 65,
     "winner": null
    },
    "away": {
@@ -6841,13 +6841,13 @@
     "key": "niagara",
     "name": "Niagara Purple Eagles",
     "abbr": "NIA",
-    "score": 2,
+    "score": 43,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "15:57 - 1st"
+   "detail": "12:12 - 2nd"
   },
   {
    "game_id": "401924865",
@@ -6878,7 +6878,7 @@
     "key": "quinnipiac",
     "name": "Quinnipiac Bobcats",
     "abbr": "QUIN",
-    "score": 8,
+    "score": 47,
     "winner": null
    },
    "away": {
@@ -6886,13 +6886,13 @@
     "key": "saint-peters",
     "name": "Saint Peter's Peacocks",
     "abbr": "SPU",
-    "score": 2,
+    "score": 48,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "16:19 - 1st"
+   "detail": "10:03 - 2nd"
   },
   {
    "game_id": "401921197",
@@ -6923,7 +6923,7 @@
     "key": "siena",
     "name": "Siena Saints",
     "abbr": "SIE",
-    "score": null,
+    "score": 26,
     "winner": null
    },
    "away": {
@@ -6931,13 +6931,13 @@
     "key": "iona",
     "name": "Iona Gaels",
     "abbr": "IONA",
-    "score": null,
+    "score": 24,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "8:06 - 1st"
   },
   {
    "game_id": "401924768",
@@ -11485,5 +11485,5 @@
    "detail": ""
   }
  ],
- "live_at": "2027-01-01T19:09:11+00:00"
+ "live_at": "2027-01-01T20:25:37+00:00"
 }
