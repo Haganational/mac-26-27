@@ -114,3 +114,4 @@ Savannah Rowe is a physical therapy assistant in Hattiesburg who runs the Longle
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911960.html <!-- post:401911960:preview -->
 - 2026-12-31: L 64-82 at Georgia State. Barometer 25 (despondent). <!-- g:401911960 -->
 - 2026-12-31: Social recap posted (L 64-82 vs Georgia State): https://hardwoodbricks.com/sunbelt/games/401911960.html <!-- post:401911960:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911966.html <!-- post:401911966:preview -->

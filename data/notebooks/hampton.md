@@ -68,7 +68,7 @@ Capt. Kendra Shaw earned her title on the water, working as a merchant deck offi
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 3
+- Social posts on their games: 4
 
 ## Log
 
@@ -106,3 +106,4 @@ Capt. Kendra Shaw earned her title on the water, working as a merchant deck offi
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/caa/games/401926829.html <!-- post:401926829:preview -->
 - 2026-12-31: W 88-73 vs Regent Regent Royals. Barometer 66 (buoyant). <!-- g:401926829 -->
 - 2026-12-31: Social recap posted (W 88-73 vs Regent Regent Royals): https://hardwoodbricks.com/caa/games/401926829.html <!-- post:401926829:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/caa/games/401905218.html <!-- post:401905218:preview -->

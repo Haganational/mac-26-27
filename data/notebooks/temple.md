@@ -73,7 +73,7 @@ Gina Falcone drove a SEPTA bus up and down Broad Street for twenty-six years and
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -116,3 +116,4 @@ Gina Falcone drove a SEPTA bus up and down Broad Street for twenty-six years and
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/american/games/401927750.html <!-- post:401927750:preview -->
 - 2026-12-30: L 59-60 at Rice. Barometer 58 (steady). <!-- g:401927750 -->
 - 2026-12-30: Social recap posted (L 59-60 vs Rice): https://hardwoodbricks.com/american/games/401927750.html <!-- post:401927750:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/american/games/401927638.html <!-- post:401927638:preview -->

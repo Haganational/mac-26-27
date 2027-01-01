@@ -114,3 +114,4 @@ Grant Lockhart led cavern tours in the Shenandoah Valley for eighteen years and 
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911961.html <!-- post:401911961:preview -->
 - 2026-12-31: W 96-93 vs Arkansas State. Barometer 84 (giddy). <!-- g:401911961 -->
 - 2026-12-31: Social recap posted (W 96-93 vs Arkansas State): https://hardwoodbricks.com/sunbelt/games/401911961.html <!-- post:401911961:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911968.html <!-- post:401911968:preview -->

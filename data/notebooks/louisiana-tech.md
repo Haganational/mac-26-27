@@ -68,7 +68,7 @@ Lacey Gaspard spent twenty years as the parish extension agent in Lincoln Parish
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -112,3 +112,4 @@ Lacey Gaspard spent twenty years as the parish extension agent in Lincoln Parish
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911958.html <!-- post:401911958:preview -->
 - 2026-12-31: W 86-68 at Coastal Carolina. Barometer 68 (buoyant). <!-- g:401911958 -->
 - 2026-12-31: Social recap posted (W 86-68 vs Coastal Carolina): https://hardwoodbricks.com/sunbelt/games/401911958.html <!-- post:401911958:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911970.html <!-- post:401911970:preview -->
