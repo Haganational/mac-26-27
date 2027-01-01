@@ -70,7 +70,7 @@ Earl Whitlock has lived in Commerce all his life and ran the feed store on the s
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -108,3 +108,4 @@ Earl Whitlock has lived in Commerce all his life and ran the feed store on the s
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/southland/games/401906875.html <!-- post:401906875:preview -->
 - 2026-12-30: L 66-97 at Texas Longhorns. Barometer 12 (despondent). <!-- g:401906875 -->
 - 2026-12-30: Social recap posted (L 66-97 vs Texas Longhorns): https://hardwoodbricks.com/southland/games/401906875.html <!-- post:401906875:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/southland/games/401920988.html <!-- post:401920988:preview -->

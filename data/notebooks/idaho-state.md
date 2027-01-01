@@ -72,7 +72,7 @@ Dale Pickett has kept a backyard weather station in Pocatello since 1994 and rep
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -112,3 +112,4 @@ Dale Pickett has kept a backyard weather station in Pocatello since 1994 and rep
 - 2026-12-27: Social preview posted: https://hardwoodbricks.com/bigsky/games/401922027.html <!-- post:401922027:preview -->
 - 2026-12-29: W 116-65 vs Northwest Indian RedHawks. Barometer 48 (steady). <!-- g:401922027 -->
 - 2026-12-29: Social recap posted (W 116-65 vs Northwest Indian RedHawks): https://hardwoodbricks.com/bigsky/games/401922027.html <!-- post:401922027:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/bigsky/games/401913433.html <!-- post:401913433:preview -->

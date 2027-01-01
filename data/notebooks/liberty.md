@@ -69,7 +69,7 @@ Caleb Whitfield coached youth soccer and led summer hikes on the Blue Ridge Park
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 3
+- Social posts on their games: 4
 
 ## Log
 
@@ -109,3 +109,4 @@ Caleb Whitfield coached youth soccer and led summer hikes on the Blue Ridge Park
 - 2026-12-21: Social preview posted: https://hardwoodbricks.com/cusa/games/401925844.html <!-- post:401925844:preview -->
 - 2026-12-22: W 97-50 vs Maryland Eastern Shore Hawks. Barometer 83 (giddy). <!-- g:401925844 -->
 - 2026-12-22: Social recap posted (W 97-50 vs Maryland Eastern Shore Hawks): https://hardwoodbricks.com/cusa/games/401925844.html <!-- post:401925844:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/cusa/games/401905607.html <!-- post:401905607:preview -->

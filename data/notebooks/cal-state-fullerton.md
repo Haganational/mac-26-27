@@ -65,7 +65,7 @@ Gina Mendoza grew up in Anaheim, the daughter of a machinist and a seamstress, a
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -104,3 +104,4 @@ Gina Mendoza grew up in Anaheim, the daughter of a machinist and a seamstress, a
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/bigwest/games/401917387.html <!-- post:401917387:preview -->
 - 2026-12-31: L 92-101 vs UC San Diego. Barometer 56 (steady). <!-- g:401917387 -->
 - 2027-01-01: Social recap posted (L 92-101 vs UC San Diego): https://hardwoodbricks.com/bigwest/games/401917387.html <!-- post:401917387:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/bigwest/games/401917394.html <!-- post:401917394:preview -->
