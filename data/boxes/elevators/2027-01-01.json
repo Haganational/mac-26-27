@@ -1,0 +1,526 @@
+{
+ "kind": "elevators",
+ "date": "2027-01-01",
+ "through": "Dec 31",
+ "built_utc": "2027-01-01T01:44+00:00",
+ "sat_out": [
+  "davidson",
+  "fiu",
+  "mcneese",
+  "mercyhurst",
+  "morehead-state"
+ ],
+ "teams": [
+  {
+   "key": "nevada",
+   "team": "Nevada",
+   "conf": "Mountain West",
+   "conf_key": "mw",
+   "color": "#041E42",
+   "href": "mw/teams/nevada.html",
+   "record": "12-2",
+   "conf_record": "0-0",
+   "cw": 0,
+   "cl": 0,
+   "w": 12,
+   "l": 2,
+   "streak": "W10",
+   "streak_n": 10,
+   "streak_w": true,
+   "floor": 71,
+   "floor_last_week": 76,
+   "net_per_100": 13.8,
+   "last4": [
+    {
+     "date_et": "Dec 12",
+     "opp": "Sam Houston Bearkats",
+     "site": "vs",
+     "score": "79-64",
+     "won": true,
+     "margin": 15,
+     "model_margin": 8.5,
+     "beat_by": 6.5
+    },
+    {
+     "date_et": "Dec 18",
+     "opp": "Colorado State Rams",
+     "site": "vs",
+     "score": "96-83",
+     "won": true,
+     "margin": 13,
+     "model_margin": 4.8,
+     "beat_by": 8.2
+    },
+    {
+     "date_et": "Dec 20",
+     "opp": "Loyola Chicago Ramblers",
+     "site": "at",
+     "score": "89-86",
+     "won": true,
+     "margin": 3,
+     "model_margin": 6.4,
+     "beat_by": -3.4
+    },
+    {
+     "date_et": "Dec 29",
+     "opp": "South Dakota State Jackrabbits",
+     "site": "vs",
+     "score": "86-64",
+     "won": true,
+     "margin": 22,
+     "model_margin": 13.8,
+     "beat_by": 8.2
+    }
+   ],
+   "beat_total": 19.5,
+   "proj_place": 3,
+   "proj_place_last_week": 3,
+   "lane": "streak",
+   "lane_label": "Streaking",
+   "move": "10 straight wins"
+  },
+  {
+   "key": "troy",
+   "team": "Troy",
+   "conf": "Sun Belt",
+   "conf_key": "sunbelt",
+   "color": "#8A2432",
+   "href": "sunbelt/teams/troy.html",
+   "record": "7-8",
+   "conf_record": "1-2",
+   "cw": 1,
+   "cl": 2,
+   "w": 7,
+   "l": 8,
+   "streak": "W2",
+   "streak_n": 2,
+   "streak_w": true,
+   "floor": 262,
+   "floor_last_week": 303,
+   "net_per_100": -9.7,
+   "last4": [
+    {
+     "date_et": "Dec 16",
+     "opp": "Louisiana Tech Bulldogs",
+     "site": "vs",
+     "score": "73-70",
+     "won": false,
+     "margin": -3,
+     "model_margin": -2.1,
+     "beat_by": -0.9
+    },
+    {
+     "date_et": "Dec 19",
+     "opp": "Coastal Carolina Chanticleers",
+     "site": "vs",
+     "score": "86-71",
+     "won": false,
+     "margin": -15,
+     "model_margin": 1.6,
+     "beat_by": -16.6
+    },
+    {
+     "date_et": "Dec 21",
+     "opp": "William Carey Crusaders",
+     "site": "vs",
+     "score": "81-67",
+     "won": true,
+     "margin": 14,
+     "model_margin": 32.8,
+     "beat_by": -18.8
+    },
+    {
+     "date_et": "Dec 31",
+     "opp": "App State Mountaineers",
+     "site": "at",
+     "score": "85-75",
+     "won": true,
+     "margin": 10,
+     "model_margin": -14.0,
+     "beat_by": 24.0
+    }
+   ],
+   "beat_total": -12.3,
+   "proj_place": 11,
+   "proj_place_last_week": 12,
+   "lane": "national",
+   "lane_label": "Rising nationally",
+   "move": "up from 303 to 262 among all D-I teams"
+  },
+  {
+   "key": "murray-state",
+   "team": "Murray State",
+   "conf": "Missouri Valley",
+   "conf_key": "mvc",
+   "color": "#002148",
+   "href": "mvc/teams/murray-state.html",
+   "record": "14-1",
+   "conf_record": "3-0",
+   "cw": 3,
+   "cl": 0,
+   "w": 14,
+   "l": 1,
+   "streak": "W9",
+   "streak_n": 9,
+   "streak_w": true,
+   "floor": 32,
+   "floor_last_week": 42,
+   "net_per_100": 20.9,
+   "last4": [
+    {
+     "date_et": "Dec 12",
+     "opp": "Santa Clara Broncos",
+     "site": "vs",
+     "score": "83-65",
+     "won": true,
+     "margin": 18,
+     "model_margin": 1.0,
+     "beat_by": 17.0
+    },
+    {
+     "date_et": "Dec 17",
+     "opp": "Illinois State Redbirds",
+     "site": "vs",
+     "score": "95-69",
+     "won": true,
+     "margin": 26,
+     "model_margin": 8.2,
+     "beat_by": 17.8
+    },
+    {
+     "date_et": "Dec 19",
+     "opp": "Indiana State Sycamores",
+     "site": "at",
+     "score": "99-72",
+     "won": true,
+     "margin": 27,
+     "model_margin": 14.1,
+     "beat_by": 12.9
+    },
+    {
+     "date_et": "Dec 29",
+     "opp": "UIC Flames",
+     "site": "vs",
+     "score": "102-64",
+     "won": true,
+     "margin": 38,
+     "model_margin": 15.0,
+     "beat_by": 23.0
+    }
+   ],
+   "beat_total": 70.7,
+   "proj_place": 1,
+   "proj_place_last_week": 1,
+   "lane": "beat",
+   "lane_label": "Above expectation",
+   "move": "beat our model by 70.7 points over its last 4 games"
+  },
+  {
+   "key": "charleston",
+   "team": "Charleston",
+   "conf": "CAA",
+   "conf_key": "caa",
+   "color": "#800000",
+   "href": "caa/teams/charleston.html",
+   "record": "9-6",
+   "conf_record": "1-0",
+   "cw": 1,
+   "cl": 0,
+   "w": 9,
+   "l": 6,
+   "streak": "W1",
+   "streak_n": 1,
+   "streak_w": true,
+   "floor": 144,
+   "floor_last_week": 169,
+   "net_per_100": 1.0,
+   "last4": [
+    {
+     "date_et": "Dec 14",
+     "opp": "Belmont Bruins",
+     "site": "at",
+     "score": "81-74",
+     "won": false,
+     "margin": -7,
+     "model_margin": -4.0,
+     "beat_by": -3.0
+    },
+    {
+     "date_et": "Dec 18",
+     "opp": "Northern Colorado Bears",
+     "site": "vs",
+     "score": "87-80",
+     "won": true,
+     "margin": 7,
+     "model_margin": 11.3,
+     "beat_by": -4.3
+    },
+    {
+     "date_et": "Dec 22",
+     "opp": "South Florida Bulls",
+     "site": "vs",
+     "score": "86-81",
+     "won": false,
+     "margin": -5,
+     "model_margin": -4.8,
+     "beat_by": -0.2
+    },
+    {
+     "date_et": "Dec 31",
+     "opp": "Northeastern Huskies",
+     "site": "vs",
+     "score": "102-79",
+     "won": true,
+     "margin": 23,
+     "model_margin": 5.9,
+     "beat_by": 17.1
+    }
+   ],
+   "beat_total": 9.6,
+   "proj_place": 2,
+   "proj_place_last_week": 5,
+   "lane": "league",
+   "lane_label": "Rising in the league",
+   "move": "projected league finish up from 5 to 2"
+  },
+  {
+   "key": "uncw",
+   "team": "UNC Wilmington",
+   "conf": "CAA",
+   "conf_key": "caa",
+   "color": "#006666",
+   "href": "caa/teams/uncw.html",
+   "record": "14-1",
+   "conf_record": "1-0",
+   "cw": 1,
+   "cl": 0,
+   "w": 14,
+   "l": 1,
+   "streak": "W10",
+   "streak_n": 10,
+   "streak_w": true,
+   "floor": 104,
+   "floor_last_week": 99,
+   "net_per_100": 7.3,
+   "last4": [
+    {
+     "date_et": "Dec 12",
+     "opp": "Georgia Southern Eagles",
+     "site": "at",
+     "score": "78-68",
+     "won": true,
+     "margin": 10,
+     "model_margin": 5.6,
+     "beat_by": 4.4
+    },
+    {
+     "date_et": "Dec 19",
+     "opp": "Radford Highlanders",
+     "site": "vs",
+     "score": "92-64",
+     "won": true,
+     "margin": 28,
+     "model_margin": 9.1,
+     "beat_by": 18.9
+    },
+    {
+     "date_et": "Dec 28",
+     "opp": "Columbia (SC) Fighting Koalas",
+     "site": "vs",
+     "score": "101-54",
+     "won": true,
+     "margin": 47,
+     "model_margin": 49.1,
+     "beat_by": -2.1
+    },
+    {
+     "date_et": "Dec 31",
+     "opp": "Campbell Fighting Camels",
+     "site": "vs",
+     "score": "85-78",
+     "won": true,
+     "margin": 7,
+     "model_margin": 8.4,
+     "beat_by": -1.4
+    }
+   ],
+   "beat_total": 19.8,
+   "proj_place": 1,
+   "proj_place_last_week": 1,
+   "lane": "streak",
+   "lane_label": "Streaking",
+   "move": "10 straight wins"
+  }
+ ],
+ "also_qualified": {
+  "streak": [
+   {
+    "team": "Nevada",
+    "conf": "Mountain West",
+    "move": "10 straight wins"
+   },
+   {
+    "team": "UNC Wilmington",
+    "conf": "CAA",
+    "move": "10 straight wins"
+   },
+   {
+    "team": "Charlotte",
+    "conf": "American",
+    "move": "10 straight wins"
+   },
+   {
+    "team": "Murray State",
+    "conf": "Missouri Valley",
+    "move": "9 straight wins"
+   },
+   {
+    "team": "Kent State",
+    "conf": "MAC",
+    "move": "9 straight wins"
+   },
+   {
+    "team": "George Washington",
+    "conf": "A-10",
+    "move": "8 straight wins"
+   },
+   {
+    "team": "Fordham",
+    "conf": "A-10",
+    "move": "8 straight wins"
+   },
+   {
+    "team": "UC Irvine",
+    "conf": "Big West",
+    "move": "7 straight wins"
+   }
+  ],
+  "beat": [
+   {
+    "team": "Murray State",
+    "conf": "Missouri Valley",
+    "move": "beat our model by 70.7 points over its last 4 games"
+   },
+   {
+    "team": "Le Moyne",
+    "conf": "NEC",
+    "move": "beat our model by 61.1 points over its last 4 games"
+   },
+   {
+    "team": "Kennesaw State",
+    "conf": "CUSA",
+    "move": "beat our model by 60.3 points over its last 4 games"
+   },
+   {
+    "team": "Liberty",
+    "conf": "CUSA",
+    "move": "beat our model by 55.8 points over its last 4 games"
+   },
+   {
+    "team": "IU Indy",
+    "conf": "Horizon",
+    "move": "beat our model by 54.6 points over its last 4 games"
+   },
+   {
+    "team": "Stonehill",
+    "conf": "NEC",
+    "move": "beat our model by 52.5 points over its last 4 games"
+   },
+   {
+    "team": "UC Davis",
+    "conf": "Mountain West",
+    "move": "beat our model by 52.3 points over its last 4 games"
+   },
+   {
+    "team": "Wofford",
+    "conf": "SoCon",
+    "move": "beat our model by 50.6 points over its last 4 games"
+   }
+  ],
+  "league": [
+   {
+    "team": "Charleston",
+    "conf": "CAA",
+    "move": "projected league finish up from 5 to 2"
+   },
+   {
+    "team": "Louisiana Tech",
+    "conf": "Sun Belt",
+    "move": "projected league finish up from 6 to 3"
+   },
+   {
+    "team": "Tarleton State",
+    "conf": "UAC",
+    "move": "projected league finish up from 6 to 3"
+   },
+   {
+    "team": "Army",
+    "conf": "Patriot",
+    "move": "projected league finish up from 7 to 4"
+   },
+   {
+    "team": "South Florida",
+    "conf": "American",
+    "move": "projected league finish up from 4 to 2"
+   },
+   {
+    "team": "Jacksonville",
+    "conf": "ASUN",
+    "move": "projected league finish up from 5 to 3"
+   },
+   {
+    "team": "IU Indy",
+    "conf": "Horizon",
+    "move": "projected league finish up from 5 to 3"
+   },
+   {
+    "team": "Northwestern State",
+    "conf": "Southland",
+    "move": "projected league finish up from 5 to 3"
+   }
+  ],
+  "national": [
+   {
+    "team": "Troy",
+    "conf": "Sun Belt",
+    "move": "up from 303 to 262 among all D-I teams"
+   },
+   {
+    "team": "Northern Iowa",
+    "conf": "Missouri Valley",
+    "move": "up from 221 to 182 among all D-I teams"
+   },
+   {
+    "team": "Harvard",
+    "conf": "Ivy",
+    "move": "up from 248 to 212 among all D-I teams"
+   },
+   {
+    "team": "Missouri State",
+    "conf": "CUSA",
+    "move": "up from 296 to 260 among all D-I teams"
+   },
+   {
+    "team": "Louisiana Tech",
+    "conf": "Sun Belt",
+    "move": "up from 179 to 148 among all D-I teams"
+   },
+   {
+    "team": "Oakland",
+    "conf": "Horizon",
+    "move": "up from 281 to 252 among all D-I teams"
+   },
+   {
+    "team": "SEMO",
+    "conf": "OVC",
+    "move": "up from 312 to 283 among all D-I teams"
+   },
+   {
+    "team": "Colgate",
+    "conf": "Patriot",
+    "move": "up from 164 to 136 among all D-I teams"
+   }
+  ]
+ },
+ "note": "floor = rank among all D-I teams in The National Poll (rk_poll). beat = final margin minus our model's pregame margin, last 4 D-I games. league = projected finish from the league sim, now vs 7 days ago."
+}
