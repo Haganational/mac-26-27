@@ -67,7 +67,7 @@ Grant Silva grew up in Santa Clara, the son of a Portuguese-American orchard fam
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -111,3 +111,4 @@ Grant Silva grew up in Santa Clara, the son of a Portuguese-American orchard fam
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/wcc/games/401917593.html <!-- post:401917593:preview -->
 - 2026-12-30: W 139-70 vs Dominican (CA) Penguins. Barometer 67 (buoyant). <!-- g:401917593 -->
 - 2026-12-30: Social recap posted (W 139-70 vs Dominican (CA) Penguins): https://hardwoodbricks.com/wcc/games/401917593.html <!-- post:401917593:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/wcc/games/401917597.html <!-- post:401917597:preview -->

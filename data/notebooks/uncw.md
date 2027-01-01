@@ -73,7 +73,7 @@ Surfer Sid was born on Oahu to a Samoan-Hawaiian family, moved to Wrightsville B
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -115,3 +115,4 @@ Surfer Sid was born on Oahu to a Samoan-Hawaiian family, moved to Wrightsville B
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/caa/games/401905215.html <!-- post:401905215:preview -->
 - 2026-12-31: W 85-78 vs Campbell. Barometer 90 (giddy). <!-- g:401905215 -->
 - 2026-12-31: Social recap posted (W 85-78 vs Campbell): https://hardwoodbricks.com/caa/games/401905215.html <!-- post:401905215:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/caa/games/401905216.html <!-- post:401905216:preview -->

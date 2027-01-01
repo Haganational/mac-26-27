@@ -69,7 +69,7 @@ Reggie Barnes played jazz piano in Little Rock clubs for thirty years and grades
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -110,3 +110,4 @@ Reggie Barnes played jazz piano in Little Rock clubs for thirty years and grades
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/asun/games/401922245.html <!-- post:401922245:preview -->
 - 2026-12-31: W 90-88 vs Stetson Hatters. Barometer 44 (testy). <!-- g:401922245 -->
 - 2026-12-31: Social recap posted (W 90-88 vs Stetson Hatters): https://hardwoodbricks.com/asun/games/401922245.html <!-- post:401922245:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/asun/games/401922217.html <!-- post:401922217:preview -->
