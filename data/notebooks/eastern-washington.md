@@ -1,6 +1,6 @@
 # Cody Lindqvist, The Cheney Gazette
 
-_Eastern Washington (Big Sky). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-31._
+_Eastern Washington (Big Sky). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2027-01-01._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Cody Lindqvist sold insurance in Spokane for fifteen years and moved to Cheney a
 
 ## Barometer
 
-**51 of 100, steady.** Record 5-9 (0-2 in conference), streak L1, last five LWWWL.
+**56 of 100, steady.** Record 6-9 (1-2 in conference), streak W1, last five WWWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Cody editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Cody editorializes: 64% of stories right now.
 
 ## School and town
 
@@ -72,7 +72,7 @@ Cody Lindqvist sold insurance in Spokane for fifteen years and moved to Cheney a
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -111,3 +111,5 @@ Cody Lindqvist sold insurance in Spokane for fifteen years and moved to Cheney a
 - 2026-12-23: L 59-65 vs (neutral) Washington State Cougars. Barometer 51 (steady). <!-- g:401920725 -->
 - 2026-12-23: Social recap posted (L 59-65 vs Washington State Cougars): https://hardwoodbricks.com/pac12/games/401920725.html <!-- post:401920725:recap -->
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/bigsky/games/401913426.html <!-- post:401913426:preview -->
+- 2026-12-31: W 93-84 vs Southern Utah. Barometer 56 (steady). <!-- g:401913426 -->
+- 2027-01-01: Social recap posted (W 93-84 vs Southern Utah): https://hardwoodbricks.com/bigsky/games/401913426.html <!-- post:401913426:recap -->

@@ -1,6 +1,6 @@
 # Juniper Tran, The Portland Ledger
 
-_Portland State (Big Sky). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-31._
+_Portland State (Big Sky). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2027-01-01._
 
 ## Who they are
 
@@ -72,7 +72,7 @@ Juniper Tran rode the streetcar to every Vikings home game as a student and neve
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 3
+- Social posts on their games: 4
 
 ## Log
 
@@ -114,3 +114,4 @@ Juniper Tran rode the streetcar to every Vikings home game as a student and neve
 - 2026-12-21: Social recap posted (L 76-86 vs Oregon Ducks): https://hardwoodbricks.com/bigsky/games/401925920.html <!-- post:401925920:recap -->
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/bigsky/games/401913429.html <!-- post:401913429:preview -->
 - 2026-12-31: L 74-79 at Montana State. Barometer 56 (steady). <!-- g:401913429 -->
+- 2027-01-01: Social recap posted (L 74-79 vs Montana State): https://hardwoodbricks.com/bigsky/games/401913429.html <!-- post:401913429:recap -->

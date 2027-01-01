@@ -5504,7 +5504,7 @@
     "key": "uc-riverside",
     "name": "UC Riverside Highlanders",
     "abbr": "UCR",
-    "score": 32,
+    "score": 49,
     "winner": null
    },
    "away": {
@@ -5512,13 +5512,13 @@
     "key": "cal-poly",
     "name": "Cal Poly Mustangs",
     "abbr": "CP",
-    "score": 21,
+    "score": 49,
     "winner": null
    },
-   "status": "STATUS_HALFTIME",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "Halftime"
+   "detail": "2:39 - 2nd"
   },
   {
    "game_id": "401917387",
@@ -5549,7 +5549,7 @@
     "key": "cal-state-fullerton",
     "name": "Cal State Fullerton Titans",
     "abbr": "CSUF",
-    "score": 49,
+    "score": 87,
     "winner": null
    },
    "away": {
@@ -5557,13 +5557,13 @@
     "key": "uc-san-diego",
     "name": "UC San Diego Tritons",
     "abbr": "UCSD",
-    "score": 50,
+    "score": 87,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "18:25 - 2nd"
+   "detail": "0:10 - 2nd"
   },
   {
    "game_id": "401917388",
@@ -5594,7 +5594,7 @@
     "key": "long-beach-state",
     "name": "Long Beach State Beach",
     "abbr": "LBSU",
-    "score": 0,
+    "score": 26,
     "winner": null
    },
    "away": {
@@ -5602,13 +5602,13 @@
     "key": "uc-irvine",
     "name": "UC Irvine Anteaters",
     "abbr": "UCI",
-    "score": 3,
+    "score": 32,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "17:08 - 1st"
+   "detail": "17:33 - 2nd"
   },
   {
    "game_id": "401917389",
@@ -10426,5 +10426,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-31T23:06:02+00:00"
+ "live_at": "2027-01-01T00:04:28+00:00"
 }

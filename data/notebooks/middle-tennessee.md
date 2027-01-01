@@ -1,6 +1,6 @@
 # Darlene Pruitt, The Murfreesboro Gazette
 
-_Middle Tennessee (CUSA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-31._
+_Middle Tennessee (CUSA). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2027-01-01._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Darlene Pruitt spent twenty-five years as a deputy clerk at the county courthous
 
 ## Barometer
 
-**58 of 100, steady.** Record 9-5 (0-0 in conference), streak W2, last five LLLWW.
+**51 of 100, steady.** Record 9-6 (0-1 in conference), streak L1, last five LLWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Darlene editorializes: 65% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Darlene editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -71,7 +71,7 @@ Darlene Pruitt spent twenty-five years as a deputy clerk at the county courthous
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -110,3 +110,5 @@ Darlene Pruitt spent twenty-five years as a deputy clerk at the county courthous
 - 2026-12-20: W 97-49 vs UT Southern Firehawks. Barometer 58 (steady). <!-- g:401926014 -->
 - 2026-12-20: Social recap posted (W 97-49 vs UT Southern Firehawks): https://hardwoodbricks.com/cusa/games/401926014.html <!-- post:401926014:recap -->
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/cusa/games/401905604.html <!-- post:401905604:preview -->
+- 2026-12-31: L 61-62 at Jacksonville State. Barometer 51 (steady). <!-- g:401905604 -->
+- 2027-01-01: Social recap posted (L 61-62 vs Jacksonville State): https://hardwoodbricks.com/cusa/games/401905604.html <!-- post:401905604:recap -->

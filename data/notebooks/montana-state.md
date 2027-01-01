@@ -1,6 +1,6 @@
 # Brody Kessler, The Bozeman Sentinel
 
-_Montana State (Big Sky). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-31._
+_Montana State (Big Sky). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2027-01-01._
 
 ## Who they are
 
@@ -73,7 +73,7 @@ Brody Kessler moved to Bozeman for one ski season eight years ago and never left
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -112,3 +112,4 @@ Brody Kessler moved to Bozeman for one ski season eight years ago and never left
 - 2026-12-22: Social recap posted (W 115-50 vs Northwest University Eagles): https://hardwoodbricks.com/bigsky/games/401925885.html <!-- post:401925885:recap -->
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/bigsky/games/401913429.html <!-- post:401913429:preview -->
 - 2026-12-31: W 79-74 vs Portland State. Barometer 69 (buoyant). <!-- g:401913429 -->
+- 2027-01-01: Social recap posted (W 79-74 vs Portland State): https://hardwoodbricks.com/bigsky/games/401913429.html <!-- post:401913429:recap -->

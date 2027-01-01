@@ -5578,21 +5578,21 @@
     "key": null,
     "name": "West Florida Argonauts",
     "abbr": "UWF",
-    "score": 41,
-    "winner": null
+    "score": 69,
+    "winner": false
    },
    "away": {
     "espn_id": "2198",
     "key": "eastern-kentucky",
     "name": "Eastern Kentucky Colonels",
     "abbr": "EKU",
-    "score": 36,
-    "winner": null
+    "score": 70,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "10:04 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final/OT"
   },
   {
    "game_id": "401917961",
@@ -8986,5 +8986,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-31T23:33:53+00:00"
+ "live_at": "2027-01-01T00:36:11+00:00"
 }

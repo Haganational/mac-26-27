@@ -1,6 +1,6 @@
 # Tyler Sato, The Jacksonville Pilot
 
-_North Florida (ASUN). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-31._
+_North Florida (ASUN). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2027-01-01._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Tyler Sato grew up in Atlantic Beach, the son of a Japanese-American surf shop o
 
 ## Barometer
 
-**48 of 100, steady.** Record 9-7 (0-0 in conference), streak L2, last five WWWLL.
+**55 of 100, steady.** Record 10-7 (0-0 in conference), streak W1, last five WWLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Tyler editorializes: 61% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Tyler editorializes: 63% of stories right now.
 
 ## School and town
 
@@ -71,7 +71,7 @@ Tyler Sato grew up in Atlantic Beach, the son of a Japanese-American surf shop o
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -118,3 +118,5 @@ Tyler Sato grew up in Atlantic Beach, the son of a Japanese-American surf shop o
 - 2026-12-30: L 61-106 at Georgia Bulldogs. Barometer 48 (steady). <!-- g:401906790 -->
 - 2026-12-30: Social recap posted (L 61-106 vs Georgia Bulldogs): https://hardwoodbricks.com/asun/games/401906790.html <!-- post:401906790:recap -->
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/asun/games/401917975.html <!-- post:401917975:preview -->
+- 2026-12-31: W 76-69 at Abilene Christian Wildcats. Barometer 55 (steady). <!-- g:401917975 -->
+- 2027-01-01: Social recap posted (W 76-69 vs Abilene Christian Wildcats): https://hardwoodbricks.com/asun/games/401917975.html <!-- post:401917975:recap -->

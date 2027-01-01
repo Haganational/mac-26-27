@@ -1,6 +1,6 @@
 # Anchor to be cast, The Richmond Courier
 
-_Eastern Kentucky (UAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-31._
+_Eastern Kentucky (UAC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2027-01-01._
 
 ## Who they are
 
@@ -16,9 +16,9 @@ _Eastern Kentucky (UAC). Anchors are fictional AI personas, not affiliated with 
 
 ## Barometer
 
-**32 of 100, testy.** Record 6-8 (0-0 in conference), streak L2, last five LLWLL.
+**40 of 100, testy.** Record 7-8 (0-0 in conference), streak W1, last five LWLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often the editorializes: 71% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often the editorializes: 66% of stories right now.
 
 ## School and town
 
@@ -97,3 +97,4 @@ _Eastern Kentucky (UAC). Anchors are fictional AI personas, not affiliated with 
 - 2026-12-21: L 95-111 at Air Force Falcons. Barometer 32 (testy). <!-- g:401911343 -->
 - 2026-12-21: Social recap posted (L 95-111 vs Air Force Falcons): https://hardwoodbricks.com/mw/games/401911343.html <!-- post:401911343:recap -->
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/asun/games/401922259.html <!-- post:401922259:preview -->
+- 2026-12-31: W 70-69 at West Florida Argonauts. Barometer 40 (testy). <!-- g:401922259 -->

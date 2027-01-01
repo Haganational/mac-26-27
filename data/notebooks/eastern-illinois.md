@@ -1,6 +1,6 @@
 # Dana Kohler, The Charleston Spectator
 
-_Eastern Illinois (OVC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-31._
+_Eastern Illinois (OVC). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2027-01-01._
 
 ## Who they are
 
@@ -72,7 +72,7 @@ Dana Kohler grew up in the bleachers of a Coles County gym where her father coac
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -115,3 +115,4 @@ Dana Kohler grew up in the bleachers of a Coles County gym where her father coac
 - 2026-12-22: Social recap posted (W 112-42 vs East West Phantoms): https://hardwoodbricks.com/ovc/games/401926072.html <!-- post:401926072:recap -->
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/ovc/games/401911547.html <!-- post:401911547:preview -->
 - 2026-12-31: L 64-88 vs SEMO. Barometer 39 (testy). <!-- g:401911547 -->
+- 2027-01-01: Social recap posted (L 64-88 vs SEMO): https://hardwoodbricks.com/ovc/games/401911547.html <!-- post:401911547:recap -->

@@ -5413,21 +5413,21 @@
     "key": "san-diego-state",
     "name": "San Diego State Aztecs",
     "abbr": "SDSU",
-    "score": 49,
-    "winner": null
+    "score": 99,
+    "winner": true
    },
    "away": {
     "espn_id": "109670",
     "key": null,
     "name": "Life Pacific Warriors",
     "abbr": "LPU",
-    "score": 38,
-    "winner": null
+    "score": 67,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401924727",
@@ -8514,5 +8514,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-31T23:12:52+00:00"
+ "live_at": "2027-01-01T00:12:05+00:00"
 }

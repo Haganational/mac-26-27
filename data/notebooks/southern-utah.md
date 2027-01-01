@@ -1,6 +1,6 @@
 # Tanner Holt, The Cedar City Banner
 
-_Southern Utah (Big Sky). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-31._
+_Southern Utah (Big Sky). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2027-01-01._
 
 ## Who they are
 
@@ -27,7 +27,7 @@ Tanner Holt sold RVs in Cedar City for a decade before taking over The Cedar Cit
 
 ## Barometer
 
-**11 of 100, despondent.** Record 3-11 (0-2 in conference), streak L11, last five LLLLL.
+**11 of 100, despondent.** Record 3-12 (0-3 in conference), streak L12, last five LLLLL.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Tanner editorializes: 84% of stories right now.
 
@@ -72,7 +72,7 @@ Tanner Holt sold RVs in Cedar City for a decade before taking over The Cedar Cit
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 3
+- Social posts on their games: 4
 
 ## Log
 
@@ -109,3 +109,5 @@ Tanner Holt sold RVs in Cedar City for a decade before taking over The Cedar Cit
 - 2026-12-23: L 58-68 at Utah Utes. Barometer 11 (despondent). <!-- g:401921762 -->
 - 2026-12-23: Social recap posted (L 58-68 vs Utah Utes): https://hardwoodbricks.com/bigsky/games/401921762.html <!-- post:401921762:recap -->
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/bigsky/games/401913426.html <!-- post:401913426:preview -->
+- 2026-12-31: L 84-93 at Eastern Washington. Barometer 11 (despondent). <!-- g:401913426 -->
+- 2027-01-01: Social recap posted (L 84-93 vs Eastern Washington): https://hardwoodbricks.com/bigsky/games/401913426.html <!-- post:401913426:recap -->

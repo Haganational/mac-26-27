@@ -1,6 +1,6 @@
 # Carlos Varga, The San Diego Pilot
 
-_San Diego St (Pac-12). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2026-12-31._
+_San Diego St (Pac-12). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2027-01-01._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Carlos Varga grew up in Chula Vista and spent twenty-five years as an interpreti
 
 ## Barometer
 
-**63 of 100, steady.** Record 10-3 (0-0 in conference), streak L1, last five WWWWL.
+**68 of 100, buoyant.** Record 11-3 (0-0 in conference), streak W1, last five WWWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Carlos editorializes: 68% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Carlos editorializes: 71% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Carlos Varga grew up in Chula Vista and spent twenty-five years as an interpreti
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -108,3 +108,5 @@ Carlos Varga grew up in Chula Vista and spent twenty-five years as an interpreti
 - 2026-12-30: L 84-85 at UCLA Bruins. Barometer 63 (steady). <!-- g:401926140 -->
 - 2026-12-30: Social recap posted (L 84-85 vs UCLA Bruins): https://hardwoodbricks.com/pac12/games/401926140.html <!-- post:401926140:recap -->
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/pac12/games/401929147.html <!-- post:401929147:preview -->
+- 2026-12-31: W 99-67 vs Life Pacific Warriors. Barometer 68 (buoyant). <!-- g:401929147 -->
+- 2027-01-01: Social recap posted (W 99-67 vs Life Pacific Warriors): https://hardwoodbricks.com/pac12/games/401929147.html <!-- post:401929147:recap -->
