@@ -27,7 +27,7 @@ Brianna Jenkins grew up in Pensacola's Belmont-DeVilliers neighborhood, the daug
 
 ## Barometer
 
-**17 of 100, despondent.** Record 4-12 (0-0 in conference), streak L5, last five LLLLL.
+**17 of 100, despondent.** Record 4-13 (0-0 in conference), streak L6, last five LLLLL.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Brianna editorializes: 81% of stories right now.
 
@@ -69,7 +69,7 @@ Brianna Jenkins grew up in Pensacola's Belmont-DeVilliers neighborhood, the daug
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -115,3 +115,5 @@ Brianna Jenkins grew up in Pensacola's Belmont-DeVilliers neighborhood, the daug
 - 2026-12-29: L 70-77 at Tarleton State Texans. Barometer 17 (despondent). <!-- g:401922258 -->
 - 2026-12-29: Social recap posted (L 70-77 vs Tarleton State Texans): https://hardwoodbricks.com/asun/games/401922258.html <!-- post:401922258:recap -->
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/asun/games/401922259.html <!-- post:401922259:preview -->
+- 2026-12-31: L 69-70 vs Eastern Kentucky Colonels. Barometer 17 (despondent). <!-- g:401922259 -->
+- 2027-01-01: Social recap posted (L 69-70 vs Eastern Kentucky Colonels): https://hardwoodbricks.com/asun/games/401922259.html <!-- post:401922259:recap -->

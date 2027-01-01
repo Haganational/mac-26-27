@@ -27,9 +27,9 @@ Heather Takahashi grew up in Arroyo Grande, the daughter of a Japanese-American 
 
 ## Barometer
 
-**19 of 100, despondent.** Record 3-8 (0-2 in conference), streak L5, last five LLLLL.
+**38 of 100, testy.** Record 4-8 (1-2 in conference), streak W1, last five LLLLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Heather editorializes: 79% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Heather editorializes: 68% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Heather Takahashi grew up in Arroyo Grande, the daughter of a Japanese-American 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 3
+- Social posts on their games: 4
 
 ## Log
 
@@ -101,3 +101,5 @@ Heather Takahashi grew up in Arroyo Grande, the daughter of a Japanese-American 
 - 2026-12-23: L 89-92 at UNLV Rebels. Barometer 19 (despondent). <!-- g:401920127 -->
 - 2026-12-23: Social recap posted (L 89-92 vs UNLV Rebels): https://hardwoodbricks.com/mw/games/401920127.html <!-- post:401920127:recap -->
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/bigwest/games/401917386.html <!-- post:401917386:preview -->
+- 2026-12-31: W 73-70 at UC Riverside. Barometer 38 (testy). <!-- g:401917386 -->
+- 2027-01-01: Social recap posted (W 73-70 vs UC Riverside): https://hardwoodbricks.com/bigwest/games/401917386.html <!-- post:401917386:recap -->

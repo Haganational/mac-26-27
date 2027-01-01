@@ -7644,7 +7644,7 @@
     "key": "fau",
     "name": "Florida Atlantic Owls",
     "abbr": "FAU",
-    "score": 43,
+    "score": 78,
     "winner": null
    },
    "away": {
@@ -7652,13 +7652,13 @@
     "key": "charlotte",
     "name": "Charlotte 49ers",
     "abbr": "CLT",
-    "score": 47,
+    "score": 75,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "14:55 - 2nd"
+   "detail": "0:09 - 2nd"
   },
   {
    "game_id": "401927753",
@@ -7689,7 +7689,7 @@
     "key": "wichita-state",
     "name": "Wichita State Shockers",
     "abbr": "WICH",
-    "score": null,
+    "score": 14,
     "winner": null
    },
    "away": {
@@ -7697,13 +7697,13 @@
     "key": "north-texas",
     "name": "North Texas Mean Green",
     "abbr": "UNT",
-    "score": null,
+    "score": 11,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "13:10 - 1st"
   },
   {
    "game_id": "401927638",
@@ -12362,5 +12362,5 @@
    "detail": ""
   }
  ],
- "live_at": "2027-01-01T00:15:52+00:00"
+ "live_at": "2027-01-01T01:17:48+00:00"
 }

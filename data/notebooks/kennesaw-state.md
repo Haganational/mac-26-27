@@ -27,9 +27,9 @@ Tasha Greer spent twenty years as a construction project manager in Cobb County,
 
 ## Barometer
 
-**80 of 100, giddy.** Record 10-3 (0-0 in conference), streak W5, last five WWWWW.
+**61 of 100, steady.** Record 10-4 (0-1 in conference), streak L1, last five WWWWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Tasha editorializes: 79% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Tasha editorializes: 67% of stories right now.
 
 ## School and town
 
@@ -65,7 +65,7 @@ Tasha Greer spent twenty years as a construction project manager in Cobb County,
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -101,3 +101,5 @@ Tasha Greer spent twenty years as a construction project manager in Cobb County,
 - 2026-12-22: W 118-50 vs Reinhardt Eagles. Barometer 80 (giddy). <!-- g:401926791 -->
 - 2026-12-22: Social recap posted (W 118-50 vs Reinhardt Eagles): https://hardwoodbricks.com/cusa/games/401926791.html <!-- post:401926791:recap -->
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/cusa/games/401905605.html <!-- post:401905605:preview -->
+- 2026-12-31: L 61-65 vs Western Kentucky. Barometer 61 (steady). <!-- g:401905605 -->
+- 2027-01-01: Social recap posted (L 61-65 vs Western Kentucky): https://hardwoodbricks.com/cusa/games/401905605.html <!-- post:401905605:recap -->

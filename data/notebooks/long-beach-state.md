@@ -27,9 +27,9 @@ Sharon Nakayama grew up in Long Beach's Bixby Knolls, the daughter of a longshor
 
 ## Barometer
 
-**34 of 100, testy.** Record 4-8 (2-0 in conference), streak L3, last five WWLLL.
+**27 of 100, despondent.** Record 4-9 (2-1 in conference), streak L4, last five WLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Sharon editorializes: 70% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Sharon editorializes: 74% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Sharon Nakayama grew up in Long Beach's Bixby Knolls, the daughter of a longshor
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 3
+- Social posts on their games: 4
 
 ## Log
 
@@ -105,3 +105,5 @@ Sharon Nakayama grew up in Long Beach's Bixby Knolls, the daughter of a longshor
 - 2026-12-22: L 75-83 vs Portland Pilots. Barometer 34 (testy). <!-- g:401917587 -->
 - 2026-12-23: Social recap posted (L 75-83 vs Portland Pilots): https://hardwoodbricks.com/bigwest/games/401917587.html <!-- post:401917587:recap -->
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/bigwest/games/401917388.html <!-- post:401917388:preview -->
+- 2026-12-31: L 51-59 vs UC Irvine. Barometer 27 (despondent). <!-- g:401917388 -->
+- 2027-01-01: Social recap posted (L 51-59 vs UC Irvine): https://hardwoodbricks.com/bigwest/games/401917388.html <!-- post:401917388:recap -->
