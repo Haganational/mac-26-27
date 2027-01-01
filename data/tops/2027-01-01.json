@@ -1,0 +1,140 @@
+{
+ "date": "2027-01-01",
+ "locked_at": "2027-01-01T12:32+00:00",
+ "board": 12,
+ "picks": {
+  "merv": [
+   {
+    "kind": "total",
+    "game": "401920284",
+    "tip": "2027-01-01T19:00Z",
+    "matchup": "Canisius Golden Griffins at Marist Red Foxes",
+    "side": "under",
+    "line": 131.0,
+    "label": "Under 131",
+    "why": "Model has it 3.6 under the total."
+   },
+   {
+    "kind": "side",
+    "game": "401922527",
+    "tip": "2027-01-01T22:00Z",
+    "matchup": "UIC Flames at Belmont Bruins",
+    "side": "home",
+    "team": "Belmont Bruins",
+    "abbr": "BEL",
+    "line": 1.0,
+    "label": "Belmont Bruins +1",
+    "why": "Third-stingiest defense on the board: 66.5 allowed a game."
+   }
+  ],
+  "leslie": [
+   {
+    "kind": "total",
+    "game": "401924032",
+    "tip": "2027-01-01T19:00Z",
+    "matchup": "Gardner-Webb Runnin' Bulldogs at Winthrop Eagles",
+    "side": "over",
+    "line": 156.5,
+    "label": "Over 156.5",
+    "why": "Model has it 7.1 over the total."
+   },
+   {
+    "kind": "side",
+    "game": "401924032",
+    "tip": "2027-01-01T19:00Z",
+    "matchup": "Gardner-Webb Runnin' Bulldogs at Winthrop Eagles",
+    "side": "home",
+    "team": "Winthrop Eagles",
+    "abbr": "WIN",
+    "line": -5.5,
+    "label": "Winthrop Eagles -5.5",
+    "why": "Second-highest scoring team on the board: 87.5 a game."
+   }
+  ],
+  "brett": [
+   {
+    "kind": "side",
+    "game": "401922526",
+    "tip": "2027-01-01T21:00Z",
+    "matchup": "Drake Bulldogs at Murray State Racers",
+    "side": "home",
+    "team": "Murray State Racers",
+    "abbr": "MUR",
+    "line": -16.5,
+    "label": "Murray State Racers -16.5",
+    "why": "Model is 3.2 points off the number."
+   },
+   {
+    "kind": "side",
+    "game": "401924032",
+    "tip": "2027-01-01T19:00Z",
+    "matchup": "Gardner-Webb Runnin' Bulldogs at Winthrop Eagles",
+    "side": "home",
+    "team": "Winthrop Eagles",
+    "abbr": "WIN",
+    "line": -5.5,
+    "label": "Winthrop Eagles -5.5",
+    "why": "Model is 3.1 points off the number."
+   }
+  ],
+  "shark": [
+   {
+    "kind": "side",
+    "game": "401924768",
+    "tip": "2027-01-02T00:00Z",
+    "matchup": "Fairfield Stags at Rider Broncs",
+    "side": "home",
+    "team": "Rider Broncs",
+    "abbr": "RID",
+    "line": 9.5,
+    "label": "Rider Broncs +9.5",
+    "why": "Home dog in the window. I like a building that owes me money."
+   },
+   {
+    "kind": "total",
+    "game": "401924768",
+    "tip": "2027-01-02T00:00Z",
+    "matchup": "Fairfield Stags at Rider Broncs",
+    "side": "over",
+    "line": 139.5,
+    "label": "Over 139.5",
+    "why": "Somebody left a duffel bag by the claw machine on the boardwalk. Nobody's touched it. Nobody. Over. Don't ask."
+   }
+  ]
+ },
+ "column": {
+  "byline": "brett",
+  "by": "Brett Busberger",
+  "head": "Tops: Leslie. Bottoms: The Shark.",
+  "paras": [
+   "The machine ran all night and so did the hair dryer.",
+   "Leslie owned last night: 1-1, -0.09 units.",
+   "Bottom of the barrel: The Shark, 0-2, -2.00 units.",
+   "Leslie's UNC Wilmington Seahawks -8 died with 11 seconds left, on Jack Browder's layup.",
+   "Bad beat for The Shark: Southern Indiana Screaming Eagles +8 was cashing until Arterio Morris's jumper with 1:29 left."
+  ],
+  "lines": [
+   {
+    "key": "merv",
+    "who": "Merv",
+    "text": "Under 131. Model has it 3.6 under the total. Nobody's scoring on anybody in my world. Belmont Bruins +1. Third-stingiest defense on the board: 66.5 allowed a game. Defense travels."
+   },
+   {
+    "key": "leslie",
+    "who": "Leslie",
+    "text": "Over 156.5. Model has it 7.1 over the total. Turn the scoreboard up, honey. Winthrop Eagles -5.5. Second-highest scoring team on the board: 87.5 a game. Let 'em cook."
+   },
+   {
+    "key": "brett",
+    "who": "Brett",
+    "text": "Murray State Racers -16.5. Model is 3.2 points off the number. Big number, big hair, big night. Winthrop Eagles -5.5. Model is 3.1 points off the number. I don't make the rules. The machine does."
+   },
+   {
+    "key": "shark",
+    "who": "The Shark",
+    "text": "Rider Broncs +9.5. Home dog in the window. I like a building that owes me money. Over 139.5. Somebody left a duffel bag by the claw machine on the boardwalk. Nobody's touched it. Nobody. Over. Don't ask."
+   }
+  ],
+  "close": "Season ledger: Brett leads at 41-35-2, +2.31 units."
+ }
+}
