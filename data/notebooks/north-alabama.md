@@ -69,7 +69,7 @@ Callie Mae Hester grew up in Muscle Shoals, worked twenty years as a recording-s
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -110,3 +110,4 @@ Callie Mae Hester grew up in Muscle Shoals, worked twenty years as a recording-s
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/asun/games/401921113.html <!-- post:401921113:preview -->
 - 2026-12-31: W 73-63 at Bellarmine Knights. Barometer 53 (steady). <!-- g:401921113 -->
 - 2026-12-31: Social recap posted (W 73-63 vs Bellarmine Knights): https://hardwoodbricks.com/asun/games/401921113.html <!-- post:401921113:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/asun/games/401920715.html <!-- post:401920715:preview -->

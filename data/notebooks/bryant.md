@@ -67,7 +67,7 @@ Marcus Bell graduated from business school, launched a startup selling artisanal
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -109,3 +109,4 @@ Marcus Bell graduated from business school, launched a startup selling artisanal
 - 2026-12-28: Social preview posted: https://hardwoodbricks.com/ivy/games/401920361.html <!-- post:401920361:preview -->
 - 2026-12-29: L 51-75 vs Harvard Crimson. Barometer 34 (testy). <!-- g:401920361 -->
 - 2026-12-29: Social recap posted (L 51-75 vs Harvard Crimson): https://hardwoodbricks.com/ivy/games/401920361.html <!-- post:401920361:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/americaeast/games/401913271.html <!-- post:401913271:preview -->

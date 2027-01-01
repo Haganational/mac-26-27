@@ -69,7 +69,7 @@ Caleb Thornton grew up in Isla Vista and spent twenty years as a surf instructor
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -107,3 +107,4 @@ Caleb Thornton grew up in Isla Vista and spent twenty years as a surf instructor
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/bigwest/games/401917389.html <!-- post:401917389:preview -->
 - 2027-01-01: W 64-57 at Cal Baptist. Barometer 66 (buoyant). <!-- g:401917389 -->
 - 2027-01-01: Social recap posted (W 64-57 vs Cal Baptist): https://hardwoodbricks.com/bigwest/games/401917389.html <!-- post:401917389:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/bigwest/games/401917395.html <!-- post:401917395:preview -->
