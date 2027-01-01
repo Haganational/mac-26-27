@@ -71,7 +71,7 @@ Boyd Henley farms rice in the Delta outside Jonesboro and guides duck hunters be
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -115,3 +115,4 @@ Boyd Henley farms rice in the Delta outside Jonesboro and guides duck hunters be
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911961.html <!-- post:401911961:preview -->
 - 2026-12-31: L 93-96 at James Madison. Barometer 66 (buoyant). <!-- g:401911961 -->
 - 2026-12-31: Social recap posted (L 93-96 vs James Madison): https://hardwoodbricks.com/sunbelt/games/401911961.html <!-- post:401911961:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911969.html <!-- post:401911969:preview -->

@@ -68,7 +68,7 @@ Reginald Chesterfield grew up in Alexandria, Virginia, the son of a history teac
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -109,3 +109,4 @@ Reginald Chesterfield grew up in Alexandria, Virginia, the son of a history teac
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/a10/games/401927335.html <!-- post:401927335:preview -->
 - 2026-12-31: W 98-93 at Loyola Chicago. Barometer 85 (giddy). <!-- g:401927335 -->
 - 2026-12-31: Social recap posted (W 98-93 vs Loyola Chicago): https://hardwoodbricks.com/a10/games/401927335.html <!-- post:401927335:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/a10/games/401927221.html <!-- post:401927221:preview -->

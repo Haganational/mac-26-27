@@ -68,7 +68,7 @@ Grady Pinckney supervised a textile mill shift in Greenville for twenty years an
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -112,3 +112,4 @@ Grady Pinckney supervised a textile mill shift in Greenville for twenty years an
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/socon/games/401911836.html <!-- post:401911836:preview -->
 - 2026-12-30: W 83-78 at VMI. Barometer 68 (buoyant). <!-- g:401911836 -->
 - 2026-12-31: Social recap posted (W 83-78 vs VMI): https://hardwoodbricks.com/socon/games/401911836.html <!-- post:401911836:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/socon/games/401911841.html <!-- post:401911841:preview -->

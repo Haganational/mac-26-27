@@ -72,7 +72,7 @@ Wes Ozark runs a tackle shop on the edge of Springfield and guides bass anglers 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -109,3 +109,4 @@ Wes Ozark runs a tackle shop on the edge of Springfield and guides bass anglers 
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/cusa/games/401905606.html <!-- post:401905606:preview -->
 - 2026-12-31: W 76-70 at Sam Houston. Barometer 34 (testy). <!-- g:401905606 -->
 - 2026-12-31: Social recap posted (W 76-70 vs Sam Houston): https://hardwoodbricks.com/cusa/games/401905606.html <!-- post:401905606:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/cusa/games/401905611.html <!-- post:401905611:preview -->

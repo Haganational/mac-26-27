@@ -73,7 +73,7 @@ Dale Kinnaird carried mail in Huntington for thirty-three years and knows which 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -116,3 +116,4 @@ Dale Kinnaird carried mail in Huntington for thirty-three years and knows which 
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911962.html <!-- post:401911962:preview -->
 - 2026-12-31: L 70-73 vs South Alabama. Barometer 57 (steady). <!-- g:401911962 -->
 - 2026-12-31: Social recap posted (L 70-73 vs South Alabama): https://hardwoodbricks.com/sunbelt/games/401911962.html <!-- post:401911962:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/sunbelt/games/401911969.html <!-- post:401911969:preview -->

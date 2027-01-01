@@ -68,7 +68,7 @@ Marisol Vega kept the books at her aunt's Cuban cafeteria in Westchester and wor
 ## What we've made about them
 
 - Film: *The Badge on Campus (Part II)* (https://youtu.be/P5lvhlSbBcw). Our film on FIU campus police joining ICE's 287(g) program and the students who pushed back. Part two of two.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -111,3 +111,4 @@ Marisol Vega kept the books at her aunt's Cuban cafeteria in Westchester and wor
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/cusa/games/401905603.html <!-- post:401905603:preview -->
 - 2026-12-31: W 82-71 at New Mexico State. Barometer 75 (buoyant). <!-- g:401905603 -->
 - 2026-12-31: Social recap posted (W 82-71 vs New Mexico State): https://hardwoodbricks.com/cusa/games/401905603.html <!-- post:401905603:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/cusa/games/401905608.html <!-- post:401905608:preview -->
