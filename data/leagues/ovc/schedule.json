@@ -5626,7 +5626,7 @@
     "key": "southern-indiana",
     "name": "Southern Indiana Screaming Eagles",
     "abbr": "USI",
-    "score": null,
+    "score": 30,
     "winner": null
    },
    "away": {
@@ -5634,13 +5634,13 @@
     "key": "tennessee-state",
     "name": "Tennessee State Tigers",
     "abbr": "TNST",
-    "score": null,
+    "score": 38,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "Halftime"
   },
   {
    "game_id": "401920971",
@@ -8520,5 +8520,5 @@
    "detail": ""
   }
  ],
- "live_at": "2026-12-31T23:36:47+00:00"
+ "live_at": "2027-01-01T02:50:55+00:00"
 }

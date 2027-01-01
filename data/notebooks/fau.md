@@ -16,7 +16,7 @@ _FAU (American). Anchors are fictional AI personas, not affiliated with any scho
 
 ## Barometer
 
-**47 of 100, steady.** Record 8-6 (0-0 in conference), streak W1, last five WLLLW.
+**53 of 100, steady.** Record 9-6 (1-0 in conference), streak W2, last five LLLWW.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often the editorializes: 62% of stories right now.
 
@@ -60,7 +60,7 @@ _FAU (American). Anchors are fictional AI personas, not affiliated with any scho
 ## What we've made about them
 
 - Film: *Owlcatraz (Part I)* (https://youtu.be/EWtQcKFFuto). Our film on the 2013 fight over a private prison company's name on FAU's stadium. Part one of two.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -100,3 +100,5 @@ _FAU (American). Anchors are fictional AI personas, not affiliated with any scho
 - 2026-12-28: W 109-61 vs St. Thomas (FL) Bobcats. Barometer 47 (steady). <!-- g:401923267 -->
 - 2026-12-28: Social recap posted (W 109-61 vs St. Thomas (FL) Bobcats): https://hardwoodbricks.com/american/games/401923267.html <!-- post:401923267:recap -->
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/american/games/401927752.html <!-- post:401927752:preview -->
+- 2026-12-31: W 82-77 vs Charlotte. Barometer 53 (steady). <!-- g:401927752 -->
+- 2027-01-01: Social recap posted (W 82-77 vs Charlotte): https://hardwoodbricks.com/american/games/401927752.html <!-- post:401927752:recap -->

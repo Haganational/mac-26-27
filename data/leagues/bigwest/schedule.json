@@ -5639,7 +5639,7 @@
     "key": "cal-baptist",
     "name": "California Baptist Lancers",
     "abbr": "CBU",
-    "score": null,
+    "score": 11,
     "winner": null
    },
    "away": {
@@ -5647,13 +5647,13 @@
     "key": "uc-santa-barbara",
     "name": "UC Santa Barbara Gauchos",
     "abbr": "UCSB",
-    "score": null,
+    "score": 4,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "16:21 - 1st"
   },
   {
    "game_id": "401917397",
@@ -10426,5 +10426,5 @@
    "detail": ""
   }
  ],
- "live_at": "2027-01-01T01:07:58+00:00"
+ "live_at": "2027-01-01T02:08:02+00:00"
 }
