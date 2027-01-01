@@ -990,7 +990,7 @@ def build(site_root: Path | None = None, base: str = SITE_BASE) -> Path:
     except Exception as exc:  # noqa: BLE001 - the front page must still publish
         print(f"big brick: skipped ({exc!r})")
     rotation = front_rotation(pin, lead, home, dispatches, now, brick=bigbrick.front_lead(bb, now.astimezone(ET).date()), mornin=mm_lead)
-    html = env.get_template("hub.html").render(bigbrick=bb, morning=morning, stand_faces=weekly.face_css_url([e["key"] for e in eds]), den=den, tb=tb, weave=weave_billing(now), night=night, pin=pin,
+    html = env.get_template("hub.html").render(bigbrick=bb, morning=morning, stand_faces=weekly.face_css_url([e["key"] for e in eds]), den=den, tb=tb, weave=weave_billing(now), newyear=newyear_until(now), night=night, pin=pin,
         eds=eds, names=names, base=base, season=SEASON_LABEL, noindex=SITE_NOINDEX,
         mm_plate_css=mornin.PLATE_CSS, rotation=rotation, ribbon=(rib := ribbon(eds, night)), marquee=marquee(night, rib, mm_list, chase_key(ranked, today_et), story=next((r for r in rotation if "morning" not in r["label"].lower()), None), main=load_main_event(str(today_et)[:10]), ranks=our_ranks()), top100=top_hundred(), n_find=n_find, find_players=players_line(n_players),
         lead=lead, river=[x for x in ranked if not any(r["href"] == x["href"] for r in rotation[:1])][:7], n_recaps=len(recaps), home=home, tops=tops,
@@ -1101,6 +1101,15 @@ def build(site_root: Path | None = None, base: str = SITE_BASE) -> Path:
         (site_root / "morning" / "welcome" / "index.html").write_text(env.get_template("morning_welcome.html").render(
             eds=eds, base=base, noindex=SITE_NOINDEX, morning=morning))
     return site_root / "index.html"
+
+
+NEWYEAR_UNTIL = datetime(2027, 1, 2, 6, 0, tzinfo=ET)
+
+
+def newyear_until(now: datetime) -> int | None:
+    """The New Year's 2027 film on the front page (templates/_newyear.html): up through New Year's Day, down at
+    6 AM ET Jan 2. The cutoff in ms goes on the page too, so an older copy hides the band by itself."""
+    return int(NEWYEAR_UNTIL.timestamp() * 1000) if now < NEWYEAR_UNTIL else None
 
 
 def weave_billing(now: datetime, path: Path | None = None) -> dict[str, Any] | None:

@@ -1,0 +1,23 @@
+{#- The New Year's film (Matthew, Dec 31 2026: run it on the Bricks). A slim band under the scores, self-contained.
+    hub.newyear_until() takes it down; the script hides a page built before that. To pull it early, delete the
+    include in hub.html. The film's own end card carries the AI label and so does the line here. -#}
+<style>
+  .ny { background: #1a1230; color: #f6ecf6; border-bottom: 3px solid #ff4fa8; }
+  .ny-in { display: grid; grid-template-columns: 340px minmax(0, 1fr); gap: 28px; align-items: center; padding-top: 18px; padding-bottom: 18px; }
+  .ny video { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; background: #000; border-radius: 3px; }
+  .ny .lab { color: #7fe3f5; }
+  .ny h2 { margin: 8px 0; font: 900 clamp(34px, 4.4vw, 56px)/.92 var(--cond); text-transform: uppercase; text-wrap: balance; }
+  .ny p { margin: 0; max-width: 56ch; font: 17px/1.45 var(--serif); }
+  .ny small { display: block; margin-top: 10px; font-size: 13px; color: #c3b4d6; }
+  @media (max-width: 760px) { .ny-in { grid-template-columns: 1fr; gap: 12px; padding-top: 14px; } }
+</style>
+<section class="ny" id="newyear" data-until="{{ newyear }}" aria-labelledby="h-ny"><div class="in ny-in">
+  <video controls playsinline preload="none" poster="static/newyear/poster.webp" width="960" height="720" aria-label="Happy New Year 2027, a 38-second film from the Hardwood Bricks gang"><source src="static/newyear/happy-new-year-2027.mp4" type="video/mp4"></video>
+  <div>
+    <span class="lab">From all of us</span>
+    <h2 id="h-ny">Happy New Year, you mid beauties</h2>
+    <p>It snowed on Ocean Drive, so the whole gang put on the good sequins and trimmed a tree.</p>
+    <small>38 seconds, with sound. AI-generated film: AI characters, likeness and voices.</small>
+  </div>
+</div></section>
+<script>(function(){var n=document.getElementById('newyear');if(n&&Date.now()>+n.dataset.until)n.remove();})();</script>

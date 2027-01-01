@@ -78,6 +78,7 @@
 <main data-nojump class="fp">
   <h1 style="position:absolute;left:-9999px">Hardwood Bricks: mid-major men's basketball, every game, in {{ n_conf }} conferences: {{ names }}</h1>
 
+  {% if newyear %}{% include "_newyear.html" %}{% endif %}
   {% if weave %}<div class="in">
   {#- MIDnight Weave top billing: leads the page until 11:59 AM ET the day after the show (the script hides it once that passes). -#}
   <section class="weave" id="weave" data-until="{{ weave.until_ms }}" aria-labelledby="h-weave">

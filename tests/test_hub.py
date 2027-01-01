@@ -169,6 +169,14 @@ def test_margin_reads_the_headline_score():
     assert hub._margin("Weekly preview") == 0
 
 
+def test_newyear_film_comes_down_jan_2():
+    from datetime import datetime
+    at = datetime.fromisoformat
+    assert hub.newyear_until(at("2026-12-31T20:30:00-05:00")) == int(at("2027-01-02T06:00:00-05:00").timestamp() * 1000)
+    assert hub.newyear_until(at("2027-01-01T23:59:00-05:00"))
+    assert hub.newyear_until(at("2027-01-02T06:00:00-05:00")) is None
+
+
 def test_weave_leads_until_noon_the_next_day(tmp_path):
     from datetime import datetime, timezone
     f = tmp_path / "weave.json"
