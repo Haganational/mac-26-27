@@ -111,3 +111,4 @@ Rudy Salinas grew up in San Antonio's North Side, worked fifteen years as a phar
 - 2026-12-27: Social preview posted: https://hardwoodbricks.com/southland/games/401909749.html <!-- post:401909749:preview -->
 - 2026-12-29: L 61-91 at Arizona Wildcats. Barometer 30 (testy). <!-- g:401909749 -->
 - 2026-12-29: Social recap posted (L 61-91 vs Arizona Wildcats): https://hardwoodbricks.com/southland/games/401909749.html <!-- post:401909749:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/southland/games/401924959.html <!-- post:401924959:preview -->

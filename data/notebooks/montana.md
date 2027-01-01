@@ -71,7 +71,7 @@ Wren Halvorsen grew up fishing the Clark Fork with her father and spent fifteen 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -109,3 +109,4 @@ Wren Halvorsen grew up fishing the Clark Fork with her father and spent fifteen 
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/bigsky/games/401913428.html <!-- post:401913428:preview -->
 - 2026-12-31: W 80-71 vs Northern Colorado. Barometer 57 (steady). <!-- g:401913428 -->
 - 2027-01-01: Social recap posted (W 80-71 vs Northern Colorado): https://hardwoodbricks.com/bigsky/games/401913428.html <!-- post:401913428:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/bigsky/games/401913434.html <!-- post:401913434:preview -->

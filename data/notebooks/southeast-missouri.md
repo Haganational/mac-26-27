@@ -69,7 +69,7 @@ Bonnie Kasten edits The Cape Girardeau Chronicle and checks the Mississippi Rive
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -113,3 +113,4 @@ Bonnie Kasten edits The Cape Girardeau Chronicle and checks the Mississippi Rive
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/ovc/games/401911547.html <!-- post:401911547:preview -->
 - 2026-12-31: W 88-64 at Eastern Illinois. Barometer 70 (buoyant). <!-- g:401911547 -->
 - 2027-01-01: Social recap posted (W 88-64 vs Eastern Illinois): https://hardwoodbricks.com/ovc/games/401911547.html <!-- post:401911547:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/ovc/games/401911699.html <!-- post:401911699:preview -->

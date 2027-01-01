@@ -70,7 +70,7 @@ Opal Caudill edits The Morehead Ledger from a desk that faces the hills she grew
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -116,3 +116,4 @@ Opal Caudill edits The Morehead Ledger from a desk that faces the hills she grew
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/ovc/games/401911577.html <!-- post:401911577:preview -->
 - 2026-12-31: L 67-84 at UT Martin. Barometer 50 (steady). <!-- g:401911577 -->
 - 2026-12-31: Social recap posted (L 67-84 vs UT Martin): https://hardwoodbricks.com/ovc/games/401911577.html <!-- post:401911577:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/ovc/games/401920971.html <!-- post:401920971:preview -->

@@ -68,7 +68,7 @@ Andre Whitlow edits The Edwardsville Observer and covers the Cougars with a lapt
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -110,3 +110,4 @@ Andre Whitlow edits The Edwardsville Observer and covers the Cougars with a lapt
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/ovc/games/401911563.html <!-- post:401911563:preview -->
 - 2026-12-31: W 74-62 vs Lindenwood. Barometer 57 (steady). <!-- g:401911563 -->
 - 2026-12-31: Social recap posted (W 74-62 vs Lindenwood): https://hardwoodbricks.com/ovc/games/401911563.html <!-- post:401911563:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/ovc/games/401911689.html <!-- post:401911689:preview -->

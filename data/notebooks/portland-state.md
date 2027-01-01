@@ -72,7 +72,7 @@ Juniper Tran rode the streetcar to every Vikings home game as a student and neve
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -115,3 +115,4 @@ Juniper Tran rode the streetcar to every Vikings home game as a student and neve
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/bigsky/games/401913429.html <!-- post:401913429:preview -->
 - 2026-12-31: L 74-79 at Montana State. Barometer 56 (steady). <!-- g:401913429 -->
 - 2027-01-01: Social recap posted (L 74-79 vs Montana State): https://hardwoodbricks.com/bigsky/games/401913429.html <!-- post:401913429:recap -->
+- 2027-01-01: Social preview posted: https://hardwoodbricks.com/bigsky/games/401913434.html <!-- post:401913434:preview -->
