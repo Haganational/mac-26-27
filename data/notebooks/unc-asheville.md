@@ -70,7 +70,7 @@ Fern Whitaker edits The Asheville Dispatch and reviews Bulldogs basketball like 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -115,3 +115,4 @@ Fern Whitaker edits The Asheville Dispatch and reviews Bulldogs basketball like 
 - 2026-12-31: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401924034.html <!-- post:401924034:preview -->
 - 2027-01-01: L 68-76 at USC Upstate. Barometer 40 (testy). <!-- g:401924034 -->
 - 2027-01-01: Social recap posted (L 68-76 vs USC Upstate): https://hardwoodbricks.com/bigsouth/games/401924034.html <!-- post:401924034:recap -->
+- 2027-01-02: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401924038.html <!-- post:401924038:preview -->

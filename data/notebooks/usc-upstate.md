@@ -70,7 +70,7 @@ Darius Lyles edits The Spartanburg Observer and calls Spartanburg the Hub City a
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -113,3 +113,4 @@ Darius Lyles edits The Spartanburg Observer and calls Spartanburg the Hub City a
 - 2026-12-31: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401924034.html <!-- post:401924034:preview -->
 - 2027-01-01: W 76-68 vs UNC Asheville. Barometer 46 (steady). <!-- g:401924034 -->
 - 2027-01-01: Social recap posted (W 76-68 vs UNC Asheville): https://hardwoodbricks.com/bigsouth/games/401924034.html <!-- post:401924034:recap -->
+- 2027-01-02: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401924036.html <!-- post:401924036:preview -->
