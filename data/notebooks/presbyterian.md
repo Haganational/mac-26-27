@@ -67,7 +67,7 @@ Calvin Rhodes edits The Clinton Beacon and believes, with his whole chest, that 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -113,3 +113,4 @@ Calvin Rhodes edits The Clinton Beacon and believes, with his whole chest, that 
 - 2026-12-31: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401924033.html <!-- post:401924033:preview -->
 - 2027-01-01: L 69-77 at Radford. Barometer 51 (steady). <!-- g:401924033 -->
 - 2027-01-02: Social recap posted (L 69-77 vs Radford): https://hardwoodbricks.com/bigsouth/games/401924033.html <!-- post:401924033:recap -->
+- 2027-01-02: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401924037.html <!-- post:401924037:preview -->

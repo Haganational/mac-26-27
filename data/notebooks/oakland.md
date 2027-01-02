@@ -67,7 +67,7 @@ Brenda Whitfield grew up in Pontiac and spent thirty years as a school cafeteria
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -107,3 +107,4 @@ Brenda Whitfield grew up in Pontiac and spent thirty years as a school cafeteria
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/horizon/games/401919214.html <!-- post:401919214:preview -->
 - 2026-12-31: W 72-57 vs Green Bay. Barometer 35 (testy). <!-- g:401919214 -->
 - 2026-12-31: Social recap posted (W 72-57 vs Green Bay): https://hardwoodbricks.com/horizon/games/401919214.html <!-- post:401919214:recap -->
+- 2027-01-02: Social preview posted: https://hardwoodbricks.com/horizon/games/401919221.html <!-- post:401919221:preview -->
