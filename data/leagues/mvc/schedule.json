@@ -6017,21 +6017,21 @@
     "key": "belmont",
     "name": "Belmont Bruins",
     "abbr": "BEL",
-    "score": 31,
-    "winner": null
+    "score": 78,
+    "winner": true
    },
    "away": {
     "espn_id": "82",
     "key": "uic",
     "name": "UIC Flames",
     "abbr": "UIC",
-    "score": 32,
-    "winner": null
+    "score": 66,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401922528",
@@ -9914,5 +9914,5 @@
    "detail": ""
   }
  ],
- "live_at": "2027-01-01T23:01:41+00:00"
+ "live_at": "2027-01-02T00:18:19+00:00"
 }

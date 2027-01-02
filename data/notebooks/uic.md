@@ -27,9 +27,9 @@ Enzo Moretti grew up on Taylor Street in Chicago's Little Italy, a few blocks fr
 
 ## Barometer
 
-**55 of 100, steady.** Record 10-5 (2-1 in conference), streak L1, last five WWLWL.
+**48 of 100, steady.** Record 10-6 (2-2 in conference), streak L2, last five WLWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Enzo editorializes: 63% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Enzo editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Enzo Moretti grew up on Taylor Street in Chicago's Little Italy, a few blocks fr
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -111,3 +111,5 @@ Enzo Moretti grew up on Taylor Street in Chicago's Little Italy, a few blocks fr
 - 2026-12-30: L 64-102 at Murray State. Barometer 55 (steady). <!-- g:401922523 -->
 - 2026-12-30: Social recap posted (L 64-102 vs Murray State): https://hardwoodbricks.com/mvc/games/401922523.html <!-- post:401922523:recap -->
 - 2026-12-31: Social preview posted: https://hardwoodbricks.com/mvc/games/401922527.html <!-- post:401922527:preview -->
+- 2027-01-01: L 66-78 at Belmont. Barometer 48 (steady). <!-- g:401922527 -->
+- 2027-01-02: Social recap posted (L 66-78 vs Belmont): https://hardwoodbricks.com/mvc/games/401922527.html <!-- post:401922527:recap -->

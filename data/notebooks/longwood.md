@@ -27,9 +27,9 @@ Hattie Farmer taught fourth grade in Prince Edward County for most of her life a
 
 ## Barometer
 
-**55 of 100, steady.** Record 9-7 (0-0 in conference), streak W1, last five LLWLW.
+**49 of 100, steady.** Record 9-8 (0-1 in conference), streak L1, last five LWLWL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Hattie editorializes: 63% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Hattie editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -68,7 +68,7 @@ Hattie Farmer taught fourth grade in Prince Edward County for most of her life a
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -111,3 +111,5 @@ Hattie Farmer taught fourth grade in Prince Edward County for most of her life a
 - 2026-12-28: W 109-49 vs Lynchburg Hornets. Barometer 55 (steady). <!-- g:401922053 -->
 - 2026-12-29: Social recap posted (W 109-49 vs Lynchburg Hornets): https://hardwoodbricks.com/bigsouth/games/401922053.html <!-- post:401922053:recap -->
 - 2026-12-31: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401924031.html <!-- post:401924031:preview -->
+- 2027-01-01: L 71-75 vs Charleston Southern. Barometer 49 (steady). <!-- g:401924031 -->
+- 2027-01-02: Social recap posted (L 71-75 vs Charleston Southern): https://hardwoodbricks.com/bigsouth/games/401924031.html <!-- post:401924031:recap -->
