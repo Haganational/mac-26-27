@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T18:50:59+00:00",
+ "fetched_at": "2027-01-02T18:46:58+00:00",
  "season": 2027,
  "games": [
   {
@@ -5229,7 +5229,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/morgan-state-bears-mens-basketball-tickets-hill-field-house-1-2-2027--sports-ncaa-basketball/production/7852735?wsUser=717",
-    "low": 41.0,
+    "low": 70.0,
     "since": "2026-12-17T23:35:43Z"
    },
    "venue": "Hill Field House",
@@ -5293,7 +5293,7 @@
   },
   {
    "game_id": "401925636",
-   "date": "2027-01-02T22:00Z",
+   "date": "2027-01-02T21:30Z",
    "name": "Delaware State Hornets at Coppin State Eagles",
    "short_name": "DSU @ COPP",
    "season_type": "reg",
@@ -6674,7 +6674,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/morgan-state-bears-mens-basketball-tickets-hill-field-house-2-13-2027--sports-ncaa-basketball/production/7852753?wsUser=717",
-    "low": 61.0,
+    "low": 48.0,
     "since": "2026-11-18T23:22:09Z"
    },
    "venue": "Hill Field House",
@@ -7086,45 +7086,6 @@
    "detail": ""
   },
   {
-   "game_id": "401928857",
-   "date": "2027-02-27T05:00Z",
-   "name": "Morgan State Bears at Howard Bison",
-   "short_name": "MORG @ HOW",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": true,
-   "broadcasts": [],
-   "tickets": {
-    "url": "https://www.vividseats.com/howard-university-bison-mens-basketball-tickets-burr-gymnasium-2-27-2027--sports-ncaa-basketball/production/7849136?wsUser=717",
-    "low": 73.0,
-    "since": "2026-11-18T23:22:09Z"
-   },
-   "venue": "Burr Gymnasium",
-   "venue_city": "Washington",
-   "venue_state": "DC",
-   "home": {
-    "espn_id": "47",
-    "key": "howard",
-    "name": "Howard Bison",
-    "abbr": "HOW",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2415",
-    "key": "morgan-state",
-    "name": "Morgan State Bears",
-    "abbr": "MORG",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
    "game_id": "401925854",
    "date": "2027-02-27T05:00Z",
    "name": "Maryland Eastern Shore Hawks at South Carolina State Bulldogs",
@@ -7233,6 +7194,51 @@
     "key": "delaware-state",
     "name": "Delaware State Hornets",
     "abbr": "DSU",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "live": false,
+   "detail": ""
+  },
+  {
+   "game_id": "401928857",
+   "date": "2027-02-27T23:00Z",
+   "name": "Morgan State Bears at Howard Bison",
+   "short_name": "MORG @ HOW",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "ESPNU",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
+   "tickets": {
+    "url": "https://www.vividseats.com/howard-university-bison-mens-basketball-tickets-burr-gymnasium-2-27-2027--sports-ncaa-basketball/production/7849136?wsUser=717",
+    "low": 73.0,
+    "since": "2026-11-18T23:22:09Z"
+   },
+   "venue": "Burr Gymnasium",
+   "venue_city": "Washington",
+   "venue_state": "DC",
+   "home": {
+    "espn_id": "47",
+    "key": "howard",
+    "name": "Howard Bison",
+    "abbr": "HOW",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2415",
+    "key": "morgan-state",
+    "name": "Morgan State Bears",
+    "abbr": "MORG",
     "score": null,
     "winner": null
    },

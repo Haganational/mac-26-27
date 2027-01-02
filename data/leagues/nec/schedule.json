@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T18:49:36+00:00",
+ "fetched_at": "2027-01-02T18:45:20+00:00",
  "season": 2027,
  "games": [
   {
@@ -5623,10 +5623,51 @@
     "score": null,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "0:00 - 1st"
+  },
+  {
+   "game_id": "401919793",
+   "date": "2027-01-02T18:00Z",
+   "name": "Le Moyne Dolphins at Long Island University Sharks",
+   "short_name": "LEM @ LIU",
+   "season_type": "reg",
+   "neutral_site": false,
+   "conference_game": true,
+   "time_tba": false,
+   "broadcasts": [
+    {
+     "name": "NEC Front Row",
+     "kind": "TV",
+     "market": "Home"
+    }
+   ],
+   "tickets": null,
+   "venue": "Brooklyn Athletic Center",
+   "venue_city": "Brooklyn",
+   "venue_state": "NY",
+   "home": {
+    "espn_id": "112358",
+    "key": "liu",
+    "name": "Long Island University Sharks",
+    "abbr": "LIU",
+    "score": null,
+    "winner": null
+   },
+   "away": {
+    "espn_id": "2330",
+    "key": "le-moyne",
+    "name": "Le Moyne Dolphins",
+    "abbr": "LEM",
+    "score": null,
+    "winner": null
+   },
+   "status": "STATUS_IN_PROGRESS",
+   "completed": false,
+   "live": true,
+   "detail": "3:39 - 1st"
   },
   {
    "game_id": "401919596",
@@ -5698,47 +5739,6 @@
     "key": "wagner",
     "name": "Wagner Seahawks",
     "abbr": "WAG",
-    "score": null,
-    "winner": null
-   },
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
-   "live": false,
-   "detail": ""
-  },
-  {
-   "game_id": "401919793",
-   "date": "2027-01-02T19:00Z",
-   "name": "Le Moyne Dolphins at Long Island University Sharks",
-   "short_name": "LEM @ LIU",
-   "season_type": "reg",
-   "neutral_site": false,
-   "conference_game": true,
-   "time_tba": false,
-   "broadcasts": [
-    {
-     "name": "NEC Front Row",
-     "kind": "TV",
-     "market": "Home"
-    }
-   ],
-   "tickets": null,
-   "venue": "Brooklyn Athletic Center",
-   "venue_city": "Brooklyn",
-   "venue_state": "NY",
-   "home": {
-    "espn_id": "112358",
-    "key": "liu",
-    "name": "Long Island University Sharks",
-    "abbr": "LIU",
-    "score": null,
-    "winner": null
-   },
-   "away": {
-    "espn_id": "2330",
-    "key": "le-moyne",
-    "name": "Le Moyne Dolphins",
-    "abbr": "LEM",
     "score": null,
     "winner": null
    },

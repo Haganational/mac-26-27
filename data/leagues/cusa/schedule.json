@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T18:35:11+00:00",
+ "fetched_at": "2027-01-02T18:29:17+00:00",
  "season": 2027,
  "games": [
   {
@@ -5867,7 +5867,7 @@
    "time_tba": false,
    "broadcasts": [
     {
-     "name": "ESPNU",
+     "name": "ESPNEWS",
      "kind": "TV",
      "market": "National"
     }
@@ -6486,7 +6486,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/liberty-flames-mens-basketball-tickets-liberty-arena-1-16-2027--sports-ncaa-basketball/production/7289995?wsUser=717",
-    "low": 81.0,
+    "low": 85.0,
     "since": "2026-11-18T23:13:59Z"
    },
    "venue": "Liberty Arena (VA)",
@@ -7203,7 +7203,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/liberty-flames-mens-basketball-tickets-liberty-arena-1-28-2027--sports-ncaa-basketball/production/7290001?wsUser=717",
-    "low": 55.0,
+    "low": 54.0,
     "since": "2026-11-18T23:13:59Z"
    },
    "venue": "Liberty Arena (VA)",
@@ -7452,7 +7452,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/delaware-blue-hens-mens-basketball-tickets-bob-carpenter-center-at-university-of-delaware-2-4-2027--sports-ncaa-basketball/production/7297611?wsUser=717",
     "low": 21.0,
@@ -7491,7 +7497,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/liberty-flames-mens-basketball-tickets-liberty-arena-2-4-2027--sports-ncaa-basketball/production/7290011?wsUser=717",
     "low": 45.0,
@@ -7569,7 +7581,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/new-mexico-state-aggies-mens-basketball-tickets-pan-american-center-2-4-2027--sports-ncaa-basketball/production/7290324?wsUser=717",
     "low": 32.0,
@@ -7608,7 +7626,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPNU",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Pete Mathews Coliseum",
    "venue_city": "Jacksonville",
@@ -7643,7 +7667,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Bernard G. Johnson Coliseum",
    "venue_city": "Huntsville",
@@ -7678,7 +7708,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/new-mexico-state-aggies-mens-basketball-tickets-pan-american-center-2-6-2027--sports-ncaa-basketball/production/7290326?wsUser=717",
     "low": 32.0,
@@ -7717,7 +7753,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/liberty-flames-mens-basketball-tickets-liberty-arena-2-6-2027--sports-ncaa-basketball/production/7290013?wsUser=717",
     "low": 84.0,
@@ -7756,7 +7798,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/delaware-blue-hens-mens-basketball-tickets-bob-carpenter-center-at-university-of-delaware-2-6-2027--sports-ncaa-basketball/production/7651888?wsUser=717",
     "low": 41.0,
@@ -7795,7 +7843,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Pete Mathews Coliseum",
    "venue_city": "Jacksonville",
@@ -7830,7 +7884,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/kennesaw-state-owls-mens-basketball-tickets-ksu-convocation-center-2-11-2027--sports-ncaa-basketball/production/7290228?wsUser=717",
     "low": 15.0,
@@ -7869,7 +7929,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/middle-tennessee-state-blue-raiders-mens-basketball-tickets-murphy-center-2-11-2027--sports-ncaa-basketball/production/7289976?wsUser=717",
     "low": 25.0,
@@ -7947,7 +8013,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/kennesaw-state-owls-mens-basketball-tickets-ksu-convocation-center-2-13-2027--sports-ncaa-basketball/production/7290230?wsUser=717",
     "low": 15.0,
@@ -7986,7 +8058,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/missouri-state-bears-mens-basketball-tickets-great-southern-bank-arena-2-13-2027--sports-ncaa-basketball/production/7290310?wsUser=717",
     "low": 125.0,
@@ -8064,7 +8142,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/jacksonville-state-gamecocks-mens-basketball-tickets-pete-mathews-coliseum-2-13-2027--sports-ncaa-basketball/production/7290278?wsUser=717",
     "low": 28.0,
@@ -8103,7 +8187,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/western-kentucky-hilltoppers-mens-basketball-tickets-diddle-arena-2-13-2027--sports-ncaa-basketball/production/7290344?wsUser=717",
     "low": 12.0,
@@ -8142,7 +8232,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/delaware-blue-hens-mens-basketball-tickets-bob-carpenter-center-at-university-of-delaware-2-18-2027--sports-ncaa-basketball/production/7323342?wsUser=717",
     "low": 21.0,
@@ -8181,7 +8277,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/florida-international-panthers-mens-basketball-tickets-ocean-bank-convocation-center-2-18-2027--sports-ncaa-basketball/production/7290242?wsUser=717",
     "low": 11.0,
@@ -8220,7 +8322,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/missouri-state-bears-mens-basketball-tickets-great-southern-bank-arena-2-18-2027--sports-ncaa-basketball/production/7290312?wsUser=717",
     "low": 37.0,
@@ -8298,7 +8406,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/florida-international-panthers-mens-basketball-tickets-ocean-bank-convocation-center-2-20-2027--sports-ncaa-basketball/production/7290244?wsUser=717",
     "low": 19.0,
@@ -8337,7 +8451,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPNU",
+     "kind": "TV",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/sam-houston-state-bearkats-mens-basketball-tickets-bernard-g-johnson-coliseum-2-20-2027--sports-ncaa-basketball/production/7290366?wsUser=717",
     "low": 31.0,
@@ -8376,7 +8496,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/missouri-state-bears-mens-basketball-tickets-great-southern-bank-arena-2-20-2027--sports-ncaa-basketball/production/7915096?wsUser=717",
     "low": 37.0,
@@ -8415,7 +8541,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/kennesaw-state-owls-mens-basketball-tickets-ksu-convocation-center-2-20-2027--sports-ncaa-basketball/production/7297619?wsUser=717",
     "low": 45.0,
@@ -8454,7 +8586,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/liberty-flames-mens-basketball-tickets-liberty-arena-2-20-2027--sports-ncaa-basketball/production/7290177?wsUser=717",
     "low": 53.0,
@@ -8493,7 +8631,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/jacksonville-state-gamecocks-mens-basketball-tickets-pete-mathews-coliseum-2-25-2027--sports-ncaa-basketball/production/7290281?wsUser=717",
     "low": 29.0,
@@ -8532,7 +8676,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/kennesaw-state-owls-mens-basketball-tickets-ksu-convocation-center---vystar-arena-2-25-2027--sports-ncaa-basketball/production/7575044?wsUser=717",
     "low": 15.0,
@@ -8571,7 +8721,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Bernard G. Johnson Coliseum",
    "venue_city": "Huntsville",
@@ -8606,7 +8762,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/new-mexico-state-aggies-mens-basketball-tickets-pan-american-center-2-25-2027--sports-ncaa-basketball/production/7290328?wsUser=717",
     "low": 32.0,
@@ -8645,7 +8807,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/kennesaw-state-owls-mens-basketball-tickets-ksu-convocation-center-2-27-2027--sports-ncaa-basketball/production/7290232?wsUser=717",
     "low": 15.0,
@@ -8723,7 +8891,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "Pan American Center",
    "venue_city": "Las Cruces",
@@ -8797,7 +8971,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/jacksonville-state-gamecocks-mens-basketball-tickets-pete-mathews-coliseum-2-27-2027--sports-ncaa-basketball/production/7290283?wsUser=717",
     "low": 29.0,

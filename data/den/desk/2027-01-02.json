@@ -55,7 +55,7 @@
     "short": "Coppin State",
     "side": "home",
     "team_id": "2154",
-    "tip": "2027-01-02T22:00Z",
+    "tip": "2027-01-02T21:30Z",
     "why": "Our ratings 71%, pregame win chance 54%.",
     "worth": 46
    }
@@ -280,6 +280,30 @@
    "worth": 63
   },
   {
+   "abbr": "LIU",
+   "game_id": "401919793",
+   "key": "liu",
+   "kind": "homer",
+   "short": "LIU",
+   "side": "home",
+   "team_id": "112358",
+   "tip": "2027-01-02T19:00Z",
+   "why": "Homer pick.",
+   "worth": 45
+  },
+  {
+   "abbr": "LEM",
+   "game_id": "401919793",
+   "key": "le-moyne",
+   "kind": "homer",
+   "short": "Le Moyne",
+   "side": "away",
+   "team_id": "2330",
+   "tip": "2027-01-02T19:00Z",
+   "why": "Homer pick.",
+   "worth": 55
+  },
+  {
    "abbr": "NHVN",
    "game_id": "401919835",
    "key": "new-haven",
@@ -493,7 +517,7 @@
    "team_id": "2199",
    "tip": "2027-01-02T19:00Z",
    "why": "Homer pick.",
-   "worth": 75
+   "worth": 76
   },
   {
    "abbr": "AKR",
@@ -529,7 +553,7 @@
    "team_id": "189",
    "tip": "2027-01-02T19:00Z",
    "why": "Homer pick.",
-   "worth": 49
+   "worth": 50
   },
   {
    "abbr": "OHIO",
@@ -541,7 +565,7 @@
    "team_id": "195",
    "tip": "2027-01-02T19:00Z",
    "why": "Homer pick.",
-   "worth": 51
+   "worth": 50
   },
   {
    "abbr": "UNCG",
@@ -577,7 +601,7 @@
    "team_id": "256",
    "tip": "2027-01-02T19:00Z",
    "why": "Homer pick.",
-   "worth": 19
+   "worth": 20
   },
   {
    "abbr": "TROY",
@@ -589,7 +613,7 @@
    "team_id": "2653",
    "tip": "2027-01-02T19:00Z",
    "why": "Homer pick.",
-   "worth": 81
+   "worth": 80
   },
   {
    "abbr": "ODU",
@@ -710,30 +734,6 @@
    "tip": "2027-01-02T19:00Z",
    "why": "Homer pick.",
    "worth": 49
-  },
-  {
-   "abbr": "LIU",
-   "game_id": "401919793",
-   "key": "liu",
-   "kind": "homer",
-   "short": "LIU",
-   "side": "home",
-   "team_id": "112358",
-   "tip": "2027-01-02T19:00Z",
-   "why": "Homer pick.",
-   "worth": 45
-  },
-  {
-   "abbr": "LEM",
-   "game_id": "401919793",
-   "key": "le-moyne",
-   "kind": "homer",
-   "short": "Le Moyne",
-   "side": "away",
-   "team_id": "2330",
-   "tip": "2027-01-02T19:00Z",
-   "why": "Homer pick.",
-   "worth": 55
   },
   {
    "abbr": "STO",
@@ -973,7 +973,7 @@
    "team_id": "2166",
    "tip": "2027-01-02T19:30Z",
    "why": "Homer pick.",
-   "worth": 33
+   "worth": 35
   },
   {
    "abbr": "DAY",
@@ -985,7 +985,7 @@
    "team_id": "2168",
    "tip": "2027-01-02T19:30Z",
    "why": "Homer pick.",
-   "worth": 67
+   "worth": 65
   },
   {
    "abbr": "CMU",
@@ -1009,7 +1009,7 @@
    "team_id": "2649",
    "tip": "2027-01-02T20:00Z",
    "why": "Homer pick.",
-   "worth": 37
+   "worth": 36
   },
   {
    "abbr": "GASO",
@@ -1058,30 +1058,6 @@
    "tip": "2027-01-02T20:00Z",
    "why": "Homer pick.",
    "worth": 66
-  },
-  {
-   "abbr": "ALST",
-   "game_id": "401925668",
-   "key": "alabama-state",
-   "kind": "homer",
-   "short": "Alabama State",
-   "side": "home",
-   "team_id": "2011",
-   "tip": "2027-01-02T20:00Z",
-   "why": "Homer pick.",
-   "worth": 42
-  },
-  {
-   "abbr": "MVSU",
-   "game_id": "401925668",
-   "key": "mvsu",
-   "kind": "homer",
-   "short": "Mississippi Valley State",
-   "side": "away",
-   "team_id": "2400",
-   "tip": "2027-01-02T20:00Z",
-   "why": "Homer pick.",
-   "worth": 58
   },
   {
    "abbr": "SHSU",
@@ -1237,7 +1213,7 @@
    "team_id": "2803",
    "tip": "2027-01-02T21:00Z",
    "why": "Homer pick.",
-   "worth": 22
+   "worth": 21
   },
   {
    "abbr": "ME",
@@ -1249,7 +1225,7 @@
    "team_id": "311",
    "tip": "2027-01-02T21:00Z",
    "why": "Homer pick.",
-   "worth": 78
+   "worth": 79
   },
   {
    "abbr": "MONT",
@@ -1346,6 +1322,30 @@
    "tip": "2027-01-02T21:00Z",
    "why": "Homer pick.",
    "worth": 34
+  },
+  {
+   "abbr": "ALST",
+   "game_id": "401925668",
+   "key": "alabama-state",
+   "kind": "homer",
+   "short": "Alabama State",
+   "side": "home",
+   "team_id": "2011",
+   "tip": "2027-01-02T21:00Z",
+   "why": "Homer pick.",
+   "worth": 42
+  },
+  {
+   "abbr": "MVSU",
+   "game_id": "401925668",
+   "key": "mvsu",
+   "kind": "homer",
+   "short": "Mississippi Valley State",
+   "side": "away",
+   "team_id": "2400",
+   "tip": "2027-01-02T21:00Z",
+   "why": "Homer pick.",
+   "worth": 58
   },
   {
    "abbr": "MORG",
@@ -1549,7 +1549,7 @@
    "team_id": "2277",
    "tip": "2027-01-02T21:30Z",
    "why": "Homer pick.",
-   "worth": 24
+   "worth": 23
   },
   {
    "abbr": "UIW",
@@ -1561,7 +1561,7 @@
    "team_id": "2916",
    "tip": "2027-01-02T21:30Z",
    "why": "Homer pick.",
-   "worth": 76
+   "worth": 77
   },
   {
    "abbr": "NWST",
@@ -1586,6 +1586,30 @@
    "tip": "2027-01-02T21:30Z",
    "why": "Homer pick.",
    "worth": 80
+  },
+  {
+   "abbr": "COPP",
+   "game_id": "401925636",
+   "key": "coppin-state",
+   "kind": "homer",
+   "short": "Coppin State",
+   "side": "home",
+   "team_id": "2154",
+   "tip": "2027-01-02T21:30Z",
+   "why": "Homer pick.",
+   "worth": 46
+  },
+  {
+   "abbr": "DSU",
+   "game_id": "401925636",
+   "key": "delaware-state",
+   "kind": "homer",
+   "short": "Delaware State",
+   "side": "away",
+   "team_id": "2169",
+   "tip": "2027-01-02T21:30Z",
+   "why": "Homer pick.",
+   "worth": 54
   },
   {
    "abbr": "HOW",
@@ -1645,7 +1669,7 @@
    "team_id": "55",
    "tip": "2027-01-02T22:00Z",
    "why": "Homer pick.",
-   "worth": 72
+   "worth": 71
   },
   {
    "abbr": "WKU",
@@ -1657,7 +1681,7 @@
    "team_id": "98",
    "tip": "2027-01-02T22:00Z",
    "why": "Homer pick.",
-   "worth": 28
+   "worth": 29
   },
   {
    "abbr": "SJSU",
@@ -1765,7 +1789,7 @@
    "team_id": "288",
    "tip": "2027-01-02T22:00Z",
    "why": "Homer pick.",
-   "worth": 36
+   "worth": 35
   },
   {
    "abbr": "UNA",
@@ -1850,30 +1874,6 @@
    "tip": "2027-01-02T22:00Z",
    "why": "Homer pick.",
    "worth": 87
-  },
-  {
-   "abbr": "COPP",
-   "game_id": "401925636",
-   "key": "coppin-state",
-   "kind": "homer",
-   "short": "Coppin State",
-   "side": "home",
-   "team_id": "2154",
-   "tip": "2027-01-02T22:00Z",
-   "why": "Homer pick.",
-   "worth": 46
-  },
-  {
-   "abbr": "DSU",
-   "game_id": "401925636",
-   "key": "delaware-state",
-   "kind": "homer",
-   "short": "Delaware State",
-   "side": "away",
-   "team_id": "2169",
-   "tip": "2027-01-02T22:00Z",
-   "why": "Homer pick.",
-   "worth": 54
   },
   {
    "abbr": "AAMU",
@@ -1993,7 +1993,7 @@
    "team_id": "2755",
    "tip": "2027-01-02T22:30Z",
    "why": "Homer pick.",
-   "worth": 40
+   "worth": 39
   },
   {
    "abbr": "LIB",
@@ -2053,7 +2053,7 @@
    "team_id": "2837",
    "tip": "2027-01-02T23:00Z",
    "why": "Homer pick.",
-   "worth": 30
+   "worth": 29
   },
   {
    "abbr": "NICH",
@@ -2173,7 +2173,7 @@
    "team_id": "2539",
    "tip": "2027-01-03T00:00Z",
    "why": "Homer pick.",
-   "worth": 21
+   "worth": 22
   },
   {
    "abbr": "DEN",
@@ -2185,7 +2185,7 @@
    "team_id": "2172",
    "tip": "2027-01-03T00:00Z",
    "why": "Homer pick.",
-   "worth": 79
+   "worth": 78
   },
   {
    "abbr": "ACU",
@@ -2209,7 +2209,7 @@
    "team_id": "294",
    "tip": "2027-01-03T00:00Z",
    "why": "Homer pick.",
-   "worth": 67
+   "worth": 66
   },
   {
    "abbr": "UCD",
@@ -2521,7 +2521,7 @@
    "team_id": "2351",
    "tip": "2027-01-03T03:00Z",
    "why": "Homer pick.",
-   "worth": 86
+   "worth": 87
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T18:32:59+00:00",
+ "fetched_at": "2027-01-02T18:26:29+00:00",
  "season": 2027,
  "games": [
   {
@@ -7709,7 +7709,7 @@
     "key": "campbell",
     "name": "Campbell Fighting Camels",
     "abbr": "CAM",
-    "score": 24,
+    "score": null,
     "winner": null
    },
    "away": {
@@ -7717,13 +7717,13 @@
     "key": "towson",
     "name": "Towson Tigers",
     "abbr": "TOW",
-    "score": 10,
+    "score": null,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "11:48 - 1st"
+   "detail": "16:38 - 2nd"
   },
   {
    "game_id": "401905218",
@@ -7883,7 +7883,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/charleston-cougars-mens-basketball-tickets-td-arena-1-2-2027--sports-ncaa-basketball/production/7604204?wsUser=717",
-    "low": 17.0,
+    "low": 18.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "TD Arena",
@@ -8594,7 +8594,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/towson-tigers-mens-basketball-tickets-secu-arena-1-14-2027--sports-ncaa-basketball/production/7707506?wsUser=717",
-    "low": 22.0,
+    "low": 21.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "SECU Arena",
@@ -9058,7 +9058,7 @@
    "broadcasts": [],
    "tickets": {
     "url": "https://www.vividseats.com/unc-wilmington-seahawks-mens-basketball-tickets-trask-coliseum-1-18-2027--sports-ncaa-basketball/production/7309062?wsUser=717",
-    "low": 13.0,
+    "low": 10.0,
     "since": "2026-11-18T23:13:01Z"
    },
    "venue": "Trask Coliseum",
@@ -12056,6 +12056,5 @@
    "live": false,
    "detail": ""
   }
- ],
- "live_at": "2027-01-02T17:26:54+00:00"
+ ]
 }

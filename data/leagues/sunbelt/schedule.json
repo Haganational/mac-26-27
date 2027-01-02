@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T18:29:01+00:00",
+ "fetched_at": "2027-01-02T18:22:37+00:00",
  "season": 2027,
  "games": [
   {
@@ -8219,7 +8219,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/appalachian-state-mountaineers-mens-basketball-tickets-george-m-holmes-convocation-center-1-2-2027--sports-ncaa-basketball/production/7396564?wsUser=717",
-    "low": 136.0,
+    "low": 56.0,
     "since": "2026-11-18T23:11:12Z"
    },
    "venue": "Holmes Convocation Center",
@@ -8241,10 +8241,10 @@
     "score": null,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "8:55 - 1st"
   },
   {
    "game_id": "401911965",
@@ -8264,7 +8264,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/coastal-carolina-chanticleers-mens-basketball-tickets-htc-center-1-2-2027--sports-ncaa-basketball/production/7398198?wsUser=717",
-    "low": 30.0,
+    "low": 20.0,
     "since": "2026-11-18T23:11:12Z"
    },
    "venue": "The HTC Center",
@@ -8286,10 +8286,10 @@
     "score": null,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "10:15 - 1st"
   },
   {
    "game_id": "401911967",
@@ -8309,7 +8309,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/georgia-state-panthers-mens-basketball-tickets-gsu-convocation-center-1-2-2027--sports-ncaa-basketball/production/7398202?wsUser=717",
-    "low": 14.0,
+    "low": 26.0,
     "since": "2026-11-18T23:11:12Z"
    },
    "venue": "GSU Convocation Center",
@@ -8331,10 +8331,10 @@
     "score": null,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:24 - 1st"
   },
   {
    "game_id": "401911968",
@@ -8489,7 +8489,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/marshall-thundering-herd-mens-basketball-tickets-cam-henderson-center-1-2-2027--sports-ncaa-basketball/production/7398206?wsUser=717",
-    "low": 16.0,
+    "low": 14.0,
     "since": "2026-11-18T23:11:12Z"
    },
    "venue": "Cam Henderson Center",
@@ -9160,7 +9160,7 @@
    ],
    "tickets": {
     "url": "https://www.vividseats.com/old-dominion-monarchs-mens-basketball-tickets-chartway-arena-1-13-2027--sports-ncaa-basketball/production/7398238?wsUser=717",
-    "low": 27.0,
+    "low": 24.0,
     "since": "2026-11-18T23:11:12Z"
    },
    "venue": "Chartway Arena",
@@ -10896,7 +10896,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/coastal-carolina-chanticleers-mens-basketball-tickets-htc-center-2-3-2027--sports-ncaa-basketball/production/7398312?wsUser=717",
     "low": 31.0,
@@ -10935,7 +10941,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/georgia-southern-eagles-mens-basketball-tickets-jack-and-ruth-ann-hill-convocation-center-2-3-2027--sports-ncaa-basketball/production/7398314?wsUser=717",
     "low": 41.0,
@@ -10974,7 +10986,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/old-dominion-monarchs-mens-basketball-tickets-chartway-arena-2-3-2027--sports-ncaa-basketball/production/7398316?wsUser=717",
     "low": 27.0,
@@ -11013,7 +11031,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/louisiana-monroe-warhawks-mens-basketball-tickets-fant-ewing-coliseum-2-3-2027--sports-ncaa-basketball/production/7398320?wsUser=717",
     "low": 27.0,
@@ -11052,7 +11076,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/south-alabama-jaguars-mens-basketball-tickets-the-mitchell-center-2-3-2027--sports-ncaa-basketball/production/7398322?wsUser=717",
     "low": 31.0,
@@ -11091,7 +11121,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/louisiana-ragin-cajuns-mens-basketball-tickets-cajundome-2-3-2027--sports-ncaa-basketball/production/7398318?wsUser=717",
     "low": 54.0,
@@ -11130,7 +11166,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/appalachian-state-mountaineers-mens-basketball-tickets-george-m-holmes-convocation-center-2-6-2027--sports-ncaa-basketball/production/7396580?wsUser=717",
     "low": 44.0,
@@ -11169,7 +11211,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/james-madison-dukes-mens-basketball-tickets-atlantic-union-bank-center-2-10-2027--sports-ncaa-basketball/production/7398324?wsUser=717",
     "low": 27.0,
@@ -11208,7 +11256,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/troy-trojans-mens-basketball-tickets-trojan-arena-2-10-2027--sports-ncaa-basketball/production/7398328?wsUser=717",
     "low": 19.0,
@@ -11247,7 +11301,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/arkansas-state-red-wolves-mens-basketball-tickets-first-national-bank-arena-2-10-2027--sports-ncaa-basketball/production/7398326?wsUser=717",
     "low": 15.0,
@@ -11286,7 +11346,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/marshall-thundering-herd-mens-basketball-tickets-cam-henderson-center-2-11-2027--sports-ncaa-basketball/production/7398330?wsUser=717",
     "low": 16.0,
@@ -11325,7 +11391,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/old-dominion-monarchs-mens-basketball-tickets-chartway-arena-2-11-2027--sports-ncaa-basketball/production/7398332?wsUser=717",
     "low": 37.0,
@@ -11364,7 +11436,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/southern-miss-golden-eagles-mens-basketball-tickets-reed-green-coliseum-2-11-2027--sports-ncaa-basketball/production/7398334?wsUser=717",
     "low": 83.0,
@@ -11403,7 +11481,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/appalachian-state-mountaineers-mens-basketball-tickets-george-m-holmes-convocation-center-2-13-2027--sports-ncaa-basketball/production/7396588?wsUser=717",
     "low": 35.0,
@@ -11442,7 +11526,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/georgia-state-panthers-mens-basketball-tickets-gsu-convocation-center-2-13-2027--sports-ncaa-basketball/production/7398340?wsUser=717",
     "low": 22.0,
@@ -11481,7 +11571,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/arkansas-state-red-wolves-mens-basketball-tickets-first-national-bank-arena-2-13-2027--sports-ncaa-basketball/production/7398342?wsUser=717",
     "low": 15.0,
@@ -11520,7 +11616,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/coastal-carolina-chanticleers-mens-basketball-tickets-htc-center-2-13-2027--sports-ncaa-basketball/production/7398336?wsUser=717",
     "low": 31.0,
@@ -11559,7 +11661,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/louisiana-tech-bulldogs-mens-basketball-tickets-thomas-assembly-center-2-13-2027--sports-ncaa-basketball/production/7398346?wsUser=717",
     "low": 12.0,
@@ -11598,7 +11706,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/louisiana-ragin-cajuns-mens-basketball-tickets-cajundome-2-13-2027--sports-ncaa-basketball/production/7398344?wsUser=717",
     "low": 51.0,
@@ -11637,7 +11751,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/marshall-thundering-herd-mens-basketball-tickets-cam-henderson-center-2-13-2027--sports-ncaa-basketball/production/7398338?wsUser=717",
     "low": 16.0,
@@ -11676,7 +11796,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/coastal-carolina-chanticleers-mens-basketball-tickets-htc-center-2-17-2027--sports-ncaa-basketball/production/7398348?wsUser=717",
     "low": 31.0,
@@ -11715,10 +11841,16 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/old-dominion-monarchs-mens-basketball-tickets-chartway-arena-2-17-2027--sports-ncaa-basketball/production/7398350?wsUser=717",
-    "low": 48.0,
+    "low": 46.0,
     "since": "2026-11-18T23:11:12Z"
    },
    "venue": "Chartway Arena",
@@ -11754,7 +11886,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/louisiana-monroe-warhawks-mens-basketball-tickets-fant-ewing-coliseum-2-17-2027--sports-ncaa-basketball/production/7398354?wsUser=717",
     "low": 27.0,
@@ -11793,7 +11931,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/louisiana-ragin-cajuns-mens-basketball-tickets-cajundome-2-17-2027--sports-ncaa-basketball/production/7398352?wsUser=717",
     "low": 44.0,
@@ -11832,7 +11976,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/appalachian-state-mountaineers-mens-basketball-tickets-george-m-holmes-convocation-center-2-18-2027--sports-ncaa-basketball/production/7396596?wsUser=717",
     "low": 136.0,
@@ -11871,7 +12021,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/south-alabama-jaguars-mens-basketball-tickets-the-mitchell-center-2-18-2027--sports-ncaa-basketball/production/7398356?wsUser=717",
     "low": 31.0,
@@ -11910,7 +12066,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/georgia-state-panthers-mens-basketball-tickets-gsu-convocation-center-2-20-2027--sports-ncaa-basketball/production/7398358?wsUser=717",
     "low": 22.0,
@@ -11949,7 +12111,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/georgia-southern-eagles-mens-basketball-tickets-jack-and-ruth-ann-hill-convocation-center-2-20-2027--sports-ncaa-basketball/production/7398364?wsUser=717",
     "low": 46.0,
@@ -11988,7 +12156,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": null,
    "venue": "b1Bank Fant Coliseum",
    "venue_city": "Monroe",
@@ -12023,7 +12197,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/south-alabama-jaguars-mens-basketball-tickets-the-mitchell-center-2-20-2027--sports-ncaa-basketball/production/7398368?wsUser=717",
     "low": 31.0,
@@ -12062,10 +12242,16 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/james-madison-dukes-mens-basketball-tickets-atlantic-union-bank-center-2-20-2027--sports-ncaa-basketball/production/7398360?wsUser=717",
-    "low": 32.0,
+    "low": 35.0,
     "since": "2026-11-18T23:11:12Z"
    },
    "venue": "Atlantic Union Bank Center",
@@ -12101,7 +12287,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/troy-trojans-mens-basketball-tickets-trojan-arena-2-20-2027--sports-ncaa-basketball/production/7398370?wsUser=717",
     "low": 20.0,
@@ -12140,10 +12332,16 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/old-dominion-monarchs-mens-basketball-tickets-chartway-arena-2-20-2027--sports-ncaa-basketball/production/7398362?wsUser=717",
-    "low": 54.0,
+    "low": 46.0,
     "since": "2026-11-18T23:11:12Z"
    },
    "venue": "Chartway Arena",
@@ -12179,7 +12377,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/georgia-state-panthers-mens-basketball-tickets-gsu-convocation-center-2-23-2027--sports-ncaa-basketball/production/7398376?wsUser=717",
     "low": 22.0,
@@ -12218,7 +12422,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/coastal-carolina-chanticleers-mens-basketball-tickets-htc-center-2-23-2027--sports-ncaa-basketball/production/7398372?wsUser=717",
     "low": 31.0,
@@ -12257,7 +12467,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/james-madison-dukes-mens-basketball-tickets-atlantic-union-bank-center-2-23-2027--sports-ncaa-basketball/production/7398374?wsUser=717",
     "low": 20.0,
@@ -12296,7 +12512,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/louisiana-tech-bulldogs-mens-basketball-tickets-thomas-assembly-center-2-24-2027--sports-ncaa-basketball/production/7398378?wsUser=717",
     "low": 12.0,
@@ -12335,7 +12557,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/south-alabama-jaguars-mens-basketball-tickets-the-mitchell-center-2-24-2027--sports-ncaa-basketball/production/7398382?wsUser=717",
     "low": 31.0,
@@ -12374,7 +12602,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/southern-miss-golden-eagles-mens-basketball-tickets-reed-green-coliseum-2-24-2027--sports-ncaa-basketball/production/7398380?wsUser=717",
     "low": 83.0,
@@ -12413,7 +12647,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/appalachian-state-mountaineers-mens-basketball-tickets-george-m-holmes-convocation-center-2-26-2027--sports-ncaa-basketball/production/7396600?wsUser=717",
     "low": 35.0,
@@ -12452,10 +12692,16 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/old-dominion-monarchs-mens-basketball-tickets-chartway-arena-2-26-2027--sports-ncaa-basketball/production/7398386?wsUser=717",
-    "low": 59.0,
+    "low": 46.0,
     "since": "2026-11-18T23:11:12Z"
    },
    "venue": "Chartway Arena",
@@ -12491,7 +12737,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/louisiana-monroe-warhawks-mens-basketball-tickets-fant-ewing-coliseum-2-26-2027--sports-ncaa-basketball/production/7398390?wsUser=717",
     "low": 27.0,
@@ -12530,7 +12782,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/georgia-southern-eagles-mens-basketball-tickets-jack-and-ruth-ann-hill-convocation-center-2-26-2027--sports-ncaa-basketball/production/7398384?wsUser=717",
     "low": 22.0,
@@ -12569,7 +12827,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/arkansas-state-red-wolves-mens-basketball-tickets-first-national-bank-arena-2-26-2027--sports-ncaa-basketball/production/7398392?wsUser=717",
     "low": 15.0,
@@ -12608,7 +12872,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/marshall-thundering-herd-mens-basketball-tickets-cam-henderson-center-2-26-2027--sports-ncaa-basketball/production/7398388?wsUser=717",
     "low": 16.0,
@@ -12647,7 +12917,13 @@
    "neutral_site": false,
    "conference_game": true,
    "time_tba": false,
-   "broadcasts": [],
+   "broadcasts": [
+    {
+     "name": "ESPN+",
+     "kind": "Streaming",
+     "market": "National"
+    }
+   ],
    "tickets": {
     "url": "https://www.vividseats.com/southern-miss-golden-eagles-mens-basketball-tickets-reed-green-coliseum-2-26-2027--sports-ncaa-basketball/production/7398394?wsUser=717",
     "low": 83.0,
