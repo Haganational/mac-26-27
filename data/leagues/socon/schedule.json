@@ -6186,7 +6186,7 @@
     "key": "the-citadel",
     "name": "The Citadel Bulldogs",
     "abbr": "CIT",
-    "score": null,
+    "score": 36,
     "winner": null
    },
    "away": {
@@ -6194,13 +6194,13 @@
     "key": "chattanooga",
     "name": "Chattanooga Mocs",
     "abbr": "UTC",
-    "score": null,
+    "score": 64,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "6:29 - 1st"
+   "detail": "8:52 - 2nd"
   },
   {
    "game_id": "401911843",
@@ -6231,7 +6231,7 @@
     "key": "western-carolina",
     "name": "Western Carolina Catamounts",
     "abbr": "WCU",
-    "score": null,
+    "score": 48,
     "winner": null
    },
    "away": {
@@ -6239,13 +6239,13 @@
     "key": "vmi",
     "name": "VMI Keydets",
     "abbr": "VMI",
-    "score": null,
+    "score": 49,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "7:59 - 1st"
+   "detail": "13:20 - 2nd"
   },
   {
    "game_id": "401911842",
@@ -6276,7 +6276,7 @@
     "key": "unc-greensboro",
     "name": "UNC Greensboro Spartans",
     "abbr": "UNCG",
-    "score": null,
+    "score": 13,
     "winner": null
    },
    "away": {
@@ -6284,13 +6284,13 @@
     "key": "wofford",
     "name": "Wofford Terriers",
     "abbr": "WOF",
-    "score": null,
+    "score": 16,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "10:27 - 1st"
   },
   {
    "game_id": "401911841",
@@ -10077,5 +10077,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2027-01-02T19:24:02+00:00"
 }

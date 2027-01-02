@@ -8230,7 +8230,7 @@
     "key": "app-state",
     "name": "App State Mountaineers",
     "abbr": "APP",
-    "score": null,
+    "score": 51,
     "winner": null
    },
    "away": {
@@ -8238,13 +8238,13 @@
     "key": "south-alabama",
     "name": "South Alabama Jaguars",
     "abbr": "USA",
-    "score": null,
+    "score": 50,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "8:55 - 1st"
+   "detail": "10:58 - 2nd"
   },
   {
    "game_id": "401911965",
@@ -8275,7 +8275,7 @@
     "key": "coastal-carolina",
     "name": "Coastal Carolina Chanticleers",
     "abbr": "CCU",
-    "score": null,
+    "score": 48,
     "winner": null
    },
    "away": {
@@ -8283,13 +8283,13 @@
     "key": "ul-monroe",
     "name": "UL Monroe Warhawks",
     "abbr": "ULM",
-    "score": null,
+    "score": 38,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "10:15 - 1st"
+   "detail": "13:22 - 2nd"
   },
   {
    "game_id": "401911967",
@@ -8320,7 +8320,7 @@
     "key": "georgia-state",
     "name": "Georgia State Panthers",
     "abbr": "GAST",
-    "score": null,
+    "score": 39,
     "winner": null
    },
    "away": {
@@ -8328,13 +8328,13 @@
     "key": "louisiana",
     "name": "Louisiana Ragin' Cajuns",
     "abbr": "UL",
-    "score": null,
+    "score": 32,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "11:24 - 1st"
+   "detail": "15:56 - 2nd"
   },
   {
    "game_id": "401911968",
@@ -8365,7 +8365,7 @@
     "key": "james-madison",
     "name": "James Madison Dukes",
     "abbr": "JMU",
-    "score": null,
+    "score": 7,
     "winner": null
    },
    "away": {
@@ -8373,13 +8373,13 @@
     "key": "troy",
     "name": "Troy Trojans",
     "abbr": "TROY",
-    "score": null,
+    "score": 12,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "12:56 - 1st"
   },
   {
    "game_id": "401911970",
@@ -8410,7 +8410,7 @@
     "key": "old-dominion",
     "name": "Old Dominion Monarchs",
     "abbr": "ODU",
-    "score": null,
+    "score": 13,
     "winner": null
    },
    "away": {
@@ -8418,13 +8418,13 @@
     "key": "louisiana-tech",
     "name": "Louisiana Tech Bulldogs",
     "abbr": "LT",
-    "score": null,
+    "score": 8,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "12:34 - 1st"
   },
   {
    "game_id": "401911966",
@@ -12953,5 +12953,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2027-01-02T19:16:16+00:00"
 }

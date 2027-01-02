@@ -27,7 +27,7 @@ Tiger Priya earned her nickname as a high school point guard who pressed full co
 
 ## Barometer
 
-**54 of 100, steady.** Record 8-6 (0-0 in conference), streak W1, last five WWLLW.
+**47 of 100, steady.** Record 8-7 (0-1 in conference), streak L1, last five WLLWL.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Tiger editorializes: 62% of stories right now.
 
@@ -69,7 +69,7 @@ Tiger Priya earned her nickname as a high school point guard who pressed full co
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -106,3 +106,5 @@ Tiger Priya earned her nickname as a high school point guard who pressed full co
 - 2026-12-28: W 72-68 vs Johns Hopkins Blue Jays. Barometer 54 (steady). <!-- g:401926861 -->
 - 2026-12-29: Social recap posted (W 72-68 vs Johns Hopkins Blue Jays): https://hardwoodbricks.com/caa/games/401926861.html <!-- post:401926861:recap -->
 - 2027-01-01: Social preview posted: https://hardwoodbricks.com/caa/games/401905219.html <!-- post:401905219:preview -->
+- 2027-01-02: L 69-73 at Campbell. Barometer 47 (steady). <!-- g:401905219 -->
+- 2027-01-02: Social recap posted (L 69-73 vs Campbell): https://hardwoodbricks.com/caa/games/401905219.html <!-- post:401905219:recap -->

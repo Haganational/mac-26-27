@@ -7709,21 +7709,21 @@
     "key": "campbell",
     "name": "Campbell Fighting Camels",
     "abbr": "CAM",
-    "score": null,
-    "winner": null
+    "score": 73,
+    "winner": true
    },
    "away": {
     "espn_id": "119",
     "key": "towson",
     "name": "Towson Tigers",
     "abbr": "TOW",
-    "score": null,
-    "winner": null
+    "score": 69,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "16:38 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401905218",
@@ -7754,7 +7754,7 @@
     "key": "hampton",
     "name": "Hampton Pirates",
     "abbr": "HAMP",
-    "score": null,
+    "score": 10,
     "winner": null
    },
    "away": {
@@ -7762,13 +7762,13 @@
     "key": "drexel",
     "name": "Drexel Dragons",
     "abbr": "DREX",
-    "score": null,
+    "score": 21,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "12:45 - 1st"
   },
   {
    "game_id": "401905221",
@@ -7804,7 +7804,7 @@
     "key": "william-mary",
     "name": "William & Mary Tribe",
     "abbr": "W&M",
-    "score": null,
+    "score": 17,
     "winner": null
    },
    "away": {
@@ -7812,13 +7812,13 @@
     "key": "elon",
     "name": "Elon Phoenix",
     "abbr": "ELON",
-    "score": null,
+    "score": 23,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "12:12 - 1st"
   },
   {
    "game_id": "401905217",
@@ -7849,7 +7849,7 @@
     "key": "hofstra",
     "name": "Hofstra Pride",
     "abbr": "HOF",
-    "score": null,
+    "score": 11,
     "winner": null
    },
    "away": {
@@ -7857,13 +7857,13 @@
     "key": "stony-brook",
     "name": "Stony Brook Seawolves",
     "abbr": "STBK",
-    "score": null,
+    "score": 10,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "12:25 - 1st"
   },
   {
    "game_id": "401905220",
@@ -12056,5 +12056,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2027-01-02T19:20:17+00:00"
 }

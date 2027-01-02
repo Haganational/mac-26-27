@@ -27,9 +27,9 @@ Tom Leary drove an ice resurfacer at a Seacoast rink for decades and coached pee
 
 ## Barometer
 
-**16 of 100, despondent.** Record 6-10 (0-0 in conference), streak L6, last five LLLLL.
+**15 of 100, despondent.** Record 6-11 (0-1 in conference), streak L7, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Tom editorializes: 81% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Tom editorializes: 82% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Tom Leary drove an ice resurfacer at a Seacoast rink for decades and coached pee
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -113,3 +113,5 @@ Tom Leary drove an ice resurfacer at a Seacoast rink for decades and coached pee
 - 2026-12-30: L 41-97 at Iowa State Cyclones. Barometer 16 (despondent). <!-- g:401909782 -->
 - 2026-12-30: Social recap posted (L 41-97 vs Iowa State Cyclones): https://hardwoodbricks.com/americaeast/games/401909782.html <!-- post:401909782:recap -->
 - 2027-01-01: Social preview posted: https://hardwoodbricks.com/americaeast/games/401913273.html <!-- post:401913273:preview -->
+- 2027-01-02: L 67-73 at UMass Lowell. Barometer 15 (despondent). <!-- g:401913273 -->
+- 2027-01-02: Social recap posted (L 67-73 vs UMass Lowell): https://hardwoodbricks.com/americaeast/games/401913273.html <!-- post:401913273:recap -->

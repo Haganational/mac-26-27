@@ -5599,7 +5599,7 @@
     "key": null,
     "name": "West Florida Argonauts",
     "abbr": "UWF",
-    "score": null,
+    "score": 14,
     "winner": null
    },
    "away": {
@@ -5607,13 +5607,13 @@
     "key": "austin-peay",
     "name": "Austin Peay Governors",
     "abbr": "APSU",
-    "score": null,
+    "score": 30,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "9:41 - 1st"
   },
   {
    "game_id": "401922238",
@@ -5640,7 +5640,7 @@
     "key": null,
     "name": "Queens University Royals",
     "abbr": "QUC",
-    "score": null,
+    "score": 29,
     "winner": null
    },
    "away": {
@@ -5648,13 +5648,13 @@
     "key": "eastern-kentucky",
     "name": "Eastern Kentucky Colonels",
     "abbr": "EKU",
-    "score": null,
+    "score": 18,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "8:32 - 1st"
   },
   {
    "game_id": "401922246",
@@ -5685,7 +5685,7 @@
     "key": null,
     "name": "Stetson Hatters",
     "abbr": "STET",
-    "score": null,
+    "score": 12,
     "winner": null
    },
    "away": {
@@ -5693,13 +5693,13 @@
     "key": "ut-arlington",
     "name": "UT Arlington Mavericks",
     "abbr": "UTA",
-    "score": null,
+    "score": 26,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "7:53 - 1st"
   },
   {
    "game_id": "401917912",
@@ -5730,7 +5730,7 @@
     "key": null,
     "name": "Bellarmine Knights",
     "abbr": "BELL",
-    "score": null,
+    "score": 15,
     "winner": null
    },
    "away": {
@@ -5738,13 +5738,13 @@
     "key": "west-georgia",
     "name": "West Georgia Wolves",
     "abbr": "WGA",
-    "score": null,
+    "score": 12,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "10:47 - 1st"
   },
   {
    "game_id": "401920715",
@@ -9153,5 +9153,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2027-01-02T19:30:28+00:00"
 }
