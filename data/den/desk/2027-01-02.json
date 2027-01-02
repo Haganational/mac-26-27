@@ -13,7 +13,7 @@
    "school": "Rhode Island",
    "tag": "AI anchor"
   },
-  "max": 210,
+  "max": 211,
   "picks": [
    {
     "abbr": "URI",
@@ -38,6 +38,17 @@
     "worth": 46
    },
    {
+    "abbr": "LBSU",
+    "game_id": "401917396",
+    "kind": "ratings",
+    "short": "Long Beach St",
+    "side": "home",
+    "team_id": "299",
+    "tip": "2027-01-03T02:00Z",
+    "why": "Our ratings 63%, pregame win chance 46%.",
+    "worth": 54
+   },
+   {
     "abbr": "COPP",
     "game_id": "401925636",
     "kind": "ratings",
@@ -47,17 +58,6 @@
     "tip": "2027-01-02T22:00Z",
     "why": "Our ratings 71%, pregame win chance 54%.",
     "worth": 46
-   },
-   {
-    "abbr": "LBSU",
-    "game_id": "401917396",
-    "kind": "ratings",
-    "short": "Long Beach St",
-    "side": "home",
-    "team_id": "299",
-    "tip": "2027-01-03T02:00Z",
-    "why": "Our ratings 63%, pregame win chance 47%.",
-    "worth": 53
    }
   ],
   "rule": "Pick 1 is the anchor's own school. Picks 2 to 4 are where our ratings disagree most with the pregame win chance, on our ratings' side."
@@ -97,7 +97,7 @@
    "team_id": "2349",
    "tip": "2027-01-02T17:00Z",
    "why": "Homer pick.",
-   "worth": 33
+   "worth": 34
   },
   {
    "abbr": "UNH",
@@ -109,7 +109,7 @@
    "team_id": "160",
    "tip": "2027-01-02T17:00Z",
    "why": "Homer pick.",
-   "worth": 67
+   "worth": 66
   },
   {
    "abbr": "VCU",
@@ -265,7 +265,7 @@
    "team_id": "2378",
    "tip": "2027-01-02T18:00Z",
    "why": "Homer pick.",
-   "worth": 38
+   "worth": 37
   },
   {
    "abbr": "NJIT",
@@ -277,7 +277,7 @@
    "team_id": "2885",
    "tip": "2027-01-02T18:00Z",
    "why": "Homer pick.",
-   "worth": 62
+   "worth": 63
   },
   {
    "abbr": "NHVN",
@@ -421,7 +421,7 @@
    "team_id": "2393",
    "tip": "2027-01-02T19:00Z",
    "why": "Homer pick.",
-   "worth": 66
+   "worth": 65
   },
   {
    "abbr": "MASS",
@@ -553,7 +553,7 @@
    "team_id": "2430",
    "tip": "2027-01-02T19:00Z",
    "why": "Homer pick.",
-   "worth": 51
+   "worth": 50
   },
   {
    "abbr": "WOF",
@@ -673,7 +673,7 @@
    "team_id": "2130",
    "tip": "2027-01-02T19:00Z",
    "why": "Homer pick.",
-   "worth": 51
+   "worth": 50
   },
   {
    "abbr": "CCSU",
@@ -685,7 +685,7 @@
    "team_id": "2115",
    "tip": "2027-01-02T19:00Z",
    "why": "Homer pick.",
-   "worth": 49
+   "worth": 50
   },
   {
    "abbr": "LIU",
@@ -745,7 +745,7 @@
    "team_id": "2426",
    "tip": "2027-01-02T19:00Z",
    "why": "Homer pick.",
-   "worth": 45
+   "worth": 44
   },
   {
    "abbr": "BUCK",
@@ -757,7 +757,7 @@
    "team_id": "2083",
    "tip": "2027-01-02T19:00Z",
    "why": "Homer pick.",
-   "worth": 55
+   "worth": 56
   },
   {
    "abbr": "AMER",
@@ -793,7 +793,7 @@
    "team_id": "2511",
    "tip": "2027-01-02T19:00Z",
    "why": "Homer pick.",
-   "worth": 16
+   "worth": 15
   },
   {
    "abbr": "STET",
@@ -1321,7 +1321,7 @@
    "team_id": "2296",
    "tip": "2027-01-02T21:00Z",
    "why": "Homer pick.",
-   "worth": 34
+   "worth": 33
   },
   {
    "abbr": "MORG",
@@ -1957,7 +1957,7 @@
    "team_id": "2504",
    "tip": "2027-01-02T22:30Z",
    "why": "Homer pick.",
-   "worth": 61
+   "worth": 60
   },
   {
    "abbr": "GRAM",
@@ -1993,7 +1993,7 @@
    "team_id": "48",
    "tip": "2027-01-02T23:00Z",
    "why": "Homer pick.",
-   "worth": 82
+   "worth": 81
   },
   {
    "abbr": "IDST",
@@ -2173,7 +2173,7 @@
    "team_id": "2000",
    "tip": "2027-01-03T00:00Z",
    "why": "Homer pick.",
-   "worth": 33
+   "worth": 34
   },
   {
    "abbr": "JAX",
@@ -2185,7 +2185,7 @@
    "team_id": "294",
    "tip": "2027-01-03T00:00Z",
    "why": "Homer pick.",
-   "worth": 67
+   "worth": 66
   },
   {
    "abbr": "UCD",
@@ -2245,7 +2245,7 @@
    "team_id": "147",
    "tip": "2027-01-03T01:00Z",
    "why": "Homer pick.",
-   "worth": 13
+   "worth": 12
   },
   {
    "abbr": "UNCO",
@@ -2413,7 +2413,7 @@
    "team_id": "299",
    "tip": "2027-01-03T02:00Z",
    "why": "Homer pick.",
-   "worth": 53
+   "worth": 54
   },
   {
    "abbr": "UCSD",
@@ -2425,7 +2425,7 @@
    "team_id": "28",
    "tip": "2027-01-03T02:00Z",
    "why": "Homer pick.",
-   "worth": 47
+   "worth": 46
   },
   {
    "abbr": "SAC",

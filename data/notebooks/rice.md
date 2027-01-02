@@ -69,7 +69,7 @@ Eleanor Pryce taught AP English in Houston for eighteen years and never once gav
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -110,3 +110,4 @@ Eleanor Pryce taught AP English in Houston for eighteen years and never once gav
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/american/games/401927750.html <!-- post:401927750:preview -->
 - 2026-12-30: W 60-59 vs Temple. Barometer 58 (steady). <!-- g:401927750 -->
 - 2026-12-30: Social recap posted (W 60-59 vs Temple): https://hardwoodbricks.com/american/games/401927750.html <!-- post:401927750:recap -->
+- 2027-01-02: Social preview posted: https://hardwoodbricks.com/american/games/401927642.html <!-- post:401927642:preview -->
