@@ -107,3 +107,4 @@ Vinnie Moretti sold restaurant supplies across Westchester for decades and calle
 - 2026-12-31: Social preview posted: https://hardwoodbricks.com/metro/games/401921197.html <!-- post:401921197:preview -->
 - 2027-01-01: L 71-84 at Siena. Barometer 30 (testy). <!-- g:401921197 -->
 - 2027-01-02: Social recap posted (L 71-84 vs Siena): https://hardwoodbricks.com/metro/games/401921197.html <!-- post:401921197:recap -->
+- 2027-01-02: Social preview posted: https://hardwoodbricks.com/metro/games/401921198.html <!-- post:401921198:preview -->
