@@ -7709,7 +7709,7 @@
     "key": "campbell",
     "name": "Campbell Fighting Camels",
     "abbr": "CAM",
-    "score": null,
+    "score": 24,
     "winner": null
    },
    "away": {
@@ -7717,13 +7717,13 @@
     "key": "towson",
     "name": "Towson Tigers",
     "abbr": "TOW",
-    "score": null,
+    "score": 10,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "11:48 - 1st"
   },
   {
    "game_id": "401905218",
@@ -12056,5 +12056,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2027-01-02T17:26:54+00:00"
 }
