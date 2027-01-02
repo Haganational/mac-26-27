@@ -6968,21 +6968,21 @@
     "key": "rider",
     "name": "Rider Broncs",
     "abbr": "RID",
-    "score": 37,
-    "winner": null
+    "score": 67,
+    "winner": false
    },
    "away": {
     "espn_id": "2217",
     "key": "fairfield",
     "name": "Fairfield Stags",
     "abbr": "FAIR",
-    "score": 42,
-    "winner": null
+    "score": 87,
+    "winner": true
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401921198",
@@ -11485,5 +11485,5 @@
    "detail": ""
   }
  ],
- "live_at": "2027-01-02T01:08:02+00:00"
+ "live_at": "2027-01-02T02:14:36+00:00"
 }
