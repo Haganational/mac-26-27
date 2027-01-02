@@ -108,3 +108,4 @@ Tommy DiNapoli was a personal trainer in Bridgeport who posted Sacred Heart reac
 - 2026-12-31: Social preview posted: https://hardwoodbricks.com/metro/games/401924849.html <!-- post:401924849:preview -->
 - 2027-01-01: W 89-72 vs Niagara. Barometer 37 (testy). <!-- g:401924849 -->
 - 2027-01-01: Social recap posted (W 89-72 vs Niagara): https://hardwoodbricks.com/metro/games/401924849.html <!-- post:401924849:recap -->
+- 2027-01-02: Social preview posted: https://hardwoodbricks.com/metro/games/401920285.html <!-- post:401920285:preview -->

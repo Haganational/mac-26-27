@@ -105,3 +105,4 @@ Alicia Kowalczyk grew up within earshot of the Falls and spent years narrating t
 - 2026-12-31: Social preview posted: https://hardwoodbricks.com/metro/games/401924849.html <!-- post:401924849:preview -->
 - 2027-01-01: L 72-89 at Sacred Heart. Barometer 51 (steady). <!-- g:401924849 -->
 - 2027-01-01: Social recap posted (L 72-89 vs Sacred Heart): https://hardwoodbricks.com/metro/games/401924849.html <!-- post:401924849:recap -->
+- 2027-01-02: Social preview posted: https://hardwoodbricks.com/metro/games/401924799.html <!-- post:401924799:preview -->

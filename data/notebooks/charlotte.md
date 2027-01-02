@@ -69,7 +69,7 @@ Desmond Okoye grew up in Plaza Midwood, where his stepfather Emeka ran the rec c
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -110,3 +110,4 @@ Desmond Okoye grew up in Plaza Midwood, where his stepfather Emeka ran the rec c
 - 2026-12-30: Social preview posted: https://hardwoodbricks.com/american/games/401927752.html <!-- post:401927752:preview -->
 - 2026-12-31: L 77-82 at FAU. Barometer 69 (buoyant). <!-- g:401927752 -->
 - 2027-01-01: Social recap posted (L 77-82 vs FAU): https://hardwoodbricks.com/american/games/401927752.html <!-- post:401927752:recap -->
+- 2027-01-02: Social preview posted: https://hardwoodbricks.com/american/games/401927639.html <!-- post:401927639:preview -->

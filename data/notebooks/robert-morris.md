@@ -113,3 +113,4 @@ Lauren McAllister grew up in Coraopolis and spent fifteen years as a high school
 - 2026-12-29: Social preview posted: https://hardwoodbricks.com/horizon/games/401919219.html <!-- post:401919219:preview -->
 - 2026-12-31: W 65-59 at Purdue Fort Wayne. Barometer 39 (testy). <!-- g:401919219 -->
 - 2026-12-31: Social recap posted (W 65-59 vs Purdue Fort Wayne): https://hardwoodbricks.com/horizon/games/401919219.html <!-- post:401919219:recap -->
+- 2027-01-02: Social preview posted: https://hardwoodbricks.com/horizon/games/401919222.html <!-- post:401919222:preview -->
