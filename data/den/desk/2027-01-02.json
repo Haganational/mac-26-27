@@ -2,29 +2,29 @@
  "date": "2027-01-02",
  "desk": {
   "anchor": {
-   "alt": "Capt. Declan O'Malley, the Rhode Island AI anchor",
-   "color": "#68ABE8",
-   "color2": "#002147",
-   "initials": "CD",
-   "ink": "#111111",
-   "key": "rhode-island",
-   "name": "Capt. Declan O'Malley",
-   "portrait": "den/anchors/rhode-island.webp",
-   "school": "Rhode Island",
+   "alt": "Darla LaCour, the Northwestern State AI anchor",
+   "color": "#492F92",
+   "color2": "#F58025",
+   "initials": "DL",
+   "ink": "#ffffff",
+   "key": "northwestern-state",
+   "name": "Darla LaCour",
+   "portrait": "den/anchors/northwestern-state.webp",
+   "school": "Northwestern State",
    "tag": "AI anchor"
   },
-  "max": 211,
+  "max": 170,
   "picks": [
    {
-    "abbr": "URI",
-    "game_id": "401927219",
+    "abbr": "NWST",
+    "game_id": "401925054",
     "kind": "homer",
-    "short": "Rhode Island",
+    "short": "Northwestern State",
     "side": "home",
-    "team_id": "227",
+    "team_id": "2466",
     "tip": "2027-01-02T21:30Z",
     "why": "Homer pick: the anchor's own school, always.",
-    "worth": 65
+    "worth": 22
    },
    {
     "abbr": "STO",
@@ -34,8 +34,8 @@
     "side": "home",
     "team_id": "284",
     "tip": "2027-01-02T19:00Z",
-    "why": "Our ratings 72%, pregame win chance 54%.",
-    "worth": 46
+    "why": "Our ratings 72%, pregame win chance 52%.",
+    "worth": 48
    },
    {
     "abbr": "LBSU",
@@ -217,7 +217,7 @@
    "team_id": "324",
    "tip": "2027-01-02T18:00Z",
    "why": "Homer pick.",
-   "worth": 21
+   "worth": 20
   },
   {
    "abbr": "ULM",
@@ -229,7 +229,7 @@
    "team_id": "2433",
    "tip": "2027-01-02T18:00Z",
    "why": "Homer pick.",
-   "worth": 79
+   "worth": 80
   },
   {
    "abbr": "GAST",
@@ -277,7 +277,7 @@
    "team_id": "2885",
    "tip": "2027-01-02T18:00Z",
    "why": "Homer pick.",
-   "worth": 64
+   "worth": 63
   },
   {
    "abbr": "NHVN",
@@ -289,7 +289,7 @@
    "team_id": "2441",
    "tip": "2027-01-02T18:00Z",
    "why": "Homer pick.",
-   "worth": 63
+   "worth": 61
   },
   {
    "abbr": "MERC",
@@ -301,7 +301,7 @@
    "team_id": "2385",
    "tip": "2027-01-02T18:00Z",
    "why": "Homer pick.",
-   "worth": 37
+   "worth": 39
   },
   {
    "abbr": "LAF",
@@ -409,7 +409,7 @@
    "team_id": "338",
    "tip": "2027-01-02T19:00Z",
    "why": "Homer pick.",
-   "worth": 35
+   "worth": 34
   },
   {
    "abbr": "MTSU",
@@ -421,7 +421,7 @@
    "team_id": "2393",
    "tip": "2027-01-02T19:00Z",
    "why": "Homer pick.",
-   "worth": 65
+   "worth": 66
   },
   {
    "abbr": "MASS",
@@ -505,7 +505,7 @@
    "team_id": "2006",
    "tip": "2027-01-02T19:00Z",
    "why": "Homer pick.",
-   "worth": 22
+   "worth": 21
   },
   {
    "abbr": "WMU",
@@ -517,7 +517,7 @@
    "team_id": "2711",
    "tip": "2027-01-02T19:00Z",
    "why": "Homer pick.",
-   "worth": 78
+   "worth": 79
   },
   {
    "abbr": "BGSU",
@@ -640,6 +640,30 @@
    "worth": 24
   },
   {
+   "abbr": "BELL",
+   "game_id": "401917912",
+   "key": "bellarmine",
+   "kind": "homer",
+   "short": "Bellarmine",
+   "side": "home",
+   "team_id": "91",
+   "tip": "2027-01-02T19:00Z",
+   "why": "Homer pick.",
+   "worth": 39
+  },
+  {
+   "abbr": "UWG",
+   "game_id": "401917912",
+   "key": "west-georgia",
+   "kind": "homer",
+   "short": "West Georgia",
+   "side": "away",
+   "team_id": "2698",
+   "tip": "2027-01-02T19:00Z",
+   "why": "Homer pick.",
+   "worth": 61
+  },
+  {
    "abbr": "UWF",
    "game_id": "401917961",
    "key": "west-florida",
@@ -709,7 +733,7 @@
    "team_id": "2330",
    "tip": "2027-01-02T19:00Z",
    "why": "Homer pick.",
-   "worth": 53
+   "worth": 54
   },
   {
    "abbr": "STO",
@@ -721,7 +745,7 @@
    "team_id": "284",
    "tip": "2027-01-02T19:00Z",
    "why": "Homer pick.",
-   "worth": 46
+   "worth": 48
   },
   {
    "abbr": "WAG",
@@ -733,7 +757,7 @@
    "team_id": "2681",
    "tip": "2027-01-02T19:00Z",
    "why": "Homer pick.",
-   "worth": 54
+   "worth": 52
   },
   {
    "abbr": "NAVY",
@@ -829,7 +853,7 @@
    "team_id": "2460",
    "tip": "2027-01-02T19:00Z",
    "why": "Homer pick.",
-   "worth": 34
+   "worth": 35
   },
   {
    "abbr": "EVAN",
@@ -1021,7 +1045,7 @@
    "team_id": "2674",
    "tip": "2027-01-02T20:00Z",
    "why": "Homer pick.",
-   "worth": 35
+   "worth": 34
   },
   {
    "abbr": "SIU",
@@ -1033,7 +1057,7 @@
    "team_id": "79",
    "tip": "2027-01-02T20:00Z",
    "why": "Homer pick.",
-   "worth": 65
+   "worth": 66
   },
   {
    "abbr": "ALST",
@@ -1057,7 +1081,7 @@
    "team_id": "2400",
    "tip": "2027-01-02T20:00Z",
    "why": "Homer pick.",
-   "worth": 59
+   "worth": 58
   },
   {
    "abbr": "SHSU",
@@ -1117,7 +1141,7 @@
    "team_id": "232",
    "tip": "2027-01-02T21:00Z",
    "why": "Homer pick.",
-   "worth": 14
+   "worth": 15
   },
   {
    "abbr": "NCAT",
@@ -1129,7 +1153,7 @@
    "team_id": "2448",
    "tip": "2027-01-02T21:00Z",
    "why": "Homer pick.",
-   "worth": 86
+   "worth": 85
   },
   {
    "abbr": "NMSU",
@@ -1153,7 +1177,7 @@
    "team_id": "2623",
    "tip": "2027-01-02T21:00Z",
    "why": "Homer pick.",
-   "worth": 82
+   "worth": 83
   },
   {
    "abbr": "FUR",
@@ -1573,7 +1597,7 @@
    "team_id": "47",
    "tip": "2027-01-02T21:30Z",
    "why": "Homer pick.",
-   "worth": 14
+   "worth": 13
   },
   {
    "abbr": "SCST",
@@ -1873,7 +1897,7 @@
    "team_id": "2029",
    "tip": "2027-01-02T22:00Z",
    "why": "Homer pick.",
-   "worth": 87
+   "worth": 88
   },
   {
    "abbr": "TXSO",
@@ -1921,7 +1945,7 @@
    "team_id": "2545",
    "tip": "2027-01-02T22:30Z",
    "why": "Homer pick.",
-   "worth": 85
+   "worth": 86
   },
   {
    "abbr": "RGV",
@@ -1981,7 +2005,7 @@
    "team_id": "2335",
    "tip": "2027-01-02T23:00Z",
    "why": "Homer pick.",
-   "worth": 20
+   "worth": 19
   },
   {
    "abbr": "DEL",
@@ -1993,7 +2017,7 @@
    "team_id": "48",
    "tip": "2027-01-02T23:00Z",
    "why": "Homer pick.",
-   "worth": 80
+   "worth": 81
   },
   {
    "abbr": "IDST",
@@ -2281,7 +2305,7 @@
    "team_id": "13",
    "tip": "2027-01-03T01:00Z",
    "why": "Homer pick.",
-   "worth": 47
+   "worth": 48
   },
   {
    "abbr": "PORT",
@@ -2293,7 +2317,7 @@
    "team_id": "2501",
    "tip": "2027-01-03T01:00Z",
    "why": "Homer pick.",
-   "worth": 65
+   "worth": 66
   },
   {
    "abbr": "PEPP",
@@ -2305,7 +2329,7 @@
    "team_id": "2492",
    "tip": "2027-01-03T01:00Z",
    "why": "Homer pick.",
-   "worth": 35
+   "worth": 34
   },
   {
    "abbr": "UALR",
@@ -2461,7 +2485,7 @@
    "team_id": "2608",
    "tip": "2027-01-03T03:00Z",
    "why": "Homer pick.",
-   "worth": 13
+   "worth": 12
   },
   {
    "abbr": "USD",
@@ -2473,7 +2497,7 @@
    "team_id": "301",
    "tip": "2027-01-03T03:00Z",
    "why": "Homer pick.",
-   "worth": 87
+   "worth": 88
   },
   {
    "abbr": "SEA",
