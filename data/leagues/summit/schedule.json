@@ -5818,7 +5818,7 @@
     "key": "kansas-city",
     "name": "Kansas City Roos",
     "abbr": "KC",
-    "score": null,
+    "score": 27,
     "winner": null
    },
    "away": {
@@ -5826,13 +5826,13 @@
     "key": null,
     "name": "Spurgeon Knights",
     "abbr": "SPGN",
-    "score": null,
+    "score": 15,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "10:26 - 1st"
   },
   {
    "game_id": "401920855",
@@ -5863,7 +5863,7 @@
     "key": "st-thomas",
     "name": "St. Thomas Tommies",
     "abbr": "STMN",
-    "score": null,
+    "score": 34,
     "winner": null
    },
    "away": {
@@ -5871,13 +5871,13 @@
     "key": null,
     "name": "St. Olaf Oles",
     "abbr": "OLAF",
-    "score": null,
+    "score": 7,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "6:59 - 1st"
   },
   {
    "game_id": "401929408",
@@ -8269,5 +8269,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2027-01-02T20:30:02+00:00"
 }

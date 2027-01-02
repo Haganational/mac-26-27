@@ -27,7 +27,7 @@ Gina Russo edits The Syracuse Courant and believes the most important part of an
 
 ## Barometer
 
-**47 of 100, steady.** Record 6-10 (0-0 in conference), streak W1, last five LLWLW.
+**53 of 100, steady.** Record 7-10 (1-0 in conference), streak W2, last five LWLWW.
 
 50 is level. Recent games count most and big margins count more. The mood sets how often Gina editorializes: 62% of stories right now.
 
@@ -68,7 +68,7 @@ Gina Russo edits The Syracuse Courant and believes the most important part of an
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -115,3 +115,5 @@ Gina Russo edits The Syracuse Courant and believes the most important part of an
 - 2026-12-30: W 125-51 vs SUNY ESF Mighty Oaks. Barometer 47 (steady). <!-- g:401919792 -->
 - 2026-12-30: Social recap posted (W 125-51 vs SUNY ESF Mighty Oaks): https://hardwoodbricks.com/nec/games/401919792.html <!-- post:401919792:recap -->
 - 2027-01-01: Social preview posted: https://hardwoodbricks.com/nec/games/401919793.html <!-- post:401919793:preview -->
+- 2027-01-02: W 68-65 at LIU. Barometer 53 (steady). <!-- g:401919793 -->
+- 2027-01-02: Social recap posted (W 68-65 vs LIU): https://hardwoodbricks.com/nec/games/401919793.html <!-- post:401919793:recap -->

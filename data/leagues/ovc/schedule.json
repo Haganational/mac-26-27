@@ -5647,7 +5647,7 @@
     "key": "morehead-state",
     "name": "Morehead State Eagles",
     "abbr": "MORE",
-    "score": null,
+    "score": 2,
     "winner": null
    },
    "away": {
@@ -5655,13 +5655,13 @@
     "key": null,
     "name": "Asbury Eagles",
     "abbr": "ASB",
-    "score": null,
+    "score": 0,
     "winner": null
    },
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
-   "live": false,
-   "detail": ""
+   "live": true,
+   "detail": "18:56 - 1st"
   },
   {
    "game_id": "401911548",
@@ -8661,5 +8661,6 @@
    "live": false,
    "detail": ""
   }
- ]
+ ],
+ "live_at": "2027-01-02T20:34:56+00:00"
 }

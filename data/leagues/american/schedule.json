@@ -7706,7 +7706,7 @@
     "key": "uab",
     "name": "UAB Blazers",
     "abbr": "UAB",
-    "score": 6,
+    "score": 32,
     "winner": null
    },
    "away": {
@@ -7714,13 +7714,13 @@
     "key": "east-carolina",
     "name": "East Carolina Pirates",
     "abbr": "ECU",
-    "score": 3,
+    "score": 25,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "15:29 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401927638",
@@ -7751,7 +7751,7 @@
     "key": "temple",
     "name": "Temple Owls",
     "abbr": "TEM",
-    "score": 7,
+    "score": 47,
     "winner": null
    },
    "away": {
@@ -7759,13 +7759,13 @@
     "key": "utsa",
     "name": "UTSA Roadrunners",
     "abbr": "UTSA",
-    "score": 4,
+    "score": 26,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "15:16 - 1st"
+   "detail": "17:41 - 2nd"
   },
   {
    "game_id": "401927641",
@@ -12586,5 +12586,5 @@
    "detail": ""
   }
  ],
- "live_at": "2027-01-02T19:13:57+00:00"
+ "live_at": "2027-01-02T20:11:26+00:00"
 }

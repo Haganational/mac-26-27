@@ -5612,21 +5612,21 @@
     "key": "new-haven",
     "name": "New Haven Chargers",
     "abbr": "NHVN",
-    "score": 45,
-    "winner": null
+    "score": 53,
+    "winner": false
    },
    "away": {
     "espn_id": "2385",
     "key": "mercyhurst",
     "name": "Mercyhurst Lakers",
     "abbr": "MERC",
-    "score": 50,
-    "winner": null
+    "score": 58,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "4:07 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401919793",
@@ -5653,21 +5653,21 @@
     "key": "liu",
     "name": "Long Island University Sharks",
     "abbr": "LIU",
-    "score": 58,
-    "winner": null
+    "score": 65,
+    "winner": false
    },
    "away": {
     "espn_id": "2330",
     "key": "le-moyne",
     "name": "Le Moyne Dolphins",
     "abbr": "LEM",
-    "score": 59,
-    "winner": null
+    "score": 68,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "5:14 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401919596",
@@ -5692,7 +5692,7 @@
     "key": "chicago-state",
     "name": "Chicago State Cougars",
     "abbr": "CHST",
-    "score": 9,
+    "score": 33,
     "winner": null
    },
    "away": {
@@ -5700,13 +5700,13 @@
     "key": "central-connecticut",
     "name": "Central Connecticut Blue Devils",
     "abbr": "CCSU",
-    "score": 12,
+    "score": 39,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "11:03 - 1st"
+   "detail": "9:57 - 2nd"
   },
   {
    "game_id": "401919856",
@@ -5731,7 +5731,7 @@
     "key": "stonehill",
     "name": "Stonehill Skyhawks",
     "abbr": "STO",
-    "score": 23,
+    "score": 49,
     "winner": null
    },
    "away": {
@@ -5739,13 +5739,13 @@
     "key": "wagner",
     "name": "Wagner Seahawks",
     "abbr": "WAG",
-    "score": 22,
+    "score": 52,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "3:38 - 1st"
+   "detail": "3:15 - 2nd"
   },
   {
    "game_id": "401919768",
@@ -8422,5 +8422,5 @@
    "detail": ""
   }
  ],
- "live_at": "2027-01-02T19:37:37+00:00"
+ "live_at": "2027-01-02T20:40:12+00:00"
 }

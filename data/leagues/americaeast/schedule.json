@@ -5952,21 +5952,21 @@
     "key": "umbc",
     "name": "UMBC Retrievers",
     "abbr": "UMBC",
-    "score": 65,
-    "winner": null
+    "score": 91,
+    "winner": false
    },
    "away": {
     "espn_id": "2885",
     "key": "njit",
     "name": "NJIT Highlanders",
     "abbr": "NJIT",
-    "score": 69,
-    "winner": null
+    "score": 94,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "4:28 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final/2OT"
   },
   {
    "game_id": "401913272",
@@ -5993,7 +5993,7 @@
     "key": "binghamton",
     "name": "Binghamton Bearcats",
     "abbr": "BING",
-    "score": 17,
+    "score": 65,
     "winner": null
    },
    "away": {
@@ -6001,13 +6001,13 @@
     "key": "vermont",
     "name": "Vermont Catamounts",
     "abbr": "UVM",
-    "score": 21,
+    "score": 59,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "7:48 - 1st"
+   "detail": "7:46 - 2nd"
   },
   {
    "game_id": "401913271",
@@ -9041,5 +9041,5 @@
    "detail": ""
   }
  ],
- "live_at": "2027-01-02T19:34:35+00:00"
+ "live_at": "2027-01-02T20:36:35+00:00"
 }

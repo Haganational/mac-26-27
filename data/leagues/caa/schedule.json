@@ -7754,7 +7754,7 @@
     "key": "hampton",
     "name": "Hampton Pirates",
     "abbr": "HAMP",
-    "score": 10,
+    "score": 35,
     "winner": null
    },
    "away": {
@@ -7762,13 +7762,13 @@
     "key": "drexel",
     "name": "Drexel Dragons",
     "abbr": "DREX",
-    "score": 21,
+    "score": 53,
     "winner": null
    },
-   "status": "STATUS_IN_PROGRESS",
+   "status": "STATUS_HALFTIME",
    "completed": false,
    "live": true,
-   "detail": "12:45 - 1st"
+   "detail": "Halftime"
   },
   {
    "game_id": "401905221",
@@ -7804,7 +7804,7 @@
     "key": "william-mary",
     "name": "William & Mary Tribe",
     "abbr": "W&M",
-    "score": 17,
+    "score": 53,
     "winner": null
    },
    "away": {
@@ -7812,13 +7812,13 @@
     "key": "elon",
     "name": "Elon Phoenix",
     "abbr": "ELON",
-    "score": 23,
+    "score": 43,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "12:12 - 1st"
+   "detail": "16:00 - 2nd"
   },
   {
    "game_id": "401905217",
@@ -7849,7 +7849,7 @@
     "key": "hofstra",
     "name": "Hofstra Pride",
     "abbr": "HOF",
-    "score": 11,
+    "score": 37,
     "winner": null
    },
    "away": {
@@ -7857,13 +7857,13 @@
     "key": "stony-brook",
     "name": "Stony Brook Seawolves",
     "abbr": "STBK",
-    "score": 10,
+    "score": 49,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "12:25 - 1st"
+   "detail": "10:55 - 2nd"
   },
   {
    "game_id": "401905220",
@@ -12057,5 +12057,5 @@
    "detail": ""
   }
  ],
- "live_at": "2027-01-02T19:20:17+00:00"
+ "live_at": "2027-01-02T20:19:05+00:00"
 }

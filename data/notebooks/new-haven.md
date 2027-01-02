@@ -27,9 +27,9 @@ Luis Ortega edits The West Haven Beacon and covers the Chargers like a new kid o
 
 ## Barometer
 
-**24 of 100, despondent.** Record 6-9 (0-0 in conference), streak L4, last five WLLLL.
+**18 of 100, despondent.** Record 6-10 (0-1 in conference), streak L5, last five LLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Luis editorializes: 76% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Luis editorializes: 80% of stories right now.
 
 ## School and town
 
@@ -109,3 +109,4 @@ Luis Ortega edits The West Haven Beacon and covers the Chargers like a new kid o
 - 2026-12-30: L 53-93 at Nebraska Cornhuskers. Barometer 24 (despondent). <!-- g:401926066 -->
 - 2026-12-30: Social recap posted (L 53-93 vs Nebraska Cornhuskers): https://hardwoodbricks.com/nec/games/401926066.html <!-- post:401926066:recap -->
 - 2027-01-01: Social preview posted: https://hardwoodbricks.com/nec/games/401919835.html <!-- post:401919835:preview -->
+- 2027-01-02: L 53-58 vs Mercyhurst. Barometer 18 (despondent). <!-- g:401919835 -->

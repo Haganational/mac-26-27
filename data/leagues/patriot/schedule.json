@@ -6032,21 +6032,21 @@
     "key": "lafayette",
     "name": "Lafayette Leopards",
     "abbr": "LAF",
-    "score": 58,
-    "winner": null
+    "score": 63,
+    "winner": false
    },
    "away": {
     "espn_id": "2142",
     "key": "colgate",
     "name": "Colgate Raiders",
     "abbr": "COLG",
-    "score": 61,
-    "winner": null
+    "score": 69,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "4:55 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401921292",
@@ -6077,7 +6077,7 @@
     "key": "american-u",
     "name": "American University Eagles",
     "abbr": "AMER",
-    "score": 24,
+    "score": 69,
     "winner": null
    },
    "away": {
@@ -6085,13 +6085,13 @@
     "key": "holy-cross",
     "name": "Holy Cross Crusaders",
     "abbr": "HC",
-    "score": 30,
+    "score": 69,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "4:59 - 1st"
+   "detail": "7:35 - 2nd"
   },
   {
    "game_id": "401923405",
@@ -6118,7 +6118,7 @@
     "key": "lehigh",
     "name": "Lehigh Mountain Hawks",
     "abbr": "LEH",
-    "score": 25,
+    "score": 47,
     "winner": null
    },
    "away": {
@@ -6126,13 +6126,13 @@
     "key": "boston-u",
     "name": "Boston University Terriers",
     "abbr": "BU",
-    "score": 15,
+    "score": 49,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "5:34 - 1st"
+   "detail": "9:14 - 2nd"
   },
   {
    "game_id": "401921249",
@@ -6163,7 +6163,7 @@
     "key": "navy",
     "name": "Navy Midshipmen",
     "abbr": "NAVY",
-    "score": 25,
+    "score": 54,
     "winner": null
    },
    "away": {
@@ -6171,13 +6171,13 @@
     "key": "bucknell",
     "name": "Bucknell Bison",
     "abbr": "BUCK",
-    "score": 25,
+    "score": 53,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "4:34 - 1st"
+   "detail": "5:39 - 2nd"
   },
   {
    "game_id": "401921272",
@@ -9737,5 +9737,5 @@
    "detail": ""
   }
  ],
- "live_at": "2027-01-02T19:36:02+00:00"
+ "live_at": "2027-01-02T20:38:17+00:00"
 }

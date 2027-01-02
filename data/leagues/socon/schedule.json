@@ -6186,21 +6186,21 @@
     "key": "the-citadel",
     "name": "The Citadel Bulldogs",
     "abbr": "CIT",
-    "score": 36,
-    "winner": null
+    "score": 73,
+    "winner": false
    },
    "away": {
     "espn_id": "236",
     "key": "chattanooga",
     "name": "Chattanooga Mocs",
     "abbr": "UTC",
-    "score": 64,
-    "winner": null
+    "score": 83,
+    "winner": true
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "8:52 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911843",
@@ -6231,21 +6231,21 @@
     "key": "western-carolina",
     "name": "Western Carolina Catamounts",
     "abbr": "WCU",
-    "score": 48,
-    "winner": null
+    "score": 78,
+    "winner": true
    },
    "away": {
     "espn_id": "2678",
     "key": "vmi",
     "name": "VMI Keydets",
     "abbr": "VMI",
-    "score": 49,
-    "winner": null
+    "score": 61,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "13:20 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401911842",
@@ -6276,7 +6276,7 @@
     "key": "unc-greensboro",
     "name": "UNC Greensboro Spartans",
     "abbr": "UNCG",
-    "score": 13,
+    "score": 54,
     "winner": null
    },
    "away": {
@@ -6284,13 +6284,13 @@
     "key": "wofford",
     "name": "Wofford Terriers",
     "abbr": "WOF",
-    "score": 16,
+    "score": 60,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "10:27 - 1st"
+   "detail": "11:23 - 2nd"
   },
   {
    "game_id": "401911841",
@@ -10078,5 +10078,5 @@
    "detail": ""
   }
  ],
- "live_at": "2027-01-02T19:24:02+00:00"
+ "live_at": "2027-01-02T20:23:48+00:00"
 }
