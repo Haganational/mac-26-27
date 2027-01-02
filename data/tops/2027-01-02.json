@@ -1,0 +1,143 @@
+{
+ "date": "2027-01-02",
+ "locked_at": "2027-01-02T12:31+00:00",
+ "board": 102,
+ "picks": {
+  "merv": [
+   {
+    "kind": "total",
+    "game": "401911069",
+    "tip": "2027-01-02T19:00Z",
+    "matchup": "Ball State Cardinals at Massachusetts Minutemen",
+    "side": "under",
+    "line": 143.5,
+    "label": "Under 143.5",
+    "why": "Model has it 9.0 under the total."
+   },
+   {
+    "kind": "side",
+    "game": "401917395",
+    "tip": "2027-01-02T21:00Z",
+    "matchup": "UC Santa Barbara Gauchos at UC Riverside Highlanders",
+    "side": "away",
+    "team": "UC Santa Barbara Gauchos",
+    "abbr": "UCSB",
+    "line": -7.5,
+    "label": "UC Santa Barbara Gauchos -7.5",
+    "why": "Third-stingiest defense on the board: 61.8 allowed a game."
+   }
+  ],
+  "leslie": [
+   {
+    "kind": "total",
+    "game": "401911073",
+    "tip": "2027-01-02T19:00Z",
+    "matchup": "Ohio Bobcats at Bowling Green Falcons",
+    "side": "over",
+    "line": 160.0,
+    "label": "Over 160",
+    "why": "Model has it 7.0 over the total."
+   },
+   {
+    "kind": "side",
+    "game": "401911969",
+    "tip": "2027-01-02T21:00Z",
+    "matchup": "Arkansas State Red Wolves at Marshall Thundering Herd",
+    "side": "away",
+    "team": "Arkansas State Red Wolves",
+    "abbr": "ARST",
+    "line": -1.5,
+    "label": "Arkansas State Red Wolves -1.5",
+    "why": "Second-highest scoring team on the board: 92.0 a game."
+   }
+  ],
+  "brett": [
+   {
+    "kind": "side",
+    "game": "401917396",
+    "tip": "2027-01-03T02:00Z",
+    "matchup": "UC San Diego Tritons at Long Beach State Beach",
+    "side": "home",
+    "team": "Long Beach State Beach",
+    "abbr": "LBSU",
+    "line": 1.5,
+    "label": "Long Beach State Beach +1.5",
+    "why": "Model is 5.6 points off the number."
+   },
+   {
+    "kind": "side",
+    "game": "401919856",
+    "tip": "2027-01-02T19:00Z",
+    "matchup": "Wagner Seahawks at Stonehill Skyhawks",
+    "side": "home",
+    "team": "Stonehill Skyhawks",
+    "abbr": "STO",
+    "line": -1.5,
+    "label": "Stonehill Skyhawks -1.5",
+    "why": "Model is 5.5 points off the number."
+   }
+  ],
+  "shark": [
+   {
+    "kind": "side",
+    "game": "401917598",
+    "tip": "2027-01-03T01:00Z",
+    "matchup": "Pepperdine Waves at Portland Pilots",
+    "side": "home",
+    "team": "Portland Pilots",
+    "abbr": "PORT",
+    "line": 5.0,
+    "label": "Portland Pilots +5",
+    "why": "Home dog in the window. I like a building that owes me money."
+   },
+   {
+    "kind": "total",
+    "game": "401917598",
+    "tip": "2027-01-03T01:00Z",
+    "matchup": "Pepperdine Waves at Portland Pilots",
+    "side": "under",
+    "line": 152.5,
+    "label": "Under 152.5",
+    "why": "My cousin Sal has been moving refrigerators that don't get cold. Eleven of them. Ask me why. I'm on the under. You didn't hear it from me."
+   }
+  ]
+ },
+ "column": {
+  "byline": "shark",
+  "by": "Edwin \u201cThe Shark\u201d Sinclair",
+  "head": "Tops: Brett. Bottoms: The Shark.",
+  "paras": [
+   "I'm writing this from a booth with my back to the wall, like always.",
+   "Brett took the top of the board last night at 2-0, +1.82 units.",
+   "Bottom of the barrel: The Shark, 1-1, -0.09 units.",
+   "I'm not going to talk about my night. I'm going to talk about tonight.",
+   "Brett went 2-0. A clean sweep.",
+   "Leslie went 2-0. A clean sweep.",
+   "Bad beat for Merv: Under 131 was cashing until Dywane Chess's three-pointer with 2:22 left.",
+   "Over 156.5 was dead for Leslie until Eesher Singh Sarai's layup with 58 seconds left. Back door, front door, still a door."
+  ],
+  "lines": [
+   {
+    "key": "merv",
+    "who": "Merv",
+    "text": "Under 143.5. Model has it 9.0 under the total. Nobody's scoring on anybody in my world. UC Santa Barbara Gauchos -7.5. Third-stingiest defense on the board: 61.8 allowed a game. Defense travels."
+   },
+   {
+    "key": "leslie",
+    "who": "Leslie",
+    "text": "Over 160. Model has it 7.0 over the total. Turn the scoreboard up, honey. Arkansas State Red Wolves -1.5. Second-highest scoring team on the board: 92.0 a game. I want the team that brings the buckets."
+   },
+   {
+    "key": "brett",
+    "who": "Brett",
+    "text": "Long Beach State Beach +1.5. Model is 5.6 points off the number. I don't make the rules. The machine does. Stonehill Skyhawks -1.5. Model is 5.5 points off the number. Big number, big hair, big night."
+   },
+   {
+    "key": "shark",
+    "who": "The Shark",
+    "text": "Portland Pilots +5. Home dog in the window. I like a building that owes me money. Under 152.5. My cousin Sal has been moving refrigerators that don't get cold. Eleven of them. Ask me why. I'm on the under. You didn't hear it from me."
+   }
+  ],
+  "close": "Season ledger: Brett leads at 43-35-2, +4.13 units."
+ }
+}
