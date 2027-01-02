@@ -1,6 +1,6 @@
 # Sean McDonough Jr., The Loudonville Almanac
 
-_Siena (Metro). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2027-01-01._
+_Siena (Metro). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2027-01-02._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Sean McDonough Jr. hosted pub trivia in Albany so long-windedly that a regular w
 
 ## Barometer
 
-**64 of 100, steady.** Record 11-4 (3-0 in conference), streak W1, last five WWWLW.
+**68 of 100, buoyant.** Record 12-4 (4-0 in conference), streak W2, last five WWLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Sean editorializes: 69% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Sean editorializes: 71% of stories right now.
 
 ## School and town
 
@@ -64,7 +64,7 @@ Sean McDonough Jr. hosted pub trivia in Albany so long-windedly that a regular w
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 5
+- Social posts on their games: 6
 
 ## Log
 
@@ -108,3 +108,5 @@ Sean McDonough Jr. hosted pub trivia in Albany so long-windedly that a regular w
 - 2026-12-30: W 79-72 at Fairfield. Barometer 64 (steady). <!-- g:401924767 -->
 - 2026-12-30: Social recap posted (W 79-72 vs Fairfield): https://hardwoodbricks.com/metro/games/401924767.html <!-- post:401924767:recap -->
 - 2026-12-31: Social preview posted: https://hardwoodbricks.com/metro/games/401921197.html <!-- post:401921197:preview -->
+- 2027-01-01: W 84-71 vs Iona. Barometer 68 (buoyant). <!-- g:401921197 -->
+- 2027-01-02: Social recap posted (W 84-71 vs Iona): https://hardwoodbricks.com/metro/games/401921197.html <!-- post:401921197:recap -->

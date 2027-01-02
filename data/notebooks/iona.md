@@ -1,6 +1,6 @@
 # Vinnie Moretti, The New Rochelle Messenger
 
-_Iona (Metro). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2027-01-01._
+_Iona (Metro). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2027-01-02._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Vinnie Moretti sold restaurant supplies across Westchester for decades and calle
 
 ## Barometer
 
-**37 of 100, testy.** Record 6-9 (2-1 in conference), streak L3, last five WWLLL.
+**30 of 100, testy.** Record 6-10 (2-2 in conference), streak L4, last five WLLLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Vinnie editorializes: 68% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Vinnie editorializes: 72% of stories right now.
 
 ## School and town
 
@@ -63,7 +63,7 @@ Vinnie Moretti sold restaurant supplies across Westchester for decades and calle
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -105,3 +105,5 @@ Vinnie Moretti sold restaurant supplies across Westchester for decades and calle
 - 2026-12-30: L 61-64 at Merrimack. Barometer 37 (testy). <!-- g:401921196 -->
 - 2026-12-30: Social recap posted (L 61-64 vs Merrimack): https://hardwoodbricks.com/metro/games/401921196.html <!-- post:401921196:recap -->
 - 2026-12-31: Social preview posted: https://hardwoodbricks.com/metro/games/401921197.html <!-- post:401921197:preview -->
+- 2027-01-01: L 71-84 at Siena. Barometer 30 (testy). <!-- g:401921197 -->
+- 2027-01-02: Social recap posted (L 71-84 vs Siena): https://hardwoodbricks.com/metro/games/401921197.html <!-- post:401921197:recap -->

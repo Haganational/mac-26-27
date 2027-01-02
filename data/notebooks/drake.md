@@ -1,6 +1,6 @@
 # Vivian Sterling, The Des Moines Courant
 
-_Drake (Missouri Valley). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2027-01-01._
+_Drake (Missouri Valley). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2027-01-02._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Vivian Sterling grew up in Des Moines, threw her first party at nine, and charge
 
 ## Barometer
 
-**46 of 100, steady.** Record 8-7 (2-1 in conference), streak L1, last five WWLWL.
+**39 of 100, testy.** Record 8-8 (2-2 in conference), streak L2, last five WLWLL.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Vivian editorializes: 62% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Vivian editorializes: 67% of stories right now.
 
 ## School and town
 
@@ -70,7 +70,7 @@ Vivian Sterling grew up in Des Moines, threw her first party at nine, and charge
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -114,3 +114,5 @@ Vivian Sterling grew up in Des Moines, threw her first party at nine, and charge
 - 2026-12-30: L 66-74 at Indiana State. Barometer 46 (steady). <!-- g:401922521 -->
 - 2026-12-30: Social recap posted (L 66-74 vs Indiana State): https://hardwoodbricks.com/mvc/games/401922521.html <!-- post:401922521:recap -->
 - 2026-12-31: Social preview posted: https://hardwoodbricks.com/mvc/games/401922526.html <!-- post:401922526:preview -->
+- 2027-01-01: L 67-88 at Murray State. Barometer 39 (testy). <!-- g:401922526 -->
+- 2027-01-02: Social recap posted (L 67-88 vs Murray State): https://hardwoodbricks.com/mvc/games/401922526.html <!-- post:401922526:recap -->

@@ -1,6 +1,6 @@
 # Paulie Brennan, The Buffalo Picayune
 
-_Canisius (Metro). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2027-01-01._
+_Canisius (Metro). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2027-01-02._
 
 ## Who they are
 
@@ -67,7 +67,7 @@ Paulie Brennan drove a Buffalo snowplow for most of his working life and tended 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 3
+- Social posts on their games: 4
 
 ## Log
 
@@ -109,3 +109,4 @@ Paulie Brennan drove a Buffalo snowplow for most of his working life and tended 
 - 2026-12-23: Social recap posted (L 44-81 vs DePaul Blue Demons): https://hardwoodbricks.com/metro/games/401909511.html <!-- post:401909511:recap -->
 - 2026-12-31: Social preview posted: https://hardwoodbricks.com/metro/games/401920284.html <!-- post:401920284:preview -->
 - 2027-01-01: L 54-82 at Marist. Barometer 10 (despondent). <!-- g:401920284 -->
+- 2027-01-02: Social recap posted (L 54-82 vs Marist): https://hardwoodbricks.com/metro/games/401920284.html <!-- post:401920284:recap -->

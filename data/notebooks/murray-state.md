@@ -1,6 +1,6 @@
 # Magnolia Dupree, The Murray Messenger
 
-_Murray State (Missouri Valley). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2027-01-01._
+_Murray State (Missouri Valley). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2027-01-02._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Magnolia Dupree grew up in Murray, spent her teens walking hot horses on a Kentu
 
 ## Barometer
 
-**93 of 100, giddy.** Record 14-1 (3-0 in conference), streak W9, last five WWWWW.
+**95 of 100, giddy.** Record 15-1 (4-0 in conference), streak W10, last five WWWWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Magnolia editorializes: 87% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Magnolia editorializes: 88% of stories right now.
 
 ## School and town
 
@@ -69,7 +69,7 @@ Magnolia Dupree grew up in Murray, spent her teens walking hot horses on a Kentu
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 4
+- Social posts on their games: 5
 
 ## Log
 
@@ -111,3 +111,5 @@ Magnolia Dupree grew up in Murray, spent her teens walking hot horses on a Kentu
 - 2026-12-30: W 102-64 vs UIC. Barometer 93 (giddy). <!-- g:401922523 -->
 - 2026-12-30: Social recap posted (W 102-64 vs UIC): https://hardwoodbricks.com/mvc/games/401922523.html <!-- post:401922523:recap -->
 - 2026-12-31: Social preview posted: https://hardwoodbricks.com/mvc/games/401922526.html <!-- post:401922526:preview -->
+- 2027-01-01: W 88-67 vs Drake. Barometer 95 (giddy). <!-- g:401922526 -->
+- 2027-01-02: Social recap posted (W 88-67 vs Drake): https://hardwoodbricks.com/mvc/games/401922526.html <!-- post:401922526:recap -->

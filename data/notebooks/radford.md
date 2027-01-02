@@ -1,6 +1,6 @@
 # Ainsley MacRae, The Radford Register
 
-_Radford (Big South). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2027-01-01._
+_Radford (Big South). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2027-01-02._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Ainsley MacRae edits The Radford Register and covers Highlanders basketball with
 
 ## Barometer
 
-**44 of 100, testy.** Record 7-9 (0-0 in conference), streak L1, last five LWLWL.
+**52 of 100, steady.** Record 8-9 (1-0 in conference), streak W1, last five WLWLW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Ainsley editorializes: 64% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Ainsley editorializes: 61% of stories right now.
 
 ## School and town
 
@@ -65,7 +65,7 @@ Ainsley MacRae edits The Radford Register and covers Highlanders basketball with
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -110,3 +110,5 @@ Ainsley MacRae edits The Radford Register and covers Highlanders basketball with
 - 2026-12-29: L 53-70 at Maryland Terrapins. Barometer 44 (testy). <!-- g:401916302 -->
 - 2026-12-30: Social recap posted (L 53-70 vs Maryland Terrapins): https://hardwoodbricks.com/bigsouth/games/401916302.html <!-- post:401916302:recap -->
 - 2026-12-31: Social preview posted: https://hardwoodbricks.com/bigsouth/games/401924033.html <!-- post:401924033:preview -->
+- 2027-01-01: W 77-69 vs Presbyterian. Barometer 52 (steady). <!-- g:401924033 -->
+- 2027-01-02: Social recap posted (W 77-69 vs Presbyterian): https://hardwoodbricks.com/bigsouth/games/401924033.html <!-- post:401924033:recap -->

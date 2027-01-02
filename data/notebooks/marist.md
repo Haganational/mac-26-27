@@ -1,6 +1,6 @@
 # Evan Gallagher, The Poughkeepsie Ledger
 
-_Marist (Metro). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2027-01-01._
+_Marist (Metro). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2027-01-02._
 
 ## Who they are
 
@@ -64,7 +64,7 @@ Evan Gallagher wrestled in high school, taught middle school gym for years, and 
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 7
+- Social posts on their games: 8
 
 ## Log
 
@@ -103,3 +103,4 @@ Evan Gallagher wrestled in high school, taught middle school gym for years, and 
 - 2026-12-30: Social recap posted (L 66-71 vs Mount St. Mary's): https://hardwoodbricks.com/metro/games/401920929.html <!-- post:401920929:recap -->
 - 2026-12-31: Social preview posted: https://hardwoodbricks.com/metro/games/401920284.html <!-- post:401920284:preview -->
 - 2027-01-01: W 82-54 vs Canisius. Barometer 44 (testy). <!-- g:401920284 -->
+- 2027-01-02: Social recap posted (W 82-54 vs Canisius): https://hardwoodbricks.com/metro/games/401920284.html <!-- post:401920284:recap -->

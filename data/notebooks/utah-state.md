@@ -1,6 +1,6 @@
 # Wes Talbot, The Logan Courier
 
-_Utah State (Pac-12). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2027-01-01._
+_Utah State (Pac-12). Anchors are fictional AI personas, not affiliated with any school. This file grows: everything above the log is refreshed each run, and the log keeps every entry. Last refreshed 2027-01-02._
 
 ## Who they are
 
@@ -27,9 +27,9 @@ Wes Talbot grew up in Logan, scooped ice cream at the campus creamery through co
 
 ## Barometer
 
-**69 of 100, buoyant.** Record 12-2 (0-0 in conference), streak W1, last five WWWLW.
+**73 of 100, buoyant.** Record 13-2 (0-0 in conference), streak W2, last five WWLWW.
 
-50 is level. Recent games count most and big margins count more. The mood sets how often Wes editorializes: 72% of stories right now.
+50 is level. Recent games count most and big margins count more. The mood sets how often Wes editorializes: 74% of stories right now.
 
 ## School and town
 
@@ -71,7 +71,7 @@ Wes Talbot grew up in Logan, scooped ice cream at the campus creamery through co
 ## What we've made about them
 
 - No film or fight song yet.
-- Social posts on their games: 6
+- Social posts on their games: 7
 
 ## Log
 
@@ -112,3 +112,5 @@ Wes Talbot grew up in Logan, scooped ice cream at the campus creamery through co
 - 2026-12-30: W 81-53 vs Pacific Tigers. Barometer 69 (buoyant). <!-- g:401917592 -->
 - 2026-12-30: Social recap posted (W 81-53 vs Pacific Tigers): https://hardwoodbricks.com/pac12/games/401917592.html <!-- post:401917592:recap -->
 - 2026-12-31: Social preview posted: https://hardwoodbricks.com/pac12/games/401929294.html <!-- post:401929294:preview -->
+- 2027-01-01: W 87-57 vs Westminster (UT) Griffins. Barometer 73 (buoyant). <!-- g:401929294 -->
+- 2027-01-02: Social recap posted (W 87-57 vs Westminster (UT) Griffins): https://hardwoodbricks.com/pac12/games/401929294.html <!-- post:401929294:recap -->

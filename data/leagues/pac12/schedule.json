@@ -5471,21 +5471,21 @@
     "key": "utah-state",
     "name": "Utah State Aggies",
     "abbr": "USU",
-    "score": 38,
-    "winner": null
+    "score": 87,
+    "winner": true
    },
    "away": {
     "espn_id": "224",
     "key": null,
     "name": "Westminster (UT) Griffins",
     "abbr": "WUUT",
-    "score": 28,
-    "winner": null
+    "score": 57,
+    "winner": false
    },
-   "status": "STATUS_HALFTIME",
-   "completed": false,
-   "live": true,
-   "detail": "Halftime"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401929178",
@@ -8486,5 +8486,5 @@
    "detail": ""
   }
  ],
- "live_at": "2027-01-01T21:53:12+00:00"
+ "live_at": "2027-01-01T23:09:15+00:00"
 }

@@ -5918,21 +5918,21 @@
     "key": "radford",
     "name": "Radford Highlanders",
     "abbr": "RAD",
-    "score": 56,
-    "winner": null
+    "score": 77,
+    "winner": true
    },
    "away": {
     "espn_id": "2506",
     "key": "presbyterian",
     "name": "Presbyterian Blue Hose",
     "abbr": "PRES",
-    "score": 43,
-    "winner": null
+    "score": 69,
+    "winner": false
    },
-   "status": "STATUS_IN_PROGRESS",
-   "completed": false,
-   "live": true,
-   "detail": "10:25 - 2nd"
+   "status": "STATUS_FINAL",
+   "completed": true,
+   "live": false,
+   "detail": "Final"
   },
   {
    "game_id": "401924031",
@@ -5963,7 +5963,7 @@
     "key": "longwood",
     "name": "Longwood Lancers",
     "abbr": "LONG",
-    "score": 16,
+    "score": 61,
     "winner": null
    },
    "away": {
@@ -5971,13 +5971,13 @@
     "key": "charleston-southern",
     "name": "Charleston Southern Buccaneers",
     "abbr": "CHSO",
-    "score": 16,
+    "score": 55,
     "winner": null
    },
    "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "live": true,
-   "detail": "11:13 - 1st"
+   "detail": "7:48 - 2nd"
   },
   {
    "game_id": "401924036",
@@ -8835,5 +8835,5 @@
    "detail": ""
   }
  ],
- "live_at": "2027-01-01T22:22:24+00:00"
+ "live_at": "2027-01-01T23:43:38+00:00"
 }
